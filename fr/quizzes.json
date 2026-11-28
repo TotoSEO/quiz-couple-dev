@@ -395,6 +395,12 @@
     "metaDescription": "35 questions pour savoir si tu es en crush ou si ce sont des sentiments amoureux. Les questions s'adaptent selon que ton crush est un garçon ou une fille.",
     "description": "Réponds sur ce que tu ressens, le score fait le tri entre l'attirance, le crush et les sentiments amoureux."
   },
+  "testSituationship": {
+    "title": "Test situationship : est-ce une vraie relation ?",
+    "shortTitle": "Test situationship",
+    "description": "Quinze questions pour savoir si vous vivez une vraie relation, une histoire qui se construit ou une situationship.",
+    "metaDescription": "Vous vous voyez, mais impossible de dire ce que vous êtes ? Le test situationship en 15 questions, pour savoir où en est votre histoire. Gratuit."
+  },
   "jeuQuiPourrait": {
     "title": "Qui pourrait ? Jeu de couple en ligne 100+ questions",
     "shortTitle": "Qui pourrait ?",
@@ -507,6 +513,12 @@
     "shortTitle": "Test love bombing",
     "description": "Vingt situations, du premier message à aujourd'hui : le rythme, vos limites, vos proches, et ce qui a changé depuis le début.",
     "metaDescription": "Un « je t'aime » au bout de dix jours, des messages sans arrêt, un non qui passe mal ? Faites le test love bombing : 20 questions, gratuit et anonyme."
+  },
+  "testGaslighting": {
+    "title": "Test gaslighting : suis-je victime de gaslighting ?",
+    "shortTitle": "Test gaslighting",
+    "description": "Vingt questions pour savoir si votre partenaire vous fait douter de votre mémoire, de votre jugement ou de ce que vous ressentez.",
+    "metaDescription": "« Je n'ai jamais dit ça », « tu inventes », « tu es trop sensible »... Le test gaslighting en 20 questions, pour savoir si on vous fait douter de vous. Gratuit."
   },
   "testCavaliers": {
     "title": "Les 4 cavaliers de l'apocalypse dans le couple : le test",

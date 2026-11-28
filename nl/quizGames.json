@@ -326,6 +326,7 @@
     "testToxic": "Toxische relatie test",
     "testRedFlag": "Red flag test",
     "testLoveBombing": "Love bombing test",
+    "testGaslighting": "Gaslighting test",
     "testCavaliers": "Test van de vier ruiters",
     "testTherapieCouple": "Relatietherapie test",
     "testCoupleSain": "Gezonde relatie test",
@@ -383,6 +384,7 @@
     "quizRencontre": "Vragen voor een eerste date",
     "jeuJamais": "Ik heb nog nooit",
     "testCrush": "Liefde of crush?",
+    "testSituationship": "Situationship test",
     "jeuQuiPourrait": "Wie zou eerder?",
     "jeuQuestionsRapides": "Snelle vragen",
     "jeuxParMessage": "WhatsApp spelletjes",
@@ -831,6 +833,16 @@
     "introQuestion": "Voordat je begint:",
     "introQuote": "Antwoord op basis van wat deze persoon doet, niet van wat er wordt beloofd.",
     "disclaimer": "De test heeft het over ‘deze persoon’, man of vrouw: love bombing komt in beide richtingen voor. Hij plakt op niemand een etiket, hij kijkt naar gedrag en laat zwaarder wegen wat het meest telt: een nee dat niet wordt gehoord, afstand tot je vrienden en familie, angst. Je antwoorden worden niet bewaard."
+  },
+  "situationship": {
+    "introQuestion": "Voor je begint:",
+    "introQuote": "Denk aan wat er vandaag tussen jullie gebeurt, niet aan wat je hoopt.",
+    "disclaimer": "De test kan geen gedachten lezen. Hij kijkt naar wat deze persoon doet, en geeft meer gewicht aan wat het meest telt: de naam die jullie aan je verhaal geven, je plek in het leven van deze persoon en wat je voelt. Je antwoorden worden niet opgeslagen."
+  },
+  "gaslighting": {
+    "introQuestion": "Voor je begint:",
+    "introQuote": "Antwoord voor de afgelopen maanden, niet alleen voor jullie laatste ruzie.",
+    "disclaimer": "De test vervangt geen oordeel van een professional. Hij telt wat je meemaakt en geeft meer gewicht aan wat het zwaarst weegt: dat ontkend wordt wat je hebt gezien, dat je te horen krijgt dat je gek wordt, en vooral angst. Je antwoorden worden niet opgeslagen."
   },
   "therapie-couple": {
     "introQuestion": "Voor je begint:",

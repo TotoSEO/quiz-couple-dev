@@ -34,7 +34,7 @@ const article: BlogArticleData = {
       title: "Profile 2: the hot-and-cold inconsistent",
       content: `<p>On Monday he showers you with messages. On Thursday you barely exist. One week he talks about the future, the next he «needs to think». Impossible to settle, and that's exactly the effect produced: you live in permanent uncertainty, hanging on his high phases, holding your breath during the low ones.</p>
 <p><strong>The trap of this profile:</strong> the alternation is addictive. Every rekindling rewards you for holding on, and you end up confusing the intensity of the emotional lift with passion.</p>
-<p><strong>Can he change?</strong> It depends on the cause. If it's an avoidant attachment that panics as soon as anyone gets close, the work exists, provided HE does it. If it's strategic hot and cold to keep you available without committing, that isn't inconsistency, it's stock management. Look at whether he suffers from his own roller-coaster: the one who suffers from it can change, the one who profits from it can't.</p>`,
+<p><strong>Can he change?</strong> It depends on the cause. If it's an avoidant attachment that panics as soon as anyone gets close, the work exists, provided HE does it. If it's strategic hot and cold to <a href="/en/situationship-quiz/">keep you available without committing</a>, that isn't inconsistency, it's stock management. Look at whether he suffers from his own roller-coaster: the one who suffers from it can change, the one who profits from it can't.</p>`,
     },
     {
       id: 'profile-3-the-jealous',

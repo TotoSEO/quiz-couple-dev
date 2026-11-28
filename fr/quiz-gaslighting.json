@@ -1,0 +1,74 @@
+{
+  "hero": {
+    "badge": "Test à faire seul(e)",
+    "title": "Votre partenaire vous fait douter de vous ? Le test du gaslighting",
+    "titleHighlight": "gaslighting",
+    "description": "« Je n'ai jamais dit ça », « tu inventes », « tu es trop sensible »... À force, vous ne savez plus très bien ce qui s'est passé ? Ce test vous aide à y voir clair, en vingt situations de tous les jours.",
+    "subtitle": "Vingt questions, cinq minutes, gratuit et sans inscription",
+    "jumpBtn": "Faire le test"
+  },
+  "section1": {
+    "title": "Le gaslighting, c'est quoi ?",
+    "intro": "Le gaslighting consiste à faire douter quelqu'un de sa mémoire, de son jugement ou de ce qu'il ressent. Ça se fait petit à petit, jusqu'à ce que la personne ne se fasse plus confiance. Ça passe par des phrases toutes simples : « je n'ai jamais dit ça », « tu te fais des films », « tu es trop sensible ». Prises une par une, elles n'ont l'air de rien... C'est leur répétition qui fait le dégât.",
+    "p1": "Le mot vient de Gas Light, une pièce de théâtre anglaise de 1938 devenue un film de George Cukor en 1944. Le mari y baisse en cachette les lampes à gaz de la maison. Quand sa femme remarque que la lumière faiblit, il lui répond qu'elle l'imagine. Ingrid Bergman a eu l'Oscar de la meilleure actrice pour ce rôle.",
+    "p2": "Le test vous pose vingt questions sur ce que vous vivez avec votre partenaire. Les premières portent sur ce que votre partenaire dit des faits. Viennent ensuite vos émotions, puis ce qu'il ou elle dit de vous. Les dernières parlent de ce que tout ça vous fait et de la peur.",
+    "p3": "Ces trois étapes forment <a href=\"/blog/gaslighting/\">le mécanisme du gaslighting</a>. On nie d'abord les faits, puis on balaie ce que vous ressentez, et pour finir on fait de vous le problème."
+  },
+  "section2": {
+    "title": "Pourquoi certaines réponses comptent beaucoup plus",
+    "p1": "Tout le monde a déjà lancé un « tu exagères » pendant une dispute. Ce n'est pas du gaslighting, c'est une dispute ! S'entendre dire régulièrement qu'on perd la tête ou que ce qu'on a vu n'a jamais existé, c'est autre chose.",
+    "p2": "Le test pèse donc chaque question selon ce qu'elle dit. Un « tu exagères » de temps en temps vaut 2 points. Un « tu perds la tête » qui revient souvent en vaut 8. Avoir souvent peur de sa réaction en vaut 10. Sur 100 points, ce sont donc les réponses graves qui font le résultat et pas le nombre de disputes.",
+    "p3": "Certaines réponses décident même toutes seules. Avoir parfois peur de sa réaction vous place au moins au palier « Du gaslighting, très probablement ». Avoir souvent peur mène toujours au dernier résultat.",
+    "headerScore": "Score",
+    "headerLevel": "Résultat",
+    "headerAnalysis": "Ce que ça veut dire",
+    "row1Score": "0 à 9",
+    "row1Level": "Pas de gaslighting dans vos réponses",
+    "row1Analysis": "Des désaccords, et vous êtes écouté(e).",
+    "row2Score": "10 à 29",
+    "row2Level": "Quelques phrases qui piquent, rien d'installé",
+    "row2Analysis": "Des petites phrases de dispute, rien de régulier.",
+    "row3Score": "30 à 49",
+    "row3Level": "Des signes de gaslighting",
+    "row3Analysis": "Votre version des faits compte souvent moins que la sienne.",
+    "row4Score": "50 à 74",
+    "row4Level": "Du gaslighting, très probablement",
+    "row4Analysis": "Le doute a pris beaucoup de place, ou la peur est là.",
+    "row5Score": "75 à 100",
+    "row5Level": "Une relation qui vous fait du mal",
+    "row5Analysis": "Une violence psychologique : ne restez pas seul(e).",
+    "tip": "💡 Bon à savoir : en 2022, le dictionnaire américain Merriam-Webster a choisi « gaslighting » comme mot de l'année. Le mot est devenu tellement courant qu'on l'utilise parfois pour n'importe quel désaccord... Le vrai gaslighting se reconnaît à sa répétition et au doute qu'il vous laisse."
+  },
+  "section3": {
+    "title": "Gaslighting ou simple mauvaise foi ?",
+    "p1": "Quelqu'un de mauvaise foi défend sa version pendant une dispute, puis passe à autre chose. Quelqu'un qui fait du gaslighting revient sans arrêt sur votre mémoire et votre santé mentale, jusqu'à ce que vous ne sachiez plus qui croire.",
+    "p2": "La différence se voit sur la durée. Après une dispute ordinaire, chacun garde sa vision des choses et la vie continue. Avec du gaslighting, vous ressortez de chaque discussion avec un peu moins de confiance en vous. Et ce sont toujours vos souvenirs qui ont tort...",
+    "p3": "Les mots aussi se ressemblent d'une histoire à l'autre : « après tout ce que j'ai fait pour toi », « personne d'autre ne te supportera ». <a href=\"/blog/phrases-preferees-des-manipulateurs/\">Ces phrases de manipulateur</a> reviennent presque toujours.",
+    "p4": "Le gaslighting va rarement seul. Quand on surveille aussi votre téléphone, votre argent ou vos sorties, <a href=\"/test-emprise-psychologique/\">c'est l'emprise qui s'installe</a>."
+  },
+  "section4": {
+    "title": "Si vous vous reconnaissez dans le résultat",
+    "p1": "D'abord, écrivez la date, ce qui a été dit et ce que vous avez ressenti. Ce n'est pas pour préparer un procès. C'est pour pouvoir vous relire quand on vous dira que ça ne s'est jamais passé.",
+    "p2": "Ensuite, arrêtez d'essayer de convaincre. Avec quelqu'un qui nie tout, chaque discussion vous épuise un peu plus. Vous n'avez pas besoin de son accord pour savoir ce que vous avez vécu.",
+    "p3": "Parlez-en à quelqu'un en dehors du couple, comme un ami, une sœur ou un psychologue. Le gaslighting marche beaucoup mieux en huis clos. Un regard extérieur remet souvent les choses à leur place !",
+    "p4": "Et si vous avez peur, ne restez pas seul(e). En France, le 3919 écoute gratuitement et sans laisser de trace sur la facture. Le 116 006 aide toutes les victimes et le 17 répond en cas de danger immédiat."
+  },
+  "seo": {
+    "faqTitle": "Les questions qu'on se pose",
+    "faq1Q": "Le gaslighting, c'est forcément fait exprès ?",
+    "faq1A": "Pas toujours. Certaines personnes le font de façon calculée pour garder le dessus. D'autres ont pris l'habitude de nier pour ne jamais avoir tort, sans voir le mal que ça fait. Pour vous, le résultat est le même : vous doutez de vous.",
+    "faq2Q": "Mon partenaire dit souvent « tu exagères ». C'est du gaslighting ?",
+    "faq2A": "Pas forcément. Une phrase comme celle-là pendant une dispute, tout le monde l'a déjà dite. Le gaslighting, c'est quand ça revient tout le temps, que vos souvenirs ont toujours tort et que vous finissez par ne plus vous faire confiance. C'est pour ça que le test regarde la fréquence et pèse plus les réponses graves.",
+    "faq3Q": "Le gaslighting n'existe que dans le couple ?",
+    "faq3A": "Non. On le retrouve aussi en famille, entre amis ou au travail. Ce test est écrit pour le couple. Si vous pensez à quelqu'un d'autre, beaucoup de questions vous parleront quand même.",
+    "faq4Q": "Et si c'est moi qui fais du gaslighting ?",
+    "faq4A": "Si vous vous reconnaissez dans les questions, c'est déjà bon signe : quelqu'un qui manipule se pose rarement la question. Essayez de remplacer « tu inventes » par « je ne m'en souviens pas comme ça ». Et écoutez ce que l'autre a ressenti avant de défendre votre version. Un psychologue peut aussi vous aider à comprendre d'où vient ce besoin d'avoir raison.",
+    "faq5Q": "Peut-on faire le test pour une relation terminée ?",
+    "faq5A": "Oui. Répondez en pensant à la période où vous étiez ensemble. Beaucoup de personnes comprennent ce qu'elles ont vécu une fois sorties de la relation. Mettre des mots dessus aide à tourner la page.",
+    "faq6Q": "Mes réponses sont-elles enregistrées ?",
+    "faq6A": "Non. Vos réponses restent dans votre navigateur, rien n'est envoyé et personne ne les voit. Il n'y a ni compte ni adresse e-mail à donner."
+  },
+  "jsonLd": {
+    "about": "reconnaître le gaslighting dans un couple"
+  }
+}

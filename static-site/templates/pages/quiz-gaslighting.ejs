@@ -1,0 +1,9 @@
+<%
+  // Le test gaslighting (28 novembre 2026) : vingt questions dans l'ordre (les
+  // faits niés, le ressenti balayé, la personne traitée de folle, l'isolement,
+  // ce que ça fait, la peur), un barème pondéré selon la gravité, cinq paliers
+  // et des planchers sur la peur, sur le gabarit générique. Les textes sont
+  // dans quiz-gaslighting.json.
+  var quizType = 'gaslighting'; var ns = 'quiz-gaslighting'; var totalQ = 20; var sectionCount = 4;
+%>
+<%- include('quiz-generic', { quizType, ns, totalQ, sectionCount, t, lang, routeKey, getLocalizedUrl, canonical, JSON }) %>

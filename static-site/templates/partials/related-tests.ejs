@@ -53,14 +53,18 @@
     // Introspection
     testSuisJeAmoureux: ['testAmourAmitie', 'testSecret', 'testAttachement', 'testCrush', 'testLangageAmour'],
     testAmourAmitie:  ['testSecret', 'testSuisJeAmoureux', 'testAmourHabitude', 'testAmourAmi'],
-    testCrush:        ['testSecret', 'testRedFlag', 'testSuisJeAmoureux', 'testAmourAmitie', 'testAmourAmi'],
+    testCrush:        ['testSituationship', 'testSecret', 'testRedFlag', 'testSuisJeAmoureux', 'testAmourAmitie'],
     testAmourAmi:     ['testSecret', 'testAmourAmitie', 'testCrush', 'testSuisJeAmoureux'],
     testSecret:       ['testSuisJeAmoureux', 'jeuMarguerite', 'testLangageAmour', 'testAmourAmitie', 'testAttachement'],
     testDistanceAime: ['testDistance', 'testAimeEncore', 'testAttachement', 'testFinCouple'],
     testAimeEncore:   ['testFinCouple', 'testAmourHabitude', 'testCouple', 'testSuisJeAmoureux'],
-    testEmprise:      ['testToxic', 'testPervers', 'testLoveBombing', 'testDependance'],
+    testEmprise:      ['testGaslighting', 'testToxic', 'testPervers', 'testLoveBombing'],
     // Un début trop parfait : les signaux en général, puis ce qui vient quand le contrôle s'installe
-    testLoveBombing:  ['testRedFlag', 'testEmprise', 'testToxic', 'testPervers'],
+    testLoveBombing:  ['testGaslighting', 'testRedFlag', 'testEmprise', 'testPervers'],
+    // Le gaslighting : l'emprise, le pervers narcissique, le love bombing, la relation toxique
+    testGaslighting:  ['testEmprise', 'testPervers', 'testLoveBombing', 'testToxic'],
+    // La situationship : ce que l'autre ressent, ce que vous ressentez, la suite
+    testSituationship: ['testSecret', 'testCrush', 'testPretRelation', 'testAmourAmitie'],
     // Le besoin d'une therapie : la facon de se disputer, la question de la fin, la relation telle qu'elle est
     testTherapieCouple: ['testCavaliers', 'testFinCouple', 'testCoupleSain', 'testDivorce'],
     testCavaliers:    ['testTherapieCouple', 'testCoupleSain', 'testToxic', 'testFinCouple'],
@@ -173,7 +177,7 @@
     jeuPlateau: '🎲', jeuQuiDeNous: '👀', jeuDilemmes: '⚖️', pourContre: '👍', jeuJamais: '🙊', jeuQuiPourrait: '🏆', jeuQuestionsRapides: '⚡', jeuMarguerite: '🌼', jeuNouvelAn: '🥂', jeuxParMessage: '📱', jeuOuiNon: '✅', jeuPhrases: '💬', jeuDixMais: '🔟', jeuSoireeCouples: '🎉',
     quizSerialKiller: '🔪', quizMortFilmHorreur: '🎬', quizPossession: '👻', quizSuperVilain: '🦹', quizDuoVilains: '🎭',
     quizChienNous: '🐶', quizMaisonNous: '🏡', quizOuVivre: '🗺️', quizMariageNous: '💍', quizListeNoel: '🎅', quizDuoNoel: '🎄', quizPorteCulotte: '👖', quizCoupleLegende: '🌹', quizEnfantsNous: '🧸', quizPartenairesNous: '💑', quizAnimauxNous: '🐾',
-    testRedFlag: '🚩', testLoveBombing: '💐', testTherapieCouple: '🩹', testCavaliers: '🐎', testDependance: '⚓', testPretRelation: '🌱', testPersonnalite: '💘', testTrouverAmour: '🧭', testCelibataire: '🔍',
+    testRedFlag: '🚩', testLoveBombing: '💐', testTherapieCouple: '🩹', testCavaliers: '🐎', testGaslighting: '🕯️', testSituationship: '🤷', testDependance: '⚓', testPretRelation: '🌱', testPersonnalite: '💘', testTrouverAmour: '🧭', testCelibataire: '🔍',
     testCoupleOuCelibat: '🛋️', testJeLaimeEncore: '🕯️', testPurete: '🌡️', testAmourAttachement: '🌹', testDureeCelibat: '⏳', calculatriceAmour: '🧮', questionsCouple: '💬',
   };
 

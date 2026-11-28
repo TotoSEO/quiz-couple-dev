@@ -326,6 +326,7 @@
     "testToxic": "Test Tóxico",
     "testRedFlag": "Test red flag",
     "testLoveBombing": "Test de love bombing",
+    "testGaslighting": "Test de gaslighting",
     "testCavaliers": "Test de los 4 jinetes",
     "testTherapieCouple": "Test de terapia de pareja",
     "testCoupleSain": "Test de pareja Sana",
@@ -383,6 +384,7 @@
     "quizRencontre": "Preguntas de primera cita",
     "jeuJamais": "Yo nunca",
     "testCrush": "Test amor o crush",
+    "testSituationship": "Test situationship",
     "jeuQuiPourrait": "¿Quién podría?",
     "jeuQuestionsRapides": "Preguntas rápidas",
     "jeuxParMessage": "Juegos por WhatsApp",
@@ -831,6 +833,16 @@
     "introQuestion": "Antes de empezar:",
     "introQuote": "Responde sobre lo que esa persona hace, no sobre lo que promete.",
     "disclaimer": "El test habla de «esa persona», sea un hombre o una mujer: el love bombing se da en los dos sentidos. No le pone una etiqueta a nadie, mira comportamientos y da más peso a los que más importan: un no que no se escucha, alejarte de tu gente, el miedo. Tus respuestas no se guardan."
+  },
+  "situationship": {
+    "introQuestion": "Antes de empezar:",
+    "introQuote": "Piensa en lo que pasa hoy entre vosotros, no en lo que esperas.",
+    "disclaimer": "El test no lee la mente de esta persona. Mira lo que hace, y da más peso a lo que más cuenta: el nombre que le ponéis a vuestra historia, tu sitio en su vida y lo que sientes. Tus respuestas no se guardan."
+  },
+  "gaslighting": {
+    "introQuestion": "Antes de empezar:",
+    "introQuote": "Responde pensando en los últimos meses, no solo en vuestra última discusión.",
+    "disclaimer": "El test no sustituye la opinión de un profesional. Cuenta lo que vives y da más peso a lo que más pesa: que nieguen lo que viste, que te digan que se te va la cabeza y, sobre todo, el miedo. Tus respuestas no se guardan."
   },
   "therapie-couple": {
     "introQuestion": "Antes de empezar:",

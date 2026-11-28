@@ -2385,6 +2385,8 @@ var QuizEngine = (function() {
     { type: 'test', key: 'love-bombing', icon: '💐', route: 'testLoveBombing' },
     { type: 'test', key: 'therapie-couple', icon: '🩹', route: 'testTherapieCouple' },
     { type: 'test', key: 'cavaliers', icon: '🐎', route: 'testCavaliers' },
+    { type: 'test', key: 'gaslighting', icon: '🕯️', route: 'testGaslighting' },
+    { type: 'test', key: 'situationship', icon: '🤷', route: 'testSituationship' },
     { type: 'test', key: 'fin-couple', icon: '🪢', route: 'testFinCouple' },
     { type: 'test', key: 'amour-amitie', icon: '🧭', route: 'testAmourAmitie' },
     { type: 'test', key: 'crush', icon: '💘', route: 'testCrush' },
@@ -2536,6 +2538,8 @@ var QuizEngine = (function() {
     // question de la fin, puis la relation telle qu'elle est.
     'therapie-couple': ['testCavaliers', 'testFinCouple', 'testCoupleSain'],
     'cavaliers':       ['testTherapieCouple', 'testCoupleSain', 'testToxic'],
+    'gaslighting':     ['testEmprise', 'testPervers', 'testLoveBombing'],
+    'situationship':   ['testSecret', 'testCrush', 'testPretRelation'],
     'pervers':         ['testToxic', 'testJalousie', 'testDivorce'],
     'divorce':         ['testFinCouple', 'testAmourHabitude', 'testToxic'],
     'fin-couple':      ['testCouche', 'testToxic', 'testDivorce'],

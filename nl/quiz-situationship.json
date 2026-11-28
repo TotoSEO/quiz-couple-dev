@@ -1,0 +1,71 @@
+{
+  "hero": {
+    "badge": "Test voor singles",
+    "title": "Zijn jullie samen of niet? Doe de situationship test",
+    "titleHighlight": "situationship test",
+    "description": "Jullie zien elkaar, jullie appen, misschien slapen jullie zelfs samen... maar je kunt niet zeggen wat jullie voor elkaar zijn? Deze test helpt je te weten waar jullie verhaal staat, in vijftien vragen.",
+    "subtitle": "Vijftien vragen, vier minuten, gratis en zonder account",
+    "jumpBtn": "Doe de test"
+  },
+  "section1": {
+    "title": "Wat is een situationship?",
+    "intro": "Een situationship is een verhaal tussen twee mensen die elkaar zien en appen, en soms met elkaar naar bed gaan, zonder ooit te zeggen dat ze een relatie hebben. Het woord mengt de Engelse woorden “situation” en “relationship”. Het is geen gewone vriendschap meer, en nog geen relatie...",
+    "p1": "Het verschil met het begin van een verhaal is de tijd en het vage. In het begin is het normaal om niet te weten waar het heen gaat. In een situationship gaan de maanden voorbij en verandert er niets. Er komt geen naam, er komen geen plannen en je leert de vrienden van de ander nooit kennen.",
+    "p2": "Dat kan voor allebei prima zijn. Het probleem begint als een van de twee meer wil, en wacht. Je ontleedt elk berichtje, je durft de vraag niet te stellen en je vraagt je uiteindelijk af of jij te veel vraagt.",
+    "p3": "De test stelt je vijftien vragen over wat er tussen jullie gebeurt. Hij vraagt bijvoorbeeld hoe jullie afspraakjes eruitzien en hoe deze persoon je voorstelt. Antwoord voor vandaag, niet voor wat je hoopt."
+  },
+  "section2": {
+    "title": "Hoe de test je uitslag berekent",
+    "p1": "Niet alle vragen wegen even zwaar. Elkaar op het laatste moment zien, gebeurt in veel verhalen en telt weinig. Gevraagd hebben “wat zijn we eigenlijk?” en dan “we zien wel” horen, telt veel zwaarder.",
+    "p2": "In totaal zijn er 100 punten. Hoe hoger de score, hoe meer jullie verhaal op een situationship lijkt. Sommige antwoorden beslissen zelfs in hun eentje: als deze persoon een relatie heeft met iemand anders, gaat de uitslag direct naar het laatste niveau.",
+    "headerScore": "Score",
+    "headerLevel": "Uitslag",
+    "headerAnalysis": "Wat het betekent",
+    "row1Score": "0 tot 15",
+    "row1Level": "Het is een echte relatie",
+    "row1Analysis": "Plannen, de mensen om deze persoon heen: je hebt je plek.",
+    "row2Score": "16 tot 35",
+    "row2Level": "Een relatie die aan het groeien is",
+    "row2Analysis": "Echte tekenen, en een paar vage plekken.",
+    "row3Score": "36 tot 55",
+    "row3Level": "Ergens daartussenin",
+    "row3Analysis": "Het kan een relatie worden, of niet.",
+    "row4Score": "56 tot 75",
+    "row4Level": "Een situationship",
+    "row4Analysis": "Aantrekkingskracht, maar geen naam en geen plannen.",
+    "row5Score": "76 tot 100",
+    "row5Level": "Een relatie waarin je op de tweede plaats komt",
+    "row5Analysis": "Een klein plekje, of een andere relatie ernaast.",
+    "tip": "💡 Goed om te weten: in 2023 was “situationship” een van de acht woorden in de eindronde voor het Oxford-woord van het jaar. Het werd “rizz”! Een situationship is dus niets bijzonders. Wat telt, is of het jou goed doet."
+  },
+  "section3": {
+    "title": "Waarom sommige mensen het vaag houden",
+    "p1": "Soms is het simpel: deze persoon wil geen relatie met jou, en het vage bespaart hem of haar dat te moeten zeggen. Soms is het ingewikkelder. Sommige mensen hebben <a href=\"/nl/blog/bindingsangst/\">bindingsangst</a> en trekken zich terug zodra het serieus wordt.",
+    "p2": "Je ziet dat patroon vaak bij mensen met <a href=\"/nl/blog/vermijdende-hechting-in-een-relatie/\">een vermijdende hechtingsstijl</a>. Ze willen nabijheid, voelen zich dan benauwd en nemen afstand. Aan de andere kant staat vaak iemand die angstig is en zich des te meer vastklampt naarmate de ander verder weggaat...",
+    "p3": "En aan jouw kant: is het liefde, of <a href=\"/nl/crush-test/\">een crush die is blijven hangen</a>? Vraag je je vooral af wat deze persoon voelt, dan zijn er ook <a href=\"/nl/stiekem-verliefd-op-mij/\">tekenen van een verliefdheid die verborgen wordt</a>."
+  },
+  "section4": {
+    "title": "Hoe kom je uit het vage?",
+    "p1": "De enige manier om het te weten, is het te vragen. Kies een rustig moment, geen berichtje om twee uur 's nachts. En zeg iets eenvoudigs als “ik wil graag dat we samen zijn, en jij?”.",
+    "p2": "Kijk daarna meer naar daden dan naar woorden. Wie hetzelfde wil als jij, laat dat snel zien. Je wordt voorgesteld aan de vrienden en je krijgt als eerste een berichtje. Wie “we zien wel” antwoordt en niets verandert, heeft je al geantwoord...",
+    "p3": "En als het antwoord nee is, is dat geen mislukking. Je weet eindelijk waar je staat. En je krijgt alle energie terug die je kwijt was aan het ontcijferen van berichtjes!"
+  },
+  "seo": {
+    "faqTitle": "De vragen die je je stelt",
+    "faq1Q": "Wat is het verschil tussen een situationship en friends with benefits?",
+    "faq1A": "Bij friends with benefits is alles duidelijk: je ziet elkaar voor seks, en ieder weet dat. Een situationship is vager. Er is vaak tederheid en er zijn avonden samen. En iemand raakt er uiteindelijk aan gehecht zonder te weten of het wederzijds is.",
+    "faq2Q": "Hoelang duurt een situationship?",
+    "faq2A": "Er is geen vaste duur. Sommige worden na een paar weken een relatie, andere duren jaren. Het teken dat telt: na verloop van tijd verandert er niets. Na zes maanden staan jullie nog op hetzelfde punt als in het begin.",
+    "faq3Q": "Kan een situationship een echte relatie worden?",
+    "faq3A": "Ja, vooral als uiteindelijk allebei de mensen hetzelfde willen en dat zeggen. In stilte wachten tot de ander van gedachten verandert, werkt zelden. Vaak is het zeggen wat je wilt dat de dingen in beweging zet, de ene of de andere kant op.",
+    "faq4Q": "Werkt de test voor mannen en vrouwen?",
+    "faq4A": "Ja. De vragen gaan over “deze persoon”, en ze gelden wat zijn of haar gender ook is, en het jouwe.",
+    "faq5Q": "En als ik degene ben die de ander in het vage laat?",
+    "faq5A": "Dat gebeurt, en het is geen misdaad! Maar als de ander meer verwacht dan jij, is het het meest respectvol om dat duidelijk te zeggen. Een “ik wil nu geen relatie” doet op het moment zelf pijn, maar bespaart maanden wachten.",
+    "faq6Q": "Worden mijn antwoorden opgeslagen?",
+    "faq6A": "Nee. Je antwoorden blijven in je browser, er wordt niets verstuurd en niemand ziet ze. Er is geen account en geen e-mailadres nodig."
+  },
+  "jsonLd": {
+    "about": "weten of een relatie een situationship is"
+  }
+}

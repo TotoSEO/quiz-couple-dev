@@ -389,6 +389,12 @@
     "metaDescription": "35 Fragen, um herauszufinden, ob es ein Crush ist oder echte Gefühle. Die Fragen passen sich an, je nachdem ob dein Crush ein Junge oder ein Mädchen ist.",
     "description": "Antworte auf das, was du fühlst, der Score trennt Anziehung, Crush und echte Gefühle."
   },
+  "testSituationship": {
+    "title": "Situationship-Test: Beziehung oder nur Situationship?",
+    "shortTitle": "Situationship-Test",
+    "description": "Fünfzehn Fragen, ob du in einer echten Beziehung bist, in einer, die gerade entsteht, oder in einer Situationship.",
+    "metaDescription": "Ihr trefft euch, aber du weißt nicht, was ihr seid? Der Situationship-Test: 15 Fragen, wo eure Geschichte steht. Kostenlos."
+  },
   "jeuQuiPourrait": {
     "title": "Wer würde eher? Fragen für Paare, das Spiel zu zweit",
     "shortTitle": "Wer würde eher?",
@@ -501,6 +507,12 @@
     "shortTitle": "Love-Bombing-Test",
     "description": "Zwanzig Situationen, von den ersten Nachrichten bis heute: das Tempo, deine Grenzen, die Menschen, die dir nahestehen, und was sich seit dem Anfang verändert hat.",
     "metaDescription": "Ein „Ich liebe dich“ nach zehn Tagen, Nachrichten rund um die Uhr, ein Nein, das schlecht ankommt? Mach den Love Bombing Test: 20 Fragen, kostenlos und anonym."
+  },
+  "testGaslighting": {
+    "title": "Gaslighting-Test für die Beziehung: Werde ich manipuliert?",
+    "shortTitle": "Gaslighting-Test",
+    "description": "Zwanzig Fragen, ob dein Partner oder deine Partnerin dich an deinem Gedächtnis, deinem Urteil oder deinen Gefühlen zweifeln lässt.",
+    "metaDescription": "„Das habe ich nie gesagt“, „das bildest du dir ein“, „du bist zu empfindlich“... Der Gaslighting-Test: 20 Fragen, ob man dich an dir zweifeln lässt. Kostenlos."
   },
   "testCavaliers": {
     "title": "Die vier apokalyptischen Reiter: der Test für Paare",

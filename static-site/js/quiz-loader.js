@@ -819,6 +819,31 @@
     // au lieu de 30 : une seule reponse « souvent » suffit a nommer un
     // cavalier, et une insulte de temps en temps fait ressortir le mepris.
     'cavaliers':      { prefix: 'cavaliers', engine: 'diagnostic', totalQ: 20, pool: 20, quizType: 'cavaliers', seuil: 20 },
+    // ── Le test gaslighting (28 novembre 2026) ──
+    // Vingt questions dans l'ordre : les faits nies, le ressenti balaye, la
+    // personne traitee de folle, l'isolement, puis ce que ca fait, et la
+    // peur. 100 points : « tu exageres » de temps en temps 2, « tu perds la
+    // tete » souvent 8, la peur souvent 10. Planchers : la peur souvent
+    // (q20 d) va au dernier palier, la peur parfois (q20 c) et « tu perds la
+    // tete » souvent (q9 d) a l'avant-dernier, nier ce que vous avez vu (q2 d),
+    // nier malgre la preuve (q13 d) et vos proches traites de menteurs (q12 d)
+    // au troisieme.
+    'gaslighting':    { prefix: 'gaslighting', engine: 'solo', totalQ: 20, pool: 20, quizType: 'gaslighting', ascending: true, ptsExplicites: true, dansLOrdre: true,
+                        paliers: [9, 29, 49, 74],
+                        planchers: [{ q: 20, o: 'd', palier: 5 }, { q: 20, o: 'c', palier: 4 }, { q: 9, o: 'd', palier: 4 },
+                                    { q: 2, o: 'd', palier: 3 }, { q: 13, o: 'd', palier: 3 }, { q: 12, o: 'd', palier: 3 }] },
+    // ── Le test situationship (28 novembre 2026) ──
+    // Quinze questions sur « cette personne », 100 points : plus c'est haut,
+    // plus l'histoire ressemble a une situationship. Le mot pose sur
+    // l'histoire pese 10, les sorties de derniere minute 8, ce que vous
+    // ressentez 8. Planchers : une autre relation a cote (q14 d) va au
+    // dernier palier, « rien de serieux » (q12 d) et les autres personnes
+    // qu'elle voit (q8 d) a l'avant-dernier, « on verra » (q1 d) et le doute
+    // sur une autre relation (q14 c) au troisieme.
+    'situationship':  { prefix: 'situationship', engine: 'solo', totalQ: 15, pool: 15, quizType: 'situationship', ascending: true, ptsExplicites: true, dansLOrdre: true,
+                        paliers: [15, 35, 55, 75],
+                        planchers: [{ q: 14, o: 'd', palier: 5 }, { q: 12, o: 'd', palier: 4 }, { q: 8, o: 'd', palier: 4 },
+                                    { q: 1, o: 'd', palier: 3 }, { q: 14, o: 'c', palier: 3 }] },
     'love-bombing':   { prefix: 'loveBombing', engine: 'solo', totalQ: 20, pool: 20, quizType: 'love-bombing', ascending: true, ptsExplicites: true, dansLOrdre: true,
                         paliers: [12, 27, 45, 65],
                         planchers: [{ q: 19, o: 'd', palier: 5 }, { q: 19, o: 'c', palier: 4 }, { q: 11, o: 'd', palier: 4 }, { q: 8, o: 'd', palier: 3 }, { q: 14, o: 'd', palier: 3 }] },

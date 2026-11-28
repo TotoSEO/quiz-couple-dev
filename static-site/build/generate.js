@@ -311,7 +311,7 @@ function promoBilanPour(lang) {
 // (l'évaluation est réservée aux majeurs) et les pages où l'on ne vend pas
 // l'évaluation : emprise, manipulation, infidélité, et pour les articles la
 // même règle que la bannière du bas (entreeArticle).
-const PAGES_SANS_BANDEAU = new Set(['bilanCouple', 'admin', 'quizAdo', 'testEmprise', 'testPervers', 'testInfidelite', 'testLoveBombing', 'livreQuizCouple', 'themeAstral']);
+const PAGES_SANS_BANDEAU = new Set(['bilanCouple', 'admin', 'quizAdo', 'testEmprise', 'testPervers', 'testInfidelite', 'testLoveBombing', 'testGaslighting', 'livreQuizCouple', 'themeAstral']);
 function bandeauPromoPour(routeKey, articleMeta, lang) {
   if (!bilanOuvertPour(lang) || !BILAN_PROMO) return false;
   if (articleMeta) return !!entreeArticle(articleMeta, lang);
@@ -902,6 +902,7 @@ const GD_QUESTION_PREFIXES = {
   'red-flag': ['redFlagH', 'redFlagF'],
   'love-bombing': ['loveBombing'],
   'therapie-couple': ['therapieCouple'], cavaliers: ['cavaliers'],
+  gaslighting: ['gaslighting'], situationship: ['situationship'],
   ex: ['exH', 'exF'],
   'charge-mentale': ['chargeMentale'],
   // Les jeux rangent leurs cartes par ambiance ou par thème : on prend la

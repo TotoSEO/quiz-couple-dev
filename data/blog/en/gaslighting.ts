@@ -26,7 +26,7 @@ const article: BlogArticleData = {
       id: 'where-the-word-comes-from',
       title: "Where the word comes from (and why it's so apt)",
       content: `<p>The term comes from a 1944 film, «Gaslight», with Ingrid Bergman. The plot: a husband dims the gas lamps in the house, then assures his wife that the light hasn't changed, that it's her eyes that are failing. Detail by detail, he moves objects, denies sounds, rewrites scenes, until he convinces her she's losing her mind.</p>
-<p>It's all there already: the falsification of reality, the calm denial, and above all THE signature of gaslighting, which sets it apart from every other lie: <strong>the aim isn't to make you believe something false, but to make you doubt your ability to know.</strong> A liar wants to win a point in the discussion; a gaslighter wants to win the referee, meaning your judgement.</p>
+<p>It's all there already: the falsification of reality, the calm denial, and above all THE signature of gaslighting, which sets it apart from every other lie: <strong>the aim isn't to make you believe something false, but to <a href="/en/gaslighting-test/">make you doubt your ability to know</a>.</strong> A liar wants to win a point in the discussion; a gaslighter wants to win the referee, meaning your judgement.</p>
 <p>The phenomenon is now documented by psychology and recognised as a form of psychological abuse. Some describe it neatly as «cognitive hijacking». That's exactly it: a hijacking, of your own judgement.</p>`,
     },
     {
@@ -113,7 +113,7 @@ const article: BlogArticleData = {
 <div class="blog-cta">
 <p class="blog-cta-titre">Your reality deserves a stocktake</p>
 <p class="blog-cta-texte">Twenty questions run your relationship through the concrete situations of gaslighting and coercive control: the doubt, the versions, the silences, the control. A calm result, yours, that nobody can «renegotiate» with you.</p>
-<a class="blog-cta-btn" href="/en/narcissistic-partner-test/">Check what I'm living through</a>
+<a class="blog-cta-btn" href="/en/gaslighting-test/">Check what I'm living through</a>
 <p class="blog-cta-note">Free &middot; No sign-up &middot; Instant result</p>
 </div>
 <a href="/en/blog/manipulator-phrases/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">The favourite phrases of manipulators, and what they really mean</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,

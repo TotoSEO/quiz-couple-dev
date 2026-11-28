@@ -389,6 +389,12 @@
     "metaDescription": "Crush test in 35 vragen: is het een bevlieging, een crush of ben je verliefd? De vragen passen zich aan, of je crush nu een jongen of een meisje is.",
     "description": "Antwoord op basis van wat je voelt, de score maakt het onderscheid tussen aantrekking, een crush en verliefde gevoelens."
   },
+  "testSituationship": {
+    "title": "Situationship test: relatie of situationship? (15 vragen)",
+    "shortTitle": "Situationship test",
+    "description": "Vijftien vragen om te weten of je in een echte relatie zit, in een relatie die aan het groeien is of in een situationship.",
+    "metaDescription": "Jullie zien elkaar, maar je weet niet wat jullie zijn? Doe de situationship test: 15 vragen om te weten waar jullie verhaal staat. Gratis."
+  },
   "jeuQuiPourrait": {
     "title": "Wie zou eerder vragen: het spel voor koppels, 108 vragen",
     "shortTitle": "Wie zou eerder?",
@@ -501,6 +507,12 @@
     "shortTitle": "Love bombing test",
     "description": "Twintig situaties, van de eerste berichtjes tot nu: het tempo, je grenzen, je vrienden en familie, en wat er sinds het begin is veranderd.",
     "metaDescription": "Een “ik hou van je” na tien dagen, de hele dag berichtjes, een nee dat slecht valt? Doe de love bombing test: 20 vragen, gratis en anoniem."
+  },
+  "testGaslighting": {
+    "title": "Gaslighting test: word ik gegaslight? (20 vragen)",
+    "shortTitle": "Gaslighting test",
+    "description": "Twintig vragen om te weten of je partner je laat twijfelen aan je geheugen, je oordeel of je gevoelens.",
+    "metaDescription": "“Dat heb ik nooit gezegd”, “dat verzin je”... Doe de gaslighting test: 20 vragen om te weten of je partner je aan jezelf laat twijfelen. Gratis."
   },
   "testCavaliers": {
     "title": "De vier ruiters van de apocalyps: de test voor koppels",

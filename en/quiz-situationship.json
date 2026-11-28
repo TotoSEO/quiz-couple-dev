@@ -1,0 +1,71 @@
+{
+  "hero": {
+    "badge": "A quiz for singles",
+    "title": "Are you together or not? The quiz to find out if it's a situationship",
+    "titleHighlight": "situationship",
+    "description": "You see each other, you text, maybe you even sleep together... but you can't say what you are to each other? This quiz helps you find out where your story stands, in fifteen questions.",
+    "subtitle": "Fifteen questions, four minutes, free, no sign-up",
+    "jumpBtn": "Take the quiz"
+  },
+  "section1": {
+    "title": "What is a situationship?",
+    "intro": "A situationship is a story between two people who see each other and text, and sometimes sleep together, without ever saying they're in a relationship. The word blends \"situation\" and \"relationship\". It's no longer just friendship, and it's not a relationship yet...",
+    "p1": "The difference with the start of a story is time and vagueness. At the beginning, it's normal not to know where things are going. In a situationship, the months go by and nothing moves. There's no label, no plans, and you never meet the other person's friends.",
+    "p2": "That can suit both people perfectly well. The problem starts when one of them wants more, and waits. You analyze every text, you don't dare ask the question, and you end up wondering if you're the one asking for too much.",
+    "p3": "The quiz asks you fifteen questions about what's happening between you. For example, it asks how your dates go and how this person introduces you. Answer for today, not for what you're hoping for."
+  },
+  "section2": {
+    "title": "How the quiz works out your result",
+    "p1": "Not all questions weigh the same. Seeing each other last minute happens in a lot of stories and counts for little. Having asked \"what are we?\" and being told \"we'll see\" counts for much more.",
+    "p2": "The total is 100 points. The higher the score, the more your story looks like a situationship. Some answers even decide on their own: if this person is in a relationship with someone else, the result goes straight to the last level.",
+    "headerScore": "Score",
+    "headerLevel": "Result",
+    "headerAnalysis": "What it means",
+    "row1Score": "0 to 15",
+    "row1Level": "It's a real relationship",
+    "row1Analysis": "Plans, the people close to them: you have your place.",
+    "row2Score": "16 to 35",
+    "row2Level": "A relationship in the making",
+    "row2Analysis": "Real signs, and a few vague areas.",
+    "row3Score": "36 to 55",
+    "row3Level": "Somewhere in between",
+    "row3Analysis": "It can become a relationship, or not.",
+    "row4Score": "56 to 75",
+    "row4Level": "A situationship",
+    "row4Analysis": "Attraction, but no label and no plans.",
+    "row5Score": "76 to 100",
+    "row5Level": "A relationship where you come second",
+    "row5Analysis": "A small place, or another relationship on the side.",
+    "tip": "💡 Good to know: in 2023, \"situationship\" was one of the eight words shortlisted for the Oxford Word of the Year. \"Rizz\" won! So there's nothing rare about a situationship. What matters is whether it suits you."
+  },
+  "section3": {
+    "title": "Why some people stay vague",
+    "p1": "Sometimes it's simple: this person doesn't want a relationship with you, and the vagueness saves them from having to say it. Sometimes it's more complicated. Some people have a <a href=\"/en/blog/fear-of-commitment/\">fear of commitment</a> and back off as soon as the story gets serious.",
+    "p2": "This pattern often shows up in people with <a href=\"/en/blog/avoidant-attachment-in-love/\">an avoidant attachment style</a>. They want closeness, then feel smothered and pull away. On the other side, there's often someone anxious who clings all the more as the other drifts away...",
+    "p3": "And on your side, is it love, or <a href=\"/en/love-or-crush-test/\">a crush that has settled in</a>? If you mostly wonder what this person feels, there are also <a href=\"/en/does-he-she-secretly-love-me-test/\">signs of a love someone hides</a>."
+  },
+  "section4": {
+    "title": "How do you get out of the vagueness?",
+    "p1": "The only way to know is to ask. Pick a calm moment, not a text at two in the morning. And say something simple like \"I'd like us to be together, what about you?\".",
+    "p2": "Then look at actions more than words. Someone who wants the same thing as you shows it quickly. They introduce you to their friends and text you first. Someone who answers \"we'll see\" and changes nothing has already given you their answer...",
+    "p3": "And if the answer is no, it's not a failure. You finally know where you stand. And you get back all the energy you were spending decoding their texts!"
+  },
+  "seo": {
+    "faqTitle": "Questions people ask",
+    "faq1Q": "What's the difference between a situationship and friends with benefits?",
+    "faq1A": "With friends with benefits, things are clear: you see each other for sex, and each of you knows it. A situationship is vaguer. There's often tenderness and evenings together. And one of the two ends up getting attached without knowing if it's mutual.",
+    "faq2Q": "How long does a situationship last?",
+    "faq2A": "There's no typical length. Some turn into relationships after a few weeks, others last for years. The sign that matters is that nothing changes over time: after six months, you're at the same point as at the start.",
+    "faq3Q": "Can a situationship turn into a real relationship?",
+    "faq3A": "Yes, especially when both people end up wanting the same thing and say so. Waiting in silence for the other person to change their mind rarely works. It's often saying what you want that gets things moving, one way or the other.",
+    "faq4Q": "Does the quiz work for men and women?",
+    "faq4A": "Yes. The questions talk about \"this person\", and they apply whatever their gender and yours.",
+    "faq5Q": "What if I'm the one keeping the other person in the dark?",
+    "faq5A": "It happens, and it's not a crime! But if the other person expects more than you do, the most respectful thing is to tell them clearly. An \"I don't want a relationship right now\" hurts at the time but saves months of waiting.",
+    "faq6Q": "Are my answers saved?",
+    "faq6A": "No. Your answers stay in your browser, nothing is sent and no one sees them. There's no account and no email address to give."
+  },
+  "jsonLd": {
+    "about": "finding out if a relationship is a situationship"
+  }
+}

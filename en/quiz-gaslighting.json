@@ -1,0 +1,74 @@
+{
+  "hero": {
+    "badge": "A quiz to take on your own",
+    "title": "Is your partner making you doubt yourself? The gaslighting quiz",
+    "titleHighlight": "gaslighting",
+    "description": "\"I never said that\", \"you're making it up\", \"you're too sensitive\"... After a while, you're no longer sure what really happened? This quiz helps you see clearly, through twenty everyday situations.",
+    "subtitle": "Twenty questions, five minutes, free, no sign-up",
+    "jumpBtn": "Take the quiz"
+  },
+  "section1": {
+    "title": "What is gaslighting?",
+    "intro": "Gaslighting means making someone doubt their memory, their judgment or their feelings. It happens little by little, until the person stops trusting themselves. It works through very simple lines: \"I never said that\", \"you're imagining things\", \"you're too sensitive\". Taken one by one, they seem like nothing... It's the repetition that does the damage.",
+    "p1": "The word comes from Gas Light, a 1938 British play that became a George Cukor film in 1944. In it, the husband secretly dims the gas lamps in the house. When his wife notices the light fading, he tells her she's imagining it. Ingrid Bergman won the Oscar for Best Actress for the role.",
+    "p2": "The quiz asks you twenty questions about what you're living through with your partner. The first ones are about what your partner says about the facts. Then come your emotions, then what they say about you. The last ones are about what all this does to you, and about fear.",
+    "p3": "These three stages make up <a href=\"/en/blog/gaslighting-signs/\">how gaslighting works</a>. First the facts are denied, then your feelings are brushed aside, and in the end you're made into the problem."
+  },
+  "section2": {
+    "title": "Why some answers count far more",
+    "p1": "Everyone has thrown out a \"you're overreacting\" during an argument. That's not gaslighting, that's an argument! Regularly being told you're losing your mind, or that what you saw never existed, is something else.",
+    "p2": "So the quiz weighs each question by what it says. An occasional \"you're overreacting\" is worth 2 points. A \"you're losing it\" that comes back often is worth 8. Often being afraid of how your partner reacts is worth 10. Out of 100 points, it's the serious answers that make the result and not the number of arguments.",
+    "p3": "Some answers even decide on their own. Sometimes being afraid of how your partner reacts puts you at least at the \"Very likely gaslighting\" level. Often being afraid always leads to the last result.",
+    "headerScore": "Score",
+    "headerLevel": "Result",
+    "headerAnalysis": "What it means",
+    "row1Score": "0 to 9",
+    "row1Level": "No gaslighting in your answers",
+    "row1Analysis": "Disagreements, and you're listened to.",
+    "row2Score": "10 to 29",
+    "row2Level": "A few lines that sting, nothing more",
+    "row2Analysis": "The odd line during an argument, nothing regular.",
+    "row3Score": "30 to 49",
+    "row3Level": "Signs of gaslighting",
+    "row3Analysis": "Your version of events often counts for less than theirs.",
+    "row4Score": "50 to 74",
+    "row4Level": "Very likely gaslighting",
+    "row4Analysis": "The doubt has taken up a lot of room, or fear is there.",
+    "row5Score": "75 to 100",
+    "row5Level": "A relationship that's hurting you",
+    "row5Analysis": "Emotional abuse: don't stay alone with it.",
+    "tip": "💡 Good to know: in 2022, the American dictionary Merriam-Webster chose \"gaslighting\" as its word of the year. The word has become so common that it's sometimes used for any disagreement... Real gaslighting shows in the repetition and in the doubt it leaves you with."
+  },
+  "section3": {
+    "title": "Gaslighting or just bad faith?",
+    "p1": "Someone arguing in bad faith defends their version during a fight, then moves on. Someone who gaslights keeps going back to your memory and your mental health, until you no longer know who to believe.",
+    "p2": "The difference shows over time. After an ordinary argument, each person keeps their view of things and life goes on. With gaslighting, you come out of every conversation with a little less confidence in yourself. And it's always your memories that are wrong...",
+    "p3": "The words are similar from one story to the next, too: \"after everything I've done for you\", \"no one else would put up with you\". <a href=\"/en/blog/manipulator-phrases/\">These manipulator phrases</a> come up almost every time.",
+    "p4": "Gaslighting rarely comes alone. When your phone, your money or your outings are watched as well, <a href=\"/en/coercive-control-test/\">it's control taking hold</a>."
+  },
+  "section4": {
+    "title": "If you recognize yourself in the result",
+    "p1": "First, write it down: the date, what was said and how you felt. It's not to prepare a court case. It's so you can read it back when you're told it never happened.",
+    "p2": "Next, stop trying to convince them. With someone who denies everything, every conversation wears you out a little more. You don't need their agreement to know what you lived through.",
+    "p3": "Talk to someone outside the relationship, like a friend, a sister or a therapist. Gaslighting works much better behind closed doors. An outside view often puts things back in their place!",
+    "p4": "And if you're afraid, don't stay alone with it. In the UK, the National Domestic Abuse Helpline (0808 2000 247) is free and open 24 hours a day. In the US, the National Domestic Violence Hotline is 1-800-799-7233. In immediate danger, call 999 or 911."
+  },
+  "seo": {
+    "faqTitle": "Questions people ask",
+    "faq1Q": "Is gaslighting always deliberate?",
+    "faq1A": "Not always. Some people do it in a calculated way to keep the upper hand. Others have got into the habit of denying things so they're never wrong, without seeing the harm it does. For you, the result is the same: you doubt yourself.",
+    "faq2Q": "My partner often says \"you're overreacting\". Is that gaslighting?",
+    "faq2A": "Not necessarily. Everyone has said a line like that during an argument. Gaslighting is when it comes back all the time, when your memories are always wrong and you end up no longer trusting yourself. That's why the quiz looks at how often things happen and weighs the serious answers more.",
+    "faq3Q": "Does gaslighting only happen in couples?",
+    "faq3A": "No. It also happens in families, between friends or at work. This quiz is written for couples. If you're thinking of someone else, many of the questions will still speak to you.",
+    "faq4Q": "What if I'm the one doing the gaslighting?",
+    "faq4A": "If you recognize yourself in the questions, that's already a good sign: someone who manipulates rarely asks themselves the question. Try replacing \"you're making it up\" with \"I don't remember it that way\". And listen to how the other person felt before defending your version. A therapist can also help you understand where this need to be right comes from.",
+    "faq5Q": "Can I take the quiz about a relationship that's over?",
+    "faq5A": "Yes. Answer thinking about the time you were together. Many people understand what they went through once they're out of the relationship. Putting words to it helps you move on.",
+    "faq6Q": "Are my answers saved?",
+    "faq6A": "No. Your answers stay in your browser, nothing is sent and no one sees them. There's no account and no email address to give."
+  },
+  "jsonLd": {
+    "about": "recognizing gaslighting in a relationship"
+  }
+}

@@ -325,6 +325,7 @@
     "testToxic": "Test Toxique",
     "testRedFlag": "Test red flag",
     "testLoveBombing": "Test love bombing",
+    "testGaslighting": "Test gaslighting",
     "testCavaliers": "Test des 4 cavaliers",
     "testTherapieCouple": "Test thérapie de couple",
     "testCoupleSain": "Test de couple Sain",
@@ -384,6 +385,7 @@
     "quizRencontre": "Questions de premier rendez-vous",
     "jeuJamais": "Je n'ai jamais",
     "testCrush": "Test amour ou crush",
+    "testSituationship": "Test situationship",
     "jeuQuiPourrait": "Qui pourrait ?",
     "jeuQuestionsRapides": "Questions rapides",
     "jeuxParMessage": "Jeux par message",
@@ -832,6 +834,16 @@
     "introQuestion": "Avant de commencer :",
     "introQuote": "Répondez sur ce que cette personne fait, pas sur ce qu'elle promet.",
     "disclaimer": "Le test parle de « cette personne », qu'il s'agisse d'un homme ou d'une femme : le love bombing se fait dans les deux sens. Il ne colle d'étiquette sur personne, il regarde des comportements, et il donne plus de poids à ceux qui pèsent le plus : un non qui n'est pas entendu, l'éloignement de vos proches, la peur. Vos réponses ne sont pas enregistrées."
+  },
+  "situationship": {
+    "introQuestion": "Avant de commencer :",
+    "introQuote": "Pensez à ce qui se passe entre vous aujourd'hui, pas à ce que vous espérez.",
+    "disclaimer": "Le test ne lit pas dans les pensées de cette personne. Il regarde ce qu'elle fait, et donne plus de poids à ce qui compte le plus : le mot posé sur votre histoire, votre place dans sa vie et ce que vous ressentez. Vos réponses ne sont pas enregistrées."
+  },
+  "gaslighting": {
+    "introQuestion": "Avant de commencer :",
+    "introQuote": "Répondez en pensant aux derniers mois, et pas seulement à votre dernière dispute.",
+    "disclaimer": "Le test ne remplace pas l'avis d'un professionnel. Il compte ce que vous vivez et donne plus de poids à ce qui pèse le plus : qu'on nie ce que vous avez vu, qu'on vous dise que vous perdez la tête, et surtout la peur. Vos réponses ne sont pas enregistrées."
   },
   "therapie-couple": {
     "introQuestion": "Avant de commencer :",

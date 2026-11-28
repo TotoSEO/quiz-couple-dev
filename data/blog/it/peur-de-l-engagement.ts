@@ -11,7 +11,7 @@ const article: BlogArticleData = {
   publishedAt: '2026-12-08T08:31:00+01:00',
   author: AUTHORS['thomas'],
   excerpt: "La paura dell'impegno non è quasi mai paura dell'altro. È la paura di ciò che si crede di dover perdere impegnandosi, e questo cambia tutto il problema.",
-  introduction: `<p>«Non sono pronto.» Tre parole che possono tenere una relazione sospesa per anni. Non pronto a ufficializzare, non pronto ad andare a convivere, non pronto a proiettarsi. E dall'altra parte qualcuno aspetta, tra pazienza e logoramento, ponendosi la vera domanda: sono io il problema, o è lui?</p>
+  introduction: `<p>«Non sono pronto.» Tre parole che possono tenere una relazione sospesa per anni. <a href="/it/test-situationship/">Non pronto a ufficializzare</a>, non pronto ad andare a convivere, non pronto a proiettarsi. E dall'altra parte qualcuno aspetta, tra pazienza e logoramento, ponendosi la vera domanda: sono io il problema, o è lui?</p>
 <p>Risposta breve: né l'uno né l'altro, il più delle volte. <strong>La paura dell'impegno non è quasi mai paura dell'altro: è la paura di ciò che si crede di dover perdere impegnandosi.</strong> La propria libertà, la propria identità, le proprie opzioni, o una paura ancora più antica, quella di riprodurre un naufragio visto troppo da vicino.</p>
 <p>Parliamo a entrambe le persone del problema: chi si blocca e chi aspetta. Le cause reali, i segnali che distinguono la paura dal semplice disinteresse, e le leve per andare avanti, in un senso o nell'altro. Perché restare anni nel mezzo è l'opzione peggiore per tutti.</p>`,
   quickSummary: [

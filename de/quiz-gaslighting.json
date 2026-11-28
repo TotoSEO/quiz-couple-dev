@@ -1,0 +1,74 @@
+{
+  "hero": {
+    "badge": "Test für dich allein",
+    "title": "Zweifelst du in deiner Beziehung an dir selbst? Der Gaslighting-Test",
+    "titleHighlight": "Gaslighting-Test",
+    "description": "„Das habe ich nie gesagt“, „das bildest du dir ein“, „du bist zu empfindlich“... Und irgendwann weißt du nicht mehr genau, was eigentlich passiert ist? Dieser Test hilft dir, klarer zu sehen, mit zwanzig Situationen aus dem Alltag.",
+    "subtitle": "Zwanzig Fragen, fünf Minuten, kostenlos und ohne Anmeldung",
+    "jumpBtn": "Zum Test"
+  },
+  "section1": {
+    "title": "Was ist Gaslighting?",
+    "intro": "Gaslighting heißt, jemanden an seinem Gedächtnis, seinem Urteil oder seinen Gefühlen zweifeln zu lassen. Das geschieht nach und nach, bis die Person sich selbst nicht mehr traut. Es läuft über ganz einfache Sätze: „Das habe ich nie gesagt“, „das bildest du dir ein“, „du bist zu empfindlich“. Einzeln wirken sie harmlos... Die Wiederholung richtet den Schaden an.",
+    "p1": "Das Wort kommt von Gas Light, einem englischen Theaterstück von 1938. George Cukor hat es 1944 verfilmt, auf Deutsch hieß der Film „Das Haus der Lady Alquist“. Darin dreht der Ehemann heimlich die Gaslampen im Haus herunter. Als seine Frau merkt, dass das Licht schwächer wird, sagt er ihr, sie bilde sich das ein. Ingrid Bergman bekam für diese Rolle den Oscar als beste Hauptdarstellerin.",
+    "p2": "Der Test stellt dir zwanzig Fragen zu dem, was du mit deinem Partner oder deiner Partnerin erlebst. Die ersten drehen sich darum, was über die Tatsachen gesagt wird. Danach kommen deine Gefühle, dann das, was über dich gesagt wird. Die letzten Fragen handeln davon, was das alles mit dir macht, und von der Angst.",
+    "p3": "Diese drei Stufen bilden <a href=\"/de/blog/gaslighting-anzeichen/\">den Mechanismus von Gaslighting</a>. Zuerst werden die Tatsachen abgestritten, dann deine Gefühle abgetan, und am Ende wirst du selbst zum Problem gemacht."
+  },
+  "section2": {
+    "title": "Warum manche Antworten viel mehr zählen",
+    "p1": "Jeder hat in einem Streit schon mal „Du übertreibst“ gesagt. Das ist kein Gaslighting, das ist ein Streit! Regelmäßig zu hören, dass man durchdreht oder dass das Gesehene nie passiert ist, ist etwas anderes.",
+    "p2": "Deshalb gewichtet der Test jede Frage nach dem, was sie aussagt. Ein gelegentliches „Du übertreibst“ zählt 2 Punkte. Ein „Du drehst durch“, das oft wiederkommt, zählt 8. Oft Angst vor der Reaktion des anderen zu haben, zählt 10. Von 100 Punkten machen also die schweren Antworten das Ergebnis und nicht die Zahl der Streits.",
+    "p3": "Manche Antworten entscheiden sogar allein. Wer manchmal Angst vor der Reaktion des anderen hat, landet mindestens bei „Sehr wahrscheinlich Gaslighting“. Wer oft Angst hat, landet immer beim letzten Ergebnis.",
+    "headerScore": "Punkte",
+    "headerLevel": "Ergebnis",
+    "headerAnalysis": "Was es bedeutet",
+    "row1Score": "0 bis 9",
+    "row1Level": "Kein Gaslighting in deinen Antworten",
+    "row1Analysis": "Meinungsverschiedenheiten, und du wirst gehört.",
+    "row2Score": "10 bis 29",
+    "row2Level": "Ein paar Sätze, die piken, mehr nicht",
+    "row2Analysis": "Ein Satz hier und da im Streit, nichts Regelmäßiges.",
+    "row3Score": "30 bis 49",
+    "row3Level": "Anzeichen von Gaslighting",
+    "row3Analysis": "Deine Version der Dinge zählt oft weniger als seine oder ihre.",
+    "row4Score": "50 bis 74",
+    "row4Level": "Sehr wahrscheinlich Gaslighting",
+    "row4Analysis": "Der Zweifel nimmt viel Platz ein, oder die Angst ist da.",
+    "row5Score": "75 bis 100",
+    "row5Level": "Eine Beziehung, die dir schadet",
+    "row5Analysis": "Psychische Gewalt: Bleib damit nicht allein.",
+    "tip": "💡 Gut zu wissen: 2022 hat das amerikanische Wörterbuch Merriam-Webster „gaslighting“ zum Wort des Jahres gewählt. Das Wort ist so verbreitet, dass es manchmal für jede Meinungsverschiedenheit benutzt wird... Echtes Gaslighting erkennt man an der Wiederholung und an dem Zweifel, den es zurücklässt."
+  },
+  "section3": {
+    "title": "Gaslighting oder einfach Sturheit?",
+    "p1": "Wer stur ist, verteidigt im Streit seine Version und macht dann weiter. Wer Gaslighting betreibt, kommt immer wieder auf dein Gedächtnis und deine psychische Gesundheit zurück, bis du nicht mehr weißt, wem du glauben sollst.",
+    "p2": "Der Unterschied zeigt sich mit der Zeit. Nach einem normalen Streit behält jeder seine Sicht der Dinge, und das Leben geht weiter. Mit Gaslighting kommst du aus jedem Gespräch mit etwas weniger Selbstvertrauen heraus. Und immer sind es deine Erinnerungen, die falsch sind...",
+    "p3": "Auch die Worte ähneln sich von einer Geschichte zur nächsten: „nach allem, was ich für dich getan habe“, „niemand sonst würde es mit dir aushalten“. <a href=\"/de/blog/saetze-von-manipulatoren/\">Diese typischen Sätze von Manipulatoren</a> kommen fast immer vor.",
+    "p4": "Gaslighting kommt selten allein. Wenn auch dein Handy, dein Geld oder deine Treffen überwacht werden, <a href=\"/de/psychische-kontrolle-beziehung-test/\">breitet sich Kontrolle aus</a>."
+  },
+  "section4": {
+    "title": "Wenn du dich im Ergebnis wiedererkennst",
+    "p1": "Schreib zuerst alles auf: das Datum, was gesagt wurde und wie du dich gefühlt hast. Es geht nicht darum, einen Prozess vorzubereiten. Du kannst es nachlesen, wenn man dir sagt, das sei nie passiert.",
+    "p2": "Hör dann auf, überzeugen zu wollen. Mit jemandem, der alles abstreitet, laugt dich jedes Gespräch ein bisschen mehr aus. Du brauchst seine oder ihre Zustimmung nicht, um zu wissen, was du erlebt hast.",
+    "p3": "Sprich mit jemandem außerhalb der Beziehung, zum Beispiel mit einer Freundin, einem Bruder oder einer Psychologin. Gaslighting funktioniert hinter verschlossenen Türen viel besser. Ein Blick von außen rückt die Dinge oft wieder zurecht!",
+    "p4": "Und wenn du Angst hast, bleib damit nicht allein. In Deutschland ist das Hilfetelefon Gewalt gegen Frauen unter 116 016 erreichbar, das Hilfetelefon Gewalt an Männern unter 0800 123 99 00. Bei unmittelbarer Gefahr ruf die 110."
+  },
+  "seo": {
+    "faqTitle": "Häufige Fragen",
+    "faq1Q": "Ist Gaslighting immer Absicht?",
+    "faq1A": "Nicht immer. Manche tun es berechnend, um die Oberhand zu behalten. Andere haben sich angewöhnt, alles abzustreiten, um nie im Unrecht zu sein, ohne den Schaden zu sehen. Für dich ist das Ergebnis dasselbe: Du zweifelst an dir.",
+    "faq2Q": "Mein Partner sagt oft „Du übertreibst“. Ist das Gaslighting?",
+    "faq2A": "Nicht unbedingt. So einen Satz hat jeder schon im Streit gesagt. Gaslighting ist es, wenn er ständig wiederkommt, deine Erinnerungen immer falsch sind und du dir am Ende selbst nicht mehr traust. Deshalb schaut der Test auf die Häufigkeit und gewichtet die schweren Antworten stärker.",
+    "faq3Q": "Gibt es Gaslighting nur in Beziehungen?",
+    "faq3A": "Nein. Es kommt auch in der Familie, unter Freunden oder bei der Arbeit vor. Dieser Test ist für Paare geschrieben. Wenn du an jemand anderen denkst, werden dir viele Fragen trotzdem bekannt vorkommen.",
+    "faq4Q": "Und wenn ich selbst Gaslighting betreibe?",
+    "faq4A": "Wenn du dich in den Fragen wiedererkennst, ist das schon ein gutes Zeichen: Wer manipuliert, stellt sich die Frage selten. Ersetze „Das denkst du dir aus“ durch „Ich habe das anders in Erinnerung“. Und hör dir an, was der andere gefühlt hat, bevor du deine Version verteidigst. Eine Psychologin oder ein Psychologe kann dir auch helfen zu verstehen, woher dieses Bedürfnis kommt, recht zu haben.",
+    "faq5Q": "Kann ich den Test für eine Beziehung machen, die vorbei ist?",
+    "faq5A": "Ja. Antworte so, wie es war, als ihr zusammen wart. Viele verstehen erst nach dem Ende der Beziehung, was sie erlebt haben. Worte dafür zu finden, hilft beim Abschließen.",
+    "faq6Q": "Werden meine Antworten gespeichert?",
+    "faq6A": "Nein. Deine Antworten bleiben in deinem Browser, nichts wird verschickt und niemand sieht sie. Es gibt kein Konto und keine E-Mail-Adresse anzugeben."
+  },
+  "jsonLd": {
+    "about": "Gaslighting in der Beziehung erkennen"
+  }
+}

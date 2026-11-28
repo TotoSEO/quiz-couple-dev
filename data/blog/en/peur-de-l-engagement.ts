@@ -11,7 +11,7 @@ const article: BlogArticleData = {
   publishedAt: '2026-12-08T08:31:00+01:00',
   author: AUTHORS['thomas'],
   excerpt: "Fear of commitment is almost never a fear of the other person. It is a fear of what you believe you have to lose by committing, and that changes the whole problem.",
-  introduction: `<p>«I'm not ready.» Three words that can hold a relationship in suspense for years. Not ready to go public, not ready to move in, not ready to picture a future. And on the other side, someone waits, somewhere between patience and exhaustion, asking the real question: am I the problem, or is he?</p>
+  introduction: `<p>«I'm not ready.» Three words that can hold a relationship in suspense for years. <a href="/en/situationship-quiz/">Not ready to go public</a>, not ready to move in, not ready to picture a future. And on the other side, someone waits, somewhere between patience and exhaustion, asking the real question: am I the problem, or is he?</p>
 <p>Short answer: neither, most of the time. <strong>Fear of commitment is almost never a fear of the other person: it is a fear of what you believe you have to lose by committing.</strong> Your freedom, your identity, your options, or a fear that is older still, the fear of repeating a shipwreck you watched from far too close.</p>
 <p>Let's talk to both people in the problem: the one who freezes, and the one who waits. The real causes, the signs that separate fear from plain disinterest, and the levers to move forward, one way or the other. Because spending years in the in-between is the worst option for everyone.</p>`,
   quickSummary: [

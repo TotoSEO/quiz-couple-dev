@@ -389,6 +389,12 @@
     "metaDescription": "35 domande per sapere se è una cotta o se sono sentimenti d'amore. Le domande si adattano a seconda che la tua cotta sia un ragazzo o una ragazza.",
     "description": "Rispondi su quello che provi, il punteggio separa attrazione, cotta e sentimenti veri."
   },
+  "testSituationship": {
+    "title": "Test situationship: è una relazione o una situationship?",
+    "shortTitle": "Test situationship",
+    "description": "Quindici domande per capire se vivi una relazione vera, una storia che si sta costruendo o una situationship.",
+    "metaDescription": "Vi vedete, ma non sai dire cosa siete? Fai il test situationship: 15 domande per capire a che punto è la vostra storia. Gratis."
+  },
   "jeuQuiPourrait": {
     "title": "Chi potrebbe? Gioco di coppia online con 100+ domande",
     "shortTitle": "Chi potrebbe?",
@@ -501,6 +507,12 @@
     "shortTitle": "Test love bombing",
     "description": "Venti situazioni, dai primi messaggi a oggi: il ritmo, i tuoi limiti, le persone a cui tieni e quello che è cambiato dall'inizio.",
     "metaDescription": "Un «ti amo» dopo dieci giorni, messaggi tutto il giorno, un no che non va giù? Fai il test love bombing: 20 domande, gratis e anonimo."
+  },
+  "testGaslighting": {
+    "title": "Test gaslighting: sono vittima di gaslighting?",
+    "shortTitle": "Test gaslighting",
+    "description": "Venti domande per capire se il tuo partner o la tua partner ti fa dubitare della tua memoria, del tuo giudizio o di quello che provi.",
+    "metaDescription": "«Non l'ho mai detto», «te lo inventi», «sei troppo sensibile»... Fai il test gaslighting: 20 domande per capire se ti fanno dubitare di te. Gratis."
   },
   "testCavaliers": {
     "title": "I 4 cavalieri dell'apocalisse nella coppia: il test",
