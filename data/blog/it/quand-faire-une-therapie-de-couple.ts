@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Quando fare una terapia di coppia: gli 8 segnali che è ora di chiedere aiuto, il momento in cui serve di più e i casi in cui non bisogna aspettare.",
   featuredImage: "/blog/quand-faire-une-therapie-de-couple.webp",
   featuredImageAlt: "I due personaggi di Quiz Couple imbronciati, ognuno girato dalla sua parte, con una grande sveglia posata tra loro",
-  publishedAt: "2027-01-02T08:30:00+01:00",
+  publishedAt: "2026-12-03T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Gli stessi litigi che tornano, il silenzio, il disprezzo, la voglia di andarsene che cresce: gli 8 segnali che è ora di chiedere aiuto, e il momento in cui serve di più.",
   introduction: `<p>Il momento giusto per fare una terapia di coppia è <strong>quando gli stessi litigi tornano senza che si risolva niente</strong>, o quando vi parlate ormai solo di organizzazione. Non dopo la prima grossa litigata, e nemmeno quando uno dei due ha già fatto le valigie nella sua testa.</p>
@@ -53,7 +53,7 @@ const article: BlogArticleData = {
       id: "il-disprezzo",
       title: "3. Il disprezzo si è installato",
       content: `<p>Il sospiro. Gli occhi al cielo. Il "certo, l'hai dimenticato di nuovo". Imitare l'altro davanti agli amici. Il sarcasmo al posto di una frase semplice.</p>
-<p>Nelle sue ricerche, Gottman ha individuato quattro comportamenti che annunciano una separazione: la critica, la difesa, il muro di silenzio e il disprezzo. <strong>Il disprezzo è il più forte dei quattro.</strong> Dice all'altro, ogni volta, che lo si guarda dall'alto in basso, e nessuno lo regge a lungo. Se lo riconosci in te o nell'altro, anche a piccole dosi, è un segnale vero.</p>`,
+<p>Nelle sue ricerche, Gottman ha individuato <a href="/it/test-quattro-cavalieri-apocalisse-coppia/">quattro comportamenti che annunciano una separazione</a>: la critica, la difesa, il muro di silenzio e il disprezzo. <strong>Il disprezzo è il più forte dei quattro.</strong> Dice all'altro, ogni volta, che lo si guarda dall'alto in basso, e nessuno lo regge a lungo. Se lo riconosci in te o nell'altro, anche a piccole dosi, è un segnale vero.</p>`,
       tip: "La critica è \"non fai mai niente\". Il disprezzo è la stessa frase con un mezzo sorriso. La differenza sembra piccola; per chi la riceve è enorme.",
     },
     {

@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Terapia di coppia online, in videochiamata: come si svolge, cosa dicono gli studi, i prezzi e le trappole da evitare prima di iscriversi a una piattaforma.",
   featuredImage: "/blog/therapie-de-couple-en-ligne.webp",
   featuredImageAlt: "I due personaggi di Quiz Couple seduti davanti a un computer portatile aperto, un cuore sullo schermo",
-  publishedAt: "2027-01-08T08:30:00+01:00",
+  publishedAt: "2026-12-09T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "La terapia di coppia in videochiamata funziona bene quanto in studio per la maggior parte delle coppie, a patto di scegliere il terapeuta giusto e di sistemarsi bene. La guida.",
   introduction: `<p>La terapia di coppia online è una terapia di coppia normale, solo che il terapeuta è su uno schermo. Le sedute durano uguale, costano un po' meno, e <strong>per la maggior parte delle coppie funziona bene quanto in studio</strong>, da quello che si sa oggi.</p>

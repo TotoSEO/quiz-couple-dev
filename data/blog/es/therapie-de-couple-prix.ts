@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "El precio de una terapia de pareja en España: de 50 a 90 € la sesión, qué cubren la Seguridad Social y los seguros, y las opciones más baratas que existen.",
   featuredImage: "/blog/therapie-de-couple-prix.webp",
   featuredImageAlt: "Los dos personajes de Quiz Couple delante de una hucha con forma de corazón, con unas monedas al lado sobre una mesa",
-  publishedAt: "2026-12-31T08:30:00+01:00",
+  publishedAt: "2026-12-02T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Una sesión de terapia de pareja cuesta entre 50 y 90 € en España, y casi nunca la cubre nadie. Estas son las cifras reales, y las formas de pagar menos.",
   introduction: `<p>Una terapia de pareja cuesta <strong>entre 50 y 90 € la sesión</strong> en España, algo más en Madrid o Barcelona, algo menos por videollamada. En un seguimiento de seis meses eso son diez o quince sesiones, o sea, entre 500 y 1 350 € más o menos. Y en la mayoría de los casos, la Seguridad Social no cubre nada.</p>

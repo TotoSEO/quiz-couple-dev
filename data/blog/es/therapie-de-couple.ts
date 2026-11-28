@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "La terapia de pareja sin tecnicismos: cómo son las sesiones, cuánto cuesta, cuándo conviene ir y qué hacer si tu pareja se niega a acompañarte.",
   featuredImage: "/blog/therapie-de-couple.webp",
   featuredImageAlt: "Los dos personajes de Quiz Couple sentados en un sofá frente a un sillón vacío, con un cuaderno y una caja de pañuelos en la mesita",
-  publishedAt: "2026-12-28T08:30:00+01:00",
+  publishedAt: "2026-11-29T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Cómo es una terapia de pareja, cuánto cuesta, cuándo ir y qué hacer si el otro dice que no: la guía completa, artículo por artículo.",
   introduction: `<p>La terapia de pareja consiste en ir los dos a ver a un profesional para hablar de lo que no funciona en la relación, con alguien neutral en medio. Se hace en sesiones de una hora más o menos, en consulta o por videollamada, y la mayoría de las veces dura unos meses.</p>
@@ -86,7 +86,7 @@ const article: BlogArticleData = {
       id: "cuando-ir",
       title: "¿Cuándo ir a terapia de pareja?",
       content: `<p>El momento bueno es <strong>cuando las mismas discusiones vuelven y nada se arregla</strong>. No la primera vez que os peleáis por los platos. Pero sí cuando llevas seis meses en los que cada conversación medio seria acaba con un portazo, o con dos días de silencio.</p>
-<p>Algunas situaciones en las que ir ayuda mucho:</p>
+<p>Algunas <a href="/es/test-terapia-de-pareja/">situaciones en las que ir ayuda mucho</a>:</p>
 <ul>
 <li><strong>Ya no habláis de verdad:</strong> los niños, la compra, el fin de semana en casa de tus padres, y nada más.</li>
 <li><strong>Una infidelidad:</strong> reciente, o que vuelve a salir en cada discusión dos años después.</li>

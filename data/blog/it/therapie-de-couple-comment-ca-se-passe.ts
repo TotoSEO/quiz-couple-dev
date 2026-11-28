@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Come funziona una terapia di coppia: il primo appuntamento, cosa chiede il terapeuta, ogni quanto si va, gli esercizi tra una seduta e l'altra e come finisce.",
   featuredImage: "/blog/therapie-de-couple-comment-ca-se-passe.webp",
   featuredImageAlt: "I due personaggi di Quiz Couple seduti uno accanto all'altra su un divano, davanti a loro sul tavolino una clessidra e un quaderno aperto",
-  publishedAt: "2026-12-29T08:30:00+01:00",
+  publishedAt: "2026-11-30T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "La prima telefonata, la prima seduta, cosa chiede il terapeuta, ogni quanto si torna e come finisce: una terapia di coppia raccontata nell'ordine.",
   introduction: `<p>Una terapia di coppia si svolge in sedute di circa un'ora, in due, davanti a un terapeuta che fa domande, ferma i litigi quando degenerano e vi dà delle cose da provare tra un appuntamento e l'altro. La prima seduta serve soprattutto a raccontare. Quelle dopo servono a cambiare il modo in cui vi parlate.</p>

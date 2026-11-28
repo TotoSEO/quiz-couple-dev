@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Cuándo ir a terapia de pareja: las 8 señales de que es hora de consultar, el momento en que más ayuda, y los casos en los que no conviene esperar.",
   featuredImage: "/blog/quand-faire-une-therapie-de-couple.webp",
   featuredImageAlt: "Los dos personajes de Quiz Couple enfurruñados, cada uno mirando hacia su lado, con un gran despertador entre ellos",
-  publishedAt: "2027-01-02T08:30:00+01:00",
+  publishedAt: "2026-12-03T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Las mismas discusiones que vuelven, el silencio, el desprecio, las ganas de irse que crecen: las 8 señales de que es hora de consultar, y el momento en que más ayuda.",
   introduction: `<p>El momento bueno para ir a terapia de pareja es <strong>cuando las mismas discusiones vuelven sin arreglar nada</strong>, o cuando ya solo habláis de la organización. No después de la primera bronca gorda, y tampoco cuando uno de los dos ya ha hecho las maletas en su cabeza.</p>
@@ -53,7 +53,7 @@ const article: BlogArticleData = {
       id: "el-desprecio",
       title: "3. El desprecio se ha instalado",
       content: `<p>Los suspiros. Los ojos en blanco. El «claro, otra vez se te ha olvidado». Imitar al otro delante de los amigos. El sarcasmo en lugar de una frase normal.</p>
-<p>En sus investigaciones, Gottman identificó cuatro comportamientos que anuncian la separación: la crítica, la actitud defensiva, el cerrarse en banda y el desprecio. <strong>El desprecio es el más fuerte de los cuatro.</strong> Le dice al otro, cada vez, que lo miras por encima del hombro, y eso es muy difícil de aguantar mucho tiempo. Si lo reconoces en ti o en el otro, aunque sea en dosis pequeñas, es una señal de verdad.</p>`,
+<p>En sus investigaciones, Gottman identificó <a href="/es/test-cuatro-jinetes-del-apocalipsis-pareja/">cuatro comportamientos que anuncian la separación</a>: la crítica, la actitud defensiva, el cerrarse en banda y el desprecio. <strong>El desprecio es el más fuerte de los cuatro.</strong> Le dice al otro, cada vez, que lo miras por encima del hombro, y eso es muy difícil de aguantar mucho tiempo. Si lo reconoces en ti o en el otro, aunque sea en dosis pequeñas, es una señal de verdad.</p>`,
       tip: "La crítica es «nunca haces nada». El desprecio es la misma frase con una sonrisita. La diferencia parece pequeña; para quien la recibe, es enorme.",
     },
     {

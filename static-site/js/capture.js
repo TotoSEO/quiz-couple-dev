@@ -99,7 +99,9 @@
 
   var ouverte = false;
   function poser(carte) {
-    if (ouverte || carte.getAttribute('data-porte')) return;
+    // Un verdict qui donne des numéros d'aide (data-sans-porte, posé par le
+    // moteur) reste lisible en entier : on ne floute pas un numéro d'urgence.
+    if (ouverte || carte.getAttribute('data-porte') || carte.hasAttribute('data-sans-porte')) return;
     var tete = trouveTete(carte);
     if (!tete) return;
     var floutes = suivants(tete, carte);

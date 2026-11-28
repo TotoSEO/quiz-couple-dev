@@ -1,0 +1,61 @@
+{
+  "hero": {
+    "badge": "A quiz to take on your own",
+    "title": "How do you argue? The quiz based on Gottman's four horsemen",
+    "titleHighlight": "four horsemen",
+    "description": "Criticism, contempt, defensiveness and stonewalling are four ways of arguing that wear a relationship down. This quiz tells you which one shows up most in yours, and how to replace it.",
+    "subtitle": "Twenty questions, five minutes, free, no sign-up",
+    "jumpBtn": "Take the quiz"
+  },
+  "section1": {
+    "title": "What are the four horsemen of the apocalypse?",
+    "intro": "\"The four horsemen of the apocalypse\" is the name the psychologist John Gottman gave to four ways of arguing. He spotted them by observing thousands of couples in his lab in Seattle. When they settle in, the relationship suffers and a breakup often follows.",
+    "p1": "First, criticism: you attack the person instead of talking about the problem. \"You only think about yourself\" instead of \"I wish you'd called me\".",
+    "p2": "Contempt: eye-rolling, sarcasm, mockery, the feeling of being above the other person. It's the most serious of the four!",
+    "p3": "Defensiveness: you justify yourself or throw it back (\"what about you?\") instead of hearing the complaint.",
+    "p4": "And stonewalling: you shut down, go quiet, walk off. Often because you're overwhelmed, not because you don't care... but your partner ends up facing a wall."
+  },
+  "section2": {
+    "title": "How does the quiz work?",
+    "p1": "The quiz asks you twenty questions, five per horseman, mixed together. Each one describes a moment in an argument, and you pick the reaction that sounds most like you. Answer for yourself, not for your partner!",
+    "p2": "Not all answers weigh the same. Rolling your eyes once or twice happens to everyone, and it doesn't count. An insult already counts 3 points if it happened only once. Frequent insults are worth 8. A single serious answer is enough to bring a horseman out.",
+    "p3": "At the end, you see how much of each horseman there is in your arguments. You also see which one dominates and its antidote. Ideally, your partner takes the quiz on their own too. You'll see whether you argue the same way. Often, one criticises and the other shuts down: it's a very common pair.",
+    "tip": "💡 Good to know: during an argument, couples who last keep about five positive gestures for every negative one. A smile, a hand on the arm, an \"I get it\"... That's what John Gottman's team calls the \"magic ratio\". These couples disagree like everyone else, they just get through it more gently."
+  },
+  "section3": {
+    "title": "When the horsemen have already moved in",
+    "p1": "A horseman now and then, every couple meets one. When one of them shows up in every argument, good resolutions aren't always enough. That's even more true for contempt. Old anger needs to be said, and that's hard without someone helping you listen to each other.",
+    "p2": "There are <a href=\"/en/blog/couples-therapy-exercises/\">exercises you can do at home</a> to put good habits back in place. Many of them come from Gottman's work. If you're wondering whether it's time to <a href=\"/en/do-we-need-couples-therapy-quiz/\">get help as a couple</a>, another quiz asks the question head-on.",
+    "p3": "And if an argument ever turns physical, or if you're afraid of your partner, it's no longer about horsemen. In the UK, the National Domestic Abuse Helpline is 0808 2000 247; in the US, the National Domestic Violence Hotline is 1-800-799-7233."
+  },
+  "section4": {
+    "title": "The antidotes to the four horsemen",
+    "intro": "Good news: each horseman has its antidote, and it can be learned. Here are the ones John Gottman's team suggests.",
+    "sub1Title": "Against criticism: the gentle start-up",
+    "sub1P1": "Talk about yourself and one specific fact, then say what you need. \"I'm exhausted when I get home and nothing's been tidied, could you deal with the living room tonight?\" works much better than \"you never do anything\".",
+    "sub2Title": "Against contempt: everyday appreciation",
+    "sub2P1": "Every day, notice what your partner does well and say it. A thank you, a compliment... The fuller the tank of appreciation, the less room there is for contempt.",
+    "sub3Title": "Against defensiveness: taking your share",
+    "sub3P1": "Even when the complaint seems unfair, look for the small part that's true, and own it. \"That's true, I forgot.\" Your partner often calms down straight away.",
+    "sub4Title": "Against stonewalling: the twenty-minute break",
+    "sub4P1": "When you feel flooded, say so and take a real break of at least twenty minutes, long enough for your body to calm down. Then come back and finish the conversation. Leaving without coming back is stonewalling. Leaving to come back better is a break!"
+  },
+  "seo": {
+    "faqTitle": "Questions people ask",
+    "faq1Q": "Where does the phrase \"the four horsemen of the apocalypse\" come from?",
+    "faq1A": "From the Bible: in the Book of Revelation, four horsemen announce the end of the world. John Gottman borrowed the image for four behaviours that announce the end of a relationship. The phrase has become very well known among couples therapists.",
+    "faq2Q": "Which horseman is the most dangerous?",
+    "faq2A": "Contempt. According to John Gottman's team, it's the sign that most often predicts divorce. That's why answers about contempt weigh more in the quiz.",
+    "faq3Q": "Is it normal to have a bit of all four?",
+    "faq3A": "Yes! Almost every couple meets all four horsemen from time to time, especially during a hard patch. The problem starts when one of them shows up in every argument and becomes the normal way you talk to each other.",
+    "faq4Q": "Should we take the quiz together?",
+    "faq4A": "Each on your own is ideal. The quiz is about your own reactions. By comparing your results, you may see that one of you criticises and the other shuts down, for example.",
+    "faq5Q": "Can the quiz predict a breakup?",
+    "faq5A": "No. It shows you habits, not the future. John Gottman's work describes trends seen in thousands of couples, and lots of couples change the way they argue with a little help.",
+    "faq6Q": "Are my answers saved?",
+    "faq6A": "No. Your answers stay in your browser and nobody reads them. To see the full result, we just ask for your email address once, without your answers."
+  },
+  "jsonLd": {
+    "about": "Gottman's four horsemen in a relationship"
+  }
+}

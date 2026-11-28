@@ -508,6 +508,18 @@
     "description": "Vingt situations, du premier message à aujourd'hui : le rythme, vos limites, vos proches, et ce qui a changé depuis le début.",
     "metaDescription": "Un « je t'aime » au bout de dix jours, des messages sans arrêt, un non qui passe mal ? Faites le test love bombing : 20 questions, gratuit et anonyme."
   },
+  "testCavaliers": {
+    "title": "Les 4 cavaliers de l'apocalypse dans le couple : le test",
+    "shortTitle": "Test des 4 cavaliers",
+    "description": "Critique, mépris, défensive ou mur : vingt questions pour savoir lequel des quatre cavaliers de Gottman s'invite dans vos disputes.",
+    "metaDescription": "Critique, mépris, défensive ou mur : quel cavalier de l'apocalypse s'invite dans vos disputes ? Le test en 20 questions, avec son antidote. Gratuit."
+  },
+  "testTherapieCouple": {
+    "title": "Test thérapie de couple : faut-il consulter ? (20 questions)",
+    "shortTitle": "Test thérapie de couple",
+    "description": "Vingt questions sur vos disputes, votre complicité et votre confiance, pour savoir s'il est temps de voir un thérapeute de couple.",
+    "metaDescription": "Les mêmes disputes reviennent, la distance s'installe ? Faites le test : 20 questions pour savoir si vous avez besoin d'une thérapie de couple. Gratuit."
+  },
   "testSignesChinois": {
     "title": "Compatibilité des signes chinois en amour : calcul gratuit",
     "shortTitle": "Compatibilité signes chinois",

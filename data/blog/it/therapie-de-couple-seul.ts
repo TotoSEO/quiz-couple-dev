@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Fare una terapia di coppia da soli si può: su cosa si lavora, cosa cambia nella relazione, i limiti da conoscere e come muoversi per cominciare.",
   featuredImage: "/blog/therapie-de-couple-seul.webp",
   featuredImageAlt: "Il personaggio rosa di Quiz Couple seduto da solo su un divano a due posti, il posto accanto vuoto, un cuscino a forma di cuore",
-  publishedAt: "2027-01-06T08:30:00+01:00",
+  publishedAt: "2026-12-07T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Si può lavorare sulla propria coppia senza che l'altro venga. Cosa si fa in seduta da soli, perché cambia la relazione, e fino a dove.",
   introduction: `<p>Sì, si può fare una terapia di coppia da soli. Un terapeuta di coppia riceve anche una persona sola, e <strong>quello che cambi dalla tua parte cambia la relazione</strong>, perché una coppia funziona come un sistema: quando uno dei due smette di reagire allo stesso modo, nemmeno l'altro può più fare uguale.</p>

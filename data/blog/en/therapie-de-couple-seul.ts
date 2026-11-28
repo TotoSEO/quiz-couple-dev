@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "You can do couples therapy alone: what you work on in sessions, what it changes in the relationship, what it can't change, and how to go about it.",
   featuredImage: "/blog/therapie-de-couple-seul.webp",
   featuredImageAlt: "The pink Quiz Couple character sitting alone on a two-seater sofa, the seat beside them empty, a heart-shaped cushion",
-  publishedAt: "2027-01-06T08:30:00+01:00",
+  publishedAt: "2026-12-07T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "You can work on your relationship without your partner coming along. What you do in sessions on your own, why it changes the relationship, and how far it goes.",
   introduction: `<p>Yes, you can do couples therapy alone. A couples therapist also sees one person, and <strong>what you change on your side changes the relationship</strong>, because a couple works like a system: when one of you stops reacting the same way, the other can't carry on the same way either.</p>

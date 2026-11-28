@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "When to go to couples therapy: the 8 signs it's time to see someone, the moment it helps most, and the cases where you shouldn't wait.",
   featuredImage: "/blog/quand-faire-une-therapie-de-couple.webp",
   featuredImageAlt: "The two Quiz Couple characters sulking, each looking away, a big alarm clock on the floor between them",
-  publishedAt: "2027-01-02T08:30:00+01:00",
+  publishedAt: "2026-12-03T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "The same arguments coming back, the silence, the contempt, the growing urge to leave: the 8 signs it's time to see someone, and the moment it helps most.",
   introduction: `<p>The right time to go to couples therapy is <strong>when the same arguments keep coming back without settling anything</strong>, or when you only talk about logistics anymore. Not after the first big fight, and not either when one of you has already packed their bags in their head.</p>
@@ -53,7 +53,7 @@ const article: BlogArticleData = {
       id: "contempt",
       title: "3. Contempt has moved in",
       content: `<p>The sighs. The eye-rolling. The "of course you forgot again". Imitating the other in front of friends. Sarcasm instead of a plain sentence.</p>
-<p>In his research, Gottman identified four behaviours that predict separation: criticism, defensiveness, stonewalling, and contempt. <strong>Contempt is the strongest of the four.</strong> It tells the other, every time, that you look down on them, and that's very hard to take for long. If you recognise it in yourself or your partner, even in small doses, it's a real signal.</p>`,
+<p>In his research, Gottman identified <a href="/en/four-horsemen-quiz/">four behaviours that predict separation</a>: criticism, defensiveness, stonewalling, and contempt. <strong>Contempt is the strongest of the four.</strong> It tells the other, every time, that you look down on them, and that's very hard to take for long. If you recognise it in yourself or your partner, even in small doses, it's a real signal.</p>`,
       tip: "Criticism is \"you never do anything\". Contempt is the same sentence with a smirk. The difference seems small; for the person on the receiving end, it's enormous.",
     },
     {

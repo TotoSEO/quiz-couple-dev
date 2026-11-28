@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Crise de couple : les signes, ce qui la déclenche, et quoi faire dans l'ordre, de la première conversation calme jusqu'à la décision de rester ou de partir.",
   featuredImage: "/blog/crise-de-couple-que-faire.webp",
   featuredImageAlt: "Les deux personnages de Quiz Couple sous un nuage d'orage, abrités sous un seul parapluie",
-  publishedAt: "2027-01-12T08:30:00+01:00",
+  publishedAt: "2026-12-11T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Une crise de couple ne se règle pas en une conversation. Voici les étapes, dans l'ordre, pour arrêter l'hémorragie, comprendre ce qui se passe, et décider.",
   introduction: `<p>Une crise de couple, c'est le moment où les disputes, le silence ou le doute prennent toute la place, et où l'un des deux au moins se demande si ça va continuer. Ça arrive à la plupart des couples qui durent, et <strong>beaucoup en sortent, parfois plus solides qu'avant</strong>. Mais pas en continuant comme avant.</p>
@@ -77,7 +77,7 @@ const article: BlogArticleData = {
     {
       id: "etape-5-demander-de-l-aide",
       title: "Étape 5 : demander de l'aide quand vous n'y arrivez plus seuls",
-      content: `<p>Il y a un moment où ce qu'on fait à la maison ne suffit plus : quand chaque conversation calme finit en dispute, quand une infidélité bloque tout, quand l'un des deux n'arrive plus à parler sans que l'autre se ferme. À ce moment-là, un thérapeute de couple n'est pas un aveu d'échec, c'est un arbitre dans une partie où vous ne voyez plus le terrain.</p>
+      content: `<p>Il y a un moment où ce qu'on fait à la maison ne suffit plus : quand chaque conversation calme finit en dispute, quand une infidélité bloque tout, quand l'un des deux n'arrive plus à parler sans que l'autre se ferme. À ce moment-là, <a href="/test-therapie-de-couple/">un thérapeute de couple</a> n'est pas un aveu d'échec, c'est un arbitre dans une partie où vous ne voyez plus le terrain.</p>
 <p>D'après une revue des études publiée en 2012, <strong>environ sept couples sur dix vont mieux à la fin d'une thérapie</strong>. Et contrairement à ce que beaucoup craignent, le thérapeute ne cherche pas le coupable : il arrête les engrenages et il fait entendre à chacun ce que l'autre essaie de dire depuis des mois. Comment ça se passe, ce que ça coûte, comment en trouver un : tout est dans <a href="/blog/therapie-de-couple/">le dossier sur la thérapie de couple</a>. Et si l'autre refuse, tu peux <a href="/blog/therapie-de-couple-seul/">commencer seul(e)</a>, ça change déjà des choses à deux.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">La crise de couple en chiffres</p>

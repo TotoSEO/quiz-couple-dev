@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "La terapia de pareja online, por videollamada: cómo es, qué dicen los estudios sobre su eficacia, los precios, y las trampas que evitar antes de apuntarse.",
   featuredImage: "/blog/therapie-de-couple-en-ligne.webp",
   featuredImageAlt: "Los dos personajes de Quiz Couple sentados delante de un portátil abierto, con un corazón en la pantalla",
-  publishedAt: "2027-01-08T08:30:00+01:00",
+  publishedAt: "2026-12-09T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "La terapia de pareja por videollamada funciona igual de bien que en consulta para la mayoría de las parejas, si eliges bien al terapeuta y te instalas bien. La guía.",
   introduction: `<p>La terapia de pareja online es una terapia de pareja normal, solo que el terapeuta está en una pantalla. Las sesiones duran lo mismo, cuestan un poco menos, y <strong>para la mayoría de las parejas funciona igual de bien que en consulta</strong>, según lo que se sabe hoy.</p>

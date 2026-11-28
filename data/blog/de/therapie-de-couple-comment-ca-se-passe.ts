@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Wie eine Paartherapie abläuft: der erste Termin, was der Therapeut fragt, wie oft man hingeht, die Übungen zwischen den Sitzungen und wie es endet.",
   featuredImage: "/blog/therapie-de-couple-comment-ca-se-passe.webp",
   featuredImageAlt: "Die beiden Quiz-Couple-Figuren sitzen nebeneinander auf einem Sofa, vor ihnen auf dem Couchtisch eine Sanduhr und ein aufgeschlagenes Notizbuch",
-  publishedAt: "2026-12-29T08:30:00+01:00",
+  publishedAt: "2026-11-30T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Der erste Anruf, die erste Sitzung, was der Therapeut fragt, in welchem Rhythmus man wiederkommt und wie es endet: eine Paartherapie, der Reihe nach erzählt.",
   introduction: `<p>Eine Paartherapie läuft in Sitzungen von ungefähr einer Stunde ab, zu zweit, gegenüber einem Therapeuten, der Fragen stellt, Streits stoppt, wenn sie eskalieren, und euch Dinge mitgibt, die ihr zwischen zwei Terminen ausprobieren sollt. Die erste Sitzung dient vor allem dem Erzählen. Die nächsten dienen dazu, zu verändern, wie ihr miteinander redet.</p>

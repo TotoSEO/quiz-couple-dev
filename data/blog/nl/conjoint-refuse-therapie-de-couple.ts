@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Wil je partner geen relatietherapie? Wat er achter dat nee zit, hoe je het zonder ultimatum opnieuw ter sprake brengt, en wat je intussen alleen kunt doen.",
   featuredImage: "/blog/conjoint-refuse-therapie-de-couple.webp",
   featuredImageAlt: "Het roze figuurtje van Quiz Couple houdt het paarse een folder voor, dat zijn armen over elkaar heeft en wegkijkt",
-  publishedAt: "2027-01-04T08:30:00+01:00",
+  publishedAt: "2026-12-06T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Hij wil “zijn leven niet aan een vreemde vertellen”, zij zegt dat het nergens toe dient: wat er achter de weigering zit, hoe je het opnieuw ter sprake brengt, en waar je alleen mee begint.",
   introduction: `<p>Als je partner geen relatietherapie wil, betekent dat zelden dat de relatie hem niets kan schelen. Meestal <strong>betekent het dat hij bang is</strong>: om veroordeeld te worden, om een uur lang beschuldigd te worden, of om toe te geven dat het slecht gaat. En een eerste nee is bijna nooit een definitief nee.</p>

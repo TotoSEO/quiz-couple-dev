@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Crisis de pareja: las señales, lo que la provoca, y qué hacer en orden, desde la primera conversación tranquila hasta la decisión de quedarse o irse.",
   featuredImage: "/blog/crise-de-couple-que-faire.webp",
   featuredImageAlt: "Los dos personajes de Quiz Couple bajo una nube de tormenta, resguardados bajo un solo paraguas",
-  publishedAt: "2027-01-12T08:30:00+01:00",
+  publishedAt: "2026-12-11T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Una crisis de pareja no se arregla en una conversación. Estos son los pasos, en orden, para parar la hemorragia, entender qué pasa, y decidir.",
   introduction: `<p>Una crisis de pareja es el momento en que las discusiones, el silencio o la duda lo ocupan todo, y en que al menos uno de los dos se pregunta si esto va a seguir. Le pasa a la mayoría de las parejas que duran, y <strong>muchas salen de ella, a veces más fuertes que antes</strong>. Pero no siguiendo como hasta ahora.</p>
@@ -77,7 +77,7 @@ const article: BlogArticleData = {
     {
       id: "paso-5-pedir-ayuda",
       title: "Paso 5: pedir ayuda cuando ya no podéis solos",
-      content: `<p>Hay un momento en que lo que se hace en casa ya no basta: cuando cada conversación tranquila acaba en discusión, cuando una infidelidad lo bloquea todo, cuando uno de los dos ya no consigue hablar sin que el otro se cierre. En ese momento, un terapeuta de pareja no es reconocer un fracaso, es un árbitro en un partido en el que ya no veis el campo.</p>
+      content: `<p>Hay un momento en que lo que se hace en casa ya no basta: cuando cada conversación tranquila acaba en discusión, cuando una infidelidad lo bloquea todo, cuando uno de los dos ya no consigue hablar sin que el otro se cierre. En ese momento, <a href="/es/test-terapia-de-pareja/">un terapeuta de pareja</a> no es reconocer un fracaso, es un árbitro en un partido en el que ya no veis el campo.</p>
 <p>Según una revisión de los estudios publicada en 2012, <strong>alrededor de siete parejas de cada diez están mejor al terminar una terapia</strong>. Y al contrario de lo que muchos temen, el terapeuta no busca culpables: frena las escaladas y hace que cada uno oiga lo que el otro lleva meses intentando decir. Cómo es, cuánto cuesta, cómo encontrar uno: todo está en la <a href="/es/blog/terapia-de-pareja/">guía sobre la terapia de pareja</a>. Y si el otro se niega, puedes <a href="/es/blog/terapia-de-pareja-solo/">empezar solo o sola</a>, eso ya cambia cosas entre los dos.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">La crisis de pareja en cifras</p>

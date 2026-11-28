@@ -1,0 +1,7 @@
+<%
+  // Le test des quatre cavaliers de l'apocalypse (John Gottman, 28 novembre
+  // 2026) : un diagnostic à quatre cavaliers, vingt questions, sur le gabarit
+  // générique. Les textes sont dans quiz-cavaliers.json.
+  var quizType = 'cavaliers'; var ns = 'quiz-cavaliers'; var totalQ = 20; var sectionCount = 4;
+%>
+<%- include('quiz-generic', { quizType, ns, totalQ, sectionCount, t, lang, routeKey, getLocalizedUrl, canonical, JSON }) %>

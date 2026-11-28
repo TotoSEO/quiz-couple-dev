@@ -18,7 +18,7 @@
     testCouple:       ['testCompatibilite', 'quizKnowledge', 'testCoupleSain', 'testCommonPoints'],
     testCommonPoints: ['jeuQuiDeNous', 'quizKnowledge', 'quizChienNous', 'testCompatibilite', 'testCouple'],
     testCompatibilite:['testCouple', 'testMariage', 'testEmmenager', 'testCompatSexuelle'],
-    testCoupleSain:   ['testConfiance', 'testCouple', 'testCompatibilite', 'testLangageAmour'],
+    testCoupleSain:   ['testCavaliers', 'testConfiance', 'testCouple', 'testCompatibilite'],
     testDistance:     ['testDistanceAime', 'quizKnowledge', 'testCouple', 'jeuxParMessage', 'testConfiance'],
 
     // Étapes de vie
@@ -32,8 +32,8 @@
     // Le red flag : la relation telle qu'elle est, l'autre face du doute, la question de rester
     testRedFlag:      ['testToxic', 'testEstCeLeBon', 'testFinCouple', 'testLoveBombing'],
     testPervers:      ['testToxic', 'testJalousie', 'testDivorce', 'testEmprise', 'testLoveBombing'],
-    testDivorce:      ['testFinCouple', 'testAmourHabitude', 'testToxic', 'testCoupleSain'],
-    testFinCouple:    ['testCouche', 'testToxic', 'testDivorce', 'testAimeEncore'],
+    testDivorce:      ['testFinCouple', 'testTherapieCouple', 'testAmourHabitude', 'testToxic'],
+    testFinCouple:    ['testTherapieCouple', 'testCouche', 'testToxic', 'testDivorce'],
     testAmourHabitude:['testSuisJeAmoureux', 'testDivorce', 'testCoupleSain', 'testFinCouple'],
     testAmourAttachement: ['testAmourHabitude', 'testDependance', 'testFinCouple', 'testJeLaimeEncore'],
     testJeLaimeEncore: ['testAimeEncore', 'testAmourAttachement', 'testFinCouple', 'testAmourHabitude'],
@@ -61,6 +61,9 @@
     testEmprise:      ['testToxic', 'testPervers', 'testLoveBombing', 'testDependance'],
     // Un début trop parfait : les signaux en général, puis ce qui vient quand le contrôle s'installe
     testLoveBombing:  ['testRedFlag', 'testEmprise', 'testToxic', 'testPervers'],
+    // Le besoin d'une therapie : la facon de se disputer, la question de la fin, la relation telle qu'elle est
+    testTherapieCouple: ['testCavaliers', 'testFinCouple', 'testCoupleSain', 'testDivorce'],
+    testCavaliers:    ['testTherapieCouple', 'testCoupleSain', 'testToxic', 'testFinCouple'],
     testEx:           ['testExRevenir', 'testEncoreAmoureuxEx', 'testOublierEx', 'testDependance'],
     // Après une rupture : ce qu'on ressent encore, puis le temps qu'il faudra
     testEncoreAmoureuxEx: ['testOublierEx', 'testRemettreEx', 'testEx', 'testPretRelation'],
@@ -170,7 +173,7 @@
     jeuPlateau: '🎲', jeuQuiDeNous: '👀', jeuDilemmes: '⚖️', pourContre: '👍', jeuJamais: '🙊', jeuQuiPourrait: '🏆', jeuQuestionsRapides: '⚡', jeuMarguerite: '🌼', jeuNouvelAn: '🥂', jeuxParMessage: '📱', jeuOuiNon: '✅', jeuPhrases: '💬', jeuDixMais: '🔟', jeuSoireeCouples: '🎉',
     quizSerialKiller: '🔪', quizMortFilmHorreur: '🎬', quizPossession: '👻', quizSuperVilain: '🦹', quizDuoVilains: '🎭',
     quizChienNous: '🐶', quizMaisonNous: '🏡', quizOuVivre: '🗺️', quizMariageNous: '💍', quizListeNoel: '🎅', quizDuoNoel: '🎄', quizPorteCulotte: '👖', quizCoupleLegende: '🌹', quizEnfantsNous: '🧸', quizPartenairesNous: '💑', quizAnimauxNous: '🐾',
-    testRedFlag: '🚩', testLoveBombing: '💐', testDependance: '⚓', testPretRelation: '🌱', testPersonnalite: '💘', testTrouverAmour: '🧭', testCelibataire: '🔍',
+    testRedFlag: '🚩', testLoveBombing: '💐', testTherapieCouple: '🩹', testCavaliers: '🐎', testDependance: '⚓', testPretRelation: '🌱', testPersonnalite: '💘', testTrouverAmour: '🧭', testCelibataire: '🔍',
     testCoupleOuCelibat: '🛋️', testJeLaimeEncore: '🕯️', testPurete: '🌡️', testAmourAttachement: '🌹', testDureeCelibat: '⏳', calculatriceAmour: '🧮', questionsCouple: '💬',
   };
 

@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Faire une thérapie de couple seul(e), c'est possible : ce qu'on y travaille, ce que ça change dans le couple, ses limites, et comment s'y prendre.",
   featuredImage: "/blog/therapie-de-couple-seul.webp",
   featuredImageAlt: "Le personnage rose de Quiz Couple assis seul sur un canapé pour deux, la place à côté vide, un coussin en forme de cœur",
-  publishedAt: "2027-01-06T08:30:00+01:00",
+  publishedAt: "2026-12-07T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "On peut travailler sur son couple sans que l'autre vienne. Ce qu'on fait en séance seul(e), pourquoi ça change la relation, et jusqu'où.",
   introduction: `<p>Oui, on peut faire une thérapie de couple seul(e). Un thérapeute de couple reçoit aussi une seule personne, et <strong>ce que tu changes de ton côté change la relation</strong>, parce qu'un couple fonctionne comme un système : quand l'un des deux arrête de réagir pareil, l'autre ne peut plus faire pareil non plus.</p>

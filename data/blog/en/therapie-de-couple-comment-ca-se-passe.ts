@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "What happens in couples therapy: the first appointment, what the therapist asks, how often you go, the exercises between sessions, and how it ends.",
   featuredImage: "/blog/therapie-de-couple-comment-ca-se-passe.webp",
   featuredImageAlt: "The two Quiz Couple characters sitting side by side on a sofa, an hourglass and an open notebook on the coffee table in front of them",
-  publishedAt: "2026-12-29T08:30:00+01:00",
+  publishedAt: "2026-11-30T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "The first call, the first session, what the therapist asks, how often you come back and how it ends: couples therapy told in order.",
   introduction: `<p>Couples therapy happens in sessions of about an hour, as a pair, facing a therapist who asks questions, stops the arguments when they spiral and gives you things to try between appointments. The first session is mostly for telling your story. The next ones are for changing how you talk to each other.</p>

@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Quand faire une thérapie de couple : les 8 signes qu'il est temps de consulter, le moment où c'est le plus utile, et les cas où il vaut mieux ne pas attendre.",
   featuredImage: "/blog/quand-faire-une-therapie-de-couple.webp",
   featuredImageAlt: "Les deux personnages de Quiz Couple boudent chacun de leur côté, un grand réveil posé entre eux",
-  publishedAt: "2027-01-02T08:30:00+01:00",
+  publishedAt: "2026-12-03T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Les mêmes disputes qui reviennent, le silence, le mépris, l'envie de partir qui monte : les 8 signes qu'il est temps de consulter, et le moment où ça aide le plus.",
   introduction: `<p>Le bon moment pour faire une thérapie de couple, c'est <strong>quand les mêmes disputes reviennent sans rien régler</strong>, ou quand vous ne vous parlez plus que de l'organisation. Pas après la première grosse engueulade, et pas non plus quand l'un des deux a déjà fait ses valises dans sa tête.</p>
@@ -53,7 +53,7 @@ const article: BlogArticleData = {
       id: "le-mepris",
       title: "3. Le mépris s'est installé",
       content: `<p>Les soupirs. Les yeux au ciel. Le « évidemment, tu as encore oublié ». L'imitation de l'autre devant les amis. Le sarcasme à la place d'une phrase simple.</p>
-<p>Dans ses recherches, Gottman a repéré quatre comportements qui annoncent la séparation : la critique, la défensive, le repli, et le mépris. <strong>Le mépris est le plus fort des quatre.</strong> Il dit à l'autre, à chaque fois, qu'on le regarde de haut, et c'est très difficile à encaisser longtemps. Si tu le reconnais chez toi ou chez l'autre, même en petite dose, c'est un vrai signal.</p>`,
+<p>Dans ses recherches, Gottman a repéré <a href="/test-4-cavaliers-de-l-apocalypse-couple/">quatre comportements qui annoncent la séparation</a> : la critique, la défensive, le repli, et le mépris. <strong>Le mépris est le plus fort des quatre.</strong> Il dit à l'autre, à chaque fois, qu'on le regarde de haut, et c'est très difficile à encaisser longtemps. Si tu le reconnais chez toi ou chez l'autre, même en petite dose, c'est un vrai signal.</p>`,
       tip: "La critique, c'est « tu ne fais jamais rien ». Le mépris, c'est la même phrase avec un sourire en coin. La différence paraît mince ; pour celui qui la reçoit, elle est énorme.",
     },
     {

@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Online relatietherapie via video: hoe het gaat, wat onderzoeken zeggen, de prijzen, en de valkuilen die je moet kennen voordat je je bij een platform inschrijft.",
   featuredImage: "/blog/therapie-de-couple-en-ligne.webp",
   featuredImageAlt: "De twee figuurtjes van Quiz Couple voor een open laptop, een hart op het scherm",
-  publishedAt: "2027-01-08T08:30:00+01:00",
+  publishedAt: "2026-12-09T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Relatietherapie via video werkt voor de meeste stellen even goed als in de praktijk, als je de juiste therapeut kiest en goed gaat zitten. De gids.",
   introduction: `<p>Online relatietherapie is gewone relatietherapie, alleen staat de therapeut op een scherm. De sessies duren even lang, kosten iets minder, en <strong>voor de meeste stellen werkt het even goed als in de praktijk</strong>, voor zover we nu weten.</p>

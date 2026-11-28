@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Alleen relatietherapie volgen kan: waar je aan werkt, wat het verandert in de relatie, de grenzen die je moet kennen en hoe je het aanpakt.",
   featuredImage: "/blog/therapie-de-couple-seul.webp",
   featuredImageAlt: "Het roze figuurtje van Quiz Couple alleen op een tweezitsbank, de plek ernaast leeg, een hartvormig kussen",
-  publishedAt: "2027-01-06T08:30:00+01:00",
+  publishedAt: "2026-12-07T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Je kunt aan je relatie werken zonder dat de ander meekomt. Wat je in de sessie alleen doet, waarom het de relatie verandert, en hoever dat reikt.",
   introduction: `<p>Ja, je kunt alleen relatietherapie volgen. Een relatietherapeut ontvangt ook één persoon, en <strong>wat jij van jouw kant verandert, verandert de relatie</strong>, omdat een stel als een systeem werkt: als een van de twee ophoudt hetzelfde te reageren, kan de ander ook niet meer hetzelfde doen.</p>

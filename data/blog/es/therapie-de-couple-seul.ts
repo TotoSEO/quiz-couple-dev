@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Hacer terapia de pareja solo o sola es posible: qué se trabaja en las sesiones, qué cambia en la relación, qué no puede cambiar, y cómo empezar.",
   featuredImage: "/blog/therapie-de-couple-seul.webp",
   featuredImageAlt: "El personaje rosa de Quiz Couple sentado solo en un sofá de dos plazas, con el sitio de al lado vacío y un cojín con forma de corazón",
-  publishedAt: "2027-01-06T08:30:00+01:00",
+  publishedAt: "2026-12-07T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Se puede trabajar la pareja sin que el otro venga. Lo que se hace en sesión a solas, por qué cambia la relación, y hasta dónde.",
   introduction: `<p>Sí, se puede hacer terapia de pareja solo o sola. Un terapeuta de pareja también recibe a una sola persona, y <strong>lo que cambias por tu lado cambia la relación</strong>, porque una pareja funciona como un sistema: cuando uno de los dos deja de reaccionar igual, el otro tampoco puede seguir haciendo lo mismo.</p>

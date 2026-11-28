@@ -1,0 +1,75 @@
+{
+  "hero": {
+    "badge": "Un test da fare da soli",
+    "title": "Test sulla terapia di coppia: è il momento di farsi aiutare?",
+    "titleHighlight": "terapia di coppia",
+    "description": "Gli stessi litigi che tornano, silenzi che durano, l'impressione di vivere accanto all'altro invece che insieme... Questo test ti aiuta a capire se è il momento di andare da un terapeuta o se basta una piccola spinta.",
+    "subtitle": "Venti domande, cinque minuti, gratis e senza registrazione",
+    "jumpBtn": "Fai il test"
+  },
+  "section1": {
+    "title": "Come capire se si ha bisogno di una terapia di coppia?",
+    "intro": "Non esiste una soglia ufficiale. Nessuno ti dirà «dopo tre litigi a settimana, chiama un terapeuta». Ci sono però alcuni segnali che tornano molto spesso nelle coppie che finiscono per farsi aiutare, e il test si basa su quelli.",
+    "p1": "Ti fa venti domande su quello che vivi in questo periodo. Prima i vostri litigi: quanto sono frequenti, gli argomenti che tornano, come finiscono. Poi la vita a due, con la tenerezza, la fiducia e i progetti. Le ultime tre domande parlano di sicurezza. Ci sono per un buon motivo, te lo spieghiamo più giù.",
+    "p2": "Rispondi pensando a questo periodo. Se esiti tra due risposte, prendi quella che somiglia di più a una settimana normale.",
+    "p3": "La terapia di coppia non è riservata alle coppie sull'orlo della rottura. Molti ci vanno per un solo argomento che blocca tutto, o dopo un evento che li ha allontanati. Anzi, <a href=\"/it/blog/quando-fare-terapia-di-coppia/\">il momento giusto per farsi aiutare</a> arriva spesso molto prima della crisi!",
+    "p4": "E se l'idea ti fa un po' paura, sappi che il terapeuta non dà ragione a nessuno. <a href=\"/it/blog/come-funziona-la-terapia-di-coppia/\">Quello che succede in seduta</a> somiglia soprattutto a una conversazione, con qualcuno che vi aiuta ad ascoltarvi."
+  },
+  "section2": {
+    "title": "Perché il disprezzo conta più di un litigio",
+    "p1": "Litigare spesso per i piatti e alzare gli occhi al cielo quando l'altro parla non sono affatto la stessa cosa. I litigi di tutti i giorni fanno parte della vita a due. Il disprezzo rovina una coppia molto più in fretta.",
+    "p2": "Lo psicologo John Gottman l'ha dimostrato osservando migliaia di coppie nel suo laboratorio. Ha studiato <a href=\"/it/test-quattro-cavalieri-apocalisse-coppia/\">il modo in cui le coppie litigano</a> e ha individuato quattro comportamenti che annunciano una separazione. Il disprezzo è quello che la annuncia più spesso.",
+    "p3": "Il test funziona allo stesso modo: ogni domanda ha il suo peso. Litigi quasi tutti i giorni valgono 4 punti, il disprezzo 8, e un gesto violento da solo ne vale 10. Su 100 punti, gli argomenti gravi pesano quindi molto di più del numero di litigi.",
+    "p4": "Alcune risposte decidono perfino da sole. Provare spesso disprezzo l'uno per l'altra, o aver detto di volersene andare, ti porta almeno al livello «È ora di farsi aiutare». La violenza, la paura che torna e <a href=\"/it/test-manipolazione-psicologica-coppia/\">il controllo continuo</a> portano sempre all'ultimo risultato, qualunque siano le altre risposte.",
+    "headerScore": "Punteggio",
+    "headerLevel": "Risultato",
+    "headerAnalysis": "Cosa vuol dire",
+    "row1Score": "da 0 a 12",
+    "row1Level": "Per ora non vi serve una terapia",
+    "row1Analysis": "Litigi normali, e sapete ritrovarvi.",
+    "row2Score": "da 13 a 28",
+    "row2Level": "Una piccola spinta vi farebbe bene",
+    "row2Analysis": "La coppia è un po' stanca, potete ancora sistemare le cose da soli.",
+    "row3Score": "da 29 a 45",
+    "row3Level": "Una terapia di coppia vi aiuterebbe",
+    "row3Analysis": "Gli stessi litigi girano in tondo e la distanza cresce.",
+    "row4Score": "da 46 a 99",
+    "row4Level": "È ora di farsi aiutare, senza aspettare",
+    "row4Analysis": "Una vera crisi, da non lasciar durare.",
+    "row5Score": "100",
+    "row5Level": "Prima di tutto, un aiuto per te",
+    "row5Analysis": "Violenza o paura: la terapia di coppia può aspettare.",
+    "tip": "💡 Buono a sapersi: secondo il gruppo di John Gottman, il 69 % dei conflitti di coppia riguarda problemi che non si risolvono mai davvero, come una differenza di carattere o di ritmi. Anche le coppie che stanno bene hanno quindi i loro argomenti che tornano. Riescono semplicemente a parlarne senza ferirsi."
+  },
+  "section3": {
+    "title": "E dopo il test?",
+    "p1": "Se il risultato ti consiglia di farti aiutare, la prima domanda che viene è spesso quella del prezzo. In Italia una seduta costa in genere <a href=\"/it/blog/terapia-di-coppia-costo/\">dai 70 ai 120 €</a>, fino a 150 € a Milano o a Roma. Il Servizio sanitario non la copre, ma i consultori familiari offrono consulenze di coppia gratuite o con un ticket.",
+    "p2": "Se sono gli orari a creare problemi, <a href=\"/it/blog/terapia-di-coppia-online/\">le sedute in videochiamata</a> sono una vera possibilità. Evitano anche il tragitto, e alcune coppie si sentono più a loro agio dal proprio divano.",
+    "p3": "E se il tuo partner o la tua partner dice di no? Un primo no non è per forza definitivo, molte persone rifiutano per paura di essere giudicate. Ci sono modi per rassicurare <a href=\"/it/blog/partner-rifiuta-terapia-di-coppia/\">un partner che non vuole andare dal terapeuta</a>.",
+    "p4": "Puoi anche <a href=\"/it/blog/terapia-di-coppia-da-soli/\">cominciare una terapia da solo o da sola</a>. Quando uno dei due cambia il modo di reagire, spesso anche l'altro finisce per cambiare..."
+  },
+  "section4": {
+    "title": "Quando la terapia di coppia non è la risposta giusta",
+    "p1": "C'è un caso in cui il test non ti consiglia di andare in terapia insieme: quando uno di voi ha paura dell'altro.",
+    "p2": "La violenza, la paura o il controllo non sono un problema di comunicazione. In seduta la persona che ha paura non può parlare liberamente, e quello che dice rischia di pagarlo una volta tornata a casa. Per questo le associazioni di aiuto alle vittime, come la National Domestic Violence Hotline negli Stati Uniti, sconsigliano la terapia di coppia in queste situazioni. Vale anche quando il controllo prende piede senza nessuno schiaffo: il telefono controllato, i soldi sorvegliati, gli amici che non si vedono più.",
+    "p3": "In questo caso l'aiuto passa prima di tutto da te. In Italia il 1522 risponde gratis 24 ore su 24, anche in modo anonimo. In pericolo immediato si chiama il 112. E se sei tu ad aver avuto questi gesti, parlane con un medico o con uno psicologo: esiste un percorso pensato proprio per questo."
+  },
+  "seo": {
+    "faqTitle": "Le domande che ci si fa",
+    "faq1Q": "La terapia di coppia funziona?",
+    "faq1A": "Nella maggior parte dei casi sì. Una grande revisione degli studi pubblicata nel 2012 sul Journal of Marital and Family Therapy stima che la terapia aiuti circa sette coppie su dieci. Funziona meno bene quando uno dei due ha già deciso di andarsene, o quando si è aspettato troppo.",
+    "faq2Q": "Quanto si aspetta prima di andare da un terapeuta?",
+    "faq2A": "Si legge spesso «sei anni»: il numero viene da John Gottman. Uno studio pubblicato nel 2021 sul Journal of Marital and Family Therapy ha trovato un'attesa più breve, poco più di due anni e mezzo in media tra l'inizio delle difficoltà e la prima seduta. È comunque tanto! Più si aspetta, più le cattive abitudini si radicano.",
+    "faq3Q": "Bisogna essere in crisi per andare da un terapeuta di coppia?",
+    "faq3A": "No. Alcune coppie ci vanno prima di andare a vivere insieme o prima di un matrimonio. Altre dopo la nascita di un figlio, o per un solo argomento che torna sempre. Spesso sono le terapie più brevi.",
+    "faq4Q": "Il test può sostituire il parere di un professionista?",
+    "faq4A": "No. Ti aiuta a vedere più chiaro e a dare un nome a quello che vivi. Solo un terapeuta che vi incontra può valutare la vostra situazione.",
+    "faq5Q": "Posso fare il test con il mio partner?",
+    "faq5A": "Sì, ed è anzi una buona idea. Fatelo ognuno per conto suo, poi confrontate i risultati. Se non arrivate allo stesso livello, avete già un bell'argomento di conversazione...",
+    "faq6Q": "Le mie risposte vengono salvate?",
+    "faq6A": "No. Le tue risposte restano nel tuo browser e nessuno le legge. Per vedere il risultato completo ti chiediamo solo il tuo indirizzo e-mail, una volta sola, senza le tue risposte."
+  },
+  "jsonLd": {
+    "about": "capire se una coppia ha bisogno di una terapia"
+  }
+}

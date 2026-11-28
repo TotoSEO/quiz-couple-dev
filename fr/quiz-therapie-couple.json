@@ -1,0 +1,75 @@
+{
+  "hero": {
+    "badge": "Test à faire seul(e)",
+    "title": "Avons-nous besoin d'une thérapie de couple ? Le test pour le savoir",
+    "titleHighlight": "thérapie de couple",
+    "description": "Les mêmes disputes qui reviennent, des silences qui durent, l'impression de vivre à côté de l'autre... Ce test vous aide à savoir si c'est le moment de consulter, ou si un coup de pouce suffit.",
+    "subtitle": "Vingt questions, cinq minutes, gratuit et sans inscription",
+    "jumpBtn": "Faire le test"
+  },
+  "section1": {
+    "title": "Comment savoir si on a besoin d'une thérapie de couple ?",
+    "intro": "Il n'y a pas de seuil officiel. Personne ne vous dira « à partir de trois disputes par semaine, consultez ». Par contre, certains signes reviennent très souvent chez les couples qui finissent par aller voir quelqu'un, et le test s'appuie sur eux.",
+    "p1": "Il vous pose vingt questions sur ce que vous vivez en ce moment. D'abord vos disputes : leur fréquence, les sujets qui reviennent, la façon dont elles se terminent. Puis la vie à deux, avec la tendresse, la confiance et les projets. Les trois dernières questions parlent de sécurité. Elles sont là pour une bonne raison, on vous explique pourquoi plus bas.",
+    "p2": "Répondez pour la période actuelle. Si vous hésitez entre deux réponses, prenez celle qui ressemble le plus à une semaine ordinaire.",
+    "p3": "Une thérapie de couple n'est pas réservée aux couples au bord de la rupture. Beaucoup consultent pour un seul sujet qui bloque tout, ou après un événement qui les a éloignés. D'ailleurs, <a href=\"/blog/quand-faire-une-therapie-de-couple/\">le bon moment pour consulter</a> arrive souvent bien avant la crise !",
+    "p4": "Et si l'idée vous fait un peu peur, sachez que le thérapeute ne donne raison à personne. <a href=\"/blog/therapie-de-couple-comment-ca-se-passe/\">Ce qui se passe en séance</a> ressemble surtout à une conversation, avec quelqu'un qui vous aide à vous écouter."
+  },
+  "section2": {
+    "title": "Pourquoi le mépris compte plus qu'une dispute",
+    "p1": "Se disputer souvent pour la vaisselle et lever les yeux au ciel quand l'autre parle, ce n'est pas du tout la même chose. Les disputes du quotidien font partie de la vie à deux. Le mépris abîme un couple bien plus vite.",
+    "p2": "Le psychologue John Gottman l'a montré en observant des milliers de couples dans son laboratoire. Il a étudié <a href=\"/test-4-cavaliers-de-l-apocalypse-couple/\">la façon dont les couples se disputent</a> et il a repéré quatre comportements qui annoncent une séparation. Le mépris est celui qui l'annonce le plus souvent.",
+    "p3": "Le test fonctionne pareil, chaque question a son propre poids. Des disputes presque tous les jours comptent 4 points, le mépris 8, et un geste violent en vaut 10 à lui seul. Sur 100 points, les sujets graves pèsent donc bien plus lourd que le nombre de disputes.",
+    "p4": "Certaines réponses décident même toutes seules. Avoir souvent du mépris l'un pour l'autre, ou avoir dit qu'on veut partir, vous place au moins dans le palier « Il est temps de consulter ». La violence, la peur qui revient et <a href=\"/test-emprise-psychologique/\">le contrôle de tous les instants</a> mènent toujours au dernier résultat, quelles que soient vos autres réponses.",
+    "headerScore": "Score",
+    "headerLevel": "Résultat",
+    "headerAnalysis": "Ce que ça veut dire",
+    "row1Score": "0 à 12",
+    "row1Level": "Pas besoin d'une thérapie pour l'instant",
+    "row1Analysis": "Des disputes ordinaires, et vous savez vous retrouver.",
+    "row2Score": "13 à 28",
+    "row2Level": "Un coup de pouce vous ferait du bien",
+    "row2Analysis": "Le couple fatigue un peu, vous pouvez encore arranger ça seuls.",
+    "row3Score": "29 à 45",
+    "row3Level": "Une thérapie de couple vous aiderait",
+    "row3Analysis": "Les mêmes disputes tournent en rond et la distance s'installe.",
+    "row4Score": "46 à 99",
+    "row4Level": "Il est temps de consulter, sans attendre",
+    "row4Analysis": "Une vraie crise, à ne pas laisser durer.",
+    "row5Score": "100",
+    "row5Level": "D'abord, de l'aide pour vous",
+    "row5Analysis": "De la violence ou de la peur : la thérapie de couple attendra.",
+    "tip": "💡 Bon à savoir : d'après l'équipe de John Gottman, 69 % des conflits d'un couple portent sur des problèmes qui ne se règlent jamais vraiment, comme une différence de caractère ou de rythme. Les couples qui vont bien ont donc eux aussi leurs sujets qui reviennent. Ils arrivent simplement à en parler sans se blesser."
+  },
+  "section3": {
+    "title": "Et après le test ?",
+    "p1": "Si le résultat vous conseille de consulter, la première question qui vient est souvent celle du prix. En France, une séance coûte en général <a href=\"/blog/therapie-de-couple-prix/\">entre 60 et 120 €</a>, et la Sécurité sociale ne la rembourse pas.",
+    "p2": "Si ce sont vos horaires qui coincent, <a href=\"/blog/therapie-de-couple-en-ligne/\">les séances en visio</a> sont une vraie option. Elles évitent aussi le trajet, et certains couples se sentent plus à l'aise depuis leur canapé.",
+    "p3": "Et si votre partenaire refuse ? Un premier non n'est pas forcément définitif, beaucoup de gens refusent par peur d'être jugés. Il existe des façons de rassurer <a href=\"/blog/mon-conjoint-refuse-la-therapie-de-couple/\">un conjoint qui ne veut pas consulter</a>.",
+    "p4": "Vous pouvez aussi <a href=\"/blog/therapie-de-couple-seul/\">commencer une thérapie seul(e)</a>. Quand l'un des deux change sa façon de réagir, l'autre finit souvent par changer aussi..."
+  },
+  "section4": {
+    "title": "Quand la thérapie de couple n'est pas la bonne réponse",
+    "p1": "Il y a un cas où le test ne vous conseille pas de consulter à deux : quand l'un de vous a peur de l'autre.",
+    "p2": "La violence, la peur ou le contrôle ne sont pas un problème de communication. En séance, la personne qui a peur ne peut pas parler librement, et ce qu'elle dit risque de se payer une fois rentrée à la maison. C'est pour ça que les associations d'aide aux victimes, comme la National Domestic Violence Hotline aux États-Unis, déconseillent la thérapie de couple dans ces situations. Ça vaut aussi quand le contrôle s'installe sans aucun coup : le téléphone fouillé, l'argent surveillé, les amis qu'on ne voit plus.",
+    "p3": "Dans ce cas, l'aide passe d'abord par vous. En France, le 3919 écoute gratuitement et sans laisser de trace sur la facture, le 116 006 aide toutes les victimes, et le 17 répond en cas de danger immédiat. Et si c'est vous qui avez eu ces gestes, parlez-en à un médecin ou à un psychologue : il existe un accompagnement fait pour ça."
+  },
+  "seo": {
+    "faqTitle": "Les questions qu'on se pose",
+    "faq1Q": "Est-ce qu'une thérapie de couple marche ?",
+    "faq1A": "Dans la plupart des cas, oui. Une grande revue des études publiée en 2012 dans le Journal of Marital and Family Therapy estime que la thérapie aide environ sept couples sur dix. Elle marche moins bien quand l'un des deux a déjà décidé de partir, ou quand on a trop attendu.",
+    "faq2Q": "Combien de temps attend-on avant de consulter ?",
+    "faq2A": "On lit souvent « six ans » : le chiffre vient de John Gottman. Une étude publiée en 2021 dans le Journal of Marital and Family Therapy a trouvé un délai plus court, un peu plus de deux ans et demi en moyenne entre le début des difficultés et la première séance. Dans les deux cas, c'est long ! Plus on attend, plus les mauvaises habitudes s'installent.",
+    "faq3Q": "Faut-il être en crise pour aller voir un thérapeute de couple ?",
+    "faq3A": "Non. Certains couples consultent avant d'emménager, avant un mariage, après la naissance d'un enfant, ou pour un seul sujet qui revient tout le temps. Ce sont souvent les thérapies les plus courtes.",
+    "faq4Q": "Le test peut-il remplacer l'avis d'un professionnel ?",
+    "faq4A": "Non. Il vous aide à y voir plus clair et à mettre des mots sur ce que vous vivez. Seul un thérapeute qui vous rencontre peut juger de votre situation.",
+    "faq5Q": "Je peux faire le test avec mon partenaire ?",
+    "faq5A": "Oui, et c'est même une bonne idée. Faites-le chacun de votre côté, puis comparez vos résultats. Si vous n'arrivez pas au même palier, vous tenez déjà un bon sujet de conversation...",
+    "faq6Q": "Mes réponses sont-elles enregistrées ?",
+    "faq6A": "Non. Vos réponses restent dans votre navigateur et personne ne les lit. Pour voir le résultat complet, on vous demande seulement votre adresse e-mail une seule fois, sans vos réponses."
+  },
+  "jsonLd": {
+    "about": "savoir si un couple a besoin d'une thérapie"
+  }
+}

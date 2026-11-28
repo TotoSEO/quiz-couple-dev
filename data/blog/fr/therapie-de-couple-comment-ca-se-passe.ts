@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Comment se passe une thérapie de couple : le premier rendez-vous, ce que le thérapeute demande, le rythme des séances, les exercices, et comment ça se termine.",
   featuredImage: "/blog/therapie-de-couple-comment-ca-se-passe.webp",
   featuredImageAlt: "Les deux personnages de Quiz Couple assis côte à côte sur un canapé, un sablier et un carnet ouvert sur la table basse devant eux",
-  publishedAt: "2026-12-29T08:30:00+01:00",
+  publishedAt: "2026-11-30T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Le premier appel, la première séance, ce que le thérapeute demande, à quel rythme on revient et comment ça se termine : une thérapie de couple racontée dans l'ordre.",
   introduction: `<p>Une thérapie de couple se passe en séances d'une heure environ, à deux, face à un thérapeute qui pose des questions, arrête les disputes quand elles partent en vrille et vous donne des choses à essayer entre deux rendez-vous. La première séance sert surtout à raconter. Les suivantes servent à changer la façon dont vous vous parlez.</p>

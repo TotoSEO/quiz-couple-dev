@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Tien oefeningen uit de relatietherapie voor thuis: praten zonder elkaar te onderbreken, de pauze van twintig minuten, de zachte start, het wekelijkse gesprek.",
   featuredImage: "/blog/exercices-therapie-de-couple.webp",
   featuredImageAlt: "De twee figuurtjes van Quiz Couple aan weerszijden van een keukentafel, een zandloper en twee kopjes tussen hen in",
-  publishedAt: "2027-01-10T08:30:00+01:00",
+  publishedAt: "2026-12-10T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Tien oefeningen die relatietherapeuten meegeven tussen twee sessies, stap voor stap uitgelegd om ze thuis te doen, met of zonder therapie.",
   introduction: `<p>Oefeningen uit de relatietherapie zijn dingen die je met z'n tweeën thuis doet, om te leren anders met elkaar te praten. Therapeuten geven ze mee tussen twee sessies, omdat het stel thuis verandert, niet in de praktijk. En <strong>de meeste kun je zonder therapie doen</strong>, als jullie allebei willen proberen.</p>
@@ -46,7 +46,7 @@ const article: BlogArticleData = {
     {
       id: "de-pauze-van-twintig-minuten",
       title: "2. De pauze van twintig minuten",
-      content: `<p>Als een ruzie oploopt, volgt het lichaam: het hart gaat sneller, de handen verkrampen, en vanaf een bepaald punt hoor je niet meer wat de ander zegt, je verdedigt je alleen nog. John Gottman heeft dat in zijn laboratorium gemeten door sensoren te zetten op stellen die ruzie maakten. <strong>Boven een bepaalde hartslag heeft discussiëren geen zin meer.</strong></p>
+      content: `<p>Als een ruzie oploopt, volgt het lichaam: het hart gaat sneller, de handen verkrampen, en vanaf een bepaald punt hoor je niet meer wat de ander zegt, je verdedigt je alleen nog. John Gottman heeft dat in zijn laboratorium gemeten door sensoren te zetten op <a href="/nl/vier-ruiters-van-de-apocalyps-test/">stellen die ruzie maakten</a>. <strong>Boven een bepaalde hartslag heeft discussiëren geen zin meer.</strong></p>
 <p>De oefening: spreek in alle rust een woord of een gebaar af dat “pauze” betekent. Als een van de twee het doet, stopt het gesprek, zonder discussie. Ieder gaat minstens twintig minuten zijn eigen kant op en doet iets anders dan piekeren: wandelen, lezen, opruimen. Dan pakken jullie het weer op, en meestal is het gesprek mogelijk geworden. Wat niet werkt, is weglopen met een klap van de deur zonder te zeggen wanneer je terugkomt: voor de ander is dat geen pauze, dat is in de steek gelaten worden.</p>`,
       tip: "De pauze werkt alleen als wie ze vraagt, terugkomt. Zeg meteen “we praten over een half uur verder” of “vanavond na het eten”. Een pauze zonder tijd van terugkomst is een vlucht.",
     },

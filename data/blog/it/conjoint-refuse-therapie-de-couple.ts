@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Il tuo partner rifiuta la terapia di coppia? Cosa c'è dietro il suo no, come riparlarne senza ultimatum e cosa puoi fare da solo o da sola nel frattempo.",
   featuredImage: "/blog/conjoint-refuse-therapie-de-couple.webp",
   featuredImageAlt: "Il personaggio rosa di Quiz Couple porge un dépliant al personaggio viola, che ha le braccia incrociate e guarda altrove",
-  publishedAt: "2027-01-04T08:30:00+01:00",
+  publishedAt: "2026-12-06T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Lui non vuole \"raccontare la sua vita a uno sconosciuto\", lei dice che non serve a niente: cosa c'è dietro il rifiuto, come riparlarne, e da dove cominciare da soli.",
   introduction: `<p>Quando il tuo partner rifiuta la terapia di coppia, raramente vuol dire che della coppia non gli importa. Il più delle volte <strong>vuol dire che ha paura</strong>: paura di essere giudicato, di passare un'ora a farsi accusare, o di ammettere che le cose vanno male. E un primo no non è quasi mai un no definitivo.</p>

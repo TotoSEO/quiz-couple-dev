@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Cómo es una terapia de pareja: la primera cita, lo que pregunta el terapeuta, cada cuánto se va, los ejercicios entre sesiones y cómo termina.",
   featuredImage: "/blog/therapie-de-couple-comment-ca-se-passe.webp",
   featuredImageAlt: "Los dos personajes de Quiz Couple sentados juntos en un sofá, con un reloj de arena y un cuaderno abierto en la mesita",
-  publishedAt: "2026-12-29T08:30:00+01:00",
+  publishedAt: "2026-11-30T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "La primera llamada, la primera sesión, lo que pregunta el terapeuta, cada cuánto se vuelve y cómo termina: una terapia de pareja contada en orden.",
   introduction: `<p>Una terapia de pareja se hace en sesiones de una hora más o menos, los dos juntos, frente a un terapeuta que hace preguntas, frena las discusiones cuando se desmadran y os pone cosas para probar entre cita y cita. La primera sesión sirve sobre todo para contar. Las siguientes, para cambiar la forma en que os habláis.</p>

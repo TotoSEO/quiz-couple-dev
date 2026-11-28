@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Thérapie de couple en ligne, en visio : comment ça se passe, ce que disent les études, les prix, et les pièges à éviter avant de s'inscrire.",
   featuredImage: "/blog/therapie-de-couple-en-ligne.webp",
   featuredImageAlt: "Les deux personnages de Quiz Couple assis devant un ordinateur portable ouvert, un cœur affiché sur l'écran",
-  publishedAt: "2027-01-08T08:30:00+01:00",
+  publishedAt: "2026-12-09T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "La thérapie de couple en visio marche aussi bien qu'en cabinet pour la plupart des couples, à condition de choisir le bon thérapeute et de bien s'installer. Le guide.",
   introduction: `<p>La thérapie de couple en ligne, c'est une thérapie de couple normale, sauf que le thérapeute est sur un écran. Les séances durent pareil, coûtent un peu moins cher, et <strong>pour la plupart des couples, ça marche aussi bien qu'en cabinet</strong>, d'après ce qu'on sait aujourd'hui.</p>

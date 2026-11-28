@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Quanto costa una terapia di coppia in Italia: 70-120 € a seduta, cosa coprono SSN e consultori, la detrazione fiscale e le soluzioni meno care che esistono.",
   featuredImage: "/blog/therapie-de-couple-prix.webp",
   featuredImageAlt: "I due personaggi di Quiz Couple davanti a un salvadanaio a forma di cuore, accanto qualche moneta su un tavolo",
-  publishedAt: "2026-12-31T08:30:00+01:00",
+  publishedAt: "2026-12-02T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Una seduta di terapia di coppia costa in Italia dai 70 ai 120 €, e il Servizio sanitario non la copre. Ecco le cifre vere, e i modi per spendere meno.",
   introduction: `<p>Una terapia di coppia costa in Italia <strong>tra i 70 e i 120 € a seduta</strong>, un po' di più nelle grandi città, un po' meno in videochiamata. Su sei mesi fanno dalle dieci alle quindici sedute, quindi all'incirca dai 700 ai 1 800 €. E nella grande maggioranza dei casi il Servizio sanitario nazionale non ne rimborsa niente.</p>

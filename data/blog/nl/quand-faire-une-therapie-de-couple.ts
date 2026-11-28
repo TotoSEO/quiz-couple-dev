@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Wanneer relatietherapie zin heeft: de 8 signalen dat het tijd is om hulp te zoeken, het moment waarop het het meeste oplevert, en wanneer je niet moet wachten.",
   featuredImage: "/blog/quand-faire-une-therapie-de-couple.webp",
   featuredImageAlt: "De twee figuurtjes van Quiz Couple mokkend, ieder een andere kant op kijkend, tussen hen in een grote wekker op de grond",
-  publishedAt: "2027-01-02T08:30:00+01:00",
+  publishedAt: "2026-12-03T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Dezelfde ruzies die terugkomen, de stilte, de minachting, de groeiende zin om weg te gaan: de 8 signalen dat het tijd is voor hulp, en het moment waarop die het meeste oplevert.",
   introduction: `<p>Het goede moment voor relatietherapie is <strong>wanneer dezelfde ruzies steeds terugkomen zonder dat er iets wordt opgelost</strong>, of wanneer jullie alleen nog over praktische zaken praten. Niet na de eerste grote knal, en ook niet wanneer een van jullie in gedachten zijn koffers al heeft gepakt.</p>
@@ -53,7 +53,7 @@ const article: BlogArticleData = {
       id: "de-minachting",
       title: "3. De minachting heeft zich genesteld",
       content: `<p>De zucht. De ogen die rollen. Het “natuurlijk ben je het weer vergeten”. De ander nadoen waar vrienden bij zijn. Sarcasme in plaats van een gewone zin.</p>
-<p>In zijn onderzoek vond Gottman vier gedragingen die een scheiding aankondigen: kritiek, verdediging, dichtklappen en minachting. <strong>Minachting is de sterkste van de vier.</strong> Ze zegt de ander elke keer dat je op hem neerkijkt, en dat houdt niemand lang vol. Als je ze bij jezelf of bij de ander herkent, zelfs in kleine doses, is dat een serieus signaal.</p>`,
+<p>In zijn onderzoek vond Gottman <a href="/nl/vier-ruiters-van-de-apocalyps-test/">vier gedragingen die een scheiding aankondigen</a>: kritiek, verdediging, dichtklappen en minachting. <strong>Minachting is de sterkste van de vier.</strong> Ze zegt de ander elke keer dat je op hem neerkijkt, en dat houdt niemand lang vol. Als je ze bij jezelf of bij de ander herkent, zelfs in kleine doses, is dat een serieus signaal.</p>`,
       tip: "Kritiek is “je doet nooit wat”. Minachting is dezelfde zin met een scheve grijns. Het verschil lijkt klein; voor wie het krijgt, is het enorm.",
     },
     {

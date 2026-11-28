@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Wann eine Paartherapie sinnvoll ist: 8 Anzeichen, dass es Zeit ist, der Moment, in dem sie am meisten bringt, und die Fälle, in denen man nicht warten sollte.",
   featuredImage: "/blog/quand-faire-une-therapie-de-couple.webp",
   featuredImageAlt: "Die beiden Quiz-Couple-Figuren schmollen, jede in ihre Richtung gedreht, zwischen ihnen ein großer Wecker auf dem Boden",
-  publishedAt: "2027-01-02T08:30:00+01:00",
+  publishedAt: "2026-12-03T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Dieselben Streits, die wiederkommen, das Schweigen, die Verachtung, der wachsende Wunsch zu gehen: die 8 Anzeichen, dass es Zeit für Hilfe ist, und der Moment, in dem sie am meisten bringt.",
   introduction: `<p>Der richtige Zeitpunkt für eine Paartherapie ist, <strong>wenn dieselben Streits immer wiederkommen, ohne dass sich etwas klärt</strong>, oder wenn ihr nur noch über Organisatorisches redet. Nicht nach dem ersten großen Krach, und auch nicht, wenn einer von euch im Kopf schon die Koffer gepackt hat.</p>
@@ -53,7 +53,7 @@ const article: BlogArticleData = {
       id: "die-verachtung",
       title: "3. Die Verachtung hat sich eingenistet",
       content: `<p>Das Seufzen. Das Augenrollen. Das „Natürlich hast du es schon wieder vergessen“. Den anderen vor Freunden nachäffen. Sarkasmus statt eines einfachen Satzes.</p>
-<p>In seiner Forschung hat Gottman vier Verhaltensweisen gefunden, die eine Trennung ankündigen: Kritik, Rechtfertigung, Mauern und Verachtung. <strong>Verachtung ist die stärkste der vier.</strong> Sie sagt dem anderen jedes Mal, dass man auf ihn herabsieht, und das hält man nicht lange aus. Wenn du sie bei dir oder beim anderen erkennst, selbst in kleinen Dosen, ist das ein echtes Signal.</p>`,
+<p>In seiner Forschung hat Gottman vier Verhaltensweisen gefunden, <a href="/de/vier-apokalyptische-reiter-test/">die eine Trennung ankündigen</a>: Kritik, Rechtfertigung, Mauern und Verachtung. <strong>Verachtung ist die stärkste der vier.</strong> Sie sagt dem anderen jedes Mal, dass man auf ihn herabsieht, und das hält man nicht lange aus. Wenn du sie bei dir oder beim anderen erkennst, selbst in kleinen Dosen, ist das ein echtes Signal.</p>`,
       tip: "Kritik ist „Du machst nie was“. Verachtung ist derselbe Satz mit einem schiefen Grinsen. Der Unterschied wirkt klein; für den, der ihn abbekommt, ist er riesig.",
     },
     {

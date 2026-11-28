@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Ton conjoint refuse la thérapie de couple ? Ce qui se cache derrière son non, comment en reparler sans ultimatum, et ce que tu peux faire seul(e) en attendant.",
   featuredImage: "/blog/conjoint-refuse-therapie-de-couple.webp",
   featuredImageAlt: "Le personnage rose de Quiz Couple tend un dépliant au personnage violet, qui a les bras croisés et regarde ailleurs",
-  publishedAt: "2027-01-04T08:30:00+01:00",
+  publishedAt: "2026-12-06T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Il ne veut pas « raconter sa vie à un inconnu », elle dit que ça ne sert à rien : ce qu'il y a derrière le refus, comment en reparler, et par quoi commencer seul(e).",
   introduction: `<p>Quand ton conjoint refuse la thérapie de couple, ça veut rarement dire qu'il se fiche du couple. La plupart du temps, <strong>ça veut dire qu'il a peur</strong> : peur d'être jugé, de passer une heure à se faire accuser, ou d'admettre que ça va mal. Et un premier non n'est presque jamais un non définitif.</p>

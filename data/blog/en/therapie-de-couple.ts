@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Couples therapy without the jargon: what happens in a session, how much it costs, when it's time to go, and what to do if your partner refuses to come.",
   featuredImage: "/blog/therapie-de-couple.webp",
   featuredImageAlt: "The two Quiz Couple characters sitting on a sofa facing an empty armchair, a notebook and a box of tissues on the coffee table",
-  publishedAt: "2026-12-28T08:30:00+01:00",
+  publishedAt: "2026-11-29T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "What happens in couples therapy, how much it costs, when to go and what to do if your partner says no: the complete guide, article by article.",
   introduction: `<p>Couples therapy means going to see a professional together to talk about what's not working in the relationship, with someone neutral in the room. It happens in sessions of about an hour, in an office or over video, and it usually lasts a few months.</p>
@@ -86,7 +86,7 @@ const article: BlogArticleData = {
       id: "when-to-go",
       title: "When should you go to couples therapy?",
       content: `<p>The right time is <strong>when the same arguments keep coming back and nothing gets settled</strong>. Not the first time you fight about the dishes. But when every serious conversation has ended with a slammed door, or two days of silence, for six months.</p>
-<p>A few situations where going helps a lot:</p>
+<p>A few <a href="/en/do-we-need-couples-therapy-quiz/">situations where going helps a lot</a>:</p>
 <ul>
 <li><strong>You don't really talk anymore:</strong> the kids, the shopping, the weekend at your parents', and that's it.</li>
 <li><strong>An affair:</strong> whether it's recent or comes back up in every argument two years later.</li>

@@ -1,0 +1,75 @@
+{
+  "hero": {
+    "badge": "Test om alleen te doen",
+    "title": "Hebben wij relatietherapie nodig? De test in 20 vragen",
+    "titleHighlight": "relatietherapie",
+    "description": "Dezelfde ruzies die steeds terugkomen, stiltes die lang duren, het gevoel dat je naast elkaar leeft in plaats van samen... Deze test helpt je te weten of het tijd is voor een relatietherapeut, of dat een duwtje in de rug genoeg is.",
+    "subtitle": "Twintig vragen, vijf minuten, gratis en zonder account",
+    "jumpBtn": "Doe de test"
+  },
+  "section1": {
+    "title": "Hoe weet je of je relatietherapie nodig hebt?",
+    "intro": "Er bestaat geen officiële grens. Niemand zegt je: “vanaf drie ruzies per week moet je in therapie.” Wel komen sommige tekenen heel vaak terug bij stellen die uiteindelijk hulp zoeken, en daar bouwt de test op.",
+    "p1": "Hij stelt je twintig vragen over wat je op dit moment meemaakt. Eerst over jullie ruzies: hoe vaak ze voorkomen, welke onderwerpen terugkomen en hoe ze aflopen. Daarna over het leven samen, met tederheid, vertrouwen en plannen. De laatste drie vragen gaan over veiligheid. Die staan er met een goede reden, verderop leggen we uit waarom.",
+    "p2": "Antwoord voor deze periode. Twijfel je tussen twee antwoorden, kies dan het antwoord dat het meest lijkt op een gewone week.",
+    "p3": "Relatietherapie is niet alleen voor stellen die op het punt staan uit elkaar te gaan. Veel mensen gaan voor één onderwerp dat alles blokkeert, of na een gebeurtenis die hen uit elkaar heeft gedreven. Sterker nog, <a href=\"/nl/blog/wanneer-relatietherapie/\">het juiste moment voor hulp</a> komt vaak lang voor de crisis!",
+    "p4": "En vind je het idee een beetje eng, weet dan dat de therapeut niemand gelijk geeft. <a href=\"/nl/blog/hoe-gaat-relatietherapie/\">Wat er in een sessie gebeurt</a> lijkt vooral op een gesprek, met iemand die jullie helpt naar elkaar te luisteren."
+  },
+  "section2": {
+    "title": "Waarom minachting zwaarder weegt dan een ruzie",
+    "p1": "Vaak ruziemaken over de afwas en met je ogen rollen als de ander praat, dat is helemaal niet hetzelfde. Ruzies over alledaagse dingen horen bij het leven samen. Minachting maakt een relatie veel sneller kapot.",
+    "p2": "Psycholoog John Gottman heeft dat laten zien door duizenden stellen in zijn lab te observeren. Hij bestudeerde <a href=\"/nl/vier-ruiters-van-de-apocalyps-test/\">hoe stellen ruziemaken</a> en vond vier gedragingen die een breuk aankondigen. Minachting kondigt die het vaakst aan.",
+    "p3": "De test werkt net zo: elke vraag heeft zijn eigen gewicht. Bijna elke dag ruzie telt 4 punten, minachting 8, en één gewelddadige daad is op zich al 10 punten waard. Op 100 punten wegen de ernstige onderwerpen dus veel zwaarder dan het aantal ruzies.",
+    "p4": "Sommige antwoorden beslissen zelfs in hun eentje. Vaak minachting voor elkaar voelen, of gezegd hebben dat je weg wilt, brengt je minstens bij “Tijd om hulp te zoeken”. Geweld, angst die terugkomt en <a href=\"/nl/controlerende-relatie-test/\">voortdurende controle</a> leiden altijd naar de laatste uitslag, wat je verder ook antwoordt.",
+    "headerScore": "Score",
+    "headerLevel": "Uitslag",
+    "headerAnalysis": "Wat het betekent",
+    "row1Score": "0 tot 12",
+    "row1Level": "Jullie hebben voorlopig geen relatietherapie nodig",
+    "row1Analysis": "Gewone ruzies, en jullie vinden elkaar terug.",
+    "row2Score": "13 tot 28",
+    "row2Level": "Een duwtje in de rug zou jullie goeddoen",
+    "row2Analysis": "De relatie is wat moe, jullie kunnen het nog zelf oplossen.",
+    "row3Score": "29 tot 45",
+    "row3Level": "Relatietherapie zou jullie helpen",
+    "row3Analysis": "Dezelfde ruzies draaien in rondjes en de afstand groeit.",
+    "row4Score": "46 tot 99",
+    "row4Level": "Tijd om hulp te zoeken, en snel",
+    "row4Analysis": "Een echte crisis, die je niet moet laten duren.",
+    "row5Score": "100",
+    "row5Level": "Eerst hulp voor jou",
+    "row5Analysis": "Geweld of angst: relatietherapie kan wachten.",
+    "tip": "💡 Goed om te weten: volgens het team van John Gottman gaat 69% van de conflicten in een relatie over problemen die nooit echt opgelost worden, zoals een verschil in karakter of in ritme. Ook stellen bij wie het goed gaat, hebben dus hun onderwerpen die terugkomen. Ze kunnen er alleen over praten zonder elkaar pijn te doen."
+  },
+  "section3": {
+    "title": "En na de test?",
+    "p1": "Raadt de uitslag je aan om hulp te zoeken, dan is de eerste vraag vaak die van de prijs. In Nederland kost een sessie meestal <a href=\"/nl/blog/relatietherapie-kosten/\">tussen 90 en 150 euro</a>, in Vlaanderen iets minder. De basisverzekering vergoedt geen relatietherapie, maar het CAW in Vlaanderen biedt gratis relatiebegeleiding.",
+    "p2": "Zijn het je werktijden die in de weg zitten, dan zijn <a href=\"/nl/blog/online-relatietherapie/\">sessies via videobellen</a> een echte optie. Je spaart ook de reistijd uit, en sommige stellen voelen zich meer op hun gemak vanaf hun eigen bank.",
+    "p3": "En als je partner nee zegt? Een eerste nee is niet altijd definitief, veel mensen weigeren uit angst om beoordeeld te worden. Er zijn manieren om <a href=\"/nl/blog/partner-wil-geen-relatietherapie/\">een partner die niet in therapie wil</a> gerust te stellen.",
+    "p4": "Je kunt ook <a href=\"/nl/blog/relatietherapie-alleen/\">alleen met relatietherapie beginnen</a>. Als een van de twee anders gaat reageren, verandert de ander vaak ook mee..."
+  },
+  "section4": {
+    "title": "Wanneer relatietherapie niet het juiste antwoord is",
+    "p1": "Er is één geval waarin de test je niet aanraadt om samen in therapie te gaan: als een van jullie bang is voor de ander.",
+    "p2": "Geweld, angst of controle zijn geen communicatieprobleem. In de sessie kan wie bang is niet vrij praten, en wat die zegt, moet hij of zij misschien thuis bezuren. Daarom raden hulporganisaties voor slachtoffers, zoals de National Domestic Violence Hotline in de Verenigde Staten, relatietherapie in zulke situaties af. Dat geldt ook als controle de overhand krijgt zonder één klap: de telefoon die doorzocht wordt, het geld dat in de gaten gehouden wordt, de vrienden die je niet meer ziet.",
+    "p3": "In dat geval begint de hulp eerst bij jou. In Nederland kun je dag en nacht gratis bellen met Veilig Thuis (0800-2000), in België op werkdagen met 1712, en bij direct gevaar met 112. En heb jij zelf zulke dingen gedaan, praat er dan over met je huisarts of een psycholoog: er bestaat begeleiding die precies daarvoor bedoeld is."
+  },
+  "seo": {
+    "faqTitle": "De vragen die je je stelt",
+    "faq1Q": "Werkt relatietherapie?",
+    "faq1A": "In de meeste gevallen wel. Een groot overzicht van studies, in 2012 gepubliceerd in het Journal of Marital and Family Therapy, schat dat therapie ongeveer zeven op de tien stellen helpt. Het werkt minder goed als een van de twee al besloten heeft om weg te gaan, of als je te lang gewacht hebt.",
+    "faq2Q": "Hoelang wachten stellen voordat ze hulp zoeken?",
+    "faq2A": "Je leest vaak “zes jaar”: dat getal komt van John Gottman. Een studie uit 2021 in het Journal of Marital and Family Therapy vond een kortere wachttijd, gemiddeld iets meer dan tweeënhalf jaar tussen het begin van de problemen en de eerste sessie. Hoe dan ook is dat lang! Hoe langer je wacht, hoe vaster de slechte gewoontes zitten.",
+    "faq3Q": "Moet je in een crisis zitten om naar een relatietherapeut te gaan?",
+    "faq3A": "Nee. Sommige stellen gaan voordat ze gaan samenwonen of trouwen. Andere na de geboorte van een kind, of voor één onderwerp dat steeds terugkomt. Dat zijn vaak de kortste therapieën.",
+    "faq4Q": "Kan de test het oordeel van een professional vervangen?",
+    "faq4A": "Nee. Hij helpt je om helderder te zien en woorden te geven aan wat je meemaakt. Alleen een therapeut die jullie ontmoet, kan jullie situatie beoordelen.",
+    "faq5Q": "Kan ik de test samen met mijn partner doen?",
+    "faq5A": "Ja, en dat is zelfs een goed idee. Doe hem ieder apart en vergelijk daarna jullie uitslagen. Komen jullie niet bij dezelfde uitslag uit, dan hebben jullie al een mooi onderwerp om over te praten...",
+    "faq6Q": "Worden mijn antwoorden opgeslagen?",
+    "faq6A": "Nee. Je antwoorden blijven in je browser en niemand leest ze. Om de volledige uitslag te zien, vragen we alleen één keer je e-mailadres, zonder je antwoorden."
+  },
+  "jsonLd": {
+    "about": "weten of een stel relatietherapie nodig heeft"
+  }
+}

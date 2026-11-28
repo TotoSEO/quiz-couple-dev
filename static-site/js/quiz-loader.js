@@ -785,6 +785,40 @@
     // choisir entre ses proches et la relation (q11 d) l'avant-dernier, un
     // non qui se paie (q8 d) et la personne du debut qu'on court rattraper
     // (q14 d) le troisieme.
+    // ── Avons-nous besoin d'une therapie de couple ? (28 novembre 2026) ──
+    // Vingt questions dans l'ordre : les disputes, la vie a deux, la
+    // confiance et les projets, l'envie de partir, puis trois questions de
+    // securite. Bareme explicite dans gd.json, 100 points : des disputes
+    // presque tous les jours 4, le mepris 8, l'infidelite dont on ne se remet
+    // pas 7, un geste violent 10, la peur 10. Le dernier verdict, « D'abord,
+    // de l'aide pour vous », vaut 100 points tout juste : on n'y arrive
+    // qu'avec la pire reponse partout, ou par un plancher. Les planchers : un
+    // geste violent (q18 b, c, d), la peur qui revient (q19 c, d) et le
+    // controle de tous les instants (q20 d) valent le dernier palier, car une
+    // therapie de couple n'est pas le bon outil quand l'un a peur de l'autre ;
+    // la peur rare (q19 b), le controle parfois (q20 c), le mepris frequent
+    // (q4 d) et l'envie de partir deja dite (q14 d) l'avant-dernier ; l'envie
+    // de partir serieuse (q14 c) et l'infidelite dont on ne se remet pas
+    // (q10 d) le troisieme.
+    // Au dernier palier (de la violence, la peur ou le controle), le verdict
+    // dit qu'une therapie de couple n'est pas le bon outil : l'encart de
+    // l'evaluation, qui se fait a deux, ne s'affiche pas dessous
+    // (sansOffreDes).
+    'therapie-couple': { prefix: 'therapieCouple', engine: 'solo', totalQ: 20, pool: 20, quizType: 'therapie-couple', ascending: true, ptsExplicites: true, dansLOrdre: true,
+                        paliers: [12, 28, 45, 99], sansOffreDes: 5,
+                        planchers: [{ q: 18, o: 'b', palier: 5 }, { q: 18, o: 'c', palier: 5 }, { q: 18, o: 'd', palier: 5 }, { q: 19, o: 'c', palier: 5 }, { q: 19, o: 'd', palier: 5 },
+                                    { q: 20, o: 'd', palier: 5 }, { q: 19, o: 'b', palier: 4 }, { q: 20, o: 'c', palier: 4 }, { q: 4, o: 'd', palier: 4 }, { q: 14, o: 'd', palier: 4 },
+                                    { q: 14, o: 'c', palier: 3 }, { q: 10, o: 'd', palier: 3 }] },
+    // ── Les quatre cavaliers de l'apocalypse (John Gottman) ──
+    // Un diagnostic a quatre causes (DIAGNOSTIC_AXES.cavaliers), vingt
+    // questions dans l'ordre critique, mepris, defensive, mur, cinq fois.
+    // Chaque reponse pese sur le cavalier de sa question : rien pour la
+    // reaction saine ni pour « rarement », 2 pour « parfois », 4 pour
+    // « souvent » ; le mepris pese plus lourd (moqueries et superiorite 5,
+    // insultes 3 des la premiere fois, 6 parfois, 8 souvent). Seuil de 20 %
+    // au lieu de 30 : une seule reponse « souvent » suffit a nommer un
+    // cavalier, et une insulte de temps en temps fait ressortir le mepris.
+    'cavaliers':      { prefix: 'cavaliers', engine: 'diagnostic', totalQ: 20, pool: 20, quizType: 'cavaliers', seuil: 20 },
     'love-bombing':   { prefix: 'loveBombing', engine: 'solo', totalQ: 20, pool: 20, quizType: 'love-bombing', ascending: true, ptsExplicites: true, dansLOrdre: true,
                         paliers: [12, 27, 45, 65],
                         planchers: [{ q: 19, o: 'd', palier: 5 }, { q: 19, o: 'c', palier: 4 }, { q: 11, o: 'd', palier: 4 }, { q: 8, o: 'd', palier: 3 }, { q: 14, o: 'd', palier: 3 }] },
@@ -2279,7 +2313,8 @@
       hasLocalStorage: cfg.hasLocalStorage || false,
       needsName: cfg.needsName || false,
       planchers: cfg.planchers || [],
-      plafonds: cfg.plafonds || []
+      plafonds: cfg.plafonds || [],
+      sansOffreDes: cfg.sansOffreDes || 0
     });
   }
 
@@ -2898,6 +2933,13 @@
       { id: 'priorite',  color: '#84cc16' },
       { id: 'suite',     color: '#f43f5e' }
     ],
+    // Les quatre cavaliers de Gottman.
+    cavaliers: [
+      { id: 'critique', color: '#f59e0b' },
+      { id: 'mepris',   color: '#ef4444' },
+      { id: 'defense',  color: '#6366f1' },
+      { id: 'mur',      color: '#64748b' }
+    ],
     // Les huit causes de rupture du test « pourquoi mon ex m'a quitte(e) ».
     pourquoiQuitte: [
       { id: 'flamme',      color: '#f97316' },
@@ -2974,6 +3016,7 @@
       lang: lang,
       quizType: cfg.quizType || 'diagnostic',
       totalQ: cfg.totalQ,
+      seuil: cfg.seuil,
       axes: axes,
       axisLabels: axisLabels,
       profils: profils,

@@ -12,6 +12,8 @@ testDistance	lange-afstandsrelatie-test	lange afstandsrelatie test	quiz lange af
 testToxic	toxische-relatie-test	toxische relatie test	ben ik toxisch test; zit ik in een toxische relatie	test de toxicité	9	
 testRedFlag	red-flag-test	red flag test	is hij een red flag; red flags in een relatie	redflag	1	
 testLoveBombing	love-bombing-test	love bombing test	love bombing herkennen; ben ik slachtoffer van love bombing	test love bombing	0	page créée le 6 novembre 2026 ; en allemand, « love bombing test » faisait 946 impressions en trois mois sur l'article
+testTherapieCouple	relatietherapie-test	relatietherapie test	hebben wij relatietherapie nodig; wanneer naar relatietherapie	test thérapie de couple	0	page créée le 28 novembre 2026 ; « relatietherapie » est le mot-clé de l'article pilier du cocon, la page vise le test
+testCavaliers	vier-ruiters-van-de-apocalyps-test	vier ruiters van de apocalyps	vier ruiters van gottman; kritiek minachting verdediging dichtklappen	4 cavaliers de l'apocalypse couple	0	page créée le 28 novembre 2026, d'après les quatre cavaliers de John Gottman
 testPervers	narcistische-partner-test	narcistische partner test	is mijn partner een narcist; manipulatie in een relatie test	test pervers narcissique	6	
 testAmourHabitude	liefde-of-gewoonte-test	liefde of gewoonte test	is het nog liefde of gewoonte; liefde of gewoonte	test amour	31	« test amour » et « quiz amour » vont à la calculatrice (liefdestest) et au quiz sur l'amour
 testAmourAttachement	verliefd-of-gehecht-test	verliefd of gehecht test	ben ik verliefd of gehecht; liefde of gehechtheid	suis je amoureuse ou attachée test	44	
@@ -40,6 +42,7 @@ compteurCouple	hoe-lang-zijn-we-samen	hoe lang zijn we samen	relatieteller; dage
 nocesMariage	trouwdagen	trouwdagen	trouwdagen lijst; namen trouwdagen; huwelijksjubileum	noces de mariage	0	page créée le 6 novembre 2026 ; la liste vient de Wikipedia (Trouwdag), les noms vetgedrukt y sont les plus courants
 differenceAge	leeftijdsverschil-berekenen	leeftijdsverschil berekenen	leeftijdsverschil relatie; leeftijdsverschil in een relatie; halve leeftijd plus zeven	différence d'âge couple	0	page créée le 6 novembre 2026 ; en anglais « age gap calculator »
 bilanCouple	relatiecheck	relatiecheck	relatie evaluatie; relatiecheck pdf		0	comme « Beziehungscheck » en allemand
+themeAstral	relatiehoroscoop	-			0	page de vente du thème astral de couple, en noindex et hors des sitemaps (24 novembre 2026)
 cgv	algemene-voorwaarden	-			0	page d'information, en noindex
 testSignesChinois	chinese-sterrenbeelden-liefde	chinese sterrenbeelden liefde	chinese horoscoop compatibiliteit; chinees sterrenbeeld match		0	en anglais « chinese zodiac compatibility calculator »
 testDateNaissance	compatibiliteit-geboortedatum	compatibiliteit geboortedatum	liefdestest geboortedatum; passen we bij elkaar geboortedatum	compatibilité amoureuse date naissance	520	

@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Was eine Paartherapie in Deutschland kostet: 80 bis 150 € pro Sitzung, was Krankenkasse und Beratungsstellen übernehmen, und die günstigeren Wege, die es gibt.",
   featuredImage: "/blog/therapie-de-couple-prix.webp",
   featuredImageAlt: "Die beiden Quiz-Couple-Figuren vor einem herzförmigen Sparschwein, daneben ein paar Münzen auf einem Tisch",
-  publishedAt: "2026-12-31T08:30:00+01:00",
+  publishedAt: "2026-12-02T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Eine Paartherapie-Sitzung kostet in Deutschland 80 bis 150 €, und die Krankenkasse zahlt sie fast nie. Hier sind die echten Zahlen, und die Wege, weniger auszugeben.",
   introduction: `<p>Eine Paartherapie kostet in Deutschland <strong>zwischen 80 und 150 € pro Sitzung</strong>, in den großen Städten etwas mehr, per Video etwas weniger. Über ein halbes Jahr sind das zehn bis fünfzehn Sitzungen, also ungefähr 800 bis 2 000 €. Und in den allermeisten Fällen zahlt die Krankenkasse nichts davon.</p>

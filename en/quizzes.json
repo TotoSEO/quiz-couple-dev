@@ -502,6 +502,18 @@
     "description": "Twenty situations, from the first texts to today: the pace, your limits, the people close to you and what has changed since the start.",
     "metaDescription": "An \"I love you\" after ten days, texts all day, a no that goes down badly? Take the love bombing test: 20 questions, free and anonymous."
   },
+  "testCavaliers": {
+    "title": "Four Horsemen Quiz: Which One Shows Up in Your Fights?",
+    "shortTitle": "Four horsemen quiz",
+    "description": "Criticism, contempt, defensiveness or stonewalling: twenty questions to find out which of Gottman's four horsemen shows up in your arguments.",
+    "metaDescription": "Criticism, contempt, defensiveness or stonewalling: which of the four horsemen shows up in your fights? Take the 20-question quiz and get the antidote. Free."
+  },
+  "testTherapieCouple": {
+    "title": "Do We Need Couples Therapy? Take the Quiz (20 Questions)",
+    "shortTitle": "Couples therapy quiz",
+    "description": "Twenty questions about your arguments, your closeness and your trust, to find out whether it's time to see a couples therapist.",
+    "metaDescription": "Same fights coming back, growing distance? Take the couples therapy quiz: 20 questions to find out if you need help, or if a little push is enough. Free."
+  },
   "testSignesChinois": {
     "title": "Chinese Zodiac Compatibility in Love: Free Calculator",
     "shortTitle": "Chinese zodiac compatibility",

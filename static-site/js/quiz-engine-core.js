@@ -2383,6 +2383,8 @@ var QuizEngine = (function() {
     { type: 'test', key: 'toxic', icon: '⚠️', route: 'testToxic' },
     { type: 'test', key: 'red-flag', icon: '🚩', route: 'testRedFlag' },
     { type: 'test', key: 'love-bombing', icon: '💐', route: 'testLoveBombing' },
+    { type: 'test', key: 'therapie-couple', icon: '🩹', route: 'testTherapieCouple' },
+    { type: 'test', key: 'cavaliers', icon: '🐎', route: 'testCavaliers' },
     { type: 'test', key: 'fin-couple', icon: '🪢', route: 'testFinCouple' },
     { type: 'test', key: 'amour-amitie', icon: '🧭', route: 'testAmourAmitie' },
     { type: 'test', key: 'crush', icon: '💘', route: 'testCrush' },
@@ -2530,6 +2532,10 @@ var QuizEngine = (function() {
     // Un debut trop parfait appelle les signaux en general, puis l'emprise
     // quand le controle s'est installe, puis la relation telle qu'elle est.
     'love-bombing':    ['testRedFlag', 'testEmprise', 'testToxic'],
+    // Le besoin d'une therapie appelle la facon de se disputer, puis la
+    // question de la fin, puis la relation telle qu'elle est.
+    'therapie-couple': ['testCavaliers', 'testFinCouple', 'testCoupleSain'],
+    'cavaliers':       ['testTherapieCouple', 'testCoupleSain', 'testToxic'],
     'pervers':         ['testToxic', 'testJalousie', 'testDivorce'],
     'divorce':         ['testFinCouple', 'testAmourHabitude', 'testToxic'],
     'fin-couple':      ['testCouche', 'testToxic', 'testDivorce'],
@@ -2928,7 +2934,9 @@ var QuizEngine = (function() {
     // sont partis le 9 novembre 2026 (Thomas : « ça ne fonctionne pas,
     // utilise une partie des écrans de résultats », et le livre Quiz Couple
     // sera le seul produit promu, une fois publié).
-    if (!zones.produits) {
+    // sansOffre : un verdict qui parle de violence ou de peur (SoloTest,
+    // sansOffreDes) ne se fait suivre d'aucune offre.
+    if (!zones.produits && !zones.sansOffre) {
       var quizEl = document.getElementById('quiz-engine') || document.querySelector('[data-quiz]');
       var cleQuiz = quizEl ? quizEl.dataset.quiz : '';
       var langQuiz = quizEl ? (quizEl.dataset.lang || 'fr') : 'fr';
@@ -3557,6 +3565,10 @@ var QuizEngine = (function() {
     // de se remettre avec un ex, une nouvelle histoire serieuse quand on se
     // demande s'il va revenir). Meme forme : { q: 8, o: 'c', palier: 1 }.
     this.plafonds = config.plafonds || [];
+    // A partir de ce palier (1 pour le premier), aucune offre sous le verdict :
+    // un resultat qui parle de violence ou de peur ne se fait pas suivre
+    // d'une evaluation a faire a deux. 0 : l'offre a chaque palier.
+    this.sansOffreDes = config.sansOffreDes || 0;
     this.totalScore = 0;
     this.skippedCount = 0;
     this.playerName = '';
@@ -3902,6 +3914,11 @@ var QuizEngine = (function() {
     // verdict du test « prêts à vous marier » (LIVRE_APRES_RESULTAT).
     renderRelatedQuizzes(suite, quizEl ? quizEl.dataset.quiz : '', quizEl ? (quizEl.dataset.lang || 'fr') : 'fr', pct);
 
+    var rangVerdict = result ? this.results.indexOf(result) + 1 : 0;
+    var sansOffre = !!(this.sansOffreDes && rangVerdict >= this.sansOffreDes);
+    // Ni offre ni porte e-mail (capture.js) sous un verdict qui donne les
+    // numéros d'aide : on ne floute pas un numéro d'urgence.
+    if (sansOffre) wrap.setAttribute('data-sans-porte', '');
     dispositionResultat(wrap, {
       resultat: resultat,
       actions: zoneActions({
@@ -3912,7 +3929,8 @@ var QuizEngine = (function() {
         }
       }),
       avis: avis,
-      suite: suite
+      suite: suite,
+      sansOffre: sansOffre
     });
     this.container.appendChild(wrap);
     document.body.classList.add('quiz-has-result');
@@ -6914,6 +6932,10 @@ var QuizEngine = (function() {
     this.profils = config.profils || {};
     this.labels = config.labels || {};
     this.totalQ = Math.min(config.totalQ || this.questions.length, this.questions.length);
+    // Le seuil en dessous duquel aucune cause ne se detache : 30 % par
+    // defaut, 20 % pour les quatre cavaliers, ou une seule reponse grave
+    // doit suffire a nommer le cavalier.
+    this.seuil = config.seuil || DIAGNOSTIC_SEUIL_PRINCIPAL;
     this.phase = 'intro';
     this.reponses = {};   // identifiant de question -> lettre choisie
     this.pile = [];       // rangs des questions deja posees, dans l'ordre
@@ -7039,9 +7061,9 @@ var QuizEngine = (function() {
       return (pcts[y] - pcts[x]) || (tally[y] - tally[x]);
     });
     var tete = ordre[0], second = ordre[1];
-    var principal = (tete && pcts[tete] >= DIAGNOSTIC_SEUIL_PRINCIPAL) ? tete : 'ouvert';
+    var principal = (tete && pcts[tete] >= this.seuil) ? tete : 'ouvert';
     var secondaire = null;
-    if (principal !== 'ouvert' && second && pcts[second] >= DIAGNOSTIC_SEUIL_PRINCIPAL &&
+    if (principal !== 'ouvert' && second && pcts[second] >= this.seuil &&
         pcts[second] >= pcts[tete] * DIAGNOSTIC_PART_SECONDAIRE) secondaire = second;
     return { tally: tally, max: max, pcts: pcts, ordre: ordre, principal: principal, secondaire: secondaire };
   };

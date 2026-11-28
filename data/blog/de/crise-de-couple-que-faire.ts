@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Beziehungskrise: die Anzeichen, die Auslöser, und was du Schritt für Schritt tun kannst, vom ersten ruhigen Gespräch bis zur Entscheidung, ob ihr bleibt.",
   featuredImage: "/blog/crise-de-couple-que-faire.webp",
   featuredImageAlt: "Die beiden Quiz-Couple-Figuren unter einer Gewitterwolke, geschützt unter einem einzigen Regenschirm",
-  publishedAt: "2027-01-12T08:30:00+01:00",
+  publishedAt: "2026-12-11T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Eine Beziehungskrise löst sich nicht in einem Gespräch. Hier sind die Schritte, der Reihe nach, um die Blutung zu stoppen, zu verstehen, was los ist, und zu entscheiden.",
   introduction: `<p>Eine Beziehungskrise ist der Moment, in dem die Streits, das Schweigen oder der Zweifel den ganzen Platz einnehmen, und in dem mindestens einer von beiden sich fragt, ob es weitergeht. Das passiert den meisten Paaren, die lange zusammen sind, und <strong>viele kommen da raus, manchmal stabiler als vorher</strong>. Aber nicht, indem sie weitermachen wie bisher.</p>
@@ -77,7 +77,7 @@ const article: BlogArticleData = {
     {
       id: "schritt-5-hilfe-holen",
       title: "Schritt 5: Hilfe holen, wenn ihr es allein nicht mehr schafft",
-      content: `<p>Es gibt einen Moment, in dem das, was man zu Hause macht, nicht mehr reicht: wenn jedes ruhige Gespräch im Streit endet, wenn eine Affäre alles blockiert, wenn einer von beiden nicht mehr reden kann, ohne dass der andere dichtmacht. An diesem Punkt ist ein Paartherapeut kein Eingeständnis des Scheiterns, sondern ein Schiedsrichter in einem Spiel, in dem ihr das Feld nicht mehr seht.</p>
+      content: `<p>Es gibt einen Moment, in dem das, was man zu Hause macht, nicht mehr reicht: wenn jedes ruhige Gespräch im Streit endet, wenn eine Affäre alles blockiert, wenn einer von beiden nicht mehr reden kann, ohne dass der andere dichtmacht. An diesem Punkt ist <a href="/de/paartherapie-test/">ein Paartherapeut</a> kein Eingeständnis des Scheiterns, sondern ein Schiedsrichter in einem Spiel, in dem ihr das Feld nicht mehr seht.</p>
 <p>Laut einer 2012 veröffentlichten Übersichtsarbeit <strong>geht es etwa sieben von zehn Paaren am Ende einer Therapie besser</strong>. Und anders als viele befürchten, sucht der Therapeut keinen Schuldigen: Er stoppt die Spiralen und macht jedem hörbar, was der andere seit Monaten zu sagen versucht. Wie es abläuft, was es kostet, wie man einen findet: Alles steht im <a href="/de/blog/paartherapie/">Leitfaden zur Paartherapie</a>. Und wenn der andere ablehnt, kannst du <a href="/de/blog/paartherapie-alleine/">allein anfangen</a>, das verändert schon etwas zu zweit.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">Die Beziehungskrise in Zahlen</p>
