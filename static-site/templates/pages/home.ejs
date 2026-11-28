@@ -474,6 +474,10 @@
           </li>
           <% }) %>
         </ul>
+        <%# Le compteur d'achats (28 novembre 2026, preuves de generate.js) :
+            les personnes qui ont débloqué leur rapport, juste au-dessus des
+            deux boutons ; rien sous le seuil. %>
+        <%- (typeof preuves !== 'undefined' && preuves && preuves.evaluation && typeof preuveHtml === 'function') ? preuveHtml(preuves.evaluation, 'qr-bilan-achats') : '' %>
         <div class="qr-bilan-boutons">
           <a class="qr-bilan-bouton" href="<%= urlEval %>" data-bilan-src="accueil"><%= evaluation.ctaDuo %><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <% if (evaluation.ctaSolo && prixPointEval) { %>

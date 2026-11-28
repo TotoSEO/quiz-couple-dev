@@ -30,7 +30,7 @@
     // soit 19 %, et lisait « relation globalement saine ». Les quatre reponses
     // qui decrivent la peur ou la cruaute deliberee portent au palier 4, le
     // seul dont le texte donne le numero d'urgence.
-    'toxic':          { prefix: 'toxic', engine: 'solo', totalQ: 25, pool: 25, quizType: 'toxic', ascending: true, resultPrefix: 'toxic',
+    'toxic':          { prefix: 'toxic', engine: 'solo', calmeDes: 2, sansOffreDes: 4, totalQ: 25, pool: 25, quizType: 'toxic', ascending: true, resultPrefix: 'toxic',
                         planchers: [
                           { q: 5,  o: 'd', palier: 4 },   // la vulnerabilite retournee contre soi, souvent et sciemment
                           { q: 2,  o: 'd', palier: 4 },   // modifier son comportement presque tout le temps pour eviter une reaction
@@ -42,22 +42,22 @@
                           { q: 16, o: 'd', palier: 3 },   // estime de soi nettement chutee
                           { q: 23, o: 'd', palier: 3 }    // rester par peur, culpabilite ou espoir
                         ] },
-    'pervers':        { prefix: 'pervers', engine: 'solo', totalQ: 20, pool: 20, quizType: 'pervers', ascending: true, resultPrefix: 'pervers' },
+    'pervers':        { prefix: 'pervers', engine: 'solo', calmeDes: 2, totalQ: 20, pool: 20, quizType: 'pervers', ascending: true, resultPrefix: 'pervers' },
     // Fin de couple : 24 questions dont la première ne sert qu'à situer la
     // relation. Les 23 autres n'ont pas le même poids, le barème est donc
     // écrit à la main dans gd.json plutôt que déduit du rang des réponses.
-    'fin-couple':     { prefix: 'finCouple', engine: 'solo', totalQ: 24, pool: 24, quizType: 'fin-couple', ascending: true, ptsExplicites: true },
+    'fin-couple':     { prefix: 'finCouple', engine: 'solo', calmeDes: 2, totalQ: 24, pool: 24, quizType: 'fin-couple', ascending: true, ptsExplicites: true },
     // Amour ou amitié : le score monte vers l'amour. Les signaux forts
     // (l'envie d'embrasser, la jalousie des rencards) pèsent bien plus que
     // ce qui est commun aux deux liens, d'où le barème explicite.
     'amour-amitie':   { prefix: 'amourAmitie', engine: 'solo', totalQ: 20, pool: 20, quizType: 'amour-amitie', ascending: true, ptsExplicites: true },
-    'amour-habitude': { prefix: 'habitude', engine: 'solo', totalQ: 20, pool: 20, quizType: 'amour-habitude', ascending: true, resultPrefix: 'habitude' },
+    'amour-habitude': { prefix: 'habitude', engine: 'solo', calmeDes: 3, totalQ: 20, pool: 20, quizType: 'amour-habitude', ascending: true, resultPrefix: 'habitude' },
     // Memes planchers ici, et pour la meme raison : « j'ai peur de lui/elle »
     // avec des reponses saines partout ailleurs donnait 15 points sur 150 et le
     // verdict le plus rassurant des quatre. Les deux questions de securite sont
     // marquees s: true dans SOLO_BAREME pour que le tirage de quinze questions
     // sur vingt-cinq les pose toutes les deux, au lieu d'en choisir une.
-    'divorce':        { prefix: 'divorce', engine: 'solo', totalQ: 15, pool: 25, quizType: 'divorce', hasSkip: true, ascending: true,
+    'divorce':        { prefix: 'divorce', engine: 'solo', calmeDes: 1, sansOffreDes: 4, totalQ: 15, pool: 25, quizType: 'divorce', hasSkip: true, ascending: true,
                         planchers: [
                           { q: 6,  o: 'd', palier: 4 },   // violences subies regulierement
                           { q: 6,  o: 'c', palier: 4 },   // violences subies occasionnellement
@@ -213,8 +213,8 @@
     'emmenager':      { prefix: 'emmenager', engine: 'parentalite', totalQ: 20, pool: 20, distance: true },
 
     // ── Jalousie quizzes (solo scoring, two sub-tests on same page) ──
-    'jalousie1':      { prefix: 'jalousie1', engine: 'solo', totalQ: 20, pool: 20, quizType: 'jalousie1', ascending: true },
-    'jalousie2':      { prefix: 'jalousie2', engine: 'solo', totalQ: 20, pool: 20, quizType: 'jalousie2', ascending: true },
+    'jalousie1':      { prefix: 'jalousie1', engine: 'solo', calmeDes: 3, totalQ: 20, pool: 20, quizType: 'jalousie1', ascending: true },
+    'jalousie2':      { prefix: 'jalousie2', engine: 'solo', calmeDes: 3, totalQ: 20, pool: 20, quizType: 'jalousie2', ascending: true },
 
     // ── Quiz gênant : la page répond à deux intentions ──
     // « Sommes-nous un couple gênant ? » est un test à score, et c'est le seul
@@ -320,10 +320,10 @@
 
     // ── Confiance quiz (solo scoring, trust assessment) ──
     // ── Dependance affective (solo, ascendant : plus de points = plus dependant) ──
-    'dependance':     { prefix: 'dependance', engine: 'solo', totalQ: 20, pool: 20, quizType: 'dependance', ascending: true },
+    'dependance':     { prefix: 'dependance', engine: 'solo', calmeDes: 3, totalQ: 20, pool: 20, quizType: 'dependance', ascending: true },
     // M'aime-t-il encore : les reponses vont du signe le plus rassurant au
     // plus froid, le score monte donc avec l'eloignement (r1 aime, r4 defait).
-    'aime-encore':    { prefix: 'aimeEncore', engine: 'solo', totalQ: 20, pool: 20, quizType: 'aime-encore', ascending: true },
+    'aime-encore':    { prefix: 'aimeEncore', engine: 'solo', calmeDes: 3, totalQ: 20, pool: 20, quizType: 'aime-encore', ascending: true },
     // Emprise : de la reponse la plus libre a la plus contrainte, le score
     // monte avec l'emprise (r1 libre, r4 emprise installee). Les points sont
     // ecrits dans gd.json (ptsExplicites) : les piliers, peur, isolement,
@@ -331,7 +331,7 @@
     // reponse qui decrit des coups vaut a elle seule le double d'un pilier.
     // Les planchers vont plus loin : une seule de ces reponses porte le
     // resultat au moins au palier indique, quel que soit le reste.
-    'emprise':        { prefix: 'emprise', engine: 'solo', totalQ: 20, pool: 20, quizType: 'emprise', ascending: true, ptsExplicites: true,
+    'emprise':        { prefix: 'emprise', engine: 'solo', calmeDes: 2, totalQ: 20, pool: 20, quizType: 'emprise', ascending: true, ptsExplicites: true,
                         planchers: [
                           { q: 6,  o: 'e', palier: 4 },   // ca a deja eclate : coups, objets casses
                           { q: 16, o: 'd', palier: 3 },   // peur de ce qu'il ou elle ferait
@@ -345,7 +345,7 @@
                         ] },
     // Pourquoi je ne trouve pas l'amour : de la reponse la plus ouverte a la
     // plus fermee, le score monte avec ce qui retient (r1 occasions, r4 place prise).
-    'trouver-amour':  { prefix: 'trouverAmour', engine: 'solo', totalQ: 15, pool: 15, quizType: 'trouver-amour', ascending: true },
+    'trouver-amour':  { prefix: 'trouverAmour', engine: 'solo', calmeDes: 3, totalQ: 15, pool: 15, quizType: 'trouver-amour', ascending: true },
 
     // Pourquoi je suis encore célibataire : un diagnostic à huit causes, pas
     // un score. Vingt-deux questions en réserve pour vingt posées : deux
@@ -541,7 +541,7 @@
     // dit : penser a partir pese le double d'un agacement. 89 points en tout,
     // huit paliers poses a la main, plus serres en bas ou peu de points
     // separent « plus de l'amour » de « plus rien ».
-    'je-l-aime-encore': { prefix: 'jeLaime', engine: 'solo', totalQ: 20, pool: 20, quizType: 'je-l-aime-encore', ptsExplicites: true, paliers: [9, 20, 32, 44, 56, 67, 78] },
+    'je-l-aime-encore': { prefix: 'jeLaime', engine: 'solo', calmeJusqua: 4, totalQ: 20, pool: 20, quizType: 'je-l-aime-encore', ptsExplicites: true, paliers: [9, 20, 32, 44, 56, 67, 78] },
 
     // Pret(e) pour une nouvelle relation ? Test celibataire, solo a bareme
     // explicite : les points vont a ce qui est pret, l'anneau se lit comme
@@ -554,7 +554,7 @@
     // selon ce qu'elle dit : se sentir apaise, la fin des disputes, pouvoir
     // tout dire et « referiez-vous pareil » valent 6, ce qui agace et la
     // comparaison avec les ex valent 3. 96 points, cinq paliers.
-    'est-ce-le-bon': { prefix: 'estCeLeBon', engine: 'solo', totalQ: 20, pool: 20, quizType: 'est-ce-le-bon', ptsExplicites: true, paliers: [28, 50, 68, 84] },
+    'est-ce-le-bon': { prefix: 'estCeLeBon', engine: 'solo', calmeJusqua: 2, totalQ: 20, pool: 20, quizType: 'est-ce-le-bon', ptsExplicites: true, paliers: [28, 50, 68, 84] },
 
     'pret-nouvelle-relation': { prefix: 'pretRelation', engine: 'solo', totalQ: 20, pool: 20, quizType: 'pret-nouvelle-relation', ptsExplicites: true, paliers: [25, 45, 62, 75] },
 
@@ -618,7 +618,7 @@
     // descend pas sous « de vraies chances ». Les plafonds : une histoire
     // serieuse de son cote (q11 e) ou une demande claire de ne plus ecrire
     // (q10 d) bloquent le resultat a « peu de chances ».
-    'ex-revenir':     { prefix: 'exRevenir', engine: 'solo', totalQ: 20, pool: 20, quizType: 'ex-revenir',
+    'ex-revenir':     { prefix: 'exRevenir', engine: 'solo', calmeJusqua: 2, totalQ: 20, pool: 20, quizType: 'ex-revenir',
                         ptsExplicites: true, dansLOrdre: true, paliers: [32, 48, 62, 77],
                         planchers: [{ q: 8, o: 'a', palier: 4 }],
                         plafonds: [{ q: 10, o: 'd', palier: 2 }, { q: 11, o: 'e', palier: 2 }] },
@@ -640,15 +640,15 @@
     // ex en le croisant (q18 d) ne descendent pas sous le quatrieme
     // verdict, l'envie de revenir en arriere (q19 d) vaut le dernier.
     'oublie-son-ex':  { modes: [
-      { id: 'homme', emoji: '👨', prefix: 'sonExH', engine: 'solo', totalQ: 20, pool: 20, quizType: 'oublie-son-ex', ptsExplicites: true, dansLOrdre: true,
+      { id: 'homme', emoji: '👨', prefix: 'sonExH', engine: 'solo', calmeDes: 4, totalQ: 20, pool: 20, quizType: 'oublie-son-ex', ptsExplicites: true, dansLOrdre: true,
         paliers: [14, 32, 52, 72], planchers: [{ q: 3, o: 'd', palier: 4 }, { q: 18, o: 'd', palier: 4 }, { q: 19, o: 'd', palier: 5 }] },
-      { id: 'femme', emoji: '👩', prefix: 'sonExF', engine: 'solo', totalQ: 20, pool: 20, quizType: 'oublie-son-ex', ptsExplicites: true, dansLOrdre: true,
+      { id: 'femme', emoji: '👩', prefix: 'sonExF', engine: 'solo', calmeDes: 4, totalQ: 20, pool: 20, quizType: 'oublie-son-ex', ptsExplicites: true, dansLOrdre: true,
         paliers: [14, 32, 52, 72], planchers: [{ q: 3, o: 'd', palier: 4 }, { q: 18, o: 'd', palier: 4 }, { q: 19, o: 'd', palier: 5 }] }
     ] },
     // Pourquoi mon ex m'a quitte(e) ? Un diagnostic a huit causes
     // (DIAGNOSTIC_AXES.pourquoiQuitte), vingt questions sans condition.
     'pourquoi-quitte': { prefix: 'pourquoiQuitte', engine: 'diagnostic', totalQ: 20, pool: 20, quizType: 'pourquoi-quitte' },
-    'remettre-ex':    { prefix: 'remettreEx', engine: 'solo', totalQ: 20, pool: 20, quizType: 'remettre-ex',
+    'remettre-ex':    { prefix: 'remettreEx', engine: 'solo', calmeJusqua: 2, totalQ: 20, pool: 20, quizType: 'remettre-ex',
                         ptsExplicites: true, dansLOrdre: true, paliers: [0, 35, 55, 72, 90],
                         plafonds: [{ q: 1, o: 'e', palier: 1 }, { q: 7, o: 'd', palier: 1 }, { q: 8, o: 'c', palier: 1 },
                                    { q: 8, o: 'd', palier: 1 }, { q: 13, o: 'd', palier: 1 }, { q: 8, o: 'b', palier: 2 },
@@ -659,10 +659,10 @@
     // des lettres tourne d'une question a l'autre (TYPOLOGIES.typeCouple).
     'type-couple':    { prefix: 'typeCouple', engine: 'profile', totalQ: 15, pool: 15, quizType: 'type-couple', typologie: 'typeCouple' },
 
-    'confiance':      { prefix: 'confiance', engine: 'solo', totalQ: 20, pool: 20, quizType: 'confiance' },
+    'confiance':      { prefix: 'confiance', engine: 'solo', calmeJusqua: 2, totalQ: 20, pool: 20, quizType: 'confiance' },
 
     // ── Infidelite quiz (solo scoring, ascending: more signs = higher score) ──
-    'infidelite':     { prefix: 'infidelite', engine: 'solo', totalQ: 20, pool: 20, quizType: 'infidelite', ascending: true },
+    'infidelite':     { prefix: 'infidelite', engine: 'solo', calmeDes: 2, totalQ: 20, pool: 20, quizType: 'infidelite', ascending: true },
 
     // ── « A-t-il / a-t-elle couché avec quelqu'un d'autre » ──
     // Le genre du partenaire est demandé avant la première question : ce n'est
@@ -679,11 +679,11 @@
     // demandé. Barème inversé par rapport aux deux tests de doute : la
     // dernière réponse est la plus rassurante, un score haut est une bonne
     // nouvelle.
-    'distance-aime':  { prefix: 'distanceAime', engine: 'solo', totalQ: 15, pool: 15, quizType: 'distanceAime', ascending: true },
+    'distance-aime':  { prefix: 'distanceAime', engine: 'solo', calmeJusqua: 2, totalQ: 15, pool: 15, quizType: 'distanceAime', ascending: true },
 
     'secret':         { modes: [
-      { id: 'homme', emoji: '👨', prefix: 'secretH', engine: 'solo', totalQ: 10, pool: 10, quizType: 'secret', ascending: true, resultPrefix: 'secret' },
-      { id: 'femme', emoji: '👩', prefix: 'secretF', engine: 'solo', totalQ: 10, pool: 10, quizType: 'secret', ascending: true, resultPrefix: 'secret' }
+      { id: 'homme', emoji: '👨', prefix: 'secretH', engine: 'solo', calmeJusqua: 1, totalQ: 10, pool: 10, quizType: 'secret', ascending: true, resultPrefix: 'secret' },
+      { id: 'femme', emoji: '👩', prefix: 'secretF', engine: 'solo', calmeJusqua: 1, totalQ: 10, pool: 10, quizType: 'secret', ascending: true, resultPrefix: 'secret' }
     ] },
 
     // ── Test crush : amour ou simple crush ──
@@ -730,8 +730,8 @@
     ] },
 
     'couche':         { modes: [
-      { id: 'homme', emoji: '👨', prefix: 'coucheH', engine: 'solo', totalQ: 15, pool: 15, quizType: 'couche', ascending: true, resultPrefix: 'couche' },
-      { id: 'femme', emoji: '👩', prefix: 'coucheF', engine: 'solo', totalQ: 15, pool: 15, quizType: 'couche', ascending: true, resultPrefix: 'couche' }
+      { id: 'homme', emoji: '👨', prefix: 'coucheH', engine: 'solo', calmeDes: 3, totalQ: 15, pool: 15, quizType: 'couche', ascending: true, resultPrefix: 'couche' },
+      { id: 'femme', emoji: '👩', prefix: 'coucheF', engine: 'solo', calmeDes: 3, totalQ: 15, pool: 15, quizType: 'couche', ascending: true, resultPrefix: 'couche' }
     ] },
 
     // ── « Mon ex pense-t-il / pense-t-elle encore a moi » ──
@@ -760,10 +760,10 @@
     // memes tableaux : verifie-pools.js lit QUIZ_CONFIG par eval, sans
     // variable libre.
     'red-flag':       { modes: [
-      { id: 'homme', emoji: '👨', prefix: 'redFlagH', engine: 'solo', totalQ: 20, pool: 20, quizType: 'red-flag', ascending: true, ptsExplicites: true, resultPrefix: 'redFlag',
+      { id: 'homme', emoji: '👨', prefix: 'redFlagH', engine: 'solo', calmeDes: 3, sansOffreDes: 9, totalQ: 20, pool: 20, quizType: 'red-flag', ascending: true, ptsExplicites: true, resultPrefix: 'redFlag',
         paliers: [5, 13, 25, 36, 48, 60, 73, 86],
         planchers: [{ q: 9, o: 'd', palier: 9 }, { q: 10, o: 'd', palier: 8 }, { q: 4, o: 'd', palier: 8 }, { q: 13, o: 'd', palier: 7 }, { q: 5, o: 'd', palier: 6 }, { q: 6, o: 'd', palier: 6 }, { q: 17, o: 'd', palier: 6 }] },
-      { id: 'femme', emoji: '👩', prefix: 'redFlagF', engine: 'solo', totalQ: 20, pool: 20, quizType: 'red-flag', ascending: true, ptsExplicites: true, resultPrefix: 'redFlag',
+      { id: 'femme', emoji: '👩', prefix: 'redFlagF', engine: 'solo', calmeDes: 3, sansOffreDes: 9, totalQ: 20, pool: 20, quizType: 'red-flag', ascending: true, ptsExplicites: true, resultPrefix: 'redFlag',
         paliers: [5, 13, 25, 36, 48, 60, 73, 86],
         planchers: [{ q: 9, o: 'd', palier: 9 }, { q: 10, o: 'd', palier: 8 }, { q: 4, o: 'd', palier: 8 }, { q: 13, o: 'd', palier: 7 }, { q: 5, o: 'd', palier: 6 }, { q: 6, o: 'd', palier: 6 }, { q: 17, o: 'd', palier: 6 }] }
     ] },
@@ -804,7 +804,7 @@
     // dit qu'une therapie de couple n'est pas le bon outil : l'encart de
     // l'evaluation, qui se fait a deux, ne s'affiche pas dessous
     // (sansOffreDes).
-    'therapie-couple': { prefix: 'therapieCouple', engine: 'solo', totalQ: 20, pool: 20, quizType: 'therapie-couple', ascending: true, ptsExplicites: true, dansLOrdre: true,
+    'therapie-couple': { prefix: 'therapieCouple', engine: 'solo', calmeDes: 3, totalQ: 20, pool: 20, quizType: 'therapie-couple', ascending: true, ptsExplicites: true, dansLOrdre: true,
                         paliers: [12, 28, 45, 99], sansOffreDes: 5,
                         planchers: [{ q: 18, o: 'b', palier: 5 }, { q: 18, o: 'c', palier: 5 }, { q: 18, o: 'd', palier: 5 }, { q: 19, o: 'c', palier: 5 }, { q: 19, o: 'd', palier: 5 },
                                     { q: 20, o: 'd', palier: 5 }, { q: 19, o: 'b', palier: 4 }, { q: 20, o: 'c', palier: 4 }, { q: 4, o: 'd', palier: 4 }, { q: 14, o: 'd', palier: 4 },
@@ -828,7 +828,7 @@
     // tete » souvent (q9 d) a l'avant-dernier, nier ce que vous avez vu (q2 d),
     // nier malgre la preuve (q13 d) et vos proches traites de menteurs (q12 d)
     // au troisieme.
-    'gaslighting':    { prefix: 'gaslighting', engine: 'solo', totalQ: 20, pool: 20, quizType: 'gaslighting', ascending: true, ptsExplicites: true, dansLOrdre: true,
+    'gaslighting':    { prefix: 'gaslighting', engine: 'solo', calmeDes: 2, totalQ: 20, pool: 20, quizType: 'gaslighting', ascending: true, ptsExplicites: true, dansLOrdre: true,
                         paliers: [9, 29, 49, 74],
                         planchers: [{ q: 20, o: 'd', palier: 5 }, { q: 20, o: 'c', palier: 4 }, { q: 9, o: 'd', palier: 4 },
                                     { q: 2, o: 'd', palier: 3 }, { q: 13, o: 'd', palier: 3 }, { q: 12, o: 'd', palier: 3 }] },
@@ -840,17 +840,17 @@
     // dernier palier, « rien de serieux » (q12 d) et les autres personnes
     // qu'elle voit (q8 d) a l'avant-dernier, « on verra » (q1 d) et le doute
     // sur une autre relation (q14 c) au troisieme.
-    'situationship':  { prefix: 'situationship', engine: 'solo', totalQ: 15, pool: 15, quizType: 'situationship', ascending: true, ptsExplicites: true, dansLOrdre: true,
+    'situationship':  { prefix: 'situationship', engine: 'solo', calmeDes: 4, totalQ: 15, pool: 15, quizType: 'situationship', ascending: true, ptsExplicites: true, dansLOrdre: true,
                         paliers: [15, 35, 55, 75],
                         planchers: [{ q: 14, o: 'd', palier: 5 }, { q: 12, o: 'd', palier: 4 }, { q: 8, o: 'd', palier: 4 },
                                     { q: 1, o: 'd', palier: 3 }, { q: 14, o: 'c', palier: 3 }] },
-    'love-bombing':   { prefix: 'loveBombing', engine: 'solo', totalQ: 20, pool: 20, quizType: 'love-bombing', ascending: true, ptsExplicites: true, dansLOrdre: true,
+    'love-bombing':   { prefix: 'loveBombing', engine: 'solo', calmeDes: 2, totalQ: 20, pool: 20, quizType: 'love-bombing', ascending: true, ptsExplicites: true, dansLOrdre: true,
                         paliers: [12, 27, 45, 65],
                         planchers: [{ q: 19, o: 'd', palier: 5 }, { q: 19, o: 'c', palier: 4 }, { q: 11, o: 'd', palier: 4 }, { q: 8, o: 'd', palier: 3 }, { q: 14, o: 'd', palier: 3 }] },
 
     'ex':             { modes: [
-      { id: 'homme', emoji: '👨', prefix: 'exH', engine: 'solo', totalQ: 15, pool: 15, quizType: 'ex', ascending: true, resultPrefix: 'ex' },
-      { id: 'femme', emoji: '👩', prefix: 'exF', engine: 'solo', totalQ: 15, pool: 15, quizType: 'ex', ascending: true, resultPrefix: 'ex' }
+      { id: 'homme', emoji: '👨', prefix: 'exH', engine: 'solo', calmeJusqua: 1, totalQ: 15, pool: 15, quizType: 'ex', ascending: true, resultPrefix: 'ex' },
+      { id: 'femme', emoji: '👩', prefix: 'exF', engine: 'solo', calmeJusqua: 1, totalQ: 15, pool: 15, quizType: 'ex', ascending: true, resultPrefix: 'ex' }
     ] },
 
     // ── Bebe quiz (solo scoring, descending: more ready = higher score) ──
@@ -2339,7 +2339,9 @@
       needsName: cfg.needsName || false,
       planchers: cfg.planchers || [],
       plafonds: cfg.plafonds || [],
-      sansOffreDes: cfg.sansOffreDes || 0
+      sansOffreDes: cfg.sansOffreDes || 0,
+      calmeDes: cfg.calmeDes || 0,
+      calmeJusqua: cfg.calmeJusqua || 0
     });
   }
 

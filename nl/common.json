@@ -313,5 +313,9 @@
     "testMariage": "Met zo'n score ligt de volgende vraag voor de hand: zijn jullie klaar om te trouwen?",
     "testCompatibilite": "Jullie hebben veel gemeen. Deze test kijkt of jullie waarden en plannen dezelfde kant op gaan.",
     "testCouple": "Namen zijn voor de lol. Voor een echt resultaat doen jullie de relatietest, met jullie eigen antwoorden."
+  },
+  "preuves": {
+    "rapport": "[[{{n}} mensen]] hebben hun rapport al ontgrendeld",
+    "theme": "[[{{n}} koppels]] hebben hun relatiehoroscoop al ontgrendeld"
   }
 }

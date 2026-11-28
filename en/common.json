@@ -313,5 +313,9 @@
     "testMariage": "With a score like that, the next question is obvious: are you ready to get married?",
     "testCompatibilite": "You have a lot in common. This test checks whether your values and plans point the same way.",
     "testCouple": "Names are just for fun. For a real result, take the compatibility test with your own answers."
+  },
+  "preuves": {
+    "rapport": "[[{{n}} people]] have already unlocked their report",
+    "theme": "[[{{n}} couples]] have already unlocked their birth chart"
   }
 }

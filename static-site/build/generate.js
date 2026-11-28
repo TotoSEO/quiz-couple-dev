@@ -18,7 +18,7 @@ import {
   SUPABASE_URL, SUPABASE_ANON_KEY, BLOG_ARTICLES, BLOG_CATEGORIES, AUTHORS,
   QUIZ_RELATED_ARTICLES, ARTICLES_QUESTIONS, QUIZ_FEATURED, IMAGE_PARTAGE, FAMILLES_NAV, SECTIONS_NAV, SAISON_DES_QUIZ, getLocalizedPath, getLocalizedUrl, getRouteAlternates, escapeHtml,
   getArticlePath, getArticleUrl, getArticleAlternates,
-  estPageJouable, genrePageJouable, pagePublicitaire, BILAN_OUVERT, bilanOuvertPour, BILAN_ENTREES, CAPTURE_PAGES, VENDEUR, MOYENS_PAIEMENT, ROUTES_JEUX,
+  estPageJouable, genrePageJouable, pagePublicitaire, BILAN_OUVERT, bilanOuvertPour, BILAN_ENTREES, CAPTURE_PAGES, PREUVES_MIN, VENDEUR, MOYENS_PAIEMENT, ROUTES_JEUX,
 } from './config.js';
 import { saisonActive, saisonQuizActive, LIVRE, livreNoelActif, LIVRE_APRES_RESULTAT } from './config.js';
 import { createT, createTgd, loadTranslations } from './i18n.js';
@@ -1278,6 +1278,80 @@ async function fetchPersonnesBilan() {
   }
 }
 
+// Les compteurs d'achats des pages de vente (28 novembre 2026, Thomas : « sur
+// les pages de vente il faut de la réassurance [...] Quand un test a été payé
+// en mode duo, il faut faire x2 sur le nombre de personnes [...] ça doit se
+// mettre à jour tout seul ») : get_preuves_achats() rend les personnes qui
+// ont débloqué leur rapport d'évaluation (à deux : deux personnes), celles du
+// point sur ma relation, et les couples qui ont débloqué leur thème astral
+// (migration 20261128150000_preuves_achats.sql). Lu une fois par
+// construction, sept fois par jour ; sous PREUVES_MIN (config.js), ou sans
+// réponse de la base, rien n'est écrit. QC_PREUVES=evaluation:50,seul:30,theme:40
+// les force pour un build local. Le journal du build est public : il ne dit
+// le nombre que s'il s'affiche.
+const preuvesAchats = { evaluation: null, seul: null, theme: null };
+async function fetchPreuvesAchats() {
+  const force = String(process.env.QC_PREUVES || '').trim();
+  if (force) {
+    for (const morceau of force.split(',')) {
+      const [cle, val] = morceau.split(':').map((m) => m.trim());
+      if (cle in preuvesAchats && /^\d+$/.test(val || '')) preuvesAchats[cle] = Number(val);
+    }
+    console.log(`[preuves] ${JSON.stringify(preuvesAchats)} (QC_PREUVES)`);
+    return;
+  }
+  try {
+    const v = await appelRpc('get_preuves_achats');
+    const o = Array.isArray(v) ? (v[0] && v[0].get_preuves_achats ? v[0].get_preuves_achats : v[0]) : v;
+    for (const cle of Object.keys(preuvesAchats)) {
+      const n = Number(o && o[cle]);
+      if (o && o[cle] != null && Number.isFinite(n) && n >= 0) preuvesAchats[cle] = Math.floor(n);
+    }
+  } catch (e) {
+    console.warn(`[preuves] get_preuves_achats indisponible (${e.message}) : les pages sortent sans compteur d'achats`);
+    return;
+  }
+  for (const cle of Object.keys(preuvesAchats)) {
+    const n = preuvesAchats[cle];
+    console.log(`[preuves] ${cle} : ${n === null ? 'sans réponse' : n >= PREUVES_MIN[cle] ? n + ', affiché' : 'sous le seuil, pas affiché'}`);
+  }
+}
+// La phrase d'un compteur dans la langue de la page, ou null sous le seuil :
+// le nombre écrit à la façon de la langue, la partie à mettre en gras entre
+// [[ ]] (common:preuves.rapport, common:preuves.theme). Du texte seulement :
+// le gabarit (preuveHtml) et quiz-engine-core.js (lignePreuve) l'échappent
+// avant de poser le <strong>.
+function preuveTexte(cle, lang) {
+  const n = preuvesAchats[cle];
+  if (!Number.isInteger(n) || !(n >= (PREUVES_MIN[cle] || Infinity))) return null;
+  const brut = String(createT(lang)('common:preuves.' + (cle === 'theme' ? 'theme' : 'rapport'), '') || '');
+  if (!brut.includes('{{n}}') || !/\[\[.+\]\]/.test(brut)) return null;
+  return brut.replace('{{n}}', new Intl.NumberFormat(lang).format(n));
+}
+function preuvesPour(lang) {
+  return { evaluation: preuveTexte('evaluation', lang), seul: preuveTexte('seul', lang), theme: preuveTexte('theme', lang) };
+}
+// La ligne du compteur : une petite pile des personnages (ou d'étoiles, sur
+// la page du thème astral), puis la phrase, sa partie entre [[ ]] en gras.
+// classe : le préfixe des classes, propre à chaque page (blp-achats sur la
+// page de vente, qr-bilan-achats dans les cartes de l'évaluation, as-achats
+// sur la page du thème astral).
+function preuveHtml(texte, classe, pile = 'mascottes') {
+  if (!texte) return '';
+  const phrase = escapeHtml(texte).replace(/\[\[(.+?)\]\]/, `<strong class="${classe}-n">$1</strong>`);
+  const dessins = pile === 'etoiles'
+    ? [0, 1, 2].map((i) => `<span class="${classe}-etoile ${classe}-etoile--${i + 1}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.6 6.4 6.9.5-5.3 4.4 1.7 6.7L12 16.8l-5.9 3.7 1.7-6.7-5.3-4.4 6.9-.5z"/></svg></span>`).join('')
+    // La taille écrite dans la balise est déjà la petite : la ligne reste
+    // juste avant même la feuille de style (une feuille critique qui ne la
+    // connaîtrait pas dessinerait sinon les personnages à 280 px).
+    : [['rose', 'joie'], ['violet', 'salut'], ['rose', 'mignon']].map(([nom, pose], i) => {
+      const [l, h] = BOITES_MASCOTTES[nom] || BOITES_MASCOTTES.rose;
+      const svg = mascotteSvg(nom, pose, {}, `${classe}-masc`).replace(/ width="\d+" height="\d+"/, ` width="${Math.round(28 * l / h)}" height="28"`);
+      return `<span class="${classe}-av ${classe}-av--${i + 1}">${svg}</span>`;
+    }).join('');
+  return `<p class="${classe}"><span class="${classe}-pile" aria-hidden="true">${dessins}</span><span class="${classe}-texte">${phrase}</span></p>`;
+}
+
 async function fetchAccueilCuit() {
   try {
     const v = await appelRpc('get_quiz_total', {});
@@ -1986,6 +2060,10 @@ async function generatePage(routeKey, lang) {
     // Les personnes allées au bout de leurs questions (fetchPersonnesBilan),
     // pour la section de la page de vente.
     bilanPersonnes: routeKey === 'bilanCouple' ? personnesBilan : null,
+    // Les compteurs d'achats (fetchPreuvesAchats) : la phrase de chacun dans
+    // la langue de la page, ou null sous son seuil, et la ligne toute faite.
+    preuves: preuvesPour(lang),
+    preuveHtml,
     bandeauPromo: bandeauPromoPour(routeKey, null, lang),
     bandeauLivre: bandeauLivrePour(routeKey, null, lang),
     moyensPaiement: MOYENS_PAIEMENT,
@@ -3341,6 +3419,7 @@ async function main() {
   await fetchLecturesArticles();
   await fetchAccueilCuit();
   await fetchPersonnesBilan();
+  await fetchPreuvesAchats();
 
   // Clean dist
   if (fs.existsSync(DIST_DIR)) {

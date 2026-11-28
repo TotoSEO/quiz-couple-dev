@@ -42,6 +42,13 @@
   };
   const chapitres = P('contenu.chapitres', []);
   const faq = P('faq.items', []);
+  // Les couples qui ont débloqué leur thème astral (28 novembre 2026, Thomas :
+  // « sur les pages de vente il faut de la réassurance ») : get_preuves_achats,
+  // lu à chaque construction (preuves et preuveHtml de generate.js), sous le
+  // bouton de la fin de l'animation et sous celui du paiement. Sous le seuil
+  // (PREUVES_MIN de config.js), rien.
+  const achats = (typeof preuves !== 'undefined' && preuves && preuves.theme && typeof preuveHtml === 'function')
+    ? preuveHtml(preuves.theme, 'as-achats', 'etoiles') : '';
 %>
 <div class="as-page" id="as-page" data-lang="<%= lang %>">
   <section class="as-scene" id="as-scene" aria-label="<%= P('scene.aria', '') %>">
@@ -83,6 +90,7 @@
           <a class="as-bouton as-bouton--final" href="#as-dates" data-vers="as-dates"><%= P('scene.final.bouton', '') %>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <p class="as-sous" data-texte="final-sous"><%= remplir(P('scene.final.sous', ''), VALEURS) %></p>
+          <%- achats %>
           <a class="as-lien-scene" href="#as-contenu" data-vers="as-contenu"><%= P('scene.final.lien', '') %> <span aria-hidden="true">↓</span></a>
         </div>
       </div>
@@ -203,6 +211,7 @@
       <label class="as-case"><input type="checkbox" id="as-renonciation"><span><%= P('prix.renonciation', '') %></span></label>
       <p class="as-erreur" id="as-erreur-prix" hidden></p>
       <button type="button" class="as-bouton as-bouton--payer" id="as-payer"><span><%= P('prix.bouton', '') %></span> <b id="as-payer-prix"><%= prixTexte(PRIX) %></b></button>
+      <%- achats %>
       <p class="as-securise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><%= P('prix.securise', '') %></p>
       <p class="as-prix-note"><%= P('prix.note', '') %> <a href="<%= astroConfig.chemins.cgv %>"><%= P('prix.cgv', '') %></a></p>
     </div>

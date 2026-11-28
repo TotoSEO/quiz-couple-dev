@@ -313,5 +313,9 @@
     "testMariage": "Bei so einem Ergebnis liegt die nächste Frage auf der Hand: Seid ihr bereit zu heiraten?",
     "testCompatibilite": "Ihr habt viel gemeinsam. Dieser Test prüft, ob eure Werte und Pläne in die gleiche Richtung gehen.",
     "testCouple": "Namen sind nur zum Spaß. Für ein echtes Ergebnis macht den Partnertest mit euren eigenen Antworten."
+  },
+  "preuves": {
+    "rapport": "[[{{n}} Menschen]] haben ihren Bericht schon freigeschaltet",
+    "theme": "[[{{n}} Paare]] haben ihr Partnerhoroskop schon freigeschaltet"
   }
 }

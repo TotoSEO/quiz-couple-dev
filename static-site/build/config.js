@@ -673,6 +673,20 @@ export const CAPTURE_PAGES = {
   jeuSoireeCouples: 'soiree',
 };
 
+// Les compteurs d'achats des pages de vente (28 novembre 2026, Thomas : « sur
+// les pages de vente il faut de la réassurance [...] des compteurs bien mis en
+// avant et aux bons endroits pour que les gens aient confiance [...] ça doit
+// se mettre à jour tout seul ») : le nombre sous lequel un compteur ne
+// s'affiche pas, un petit nombre disant plutôt « presque personne ». Au-dessus,
+// la phrase donne le nombre exact, relu à chaque construction
+// (get_preuves_achats, fetchPreuvesAchats dans generate.js). `evaluation` :
+// les personnes qui ont débloqué leur rapport d'évaluation (une évaluation à
+// deux compte deux personnes) ; `seul` : celles du point sur ma relation
+// (encarts du point) ; `theme` : les couples qui ont débloqué leur thème
+// astral. Le 28 novembre 2026 : 50 personnes pour l'évaluation (22 à deux,
+// 6 seules), le point et le thème astral sous leur seuil.
+export const PREUVES_MIN = { evaluation: 30, seul: 30, theme: 30 };
+
 // Les moyens de paiement dessinés sous le prix, dans le hero de la page de
 // vente (20 octobre 2026, Thomas : « le pictogramme carte, apple pay, amazon
 // pay, ça peut rassurer »). Stripe Checkout propose ce que le tableau de bord

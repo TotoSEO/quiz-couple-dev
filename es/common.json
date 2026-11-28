@@ -313,5 +313,9 @@
     "testMariage": "Con una puntuación así, la siguiente pregunta está clara: ¿estáis listos para casaros?",
     "testCompatibilite": "Tenéis mucho en común. Este test mira si vuestros valores y vuestros planes van en la misma dirección.",
     "testCouple": "Los nombres son para reírse. Para un resultado de verdad, haced el test de pareja con vuestras propias respuestas."
+  },
+  "preuves": {
+    "rapport": "[[{{n}} personas]] ya han desbloqueado su informe",
+    "theme": "[[{{n}} parejas]] ya han desbloqueado su carta astral"
   }
 }
