@@ -3247,6 +3247,9 @@ async function generateBlogArticle(articleMeta, lang) {
     bilanPromo: promoBilanPour(lang),
     bandeauPromo: bandeauPromoPour('article', articleMeta, lang),
     bandeauLivre: bandeauLivrePour('article', articleMeta, lang),
+    // Le compteur d'achats de la bannière du bas (bilan-banniere.ejs).
+    preuves: preuvesPour(lang),
+    preuveHtml,
     moyensPaiement: MOYENS_PAIEMENT,
     bilanPrixCentimes: prixBilanCentimes(),
     bilanPrixPoint: prixBilanPoint(lang),
