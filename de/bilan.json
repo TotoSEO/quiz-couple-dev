@@ -869,14 +869,17 @@
   "lp": {
     "badge": "Beziehungsanalyse",
     "titre": "Zieht Bilanz über eure Beziehung, ohne zur Paarberatung zu gehen",
-    "sousTitre": "20 Minuten pro Person auf dem Handy, und ein Bericht, der euch zeigt, worin ihr euch einig seid und worüber ihr reden solltet.",
+    "sousTitre": "Jeder antwortet für sich, dann zeigt euch der Bericht, wo ihr euch einig seid und wo es hakt.",
     "cta": "Analyse beginnen",
-    "departNote": "Die Fragen sind kostenlos: Ihr zahlt erst am Ende, wenn ihr den Bericht wollt ({{prix}} für euch beide).",
+    "rassure": [
+      "20 Min. pro Person",
+      "Fragen kostenlos",
+      "Bericht: {{prix}} für euch beide"
+    ],
     "departSolo": {
-      "question": "Lieber allein?",
-      "lien": "Zieh Bilanz über deine Beziehung ({{prixPoint}})"
+      "question": "Allein?",
+      "lien": "Mach den Check für dich ({{prixPoint}})"
     },
-    "preuve": "{{nom}}: Tausende Besucher jeden Tag",
     "personnes": {
       "texte": "{{n}} Menschen haben die Fragen schon beantwortet!"
     },
@@ -884,8 +887,11 @@
     "visuel": {
       "sur": "Beispielbericht · fiktives Paar",
       "noms": "Hannah & Lukas",
-      "alignement": "Übereinstimmung",
       "legende": "Das Radar der Bereiche, wie es im Bericht steht"
+    },
+    "exemple": {
+      "sur": "Beispiel",
+      "legende": "Ein Auszug aus dem Bericht eines Beispielpaars: dieselbe Frage, beide Antworten und ein Einstieg ins Gespräch."
     },
     "chiffres": [
       {

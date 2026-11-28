@@ -12878,10 +12878,15 @@ img[src^="/bilan/apercu-"] { pointer-events: none; user-select: none; -webkit-us
    quiz-engine-core.js et bilan-banniere.ejs) : la même carte, et sous le prix
    un lien discret vers l'évaluation à deux. */
 /* Le compteur d'achats des cartes de l'évaluation (28 novembre 2026), juste
-   au-dessus du bouton : une pile de trois personnages et « 50 personnes ont
-   déjà débloqué leur rapport » (preuveHtml de generate.js, lignePreuveCarte
-   de quiz-engine-core.js). */
-.qr-bilan-achats { display: flex; align-items: center; gap: .6rem; margin: -.35rem 0 1rem; font-size: .88rem; line-height: 1.4; color: hsl(0 0% 100% / .85); text-wrap: pretty;  -webkit-hyphens: manual; hyphens: manual;}
+   au-dessus du bouton : une pile de trois personnages sur sa ligne, puis
+   « 50 personnes ont déjà débloqué leur rapport » dessous (preuveHtml de
+   generate.js, lignePreuveCarte de quiz-engine-core.js). Centré sur
+   téléphone, où les boutons prennent toute la largeur ; aligné sur le texte
+   de la carte au-delà (Thomas, le même soir : « mettre les bonhommes sur une
+   ligne et le texte centré en dessous »). */
+.qr-bilan-achats { display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; margin: -.2rem 0 1rem; font-size: .88rem; line-height: 1.4; color: hsl(0 0% 100% / .85); -webkit-hyphens: manual; hyphens: manual; }
+.qr-bilan-achats-texte { text-wrap: balance; }
+@media (max-width: 559.98px) { .qr-bilan-achats { align-items: center; text-align: center; } }
 .qr-bilan-achats-pile { display: inline-flex; flex: none; }
 .qr-bilan-achats-av { position: relative; display: flex; align-items: flex-end; justify-content: center; width: 1.85rem; height: 1.85rem; border-radius: 50%; overflow: hidden;
   background: hsl(0 0% 100% / .14); box-shadow: 0 0 0 2px hsl(var(--qrb-nuit)); }
@@ -12889,7 +12894,7 @@ img[src^="/bilan/apercu-"] { pointer-events: none; user-select: none; -webkit-us
 .qr-bilan-achats-av + .qr-bilan-achats-av { margin-left: -.55rem; }
 .qr-bilan-achats-av svg { display: block; width: auto; height: 1.6rem; margin-bottom: -.1rem; }
 .qr-bilan-achats-n { font-weight: 800; color: #fff; white-space: nowrap; }
-.blog-article .qr-bilan p.qr-bilan-achats, .seo-content .qr-bilan p.qr-bilan-achats { font-size: .88rem; line-height: 1.4; margin: -.35rem 0 1rem; color: hsl(0 0% 100% / .85); }
+.blog-article .qr-bilan p.qr-bilan-achats, .seo-content .qr-bilan p.qr-bilan-achats { font-size: .88rem; line-height: 1.4; margin: -.2rem 0 1rem; color: hsl(0 0% 100% / .85); }
 /* La carte sous le score n'a pas de liste au-dessus : la ligne suit le texte. */
 .qr-bilan--score .qr-bilan-achats { margin: 1rem 0 0; }
 .qr-bilan-autre { font-size: .84rem; line-height: 1.45; color: hsl(0 0% 100% / .72); margin: .55rem 0 0; overflow-wrap: break-word; }

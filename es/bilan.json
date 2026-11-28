@@ -868,14 +868,17 @@
   "lp": {
     "badge": "Evaluación de pareja",
     "titre": "Haced balance de vuestra pareja sin ir a un profesional",
-    "sousTitre": "20 minutos cada uno en el teléfono, y un informe que os muestra en qué estáis de acuerdo y de qué tenéis que hablar.",
+    "sousTitre": "Cada uno responde por su lado, y luego el informe os muestra en qué estáis de acuerdo y dónde chocáis.",
     "cta": "Empezar la evaluación",
-    "departNote": "Las preguntas son gratis: solo pagáis al final, si queréis el informe ({{prix}} para los dos).",
+    "rassure": [
+      "20 min cada uno",
+      "Preguntas gratis",
+      "Informe: {{prix}} para los dos"
+    ],
     "departSolo": {
-      "question": "¿Prefieres hacerlo a solas?",
-      "lien": "Haz balance de tu relación ({{prixPoint}})"
+      "question": "¿A solas?",
+      "lien": "Haz tu propio balance ({{prixPoint}})"
     },
-    "preuve": "{{nom}}, miles de visitantes cada día",
     "personnes": {
       "texte": "¡{{n}} personas ya han respondido a las preguntas!"
     },
@@ -883,8 +886,11 @@
     "visuel": {
       "sur": "Informe de ejemplo · pareja ficticia",
       "noms": "Lucía & Pablo",
-      "alignement": "Alineación",
       "legende": "El radar de las áreas, tal como aparece en el informe"
+    },
+    "exemple": {
+      "sur": "Ejemplo",
+      "legende": "Un extracto del informe de una pareja de ejemplo: la misma pregunta, las dos respuestas y cómo hablarlo."
     },
     "chiffres": [
       {

@@ -864,14 +864,17 @@
   "lp": {
     "badge": "Relationship assessment",
     "titre": "Take stock of your relationship, without seeing a professional",
-    "sousTitre": "20 minutes each on your phone, and a report that shows you where you agree and what you need to talk about.",
+    "sousTitre": "You each answer on your own, then the report shows you where you agree and where you don't.",
     "cta": "Start the assessment",
-    "departNote": "The questions are free: you only pay at the end, if you want the report ({{prix}} for both of you).",
+    "rassure": [
+      "20 min each",
+      "Free to answer",
+      "Report: {{prix}} for both of you"
+    ],
     "departSolo": {
-      "question": "Would you rather do it on your own?",
-      "lien": "Take My Relationship Check-Up ({{prixPoint}})"
+      "question": "On your own?",
+      "lien": "Do the solo check-up ({{prixPoint}})"
     },
-    "preuve": "{{nom}}: thousands of visitors every day",
     "personnes": {
       "texte": "{{n}} people have already answered the questions!"
     },
@@ -879,8 +882,11 @@
     "visuel": {
       "sur": "Sample report · fictional couple",
       "noms": "Emma & Daniel",
-      "alignement": "Alignment",
       "legende": "The radar of the areas, as it appears in the report"
+    },
+    "exemple": {
+      "sur": "Sample",
+      "legende": "An extract from a sample couple's report: the same question, both answers, and a way to talk about it."
     },
     "chiffres": [
       {
