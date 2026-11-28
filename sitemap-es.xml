@@ -120,6 +120,32 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://quiz-couple.com/es/test-gaslighting/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quiz-couple.com/test-gaslighting/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quiz-couple.com/en/gaslighting-test/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiz-couple.com/es/test-gaslighting/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quiz-couple.com/de/gaslighting-test/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://quiz-couple.com/it/test-gaslighting/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://quiz-couple.com/nl/gaslighting-test/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/test-gaslighting/"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quiz-couple.com/es/test-situationship/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quiz-couple.com/test-situationship/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quiz-couple.com/en/situationship-quiz/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiz-couple.com/es/test-situationship/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quiz-couple.com/de/situationship-test/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://quiz-couple.com/it/test-situationship/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://quiz-couple.com/nl/situationship-test/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/test-situationship/"/>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://quiz-couple.com/es/test-love-bombing/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://quiz-couple.com/test-love-bombing/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://quiz-couple.com/en/love-bombing-test/"/>
@@ -895,7 +921,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://quiz-couple.com/it/test-manipolazione-psicologica-coppia/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://quiz-couple.com/nl/controlerende-relatie-test/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/test-emprise-psychologique/"/>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

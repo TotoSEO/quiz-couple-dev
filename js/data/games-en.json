@@ -326,6 +326,7 @@
     "testToxic": "Toxic Test",
     "testRedFlag": "Red flag test",
     "testLoveBombing": "Love bombing test",
+    "testGaslighting": "Gaslighting Test",
     "testCavaliers": "Four horsemen quiz",
     "testTherapieCouple": "Couples therapy quiz",
     "testCoupleSain": "Healthy Couple Test",
@@ -383,6 +384,7 @@
     "quizRencontre": "First date questions",
     "jeuJamais": "Never Have I Ever",
     "testCrush": "Love or crush test",
+    "testSituationship": "Situationship Quiz",
     "jeuQuiPourrait": "Who's more likely to?",
     "jeuQuestionsRapides": "Rapid-fire questions",
     "jeuxParMessage": "Texting games",
@@ -831,6 +833,16 @@
     "introQuestion": "Before you start:",
     "introQuote": "Answer about what this person does, not about what they promise.",
     "disclaimer": "The test talks about \"this person\", man or woman: love bombing goes both ways. It doesn't pin a label on anyone, it looks at behaviours, and it gives more weight to the ones that matter most: a no that isn't heard, distance from the people close to you, fear. Your answers are not saved."
+  },
+  "situationship": {
+    "introQuestion": "Before you start:",
+    "introQuote": "Think about what's happening between you today, not what you're hoping for.",
+    "disclaimer": "This quiz can't read this person's mind. It looks at what they do, and gives more weight to what matters most: the label you put on your story, your place in their life and what you feel. Your answers aren't saved."
+  },
+  "gaslighting": {
+    "introQuestion": "Before you start:",
+    "introQuote": "Answer thinking about the last few months, not just your last argument.",
+    "disclaimer": "This quiz doesn't replace a professional's opinion. It counts what you're living through and gives more weight to what matters most: being told that what you saw never happened, being told you're losing it, and above all fear. Your answers aren't saved."
   },
   "therapie-couple": {
     "introQuestion": "Before you start:",

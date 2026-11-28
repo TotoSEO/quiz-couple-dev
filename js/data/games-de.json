@@ -326,6 +326,7 @@
     "testToxic": "Toxisch-Test",
     "testRedFlag": "Red-Flag-Test",
     "testLoveBombing": "Love-Bombing-Test",
+    "testGaslighting": "Gaslighting-Test",
     "testCavaliers": "Test der vier Reiter",
     "testTherapieCouple": "Paartherapie-Test",
     "testCoupleSain": "Gesunde Beziehung Test",
@@ -383,6 +384,7 @@
     "quizRencontre": "Fragen fürs erste Date",
     "jeuJamais": "Ich hab noch nie",
     "testCrush": "Liebe-oder-Crush-Test",
+    "testSituationship": "Situationship-Test",
     "jeuQuiPourrait": "Wer würde eher?",
     "jeuQuestionsRapides": "Schnelle Fragen",
     "jeuxParMessage": "WhatsApp-Spiele",
@@ -831,6 +833,16 @@
     "introQuestion": "Bevor du anfängst:",
     "introQuote": "Antworte danach, was diese Person tut, nicht danach, was sie verspricht.",
     "disclaimer": "Der Test spricht von „dieser Person“, egal ob Mann oder Frau: Love Bombing gibt es in beide Richtungen. Er klebt niemandem ein Etikett auf, er schaut auf Verhalten und gewichtet das stärker, was am meisten zählt: ein Nein, das nicht gehört wird, Abstand zu den Menschen, die dir nahestehen, Angst. Deine Antworten werden nicht gespeichert."
+  },
+  "situationship": {
+    "introQuestion": "Bevor du anfängst:",
+    "introQuote": "Denk an das, was heute zwischen euch passiert, nicht an das, was du dir erhoffst.",
+    "disclaimer": "Der Test kann keine Gedanken lesen. Er schaut darauf, was diese Person tut, und gibt dem mehr Gewicht, was am meisten zählt: dem Wort, das ihr eurer Geschichte gebt, deinem Platz in ihrem Leben und dem, was du fühlst. Deine Antworten werden nicht gespeichert."
+  },
+  "gaslighting": {
+    "introQuestion": "Bevor du anfängst:",
+    "introQuote": "Denk an die letzten Monate, nicht nur an euren letzten Streit.",
+    "disclaimer": "Der Test ersetzt keine fachliche Einschätzung. Er zählt, was du erlebst, und gibt dem mehr Gewicht, was am meisten zählt: dass abgestritten wird, was du gesehen hast, dass du angeblich durchdrehst, und vor allem die Angst. Deine Antworten werden nicht gespeichert."
   },
   "therapie-couple": {
     "introQuestion": "Bevor du anfängst:",
