@@ -1,0 +1,9 @@
+<%
+  // Le test situationship (28 novembre 2026) : quinze questions sur « cette
+  // personne », un barème pondéré (plus le score est haut, plus l'histoire
+  // ressemble à une situationship), cinq paliers et un plancher quand cette
+  // personne a une autre relation, sur le gabarit générique. Les textes sont
+  // dans quiz-situationship.json.
+  var quizType = 'situationship'; var ns = 'quiz-situationship'; var totalQ = 15; var sectionCount = 4;
+%>
+<%- include('quiz-generic', { quizType, ns, totalQ, sectionCount, t, lang, routeKey, getLocalizedUrl, canonical, JSON }) %>

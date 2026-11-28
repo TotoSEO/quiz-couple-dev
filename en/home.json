@@ -156,6 +156,7 @@
       "testDistance": "Find out if your relationship can handle the distance.",
       "testToxic": "Identify the signs of an unhealthy relationship.",
       "testRedFlag": "Man or woman: twenty questions to find out whether this person is one.",
+      "testGaslighting": "\"You're making it up\", \"you're too sensitive\": twenty questions to see if you're being made to doubt yourself.",
       "testCavaliers": "Criticism, contempt, defensiveness or stonewalling: twenty questions about how you argue.",
       "testTherapieCouple": "Twenty questions to find out if it's time to get help, or if a little push is enough.",
       "testEncoreAmoureuxEx": "Love or just missing them? Twenty questions to tell the difference.",
@@ -190,7 +191,8 @@
       "quizPorteCulotte": "Answer 20 questions about everyday decisions to find out who gets the last word more often.",
       "quizAnimauxNous": "You each answer separately and the quiz shows you the animal couple you're most like, with its photo.",
       "quizPartenairesNous": "You each answer for yourself and the quiz shows you what kind of partners you are, with a photo.",
-      "quizCoupleLegende": "You each answer separately and the quiz shows you the legendary couple you're most like, with its photo."
+      "quizCoupleLegende": "You each answer separately and the quiz shows you the legendary couple you're most like, with its photo.",
+      "testSituationship": "Not friends, not a couple? Fifteen questions to find out if it's a situationship."
     },
     "testsEyebrow": "The tests",
     "quizzesEyebrow": "The quizzes",

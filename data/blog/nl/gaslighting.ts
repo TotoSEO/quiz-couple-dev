@@ -26,7 +26,7 @@ const article: BlogArticleData = {
       id: 'waar-komt-het-woord-vandaan',
       title: "Waar komt het woord vandaan (en waarom klopt het zo goed)?",
       content: `<p>Het woord komt van een film uit 1944, <em>Gaslight</em>, met Ingrid Bergman. Het verhaal: een man draait de gaslampen in huis lager, en verzekert zijn vrouw dat het licht niet is veranderd, dat zij slecht ziet. Detail na detail verplaatst hij voorwerpen, ontkent hij geluiden, herschrijft hij scènes, tot ze ervan overtuigd is dat ze gek wordt.</p>
-<p>Alles zit er al in: het vervalsen van de werkelijkheid, het rustige ontkennen, en vooral HET kenmerk van gaslighting, dat het van alle andere leugens onderscheidt: <strong>het doel is niet dat je iets onwaars gelooft, maar dat je gaat twijfelen of je überhaupt iets kunt weten.</strong> Een leugenaar wil een punt winnen in de discussie; een gaslighter wil de scheidsrechter voor zich winnen, en dat is jouw oordeel.</p>
+<p>Alles zit er al in: het vervalsen van de werkelijkheid, het rustige ontkennen, en vooral HET kenmerk van gaslighting, dat het van alle andere leugens onderscheidt: <strong>het doel is niet dat je iets onwaars gelooft, maar <a href="/nl/gaslighting-test/">dat je gaat twijfelen of je überhaupt iets kunt weten</a>.</strong> Een leugenaar wil een punt winnen in de discussie; een gaslighter wil de scheidsrechter voor zich winnen, en dat is jouw oordeel.</p>
 <p>Inmiddels is het verschijnsel beschreven door de psychologie en erkend als een vorm van psychisch geweld. Een goed Nederlands woord is er niet voor, daarom gebruikt iedereen het Engelse ‘gaslighting’, of het werkwoord ‘gaslighten’.</p>`,
     },
     {
@@ -113,7 +113,7 @@ const article: BlogArticleData = {
 <div class="blog-cta">
 <p class="blog-cta-titre">Jouw werkelijkheid verdient een rustige blik</p>
 <p class="blog-cta-texte">Twintig vragen leggen je relatie naast de situaties van gaslighting en van iemand die je in zijn greep heeft: de twijfel, de versies, de stiltes, de controle. Een rustige uitslag, van jou, waar niemand over kan ‘onderhandelen’.</p>
-<a class="blog-cta-btn" href="/nl/narcistische-partner-test/">Doe de test</a>
+<a class="blog-cta-btn" href="/nl/gaslighting-test/">Doe de test</a>
 <p class="blog-cta-note">Gratis &middot; Zonder account &middot; Direct resultaat</p>
 </div>
 <a href="/nl/blog/zinnen-van-een-manipulator/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">De 35 favoriete zinnen van een manipulator</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,

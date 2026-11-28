@@ -34,7 +34,7 @@ const article: BlogArticleData = {
       title: "Profilo 2: l'incostante caldo e freddo",
       content: `<p>Lunedì ti copre di messaggi. Giovedì esisti a malapena. Una settimana parla di futuro, quella dopo «ha bisogno di riflettere». Impossibile posarsi, ed è esattamente l'effetto prodotto: vivi nell'incertezza permanente, aggrappata alle sue fasi alte, in apnea durante quelle basse.</p>
 <p><strong>La trappola di questo profilo:</strong> l'alternanza crea dipendenza. Ogni ritorno di fiamma ti premia per aver tenuto duro, e finisci per confondere l'intensità dell'ascensore emotivo con la passione.</p>
-<p><strong>Può cambiare?</strong> Dipende dalla causa. Se è un attaccamento evitante che va nel panico appena qualcuno si avvicina, il lavoro esiste, se lo fa LUI. Se è caldo e freddo strategico per tenerti disponibile senza impegnarsi, non è più incostanza, è gestione delle scorte. Guarda se soffre delle sue stesse montagne russe: chi ne soffre può cambiare, chi ne approfitta no.</p>`,
+<p><strong>Può cambiare?</strong> Dipende dalla causa. Se è un attaccamento evitante che va nel panico appena qualcuno si avvicina, il lavoro esiste, se lo fa LUI. Se è caldo e freddo strategico per <a href="/it/test-situationship/">tenerti disponibile senza impegnarsi</a>, non è più incostanza, è gestione delle scorte. Guarda se soffre delle sue stesse montagne russe: chi ne soffre può cambiare, chi ne approfitta no.</p>`,
     },
     {
       id: 'profilo-3-il-geloso',

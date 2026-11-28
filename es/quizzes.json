@@ -389,6 +389,12 @@
     "metaDescription": "35 preguntas para saber si estás en crush o si son sentimientos de amor. Las preguntas se adaptan según tu crush sea un chico o una chica.",
     "description": "Responde sobre lo que sientes, la puntuación separa atracción, crush y sentimientos de verdad."
   },
+  "testSituationship": {
+    "title": "Test situationship: ¿es una relación o una situationship?",
+    "shortTitle": "Test situationship",
+    "description": "Quince preguntas para saber si vives una relación de pareja, una historia que se está construyendo o una situationship.",
+    "metaDescription": "¿Os veis, pero no sabes qué sois? Haz el test situationship: 15 preguntas para saber en qué punto está vuestra historia. Gratis."
+  },
   "jeuQuiPourrait": {
     "title": "¿Quién podría? Juego de pareja online con 100+ preguntas",
     "shortTitle": "¿Quién podría?",
@@ -501,6 +507,12 @@
     "shortTitle": "Test de love bombing",
     "description": "Veinte situaciones, de los primeros mensajes a hoy: el ritmo, tus límites, tu gente y lo que ha cambiado desde el principio.",
     "metaDescription": "¿Un «te quiero» a los diez días, mensajes todo el día, un no que sienta fatal? Haz el test de love bombing: 20 preguntas, gratis y anónimo."
+  },
+  "testGaslighting": {
+    "title": "Test de gaslighting: ¿me están haciendo luz de gas?",
+    "shortTitle": "Test de gaslighting",
+    "description": "Veinte preguntas para saber si tu pareja te hace dudar de tu memoria, de tu criterio o de lo que sientes.",
+    "metaDescription": "«Yo nunca dije eso», «te lo inventas», «eres demasiado sensible»... Haz el test de gaslighting: 20 preguntas para saber si te hacen dudar de ti. Gratis."
   },
   "testCavaliers": {
     "title": "Los 4 jinetes del apocalipsis en la pareja: el test",

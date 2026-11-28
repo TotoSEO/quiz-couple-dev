@@ -34,7 +34,7 @@ const article: BlogArticleData = {
       title: "Perfil 2: el inconstante frío y calor",
       content: `<p>El lunes te cubre de mensajes. El jueves apenas existes. Una semana habla de futuro, a la siguiente «necesita pensar». Imposible asentarse, y ese es exactamente el efecto: vives en la incertidumbre permanente, colgada de sus fases altas, en apnea durante las bajas.</p>
 <p><strong>La trampa de este perfil:</strong> la alternancia engancha. Cada regreso de la llama te premia por haber aguantado, y acabas confundiendo la intensidad del ascensor emocional con la pasión.</p>
-<p><strong>¿Puede cambiar?</strong> Depende de la causa. Si es un apego evitativo que entra en pánico en cuanto alguien se acerca, el trabajo existe, si lo hace ÉL. Si es frío y calor estratégico para tenerte disponible sin comprometerse, eso ya no es inconstancia, es gestión de existencias. Mira si sufre por su propia montaña rusa: el que sufre puede cambiar, el que se aprovecha no.</p>`,
+<p><strong>¿Puede cambiar?</strong> Depende de la causa. Si es un apego evitativo que entra en pánico en cuanto alguien se acerca, el trabajo existe, si lo hace ÉL. Si es frío y calor estratégico para <a href="/es/test-situationship/">tenerte disponible sin comprometerse</a>, eso ya no es inconstancia, es gestión de existencias. Mira si sufre por su propia montaña rusa: el que sufre puede cambiar, el que se aprovecha no.</p>`,
     },
     {
       id: 'perfil-3-el-celoso',

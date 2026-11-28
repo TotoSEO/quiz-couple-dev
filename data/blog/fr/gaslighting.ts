@@ -26,7 +26,7 @@ const article: BlogArticleData = {
       id: 'd-ou-vient-le-mot',
       title: "D'où vient le mot (et pourquoi il est si juste)",
       content: `<p>Le terme vient d'un film de 1944, « Gaslight » (« Hantise » en français), avec Ingrid Bergman. L'intrigue : un mari fait baisser les lampes à gaz de la maison, puis assure à sa femme que la lumière n'a pas changé, que c'est elle qui voit mal. Détail par détail, il déplace des objets, nie des sons, réécrit des scènes, jusqu'à la convaincre qu'elle perd la raison.</p>
-<p>Tout y est déjà : la falsification du réel, le déni tranquille, et surtout LA signature du gaslighting, qui le distingue de tous les autres mensonges : <strong>le but n'est pas de te faire croire une chose fausse, mais de te faire douter de ta capacité à savoir.</strong> Un menteur veut gagner un point dans la discussion ; un gaslighter veut gagner l'arbitre, c'est-à-dire ton jugement.</p>
+<p>Tout y est déjà : la falsification du réel, le déni tranquille, et surtout LA signature du gaslighting, qui le distingue de tous les autres mensonges : <strong>le but n'est pas de te faire croire une chose fausse, mais de <a href="/test-gaslighting/">te faire douter de ta capacité à savoir</a>.</strong> Un menteur veut gagner un point dans la discussion ; un gaslighter veut gagner l'arbitre, c'est-à-dire ton jugement.</p>
 <p>Le phénomène est aujourd'hui documenté par la psychologie, reconnu comme forme de violence psychologique, et au Québec, on le nomme joliment « détournement cognitif ». C'est exactement ça : un détournement, celui de ton propre jugement.</p>`,
     },
     {
@@ -113,7 +113,7 @@ const article: BlogArticleData = {
 <div class="blog-cta">
 <p class="blog-cta-titre">Ta réalité mérite un état des lieux</p>
 <p class="blog-cta-texte">Vingt questions passent ta relation au crible des situations concrètes du gaslighting et de l'emprise : le doute, les versions, les silences, le contrôle. Un résultat posé, à toi, que personne ne pourra te « renégocier ».</p>
-<a class="blog-cta-btn" href="/test-pervers-narcissique/">Vérifier ce que je vis</a>
+<a class="blog-cta-btn" href="/test-gaslighting/">Vérifier ce que je vis</a>
 <p class="blog-cta-note">Gratuit &middot; Sans inscription &middot; Résultat immédiat</p>
 </div>
 <a href="/blog/phrases-preferees-des-manipulateurs/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Les phrases préférées des manipulateurs, et ce qu'elles veulent vraiment dire</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,

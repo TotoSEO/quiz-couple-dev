@@ -1,0 +1,71 @@
+{
+  "hero": {
+    "badge": "Test per single",
+    "title": "State insieme o no? Il test per capire se è una situationship",
+    "titleHighlight": "situationship",
+    "description": "Vi vedete, vi scrivete, forse dormite anche insieme... ma non sai dire cosa siete l'uno per l'altra? Questo test ti aiuta a capire a che punto è la vostra storia, in quindici domande.",
+    "subtitle": "Quindici domande, quattro minuti, gratis e senza registrazione",
+    "jumpBtn": "Fai il test"
+  },
+  "section1": {
+    "title": "Cos'è una situationship?",
+    "intro": "Una situationship è una storia tra due persone che si vedono e si scrivono, e che a volte vanno a letto insieme senza mai dire di stare insieme. La parola mescola gli inglesi «situation» e «relationship», cioè relazione. Non è più solo amicizia, e non è ancora una relazione...",
+    "p1": "La differenza con l'inizio di una storia è il tempo e l'incertezza. All'inizio è normale non sapere dove si va. In una situationship passano i mesi e non si muove niente. Non c'è un nome, non ci sono progetti e gli amici dell'altro non si conoscono mai.",
+    "p2": "Può andare benissimo a entrambe le parti. Il problema arriva quando una persona vuole di più, e aspetta. Si analizza ogni messaggio, non si osa fare la domanda e si finisce per chiedersi se si sta pretendendo troppo.",
+    "p3": "Il test ti fa quindici domande su quello che succede tra voi. Per esempio ti chiede come sono i vostri appuntamenti e come ti presenta questa persona. Rispondi per oggi, non per quello che speri."
+  },
+  "section2": {
+    "title": "Come il test calcola il risultato",
+    "p1": "Non tutte le domande pesano allo stesso modo. Vedersi all'ultimo momento capita in tante storie e conta poco. Aver chiesto «cosa siamo?» e sentirsi rispondere «vedremo» conta molto di più.",
+    "p2": "Il totale è di 100 punti. Più il punteggio è alto, più la vostra storia somiglia a una situationship. Alcune risposte decidono perfino da sole: se questa persona sta con qualcun altro, il risultato va dritto all'ultimo livello.",
+    "headerScore": "Punteggio",
+    "headerLevel": "Risultato",
+    "headerAnalysis": "Cosa vuol dire",
+    "row1Score": "da 0 a 15",
+    "row1Level": "È una relazione vera",
+    "row1Analysis": "Progetti, le persone a cui tiene: hai il tuo posto.",
+    "row2Score": "da 16 a 35",
+    "row2Level": "Una relazione che si sta costruendo",
+    "row2Analysis": "Segni veri, e qualche zona grigia.",
+    "row3Score": "da 36 a 55",
+    "row3Level": "A metà strada",
+    "row3Analysis": "Può diventare una relazione, oppure no.",
+    "row4Score": "da 56 a 75",
+    "row4Level": "Una situationship",
+    "row4Analysis": "Attrazione, ma né un nome né progetti.",
+    "row5Score": "da 76 a 100",
+    "row5Level": "Una relazione in cui vieni dopo",
+    "row5Analysis": "Un piccolo spazio, o un'altra relazione a parte.",
+    "tip": "💡 Buono a sapersi: nel 2023 «situationship» era tra le otto parole finaliste per la parola dell'anno del dizionario Oxford. Ha vinto «rizz»! Una situationship non ha quindi niente di strano. Quello che conta è che ti vada bene."
+  },
+  "section3": {
+    "title": "Perché alcune persone restano nel vago",
+    "p1": "A volte è semplice: questa persona non vuole una relazione con te, e l'incertezza le evita di doverlo dire. A volte è più complicato. Alcune persone hanno <a href=\"/it/blog/paura-dell-impegno/\">paura di impegnarsi</a> e si tirano indietro appena la storia diventa seria.",
+    "p2": "Questo schema si ritrova spesso nelle persone con <a href=\"/it/blog/attaccamento-evitante-in-amore/\">uno stile di attaccamento evitante</a>. Vogliono vicinanza, poi si sentono soffocate e prendono le distanze. Dall'altra parte c'è spesso qualcuno di ansioso che si aggrappa tanto più quanto l'altro si allontana...",
+    "p3": "E da parte tua, è amore o <a href=\"/it/test-amore-o-cotta/\">una cotta che si è installata</a>? Se ti chiedi soprattutto cosa prova questa persona, esistono anche <a href=\"/it/mi-ama-in-segreto-test/\">i segni di un amore che si nasconde</a>."
+  },
+  "section4": {
+    "title": "Come uscire dal vago?",
+    "p1": "L'unico modo per saperlo è chiedere. Scegli un momento tranquillo, non un messaggio alle due di notte. E di' una frase semplice come «mi piacerebbe che stessimo insieme, e a te?».",
+    "p2": "Poi guarda i fatti più delle parole. Chi vuole la stessa cosa che vuoi tu lo dimostra in fretta. Ti presenta ai suoi amici e ti scrive per primo o per prima. Chi risponde «vedremo» e non cambia niente ti ha già risposto...",
+    "p3": "E se la risposta è no, non è un fallimento. Finalmente sai a che punto sei. E ti riprendi tutta l'energia che spendevi a decifrare i suoi messaggi!"
+  },
+  "seo": {
+    "faqTitle": "Le domande che ci si fa",
+    "faq1Q": "Che differenza c'è tra una situationship e degli amici con benefici?",
+    "faq1A": "Tra amici con benefici le cose sono chiare: ci si vede per il sesso, e ognuno lo sa. Una situationship è più vaga. Spesso c'è tenerezza e ci sono serate insieme. E qualcuno finisce per affezionarsi senza sapere se è reciproco.",
+    "faq2Q": "Quanto dura una situationship?",
+    "faq2A": "Non c'è una durata tipica. Alcune diventano relazioni dopo qualche settimana, altre durano anni. Il segnale che conta è che col tempo non cambia niente: dopo sei mesi siete allo stesso punto dell'inizio.",
+    "faq3Q": "Una situationship può diventare una relazione vera?",
+    "faq3A": "Sì, soprattutto quando entrambe le parti finiscono per volere la stessa cosa e lo dicono. Aspettare in silenzio che l'altro cambi idea funziona raramente. Spesso è dire quello che si vuole a smuovere le cose, in un senso o nell'altro.",
+    "faq4Q": "Il test funziona per uomini e donne?",
+    "faq4A": "Sì. Le domande parlano di «questa persona», e valgono qualunque sia il suo genere e il tuo.",
+    "faq5Q": "E se fossi io a tenere l'altro nel vago?",
+    "faq5A": "Succede, e non è un crimine! Ma se l'altra persona si aspetta più di te, la cosa più rispettosa è dirglielo chiaramente. Un «adesso non voglio una relazione» fa male sul momento, ma evita mesi di attesa.",
+    "faq6Q": "Le mie risposte vengono salvate?",
+    "faq6A": "No. Le tue risposte restano nel tuo browser, non viene inviato niente e nessuno le vede. Non c'è nessun account e nessun indirizzo e-mail da dare."
+  },
+  "jsonLd": {
+    "about": "capire se una storia è una situationship"
+  }
+}

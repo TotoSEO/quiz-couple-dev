@@ -34,7 +34,7 @@ const article: BlogArticleData = {
       title: "Profiel 2: de wispelturige, warm en koud",
       content: `<p>Maandag overlaadt hij je met berichtjes. Donderdag besta je nauwelijks. De ene week praat hij over de toekomst, de volgende moet hij “nadenken”. Je kunt nergens tot rust komen, en dat is precies het effect: je leeft in voortdurende onzekerheid, vastgeklampt aan zijn hoogtepunten, met ingehouden adem tijdens de dalen.</p>
 <p><strong>De valkuil van dit profiel:</strong> de afwisseling maakt verslaafd. Elke keer dat de vlam terugkomt, word je beloond omdat je hebt volgehouden, en uiteindelijk verwar je de heftigheid van die emotionele lift met passie.</p>
-<p><strong>Kan hij veranderen?</strong> Dat hangt af van de oorzaak. Gaat het om een vermijdende hechting die in paniek raakt zodra je dichtbij komt, dan valt eraan te werken, als HIJ dat doet. Is het berekend warm en koud om je beschikbaar te houden zonder zich te binden, dan is het geen wispelturigheid meer, dan is het voorraadbeheer. Kijk of hij zelf last heeft van zijn achtbaan: wie eronder lijdt, kan veranderen, wie ervan profiteert niet.</p>`,
+<p><strong>Kan hij veranderen?</strong> Dat hangt af van de oorzaak. Gaat het om een vermijdende hechting die in paniek raakt zodra je dichtbij komt, dan valt eraan te werken, als HIJ dat doet. Is het berekend warm en koud om <a href="/nl/situationship-test/">je beschikbaar te houden zonder zich te binden</a>, dan is het geen wispelturigheid meer, dan is het voorraadbeheer. Kijk of hij zelf last heeft van zijn achtbaan: wie eronder lijdt, kan veranderen, wie ervan profiteert niet.</p>`,
     },
     {
       id: 'profiel-3-de-jaloerse',

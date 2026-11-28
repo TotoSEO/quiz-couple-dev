@@ -11,7 +11,7 @@ const article: BlogArticleData = {
   publishedAt: '2026-12-08T08:31:00+01:00',
   author: AUTHORS['thomas'],
   excerpt: "Bindingsangst is bijna nooit angst voor de ander. Het is angst voor wat je denkt te verliezen als je je bindt, en dat verandert het hele probleem.",
-  introduction: `<p>“Ik ben er niet klaar voor.” Zes woorden die een relatie jarenlang in de wacht kunnen zetten. Niet klaar om het officieel te maken, niet klaar om samen te wonen, niet klaar om vooruit te kijken. En de ander wacht, ergens tussen geduld en uitputting, en vraagt zich af: ligt het aan mij, of aan hem?</p>
+  introduction: `<p>“Ik ben er niet klaar voor.” Zes woorden die een relatie jarenlang in de wacht kunnen zetten. <a href="/nl/situationship-test/">Niet klaar om het officieel te maken</a>, niet klaar om samen te wonen, niet klaar om vooruit te kijken. En de ander wacht, ergens tussen geduld en uitputting, en vraagt zich af: ligt het aan mij, of aan hem?</p>
 <p>Meestal ligt het aan geen van beiden. <strong>Bindingsangst is bijna nooit angst voor de ander: het is angst voor wat je denkt te verliezen als je je bindt.</strong> Je vrijheid, je identiteit, je opties, of een oudere angst: een mislukking herhalen die je van te dichtbij hebt gezien.</p>
 <p>Dit artikel is voor allebei: degene die blokkeert, en degene die wacht. Want jarenlang in het ongewisse blijven is voor iedereen de slechtste optie.</p>`,
   quickSummary: [

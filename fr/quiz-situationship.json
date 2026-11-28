@@ -1,0 +1,71 @@
+{
+  "hero": {
+    "badge": "Test célibataire",
+    "title": "Ensemble ou pas ? Le test pour savoir si c'est une situationship",
+    "titleHighlight": "situationship",
+    "description": "Vous vous voyez, vous vous écrivez, peut-être même que vous dormez ensemble... mais impossible de dire ce que vous êtes l'un pour l'autre ? Ce test vous aide à savoir où en est votre histoire, en quinze questions.",
+    "subtitle": "Quinze questions, quatre minutes, gratuit et sans inscription",
+    "jumpBtn": "Faire le test"
+  },
+  "section1": {
+    "title": "C'est quoi, une situationship ?",
+    "intro": "Une situationship, c'est une histoire entre deux personnes qui se voient et s'écrivent, et qui couchent parfois ensemble sans jamais dire qu'elles sont en couple. Le mot mélange « situation » et « relationship », relation en anglais. Ce n'est plus de l'amitié, et ce n'est pas encore une relation...",
+    "p1": "La différence avec un début d'histoire, c'est la durée et le flou. Au début, c'est normal de ne pas savoir où on va. Dans une situationship, les mois passent et rien ne bouge. On ne met pas de mot dessus, on ne fait pas de projet et on ne rencontre pas les amis de l'autre.",
+    "p2": "Ça peut très bien convenir aux deux. Le problème arrive quand l'un des deux veut plus, et attend. On analyse chaque message, on n'ose pas poser la question, et on finit par se demander si c'est soi qui en demande trop.",
+    "p3": "Le test vous pose quinze questions sur ce qui se passe entre vous. Par exemple, il vous demande comment se passent vos rendez-vous et comment cette personne vous présente. Répondez pour aujourd'hui, pas pour ce que vous espérez."
+  },
+  "section2": {
+    "title": "Comment le test calcule le résultat",
+    "p1": "Toutes les questions ne pèsent pas pareil. Se voir à la dernière minute, ça arrive dans beaucoup d'histoires et ça compte peu. Avoir demandé « on est quoi ? » et s'être entendu répondre « on verra » compte beaucoup plus.",
+    "p2": "Le total fait 100 points. Plus le score est haut, plus votre histoire ressemble à une situationship. Certaines réponses décident même toutes seules : si cette personne est en couple avec quelqu'un d'autre, le résultat va directement au dernier palier.",
+    "headerScore": "Score",
+    "headerLevel": "Résultat",
+    "headerAnalysis": "Ce que ça veut dire",
+    "row1Score": "0 à 15",
+    "row1Level": "C'est une vraie relation",
+    "row1Analysis": "Des projets, ses proches : vous avez votre place.",
+    "row2Score": "16 à 35",
+    "row2Level": "Une relation qui se construit",
+    "row2Analysis": "De vrais signes, et quelques zones floues.",
+    "row3Score": "36 à 55",
+    "row3Level": "Entre les deux",
+    "row3Analysis": "Ça peut devenir une relation, ou pas.",
+    "row4Score": "56 à 75",
+    "row4Level": "Une situationship",
+    "row4Analysis": "De l'attirance, mais ni mot ni projet.",
+    "row5Score": "76 à 100",
+    "row5Level": "Une relation où vous passez après",
+    "row5Analysis": "Une petite place, ou une autre relation à côté.",
+    "tip": "💡 Bon à savoir : en 2023, « situationship » faisait partie des huit finalistes du mot de l'année du dictionnaire Oxford. C'est « rizz » qui l'a emporté ! Une situationship n'a donc rien de rare. Ce qui compte, c'est qu'elle vous convienne."
+  },
+  "section3": {
+    "title": "Pourquoi certaines personnes restent dans le flou",
+    "p1": "Parfois c'est simple : cette personne ne veut pas d'une relation avec vous, et le flou lui évite d'avoir à le dire. Parfois, c'est plus compliqué. Certaines personnes ont <a href=\"/blog/peur-de-l-engagement/\">peur de s'engager</a> et reculent dès que l'histoire devient sérieuse.",
+    "p2": "On retrouve souvent ce schéma chez les personnes qui ont <a href=\"/blog/attachement-evitant/\">un attachement évitant</a>. Elles ont envie de proximité, puis se sentent étouffées et prennent leurs distances. En face, il y a souvent quelqu'un d'anxieux qui s'accroche d'autant plus que l'autre s'éloigne...",
+    "p3": "Et de votre côté, c'est de l'amour, ou <a href=\"/test-amour-ou-crush/\">un crush qui s'est installé</a> ? Si vous vous demandez surtout ce que cette personne ressent, il existe aussi <a href=\"/test-m-aime-t-il-elle-en-secret/\">des signes d'un amour qu'on cache</a>."
+  },
+  "section4": {
+    "title": "Comment sortir du flou ?",
+    "p1": "La seule façon de savoir, c'est de poser la question. Choisissez un moment calme, pas un message à deux heures du matin. Et dites une phrase simple comme « j'ai envie qu'on soit ensemble, et toi ? ».",
+    "p2": "Ensuite, regardez les actes plus que les mots. Quelqu'un qui veut la même chose que vous le montre vite. Il ou elle vous présente à ses amis et vous écrit en premier. Quelqu'un qui répond « on verra » et ne change rien vous a déjà répondu...",
+    "p3": "Et si la réponse est non, ce n'est pas un échec. Vous savez enfin où vous en êtes. Et vous récupérez toute l'énergie que vous passiez à décoder ses messages !"
+  },
+  "seo": {
+    "faqTitle": "Les questions qu'on se pose",
+    "faq1Q": "Quelle différence entre une situationship et un plan cul ?",
+    "faq1A": "Dans un plan cul, les choses sont claires : on se voit pour le sexe, et les deux le savent. Une situationship est plus floue. Il y a souvent de la tendresse et des soirées ensemble. Et l'un des deux finit par s'attacher sans savoir si c'est réciproque.",
+    "faq2Q": "Combien de temps dure une situationship ?",
+    "faq2A": "Il n'y a pas de durée type. Certaines deviennent des relations au bout de quelques semaines, d'autres durent des années. Le signe qui compte, c'est que rien ne change avec le temps : au bout de six mois, vous en êtes au même point qu'au début.",
+    "faq3Q": "Une situationship peut-elle devenir une vraie relation ?",
+    "faq3A": "Oui, surtout quand les deux finissent par vouloir la même chose et le disent. Attendre en silence que l'autre change d'avis marche rarement. C'est souvent le fait de dire ce qu'on veut qui fait bouger les choses, dans un sens ou dans l'autre.",
+    "faq4Q": "Le test marche-t-il pour un homme comme pour une femme ?",
+    "faq4A": "Oui. Les questions parlent de « cette personne », et elles valent quel que soit son genre et le vôtre.",
+    "faq5Q": "Et si c'est moi qui garde l'autre dans le flou ?",
+    "faq5A": "Ça arrive, et ce n'est pas un crime ! Mais si l'autre attend plus que vous, le plus respectueux est de le lui dire clairement. Un « je ne veux pas d'une relation en ce moment » fait mal sur le coup mais évite des mois d'attente.",
+    "faq6Q": "Mes réponses sont-elles enregistrées ?",
+    "faq6A": "Non. Vos réponses restent dans votre navigateur, rien n'est envoyé et personne ne les voit. Il n'y a ni compte ni adresse e-mail à donner."
+  },
+  "jsonLd": {
+    "about": "savoir si une histoire est une situationship"
+  }
+}

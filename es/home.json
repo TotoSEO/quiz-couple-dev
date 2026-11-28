@@ -156,6 +156,7 @@
       "testDistance": "Descubre si tu relación puede soportar la distancia.",
       "testToxic": "Identifica las señales de una relación tóxica.",
       "testRedFlag": "Hombre o mujer: veinte preguntas para saber si esta persona lo es.",
+      "testGaslighting": "«Te lo inventas», «eres demasiado sensible»: veinte preguntas para saber si te hacen dudar de ti.",
       "testCavaliers": "Crítica, desprecio, actitud defensiva o cerrarse en banda: veinte preguntas sobre cómo discutís.",
       "testTherapieCouple": "Veinte preguntas para saber si ha llegado el momento de pedir ayuda, o si basta con un empujón.",
       "testEncoreAmoureuxEx": "¿Amor o solo la falta? Veinte preguntas para notar la diferencia.",
@@ -190,7 +191,8 @@
       "quizPorteCulotte": "Responded a 20 preguntas sobre las decisiones de cada día para saber quién tiene más veces la última palabra.",
       "quizAnimauxNous": "Cada uno responde por su lado y el test os enseña la pareja de animales que más se os parece, con su foto.",
       "quizPartenairesNous": "Cada uno responde por sí mismo y el test os enseña qué tipo de novios sois, con su foto.",
-      "quizCoupleLegende": "Cada uno responde por su lado y el test os enseña la pareja de leyenda que más se os parece, con su foto."
+      "quizCoupleLegende": "Cada uno responde por su lado y el test os enseña la pareja de leyenda que más se os parece, con su foto.",
+      "testSituationship": "¿Ni amigos ni pareja? Quince preguntas para saber si es una situationship."
     },
     "testsEyebrow": "Los tests",
     "quizzesEyebrow": "Los quiz",

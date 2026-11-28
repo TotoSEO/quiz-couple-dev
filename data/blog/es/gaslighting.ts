@@ -26,7 +26,7 @@ const article: BlogArticleData = {
       id: 'de-donde-viene-la-palabra',
       title: "De dónde viene la palabra (y por qué es tan certera)",
       content: `<p>El término viene de una película de 1944, «Gaslight» («Luz que agoniza» en español), con Ingrid Bergman. La trama: un marido baja las lámparas de gas de la casa, y luego le asegura a su mujer que la luz no ha cambiado, que es ella la que ve mal. Detalle a detalle, mueve objetos, niega sonidos, reescribe escenas, hasta convencerla de que está perdiendo la razón.</p>
-<p>Ahí está ya todo: la falsificación de lo real, la negación tranquila y, sobre todo, LA firma del gaslighting, la que lo distingue de cualquier otra mentira: <strong>el objetivo no es hacerte creer algo falso, sino hacerte dudar de tu capacidad de saber.</strong> Un mentiroso quiere ganar un punto en la discusión; un gaslighter quiere ganar al árbitro, es decir, a tu juicio.</p>
+<p>Ahí está ya todo: la falsificación de lo real, la negación tranquila y, sobre todo, LA firma del gaslighting, la que lo distingue de cualquier otra mentira: <strong>el objetivo no es hacerte creer algo falso, sino <a href="/es/test-gaslighting/">hacerte dudar de tu capacidad de saber</a>.</strong> Un mentiroso quiere ganar un punto en la discusión; un gaslighter quiere ganar al árbitro, es decir, a tu juicio.</p>
 <p>El fenómeno está hoy documentado por la psicología y reconocido como forma de violencia psicológica. Algunos lo llaman con acierto «secuestro cognitivo». Es exactamente eso: un secuestro, el de tu propio juicio.</p>`,
     },
     {
@@ -113,7 +113,7 @@ const article: BlogArticleData = {
 <div class="blog-cta">
 <p class="blog-cta-titre">Tu realidad merece un estado de la cuestión</p>
 <p class="blog-cta-texte">Veinte preguntas pasan tu relación por el filtro de las situaciones concretas del gaslighting y del dominio: la duda, las versiones, los silencios, el control. Un resultado sereno, tuyo, que nadie podrá «renegociarte».</p>
-<a class="blog-cta-btn" href="/es/test-pareja-narcisista/">Comprobar lo que vivo</a>
+<a class="blog-cta-btn" href="/es/test-gaslighting/">Comprobar lo que vivo</a>
 <p class="blog-cta-note">Gratis &middot; Sin registro &middot; Resultado inmediato</p>
 </div>
 <a href="/es/blog/frases-de-manipuladores/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leer también</span><span class="blog-read-also-title">Las frases preferidas de los manipuladores y lo que significan de verdad</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,

@@ -1,0 +1,71 @@
+{
+  "hero": {
+    "badge": "Test für Singles",
+    "title": "Seid ihr zusammen oder nicht? Der Test, ob es eine Situationship ist",
+    "titleHighlight": "Situationship",
+    "description": "Ihr trefft euch, ihr schreibt euch, vielleicht schlaft ihr sogar miteinander... aber du kannst nicht sagen, was ihr füreinander seid? Dieser Test hilft dir herauszufinden, wo eure Geschichte steht, in fünfzehn Fragen.",
+    "subtitle": "Fünfzehn Fragen, vier Minuten, kostenlos und ohne Anmeldung",
+    "jumpBtn": "Zum Test"
+  },
+  "section1": {
+    "title": "Was ist eine Situationship?",
+    "intro": "Eine Situationship ist eine Geschichte zwischen zwei Menschen, die sich sehen und schreiben und manchmal miteinander schlafen, ohne je zu sagen, dass sie ein Paar sind. Das Wort mischt die englischen Wörter „situation“ und „relationship“, also Beziehung. Es ist keine reine Freundschaft mehr, aber auch noch keine Beziehung...",
+    "p1": "Der Unterschied zum Anfang einer Geschichte sind die Dauer und das Unklare. Am Anfang ist es normal, nicht zu wissen, wohin es geht. In einer Situationship vergehen die Monate, und nichts bewegt sich. Es gibt kein Wort dafür, keine Pläne, und die Freunde des anderen lernt man nie kennen.",
+    "p2": "Das kann für beide völlig in Ordnung sein. Das Problem beginnt, wenn einer mehr will und wartet. Man deutet jede Nachricht, traut sich nicht, die Frage zu stellen, und fragt sich am Ende, ob man selbst zu viel verlangt.",
+    "p3": "Der Test stellt dir fünfzehn Fragen dazu, was zwischen euch passiert. Er fragt zum Beispiel, wie eure Treffen aussehen und wie diese Person dich vorstellt. Antworte für heute, nicht für das, was du dir erhoffst."
+  },
+  "section2": {
+    "title": "So rechnet der Test das Ergebnis aus",
+    "p1": "Nicht alle Fragen wiegen gleich. Sich spontan in letzter Minute zu verabreden, kommt in vielen Geschichten vor und zählt wenig. Gefragt zu haben „Was sind wir eigentlich?“ und „mal sehen“ zu hören, zählt viel mehr.",
+    "p2": "Insgesamt gibt es 100 Punkte. Je höher die Punktzahl, desto mehr ähnelt eure Geschichte einer Situationship. Manche Antworten entscheiden sogar allein: Wenn diese Person mit jemand anderem zusammen ist, landet das Ergebnis direkt auf der letzten Stufe.",
+    "headerScore": "Punkte",
+    "headerLevel": "Ergebnis",
+    "headerAnalysis": "Was es bedeutet",
+    "row1Score": "0 bis 15",
+    "row1Level": "Das ist eine echte Beziehung",
+    "row1Analysis": "Pläne, ihre Leute: Du hast deinen Platz.",
+    "row2Score": "16 bis 35",
+    "row2Level": "Eine Beziehung, die gerade entsteht",
+    "row2Analysis": "Echte Zeichen, und ein paar unklare Stellen.",
+    "row3Score": "36 bis 55",
+    "row3Level": "Irgendwo dazwischen",
+    "row3Analysis": "Das kann eine Beziehung werden, oder auch nicht.",
+    "row4Score": "56 bis 75",
+    "row4Level": "Eine Situationship",
+    "row4Analysis": "Anziehung, aber weder ein Wort dafür noch Pläne.",
+    "row5Score": "76 bis 100",
+    "row5Level": "Eine Beziehung, in der du zweite Wahl bist",
+    "row5Analysis": "Ein kleiner Platz, oder eine andere Beziehung nebenbei.",
+    "tip": "💡 Gut zu wissen: 2023 war „situationship“ eines der acht Wörter in der Endauswahl für das Oxford-Wort des Jahres. Gewonnen hat „rizz“! Eine Situationship ist also nichts Seltenes. Wichtig ist, ob sie dir guttut."
+  },
+  "section3": {
+    "title": "Warum manche Menschen im Unklaren bleiben",
+    "p1": "Manchmal ist es einfach: Diese Person will keine Beziehung mit dir, und das Unklare erspart ihr, es zu sagen. Manchmal ist es komplizierter. Manche Menschen haben <a href=\"/de/blog/bindungsangst/\">Angst, sich zu binden</a>, und ziehen sich zurück, sobald es ernst wird.",
+    "p2": "Dieses Muster findet man oft bei Menschen mit <a href=\"/de/blog/vermeidende-bindung-in-der-liebe/\">einem vermeidenden Bindungsstil</a>. Sie wollen Nähe, fühlen sich dann eingeengt und gehen auf Abstand. Auf der anderen Seite steht oft jemand Ängstliches, der sich umso mehr festhält, je weiter sich der andere entfernt...",
+    "p3": "Und bei dir: Ist es Liebe, oder <a href=\"/de/liebe-oder-crush-test/\">ein Crush, der sich festgesetzt hat</a>? Wenn du dich vor allem fragst, was diese Person fühlt, gibt es auch <a href=\"/de/liebt-er-sie-mich-heimlich-test/\">Anzeichen einer Liebe, die man versteckt</a>."
+  },
+  "section4": {
+    "title": "Wie kommt man aus dem Unklaren heraus?",
+    "p1": "Der einzige Weg, es zu wissen, ist zu fragen. Such dir einen ruhigen Moment, keine Nachricht um zwei Uhr nachts. Und sag etwas Einfaches wie „Ich möchte, dass wir zusammen sind, und du?“.",
+    "p2": "Schau dann mehr auf Taten als auf Worte. Wer dasselbe will wie du, zeigt es schnell. Er oder sie stellt dich den Freunden vor und schreibt dir zuerst. Wer „mal sehen“ antwortet und nichts ändert, hat dir schon geantwortet...",
+    "p3": "Und wenn die Antwort Nein ist, ist das keine Niederlage. Du weißt endlich, woran du bist. Und du bekommst die ganze Energie zurück, die du ins Entschlüsseln ihrer Nachrichten gesteckt hast!"
+  },
+  "seo": {
+    "faqTitle": "Häufige Fragen",
+    "faq1Q": "Was ist der Unterschied zwischen einer Situationship und einer Freundschaft Plus?",
+    "faq1A": "Bei einer Freundschaft Plus ist alles klar: Man trifft sich für Sex, und jeder weiß das. Eine Situationship ist unklarer. Oft gibt es Zärtlichkeit und gemeinsame Abende. Und einer von beiden hängt irgendwann mehr daran, ohne zu wissen, ob es auf Gegenseitigkeit beruht.",
+    "faq2Q": "Wie lange dauert eine Situationship?",
+    "faq2A": "Es gibt keine typische Dauer. Manche werden nach ein paar Wochen zu einer Beziehung, andere dauern Jahre. Das Zeichen, das zählt: Mit der Zeit ändert sich nichts. Nach sechs Monaten steht ihr am selben Punkt wie am Anfang.",
+    "faq3Q": "Kann aus einer Situationship eine echte Beziehung werden?",
+    "faq3A": "Ja, vor allem wenn am Ende beide dasselbe wollen und es aussprechen. Still darauf zu warten, dass der andere seine Meinung ändert, klappt selten. Meistens bringt es die Dinge in Bewegung, zu sagen, was man will, in die eine oder die andere Richtung.",
+    "faq4Q": "Funktioniert der Test für Männer und Frauen?",
+    "faq4A": "Ja. Die Fragen sprechen von „dieser Person“, und sie gelten unabhängig von ihrem und deinem Geschlecht.",
+    "faq5Q": "Und wenn ich es bin, der den anderen im Unklaren lässt?",
+    "faq5A": "Das kommt vor, und es ist kein Verbrechen! Aber wenn der andere mehr erwartet als du, ist es am respektvollsten, es klar zu sagen. Ein „Ich will gerade keine Beziehung“ tut im ersten Moment weh, erspart aber Monate des Wartens.",
+    "faq6Q": "Werden meine Antworten gespeichert?",
+    "faq6A": "Nein. Deine Antworten bleiben in deinem Browser, nichts wird verschickt und niemand sieht sie. Es gibt kein Konto und keine E-Mail-Adresse anzugeben."
+  },
+  "jsonLd": {
+    "about": "herausfinden, ob eine Beziehung eine Situationship ist"
+  }
+}

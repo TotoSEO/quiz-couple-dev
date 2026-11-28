@@ -389,6 +389,12 @@
     "metaDescription": "Do you have a crush, or real feelings? This free crush test asks 35 questions that adapt to whether your crush is a guy or a girl. Instant result, no sign-up.",
     "description": "Answer about what you feel, the score sorts attraction, crush and real feelings."
   },
+  "testSituationship": {
+    "title": "Situationship Quiz: Is It a Situationship or a Relationship?",
+    "shortTitle": "Situationship Quiz",
+    "description": "Fifteen questions to find out if you're in a real relationship, a relationship in the making or a situationship.",
+    "metaDescription": "You see each other, but you can't say what you are? Take the situationship quiz: 15 questions to find out where your story really stands. Free."
+  },
   "jeuQuiPourrait": {
     "title": "Who's More Likely To? 108 Questions for Couples (Free Game)",
     "shortTitle": "Who's more likely to?",
@@ -501,6 +507,12 @@
     "shortTitle": "Love bombing test",
     "description": "Twenty situations, from the first texts to today: the pace, your limits, the people close to you and what has changed since the start.",
     "metaDescription": "An \"I love you\" after ten days, texts all day, a no that goes down badly? Take the love bombing test: 20 questions, free and anonymous."
+  },
+  "testGaslighting": {
+    "title": "Am I Being Gaslighted? Take the Gaslighting Test",
+    "shortTitle": "Gaslighting Test",
+    "description": "Twenty questions to find out if your partner makes you doubt your memory, your judgment or your feelings.",
+    "metaDescription": "\"I never said that\", \"you're making it up\", \"you're too sensitive\"... Take the gaslighting test: 20 questions to see if you're being made to doubt yourself."
   },
   "testCavaliers": {
     "title": "Four Horsemen Quiz: Which One Shows Up in Your Fights?",

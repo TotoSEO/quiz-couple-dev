@@ -156,6 +156,7 @@
       "testDistance": "Houdt jullie relatie het vol op afstand?",
       "testToxic": "Herken de signalen van een ongezonde relatie.",
       "testRedFlag": "Man of vrouw: twintig vragen om te zien of deze persoon een red flag is.",
+      "testGaslighting": "“Dat verzin je”, “je bent te gevoelig”: twintig vragen om te weten of je partner je laat twijfelen aan jezelf.",
       "testCavaliers": "Kritiek, minachting, verdediging of dichtklappen: twintig vragen over hoe jullie ruziemaken.",
       "testTherapieCouple": "Twintig vragen om te weten of het tijd is voor hulp, of dat een duwtje in de rug genoeg is.",
       "testEncoreAmoureuxEx": "Liefde of gewoon gemis? Twintig vragen om het verschil te zien.",
@@ -190,7 +191,8 @@
       "quizPorteCulotte": "Beantwoord 20 vragen over de beslissingen van elke dag en zie wie het vaakst het laatste woord heeft.",
       "quizAnimauxNous": "Ieder antwoordt voor zich en de test laat het dierenkoppel zien waar jullie het meest op lijken, met foto.",
       "quizPartenairesNous": "Ieder antwoordt voor zichzelf en de test laat met een foto zien wat voor partners jullie zijn.",
-      "quizCoupleLegende": "Ieder antwoordt voor zich en de test laat het legendarische koppel zien waar jullie het meest op lijken, met foto."
+      "quizCoupleLegende": "Ieder antwoordt voor zich en de test laat het legendarische koppel zien waar jullie het meest op lijken, met foto.",
+      "testSituationship": "Geen vrienden, geen stel? Vijftien vragen om te weten of het een situationship is."
     },
     "testsEyebrow": "De tests",
     "quizzesEyebrow": "De quizzen",

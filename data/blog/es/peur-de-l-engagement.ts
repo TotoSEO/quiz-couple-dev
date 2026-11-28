@@ -11,7 +11,7 @@ const article: BlogArticleData = {
   publishedAt: '2026-12-08T08:31:00+01:00',
   author: AUTHORS['thomas'],
   excerpt: "El miedo al compromiso casi nunca es miedo a la otra persona. Es miedo a lo que uno cree que va a perder comprometiéndose, y eso cambia todo el problema.",
-  introduction: `<p>«No estoy preparado.» Tres palabras que pueden mantener una relación en suspenso durante años. No preparado para oficializar, no preparado para irse a vivir juntos, no preparado para proyectarse. Y enfrente alguien espera, entre la paciencia y el desgaste, haciéndose la pregunta de verdad: ¿el problema soy yo, o es él?</p>
+  introduction: `<p>«No estoy preparado.» Tres palabras que pueden mantener una relación en suspenso durante años. <a href="/es/test-situationship/">No preparado para oficializar</a>, no preparado para irse a vivir juntos, no preparado para proyectarse. Y enfrente alguien espera, entre la paciencia y el desgaste, haciéndose la pregunta de verdad: ¿el problema soy yo, o es él?</p>
 <p>Respuesta corta: ninguno de los dos, la mayoría de las veces. <strong>El miedo al compromiso casi nunca es miedo a la otra persona: es miedo a lo que uno cree que va a perder comprometiéndose.</strong> Su libertad, su identidad, sus opciones, o un miedo aún más antiguo, el de repetir un naufragio que se vio demasiado de cerca.</p>
 <p>Vamos a hablarles a las dos personas del problema: quien se bloquea y quien espera. Las causas reales, las señales que distinguen el miedo del simple desinterés, y las palancas para avanzar, en un sentido o en otro. Porque quedarse años en el entremedio es la peor opción para todo el mundo.</p>`,
   quickSummary: [

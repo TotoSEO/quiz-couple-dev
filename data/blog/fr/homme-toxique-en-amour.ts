@@ -34,7 +34,7 @@ const article: BlogArticleData = {
       title: "Profil 2 : l'inconstant chaud-froid",
       content: `<p>Lundi, il te couvre de messages. Jeudi, tu existes à peine. Une semaine il parle d'avenir, la suivante il « a besoin de réfléchir ». Impossible de te poser, et c'est exactement l'effet produit : tu vis dans l'incertitude permanente, accrochée à ses phases hautes, en apnée pendant les basses.</p>
 <p><strong>Le piège de ce profil :</strong> l'alternance rend accro. Chaque retour de flamme te récompense d'avoir tenu, et tu finis par confondre l'intensité de l'ascenseur émotionnel avec de la passion.</p>
-<p><strong>Est-ce qu'il peut changer ?</strong> Ça dépend de la cause. Si c'est un attachement évitant qui panique dès qu'on s'approche, le travail existe, s'IL le fait. Si c'est du chaud-froid stratégique pour te garder disponible sans s'engager, ce n'est plus de l'inconstance, c'est de la gestion de stock. Regarde s'il souffre de ses propres montagnes russes : celui qui en souffre peut changer, celui qui en profite non.</p>`,
+<p><strong>Est-ce qu'il peut changer ?</strong> Ça dépend de la cause. Si c'est un attachement évitant qui panique dès qu'on s'approche, le travail existe, s'IL le fait. Si c'est du chaud-froid stratégique pour <a href="/test-situationship/">te garder disponible sans s'engager</a>, ce n'est plus de l'inconstance, c'est de la gestion de stock. Regarde s'il souffre de ses propres montagnes russes : celui qui en souffre peut changer, celui qui en profite non.</p>`,
     },
     {
       id: 'profil-3-le-jaloux',

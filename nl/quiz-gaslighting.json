@@ -1,0 +1,74 @@
+{
+  "hero": {
+    "badge": "Test om alleen te doen",
+    "title": "Laat je partner je aan jezelf twijfelen? De gaslighting test",
+    "titleHighlight": "gaslighting test",
+    "description": "“Dat heb ik nooit gezegd”, “dat verzin je”, “je bent te gevoelig”... Na een tijdje weet je niet meer precies wat er gebeurd is? Deze test helpt je om helder te zien, met twintig situaties van elke dag.",
+    "subtitle": "Twintig vragen, vijf minuten, gratis en zonder account",
+    "jumpBtn": "Doe de test"
+  },
+  "section1": {
+    "title": "Wat is gaslighting?",
+    "intro": "Gaslighting is iemand laten twijfelen aan zijn geheugen, zijn oordeel of zijn gevoelens. Dat gebeurt beetje bij beetje, tot die persoon zichzelf niet meer vertrouwt. Het gaat via heel eenvoudige zinnen: “dat heb ik nooit gezegd”, “dat beeld je je in”, “je bent te gevoelig”. Los van elkaar lijken ze niets... Het is de herhaling die de schade doet.",
+    "p1": "Het woord komt van Gas Light, een Engels toneelstuk uit 1938 dat George Cukor in 1944 verfilmde. De echtgenoot draait er stiekem de gaslampen in huis lager. Als zijn vrouw merkt dat het licht zwakker wordt, zegt hij dat ze het zich inbeeldt. Ingrid Bergman won voor die rol de Oscar voor beste actrice.",
+    "p2": "De test stelt je twintig vragen over wat je meemaakt met je partner. De eerste gaan over wat je partner over de feiten zegt. Daarna komen je gevoelens, en dan wat hij of zij over jou zegt. De laatste vragen gaan over wat dat allemaal met je doet, en over angst.",
+    "p3": "Die drie stappen vormen <a href=\"/nl/blog/gaslighting-signalen/\">het mechanisme van gaslighting</a>. Eerst worden de feiten ontkend, dan worden je gevoelens weggewuifd en uiteindelijk word jij het probleem."
+  },
+  "section2": {
+    "title": "Waarom sommige antwoorden veel zwaarder wegen",
+    "p1": "Iedereen heeft tijdens een ruzie weleens “je overdrijft” geroepen. Dat is geen gaslighting, dat is ruzie! Regelmatig horen dat je gek wordt, of dat wat je zag nooit gebeurd is, is iets anders.",
+    "p2": "Daarom weegt de test elke vraag naar wat ze zegt. Af en toe een “je overdrijft” is 2 punten waard. Een “je wordt gek” dat vaak terugkomt, is 8 punten waard. Vaak bang zijn voor de reactie van je partner telt 10 punten. Op 100 punten maken dus de ernstige antwoorden de uitslag en niet het aantal ruzies.",
+    "p3": "Sommige antwoorden beslissen zelfs in hun eentje. Soms bang zijn voor de reactie van je partner brengt je minstens bij “Hoogstwaarschijnlijk gaslighting”. Vaak bang zijn leidt altijd naar de laatste uitslag.",
+    "headerScore": "Score",
+    "headerLevel": "Uitslag",
+    "headerAnalysis": "Wat het betekent",
+    "row1Score": "0 tot 9",
+    "row1Level": "Geen gaslighting in je antwoorden",
+    "row1Analysis": "Meningsverschillen, en je wordt gehoord.",
+    "row2Score": "10 tot 29",
+    "row2Level": "Een paar zinnen die steken, meer niet",
+    "row2Analysis": "Een losse zin tijdens een ruzie, niets wat steeds terugkomt.",
+    "row3Score": "30 tot 49",
+    "row3Level": "Tekenen van gaslighting",
+    "row3Analysis": "Jouw versie van de feiten telt vaak minder dan die van je partner.",
+    "row4Score": "50 tot 74",
+    "row4Level": "Hoogstwaarschijnlijk gaslighting",
+    "row4Analysis": "De twijfel neemt veel ruimte in, of er is angst.",
+    "row5Score": "75 tot 100",
+    "row5Level": "Een relatie die je pijn doet",
+    "row5Analysis": "Psychisch geweld: blijf er niet alleen mee zitten.",
+    "tip": "💡 Goed om te weten: in 2022 koos het Amerikaanse woordenboek Merriam-Webster “gaslighting” als woord van het jaar. Het woord is zo gewoon geworden dat het soms voor elk meningsverschil wordt gebruikt... Echte gaslighting herken je aan de herhaling, en aan de twijfel die het achterlaat."
+  },
+  "section3": {
+    "title": "Gaslighting of gewoon koppigheid?",
+    "p1": "Iemand die koppig is, verdedigt tijdens een ruzie zijn versie en gaat daarna verder. Iemand die gaslight, komt steeds terug op je geheugen en je geestelijke gezondheid, tot je niet meer weet wie je moet geloven.",
+    "p2": "Het verschil zie je na verloop van tijd. Na een gewone ruzie houdt ieder zijn eigen kijk op de dingen en gaat het leven door. Met gaslighting kom je uit elk gesprek met iets minder zelfvertrouwen. En het zijn altijd jouw herinneringen die fout zijn...",
+    "p3": "De woorden lijken ook op elkaar van het ene verhaal tot het andere: “na alles wat ik voor je heb gedaan”, “niemand anders zou het met je uithouden”. <a href=\"/nl/blog/zinnen-van-een-manipulator/\">Die typische zinnen van een manipulator</a> komen bijna altijd terug.",
+    "p4": "Gaslighting komt zelden alleen. Als ook je telefoon, je geld of je uitjes in de gaten worden gehouden, <a href=\"/nl/controlerende-relatie-test/\">krijgt controle de overhand</a>."
+  },
+  "section4": {
+    "title": "Als je jezelf herkent in de uitslag",
+    "p1": "Schrijf eerst alles op: de datum, wat er werd gezegd en hoe je je voelde. Het is niet om een rechtszaak voor te bereiden. Het is om het terug te kunnen lezen als je te horen krijgt dat het nooit gebeurd is.",
+    "p2": "Stop daarna met proberen te overtuigen. Met iemand die alles ontkent, put elk gesprek je een beetje meer uit. Je hebt zijn of haar instemming niet nodig om te weten wat je hebt meegemaakt.",
+    "p3": "Praat erover met iemand buiten de relatie, zoals een vriendin, een broer of een psycholoog. Gaslighting werkt veel beter achter gesloten deuren. Een blik van buitenaf zet de dingen vaak weer op hun plek!",
+    "p4": "En als je bang bent, blijf er dan niet alleen mee zitten. In Nederland kun je dag en nacht gratis bellen met Veilig Thuis (0800-2000), in België op werkdagen met 1712, en bij direct gevaar met 112."
+  },
+  "seo": {
+    "faqTitle": "De vragen die je je stelt",
+    "faq1Q": "Is gaslighting altijd met opzet?",
+    "faq1A": "Niet altijd. Sommige mensen doen het berekend, om de overhand te houden. Anderen zijn gewend geraakt om alles te ontkennen zodat ze nooit ongelijk hebben, zonder de schade te zien. Voor jou is het resultaat hetzelfde: je twijfelt aan jezelf.",
+    "faq2Q": "Mijn partner zegt vaak “je overdrijft”. Is dat gaslighting?",
+    "faq2A": "Niet per se. Zo'n zin heeft iedereen weleens tijdens een ruzie gezegd. Het is gaslighting als het steeds terugkomt, als jouw herinneringen altijd fout zijn en je jezelf uiteindelijk niet meer vertrouwt. Daarom kijkt de test naar hoe vaak iets gebeurt en weegt hij de ernstige antwoorden zwaarder.",
+    "faq3Q": "Bestaat gaslighting alleen in een relatie?",
+    "faq3A": "Nee. Het komt ook voor in de familie, tussen vrienden of op het werk. Deze test is geschreven voor stellen. Denk je aan iemand anders, dan zullen veel vragen je toch bekend voorkomen.",
+    "faq4Q": "En als ik zelf degene ben die gaslight?",
+    "faq4A": "Als je jezelf herkent in de vragen, is dat al een goed teken: wie manipuleert, stelt zichzelf die vraag zelden. Vervang “dat verzin je” eens door “zo herinner ik het me niet”. En luister naar wat de ander voelde voordat je je eigen versie verdedigt. Een psycholoog kan je ook helpen begrijpen waar die behoefte om gelijk te hebben vandaan komt.",
+    "faq5Q": "Kan ik de test doen over een relatie die voorbij is?",
+    "faq5A": "Ja. Antwoord voor de tijd dat jullie samen waren. Veel mensen begrijpen pas wat ze hebben meegemaakt als ze uit de relatie zijn. Er woorden aan geven helpt om het af te sluiten.",
+    "faq6Q": "Worden mijn antwoorden opgeslagen?",
+    "faq6A": "Nee. Je antwoorden blijven in je browser, er wordt niets verstuurd en niemand ziet ze. Er is geen account en geen e-mailadres nodig."
+  },
+  "jsonLd": {
+    "about": "gaslighting herkennen in een relatie"
+  }
+}

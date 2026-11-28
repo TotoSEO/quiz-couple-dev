@@ -26,7 +26,7 @@ const article: BlogArticleData = {
       id: 'woher-das-wort-kommt',
       title: "Woher das Wort kommt (und warum es so treffend ist)",
       content: `<p>Der Begriff stammt aus einem Film von 1944, «Gaslight» (auf Deutsch «Das Haus der Lady Alquist»), mit Ingrid Bergman. Die Handlung: Ein Ehemann dreht die Gaslampen im Haus herunter, und versichert seiner Frau dann, das Licht habe sich nicht verändert, sie sehe schlecht. Detail für Detail verrückt er Gegenstände, leugnet Geräusche, schreibt Szenen um, bis er sie überzeugt, dass sie den Verstand verliert.</p>
-<p>Alles ist schon da: die Fälschung des Realen, das ruhige Leugnen, und vor allem DIE Signatur des Gaslighting, die es von allen anderen Lügen unterscheidet: <strong>Das Ziel ist nicht, dich etwas Falsches glauben zu lassen, sondern dich an deiner Fähigkeit zu wissen zweifeln zu lassen.</strong> Ein Lügner will einen Punkt in der Diskussion gewinnen; ein Gaslighter will den Schiedsrichter gewinnen, also dein Urteil.</p>
+<p>Alles ist schon da: die Fälschung des Realen, das ruhige Leugnen, und vor allem DIE Signatur des Gaslighting, die es von allen anderen Lügen unterscheidet: <strong>Das Ziel ist nicht, dich etwas Falsches glauben zu lassen, sondern <a href="/de/gaslighting-test/">dich an deiner Fähigkeit zu wissen zweifeln zu lassen</a>.</strong> Ein Lügner will einen Punkt in der Diskussion gewinnen; ein Gaslighter will den Schiedsrichter gewinnen, also dein Urteil.</p>
 <p>Das Phänomen ist heute von der Psychologie dokumentiert und als Form psychischer Gewalt anerkannt. Manche nennen es treffend eine «kognitive Entführung». Genau das ist es: eine Entführung, die deines eigenen Urteils.</p>`,
     },
     {
@@ -113,7 +113,7 @@ const article: BlogArticleData = {
 <div class="blog-cta">
 <p class="blog-cta-titre">Deine Realität verdient eine Bestandsaufnahme</p>
 <p class="blog-cta-texte">Zwanzig Fragen prüfen deine Beziehung anhand der konkreten Situationen von Gaslighting und Machtgefälle: der Zweifel, die Versionen, das Schweigen, die Kontrolle. Ein ruhiges Ergebnis, deines, das dir niemand «neu verhandeln» kann.</p>
-<a class="blog-cta-btn" href="/de/narzisstischer-partner-test/">Prüfen, was ich erlebe</a>
+<a class="blog-cta-btn" href="/de/gaslighting-test/">Prüfen, was ich erlebe</a>
 <p class="blog-cta-note">Kostenlos &middot; Ohne Anmeldung &middot; Sofortiges Ergebnis</p>
 </div>
 <a href="/de/blog/saetze-von-manipulatoren/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Auch lesen</span><span class="blog-read-also-title">Die Lieblingssätze von Manipulatoren und was sie wirklich bedeuten</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,

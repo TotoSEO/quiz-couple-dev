@@ -34,7 +34,7 @@ const article: BlogArticleData = {
       title: "Profil 2: der Unbeständige mit Heiß und Kalt",
       content: `<p>Montag überschüttet er dich mit Nachrichten. Donnerstag existierst du kaum. Eine Woche spricht er von Zukunft, in der nächsten «muss er nachdenken». Unmöglich, zur Ruhe zu kommen, und genau das ist der Effekt: Du lebst in dauernder Ungewissheit, hängst an seinen Hochphasen, hältst in den Tiefs die Luft an.</p>
 <p><strong>Die Falle dieses Profils:</strong> Der Wechsel macht süchtig. Jedes Wiederaufflammen belohnt dich fürs Durchhalten, und am Ende verwechselst du die Intensität der Gefühlsachterbahn mit Leidenschaft.</p>
-<p><strong>Kann er sich ändern?</strong> Das hängt von der Ursache ab. Wenn es eine vermeidende Bindung ist, die bei Nähe in Panik gerät, gibt es die Arbeit, wenn ER sie macht. Wenn es strategisches Heiß und Kalt ist, um dich verfügbar zu halten, ohne sich zu binden, dann ist das keine Unbeständigkeit, das ist Lagerverwaltung. Schau, ob er unter seiner eigenen Achterbahn leidet: Wer darunter leidet, kann sich ändern, wer davon profitiert, nicht.</p>`,
+<p><strong>Kann er sich ändern?</strong> Das hängt von der Ursache ab. Wenn es eine vermeidende Bindung ist, die bei Nähe in Panik gerät, gibt es die Arbeit, wenn ER sie macht. Wenn es strategisches Heiß und Kalt ist, um <a href="/de/situationship-test/">dich verfügbar zu halten, ohne sich zu binden</a>, dann ist das keine Unbeständigkeit, das ist Lagerverwaltung. Schau, ob er unter seiner eigenen Achterbahn leidet: Wer darunter leidet, kann sich ändern, wer davon profitiert, nicht.</p>`,
     },
     {
       id: 'profil-3-der-eifersuechtige',
