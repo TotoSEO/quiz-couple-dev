@@ -137,6 +137,13 @@
     ouvert: !!(typeof bilanOuvert !== 'undefined' && bilanOuvert),
     apercu: apercu('synthese'),
     textes: appTextes,
+    // Les compteurs d'achats sous le bouton de paiement de l'application
+    // (bilan.js, blocConfiance) : la phrase dans la langue de la page, ou null
+    // sous son seuil ; `rapport` pour l'évaluation, `seul` pour le point.
+    preuves: {
+      rapport: (typeof preuves !== 'undefined' && preuves && preuves.evaluation) || null,
+      seul: (typeof preuves !== 'undefined' && preuves && preuves.seul) || null,
+    },
   };
 
   // Les douze domaines, dans l'ordre du rapport : titres et noms brefs dans
@@ -253,12 +260,24 @@
       '<strong class="blp-personnes-n"><span class="blp-personnes-chiffre" data-compte="' + nPersonnes + '" aria-hidden="true">' + chiffre + '</span><span class="sr-only">' + chiffre + '</span></strong>');
   })() : '';
 
+  // Les personnes qui ont débloqué leur rapport (28 novembre 2026, Thomas :
+  // « sur les pages de vente il faut de la réassurance [...] Quand un test a
+  // été payé en mode duo, il faut faire x2 sur le nombre de personnes ») :
+  // get_preuves_achats, lu à chaque construction (preuveTexte et preuveHtml
+  // dans generate.js), juste au-dessus du gros bouton du haut de page, du
+  // dernier appel et du bloc du prix, là où l'on décide. Sous le seuil
+  // (PREUVES_MIN de config.js), rien. La phrase dit ce qui s'est passé
+  // (« ont déjà débloqué leur rapport ») : rien ne permet d'écrire qu'elles
+  // ont été satisfaites.
+  const achats = (typeof preuves !== 'undefined' && preuves && preuves.evaluation && typeof preuveHtml === 'function')
+    ? preuveHtml(preuves.evaluation, 'blp-achats') : '';
+
   // Le départ, en haut de page et au dernier appel : le gros bouton à deux,
   // la phrase des questions gratuites avec le prix (le prix barré pendant une
   // vraie réduction, marque()), et le point en lien dessous avec son prix
   // (data-bilan-commencer, que bilan.js écoute ; le clic du lien compte
   // cta_solo comme celui d'un bouton).
-  const depart = (classeCtas) => '<div class="blp-ctas' + (classeCtas ? ' ' + classeCtas : '') + '">' +
+  const depart = (classeCtas) => achats + '<div class="blp-ctas' + (classeCtas ? ' ' + classeCtas : '') + '">' +
       '<button type="button" class="blp-btn blp-btn--grand" data-bilan-commencer="duo">' + x('cta') + fleche + '</button>' +
     '</div>' +
     '<p class="blp-cta-note blp-depart-note">' + marque(x('departNote')) + '</p>' +
@@ -480,6 +499,7 @@
           </ul>
           <p class="blp-prix-aide"><%- x('prix.aide') %></p>
           <% if (jours > 0) { %><p class="blp-garantie"><%- x('prix.garantie') %></p><% } %>
+          <%- achats %>
           <div class="blp-ctas">
             <button type="button" class="blp-btn" data-bilan-commencer="duo"><%- x('cta') %><%- fleche %></button>
           </div>

@@ -313,5 +313,9 @@
     "testMariage": "Con un punteggio così, la prossima domanda viene da sé: siete pronti a sposarvi?",
     "testCompatibilite": "Avete molto in comune. Questo test guarda se i vostri valori e i vostri progetti vanno nella stessa direzione.",
     "testCouple": "I nomi sono solo per gioco. Per un risultato vero, fate il test di coppia con le vostre risposte."
+  },
+  "preuves": {
+    "rapport": "[[{{n}} persone]] hanno già sbloccato il loro report",
+    "theme": "[[{{n}} coppie]] hanno già sbloccato il loro tema natale"
   }
 }

@@ -135,6 +135,25 @@
 .blp-preuve-masc { display: block; width: 1.75rem; height: auto; }
 .blp-preuve-masc + .blp-preuve-masc { margin-left: -.45rem; }
 .dark .blp-preuve { box-shadow: none; }
+/* Le compteur d'achats (28 novembre 2026) : juste au-dessus du gros bouton du
+   haut de page, du dernier appel et du bloc du prix, une pile de trois
+   personnages dans leurs pastilles, puis « 50 personnes ont déjà débloqué
+   leur rapport », le nombre en gras (preuveHtml, generate.js). Sur les fonds
+   de nuit (prix, dernier appel), le texte passe en clair. */
+.blp-achats { display: flex; align-items: center; gap: .7rem; margin: 0 0 1.1rem; font-size: .95rem; line-height: 1.4; color: hsl(var(--foreground) / .8); text-wrap: pretty;  -webkit-hyphens: manual; hyphens: manual;}
+.blp-achats-pile { display: inline-flex; flex: none; }
+.blp-achats-av { position: relative; display: flex; align-items: flex-end; justify-content: center; width: 2.1rem; height: 2.1rem; border-radius: 50%; overflow: hidden;
+  background: hsl(var(--primary) / .16); box-shadow: 0 0 0 2px hsl(var(--background)); }
+.blp-achats-av--2 { z-index: 1; background: hsl(var(--secondary) / .2); }
+.blp-achats-av + .blp-achats-av { margin-left: -.6rem; }
+.blp-achats-masc { display: block; width: auto; height: 1.8rem; margin-bottom: -.12rem; }
+.blp-achats-n { font-weight: 800; color: hsl(var(--primary-texte)); white-space: nowrap; }
+.blp-final .blp-achats { justify-content: center; color: hsl(0 0% 100% / .85); }
+.blp-final .blp-achats-texte { text-align: left; }
+.blp-final .blp-achats-n, .blp-prix .blp-achats-n { color: #fff; }
+.blp-final .blp-achats-av, .blp-prix .blp-achats-av { background: hsl(0 0% 100% / .14); box-shadow: 0 0 0 2px hsl(var(--blp-nuit)); }
+.blp-final .blp-achats-av--2, .blp-prix .blp-achats-av--2 { background: hsl(var(--blp-violet-clair) / .24); }
+.blp-prix .blp-achats { color: hsl(0 0% 100% / .85); margin-top: .25rem; }
 /* Le point sur ma relation, en lien sous le gros bouton à deux (10 novembre
    2026 : du 4 au 10 novembre, deux cartes de prix côte à côte faisaient du
    haut de page une grille de tarifs). C'est un bouton
@@ -812,6 +831,16 @@ body.bilan-focus .related-tests-section, body.bilan-focus .pqx-section { display
 .bilan-scene .bilan-offre .bilan-prix-conseiller { margin: -.1rem 0 .8rem; font-size: .78rem; line-height: 1.4; }
 /* La confiance, sous le bouton. */
 .bilan-scene .bilan-confiance { display: grid; justify-items: center; gap: .45rem; margin: .75rem 0 0; }
+/* Le compteur d'achats, en tête de la confiance, juste sous le bouton
+   (lignePreuve, bilan.js) : la même pile que la page de vente, en plus petit. */
+.bilan-scene .bilan-achats { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; margin: 0 0 .1rem; font-size: .86rem; line-height: 1.4; color: hsl(var(--foreground) / .85); text-align: left; text-wrap: pretty;  -webkit-hyphens: manual; hyphens: manual;}
+.bilan-scene .bilan-achats-pile { display: inline-flex; flex: none; }
+.bilan-scene .bilan-achats-av { position: relative; display: flex; align-items: flex-end; justify-content: center; width: 1.75rem; height: 1.75rem; border-radius: 50%; overflow: hidden;
+  background: hsl(var(--primary) / .16); box-shadow: 0 0 0 2px hsl(var(--card)); }
+.bilan-scene .bilan-achats-av--2 { z-index: 1; background: hsl(var(--secondary) / .2); }
+.bilan-scene .bilan-achats-av + .bilan-achats-av { margin-left: -.5rem; }
+.bilan-scene .bilan-achats .bilan-masc { display: block; width: auto; height: 1.5rem; margin-bottom: -.1rem; }
+.bilan-scene .bilan-achats-n { font-weight: 800; color: hsl(var(--primary-texte)); white-space: nowrap; }
 .bilan-scene .bilan-confiance-ligne { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; margin: 0; font-size: .8rem; font-weight: 600; line-height: 1.35; color: hsl(var(--muted-foreground)); text-align: center; }
 .bilan-scene .bilan-confiance-ligne svg { width: 1rem; height: 1rem; flex: none; color: #2a8e62; }
 .dark .bilan-scene .bilan-confiance-ligne svg { color: #8fd4b2; }

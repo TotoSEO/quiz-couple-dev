@@ -374,6 +374,18 @@ html:is(:lang(de), :lang(nl)) :is(h1, h2, h3, h4) { -webkit-hyphens: manual; hyp
 .as-bouton--payer { margin-top: 1.4rem; width: 100%; }
 .as-bouton--payer b { font-weight: 800; }
 .as-bouton[disabled] { opacity: 0.6; cursor: progress; }
+/* Le compteur d'achats (28 novembre 2026) : sous le bouton de la fin de
+   l'animation et sous celui du paiement, trois étoiles d'or et « 30 couples
+   ont déjà débloqué leur thème astral » (preuveHtml de generate.js). */
+.as-achats { display: flex; align-items: center; justify-content: center; gap: 0.55rem; margin: 0.85rem auto 0; font-size: 0.88rem; line-height: 1.4; color: var(--as-encre); text-wrap: pretty;  -webkit-hyphens: manual; hyphens: manual;}
+.as-achats-pile { display: inline-flex; flex: none; }
+.as-achats-etoile { display: grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: rgba(240, 207, 134, 0.14); box-shadow: 0 0 0 2px var(--as-nuit); }
+.as-achats-etoile + .as-achats-etoile { margin-left: -0.45rem; }
+.as-achats-etoile--2 { position: relative; z-index: 1; }
+.as-achats-etoile svg { width: 0.95rem; height: 0.95rem; fill: var(--as-or); }
+.as-achats-n { font-weight: 700; color: var(--as-or); white-space: nowrap; }
+.as-achats-texte { text-align: left; }
+.as-prix-carte .as-achats { margin-top: 1rem; }
 .as-securise { margin-top: 0.9rem; display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.82rem; color: var(--as-gris); }
 .as-securise svg { width: 0.95rem; height: 0.95rem; }
 .as-prix-note { margin-top: 0.8rem; font-size: 0.8rem; color: var(--as-gris-2); line-height: 1.5; }

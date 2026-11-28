@@ -93,7 +93,10 @@ grant execute on function public.astro_compte(text) to service_role;
 
 -- Le ménage, chaque nuit : une commande jamais payée part au bout de 30
 -- jours, une commande payée six mois après le paiement, comme l'évaluation de
--- couple ; les compteurs au bout de 400 jours.
+-- couple ; les compteurs au bout de 400 jours, sauf les ventes et les
+-- remboursements (des comptes par jour, sans rien de personnel), que les
+-- pages de vente additionnent depuis le premier jour (get_preuves_achats,
+-- 20261128150000_preuves_achats.sql).
 create or replace function public.astro_menage()
 returns void
 language sql
@@ -102,7 +105,7 @@ set search_path = public
 as $$
   delete from public.astro_rapports where paye_le is null and cree_le < now() - interval '30 days';
   delete from public.astro_rapports where paye_le is not null and paye_le < now() - interval '6 months';
-  delete from public.astro_compteurs where jour < (now() - interval '400 days')::date;
+  delete from public.astro_compteurs where jour < (now() - interval '400 days')::date and etape not in ('paye', 'rembourse');
 $$;
 revoke all on function public.astro_menage() from public, anon, authenticated;
 

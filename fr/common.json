@@ -314,5 +314,9 @@
     "testMariage": "Avec un score pareil, la question suivante est toute trouvée : êtes-vous prêts à vous marier ?",
     "testCompatibilite": "Vous avez beaucoup en commun. Ce test regarde si vos valeurs et vos projets vont dans le même sens.",
     "testCouple": "Les prénoms, c'est pour rire. Pour un vrai résultat, faites le test de couple avec vos propres réponses."
+  },
+  "preuves": {
+    "rapport": "[[{{n}} personnes]] ont déjà débloqué leur rapport",
+    "theme": "[[{{n}} couples]] ont déjà débloqué leur thème astral"
   }
 }

@@ -80,6 +80,17 @@
   // où d = { j, m, a } (les outils à dates). Rend '' quand la carte n'a pas
   // lieu d'être (texte absent, une personne mineure).
   var enAttente = null;
+  // Le compteur d'achats (28 novembre 2026) : « 31 couples ont déjà débloqué
+  // leur thème astral » (C.preuve, écrit à la construction, null sous son
+  // seuil), trois étoiles d'or devant, la partie entre [[ ]] en gras.
+  var ETOILE = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5l2.6 6.4 6.9.5-5.3 4.4 1.7 6.7L12 16.8l-5.9 3.7 1.7-6.7-5.3-4.4 6.9-.5z"/></svg>';
+  function preuve() {
+    if (!C.preuve || typeof C.preuve !== 'string') return '';
+    var pile = '';
+    for (var i = 1; i <= 3; i++) pile += '<span class="at-achats-etoile at-achats-etoile--' + i + '">' + ETOILE + '</span>';
+    return '<p class="at-achats"><span class="at-achats-pile" aria-hidden="true">' + pile + '</span><span class="at-achats-texte">' +
+      esc(C.preuve).replace(/\[\[(.+?)\]\]/, '<strong class="at-achats-n">$1</strong>') + '</span></p>';
+  }
   function html(o) {
     var src = o && SOURCES.indexOf(o.source) >= 0 ? o.source : '';
     var X = T[src];
@@ -102,6 +113,7 @@
       '<h2 class="at-titre">' + esc(X.titre) + '</h2>' +
       '<p class="at-texte">' + esc(X.texte) + '</p>' +
       '<ul class="at-puces">' + (T.puces || []).map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul>' +
+      preuve() +
       '<a class="at-bouton no-underline" href="' + esc(C.url) + '" data-at-lien>' + esc(T.bouton) + ' <span aria-hidden="true">→</span></a>' +
       '<p class="at-note">' + esc(X.note) + '</p></aside>';
   }

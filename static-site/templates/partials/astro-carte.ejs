@@ -28,7 +28,11 @@
       vous: _tc('vous', ''), moitie: _tc('moitie', ''),
       [_src]: { titre: _tc(_src + '.titre', ''), texte: _tc(_src + '.texte', ''), note: _tc(_src + '.note', '') }
     },
-    signes: Object.fromEntries(_SIGNES.map((s) => [s, t('theme-astral:signes.' + s + '.nom', s)]))
+    signes: Object.fromEntries(_SIGNES.map((s) => [s, t('theme-astral:signes.' + s + '.nom', s)])),
+    // Le compteur d'achats (28 novembre 2026, preuves de generate.js) : « 31
+    // couples ont déjà débloqué leur thème astral », la partie en gras entre
+    // [[ ]], au-dessus du bouton ; null sous son seuil.
+    preuve: (typeof preuves !== 'undefined' && preuves && preuves.theme) || null
   };
   // Dix étoiles placées une fois pour toutes, qui scintillent à tour de rôle
   // (les mêmes que dans js/astro-carte.js).
@@ -88,6 +92,13 @@
   .at-carte:hover .at-bouton span[aria-hidden] { transform: translateX(3px); }
   .at-carte .at-bouton:focus-visible { outline: 2px solid #f0cf86; outline-offset: 3px; }
   .at-carte .at-note { margin: 12px 0 0; font-size: 0.82rem; line-height: 1.5; color: #a9afd9; }
+  .at-carte .at-achats { display: flex; align-items: center; justify-content: center; gap: 9px; margin: 0 0 14px; font-size: 0.88rem; line-height: 1.4; color: #eef0ff; -webkit-hyphens: manual; hyphens: manual; }
+  .at-carte .at-achats-pile { display: inline-flex; flex: none; }
+  .at-carte .at-achats-etoile { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: rgba(240, 207, 134, 0.14); box-shadow: 0 0 0 2px #0c1336; }
+  .at-carte .at-achats-etoile + .at-achats-etoile { margin-left: -7px; }
+  .at-carte .at-achats-etoile svg { width: 15px; height: 15px; fill: #f0cf86; }
+  .at-carte .at-achats-n { font-weight: 700; color: #f0cf86; white-space: nowrap; }
+  .at-carte .at-achats-texte { text-align: left; }
   @media (prefers-reduced-motion: reduce) {
     .at-carte, .at-carte .at-bouton span[aria-hidden], .at-carte .at-fil-trace { transition: none; }
     .at-carte .at-ciel i, .at-carte .at-signe { animation: none; }
@@ -103,6 +114,7 @@
   <h3 class="at-titre"><%= _A.titre %></h3>
   <p class="at-texte"><%= _A.texte %></p>
   <ul class="at-puces"><% (_T.puces || []).forEach(function (p) { %><li><%= p %></li><% }) %></ul>
+  <%- (_cfg.preuve && typeof preuveHtml === 'function') ? preuveHtml(_cfg.preuve, 'at-achats', 'etoiles') : '' %>
   <a class="at-bouton no-underline" href="<%= _cfg.url %>" data-at-lien><%= _T.bouton %> <span aria-hidden="true">→</span></a>
   <p class="at-note"><%= _A.note %></p>
 </aside>

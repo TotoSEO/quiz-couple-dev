@@ -87,6 +87,11 @@
   // (livreEncartPour, generate.js), jamais à côté du point.
   const _livre = (_bilan && !_point && typeof livreEncartPour === 'function') ? livreEncartPour(lang, _bilan) : null;
   const _livreSrc = _bilan && _bilan.id === 'article' ? 'encart-article' : _bilan && _bilan.groupe === 'questions' ? 'encart-questions' : 'encart-bas';
+  // Le compteur d'achats (28 novembre 2026, preuves de generate.js) : les
+  // personnes qui ont débloqué leur rapport, celles du point sous le point,
+  // juste au-dessus du bouton ; rien sous le seuil.
+  const _preuves = (typeof preuves !== 'undefined' && preuves && typeof preuveHtml === 'function') ? preuves : null;
+  const _achatsBas = _preuves ? preuveHtml(_point ? _preuves.seul : _preuves.evaluation, 'qr-bilan-achats') : '';
 %>
 <%# Un <aside> et non une <section> (14 novembre 2026) : sur la page des
     questions, la bannière est dans <article class="seo-content">, dont les
@@ -102,6 +107,7 @@
     <ul class="qr-bilan-points">
       <% for (const p of _bp.points) { %><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><%= p %></span></li><% } %>
     </ul>
+    <%- _achatsBas %>
     <div class="qr-bilan-boutons">
       <a class="qr-bilan-bouton" href="<%= bilanChemin %>#point" data-bilan-src="bas-<%= _bilan.id %>" data-bilan-mode="solo"><%= _bp.bouton %><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
@@ -120,6 +126,7 @@
     <ul class="qr-bilan-points">
       <% for (const p of _bb.points) { %><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><%= p %></span></li><% } %>
     </ul>
+    <%- _achatsBas %>
     <div class="qr-bilan-boutons">
       <a class="qr-bilan-bouton" href="<%= bilanChemin %>" data-bilan-src="bas-<%= _bilan.id %>"><%= _bb.bouton %><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>

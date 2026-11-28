@@ -2337,7 +2337,9 @@ var QuizEngine = (function() {
   // 70 % arrose de confettis des paliers que le verdict, lui, ne celebre pas.
   // persos : [gauche, droite], les mascottes qui fetent le score de part et
   // d'autre du grand anneau (jamais du petit). Rose et violet par defaut.
-  function renderScoreRing(pct, size, celebrate, persos) {
+  // poses : celles des deux personnages autour de l'anneau (feteAutour), la
+  // joie par defaut ; ['repos', 'repos'] sous une mauvaise nouvelle.
+  function renderScoreRing(pct, size, celebrate, persos, poses) {
     ensureScoreGradient();
     var circumference = 283; // 2 * PI * 45
     var offset = circumference - (circumference * pct / 100);
@@ -2364,7 +2366,7 @@ var QuizEngine = (function() {
       '</svg>' +
       '<span class="score-ring-value" id="' + valId + '">' + startVal + '%</span>' +
     '</div>';
-    return size === 'sm' ? anneau : feteAutour(anneau, persos);
+    return size === 'sm' ? anneau : feteAutour(anneau, persos, poses);
   }
 
   // ─── Related quizzes data ────────────────────────────────
@@ -3279,6 +3281,23 @@ var QuizEngine = (function() {
     duo.appendChild(dedans);
     return duo;
   }
+  // Le compteur d'achats des cartes de l'évaluation (28 novembre 2026,
+  // Thomas : « sur les pages de vente il faut de la réassurance ») : les
+  // personnes qui ont débloqué leur rapport (une évaluation à deux compte deux
+  // personnes), celles du point sur les pages qui proposent le point. La page
+  // le pose sur le <body>, data-bilan-preuve, déjà écrit dans sa langue et
+  // seulement au-dessus du seuil (base.ejs, preuves de generate.js) ; la
+  // partie entre [[ ]] passe en gras. Juste au-dessus du bouton.
+  function lignePreuveCarte() {
+    var texte = document.body && document.body.getAttribute('data-bilan-preuve');
+    if (!texte) return '';
+    var phrase = esc(texte).replace(/\[\[(.+?)\]\]/, '<strong class="qr-bilan-achats-n">$1</strong>');
+    var pile = mascottesDispo() ? [['rose', 'joie'], ['violet', 'salut'], ['rose', 'mignon']].map(function (m, i) {
+      return '<span class="qr-bilan-achats-av qr-bilan-achats-av--' + (i + 1) + '">' + mascotteSvg(m[0], m[1], 24) + '</span>';
+    }).join('') : '';
+    return '<p class="qr-bilan-achats">' + (pile ? '<span class="qr-bilan-achats-pile" aria-hidden="true">' + pile + '</span>' : '') +
+      '<span class="qr-bilan-achats-texte">' + phrase + '</span></p>';
+  }
   function carteBilanScore(cle, lang, ctx, sansLivre) {
     var corps = document.body;
     var chemin = corps && corps.getAttribute('data-bilan');
@@ -3309,7 +3328,7 @@ var QuizEngine = (function() {
     zone.setAttribute('aria-label', tb.sur);
     zone.innerHTML = '<div class="qr-bilan-corps"><p class="qr-bilan-sur">' + esc(tb.sur) + '</p>' +
       '<p class="qr-bilan-titre">' + esc(insecables(remplit(deuxNoms ? t.titreNoms : t.titre))) + '</p>' +
-      '<p class="qr-bilan-texte">' + esc(insecables(tb.commun[0] + ' ' + t.suite)) + '</p>' +
+      '<p class="qr-bilan-texte">' + esc(insecables(tb.commun[0] + ' ' + t.suite)) + '</p>' + lignePreuveCarte() +
       '<div class="qr-bilan-boutons"><a class="qr-bilan-bouton" href="' + esc(chemin) + '" data-bilan-src="' + esc('score-' + id) + '">' + esc(t.bouton) +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>' +
       (prix ? '<p class="qr-bilan-prix">' + esc(insecables(tb.prix.replace('{{prix}}', prix))) + '</p>' : '') +
@@ -3352,7 +3371,7 @@ var QuizEngine = (function() {
       '<div class="qr-bilan-corps"><p class="qr-bilan-sur">' + esc(t.sur) + (promo && promo.badge ? ' <span class="promo-pastille">' + esc(promo.badge) + '</span>' : '') + '</p>' +
       '<h3 class="qr-bilan-titre">' + esc(insecables(texte[0])) + '</h3>' +
       '<p class="qr-bilan-texte">' + esc(insecables(texte[1])) + '</p>' +
-      '<ul class="qr-bilan-points">' + t.points.map(function (p) { return '<li>' + COCHE_BILAN + '<span>' + esc(p) + '</span></li>'; }).join('') + '</ul>' +
+      '<ul class="qr-bilan-points">' + t.points.map(function (p) { return '<li>' + COCHE_BILAN + '<span>' + esc(p) + '</span></li>'; }).join('') + '</ul>' + lignePreuveCarte() +
       // Un seul bouton, vers la page de vente : le second, seul(e), est parti
       // le 27 octobre 2026 (166 évaluations seul(e), aucune page de paiement
       // ouverte) ; le seul(e) ne reste proposé que sur la page de vente.
@@ -3381,7 +3400,7 @@ var QuizEngine = (function() {
       '<div class="qr-bilan-corps"><p class="qr-bilan-sur">' + esc(t.sur) + '</p>' +
       '<h3 class="qr-bilan-titre">' + esc(insecables(t.titre)) + '</h3>' +
       '<p class="qr-bilan-texte">' + esc(insecables(t.texte)) + '</p>' +
-      '<ul class="qr-bilan-points">' + t.points.map(function (p) { return '<li>' + COCHE_BILAN + '<span>' + esc(p) + '</span></li>'; }).join('') + '</ul>' +
+      '<ul class="qr-bilan-points">' + t.points.map(function (p) { return '<li>' + COCHE_BILAN + '<span>' + esc(p) + '</span></li>'; }).join('') + '</ul>' + lignePreuveCarte() +
       '<div class="qr-bilan-boutons"><a class="qr-bilan-bouton" href="' + esc(chemin + '#point') + '"' + src + ' data-bilan-mode="solo">' + esc(t.bouton) +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>' + '</a></div>' +
       (prix ? '<p class="qr-bilan-prix">' + esc(t.prix.replace('{{prix}}', prix)) + '</p>' : '') +
@@ -3573,6 +3592,16 @@ var QuizEngine = (function() {
     // un resultat qui parle de violence ou de peur ne se fait pas suivre
     // d'une evaluation a faire a deux. 0 : l'offre a chaque palier.
     this.sansOffreDes = config.sansOffreDes || 0;
+    // Les deux personnages autour de l'anneau sautent de joie et des
+    // confettis partent au-dessus de 70 % : c'est une fête, et elle n'a pas
+    // sa place sous une mauvaise nouvelle (« Relation toxique », « Jalousie
+    // intense », un verdict qui donne le 3919). calmeDes : a partir de ce
+    // palier, les personnages restent debout, sans sauter, et sans confettis
+    // (par defaut, le palier de sansOffreDes) ; calmeJusqua : jusqu'a ce
+    // palier, pour un test dont les verdicts du bas sont les mauvais (« Ne
+    // vous remettez pas avec votre ex »). 0 : la fete a chaque palier.
+    this.calmeDes = config.calmeDes || this.sansOffreDes || 0;
+    this.calmeJusqua = config.calmeJusqua || 0;
     this.totalScore = 0;
     this.skippedCount = 0;
     this.playerName = '';
@@ -3864,7 +3893,10 @@ var QuizEngine = (function() {
     var resultat = el('div', 'quiz-reveal-enter');
     var entete = el('div', 'qr-entete');
     var scoreDiv = el('div', 'qr-score');
-    scoreDiv.innerHTML = renderScoreRing(pct);
+    var rangVerdict = result ? this.results.indexOf(result) + 1 : 0;
+    var calme = rangVerdict > 0 && ((this.calmeDes > 0 && rangVerdict >= this.calmeDes) ||
+      (this.calmeJusqua > 0 && rangVerdict <= this.calmeJusqua));
+    scoreDiv.innerHTML = calme ? renderScoreRing(pct, undefined, false, undefined, ['repos', 'repos']) : renderScoreRing(pct);
     entete.appendChild(scoreDiv);
     entete.appendChild(el('p', 'qr-score-label', this.totalScore + '/' + maxScore + ' ' + esc(tg('meta.pointsWord', 'points'))));
     resultat.appendChild(entete);
@@ -3918,7 +3950,6 @@ var QuizEngine = (function() {
     // verdict du test « prêts à vous marier » (LIVRE_APRES_RESULTAT).
     renderRelatedQuizzes(suite, quizEl ? quizEl.dataset.quiz : '', quizEl ? (quizEl.dataset.lang || 'fr') : 'fr', pct);
 
-    var rangVerdict = result ? this.results.indexOf(result) + 1 : 0;
     var sansOffre = !!(this.sansOffreDes && rangVerdict >= this.sansOffreDes);
     // Ni offre ni porte e-mail (capture.js) sous un verdict qui donne les
     // numéros d'aide : on ne floute pas un numéro d'urgence.

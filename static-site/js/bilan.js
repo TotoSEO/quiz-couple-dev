@@ -2922,9 +2922,27 @@
   // page de vente (CFG.paiements, dessinés par bilan-couple.ejs) et ce qui se
   // passe une fois payé.
   var CADENAS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>';
+  // Le compteur d'achats, juste sous le bouton (28 novembre 2026, Thomas :
+  // « sur les pages de vente il faut de la réassurance ») : les personnes qui
+  // ont débloqué leur rapport d'évaluation (une évaluation à deux compte deux
+  // personnes), ou celles du point pour le point et l'ancien seul(e).
+  // CFG.preuves est écrit à la construction (get_preuves_achats), null sous
+  // son seuil : rien alors. La partie entre [[ ]] passe en gras.
+  function lignePreuve() {
+    var p = CFG.preuves || {};
+    var texte = (FORMULE === 'point' || MODE === 'solo') ? p.seul : p.rapport;
+    if (!texte || typeof texte !== 'string') return '';
+    var phrase = esc(texte).replace(/\[\[(.+?)\]\]/, '<strong class="bilan-achats-n">$1</strong>');
+    var pile = [['rose', 'joie'], ['violet', 'salut'], ['rose', 'mignon']].map(function (m, i) {
+      var svg = mascotte(m[0], m[1], 24);
+      return svg ? '<span class="bilan-achats-av bilan-achats-av--' + (i + 1) + '">' + svg + '</span>' : '';
+    }).join('');
+    return '<p class="bilan-achats">' + (pile ? '<span class="bilan-achats-pile" aria-hidden="true">' + pile + '</span>' : '') +
+      '<span class="bilan-achats-texte">' + phrase + '</span></p>';
+  }
   function blocConfiance(pret) {
     var moyens = Array.isArray(CFG.paiements) ? CFG.paiements : [];
-    return '<div class="bilan-confiance"><p class="bilan-confiance-ligne">' + CADENAS + '<span>' + x('paywall.securite') + '</span></p>' +
+    return '<div class="bilan-confiance">' + lignePreuve() + '<p class="bilan-confiance-ligne">' + CADENAS + '<span>' + x('paywall.securite') + '</span></p>' +
       (moyens.length ? '<ul class="bilan-moyens" role="list" aria-label="' + x('paywall.moyens') + '">' + moyens.map(function (m) {
         return '<li class="bilan-moyen" title="' + esc(m.nom) + '">' + m.svg + '<span class="sr-only">' + esc(m.nom) + '</span></li>';
       }).join('') + '</ul>' : '') +
