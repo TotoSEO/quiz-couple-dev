@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Dix exercices de thérapie de couple à faire chez vous : parler sans se couper, la pause de vingt minutes, le démarrage en douceur, le rendez-vous de la semaine.",
   featuredImage: "/blog/exercices-therapie-de-couple.webp",
   featuredImageAlt: "Les deux personnages de Quiz Couple de part et d'autre d'une table de cuisine, un sablier et deux tasses entre eux",
-  publishedAt: "2027-01-10T08:30:00+01:00",
+  publishedAt: "2026-12-10T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Dix exercices que les thérapeutes de couple donnent à faire entre deux séances, expliqués pas à pas pour les faire chez vous, avec ou sans thérapie.",
   introduction: `<p>Les exercices de thérapie de couple, ce sont des choses à faire à deux, chez vous, pour apprendre à vous parler autrement. Les thérapeutes les donnent entre deux séances, parce que c'est à la maison que le couple change, pas dans le cabinet. Et <strong>la plupart peuvent se faire sans thérapie</strong>, à condition d'être deux à vouloir essayer.</p>
@@ -46,7 +46,7 @@ const article: BlogArticleData = {
     {
       id: "la-pause-de-vingt-minutes",
       title: "2. La pause de vingt minutes",
-      content: `<p>Quand une dispute monte, le corps suit : le cœur s'accélère, les mains se crispent, et à partir d'un certain point, on n'entend plus ce que l'autre dit, on ne fait plus que se défendre. John Gottman l'a mesuré dans son laboratoire en posant des capteurs sur des couples en train de se disputer. <strong>Au-delà d'un certain rythme cardiaque, discuter ne sert plus à rien.</strong></p>
+      content: `<p>Quand une dispute monte, le corps suit : le cœur s'accélère, les mains se crispent, et à partir d'un certain point, on n'entend plus ce que l'autre dit, on ne fait plus que se défendre. John Gottman l'a mesuré dans son laboratoire en posant des capteurs sur <a href="/test-4-cavaliers-de-l-apocalypse-couple/">des couples en train de se disputer</a>. <strong>Au-delà d'un certain rythme cardiaque, discuter ne sert plus à rien.</strong></p>
 <p>L'exercice : convenez à froid d'un mot ou d'un geste qui veut dire « pause ». Quand l'un des deux le fait, la discussion s'arrête, sans discussion. Chacun part de son côté pendant vingt minutes au moins, et fait autre chose que ruminer : marcher, lire, ranger. Puis vous reprenez, et la plupart du temps, la conversation est devenue possible. Ce qui ne marche pas, c'est de partir en claquant la porte sans dire quand on revient : pour l'autre, ce n'est pas une pause, c'est un abandon.</p>`,
       tip: "La pause marche seulement si celui qui la demande revient. Dites tout de suite « on en reparle dans une demi-heure » ou « ce soir après manger ». Une pause sans heure de retour est une fuite.",
     },

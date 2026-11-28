@@ -1,0 +1,61 @@
+{
+  "hero": {
+    "badge": "Test para hacer a solas",
+    "title": "¿Cómo discutís? El test de los cuatro jinetes de Gottman",
+    "titleHighlight": "cuatro jinetes",
+    "description": "La crítica, el desprecio, la actitud defensiva y cerrarse en banda son cuatro formas de discutir que desgastan una relación. Este test te dice cuál aparece más en la vuestra, y cómo cambiarla.",
+    "subtitle": "Veinte preguntas, cinco minutos, gratis y sin registro",
+    "jumpBtn": "Hacer el test"
+  },
+  "section1": {
+    "title": "¿Qué son los 4 jinetes del apocalipsis?",
+    "intro": "«Los cuatro jinetes del apocalipsis» es el nombre que el psicólogo John Gottman dio a cuatro formas de discutir. Las descubrió observando a miles de parejas en su laboratorio de Seattle. Cuando se instalan, la pareja sufre y la separación suele acabar llegando.",
+    "p1": "Primero, la crítica: se ataca a la persona en lugar de hablar del problema. «Solo piensas en ti», en lugar de «me habría gustado que me llamaras».",
+    "p2": "El desprecio: los ojos en blanco, la ironía, las burlas, sentirse por encima del otro. ¡Es el más grave de los cuatro!",
+    "p3": "La actitud defensiva: uno se justifica o devuelve la pelota («¿y tú qué?») en lugar de escuchar el reproche.",
+    "p4": "Y cerrarse en banda: uno se cierra, se calla, se va. Muchas veces porque está desbordado, no por indiferencia... pero el otro se encuentra delante de un muro."
+  },
+  "section2": {
+    "title": "¿Cómo funciona el test?",
+    "p1": "El test te hace veinte preguntas, cinco por jinete, mezcladas. Cada una describe un momento de una discusión, y eliges la reacción que más se parece a ti. ¡Responde por ti, no por tu pareja!",
+    "p2": "No todas las respuestas pesan igual. Poner los ojos en blanco una o dos veces le pasa a todo el mundo, y no cuenta. Un insulto ya cuenta 3 puntos aunque haya pasado una sola vez. Los insultos frecuentes valen 8.",
+    "p3": "Al final, ves cuánto hay de cada jinete en vuestras discusiones. Ves también cuál domina y su antídoto. Lo ideal es que tu pareja haga el test por su lado. Veréis si discutís de la misma manera. A menudo uno critica y el otro se cierra: es una pareja de jinetes muy habitual.",
+    "tip": "💡 Para que lo sepas: en plena discusión, las parejas que duran mantienen unos cinco gestos positivos por cada gesto negativo. Una sonrisa, una mano en el brazo, un «te entiendo»... Es lo que el equipo de John Gottman llama la «proporción mágica». Estas parejas tienen desacuerdos como todo el mundo, y los atraviesan con más suavidad."
+  },
+  "section3": {
+    "title": "Cuando los jinetes ya se han instalado",
+    "p1": "Un jinete de vez en cuando, todas las parejas se cruzan con alguno. Cuando uno de ellos vuelve en cada discusión, los buenos propósitos no siempre bastan. Es todavía más cierto con el desprecio. Los enfados antiguos necesitan decirse, y es difícil sin alguien que os ayude a escucharos.",
+    "p2": "Hay <a href=\"/es/blog/ejercicios-terapia-de-pareja/\">ejercicios para hacer en casa</a> que ayudan a recuperar buenas costumbres. Muchos vienen precisamente de los trabajos de Gottman. Si te preguntas si ha llegado el momento de <a href=\"/es/test-terapia-de-pareja/\">pedir ayuda en pareja</a>, otro test se lo pregunta sin rodeos.",
+    "p3": "Y si una discusión llega a los golpes, o si tienes miedo de tu pareja, ya no es cuestión de jinetes. En España, el 016 atiende gratis y sin dejar rastro en la factura, y en peligro inmediato está el 112."
+  },
+  "section4": {
+    "title": "Los antídotos contra los cuatro jinetes",
+    "intro": "Buena noticia: cada jinete tiene su antídoto, y se aprende. Estos son los que propone el equipo de John Gottman.",
+    "sub1Title": "Contra la crítica: el arranque suave",
+    "sub1P1": "Se habla de uno mismo y de un hecho concreto, y luego se dice lo que se necesita. «Llego agotado y me encuentro todo sin recoger, ¿te puedes encargar del salón esta noche?» funciona mucho mejor que «nunca haces nada».",
+    "sub2Title": "Contra el desprecio: el aprecio de cada día",
+    "sub2P1": "Cada día, fíjate en lo que el otro hace bien y díselo. Un gracias, un cumplido... Cuanto más lleno está el depósito de aprecio, menos sitio le queda al desprecio.",
+    "sub3Title": "Contra la actitud defensiva: asumir tu parte",
+    "sub3P1": "Incluso cuando el reproche te parezca injusto, busca la pequeña parte que es verdad, y reconócela. «Es verdad, se me olvidó.» El otro suele bajar el tono enseguida.",
+    "sub4Title": "Contra cerrarse en banda: la pausa de veinte minutos",
+    "sub4P1": "Cuando te sientas saturado, dilo y haz una pausa de verdad de al menos veinte minutos, el tiempo que necesita el cuerpo para calmarse. Luego vuelve a terminar la conversación. Irse sin volver es cerrarse en banda. ¡Irse para volver mejor es una pausa!"
+  },
+  "seo": {
+    "faqTitle": "Las preguntas que nos hacemos",
+    "faq1Q": "¿De dónde viene la expresión «los cuatro jinetes del apocalipsis»?",
+    "faq1A": "De la Biblia: en el Apocalipsis de san Juan, cuatro jinetes anuncian el fin del mundo. John Gottman tomó la imagen para hablar de cuatro comportamientos que anuncian el final de una pareja. La expresión se ha hecho muy conocida entre los terapeutas de pareja.",
+    "faq2Q": "¿Cuál es el jinete más peligroso?",
+    "faq2A": "El desprecio. Según el equipo de John Gottman, es la señal que anuncia con más frecuencia un divorcio. Por eso las respuestas sobre el desprecio pesan más en el test.",
+    "faq3Q": "¿Es normal tener un poco de los cuatro?",
+    "faq3A": "¡Sí! Casi todas las parejas se cruzan con los cuatro jinetes de vez en cuando, sobre todo en una época difícil. El problema empieza cuando uno de ellos vuelve en cada discusión y se convierte en la forma normal de hablarse.",
+    "faq4Q": "¿Hay que hacer el test en pareja?",
+    "faq4A": "Lo ideal es que cada uno lo haga por su lado. El test habla de tus propias reacciones. Al comparar los resultados, puede que veáis que uno critica y el otro se cierra, por ejemplo.",
+    "faq5Q": "¿Puede el test predecir una separación?",
+    "faq5A": "No. Te muestra costumbres, no el futuro. Los trabajos de John Gottman describen tendencias observadas en miles de parejas, y muchas parejas cambian su forma de discutir con un poco de ayuda.",
+    "faq6Q": "¿Se guardan mis respuestas?",
+    "faq6A": "No. Tus respuestas se quedan en tu navegador y nadie las lee. Para ver el resultado completo, solo te pedimos tu correo electrónico una vez, sin tus respuestas."
+  },
+  "jsonLd": {
+    "about": "los cuatro jinetes del apocalipsis en la pareja"
+  }
+}

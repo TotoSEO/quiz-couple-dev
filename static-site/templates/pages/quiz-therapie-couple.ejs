@@ -1,0 +1,9 @@
+<%
+  // Avons-nous besoin d'une thérapie de couple ? (28 novembre 2026) : vingt
+  // questions dans l'ordre, un barème pondéré selon la gravité, cinq paliers
+  // et des planchers (la violence, la peur et le contrôle mènent au dernier
+  // verdict), sur le gabarit générique. Les textes sont dans
+  // quiz-therapie-couple.json.
+  var quizType = 'therapie-couple'; var ns = 'quiz-therapie-couple'; var totalQ = 20; var sectionCount = 4;
+%>
+<%- include('quiz-generic', { quizType, ns, totalQ, sectionCount, t, lang, routeKey, getLocalizedUrl, canonical, JSON }) %>

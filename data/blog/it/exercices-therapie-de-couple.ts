@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Dieci esercizi di terapia di coppia da fare a casa: parlare senza interrompersi, la pausa di venti minuti, l'inizio morbido, l'appuntamento della settimana.",
   featuredImage: "/blog/exercices-therapie-de-couple.webp",
   featuredImageAlt: "I due personaggi di Quiz Couple ai due lati di un tavolo di cucina, una clessidra e due tazze tra loro",
-  publishedAt: "2027-01-10T08:30:00+01:00",
+  publishedAt: "2026-12-10T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Dieci esercizi che i terapeuti di coppia danno da fare tra una seduta e l'altra, spiegati passo dopo passo per farli a casa, con o senza terapia.",
   introduction: `<p>Gli esercizi di terapia di coppia sono cose da fare in due, a casa vostra, per imparare a parlarvi in un altro modo. I terapeuti li danno tra una seduta e l'altra, perché è a casa che la coppia cambia, non nello studio. E <strong>la maggior parte si può fare senza terapia</strong>, a patto di essere in due a voler provare.</p>
@@ -46,7 +46,7 @@ const article: BlogArticleData = {
     {
       id: "la-pausa-di-venti-minuti",
       title: "2. La pausa di venti minuti",
-      content: `<p>Quando un litigio sale, il corpo lo segue: il cuore accelera, le mani si irrigidiscono, e da un certo punto in poi non si sente più quello che dice l'altro, ci si limita a difendersi. John Gottman l'ha misurato nel suo laboratorio mettendo dei sensori a coppie che litigavano. <strong>Oltre un certo ritmo cardiaco, discutere non serve più a niente.</strong></p>
+      content: `<p>Quando un litigio sale, il corpo lo segue: il cuore accelera, le mani si irrigidiscono, e da un certo punto in poi non si sente più quello che dice l'altro, ci si limita a difendersi. John Gottman l'ha misurato nel suo laboratorio mettendo dei sensori a <a href="/it/test-quattro-cavalieri-apocalisse-coppia/">coppie che litigavano</a>. <strong>Oltre un certo ritmo cardiaco, discutere non serve più a niente.</strong></p>
 <p>L'esercizio: concordate a freddo una parola o un gesto che vuol dire "pausa". Quando uno dei due lo fa, la discussione si ferma, senza discutere. Ognuno va per conto suo per almeno venti minuti, e fa qualcosa di diverso dal rimuginare: camminare, leggere, mettere in ordine. Poi riprendete, e il più delle volte la conversazione è diventata possibile. Quello che non funziona è andarsene sbattendo la porta senza dire quando si torna: per l'altro non è una pausa, è un abbandono.</p>`,
       tip: "La pausa funziona solo se chi la chiede torna. Dite subito \"ne riparliamo tra mezz'ora\" o \"stasera dopo cena\". Una pausa senza orario di ritorno è una fuga.",
     },

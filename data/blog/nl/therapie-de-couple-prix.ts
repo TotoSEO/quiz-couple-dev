@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Wat relatietherapie kost: 90 tot 150 euro per sessie in Nederland, iets minder in Vlaanderen, wat verzekering en CAW vergoeden, en de goedkopere opties.",
   featuredImage: "/blog/therapie-de-couple-prix.webp",
   featuredImageAlt: "De twee figuurtjes van Quiz Couple voor een hartvormige spaarpot, ernaast een paar munten op een tafel",
-  publishedAt: "2026-12-31T08:30:00+01:00",
+  publishedAt: "2026-12-02T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Een sessie relatietherapie kost 90 tot 150 euro in Nederland, iets minder in Vlaanderen, en de verzekering betaalt bijna nooit mee. De echte cijfers, en de manieren om minder uit te geven.",
   introduction: `<p>Relatietherapie kost in Nederland <strong>tussen de 90 en 150 euro per sessie</strong>, in Vlaanderen wat minder, in de grote steden wat meer en via video wat minder. Over een half jaar zijn dat tien tot vijftien sessies, dus ongeveer 900 tot 2 000 euro. En in veruit de meeste gevallen betaalt de verzekering daar niets van.</p>

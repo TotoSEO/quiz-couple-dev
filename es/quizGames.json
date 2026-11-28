@@ -326,6 +326,8 @@
     "testToxic": "Test Tóxico",
     "testRedFlag": "Test red flag",
     "testLoveBombing": "Test de love bombing",
+    "testCavaliers": "Test de los 4 jinetes",
+    "testTherapieCouple": "Test de terapia de pareja",
     "testCoupleSain": "Test de pareja Sana",
     "testMariage": "Test Matrimonio",
     "testDivorce": "Test Divorcio",
@@ -829,6 +831,11 @@
     "introQuestion": "Antes de empezar:",
     "introQuote": "Responde sobre lo que esa persona hace, no sobre lo que promete.",
     "disclaimer": "El test habla de «esa persona», sea un hombre o una mujer: el love bombing se da en los dos sentidos. No le pone una etiqueta a nadie, mira comportamientos y da más peso a los que más importan: un no que no se escucha, alejarte de tu gente, el miedo. Tus respuestas no se guardan."
+  },
+  "therapie-couple": {
+    "introQuestion": "Antes de empezar:",
+    "introQuote": "Responde pensando en cómo estáis ahora, no en vuestros mejores ni en vuestros peores momentos.",
+    "disclaimer": "El test no sustituye la opinión de un profesional. Cuenta lo que vives y da más peso a lo que más pesa: el desprecio, la confianza perdida, las ganas de dejarlo y, sobre todo, la violencia y el miedo. Tus respuestas no se guardan."
   },
   "pause": {
     "titre": "¡Ya van {{n}} {{quoi}}!",

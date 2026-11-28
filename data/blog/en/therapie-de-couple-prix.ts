@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "What couples therapy costs in the US and the UK: $100 to $250 or £50 to £120 a session, what insurance and the NHS cover, and the cheaper options that exist.",
   featuredImage: "/blog/therapie-de-couple-prix.webp",
   featuredImageAlt: "The two Quiz Couple characters in front of a heart-shaped piggy bank, a few coins beside it on a table",
-  publishedAt: "2026-12-31T08:30:00+01:00",
+  publishedAt: "2026-12-02T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "A couples therapy session costs around $100 to $250 in the US and £50 to £120 in the UK, and it's rarely covered. Here are the real numbers, and the ways to pay less.",
   introduction: `<p>Couples therapy costs <strong>between $100 and $250 a session in the US, and between £50 and £120 in the UK</strong>, a bit more in big cities, a bit less over video. Over six months, that's ten to fifteen sessions. And in most cases, insurance doesn't pay for it.</p>

@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Paartherapie online per Video: wie sie abläuft, was Studien sagen, was sie kostet, und die Fallen, die du vor der Anmeldung bei einer Plattform kennen solltest.",
   featuredImage: "/blog/therapie-de-couple-en-ligne.webp",
   featuredImageAlt: "Die beiden Quiz-Couple-Figuren sitzen vor einem aufgeklappten Laptop, auf dem Bildschirm ein Herz",
-  publishedAt: "2027-01-08T08:30:00+01:00",
+  publishedAt: "2026-12-09T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Paartherapie per Video funktioniert für die meisten Paare so gut wie in der Praxis, wenn man den richtigen Therapeuten wählt und sich richtig hinsetzt. Der Leitfaden.",
   introduction: `<p>Paartherapie online ist eine normale Paartherapie, nur dass der Therapeut auf einem Bildschirm ist. Die Sitzungen dauern gleich lang, kosten etwas weniger, und <strong>für die meisten Paare funktioniert es so gut wie in der Praxis</strong>, nach allem, was man heute weiß.</p>

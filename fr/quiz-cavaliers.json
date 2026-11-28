@@ -1,0 +1,61 @@
+{
+  "hero": {
+    "badge": "Test à faire seul(e)",
+    "title": "Comment vous disputez-vous ? Le test des quatre cavaliers de Gottman",
+    "titleHighlight": "quatre cavaliers",
+    "description": "La critique, le mépris, la défensive et le mur sont quatre façons de se disputer qui abîment un couple. Ce test vous dit laquelle s'invite le plus chez vous, et comment la remplacer.",
+    "subtitle": "Vingt questions, cinq minutes, gratuit et sans inscription",
+    "jumpBtn": "Faire le test"
+  },
+  "section1": {
+    "title": "Les 4 cavaliers de l'apocalypse, c'est quoi ?",
+    "intro": "Les « quatre cavaliers de l'apocalypse », c'est le nom que le psychologue John Gottman a donné à quatre façons de se disputer. Il les a repérées en observant des milliers de couples dans son laboratoire de Seattle. Quand elles s'installent, le couple va mal et la séparation finit souvent par arriver.",
+    "p1": "La critique, d'abord : on attaque la personne au lieu de parler du problème. « Tu ne penses qu'à toi », au lieu de « j'aurais aimé que tu m'appelles ».",
+    "p2": "Le mépris : les yeux au ciel, l'ironie, les moqueries, le sentiment d'être au-dessus de l'autre. C'est le plus grave des quatre !",
+    "p3": "La défensive : on se justifie ou on renvoie la balle (« et toi alors ? ») au lieu d'écouter le reproche.",
+    "p4": "Et le mur : on se ferme, on se tait, on part. Souvent parce qu'on est submergé, pas par indifférence... mais l'autre se retrouve face à un mur."
+  },
+  "section2": {
+    "title": "Comment marche le test ?",
+    "p1": "Le test vous pose vingt questions, cinq par cavalier, mélangées. Chacune décrit un moment de dispute, et vous choisissez la réaction qui vous ressemble le plus. Répondez pour vous, pas pour votre partenaire !",
+    "p2": "Toutes les réponses ne pèsent pas pareil. Lever les yeux au ciel une fois ou deux, ça arrive à tout le monde, et ça ne compte pas. Une insulte compte déjà 3 points quand elle n'est arrivée qu'une fois. Des insultes fréquentes en valent 8. Une seule réponse grave suffit donc à faire ressortir un cavalier.",
+    "p3": "À la fin, vous voyez la part de chaque cavalier dans vos disputes. Vous voyez aussi celui qui domine et son antidote. Le mieux, c'est que votre partenaire fasse le test de son côté. Vous verrez si vous vous disputez de la même façon. Souvent, l'un critique et l'autre se ferme : c'est un duo très courant.",
+    "tip": "💡 Bon à savoir : pendant une dispute, les couples qui durent gardent environ cinq gestes positifs pour un geste négatif. Un sourire, une main posée sur le bras, un « je comprends »... C'est ce que l'équipe de John Gottman appelle le « ratio magique ». Ces couples ont des désaccords comme tout le monde, ils les traversent avec plus de douceur."
+  },
+  "section3": {
+    "title": "Quand les cavaliers sont déjà installés",
+    "p1": "Un cavalier de temps en temps, tous les couples en croisent. Quand l'un d'eux revient à chaque dispute, les bonnes résolutions ne suffisent pas toujours. C'est encore plus vrai pour le mépris. Les vieilles colères ont besoin d'être dites, et c'est difficile sans quelqu'un pour vous aider à vous écouter.",
+    "p2": "Il existe des <a href=\"/blog/exercices-therapie-de-couple/\">exercices à faire à la maison</a> pour remettre de bonnes habitudes en place. Beaucoup viennent justement des travaux de Gottman. Si vous vous demandez s'il est temps de <a href=\"/test-therapie-de-couple/\">vous faire aider à deux</a>, un autre test pose la question franchement.",
+    "p3": "Et si une dispute va jusqu'aux coups, ou si vous avez peur de votre partenaire, ce n'est plus une question de cavalier. En France, le 3919 écoute gratuitement et le 17 répond en cas de danger immédiat."
+  },
+  "section4": {
+    "title": "Les antidotes aux quatre cavaliers",
+    "intro": "Bonne nouvelle : chaque cavalier a son antidote, et il s'apprend. Voici ceux que propose l'équipe de John Gottman.",
+    "sub1Title": "Contre la critique : le démarrage en douceur",
+    "sub1P1": "On parle de soi et d'un fait précis, puis on dit ce dont on a besoin. « Je suis épuisé(e) quand je rentre et que rien n'est rangé, tu peux t'occuper du salon ce soir ? » marche bien mieux que « tu ne fais jamais rien ».",
+    "sub2Title": "Contre le mépris : l'estime au quotidien",
+    "sub2P1": "Chaque jour, remarquez ce que l'autre fait bien et dites-le. Un merci, un compliment... Plus le réservoir d'estime est plein, moins le mépris trouve de place.",
+    "sub3Title": "Contre la défensive : prendre sa part",
+    "sub3P1": "Même quand le reproche vous semble injuste, cherchez la petite part qui est vraie, et reconnaissez-la. « C'est vrai, j'ai oublié. » L'autre baisse souvent d'un ton aussitôt.",
+    "sub4Title": "Contre le mur : la pause de vingt minutes",
+    "sub4P1": "Quand vous saturez, dites-le et prenez une vraie pause d'au moins vingt minutes, le temps que le corps se calme. Puis revenez finir la discussion. Partir sans revenir, c'est le mur. Partir pour mieux revenir, c'est une pause !"
+  },
+  "seo": {
+    "faqTitle": "Les questions qu'on se pose",
+    "faq1Q": "D'où vient l'expression « les quatre cavaliers de l'apocalypse » ?",
+    "faq1A": "De la Bible : dans l'Apocalypse de Jean, quatre cavaliers annoncent la fin du monde. John Gottman a repris l'image pour parler de quatre comportements qui annoncent la fin d'un couple. L'expression est devenue très connue chez les thérapeutes de couple.",
+    "faq2Q": "Quel est le cavalier le plus dangereux ?",
+    "faq2A": "Le mépris. D'après l'équipe de John Gottman, c'est le signe qui annonce le plus souvent un divorce. C'est pour ça que les réponses sur le mépris pèsent plus lourd dans le test.",
+    "faq3Q": "Est-ce normal d'avoir un peu des quatre ?",
+    "faq3A": "Oui ! Presque tous les couples croisent les quatre cavaliers de temps en temps, surtout dans une période difficile. Le problème commence quand l'un d'eux revient à chaque dispute et devient la façon normale de se parler.",
+    "faq4Q": "Faut-il faire le test à deux ?",
+    "faq4A": "Chacun de son côté, c'est l'idéal. Le test parle de vos réactions à vous. En comparant vos résultats, vous verrez peut-être que l'un critique et que l'autre se ferme, par exemple.",
+    "faq5Q": "Le test peut-il prédire une séparation ?",
+    "faq5A": "Non. Il vous montre des habitudes, pas l'avenir. Les travaux de John Gottman décrivent des tendances observées chez des milliers de couples, et beaucoup de couples changent leur façon de se disputer avec un peu d'aide.",
+    "faq6Q": "Mes réponses sont-elles enregistrées ?",
+    "faq6A": "Non. Vos réponses restent dans votre navigateur et personne ne les lit. Pour voir le résultat complet, on vous demande seulement votre adresse e-mail une seule fois, sans vos réponses."
+  },
+  "jsonLd": {
+    "about": "les quatre cavaliers de l'apocalypse dans le couple"
+  }
+}

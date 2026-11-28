@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "¿Tu pareja no quiere ir a terapia? Lo que hay detrás de ese no, cómo volver a plantearlo sin ultimátums, y lo que puedes hacer por tu cuenta mientras tanto.",
   featuredImage: "/blog/conjoint-refuse-therapie-de-couple.webp",
   featuredImageAlt: "El personaje rosa de Quiz Couple le tiende un folleto al personaje morado, que tiene los brazos cruzados y mira hacia otro lado",
-  publishedAt: "2027-01-04T08:30:00+01:00",
+  publishedAt: "2026-12-06T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Él no quiere «contarle su vida a un desconocido», ella dice que no sirve de nada: lo que hay detrás del no, cómo volver a plantearlo, y por dónde empezar por tu cuenta.",
   introduction: `<p>Cuando tu pareja no quiere ir a terapia, rara vez significa que le dé igual la relación. La mayoría de las veces, <strong>significa que tiene miedo</strong>: miedo a que lo juzguen, a pasarse una hora oyendo acusaciones, o a admitir que la cosa va mal. Y un primer no casi nunca es un no definitivo.</p>

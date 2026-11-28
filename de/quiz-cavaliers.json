@@ -1,0 +1,61 @@
+{
+  "hero": {
+    "badge": "Test für dich allein",
+    "title": "Wie streitet ihr? Der Test der vier Reiter nach Gottman",
+    "titleHighlight": "vier Reiter",
+    "description": "Kritik, Verachtung, Rechtfertigung und Mauern sind vier Arten zu streiten, die eine Beziehung zermürben. Dieser Test zeigt dir, welche bei euch am häufigsten vorkommt und wie du sie ersetzen kannst.",
+    "subtitle": "Zwanzig Fragen, fünf Minuten, kostenlos und ohne Anmeldung",
+    "jumpBtn": "Zum Test"
+  },
+  "section1": {
+    "title": "Was sind die vier apokalyptischen Reiter?",
+    "intro": "„Die vier apokalyptischen Reiter“ nennt der Psychologe John Gottman vier Arten zu streiten. Er hat sie entdeckt, als er Tausende Paare in seinem Labor in Seattle beobachtet hat. Wenn sie sich festsetzen, leidet die Beziehung, und oft folgt irgendwann die Trennung.",
+    "p1": "Zuerst die Kritik: Man greift die Person an, statt über das Problem zu reden. „Du denkst nur an dich“ statt „Ich hätte mich gefreut, wenn du angerufen hättest“.",
+    "p2": "Die Verachtung: Augenrollen, Ironie, Spott, das Gefühl, über dem anderen zu stehen. Sie ist die schlimmste der vier!",
+    "p3": "Die Rechtfertigung: Man verteidigt sich oder gibt den Ball zurück („Und du?“), statt den Vorwurf zu hören.",
+    "p4": "Und das Mauern: Man macht dicht, schweigt, geht. Oft, weil man überflutet ist, nicht aus Gleichgültigkeit... aber der andere steht vor einer Mauer."
+  },
+  "section2": {
+    "title": "Wie funktioniert der Test?",
+    "p1": "Der Test stellt dir zwanzig Fragen, fünf pro Reiter, gemischt. Jede beschreibt einen Moment im Streit, und du wählst die Reaktion, die am besten zu dir passt. Antworte für dich, nicht für dein Gegenüber!",
+    "p2": "Nicht alle Antworten wiegen gleich. Ein- oder zweimal mit den Augen rollen passiert jedem, das zählt nicht. Eine Beleidigung zählt schon 3 Punkte, wenn sie nur einmal vorkam. Häufige Beleidigungen zählen 8.",
+    "p3": "Am Ende siehst du, wie viel von jedem Reiter in euren Streits steckt. Du siehst auch, welcher dominiert, und sein Gegenmittel. Am besten macht dein Partner oder deine Partnerin den Test auch für sich. Dann seht ihr, ob ihr gleich streitet. Oft kritisiert einer, und der andere macht dicht: ein sehr häufiges Paar.",
+    "tip": "💡 Gut zu wissen: Paare, die zusammenbleiben, halten im Streit etwa fünf positive Gesten auf eine negative. Ein Lächeln, eine Hand auf dem Arm, ein „Ich verstehe dich“... Das nennt das Team von John Gottman das „magische Verhältnis“. Diese Paare haben Meinungsverschiedenheiten wie alle anderen, sie gehen nur sanfter damit um."
+  },
+  "section3": {
+    "title": "Wenn sich die Reiter schon eingenistet haben",
+    "p1": "Ab und zu ein Reiter, das kennt jedes Paar. Wenn einer davon bei jedem Streit wiederkommt, reichen gute Vorsätze nicht immer. Bei der Verachtung gilt das noch mehr. Alte Wut muss ausgesprochen werden, und das ist schwer ohne jemanden, der euch hilft, einander zuzuhören.",
+    "p2": "Es gibt <a href=\"/de/blog/paartherapie-uebungen/\">Übungen für zu Hause</a>, mit denen sich gute Gewohnheiten wieder einüben lassen. Viele stammen aus den Forschungen von Gottman. Wenn du dich fragst, ob es Zeit ist, <a href=\"/de/paartherapie-test/\">euch als Paar Hilfe zu holen</a>, stellt ein anderer Test diese Frage ganz direkt.",
+    "p3": "Und wenn ein Streit handgreiflich wird oder du Angst vor deinem Partner oder deiner Partnerin hast, geht es nicht mehr um Reiter. In Deutschland ist das Hilfetelefon Gewalt gegen Frauen unter 116 016 erreichbar, das Hilfetelefon Gewalt an Männern unter 0800 123 99 00."
+  },
+  "section4": {
+    "title": "Die Gegenmittel gegen die vier Reiter",
+    "intro": "Die gute Nachricht: Jeder Reiter hat sein Gegenmittel, und man kann es lernen. Das sind die, die das Team von John Gottman vorschlägt.",
+    "sub1Title": "Gegen Kritik: der sanfte Einstieg",
+    "sub1P1": "Man spricht über sich und über eine konkrete Sache und sagt dann, was man braucht. „Ich bin völlig erledigt, wenn ich heimkomme und nichts aufgeräumt ist. Kannst du dich heute Abend ums Wohnzimmer kümmern?“ funktioniert viel besser als „Du machst nie was“.",
+    "sub2Title": "Gegen Verachtung: Wertschätzung im Alltag",
+    "sub2P1": "Bemerke jeden Tag, was der andere gut macht, und sag es. Ein Danke, ein Kompliment... Je voller der Tank der Wertschätzung ist, desto weniger Platz bleibt für Verachtung.",
+    "sub3Title": "Gegen Rechtfertigung: den eigenen Teil übernehmen",
+    "sub3P1": "Auch wenn dir der Vorwurf unfair vorkommt, such den kleinen Teil, der stimmt, und gib ihn zu. „Stimmt, das habe ich vergessen.“ Der andere wird oft sofort ruhiger.",
+    "sub4Title": "Gegen Mauern: die Pause von zwanzig Minuten",
+    "sub4P1": "Wenn du überflutet bist, sag es und mach eine echte Pause von mindestens zwanzig Minuten, so lange braucht der Körper, um sich zu beruhigen. Dann komm zurück und führ das Gespräch zu Ende. Gehen, ohne zurückzukommen, ist Mauern. Gehen, um besser zurückzukommen, ist eine Pause!"
+  },
+  "seo": {
+    "faqTitle": "Häufige Fragen",
+    "faq1Q": "Woher kommt der Ausdruck „die vier apokalyptischen Reiter“?",
+    "faq1A": "Aus der Bibel: In der Offenbarung des Johannes kündigen vier Reiter das Ende der Welt an. John Gottman hat das Bild für vier Verhaltensweisen übernommen, die das Ende einer Beziehung ankündigen. Unter Paartherapeuten ist der Ausdruck heute sehr bekannt.",
+    "faq2Q": "Welcher Reiter ist der gefährlichste?",
+    "faq2A": "Die Verachtung. Laut dem Team von John Gottman ist sie das Zeichen, das am häufigsten eine Scheidung ankündigt. Deshalb wiegen die Antworten zur Verachtung im Test schwerer.",
+    "faq3Q": "Ist es normal, ein bisschen von allen vier zu haben?",
+    "faq3A": "Ja! Fast jedes Paar begegnet den vier Reitern ab und zu, vor allem in einer schwierigen Phase. Das Problem beginnt, wenn einer davon bei jedem Streit wiederkommt und zur normalen Art wird, miteinander zu reden.",
+    "faq4Q": "Sollen wir den Test zusammen machen?",
+    "faq4A": "Am besten macht ihn jeder für sich. Der Test fragt nach deinen eigenen Reaktionen. Wenn ihr eure Ergebnisse vergleicht, seht ihr vielleicht, dass einer kritisiert und der andere dichtmacht.",
+    "faq5Q": "Kann der Test eine Trennung vorhersagen?",
+    "faq5A": "Nein. Er zeigt dir Gewohnheiten, nicht die Zukunft. Die Forschungen von John Gottman beschreiben Tendenzen bei Tausenden Paaren, und viele Paare ändern ihre Art zu streiten mit etwas Hilfe.",
+    "faq6Q": "Werden meine Antworten gespeichert?",
+    "faq6A": "Nein. Deine Antworten bleiben in deinem Browser, und niemand liest sie. Um das vollständige Ergebnis zu sehen, fragen wir nur einmal nach deiner E-Mail-Adresse, ohne deine Antworten."
+  },
+  "jsonLd": {
+    "about": "die vier apokalyptischen Reiter in der Beziehung"
+  }
+}

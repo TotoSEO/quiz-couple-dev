@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Hoe relatietherapie gaat: de eerste afspraak, wat de therapeut vraagt, hoe vaak je gaat, de oefeningen tussen de sessies door en hoe het eindigt.",
   featuredImage: "/blog/therapie-de-couple-comment-ca-se-passe.webp",
   featuredImageAlt: "De twee figuurtjes van Quiz Couple naast elkaar op een bank, voor hen op de salontafel een zandloper en een open notitieboekje",
-  publishedAt: "2026-12-29T08:30:00+01:00",
+  publishedAt: "2026-11-30T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Het eerste telefoontje, de eerste sessie, wat de therapeut vraagt, hoe vaak je terugkomt en hoe het eindigt: relatietherapie, verteld in de goede volgorde.",
   introduction: `<p>Relatietherapie gaat in sessies van ongeveer een uur, met z'n tweeën, tegenover een therapeut die vragen stelt, ruzies stopt als ze uit de hand lopen en jullie dingen meegeeft om tussen twee afspraken uit te proberen. De eerste sessie dient vooral om te vertellen. De volgende dienen om te veranderen hoe jullie met elkaar praten.</p>

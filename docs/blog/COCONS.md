@@ -44,10 +44,15 @@ d'un article de la série Histoires d'amour, la réécriture du blog) et
 
 Un cocon publie son pilier puis un article tous les deux jours (seize jours),
 à 8 h 30 (heure de Paris). La réserve d'avant s'arrête le 26 décembre 2026.
+Le cocon 1 a été avancé le 28 novembre 2026 (Thomas, devant un trafic qui
+stagnait : « Y'a aussi beaucoup de volume sur tout ce qui est lié à la thérapie
+de couple ») : du 29 novembre au 11 décembre 2026, sur les jours où aucun
+autre article ne sort, à côté de deux tests qui le complètent (« avons-nous
+besoin d'une thérapie de couple ? » et les quatre cavaliers de Gottman).
 
 | # | Cocon | Pilier (slug interne) | Dates |
 |---|---|---|---|
-| 1 | Thérapie de couple et crise de couple | `therapie-de-couple` | 28 déc. 2026 → 12 janv. 2027 |
+| 1 | Thérapie de couple et crise de couple | `therapie-de-couple` | 29 nov. → 11 déc. 2026 (28 déc. → 12 janv. avant le 28 novembre) |
 | 2 | Demande en mariage et fiançailles | `demande-en-mariage` | 13 → 28 janv. 2027 |
 | 3 | Raviver la flamme (routine, rendez-vous, surprises) | `raviver-la-flamme-dans-son-couple` | 29 janv. → 13 févr. 2027 |
 | 4 | L'argent dans le couple | `argent-et-couple` | 14 févr. → 1er mars 2027 |
@@ -210,7 +215,7 @@ un vrai lien à la première reconstruction qui suit. Les reconstructions sont �
 2 h, 6 h, 8 h, 10 h, 12 h, 14 h et 16 h UTC (pg_cron `site-reconstruction`) :
 un article daté 8 h 30 à Paris sort à 9 h en hiver et à 10 h en été. Les 69
 articles programmés (16 de la réserve d'avant, du 7 novembre au 26 décembre
-2026, puis les 54 des cocons, du 28 décembre 2026 au 2 avril 2027) ont tous une
+2026, puis les 54 des cocons, du 29 novembre 2026 au 2 avril 2027) ont tous une
 date distincte et les six langues partagent la même.
 
 Les liens posés, sur un passage qui existait déjà (`entrants.py`, ancre ≤ 8

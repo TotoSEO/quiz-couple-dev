@@ -901,6 +901,7 @@ const GD_QUESTION_PREFIXES = {
   // Le test red flag : la série « homme » d'abord, comme pour le crush.
   'red-flag': ['redFlagH', 'redFlagF'],
   'love-bombing': ['loveBombing'],
+  'therapie-couple': ['therapieCouple'], cavaliers: ['cavaliers'],
   ex: ['exH', 'exF'],
   'charge-mentale': ['chargeMentale'],
   // Les jeux rangent leurs cartes par ambiance ou par thème : on prend la

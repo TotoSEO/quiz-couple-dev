@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Online couples therapy over video: how it works, what studies say about how well it works, prices, and the traps to avoid before you sign up.",
   featuredImage: "/blog/therapie-de-couple-en-ligne.webp",
   featuredImageAlt: "The two Quiz Couple characters sitting in front of an open laptop, a heart displayed on the screen",
-  publishedAt: "2027-01-08T08:30:00+01:00",
+  publishedAt: "2026-12-09T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Couples therapy over video works as well as in an office for most couples, as long as you pick the right therapist and set yourselves up properly. The guide.",
   introduction: `<p>Online couples therapy is ordinary couples therapy, except that the therapist is on a screen. The sessions last the same, cost a little less, and <strong>for most couples, it works as well as in an office</strong>, from what we know today.</p>

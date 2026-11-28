@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Diez ejercicios de terapia de pareja para hacer en casa: hablar sin interrumpir, la pausa de veinte minutos, el arranque suave y la reunión semanal.",
   featuredImage: "/blog/exercices-therapie-de-couple.webp",
   featuredImageAlt: "Los dos personajes de Quiz Couple a cada lado de una mesa de cocina, con un reloj de arena y dos tazas entre ellos",
-  publishedAt: "2027-01-10T08:30:00+01:00",
+  publishedAt: "2026-12-10T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Diez ejercicios que los terapeutas de pareja mandan entre sesión y sesión, explicados paso a paso para hacerlos en casa, con o sin terapia.",
   introduction: `<p>Los ejercicios de terapia de pareja son cosas para hacer entre los dos, en casa, para aprender a hablaros de otra manera. Los terapeutas los mandan entre sesiones, porque la pareja cambia en casa, no en la consulta. Y <strong>la mayoría se pueden hacer sin terapia</strong>, siempre que los dos queráis probar.</p>
@@ -46,7 +46,7 @@ const article: BlogArticleData = {
     {
       id: "la-pausa-de-veinte-minutos",
       title: "2. La pausa de veinte minutos",
-      content: `<p>Cuando una discusión sube, el cuerpo la sigue: el corazón se acelera, las manos se crispan, y a partir de cierto punto ya no se oye lo que dice el otro, solo se defiende uno. John Gottman lo midió en su laboratorio poniendo sensores a parejas en plena discusión. <strong>A partir de cierto ritmo cardiaco, discutir ya no sirve de nada.</strong></p>
+      content: `<p>Cuando una discusión sube, el cuerpo la sigue: el corazón se acelera, las manos se crispan, y a partir de cierto punto ya no se oye lo que dice el otro, solo se defiende uno. John Gottman lo midió en su laboratorio poniendo sensores a <a href="/es/test-cuatro-jinetes-del-apocalipsis-pareja/">parejas en plena discusión</a>. <strong>A partir de cierto ritmo cardiaco, discutir ya no sirve de nada.</strong></p>
 <p>El ejercicio: acordad en frío una palabra o un gesto que signifique «pausa». Cuando uno de los dos lo hace, la discusión se para, sin discutirlo. Cada uno se va por su lado al menos veinte minutos, y hace otra cosa que darle vueltas: andar, leer, ordenar. Luego lo retomáis, y la mayoría de las veces la conversación ya es posible. Lo que no funciona es irse dando un portazo sin decir cuándo se vuelve: para el otro, eso no es una pausa, es un abandono.</p>`,
       tip: "La pausa solo funciona si el que la pide vuelve. Di enseguida «lo hablamos en media hora» o «esta noche después de cenar». Una pausa sin hora de vuelta es una huida.",
     },

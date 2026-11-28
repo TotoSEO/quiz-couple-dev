@@ -1,0 +1,75 @@
+{
+  "hero": {
+    "badge": "Test für dich allein",
+    "title": "Brauchen wir eine Paartherapie? Der Test in 20 Fragen",
+    "titleHighlight": "Paartherapie",
+    "description": "Dieselben Streits, die immer wiederkommen, Schweigen, das lange dauert, das Gefühl, nebeneinander statt miteinander zu leben... Dieser Test hilft dir herauszufinden, ob es Zeit für eine Paartherapie ist oder ob ein kleiner Anstoß reicht.",
+    "subtitle": "Zwanzig Fragen, fünf Minuten, kostenlos und ohne Anmeldung",
+    "jumpBtn": "Zum Test"
+  },
+  "section1": {
+    "title": "Woran merkt man, dass man eine Paartherapie braucht?",
+    "intro": "Es gibt keine offizielle Grenze. Niemand wird dir sagen: „Ab drei Streits pro Woche zur Therapie.“ Aber manche Zeichen tauchen bei Paaren, die irgendwann Hilfe holen, immer wieder auf, und darauf baut der Test auf.",
+    "p1": "Er stellt dir zwanzig Fragen zu dem, was ihr gerade erlebt. Zuerst zu euren Streits: wie oft, welche Themen wiederkommen, wie sie enden. Dann zum Leben als Paar, mit Zärtlichkeit, Vertrauen und Plänen. Die letzten drei Fragen drehen sich um Sicherheit. Sie sind aus gutem Grund da, und weiter unten erklären wir, warum.",
+    "p2": "Antworte für die aktuelle Zeit. Wenn du zwischen zwei Antworten schwankst, nimm die, die einer normalen Woche am nächsten kommt.",
+    "p3": "Eine Paartherapie ist nicht nur etwas für Paare kurz vor der Trennung. Viele gehen wegen eines einzigen Themas, das alles blockiert, oder nach einem Ereignis, das sie auseinandergebracht hat. Übrigens kommt <a href=\"/de/blog/wann-paartherapie/\">der richtige Zeitpunkt für eine Paartherapie</a> oft lange vor der Krise!",
+    "p4": "Und falls dir der Gedanke ein bisschen Angst macht: Die Therapeutin gibt niemandem recht. <a href=\"/de/blog/paartherapie-ablauf/\">Was in einer Sitzung passiert</a>, ist vor allem ein Gespräch, mit jemandem, der euch hilft, einander zuzuhören."
+  },
+  "section2": {
+    "title": "Warum Verachtung mehr zählt als ein Streit",
+    "p1": "Oft wegen des Abwaschs zu streiten und mit den Augen zu rollen, wenn der andere redet, sind zwei völlig verschiedene Dinge. Alltagsstreits gehören zum Zusammenleben. Verachtung zermürbt eine Beziehung viel schneller.",
+    "p2": "Der Psychologe John Gottman hat das gezeigt, indem er Tausende Paare in seinem Labor beobachtet hat. Er hat untersucht, <a href=\"/de/vier-apokalyptische-reiter-test/\">wie Paare streiten</a>, und vier Verhaltensweisen gefunden, die eine Trennung ankündigen. Verachtung kündigt sie am häufigsten an.",
+    "p3": "Der Test funktioniert genauso: Jede Frage hat ihr eigenes Gewicht. Fast täglicher Streit zählt 4 Punkte, Verachtung 8, und eine gewalttätige Geste allein schon 10. Von 100 Punkten wiegen die ernsten Themen also viel schwerer als die Zahl der Streits.",
+    "p4": "Manche Antworten entscheiden sogar allein. Häufige Verachtung oder ein schon ausgesprochener Trennungswunsch bringen dich mindestens auf die Stufe „Zeit, Hilfe zu holen“. Gewalt, wiederkehrende Angst und <a href=\"/de/psychische-kontrolle-beziehung-test/\">ständige Kontrolle</a> führen immer zum letzten Ergebnis, egal was du sonst antwortest.",
+    "headerScore": "Punkte",
+    "headerLevel": "Ergebnis",
+    "headerAnalysis": "Was es bedeutet",
+    "row1Score": "0 bis 12",
+    "row1Level": "Ihr braucht im Moment keine Paartherapie",
+    "row1Analysis": "Normale Streits, und ihr findet wieder zueinander.",
+    "row2Score": "13 bis 28",
+    "row2Level": "Ein kleiner Anstoß würde euch guttun",
+    "row2Analysis": "Die Beziehung ist etwas müde, ihr könnt es noch selbst in Ordnung bringen.",
+    "row3Score": "29 bis 45",
+    "row3Level": "Eine Paartherapie würde euch helfen",
+    "row3Analysis": "Dieselben Streits drehen sich im Kreis, und die Distanz wächst.",
+    "row4Score": "46 bis 99",
+    "row4Level": "Zeit, Hilfe zu holen, und zwar bald",
+    "row4Analysis": "Eine echte Krise, die man nicht laufen lassen sollte.",
+    "row5Score": "100",
+    "row5Level": "Zuerst Hilfe für dich",
+    "row5Analysis": "Gewalt oder Angst: Die Paartherapie kann warten.",
+    "tip": "💡 Gut zu wissen: Laut dem Team von John Gottman drehen sich 69 % der Konflikte eines Paares um Probleme, die sich nie ganz lösen lassen, etwa ein Unterschied im Charakter oder im Tempo. Auch Paare, denen es gut geht, haben ihre Dauerthemen. Sie schaffen es nur, darüber zu reden, ohne sich zu verletzen."
+  },
+  "section3": {
+    "title": "Und nach dem Test?",
+    "p1": "Wenn dir das Ergebnis zu einer Therapie rät, ist die erste Frage oft der Preis. Eine Sitzung kostet in Deutschland meist <a href=\"/de/blog/paartherapie-kosten/\">zwischen 80 und 150 €</a>, und die gesetzliche Krankenkasse zahlt sie nicht. Die Beratungsstellen von Kirchen, Wohlfahrtsverbänden und pro familia bieten Paarberatung aber kostenlos oder gegen eine Spende an.",
+    "p2": "Wenn eure Arbeitszeiten das Problem sind, ist <a href=\"/de/blog/paartherapie-online/\">eine Paartherapie per Video</a> eine echte Möglichkeit. Ihr spart euch den Weg, und manche Paare fühlen sich auf dem eigenen Sofa wohler.",
+    "p3": "Und wenn dein Partner oder deine Partnerin nicht will? Ein erstes Nein ist nicht unbedingt endgültig, viele lehnen aus Angst ab, verurteilt zu werden. Es gibt Wege, <a href=\"/de/blog/partner-will-keine-paartherapie/\">einen Partner, der keine Therapie will</a>, zu beruhigen.",
+    "p4": "Du kannst auch <a href=\"/de/blog/paartherapie-alleine/\">allein mit einer Paartherapie anfangen</a>. Wenn einer seine Art zu reagieren ändert, ändert sich der andere oft mit..."
+  },
+  "section4": {
+    "title": "Wenn eine Paartherapie nicht die richtige Antwort ist",
+    "p1": "Es gibt einen Fall, in dem der Test nicht zu einer gemeinsamen Therapie rät: wenn einer von euch Angst vor dem anderen hat.",
+    "p2": "Gewalt, Angst und Kontrolle sind kein Kommunikationsproblem. In der Sitzung kann die Person, die Angst hat, nicht frei reden, und was sie sagt, muss sie womöglich zu Hause büßen. Deshalb raten Opferhilfe-Organisationen wie die amerikanische National Domestic Violence Hotline in solchen Situationen von einer Paartherapie ab. Das gilt auch, wenn sich Kontrolle breitmacht, ganz ohne Schläge: das durchsuchte Handy, das überwachte Geld, die Freunde, die man nicht mehr sieht.",
+    "p3": "Dann beginnt die Hilfe bei dir. In Deutschland ist das Hilfetelefon Gewalt gegen Frauen unter 116 016 rund um die Uhr kostenlos erreichbar, das Hilfetelefon Gewalt an Männern unter 0800 123 99 00, und bei unmittelbarer Gefahr die 110. Und wenn du selbst so gehandelt hast, sprich mit einer Ärztin oder einem Therapeuten: Es gibt Beratung, die genau dafür da ist."
+  },
+  "seo": {
+    "faqTitle": "Häufige Fragen",
+    "faq1Q": "Bringt eine Paartherapie etwas?",
+    "faq1A": "In den meisten Fällen ja. Eine große Übersichtsarbeit, 2012 im Journal of Marital and Family Therapy erschienen, kommt zu dem Schluss, dass eine Paartherapie etwa 70 % der Paare hilft. Weniger gut wirkt sie, wenn einer sich schon für die Trennung entschieden hat oder wenn das Paar zu lange gewartet hat.",
+    "faq2Q": "Wie lange warten Paare, bevor sie Hilfe holen?",
+    "faq2A": "Oft liest man „sechs Jahre“: Die Zahl stammt von John Gottman. Eine Studie, 2021 im Journal of Marital and Family Therapy erschienen, kam auf eine kürzere Zeit, im Schnitt etwas mehr als zweieinhalb Jahre zwischen dem Beginn der Probleme und der ersten Sitzung. So oder so ist das lange! Je länger man wartet, desto mehr setzen sich die schlechten Gewohnheiten fest.",
+    "faq3Q": "Muss man in der Krise sein, um zu einer Paartherapie zu gehen?",
+    "faq3A": "Nein. Manche Paare gehen vor dem Zusammenziehen, vor einer Hochzeit, nach der Geburt eines Kindes oder wegen eines einzigen Themas, das ständig wiederkommt. Das sind oft die kürzesten Therapien.",
+    "faq4Q": "Kann der Test eine fachliche Einschätzung ersetzen?",
+    "faq4A": "Nein. Er hilft dir, klarer zu sehen und Worte für das zu finden, was du erlebst. Nur eine Therapeutin oder ein Therapeut, der euch kennenlernt, kann eure Situation beurteilen.",
+    "faq5Q": "Kann ich den Test mit meinem Partner oder meiner Partnerin machen?",
+    "faq5A": "Ja, und das ist sogar eine gute Idee. Macht ihn jeder für sich und vergleicht dann eure Ergebnisse. Wenn ihr nicht auf derselben Stufe landet, habt ihr schon ein gutes Gesprächsthema...",
+    "faq6Q": "Werden meine Antworten gespeichert?",
+    "faq6A": "Nein. Deine Antworten bleiben in deinem Browser, und niemand liest sie. Um das vollständige Ergebnis zu sehen, fragen wir nur einmal nach deiner E-Mail-Adresse, ohne deine Antworten."
+  },
+  "jsonLd": {
+    "about": "herausfinden, ob ein Paar eine Paartherapie braucht"
+  }
+}

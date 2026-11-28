@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Le prix d'une thérapie de couple en France : de 60 à 120 € la séance, ce que la Sécu et les mutuelles remboursent, et les solutions moins chères qui existent.",
   featuredImage: "/blog/therapie-de-couple-prix.webp",
   featuredImageAlt: "Les deux personnages de Quiz Couple devant une tirelire en forme de cœur, quelques pièces posées à côté sur une table",
-  publishedAt: "2026-12-31T08:30:00+01:00",
+  publishedAt: "2026-12-02T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Une séance de thérapie de couple coûte entre 60 et 120 € en France, et elle n'est presque jamais remboursée. Voici les vrais chiffres, et les façons de payer moins.",
   introduction: `<p>Une thérapie de couple coûte <strong>entre 60 et 120 € la séance</strong> en France, un peu plus à Paris, un peu moins en visio. Sur un suivi de six mois, ça représente dix à quinze séances, donc à peu près 600 à 1 800 €. Et dans la plupart des cas, rien n'est remboursé par la Sécurité sociale.</p>

@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Ten couples therapy exercises to do at home: talking without interrupting, the twenty-minute break, the soft start-up, the weekly meeting... and how to do them.",
   featuredImage: "/blog/exercices-therapie-de-couple.webp",
   featuredImageAlt: "The two Quiz Couple characters on either side of a kitchen table, an hourglass and two mugs between them",
-  publishedAt: "2027-01-10T08:30:00+01:00",
+  publishedAt: "2026-12-10T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Ten exercises that couples therapists give between sessions, explained step by step so you can do them at home, with or without therapy.",
   introduction: `<p>Couples therapy exercises are things to do together, at home, to learn to talk to each other differently. Therapists give them between sessions, because the relationship changes at home, not in the office. And <strong>most of them can be done without therapy</strong>, as long as you're both willing to try.</p>
@@ -46,7 +46,7 @@ const article: BlogArticleData = {
     {
       id: "the-twenty-minute-break",
       title: "2. The twenty-minute break",
-      content: `<p>When an argument heats up, the body follows: the heart speeds up, the hands clench, and past a certain point, you no longer hear what the other is saying, you only defend yourself. John Gottman measured this in his lab by putting sensors on couples in the middle of an argument. <strong>Past a certain heart rate, talking is useless.</strong></p>
+      content: `<p>When an argument heats up, the body follows: the heart speeds up, the hands clench, and past a certain point, you no longer hear what the other is saying, you only defend yourself. John Gottman measured this in his lab by putting sensors on <a href="/en/four-horsemen-quiz/">couples in the middle of an argument</a>. <strong>Past a certain heart rate, talking is useless.</strong></p>
 <p>The exercise: agree, when calm, on a word or a gesture that means "break". When one of you does it, the discussion stops, no discussion. Each goes their own way for at least twenty minutes, and does something other than stew: walk, read, tidy. Then you pick it up again, and most of the time the conversation has become possible. What doesn't work is storming off without saying when you'll be back: for the other, that isn't a break, it's abandonment.</p>`,
       tip: "The break only works if the one who asks for it comes back. Say straight away \"we'll talk about it in half an hour\" or \"tonight after dinner\". A break with no return time is a walkout.",
     },

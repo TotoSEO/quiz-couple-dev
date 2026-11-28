@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Your partner refuses couples therapy? What's behind the no, how to bring it up again without an ultimatum, and what you can do on your own in the meantime.",
   featuredImage: "/blog/conjoint-refuse-therapie-de-couple.webp",
   featuredImageAlt: "The pink Quiz Couple character holds out a leaflet to the purple character, who has crossed arms and is looking away",
-  publishedAt: "2027-01-04T08:30:00+01:00",
+  publishedAt: "2026-12-06T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "He won't \"tell his life story to a stranger\", she says it's pointless: what's behind the refusal, how to bring it up again, and where to start on your own.",
   introduction: `<p>When your partner refuses couples therapy, it rarely means they don't care about the relationship. Most of the time, <strong>it means they're afraid</strong>: afraid of being judged, of spending an hour being blamed, or of admitting that things are bad. And a first no is almost never a final no.</p>

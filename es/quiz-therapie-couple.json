@@ -1,0 +1,75 @@
+{
+  "hero": {
+    "badge": "Test para hacer a solas",
+    "title": "Test de terapia de pareja: ¿ha llegado el momento de pedir ayuda?",
+    "titleHighlight": "terapia de pareja",
+    "description": "Las mismas discusiones que vuelven, silencios que duran, la sensación de vivir uno al lado del otro... Este test te ayuda a saber si es el momento de ir a consulta, o si basta con un empujón.",
+    "subtitle": "Veinte preguntas, cinco minutos, gratis y sin registro",
+    "jumpBtn": "Hacer el test"
+  },
+  "section1": {
+    "title": "¿Cómo saber si necesitamos terapia de pareja?",
+    "intro": "No hay un límite oficial. Nadie te dirá «a partir de tres discusiones por semana, pide cita». En cambio, hay señales que se repiten mucho en las parejas que acaban yendo a consulta, y el test se apoya en ellas.",
+    "p1": "Te hace veinte preguntas sobre lo que estáis viviendo ahora. Primero vuestras discusiones: cada cuánto, los temas que vuelven, cómo terminan. Luego la vida en pareja, con la ternura, la confianza y los proyectos. Las tres últimas preguntas hablan de seguridad. Están ahí por una buena razón, y más abajo te explicamos por qué.",
+    "p2": "Responde pensando en el momento actual. Si dudas entre dos respuestas, quédate con la que más se parezca a una semana normal.",
+    "p3": "La terapia de pareja no es solo para parejas al borde de la ruptura. Muchas van por un solo tema que lo bloquea todo, o después de algo que las ha alejado. De hecho, <a href=\"/es/blog/cuando-ir-a-terapia-de-pareja/\">el buen momento para ir</a> suele llegar mucho antes de la crisis.",
+    "p4": "Y si la idea te da un poco de miedo, que sepas que el terapeuta no le da la razón a nadie. <a href=\"/es/blog/como-es-una-terapia-de-pareja/\">Lo que pasa en una sesión</a> se parece sobre todo a una conversación, con alguien que os ayuda a escucharos."
+  },
+  "section2": {
+    "title": "Por qué el desprecio pesa más que una discusión",
+    "p1": "Discutir a menudo por los platos y poner los ojos en blanco cuando el otro habla no tienen nada que ver. Las discusiones del día a día forman parte de la vida en pareja. El desprecio desgasta una relación mucho más rápido.",
+    "p2": "El psicólogo John Gottman lo demostró observando a miles de parejas en su laboratorio. Estudió <a href=\"/es/test-cuatro-jinetes-del-apocalipsis-pareja/\">la forma en que discuten las parejas</a> y encontró cuatro comportamientos que anuncian una separación. El desprecio es el que la anuncia más a menudo.",
+    "p3": "El test funciona igual: cada pregunta tiene su propio peso. Discutir casi todos los días cuenta 4 puntos, el desprecio 8, y un gesto violento vale 10 por sí solo. Sobre 100 puntos, los temas graves pesan mucho más que el número de discusiones.",
+    "p4": "Algunas respuestas incluso deciden solas. Sentir desprecio a menudo, o haber dicho que quieres dejarlo, te sitúa como mínimo en el nivel «Es hora de pedir ayuda». La violencia, el miedo que se repite y <a href=\"/es/test-manipulacion-psicologica-pareja/\">el control constante</a> llevan siempre al último resultado, respondas lo que respondas en lo demás.",
+    "headerScore": "Puntos",
+    "headerLevel": "Resultado",
+    "headerAnalysis": "Qué significa",
+    "row1Score": "0 a 12",
+    "row1Level": "No necesitáis terapia por ahora",
+    "row1Analysis": "Discusiones normales, y sabéis reencontraros.",
+    "row2Score": "13 a 28",
+    "row2Level": "Un empujoncito os vendría bien",
+    "row2Analysis": "La pareja está algo cansada, todavía podéis arreglarlo solos.",
+    "row3Score": "29 a 45",
+    "row3Level": "Una terapia de pareja os ayudaría",
+    "row3Analysis": "Las mismas discusiones dan vueltas y crece la distancia.",
+    "row4Score": "46 a 99",
+    "row4Level": "Es hora de pedir ayuda, sin esperar",
+    "row4Analysis": "Una crisis de verdad, que no conviene dejar que dure.",
+    "row5Score": "100",
+    "row5Level": "Primero, ayuda para ti",
+    "row5Analysis": "Violencia o miedo: la terapia de pareja puede esperar.",
+    "tip": "💡 Para que lo sepas: según el equipo de John Gottman, el 69 % de los conflictos de una pareja tiene que ver con problemas que nunca se resuelven del todo, como una diferencia de carácter o de ritmo. Las parejas a las que les va bien también tienen sus temas que vuelven. Simplemente consiguen hablar de ellos sin hacerse daño."
+  },
+  "section3": {
+    "title": "¿Y después del test?",
+    "p1": "Si el resultado te aconseja ir a consulta, la primera pregunta suele ser el precio. En España, una sesión cuesta normalmente <a href=\"/es/blog/terapia-de-pareja-precio/\">entre 50 y 90 €</a>, algo más en Madrid y Barcelona, y la Seguridad Social no la cubre.",
+    "p2": "Si lo que falla son los horarios, <a href=\"/es/blog/terapia-de-pareja-online/\">las sesiones por videollamada</a> son una opción de verdad. Os ahorran el trayecto, y algunas parejas se sienten más cómodas desde su sofá.",
+    "p3": "¿Y si tu pareja no quiere? Un primer no no siempre es definitivo, mucha gente se niega por miedo a sentirse juzgada. Hay maneras de tranquilizar a <a href=\"/es/blog/mi-pareja-no-quiere-ir-a-terapia/\">una pareja que no quiere ir a terapia</a>.",
+    "p4": "También puedes <a href=\"/es/blog/terapia-de-pareja-solo/\">empezar la terapia tú solo o sola</a>. Cuando una persona cambia su forma de reaccionar, la otra suele acabar cambiando también..."
+  },
+  "section4": {
+    "title": "Cuando la terapia de pareja no es la respuesta",
+    "p1": "Hay un caso en el que el test no te aconseja ir a consulta juntos: cuando uno de vosotros tiene miedo del otro.",
+    "p2": "La violencia, el miedo y el control no son un problema de comunicación. En la consulta, quien tiene miedo no puede hablar libremente, y lo que diga puede pagarlo después en casa. Por eso las organizaciones de ayuda a las víctimas, como la National Domestic Violence Hotline de Estados Unidos, desaconsejan la terapia de pareja en estas situaciones. Vale también cuando el control se instala sin un solo golpe: el móvil revisado, el dinero vigilado, los amigos que ya no ves.",
+    "p3": "En ese caso, la ayuda empieza por ti. En España, el 016 atiende gratis y sin dejar rastro en la factura, y en peligro inmediato está el 112. Y si eres tú quien ha tenido esos gestos, háblalo con un médico o un psicólogo: hay acompañamiento pensado para eso."
+  },
+  "seo": {
+    "faqTitle": "Las preguntas que nos hacemos",
+    "faq1Q": "¿Funciona la terapia de pareja?",
+    "faq1A": "En la mayoría de los casos, sí. Una gran revisión de estudios publicada en 2012 en el Journal of Marital and Family Therapy concluye que la terapia ayuda a alrededor del 70 % de las parejas. Funciona peor cuando uno de los miembros de la pareja ya ha decidido irse, o cuando se ha esperado demasiado.",
+    "faq2Q": "¿Cuánto tiempo se espera antes de ir a consulta?",
+    "faq2A": "Se lee a menudo «seis años»: la cifra viene de John Gottman. Un estudio publicado en 2021 en el Journal of Marital and Family Therapy encontró un plazo más corto, algo más de dos años y medio de media entre el inicio de los problemas y la primera sesión. ¡En cualquier caso, es mucho tiempo! Cuanto más se espera, más se instalan las malas costumbres.",
+    "faq3Q": "¿Hay que estar en crisis para ir a un terapeuta de pareja?",
+    "faq3A": "No. Algunas parejas van antes de irse a vivir juntas, antes de una boda, después de tener un hijo, o por un solo tema que vuelve una y otra vez. Suelen ser las terapias más cortas.",
+    "faq4Q": "¿Puede el test sustituir la opinión de un profesional?",
+    "faq4A": "No. Te ayuda a verlo más claro y a poner palabras a lo que vives. Solo un terapeuta que os conozca puede valorar vuestra situación.",
+    "faq5Q": "¿Puedo hacer el test con mi pareja?",
+    "faq5A": "Sí, y es buena idea. Hacedlo cada uno por su lado, y luego comparad los resultados. Si no llegáis al mismo nivel, ya tenéis un buen tema de conversación...",
+    "faq6Q": "¿Se guardan mis respuestas?",
+    "faq6A": "No. Tus respuestas se quedan en tu navegador y nadie las lee. Para ver el resultado completo, solo te pedimos tu correo electrónico una vez, sin tus respuestas."
+  },
+  "jsonLd": {
+    "about": "saber si una pareja necesita terapia"
+  }
+}

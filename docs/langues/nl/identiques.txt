@@ -78,3 +78,9 @@ Maleficent
 Cruella de Vil
 Love bombing test
 Tools
+Venus
+Mars
+Jupiter
+Venus {{en}}
+Mars {{en}}
+Jupiter {{en}}

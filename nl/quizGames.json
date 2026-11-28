@@ -326,6 +326,8 @@
     "testToxic": "Toxische relatie test",
     "testRedFlag": "Red flag test",
     "testLoveBombing": "Love bombing test",
+    "testCavaliers": "Test van de vier ruiters",
+    "testTherapieCouple": "Relatietherapie test",
     "testCoupleSain": "Gezonde relatie test",
     "testMariage": "Klaar om te trouwen?",
     "testDivorce": "Moet ik scheiden?",
@@ -829,6 +831,11 @@
     "introQuestion": "Voordat je begint:",
     "introQuote": "Antwoord op basis van wat deze persoon doet, niet van wat er wordt beloofd.",
     "disclaimer": "De test heeft het over ‘deze persoon’, man of vrouw: love bombing komt in beide richtingen voor. Hij plakt op niemand een etiket, hij kijkt naar gedrag en laat zwaarder wegen wat het meest telt: een nee dat niet wordt gehoord, afstand tot je vrienden en familie, angst. Je antwoorden worden niet bewaard."
+  },
+  "therapie-couple": {
+    "introQuestion": "Voor je begint:",
+    "introQuote": "Antwoord voor deze periode, niet voor jullie beste of slechtste momenten.",
+    "disclaimer": "De test vervangt geen oordeel van een professional. Hij telt wat je meemaakt en geeft meer gewicht aan wat het zwaarst weegt: minachting, verloren vertrouwen, de wens om weg te gaan, en vooral geweld en angst. Je antwoorden worden niet opgeslagen."
   },
   "pause": {
     "titre": "Al {{n}} {{quoi}}!",

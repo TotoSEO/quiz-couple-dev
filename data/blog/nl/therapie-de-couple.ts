@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Relatietherapie zonder moeilijke woorden: hoe de sessies gaan, wat het kost, wanneer je gaat en wat je kunt doen als je partner niet mee wil.",
   featuredImage: "/blog/therapie-de-couple.webp",
   featuredImageAlt: "De twee figuurtjes van Quiz Couple op een bank tegenover een lege fauteuil, een notitieboekje en een doos tissues op de salontafel",
-  publishedAt: "2026-12-28T08:30:00+01:00",
+  publishedAt: "2026-11-29T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Hoe relatietherapie gaat, wat het kost, wanneer je gaat en wat je doet als de ander niet wil: de complete gids, artikel voor artikel.",
   introduction: `<p>Relatietherapie is samen naar een professional gaan om te praten over wat er vastloopt in jullie relatie, met iemand neutraals tussen jullie in. Het gebeurt in sessies van ongeveer een uur, in een praktijk of via video, en het duurt meestal een paar maanden.</p>
@@ -86,7 +86,7 @@ const article: BlogArticleData = {
       id: "wanneer-gaan",
       title: "Wanneer ga je naar relatietherapie?",
       content: `<p>Het goede moment is <strong>wanneer dezelfde ruzies terugkomen en er niets wordt opgelost</strong>. Niet de eerste keer dat jullie ruzie hebben over de afwas. Maar wel als elk een beetje serieus gesprek al zes maanden eindigt met een dichtgeslagen deur, of met twee dagen stilte.</p>
-<p>Een paar situaties waarin hulp zoeken veel helpt:</p>
+<p>Een paar <a href="/nl/relatietherapie-test/">situaties waarin hulp zoeken veel helpt</a>:</p>
 <ul>
 <li><strong>Jullie praten niet meer met elkaar:</strong> de kinderen, de boodschappen, het weekend bij je ouders, en dat is het.</li>
 <li><strong>Vreemdgaan:</strong> of het nu recent is of twee jaar later nog in elke ruzie terugkomt.</li>

@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "La thérapie de couple, sans jargon : comment se passent les séances, combien ça coûte, quand consulter, et quoi faire si ton conjoint refuse d'y aller.",
   featuredImage: "/blog/therapie-de-couple.webp",
   featuredImageAlt: "Les deux personnages de Quiz Couple assis sur un canapé face à un fauteuil vide, un carnet et une boîte de mouchoirs sur la table basse",
-  publishedAt: "2026-12-28T08:30:00+01:00",
+  publishedAt: "2026-11-29T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Comment se passe une thérapie de couple, combien ça coûte, quand y aller et quoi faire si l'autre refuse : le dossier complet, article par article.",
   introduction: `<p>La thérapie de couple, c'est le fait d'aller voir un professionnel à deux pour parler de ce qui coince dans la relation, avec quelqu'un de neutre entre vous. Ça se passe en séances d'une heure environ, en cabinet ou en visio, et ça dure quelques mois la plupart du temps.</p>
@@ -86,7 +86,7 @@ const article: BlogArticleData = {
       id: "quand-y-aller",
       title: "Quand faire une thérapie de couple ?",
       content: `<p>Le bon moment, c'est <strong>quand les mêmes disputes reviennent et que rien ne se règle</strong>. Pas la première fois que vous vous engueulez pour la vaisselle. Mais quand ça fait six mois que chaque conversation un peu sérieuse finit en claquement de porte, ou en silence pendant deux jours.</p>
-<p>Quelques situations où consulter aide beaucoup :</p>
+<p>Quelques <a href="/test-therapie-de-couple/">situations où consulter aide beaucoup</a> :</p>
 <ul>
 <li><strong>Vous ne vous parlez plus vraiment :</strong> les enfants, les courses, le week-end chez tes parents, et c'est tout.</li>
 <li><strong>Une infidélité :</strong> qu'elle soit récente ou qu'elle revienne dans chaque dispute deux ans après.</li>

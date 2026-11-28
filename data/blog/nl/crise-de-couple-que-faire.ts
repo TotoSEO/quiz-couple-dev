@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Relatiecrisis: de signalen, wat ze uitlokt, en wat je in de goede volgorde doet, van het eerste rustige gesprek tot de beslissing om te blijven of weg te gaan.",
   featuredImage: "/blog/crise-de-couple-que-faire.webp",
   featuredImageAlt: "De twee figuurtjes van Quiz Couple onder een onweerswolk, geschuild onder één paraplu",
-  publishedAt: "2027-01-12T08:30:00+01:00",
+  publishedAt: "2026-12-11T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Een relatiecrisis los je niet op in één gesprek. Hier zijn de stappen, in de goede volgorde, om het bloeden te stoppen, te begrijpen wat er gebeurt, en te beslissen.",
   introduction: `<p>Een relatiecrisis is het moment waarop de ruzies, de stilte of de twijfel alle plaats innemen, en waarop minstens een van de twee zich afvraagt of het doorgaat. Het overkomt de meeste stellen die lang samen zijn, en <strong>velen komen eruit, soms sterker dan ervoor</strong>. Maar niet door door te gaan zoals ervoor.</p>
@@ -77,7 +77,7 @@ const article: BlogArticleData = {
     {
       id: "stap-5-hulp-vragen",
       title: "Stap 5: hulp vragen als jullie er alleen niet meer uitkomen",
-      content: `<p>Er komt een moment waarop wat je thuis doet niet meer genoeg is: als elk rustig gesprek op ruzie uitdraait, als vreemdgaan alles blokkeert, als een van de twee niet meer kan praten zonder dat de ander dichtklapt. Op dat moment is een relatietherapeut geen bekentenis van falen, het is een scheidsrechter in een wedstrijd waarin jullie het veld niet meer zien.</p>
+      content: `<p>Er komt een moment waarop wat je thuis doet niet meer genoeg is: als elk rustig gesprek op ruzie uitdraait, als vreemdgaan alles blokkeert, als een van de twee niet meer kan praten zonder dat de ander dichtklapt. Op dat moment is <a href="/nl/relatietherapie-test/">een relatietherapeut</a> geen bekentenis van falen, het is een scheidsrechter in een wedstrijd waarin jullie het veld niet meer zien.</p>
 <p>Volgens een overzicht van onderzoeken uit 2012 <strong>gaat het met ongeveer zeven op de tien stellen beter aan het eind van een therapie</strong>. En anders dan velen vrezen, zoekt de therapeut geen schuldige: hij stopt de spiralen en laat ieder horen wat de ander al maanden probeert te zeggen. Hoe het gaat, wat het kost, hoe je er een vindt: het staat allemaal in <a href="/nl/blog/relatietherapie/">de gids over relatietherapie</a>. En als de ander weigert, kun je <a href="/nl/blog/relatietherapie-alleen/">alleen beginnen</a>, dat verandert al iets met z'n tweeën.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">De relatiecrisis in cijfers</p>

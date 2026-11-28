@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Relationship crisis: the signs, what sets it off, and what to do in order, from the first calm conversation to the decision to stay or go.",
   featuredImage: "/blog/crise-de-couple-que-faire.webp",
   featuredImageAlt: "The two Quiz Couple characters under a storm cloud, sheltering under a single umbrella",
-  publishedAt: "2027-01-12T08:30:00+01:00",
+  publishedAt: "2026-12-11T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "A relationship crisis doesn't get fixed in one conversation. Here are the steps, in order, to stop the bleeding, understand what's going on, and decide.",
   introduction: `<p>A relationship crisis is the moment when the arguments, the silence or the doubt take up all the room, and when at least one of you wonders whether it's going to carry on. It happens to most couples who last, and <strong>many come out of it, sometimes stronger than before</strong>. But not by carrying on as before.</p>
@@ -77,7 +77,7 @@ const article: BlogArticleData = {
     {
       id: "step-5-ask-for-help",
       title: "Step 5: ask for help when you can't manage alone anymore",
-      content: `<p>There's a point where what you do at home is no longer enough: when every calm conversation ends in an argument, when an affair is blocking everything, when one of you can no longer speak without the other shutting down. At that point, a couples therapist isn't an admission of failure, it's a referee in a game where you can no longer see the pitch.</p>
+      content: `<p>There's a point where what you do at home is no longer enough: when every calm conversation ends in an argument, when an affair is blocking everything, when one of you can no longer speak without the other shutting down. At that point, <a href="/en/do-we-need-couples-therapy-quiz/">a couples therapist</a> isn't an admission of failure, it's a referee in a game where you can no longer see the pitch.</p>
 <p>According to a review of the research published in 2012, <strong>about seven couples in ten are doing better at the end of therapy</strong>. And contrary to what many fear, the therapist isn't looking for a culprit: they stop the spirals and get each of you to hear what the other has been trying to say for months. How it works, what it costs, how to find one: it's all in the <a href="/en/blog/couples-therapy/">guide to couples therapy</a>. And if the other refuses, you can <a href="/en/blog/couples-therapy-alone/">start on your own</a>, which already changes things between you.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">The relationship crisis in numbers</p>

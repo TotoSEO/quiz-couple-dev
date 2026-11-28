@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Paartherapie: wie eine Sitzung abläuft, was sie kostet, wann sie sinnvoll ist, was tun, wenn der Partner nicht will, und wie ihr anfangt, zu zweit oder allein.",
   featuredImage: "/blog/therapie-de-couple.webp",
   featuredImageAlt: "Die beiden Quiz-Couple-Figuren sitzen auf einem Sofa gegenüber einem leeren Sessel, auf dem Couchtisch ein Notizbuch und eine Schachtel Taschentücher",
-  publishedAt: "2026-12-28T08:30:00+01:00",
+  publishedAt: "2026-11-29T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Wie eine Paartherapie abläuft, was sie kostet, wann man hingeht und was man tut, wenn der andere Nein sagt: der komplette Leitfaden, Artikel für Artikel.",
   introduction: `<p>Paartherapie heißt, zu zweit zu einem Profi zu gehen, um über das zu reden, was in der Beziehung hakt, mit jemandem Neutralem dazwischen. Das passiert in Sitzungen von ungefähr einer Stunde, in der Praxis oder per Video, und dauert meistens ein paar Monate.</p>
@@ -86,7 +86,7 @@ const article: BlogArticleData = {
       id: "wann-hingehen",
       title: "Wann sollte man eine Paartherapie machen?",
       content: `<p>Der richtige Zeitpunkt ist, <strong>wenn dieselben Streits immer wiederkommen und sich nichts klärt</strong>. Nicht beim ersten Krach wegen des Abwaschs. Aber wenn seit sechs Monaten jedes ernstere Gespräch mit einer zugeknallten Tür endet, oder mit zwei Tagen Schweigen.</p>
-<p>Ein paar Situationen, in denen Hingehen sehr hilft:</p>
+<p>Ein paar <a href="/de/paartherapie-test/">Situationen, in denen Hingehen sehr hilft</a>:</p>
 <ul>
 <li><strong>Ihr redet nicht mehr wirklich:</strong> die Kinder, der Einkauf, das Wochenende bei deinen Eltern, und das war's.</li>
 <li><strong>Eine Affäre:</strong> ob frisch oder ob sie zwei Jahre später in jedem Streit wieder hochkommt.</li>

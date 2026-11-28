@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Paartherapie alleine ist möglich: woran man dort arbeitet, was sich in der Beziehung dadurch ändert, wo die Grenzen liegen, und wie du am besten anfängst.",
   featuredImage: "/blog/therapie-de-couple-seul.webp",
   featuredImageAlt: "Die rosa Quiz-Couple-Figur sitzt allein auf einem Zweisitzer-Sofa, der Platz daneben ist leer, ein herzförmiges Kissen",
-  publishedAt: "2027-01-06T08:30:00+01:00",
+  publishedAt: "2026-12-07T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Man kann an seiner Beziehung arbeiten, ohne dass der andere mitkommt. Was man in der Sitzung allein macht, warum das die Beziehung verändert, und wie weit.",
   introduction: `<p>Ja, man kann eine Paartherapie alleine machen. Ein Paartherapeut nimmt auch eine einzelne Person an, und <strong>was du auf deiner Seite veränderst, verändert die Beziehung</strong>, weil ein Paar wie ein System funktioniert: Wenn einer von beiden aufhört, gleich zu reagieren, kann der andere auch nicht mehr gleich weitermachen.</p>

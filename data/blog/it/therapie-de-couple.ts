@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "La terapia di coppia senza paroloni: come si svolgono le sedute, quanto costa, quando andarci e cosa fare se il tuo partner si rifiuta di andarci.",
   featuredImage: "/blog/therapie-de-couple.webp",
   featuredImageAlt: "I due personaggi di Quiz Couple seduti su un divano davanti a una poltrona vuota, un quaderno e una scatola di fazzoletti sul tavolino",
-  publishedAt: "2026-12-28T08:30:00+01:00",
+  publishedAt: "2026-11-29T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Come funziona una terapia di coppia, quanto costa, quando andarci e cosa fare se l'altro rifiuta: la guida completa, articolo per articolo.",
   introduction: `<p>La terapia di coppia è andare in due da un professionista per parlare di quello che si inceppa nella relazione, con qualcuno di neutro in mezzo a voi. Si fa in sedute di circa un'ora, in studio o in videochiamata, e dura qualche mese il più delle volte.</p>
@@ -86,7 +86,7 @@ const article: BlogArticleData = {
       id: "quando-andarci",
       title: "Quando fare una terapia di coppia?",
       content: `<p>Il momento giusto è <strong>quando gli stessi litigi tornano e non si risolve niente</strong>. Non la prima volta che vi arrabbiate per i piatti. Ma quando sono sei mesi che ogni conversazione un po' seria finisce con una porta sbattuta, o con due giorni di silenzio.</p>
-<p>Qualche situazione in cui andarci aiuta molto:</p>
+<p>Qualche <a href="/it/test-terapia-di-coppia/">situazione in cui andarci aiuta molto</a>:</p>
 <ul>
 <li><strong>Non vi parlate più sul serio:</strong> i figli, la spesa, il weekend dai tuoi, e basta.</li>
 <li><strong>Un tradimento:</strong> che sia recente o che torni fuori in ogni litigio due anni dopo.</li>

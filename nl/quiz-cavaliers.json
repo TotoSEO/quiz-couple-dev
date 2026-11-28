@@ -1,0 +1,61 @@
+{
+  "hero": {
+    "badge": "Test om alleen te doen",
+    "title": "Hoe maken jullie ruzie? De test van de vier ruiters van Gottman",
+    "titleHighlight": "vier ruiters",
+    "description": "Kritiek, minachting, verdediging en dichtklappen zijn vier manieren van ruziemaken die een relatie slopen. Deze test laat je zien welke het vaakst bij jullie opduikt, en hoe je die kunt vervangen.",
+    "subtitle": "Twintig vragen, vijf minuten, gratis en zonder account",
+    "jumpBtn": "Doe de test"
+  },
+  "section1": {
+    "title": "Wat zijn de vier ruiters van de apocalyps?",
+    "intro": "De “vier ruiters van de apocalyps” is de naam die psycholoog John Gottman gaf aan vier manieren van ruziemaken. Hij ontdekte ze door duizenden stellen te observeren in zijn lab in Seattle. Als ze zich nestelen, gaat het slecht met de relatie en volgt vaak uiteindelijk een breuk.",
+    "p1": "Eerst de kritiek: je valt de persoon aan in plaats van over het probleem te praten. “Jij denkt alleen aan jezelf”, in plaats van “Ik had het fijn gevonden als je had gebeld”.",
+    "p2": "De minachting: rollende ogen, ironie, spot, het gevoel boven de ander te staan. Dat is de ergste van de vier!",
+    "p3": "De verdediging: je praat jezelf goed of kaatst de bal terug (“en jij dan?”) in plaats van naar het verwijt te luisteren.",
+    "p4": "En het dichtklappen: je sluit je af, zwijgt, loopt weg. Vaak omdat je overspoeld raakt, niet uit onverschilligheid... maar de ander staat voor een muur."
+  },
+  "section2": {
+    "title": "Hoe werkt de test?",
+    "p1": "De test stelt je twintig vragen, vijf per ruiter, door elkaar. Elke vraag beschrijft een moment tijdens een ruzie, en jij kiest de reactie die het meest op jou lijkt. Antwoord voor jezelf, niet voor je partner!",
+    "p2": "Niet alle antwoorden wegen even zwaar. Een of twee keer met je ogen rollen overkomt iedereen, en dat telt niet mee. Een scheldwoord telt al 3 punten als het maar één keer gebeurd is. Vaak schelden telt 8 punten. Eén ernstig antwoord is dus genoeg om een ruiter te laten opvallen.",
+    "p3": "Aan het eind zie je hoeveel van elke ruiter er in jullie ruzies zit. Je ziet ook welke de overhand heeft, en het tegengif. Het beste is als je partner de test ook voor zichzelf doet. Dan zien jullie of jullie op dezelfde manier ruziemaken. Vaak geeft de een kritiek en klapt de ander dicht: een heel bekend duo.",
+    "tip": "💡 Goed om te weten: tijdens een ruzie houden stellen die bij elkaar blijven ongeveer vijf positieve gebaren aan tegen één negatief. Een glimlach, een hand op een arm, een “ik snap je”... Dat noemt het team van John Gottman de “magische verhouding”. Deze stellen hebben net zo goed meningsverschillen, ze gaan er alleen zachter mee om."
+  },
+  "section3": {
+    "title": "Als de ruiters er al zitten",
+    "p1": "Af en toe een ruiter, dat kent elk stel. Komt een van hen bij elke ruzie terug, dan zijn goede voornemens niet altijd genoeg. Voor minachting geldt dat nog meer. Oude boosheid moet uitgesproken worden, en dat is moeilijk zonder iemand die jullie helpt naar elkaar te luisteren.",
+    "p2": "Er bestaan <a href=\"/nl/blog/relatietherapie-oefeningen/\">oefeningen om thuis te doen</a> waarmee je goede gewoontes weer opbouwt. Veel ervan komen juist uit het onderzoek van Gottman. Vraag je je af of het tijd is om <a href=\"/nl/relatietherapie-test/\">samen hulp te zoeken</a>, dan stelt een andere test die vraag heel direct.",
+    "p3": "En als een ruzie op klappen uitdraait, of als je bang bent voor je partner, gaat het niet meer om ruiters. In Nederland kun je dag en nacht gratis bellen met Veilig Thuis (0800-2000), in België op werkdagen met 1712, en bij direct gevaar met 112."
+  },
+  "section4": {
+    "title": "Het tegengif voor de vier ruiters",
+    "intro": "Het goede nieuws: elke ruiter heeft zijn tegengif, en dat kun je leren. Dit zijn de tegengiffen die het team van John Gottman voorstelt.",
+    "sub1Title": "Tegen kritiek: de zachte start",
+    "sub1P1": "Je praat over jezelf en over één concreet ding, en dan zeg je wat je nodig hebt. “Ik ben kapot als ik thuiskom en er niets is opgeruimd. Wil jij vanavond de woonkamer doen?” werkt veel beter dan “Jij doet nooit iets”.",
+    "sub2Title": "Tegen minachting: elke dag waardering",
+    "sub2P1": "Merk elke dag op wat de ander goed doet, en zeg het. Een bedankje, een compliment... Hoe voller de tank met waardering, hoe minder plek er is voor minachting.",
+    "sub3Title": "Tegen verdediging: je eigen deel nemen",
+    "sub3P1": "Ook als het verwijt je oneerlijk lijkt, zoek het kleine stukje dat klopt en geef het toe. “Klopt, dat ben ik vergeten.” De ander bindt vaak meteen in.",
+    "sub4Title": "Tegen dichtklappen: de pauze van twintig minuten",
+    "sub4P1": "Als je overspoeld raakt, zeg het en neem een echte pauze van minstens twintig minuten, zo lang heeft je lichaam nodig om tot rust te komen. Kom dan terug en maak het gesprek af. Weglopen zonder terug te komen, dat is dichtklappen. Weglopen om beter terug te komen, dat is een pauze!"
+  },
+  "seo": {
+    "faqTitle": "De vragen die je je stelt",
+    "faq1Q": "Waar komt de uitdrukking “de vier ruiters van de apocalyps” vandaan?",
+    "faq1A": "Uit de Bijbel: in de Openbaring van Johannes kondigen vier ruiters het einde van de wereld aan. John Gottman nam het beeld over voor vier gedragingen die het einde van een relatie aankondigen. Onder relatietherapeuten is de uitdrukking heel bekend geworden.",
+    "faq2Q": "Welke ruiter is de gevaarlijkste?",
+    "faq2A": "Minachting. Volgens het team van John Gottman is het het teken dat het vaakst een scheiding aankondigt. Daarom wegen de antwoorden over minachting in de test zwaarder.",
+    "faq3Q": "Is het normaal om van alle vier een beetje te hebben?",
+    "faq3A": "Ja! Bijna elk stel komt de vier ruiters af en toe tegen, zeker in een moeilijke periode. Het probleem begint als een van hen bij elke ruzie terugkomt en de gewone manier wordt om met elkaar te praten.",
+    "faq4Q": "Moeten we de test samen doen?",
+    "faq4A": "Het beste is dat ieder hem apart doet. De test gaat over jouw eigen reacties. Als jullie de uitslagen vergelijken, zien jullie misschien dat de een kritiek geeft en de ander dichtklapt.",
+    "faq5Q": "Kan de test een breuk voorspellen?",
+    "faq5A": "Nee. Hij laat gewoontes zien, niet de toekomst. Het onderzoek van John Gottman beschrijft patronen bij duizenden stellen, en veel stellen veranderen met wat hulp hoe ze ruziemaken.",
+    "faq6Q": "Worden mijn antwoorden opgeslagen?",
+    "faq6A": "Nee. Je antwoorden blijven in je browser en niemand leest ze. Om de volledige uitslag te zien, vragen we alleen één keer je e-mailadres, zonder je antwoorden."
+  },
+  "jsonLd": {
+    "about": "de vier ruiters van de apocalyps in een relatie"
+  }
+}

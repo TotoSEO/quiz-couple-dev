@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Zehn Paartherapie-Übungen für zu Hause: reden ohne zu unterbrechen, die Zwanzig-Minuten-Pause, der sanfte Einstieg, das Wochengespräch, und wie ihr sie macht.",
   featuredImage: "/blog/exercices-therapie-de-couple.webp",
   featuredImageAlt: "Die beiden Quiz-Couple-Figuren zu beiden Seiten eines Küchentischs, zwischen ihnen eine Sanduhr und zwei Tassen",
-  publishedAt: "2027-01-10T08:30:00+01:00",
+  publishedAt: "2026-12-10T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Zehn Übungen, die Paartherapeuten zwischen zwei Sitzungen mitgeben, Schritt für Schritt erklärt, damit ihr sie zu Hause macht, mit oder ohne Therapie.",
   introduction: `<p>Paartherapie-Übungen sind Dinge, die ihr zu zweit, bei euch zu Hause, macht, um zu lernen, anders miteinander zu reden. Therapeuten geben sie zwischen zwei Sitzungen mit, weil sich das Paar zu Hause verändert, nicht in der Praxis. Und <strong>die meisten lassen sich ohne Therapie machen</strong>, vorausgesetzt, ihr seid zu zweit, die es versuchen wollen.</p>
@@ -46,7 +46,7 @@ const article: BlogArticleData = {
     {
       id: "die-zwanzig-minuten-pause",
       title: "2. Die Zwanzig-Minuten-Pause",
-      content: `<p>Wenn ein Streit hochkocht, zieht der Körper mit: Das Herz schlägt schneller, die Hände verkrampfen, und ab einem bestimmten Punkt hört man nicht mehr, was der andere sagt, man verteidigt sich nur noch. John Gottman hat das in seinem Labor gemessen, indem er Paaren beim Streiten Sensoren angelegt hat. <strong>Ab einem bestimmten Puls bringt Diskutieren nichts mehr.</strong></p>
+      content: `<p>Wenn ein Streit hochkocht, zieht der Körper mit: Das Herz schlägt schneller, die Hände verkrampfen, und ab einem bestimmten Punkt hört man nicht mehr, was der andere sagt, man verteidigt sich nur noch. John Gottman hat das in seinem Labor gemessen, indem er <a href="/de/vier-apokalyptische-reiter-test/">Paaren beim Streiten</a> Sensoren angelegt hat. <strong>Ab einem bestimmten Puls bringt Diskutieren nichts mehr.</strong></p>
 <p>Die Übung: Vereinbart in Ruhe ein Wort oder eine Geste, die „Pause“ bedeutet. Wenn einer von beiden sie macht, hört das Gespräch auf, ohne Diskussion. Jeder geht für mindestens zwanzig Minuten seiner Wege und macht etwas anderes als grübeln: laufen, lesen, aufräumen. Dann macht ihr weiter, und meistens ist das Gespräch möglich geworden. Was nicht funktioniert, ist türenknallend zu gehen, ohne zu sagen, wann man wiederkommt: Für den anderen ist das keine Pause, sondern ein Verlassenwerden.</p>`,
       tip: "Die Pause funktioniert nur, wenn der, der sie verlangt, wiederkommt. Sagt gleich „Wir reden in einer halben Stunde weiter“ oder „heute Abend nach dem Essen“. Eine Pause ohne Rückkehrzeit ist eine Flucht.",
     },

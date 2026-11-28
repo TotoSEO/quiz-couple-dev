@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Crisi di coppia: i segnali, cosa la scatena e cosa fare nell'ordine giusto, dalla prima conversazione calma fino alla decisione di restare o andarsene.",
   featuredImage: "/blog/crise-de-couple-que-faire.webp",
   featuredImageAlt: "I due personaggi di Quiz Couple sotto una nuvola temporalesca, riparati sotto un unico ombrello",
-  publishedAt: "2027-01-12T08:30:00+01:00",
+  publishedAt: "2026-12-11T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Una crisi di coppia non si risolve in una conversazione. Ecco i passi, nell'ordine, per fermare l'emorragia, capire cosa succede e decidere.",
   introduction: `<p>Una crisi di coppia è il momento in cui i litigi, il silenzio o il dubbio prendono tutto lo spazio, e in cui almeno uno dei due si chiede se andrà avanti. Succede alla maggior parte delle coppie che durano, e <strong>molte ne escono, a volte più solide di prima</strong>. Ma non continuando come prima.</p>
@@ -77,7 +77,7 @@ const article: BlogArticleData = {
     {
       id: "passo-5-chiedere-aiuto",
       title: "Passo 5: chiedere aiuto quando da soli non ce la fate più",
-      content: `<p>C'è un momento in cui quello che si fa a casa non basta più: quando ogni conversazione calma finisce in litigio, quando un tradimento blocca tutto, quando uno dei due non riesce più a parlare senza che l'altro si chiuda. A quel punto un terapeuta di coppia non è una confessione di fallimento, è un arbitro in una partita in cui non vedete più il campo.</p>
+      content: `<p>C'è un momento in cui quello che si fa a casa non basta più: quando ogni conversazione calma finisce in litigio, quando un tradimento blocca tutto, quando uno dei due non riesce più a parlare senza che l'altro si chiuda. A quel punto <a href="/it/test-terapia-di-coppia/">un terapeuta di coppia</a> non è una confessione di fallimento, è un arbitro in una partita in cui non vedete più il campo.</p>
 <p>Secondo una rassegna di studi pubblicata nel 2012, <strong>circa sette coppie su dieci stanno meglio alla fine di una terapia</strong>. E al contrario di quello che molti temono, il terapeuta non cerca il colpevole: ferma le spirali e fa sentire a ognuno quello che l'altro cerca di dire da mesi. Come funziona, quanto costa, come trovarne uno: è tutto nella <a href="/it/blog/terapia-di-coppia/">guida alla terapia di coppia</a>. E se l'altro rifiuta, puoi <a href="/it/blog/terapia-di-coppia-da-soli/">cominciare da solo o da sola</a>, cambia già qualcosa in due.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">La crisi di coppia in cifre</p>

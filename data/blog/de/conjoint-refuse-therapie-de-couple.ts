@@ -8,7 +8,7 @@ const article: BlogArticleData = {
   metaDescription: "Dein Partner will keine Paartherapie? Was hinter dem Nein steckt, wie du es ohne Ultimatum noch einmal ansprichst, und was du allein schon tun kannst.",
   featuredImage: "/blog/conjoint-refuse-therapie-de-couple.webp",
   featuredImageAlt: "Die rosa Quiz-Couple-Figur hält der violetten einen Flyer hin, die die Arme verschränkt und weg schaut",
-  publishedAt: "2027-01-04T08:30:00+01:00",
+  publishedAt: "2026-12-06T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Er will „einem Fremden nicht sein Leben erzählen“, sie sagt, das bringe nichts: was hinter der Ablehnung steckt, wie man es noch einmal anspricht, und womit man allein anfangen kann.",
   introduction: `<p>Wenn dein Partner keine Paartherapie will, heißt das selten, dass ihm die Beziehung egal ist. Meistens <strong>heißt es, dass er Angst hat</strong>: davor, verurteilt zu werden, eine Stunde lang beschuldigt zu werden, oder zuzugeben, dass es schlecht läuft. Und ein erstes Nein ist fast nie ein endgültiges Nein.</p>
