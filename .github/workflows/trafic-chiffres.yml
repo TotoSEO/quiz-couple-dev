@@ -51,6 +51,10 @@ on:
         description: 'Facultatif : des bouts de chemin séparés par | (ex. /de/liebesrechner/|who-is-most-likely), pour lire les visites venues de Google sur ces pages d entrée'
         required: false
         default: ''
+      aujourdhui:
+        description: 'Facultatif : oui pour lire la journée en cours jusqu à maintenant, comparée à la même heure hier et les mêmes jours des deux semaines d avant (rien d autre)'
+        required: false
+        default: ''
 
 concurrency:
   group: trafic-chiffres
@@ -66,6 +70,7 @@ jobs:
       JOURS: ${{ inputs.jours }}
       COUPURE: ${{ inputs.coupure }}
       PAGES: ${{ inputs.pages }}
+      AUJOURDHUI: ${{ inputs.aujourdhui }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -142,6 +147,88 @@ jobs:
             round(100.0 * avg((pages <= 1)::int), 1) as pct_une_page,
             round(100.0 * avg((resultats > 0)::int), 1) as pct_resultat,
             round(100.0 * avg(case when resultats > 0 then (pages_apres > 0)::int end), 1) as pct_suite_apres_resultat"
+
+          # La journée en cours (29 novembre 2026, Thomas : « On a perdu
+          # beaucoup de points dans la moyenne de pages vues ») : l'admin montre
+          # la journée commencée, que les relevés faits de journées entières ne
+          # lisent pas. « aujourdhui » la compare à la même heure hier, il y a
+          # sept jours et il y a quatorze jours (le même jour de la semaine) :
+          # les visites arrivées depuis minuit, heure de Paris, et leurs vues
+          # jusqu'à la même heure. Une visite arrivée dans l'heure qui précède
+          # n'est pas finie : « telle que l'admin » les prend toutes, les
+          # autres tableaux ne gardent que celles arrivées plus d'une heure
+          # avant. Rien d'autre n'est lu ensuite.
+          if [ "${AUJOURDHUI:-}" = "oui" ]; then
+            AUJ="with b as (
+                select now() as maintenant, date_trunc('day', now() at time zone 'Europe/Paris') as minuit
+              ), d as (
+                select x.decal,
+                  (b.minuit - make_interval(days => x.decal)) at time zone 'Europe/Paris' as debut,
+                  b.maintenant - make_interval(days => x.decal) as coupe
+                from b, (values (0), (1), (7), (14)) as x(decal)
+              ), pv as (
+                select d.decal, d.coupe, p.visite_id, p.path, p.route_key, p.lang, p.source, p.created_at,
+                  (p.path like '%/resultat/') as res
+                from d join public.page_views p on p.created_at >= d.debut and p.created_at < d.coupe
+              ), pv2 as (
+                select pv.*, min(created_at) filter (where res) over (partition by decal, visite_id) as t_res from pv
+              ), v as (
+                select decal, visite_id, min(coupe) as coupe, min(created_at) as t0,
+                  count(*) as vues,
+                  count(*) filter (where not res) as pages,
+                  count(*) filter (where res) as resultats,
+                  count(*) filter (where not res and t_res is not null and created_at > t_res) as pages_apres,
+                  (array_agg(path order by created_at))[1] as entree,
+                  (array_agg(route_key order by created_at))[1] as entree_cle,
+                  (array_agg(source order by created_at))[1] as entree_source,
+                  (array_agg(lang order by created_at))[1] as entree_lang
+                from pv2 group by decal, visite_id
+              ), vc as (
+                select * from v where t0 < coupe - interval '1 hour'
+              )"
+            JOURS4="count(*) filter (where decal = 0) as v_auj,
+              round(avg(vues) filter (where decal = 0), 2) as vpv_auj,
+              count(*) filter (where decal = 1) as v_hier,
+              round(avg(vues) filter (where decal = 1), 2) as vpv_hier,
+              count(*) filter (where decal = 7) as v_j7,
+              round(avg(vues) filter (where decal = 7), 2) as vpv_j7,
+              count(*) filter (where decal = 14) as v_j14,
+              round(avg(vues) filter (where decal = 14), 2) as vpv_j14,
+              round(100.0 * avg((resultats > 0)::int) filter (where decal = 0), 1) as res_auj,
+              round(100.0 * avg((resultats > 0)::int) filter (where decal = 7), 1) as res_j7"
+            echo "Maintenant : $(TZ=Europe/Paris date '+%Y-%m-%d %H:%M') à Paris."
+            sql "Depuis minuit jusqu'à maintenant, telle que l'admin (decal : 0 aujourd'hui, 1 hier, 7 et 14 jours avant, à la même heure)" "$AUJ select decal, $MESURES, sum(vues) as vues from v group by 1 order by 1"
+            sql "Les visites arrivées plus d'une heure avant (presque toutes finies)" "$AUJ select decal, $MESURES from vc group by 1 order by 1"
+            sql "Heure par heure, selon l'heure d'arrivée (vpv : vues par visite ; res : part des visites qui voient un résultat)" "$AUJ select extract(hour from t0 at time zone 'Europe/Paris')::int as heure, $JOURS4 from v group by 1 order by 1"
+            sql "Par type de page d'entrée (porte : une page à porte e-mail)" "$AUJ select case when entree_cle in ($PORTE) then 'porte' when entree_cle is not null then 'jouable' else $(type_de entree entree_cle) end as entree, $JOURS4 from vc group by 1 order by 2 desc nulls last"
+            sql "Par langue d'entrée" "$AUJ select coalesce(entree_lang, '?') as langue, $JOURS4 from vc group by 1 order by 2 desc nulls last limit 8"
+            sql "Par source d'entrée" "$AUJ select case
+                when entree_source is null or entree_source = 'direct' then 'direct'
+                when entree_source = 'interne' then 'interne'
+                when entree_source ~ 'google' then 'google'
+                when entree_source ~ 'bing|duckduckgo|yahoo|ecosia|qwant|yandex|brave' then 'autres moteurs'
+                when entree_source ~ 'instagram|facebook|tiktok|pinterest|snapchat|twitter|reddit|whatsapp' or entree_source ~ '(^|\.)t\.co\$' then 'réseaux'
+                else 'autres sites' end as source, $JOURS4 from vc group by 1 order by 2 desc nulls last"
+            sql "Les 40 premières pages d'entrée d'aujourd'hui" "$AUJ select entree, $JOURS4 from vc group by 1 order by 2 desc nulls last limit 40"
+            sql "Après un écran de résultat : la vue suivante (en %)" "$AUJ, s as (
+                select x.decal, x.path, x.res, lead(x.path) over (partition by x.decal, x.visite_id order by x.created_at) as p2
+                from pv x join vc using (decal, visite_id)
+              ), t as (
+                select decal, case
+                  when p2 is null then 'sortie'
+                  when p2 = path then 'revanche'
+                  when p2 = regexp_replace(path, 'resultat/\$', '') then 'retour sur la page du test'
+                  when p2 ~ '/resultat/\$' then 'résultat d''un autre test'
+                  else 'autre page' end as suite
+                from s where res)
+              select suite,
+                round(100.0 * count(*) filter (where decal = 0) / nullif(sum(count(*) filter (where decal = 0)) over (), 0), 1) as pct_auj,
+                round(100.0 * count(*) filter (where decal = 1) / nullif(sum(count(*) filter (where decal = 1)) over (), 0), 1) as pct_hier,
+                round(100.0 * count(*) filter (where decal = 7) / nullif(sum(count(*) filter (where decal = 7)) over (), 0), 1) as pct_j7,
+                round(100.0 * count(*) filter (where decal = 14) / nullif(sum(count(*) filter (where decal = 14)) over (), 0), 1) as pct_j14
+              from t group by 1 order by 2 desc nulls last"
+            exit 0
+          fi
 
           sql "Vue d'ensemble" "$BASE select $MESURES, sum(vues) as vues from v"
 
