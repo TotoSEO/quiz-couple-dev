@@ -27,7 +27,7 @@ export default {
   // Pas de prix imprimé : c'est une obligation française seulement.
   prix: '',
   // L'ISBN, une fois attribué par KDP (page des mentions).
-  isbn: '',
+  isbn: '9798147180594', // ISBN gratuit de KDP, attribué le 29 novembre 2026
   livre: {
     titre: '100 aventuras en pareja',
     sousTitre: 'El libro de recuerdos para rellenar a cuatro manos',
