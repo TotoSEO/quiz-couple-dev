@@ -34,7 +34,12 @@
   // sont gratuites et le prix, et le point en lien juste dessous, avec son
   // prix (Thomas, 10 novembre 2026 : « Je suis d'accord avec tout »). Les
   // deux façons restent côte à côte plus bas (#facons) et dans le bloc du
-  // prix.
+  // prix. Depuis le 28 novembre 2026 (« la ligne de flottaison, elle est
+  // surchargée de texte et d'informations »), le haut de page est une colonne
+  // centrée sur téléphone : le titre, une phrase, un extrait du rapport, le
+  // bouton, trois réassurances, le compteur d'achats et le point en une
+  // ligne ; les moyens de paiement sont dans le bloc du prix, et la pastille
+  // « Quiz Couple, des milliers de visiteurs » est partie.
   // Partis ce jour-là : les coches du haut, le fil d'Ariane, la grille des
   // domaines, « pour qui », le comparatif conseiller / IA / évaluation et la
   // section sur la recherche (une phrase sous les étapes et une réponse de la
@@ -68,7 +73,9 @@
   // une espace insécable, comme ins() de bilan.js (jusqu'au 25 octobre 2026,
   // le remplacement remettait une espace ordinaire, et un « ? » pouvait partir
   // seul à la ligne).
-  const ins = (s) => lang === 'fr' ? String(s || '').replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : String(s || '');
+  // Le « -t- » d'une question inversée (« Que trouve-t-on ») prend des
+  // traits d'union insécables : le titre se coupait après « trouve-t- ».
+  const ins = (s) => lang === 'fr' ? String(s || '').replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0').replace(/(\p{L})-t-(\p{L})/gu, '$1\u2011t\u2011$2') : String(s || '');
   const e = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const x = (k, d) => e(ins(rp(L(k, d))));
   const tx = (s) => e(ins(rp(s)));
@@ -214,8 +221,6 @@
     const dy = s > 0.6 ? 8 : s < -0.6 ? -2 : 3;
     return '<text x="' + lx.toFixed(1) + '" y="' + (ly + dy).toFixed(1) + '" text-anchor="' + anchor + '" class="blp-radar-lib">' + e(domBref(d)) + '</text>';
   }).join('');
-  const anneauTour = (2 * Math.PI * 26).toFixed(2);
-  const anneauPlein = (2 * Math.PI * 26 * 0.83).toFixed(2);
 
   // La question à essayer, telle que Camille l'a vue (accords au
   // féminin, le prénom du partenaire à la place de « {autre} »).
@@ -229,19 +234,37 @@
     return { domaine: domTitre(q.dom), q: voirPar(d.q), o: (d.o || qui).map(voirPar), pourquoi: voirPar(d.pourquoi || '') };
   }).filter(Boolean);
 
+  // L'extrait du rapport du haut de page (28 novembre 2026) : ce que le
+  // rapport fait de deux réponses, avec une vraie question des cent (arg1,
+  // l'argent, lue dans bilan-questions.json, celle de l'e-mail e2), la
+  // réponse de chacun du couple d'exemple (les prénoms de lp.visuel.noms),
+  // le verdict et la première question « pour en parler », comme sur une
+  // carte du rapport. Sur téléphone il prend la place du radar, entre la
+  // phrase et le bouton : une image qui porte de l'information est regardée,
+  // une image décorative ne l'est pas (Nielsen Norman Group, « Photos as Web
+  // Content »). Sur ordinateur il se pose au bas de la carte du radar.
+  const exQ = t('bilan-questions:domaines.argent.questions.arg1', null);
+  const nomsEx = String(L('visuel.noms', 'Camille & Julien')).split('&').map((n) => n.trim()).filter(Boolean);
+  const bulle = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.4A8 8 0 1 1 21 12z"/></svg>';
+  const carteExemple = (exQ && Array.isArray(exQ.o) && exQ.o.length > 2 && nomsEx.length === 2) ? (() => {
+    const rep = (nom, texte, cote) => '<li class="blp-ex-rep blp-ex-rep--' + cote + '"><span class="blp-ex-av" aria-hidden="true">' + e(nom.charAt(0)) + '</span>' +
+      '<span class="blp-ex-txt"><span class="blp-ex-nom">' + tx(nom) + '</span> ' + tx(voirPar(texte)) + '</span></li>';
+    const parler = voirPar((exQ.parler || [])[0] || '');
+    return '<figure class="blp-ex" aria-label="' + x('exemple.legende') + '">' +
+      '<div class="blp-ex-tete"><span class="blp-ex-sur">' + x('exemple.sur') + ' · ' + tx(domBref('argent')) + '</span>' +
+        '<span class="blp-ex-verdict">' + tx(t(ns + ':app.rapport.cat.ecart', '')) + '</span></div>' +
+      '<p class="blp-ex-q">' + tx(voirPar(exQ.q).replace(/\.\.\.$/, '\u2026')) + '</p>' +
+      '<ul class="blp-ex-reps" role="list">' + rep(nomsEx[0], exQ.o[0], 'a') + rep(nomsEx[1], exQ.o[2], 'b') + '</ul>' +
+      (parler ? '<p class="blp-ex-parler">' + bulle + '<span><span class="blp-ex-parler-sur">' + tx(t(ns + ':app.rapport.parler', '')) + '</span>' + tx(parler) + '</span></p>' : '') +
+    '</figure>';
+  })() : '';
+
   const chiffres = liste('chiffres');
   const pages = liste('rapport.pages');
   const etapes = liste('etapes.liste');
   const inclus = liste('prix.inclus');
   const confiance = liste('confiance.points');
   const facons = L('facons', {}) || {};
-
-  // La preuve sous le bouton (23 octobre 2026, Thomas : « ne met pas
-  // 120 000, tu dis, Quiz Couple, des milliers de visiteurs chaque jour ») :
-  // les deux personnages, puis la phrase, « Quiz Couple » en gras. Le site
-  // fait plus de 5 000 visites par jour (mesure d'audience), et l'évaluation
-  // n'a pas encore d'avis à citer.
-  const preuve = e(ins(L('preuve'))).replace('{{nom}}', '<strong>Quiz Couple</strong>');
 
   // Les personnes qui ont déjà répondu aux questions (19 novembre 2026,
   // Thomas : « rajoute une section "X personnes ont déjà répondu aux
@@ -272,15 +295,25 @@
   const achats = (typeof preuves !== 'undefined' && preuves && preuves.evaluation && typeof preuveHtml === 'function')
     ? preuveHtml(preuves.evaluation, 'blp-achats') : '';
 
-  // Le départ, en haut de page et au dernier appel : le gros bouton à deux,
-  // la phrase des questions gratuites avec le prix (le prix barré pendant une
-  // vraie réduction, marque()), et le point en lien dessous avec son prix
-  // (data-bilan-commencer, que bilan.js écoute ; le clic du lien compte
-  // cta_solo comme celui d'un bouton).
-  const depart = (classeCtas) => achats + '<div class="blp-ctas' + (classeCtas ? ' ' + classeCtas : '') + '">' +
+  // Le départ, en haut de page et au dernier appel (refait le 28 novembre
+  // 2026, Thomas devant le premier écran de son téléphone : « surchargée de
+  // texte et d'informations ») : le gros bouton à deux, trois réassurances
+  // courtes en une ou deux lignes juste dessous (le temps, les questions
+  // gratuites, le prix pour deux : `lp.rassure`, le prix barré pendant une
+  // vraie réduction, marque()), le compteur d'achats, et le point en une
+  // ligne (data-bilan-commencer, que bilan.js écoute ; le clic du lien compte
+  // cta_solo comme celui d'un bouton). La phrase « Les questions sont
+  // gratuites : vous ne payez qu'à la fin... » (deux lignes) est devenue les
+  // réassurances ; les moyens de paiement sont descendus dans le bloc du
+  // prix, au plus près du moment de payer.
+  const rassure = liste('rassure');
+  const cocheFine = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  const depart = (classeCtas) =>
+    '<div class="blp-ctas' + (classeCtas ? ' ' + classeCtas : '') + '">' +
       '<button type="button" class="blp-btn blp-btn--grand" data-bilan-commencer="duo">' + x('cta') + fleche + '</button>' +
     '</div>' +
-    '<p class="blp-cta-note blp-depart-note">' + marque(x('departNote')) + '</p>' +
+    (rassure.length ? '<ul class="blp-rassure" role="list">' + rassure.map((r) => '<li>' + cocheFine + '<span>' + marque(tx(r)) + '</span></li>').join('') + '</ul>' : '') +
+    achats +
     '<p class="blp-solo">' + x('departSolo.question') + ' <button type="button" class="blp-solo-lien" data-bilan-commencer="solo">' + x('departSolo.lien') + '</button></p>';
 %>
 <script type="application/ld+json"><%- JSON.stringify(appBilan) %></script>
@@ -294,19 +327,12 @@
   <section class="blp-hero">
     <div class="blp-wrap blp-hero-grille">
       <div class="blp-hero-texte">
-        <p class="blp-sur"><%- x('badge') %></p>
+        <%# Le nom du produit en pastille, sauf quand le titre commence déjà par
+            lui (le néerlandais : « Relatiecheck: weet waar jullie staan... »). %>
+        <% if (!String(L('titre')).toLowerCase().startsWith(String(L('badge')).toLowerCase())) { %><p class="blp-sur"><span class="blp-sur-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M12 17s-3.4-2.1-3.4-4.5a1.7 1.7 0 0 1 3.4-.6 1.7 1.7 0 0 1 3.4.6C15.4 14.9 12 17 12 17z"/></svg></span><%- x('badge') %></p><% } %>
         <h1 class="blp-h1"><%- x('titre') %></h1>
         <p class="blp-lead"><%- x('sousTitre') %></p>
         <%- depart() %>
-        <% if (moyens.length) { %>
-        <div class="blp-paiements">
-          <span class="blp-paiements-lib"><%- icone(iconesConfiance[3]) %><%- x('paiements') %></span>
-          <ul class="blp-paiements-liste" role="list">
-            <% for (const m of moyens) { %><li class="blp-paiement" title="<%= PICTOS_PAIEMENT[m].nom %>"><%- PICTOS_PAIEMENT[m].svg %><span class="sr-only"><%= PICTOS_PAIEMENT[m].nom %></span></li><% } %>
-          </ul>
-        </div>
-        <% } %>
-        <p class="blp-preuve"><span class="blp-preuve-persos" aria-hidden="true"><%- masc('rose', 'salut', 'blp-preuve-masc') %><%- masc('violet', 'mignon', 'blp-preuve-masc') %></span><span class="blp-preuve-texte"><%- preuve %></span></p>
         <div id="bilan-reprise" class="blp-reprise" hidden></div>
         <noscript><p class="blp-cta-note"><%= ({ fr: "L'évaluation a besoin de JavaScript pour fonctionner.", es: 'La evaluación necesita JavaScript para funcionar.', de: 'Die Beziehungsanalyse braucht JavaScript, um zu funktionieren.', it: 'La valutazione ha bisogno di JavaScript per funzionare.', nl: 'De relatiecheck heeft JavaScript nodig om te werken.' })[lang] || 'The assessment needs JavaScript to work.' %></p></noscript>
       </div>
@@ -319,29 +345,12 @@
             <% FORMES.forEach((f, i) => { %><polygon points="<%= poly(f) %>" class="blp-radar-forme blp-radar-forme--<%= i + 1 %>"/><% }) %>
             <%- libellesRadar %>
           </svg>
-          <div class="blp-radar-pied">
-            <div class="blp-anneau" aria-hidden="true">
-              <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" class="blp-anneau-fond"/><circle cx="32" cy="32" r="26" class="blp-anneau-trait" stroke-dasharray="<%= anneauPlein %> <%= anneauTour %>" transform="rotate(-90 32 32)"/></svg>
-              <span class="blp-anneau-val">83<small>%</small></span>
-            </div>
-            <p class="blp-radar-lib"><%- x('visuel.alignement') %></p>
-          </div>
           <%- masc('rose', 'salut', 'blp-masc blp-masc--rose') %>
-          <%- masc('violet', 'mignon', 'blp-masc blp-masc--violet') %>
         </div>
+        <%- carteExemple.replace('</figure>', masc('violet', 'mignon', 'blp-masc blp-masc--violet') + '</figure>') %>
       </div>
     </div>
   </section>
-
-  <% if (personnes) { %>
-  <!-- Les personnes qui ont déjà répondu aux questions -->
-  <section class="blp-personnes">
-    <div class="blp-wrap blp-personnes-grille">
-      <span class="blp-personnes-foule" aria-hidden="true"><%- masc('rose', 'joie', 'blp-personnes-masc') %><%- masc('violet', 'salut', 'blp-personnes-masc') %><%- masc('rose', 'rire', 'blp-personnes-masc') %><%- masc('violet', 'amoureux', 'blp-personnes-masc') %><%- masc('rose', 'mignon', 'blp-personnes-masc') %></span>
-      <p class="blp-personnes-texte"><%- personnes %></p>
-    </div>
-  </section>
-  <% } %>
 
   <!-- Quelques chiffres -->
   <section class="blp-chiffres" aria-label="<%- x('badge') %>">
@@ -388,6 +397,19 @@
       </div>
     </div>
   </section>
+
+  <% if (personnes) { %>
+  <%# Les personnes qui ont déjà répondu aux questions, sous « Comment ça
+      marche » depuis le 28 novembre 2026 : juste sous le haut de page, le
+      nombre suivait le compteur d'achats du bouton, et les deux côte à côte
+      laissaient faire le calcul de ceux qui paient. %>
+  <section class="blp-personnes">
+    <div class="blp-wrap blp-personnes-grille">
+      <span class="blp-personnes-foule" aria-hidden="true"><%- masc('rose', 'joie', 'blp-personnes-masc') %><%- masc('violet', 'salut', 'blp-personnes-masc') %><%- masc('rose', 'rire', 'blp-personnes-masc') %><%- masc('violet', 'amoureux', 'blp-personnes-masc') %><%- masc('rose', 'mignon', 'blp-personnes-masc') %></span>
+      <p class="blp-personnes-texte"><%- personnes %></p>
+    </div>
+  </section>
+  <% } %>
 
   <!-- Le rapport, page par page -->
   <section class="blp-section blp-rapport" id="rapport">
@@ -503,6 +525,19 @@
           <div class="blp-ctas">
             <button type="button" class="blp-btn" data-bilan-commencer="duo"><%- x('cta') %><%- fleche %></button>
           </div>
+          <%# Les moyens de paiement (20 octobre 2026, Thomas : « ça peut
+              rassurer »), dans le haut de page jusqu'au 28 novembre 2026 :
+              ils rassurent au moment de payer (Baymard : l'inquiétude naît
+              devant le formulaire de carte), d'où le bloc du prix ici et le
+              bouton de paiement de l'application (bilan.js). %>
+          <% if (moyens.length) { %>
+          <div class="blp-paiements">
+            <span class="blp-paiements-lib"><%- icone(iconesConfiance[3]) %><%- x('paiements') %></span>
+            <ul class="blp-paiements-liste" role="list">
+              <% for (const m of moyens) { %><li class="blp-paiement" title="<%= PICTOS_PAIEMENT[m].nom %>"><%- PICTOS_PAIEMENT[m].svg %><span class="sr-only"><%= PICTOS_PAIEMENT[m].nom %></span></li><% } %>
+            </ul>
+          </div>
+          <% } %>
           <%# Seul(e) : le point sur ma relation, son prix et son bouton, sous le
               bouton à deux (4 novembre 2026 ; un lien « Votre partenaire ne veut
               pas participer ? » jusque-là). %>

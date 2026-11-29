@@ -864,14 +864,17 @@
   "lp": {
     "badge": "Évaluation de couple",
     "titre": "Faites le point sur votre couple, sans aller chez un pro",
-    "sousTitre": "20 minutes chacun sur votre téléphone, et un rapport qui vous montre où vous êtes d'accord et de quoi il faut parler.",
+    "sousTitre": "Chacun répond de son côté, puis le rapport vous montre où vous êtes d'accord et où ça coince.",
     "cta": "Commencer l'évaluation",
-    "departNote": "Les questions sont gratuites : vous ne payez qu'à la fin, si vous voulez le rapport ({{prix}} pour vous deux).",
+    "rassure": [
+      "20 min chacun",
+      "Questions gratuites",
+      "Rapport : {{prix}} pour vous deux"
+    ],
     "departSolo": {
-      "question": "Vous préférez le faire seul(e) ?",
-      "lien": "Faites le point sur votre relation ({{prixPoint}})"
+      "question": "Seul(e) ?",
+      "lien": "Faites le point en solo ({{prixPoint}})"
     },
-    "preuve": "{{nom}}, des milliers de visiteurs chaque jour",
     "personnes": {
       "texte": "{{n}} personnes ont déjà répondu aux questions !"
     },
@@ -879,8 +882,11 @@
     "visuel": {
       "sur": "Rapport d'exemple · couple fictif",
       "noms": "Camille & Julien",
-      "alignement": "Alignement",
       "legende": "Le radar des domaines, tel qu'il est dans le rapport"
+    },
+    "exemple": {
+      "sur": "Exemple",
+      "legende": "Un extrait du rapport d'un couple d'exemple : la même question, les deux réponses, et de quoi en parler."
     },
     "chiffres": [
       {

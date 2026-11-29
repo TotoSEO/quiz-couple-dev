@@ -92,13 +92,13 @@
   .at-carte:hover .at-bouton span[aria-hidden] { transform: translateX(3px); }
   .at-carte .at-bouton:focus-visible { outline: 2px solid #f0cf86; outline-offset: 3px; }
   .at-carte .at-note { margin: 12px 0 0; font-size: 0.82rem; line-height: 1.5; color: #a9afd9; }
-  .at-carte .at-achats { display: flex; align-items: center; justify-content: center; gap: 9px; margin: 0 0 14px; font-size: 0.88rem; line-height: 1.4; color: #eef0ff; -webkit-hyphens: manual; hyphens: manual; }
+  .at-carte .at-achats { display: flex; flex-direction: column; align-items: center; gap: 6px; margin: 0 0 14px; font-size: 0.88rem; line-height: 1.4; color: #eef0ff; text-align: center; -webkit-hyphens: manual; hyphens: manual; }
   .at-carte .at-achats-pile { display: inline-flex; flex: none; }
   .at-carte .at-achats-etoile { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: rgba(240, 207, 134, 0.14); box-shadow: 0 0 0 2px #0c1336; }
   .at-carte .at-achats-etoile + .at-achats-etoile { margin-left: -7px; }
   .at-carte .at-achats-etoile svg { width: 15px; height: 15px; fill: #f0cf86; }
   .at-carte .at-achats-n { font-weight: 700; color: #f0cf86; white-space: nowrap; }
-  .at-carte .at-achats-texte { text-align: left; }
+  .at-carte .at-achats-texte { text-align: center; text-wrap: balance; }
   @media (prefers-reduced-motion: reduce) {
     .at-carte, .at-carte .at-bouton span[aria-hidden], .at-carte .at-fil-trace { transition: none; }
     .at-carte .at-ciel i, .at-carte .at-signe { animation: none; }

@@ -864,14 +864,17 @@
   "lp": {
     "badge": "Relatiecheck",
     "titre": "Relatiecheck: weet waar jullie staan, zonder therapeut",
-    "sousTitre": "20 minuten per persoon op de eigen telefoon, en een rapport dat laat zien waar jullie het eens zijn en waarover jullie moeten praten.",
+    "sousTitre": "Ieder beantwoordt de vragen apart, en het rapport laat zien waar jullie het eens zijn en waar het schuurt.",
     "cta": "Begin de relatiecheck",
-    "departNote": "De vragen zijn gratis: jullie betalen pas aan het eind, als jullie het rapport willen ({{prix}} voor jullie samen).",
+    "rassure": [
+      "20 min per persoon",
+      "Vragen gratis",
+      "Rapport: {{prix}} voor jullie samen"
+    ],
     "departSolo": {
-      "question": "Liever alleen?",
-      "lien": "Kijk waar je relatie staat ({{prixPoint}})"
+      "question": "Alleen?",
+      "lien": "Doe de check voor jezelf ({{prixPoint}})"
     },
-    "preuve": "{{nom}}, elke dag duizenden bezoekers",
     "personnes": {
       "texte": "{{n}} mensen hebben de vragen al beantwoord!"
     },
@@ -879,8 +882,11 @@
     "visuel": {
       "sur": "Voorbeeldrapport · fictief stel",
       "noms": "Sanne & Daan",
-      "alignement": "Overeenstemming",
       "legende": "De radar met de thema's, zoals in het rapport"
+    },
+    "exemple": {
+      "sur": "Voorbeeld",
+      "legende": "Een stukje uit het rapport van een voorbeeldstel: dezelfde vraag, beide antwoorden en een manier om erover te praten."
     },
     "chiffres": [
       {

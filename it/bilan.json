@@ -867,14 +867,17 @@
   "lp": {
     "badge": "Valutazione di coppia",
     "titre": "Fate il punto sulla vostra coppia, senza andare da un professionista",
-    "sousTitre": "20 minuti a testa sul telefono, e un report che vi mostra su cosa siete d'accordo e di cosa dovete parlare.",
+    "sousTitre": "Ognuno risponde per conto suo, poi il report vi mostra su cosa siete d'accordo e su cosa no.",
     "cta": "Iniziare la valutazione",
-    "departNote": "Le domande sono gratuite: pagate solo alla fine, se volete il report ({{prix}} per tutti e due).",
+    "rassure": [
+      "20 min a testa",
+      "Domande gratuite",
+      "Report: {{prix}} per tutti e due"
+    ],
     "departSolo": {
-      "question": "Preferisci farlo da solo/a?",
-      "lien": "Fai il punto sulla tua relazione ({{prixPoint}})"
+      "question": "Da solo/a?",
+      "lien": "Fai il punto per conto tuo ({{prixPoint}})"
     },
-    "preuve": "{{nom}}, migliaia di visitatori ogni giorno",
     "personnes": {
       "texte": "{{n}} persone hanno già risposto alle domande!"
     },
@@ -882,8 +885,11 @@
     "visuel": {
       "sur": "Report di esempio · coppia immaginaria",
       "noms": "Giulia & Marco",
-      "alignement": "Allineamento",
       "legende": "Il radar delle aree, com'è nel report"
+    },
+    "exemple": {
+      "sur": "Esempio",
+      "legende": "Un estratto del report di una coppia d'esempio: la stessa domanda, le due risposte e come parlarne."
     },
     "chiffres": [
       {
