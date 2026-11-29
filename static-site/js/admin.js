@@ -38,7 +38,6 @@
     if (token && expiry && Date.now() < parseInt(expiry)) {
       adminToken = token;
       showDashboard();
-      loadReviews();
     }
   }
 
@@ -65,7 +64,6 @@
         sessionStorage.setItem('admin-token', data.token);
         sessionStorage.setItem('admin-token-expiry', expiry.toString());
         showDashboard();
-        loadReviews();
       } else {
         errorEl.textContent = data.error || 'Mot de passe incorrect';
         errorEl.classList.remove('hidden');
@@ -114,17 +112,31 @@
       el.removeAttribute('aria-label');
     }
   }
+  // Tant qu'un onglet n'a pas été ouvert, sa pastille vient des trois
+  // nombres de get_admin_pastilles (une lecture à l'arrivée, gardée dix
+  // minutes) ; une fois sa liste lue, de la liste elle-même, qui suit les
+  // actions faites dans l'onglet.
+  var pastilles = null;
+  var avisCharges = false, leadsCharges = false, messagesCharges = false;
   function majPastilles() {
+    var p = pastilles || {};
     poseePastille('reviews',
-      avisResume ? Number(avisResume.attente) || 0 : allReviews.filter(function (r) { return !r.is_approved; }).length,
+      avisResume ? Number(avisResume.attente) || 0 : Number(p.avis_attente) || 0,
       'avis en attente de moderation');
     poseePastille('messages',
-      allMessages.filter(function (m) { return m.status === 'new'; }).length,
+      messagesCharges ? allMessages.filter(function (m) { return m.status === 'new'; }).length : Number(p.messages_nouveaux) || 0,
       'message(s) non lu(s)');
     var vu = derniereVue('leads');
     poseePastille('leads',
-      allLeads.filter(function (l) { return new Date(l.created_at).getTime() > vu; }).length,
+      leadsCharges ? allLeads.filter(function (l) { return new Date(l.created_at).getTime() > vu; }).length : Number(p.leads_nouveaux) || 0,
       'nouveau(x) lead(s)');
+  }
+  function chargePastilles() {
+    var depuis = new Date(derniereVue('leads') || 0).toISOString();
+    memoire('pastilles:' + depuis, function () { return statsRpcReseau('get_admin_pastilles', { p_leads_depuis: depuis }); })
+      .then(function (r) {
+        if (r && typeof r === 'object' && !Array.isArray(r) && !r.code) { pastilles = r; majPastilles(); }
+      }).catch(function () {});
   }
 
   function showDashboard() {
@@ -134,14 +146,16 @@
     // n'ont rien a faire dans la mesure d'audience. Le drapeau vit dans le
     // navigateur, il se pose donc une fois par appareil, a la connexion.
     try { localStorage.setItem('qc-no-track', '1'); } catch (e) {}
-    // Les pastilles doivent etre justes des l'arrivee : on interroge les trois
-    // sources tout de suite, meme si l'affichage de chaque onglet reste
-    // paresseux.
-    if (allLeads.length === 0) loadLeads();
-    if (allMessages.length === 0) loadMessages();
-    // L'onglet ouvert a l'arrivee est celui du trafic : c'est le chiffre
-    // qu'on vient regarder en premier le matin. Les parties, les avis et le
-    // reste attendent derriere, dans l'ordre du menu.
+    oublieAncienneMemoire();
+    // Les pastilles : trois nombres en une lecture, au lieu des listes des
+    // trois onglets.
+    chargePastilles();
+    // L'onglet ouvert à l'arrivée est celui de l'adresse (#revenus...), le
+    // trafic sinon : c'est le chiffre qu'on vient regarder en premier le
+    // matin. Recharger la page relit cet onglet-là, et lui seul.
+    var demande = (location.hash || '').slice(1);
+    if (TITRES_ONGLETS[demande] && document.querySelector('.admin-tab[data-tab="' + demande + '"]')) currentTab = demande;
+    fraisDepuis[currentTab] = Date.now();
     switchTab(currentTab);
     majFraicheur();
     var elDate = document.getElementById('adm-date');
@@ -613,10 +627,7 @@
   // courant, et la mesure ne peut plus etre coupee en silence.
   var LOT_RPC = 1000;
   function statsRpcPages(fn, body) {
-    var cle = 'pages:' + cleCache(fn, body);
-    var enCache = cacheLis(cle);
-    if (enCache !== undefined) return Promise.resolve(enCache);
-    return statsRpcPagesReseau(fn, body).then(function (r) { cacheEcris(cle, r); return r; });
+    return memoire('pages:' + cleCache(fn, body), function () { return statsRpcPagesReseau(fn, body); });
   }
   // ── Lecture d'une fonction de statistiques ──────────────────────────
   // Depuis le 11 octobre 2026, les statistiques passent par la fonction
@@ -674,59 +685,82 @@
     }
     return lot(0);
   }
-  // ── Cache des lectures ──────────────────────────────────────────────
-  // Chaque onglet lance ses propres requetes a l'ouverture ; sans cache, un
-  // aller-retour entre deux onglets refaisait des dizaines d'appels a la base
-  // pour redessiner la meme chose. Les reponses des RPC sont donc gardees
-  // dans ce navigateur (memoire de session : elles survivent a un
-  // rechargement, pas a la fermeture de l'onglet). Changer d'onglet relit la
-  // memoire ; le bouton « Actualiser » de l'en-tete la vide et recharge.
-  var CACHE_PREFIXE = 'admin-cache:';
-  var cacheMemoire = {};
-  function cacheLis(cle) {
-    if (Object.prototype.hasOwnProperty.call(cacheMemoire, cle)) return cacheMemoire[cle];
-    try {
-      var v = sessionStorage.getItem(CACHE_PREFIXE + cle);
-      if (v !== null) { var o = JSON.parse(v); cacheMemoire[cle] = o; return o; }
-    } catch (e) {}
-    return undefined;
+  // ── Mémoire des lectures (refaite le 29 novembre 2026) ───────────────
+  // Thomas : « vérifie que quand je vais sur une slide de mon admin ça ne
+  // charge que cette dernière et si je refresh que ça refresh pas toutes les
+  // données ». Chaque réponse est gardée dans ce navigateur (mémoire de
+  // session) avec l'heure de sa lecture, dix minutes au plus : revenir sur un
+  // onglet dans les dix minutes ne relit rien, au-delà il se relit à son
+  // ouverture. « Actualiser » et le rechargement de la page ne relisent que
+  // l'onglet ouvert : une réponse lue avant le geste ne sert plus à cet
+  // onglet (fraisDepuis), les autres gardent la leur. Jusque-là,
+  // « Actualiser » vidait la mémoire de tous les onglets, et chaque ouverture
+  // de l'admin lisait aussi les avis, les demandes, les messages, les abonnés
+  // et les e-mails, rien que pour les pastilles du menu.
+  var MEMO_PREFIXE = 'admin-memo:';
+  var MEMO_MS = 10 * 60000;
+  var memo = {};
+  var fraisDepuis = {};
+  // L'heure de la plus ancienne donnée affichée par chaque onglet, pour la
+  // puce « Données de 14 h 05 » de l'en-tête.
+  var lueA = {};
+  function memoLis(cle, onglet) {
+    var e = memo[cle];
+    if (!e) {
+      try {
+        var v = sessionStorage.getItem(MEMO_PREFIXE + cle);
+        if (v !== null) { e = JSON.parse(v); memo[cle] = e; }
+      } catch (x) { e = null; }
+    }
+    if (!e || typeof e.t !== 'number' || !('d' in e)) return null;
+    if (Date.now() - e.t > MEMO_MS) return null;
+    if (fraisDepuis[onglet] && e.t < fraisDepuis[onglet]) return null;
+    return e;
   }
-  function cacheEcris(cle, valeur) {
+  function memoEcris(cle, valeur) {
+    var t = Date.now();
     // Une erreur PostgREST est un objet porteur d'un code : on ne la garde
-    // pas, sinon une migration appliquee plus tard resterait invisible.
-    if (valeur && typeof valeur === 'object' && !Array.isArray(valeur) && (valeur.code || valeur.message)) return;
-    cacheMemoire[cle] = valeur;
-    try { sessionStorage.setItem(CACHE_PREFIXE + cle, JSON.stringify(valeur)); } catch (e) {}
-    if (!lisFraicheur()) poseFraicheur();
+    // pas, sinon une migration appliquée plus tard resterait invisible.
+    if (valeur && typeof valeur === 'object' && !Array.isArray(valeur) && (valeur.code || valeur.message)) return t;
+    memo[cle] = { t: t, d: valeur };
+    try { sessionStorage.setItem(MEMO_PREFIXE + cle, JSON.stringify(memo[cle])); } catch (e) {}
+    return t;
   }
-  function videCache() {
-    cacheMemoire = {};
+  // Les clés de la mémoire d'avant ce jour-là (sans heure de lecture) : on
+  // les retire une fois, sauf celles du module des réseaux, qui a la sienne.
+  function oublieAncienneMemoire() {
     try {
-      Object.keys(sessionStorage).forEach(function (k) { if (k.indexOf(CACHE_PREFIXE) === 0) sessionStorage.removeItem(k); });
-      sessionStorage.removeItem('admin-cache-depuis');
+      Object.keys(sessionStorage).forEach(function (k) {
+        if ((k.indexOf('admin-cache:') === 0 && k.indexOf('admin-cache:rsx:') !== 0) || k === 'admin-cache-depuis') sessionStorage.removeItem(k);
+      });
     } catch (e) {}
   }
-  function poseFraicheur() {
-    try { sessionStorage.setItem('admin-cache-depuis', String(Date.now())); } catch (e) {}
-    majFraicheur();
+  function noteLecture(onglet, t) {
+    if (!onglet) return;
+    if (!lueA[onglet] || t < lueA[onglet]) lueA[onglet] = t;
+    if (onglet === currentTab) majFraicheur();
   }
-  function lisFraicheur() {
-    try { return Number(sessionStorage.getItem('admin-cache-depuis')) || 0; } catch (e) { return 0; }
+  // Une lecture pour l'onglet ouvert : de la mémoire si elle est fraîche,
+  // sinon du réseau. L'onglet est celui du moment de l'appel : une lecture
+  // lancée par un onglet et rendue après un changement d'onglet reste la
+  // sienne.
+  function memoire(cle, lire) {
+    var onglet = currentTab;
+    var e = memoLis(cle, onglet);
+    if (e) { noteLecture(onglet, e.t); return Promise.resolve(e.d); }
+    return lire().then(function (r) { noteLecture(onglet, memoEcris(cle, r)); return r; });
   }
   function majFraicheur() {
     var el = document.getElementById('adm-fraicheur');
     if (!el) return;
-    var t = lisFraicheur();
+    var t = lueA[currentTab];
     el.textContent = t ? 'Données de ' + new Date(t).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' }) : '';
     el.hidden = !t;
   }
   function cleCache(fn, body) { return fn + ':' + JSON.stringify(body || {}); }
 
   function statsRpc(fn, body) {
-    var cle = cleCache(fn, body);
-    var enCache = cacheLis(cle);
-    if (enCache !== undefined) return Promise.resolve(enCache);
-    return statsRpcReseau(fn, body).then(function (r) { cacheEcris(cle, r); return r; });
+    return memoire(cleCache(fn, body), function () { return statsRpcReseau(fn, body); });
   }
   function statsRpcReseau(fn, body) {
     return appelStats(fn, body).then(function (r) { return r.json(); });
@@ -762,7 +796,8 @@
       bilan_celibataires: statsRpc('get_bilan_celib', { p_jours: n }),
       bilan_point: statsRpc('get_bilan_point', { p_jours: n }),
       livre: statsRpc('get_livre_stats', { p_jours: n }),
-      theme_astral: statsRpc('get_astro_tableau', { p_jours: n })
+      theme_astral: statsRpc('get_astro_tableau', { p_jours: n }),
+      revenus: statsRpc('get_revenus_globaux')
     };
     var cles = Object.keys(lots);
     Promise.all(cles.map(function (k) {
@@ -774,7 +809,7 @@
         exporte_le: new Date().toISOString(),
         periode_jours: n,
         fuseau: tz,
-        lecture: 'Export de l\'admin de quiz-couple.com. parties_* : parties terminées (depuis toujours par test, par jour sur la période) ; lancements_* : parties commencées, depuis le 21 août 2026 ; le taux de finition d\'un test = finies / lancées. trafic_* : visites et pages vues par jour, sources des visites, sur la période. distance_par_test : parties à distance arrivées au résultat, par test, depuis le 7 septembre 2026 (fins = téléphones arrivés au résultat, deux par partie ; departs n\'est plus alimenté depuis le 20 octobre 2026). instagram_clics : clics vers Instagram depuis le site. bilan : l\'évaluation de couple payante (visites de sa page, entonnoir, ventes en centimes, sources, domaines). bilan_celibataires : au départ seul(e), les réponses à « Où en êtes-vous ? » (statuts, comptées une fois par visite) et ce que les célibataires voudraient dans une évaluation pour eux (interets, autres, et depuis le 4 novembre 2026 sources et situations : d\'où vient la réponse, l\'évaluation ou la carte d\'un test célibataire), depuis le 25 octobre 2026, sans aucune adresse. bilan_point : « Le point sur ma relation », le seul(e) depuis le 4 novembre 2026 (serie : formulaires ouverts, créés, commencés, écrans de l\'adresse, finis, écrans « prêt », clics sans la case, pages Stripe ouvertes, payés, revenu en centimes ; cles : les réponses du départ (point_motif, point_priorite, point_duree), ce que dit le rapport (point_etat, point_attachement, point_engagement, point_securite), les parties entrées et finies, les erreurs du départ, et les vues et clics de la carte des tests célibataires ; carte_celib : la carte page par page, avec les réponses et les adresses venues d\'elle). livre : la page du livre « 100 aventures à deux », depuis le 14 novembre 2026 (totaux : visites, pages vues, clics vers Amazon et visites qui ont cliqué ; serie : par jour ; emplacements : les clics par bouton, hero, cadeau, fin, barre ; sources : d\'où arrive chaque visite, menu, menu-mobile, pied, bandeau (la barre collée sous le menu du téléphone, depuis le 15 novembre 2026), encart-* (les encarts de l\'évaluation), suite-* (la carte du livre dans « Et maintenant ? » à l\'écran de résultat, depuis le 19 novembre 2026 : suite-score après un bon score, suite-jeu après un jeu ou un quiz à deux, suite-compteur, suite-noces, suite-pause sur la pause des jeux sans fin), email-e1 (le PS du premier e-mail du parcours, depuis le 22 novembre 2026), page:<chemin> pour une autre page du site, un moteur, un réseau ou direct ; gestes : les parties de la page vues (section), les pages du livre ouvertes en grand (page), les questions ouvertes (faq), la page avant/après glissée (avap), le livre qui se tourne (carrousel : sans détail, feuilleté à la main ; fin, jusqu\'au dos à la main ; auto, la lecture automatique allée jusqu\'au bout ; avant le 14 novembre 2026 au soir, l\'ancien carrousel d\'images), la liste des 100 aventures, le lien « Feuilleter » et la barre collée apparue, avec fois et visites). theme_astral : le thème astral de couple, depuis le 24 novembre 2026 (totaux : les étapes comptées une fois par page chargée, page_vue et page_vue_test (arrivée avec les prénoms du test des signes), ciel_vu, paiement_clic, rapport_vu, carte_vue et carte_clic (la carte sous le test des signes), et depuis le 24 novembre 2026 au soir page_vue_<entrée>, carte_vue_<entrée> et carte_clic_<entrée> pour la date de naissance (date), les signes chinois (chinois) et les articles d\'astrologie (article), page_vue_test comptant alors les arrivées par la carte du test, paye et rembourse ; ventes : n, montant et montant_rembourse en centimes, rembourses, depuis_test, latam ; commandes : commandes créées ; par_source : commandes, ventes et montant en centimes par entrée (test, date, chinois, article, direct) ; par_langue : la même chose par langue de la page, depuis le 24 novembre 2026 au soir ; serie : par jour). Une entrée { erreur } ou { code, message } = fonction absente ou refusée.',
+        lecture: 'Export de l\'admin de quiz-couple.com. parties_* : parties terminées (depuis toujours par test, par jour sur la période) ; lancements_* : parties commencées, depuis le 21 août 2026 ; le taux de finition d\'un test = finies / lancées. trafic_* : visites et pages vues par jour, sources des visites, sur la période. distance_par_test : parties à distance arrivées au résultat, par test, depuis le 7 septembre 2026 (fins = téléphones arrivés au résultat, deux par partie ; departs n\'est plus alimenté depuis le 20 octobre 2026). instagram_clics : clics vers Instagram depuis le site. bilan : l\'évaluation de couple payante (visites de sa page, entonnoir, ventes en centimes, sources, domaines). bilan_celibataires : au départ seul(e), les réponses à « Où en êtes-vous ? » (statuts, comptées une fois par visite) et ce que les célibataires voudraient dans une évaluation pour eux (interets, autres, et depuis le 4 novembre 2026 sources et situations : d\'où vient la réponse, l\'évaluation ou la carte d\'un test célibataire), depuis le 25 octobre 2026, sans aucune adresse. bilan_point : « Le point sur ma relation », le seul(e) depuis le 4 novembre 2026 (serie : formulaires ouverts, créés, commencés, écrans de l\'adresse, finis, écrans « prêt », clics sans la case, pages Stripe ouvertes, payés, revenu en centimes ; cles : les réponses du départ (point_motif, point_priorite, point_duree), ce que dit le rapport (point_etat, point_attachement, point_engagement, point_securite), les parties entrées et finies, les erreurs du départ, et les vues et clics de la carte des tests célibataires ; carte_celib : la carte page par page, avec les réponses et les adresses venues d\'elle). livre : la page du livre « 100 aventures à deux », depuis le 14 novembre 2026 (totaux : visites, pages vues, clics vers Amazon et visites qui ont cliqué ; serie : par jour ; emplacements : les clics par bouton, hero, cadeau, fin, barre ; sources : d\'où arrive chaque visite, menu, menu-mobile, pied, bandeau (la barre collée sous le menu du téléphone, depuis le 15 novembre 2026), encart-* (les encarts de l\'évaluation), suite-* (la carte du livre dans « Et maintenant ? » à l\'écran de résultat, depuis le 19 novembre 2026 : suite-score après un bon score, suite-jeu après un jeu ou un quiz à deux, suite-compteur, suite-noces, suite-pause sur la pause des jeux sans fin), email-e1 (le PS du premier e-mail du parcours, depuis le 22 novembre 2026), page:<chemin> pour une autre page du site, un moteur, un réseau ou direct ; gestes : les parties de la page vues (section), les pages du livre ouvertes en grand (page), les questions ouvertes (faq), la page avant/après glissée (avap), le livre qui se tourne (carrousel : sans détail, feuilleté à la main ; fin, jusqu\'au dos à la main ; auto, la lecture automatique allée jusqu\'au bout ; avant le 14 novembre 2026 au soir, l\'ancien carrousel d\'images), la liste des 100 aventures, le lien « Feuilleter » et la barre collée apparue, avec fois et visites). theme_astral : le thème astral de couple, depuis le 24 novembre 2026 (totaux : les étapes comptées une fois par page chargée, page_vue et page_vue_test (arrivée avec les prénoms du test des signes), ciel_vu, paiement_clic, rapport_vu, carte_vue et carte_clic (la carte sous le test des signes), et depuis le 24 novembre 2026 au soir page_vue_<entrée>, carte_vue_<entrée> et carte_clic_<entrée> pour la date de naissance (date), les signes chinois (chinois) et les articles d\'astrologie (article), page_vue_test comptant alors les arrivées par la carte du test, paye et rembourse ; ventes : n, montant et montant_rembourse en centimes, rembourses, depuis_test, latam ; commandes : commandes créées ; par_source : commandes, ventes et montant en centimes par entrée (test, date, chinois, article, direct) ; par_langue : la même chose par langue de la page, depuis le 24 novembre 2026 au soir ; serie : par jour). revenus : depuis la première vente, les jours qui ont une vente ou un remboursement (duo : l\'évaluation à deux, solo : seul(e), le point sur ma relation compris, astro : le thème astral ; nombres de ventes et montants en centimes ; les remboursements à part, ceux de l\'évaluation sans leur façon de faire), premiere_vente : le premier jour d\'une vente de l\'évaluation. Une entrée { erreur } ou { code, message } = fonction absente ou refusée.',
         donnees: donnees
       };
       var blob = new Blob([JSON.stringify(fichier, null, 2)], { type: 'application/json' });
@@ -1189,14 +1224,14 @@
         }).join('') + '</div>';
         var couleurs = ['var(--adm-s-vues)', 'var(--adm-s-lances)', 'var(--adm-s-finis)', 'var(--adm-s-lances)', 'var(--adm-s-finis)', 'var(--adm-s-taux)', 'var(--adm-s-taux)', 'var(--adm-s-ventes)'];
         var etapes = [
-          ['Formulaire ouvert', 'après « Où en êtes-vous ? » : en couple, ou c\'est compliqué', t.departs],
-          ['Évaluation créée', 'prénoms, genres et la case validés', t.crees],
-          ['A commencé', 'sa première réponse', t.commences],
-          ['Écran de l\'adresse', 'toutes les questions répondues', t.emails_vus],
-          ['A fini', 'ses réponses et son adresse', t.finis],
-          ['Écran « prêt » vu', 'les chiffres gratuits et le prix', t.offres_vues],
+          ['Formulaire ouvert', '', t.departs],
+          ['Évaluation créée', '', t.crees],
+          ['A commencé', '', t.commences],
+          ['Écran de l\'adresse', '', t.emails_vus],
+          ['A fini', '', t.finis],
+          ['Écran « prêt » vu', '', t.offres_vues],
           ['Page Stripe ouverte', '', t.paiements_ouverts],
-          ['Rapport payé', 'paiement confirmé par Stripe', t.payes]
+          ['Rapport payé', '', t.payes]
         ];
         // Les parties, dans l'ordre des questions : entrées (au moins une
         // réponse) et finies (toutes).
@@ -1209,11 +1244,9 @@
         }).join('');
         var erreurs = cles.depart_erreur_point || {};
         var listeErreurs = Object.keys(erreurs).filter(function (k) { return Number(erreurs[k]); });
-        var notes = [
-          'Erreurs sur le formulaire de départ : ' + (listeErreurs.length ? listeErreurs.map(function (k) { return nombreBilan(erreurs[k]) + ' ' + (CAUSES_DEPART_BILAN[k] || k); }).join(', ') : 'aucune'),
-          'Clics sur « Débloquer » sans la case cochée : ' + nombreBilan(t.cases_manquantes),
-          'Depuis l\'ouverture : ' + nombreBilan(d.total_payes) + ' vente' + (Number(d.total_payes) > 1 ? 's' : '') + ', ' + eurosBilan(d.total_revenu)
-        ];
+        var notes = ['Depuis l\'ouverture : ' + nombreBilan(d.total_payes) + ' · ' + eurosBilan(d.total_revenu)];
+        if (listeErreurs.length) notes.push('Erreurs au départ : ' + listeErreurs.map(function (k) { return nombreBilan(erreurs[k]) + ' ' + (CAUSES_DEPART_BILAN[k] || k); }).join(', '));
+        if (t.cases_manquantes) notes.push('« Débloquer » sans la case : ' + nombreBilan(t.cases_manquantes));
         // D'où viennent les points (4 novembre 2026 au soir) : l'encart sous
         // le verdict (resultat-<id>), la bannière du bas (bas-<id>), l'accueil,
         // un article ou la page de vente elle-même (direct, menu...), avec les
@@ -1231,9 +1264,9 @@
           '<div class="adm-table-defile"><table class="adm-table"><thead><tr><th class="bil-gauche">Partie</th><th>Entrés</th><th>Finis</th><th>Perte</th></tr></thead><tbody>' + lignesParties + '</tbody></table></div></div></div>' +
           '<ul class="bil-faits-etapes">' + notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul>' +
           '<p class="bil-fait-l">D\'où ils viennent</p>' + tableSources +
-          '<p class="bil-fait-l">Leurs réponses au départ, et ce que dit leur rapport</p>' +
+          '<details class="bil-replie"><summary>Réponses du départ et profils des rapports</summary>' +
           '<div class="bil-colonnes">' + ['point_motif', 'point_priorite', 'point_duree', 'point_etat', 'point_attachement', 'point_engagement', 'point_securite']
-            .map(function (ev) { return repartitionPoint(cles, ev); }).join('') + '</div>';
+            .map(function (ev) { return repartitionPoint(cles, ev); }).join('') + '</div></details>';
         el.innerHTML = html;
       }
       if (carte) {
@@ -1269,7 +1302,8 @@
       b.classList.toggle('active', Number(b.dataset.bilanJours) === bilanJours);
     });
     drawChart(document.getElementById('admin-bilan-chart'), [], { loading: true });
-    loadBilanCelib();
+    var celib = document.getElementById('admin-bilan-celib-details');
+    if (celib && celib.open) loadBilanCelib();
     loadBilanPoint();
     statsRpc('get_bilan_tableau', { p_jours: bilanJours }).then(function (d) {
       if (!d || typeof d !== 'object' || !Array.isArray(d.serie)) {
@@ -1279,24 +1313,20 @@
       var tot = {};
       ['vues', 'ctas', 'crees', 'crees_solo', 'rejoints', 'finis_a', 'finis_b', 'deux_finis', 'paiements_ouverts', 'payes', 'payes_solo', 'revenu', 'rembourses', 'rembourse_montant']
         .forEach(function (k) { tot[k] = serie.reduce(function (a, j) { return a + (Number(j[k]) || 0); }, 0); });
-      var periode = bilanJours === 365 ? 'sur un an' : 'sur ' + bilanJours + ' jours';
 
       // Les quatre tuiles.
       ecrit('admin-bilan-vues', nombreBilan(tot.vues));
-      ecrit('admin-bilan-vues-sub', periode + ' · ' + nombreBilan(tot.ctas) + ' clics sur «\u00a0Commencer\u00a0» (' + partBilan(tot.ctas, tot.vues) + ')');
+      ecrit('admin-bilan-vues-sub', nombreBilan(tot.ctas) + ' clics sur «\u00a0Commencer\u00a0»');
       ecrit('admin-bilan-crees', nombreBilan(tot.crees));
       // Depuis le 19 octobre 2026, une évaluation peut se faire seul(e) :
       // crees_solo et payes_solo sont dans la série, modes compte les deux
       // façons depuis l'ouverture.
-      ecrit('admin-bilan-crees-sub', partBilan(tot.crees, tot.vues) + ' des visites · ' + nombreBilan(tot.crees_solo) + ' seul(e) · ' + nombreBilan(tot.rejoints) + ' rejoints par le partenaire');
+      ecrit('admin-bilan-crees-sub', nombreBilan(tot.crees_solo) + ' seul(e)');
       ecrit('admin-bilan-payes', nombreBilan(tot.payes));
       ecrit('admin-bilan-ca', eurosBilan(tot.revenu) + (tot.rembourses ? ' · ' + nombreBilan(tot.rembourses) + ' remboursé' + (tot.rembourses > 1 ? 's' : '') + ' (' + eurosBilan(tot.rembourse_montant) + ')' : ''));
-      var modes = d.modes || {};
-      ecrit('admin-bilan-total', 'Depuis l\'ouverture : ' + nombreBilan(d.total_payes) + ' vente' + (Number(d.total_payes) > 1 ? 's' : '') + ', ' + eurosBilan(d.total_revenu) +
-        (tot.payes_solo ? ' · ' + nombreBilan(tot.payes_solo) + ' seul(e) sur la période' : '') +
-        (modes.solo || modes.duo ? ' · ' + nombreBilan(modes.duo) + ' à deux, ' + nombreBilan(modes.solo) + ' seul(e) depuis le début' : ''));
+      ecrit('admin-bilan-total', 'Depuis l\'ouverture : ' + nombreBilan(d.total_payes) + ' · ' + eurosBilan(d.total_revenu));
       ecrit('admin-bilan-conversion', partBilan(tot.payes, tot.vues));
-      ecrit('admin-bilan-conversion-sub', 'des visites finissent en vente · ' + partBilan(tot.payes, tot.crees) + ' des évaluations démarrées');
+      ecrit('admin-bilan-conversion-sub', partBilan(tot.payes, tot.crees) + ' des évaluations démarrées');
 
       // La courbe des ventes.
       // Trois courbes sur le même axe : les ventes seules par défaut, les
@@ -1332,51 +1362,44 @@
       // l'adresse à la fin ne concerne plus que les évaluations créées sans
       // elle, son compte est sous l'entonnoir.
       var duo = [
-        ['Clic sur «\u00a0Commencer\u00a0»', 'une fois par visite ; le bouton dit la façon de faire', aDeux('ctas')],
-        ['Écran de départ vu', 'façon de faire, prénoms, adresse e-mail et la case', aDeux('departs')],
-        ['Évaluation créée', 'le formulaire de départ est validé', aDeux('crees')],
-        ['Le créateur a commencé', 'sa première réponse', aDeux('commences_a')],
-        ['Situation ouverte', 'la première question de situation affichée, avant «\u00a0Le quotidien\u00a0»', aDeux('situations_vues')],
-        ['Situation commencée', 'la première réponse de situation, par l\'un ou l\'autre', aDeux('situations')],
-        ['Le créateur a fini', 'toutes ses réponses, et son adresse', aDeux('finis_a')],
-        ['Invitation ouverte', 'l\'écran d\'accueil du partenaire ; % des évaluations créées', et.invitations_vues, 2],
-        ['Le partenaire a rejoint', 'prénom, adresse e-mail et la case', et.rejoints],
-        ['Le partenaire a commencé', 'sa première réponse', et.commences_b],
-        ['Le partenaire a fini', 'toutes ses réponses, et son adresse', et.finis_b],
-        ['Offre vue', 'l\'écran «\u00a0rapport prêt\u00a0»', aDeux('offres_vues')],
-        ['Paiement ouvert', 'page Stripe ouverte (on peut payer dès sa propre fin)', aDeux('paiements_ouverts')],
-        ['Rapport payé', 'paiement confirmé par Stripe', aDeux('payes')]
+        ['Clic sur «\u00a0Commencer\u00a0»', '', aDeux('ctas')],
+        ['Écran de départ vu', '', aDeux('departs')],
+        ['Évaluation créée', '', aDeux('crees')],
+        ['Le créateur a commencé', '', aDeux('commences_a')],
+        ['Situation ouverte', '', aDeux('situations_vues')],
+        ['Situation commencée', '', aDeux('situations')],
+        ['Le créateur a fini', '', aDeux('finis_a')],
+        ['Invitation ouverte', '', et.invitations_vues, 2],
+        ['Le partenaire a rejoint', '', et.rejoints],
+        ['Le partenaire a commencé', '', et.commences_b],
+        ['Le partenaire a fini', '', et.finis_b],
+        ['Offre vue', '', aDeux('offres_vues')],
+        ['Paiement ouvert', '', aDeux('paiements_ouverts')],
+        ['Rapport payé', '', aDeux('payes')]
       ];
       var cSolo = ['var(--adm-s-vues)', 'var(--adm-s-vues)', 'var(--adm-s-lances)', 'var(--adm-s-finis)', 'var(--adm-s-lances)', 'var(--adm-s-lances)', 'var(--adm-s-finis)', 'var(--adm-s-taux)', 'var(--adm-s-taux)', 'var(--adm-s-ventes)'];
       var solo = [
-        ['Clic sur «\u00a0Commencer\u00a0»', 'une fois par visite ; le bouton dit la façon de faire', et.ctas_solo],
-        ['Écran de départ vu', 'façon de faire, prénoms, adresse e-mail et la case', et.departs_solo],
-        ['Évaluation créée', 'le formulaire de départ est validé', et.crees_solo],
-        ['A commencé', 'sa première réponse', et.commences_a_solo],
-        ['Situation ouverte', 'la première question de situation affichée, avant «\u00a0Le quotidien\u00a0»', et.situations_vues_solo],
-        ['Situation commencée', 'la première réponse de situation', et.situations_solo],
-        ['A fini', 'toutes ses réponses, et son adresse', et.finis_a_solo],
-        ['Offre vue', 'l\'écran «\u00a0rapport prêt\u00a0»', et.offres_vues_solo],
-        ['Paiement ouvert', 'page Stripe ouverte', et.paiements_ouverts_solo],
-        ['Rapport payé', 'paiement confirmé par Stripe', et.payes_solo]
+        ['Clic sur «\u00a0Commencer\u00a0»', '', et.ctas_solo],
+        ['Écran de départ vu', '', et.departs_solo],
+        ['Évaluation créée', '', et.crees_solo],
+        ['A commencé', '', et.commences_a_solo],
+        ['Situation ouverte', '', et.situations_vues_solo],
+        ['Situation commencée', '', et.situations_solo],
+        ['A fini', '', et.finis_a_solo],
+        ['Offre vue', '', et.offres_vues_solo],
+        ['Paiement ouvert', '', et.paiements_ouverts_solo],
+        ['Rapport payé', '', et.payes_solo]
       ];
       var erreursDepart = (d.erreurs_depart || []).filter(function (x) { return Number(x.n); });
-      var faitsEtapes = [
-        nombreBilan(et.vues) + ' visites de la page et ' + nombreBilan(et.ctas) + ' clics sur «\u00a0Commencer\u00a0» (' + partBilan(et.ctas, et.vues) + ')',
-        'Erreurs sur l\'écran de départ : ' + (erreursDepart.length ? erreursDepart.map(function (x) { return nombreBilan(x.n) + ' ' + (CAUSES_DEPART_BILAN[x.cause] || x.cause) + (Number(x.solo) ? ' (dont ' + nombreBilan(x.solo) + ' seul(e))' : ''); }).join(', ') : 'aucune'),
-        'Clics sur «\u00a0Débloquer\u00a0» sans la case cochée : ' + nombreBilan(aDeux('cases_manquantes')) + ' à deux, ' + nombreBilan(et.cases_manquantes_solo) + ' seul(e)',
-        'Écran de l\'adresse à la fin des questions (évaluations créées sans adresse, avant le 25 octobre 2026 au soir) : ' + nombreBilan(Math.max(0, aDeux('emails_vus') - et.emails_vus_b)) + ' créateurs à deux, ' + nombreBilan(et.emails_vus_b) + ' partenaires, ' + nombreBilan(et.emails_vus_solo) + ' seul(e)',
-        'Écran d\'attente vu (à deux, offre repliée) : ' + nombreBilan(et.attentes_vues)
-      ];
-      var debutVu = serie.length && String(serie[0].jour) < DEBUT_ETAPES_BILAN;
+      // Deux faits sous les colonnes, seulement quand il y a quelque chose.
+      var faitsEtapes = [];
+      if (erreursDepart.length) faitsEtapes.push('Erreurs au départ : ' + erreursDepart.map(function (x) { return nombreBilan(x.n) + ' ' + (CAUSES_DEPART_BILAN[x.cause] || x.cause); }).join(', '));
+      var sansCase = aDeux('cases_manquantes') + (et.cases_manquantes_solo || 0);
+      if (sansCase) faitsEtapes.push('« Débloquer » sans la case : ' + nombreBilan(sansCase));
       place('admin-bilan-entonnoir', serieEtapes.length
-        ? '<p class="bil-note-etapes">' + (debutVu ? 'Depuis le 21 octobre 2026, jour du nouveau départ (le 21 mélange l\'ancien et le nouveau). ' : '') +
-          'Jusqu\'au 25 octobre 2026, la situation se donnait en bloc avant la première réponse ; depuis, au fil des domaines, après la première réponse. ' +
-          'Du 21 au 25 octobre 2026, l\'adresse e-mail se donnait à la fin de ses propres questions ; depuis le 25 au soir, au départ, pour la reprise. ' +
-          'Le compte «\u00a0à deux\u00a0» est le total moins le compte seul(e).</p>' +
-          '<div class="bil-colonnes">' + colonneEtapesBilan('À deux', duo, cDeux) + colonneEtapesBilan('Seul(e)', solo, cSolo) + '</div>' +
-          '<ul class="bil-faits-etapes">' + faitsEtapes.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>'
-        : '<p class="bil-vide">Le détail des étapes commence le 21 octobre 2026.</p>');
+        ? '<div class="bil-colonnes">' + colonneEtapesBilan('À deux', duo, cDeux) + colonneEtapesBilan('Seul(e)', solo, cSolo) + '</div>' +
+          (faitsEtapes.length ? '<ul class="bil-faits-etapes">' + faitsEtapes.map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('') + '</ul>' : '')
+        : '<p class="bil-vide">Rien sur la période.</p>');
 
       // Les domaines, dans l'ordre des questions.
       var parDom = {};
@@ -1429,16 +1452,12 @@
       // premier chiffre compte les envois, le second ce que la personne a
       // fait ensuite. Rien ne vient d'un pistage : seulement les dates de la
       // base (envoi, paiement, réponses finies).
+      // Le rappel et les reprises sont arrêtés depuis le 22 novembre 2026 :
+      // il ne reste que l'e-mail « rapport prêt ».
       var rl = d.rappels;
       if (rl) {
-        var mails = [
-          [nombreBilan(rl.prets) + ' → ' + nombreBilan(rl.prets_payes), '« rapport prêt » envoyés → payés ensuite'],
-          [nombreBilan(rl.relances) + ' → ' + nombreBilan(rl.relances_payes), 'rappels du lendemain → payés ensuite'],
-          [nombreBilan(rl.reprises_moi) + ' → ' + nombreBilan(rl.reprises_moi_finies), 'reprises « vos réponses » → finies ensuite'],
-          [nombreBilan(rl.reprises_autre) + ' → ' + nombreBilan(rl.reprises_autre_finies), 'reprises « l\'autre n\'a pas fini » → l\'autre a fini ensuite']
-        ];
-        html += '<p class="bil-fait-l">E-mails sur l\'évaluation (évaluations créées sur la période)</p>' +
-          '<div class="bil-faits">' + mails.map(function (f) { return '<div class="bil-fait"><div class="bil-fait-n">' + esc(f[0]) + '</div><div class="bil-fait-l">' + esc(f[1]) + '</div></div>'; }).join('') + '</div>';
+        html += '<div class="bil-faits"><div class="bil-fait"><div class="bil-fait-n">' + esc(nombreBilan(rl.prets) + ' → ' + nombreBilan(rl.prets_payes)) +
+          '</div><div class="bil-fait-l">e-mails « rapport prêt » → payés ensuite</div></div></div>';
       }
       if ((d.erreurs || []).length) {
         html += '<div class="adm-table-defile"><table class="adm-table"><thead><tr><th class="bil-gauche">Bilan</th><th>Essais</th><th>Le</th><th class="bil-gauche">Erreur</th></tr></thead><tbody>' +
@@ -1491,30 +1510,30 @@
   var livreCouchesVues = { visites: true, clics: true };
   var _livreCouches = null;
   var LIVRE_BOUTONS = [
-    ['hero', 'Bouton du haut', 'à côté du livre, dans le premier écran'],
-    ['cadeau', 'Bloc « cadeau »', 'sous « Un cadeau qui se garde des années »'],
-    ['fin', 'Dernier appel', 'en bas de la page'],
-    ['barre', 'Barre collée', 'en bas de l\'écran, sur téléphone']
+    ['hero', 'Bouton du haut', ''],
+    ['cadeau', 'Bloc « cadeau »', ''],
+    ['fin', 'Dernier appel', ''],
+    ['barre', 'Barre collée', '']
   ];
   var LIVRE_SECTIONS = [
-    ['principe', 'Le principe', 'la page avant et après'],
+    ['principe', 'Le principe', ''],
     ['dix-ans', 'Le livre dans dix ans', ''],
-    ['feuilleter', 'Feuilletez le livre', 'le livre qui se tourne tout seul'],
-    ['budget', 'Les prix des aventures', 'et la liste des 100'],
+    ['feuilleter', 'Feuilletez le livre', ''],
+    ['budget', 'Les prix des aventures', ''],
     ['cadeau', 'Le cadeau', ''],
     ['questions', 'Les questions', ''],
-    ['fin', 'Le dernier appel', 'le bas de la page']
+    ['fin', 'Le dernier appel', '']
   ];
   // Le quatrième élément, quand il y est, ne compte que ce détail-là :
   // « carrousel » est, depuis le 14 novembre 2026 au soir, le livre qui se
   // tourne (sans détail : feuilleté à la main ; fin : jusqu'au dos à la
   // main ; auto : la lecture automatique allée jusqu'au bout).
   var LIVRE_GESTES = [
-    ['carrousel', 'Livre feuilleté à la main', 'au doigt, à la souris, par les flèches ou le clavier', ''],
-    ['carrousel', 'Feuilleté jusqu\'au dos', 'la quatrième de couverture atteinte à la main', 'fin'],
-    ['carrousel', 'Lecture automatique vue jusqu\'au bout', 'le livre a tourné tout seul jusqu\'à la dernière page', 'auto'],
-    ['avap', 'Page avant / après glissée', 'la ligne déplacée au doigt, à la souris ou au clavier'],
-    ['feuilleter', '« Feuilleter le livre » touché', 'le lien du haut de la page'],
+    ['carrousel', 'Livre feuilleté à la main', '', ''],
+    ['carrousel', 'Feuilleté jusqu\'au dos', '', 'fin'],
+    ['carrousel', 'Lecture automatique vue jusqu\'au bout', '', 'auto'],
+    ['avap', 'Page avant / après glissée', ''],
+    ['feuilleter', '« Feuilleter le livre » touché', ''],
     ['liste', 'Liste des 100 aventures ouverte', '']
   ];
   // Les pages ouvertes en grand (« Voir en grand » sous le livre), par le
@@ -1612,11 +1631,10 @@
       var clics = Number(t.clics) || 0;
       var visitesClic = Number(t.visites_clic) || 0;
       var clicsJour = Number(t.clics_jour) || 0;
-      var periode = livreJours === 365 ? 'sur un an' : 'sur ' + livreJours + ' jours';
 
       // Les quatre tuiles.
       ecrit('admin-livre-visites', nombreBilan(visites));
-      ecrit('admin-livre-visites-sub', periode + ' · ' + nombreBilan(t.vues) + ' page' + (Number(t.vues) > 1 ? 's' : '') + ' vue' + (Number(t.vues) > 1 ? 's' : ''));
+      ecrit('admin-livre-visites-sub', nombreBilan(t.vues) + ' page' + (Number(t.vues) > 1 ? 's' : '') + ' vue' + (Number(t.vues) > 1 ? 's' : ''));
       ecrit('admin-livre-clics', nombreBilan(clics));
       ecrit('admin-livre-clics-sub', visitesClic === 0 ? 'aucune visite n\'a cliqué' : visitesClic === 1 ? '1 visite a cliqué' : nombreBilan(visitesClic) + ' visites ont cliqué');
       ecrit('admin-livre-taux', partBilan(visitesClic, visites));
@@ -1660,7 +1678,7 @@
       var maxBouton = Math.max.apply(null, [1].concat(Object.keys(parBouton).map(function (k) { return parBouton[k]; })));
       var connus = LIVRE_BOUTONS.map(function (b) { return b[0]; });
       var lignesBoutons = LIVRE_BOUTONS.map(function (b) {
-        var aideB = b[0] === 'barre' ? b[2] + ' · apparue dans ' + nombreBilan(visitesDe('barre')) + ' visite' + (visitesDe('barre') > 1 ? 's' : '') : b[2];
+        var aideB = b[0] === 'barre' ? 'apparue dans ' + nombreBilan(visitesDe('barre')) + ' visite' + (visitesDe('barre') > 1 ? 's' : '') : '';
         return ligneEtapeBilan(b[1], aideB, parBouton[b[0]] || 0, maxBouton, clics, 'var(--adm-s-ventes)');
       }).concat(Object.keys(parBouton).filter(function (k) { return connus.indexOf(k) === -1; }).map(function (k) {
         return ligneEtapeBilan(k || 'Autre', '', parBouton[k], maxBouton, clics, 'var(--adm-s-ventes)');
@@ -1698,7 +1716,7 @@
       // Jusqu'où ils descendent : la part des visites qui voient chaque
       // partie arriver à l'écran, dans l'ordre de la page.
       place('admin-livre-sections', visites
-        ? '<div class="bil-colonne">' + ligneEtapeBilan('Le haut de la page', 'le livre, son prix et le premier bouton', visites, visites, visites, 'var(--adm-s-visites)') +
+        ? '<div class="bil-colonne">' + ligneEtapeBilan('Le haut de la page', '', visites, visites, visites, 'var(--adm-s-visites)') +
           LIVRE_SECTIONS.map(function (s) {
             return ligneEtapeBilan(s[1], s[2], visitesDe('section', s[0]), visites, visites, 'var(--adm-s-visites)');
           }).join('') + '</div>'
@@ -1724,14 +1742,7 @@
       }
       place('admin-livre-gestes', visites ? htmlGestes : vide);
 
-      // Depuis quand la mesure tourne.
-      if (!d.premiere) {
-        ecrit('admin-livre-note', 'Rien d\'enregistré pour l\'instant : la mesure compte depuis sa mise en ligne, le 14 novembre 2026.');
-      } else {
-        var debut = new Date(d.premiere);
-        var debutPeriode = new Date(Date.now() - (livreJours - 1) * 864e5);
-        if (debut > debutPeriode) ecrit('admin-livre-note', 'La mesure compte depuis le ' + debut.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) + ' : la période ne remonte pas plus loin.');
-      }
+      if (!d.premiere) ecrit('admin-livre-note', 'Rien d\'enregistré pour l\'instant.');
     }).catch(function (e) {
       var msg = '<p class="text-center text-muted-foreground py-6">Les chiffres du livre ne répondent pas (' + esc(String((e && e.message) || e)) + '). La migration 20261114150000 est-elle appliquée (workflow « Livre · mesure de la page »), et admin-stats déployée avec get_livre_stats ?</p>';
       ids.forEach(function (id) { place(id, msg); });
@@ -1798,11 +1809,10 @@
       var montant = Number(v.montant) || 0;
       var net = montant - (Number(v.montant_rembourse) || 0);
       var latam = Number(v.latam) || 0;
-      var periode = astroJours === 365 ? 'sur un an' : 'sur ' + astroJours + ' jours';
 
       // Les cinq tuiles.
       ecrit('admin-astro-visites', nombreBilan(visites));
-      ecrit('admin-astro-visites-sub', periode + ' · ' + nombreBilan(visites - n('page_vue')) + ' par les cartes');
+      ecrit('admin-astro-visites-sub', nombreBilan(visites - n('page_vue')) + ' par les cartes');
       ecrit('admin-astro-ciel', nombreBilan(ciel));
       ecrit('admin-astro-ciel-sub', visites ? partBilan(ciel, visites) + ' des visites' : 'les deux dates données');
       ecrit('admin-astro-clics', nombreBilan(clics));
@@ -1814,7 +1824,7 @@
       ecrit('admin-astro-revenu', eurosBilan(net));
       ecrit('admin-astro-revenu-sub', rembourses
         ? eurosBilan(montant) + ' encaissés · ' + eurosBilan(montant - net) + ' remboursés'
-        : latam ? pluriel(latam, 'vente', 'ventes') + ' au prix de l\'Amérique latine' : 'aucun remboursement');
+        : latam ? pluriel(latam, 'vente', 'ventes') + ' au prix latino-américain' : '\u00a0');
 
       // La courbe : visites, ciels, clics et ventes sur le même axe. Elle
       // commence au premier jour mesuré, sept jours au moins : des zéros
@@ -1839,12 +1849,12 @@
       // Le parcours, de la page ouverte au rapport lu : la barre se lit sur
       // les visites, le pourcentage sur la ligne du dessus.
       var etapes = [
-        ['Visites de la page', 'la page de vente ouverte', visites],
-        ['Ciel dessiné', 'les deux dates données, l\'aperçu affiché', ciel],
-        ['Clics sur « Payer »', 'les deux cases cochées', clics],
-        ['Commandes créées', 'puis la page de paiement de Stripe', commandes],
-        ['Ventes', 'paiements reçus', ventes],
-        ['Rapports ouverts', 'sur la page ou depuis l\'e-mail', n('rapport_vu')]
+        ['Visites de la page', '', visites],
+        ['Ciel dessiné', '', ciel],
+        ['Clics sur « Payer »', '', clics],
+        ['Commandes créées', '', commandes],
+        ['Ventes', '', ventes],
+        ['Rapports ouverts', '', n('rapport_vu')]
       ];
       var base = Math.max(1, visites);
       place('admin-astro-entonnoir', visites || ventes
@@ -1901,7 +1911,7 @@
       }
 
       if (!visites && !ventes && entreesVides) {
-        ecrit('admin-astro-note', 'Rien d\'enregistré pour l\'instant : la mesure compte depuis la mise en ligne de la page, le 24 novembre 2026.');
+        ecrit('admin-astro-note', 'Rien d\'enregistré pour l\'instant.');
       }
     }).catch(function (e) {
       var msg = '<p class="text-center text-muted-foreground py-6">Les chiffres du thème astral ne répondent pas (' + esc(String((e && e.message) || e)) + '). La migration 20261124120000 est-elle appliquée (workflow « Thème astral · base »), et admin-stats déployée avec get_astro_tableau ?</p>';
@@ -1909,6 +1919,153 @@
       _astroCouches = null;
       drawChart(document.getElementById('admin-astro-chart'), [], {});
     });
+  }
+
+  // ═══════════════════════════════════════════════════════════════════════
+  // REVENUS GLOBAUX (29 novembre 2026)
+  //
+  // Thomas : « une page revenus globaux qui comprend l'evaluation des revenus
+  // UNIQUEMENT du bilan duo bilan solo et thème astral. Dans cette page je
+  // veux juste une courbe sympa avec le nombre de vente total de chacun avec
+  // un sélecteur de date : 30 jours 90 180 et all Time à partir de 5 jours
+  // avant la toute première vente du bilan ». Une seule lecture,
+  // get_revenus_globaux (migration 20261129120000, par admin-stats) : les
+  // jours qui ont une vente ou un remboursement, depuis la première vente ;
+  // la période se choisit ici, sans relire la base. Jusqu'à 60 jours, la
+  // courbe compte par jour ; au-delà, par semaine (du lundi au dimanche) :
+  // 180 points de 0, 1 ou 2 ventes ne se lisent pas. Le livre n'y est pas :
+  // ses ventes ne se lisent que chez Amazon.
+  // ═══════════════════════════════════════════════════════════════════════
+  var revenusPeriode = 30; // 0 : depuis cinq jours avant la première vente de l'évaluation
+  // « cumul », par défaut : le total de chaque produit depuis le début de la
+  // période, qui monte d'un cran les jours de vente et finit sur le total de
+  // sa vignette (« le nombre de vente total de chacun ») ; « jour » : les
+  // ventes de chaque jour (de chaque semaine au-delà de 60 jours). 30 jours
+  // de 0, 1 ou 2 ventes font une courbe en dents de scie ; le cumul se lit
+  // d'un coup d'œil.
+  var revenusVue = 'cumul';
+  var revenusDonnees = null;
+  var revenusCouchesVues = { duo: true, solo: true, astro: true };
+  var _revenusCouches = null;
+  var REVENUS_PRODUITS = [
+    { cle: 'duo', nom: 'Évaluation à deux', teinte: 'duo', couleur: '#2563EB' },
+    { cle: 'solo', nom: 'Évaluation seul(e)', teinte: 'solo', couleur: '#D97706' },
+    { cle: 'astro', nom: 'Thème astral', teinte: 'astro', couleur: '#18181B' }
+  ];
+  var JOUR_MS = 86400000;
+  function isoPlus(iso, jours) { return new Date(Date.parse(iso + 'T00:00:00Z') + jours * JOUR_MS).toISOString().slice(0, 10); }
+  function ecartJours(a, b) { return Math.round((Date.parse(b + 'T00:00:00Z') - Date.parse(a + 'T00:00:00Z')) / JOUR_MS); }
+  function etiquetteJour(iso) { var d = new Date(iso + 'T12:00:00Z'); return d.getUTCDate() + '/' + (d.getUTCMonth() + 1); }
+
+  function loadRevenus() {
+    document.querySelectorAll('#admin-revenus-periode [data-revenus-jours]').forEach(function (b) {
+      b.classList.toggle('active', Number(b.dataset.revenusJours) === revenusPeriode);
+    });
+    if (!revenusDonnees) drawChart(document.getElementById('admin-revenus-chart'), [], { loading: true });
+    statsRpc('get_revenus_globaux').then(function (d) {
+      if (!d || typeof d !== 'object' || !Array.isArray(d.jours)) throw new Error((d && (d.message || d.erreur)) || 'réponse inattendue');
+      revenusDonnees = d;
+      rendRevenus();
+    }).catch(function (e) {
+      revenusDonnees = null;
+      _revenusCouches = null;
+      var t = document.getElementById('admin-revenus-total');
+      if (t) t.textContent = '-';
+      var sub = document.getElementById('admin-revenus-sub');
+      if (sub) sub.textContent = 'Lecture impossible (' + String((e && e.message) || e).slice(0, 80) + ')';
+      var leg = document.getElementById('admin-revenus-legende');
+      if (leg) leg.innerHTML = '';
+      drawChart(document.getElementById('admin-revenus-chart'), [], {});
+    });
+  }
+
+  function rendRevenus() {
+    var d = revenusDonnees;
+    if (!d) return;
+    var aujourdhui = String(d.aujourdhui || new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' })).slice(0, 10);
+    var debut = revenusPeriode
+      ? isoPlus(aujourdhui, -(revenusPeriode - 1))
+      : (d.premiere_vente ? isoPlus(String(d.premiere_vente).slice(0, 10), -5) : isoPlus(aujourdhui, -29));
+    var nbJours = ecartJours(debut, aujourdhui) + 1;
+    var cumul = revenusVue === 'cumul';
+    var parSemaine = !cumul && nbJours > 60;
+    var parJour = {};
+    d.jours.forEach(function (j) { parJour[String(j.jour).slice(0, 10)] = j; });
+
+    // Les cases de la courbe : un jour, ou une semaine du lundi au dimanche
+    // (la première et la dernière peuvent être entamées).
+    var cases = [];
+    for (var i = 0; i < nbJours; i++) {
+      var iso = isoPlus(debut, i);
+      var jourSemaine = (new Date(iso + 'T12:00:00Z').getUTCDay() + 6) % 7; // 0 = lundi
+      if (!parSemaine || !cases.length || jourSemaine === 0) {
+        cases.push({ debut: iso, label: etiquetteJour(iso), infobulle: parSemaine ? 'Semaine du ' + etiquetteJour(iso) : etiquetteJour(iso), duo: 0, solo: 0, astro: 0 });
+      }
+      var c = cases[cases.length - 1];
+      var j = parJour[iso];
+      if (j) REVENUS_PRODUITS.forEach(function (p) { c[p.cle] += Number(j[p.cle]) || 0; });
+    }
+
+    // Les totaux de la période.
+    var tot = { rembourse: 0 };
+    REVENUS_PRODUITS.forEach(function (p) { tot[p.cle] = 0; tot[p.cle + '_montant'] = 0; });
+    d.jours.forEach(function (j) {
+      var k = String(j.jour).slice(0, 10);
+      if (k < debut || k > aujourdhui) return;
+      REVENUS_PRODUITS.forEach(function (p) {
+        tot[p.cle] += Number(j[p.cle]) || 0;
+        tot[p.cle + '_montant'] += Number(j[p.cle + '_montant']) || 0;
+      });
+      tot.rembourse += (Number(j.bilan_rembourse_montant) || 0) + (Number(j.astro_rembourse_montant) || 0);
+    });
+    var ventes = tot.duo + tot.solo + tot.astro;
+    var encaisse = tot.duo_montant + tot.solo_montant + tot.astro_montant;
+    var ecrit = function (id, texte) { var e = document.getElementById(id); if (e) e.textContent = texte; };
+    ecrit('admin-revenus-total', eurosBilan(encaisse - tot.rembourse));
+    ecrit('admin-revenus-sub', nombreBilan(ventes) + ' vente' + (ventes > 1 ? 's' : '') +
+      (tot.rembourse ? ' · ' + eurosBilan(tot.rembourse) + ' remboursés' : ''));
+    var btnJour = document.querySelector('#admin-revenus-vue [data-revenus-vue="jour"]');
+    if (btnJour) btnJour.textContent = nbJours > 60 ? 'Par semaine' : 'Par jour';
+    document.querySelectorAll('#admin-revenus-vue [data-revenus-vue]').forEach(function (b) {
+      b.classList.toggle('active', b.dataset.revenusVue === revenusVue);
+    });
+
+    _revenusCouches = REVENUS_PRODUITS.map(function (p) {
+      return {
+        cle: p.cle, teinte: p.teinte, nom: p.nom, couleur: p.couleur, axe: 'gauche', unite: '',
+        legende: nombreBilan(tot[p.cle]) + ' vente' + (tot[p.cle] > 1 ? 's' : '') + ' · ' + eurosBilan(tot[p.cle + '_montant']),
+        points: (function () {
+          var somme = 0;
+          return cases.map(function (c) {
+            var n = c[p.cle];
+            if (!cumul) return { label: c.label, infobulle: c.infobulle, total: n };
+            somme += n;
+            return { label: c.label, infobulle: c.infobulle, total: somme, marque: n > 0, texte: nombreBilan(somme) + (n ? ' (+' + n + ')' : '') };
+          });
+        })()
+      };
+    });
+    dessineRevenus();
+  }
+
+  function dessineRevenus() {
+    if (!_revenusCouches) return;
+    _revenusCouches.forEach(function (c) {
+      c.visible = revenusCouchesVues[c.cle];
+      c.couleur = teinte(c.teinte, c.couleur);
+    });
+    var el = document.getElementById('admin-revenus-legende');
+    if (el) {
+      el.innerHTML = _revenusCouches.map(function (c) {
+        return '<button type="button" class="stats-leg' + (c.visible ? '' : ' est-eteinte') + '"'
+          + ' style="--leg:' + c.couleur + '" data-revenus-courbe="' + c.cle + '"'
+          + ' aria-pressed="' + (c.visible ? 'true' : 'false') + '">'
+          + '<span class="stats-leg-nom"><span class="stats-leg-puce"></span>' + esc(c.nom) + '</span>'
+          + '<span class="stats-leg-val">' + esc(c.legende) + '</span>'
+          + '</button>';
+      }).join('');
+    }
+    drawChart(document.getElementById('admin-revenus-chart'), _revenusCouches, { marqueurs: true });
   }
 
   function loadDistance() {
@@ -2426,7 +2583,7 @@
       } else {
         var pct = Math.min(100, Math.round((finisRatio / lancesRatio) * 100));
         elR.textContent = pct + ' %';
-        if (elRD) elRD.textContent = finisRatio.toLocaleString('fr-FR') + ' finis sur ' + lancesRatio.toLocaleString('fr-FR') + ' lancés, hors résultats immédiats et jeux sans fin de partie';
+        if (elRD) elRD.textContent = finisRatio.toLocaleString('fr-FR') + ' finis sur ' + lancesRatio.toLocaleString('fr-FR') + ' lancés';
       }
     }
   }
@@ -2844,7 +3001,16 @@
       if (c.axe === 'droite') return;
       c.points.forEach(function (p) { if (p.total > maxG) maxG = p.total; });
     });
-    var hautG = niceCeil(maxG), hautD = 100;
+    // Quatre intervalles (deux sur un petit canevas) d'un pas rond : les
+    // graduations tombent sur des nombres entiers (0, 2, 4, 6, 8 pour huit
+    // ventes au plus haut), au lieu d'un 2,5 arrondi à 3 sous une ligne qui
+    // ne passait pas par 3.
+    var nbPaliers = cssH >= 260 ? 4 : 2;
+    var hautG, hautD = 100;
+    // Jusqu'à quatre, une graduation par unité et le haut sur le maximum :
+    // deux ventes au plus haut ne laissent plus la moitié du graphique vide.
+    if (maxG <= 4) { nbPaliers = Math.max(2, Math.ceil(maxG)); hautG = nbPaliers; }
+    else hautG = echelle(maxG, nbPaliers);
 
     var xAt = function (i) { return padL + (n === 1 ? plotW / 2 : (i / (n - 1)) * plotW); };
     function yAt(v, axe) {
@@ -2856,7 +3022,8 @@
     // ses etiquettes : deux grilles superposees brouillent la lecture. Quatre
     // paliers, en filets pleins d'un pixel : la grille se lit sans se voir.
     ctx.lineWidth = 1;
-    var paliers = cssH >= 260 ? [0, 0.25, 0.5, 0.75, 1] : [0, 0.5, 1];
+    var paliers = [];
+    for (var pl = 0; pl <= nbPaliers; pl++) paliers.push(pl / nbPaliers);
     paliers.forEach(function (f) {
       var y = Math.round(padT + plotH - f * plotH) + 0.5;
       ctx.strokeStyle = grid;
@@ -2870,20 +3037,35 @@
       }
     });
 
-    // Trace un chemin arrondi passant par tous les points : chaque sommet
-    // devient un point de contrôle d'une quadratique jusqu'au milieu du
-    // segment suivant. La courbe passe exactement par le premier et le
-    // dernier point, et ne peut pas dépasser les valeurs extrêmes de plus
-    // d'une demi-maille, ce qui garde le tracé honnête.
+    // Une courbe arrondie qui passe par chaque point (interpolation monotone
+    // de Fritsch et Carlson, celle de d3.curveMonotoneX) : entre deux jours,
+    // elle ne monte ni ne descend plus loin qu'eux, et un jour à zéro touche
+    // l'axe. Jusqu'au 29 novembre 2026, chaque point servait de point de
+    // contrôle d'une quadratique tracée jusqu'au milieu du segment suivant :
+    // la courbe ne passait par aucun point, et entre deux jours à 2 ventes,
+    // un jour sans vente restait dessiné vers 0,7 (Thomas : « la courbe
+    // n'est pas à 0 visuellement au jour Y »).
     function cheminLisse(pts) {
+      var n = pts.length;
       ctx.moveTo(pts[0].x, pts[0].y);
-      if (pts.length === 2) { ctx.lineTo(pts[1].x, pts[1].y); return; }
-      for (var k = 1; k < pts.length - 1; k++) {
-        var mx = (pts[k].x + pts[k + 1].x) / 2, my = (pts[k].y + pts[k + 1].y) / 2;
-        ctx.quadraticCurveTo(pts[k].x, pts[k].y, mx, my);
+      if (n === 2) { ctx.lineTo(pts[1].x, pts[1].y); return; }
+      var pente = [], t = [], i;
+      for (i = 0; i < n - 1; i++) {
+        var dx = pts[i + 1].x - pts[i].x;
+        pente.push(dx ? (pts[i + 1].y - pts[i].y) / dx : 0);
       }
-      var fin = pts[pts.length - 1];
-      ctx.quadraticCurveTo(fin.x, fin.y, fin.x, fin.y);
+      t[0] = pente[0];
+      t[n - 1] = pente[n - 2];
+      for (i = 1; i < n - 1; i++) {
+        // Un sommet, un creux ou un palier : tangente horizontale. Sinon la
+        // moyenne harmonique des deux pentes, qui ne dépasse jamais deux fois
+        // la plus petite et garde donc chaque segment monotone.
+        t[i] = pente[i - 1] * pente[i] <= 0 ? 0 : 2 / (1 / pente[i - 1] + 1 / pente[i]);
+      }
+      for (i = 0; i < n - 1; i++) {
+        var h = (pts[i + 1].x - pts[i].x) / 3;
+        ctx.bezierCurveTo(pts[i].x + h, pts[i].y + h * t[i], pts[i + 1].x - h, pts[i + 1].y - h * t[i + 1], pts[i + 1].x, pts[i + 1].y);
+      }
     }
 
     visibles.forEach(function (c) {
@@ -2924,6 +3106,19 @@
         cheminLisse(seg.map(function (pt) { return { x: xAt(pt.i), y: yAt(pt.v, c.axe) }; }));
         ctx.strokeStyle = c.couleur; ctx.stroke();
       });
+
+      if (opts.marqueurs) {
+        var fond = (css && css.getPropertyValue('--adm-card').trim()) || (dark ? '#131316' : '#ffffff');
+        segs.forEach(function (seg) {
+          seg.forEach(function (pt) {
+            var src = c.points[pt.i];
+            if (!(src && src.marque !== undefined ? src.marque : pt.v)) return;
+            ctx.beginPath(); ctx.arc(xAt(pt.i), yAt(pt.v, c.axe), 3.5, 0, Math.PI * 2);
+            ctx.fillStyle = c.couleur; ctx.fill();
+            ctx.strokeStyle = fond; ctx.lineWidth = 2; ctx.stroke();
+          });
+        });
+      }
 
       var q = segs.length ? segs[segs.length - 1] : null;
       var dernier = q ? q[q.length - 1] : null;
@@ -3004,10 +3199,10 @@
       var i = indexLePlusProche(evt.clientX);
       if (i === null) return;
       var ref = g.couches[0].points[i];
-      var html = '<span class="stats-infobulle-date">' + esc(ref.label) + '</span>';
+      var html = '<span class="stats-infobulle-date">' + esc(ref.infobulle || ref.label) + '</span>';
       g.couches.forEach(function (c) {
         var p = c.points[i];
-        var v = (p && p.total !== null && p.total !== undefined)
+        var v = (p && p.texte) ? esc(p.texte) : (p && p.total !== null && p.total !== undefined)
           ? p.total.toLocaleString('fr-FR') + (c.unite || '')
           : '—';
         html += '<span class="stats-infobulle-ligne">'
@@ -3055,6 +3250,17 @@
     cv.addEventListener('touchend', cache);
   }
 
+  // Le haut de l'axe : nbPaliers fois un pas rond et entier (1, 2, 3, 4, 5,
+  // 6, 8 ou 10 fois une puissance de dix, et 1,5 ou 2,5 à partir de 10, où ils
+  // restent entiers), le plus petit qui contienne le maximum.
+  function echelle(max, nbPaliers) {
+    var x = Math.max(1, max) / nbPaliers;
+    if (x <= 1) return nbPaliers;
+    var pow = Math.pow(10, Math.floor(Math.log10(x)));
+    var pas = (pow >= 10 ? [1, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10] : [1, 2, 3, 4, 5, 6, 8, 10])
+      .filter(function (p) { return p * pow >= x; })[0];
+    return pas * pow * nbPaliers;
+  }
   function niceCeil(n) {
     if (n <= 5) return 5;
     var pow = Math.pow(10, Math.floor(Math.log10(n)));
@@ -3414,27 +3620,27 @@
     var detail = l.map(function (x) {
       visites += Number(x.visites) || 0;
       total += Number(x.total) || 0;
-      return (SOURCE_EMPLACEMENTS[x.emplacement] || x.emplacement) + ' : ' + nb(x.visites) + ' visite'
-        + (Number(x.visites) > 1 ? 's' : '');
+      return (SOURCE_EMPLACEMENTS[x.emplacement] || x.emplacement) + ' ' + nb(x.visites);
     }).join(' · ');
-    el.textContent = nb(visites) + ' visite' + (visites > 1 ? 's' : '') + ' distincte'
-      + (visites > 1 ? 's' : '') + ' ont cliqué sur la période (' + detail
-      + '). Depuis toujours, tous emplacements confondus : ' + nb(total) + ' clics.';
+    el.textContent = nb(visites) + ' visite' + (visites > 1 ? 's' : '') + ' (' + detail + ') · ' + nb(total) + ' clics depuis toujours';
   }
 
   // ── Tab switching ──
   // Le titre de la zone principale suit l'onglet : c'est lui qui dit ou on est.
+  // Le nom seul, sans sous-titre depuis le 29 novembre 2026 (Thomas : « tu
+  // as mis trop de textes partout dans mes Dashboard »).
   var TITRES_ONGLETS = {
-    stats: ['Parties', 'Lancés, terminés et taux de finition, toutes pages confondues'],
-    trafic: ['Trafic', 'Visites et pages vues, mesurées par le site lui-même'],
-    distance: ['À distance', 'Les parties jouées chacun sur son téléphone'],
-    bilan: ['Évaluation', 'L\'évaluation de couple payante : de la visite de sa page au paiement'],
-    livre: ['Livre', 'La page du livre « 100 aventures à deux » : visites et clics vers Amazon'],
-    astro: ['Thème astral', 'Le thème astral de couple : de la visite de sa page au rapport'],
-    reviews: ['Avis', 'Modération des avis laissés sur les pages'],
-    leads: ['Leads', 'Les demandes reçues par le formulaire'],
-    messages: ['Messagerie', 'Les messages du formulaire de contact'],
-    reseaux: ['Réseaux', 'Planning et publication des posts Instagram']
+    stats: ['Parties', ''],
+    trafic: ['Trafic', ''],
+    distance: ['À distance', ''],
+    revenus: ['Revenus globaux', ''],
+    bilan: ['Évaluation', ''],
+    livre: ['Livre', ''],
+    astro: ['Thème astral', ''],
+    reviews: ['Avis', ''],
+    leads: ['Leads', ''],
+    messages: ['Messagerie', ''],
+    reseaux: ['Réseaux', '']
   };
   function majTitre(tab) {
     var t = TITRES_ONGLETS[tab];
@@ -3443,24 +3649,30 @@
     if (sub && t) sub.textContent = t[1];
   }
 
+  var ONGLETS_A_MEMOIRE = ['trafic', 'stats', 'distance', 'revenus', 'bilan', 'livre', 'astro', 'leads'];
+  // « Actualiser » : l'onglet ouvert se relit, lui seul.
   function rechargeOnglet(tab) {
+    fraisDepuis[tab] = Date.now();
+    lueA[tab] = 0;
     if (tab === 'stats') loadStats();
     else if (tab === 'trafic') loadTrafic();
     else if (tab === 'distance') loadDistance();
+    else if (tab === 'revenus') loadRevenus();
     else if (tab === 'bilan') loadBilan();
     else if (tab === 'livre') loadLivre();
     else if (tab === 'astro') loadAstro();
     else if (tab === 'reviews') { loadReviews(); chargeClassement(); }
     else if (tab === 'leads') { allLeads = []; loadLeads(); }
     else if (tab === 'messages') { allMessages = []; loadMessages(); }
-    else if (tab === 'reseaux') ouvrirReseaux();
+    else if (tab === 'reseaux') ouvrirReseaux(true);
+    majFraicheur();
   }
 
   // L'onglet Réseaux vit dans son propre module (admin-reseaux.js) : il reçoit
   // l'adresse du projet et le jeton admin, et parle à la fonction admin-social.
-  function ouvrirReseaux() {
+  function ouvrirReseaux(force) {
     if (window.AdminReseaux && window.AdminReseaux.ouvrir) {
-      window.AdminReseaux.ouvrir({ url: SUPABASE_URL, cle: SUPABASE_KEY, jeton: adminToken });
+      window.AdminReseaux.ouvrir({ url: SUPABASE_URL, cle: SUPABASE_KEY, jeton: adminToken }, !!force);
     }
   }
 
@@ -3470,6 +3682,13 @@
     var onglet = document.querySelector('.admin-tab[data-tab="' + tab + '"]');
     if (onglet) onglet.classList.add('active');
     majTitre(tab);
+    // L'onglet dans l'adresse : recharger la page y revient (et ne relit que
+    // lui), et un favori peut ouvrir directement les revenus.
+    try { if (location.hash !== '#' + tab) history.replaceState(null, '', '#' + tab); } catch (e) {}
+    // Les onglets qui relisent leur mémoire à chaque ouverture refont leur
+    // heure de lecture ; les avis et les messages gardent celle de leur liste.
+    if (ONGLETS_A_MEMOIRE.indexOf(tab) >= 0) lueA[tab] = 0;
+    majFraicheur();
 
     document.getElementById('admin-reviews-tab').classList.toggle('hidden', tab !== 'reviews');
     document.getElementById('admin-leads-tab').classList.toggle('hidden', tab !== 'leads');
@@ -3480,6 +3699,9 @@
     if (trTab) trTab.classList.toggle('hidden', tab !== 'trafic');
     var diTab = document.getElementById('admin-distance-tab');
     if (diTab) diTab.classList.toggle('hidden', tab !== 'distance');
+    var reTab = document.getElementById('admin-revenus-tab');
+    if (reTab) reTab.classList.toggle('hidden', tab !== 'revenus');
+    if (tab === 'revenus') loadRevenus();
     var biTab = document.getElementById('admin-bilan-tab');
     if (biTab) biTab.classList.toggle('hidden', tab !== 'bilan');
     if (tab === 'bilan') loadBilan();
@@ -3492,9 +3714,12 @@
     var rsTab = document.getElementById('admin-reseaux-tab');
     if (rsTab) rsTab.classList.toggle('hidden', tab !== 'reseaux');
     if (tab === 'reseaux') ouvrirReseaux();
-    // Le classement des pages n'est lu qu'a la premiere ouverture de l'onglet
-    // Avis (la liste, elle, est chargee des la connexion pour la pastille).
-    if (tab === 'reviews' && !avisClassement) chargeClassement();
+    // Les avis, les demandes et les messages ne sont lus qu'à la première
+    // ouverture de leur onglet (les pastilles ont leurs trois nombres).
+    if (tab === 'reviews') {
+      if (!avisCharges) loadReviews();
+      if (!avisClassement) chargeClassement();
+    }
 
     if (tab === 'stats') {
       loadStats();
@@ -3508,12 +3733,13 @@
       loadDistance();
     }
     if (tab === 'leads') {
-      if (allLeads.length === 0) loadLeads();
+      if (!leadsCharges) loadLeads(); else { loadAbonnes(); loadEmails(); }
       // Consulter l'onglet vaut prise de connaissance : la pastille retombe.
       marqueVu('leads');
+      if (pastilles) pastilles.leads_nouveaux = 0;
       setTimeout(majPastilles, 0);
     }
-    if (tab === 'messages' && allMessages.length === 0) {
+    if (tab === 'messages' && !messagesCharges) {
       loadMessages();
     }
   }
@@ -3601,6 +3827,8 @@
         allReviews = page.reviews;
         avisSuite = page.suite;
         if (page.resume) avisResume = page.resume;
+        avisCharges = true;
+        noteLecture('reviews', Date.now());
         majPastilles();
         updateStats();
         renderReviews();
@@ -3992,7 +4220,7 @@
     ecritAbonnes('abonnes-periode', nombreAb(d.periode));
     var serie = Array.isArray(d.serie) ? d.serie : [];
     var moyenne = serie.length ? Math.round((serie.reduce(function (a, j) { return a + (Number(j.n) || 0); }, 0) / serie.length) * 10) / 10 : 0;
-    ecritAbonnes('abonnes-periode-sub', 'soit ' + moyenne.toLocaleString('fr-FR') + ' par jour en moyenne');
+    ecritAbonnes('abonnes-periode-sub', moyenne.toLocaleString('fr-FR') + ' par jour');
     var langues = Array.isArray(d.par_langue) ? d.par_langue : [];
     var premiere = langues[0];
     ecritAbonnes('abonnes-langues', premiere ? premiere.lang.toUpperCase() + ' ' + Math.round(100 * (Number(premiere.n) || 0) / Math.max(1, Number(d.total) || 0)) + ' %' : '—');
@@ -4185,7 +4413,7 @@
     var envoyes = somme('envoye');
     var remis = somme('remis');
     ecritAbonnes('emails-envoyes', nombreAb(envoyes));
-    ecritAbonnes('emails-envoyes-sub', 'e1 ' + nombreAb(c['e1:envoye']) + (c['e1:immediat'] ? ' (dont ' + nombreAb(c['e1:immediat']) + ' tout de suite)' : '') + ' · e2 ' + nombreAb(c['e2:envoye']) + (c['e2:transactionnel'] ? ' (dont ' + nombreAb(c['e2:transactionnel']) + ' hors campagne)' : ''));
+    ecritAbonnes('emails-envoyes-sub', c['e1:immediat'] ? 'dont ' + nombreAb(c['e1:immediat']) + ' dans la minute' : '\u00a0');
     ecritAbonnes('emails-remis', envoyes ? Math.round(100 * remis / envoyes) + ' %' : '—');
     ecritAbonnes('emails-remis-sub', nombreAb(remis) + ' remis · ' + nombreAb(somme('rebond_dur')) + ' rebonds durs · ' + nombreAb(somme('rebond_doux')) + ' doux');
     var sorties = somme('desinscription') + (c['autre:desinscription'] || 0);
@@ -4195,7 +4423,7 @@
     var f = d.file || {};
     ecritAbonnes('emails-file', nombreAb((Number(f.e1) || 0) + (Number(f.e2) || 0)));
     // L'e2 est arrêté depuis le 22 novembre 2026 (emails/reglages.mjs, types).
-    ecritAbonnes('emails-file-sub', 'e1 ' + nombreAb(f.e1) + ' (dont ' + nombreAb(f.e1_recents) + ' de moins de 48 h) · e2 ' + (f.e2_arrete ? 'arrêté' : nombreAb(f.e2)));
+    ecritAbonnes('emails-file-sub', 'dont ' + nombreAb(f.e1_recents) + ' de moins de 48 h');
 
     var lignes = {};
     (d.envois || []).forEach(function (x) {
@@ -4245,6 +4473,8 @@
     .then(function (data) {
       if (data.success && Array.isArray(data.leads)) {
         allLeads = data.leads;
+        leadsCharges = true;
+        noteLecture('leads', Date.now());
         majPastilles();
         renderLeads();
       } else {
@@ -4322,6 +4552,8 @@
     .then(function (data) {
       if (data.success && Array.isArray(data.messages)) {
         allMessages = data.messages;
+        messagesCharges = true;
+        noteLecture('messages', Date.now());
         majPastilles();
         renderMessages();
       } else {
@@ -4564,12 +4796,10 @@
       });
     });
 
-    // Actualiser : on vide la memoire des lectures et on recharge l'onglet
-    // ouvert. Les autres onglets se rechargeront a leur prochaine ouverture.
+    // Actualiser : l'onglet ouvert se relit, lui seul (rechargeOnglet). Les
+    // autres gardent ce qu'ils ont lu.
     var rafraichir = document.getElementById('adm-rafraichir');
     if (rafraichir) rafraichir.addEventListener('click', function () {
-      videCache();
-      poseFraicheur();
       rafraichir.classList.add('tourne');
       setTimeout(function () { rafraichir.classList.remove('tourne'); }, 900);
       rechargeOnglet(currentTab);
@@ -4650,12 +4880,43 @@
     });
     var btnStripe = document.getElementById('apercu-stripe');
     if (btnStripe) btnStripe.addEventListener('click', apercuStripe);
+    // Les réponses des célibataires ne se lisent qu'à l'ouverture de leur
+    // panneau replié.
+    var celibD = document.getElementById('admin-bilan-celib-details');
+    if (celibD) celibD.addEventListener('toggle', function () { if (celibD.open) loadBilanCelib(); });
     var perBi = document.getElementById('admin-bilan-periode');
     if (perBi) perBi.addEventListener('click', function (e) {
       var b = e.target.closest('[data-bilan-jours]');
       if (!b) return;
       bilanJours = Number(b.dataset.bilanJours) || 30;
       loadBilan();
+    });
+    var perRe = document.getElementById('admin-revenus-periode');
+    if (perRe) perRe.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-revenus-jours]');
+      if (!b) return;
+      revenusPeriode = Number(b.dataset.revenusJours) || 0;
+      document.querySelectorAll('#admin-revenus-periode [data-revenus-jours]').forEach(function (x) {
+        x.classList.toggle('active', Number(x.dataset.revenusJours) === revenusPeriode);
+      });
+      rendRevenus();
+    });
+    var vueRe = document.getElementById('admin-revenus-vue');
+    if (vueRe) vueRe.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-revenus-vue]');
+      if (!b) return;
+      revenusVue = b.dataset.revenusVue === 'cumul' ? 'cumul' : 'jour';
+      rendRevenus();
+    });
+    var legRe = document.getElementById('admin-revenus-legende');
+    if (legRe) legRe.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-revenus-courbe]');
+      if (!b) return;
+      var cle = b.dataset.revenusCourbe;
+      var allumees = Object.keys(revenusCouchesVues).filter(function (k) { return revenusCouchesVues[k]; });
+      if (revenusCouchesVues[cle] && allumees.length === 1) return;
+      revenusCouchesVues[cle] = !revenusCouchesVues[cle];
+      dessineRevenus();
     });
     var perLi = document.getElementById('admin-livre-periode');
     if (perLi) perLi.addEventListener('click', function (e) {
@@ -4714,6 +4975,7 @@
         if (_traficCouches) renderTraficCourbe();
         return;
       }
+      if (currentTab === 'revenus') { dessineRevenus(); return; }
       if (currentTab === 'bilan') { dessineBilan(); return; }
       if (currentTab === 'livre') { dessineLivre(); return; }
       if (currentTab === 'astro') { dessineAstro(); return; }

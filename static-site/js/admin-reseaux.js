@@ -7,8 +7,8 @@
  * social_* ne sont pas lisibles avec la clé publique du site.
  *
  * Les réponses sont gardées en mémoire de session par compte (préfixe
- * admin-cache, que le bouton « Actualiser » de l'en-tête vide aussi) : ouvrir
- * l'onglet dix fois ne relit pas dix fois la base. Les vignettes sont des
+ * admin-cache:rsx:, que le bouton « Actualiser » de l'en-tête vide quand cet
+ * onglet est ouvert) : ouvrir l'onglet dix fois ne relit pas dix fois la base. Les vignettes sont des
  * adresses signées d'une heure : la mémoire se périme après cinquante minutes.
  */
 (function () {
@@ -467,10 +467,10 @@
       var c = Array.isArray(r) ? r[0] : r;
       if (!c || c.total == null) throw new Error('vide');
       $('rsx-clics').textContent = String(c.total);
-      $('rsx-clics-sub').textContent = c.jours7 + ' sur sept jours, ' + c.aujourdhui + ' aujourd\'hui, depuis le site, tous boutons confondus';
+      $('rsx-clics-sub').textContent = c.jours7 + ' sur 7 j · ' + c.aujourdhui + ' aujourd\'hui';
     }).catch(function () {
       $('rsx-clics').textContent = '-';
-      $('rsx-clics-sub').textContent = 'migration instagram_clics à appliquer dans Supabase';
+      $('rsx-clics-sub').textContent = '\u00a0';
     });
   }
 
@@ -538,12 +538,15 @@
     });
   }
 
+  // force : le bouton « Actualiser » de l'en-tête, quand cet onglet est
+  // ouvert (le seul que ce bouton relit depuis le 29 novembre 2026).
   window.AdminReseaux = {
-    ouvrir: function (contexte) {
+    ouvrir: function (contexte, force) {
       ctx = contexte;
       brancher();
+      if (force) cacheOublie();
       chargerClics();
-      charger().then(function () { if (vue === 'publies') return chargerPublies(); });
+      charger(!!force).then(function () { if (vue === 'publies') return chargerPublies(!!force); });
     }
   };
 })();
