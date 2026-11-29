@@ -11,6 +11,10 @@
 
   var T = window.SC_I18N || {};
   var LANG = racine.getAttribute('data-lang') || 'fr';
+  // La place de l'avis et des cartes « À faire ensuite » (.outil-fin). On
+  // garde l'élément lui-même : chaque résultat remplace le contenu de
+  // #sc-resultat, et il doit survivre au suivant avec ce qu'il contient.
+  var finDuResultat = racine.querySelector('.outil-fin');
 
   function mod(n, m) { return ((n % m) + m) % m; }
   function el(id) { return document.getElementById(id); }
@@ -251,9 +255,16 @@
 
     var sortie = el('sc-resultat');
     // Tout le résultat dans un seul bloc (18 novembre 2026) : ses parties y
-    // arrivent l'une après l'autre, l'avis et les cartes « À faire ensuite »
-    // se posent après lui (.outil-fin de #sc-suite).
+    // arrivent l'une après l'autre.
     sortie.innerHTML = '<div class="outil-resultat">' + html + '</div>';
+    // L'avis et les cartes « À faire ensuite » tout de suite sous le verdict,
+    // avant les deux fiches (29 novembre 2026), comme avant le 18 novembre :
+    // posés après tout le résultat ce jour-là, ils arrivaient plusieurs écrans
+    // plus bas sur un téléphone, et sur la page anglaise la part des résultats
+    // suivis d'une sortie était passée de 11 % à 24 %. La carte du thème
+    // astral reste sous les deux fiches.
+    var verdictPose = sortie.querySelector('.dn-verdict');
+    if (finDuResultat && verdictPose) verdictPose.parentNode.insertBefore(finDuResultat, verdictPose.nextSibling);
     if (window.QCAstroCarte) window.QCAstroCarte.suivi();
     sortie.classList.remove('hidden');
     el('sc-formulaire').classList.add('hidden');
