@@ -201,7 +201,11 @@
   }
 
   function remplirSelects() {
-    var anneeMax = new Date().getFullYear() - 14;
+    // Jusqu'à l'année en cours moins 10, soit 2016 en 2026 (29 novembre 2026,
+    // Thomas : des visiteurs nés après 2012 ne trouvaient pas leur année ; la
+    // liste s'arrêtait à moins 14). La carte du thème astral reste réservée
+    // aux majeurs (`majeurs` dans astro-carte.js).
+    var anneeMax = new Date().getFullYear() - 10;
     var personnes = ['1', '2'], p, i;
     for (p = 0; p < 2; p++) {
       var n = personnes[p];
