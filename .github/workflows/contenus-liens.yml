@@ -1,0 +1,58 @@
+name: Contenus · liens internes
+
+# Les liens internes se posent sur des mots déjà écrits qui disent le sujet de
+# la page visée, jamais sur une phrase écrite pour annoncer une autre page
+# (« un autre test pose la question », « il existe un test qui... », « le site
+# propose... », « pour aller plus loin... », « l'article sur... ») ni sur une
+# ancre qui nomme la page (« le test pour savoir si... »). Thomas, le 29
+# novembre 2026, pour la 18e fois : « On avait dit que ces liens là étaient
+# INTERDITS !!! ». Règles : CLAUDE.md, « Maillage interne : les règles ».
+#
+# Sur une PR, build/liens-supports.mjs lit les fichiers de contenu qu'elle
+# modifie ({lang}/*.json, data/blog/{lang}/*.ts) et échoue dès qu'il trouve une
+# de ces phrases : une PR ne se fusionne qu'au vert. « Run workflow » relit
+# tout le site.
+
+on:
+  pull_request:
+    paths:
+      - 'fr/**'
+      - 'en/**'
+      - 'es/**'
+      - 'de/**'
+      - 'it/**'
+      - 'nl/**'
+      - 'data/blog/**'
+      - 'static-site/build/liens-supports.mjs'
+      - '.github/workflows/contenus-liens.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  liens:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Les fichiers de contenu modifiés
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git fetch --no-tags --depth=1 origin "$BASE_SHA"
+          git diff --name-only --diff-filter=d "$BASE_SHA" HEAD \
+            | grep -E '^((fr|en|es|de|it|nl)/[^/]+\.json|data/blog/(fr|en|es|de|it|nl)/[^/]+\.ts)$' > fichiers.txt || true
+          echo "$(wc -l < fichiers.txt) fichier(s) de contenu modifié(s)"
+      - name: Pas de phrase-support autour des liens
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            if [ ! -s fichiers.txt ]; then echo "Aucun fichier de contenu modifié."; exit 0; fi
+            xargs -a fichiers.txt node static-site/build/liens-supports.mjs
+          else
+            node static-site/build/liens-supports.mjs
+          fi

@@ -489,6 +489,24 @@ Exemple réel, sur un paragraphe qui se termine par « ...ce n'est plus une
     JUSTE : ...[ce n'est plus une âme sœur], c'est de la fusion.
             (déjà là, précis)
 
+JAMAIS DE PHRASE ÉCRITE POUR PORTER UN LIEN (29 novembre 2026, la 18e
+remarque de Thomas sur le sujet) :
+
+    INTERDIT : Si vous vous demandez s'il est temps de [vous faire aider à
+               deux], un autre test pose la question franchement.
+    JUSTE    : ...et c'est difficile sans [quelqu'un pour vous aider à vous
+               écouter].  (déjà écrit dans le paragraphe d'avant)
+
+Sont interdits, dans les six langues : « un autre test », « il existe un
+test qui... », « il existe des [X] », « il y a aussi [X] », « on a un test
+pour ça », « le site propose... », « l'article sur [X]... », « pour aller
+plus loin », « c'est un bon point de départ », « tous nos quiz sont réunis
+au même endroit », et toute ancre qui nomme la page (« le test de couple »,
+« l'évaluation de couple »). Le lien va sur des mots déjà écrits plus haut ;
+la phrase qui ne servait qu'à le porter disparaît. S'il n'y a nulle part où
+le poser, on renonce au lien. Contrôle : node build/liens-supports.mjs (depuis
+static-site), passé aussi par chaque PR (workflow contenus-liens.yml).
+
 Ce qui fait une bonne ancre :
 
 - Elle est contextuelle : la phrase autour du lien parle déjà du sujet de
