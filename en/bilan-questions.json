@@ -2036,5 +2036,658 @@
         }
       }
     }
+  },
+  "analyse": {
+    "lettre": {
+      "bonjour": "{{a}} and {{b}},",
+      "tableau": "You each answered {{questions}} questions on your own. Of the {{total}} questions we can compare, you gave the same answer {{accords}} times, and close answers {{proches}} times.",
+      "bandes": {
+        "onde": "You want pretty much the same life, and you see it the same way.",
+        "proches": "You agree on the essentials, with a few topics where you don't see things the same way.",
+        "creuser": "You meet on a lot of things, and several topics deserve a real conversation.",
+        "apprivoiser": "You see life together in fairly different ways, and some topics call for compromise.",
+        "visions": "On many topics, you don't want the same thing. This report helps you see which ones really matter."
+      },
+      "socle": "Of the {{lourds}} topics that shape a whole life, like children, where to live or fidelity, you gave exactly the same answer {{socle}} times.",
+      "socleTout": "Of the {{lourds}} topics that shape a whole life, like children, where to live or fidelity, you gave exactly the same answer every time.",
+      "socleAucun": "Of the {{lourds}} topics that shape a whole life, like children, where to live or fidelity, you never gave exactly the same answer. These are the ones that matter most in this report.",
+      "paire": "{{a}} {{na}}, {{b}} {{nb}}",
+      "climatBien": "Right now, each of you feels good in your relationship ({{paire}}).",
+      "climatMoyen": "Right now, you experience your relationship in fairly similar ways, with ups and downs ({{paire}}).",
+      "climatDeux": "Right now, you don't experience your relationship the same way: {{haut}} feels better in it than {{bas}} ({{paire}}).",
+      "climatDifficile": "Right now, you're going through a hard time, and each of you says so ({{paire}}). This is a good moment to get help: a couples counselor or therapist is there for exactly this.",
+      "domaineFort": "You meet most on \"{{titre}}\" ({{score}}).",
+      "domaineFaible": "You're furthest apart on \"{{titre}}\" ({{score}}).",
+      "porte": "What holds you together",
+      "accordsLourds": "You want the same thing on what shapes a whole life:",
+      "attention": "What needs your attention",
+      "ecartLourd": "Your biggest difference on a topic that shapes a whole life:",
+      "rienAttention": "No worrying cycle shows up in your answers. Your differences are the kind many couples have, and they can be talked through.",
+      "distingue": "Where you differ",
+      "distingueLigne": "{{gauche}} {{traitG}}, while {{droite}} {{traitD}}.",
+      "distingueProches": "Your profiles look alike: on all {{n}} scales, your differences are small.",
+      "distingueRenvoi": "The details are in chapter {{n}}.",
+      "commencer": "Where to start",
+      "commencerTexte": "This week, do \"{{exercice}}\", the first step of your plan (chapter {{n}}). Also set aside a calm evening for your first conversation: \"{{sujet}}\".",
+      "commencerSans": "This week, do \"{{exercice}}\", the first step of your plan (chapter {{n}}).",
+      "fin": "This report doesn't say what will become of you. It shows where you are today, and which way to go to move forward together. The rest is up to your conversations."
+    },
+    "profils": {
+      "intro": "Each scale brings together several of your answers. Each person's dot shows which way their answers lean. Neither side is better than the other: what matters is the distance between you, and what you do with it.",
+      "axes": "Your scales",
+      "renvoi": "You'll find this again in chapter {{n}}: \"{{titre}}\".",
+      "portraits": "Each of you, from your answers",
+      "portraitsAide": "The strongest traits of each of you, where your answers are furthest from the middle.",
+      "nuance": "gives balanced answers, with no side that stands out",
+      "mode": "A user guide to each of you",
+      "modeAide": "Six answers the other one would do well to know by heart.",
+      "conseil": "Remember:",
+      "conseils": {
+        "dis6": [
+          "Offer to talk about it, even if it doesn't come right away.",
+          "A hug first, words after.",
+          "Listen all the way through, without offering solutions.",
+          "Give them a quiet moment, then come back."
+        ],
+        "dis2": [
+          "Don't put the conversation off without saying when you'll pick it up again.",
+          "Give them time to calm down before you go back to it.",
+          "Start by reassuring: an argument doesn't put the relationship in question.",
+          "Don't force the conversation, but don't leave important topics aside either."
+        ]
+      },
+      "axe": {
+        "ensemble": {
+          "titre": "Together or each in your own bubble",
+          "gauche": "Share everything",
+          "droite": "Keep your bubble",
+          "memeGauche": "You love sharing everything: hobbies, friends, evenings. That's a real strength, as long as each of you gets some space when you need it.",
+          "memeDroite": "Each of you values your own space, with your friends, your hobbies and time for yourself. It works well as long as you also keep time together, just as a couple.",
+          "memeMilieu": "You're looking for the same balance between what you do together and what each of you keeps for yourself.",
+          "nuance": "{{gauche}} likes sharing a little more, {{droite}} holds on to their own space a little more. The gap is small and easy to handle if you talk about it now and then.",
+          "loin": "{{gauche}} likes doing everything together, while {{droite}} needs to keep time and friends of their own. Both needs are normal. What wears a couple down is not talking about it: one ends up feeling left out, the other feeling smothered.",
+          "traitGauche": "likes sharing hobbies, friends and evenings",
+          "traitDroite": "needs to keep time and friends of their own"
+        },
+        "sorties": {
+          "titre": "Home or out",
+          "gauche": "Cozy at home",
+          "droite": "People around",
+          "memeGauche": "You're happy at home, without too many people around. Having the same rhythm matters more than people think, and you do.",
+          "memeDroite": "You love going out and having people over. Having the same rhythm matters more than people think, and you do.",
+          "memeMilieu": "You like going out now and then and staying in the rest of the time. You have the same rhythm.",
+          "nuance": "{{droite}} wants to go out and have people over a little more than {{gauche}}. Nothing serious, as long as either of you can say no without the other taking it badly.",
+          "loin": "{{droite}} loves going out and having people around, while {{gauche}} is happier at home. It's a gap that comes back every week. It's easier to handle with a rhythm you set together, and the freedom for {{droite}} to go out sometimes without the other.",
+          "traitGauche": "feels good at home, without too many people around",
+          "traitDroite": "loves going out and having people over"
+        },
+        "familles": {
+          "titre": "The place of your families",
+          "gauche": "Us first",
+          "droite": "Family very present",
+          "memeGauche": "You see your families without them taking up too much room, and you agree on putting the relationship at the center.",
+          "memeDroite": "Family matters a lot to you. You like seeing them often and having them close, and you agree on that.",
+          "memeMilieu": "You give your families the same place: present, without taking over.",
+          "nuance": "Family takes up a little more room for {{droite}} than for {{gauche}}. The gap mostly shows around the holidays and vacations.",
+          "loin": "For {{droite}}, family needs to be very present. {{gauche}} prefers to keep it at a bit of a distance. It's a gap that grows over time, with holidays, visits, then grandparents or a parent getting older. Better to set your own rules together before each family sets them for you.",
+          "traitGauche": "puts the relationship before family",
+          "traitDroite": "needs family to be very present"
+        },
+        "nouveaute": {
+          "titre": "Habits or novelty",
+          "gauche": "Habits",
+          "droite": "Novelty",
+          "memeGauche": "You like your habits and what you know. Still, surprise each other from time to time, because living new things together keeps the bond alive.",
+          "memeDroite": "You love change, discovery, getting away. It's a driving force for your relationship. Keep a few rituals all the same, they count too.",
+          "memeMilieu": "You like your habits as much as new things, in the same measure.",
+          "nuance": "{{droite}} is a little hungrier for novelty than {{gauche}}. It's often a good balance: one suggests, the other keeps things steady.",
+          "loin": "{{droite}} needs novelty, whether it's a change of scene, of job or of country. {{gauche}} prefers what's familiar. The risk is that one gets bored while the other feels pushed around. Novelty doesn't mean changing everything: one first time a month can be enough.",
+          "traitGauche": "likes habits and what's familiar",
+          "traitDroite": "needs novelty and change"
+        },
+        "organisation": {
+          "titre": "Planning or going with the flow",
+          "gauche": "Plan everything",
+          "droite": "Go with the flow",
+          "memeGauche": "You like a tidy home and planned weekends. You're alike on this, and it saves you a lot of arguments.",
+          "memeDroite": "A bit of mess and last-minute weekends don't bother you. You're alike on this, and it saves you a lot of arguments.",
+          "memeMilieu": "You have the same taste for organization: a bit planned, a bit spontaneous.",
+          "nuance": "{{gauche}} needs order and planning a little more than {{droite}}. A small gap, which mostly shows in tidying up.",
+          "loin": "{{gauche}} likes everything tidy and planned, while {{droite}} is fine with a bit of mess and last-minute weekends. These are small things, but they come back every day. What works is for each of you to name the two or three things that really matter to you, and let go of the rest.",
+          "traitGauche": "needs order and likes to plan",
+          "traitDroite": "is fine with a bit of mess and the unexpected"
+        },
+        "argent": {
+          "titre": "Saving or enjoying",
+          "gauche": "Save",
+          "droite": "Enjoy",
+          "memeGauche": "Putting money aside matters a lot to you. You have the same idea of security, and that's precious.",
+          "memeDroite": "You like enjoying your money, and you agree on that. Just remember to keep a cushion for hard times.",
+          "memeMilieu": "You have the same relationship with money: put a little aside, and enjoy the rest.",
+          "nuance": "{{gauche}} saves a little more easily, {{droite}} spends a little more freely. It's a common gap, and a clear budget handles it well.",
+          "loin": "{{gauche}} thinks first about saving, {{droite}} first about enjoying. Savers and spenders often end up together, and it's one of the most common sources of arguments. Nobody is wrong: money often means security for one and freedom for the other.",
+          "traitGauche": "thinks first about saving money",
+          "traitDroite": "likes to enjoy their money"
+        },
+        "travail": {
+          "titre": "The place of work",
+          "gauche": "A big place",
+          "droite": "Just to live",
+          "memeGauche": "Work matters a lot to you, and you understand the evenings and weekends the other's job can take. Still, keep some time that belongs only to your relationship.",
+          "memeDroite": "For you, work is mostly a way to make a living. You protect your free time, and you agree on that.",
+          "memeMilieu": "You give work the same place: important, without letting it take everything.",
+          "nuance": "Work takes up a little more room for {{gauche}} than for {{droite}}. Nothing worrying, as long as your evenings together stay protected.",
+          "loin": "For {{gauche}}, work is a big part of life. For {{droite}}, it's first a way to make a living. Evenings and weekends taken by work can feel like abandonment to one, and the complaints like a lack of support to the other.",
+          "traitGauche": "gives a big place to work and ambition",
+          "traitDroite": "wants work to leave room for life"
+        },
+        "attentions": {
+          "titre": "Little gestures",
+          "gauche": "They matter a lot",
+          "droite": "No proof needed",
+          "memeGauche": "Little gestures and dates to celebrate matter a lot to you. You speak the same language, so enjoy it.",
+          "memeDroite": "You don't need gifts or celebrated dates to know the other cares. You speak the same language.",
+          "memeMilieu": "You give little gestures the same place: nice, without making a big deal of them.",
+          "nuance": "Little gestures matter a little more to {{gauche}} than to {{droite}}. A message during the day, now and then, is often enough.",
+          "loin": "For {{gauche}}, a note, a small gift or a celebrated date mean \"I'm thinking of you\". For {{droite}}, they're not essential. The risk is that a forgotten date gets read as a lack of love, when it isn't one. This is easy to learn: all it takes is knowing what matters to the other.",
+          "traitGauche": "needs little gestures and celebrated dates",
+          "traitDroite": "doesn't put much weight on gifts and dates"
+        },
+        "disputes": {
+          "titre": "When things get tense",
+          "gauche": "Talk it out now",
+          "droite": "Let it settle",
+          "memeGauche": "You prefer to sort things out right away, without letting them drag on. Just be careful not to talk while you're still too angry.",
+          "memeDroite": "You prefer to let things settle before talking, or to let them go. It avoids blow-ups, but some topics can stay unresolved for a long time.",
+          "memeMilieu": "You handle disagreements the same way: not in a rush, and not letting them drag on.",
+          "nuance": "{{gauche}} wants to talk it out a little sooner than {{droite}}. Agree on a time frame: an hour, that same evening, the next morning.",
+          "loin": "When things get tense, {{gauche}} wants to talk it out right away and {{droite}} needs to let it settle. It's one of the most studied conflict cycles in couples: the more one pushes, the more the other shuts down.",
+          "traitGauche": "wants to sort out disagreements right away",
+          "traitDroite": "needs to let things settle before talking"
+        },
+        "jardin": {
+          "titre": "Nothing to hide or a private corner",
+          "gauche": "Nothing to hide",
+          "droite": "A private corner",
+          "memeGauche": "You share everything, phone and passwords included, and it's no problem for you. You agree, and that's what counts.",
+          "memeDroite": "Each of you keeps your own phone and passwords, and that suits you. You agree, and that's what counts.",
+          "memeMilieu": "You have the same idea of what gets shared and what stays private.",
+          "nuance": "{{droite}} holds on to a private corner a little more than {{gauche}}. It's a light gap, and it only becomes a problem if it creates suspicion.",
+          "loin": "For {{gauche}}, sharing everything goes without saying, phone and passwords included. For {{droite}}, that's private. Watch out for the misunderstanding: keeping your phone to yourself doesn't mean hiding something, and wanting to share it doesn't mean distrust.",
+          "traitGauche": "shares everything, phone and passwords included",
+          "traitDroite": "wants to keep part of life private"
+        }
+      }
+    },
+    "dynamiques": {
+      "intro": "This chapter connects your answers to each other. It isn't about one question, but about what keeps coming back when you read them together: what holds you together, and the cycles that can wear you down if you don't see them coming.",
+      "forcesTitre": "What holds you together",
+      "forcesAucune": "No clear strength stands out in your answers, which often happens during a hard time. Your agreements are still there: they're listed area by area.",
+      "cerclesTitre": "The cycles to watch",
+      "aucunCercle": "No cycle shows up in your answers. You have differences, like every couple, but they don't feed off each other.",
+      "vu": "What your answers show",
+      "souvent": "What often happens",
+      "sortir": "How to break it",
+      "question": "Ask each other",
+      "aussi": "Also worth keeping in mind",
+      "fort": "Strongly present",
+      "solo": "Everything about {{nom}} comes from what you think they would answer.",
+      "alertes": {
+        "poursuite": {
+          "titre": "One pushes, the other pulls back",
+          "resume": "During an argument, {{insiste}} needs to talk it out right away, and {{recule}} needs to step back. The more one pushes, the more the other pulls away.",
+          "souvent": "It's one of the most studied conflict cycles in couples. The one who pushes is afraid nothing will get resolved. The one who pulls back needs to calm down and feels attacked. Each reacts to the other's reaction, and the argument goes round in circles. Neither of you is wrong: these are two ways of protecting yourself. What changes everything is seeing it coming and agreeing on what to do beforehand.",
+          "sortir": [
+            "Agree, while things are calm, on a time-out: a code word, at least twenty minutes, and the time you'll pick it up again.",
+            "{{recule}}, always say when you'll be back. That's what reassures the person waiting the most.",
+            "{{insiste}}, start with what you feel rather than with a complaint: \"I need us to talk about it, because it's weighing on me.\""
+          ],
+          "question": "When I pull away during an argument, how do you feel? And how do you feel when I push?"
+        },
+        "monteeVite": {
+          "titre": "Things heat up fast",
+          "resume": "You want to sort things out right away, and when it gets heated, voices rise fast.",
+          "souvent": "Wanting to settle a disagreement without waiting is more of a strength than a weakness. The problem comes when you're both already angry: you say things you don't mean, and the argument leaves more marks than the topic you started with. The way an argument starts often predicts the way it ends.",
+          "sortir": [
+            "Start your disagreements gently: one specific fact and what you feel, without \"you always...\".",
+            "As soon as one of you feels the anger rising, say so and take a twenty-minute break, each on your own.",
+            "Pick it up again once you're both calm, starting with what you agree on."
+          ],
+          "question": "What do I say or do that makes you angriest during an argument?"
+        },
+        "silence": {
+          "titre": "You let things slide",
+          "resume": "When something's wrong, you'd both rather let it slide than talk about it.",
+          "souvent": "Some couples live very well this way: they avoid arguments and focus on what's going well. The risk is with important topics. What you don't say doesn't go away. It builds up, and one day it comes out all at once, often over something trivial.",
+          "sortir": [
+            "Set a short weekly check-in to say what bothered you, even something small.",
+            "Say the little things while they're still little. It's easier than you think.",
+            "Pick a topic from this report that you've never talked about, and bring it up this week."
+          ],
+          "question": "Is there something you've never told me because you were afraid of how I'd react?"
+        },
+        "charge": {
+          "titre": "Daily life rests on {{porte}}",
+          "resume": "You agree that it's mostly {{porte}} who keeps daily life at home running.",
+          "souvent": "The heaviest work is the invisible kind: thinking of everything, anticipating, planning ahead. The person carrying it gets tired without always saying so, and the other doesn't notice, because that work can't be seen. This imbalance is one of the most common sources of arguments, even in couples who get along well.",
+          "sortir": [
+            "List everything that has to be done at home, including what can't be seen: remembering appointments, gifts, what's running out.",
+            "Share out whole tasks, from start to finish. {{autre}} isn't \"giving a hand\": it's about taking charge, without waiting to be asked.",
+            "Check in again in a month, and change what isn't working."
+          ],
+          "question": "What do you do for us that I don't even see?"
+        },
+        "chacunPlus": {
+          "titre": "Each of you thinks you do more",
+          "resume": "On several everyday tasks, each of you thinks you do more than the other.",
+          "souvent": "It's very common, and it isn't bad faith: you see everything you do yourself, and only part of what the other does. The risk is that each of you feels unrecognized, and that it turns into a source of complaints.",
+          "sortir": [
+            "For one week, each of you writes down what you do for the home, then compare your lists.",
+            "Tell the other one thing they do that you hadn't noticed.",
+            "Then share out the tasks in whole blocks, and write down who does what."
+          ],
+          "question": "What would you like me to notice more often?"
+        },
+        "desir": {
+          "titre": "Your desire runs at different rhythms",
+          "resume": "Right now, {{plus}} would like to have sex more often than {{moins}}.",
+          "souvent": "It's one of the most common situations in long-term couples, and it isn't a problem in itself. What matters is how you live with it. The one who wants more can feel rejected, and the one who wants less can feel under pressure. And the more you avoid talking about it, the wider the gap gets.",
+          "sortir": [
+            "Talk about it outside the bedroom, at a calm moment, without trying to convince each other.",
+            "Separate affection from sex: cuddles that don't ask for anything more take a lot of pressure off.",
+            "Each say what turns you on, and what turns you off."
+          ],
+          "question": "What makes you want me, and what kills the mood for you?"
+        },
+        "deuxVitesses": {
+          "titre": "You don't experience the relationship the same way",
+          "resume": "Right now, {{bas}} is feeling worse about the relationship than {{haut}} ({{nBas}} vs {{nHaut}}).",
+          "souvent": "It happens a lot, and most of the time the one who's doing well doesn't realize it. Not out of indifference: the one who's struggling doesn't talk about it much, or not at the right moment. The answers with the biggest gap show where to start.",
+          "sortir": [
+            "{{haut}}, ask {{bas}} how things are really going, and listen all the way through without defending yourself.",
+            "{{bas}}, name one specific thing that would do you good this month.",
+            "Check in again in a month, with the same questions."
+          ],
+          "question": "What would help you feel better in our relationship right now?"
+        },
+        "difficile": {
+          "titre": "A hard time",
+          "resume": "You're going through a hard time, and each of you says so ({{paire}}).",
+          "souvent": "Many couples go through times like this, and many come out of them. But when you're struggling at the same time, it's hard to get out of it alone. This is the right moment to get help, before habits set in.",
+          "sortir": [
+            "Make an appointment with a couples counselor or therapist: that's what they're there for.",
+            "In the meantime, pick just one thing from this report to change, no more.",
+            "Keep one moment a week when you don't talk about the problems."
+          ],
+          "question": "What did us good, the last time things were better?"
+        },
+        "avenir": {
+          "titre": "The question of the future",
+          "resume": {
+            "doute": "{{doute}} feels more invested in the relationship than {{autre}}.",
+            "incertain": "{{doute}} has doubts about your future together.",
+            "croise": "{{doute}} feels more invested in the relationship than {{autre}}, and {{autre}} has doubts about your future together.",
+            "deux": "You each have doubts about your future together."
+          },
+          "souvent": "This is probably the most important topic in this report. When one person doubts, the other often senses it without being able to put it into words, and each protects themselves by committing a little less. These doubts don't say what will happen. They say it's time to talk about it openly, without waiting for it to pass on its own.",
+          "sortir": [
+            "Talk about it directly, at a calm moment: what makes you doubt, and since when.",
+            "Also say what keeps you here and what you love about your relationship. Doubts don't tell the whole story.",
+            "If the conversation is too hard to have on your own, a couples therapist can help you through it."
+          ],
+          "question": "What would you need to believe in us?"
+        },
+        "appels": {
+          "titre": "Being there day to day",
+          "resume": {
+            "un": "{{manque}} feels that {{autre}} isn't always there day to day: to listen, to share good news, to know what's going on in their life.",
+            "deux": "You each feel that the other isn't always there day to day: to listen, to share good news, to know what's going on in your life."
+          },
+          "souvent": "A relationship plays out a lot in small moments: a piece of good news, a comment about the day, a question. Each time, the other can turn toward you or miss it. How you react to the other's good news even matters more than support in hard times. These are reflexes, and they come back quickly.",
+          "sortir": [
+            "When the other shares good news, ask two questions before talking about anything else.",
+            "Keep ten minutes every evening to tell each other about your day, phones down.",
+            "Once a week, ask the other what's on their mind these days."
+          ],
+          "question": "The last time you wanted to tell me something, was I really there?"
+        },
+        "reparation": {
+          "titre": "Finding your way back to each other",
+          "resume": "After an argument, you don't always manage to make up.",
+          "premier": "And it's mostly {{premier}} who makes the first move.",
+          "souvent": "Couples who last don't argue less than others. What sets them apart is that they know how to come back to each other afterwards: a gesture, a joke, a \"sorry\". When these small gestures are missing, every argument leaves a mark, and the marks add up.",
+          "sortir": [
+            "Choose your make-up phrases together, to use even when you're still a bit upset: \"Shall we start over?\", \"I shouldn't have said that.\"",
+            "Accept the hand held out, even a clumsy one. It's the gesture that counts.",
+            "If the first move always comes from the same side, switch next time."
+          ],
+          "question": "What helps you most to make peace after an argument?"
+        },
+        "argent": {
+          "titre": "One saves, the other enjoys",
+          "resume": "{{econome}} thinks first about saving money, {{depense}} first about enjoying it.",
+          "souvent": "Savers and spenders often end up together, and this gap is among the most common sources of arguments. Money arguments also have something special about them: they come back more often than others and get resolved less well. Behind money, there's often security for one and freedom for the other.",
+          "sortir": [
+            "Split your money into three parts: one for the couple, one for your projects, and one each of you spends without having to justify it.",
+            "Set an amount above which you talk about it before buying.",
+            "Have a short money check-in every month, always on the same day, so the topic doesn't come back as an argument."
+          ],
+          "question": "What does money mean to you: security, freedom, something else?"
+        },
+        "argentTabou": {
+          "titre": "Money, a topic you avoid",
+          "resume": "You each find it awkward to talk about money together.",
+          "souvent": "Many couples avoid the topic so as not to argue. But money comes back anyway, with a purchase, a bill or a plan. And a money argument you haven't prepared for gets resolved worse than others.",
+          "sortir": [
+            "Start with the simplest thing: what each of you earns and spends every month, without judgment.",
+            "Set a twenty-minute money check-in each month, always on the same day.",
+            "Decide on an amount above which you talk about it before buying."
+          ],
+          "question": "What makes you uncomfortable when we talk about money?"
+        },
+        "espace": {
+          "titre": "Together, and each on your own",
+          "resume": "{{proche}} would like to share more things together, while {{bulle}} needs to keep time and friends of their own.",
+          "souvent": "The need to be together and the need to be yourself pull in two directions, in every couple. When you're not in the same place on this, each of you can misread the other: time alone looks like rejection, and the wish for closeness looks like a lack of trust. It's neither.",
+          "sortir": [
+            "Put both in your calendar: a protected evening together, and time for each of you, announced in advance.",
+            "{{bulle}}, when you take time for yourself, just say so, and say when you'll be back.",
+            "{{proche}}, use that time to do something that does you good, just for you."
+          ],
+          "question": "What do you need to feel close to me, and what do you need to feel free?"
+        },
+        "familles": {
+          "titre": "The place of your families",
+          "resume": "Family matters much more to {{famille}} than to {{couple}}: visits, holidays, living close by.",
+          "souvent": "It's a topic that grows over time: holidays and vacations, then one day children and grandparents, or a parent getting older. Every family has its habits and expectations. If you don't set your rules together, your families set them, and one of you ends up caught in the middle.",
+          "sortir": [
+            "Agree together on how often you visit and how you split the holidays, for the coming year.",
+            "When there's a problem, each of you talks to your own family, never to the other's.",
+            "In front of your families, stand up for each other, and keep your disagreements for when you're alone."
+          ],
+          "question": "What would you like my family to know, or do differently?"
+        },
+        "defendre": {
+          "titre": "Facing your families",
+          "resume": {
+            "un": "If {{nom}}'s family criticizes {{autre}}, {{nom}} doesn't always stand up for {{autre}} in the moment.",
+            "deux": "If your family criticizes the other, you don't always stand up for each other in the moment."
+          },
+          "souvent": "Not wanting conflict with your own family is understandable. But the one being criticized in front of the other, without the other reacting, often experiences it as being abandoned. These are moments people remember for a long time.",
+          "sortir": [
+            "Tell the other what you'll do next time. A word in the moment is enough, the rest can wait.",
+            "Then talk to your own family, without the other there.",
+            "Agree on what isn't said in front of either of you."
+          ],
+          "question": "Was there a moment with my family when you needed me to stand up for you?"
+        },
+        "rythmes": {
+          "titre": "One wants something new, the other their routines",
+          "resume": "{{aventure}} needs novelty and change, while {{habitudes}} prefers familiar routines.",
+          "souvent": "This kind of gap is often a good thing: one gets the other moving, the other keeps things steady. It gets hard when one is bored and the other feels pushed around. Doing new things together brings you closer, even small things, as long as each of you wants to.",
+          "sortir": [
+            "Once a month, do something you've never done together, chosen in turn.",
+            "{{habitudes}}, choose the first one: something new that really tempts you.",
+            "{{aventure}}, keep one or two habits that matter to the other, and leave them alone."
+          ],
+          "question": "What would you like us to do together for the first time?"
+        }
+      },
+      "forces": {
+        "projets": {
+          "titre": "You want the same life",
+          "phrase": "On the topics that shape a whole life, you answered the same way almost everywhere. That's the most solid foundation a couple can have."
+        },
+        "admiration": {
+          "titre": "You admire each other",
+          "phrase": "You have a lot of admiration for each other. That's what protects a couple best in tense times."
+        },
+        "reparation": {
+          "titre": "You know how to make peace",
+          "phrase": "After an argument, you almost always manage to make up. Couples who last don't argue less than others, they're better at coming back to each other.",
+          "premier": "It's often {{premier}} who makes the first move."
+        },
+        "disputesPropres": {
+          "titre": "Your arguments stay respectful",
+          "phrase": "The attitudes that wear a couple down the most, like criticism aimed at the person, mockery or stonewalling, are rare for you."
+        },
+        "appels": {
+          "titre": "You're there for each other",
+          "phrase": "You welcome each other's good news with enthusiasm, and you know what's going on in each other's lives. These small moments are what hold a couple together."
+        },
+        "etreSoi": {
+          "titre": "You stay yourselves",
+          "phrase": "You feel free to be yourselves with each other. It sounds simple, yet it's one of the foundations of a healthy relationship."
+        },
+        "partage": {
+          "titre": "You share daily life",
+          "phrase": "You agree that you share the chores equally. That's rare, and it avoids a lot of arguments."
+        },
+        "intimite": {
+          "titre": "You're good together in intimacy",
+          "phrase": "Desire is there on both sides, and your intimate life suits each of you."
+        },
+        "regler": {
+          "titre": "You don't let things drag on",
+          "phrase": "When something's wrong, you talk about it quickly, and without it getting out of hand."
+        }
+      }
+    },
+    "plan": {
+      "intro": "Your next four weeks, built from what this report picked up. Each week, a conversation on a topic where you don't answer the same way, and a short exercise to do together. Keep the same evening from one week to the next.",
+      "semaine": "Week {{n}}",
+      "conversation": "The conversation",
+      "conversationTexte": "Your conversation no. {{n}}, detailed in chapter {{chap}}.",
+      "conversationAucune": "No new topic this week: take your time with the exercise.",
+      "exercice": "The exercise",
+      "pourquoi": "Why it's for you",
+      "comment": "How to do it",
+      "ensuite": "And after that",
+      "troisMois": "In three months, reread this plan and redo the exercise that did you the most good.",
+      "sixMois": "In six months, take the assessment again to see what has changed between you.",
+      "signal": {
+        "critique": "Criticism aimed at the person keeps coming back in your arguments.",
+        "defense": "When one makes a complaint, the other often defends instead of listening.",
+        "mepris": "Mockery or sarcasm sometimes creep into your arguments, and that's the attitude that wears a couple down the most.",
+        "retrait": "Sometimes one of you shuts down completely during an argument."
+      },
+      "envie": {
+        "tps1": "{{nom}} would like a lot more time together, just as a couple.",
+        "tps1Deux": "You'd each like a lot more time together, just as a couple.",
+        "tps9": "{{nom}} would like to do more new things together.",
+        "tps9Deux": "You'd both like to do more new things together."
+      },
+      "defaut": {
+        "appreciation": "To nurture what's going well: telling each other what you appreciate is what protects a couple best.",
+        "rendezvous": "To keep time for yourselves, even when everything's fine.",
+        "point": "So that little things get said before they grow big.",
+        "nouveaute": "To keep living new things together.",
+        "appels": "To stay attentive to each other day to day."
+      }
+    },
+    "exercices": {
+      "pause": {
+        "titre": "The twenty-minute time-out",
+        "duree": "15 minutes to set it up",
+        "quoi": "When an argument heats up, your body goes into overdrive and you stop listening. A break of at least twenty minutes lets the calm come back. It works if you plan it ahead, with a time to come back.",
+        "etapes": [
+          "Choose a word or a gesture that means \"time-out\", which either of you can use.",
+          "During the break, do something else: walk, tidy up, listen to music. Try not to rehearse what you're going to say.",
+          "Come back at the agreed time, and start with the fairest thing the other said."
+        ]
+      },
+      "douceur": {
+        "titre": "Starting gently",
+        "duree": "One week, at every disagreement",
+        "quoi": "The way an argument starts often predicts how it ends. A complaint aimed at the person (\"you always...\") triggers defensiveness. A sentence about a fact and a feeling opens the conversation.",
+        "etapes": [
+          "Replace \"you always\" with a specific fact: \"last night, the dishes stayed in the sink\".",
+          "Say what you feel: \"I was tired of handling it on my own\".",
+          "End with what you need: \"I'd like us to take turns in the evenings\".",
+          "When the other is talking, look for what's true in what's being said before you answer."
+        ]
+      },
+      "point": {
+        "titre": "The Sunday check-in",
+        "duree": "20 minutes a week",
+        "quoi": "A short, regular meeting to talk about what's going well and what's bothering you, before it builds up. Little things said in time don't turn into big arguments.",
+        "etapes": [
+          "Choose a fixed time in the week, always the same, phones down.",
+          "Each start with one thing you enjoyed this week, then one thing that was hard.",
+          "Decide on just one small thing to do the following week."
+        ]
+      },
+      "inventaire": {
+        "titre": "The chore inventory",
+        "duree": "45 minutes, then a check-in every month",
+        "quoi": "You can only share well what you can see. Listing everything that keeps your home running reveals the invisible work, the kind that consists of thinking of everything.",
+        "etapes": [
+          "List everything that has to be done at home, including what can't be seen: appointments, gifts, paperwork, what's running out.",
+          "Write down who handles each one today, from start to finish.",
+          "Share out whole tasks: whoever takes a task also keeps it in mind, without needing a reminder.",
+          "Check in again in a month."
+        ]
+      },
+      "desir": {
+        "titre": "Talking about desire, outside the bedroom",
+        "duree": "30 minutes, at a calm moment",
+        "quoi": "Desire is hard to talk about in bed, at the moment one person says no. It's easier somewhere else, when things are calm, without expecting anything from the conversation.",
+        "etapes": [
+          "Choose a calm moment away from the bedroom: a walk, a car ride.",
+          "Each say what turns you on, and what kills the mood.",
+          "Talk about affection too: cuddles that don't ask for anything more.",
+          "Don't decide anything that evening. The point is to understand each other."
+        ]
+      },
+      "ecoute": {
+        "titre": "\"And how are you doing?\"",
+        "duree": "15 minutes, twice a week",
+        "quoi": "A moment when one talks about what they're going through and the other listens, without defending themselves or offering solutions. It's often what's missing most when one of you is doing worse than the other.",
+        "etapes": [
+          "One of you talks for ten minutes about what's going well and what's going less well right now.",
+          "The other listens all the way through, then sums up in one sentence what was said.",
+          "No advice, no defending yourself: you're just trying to understand.",
+          "Switch roles the next time."
+        ]
+      },
+      "avenir": {
+        "titre": "Your relationship in five years",
+        "duree": "1 hour, on an evening with no pressure",
+        "quoi": "Imagining your life in five years shows what each of you hopes for, and what makes you doubt. It's easier to talk about the future by telling it as a story than by asking \"do we have a future?\".",
+        "etapes": [
+          "Each write, on your own, what a day in your life looks like in five years: where, with whom, what you're doing.",
+          "Read your texts to each other, without commenting right away.",
+          "Note what comes up in both, and what doesn't match.",
+          "Talk about the differences one by one, starting with the easiest."
+        ]
+      },
+      "appels": {
+        "titre": "Good news",
+        "duree": "Every day, for a week",
+        "quoi": "When the other shares something good, your reaction counts as much as the big moments. An enthusiastic, curious reaction brings you closer, a distracted one pushes you apart, even without meaning to.",
+        "etapes": [
+          "When the other tells you good news, stop what you're doing.",
+          "Ask two questions: \"How did you find out?\", \"What does it change for you?\"",
+          "In the evening, tell each other the best moment of your day."
+        ]
+      },
+      "reparation": {
+        "titre": "Your make-up phrases",
+        "duree": "20 minutes, once",
+        "quoi": "What saves an argument is a gesture to come back to each other. These gestures work better when they're chosen in advance, while things are calm.",
+        "etapes": [
+          "Write five phrases together that mean \"let's make peace\": \"Shall we start over?\", \"I shouldn't have said that\", \"You're right about that\".",
+          "Keep them somewhere you see every day.",
+          "The next time things go wrong, use one, even if the anger hasn't fully gone.",
+          "When the other uses one, accept it."
+        ]
+      },
+      "budget": {
+        "titre": "The three-part budget",
+        "duree": "1 hour, then 20 minutes a month",
+        "quoi": "A clear budget stops every purchase from becoming a debate. Splitting it into three parts gives each of you some freedom while protecting the couple's plans.",
+        "etapes": [
+          "List your income and your fixed expenses.",
+          "Decide on three parts: the couple's expenses, savings for your plans, and an amount for each of you to spend without justifying it.",
+          "Set an amount above which you talk about it before buying.",
+          "Check in for twenty minutes a month, always on the same day."
+        ]
+      },
+      "agenda": {
+        "titre": "Time together and time for yourself",
+        "duree": "15 minutes every Sunday",
+        "quoi": "When one wants more time together and the other more time alone, both needs are easier to meet on a calendar than in an argument.",
+        "etapes": [
+          "Every Sunday, set aside one evening in the week for a date together.",
+          "Also set aside a moment for each of you, without the other, announced in advance.",
+          "Protect these moments like appointments: you don't cancel them for nothing."
+        ]
+      },
+      "familles": {
+        "titre": "Your rules with your families",
+        "duree": "45 minutes, once a year",
+        "quoi": "Every family has its habits and expectations. Setting your rules together keeps one of you from getting caught between family and relationship.",
+        "etapes": [
+          "Agree on how often you visit and call, at a pace that suits you.",
+          "Split the holidays for the coming year: where, with whom, for how long.",
+          "When someone has to say no, each of you says it to your own family.",
+          "In front of your families, show a united front. Disagreements get settled in private."
+        ]
+      },
+      "appreciation": {
+        "titre": "What I appreciate about you",
+        "duree": "2 minutes a day, for two weeks",
+        "quoi": "Feeling appreciated makes you more attentive to the other and more committed. It's also what best protects a couple from contempt, which wears it down more than anything else.",
+        "etapes": [
+          "Every day, tell the other one specific thing you appreciated: a gesture, a sentence, a favor.",
+          "Once a week, name a quality you admire in the other, with an example.",
+          "When you're the one being thanked, don't brush it off: just say thank you."
+        ]
+      },
+      "rendezvous": {
+        "titre": "The weekly date",
+        "duree": "One evening a week",
+        "quoi": "Couples who keep time for just the two of them every week more often say they're very happy. You don't need to go out: all it takes is a protected moment, just for you.",
+        "etapes": [
+          "Choose a fixed evening, without kids, friends or screens.",
+          "Take turns choosing the activity.",
+          "During that time, no talk of logistics or problems."
+        ]
+      },
+      "nouveaute": {
+        "titre": "One first time a month",
+        "duree": "One outing a month",
+        "quoi": "Doing something new together brings you closer, because you're discovering something side by side. It doesn't need to be big: a new neighborhood, a dish you've never tried, an activity.",
+        "etapes": [
+          "Each make a list of five things you've never done together.",
+          "Every month, pick one, taking turns.",
+          "Take a photo each time: in a year, you'll have twelve memories."
+        ]
+      }
+    },
+    "domaine": {
+      "ressort": "What stands out",
+      "accord": "Your strongest agreement",
+      "ecart": "Your biggest difference",
+      "lien": "What it says about you",
+      "lienTexte": "Chapter {{n}}: \"{{titre}}\""
+    },
+    "roles": {
+      "titre": "How the load is shared, as each of you sees it",
+      "selon": "According to {{nom}}",
+      "plutot": "Mostly {{nom}}",
+      "egal": "Equally",
+      "meme": "You see the same split for {{n}} of the {{total}} topics.",
+      "chacunPlus": "On {{n}} of these topics, each of you thinks you do more than the other. It's very common: you see everything you do yourself, and only part of what the other does."
+    },
+    "conversations": {
+      "methode": "For each one, a single rule: listen to the other all the way through before answering, and only look for a solution once each of you feels understood.",
+      "ouvrir": "To open it",
+      "ouvrirTexte": "{{premier}} goes first and explains their answer, \"{{repPremier}}\". {{second}} listens all the way through and sums it up in one sentence, then explains their own, \"{{repSecond}}\"."
+    },
+    "nature": {
+      "sansMilieu": "A topic with no middle ground: it has to be decided, and better decided early.",
+      "negocie": "A topic you can negotiate: the timing, the place, the way to do it. Look for what really matters to each of you behind your answer."
+    }
   }
 }

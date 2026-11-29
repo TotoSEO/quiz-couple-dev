@@ -2036,5 +2036,658 @@
         }
       }
     }
+  },
+  "analyse": {
+    "lettre": {
+      "bonjour": "{{a}} y {{b}}:",
+      "tableau": "Habéis respondido cada uno por su lado a {{questions}} preguntas. De las {{total}} preguntas que se pueden comparar, habéis dado la misma respuesta {{accords}} veces, y respuestas cercanas {{proches}} veces.",
+      "bandes": {
+        "onde": "Queréis más o menos la misma vida, y la veis de la misma manera.",
+        "proches": "Estáis de acuerdo en lo esencial, con algunos temas en los que no veis las cosas igual.",
+        "creuser": "Coincidís en muchas cosas, y varios temas merecen una conversación de verdad.",
+        "apprivoiser": "Tenéis maneras bastante distintas de ver la vida en pareja, y algunos temas piden compromisos.",
+        "visions": "En muchos temas no queréis lo mismo. Este informe os ayuda a ver cuáles cuentan de verdad."
+      },
+      "socle": "De los {{lourds}} temas que marcan una vida, como los hijos, dónde vivir o la fidelidad, habéis respondido exactamente igual {{socle}} veces.",
+      "socleTout": "De los {{lourds}} temas que marcan una vida, como los hijos, dónde vivir o la fidelidad, habéis respondido exactamente igual todas las veces.",
+      "socleAucun": "De los {{lourds}} temas que marcan una vida, como los hijos, dónde vivir o la fidelidad, nunca habéis respondido exactamente igual. Son los que más cuentan en este informe.",
+      "paire": "{{a}} {{na}}, {{b}} {{nb}}",
+      "climatBien": "En este momento, os sentís bien en vuestra pareja, el uno y el otro ({{paire}}).",
+      "climatMoyen": "En este momento, vivís vuestra pareja de una forma bastante parecida, con altibajos ({{paire}}).",
+      "climatDeux": "En este momento, no vivís vuestra pareja de la misma manera: {{haut}} se siente mejor en ella que {{bas}} ({{paire}}).",
+      "climatDifficile": "En este momento, estáis pasando una mala época, y cada uno lo dice ({{paire}}). Es un buen momento para pedir ayuda: un terapeuta de pareja está para eso.",
+      "domaineFort": "Donde más coincidís es en «{{titre}}» ({{score}}).",
+      "domaineFaible": "Donde más lejos estáis el uno del otro es en «{{titre}}» ({{score}}).",
+      "porte": "Lo que os sostiene",
+      "accordsLourds": "Queréis lo mismo en lo que marca una vida:",
+      "attention": "Lo que pide vuestra atención",
+      "ecartLourd": "Vuestra mayor diferencia en un tema que marca una vida:",
+      "rienAttention": "En vuestras respuestas no aparece ningún círculo preocupante. Vuestras diferencias son las de muchas parejas, y se pueden hablar.",
+      "distingue": "En qué os diferenciáis",
+      "distingueLigne": "{{gauche}} {{traitG}}; {{droite}} {{traitD}}.",
+      "distingueProches": "Vuestros perfiles se parecen: en los {{n}} ejes, vuestras diferencias son pequeñas.",
+      "distingueRenvoi": "El detalle está en el capítulo {{n}}.",
+      "commencer": "Por dónde empezar",
+      "commencerTexte": "Esta semana, haced «{{exercice}}», la primera etapa de vuestro plan (capítulo {{n}}). Buscad también una noche tranquila para vuestra primera conversación: «{{sujet}}».",
+      "commencerSans": "Esta semana, haced «{{exercice}}», la primera etapa de vuestro plan (capítulo {{n}}).",
+      "fin": "Este informe no dice qué va a ser de vosotros. Muestra dónde estáis hoy, y por dónde pasar para avanzar juntos. Lo demás depende de vuestras conversaciones."
+    },
+    "profils": {
+      "intro": "Cada eje reúne varias de vuestras respuestas. El punto de cada uno muestra hacia qué lado se inclinan sus respuestas. Ningún lado es mejor que el otro: lo que cuenta es la distancia entre vosotros, y lo que hacéis con ella.",
+      "axes": "Vuestros ejes",
+      "renvoi": "Volvéis a encontrar este punto en el capítulo {{n}}: «{{titre}}».",
+      "portraits": "Cada uno, según sus respuestas",
+      "portraitsAide": "Los rasgos más marcados de cada uno, allí donde sus respuestas se alejan más del centro.",
+      "nuance": "da respuestas matizadas, sin ningún lado muy marcado",
+      "mode": "El manual de instrucciones de cada uno",
+      "modeAide": "Seis respuestas que al otro le conviene saberse de memoria.",
+      "conseil": "Para recordar:",
+      "conseils": {
+        "dis6": [
+          "Propón hablarlo, aunque no salga enseguida.",
+          "Primero un abrazo, las palabras después.",
+          "Escucha hasta el final, sin proponer soluciones.",
+          "Déjale un momento de calma, y luego vuelve."
+        ],
+        "dis2": [
+          "No dejes la conversación para más tarde sin decir cuándo la retomaréis.",
+          "Déjale tiempo para calmarse antes de retomarla.",
+          "Empieza por tranquilizar: una discusión no pone en duda la pareja.",
+          "No fuerces la conversación, pero tampoco dejéis de lado los temas importantes."
+        ]
+      },
+      "axe": {
+        "ensemble": {
+          "titre": "Juntos o cada uno en su burbuja",
+          "gauche": "Compartirlo todo",
+          "droite": "Guardar su espacio",
+          "memeGauche": "Os gusta compartirlo todo: las aficiones, los amigos, las noches. Es una verdadera fuerza, siempre que cada uno tenga un poco de aire cuando lo necesite.",
+          "memeDroite": "Cada uno valora su espacio, con sus amigos, sus aficiones y tiempo para sí. Funciona bien mientras guardéis también momentos solo para vosotros.",
+          "memeMilieu": "Buscáis el mismo equilibrio entre lo que hacéis juntos y lo que cada uno guarda para sí.",
+          "nuance": "A {{gauche}} le gusta compartir un poco más, {{droite}} cuida un poco más su espacio. La diferencia es pequeña y se lleva bien hablándolo de vez en cuando.",
+          "loin": "A {{gauche}} le gusta hacerlo todo juntos, mientras que {{droite}} necesita guardar tiempo y amigos propios. Ambas necesidades son normales. Lo que desgasta es no hablarlo: uno acaba sintiéndose apartado, y el otro, agobiado.",
+          "traitGauche": "disfruta compartiendo sus aficiones, sus amigos y sus noches",
+          "traitDroite": "necesita guardar tiempo y amigos propios"
+        },
+        "sorties": {
+          "titre": "En casa o fuera",
+          "gauche": "En casa",
+          "droite": "Con gente alrededor",
+          "memeGauche": "Estáis a gusto en casa, sin demasiada gente. Tener el mismo ritmo cuenta más de lo que parece, y es vuestro caso.",
+          "memeDroite": "Os gusta salir y recibir gente. Tener el mismo ritmo cuenta más de lo que parece, y es vuestro caso.",
+          "memeMilieu": "Os gusta salir de vez en cuando y quedaros tranquilos el resto del tiempo. Tenéis el mismo ritmo.",
+          "nuance": "{{droite}} tiene un poco más de ganas de salir y de recibir que {{gauche}}. Nada grave, mientras cada uno pueda decir que no sin que el otro se lo tome mal.",
+          "loin": "A {{droite}} le encanta salir y tener gente alrededor, mientras que {{gauche}} está mejor en casa. Es una diferencia que vuelve cada semana. Se lleva bien con un ritmo que fijéis juntos, y con la libertad de que {{droite}} salga a veces sin el otro.",
+          "traitGauche": "se siente a gusto en casa, sin demasiada gente",
+          "traitDroite": "disfruta saliendo y recibiendo gente"
+        },
+        "familles": {
+          "titre": "El lugar de las familias",
+          "gauche": "Primero la pareja",
+          "droite": "La familia muy presente",
+          "memeGauche": "Veis a vuestras familias sin que ocupen demasiado sitio, y estáis de acuerdo en poner la pareja en el centro.",
+          "memeDroite": "La familia cuenta mucho para vosotros. Os gusta verla a menudo y tenerla cerca, y estáis de acuerdo en eso.",
+          "memeMilieu": "Dais el mismo lugar a vuestras familias: presentes, sin llegar a invadir.",
+          "nuance": "La familia ocupa un poco más de sitio para {{droite}} que para {{gauche}}. La diferencia se nota sobre todo en las fiestas y en las vacaciones.",
+          "loin": "Para {{droite}}, la familia tiene que estar muy presente. {{gauche}} prefiere mantenerla un poco a distancia. Es una diferencia que crece con el tiempo, con las fiestas, las visitas, y luego los abuelos o un padre que se hace mayor. Mejor poner vuestras propias reglas antes de que cada familia las ponga por vosotros.",
+          "traitGauche": "pone la pareja por delante de la familia",
+          "traitDroite": "necesita que la familia esté muy presente"
+        },
+        "nouveaute": {
+          "titre": "Las costumbres o la novedad",
+          "gauche": "Las costumbres",
+          "droite": "La novedad",
+          "memeGauche": "Os gustan vuestras costumbres y lo que conocéis. Aun así, sorprendeos de vez en cuando, porque vivir cosas nuevas juntos mantiene vivo el vínculo.",
+          "memeDroite": "Os gusta cambiar, descubrir, viajar. Es un motor para vuestra pareja. Aun así, guardad algunos rituales, también cuentan.",
+          "memeMilieu": "Os gustan tanto vuestras costumbres como la novedad, en la misma medida.",
+          "nuance": "{{droite}} tiene un poco más de sed de novedad que {{gauche}}. Suele ser un buen equilibrio: uno propone, el otro mantiene el rumbo.",
+          "loin": "{{droite}} necesita novedad, ya sea cambiar de aires, de trabajo o de país. {{gauche}} prefiere lo conocido. El riesgo es que uno se aburra mientras el otro se siente empujado. La novedad no significa cambiarlo todo: una primera vez al mes puede bastar.",
+          "traitGauche": "disfruta de sus costumbres y de lo conocido",
+          "traitDroite": "necesita novedad y cambio"
+        },
+        "organisation": {
+          "titre": "Planearlo todo o improvisar",
+          "gauche": "Planearlo todo",
+          "droite": "Improvisar",
+          "memeGauche": "Os gusta una casa ordenada y fines de semana planeados. En esto os parecéis, y os ahorra muchas discusiones.",
+          "memeDroite": "Un poco de desorden y fines de semana improvisados no os molestan. En esto os parecéis, y os ahorra muchas discusiones.",
+          "memeMilieu": "Tenéis el mismo gusto por la organización: un poco planeado, un poco improvisado.",
+          "nuance": "{{gauche}} necesita un poco más de orden y de planificación que {{droite}}. Una diferencia pequeña, que se nota sobre todo al recoger la casa.",
+          "loin": "A {{gauche}} le gusta que todo esté ordenado y planeado, mientras que {{droite}} vive muy bien con un poco de desorden y fines de semana improvisados. Son cosas pequeñas, pero vuelven cada día. Lo que funciona es que cada uno diga dos o tres cosas que de verdad le importan, y suelte el resto.",
+          "traitGauche": "necesita orden y le gusta planear",
+          "traitDroite": "vive bien con un poco de desorden e imprevistos"
+        },
+        "argent": {
+          "titre": "Ahorrar o disfrutar",
+          "gauche": "Ahorrar",
+          "droite": "Disfrutar",
+          "memeGauche": "Ahorrar cuenta mucho para vosotros. Tenéis la misma idea de la seguridad, y eso vale mucho.",
+          "memeDroite": "Os gusta disfrutar de vuestro dinero, y estáis de acuerdo en eso. Solo acordaos de guardar un colchón para los malos momentos.",
+          "memeMilieu": "Tenéis la misma relación con el dinero: ahorrar un poco, y disfrutar del resto.",
+          "nuance": "{{gauche}} ahorra con un poco más de facilidad, {{droite}} disfruta un poco más. Es una diferencia corriente, que se lleva bien con un presupuesto claro.",
+          "loin": "{{gauche}} piensa primero en ahorrar, {{droite}} primero en disfrutar. Los ahorradores y los gastadores suelen acabar juntos, y es una de las fuentes de discusión más frecuentes. Nadie se equivoca: el dinero suele significar seguridad para uno y libertad para el otro.",
+          "traitGauche": "piensa primero en ahorrar",
+          "traitDroite": "disfruta de su dinero"
+        },
+        "travail": {
+          "titre": "El lugar del trabajo",
+          "gauche": "Un gran lugar",
+          "droite": "Solo para vivir",
+          "memeGauche": "El trabajo cuenta mucho para vosotros, y entendéis las noches y los fines de semana que puede quitar el del otro. Aun así, guardad tiempo que sea solo vuestro.",
+          "memeDroite": "Para vosotros, el trabajo sirve sobre todo para vivir. Protegéis vuestro tiempo libre, y estáis de acuerdo en eso.",
+          "memeMilieu": "Dais el mismo lugar al trabajo: importante, sin que lo ocupe todo.",
+          "nuance": "El trabajo ocupa un poco más de sitio para {{gauche}} que para {{droite}}. Nada preocupante, mientras vuestras noches juntos sigan protegidas.",
+          "loin": "Para {{gauche}}, el trabajo es una gran parte de su vida. Para {{droite}}, es ante todo una forma de ganarse la vida. Las noches y los fines de semana que se lleva el trabajo pueden vivirse como un abandono por uno, y los reproches como una falta de apoyo por el otro.",
+          "traitGauche": "da un gran lugar al trabajo y a sus ambiciones",
+          "traitDroite": "quiere que el trabajo deje sitio a la vida"
+        },
+        "attentions": {
+          "titre": "Los pequeños detalles",
+          "gauche": "Cuentan mucho",
+          "droite": "No hacen falta pruebas",
+          "memeGauche": "Los pequeños detalles y las fechas que celebrar cuentan mucho para vosotros. Habláis el mismo idioma, aprovechadlo.",
+          "memeDroite": "No necesitáis regalos ni fechas celebradas para saber que el otro os quiere. Habláis el mismo idioma.",
+          "memeMilieu": "Dais el mismo lugar a los pequeños detalles: agradables, sin hacer de ellos un asunto.",
+          "nuance": "Los pequeños detalles cuentan un poco más para {{gauche}} que para {{droite}}. Un mensaje durante el día, de vez en cuando, suele bastar.",
+          "loin": "Para {{gauche}}, una nota, un pequeño regalo o una fecha celebrada quieren decir «pienso en ti». Para {{droite}}, no son imprescindibles. El riesgo es que un olvido se lea como una falta de amor, cuando no lo es. Se aprende muy bien: basta con saber qué cuenta para el otro.",
+          "traitGauche": "necesita pequeños detalles y fechas celebradas",
+          "traitDroite": "no da mucha importancia a los regalos ni a las fechas"
+        },
+        "disputes": {
+          "titre": "Cuando hay roces",
+          "gauche": "Hablarlo enseguida",
+          "droite": "Dejar que se calme",
+          "memeGauche": "Preferís arreglar las cosas enseguida, sin dejarlas pasar. Solo tened cuidado de no hablar cuando todavía estáis demasiado enfadados.",
+          "memeDroite": "Preferís dejar que se calmen las cosas antes de hablar, o dejarlas pasar. Evita los estallidos, pero algunos temas pueden quedarse pendientes mucho tiempo.",
+          "memeMilieu": "Tenéis la misma manera de llevar un desacuerdo: ni con prisas, ni dejándolo pasar.",
+          "nuance": "{{gauche}} quiere hablarlo un poco antes que {{droite}}. Poneos de acuerdo en un plazo: una hora, esa misma noche, a la mañana siguiente.",
+          "loin": "Cuando hay roces, {{gauche}} quiere hablarlo enseguida y {{droite}} necesita que se calmen las cosas. Es uno de los círculos de discusión más estudiados en las parejas: cuanto más insiste uno, más se cierra el otro.",
+          "traitGauche": "quiere arreglar los desacuerdos enseguida",
+          "traitDroite": "necesita que se calmen las cosas antes de hablar"
+        },
+        "jardin": {
+          "titre": "Nada que esconder o un jardín secreto",
+          "gauche": "Nada que esconder",
+          "droite": "Un jardín secreto",
+          "memeGauche": "Lo compartís todo, móvil y contraseñas incluidos, y no os supone ningún problema. Estáis de acuerdo, que es lo importante.",
+          "memeDroite": "Cada uno guarda su móvil y sus contraseñas, y os parece bien. Estáis de acuerdo, que es lo importante.",
+          "memeMilieu": "Tenéis la misma idea de lo que se comparte y de lo que queda para cada uno.",
+          "nuance": "{{droite}} cuida un poco más su jardín secreto que {{gauche}}. Es una diferencia ligera, que solo es un problema si hace nacer sospechas.",
+          "loin": "Para {{gauche}}, compartirlo todo es lo normal, móvil y contraseñas incluidos. Para {{droite}}, eso es personal. Cuidado con el malentendido: guardar el móvil para uno no significa esconder algo, y querer compartirlo no significa desconfiar.",
+          "traitGauche": "lo comparte todo, móvil y contraseñas incluidos",
+          "traitDroite": "quiere guardar una parte de su vida privada"
+        }
+      }
+    },
+    "dynamiques": {
+      "intro": "Este capítulo relaciona vuestras respuestas entre sí. No habla de una pregunta, sino de lo que se repite cuando se leen juntas: lo que os sostiene, y los círculos que pueden desgastaros si no los veis venir.",
+      "forcesTitre": "Lo que os sostiene",
+      "forcesAucune": "En vuestras respuestas no destaca claramente ninguna fortaleza, algo que pasa a menudo en una mala época. Vuestros acuerdos siguen ahí: están en la lista, área por área.",
+      "cerclesTitre": "Los círculos que conviene vigilar",
+      "aucunCercle": "En vuestras respuestas no aparece ningún círculo. Tenéis diferencias, como todas las parejas, pero no se alimentan unas a otras.",
+      "vu": "Lo que muestran vuestras respuestas",
+      "souvent": "Lo que suele pasar",
+      "sortir": "Para salir de ahí",
+      "question": "Preguntaos",
+      "aussi": "Para tener en cuenta también",
+      "fort": "Muy presente",
+      "solo": "Todo lo que se refiere a {{nom}} viene de lo que crees que respondería.",
+      "alertes": {
+        "poursuite": {
+          "titre": "Uno insiste, el otro se aparta",
+          "resume": "Durante una discusión, {{insiste}} necesita hablarlo enseguida y {{recule}} necesita tomar distancia. Cuanto más insiste uno, más se aleja el otro.",
+          "souvent": "Es uno de los círculos de discusión más estudiados en las parejas. Quien insiste tiene miedo de que nada se arregle. Quien se aparta necesita calmarse y se siente atacado. Cada uno reacciona a la reacción del otro, y la discusión da vueltas. Nadie se equivoca: son dos maneras de protegerse. Lo que lo cambia todo es verlo venir y ponerse de acuerdo antes.",
+          "sortir": [
+            "Acordad en frío una pausa: una palabra clave, al menos veinte minutos, y la hora a la que la retomáis.",
+            "{{recule}}, di siempre cuándo vuelves. Es lo que más tranquiliza a quien espera.",
+            "{{insiste}}, empieza por lo que sientes en vez de por un reproche: «Necesito que lo hablemos, porque me pesa»."
+          ],
+          "question": "Cuando me alejo durante una discusión, ¿qué sientes? ¿Y tú, cuando insisto?"
+        },
+        "monteeVite": {
+          "titre": "Se enciende rápido",
+          "resume": "Queréis arreglar las cosas enseguida, y cuando se calienta el ambiente, el tono sube rápido.",
+          "souvent": "Querer resolver un desacuerdo sin esperar es más bien una fortaleza. El problema llega cuando ya estáis enfadados: se dicen cosas que no se piensan, y la discusión deja más huella que el tema del principio. La manera en que empieza una discusión suele anunciar cómo acaba.",
+          "sortir": [
+            "Empezad vuestros desacuerdos con suavidad: un hecho concreto y lo que sentís, sin «siempre haces...».",
+            "En cuanto uno de vosotros note que sube el enfado, que lo diga, y haced una pausa de veinte minutos, cada uno por su lado.",
+            "Retomadlo cuando estéis tranquilos, empezando por aquello en lo que estáis de acuerdo."
+          ],
+          "question": "¿Qué digo o hago que más te enfada durante una discusión?"
+        },
+        "silence": {
+          "titre": "Lo dejáis pasar",
+          "resume": "Cuando algo no va bien, preferís dejarlo pasar antes que hablarlo.",
+          "souvent": "Algunas parejas viven muy bien así: evitan las discusiones y se centran en lo que va bien. El riesgo está en los temas importantes. Lo que no se dice no desaparece. Se acumula, y un día sale de golpe, a menudo por una tontería.",
+          "sortir": [
+            "Fijad una cita corta cada semana para decir lo que os ha molestado, aunque sea un detalle.",
+            "Decid las cosas pequeñas mientras todavía son pequeñas. Es más fácil de lo que parece.",
+            "Elegid un tema de este informe del que nunca hayáis hablado, y sacadlo esta semana."
+          ],
+          "question": "¿Hay algo que nunca me hayas dicho por miedo a cómo reaccionaría?"
+        },
+        "charge": {
+          "titre": "El día a día recae en {{porte}}",
+          "resume": "Estáis de acuerdo en que es sobre todo {{porte}} quien hace funcionar el día a día de la casa.",
+          "souvent": "El trabajo más pesado no se ve: pensar en todo, anticiparse, prever. Quien lo lleva se cansa sin decirlo siempre, y el otro no se da cuenta, porque ese trabajo es invisible. Este desequilibrio es una de las fuentes de discusión más frecuentes, incluso en las parejas que se llevan bien.",
+          "sortir": [
+            "Haced la lista de todo lo que hay que hacer en casa, incluido lo que no se ve: acordarse de las citas, de los regalos, de lo que falta.",
+            "Repartid tareas enteras, de principio a fin. {{autre}} no «echa una mano»: se trata de encargarse, sin esperar a que se lo pidan.",
+            "Volved a hacer balance dentro de un mes, y cambiad lo que no funcione."
+          ],
+          "question": "¿Qué haces por nosotros que yo ni siquiera veo?"
+        },
+        "chacunPlus": {
+          "titre": "Cada uno cree que hace más",
+          "resume": "En varias tareas del día a día, cada uno cree que hace más que el otro.",
+          "souvent": "Es muy habitual, y no es mala fe: uno ve todo lo que hace, y solo una parte de lo que hace el otro. El riesgo es que cada uno se sienta poco reconocido, y que se convierta en una fuente de reproches.",
+          "sortir": [
+            "Durante una semana, apuntad cada uno lo que hacéis por la casa, y luego comparad vuestras listas.",
+            "Decidle al otro una cosa que hace y que no habíais visto.",
+            "Después, repartid las tareas en bloques enteros, y apuntad quién hace qué."
+          ],
+          "question": "¿Qué te gustaría que notara más a menudo?"
+        },
+        "desir": {
+          "titre": "Vuestro deseo no va al mismo ritmo",
+          "resume": "En este momento, a {{plus}} le gustaría tener relaciones sexuales más a menudo que a {{moins}}.",
+          "souvent": "Es una de las situaciones más frecuentes en las parejas que duran, y no es un problema en sí. Lo que cuenta es la manera de vivirlo. Quien tiene más ganas puede sentirse rechazado, y quien tiene menos puede sentirse presionado. Y cuanto más se evita hablarlo, más crece la diferencia.",
+          "sortir": [
+            "Habladlo fuera del dormitorio, en un momento tranquilo, sin intentar convencer.",
+            "Separad la ternura del sexo: los abrazos que no piden nada más quitan mucha presión.",
+            "Decid cada uno lo que os da ganas, y lo que os las quita."
+          ],
+          "question": "¿Qué te da ganas de mí, y qué te las quita?"
+        },
+        "deuxVitesses": {
+          "titre": "No vivís la pareja igual",
+          "resume": "En este momento, {{bas}} vive la pareja peor que {{haut}} ({{nBas}} frente a {{nHaut}}).",
+          "souvent": "Pasa a menudo, y la mayoría de las veces quien está bien no se da cuenta. No por indiferencia: quien está peor habla poco de ello, o no en el momento adecuado. Las respuestas donde la diferencia es mayor muestran por dónde empezar.",
+          "sortir": [
+            "{{haut}}, pregunta a {{bas}} cómo está de verdad, y escucha hasta el final sin defenderte.",
+            "{{bas}}, di una cosa concreta que te haría bien este mes.",
+            "Volved a hacer este balance dentro de un mes, con las mismas preguntas."
+          ],
+          "question": "¿Qué te haría sentirte mejor en nuestra pareja, ahora mismo?"
+        },
+        "difficile": {
+          "titre": "Una mala época",
+          "resume": "Estáis pasando una mala época, y cada uno lo dice ({{paire}}).",
+          "souvent": "Muchas parejas pasan por épocas así, y muchas salen de ellas. Pero cuando estáis mal a la vez, es difícil salir solos. Es el momento de pedir ayuda, antes de que se instalen las costumbres.",
+          "sortir": [
+            "Pedid cita con un terapeuta de pareja: está para eso.",
+            "Mientras tanto, elegid una sola cosa de este informe para cambiar, no más.",
+            "Guardad un momento a la semana en el que no habléis de los problemas."
+          ],
+          "question": "¿Qué nos hacía bien la última vez que las cosas iban mejor?"
+        },
+        "avenir": {
+          "titre": "La cuestión del futuro",
+          "resume": {
+            "doute": "{{doute}} tiene la impresión de implicarse más en la relación que {{autre}}.",
+            "incertain": "{{doute}} tiene dudas sobre vuestro futuro juntos.",
+            "croise": "{{doute}} tiene la impresión de implicarse más en la relación que {{autre}}, y {{autre}} tiene dudas sobre vuestro futuro juntos.",
+            "deux": "Cada uno tiene dudas sobre vuestro futuro juntos."
+          },
+          "souvent": "Es probablemente el tema más importante de este informe. Cuando uno duda, el otro suele notarlo sin poder ponerle palabras, y cada uno se protege comprometiéndose un poco menos. Estas dudas no dicen lo que va a pasar. Dicen que ha llegado el momento de hablarlo con franqueza, sin esperar a que pase solo.",
+          "sortir": [
+            "Habladlo directamente, en un momento tranquilo: qué os hace dudar, y desde cuándo.",
+            "Decid también lo que os retiene y lo que os gusta de vuestra pareja. Las dudas no lo dicen todo.",
+            "Si la conversación es demasiado difícil para tenerla solos, un terapeuta de pareja puede ayudaros."
+          ],
+          "question": "¿Qué necesitarías para creer en nosotros?"
+        },
+        "appels": {
+          "titre": "Estar ahí en el día a día",
+          "resume": {
+            "un": "{{manque}} tiene la impresión de que {{autre}} no siempre está ahí en el día a día: para escuchar, para compartir las buenas noticias, para saber qué pasa en su vida.",
+            "deux": "Cada uno tiene la impresión de que el otro no siempre está ahí en el día a día: para escuchar, para compartir las buenas noticias, para saber qué pasa en su vida."
+          },
+          "souvent": "Una pareja se juega mucho en los pequeños momentos: una buena noticia que se cuenta, un comentario sobre el día, una pregunta. Cada vez, el otro puede volverse hacia ti o pasar de largo. La manera de reaccionar a las buenas noticias del otro cuenta incluso más que el apoyo en los momentos duros. Son reflejos, y se recuperan rápido.",
+          "sortir": [
+            "Cuando el otro os cuente una buena noticia, haced dos preguntas antes de hablar de otra cosa.",
+            "Guardad diez minutos cada noche para contaros el día, con el móvil apartado.",
+            "Una vez a la semana, preguntad al otro qué le ronda por la cabeza estos días."
+          ],
+          "question": "La última vez que tenías ganas de contarme algo, ¿estaba yo de verdad ahí?"
+        },
+        "reparation": {
+          "titre": "Volver el uno hacia el otro",
+          "resume": "Después de una discusión, no siempre conseguís reconciliaros.",
+          "premier": "Y es sobre todo {{premier}} quien da el primer paso.",
+          "souvent": "Las parejas que duran no discuten menos que las demás. Lo que las distingue es que saben volver el uno hacia el otro después: un gesto, una broma, un «perdona». Cuando faltan esos pequeños gestos, cada discusión deja huella, y las huellas se suman.",
+          "sortir": [
+            "Elegid juntos vuestras frases de reconciliación, para decirlas aunque sigáis un poco enfadados: «¿Empezamos de nuevo?», «No debí decir eso».",
+            "Aceptad la mano tendida, aunque sea torpe. Lo que cuenta es el gesto.",
+            "Si el primer paso viene siempre del mismo lado, cambiad la próxima vez."
+          ],
+          "question": "¿Qué te ayuda más a hacer las paces después de una discusión?"
+        },
+        "argent": {
+          "titre": "Uno ahorra, el otro disfruta",
+          "resume": "{{econome}} piensa primero en ahorrar, {{depense}} primero en disfrutar del dinero.",
+          "souvent": "Los ahorradores y los gastadores suelen acabar juntos, y esta diferencia está entre las fuentes de discusión más frecuentes. Las discusiones de dinero tienen además algo especial: vuelven más a menudo que las demás y se resuelven peor. Detrás del dinero suele estar la seguridad para uno y la libertad para el otro.",
+          "sortir": [
+            "Dividid vuestro dinero en tres partes: una para la pareja, otra para vuestros proyectos, y otra que cada uno gasta sin dar explicaciones.",
+            "Fijad una cantidad a partir de la cual lo habláis antes de comprar.",
+            "Haced un repaso corto del dinero cada mes, siempre el mismo día, para que el tema no vuelva en forma de discusión."
+          ],
+          "question": "¿Qué representa el dinero para ti: la seguridad, la libertad, otra cosa?"
+        },
+        "argentTabou": {
+          "titre": "El dinero, un tema que evitáis",
+          "resume": "Os resulta incómodo hablar de dinero juntos.",
+          "souvent": "Muchas parejas evitan el tema para no discutir. Pero el dinero vuelve de todas formas, con una compra, una factura o un proyecto. Y una discusión de dinero que no se ha preparado se resuelve peor que las demás.",
+          "sortir": [
+            "Empezad por lo más sencillo: lo que cada uno gana y gasta cada mes, sin juzgar.",
+            "Fijad un repaso del dinero de veinte minutos al mes, siempre el mismo día.",
+            "Decidid una cantidad a partir de la cual lo habláis antes de comprar."
+          ],
+          "question": "¿Qué te incomoda cuando hablamos de dinero?"
+        },
+        "espace": {
+          "titre": "Juntos, y cada uno por su lado",
+          "resume": "A {{proche}} le gustaría compartir más cosas en pareja, mientras que {{bulle}} necesita guardar tiempo y amigos propios.",
+          "souvent": "La necesidad de estar juntos y la de ser uno mismo tiran en dos direcciones, en todas las parejas. Cuando no estáis en el mismo punto, cada uno puede leer mal al otro: el tiempo para uno parece un rechazo, y la petición de cercanía, una falta de confianza. No es ni lo uno ni lo otro.",
+          "sortir": [
+            "Poned ambas cosas en vuestra agenda: una noche en pareja protegida, y tiempo para cada uno, anunciado con antelación.",
+            "{{bulle}}, cuando te tomes tiempo para ti, dilo con sencillez, y di cuándo volverás.",
+            "{{proche}}, aprovecha ese tiempo para hacer algo que te siente bien, solo para ti."
+          ],
+          "question": "¿Qué necesitas para sentirte cerca de mí, y qué para sentirte libre?"
+        },
+        "familles": {
+          "titre": "El lugar de las familias",
+          "resume": "La familia cuenta mucho más para {{famille}} que para {{couple}}: las visitas, las fiestas, vivir cerca.",
+          "souvent": "Es un tema que crece con el tiempo: las fiestas y las vacaciones, y un día los hijos y los abuelos, o un padre que se hace mayor. Cada familia tiene sus costumbres y sus expectativas. Si no ponéis vuestras propias reglas, las ponen las familias, y uno de vosotros acaba atrapado en medio.",
+          "sortir": [
+            "Fijad juntos el ritmo de las visitas y el reparto de las fiestas, para el año que viene.",
+            "Cuando haya un problema, cada uno habla con su propia familia, nunca con la del otro.",
+            "Delante de vuestras familias, defendeos el uno al otro, y guardad vuestros desacuerdos para cuando estéis solos."
+          ],
+          "question": "¿Qué te gustaría que mi familia supiera, o hiciera de otra manera?"
+        },
+        "defendre": {
+          "titre": "Frente a las familias",
+          "resume": {
+            "un": "Si su familia critica a {{autre}}, {{nom}} no siempre sale en su defensa en el momento.",
+            "deux": "Si vuestra familia critica al otro, no siempre salís en su defensa en el momento."
+          },
+          "souvent": "No querer conflictos con la propia familia se entiende. Pero quien es criticado delante del otro, sin que el otro reaccione, suele vivirlo como un abandono. Son momentos que se recuerdan mucho tiempo.",
+          "sortir": [
+            "Decidle al otro lo que haréis la próxima vez. Una palabra en el momento basta, lo demás puede esperar.",
+            "Después, hablad con vuestra propia familia, sin el otro delante.",
+            "Poneos de acuerdo en lo que no se dice delante de ninguno de vosotros."
+          ],
+          "question": "¿Hubo algún momento con mi familia en el que habrías necesitado que te defendiera?"
+        },
+        "rythmes": {
+          "titre": "Uno quiere novedad, el otro sus costumbres",
+          "resume": "{{aventure}} necesita novedad y cambio, mientras que {{habitudes}} prefiere sus costumbres.",
+          "souvent": "Este tipo de diferencia suele ser una suerte: uno arrastra al otro, el otro da estabilidad. Se vuelve difícil cuando uno se aburre y el otro se siente empujado. Hacer cosas nuevas juntos acerca, incluso cosas pequeñas, siempre que a cada uno le apetezca.",
+          "sortir": [
+            "Una vez al mes, haced algo que nunca hayáis hecho juntos, elegido por turnos.",
+            "{{habitudes}}, elige la primera: una novedad que de verdad te apetezca.",
+            "{{aventure}}, conserva una o dos costumbres que cuentan para el otro, sin tocarlas."
+          ],
+          "question": "¿Qué te gustaría que hiciéramos juntos por primera vez?"
+        }
+      },
+      "forces": {
+        "projets": {
+          "titre": "Queréis la misma vida",
+          "phrase": "En los temas que marcan una vida, habéis respondido igual casi en todo. Es la base más sólida que puede tener una pareja."
+        },
+        "admiration": {
+          "titre": "Os admiráis",
+          "phrase": "Os tenéis mucha admiración. Es lo que mejor protege a una pareja en los momentos de tensión."
+        },
+        "reparation": {
+          "titre": "Sabéis hacer las paces",
+          "phrase": "Después de una discusión, casi siempre conseguís reconciliaros. Las parejas que duran no discuten menos que las demás: saben volver mejor el uno hacia el otro.",
+          "premier": "Suele ser {{premier}} quien da el primer paso."
+        },
+        "disputesPropres": {
+          "titre": "Vuestras discusiones siguen siendo respetuosas",
+          "phrase": "Las actitudes que más desgastan a una pareja, como los reproches que apuntan a la persona, la burla o el muro de silencio, son raras en vosotros."
+        },
+        "appels": {
+          "titre": "Estáis ahí el uno para el otro",
+          "phrase": "Recibís las buenas noticias del otro con entusiasmo, y sabéis lo que pasa en la vida del otro. Son esos pequeños momentos los que mantienen unida a una pareja."
+        },
+        "etreSoi": {
+          "titre": "Seguís siendo vosotros mismos",
+          "phrase": "Os sentís libres de ser vosotros mismos con el otro. Parece sencillo, pero es una de las bases de una pareja que va bien."
+        },
+        "partage": {
+          "titre": "Compartís el día a día",
+          "phrase": "Estáis de acuerdo en que os repartís las tareas a partes iguales. Es poco habitual, y evita muchas discusiones."
+        },
+        "intimite": {
+          "titre": "Estáis bien en la intimidad",
+          "phrase": "El deseo está presente por ambas partes, y vuestra vida íntima os satisface a cada uno."
+        },
+        "regler": {
+          "titre": "No dejáis que nada se alargue",
+          "phrase": "Cuando algo no va bien, lo habláis rápido, y sin que se desborde."
+        }
+      }
+    },
+    "plan": {
+      "intro": "Vuestras cuatro próximas semanas, construidas a partir de lo que este informe ha detectado. Cada semana, una conversación sobre un tema en el que no respondéis igual, y un ejercicio corto para hacer juntos. Mantened la misma noche de una semana a otra.",
+      "semaine": "Semana {{n}}",
+      "conversation": "La conversación",
+      "conversationTexte": "Vuestra conversación n.º {{n}}, explicada en el capítulo {{chap}}.",
+      "conversationAucune": "Ningún tema nuevo esta semana: tomaos tiempo para el ejercicio.",
+      "exercice": "El ejercicio",
+      "pourquoi": "Por qué para vosotros",
+      "comment": "Cómo hacerlo",
+      "ensuite": "Y después",
+      "troisMois": "Dentro de tres meses, releed este plan y repetid el ejercicio que más bien os haya hecho.",
+      "sixMois": "Dentro de seis meses, volved a hacer la evaluación para ver qué ha cambiado entre vosotros.",
+      "signal": {
+        "critique": "Los reproches que apuntan a la persona vuelven en vuestras discusiones.",
+        "defense": "Cuando uno hace un reproche, el otro suele defenderse en lugar de escuchar.",
+        "mepris": "La burla o la ironía aparecen a veces en vuestras discusiones, y es la actitud que más desgasta a una pareja.",
+        "retrait": "A veces uno de vosotros se cierra por completo durante una discusión."
+      },
+      "envie": {
+        "tps1": "A {{nom}} le gustaría tener mucho más tiempo a solas en pareja.",
+        "tps1Deux": "Os gustaría tener mucho más tiempo a solas en pareja.",
+        "tps9": "A {{nom}} le gustaría hacer más cosas nuevas en pareja.",
+        "tps9Deux": "Os gustaría hacer más cosas nuevas en pareja."
+      },
+      "defaut": {
+        "appreciation": "Para cuidar lo que va bien: deciros lo que apreciáis el uno del otro es lo que mejor protege a una pareja.",
+        "rendezvous": "Para guardar tiempo para vosotros, incluso cuando todo va bien.",
+        "point": "Para que las cosas pequeñas se digan antes de hacerse grandes.",
+        "nouveaute": "Para seguir viviendo cosas nuevas juntos.",
+        "appels": "Para seguir atentos el uno al otro en el día a día."
+      }
+    },
+    "exercices": {
+      "pause": {
+        "titre": "La pausa de veinte minutos",
+        "duree": "15 minutos para prepararla",
+        "quoi": "Cuando una discusión se calienta, el cuerpo se acelera y se deja de escuchar. Una pausa de al menos veinte minutos deja que vuelva la calma. Funciona si está prevista de antemano, con una hora de vuelta.",
+        "etapes": [
+          "Elegid una palabra o un gesto que signifique «pausa», que cualquiera de vosotros pueda usar.",
+          "Durante la pausa, haced otra cosa: caminar, ordenar, escuchar música. Evitad darle vueltas a lo que vais a responder.",
+          "Volved a la hora acordada, y retomad por lo más justo que haya dicho el otro."
+        ]
+      },
+      "douceur": {
+        "titre": "Empezar con suavidad",
+        "duree": "Una semana, en cada desacuerdo",
+        "quoi": "La manera en que empieza una discusión suele anunciar cómo acaba. Un reproche que apunta a la persona («siempre haces...») provoca una defensa. Una frase que habla de un hecho y de un sentimiento abre la conversación.",
+        "etapes": [
+          "Cambiad «siempre haces» por un hecho concreto: «anoche, los platos se quedaron sin fregar».",
+          "Decid lo que sentís: «me cansó tener que encargarme {solo|sola|solo/a}».",
+          "Terminad con lo que necesitáis: «me gustaría que nos turnáramos por las noches».",
+          "Cuando hable el otro, buscad lo que hay de cierto en lo que dice antes de responder."
+        ]
+      },
+      "point": {
+        "titre": "La charla del domingo",
+        "duree": "20 minutos a la semana",
+        "quoi": "Una cita corta y regular para hablar de lo que va bien y de lo que molesta, antes de que se acumule. Las cosas pequeñas dichas a tiempo no se convierten en grandes discusiones.",
+        "etapes": [
+          "Elegid un momento fijo de la semana, siempre el mismo, con el móvil apartado.",
+          "Empezad cada uno por una cosa que os haya gustado esta semana, y luego una que haya sido difícil.",
+          "Decidid una sola cosa pequeña que hacer la semana siguiente."
+        ]
+      },
+      "inventaire": {
+        "titre": "El inventario de tareas",
+        "duree": "45 minutos, y un repaso cada mes",
+        "quoi": "Solo se reparte bien lo que se ve. Hacer la lista de todo lo que hace funcionar la casa saca a la luz el trabajo invisible, el que consiste en pensar en todo.",
+        "etapes": [
+          "Apuntad todo lo que hay que hacer en casa, incluido lo que no se ve: las citas, los regalos, los papeles, lo que falta.",
+          "Anotad quién se encarga hoy de cada cosa, de principio a fin.",
+          "Repartid tareas enteras: quien se queda con una tarea también la tiene en la cabeza, sin que haya que recordársela.",
+          "Volved a hacer balance dentro de un mes."
+        ]
+      },
+      "desir": {
+        "titre": "Hablar del deseo, fuera del dormitorio",
+        "duree": "30 minutos, en un momento tranquilo",
+        "quoi": "Del deseo se habla mal en la cama, en el momento en que uno dice que no. Se habla mejor en otro sitio, en frío, sin esperar nada de la conversación.",
+        "etapes": [
+          "Elegid un momento tranquilo, lejos del dormitorio: un paseo, un trayecto en coche.",
+          "Decid cada uno lo que os da ganas, y lo que os las quita.",
+          "Hablad también de ternura: abrazos que no piden nada más.",
+          "No decidáis nada esa noche. Se trata de entender al otro."
+        ]
+      },
+      "ecoute": {
+        "titre": "«¿Y tú, cómo estás?»",
+        "duree": "15 minutos, dos veces por semana",
+        "quoi": "Un momento en el que uno cuenta lo que está viviendo y el otro escucha, sin defenderse ni proponer soluciones. Suele ser lo que más falta cuando uno está peor que el otro.",
+        "etapes": [
+          "Uno de vosotros cuenta durante diez minutos lo que va bien y lo que va peor ahora mismo.",
+          "El otro escucha hasta el final, y luego resume en una frase lo que se ha dicho.",
+          "Ni consejos ni defensas: solo se trata de entender.",
+          "Cambiad los papeles la vez siguiente."
+        ]
+      },
+      "avenir": {
+        "titre": "Vuestra pareja dentro de cinco años",
+        "duree": "1 hora, una noche sin prisas",
+        "quoi": "Imaginar vuestra vida dentro de cinco años muestra lo que cada uno espera, y lo que le hace dudar. Es más fácil hablar del futuro contándolo que preguntándose «¿tenemos futuro?».",
+        "etapes": [
+          "Escribid cada uno por su lado cómo es un día de vuestra vida dentro de cinco años: dónde, con quién, qué hacéis.",
+          "Leeos los textos, sin comentar enseguida.",
+          "Anotad lo que se repite en ambos textos, y lo que no se parece.",
+          "Hablad de las diferencias una a una, empezando por la más sencilla."
+        ]
+      },
+      "appels": {
+        "titre": "Las buenas noticias",
+        "duree": "Todos los días, durante una semana",
+        "quoi": "Cuando el otro cuenta algo bueno, vuestra reacción cuenta tanto como los grandes momentos. Una reacción entusiasta y curiosa acerca; una reacción distraída aleja, incluso sin querer.",
+        "etapes": [
+          "Cuando el otro os cuente una buena noticia, dejad lo que estéis haciendo.",
+          "Haced dos preguntas: «¿Cómo te enteraste?», «¿Qué cambia para ti?»",
+          "Por la noche, contaos el mejor momento del día."
+        ]
+      },
+      "reparation": {
+        "titre": "Vuestras frases para hacer las paces",
+        "duree": "20 minutos, una vez",
+        "quoi": "Lo que salva una discusión es un gesto para volver el uno hacia el otro. Estos gestos funcionan mejor cuando se eligen de antemano, en frío.",
+        "etapes": [
+          "Escribid juntos cinco frases que quieran decir «hacemos las paces»: «¿Empezamos de nuevo?», «No debí decir eso», «En eso tienes razón».",
+          "Guardadlas en un sitio que veáis todos los días.",
+          "La próxima vez que se tuerza la cosa, usad una, aunque el enfado no se haya pasado del todo.",
+          "Cuando el otro use una, aceptadla."
+        ]
+      },
+      "budget": {
+        "titre": "El presupuesto en tres partes",
+        "duree": "1 hora, y luego 20 minutos al mes",
+        "quoi": "Un presupuesto claro evita que cada compra se convierta en un debate. El reparto en tres partes deja a cada uno su libertad, y protege a la vez los proyectos de la pareja.",
+        "etapes": [
+          "Haced la lista de vuestros ingresos y de vuestros gastos fijos.",
+          "Decidid tres partes: los gastos de la pareja, el ahorro para vuestros proyectos, y una cantidad para cada uno, para gastar sin dar explicaciones.",
+          "Fijad una cantidad a partir de la cual se habla antes de comprar.",
+          "Haced un repaso de veinte minutos al mes, siempre el mismo día."
+        ]
+      },
+      "agenda": {
+        "titre": "El tiempo en pareja y el tiempo para uno",
+        "duree": "15 minutos cada domingo",
+        "quoi": "Cuando uno quiere más tiempo juntos y el otro más tiempo para sí, ambas necesidades se resuelven mejor en una agenda que en una discusión.",
+        "etapes": [
+          "Cada domingo, reservad en la semana una noche solo para vosotros.",
+          "Reservad también un momento para cada uno, sin el otro, anunciado con antelación.",
+          "Proteged esos momentos como una cita: no se cancelan por cualquier cosa."
+        ]
+      },
+      "familles": {
+        "titre": "Vuestras reglas con las familias",
+        "duree": "45 minutos, una vez al año",
+        "quoi": "Cada familia tiene sus costumbres y sus expectativas. Poner vuestras propias reglas evita que uno se quede atrapado entre su familia y su pareja.",
+        "etapes": [
+          "Fijad el ritmo de visitas y de llamadas que os conviene.",
+          "Repartid las fiestas del año que viene: dónde, con quién, cuánto tiempo.",
+          "Cuando haya que decir que no, cada uno se lo dice a su propia familia.",
+          "Delante de las familias, mostraos de acuerdo. Los desacuerdos se resuelven entre vosotros."
+        ]
+      },
+      "appreciation": {
+        "titre": "Lo que aprecio de ti",
+        "duree": "2 minutos al día, durante dos semanas",
+        "quoi": "Sentirse apreciado hace estar más atento al otro y más comprometido. Es también lo que mejor protege a una pareja del desprecio, que la desgasta más que todo lo demás.",
+        "etapes": [
+          "Cada día, decidle al otro una cosa concreta que hayáis apreciado: un gesto, una frase, un favor.",
+          "Una vez a la semana, decid una cualidad que admiráis en el otro, con un ejemplo.",
+          "Cuando seáis vosotros quienes reciben el agradecimiento, no le quitéis importancia: decid simplemente gracias."
+        ]
+      },
+      "rendezvous": {
+        "titre": "La cita de la semana",
+        "duree": "Una noche a la semana",
+        "quoi": "Las parejas que se reservan un momento a solas cada semana dicen más a menudo que son muy felices. No hace falta salir: basta con un momento protegido, solo para vosotros.",
+        "etapes": [
+          "Elegid una noche fija, sin hijos, sin amigos, sin pantallas.",
+          "Elegid la actividad por turnos.",
+          "Durante ese rato, no se habla ni de organización ni de problemas."
+        ]
+      },
+      "nouveaute": {
+        "titre": "Una primera vez al mes",
+        "duree": "Una salida al mes",
+        "quoi": "Hacer juntos algo nuevo acerca, porque vivís un descubrimiento a dos. No tiene que ser algo grande: un barrio nuevo, un plato que nunca habéis probado, una actividad.",
+        "etapes": [
+          "Haced cada uno una lista de cinco cosas que nunca hayáis hecho juntos.",
+          "Cada mes, elegid una, por turnos.",
+          "Haced una foto cada vez: dentro de un año, tendréis doce recuerdos."
+        ]
+      }
+    },
+    "domaine": {
+      "ressort": "Lo que destaca",
+      "accord": "Vuestro acuerdo más sólido",
+      "ecart": "Vuestra mayor diferencia",
+      "lien": "Lo que dice de vosotros",
+      "lienTexte": "Capítulo {{n}}: «{{titre}}»"
+    },
+    "roles": {
+      "titre": "El reparto, según cada uno",
+      "selon": "Según {{nom}}",
+      "plutot": "Más bien {{nom}}",
+      "egal": "A partes iguales",
+      "meme": "Veis el mismo reparto en {{n}} de los {{total}} temas.",
+      "chacunPlus": "En {{n}} de estos temas, cada uno cree que hace más que el otro. Es muy habitual: uno ve todo lo que hace, y solo una parte de lo que hace el otro."
+    },
+    "conversations": {
+      "methode": "Para cada una, una sola regla: se escucha al otro hasta el final antes de responder, y solo se busca una solución cuando cada uno se ha sentido entendido.",
+      "ouvrir": "Para empezar",
+      "ouvrirTexte": "{{premier}} empieza y explica su respuesta, «{{repPremier}}». {{second}} escucha hasta el final y la resume en una frase, y luego explica la suya, «{{repSecond}}»."
+    },
+    "nature": {
+      "sansMilieu": "Un tema sin término medio: hay que decidirlo, y mejor decidirlo pronto.",
+      "negocie": "Un tema que se negocia: el momento, el lugar, la manera de hacerlo. Buscad lo que de verdad cuenta para cada uno detrás de su respuesta."
+    }
   }
 }

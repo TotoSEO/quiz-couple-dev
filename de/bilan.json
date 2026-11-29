@@ -277,7 +277,10 @@
         "conversationsN": "Eure nächsten {{n}} Gespräche, in der Reihenfolge, in der ihr sie führen solltet",
         "conversationsUn": "Euer nächstes Gespräch, und wie ihr es anfangt",
         "climat": "Das Klima in eurer Beziehung, und wer zu Hause was macht, aus der Sicht von euch beiden",
-        "pdf": "Der vollständige Bericht als PDF zum Aufheben, und sechs Monate lang online"
+        "pdf": "Der vollständige Bericht als PDF zum Aufheben, und sechs Monate lang online",
+        "lecture": "Eure Beziehungsanalyse auf einen Blick: was eure Antworten über eure Beziehung sagen, für euch geschrieben",
+        "profils": "Eure beiden Profile, was zwischen euch funktioniert, und die Kreisläufe, auf die ihr achten solltet",
+        "plan": "Ein Vier-Wochen-Plan: ein Gespräch und eine Übung pro Woche"
       },
       "chacunSr": "Also {{chacun}} pro Person.",
       "cine": "Weniger als eine Kinokarte pro Person.",
@@ -383,7 +386,7 @@
         "titre": "So lest ihr diesen Bericht",
         "p1": "Jeder von euch hat für sich geantwortet, ohne die Antworten des anderen zu sehen. Dieser Bericht stellt eure beiden Antwortreihen nebeneinander, Thema für Thema, damit ihr seht, wo ihr euch einig seid und wo ihr die Dinge unterschiedlich seht.",
         "p2": "Die Fragen stützen sich auf Forschung in der Paarpsychologie: Studien, die Paare über Jahre begleitet haben, und die Fragebögen, mit denen Paarberater vor einer Hochzeit arbeiten. Dieser Bericht ist keine Diagnose. Er ist eine Grundlage zum Reden, mit den richtigen Themen in der richtigen Reihenfolge.",
-        "p3": "Am einfachsten lest ihn zuerst jeder für sich und sprecht dann gemeinsam darüber, ein Thema nach dem anderen. Wenn ihr nicht wisst, wo ihr anfangen sollt, geht direkt zu euren nächsten vier Gesprächen.",
+        "p3": "Fangt mit „Eure Beziehungsanalyse auf einen Blick“ an, die das Wichtigste auf zwei Seiten zusammenfasst. Lest den Rest danach jeder für sich, und sprecht gemeinsam darüber, ein Thema nach dem anderen, mit eurem Vier-Wochen-Plan.",
         "reperes": "Legende",
         "accord": "Ihr habt dieselbe Antwort gegeben.",
         "proche": "Eure Antworten liegen nah beieinander.",
@@ -403,8 +406,12 @@
         "signaux": "Eure Warnsignale",
         "roles": "Wer macht was, aus der Sicht jedes Einzelnen",
         "domaines": "Bereich für Bereich",
-        "fin": "Zum Schluss",
-        "suite": "Und jetzt?"
+        "fin": "Was ihr behalten solltet",
+        "suite": "Und jetzt?",
+        "lecture": "Eure Beziehungsanalyse auf einen Blick",
+        "profils": "Eure beiden Profile",
+        "dynamiques": "Wie ihr als Paar funktioniert",
+        "plan": "Euer Vier-Wochen-Plan"
       },
       "ouvertures": {
         "synthese": "Zwei Zahlen, und was sie für euch beide bedeuten.",
@@ -416,8 +423,12 @@
         "signaux": "Die Streitgewohnheiten, die ein Paar zermürben, und wo ihr steht.",
         "roles": "Wer sich um was kümmert, aus der Sicht jedes Einzelnen.",
         "domaines": "Alle eure Antworten, Thema für Thema.",
-        "fin": "Was ihr behalten solltet, und womit ihr anfangt.",
-        "suite": "Wie ihr darüber redet, und wann ihr wieder Bilanz zieht."
+        "fin": "Eure Antworten anders gezählt: was trägt, und was Arbeit braucht.",
+        "suite": "Wie ihr darüber redet, und wann ihr wieder Bilanz zieht.",
+        "lecture": "Was eure hundert Antworten über eure Beziehung sagen.",
+        "profils": "Wie jeder von euch das Leben zu zweit sieht, Achse für Achse.",
+        "dynamiques": "Was zwischen euch funktioniert, und die Kreisläufe, auf die ihr achten solltet.",
+        "plan": "Ein Gespräch und eine Übung pro Woche, für euch ausgesucht."
       },
       "synthese": {
         "intro": "Zwei Zahlen fassen euren Analyse zusammen. Die erste zeigt, wie sehr ihr dasselbe gemeinsame Leben wollt. Die zweite zeigt, wie sich jeder von euch gerade in der Beziehung fühlt. Die beiden hängen nicht unbedingt zusammen: Man kann sich sehr einig sein und gerade eine schwierige Phase durchmachen, oder umgekehrt.",
@@ -576,7 +587,7 @@
         "signauxBasCourt": "In der Praxis kommen einige der Streitgewohnheiten, die ein Paar zermürben, bei euch gerade vor."
       },
       "fin": {
-        "intro": "Ihr habt alles gelesen, oder fast. Diese letzte Zusammenfassung wiederholt die erste nicht: Sie zählt eure Antworten anders, hält fest, was trägt und was Arbeit braucht, und schlägt eine Reihenfolge für eure Gespräche vor.",
+        "intro": "Ihr habt alles gelesen, oder fast. Diese Zusammenfassung wiederholt die erste nicht: Sie zählt eure Antworten anders und hält fest, was trägt und was Arbeit braucht. Das nächste Kapitel macht daraus einen Plan.",
         "repartition": "Alle eure verglichenen Antworten",
         "accordsPart": "Anteil gleicher Antworten",
         "accordsTexte": "Von {{total}} verglichenen Fragen habt ihr {{n}} Mal dieselbe Antwort gegeben, also {{part}} %. Der Rest verteilt sich auf ähnliche Antworten und Unterschiede.",
@@ -934,7 +945,7 @@
     },
     "rapport": {
       "titre": "Was zeigt euch der Beziehungscheck?",
-      "intro": "Ein richtiger Bericht, mit Kapiteln, Grafiken und zu jedem Unterschied Gesprächshilfen. Blättert durch.",
+      "intro": "Ein richtiger Bericht: ein Brief, für euch geschrieben, eure Profile, was zwischen euch funktioniert, jede Antwort im Vergleich und ein Plan für die nächsten Wochen. Blättert durch.",
       "pages": [
         {
           "img": "couverture",
@@ -942,14 +953,24 @@
           "texte": "Eure beiden Vornamen, das Datum und die Zahl der Bereiche und Fragen."
         },
         {
+          "img": "lecture",
+          "titre": "Eure Beziehungsanalyse auf einen Blick",
+          "texte": "Ein Brief, geschrieben aus euren Antworten: was euch trägt, was eure Aufmerksamkeit braucht, wo ihr anfangt."
+        },
+        {
           "img": "synthese",
           "titre": "Eure Zusammenfassung",
           "texte": "Eure Übereinstimmung, das Klima eurer Beziehung und eure Bereiche auf einem Radar."
         },
         {
-          "img": "carte",
-          "titre": "Die Karte eurer Bereiche",
-          "texte": "Ein Balken pro Bereich: gleiche, ähnliche und unterschiedliche Antworten."
+          "img": "profils",
+          "titre": "Eure beiden Profile",
+          "texte": "Zehn Achsen des Lebens zu zweit, der Platz von jedem, und die Gebrauchsanweisung von jedem."
+        },
+        {
+          "img": "dynamiques",
+          "titre": "Wie ihr als Paar funktioniert",
+          "texte": "Was zwischen euch funktioniert, und die Kreisläufe, die eine Beziehung zermürben, in euren Antworten erkannt."
         },
         {
           "img": "conversation",
@@ -967,9 +988,9 @@
           "texte": "Alle eure Antworten: zuerst, worin ihr euch einig seid, dann die Unterschiede."
         },
         {
-          "img": "fin",
-          "titre": "Zum Schluss",
-          "texte": "Was trägt, was Arbeit braucht, und ein Fahrplan."
+          "img": "plan",
+          "titre": "Euer Vier-Wochen-Plan",
+          "texte": "Ein Gespräch und eine Übung pro Woche, ausgesucht nach euren Antworten."
         }
       ],
       "legende": "Seiten aus einem Beispielbericht. Hannah und Lukas sind ein fiktives Paar."
@@ -1088,7 +1109,7 @@
         },
         {
           "q": "Warum muss man zahlen, um das Ergebnis zu sehen?",
-          "a": "Weil das Ergebnis der Bericht ist: eure Antworten im Vergleich, Thema für Thema, mit Gesprächshilfen. Die Fragen sind kostenlos, und ihr zahlt erst am Ende, falls ihr den Bericht wollt."
+          "a": "Weil das Ergebnis der Bericht ist: eure Antworten im Vergleich, Thema für Thema, was sie über eure Beziehung sagen, und ein Plan, um darüber zu reden. Die Fragen sind kostenlos, und ihr zahlt erst am Ende, falls ihr den Bericht wollt."
         },
         {
           "q": "Und wenn ich den Check allein mache?",

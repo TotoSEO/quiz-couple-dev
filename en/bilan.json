@@ -277,7 +277,10 @@
         "conversationsN": "Your next {{n}} conversations, in the order to have them",
         "conversationsUn": "Your next conversation, and how to start it",
         "climat": "The climate of your relationship, and who does what at home, as each of you sees it",
-        "pdf": "The full report as a PDF to keep, and online for six months"
+        "pdf": "The full report as a PDF to keep, and online for six months",
+        "lecture": "Your assessment in plain words: what your answers say about your relationship, written for you",
+        "profils": "Your two profiles, what works between you and the cycles to watch",
+        "plan": "A four-week plan: one conversation and one exercise a week"
       },
       "chacunSr": "That's {{chacun}} each.",
       "cine": "Less than a cinema ticket each.",
@@ -379,7 +382,7 @@
         "titre": "How to read this report",
         "p1": "Each of you answered on your own, without seeing the other's answers. This report puts your two sets of answers side by side, topic by topic, to show you where you agree and where you don't see things the same way.",
         "p2": "The questions are based on research in couple psychology: studies that followed couples for years, and the questionnaires marriage counsellors use before a wedding. This report isn't a diagnosis. It's a starting point for talking, with the right topics in the right order.",
-        "p3": "The easiest way is for each of you to read it on your own, then talk it through together, one topic at a time. If you're not sure where to start, go straight to your next four conversations.",
+        "p3": "Start with \"Your assessment in plain words\", which sums up the essentials in two pages. Then each read the rest on your own, and talk it through together, one topic at a time, following your four-week plan.",
         "reperes": "Key",
         "accord": "You gave the same answer.",
         "proche": "Your answers are close.",
@@ -399,8 +402,12 @@
         "signaux": "Your warning signs",
         "roles": "Who does what, as each of you sees it",
         "domaines": "Area by area",
-        "fin": "To finish",
-        "suite": "What now?"
+        "fin": "What to take away",
+        "suite": "What now?",
+        "lecture": "Your assessment in plain words",
+        "profils": "Your two profiles",
+        "dynamiques": "How you work as a couple",
+        "plan": "Your four-week plan"
       },
       "ouvertures": {
         "synthese": "Two numbers, and what they mean for the two of you.",
@@ -412,8 +419,12 @@
         "signaux": "The arguing habits that wear a couple down, and where you stand.",
         "roles": "Who takes care of what, as each of you sees it.",
         "domaines": "All your answers, topic by topic.",
-        "fin": "What to remember, and where to start.",
-        "suite": "How to talk about it, and when to take stock again."
+        "fin": "Your answers counted differently: what holds, and what needs work.",
+        "suite": "How to talk about it, and when to take stock again.",
+        "lecture": "What your hundred answers say about your relationship.",
+        "profils": "How each of you sees life together, scale by scale.",
+        "dynamiques": "What works between you, and the cycles to watch.",
+        "plan": "One conversation and one exercise a week, chosen for you."
       },
       "synthese": {
         "intro": "Two numbers sum up your assessment. The first shows how much you want the same life together. The second shows how each of you feels in the relationship right now. The two don't always go together: you can be very aligned and going through a rough patch, or the other way round.",
@@ -572,7 +583,7 @@
         "signauxBasCourt": "In practice, some of the arguing habits that wear a couple down are showing up for you right now."
       },
       "fin": {
-        "intro": "You've read everything, or nearly. This last summary doesn't repeat the first one: it counts your answers differently, keeps what holds and what needs work, and suggests an order for talking about it.",
+        "intro": "You've read everything, or nearly. This summary doesn't repeat the first one: it counts your answers differently, and keeps what holds and what needs work. The next chapter turns it into a plan.",
         "repartition": "All your compared answers",
         "accordsPart": "Share of same answers",
         "accordsTexte": "Out of {{total}} questions compared, you gave the same answer {{n}} times, or {{part}}%. The rest is split between close answers and gaps.",
@@ -929,7 +940,7 @@
     },
     "rapport": {
       "titre": "What's in the assessment?",
-      "intro": "A real report, with its chapters, its charts and, for each gap, ways to talk about it. Scroll through.",
+      "intro": "A real report: a letter written for you, your profiles, what works between you, every answer compared, and a plan for what comes next. Scroll through.",
       "pages": [
         {
           "img": "couverture",
@@ -937,14 +948,24 @@
           "texte": "Your two first names, the date, and the number of areas and questions."
         },
         {
+          "img": "lecture",
+          "titre": "Your assessment in plain words",
+          "texte": "A letter written from your answers: what holds you together, what needs your attention, where to start."
+        },
+        {
           "img": "synthese",
           "titre": "Your summary",
           "texte": "Your alignment, the mood of your relationship, and your areas on a radar."
         },
         {
-          "img": "carte",
-          "titre": "The map of your areas",
-          "texte": "One bar per area: your same answers, close answers and gaps."
+          "img": "profils",
+          "titre": "Your two profiles",
+          "texte": "Ten scales of life together, where each of you stands, and a user guide to each of you."
+        },
+        {
+          "img": "dynamiques",
+          "titre": "How you work as a couple",
+          "texte": "What works between you, and the cycles that wear a couple down, picked up from your answers."
         },
         {
           "img": "conversation",
@@ -962,9 +983,9 @@
           "texte": "All your answers: what you agree on first, then your differences."
         },
         {
-          "img": "fin",
-          "titre": "To finish",
-          "texte": "What holds, what needs work, and a roadmap."
+          "img": "plan",
+          "titre": "Your four-week plan",
+          "texte": "One conversation and one exercise a week, chosen from your answers."
         }
       ],
       "legende": "Pages from a sample report. Emma and Daniel are a fictional couple."
@@ -1083,7 +1104,7 @@
         },
         {
           "q": "Why do you have to pay to see the result?",
-          "a": "Because the result is the report: your answers compared topic by topic, with ways to talk about them. The questions are free, and you only pay at the end, if you want the report."
+          "a": "Because the result is the report: your answers compared topic by topic, what they say about your relationship, and a plan for talking about it. The questions are free, and you only pay at the end, if you want the report."
         },
         {
           "q": "What if I do the check-up on my own?",

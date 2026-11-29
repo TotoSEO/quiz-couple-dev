@@ -43,15 +43,28 @@ import * as C from './coeur.mjs';
 // (questions sans prénom à deux, accords « c'est surtout l'un des deux » avec
 // les accords, carte triée, parts qui font cent, ressenti sous le texte d'un
 // domaine, étiquette des sujets décisifs sur les accords).
-export const VERSION_RAPPORT = 4;
+// 5 depuis le 29 novembre 2026 : la lecture du couple (lireCouple dans
+// coeur.mjs). Un client : « Le rapport il est pas très détaillé hein, et la
+// version à 7 balles 90 c'est un peu du vol » ; Thomas : « il faut que ça
+// soit plus poussé ». Le rapport ne se contente plus de mettre les réponses
+// face à face : « Votre bilan en clair » (une lettre écrite à partir de tout
+// ce qui a été repéré), « Vos deux profils » (dix axes faits de plusieurs
+// réponses, les traits de chacun, le mode d'emploi de chacun), « Votre façon
+// de fonctionner à deux » (ce qui vous porte, les cercles à surveiller, avec
+// les réponses qui les montrent), « Votre plan sur quatre semaines » (une
+// conversation et un exercice par semaine), et dans les chapitres d'avant :
+// ce qui ressort de chaque domaine, la répartition des tâches vue par
+// chacun, une ouverture pour chaque conversation, la nature d'un sujet
+// décisif (sans juste milieu, ou qui se négocie).
+export const VERSION_RAPPORT = 5;
 
 const LOCALES = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL' };
 
 // La couleur d'ouverture de chaque chapitre (fond sombre, texte blanc).
 export const TEINTES = {
-  synthese: 'nuit', carte: 'prune', conversations: 'framboise', bloquants: 'brique',
-  ombre: 'ardoise', climat: 'marine', signaux: 'ocre', roles: 'foret', domaines: 'violet',
-  fin: 'encre', suite: 'nuit',
+  lecture: 'aubergine', synthese: 'nuit', carte: 'prune', profils: 'sarcelle', dynamiques: 'violet',
+  conversations: 'framboise', bloquants: 'brique', ombre: 'ardoise', climat: 'marine', signaux: 'ocre',
+  roles: 'foret', domaines: 'violet', fin: 'encre', plan: 'sarcelle', suite: 'nuit',
 };
 
 export function esc(s) {
@@ -244,6 +257,11 @@ export function rapportHtml(d, T, Q, o) {
   };
   P.a.autre = P.b;
   P.b.autre = P.a;
+  // La lecture du couple (version 5) : profils, cercles, forces, plan. Sans
+  // elle (un calcul plus ancien resté en cache dans le navigateur, ou des
+  // textes sans partie `analyse`), le rapport garde ses chapitres d'avant.
+  const QA = Q && Q.analyse && typeof Q.analyse === 'object' ? Q.analyse : null;
+  const L = QA && typeof C.lireCouple === 'function' ? C.lireCouple(analyse) : null;
 
   // ── Les textes ──
   function brut(chemin) {
@@ -268,6 +286,35 @@ export function rapportHtml(d, T, Q, o) {
     ? nomSeul(p) + '<span class="rap-selon">' + tx('rapport.solo.selonSuffixe') + '</span>'
     : nomSeul(p));
   const pastille = (p) => '<span class="rap-pastille rap-pastille--' + p.couleur + '" aria-hidden="true"></span>';
+  // Les deux-points d'une ligne « Camille : réponse ».
+  const dp = lang === 'fr' ? ' : ' : ': ';
+
+  // Les textes de la lecture du couple ({lang}/bilan-questions.json,
+  // `analyse`) : accordés au genre donné ({m|f}), remplis, coupés, échappés.
+  function brutA(c) {
+    let x = QA;
+    for (const p of c.split('.')) {
+      if (x == null || typeof x !== 'object' || !(p in x)) return '';
+      x = x[p];
+    }
+    return x == null ? '' : x;
+  }
+  const remplirA = (s, vars, genre) => insecables(remplir2(C.accorder(String(s || ''), genre || null), vars), lang);
+  const taTexte = (s, vars, genre) => esc(couper(remplirA(s, vars, genre)));
+  const ta = (c, vars, genre) => taTexte(brutA(c), vars, genre);
+  // La conjonction devant le second prénom de l'en-tête de la lettre : en
+  // espagnol, « y » devient « e » devant un son « i » (« Pablo e Inés »), en
+  // italien, « e » devient « ed » devant un « e » (« Luca ed Elena »).
+  // Recopiée de _shared/astro/conjonction.mjs : le rapport est servi seul au
+  // navigateur, sans import.
+  const conjonction = (mot, suivant) => {
+    const nu = String(suivant || '').normalize('NFD').replace(/\p{M}/gu, '');
+    // langues: sans-nl (« e » devant un son « i » n'existe qu'en espagnol)
+    if (lang === 'es' && mot === 'y') return /^h?i(?!e)/i.test(nu) ? 'e' : mot;
+    // langues: sans-nl (« ed » devant un « e » n'existe qu'en italien)
+    if (lang === 'it' && mot === 'e') return /^e/i.test(nu) ? 'ed' : mot;
+    return mot;
+  };
 
   const textQ = (id) => {
     const r = C.INDEX[id];
@@ -446,6 +493,8 @@ export function rapportHtml(d, T, Q, o) {
       + '<p class="rap-carte-q">' + tl(enonce(item.id)) + '</p>'
       + deuxReponses(item.id, item.nnA, item.nnB)
       + note
+      + (mode === 'renvoi' ? '' : natureSujet(item))
+      + (o.ouvrir || '')
       + (mode === 'renvoi' ? '<p class="rap-renvoi">' + o.renvoi + '</p>' : guide(item.id, mode === 'complet'))
       + '</div></article>';
   }
@@ -506,6 +555,135 @@ export function rapportHtml(d, T, Q, o) {
     + '<span class="rap-compte rap-compte--ecart">' + tx('rapport.carte.ecarts') + '</span>'
     + (solo ? '<span class="rap-compte rap-compte--inconnu">' + tx('rapport.carte.inconnus') + '</span>' : '') + '</p>';
 
+  // ── La lecture du couple : les petits blocs (version 5) ──
+
+  const rangQ = (id) => { const r = C.INDEX[id]; return r ? r.di * 100 + r.qi : 9999; };
+  const pctTexte = (n) => nombreFormate(n, lang) + pcSuffixe;
+  // « Camille 74 %, Julien 81 % » : le climat de chacun.
+  const pairePct = () => remplir2(String(brutA('lettre.paire') || ''), { a: P.a.nom, na: pctTexte(analyse.meteoA), b: P.b.nom, nb: pctTexte(analyse.meteoB) });
+  // Les rôles d'un cercle ou d'une force, nommés par les prénoms.
+  function varsAlerte(x) {
+    const v = {};
+    for (const [role, cle] of Object.entries(x.roles || {})) v[role] = P[cle].nom;
+    if (x.id === 'deuxVitesses') {
+      v.nBas = pctTexte(x.roles.bas === 'a' ? analyse.meteoA : analyse.meteoB);
+      v.nHaut = pctTexte(x.roles.haut === 'a' ? analyse.meteoA : analyse.meteoB);
+    }
+    if (analyse.meteoA !== null && analyse.meteoB !== null) v.paire = pairePct();
+    return v;
+  }
+  // Le genre qui accorde un texte de cercle : celui du premier rôle.
+  const genreRole = (x) => { const r = Object.values(x.roles || {})[0]; return r ? P[r].genre : null; };
+  const brutAlerte = (x, champ) => brutA('dynamiques.alertes.' + x.id + '.' + champ);
+  const titreBrut = (x) => remplirA(brutAlerte(x, 'titre'), varsAlerte(x), genreRole(x));
+  const titreAlerte = (x) => esc(couper(titreBrut(x)));
+  function resumeAlerte(x) {
+    const r = brutAlerte(x, 'resume');
+    const texte = r && typeof r === 'object' ? (r[x.variante] || r[Object.keys(r)[0]]) : r;
+    let s = taTexte(texte, varsAlerte(x), genreRole(x));
+    if (x.variante === 'premier' && brutAlerte(x, 'premier')) s += ' ' + taTexte(brutAlerte(x, 'premier'), varsAlerte(x), genreRole(x));
+    return s;
+  }
+  const titreForce = (f) => ta('dynamiques.forces.' + f.id + '.titre', varsAlerte(f), genreRole(f));
+  function phraseForce(f) {
+    let s = ta('dynamiques.forces.' + f.id + '.phrase', varsAlerte(f), genreRole(f));
+    if (f.variante === 'premier' && brutA('dynamiques.forces.' + f.id + '.premier')) s += ' ' + ta('dynamiques.forces.' + f.id + '.premier', varsAlerte(f), genreRole(f));
+    return s;
+  }
+  // Une question et la réponse de chacun, en une ligne par personne.
+  function lignePreuve(id) {
+    const ra = reponseLue(id, P.a);
+    const rb = reponseLue(id, P.b);
+    if (!ra && !rb) return '';
+    const rep = (p, r) => (r ? '<span class="rap-preuve-rep">' + pastille(p) + nomH(p) + '<span class="rap-deux-points">' + dp + '</span><em>' + tl(r) + '</em></span>' : '');
+    return '<li class="rap-preuve"><p class="rap-preuve-q">' + tl(court(id)) + '</p><p class="rap-preuve-reps">' + rep(P.a, ra) + rep(P.b, rb) + '</p></li>';
+  }
+  // Les cercles qui reprennent un axe des profils ou un domaine.
+  const ALERTES_AXE = { ensemble: ['espace'], familles: ['familles', 'defendre'], argent: ['argent', 'argentTabou'], nouveaute: ['rythmes'], disputes: ['poursuite', 'monteeVite', 'silence'] };
+  const ALERTES_DOMAINE = { quotidien: ['charge', 'chacunPlus'], temps: ['espace', 'rythmes', 'appels'], entourage: ['familles', 'defendre'], argent: ['argent', 'argentTabou'], disputes: ['poursuite', 'monteeVite', 'silence', 'reparation'], intimite: ['desir'], meteo: ['avenir', 'deuxVitesses', 'difficile', 'appels'] };
+  const alerteDe = (ids) => (L ? ids.map((id) => L.alertes.find((a) => a.id === id)).filter(Boolean)[0] || null : null);
+
+  // Un axe des profils : son nom, ses deux côtés, la place de chacun, et ce
+  // que dit la distance entre les deux.
+  function axe(x) {
+    const t = 'profils.axe.' + x.id + '.';
+    const pa = pct(x.a * 100);
+    const pb = x.b === null ? null : pct(x.b * 100);
+    let points;
+    if (pb !== null && Math.abs(pa - pb) < 4) {
+      points = '<span class="rap-axe-point rap-axe-point--deux rap-axe-point--' + P.a.couleur + '-' + P.b.couleur + '" style="left:' + Math.round((pa + pb) / 2) + '%"></span>';
+    } else {
+      points = '<span class="rap-axe-point rap-axe-point--' + P.a.couleur + '" style="left:' + pa + '%"></span>'
+        + (pb === null ? '' : '<span class="rap-axe-point rap-axe-point--' + P.b.couleur + '" style="left:' + pb + '%"></span>');
+    }
+    const lien = pb === null ? '' : '<span class="rap-axe-lien" style="left:' + Math.min(pa, pb) + '%;width:' + Math.abs(pa - pb) + '%"></span>';
+    let texte = '';
+    if (x.cas && x.cas !== 'seul') {
+      const vars = x.droite ? { droite: P[x.droite].nom, gauche: P[x.droite === 'a' ? 'b' : 'a'].nom } : {};
+      texte = ta(t + x.cas, vars);
+      const al = x.cas === 'loin' || x.cas === 'nuance' ? alerteDe(ALERTES_AXE[x.id] || []) : null;
+      if (al) texte += ' ' + ta('profils.renvoi', { n: numeroDe('dynamiques'), titre: titreBrut(al) });
+    }
+    return '<div class="rap-axe rap-axe--' + (x.cas || 'seul') + '"><p class="rap-axe-titre">' + ta(t + 'titre') + '</p>'
+      + '<div class="rap-axe-ligne"><p class="rap-axe-pole">' + ta(t + 'gauche') + '</p>'
+      + '<div class="rap-axe-piste" aria-hidden="true">' + lien + points + '</div>'
+      + '<p class="rap-axe-pole rap-axe-pole--droite">' + ta(t + 'droite') + '</p></div>'
+      + (texte ? '<p class="rap-axe-texte">' + texte + '</p>' : '') + '</div>';
+  }
+
+  // Ce qui ressort d'un domaine : l'accord le plus solide, la plus grande
+  // différence, et le cercle qui en parle.
+  function blocRessort(x, accords, diffs) {
+    if (!L) return '';
+    const lignes = [];
+    const fort = accords.slice().sort((u, v) => v.poids - u.poids || rangQ(u.id) - rangQ(v.id))[0];
+    if (fort) lignes.push(['accord', ta('domaine.accord'), '<strong>' + tl(court(fort.id)) + '</strong><span class="rap-deux-points">' + dp + '</span><em>' + tl(reponseCommune(fort.id)) + '</em>']);
+    const diff = diffs[0];
+    if (diff) {
+      const rep = (p) => '<span class="rap-ressort-rep">' + pastille(p) + nomH(p) + '<span class="rap-deux-points">' + dp + '</span><em>' + tl(reponseLue(diff.id, p)) + '</em></span>';
+      lignes.push(['ecart', ta('domaine.ecart'), '<strong>' + tl(court(diff.id)) + '</strong><span class="rap-ressort-reps">' + rep(P.a) + rep(P.b) + '</span>']);
+    }
+    const al = alerteDe(ALERTES_DOMAINE[x.id] || []);
+    if (al) lignes.push(['lien', ta('domaine.lien'), ta('domaine.lienTexte', { n: numeroDe('dynamiques'), titre: titreBrut(al) })]);
+    if (!lignes.length) return '';
+    return '<div class="rap-ressort"><p class="rap-ressort-titre">' + ta('domaine.ressort') + '</p>'
+      + lignes.map(([c, lib, html]) => '<div class="rap-ressort-ligne rap-ressort-ligne--' + c + '"><p class="rap-ressort-lib">' + lib + '</p><p class="rap-ressort-val">' + html + '</p></div>').join('')
+      + '</div>';
+  }
+
+  // Pour ouvrir une conversation : qui commence, et les deux réponses à
+  // expliquer. Le premier change d'une conversation à l'autre.
+  function ouvrirConv(item, i) {
+    if (!L || solo) return '';
+    const premier = i % 2 === 0 ? P.a : P.b;
+    const second = premier.autre;
+    return '<div class="rap-ouvrir"><p class="rap-dyn-lib">' + ta('conversations.ouvrir') + '</p><p>'
+      + ta('conversations.ouvrirTexte', { premier: premier.nom, second: second.nom, repPremier: reponseLue(item.id, premier), repSecond: reponseLue(item.id, second) })
+      + '</p></div>';
+  }
+  // La nature d'un sujet décisif : sans juste milieu, ou qui se négocie.
+  const natureSujet = (item) => (L && item.decisif && item.cat !== 'accord'
+    ? '<p class="rap-nature">' + ta(C.SANS_MILIEU.includes(item.id) ? 'nature.sansMilieu' : 'nature.negocie') + '</p>' : '');
+
+  // La répartition des « qui s'en occupe », vue par chacun (à deux).
+  function repartition(quis) {
+    if (!L || solo || !quis.length) return '';
+    const selonA = (i) => (i.a < 2 ? 'a' : i.a > 2 ? 'b' : 'egal');
+    const selonB = (i) => (i.b < 2 ? 'b' : i.b > 2 ? 'a' : 'egal');
+    const compte = (selon) => { const c = { a: 0, b: 0, egal: 0 }; quis.forEach((i) => { c[selon(i)]++; }); return c; };
+    const cA = compte(selonA);
+    const cB = compte(selonB);
+    const meme = quis.filter((i) => selonA(i) === selonB(i)).length;
+    const chacun = quis.filter((i) => i.chacunPlus).length;
+    const n = (v) => '<p class="rap-repart-n">' + v + '</p>';
+    return '<div class="rap-repart"><p class="rap-encadre-titre">' + ta('roles.titre') + '</p>'
+      + '<div class="rap-repart-grille"><p class="rap-repart-coin"></p>'
+      + '<p class="rap-repart-col">' + ta('roles.plutot', { nom: P.a.nom }) + '</p><p class="rap-repart-col">' + ta('roles.egal') + '</p><p class="rap-repart-col">' + ta('roles.plutot', { nom: P.b.nom }) + '</p>'
+      + '<p class="rap-repart-lig">' + pastille(P.a) + ta('roles.selon', { nom: P.a.nom }) + '</p>' + n(cA.a) + n(cA.egal) + n(cA.b)
+      + '<p class="rap-repart-lig">' + pastille(P.b) + ta('roles.selon', { nom: P.b.nom }) + '</p>' + n(cB.a) + n(cB.egal) + n(cB.b)
+      + '</div><p class="rap-aide">' + ta('roles.meme', { n: meme, total: quis.length }) + (chacun ? ' ' + ta('roles.chacunPlus', { n: chacun }) : '') + '</p></div>';
+  }
+
   // ── Couverture ──
 
   const taille = tailleCouverture(P.a.nom, solo ? '' : P.b.nom);
@@ -528,7 +706,11 @@ export function rapportHtml(d, T, Q, o) {
 
   // ── Comment lire ──
 
-  const chapitresListe = ['synthese', 'carte', 'conversations', 'bloquants', ...(solo ? ['ombre'] : []), 'climat', 'signaux', 'roles', 'domaines', 'fin', 'suite'];
+  // La lettre n'est écrite qu'à deux : seul(e), ce que l'autre répondrait
+  // n'est qu'imaginé.
+  const chapitresListe = L
+    ? [...(solo ? [] : ['lecture']), 'synthese', 'carte', 'profils', 'dynamiques', 'conversations', 'bloquants', ...(solo ? ['ombre'] : []), 'climat', 'signaux', 'roles', 'domaines', 'fin', 'plan', 'suite']
+    : ['synthese', 'carte', 'conversations', 'bloquants', ...(solo ? ['ombre'] : []), 'climat', 'signaux', 'roles', 'domaines', 'fin', 'suite'];
   const numeroDe = (cle) => chapitresListe.indexOf(cle) + 1;
   const lire = '<section class="rap-chap rap-chap--lire" data-chap="lire"><div class="rap-chap-corps">'
     + '<div class="rap-chap-tete"><h2 class="rap-chap-titre">' + tx('rapport.lire.titre') + '</h2></div>'
@@ -611,7 +793,8 @@ export function rapportHtml(d, T, Q, o) {
 
   const conversations = chapitre('conversations', numeroDe('conversations'),
     analyse.conversations.length
-      ? analyse.conversations.map((id, i) => carteEcart(parId[id], { sur: tx('rapport.conversations.titre', { n: i + 1 }), droite: tl(titreDomaine(parId[id].domaine)), numero: i + 1 })).join('')
+      ? (L && !solo ? '<p class="rap-note rap-note--methode">' + ta('conversations.methode') + '</p>' : '')
+        + analyse.conversations.map((id, i) => carteEcart(parId[id], { sur: tx('rapport.conversations.titre', { n: i + 1 }), droite: tl(titreDomaine(parId[id].domaine)), numero: i + 1, ouvrir: ouvrirConv(parId[id], i) })).join('')
       : '<p class="rap-vide">' + tx('rapport.conversations.aucune') + '</p>',
     tx('rapport.conversations.intro'));
 
@@ -773,7 +956,7 @@ export function rapportHtml(d, T, Q, o) {
   const nbRoles = quis.length + quisSeules.length;
   const roles = chapitre('roles', numeroDe('roles'),
     (nbRoles
-      ? '<div class="rap-role-axe"><p class="rap-role-bout">' + pastille(P.a) + tx('rapport.roles.surtout', { nom: P.a.nom }) + '</p>'
+      ? repartition(quis) + '<div class="rap-role-axe"><p class="rap-role-bout">' + pastille(P.a) + tx('rapport.roles.surtout', { nom: P.a.nom }) + '</p>'
         + '<p class="rap-role-bout rap-role-bout--droite">' + tx('rapport.roles.surtout', { nom: P.b.nom }) + pastille(P.b) + '</p></div>'
         + '<div class="rap-etats' + (nbRoles > 1 ? ' rap-etats--deux' : '') + '">' + quis.map(ligneRole).join('') + quisSeules.map(ligneRoleSeule).join('') + '</div>'
       : '<p class="rap-vide">' + tx('rapport.roles.aucun') + '</p>'),
@@ -815,6 +998,7 @@ export function rapportHtml(d, T, Q, o) {
         + '<p class="rap-barre-compte rap-barre-compte--clair"><span class="rap-compte rap-compte--accord">' + x.accords + '</span><span class="rap-compte rap-compte--proche">' + x.proches + '</span><span class="rap-compte rap-compte--ecart">' + x.ecarts + '</span></p></div>'
         + '</div>'
         + (texteDom ? '<p class="rap-dom-texte">' + texteDom + '</p>' : '')
+        + blocRessort(x, accords, diffs)
         + '<p class="rap-h4 rap-h4--accord">' + tx('rapport.domaines.accords') + '</p>'
         + (accordsDansTete ? casesAccord : '')
         + '</div>'
@@ -883,7 +1067,7 @@ export function rapportHtml(d, T, Q, o) {
     + '<div class="rap-fin-socle"><p class="rap-fin-socle-n">' + socle + '<span>/' + lourds + '</span></p><p class="rap-fin-socle-lib">' + tx('rapport.fin.socle') + '</p><p class="rap-aide">' + tx('rapport.fin.socleAide') + '</p></div>'
     + '</div>'
     + '<div class="rap-deux-cols rap-deux-cols--haut">' + colonneDomaines(analyse.forces, 'forces') + colonneDomaines(analyse.chantiers, 'chantiers') + '</div>'
-    + '<div class="rap-bloc"><h3 class="rap-h3">' + tx('rapport.fin.feuille') + '</h3><p class="rap-aide">' + tx('rapport.fin.feuilleIntro') + '</p>' + feuille + '</div>',
+    + (L ? '' : '<div class="rap-bloc"><h3 class="rap-h3">' + tx('rapport.fin.feuille') + '</h3><p class="rap-aide">' + tx('rapport.fin.feuilleIntro') + '</p>' + feuille + '</div>'),
     tx('rapport.fin.intro'));
 
   // ── 10. Et maintenant ──
@@ -896,7 +1080,200 @@ export function rapportHtml(d, T, Q, o) {
     + (o.editeur ? '<p class="rap-editeur">' + esc(o.editeur) + '</p>' : ''),
     tx('rapport.suite.p1'));
 
-  const corps = couverture + lire + synthese + carte + conversations + bloquants + ombre + climat + signaux + roles + domaines + fin + suite;
+  // ── La lecture du couple : les quatre chapitres (version 5) ──
+
+  // 1. Votre bilan en clair : une lettre, à deux seulement. Les accords
+  // cités d'abord : ceux qui engagent le plus une vie.
+  const ACCORDS_LETTRE = ['enf1', 'enf1b', 'enf2', 'log2', 'val3', 'val3b', 'con2', 'val2', 'log1', 'log3', 'con7', 'log6', 'log5', 'quo7', 'ent6'];
+  function chapLecture() {
+    const total = analyse.compte.accords + analyse.compte.proches + analyse.compte.ecarts;
+    const lourds = analyse.items.filter((i) => i.poids === 3);
+    const socle = lourds.filter((i) => i.cat === 'accord').length;
+    let p1 = ta('lettre.tableau', { questions: nombreFormate(nbQuestions, lang), total, accords: analyse.compte.accords, proches: analyse.compte.proches });
+    if (analyse.bandeGlobal) p1 += ' ' + ta('lettre.bandes.' + analyse.bandeGlobal);
+    if (lourds.length) p1 += ' ' + ta(socle === lourds.length ? 'lettre.socleTout' : socle === 0 ? 'lettre.socleAucun' : 'lettre.socle', { lourds: lourds.length, socle });
+    let p2 = '';
+    const mA = analyse.meteoA;
+    const mB = analyse.meteoB;
+    if (mA !== null && mB !== null) {
+      const paire = pairePct();
+      if (mA < 55 && mB < 55) p2 = ta('lettre.climatDifficile', { paire });
+      else if (Math.abs(mA - mB) >= 15) {
+        const bas = mA < mB ? P.a : P.b;
+        p2 = ta('lettre.climatDeux', { paire, bas: bas.nom, haut: bas.autre.nom });
+      } else if (mA >= 70 && mB >= 70) p2 = ta('lettre.climatBien', { paire });
+      else p2 = ta('lettre.climatMoyen', { paire });
+    }
+    const forces = L.forces.slice(0, 3);
+    const rangLettre = (id) => { const k = ACCORDS_LETTRE.indexOf(id); return k < 0 ? 100 + rangQ(id) : k; };
+    const accordsLourds = lourds.filter((i) => i.cat === 'accord').sort((u, v) => rangLettre(u.id) - rangLettre(v.id)).slice(0, 3);
+    const domFort = domainesTries[0];
+    const domFaible = domainesTries.length > 1 ? domainesTries[domainesTries.length - 1] : null;
+    const ligneDom = (cle, x) => '<li>' + ta('lettre.' + cle, { titre: titreDomaine(x.id), score: pctTexte(x.score) }) + '</li>';
+    const porte = '<h3 class="rap-lettre-titre rap-lettre-titre--porte">' + ta('lettre.porte') + '</h3>'
+      + '<ul class="rap-lettre-liste rap-lettre-liste--porte">'
+      + forces.map((f) => '<li><strong>' + titreForce(f) + '.</strong> ' + phraseForce(f) + '</li>').join('')
+      + (domFort ? ligneDom('domaineFort', domFort) : '') + '</ul>'
+      + (accordsLourds.length
+        ? '<p class="rap-lettre-sous">' + ta('lettre.accordsLourds') + '</p><ul class="rap-lettre-accords">'
+          + accordsLourds.map((i) => '<li><strong>' + tl(court(i.id)) + '</strong><span class="rap-deux-points">' + dp + '</span><em>' + tl(reponseCommune(i.id)) + '</em></li>').join('') + '</ul>'
+        : '');
+    // Le climat a déjà son paragraphe : ses deux cercles n'y sont pas redits.
+    const alertes = L.alertes.filter((x) => x.id !== 'difficile' && x.id !== 'deuxVitesses').slice(0, 3);
+    const ecartLourd = analyse.divergences.map((id) => parId[id]).filter((i) => i && i.poids === 3 && i.cat === 'ecart')[0];
+    const repLettre = (p, id) => '<span class="rap-lettre-rep">' + pastille(p) + nomH(p) + '<span class="rap-deux-points">' + dp + '</span><em>' + tl(reponseLue(id, p)) + '</em></span>';
+    const attention = '<h3 class="rap-lettre-titre rap-lettre-titre--attention">' + ta('lettre.attention') + '</h3>'
+      + (alertes.length || ecartLourd || domFaible
+        ? '<ul class="rap-lettre-liste rap-lettre-liste--attention">'
+          + alertes.map((x) => '<li><strong>' + titreAlerte(x) + '.</strong> ' + resumeAlerte(x) + '</li>').join('')
+          + (domFaible && domFaible.score < 85 ? ligneDom('domaineFaible', domFaible) : '') + '</ul>'
+        : '')
+      + (!alertes.length ? '<p>' + ta('lettre.rienAttention') + '</p>' : '')
+      + (ecartLourd
+        ? '<p class="rap-lettre-sous">' + ta('lettre.ecartLourd') + '</p><div class="rap-lettre-ecart"><p><strong>' + tl(court(ecartLourd.id)) + '</strong></p>'
+          + '<p class="rap-lettre-reps">' + repLettre(P.a, ecartLourd.id) + repLettre(P.b, ecartLourd.id) + '</p></div>'
+        : '');
+    // Ce qui vous distingue : les axes des profils où vous êtes loin l'un de
+    // l'autre, dits par les traits de chacun.
+    const axesMontres = L.profils.filter((x) => x.cas && x.cas !== 'seul');
+    const loin = axesMontres.filter((x) => x.cas === 'loin').sort((u, v) => v.ecart - u.ecart).slice(0, 3);
+    const trait = (x, cle) => remplirA(brutA('profils.axe.' + x.id + '.trait' + (x[cle] < 0.5 ? 'Gauche' : 'Droite')), {}, P[cle].genre);
+    const distingue = axesMontres.length
+      ? '<h3 class="rap-lettre-titre rap-lettre-titre--distingue">' + ta('lettre.distingue') + '</h3>'
+        + (loin.length
+          ? '<ul class="rap-lettre-liste rap-lettre-liste--distingue">' + loin.map((x) => {
+            const g = x.droite === 'a' ? 'b' : 'a';
+            return '<li><strong>' + ta('profils.axe.' + x.id + '.titre') + '.</strong> '
+              + ta('lettre.distingueLigne', { gauche: P[g].nom, traitG: trait(x, g), droite: P[x.droite].nom, traitD: trait(x, x.droite) }) + '</li>';
+          }).join('') + '</ul><p>' + ta('lettre.distingueRenvoi', { n: numeroDe('profils') }) + '</p>'
+          : '<p>' + ta('lettre.distingueProches', { n: axesMontres.length }) + ' ' + ta('lettre.distingueRenvoi', { n: numeroDe('profils') }) + '</p>')
+      : '';
+    const ex1 = L.plan[0];
+    const conv1 = analyse.conversations[0];
+    const commencer = ex1
+      ? '<h3 class="rap-lettre-titre rap-lettre-titre--commencer">' + ta('lettre.commencer') + '</h3><p>'
+        + ta(conv1 ? 'lettre.commencerTexte' : 'lettre.commencerSans', { exercice: String(brutA('exercices.' + ex1.exercice + '.titre') || ''), n: numeroDe('plan'), sujet: conv1 ? court(conv1) : '' }) + '</p>'
+      : '';
+    return '<div class="rap-lettre">'
+      + '<p class="rap-lettre-bonjour">' + taTexte(String(brutA('lettre.bonjour') || '').replace(/ (y|e) \{\{b\}\}/, (t, m) => ' ' + conjonction(m, P.b.nom) + ' {{b}}'), { a: P.a.nom, b: P.b.nom }) + '</p>'
+      + '<p>' + p1 + '</p>' + (p2 ? '<p>' + p2 + '</p>' : '')
+      + porte + attention + distingue + commencer
+      + '<p class="rap-lettre-fin">' + ta('lettre.fin') + '</p></div>';
+  }
+
+  // 3 bis. Vos deux profils : les axes, les traits de chacun, le mode
+  // d'emploi de chacun.
+  const MODE_EMPLOI = ['val5', 'dis6', 'dis2', 'tps7', 'tps2', 'tps6'];
+  function chapProfils() {
+    const axes = L.profils.filter((x) => x.cas !== null);
+    const portrait = (p) => {
+      const traits = L.traits[p.cle];
+      if (p.cle === 'b' && solo && !traits.length) return '';
+      const lignes = traits.length
+        ? traits.map((t) => '<li>' + ta('profils.axe.' + t.id + '.trait' + (t.pole === 'gauche' ? 'Gauche' : 'Droite'), {}, p.genre) + '</li>').join('')
+        : '<li>' + ta('profils.nuance', {}, p.genre) + '</li>';
+      return '<div class="rap-portrait rap-portrait--' + p.couleur + '"><p class="rap-portrait-nom">' + nomH(p) + '</p><ul class="rap-puces rap-puces--' + p.couleur + '">' + lignes + '</ul></div>';
+    };
+    const modeDe = (p) => {
+      const lignes = MODE_EMPLOI.filter((id) => reponseLue(id, p)).map((id) => {
+        const conseils = brutA('profils.conseils.' + id);
+        const v = p.rep[id];
+        const conseil = Array.isArray(conseils) && conseils[v]
+          ? '<p class="rap-mode-conseil"><span class="rap-mode-conseil-lib">' + ta('profils.conseil') + '</span> ' + taTexte(conseils[v], {}, p.genre) + '</p>' : '';
+        return '<li class="rap-mode-ligne"><p class="rap-mode-q">' + tl(court(id)) + '</p><p class="rap-mode-rep">' + tl(reponseLue(id, p)) + '</p>' + conseil + '</li>';
+      });
+      if (!lignes.length) return '';
+      return '<div class="rap-mode rap-mode--' + p.couleur + '"><p class="rap-mode-nom">' + nomH(p) + '</p><ul class="rap-mode-lignes">' + lignes.join('') + '</ul></div>';
+    };
+    const portraits = [portrait(P.a), portrait(P.b)].filter(Boolean);
+    const modes = [modeDe(P.a), modeDe(P.b)].filter(Boolean);
+    return legendeDuo
+      + '<div class="rap-axes">' + axes.map(axe).join('') + '</div>'
+      + (portraits.length ? '<div class="rap-bloc rap-bloc--insecable"><h3 class="rap-h3">' + ta('profils.portraits') + '</h3><p class="rap-aide">' + ta('profils.portraitsAide') + '</p>'
+        + '<div class="rap-portraits' + (portraits.length > 1 ? '' : ' rap-portraits--un') + '">' + portraits.join('') + '</div></div>' : '')
+      + (modes.length ? '<div class="rap-bloc rap-bloc--insecable"><h3 class="rap-h3">' + ta('profils.mode') + '</h3><p class="rap-aide">' + ta('profils.modeAide') + '</p>'
+        + '<div class="rap-modes' + (modes.length > 1 ? '' : ' rap-modes--un') + '">' + modes.join('') + '</div></div>' : '');
+  }
+
+  // 3 ter. Votre façon de fonctionner à deux : ce qui vous porte, les
+  // cercles à surveiller (les quatre premiers en détail).
+  function carteAlerte(x) {
+    const vars = varsAlerte(x);
+    const g = genreRole(x);
+    const sortir = brutAlerte(x, 'sortir');
+    const preuves = x.preuves.map(lignePreuve).filter(Boolean).join('');
+    return '<article class="rap-dyn' + (x.fort ? ' rap-dyn--fort' : '') + '">'
+      + '<header class="rap-dyn-bande"><h3 class="rap-dyn-titre">' + titreAlerte(x) + '</h3>'
+      + (x.fort ? '<p class="rap-dyn-tag">' + ta('dynamiques.fort') + '</p>' : '') + '</header>'
+      + '<div class="rap-dyn-corps"><p class="rap-dyn-resume">' + resumeAlerte(x) + '</p>'
+      + (preuves ? '<div class="rap-dyn-vu"><p class="rap-dyn-lib">' + ta('dynamiques.vu') + '</p><ul class="rap-preuves">' + preuves + '</ul></div>' : '')
+      + '<div class="rap-dyn-deux"><div class="rap-dyn-bloc"><p class="rap-dyn-lib">' + ta('dynamiques.souvent') + '</p><p>' + taTexte(brutAlerte(x, 'souvent'), vars, g) + '</p></div>'
+      + '<div class="rap-dyn-bloc"><p class="rap-dyn-lib">' + ta('dynamiques.sortir') + '</p><ol class="rap-etapes">'
+      + (Array.isArray(sortir) ? sortir : []).map((e) => '<li>' + taTexte(e, vars, g) + '</li>').join('') + '</ol></div></div>'
+      + '<p class="rap-dyn-question"><span class="rap-dyn-lib">' + ta('dynamiques.question') + '</span>' + taTexte(brutAlerte(x, 'question'), vars, g) + '</p>'
+      + '</div></article>';
+  }
+  function chapDynamiques() {
+    const forces = L.forces.slice(0, 4);
+    const detail = L.alertes.slice(0, 4);
+    const reste = L.alertes.slice(4);
+    return (solo ? '<p class="rap-note">' + ta('dynamiques.solo', { nom: P.b.nom }) + '</p>' : '')
+      + '<h3 class="rap-h3">' + ta('dynamiques.forcesTitre') + '</h3>'
+      + (forces.length
+        ? '<div class="rap-forces">' + forces.map((f) => '<div class="rap-force"><span class="rap-accord-coche">' + COCHE + '</span><div><p class="rap-force-titre">' + titreForce(f) + '</p><p class="rap-force-texte">' + phraseForce(f) + '</p></div></div>').join('') + '</div>'
+        : '<p class="rap-vide">' + ta('dynamiques.forcesAucune') + '</p>')
+      + '<h3 class="rap-h3 rap-h3--espace">' + ta('dynamiques.cerclesTitre') + '</h3>'
+      + (detail.length ? detail.map(carteAlerte).join('') : '<p class="rap-vide">' + ta('dynamiques.aucunCercle') + '</p>')
+      + (reste.length
+        ? '<div class="rap-encadre rap-encadre--doux"><p class="rap-encadre-titre">' + ta('dynamiques.aussi') + '</p><ul class="rap-puces">'
+          + reste.map((x) => '<li><strong>' + titreAlerte(x) + '.</strong> ' + resumeAlerte(x) + '</li>').join('') + '</ul></div>'
+        : '');
+  }
+
+  // 14. Votre plan sur quatre semaines.
+  function raisonPlan(s) {
+    if (s.raison === 'alerte') {
+      const x = L.alertes.find((a) => a.id === s.id);
+      return x ? resumeAlerte(x) : '';
+    }
+    if (s.raison === 'signal') return ta('plan.signal.' + s.id);
+    if (s.raison === 'envie') return s.qui === 'deux' ? ta('plan.envie.' + s.id + 'Deux') : ta('plan.envie.' + s.id, { nom: P[s.qui].nom });
+    return ta('plan.defaut.' + s.id);
+  }
+  function chapPlan() {
+    const semaines = L.plan.map((s, k) => {
+      const ex = 'exercices.' + s.exercice + '.';
+      const etapes = brutA(ex + 'etapes');
+      const convId = analyse.conversations[k];
+      const conv = convId
+        ? '<p class="rap-semaine-sujet">' + tl(court(convId)) + '</p><p class="rap-aide">' + ta('plan.conversationTexte', { n: k + 1, chap: numeroDe('conversations') }) + '</p>'
+        : '<p class="rap-aide">' + ta('plan.conversationAucune') + '</p>';
+      return '<article class="rap-semaine">'
+        + '<header class="rap-semaine-tete"><p class="rap-semaine-n">' + ta('plan.semaine', { n: k + 1 }) + '</p>'
+        + '<h3 class="rap-semaine-titre">' + ta(ex + 'titre') + '</h3><p class="rap-semaine-duree">' + ta(ex + 'duree') + '</p></header>'
+        + '<div class="rap-semaine-corps"><div class="rap-semaine-ex">'
+        + '<p class="rap-semaine-pourquoi"><span class="rap-dyn-lib">' + ta('plan.pourquoi') + '</span>' + raisonPlan(s) + '</p>'
+        + '<p class="rap-semaine-quoi">' + ta(ex + 'quoi') + '</p>'
+        + '<p class="rap-dyn-lib">' + ta('plan.comment') + '</p><ol class="rap-etapes">'
+        + (Array.isArray(etapes) ? etapes : []).map((e) => '<li>' + taTexte(e) + '</li>').join('') + '</ol></div>'
+        + '<div class="rap-semaine-conv"><p class="rap-dyn-lib">' + ta('plan.conversation') + '</p>' + conv + '</div>'
+        + '</div></article>';
+    }).join('');
+    return semaines
+      + '<div class="rap-encadre rap-encadre--doux"><p class="rap-encadre-titre">' + ta('plan.ensuite') + '</p><ul class="rap-puces">'
+      + (solo && analyse.inconnus.length ? '<li>' + tx('rapport.fin.ombreEtape', { n: analyse.compte.inconnus, nom: P.b.nom }) + '</li>' : '')
+      + '<li>' + ta('plan.troisMois') + '</li><li>' + ta('plan.sixMois') + '</li></ul></div>';
+  }
+
+  const blocs = { synthese, carte, conversations, bloquants, ombre, climat, signaux, roles, domaines, fin, suite };
+  if (L) {
+    if (!solo) blocs.lecture = chapitre('lecture', numeroDe('lecture'), chapLecture(), '');
+    blocs.profils = chapitre('profils', numeroDe('profils'), chapProfils(), ta('profils.intro'));
+    blocs.dynamiques = chapitre('dynamiques', numeroDe('dynamiques'), chapDynamiques(), ta('dynamiques.intro'));
+    blocs.plan = chapitre('plan', numeroDe('plan'), chapPlan(), ta('plan.intro'));
+  }
+
+  const corps = couverture + lire + chapitresListe.map((c) => blocs[c] || '').join('');
   const html = '<div class="rap rap--' + format + (solo ? ' rap--solo' : '') + '" lang="' + esc(lang) + '">' + corps + '</div>';
   return { html, analyse, chapitres: ['couverture', 'lire', ...chapitresListe] };
 }

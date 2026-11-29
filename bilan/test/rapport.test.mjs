@@ -310,3 +310,50 @@ test('seul(e), « je ne sais pas » à toutes les questions d\'état demandées 
     }
   }
 });
+
+// La version 5 (29 novembre 2026) : ce que les réponses racontent, en plus
+// des réponses elles-mêmes.
+test('version 5 : la lettre, les profils, les cercles et le plan de quatre semaines, dans les six langues ; en solo, pas de lettre', () => {
+  for (const lang of LANGUES) {
+    const T = lire(lang, 'bilan.json').app;
+    const Q = lire(lang, 'bilan-questions.json');
+    for (const { nom, d } of jeuxDEssai(lang)) {
+      const { html } = rapportHtml(d, T, Q, { format: 'pdf', couper: couperPour(lang) });
+      const solo = d.mode === 'solo';
+      for (const cle of ['profils', 'dynamiques', 'plan']) assert.ok(html.includes('rap-chap--' + cle + '"'), `${lang} ${nom} : chapitre ${cle}`);
+      assert.equal(html.includes('rap-chap--lecture"'), !solo, `${lang} ${nom} : la lettre`);
+      assert.equal((html.match(/<article class="rap-semaine"/g) || []).length, 4, `${lang} ${nom} : quatre semaines`);
+      assert.ok((html.match(/class="rap-axe rap-axe--/g) || []).length >= 6, `${lang} ${nom} : les axes`);
+      // Le sommaire suit l'ordre des chapitres, et chaque chapitre a son numéro.
+      const ordre = [...html.matchAll(/data-chap="(\w+)"/g)].map((m) => m[1]).filter((c) => c !== 'lire' && c !== 'couverture');
+      const attendu = (solo ? [] : ['lecture']).concat(['synthese', 'carte', 'profils', 'dynamiques']);
+      assert.deepEqual(ordre.slice(0, attendu.length), attendu, `${lang} ${nom} : ordre`);
+      assert.equal(ordre[ordre.length - 1], 'suite', `${lang} ${nom} : dernier chapitre`);
+    }
+  }
+});
+
+test('version 5 : la conjonction devant le second prénom de la lettre (« Pablo e Inés », « Luca ed Elena »)', () => {
+  const cas = [['es', 'Pablo', 'Inés', 'Pablo e Inés:'], ['es', 'Pablo', 'Hierro', 'Pablo y Hierro:'], ['es', 'Lucía', 'Pablo', 'Lucía y Pablo:'],
+    ['it', 'Luca', 'Elena', 'Luca ed Elena,'], ['it', 'Luca', 'Anna', 'Luca e Anna,'], ['fr', 'Léa', 'Inès', 'Léa et Inès,']];
+  for (const [lang, a, b, attendu] of cas) {
+    const T = lire(lang, 'bilan.json').app;
+    const Q = lire(lang, 'bilan-questions.json');
+    const { d } = jeuxDEssai(lang).find((j) => j.d.mode !== 'solo');
+    const { html } = rapportHtml({ ...d, a: { ...d.a, prenom: a }, b: { ...d.b, prenom: b } }, T, Q, { format: 'ecran' });
+    const m = html.match(/<p class="rap-lettre-bonjour">([^<]*)<\/p>/);
+    assert.ok(m, lang);
+    assert.equal(m[1], attendu, lang);
+  }
+});
+
+test('version 5 : sans les textes de la lecture (une page ouverte avant), le rapport garde la forme d\'avant', () => {
+  const T = lire('fr', 'bilan.json').app;
+  const Q = lire('fr', 'bilan-questions.json');
+  const { analyse: _, ...sansLecture } = Q;
+  const { d } = jeuxDEssai('fr').find((j) => j.d.mode !== 'solo');
+  const { html } = rapportHtml(d, T, sansLecture, { format: 'ecran' });
+  for (const cle of ['lecture', 'profils', 'dynamiques', 'plan']) assert.ok(!html.includes('rap-chap--' + cle + '"'), cle);
+  assert.ok(html.includes('rap-chap--synthese"') && html.includes('rap-chap--fin"'));
+  assert.ok(!/[{}]/.test(html.replace(/<[^>]+>/g, ' ')) && !/\b(undefined|NaN)\b/.test(html));
+});

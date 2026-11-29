@@ -2871,6 +2871,9 @@
   function blocPoints(ap, autre, avecExtrait, total) {
     var v = { autre: autre };
     var points = [x('paywall.points.reponses', v)];
+    // Ce que le rapport fait de ces réponses (version 5, 29 novembre 2026).
+    if (MODE !== 'solo') points.push(x('paywall.points.lecture', v));
+    points.push(x('paywall.points.profils', v));
     if (ap.ecarts > 1) points.push(x('paywall.points.ecartsN', { n: nombre(ap.ecarts), autre: autre }));
     else if (ap.ecarts === 1) points.push(x('paywall.points.ecartsUn', v));
     else if (ap.proches > 0) points.push(x('paywall.points.ecarts0', v));
@@ -2879,6 +2882,7 @@
     if (ap.conversations > 1) points.push(x('paywall.points.conversationsN', { n: nombre(ap.conversations) }));
     else if (ap.conversations === 1) points.push(x('paywall.points.conversationsUn'));
     if (MODE !== 'solo') points.push(x('paywall.points.climat'));
+    points.push(x('paywall.points.plan'));
     points.push(x('paywall.points.pdf'));
     var accroche = avecExtrait && total > 1 ? x('paywall.accrocheExtrait', { autre: autre, n: nombre(total - 1) }) : x('paywall.accroche', v);
     return '<div class="bilan-inclus"><h3 class="bilan-inclus-titre">' + accroche + '</h3>' +
@@ -3008,8 +3012,10 @@
   // de rapport.mjs (chapitresListe), dans le même ordre.
   function sommaire(etat) {
     if (FORMULE === 'point') return sommairePoint(etat);
-    var cles = ['synthese', 'carte', 'conversations', 'bloquants'].concat(MODE === 'solo' ? ['ombre'] : [])
-      .concat(['climat', 'signaux', 'roles', 'domaines', 'fin', 'suite']);
+    // Le rapport version 5 (29 novembre 2026) : la lettre du début (à deux),
+    // les profils, la façon de fonctionner à deux, et le plan.
+    var cles = (MODE === 'solo' ? [] : ['lecture']).concat(['synthese', 'carte', 'profils', 'dynamiques', 'conversations', 'bloquants'])
+      .concat(MODE === 'solo' ? ['ombre'] : []).concat(['climat', 'signaux', 'roles', 'domaines', 'fin', 'plan', 'suite']);
     var couv = '<div class="bilan-couv" aria-hidden="true"><p class="bilan-couv-de">' + x('rapport.couverture.de') + '</p>' +
       '<p class="bilan-couv-noms">' + esc(etat.moi.prenom) + (MODE === 'solo' ? '' : '<span class="bilan-couv-et">' + x('rapport.couverture.et') + '</span>' + esc(etat.autre.prenom)) + '</p>' +
       '<p class="bilan-couv-marque">Quiz Couple</p></div>';
