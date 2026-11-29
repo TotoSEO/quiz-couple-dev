@@ -17,8 +17,9 @@ KDP le 15 novembre 2026), est sur amazon.com depuis le 16 novembre 2026
 `/en/couples-bucket-list-book/` du site, avec le lien de Partenaire
 amazon.com de Thomas (le programme d'amazon.com est un compte à part de celui
 d'amazon.fr ; la première version de la page, en ligne une heure plus tôt le
-même jour, menait à la fiche sans identifiant). L'espagnol suivra, quand
-Thomas enverra son lien.
+même jour, menait à la fiche sans identifiant). L'édition espagnole,
+« 100 aventuras en pareja », a reçu son ISBN le 29 novembre 2026 ; sa page
+sur le site viendra quand Thomas enverra son lien.
 
 ## Les fichiers à envoyer
 
@@ -66,6 +67,7 @@ refaire les fichiers : la page des mentions l'imprime.
 |---|---|
 | Français | 9798141209154 (9 novembre 2026) |
 | Anglais | 9798143015807 (15 novembre 2026) |
+| Espagnol | 9798147180594 (29 novembre 2026) |
 
 L'édition française a été validée par KDP en novembre 2026, sans cocher
 « contenu intérieur restreint » et avec l'ISBN gratuit : KDP l'a acceptée comme
