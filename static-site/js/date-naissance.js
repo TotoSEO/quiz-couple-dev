@@ -375,15 +375,18 @@
     // Tout le résultat dans un seul bloc (18 novembre 2026) : ses parties y
     // arrivent l'une après l'autre.
     sortie.innerHTML = '<div class="outil-resultat">' + html + '</div>';
-    // L'avis et les cartes « À faire ensuite » juste sous les trois notes, et
-    // sous la carte du thème astral quand elle s'affiche (26 novembre 2026).
-    // Posés après tout le résultat le 18 novembre, ils tombaient trois écrans
-    // plus bas sur un téléphone, et la part des résultats suivis d'un autre
-    // test était passée de 32 % à 19 % en français, de 28 % à 6 % en
-    // allemand (relevé « Trafic · pages par visite »). Avant le 18 novembre,
-    // ils venaient tout de suite sous le verdict.
-    var premierBloc = sortie.querySelector('.dn-bloc');
-    if (finDuResultat && premierBloc) premierBloc.parentNode.insertBefore(finDuResultat, premierBloc);
+    // L'avis et les cartes « À faire ensuite » tout de suite sous le verdict,
+    // avant les deux fiches et les trois notes, comme avant le 18 novembre
+    // 2026 (29 novembre 2026). Posés après tout le résultat le 18 novembre,
+    // puis sous les trois notes et sous la carte du thème astral le 26, ils
+    // arrivaient 1 375 px sous le haut du résultat sur un téléphone, 2 104 px
+    // pour deux majeurs, contre 730 px avant : la part des résultats suivis
+    // d'un autre test était passée de 32 % à 16 % en français, de 24 % à
+    // 12 % en italien, de 29 % à 8 % en allemand, et 10 % en français les
+    // 27 et 28 novembre (relevé « Trafic · pages par visite »). La carte du
+    // thème astral reste sous les trois notes.
+    var verdictPose = sortie.querySelector('.dn-verdict');
+    if (finDuResultat && verdictPose) verdictPose.parentNode.insertBefore(finDuResultat, verdictPose.nextSibling);
     if (window.QCAstroCarte) window.QCAstroCarte.suivi();
     sortie.classList.remove('hidden');
     el('dn-formulaire').classList.add('hidden');
