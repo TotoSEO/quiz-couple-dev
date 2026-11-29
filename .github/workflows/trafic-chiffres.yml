@@ -210,6 +210,7 @@ jobs:
                 when entree_source ~ 'instagram|facebook|tiktok|pinterest|snapchat|twitter|reddit|whatsapp' or entree_source ~ '(^|\.)t\.co\$' then 'réseaux'
                 else 'autres sites' end as source, $JOURS4 from vc group by 1 order by 2 desc nulls last"
             sql "Les 40 premières pages d'entrée d'aujourd'hui" "$AUJ select entree, $JOURS4 from vc group by 1 order by 2 desc nulls last limit 40"
+            sql "Les visites directes (sans référent) : les 25 premières pages d'entrée d'aujourd'hui" "$AUJ select entree, $JOURS4 from vc where entree_source is null or entree_source = 'direct' group by 1 order by 2 desc nulls last limit 25"
             sql "Après un écran de résultat : la vue suivante (en %)" "$AUJ, s as (
                 select x.decal, x.path, x.res, lead(x.path) over (partition by x.decal, x.visite_id order by x.created_at) as p2
                 from pv x join vc using (decal, visite_id)
