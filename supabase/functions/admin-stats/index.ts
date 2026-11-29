@@ -27,9 +27,11 @@ const corsHeaders = {
 const TOKEN_MAX_AGE = 86400; // 24 heures, comme les autres fonctions admin-*
 
 // Les seules fonctions qu'on peut lire par ici : celles de l'admin (onglets
-// Trafic, Parties, À distance, Réseaux, Bilan, Livre, et l'export).
+// Trafic, Parties, À distance, Réseaux, Bilan, Livre, Thème astral, Revenus
+// globaux, les pastilles du menu, et l'export).
 const FONCTIONS = new Set([
   'get_abonnes_tableau',
+  'get_admin_pastilles',
   'get_emails_tableau',
   'get_bilan_tableau',
   'get_bilan_celib',
@@ -45,6 +47,7 @@ const FONCTIONS = new Set([
   'get_quiz_starts_daily_par_quiz',
   'get_quiz_starts_total',
   'get_quiz_total',
+  'get_revenus_globaux',
   'get_salon_counts',
   'get_salon_counts_depuis',
   'get_salon_daily',
