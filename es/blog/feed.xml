@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Los artículos de Quiz Couple sobre la vida en pareja, la psicología y las historias de amor.</description>
     <language>es</language>
-    <lastBuildDate>Sat, 28 Nov 2026 07:25:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/es/blog/</link>
     </image>
+    <item>
+      <title>Terapia de pareja: cómo funciona, cuánto cuesta y por dónde empezar</title>
+      <link>https://quiz-couple.com/es/blog/terapia-de-pareja/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/es/blog/terapia-de-pareja/</guid>
+      <pubDate>Sun, 29 Nov 2026 07:30:00 GMT</pubDate>
+      <category>Vida en pareja</category>
+      <description>La terapia de pareja sin tecnicismos: cómo son las sesiones, cuánto cuesta, cuándo conviene ir y qué hacer si tu pareja se niega a acompañarte.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Los 4 estilos de apego en el amor: ¿cuál pilota tu forma de querer?</title>
       <link>https://quiz-couple.com/es/blog/estilos-de-apego-en-la-pareja/</link>
@@ -272,15 +281,6 @@
       <category>Psicología</category>
       <description>Sus técnicas en el orden en que las saca, sus puntos débiles reales, el efecto del silencio sobre él y sus reacciones cuando lo desenmascaran. El manual completo.</description>
       <media:content url="https://quiz-couple.com/blog/manipulateur-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Síntomas de la dependencia emocional: ejemplos y consecuencias</title>
-      <link>https://quiz-couple.com/es/blog/sintomas-dependencia-emocional/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/es/blog/sintomas-dependencia-emocional/</guid>
-      <pubDate>Sat, 12 Sep 2026 09:33:00 GMT</pubDate>
-      <category>Psicología</category>
-      <description>El móvil mirado 40 veces, el miedo al silencio, la pareja que lo ocupa todo... Los 16 síntomas de la dependencia emocional, esfera por esfera.</description>
-      <media:content url="https://quiz-couple.com/blog/dependance-affective-symptomes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

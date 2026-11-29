@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/it/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Gli articoli di Quiz Couple sulla vita di coppia, la psicologia e le storie d&#39;amore.</description>
     <language>it</language>
-    <lastBuildDate>Sat, 28 Nov 2026 07:25:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/it/blog/</link>
     </image>
+    <item>
+      <title>Terapia di coppia: come funziona, quanto costa e da dove cominciare</title>
+      <link>https://quiz-couple.com/it/blog/terapia-di-coppia/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/it/blog/terapia-di-coppia/</guid>
+      <pubDate>Sun, 29 Nov 2026 07:30:00 GMT</pubDate>
+      <category>Vita di coppia</category>
+      <description>La terapia di coppia senza paroloni: come si svolgono le sedute, quanto costa, quando andarci e cosa fare se il tuo partner si rifiuta di andarci.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>I 4 stili di attaccamento in amore: quale pilota il tuo modo di amare?</title>
       <link>https://quiz-couple.com/it/blog/stili-di-attaccamento-in-amore/</link>
@@ -272,15 +281,6 @@
       <category>Psicologia</category>
       <description>Le sue tecniche nell&#39;ordine in cui le tira fuori, i suoi veri punti deboli, l&#39;effetto del silenzio su di lui e le sue reazioni quando viene smascherato.</description>
       <media:content url="https://quiz-couple.com/blog/manipulateur-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Sintomi della dipendenza affettiva: esempi e conseguenze</title>
-      <link>https://quiz-couple.com/it/blog/sintomi-dipendenza-affettiva/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/it/blog/sintomi-dipendenza-affettiva/</guid>
-      <pubDate>Sat, 12 Sep 2026 09:33:00 GMT</pubDate>
-      <category>Psicologia</category>
-      <description>Il telefono controllato 40 volte, la paura del silenzio, la coppia che occupa tutto lo spazio... I 16 sintomi della dipendenza affettiva, sfera per sfera.</description>
-      <media:content url="https://quiz-couple.com/blog/dependance-affective-symptomes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

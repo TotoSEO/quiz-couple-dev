@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Quiz Couple articles on relationships, psychology and love stories.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 07:25:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/en/blog/</link>
     </image>
+    <item>
+      <title>Couples therapy: how it works, what it costs, and where to start</title>
+      <link>https://quiz-couple.com/en/blog/couples-therapy/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/en/blog/couples-therapy/</guid>
+      <pubDate>Sun, 29 Nov 2026 07:30:00 GMT</pubDate>
+      <category>Relationship</category>
+      <description>Couples therapy without the jargon: what happens in a session, how much it costs, when it&#39;s time to go, and what to do if your partner refuses to come.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>The 4 attachment styles in love: which one steers your way of loving?</title>
       <link>https://quiz-couple.com/en/blog/attachment-styles-in-love/</link>
@@ -272,15 +281,6 @@
       <category>Psychology</category>
       <description>His techniques in the order he uses them, his real weak points, the effect of silence on him and his reactions when unmasked. The complete manual.</description>
       <media:content url="https://quiz-couple.com/blog/manipulateur-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Symptoms of emotional dependency: examples and outcomes</title>
-      <link>https://quiz-couple.com/en/blog/emotional-dependency-symptoms/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/en/blog/emotional-dependency-symptoms/</guid>
-      <pubDate>Sat, 12 Sep 2026 09:33:00 GMT</pubDate>
-      <category>Psychology</category>
-      <description>The phone checked 40 times, the fear of silence, the relationship taking up all the space... The 16 symptoms of emotional dependency, area by area.</description>
-      <media:content url="https://quiz-couple.com/blog/dependance-affective-symptomes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

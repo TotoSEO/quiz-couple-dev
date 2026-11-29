@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Les articles de Quiz Couple sur la vie de couple, la psychologie et les histoires d&#39;amour.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 28 Nov 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Le blog</title>
       <link>https://quiz-couple.com/blog/</link>
     </image>
+    <item>
+      <title>Thérapie de couple : comment ça se passe, ce que ça coûte, et par où commencer</title>
+      <link>https://quiz-couple.com/blog/therapie-de-couple/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/blog/therapie-de-couple/</guid>
+      <pubDate>Sun, 29 Nov 2026 07:30:00 GMT</pubDate>
+      <category>Vie de couple</category>
+      <description>La thérapie de couple, sans jargon : comment se passent les séances, combien ça coûte, quand consulter, et quoi faire si ton conjoint refuse d&#39;y aller.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Le chien dans le lit : 69 % de non en français, 60 % de oui en espagnol</title>
       <link>https://quiz-couple.com/blog/chien-dans-le-lit-couple/</link>
@@ -272,15 +281,6 @@
       <category>Psychologie</category>
       <description>On confond facilement aimer fort et avoir peur de perdre. Les 7 différences entre amour et dépendance affective, et le test mental qui départage les deux.</description>
       <media:content url="https://quiz-couple.com/blog/amour-ou-dependance-affective.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Relation toxique : ce que c&#39;est et reconnaître les signes</title>
-      <link>https://quiz-couple.com/blog/relation-toxique-signes/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/blog/relation-toxique-signes/</guid>
-      <pubDate>Sat, 03 Oct 2026 09:34:00 GMT</pubDate>
-      <category>Psychologie</category>
-      <description>Une relation n&#39;est pas toxique par ses disputes, mais par ce qu&#39;elle te fait devenir. Les 7 signes fiables, la différence avec une passe difficile, et ce qui se répare.</description>
-      <media:content url="https://quiz-couple.com/blog/relation-toxique-signes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>
