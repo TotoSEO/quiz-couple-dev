@@ -59,3 +59,21 @@ jobs:
             --data @requete.json | tee reponse.json; echo
           jq -e '.[0].revenus_ok == true and .[0].pastilles_ok == true and .[0].anon_revenus == false and .[0].anon_pastilles == false
                  and .[0].service_revenus == true and .[0].service_pastilles == true and .[0].declencheur == 1 and .[0].colonne == true' reponse.json > /dev/null
+      # Les remboursements notés en base, en comptes seulement (29 novembre
+      # 2026 : l'onglet « Revenus globaux » a montré une ligne de
+      # remboursement alors que Stripe n'en a aucun). Ne fait jamais échouer
+      # le workflow ; le journal est public : ni montant, ni identifiant.
+      - name: Les remboursements notés, en comptes
+        run: |
+          q="select (select count(*) from public.bilan_compteurs where evenement = 'rembourse' and cle <> 'sonde' and (n > 0 or montant > 0)) as lignes_bilan,
+                    (select count(*) from public.bilans where rembourse_le is not null) as bilans_marques,
+                    (select count(*) from public.astro_compteurs where etape = 'rembourse' and (n > 0 or montant > 0)) as lignes_astro,
+                    (select count(*) from public.astro_rapports where rembourse_le is not null) as astro_marques,
+                    (select coalesce(string_agg(distinct j::text, ', '), '') from (
+                       select jour as j from public.bilan_compteurs where evenement = 'rembourse' and cle <> 'sonde' and (n > 0 or montant > 0)
+                       union select jour from public.astro_compteurs where etape = 'rembourse' and (n > 0 or montant > 0)) t) as jours"
+          jq -n --arg q "$q" '{query: $q}' > requete.json
+          curl -sS -X POST "https://api.supabase.com/v1/projects/$SUPABASE_PROJECT_REF/database/query" \
+            -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" -H 'Content-Type: application/json' \
+            --data @requete.json || true
+          echo

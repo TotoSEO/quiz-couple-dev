@@ -1311,7 +1311,7 @@
       }
       var serie = d.serie;
       var tot = {};
-      ['vues', 'ctas', 'crees', 'crees_solo', 'rejoints', 'finis_a', 'finis_b', 'deux_finis', 'paiements_ouverts', 'payes', 'payes_solo', 'revenu', 'rembourses', 'rembourse_montant']
+      ['vues', 'ctas', 'crees', 'crees_solo', 'rejoints', 'finis_a', 'finis_b', 'deux_finis', 'paiements_ouverts', 'payes', 'payes_solo', 'revenu']
         .forEach(function (k) { tot[k] = serie.reduce(function (a, j) { return a + (Number(j[k]) || 0); }, 0); });
 
       // Les quatre tuiles.
@@ -1323,7 +1323,10 @@
       // façons depuis l'ouverture.
       ecrit('admin-bilan-crees-sub', nombreBilan(tot.crees_solo) + ' seul(e)');
       ecrit('admin-bilan-payes', nombreBilan(tot.payes));
-      ecrit('admin-bilan-ca', eurosBilan(tot.revenu) + (tot.rembourses ? ' · ' + nombreBilan(tot.rembourses) + ' remboursé' + (tot.rembourses > 1 ? 's' : '') + ' (' + eurosBilan(tot.rembourse_montant) + ')' : ''));
+      // Ce qui a été payé, sans ligne de remboursement (29 novembre 2026,
+      // Thomas : « Je rembourse rien les gens mettent fin à leur droit de
+      // rétractation ! »), comme l'onglet « Revenus globaux ».
+      ecrit('admin-bilan-ca', eurosBilan(tot.revenu));
       ecrit('admin-bilan-total', 'Depuis l\'ouverture : ' + nombreBilan(d.total_payes) + ' · ' + eurosBilan(d.total_revenu));
       ecrit('admin-bilan-conversion', partBilan(tot.payes, tot.vues));
       ecrit('admin-bilan-conversion-sub', partBilan(tot.payes, tot.crees) + ' des évaluations démarrées');
@@ -1805,9 +1808,9 @@
       var clics = n('paiement_clic');
       var commandes = Number(d.commandes) || 0;
       var ventes = Number(v.n) || 0;
-      var rembourses = Number(v.rembourses) || 0;
+      // Ce qui a été payé, sans ligne de remboursement, comme l'onglet
+      // « Revenus globaux » (29 novembre 2026).
       var montant = Number(v.montant) || 0;
-      var net = montant - (Number(v.montant_rembourse) || 0);
       var latam = Number(v.latam) || 0;
 
       // Les cinq tuiles.
@@ -1819,12 +1822,10 @@
       ecrit('admin-astro-clics-sub', pluriel(commandes, 'commande créée', 'commandes créées'));
       ecrit('admin-astro-ventes', nombreBilan(ventes));
       ecrit('admin-astro-ventes-sub', ventes
-        ? partBilan(ventes, visites) + ' des visites' + (rembourses ? ' · dont ' + pluriel(rembourses, 'remboursée', 'remboursées') : '')
+        ? partBilan(ventes, visites) + ' des visites'
         : 'aucune vente sur la période');
-      ecrit('admin-astro-revenu', eurosBilan(net));
-      ecrit('admin-astro-revenu-sub', rembourses
-        ? eurosBilan(montant) + ' encaissés · ' + eurosBilan(montant - net) + ' remboursés'
-        : latam ? pluriel(latam, 'vente', 'ventes') + ' au prix latino-américain' : '\u00a0');
+      ecrit('admin-astro-revenu', eurosBilan(montant));
+      ecrit('admin-astro-revenu-sub', latam ? pluriel(latam, 'vente', 'ventes') + ' au prix latino-américain' : '\u00a0');
 
       // La courbe : visites, ciels, clics et ventes sur le même axe. Elle
       // commence au premier jour mesuré, sept jours au moins : des zéros
@@ -2006,8 +2007,11 @@
       if (j) REVENUS_PRODUITS.forEach(function (p) { c[p.cle] += Number(j[p.cle]) || 0; });
     }
 
-    // Les totaux de la période.
-    var tot = { rembourse: 0 };
+    // Les totaux de la période : ce qui a été payé, sans rien retirer. Les
+    // remboursements que Stripe annonce restent en base (get_revenus_globaux
+    // les rend), la page ne les montre pas (Thomas, 29 novembre 2026 : « Je
+    // rembourse rien les gens mettent fin à leur droit de rétractation ! »).
+    var tot = {};
     REVENUS_PRODUITS.forEach(function (p) { tot[p.cle] = 0; tot[p.cle + '_montant'] = 0; });
     d.jours.forEach(function (j) {
       var k = String(j.jour).slice(0, 10);
@@ -2016,14 +2020,12 @@
         tot[p.cle] += Number(j[p.cle]) || 0;
         tot[p.cle + '_montant'] += Number(j[p.cle + '_montant']) || 0;
       });
-      tot.rembourse += (Number(j.bilan_rembourse_montant) || 0) + (Number(j.astro_rembourse_montant) || 0);
     });
     var ventes = tot.duo + tot.solo + tot.astro;
     var encaisse = tot.duo_montant + tot.solo_montant + tot.astro_montant;
     var ecrit = function (id, texte) { var e = document.getElementById(id); if (e) e.textContent = texte; };
-    ecrit('admin-revenus-total', eurosBilan(encaisse - tot.rembourse));
-    ecrit('admin-revenus-sub', nombreBilan(ventes) + ' vente' + (ventes > 1 ? 's' : '') +
-      (tot.rembourse ? ' · ' + eurosBilan(tot.rembourse) + ' remboursés' : ''));
+    ecrit('admin-revenus-total', eurosBilan(encaisse));
+    ecrit('admin-revenus-sub', nombreBilan(ventes) + ' vente' + (ventes > 1 ? 's' : ''));
     var btnJour = document.querySelector('#admin-revenus-vue [data-revenus-vue="jour"]');
     if (btnJour) btnJour.textContent = nbJours > 60 ? 'Par semaine' : 'Par jour';
     document.querySelectorAll('#admin-revenus-vue [data-revenus-vue]').forEach(function (b) {
