@@ -374,7 +374,7 @@ jobs:
               from v join j using (visite_id), c
               group by entree order by count(*) desc limit 60"
 
-            sql "Après un écran de résultat, test par test, avant et après le $COUPURE (les 45 plus vus ; autre test : ni le retour sur sa page ni la revanche)" "$SUITE, $C, t as (
+            sql "Après un écran de résultat, test par test, avant et après le $COUPURE (les 45 plus vus ; autre test : ni le retour sur sa page ni la revanche ; refait : le retour sur sa page ou la revanche)" "$SUITE, $C, t as (
                 select regexp_replace(path, 'resultat/\$', '') as test,
                   case when created_at < c.d0 then 'avant' when created_at >= c.d1 then 'apres' end as periode,
                   case
@@ -390,10 +390,12 @@ jobs:
                 round(100.0 * avg((suite = 'sortie')::int) filter (where periode = 'avant'), 1) as sortie_avant,
                 round(100.0 * avg((suite = 'jouable')::int) filter (where periode = 'avant'), 1) as autre_test_avant,
                 round(100.0 * avg((suite = 'livre')::int) filter (where periode = 'avant'), 1) as livre_avant,
+                round(100.0 * avg((suite in ('retour', 'revanche'))::int) filter (where periode = 'avant'), 1) as refait_avant,
                 count(*) filter (where periode = 'apres') as res_apres,
                 round(100.0 * avg((suite = 'sortie')::int) filter (where periode = 'apres'), 1) as sortie_apres,
                 round(100.0 * avg((suite = 'jouable')::int) filter (where periode = 'apres'), 1) as autre_test_apres,
-                round(100.0 * avg((suite = 'livre')::int) filter (where periode = 'apres'), 1) as livre_apres
+                round(100.0 * avg((suite = 'livre')::int) filter (where periode = 'apres'), 1) as livre_apres,
+                round(100.0 * avg((suite in ('retour', 'revanche'))::int) filter (where periode = 'apres'), 1) as refait_apres
               from t where periode is not null group by 1 order by count(*) desc limit 45"
 
             sql "Après un écran de résultat, avant et après le $COUPURE : tests à porte et autres" "$SUITE, $C, t as (
