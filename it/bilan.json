@@ -277,7 +277,10 @@
         "conversationsN": "Le vostre prossime {{n}} conversazioni, nell'ordine in cui farle",
         "conversationsUn": "La vostra prossima conversazione, e come cominciarla",
         "climat": "Il clima della vostra coppia, e chi fa cosa in casa, secondo ciascuno",
-        "pdf": "Il report completo in PDF da tenere, e online per sei mesi"
+        "pdf": "Il report completo in PDF da tenere, e online per sei mesi",
+        "lecture": "La vostra valutazione, in chiaro: quello che le vostre risposte dicono della vostra coppia, scritto per voi",
+        "profils": "I vostri due profili, quello che funziona tra voi e i circoli da tenere d'occhio",
+        "plan": "Un piano di quattro settimane: una conversazione e un esercizio a settimana"
       },
       "chacunSr": "Cioè {{chacun}} a testa.",
       "cine": "Meno di un biglietto del cinema a testa.",
@@ -383,7 +386,7 @@
         "titre": "Come leggere questo report",
         "p1": "Ognuno ha risposto per conto suo, senza vedere le risposte dell'altro. Questo report mette le vostre due serie di risposte una di fronte all'altra, argomento per argomento, per mostrarvi dove siete d'accordo e dove non vedete le cose allo stesso modo.",
         "p2": "Le domande si basano sulla ricerca in psicologia di coppia: studi che hanno seguito coppie per anni e i questionari che usano i consulenti di coppia prima di un matrimonio. Questo report non è una diagnosi. È una base per parlarvi, con gli argomenti giusti nell'ordine giusto.",
-        "p3": "La cosa più semplice è leggerlo ognuno per conto suo e poi parlarne insieme, un argomento alla volta. Se non sapete da dove cominciare, andate direttamente alle vostre prossime quattro conversazioni.",
+        "p3": "Cominciate da «La vostra valutazione, in chiaro», che riassume l'essenziale. Poi leggete il resto ciascuno per conto suo, e parlatene insieme, un argomento alla volta, seguendo il vostro piano di quattro settimane.",
         "reperes": "Legenda",
         "accord": "Avete dato la stessa risposta.",
         "proche": "Le vostre risposte sono vicine.",
@@ -403,8 +406,12 @@
         "signaux": "I vostri segnali d'allarme",
         "roles": "Chi fa cosa, secondo ciascuno",
         "domaines": "Area per area",
-        "fin": "Per finire",
-        "suite": "E adesso?"
+        "fin": "Cosa tenere a mente",
+        "suite": "E adesso?",
+        "lecture": "La vostra valutazione, in chiaro",
+        "profils": "I vostri due profili",
+        "dynamiques": "Come funzionate in coppia",
+        "plan": "Il vostro piano di quattro settimane"
       },
       "ouvertures": {
         "synthese": "Due numeri, e cosa vogliono dire per voi due.",
@@ -416,8 +423,12 @@
         "signaux": "Le abitudini di litigio che logorano una coppia, e a che punto siete.",
         "roles": "Chi si occupa di cosa, secondo ciascuno.",
         "domaines": "Tutte le vostre risposte, argomento per argomento.",
-        "fin": "Cosa tenere a mente, e da dove cominciare.",
-        "suite": "Come parlarne, e quando rifare il punto."
+        "fin": "Le vostre risposte contate in un altro modo: quello che regge, e quello che chiede lavoro.",
+        "suite": "Come parlarne, e quando rifare il punto.",
+        "lecture": "Quello che le vostre cento risposte dicono della vostra coppia.",
+        "profils": "Come ciascuno vede la vita di coppia, asse per asse.",
+        "dynamiques": "Quello che funziona tra voi, e i circoli da tenere d'occhio.",
+        "plan": "Una conversazione e un esercizio a settimana, scelti per voi."
       },
       "synthese": {
         "intro": "Due numeri riassumono il vostra valutazione. Il primo dice quanto volete la stessa vita insieme. Il secondo dice come si sente ciascuno di voi nella coppia in questo momento. Non vanno per forza insieme: si può essere molto allineati e attraversare un periodo difficile, o il contrario.",
@@ -576,7 +587,7 @@
         "signauxBasCourt": "Nella pratica, alcune delle abitudini di litigio che logorano una coppia si presentano da voi in questo momento."
       },
       "fin": {
-        "intro": "Avete letto tutto, o quasi. Quest'ultima sintesi non ripete la prima: conta le vostre risposte in un altro modo, tiene ciò che regge e ciò che chiede lavoro, e propone un ordine per parlarne.",
+        "intro": "Avete letto tutto, o quasi. Questa sintesi non ripete la prima: conta le vostre risposte in un altro modo, e tiene quello che regge e quello che chiede lavoro. Il capitolo seguente lo trasforma in un piano.",
         "repartition": "Tutte le vostre risposte confrontate",
         "accordsPart": "Quota di risposte uguali",
         "accordsTexte": "Su {{total}} domande confrontate, avete dato la stessa risposta {{n}} volte, cioè il {{part}}%. Il resto si divide tra risposte vicine e differenze.",
@@ -932,7 +943,7 @@
     },
     "rapport": {
       "titre": "Cosa c'è nel bilancio?",
-      "intro": "Un vero report, con i suoi capitoli, i suoi grafici e, per ogni differenza, spunti per parlarne. Scorrete.",
+      "intro": "Un vero report: una lettera scritta per voi, i vostri profili, quello che funziona tra voi, ogni risposta confrontata e un piano per quello che viene dopo. Scorrete.",
       "pages": [
         {
           "img": "couverture",
@@ -940,14 +951,24 @@
           "texte": "I vostri due nomi, la data e il numero di aree e di domande."
         },
         {
+          "img": "lecture",
+          "titre": "La vostra valutazione, in chiaro",
+          "texte": "Una lettera scritta a partire dalle vostre risposte: quello che vi sostiene, quello che chiede la vostra attenzione, da dove cominciare."
+        },
+        {
           "img": "synthese",
           "titre": "La vostra sintesi",
           "texte": "Il vostro allineamento, il clima della vostra coppia e le vostre aree su un radar."
         },
         {
-          "img": "carte",
-          "titre": "La mappa delle vostre aree",
-          "texte": "Una barra per area: risposte uguali, vicine e differenze."
+          "img": "profils",
+          "titre": "I vostri due profili",
+          "texte": "Dieci assi della vita di coppia, il posto di ciascuno, e le istruzioni per l'uso di ciascuno."
+        },
+        {
+          "img": "dynamiques",
+          "titre": "Come funzionate in coppia",
+          "texte": "Quello che funziona tra voi, e i circoli che logorano una coppia, trovati nelle vostre risposte."
         },
         {
           "img": "conversation",
@@ -965,9 +986,9 @@
           "texte": "Tutte le vostre risposte: prima gli accordi, poi le differenze."
         },
         {
-          "img": "fin",
-          "titre": "Per finire",
-          "texte": "Ciò che regge, ciò che chiede lavoro, e una tabella di marcia."
+          "img": "plan",
+          "titre": "Il vostro piano di quattro settimane",
+          "texte": "Una conversazione e un esercizio a settimana, scelti in base alle vostre risposte."
         }
       ],
       "legende": "Pagine di un report di esempio. Giulia e Marco sono una coppia immaginaria."
@@ -1086,7 +1107,7 @@
         },
         {
           "q": "Perché bisogna pagare per vedere il risultato?",
-          "a": "Perché il risultato è il report: le vostre risposte confrontate argomento per argomento, con spunti per parlarne. Le domande sono gratuite, e pagate solo alla fine, se volete il report."
+          "a": "Perché il risultato è il report: le vostre risposte confrontate argomento per argomento, quello che dicono della vostra coppia, e un piano per parlarne. Le domande sono gratuite, e pagate solo alla fine, se volete il report."
         },
         {
           "q": "E se faccio il punto da solo/a?",

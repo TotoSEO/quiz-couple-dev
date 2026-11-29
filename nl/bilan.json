@@ -277,7 +277,10 @@
         "conversationsN": "Jullie volgende {{n}} gesprekken, in de volgorde waarin je ze het best voert",
         "conversationsUn": "Jullie volgende gesprek, en hoe je het aanpakt",
         "climat": "De sfeer in jullie relatie, en wie wat doet in huis, gezien door ieder van jullie",
-        "pdf": "Het volledige rapport als pdf, om te bewaren, en zes maanden online"
+        "pdf": "Het volledige rapport als pdf, om te bewaren, en zes maanden online",
+        "lecture": "Jullie relatiecheck in heldere taal: wat jullie antwoorden over jullie relatie zeggen, voor jullie geschreven",
+        "profils": "Jullie profielen, wat er tussen jullie werkt en de cirkels om in de gaten te houden",
+        "plan": "Een plan voor vier weken: één gesprek en één oefening per week"
       },
       "chacunSr": "Dat is {{chacun}} per persoon.",
       "cine": "Minder dan een bioscoopkaartje per persoon.",
@@ -379,7 +382,7 @@
         "titre": "Zo lees je dit rapport",
         "p1": "Jullie hebben elk apart geantwoord, zonder de antwoorden van de ander te zien. Dit rapport zet jullie twee reeksen antwoorden tegenover elkaar, onderwerp per onderwerp, om te laten zien waar jullie het eens zijn en waar jullie de dingen anders zien.",
         "p2": "De vragen zijn gebaseerd op onderzoek naar relaties: studies die stellen jarenlang hebben gevolgd, en de vragenlijsten die relatietherapeuten gebruiken voor een huwelijk. Dit rapport is geen diagnose. Het is een basis om met elkaar te praten, over de juiste onderwerpen in de juiste volgorde.",
-        "p3": "Het makkelijkst is om het eerst elk apart te lezen, en er dan samen over te praten, één onderwerp per keer. Weet je niet waar je moet beginnen, ga dan meteen naar jullie volgende vier gesprekken.",
+        "p3": "Begin met ‘Jullie relatiecheck in heldere taal’, dat het belangrijkste samenvat. Lees de rest daarna elk apart, en praat er samen over, één onderwerp per keer, met jullie plan voor vier weken.",
         "reperes": "De legenda",
         "accord": "Jullie gaven hetzelfde antwoord.",
         "proche": "Jullie antwoorden liggen dicht bij elkaar.",
@@ -399,8 +402,12 @@
         "signaux": "Jullie signalen om op te letten",
         "roles": "Wie doet wat, volgens ieder van jullie",
         "domaines": "Thema per thema",
-        "fin": "Tot slot",
-        "suite": "En nu?"
+        "fin": "Wat je moet onthouden",
+        "suite": "En nu?",
+        "lecture": "Jullie relatiecheck in heldere taal",
+        "profils": "Jullie profielen",
+        "dynamiques": "Hoe het tussen jullie werkt",
+        "plan": "Jullie plan voor vier weken"
       },
       "ouvertures": {
         "synthese": "Twee cijfers, en wat ze voor jullie betekenen.",
@@ -412,8 +419,12 @@
         "signaux": "De ruziegewoontes die een relatie slijten, en hoe het daar bij jullie mee staat.",
         "roles": "Wie wat op zich neemt, volgens ieder van jullie.",
         "domaines": "Al jullie antwoorden, onderwerp per onderwerp.",
-        "fin": "Wat je moet onthouden, en waar je begint.",
-        "suite": "Hoe je erover praat, en wanneer je opnieuw kijkt waar jullie staan."
+        "fin": "Jullie antwoorden anders geteld: wat stevig staat, en wat werk vraagt.",
+        "suite": "Hoe je erover praat, en wanneer je opnieuw kijkt waar jullie staan.",
+        "lecture": "Wat jullie honderd antwoorden over jullie relatie zeggen.",
+        "profils": "Hoe ieder van jullie naar het leven samen kijkt, as per as.",
+        "dynamiques": "Wat er tussen jullie werkt, en de cirkels om in de gaten te houden.",
+        "plan": "Eén gesprek en één oefening per week, voor jullie uitgekozen."
       },
       "synthese": {
         "intro": "Twee cijfers vatten jullie relatiecheck samen. Het eerste zegt hoe sterk jullie hetzelfde leven samen willen. Het tweede zegt hoe ieder van jullie zich op dit moment in de relatie voelt. Die twee hoeven niet samen te gaan: je kunt goed op één lijn zitten en toch een moeilijke periode doormaken, of omgekeerd.",
@@ -572,7 +583,7 @@
         "signauxBasCourt": "In de praktijk komen bij jullie op dit moment een paar ruziegewoontes terug die een relatie slijten."
       },
       "fin": {
-        "intro": "Jullie hebben alles gelezen, of bijna. Deze laatste samenvatting herhaalt de eerste niet: ze telt jullie antwoorden op een andere manier, houdt vast wat stevig staat en wat werk vraagt, en stelt een volgorde voor om erover te praten.",
+        "intro": "Jullie hebben alles gelezen, of bijna. Deze samenvatting herhaalt de eerste niet: ze telt jullie antwoorden op een andere manier, en houdt vast wat stevig staat en wat werk vraagt. Het volgende hoofdstuk maakt er een plan van.",
         "repartition": "Al jullie antwoorden vergeleken",
         "accordsPart": "Aandeel overeenkomsten",
         "accordsTexte": "Van de {{total}} vergeleken vragen hebben jullie {{n}} keer hetzelfde antwoord gegeven, dat is {{part}}%. De rest is verdeeld over antwoorden die dicht bij elkaar liggen en verschillen.",
@@ -929,7 +940,7 @@
     },
     "rapport": {
       "titre": "Wat staat er in de relatiecheck?",
-      "intro": "Een echt rapport, met hoofdstukken, grafieken en, bij elk verschil, iets om het gesprek mee te beginnen. Scroll maar door.",
+      "intro": "Een echt rapport: een brief die voor jullie geschreven is, jullie profielen, wat er tussen jullie werkt, elk antwoord vergeleken en een plan voor de komende weken. Scroll maar door.",
       "pages": [
         {
           "img": "couverture",
@@ -937,14 +948,24 @@
           "texte": "Jullie twee voornamen, de datum, en het aantal thema's en vragen."
         },
         {
+          "img": "lecture",
+          "titre": "Jullie relatiecheck in heldere taal",
+          "texte": "Een brief op basis van jullie antwoorden: wat jullie draagt, wat jullie aandacht vraagt, waar je begint."
+        },
+        {
           "img": "synthese",
           "titre": "Jullie samenvatting",
           "texte": "Hoe goed jullie op één lijn zitten, de sfeer in jullie relatie, en jullie thema's op een radar."
         },
         {
-          "img": "carte",
-          "titre": "Het overzicht van jullie thema's",
-          "texte": "Eén balk per thema: waar jullie het eens zijn, waar jullie dicht bij elkaar zitten en waar jullie verschillen."
+          "img": "profils",
+          "titre": "Jullie profielen",
+          "texte": "Tien assen van het leven samen, de plaats van ieder, en de gebruiksaanwijzing van ieder."
+        },
+        {
+          "img": "dynamiques",
+          "titre": "Hoe het tussen jullie werkt",
+          "texte": "Wat er tussen jullie werkt, en de cirkels die een relatie uitputten, gevonden in jullie antwoorden."
         },
         {
           "img": "conversation",
@@ -962,9 +983,9 @@
           "texte": "Al jullie antwoorden: eerst waar jullie het eens zijn, dan de verschillen."
         },
         {
-          "img": "fin",
-          "titre": "Tot slot",
-          "texte": "Wat stevig staat, wat werk vraagt, en een stappenplan."
+          "img": "plan",
+          "titre": "Jullie plan voor vier weken",
+          "texte": "Eén gesprek en één oefening per week, gekozen op basis van jullie antwoorden."
         }
       ],
       "legende": "Pagina's uit een voorbeeldrapport. Sanne en Daan zijn een fictief stel."
@@ -1083,7 +1104,7 @@
         },
         {
           "q": "Waarom moet ik betalen om het resultaat te zien?",
-          "a": "Omdat het resultaat het rapport is: jullie antwoorden vergeleken, onderwerp per onderwerp, met hulp om erover te praten. De vragen zijn gratis, en je betaalt pas aan het eind, als je het rapport wilt."
+          "a": "Omdat het resultaat het rapport is: jullie antwoorden vergeleken, onderwerp per onderwerp, wat ze over jullie relatie zeggen, en een plan om erover te praten. De vragen zijn gratis, en je betaalt pas aan het eind, als je het rapport wilt."
         },
         {
           "q": "En als ik de check alleen doe?",

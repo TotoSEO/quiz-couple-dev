@@ -2889,3 +2889,105 @@ Vérification : `node --test supabase/functions/_shared/bilan/test/*.test.mjs`
 et la fonction en mémoire (`scratchpad/rejeu/rejeu.mjs` de la session : à
 deux en français et en néerlandais, chacun sur son téléphone, jusqu'à l'offre
 des deux côtés ; le point en anglais).
+
+## 29 novembre 2026 : la version 5 du rapport, ce que les réponses racontent
+
+Un client, après avoir payé l'évaluation à deux : « Le rapport il est pas très
+détaillé hein, et la version à 7 balles 90 c'est un peu du vol un prix
+pareil ». Thomas : « Le but du rapport c'est pas uniquement de répondre à des
+questions et voir ce que l'autre a répondu, il faut que ça soit plus
+poussé ! »
+
+### Ce qui n'allait pas
+
+Le rapport de la version 4 mettait les deux réponses face à face, question par
+question, avec pour chaque écart un guide écrit d'avance pour cette question.
+Rien ne reliait deux réponses entre elles : il disait « vous n'avez pas
+répondu pareil », jamais ce que cela disait du couple. Les 27 à 47 pages des
+rapports d'exemple étaient surtout des cartes de comparaison ; ce qui
+interprétait tenait dans le texte de chaque domaine et dans les quatre
+conversations. Le client avait raison : il avait payé pour une lecture, il a
+reçu un tableau.
+
+### Ce qui a changé
+
+`VERSION_RAPPORT = 5`. Le calcul est dans `coeur.mjs` (`profilsDe`,
+`traitsDe`, `dynamiquesDe`, `planDe`, `lireCouple`), le gabarit dans
+`rapport.mjs` et `rapport.css`, les textes dans la partie `analyse` de
+`{lang}/bilan-questions.json` (six langues). Ce sur quoi s'appuie chaque
+cercle et chaque exercice : RECHERCHE.md, section « La lecture du couple ».
+
+- **« Votre bilan en clair »** (chapitre 1, à deux seulement) : une lettre aux
+  deux prénoms, deux pages environ. Le tableau en une phrase (accords, réponses
+  voisines), ce que ça veut dire, les sujets qui engagent une vie, le climat de
+  chacun, puis « Ce qui vous porte » (la première force, le domaine le plus
+  accordé, les accords sur les sujets décisifs), « Ce qui demande votre
+  attention » (trois cercles au plus, le domaine le plus éloigné, le plus grand
+  écart sur un sujet décisif avec les deux réponses), « Ce qui vous distingue »
+  (les axes où les deux sont loin, avec le trait de chacun) et « Par où
+  commencer » (l'exercice de la première semaine et la première
+  conversation). Elle finit sur « Ce rapport ne dit pas ce que vous allez
+  devenir ».
+- **« Vos deux profils »** : dix axes faits de deux à six réponses chacun
+  (`PROFILS`), la place de chacun sur la ligne et une phrase selon l'écart
+  (pareil à gauche, au milieu ou à droite, nuance, loin), avec le renvoi au
+  cercle qui en parle ; « Chacun, d'après ses réponses », quatre traits au plus
+  pour chacun ; « Le mode d'emploi de chacun », six réponses que l'autre gagne
+  à connaître par cœur, avec un conseil pour les deux qui touchent aux disputes.
+- **« Votre façon de fonctionner à deux »** : neuf forces et dix-sept cercles
+  possibles, repérés en lisant les réponses ensemble (l'un insiste, l'autre
+  recule ; le quotidien qui repose sur l'un ; le désir qui n'a pas le même
+  rythme ; la question de l'avenir ; être là au quotidien ; revenir l'un vers
+  l'autre ; l'argent ; la place des familles...). Chaque cercle nomme les deux
+  personnes par leur rôle, montre les réponses qui l'ont fait sortir, dit ce
+  qui se passe souvent, trois pistes pour en sortir et une question à se poser
+  l'un à l'autre. Les quatre premiers sont détaillés, les autres listés.
+- **« Votre plan sur quatre semaines »** : un exercice par semaine, choisi
+  d'abord par les cercles, puis par les attitudes de dispute qui reviennent,
+  puis par les envies dites (plus de temps à deux, plus de nouveauté), puis
+  pour entretenir ce qui va ; quinze exercices écrits pas à pas, chacun avec
+  « Pourquoi pour vous » et la conversation de la semaine ; « Et après » à
+  trois et six mois.
+- **Ailleurs** : chaque domaine a « Ce qui ressort » (l'accord le plus solide,
+  le plus grand écart, le cercle qui en parle) ; le chapitre des rôles résume
+  le partage d'après chacun ; chaque conversation a « Pour ouvrir » (qui
+  commence, avec les deux réponses) et la règle d'écoute ; chaque écart sur un
+  sujet décisif dit s'il se tranche (`SANS_MILIEU`) ou se négocie ; la
+  synthèse de fin devient « Ce qu'il faut retenir », sans la feuille de route
+  (le plan la remplace). L'en-tête de la lettre accorde la conjonction devant
+  le second prénom (« Pablo e Inés », « Luca ed Elena »).
+- **La page de vente** : le curseur montre la couverture, la lettre, la
+  synthèse, les profils, la façon de fonctionner, une conversation, le climat,
+  un domaine et le plan (la carte et la fin restent faites pour l'accueil et
+  les encarts) ; l'introduction, la réponse « Pourquoi faut-il payer » de la
+  FAQ et ce que contient le rapport sur l'écran « prêt » le disent.
+
+Sur les rapports d'exemple, de 35 à 66 pages selon le couple et la langue
+(27 à 47 avant), et un tiers à 58 % de texte en plus, en interprétation, pas
+en cartes. Le solo d'avant le 4 novembre 2026 a tout sauf la lettre ; le
+point sur ma relation n'a pas changé.
+
+### Ce qui ne change pas
+
+Les questions, les scores, le prix, le paiement. Le rapport se dessine dans le
+navigateur à partir des réponses gardées : un client qui rouvre son lien voit
+la version 5. Le PDF déjà rangé reste celui de la version 4 tant qu'il n'est
+pas refait (la fabrique ne refait que les lignes `a_faire` ou `erreur`, et
+envoie alors l'e-mail du lien) : refaire et renvoyer ceux des clients passés
+est une décision de Thomas. Une page ouverte avant la mise en ligne garde son
+ancien script : sans `C.lireCouple` ou sans la partie `analyse`, le rapport
+garde la forme d'avant.
+
+Le même jour : le workflow `bilan-rapport.yml` ne récupérait pas le dossier
+`nl` (le PDF d'un rapport payé en néerlandais n'aurait pas trouvé ses
+textes) ; il le récupère.
+
+Vérification : `node --test supabase/functions/_shared/bilan/test/*.test.mjs`
+(116 tests, dont `lecture.test.mjs` : axes, cercles et rôles sur des couples
+construits, plan de quatre exercices différents sur deux cents couples tirés
+au hasard, textes de même forme et mêmes variables dans les six langues),
+`cd bilan && npm test` (48), `node bilan/exemples.mjs <dossier>` (les
+soixante PDF d'exemple des six langues passent les deux contrôles de mise en
+page), et une évaluation rejouée de bout en bout contre le site construit et
+la fonction en mémoire, payée puis rouverte par le lien personnel sur les
+deux téléphones (`scratchpad/rapport5/ecran.mjs` de la session).

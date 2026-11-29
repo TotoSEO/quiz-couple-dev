@@ -519,3 +519,100 @@ page « méthode » qui dit sur quels travaux il s'appuie, sans titre d'article.
 - **Pour en parler** : la réaction de l'autre quand on aborde un sujet
   sensible et ce qui a déjà été essayé changent la première phrase proposée
   pour chaque conversation (commencer en douceur, Gottman et al. 1998).
+
+## La lecture du couple (29 novembre 2026)
+
+La version 5 du rapport (CONCEPTION.md, section du 29 novembre 2026) relie
+les réponses entre elles : dix axes de profil, des forces et des cercles
+repérés en lisant les deux séries ensemble, un plan de quatre semaines. Le
+calcul est dans `profilsDe`, `dynamiquesDe` et `planDe` de `coeur.mjs`, les
+textes dans la partie `analyse` de `{lang}/bilan-questions.json`. Comme
+ailleurs, aucune source n'est nommée dans le rapport.
+
+### Ce que le rapport a le droit de dire
+
+- Il lit des réponses : chaque cercle est écrit « d'après vos réponses », et
+  la carte montre les réponses qui l'ont fait sortir (« Ce que montrent vos
+  réponses »). Il ne diagnostique rien et ne prédit rien : la lettre du début
+  finit sur « Ce rapport ne dit pas ce que vous allez devenir ».
+- Les seuils (un axe « loin » à 0,5 d'écart, un cercle de poursuite à 0,4,
+  une charge portée par l'un quand deux tâches au moins vont à la même
+  personne d'après les deux, une mauvaise passe sous 55 % de climat pour les
+  deux) sont les nôtres, choisis pour que le texte reste vrai pour les
+  réponses qui le déclenchent. Ce ne sont pas des seuils cliniques, et le
+  rapport ne les donne pas.
+- Un superlatif ne s'écrit que s'il est publié : le cercle « l'un insiste,
+  l'autre recule » est « l'un des cercles de dispute les plus étudiés », pas
+  « le plus étudié ».
+- Jamais « les 86 % et 33 % » de Gottman sur les petits appels, ni ses
+  « 94 % » de prédiction : on lit ces chiffres partout sans source sûre.
+
+### Ce qui appuie chaque cercle, chaque force et chaque exercice
+
+- **L'un insiste, l'autre recule** (`poursuite`) : le schéma « demande /
+  retrait », Christensen et Heavey (1990) et la méta-analyse de Schrodt, Witt
+  et Shimkowski (2014), plus haut ; la pause d'au moins vingt minutes
+  (exercice `pause`), l'auto-apaisement de Gottman, lu sur le site du Gottman
+  Institute (« Physiological Self-Soothing »).
+- **Ça monte vite** (`monteeVite`) et l'exercice « Commencer en douceur »
+  (`douceur`) : le démarrage brutal annonce la fin d'une dispute, Gottman,
+  Coan, Carrère et Swanson (1998), plus haut.
+- **Vous laissez passer** (`silence`) : les couples « évitants » de Gottman
+  vivent bien ainsi tant que les sujets importants sont traités ; le texte dit
+  le risque, pas une règle.
+- **Le quotidien repose sur l'un** (`charge`) et l'inventaire des tâches
+  (`inventaire`) : la part cognitive du travail domestique, Daminger (2019),
+  plus haut.
+- **Chacun pense en faire plus** (`chacunPlus`) : Ross, M., et Sicoly, F.
+  (1979), « Egocentric biases in availability and attribution », *Journal of
+  Personality and Social Psychology*, 37(3), 322-336 (37 couples mariés :
+  chacun s'attribue plus que l'autre ne lui en donne).
+- **Le désir pas au même rythme** (`desir`) : Willoughby, B. J., Farero,
+  A. M., et Busby, D. M. (2014), « Exploring the effects of sexual desire
+  discrepancy among married couples », *Archives of Sexual Behavior*, 43(3),
+  551-562 (l'écart de désir est courant et pèse sur la satisfaction quand il
+  grandit).
+- **Être là au quotidien** (`appels`) et l'exercice « Les bonnes nouvelles » :
+  la capitalisation, Gable, Reis, Impett et Asher (2004), plus haut, et
+  Gable, S. L., Gonzaga, G. C., et Strachman, A. (2006), « Will you be there
+  for me when things go right? Supportive responses to positive event
+  disclosures », *Journal of Personality and Social Psychology*, 91(5),
+  904-917 (la réaction aux bonnes nouvelles est plus liée à la qualité de la
+  relation que la réaction aux mauvaises : d'où « compte même plus que le
+  soutien dans les coups durs ») ; les « appels » du quotidien, Driver, J. L.,
+  et Gottman, J. M. (2004), « Daily marital interactions and positive affect
+  during marital conflict among newlywed couples », *Family Process*, 43(3),
+  301-314.
+- **Revenir l'un vers l'autre** (`reparation`) et les phrases pour se
+  réconcilier : les tentatives de réparation de Gottman (les couples qui
+  durent ne se disputent pas moins, ils réparent mieux).
+- **L'un met de côté, l'autre profite** (`argent`), **l'argent, un sujet
+  évité** (`argentTabou`) et le budget en trois parts : Rick, Small et Finkel
+  (2011) pour les économes et les dépensiers qui se trouvent, Papp, Cummings
+  et Goeke-Morey (2009) pour les disputes d'argent qui reviennent plus et se
+  règlent moins bien, Dew, Britt et Huston (2012), plus haut.
+- **Ensemble, et chacun de son côté** (`espace`) : la tension entre
+  autonomie et proximité, que toutes les relations vivent (dialectiques
+  relationnelles de Baxter) ; l'exercice de l'agenda est un conseil pratique,
+  pas un résultat d'étude.
+- **La place des familles** (`familles`, `defendre`) : chacun parle à sa
+  propre famille et le couple se montre uni devant elles, la règle des
+  thérapeutes de couple ; le rapport ne lui prête aucun chiffre.
+- **L'un veut de la nouveauté** (`rythmes`) et « Une première fois par mois »
+  : Aron et al. (2000), plus haut.
+- **La question de l'avenir** (`avenir`) : l'implication inégale, Sprecher,
+  Schmeeckle et Felmlee (2006), « The principle of least interest », *Journal
+  of Family Issues*, 27(9), 1255-1280. Le texte dit que les doutes ne
+  prédisent rien et qu'il faut en parler.
+- **Ce que j'apprécie chez toi** (`appreciation`) : la gratitude, Gordon et
+  al. (2012), plus haut ; le mépris, le signal le plus lourd des quatre
+  attitudes de dispute (plus haut).
+- **Le rendez-vous de la semaine** (`rendezvous`) : Wilcox, W. B., et Dew, J.
+  (2012), *The Date Night Opportunity*, National Marriage Project, université
+  de Virginie (un moment à deux chaque semaine, environ trois fois et demie
+  plus de « très heureux »), et les rituels : Fiese et al. (2002), *Journal of
+  Family Psychology*, 16(4), 381-390.
+- **Vos deux profils** : les dix axes sont des regroupements de questions
+  déjà justifiées domaine par domaine plus haut ; ils décrivent des
+  préférences, pas une personnalité, et aucun côté n'est présenté comme le
+  bon.

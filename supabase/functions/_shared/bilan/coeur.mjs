@@ -886,6 +886,370 @@ export function remplir(texte, valeurs) {
     valeurs && Object.prototype.hasOwnProperty.call(valeurs, cle) ? String(valeurs[cle]) : tout);
 }
 
+// ── La lecture du couple : ce que les cent réponses racontent ────────────
+//
+// La version 5 du rapport (29 novembre 2026). Un client, après avoir payé :
+// « Le rapport il est pas très détaillé hein, et la version à 7 balles 90
+// c'est un peu du vol » ; Thomas : « Le but du rapport c'est pas uniquement
+// de répondre à des questions et voir ce que l'autre a répondu, il faut que
+// ça soit plus poussé ! ». Jusque-là, le rapport mettait les deux réponses
+// face à face, question par question, avec un guide écrit d'avance pour
+// chaque question : rien ne reliait deux réponses entre elles. Ce qui suit
+// les relie : chacun placé sur dix axes faits de plusieurs réponses
+// (profilsDe), ce qui se répète quand on lit les réponses ensemble, les
+// forces du couple et les cercles qui l'usent (dynamiquesDe), et un plan de
+// quatre semaines tiré de ce qui a été repéré (planDe). Ce sont des lectures
+// de réponses, jamais des prédictions (docs/bilan/RECHERCHE.md) ; les textes
+// sont dans la partie `analyse` de {lang}/bilan-questions.json.
+
+const T3 = 1 / 3;
+const DIRECT = [0, T3, 2 * T3, 1];
+const INVERSE = [1, 2 * T3, T3, 0];
+
+// Les axes des profils : chaque réponse placée de 0 (le côté gauche de
+// l'axe) à 1 (le côté droit), et son poids (1 par défaut). Un axe n'est
+// montré que si la personne a répondu à deux de ses questions au moins.
+export const PROFILS = [
+  // Tout partager ↔ garder sa bulle
+  { id: 'ensemble', q: [['tps4', DIRECT], ['ent4', DIRECT], ['tps2', INVERSE], ['ent5', INVERSE], ['quo8', DIRECT, 0.5], ['arg1', DIRECT, 0.5]] },
+  // Le cocon ↔ du monde autour
+  { id: 'sorties', q: [['quo6', INVERSE], ['tps5', INVERSE]] },
+  // Le couple d'abord ↔ la famille très présente
+  { id: 'familles', q: [['ent1', INVERSE], ['log4', INVERSE], ['enf7', INVERSE], ['ent6', INVERSE, 0.5], ['val7', INVERSE, 0.5]] },
+  // Les habitudes ↔ la nouveauté
+  { id: 'nouveaute', q: [['tps9', INVERSE], ['log6', INVERSE], ['tra3', INVERSE]] },
+  // Tout prévoir ↔ improviser (un week-end vide se range du côté de l'imprévu)
+  { id: 'organisation', q: [['quo3', DIRECT], ['quo5', [0, T3, 1, 2 * T3]]] },
+  // Mettre de côté ↔ profiter (1 000 € : de côté, la maison, un voyage à deux, un plaisir pour soi)
+  { id: 'argent', q: [['arg4', DIRECT], ['arg5', [0, 2 * T3, T3, 1]]] },
+  // Une grande place pour le travail ↔ le travail pour vivre
+  { id: 'travail', q: [['tra1', DIRECT], ['tra2', DIRECT], ['tra4', DIRECT]] },
+  // Les petites attentions comptent beaucoup ↔ pas besoin de preuves
+  { id: 'attentions', q: [['tps7', DIRECT], ['tps8', DIRECT]] },
+  // En parler tout de suite ↔ laisser retomber (pendant une dispute : tout de
+  // suite, être rassuré(e), une pause, laisser passer)
+  { id: 'disputes', q: [['dis1', DIRECT], ['dis2', [0, 2 * T3, T3, 1]], ['dis3', DIRECT], ['dis6', [0, T3, T3, 1], 0.5]] },
+  // Rien à cacher ↔ un jardin secret
+  { id: 'jardin', q: [['con1', DIRECT], ['con6', DIRECT]] },
+];
+
+// La place de chacun sur chaque axe, et ce que donne la distance entre les
+// deux : `cas` vaut memeGauche, memeMilieu, memeDroite (moins de 0,2
+// d'écart), nuance (moins de 0,5) ou loin ; `droite` dit qui est le plus à
+// droite ; `seul` en solo, quand ce que l'autre répondrait manque.
+export function profilsDe(analyse) {
+  const va = {};
+  const vb = {};
+  for (const i of analyse.items) { va[i.id] = i.a; vb[i.id] = i.b; }
+  for (const i of analyse.seules || []) va[i.id] = i.a;
+  const place = (dim, v) => {
+    let s = 0;
+    let w = 0;
+    let n = 0;
+    for (const [id, carte, poids = 1] of dim.q) {
+      const x = v[id];
+      if (!Number.isInteger(x) || x < 0 || x >= carte.length) continue;
+      s += carte[x] * poids;
+      w += poids;
+      n++;
+    }
+    return n >= 2 && w > 0 ? Math.round(s / w * 1000) / 1000 : null;
+  };
+  return PROFILS.map((dim) => {
+    const a = place(dim, va);
+    const b = place(dim, vb);
+    const x = { id: dim.id, a, b, ecart: null, cas: null, droite: null };
+    if (a === null) return x;
+    if (b === null) { x.cas = 'seul'; return x; }
+    const e = Math.round(Math.abs(a - b) * 1000) / 1000;
+    x.ecart = e;
+    if (e < 0.2) {
+      const m = (a + b) / 2;
+      x.cas = m < 0.34 ? 'memeGauche' : m > 0.66 ? 'memeDroite' : 'memeMilieu';
+    } else {
+      x.cas = e < 0.5 ? 'nuance' : 'loin';
+      x.droite = a > b ? 'a' : 'b';
+    }
+    return x;
+  });
+}
+
+// Les traits les plus marqués d'une personne (cle : 'a' ou 'b') : les axes
+// où elle est le plus loin du milieu, quatre au plus.
+export function traitsDe(profils, cle) {
+  const rang = (id) => PROFILS.findIndex((p) => p.id === id);
+  const marques = profils.filter((x) => x[cle] !== null)
+    .map((x) => ({ id: x.id, pole: x[cle] < 0.5 ? 'gauche' : 'droite', force: Math.abs(x[cle] - 0.5) }))
+    .sort((u, v) => v.force - u.force || rang(u.id) - rang(v.id));
+  let t = marques.filter((m) => m.force >= 0.25);
+  if (t.length < 2) t = marques.filter((m) => m.force >= 0.15);
+  return t.slice(0, 4);
+}
+
+// Les tâches du quotidien dont on regarde qui les porte.
+const MENAGE = ['quo1', 'quo1b', 'quo2', 'quo2b', 'arg7', 'enf5'];
+// Les sujets décisifs qui n'ont pas de juste milieu (les autres se négocient :
+// le moment, le lieu, la façon de faire).
+export const SANS_MILIEU = ['enf1', 'enf1b', 'quo7', 'con7'];
+
+const PRIO_ALERTES = {
+  avenir: 100, difficile: 95, deuxVitesses: 85, poursuite: 80, monteeVite: 78, charge: 75, desir: 72,
+  reparation: 70, appels: 66, chacunPlus: 62, argent: 60, argentTabou: 55, espace: 52, familles: 50,
+  defendre: 46, silence: 44, rythmes: 40,
+};
+const PRIO_FORCES = {
+  projets: 90, admiration: 85, reparation: 80, disputesPropres: 75, appels: 70, etreSoi: 65,
+  partage: 60, intimite: 55, regler: 50,
+};
+
+// Ce qui se répète quand on lit les réponses ensemble. Une alerte :
+// { id, variante, roles: { nomDuRole: 'a' | 'b' }, fort, preuves: [ids],
+// exercice, prio } ; une force : { id, variante, roles, preuves, prio }.
+// Les rôles nomment les deux personnes dans les textes ({{insiste}},
+// {{recule}}...) ; les preuves sont les questions montrées sous la carte.
+export function dynamiquesDe(analyse, profils) {
+  const it = {};
+  analyse.items.forEach((i) => { it[i.id] = i; });
+  const et = {};
+  analyse.etats.forEach((e) => { if (e.b !== null) et[e.id] = e; });
+  const pr = {};
+  (profils || profilsDe(analyse)).forEach((x) => { pr[x.id] = x; });
+  const alertes = [];
+  const forces = [];
+  const autre = (p) => (p === 'a' ? 'b' : 'a');
+  const val = (id, p) => { const x = it[id] || et[id]; return x ? x[p] : undefined; };
+  const haut = (id, p, seuil = 2) => { const v = val(id, p); return Number.isInteger(v) && v >= seuil; };
+  const existe = (ids) => ids.filter((id) => it[id] || et[id]);
+  const signale = (id) => !!et[id] && (et[id].a >= 2 || et[id].b >= 2);
+  // Les preuves qui parlent : une réponse qui diffère, ou un état que l'un
+  // des deux vit mal ; `garder` reste même s'il ne dit rien de plus.
+  const parlantes = (ids, garder) => existe(ids).filter((id) => (garder || []).includes(id)
+    || (it[id] && it[id].cat !== 'accord') || signale(id));
+  const alerte = (x) => alertes.push(Object.assign({ variante: null, roles: {}, fort: false, preuves: [] }, x));
+  const force = (x) => forces.push(Object.assign({ variante: null, roles: {}, preuves: [] }, x));
+
+  // Quand ça accroche : l'un insiste, l'autre recule ; ou les deux montent
+  // vite ; ou les deux laissent passer.
+  const pd = pr.disputes;
+  if (pd && pd.a !== null && pd.b !== null) {
+    const bas = pd.a <= pd.b ? 'a' : 'b';
+    const hautP = autre(bas);
+    if (pd[hautP] - pd[bas] >= 0.4 && pd[bas] <= 0.4 && pd[hautP] >= 0.6) {
+      alerte({ id: 'poursuite', roles: { insiste: bas, recule: hautP },
+        fort: haut('dis11', 'a') || haut('dis11', 'b') || haut('met5', 'a') || haut('met5', 'b') || pd[hautP] - pd[bas] >= 0.6,
+        preuves: parlantes(['dis2', 'dis1', 'dis3', 'dis11'], ['dis2', 'dis1']), exercice: 'pause' });
+    } else if (pd.a <= 0.3 && pd.b <= 0.3) {
+      const chauffe = (haut('dis5', 'a') && haut('dis5', 'b')) || ['dis8', 'dis9', 'dis10'].some(signale);
+      if (chauffe) {
+        alerte({ id: 'monteeVite', fort: ['dis8', 'dis9', 'dis10'].some((id) => et[id] && (et[id].a === 3 || et[id].b === 3)),
+          preuves: parlantes(['dis2', 'dis5', 'dis8', 'dis10'], ['dis2', 'dis5']), exercice: 'douceur' });
+      } else {
+        force({ id: 'regler', preuves: existe(['dis1', 'dis3']) });
+      }
+    } else if (pd.a >= 0.65 && pd.b >= 0.65) {
+      alerte({ id: 'silence', fort: haut('dis1', 'a') && haut('dis1', 'b'), preuves: existe(['dis1', 'dis2', 'dis3']), exercice: 'point' });
+    }
+  }
+
+  // Le quotidien : qui le porte, d'après les deux.
+  const qui = { a: 0, b: 0 };
+  const portes = { a: [], b: [] };
+  const chacun = [];
+  let partages = 0;
+  let comptes = 0;
+  for (const id of MENAGE) {
+    const x = it[id];
+    if (!x) continue;
+    comptes++;
+    const selonA = x.a < 2 ? 'a' : x.a > 2 ? 'b' : '=';
+    const selonB = x.b < 2 ? 'b' : x.b > 2 ? 'a' : '=';
+    if (x.chacunPlus) chacun.push(id);
+    if (selonA === selonB && selonA !== '=') { qui[selonA]++; portes[selonA].push(id); }
+    if (selonA === '=' && selonB === '=') partages++;
+  }
+  const porteur = qui.a >= 2 && qui.a >= 2 * qui.b ? 'a' : qui.b >= 2 && qui.b >= 2 * qui.a ? 'b' : null;
+  if (porteur) {
+    const apprecie = haut('met10', porteur) || haut('met3', porteur);
+    alerte({ id: 'charge', roles: { porte: porteur, autre: autre(porteur) }, fort: qui[porteur] >= 3 || apprecie,
+      preuves: portes[porteur].concat(existe(haut('met10', porteur) ? ['met10'] : [])), exercice: 'inventaire' });
+  } else if (chacun.length >= 2 || chacun.includes('quo2')) {
+    alerte({ id: 'chacunPlus', fort: chacun.length >= 3, preuves: chacun, exercice: 'inventaire' });
+  } else if (comptes >= 2 && partages === comptes) {
+    force({ id: 'partage', preuves: MENAGE.filter((id) => it[id]) });
+  }
+
+  // Le désir : le rythme voulu par chacun.
+  const r1 = it.int1;
+  if (r1 && Math.abs(r1.a - r1.b) >= 2) {
+    const plus = r1.a < r1.b ? 'a' : 'b';
+    alerte({ id: 'desir', roles: { plus, moins: autre(plus) },
+      fort: haut('int8', 'a') || haut('int8', 'b') || haut('int6', plus),
+      preuves: parlantes(['int1', 'int2', 'int6', 'int8'], ['int1']), exercice: 'desir' });
+  } else if (et.int7 && et.int6 && et.int7.a <= 1 && et.int7.b <= 1 && et.int6.a <= 1 && et.int6.b <= 1) {
+    force({ id: 'intimite', preuves: existe(['int7', 'int6']) });
+  }
+
+  // Le climat : les deux vont mal, ou l'un va bien moins que l'autre.
+  const mA = analyse.meteoA;
+  const mB = analyse.meteoB;
+  if (mA !== null && mA !== undefined && mB !== null && mB !== undefined) {
+    const meteo = analyse.etats.filter((e) => e.domaine === 'meteo' && e.b !== null);
+    const parPoids = (u, v) => v.poids - u.poids || ordre(u.id) - ordre(v.id);
+    if (mA < 55 && mB < 55) {
+      alerte({ id: 'difficile', fort: true, preuves: meteo.filter((e) => e.a >= 2 || e.b >= 2).sort(parPoids).slice(0, 3).map((e) => e.id), exercice: 'ecoute' });
+    } else if (Math.abs(mA - mB) >= 15) {
+      const bas = mA < mB ? 'a' : 'b';
+      alerte({ id: 'deuxVitesses', roles: { bas, haut: autre(bas) }, fort: Math.abs(mA - mB) >= 25,
+        preuves: meteo.filter((e) => e[bas] >= 2 && e[autre(bas)] <= 1).sort(parPoids).slice(0, 3).map((e) => e.id),
+        exercice: 'ecoute' });
+    }
+  }
+
+  // L'avenir : douter de l'engagement de l'autre (met11), ou de l'avenir
+  // ensemble (met7, met8).
+  const doutent = ['a', 'b'].filter((p) => haut('met11', p));
+  const incertains = ['a', 'b'].filter((p) => haut('met7', p) || haut('met8', p));
+  if (doutent.length || incertains.length) {
+    let variante;
+    let roles;
+    if (incertains.length === 2) { variante = 'deux'; roles = {}; }
+    else if (doutent.length && incertains.length && doutent[0] !== incertains[0]) { variante = 'croise'; roles = { doute: doutent[0], autre: incertains[0] }; }
+    else if (incertains.length) { variante = 'incertain'; roles = { doute: incertains[0], autre: autre(incertains[0]) }; }
+    else if (doutent.length === 2) { variante = 'deux'; roles = {}; }
+    else { variante = 'doute'; roles = { doute: doutent[0], autre: autre(doutent[0]) }; }
+    alerte({ id: 'avenir', variante, roles, fort: true, preuves: parlantes(['met11', 'met7', 'met8']), exercice: 'avenir' });
+  }
+
+  // Être là au quotidien : les bonnes nouvelles, l'écoute, la vie de l'autre.
+  const appelsIds = ['met9', 'met2', 'met12'];
+  const manquent = ['a', 'b'].filter((p) => appelsIds.some((id) => haut(id, p)));
+  if (manquent.length) {
+    alerte({ id: 'appels', variante: manquent.length === 2 ? 'deux' : 'un', roles: { manque: manquent[0], autre: autre(manquent[0]) },
+      fort: manquent.length === 2 || appelsIds.filter((id) => haut(id, manquent[0])).length >= 2,
+      preuves: existe(appelsIds).filter((id) => haut(id, 'a') || haut(id, 'b')), exercice: 'appels' });
+  } else if (et.met9 && et.met9.a === 0 && et.met9.b === 0 && et.met12 && et.met12.a <= 1 && et.met12.b <= 1) {
+    force({ id: 'appels', preuves: existe(['met9', 'met12']) });
+  }
+
+  // Se réconcilier, et qui fait le premier pas.
+  const d12 = et.dis12;
+  const d4 = it.dis4;
+  const premier = d4 && d4.desequilibre ? d4.desequilibre : null;
+  if (d12 && (d12.a >= 2 || d12.b >= 2)) {
+    alerte({ id: 'reparation', variante: premier ? 'premier' : null, roles: premier ? { premier } : {},
+      fort: d12.a === 3 || d12.b === 3, preuves: existe(['dis12', 'dis4']), exercice: 'reparation' });
+  } else if (d12 && d12.a <= 1 && d12.b <= 1) {
+    force({ id: 'reparation', variante: premier ? 'premier' : null, roles: premier ? { premier } : {}, preuves: existe(['dis12', 'dis4']) });
+  }
+
+  // L'argent : l'un met de côté, l'autre profite ; ou un sujet qu'on évite.
+  const pa = pr.argent;
+  if (pa && pa.cas === 'loin') {
+    const econome = pa.a < pa.b ? 'a' : 'b';
+    alerte({ id: 'argent', roles: { econome, depense: autre(econome) }, fort: haut('arg6', 'a') || haut('arg6', 'b'),
+      preuves: parlantes(['arg4', 'arg5', 'arg6'], ['arg4', 'arg5']), exercice: 'budget' });
+  } else if (haut('arg6', 'a') && haut('arg6', 'b')) {
+    alerte({ id: 'argentTabou', fort: haut('arg6', 'a', 3) || haut('arg6', 'b', 3), preuves: existe(['arg6']), exercice: 'budget' });
+  }
+
+  // Ensemble, et chacun de son côté.
+  const pe = pr.ensemble;
+  if (pe && pe.ecart !== null && pe.ecart >= 0.45) {
+    const proche = pe.a < pe.b ? 'a' : 'b';
+    alerte({ id: 'espace', roles: { proche, bulle: autre(proche) }, fort: pe.ecart >= 0.6,
+      preuves: parlantes(['tps2', 'tps4', 'ent5', 'tps1'], ['tps2']), exercice: 'agenda' });
+  }
+
+  // Les familles : la place qu'on leur donne, et défendre l'autre devant elles.
+  const pf = pr.familles;
+  const neDefendent = ['a', 'b'].filter((p) => haut('ent2', p));
+  if (pf && pf.ecart !== null && pf.ecart >= 0.45) {
+    const famille = pf.a > pf.b ? 'a' : 'b';
+    alerte({ id: 'familles', roles: { famille, couple: autre(famille) }, fort: neDefendent.length > 0,
+      preuves: parlantes(['ent1', 'log4', 'ent3', 'ent2', 'enf7'], ['ent1']), exercice: 'familles' });
+  } else if (neDefendent.length) {
+    alerte({ id: 'defendre', variante: neDefendent.length === 2 ? 'deux' : 'un', roles: { nom: neDefendent[0], autre: autre(neDefendent[0]) },
+      preuves: existe(['ent2']), exercice: 'familles' });
+  }
+
+  // La nouveauté : l'un a besoin de changement, l'autre de ses repères.
+  const pn = pr.nouveaute;
+  if (pn && pn.cas === 'loin') {
+    const aventure = pn.a > pn.b ? 'a' : 'b';
+    alerte({ id: 'rythmes', roles: { aventure, habitudes: autre(aventure) }, preuves: parlantes(['tps9', 'log6', 'tra3'], ['tps9']), exercice: 'nouveaute' });
+  }
+
+  // Les autres forces.
+  if (et.met4 && et.met4.a === 0 && et.met4.b === 0) force({ id: 'admiration', preuves: existe(['met4', 'met10']) });
+  if (et.met6 && et.met6.a === 0 && et.met6.b === 0) force({ id: 'etreSoi', preuves: existe(['met6']) });
+  const lourds = analyse.items.filter((i) => i.poids === 3);
+  const lourdsAccord = lourds.filter((i) => i.cat === 'accord');
+  if (lourds.length >= 4 && lourdsAccord.length / lourds.length >= 0.75) {
+    force({ id: 'projets', preuves: lourdsAccord.map((i) => i.id).slice(0, 3) });
+  }
+  const cavaliers = ['dis8', 'dis9', 'dis10', 'dis11'].filter((id) => et[id]);
+  if (cavaliers.length >= 3 && cavaliers.every((id) => et[id].a <= 1 && et[id].b <= 1)) force({ id: 'disputesPropres', preuves: cavaliers });
+
+  alertes.forEach((x) => { x.prio = (PRIO_ALERTES[x.id] || 0) + (x.fort ? 12 : 0); });
+  forces.forEach((x) => { x.prio = PRIO_FORCES[x.id] || 0; });
+  alertes.sort((u, v) => v.prio - u.prio);
+  forces.sort((u, v) => v.prio - u.prio);
+  return { alertes, forces };
+}
+
+// Les exercices du plan, dans l'ordre où on les propose quand rien d'autre
+// ne les désigne.
+export const EXERCICES = ['pause', 'douceur', 'point', 'inventaire', 'desir', 'ecoute', 'avenir', 'appels',
+  'reparation', 'budget', 'agenda', 'familles', 'appreciation', 'rendezvous', 'nouveaute'];
+const PRIO_SIGNAUX = { mepris: 86, retrait: 74, critique: 70, defense: 64 };
+const EXERCICE_DU_SIGNAL = { mepris: 'appreciation', retrait: 'pause', critique: 'douceur', defense: 'douceur' };
+
+// Le plan de quatre semaines : un exercice par semaine, d'abord ceux des
+// cercles repérés, puis ceux des attitudes de dispute qui reviennent, puis
+// les envies dites (plus de temps à deux, plus de nouveauté), puis des
+// exercices qui entretiennent ce qui va. Chaque semaine dit pourquoi :
+// { exercice, raison: 'alerte' | 'signal' | 'envie' | 'defaut', id, qui }.
+export function planDe(analyse, dyn) {
+  const candidats = [];
+  for (const x of dyn.alertes) candidats.push({ exercice: x.exercice, raison: 'alerte', id: x.id, prio: x.prio });
+  for (const s of analyse.signaux || []) {
+    if (!EXERCICE_DU_SIGNAL[s.signal] || !s.attention || s.b === null) continue;
+    candidats.push({ exercice: EXERCICE_DU_SIGNAL[s.signal], raison: 'signal', id: s.signal, prio: PRIO_SIGNAUX[s.signal] - (s.alerte ? 0 : 20) });
+  }
+  const it = {};
+  analyse.items.forEach((i) => { it[i.id] = i; });
+  const envie = (id, test, exercice) => {
+    const x = it[id];
+    if (!x) return;
+    const qui = ['a', 'b'].filter((p) => test(x[p]));
+    if (qui.length) candidats.push({ exercice, raison: 'envie', id, qui: qui.length === 2 ? 'deux' : qui[0], prio: 30 });
+  };
+  envie('tps1', (v) => v === 0, 'rendezvous');
+  envie('tps9', (v) => v <= 1, 'nouveaute');
+  ['appreciation', 'rendezvous', 'point', 'nouveaute', 'appels'].forEach((e, k) => candidats.push({ exercice: e, raison: 'defaut', id: e, prio: 10 - k }));
+  candidats.sort((u, v) => v.prio - u.prio);
+  const plan = [];
+  for (const c of candidats) {
+    if (plan.length >= 4) break;
+    if (plan.some((p) => p.exercice === c.exercice)) continue;
+    plan.push({ exercice: c.exercice, raison: c.raison, id: c.id, qui: c.qui || null });
+  }
+  return plan;
+}
+
+// Tout d'un coup, pour le gabarit du rapport.
+export function lireCouple(analyse) {
+  const profils = profilsDe(analyse);
+  const dyn = dynamiquesDe(analyse, profils);
+  return {
+    profils,
+    traits: { a: traitsDe(profils, 'a'), b: traitsDe(profils, 'b') },
+    alertes: dyn.alertes,
+    forces: dyn.forces,
+    plan: planDe(analyse, dyn),
+  };
+}
+
 // ── « Le point sur ma relation » : le seul(e) depuis le 4 novembre 2026 ───
 //
 // L'évaluation faite seul(e) ne compare plus rien. Sur trente jours, 236

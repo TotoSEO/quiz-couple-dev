@@ -2036,5 +2036,658 @@
         }
       }
     }
+  },
+  "analyse": {
+    "lettre": {
+      "bonjour": "Beste {{a}} en {{b}},",
+      "tableau": "Jullie hebben elk apart {{questions}} vragen beantwoord. Van de {{total}} vragen die je kunt vergelijken, gaven jullie {{accords}} keer hetzelfde antwoord, en {{proches}} keer antwoorden die dicht bij elkaar liggen.",
+      "bandes": {
+        "onde": "Jullie willen ongeveer hetzelfde leven, en jullie zien het op dezelfde manier.",
+        "proches": "Over de hoofdzaken zijn jullie het eens, met een paar onderwerpen waarover jullie anders denken.",
+        "creuser": "Jullie zijn het over veel dingen eens, en een aantal onderwerpen verdient een goed gesprek.",
+        "apprivoiser": "Jullie kijken nogal verschillend naar het leven samen, en sommige onderwerpen vragen om compromissen.",
+        "visions": "Over veel onderwerpen willen jullie niet hetzelfde. Dit rapport helpt jullie te zien welke er echt toe doen."
+      },
+      "socle": "Bij de {{lourds}} onderwerpen die een leven bepalen, zoals kinderen, waar je woont of trouw, gaven jullie {{socle}} keer precies hetzelfde antwoord.",
+      "socleTout": "Bij de {{lourds}} onderwerpen die een leven bepalen, zoals kinderen, waar je woont of trouw, gaven jullie elke keer precies hetzelfde antwoord.",
+      "socleAucun": "Bij de {{lourds}} onderwerpen die een leven bepalen, zoals kinderen, waar je woont of trouw, gaven jullie nooit precies hetzelfde antwoord. Juist die tellen in dit rapport het zwaarst.",
+      "paire": "{{a}} {{na}}, {{b}} {{nb}}",
+      "climatBien": "Op dit moment voelt ieder van jullie zich goed in jullie relatie ({{paire}}).",
+      "climatMoyen": "Op dit moment beleven jullie je relatie vrij gelijk, met ups en downs ({{paire}}).",
+      "climatDeux": "Op dit moment beleven jullie je relatie niet op dezelfde manier: {{haut}} voelt zich er beter in dan {{bas}} ({{paire}}).",
+      "climatDifficile": "Op dit moment gaan jullie door een moeilijke periode, en dat zegt ieder van jullie ({{paire}}). Dit is een goed moment om hulp te zoeken: daar is een relatietherapeut voor.",
+      "domaineFort": "Het meest op één lijn zitten jullie bij ‘{{titre}}’ ({{score}}).",
+      "domaineFaible": "Het verst uit elkaar liggen jullie bij ‘{{titre}}’ ({{score}}).",
+      "porte": "Wat jullie draagt",
+      "accordsLourds": "Jullie willen hetzelfde bij wat een leven bepaalt:",
+      "attention": "Wat jullie aandacht vraagt",
+      "ecartLourd": "Jullie grootste verschil bij een onderwerp dat een leven bepaalt:",
+      "rienAttention": "In jullie antwoorden zit geen vicieuze cirkel die zorgen baart. Jullie verschillen zijn die van veel stellen, en je kunt er goed over praten.",
+      "distingue": "Waarin jullie verschillen",
+      "distingueLigne": "{{gauche}} {{traitG}}; {{droite}} {{traitD}}.",
+      "distingueProches": "Jullie profielen lijken op elkaar: op alle {{n}} assen zijn jullie verschillen klein.",
+      "distingueRenvoi": "De details staan in hoofdstuk {{n}}.",
+      "commencer": "Waar je begint",
+      "commencerTexte": "Doe deze week ‘{{exercice}}’, de eerste stap van jullie plan (hoofdstuk {{n}}). Zoek ook een rustige avond voor jullie eerste gesprek: ‘{{sujet}}’.",
+      "commencerSans": "Doe deze week ‘{{exercice}}’, de eerste stap van jullie plan (hoofdstuk {{n}}).",
+      "fin": "Dit rapport zegt niet wat er van jullie wordt. Het laat zien waar jullie vandaag staan, en welke weg jullie samen verder helpt. De rest hangt af van jullie gesprekken."
+    },
+    "profils": {
+      "intro": "Elke as brengt een paar van jullie antwoorden samen. Elk punt laat zien naar welke kant de antwoorden van één persoon neigen. Geen van beide kanten is beter: wat telt, is de afstand tussen jullie, en wat jullie ermee doen.",
+      "axes": "Jullie assen",
+      "renvoi": "Dit punt vind je terug in hoofdstuk {{n}}: ‘{{titre}}’.",
+      "portraits": "Ieder van jullie, volgens de eigen antwoorden",
+      "portraitsAide": "De duidelijkste trekken van ieder, daar waar de antwoorden het verst van het midden liggen.",
+      "nuance": "geeft genuanceerde antwoorden, zonder een sterk uitgesproken kant",
+      "mode": "De gebruiksaanwijzing van ieder",
+      "modeAide": "Zes antwoorden die de ander het best uit het hoofd kent.",
+      "conseil": "Om te onthouden:",
+      "conseils": {
+        "dis6": [
+          "Stel voor om erover te praten, ook als het niet meteen lukt.",
+          "Eerst een knuffel, dan de woorden.",
+          "Luister tot het einde, zonder oplossingen voor te stellen.",
+          "Geef {hem|haar} even rust, en kom dan terug."
+        ],
+        "dis2": [
+          "Stel het gesprek niet uit zonder te zeggen wanneer jullie verder praten.",
+          "Geef {hem|haar} tijd om te kalmeren voordat jullie verder praten.",
+          "Stel eerst gerust: een ruzie zet de relatie niet op losse schroeven.",
+          "Forceer het gesprek niet, maar laat belangrijke onderwerpen niet liggen."
+        ]
+      },
+      "axe": {
+        "ensemble": {
+          "titre": "Samen of ieder in een eigen bubbel",
+          "gauche": "Alles delen",
+          "droite": "Eigen ruimte houden",
+          "memeGauche": "Jullie delen graag alles: hobby's, vrienden, avonden. Dat is een echte kracht, zolang ieder wat lucht krijgt als dat nodig is.",
+          "memeDroite": "Ieder van jullie hecht aan een eigen ruimte, met eigen vrienden, hobby's en tijd voor zichzelf. Dat werkt goed, zolang jullie ook tijd als stel houden.",
+          "memeMilieu": "Jullie zoeken hetzelfde evenwicht tussen wat jullie samen doen en wat ieder voor zichzelf houdt.",
+          "nuance": "{{gauche}} deelt iets liever, {{droite}} let iets meer op de eigen ruimte. Het verschil is klein, en af en toe erover praten is genoeg.",
+          "loin": "{{gauche}} doet het liefst alles samen, terwijl {{droite}} tijd en vrienden voor zichzelf nodig heeft. Beide behoeften zijn normaal. Wat het lastig maakt, is er niet over praten: dan voelt de een zich buitengesloten, en de ander ingeperkt.",
+          "traitGauche": "deelt graag hobby's, vrienden en avonden",
+          "traitDroite": "heeft tijd en vrienden voor zichzelf nodig"
+        },
+        "sorties": {
+          "titre": "Thuis of op pad",
+          "gauche": "Thuis",
+          "droite": "Onder de mensen",
+          "memeGauche": "Jullie voelen je goed thuis, zonder veel mensen om je heen. Hetzelfde ritme hebben telt meer dan je denkt, en dat hebben jullie.",
+          "memeDroite": "Jullie gaan graag uit en ontvangen graag mensen. Hetzelfde ritme hebben telt meer dan je denkt, en dat hebben jullie.",
+          "memeMilieu": "Jullie gaan graag af en toe uit, en de rest van de tijd zijn jullie graag rustig thuis. Jullie hebben hetzelfde ritme.",
+          "nuance": "{{droite}} heeft iets meer zin om uit te gaan en mensen te ontvangen dan {{gauche}}. Niets ergs, zolang ieder nee kan zeggen zonder dat de ander het kwalijk neemt.",
+          "loin": "{{droite}} gaat heel graag uit en heeft graag mensen om zich heen, terwijl {{gauche}} liever thuis is. Dat verschil komt elke week terug. Het gaat goed met een ritme dat jullie samen afspreken, en met de vrijheid voor {{droite}} om soms alleen uit te gaan.",
+          "traitGauche": "voelt zich goed thuis, zonder veel mensen",
+          "traitDroite": "gaat graag uit en ontvangt graag mensen"
+        },
+        "familles": {
+          "titre": "De plaats van de families",
+          "gauche": "Eerst de relatie",
+          "droite": "Familie heel aanwezig",
+          "memeGauche": "Jullie zien je families zonder dat ze te veel ruimte innemen, en jullie zijn het erover eens dat de relatie op de eerste plaats komt.",
+          "memeDroite": "Familie telt veel voor jullie. Jullie zien ze graag vaak en hebben ze graag dichtbij, en daarover zijn jullie het eens.",
+          "memeMilieu": "Jullie geven je families dezelfde plaats: aanwezig, zonder zich op te dringen.",
+          "nuance": "De familie neemt bij {{droite}} iets meer ruimte in dan bij {{gauche}}. Dat verschil zie je vooral rond de feestdagen en in de vakanties.",
+          "loin": "Voor {{droite}} moet de familie heel aanwezig zijn. {{gauche}} houdt de familie liever wat op afstand. Dat verschil groeit met de tijd, met de feestdagen, de bezoekjes, en later de grootouders of een ouder die hulp nodig heeft. Leg jullie eigen regels liever vast voordat elke familie dat voor jullie doet.",
+          "traitGauche": "zet de relatie voor de familie",
+          "traitDroite": "heeft een familie nodig die heel aanwezig is"
+        },
+        "nouveaute": {
+          "titre": "Gewoontes of iets nieuws",
+          "gauche": "Gewoontes",
+          "droite": "Iets nieuws",
+          "memeGauche": "Jullie houden van je gewoontes en van wat je kent. Verras elkaar toch af en toe, want samen nieuwe dingen beleven houdt de band levend.",
+          "memeDroite": "Jullie houden van verandering, ontdekken, reizen. Dat is een motor voor jullie relatie. Houd toch een paar rituelen, want die tellen ook.",
+          "memeMilieu": "Jullie houden evenveel van je gewoontes als van iets nieuws.",
+          "nuance": "{{droite}} heeft iets meer behoefte aan iets nieuws dan {{gauche}}. Dat is vaak een goed evenwicht: de een stelt voor, de ander houdt koers.",
+          "loin": "{{droite}} heeft behoefte aan iets nieuws: een andere omgeving, een andere baan, een ander land. {{gauche}} houdt meer van het vertrouwde. Het risico is dat de een zich verveelt terwijl de ander zich opgejaagd voelt. Iets nieuws betekent niet alles veranderen: één keer per maand iets voor het eerst kan genoeg zijn.",
+          "traitGauche": "houdt van gewoontes en van het vertrouwde",
+          "traitDroite": "heeft behoefte aan iets nieuws en aan verandering"
+        },
+        "organisation": {
+          "titre": "Alles plannen of improviseren",
+          "gauche": "Alles plannen",
+          "droite": "Improviseren",
+          "memeGauche": "Jullie houden van een opgeruimd huis en geplande weekenden. Daarin lijken jullie op elkaar, en dat scheelt veel ruzie.",
+          "memeDroite": "Een beetje rommel en geïmproviseerde weekenden storen jullie niet. Daarin lijken jullie op elkaar, en dat scheelt veel ruzie.",
+          "memeMilieu": "Jullie hebben dezelfde smaak als het om organisatie gaat: een beetje gepland, een beetje geïmproviseerd.",
+          "nuance": "{{gauche}} heeft iets meer orde en planning nodig dan {{droite}}. Een klein verschil, dat je vooral ziet bij het opruimen.",
+          "loin": "{{gauche}} wil dat alles opgeruimd en gepland is, terwijl {{droite}} prima leeft met wat rommel en geïmproviseerde weekenden. Het zijn kleine dingen, maar ze komen elke dag terug. Wat werkt: ieder noemt de twee of drie dingen die echt belangrijk zijn, en laat de rest los.",
+          "traitGauche": "heeft orde nodig en plant graag",
+          "traitDroite": "leeft prima met wat rommel en onverwachte dingen"
+        },
+        "argent": {
+          "titre": "Sparen of genieten",
+          "gauche": "Sparen",
+          "droite": "Genieten",
+          "memeGauche": "Sparen is belangrijk voor jullie. Jullie hebben hetzelfde idee van zekerheid, en dat is veel waard.",
+          "memeDroite": "Jullie genieten graag van je geld, en daarover zijn jullie het eens. Denk er alleen aan een buffer opzij te zetten voor slechtere tijden.",
+          "memeMilieu": "Jullie gaan op dezelfde manier met geld om: een beetje sparen, en van de rest genieten.",
+          "nuance": "{{gauche}} spaart iets makkelijker, {{droite}} geniet iets meer. Dat is een veelvoorkomend verschil, waar je met een duidelijk budget goed mee kunt leven.",
+          "loin": "{{gauche}} denkt eerst aan sparen, {{droite}} eerst aan genieten. Spaarders en uitgevers vinden elkaar vaak, en het is een van de meest voorkomende bronnen van ruzie. Niemand heeft ongelijk: geld betekent vaak zekerheid voor de een en vrijheid voor de ander.",
+          "traitGauche": "denkt eerst aan sparen",
+          "traitDroite": "geniet graag van het eigen geld"
+        },
+        "travail": {
+          "titre": "De plaats van werk",
+          "gauche": "Een grote plaats",
+          "droite": "Alleen om van te leven",
+          "memeGauche": "Werk is belangrijk voor jullie, en jullie begrijpen de avonden en weekenden die de baan van de ander kan kosten. Houd toch tijd vrij die alleen van jullie relatie is.",
+          "memeDroite": "Voor jullie is werk vooral iets om van te leven. Jullie beschermen je vrije tijd, en daarover zijn jullie het eens.",
+          "memeMilieu": "Jullie geven werk dezelfde plaats: belangrijk, zonder dat het alles opeist.",
+          "nuance": "Werk neemt bij {{gauche}} iets meer ruimte in dan bij {{droite}}. Niets om je zorgen over te maken, zolang jullie avonden samen beschermd blijven.",
+          "loin": "Voor {{gauche}} is werk een groot deel van het leven. Voor {{droite}} is het vooral een manier om geld te verdienen. De een kan de avonden en weekenden die het werk opslokt beleven als in de steek gelaten worden, en de ander kan de verwijten beleven als een gebrek aan steun.",
+          "traitGauche": "geeft werk en eigen ambities veel ruimte",
+          "traitDroite": "wil dat werk ruimte laat voor het leven"
+        },
+        "attentions": {
+          "titre": "De kleine attenties",
+          "gauche": "Tellen veel",
+          "droite": "Geen bewijs nodig",
+          "memeGauche": "Kleine attenties en dagen om te vieren tellen veel voor jullie. Jullie spreken dezelfde taal, maak er gebruik van.",
+          "memeDroite": "Jullie hebben geen cadeaus of gevierde dagen nodig om te weten dat de ander van je houdt. Jullie spreken dezelfde taal.",
+          "memeMilieu": "Jullie geven kleine attenties dezelfde plaats: leuk, zonder er een groot ding van te maken.",
+          "nuance": "Kleine attenties tellen voor {{gauche}} iets meer dan voor {{droite}}. Een berichtje tussendoor, af en toe, is vaak al genoeg.",
+          "loin": "Voor {{gauche}} betekenen een briefje, een klein cadeau of een gevierde dag “ik denk aan je”. Voor {{droite}} zijn ze niet nodig. Het risico is dat een vergeten dag wordt gelezen als een gebrek aan liefde, terwijl dat het niet is. Dat valt goed te leren: je moet alleen weten wat voor de ander telt.",
+          "traitGauche": "heeft kleine attenties en gevierde dagen nodig",
+          "traitDroite": "hecht weinig waarde aan cadeaus en speciale dagen"
+        },
+        "disputes": {
+          "titre": "Als het schuurt",
+          "gauche": "Meteen praten",
+          "droite": "Eerst afkoelen",
+          "memeGauche": "Jullie praten dingen liever meteen uit dan ze te laten liggen. Let alleen op dat je niet praat terwijl je nog te boos bent.",
+          "memeDroite": "Jullie laten dingen liever eerst afkoelen voordat je praat, of je laat ze rusten. Dat voorkomt uitbarstingen, maar sommige onderwerpen kunnen zo lang blijven liggen.",
+          "memeMilieu": "Jullie gaan op dezelfde manier om met een meningsverschil: niet overhaast, en ook niet uitgesteld.",
+          "nuance": "{{gauche}} wil er iets eerder over praten dan {{droite}}. Spreek een termijn af: een uur, dezelfde avond, de volgende ochtend.",
+          "loin": "Als het schuurt, wil {{gauche}} er meteen over praten, terwijl {{droite}} eerst moet afkoelen. Het is een van de best onderzochte ruziecirkels bij stellen: hoe meer de een aandringt, hoe meer de ander dichtklapt.",
+          "traitGauche": "wil meningsverschillen meteen uitpraten",
+          "traitDroite": "moet eerst afkoelen voordat er gepraat wordt"
+        },
+        "jardin": {
+          "titre": "Alles open of wat privacy",
+          "gauche": "Alles open",
+          "droite": "Wat privacy",
+          "memeGauche": "Jullie delen alles, telefoon en wachtwoorden inbegrepen, en dat is voor jullie geen probleem. Jullie zijn het eens, en daar gaat het om.",
+          "memeDroite": "Ieder houdt de eigen telefoon en wachtwoorden voor zichzelf, en zo vinden jullie het goed. Jullie zijn het eens, en daar gaat het om.",
+          "memeMilieu": "Jullie hebben hetzelfde idee over wat je deelt en wat ieder voor zichzelf houdt.",
+          "nuance": "{{droite}} let iets meer op de eigen privacy dan {{gauche}}. Een klein verschil, dat alleen een probleem wordt als het wantrouwen wekt.",
+          "loin": "Voor {{gauche}} is alles delen normaal, telefoon en wachtwoorden inbegrepen. Voor {{droite}} is dat privé. Pas op voor het misverstand: wie de eigen telefoon voor zichzelf houdt, verbergt niet per se iets, en wie wil delen, wantrouwt niet per se.",
+          "traitGauche": "deelt alles, telefoon en wachtwoorden inbegrepen",
+          "traitDroite": "wil een deel van het eigen leven privé houden"
+        }
+      }
+    },
+    "dynamiques": {
+      "intro": "Dit hoofdstuk legt verband tussen jullie antwoorden. Het gaat niet over één vraag, maar over wat terugkomt als je ze samen leest: wat jullie draagt, en de vicieuze cirkels die jullie kunnen uitputten als je ze niet ziet aankomen.",
+      "forcesTitre": "Wat jullie draagt",
+      "forcesAucune": "In jullie antwoorden springt geen sterk punt duidelijk naar voren, wat in een moeilijke periode vaak gebeurt. Jullie overeenkomsten zijn er wel: ze staan in de lijst, thema per thema.",
+      "cerclesTitre": "De cirkels om in de gaten te houden",
+      "aucunCercle": "In jullie antwoorden zit geen vicieuze cirkel. Jullie hebben verschillen, zoals alle stellen, maar ze versterken elkaar niet.",
+      "vu": "Wat jullie antwoorden laten zien",
+      "souvent": "Wat er vaak gebeurt",
+      "sortir": "Zo kom je eruit",
+      "question": "Vraag je af",
+      "aussi": "Ook om in de gaten te houden",
+      "fort": "Sterk aanwezig",
+      "solo": "Wat over {{nom}} gaat, is jouw inschatting: wat {{nom}} volgens jou zou antwoorden.",
+      "alertes": {
+        "poursuite": {
+          "titre": "De een dringt aan, de ander trekt zich terug",
+          "resume": "Bij een ruzie moet {{insiste}} er meteen over praten, en {{recule}} heeft afstand nodig. Hoe meer de een aandringt, hoe meer de ander zich terugtrekt.",
+          "souvent": "Het is een van de best onderzochte ruziecirkels bij stellen. Wie aandringt, is bang dat niets wordt opgelost. Wie zich terugtrekt, moet kalmeren en voelt zich aangevallen. Ieder reageert op de reactie van de ander, en de ruzie draait in rondjes. Niemand heeft ongelijk: het zijn twee manieren om jezelf te beschermen. Wat alles verandert, is de cirkel zien aankomen en vooraf afspraken maken.",
+          "sortir": [
+            "Spreek in alle rust een pauze af: een codewoord, minstens twintig minuten, en het tijdstip waarop jullie verder praten.",
+            "{{recule}}, zeg altijd wanneer je terugkomt. Dat stelt degene die wacht het meest gerust.",
+            "{{insiste}}, begin met wat je voelt in plaats van met een verwijt: “Ik wil hierover met je praten, want het zit me dwars.”"
+          ],
+          "question": "Wat voel jij als ik me tijdens een ruzie terugtrek? En jij, als ik aandring?"
+        },
+        "monteeVite": {
+          "titre": "Het loopt snel hoog op",
+          "resume": "Jullie willen dingen meteen uitpraten, en als de sfeer omslaat, gaat de toon snel omhoog.",
+          "souvent": "Een meningsverschil meteen willen oplossen is eerder een sterk punt. Het wordt lastig als jullie al boos zijn: dan vallen er woorden die je niet zo bedoelt, en laat de ruzie meer sporen na dan het onderwerp van het begin. Hoe een ruzie begint, zegt vaak al hoe hij eindigt.",
+          "sortir": [
+            "Begin jullie meningsverschillen zacht: een concreet voorval en wat je voelt, zonder “jij doet altijd …”.",
+            "Zodra een van jullie merkt dat de boosheid stijgt, zegt die het, en nemen jullie twintig minuten pauze, ieder apart.",
+            "Praat verder als jullie rustig zijn, en begin met waarover jullie het eens zijn."
+          ],
+          "question": "Wat zeg of doe ik waar jij tijdens een ruzie het boost van wordt?"
+        },
+        "silence": {
+          "titre": "Jullie laten het gaan",
+          "resume": "Als er iets niet goed zit, laten jullie het liever gaan dan erover te praten.",
+          "souvent": "Sommige stellen leven zo heel goed: ze vermijden ruzie en richten zich op wat goed gaat. Het risico zit bij de belangrijke onderwerpen. Wat je niet zegt, verdwijnt niet. Het stapelt zich op, en op een dag komt het er in één keer uit, vaak om iets kleins.",
+          "sortir": [
+            "Spreek elke week kort af om te zeggen wat je dwarszat, ook al is het een detail.",
+            "Zeg de kleine dingen zolang ze nog klein zijn. Dat is makkelijker dan je denkt.",
+            "Kies een onderwerp uit dit rapport waar jullie het nog nooit over hebben gehad, en breng het deze week ter sprake."
+          ],
+          "question": "Is er iets wat je me nooit hebt gezegd, uit angst voor hoe ik zou reageren?"
+        },
+        "charge": {
+          "titre": "Het dagelijks leven rust op {{porte}}",
+          "resume": "Jullie zijn het erover eens dat vooral {{porte}} het huishouden draaiende houdt.",
+          "souvent": "Het zwaarste werk zie je niet: aan alles denken, vooruitkijken, dingen regelen voordat ze nodig zijn. Wie het draagt, raakt moe zonder het altijd te zeggen, en de ander merkt het niet, omdat dat werk onzichtbaar is. Die scheve verdeling is een van de meest voorkomende bronnen van ruzie, ook bij stellen die het goed met elkaar kunnen vinden.",
+          "sortir": [
+            "Schrijf alles op wat er in huis moet gebeuren, ook wat je niet ziet: denken aan afspraken, aan cadeaus, aan wat op is.",
+            "Verdeel hele taken, van begin tot eind. {{autre}} ‘helpt’ niet mee: het gaat erom dat je iets op je neemt, zonder dat iemand het hoeft te vragen.",
+            "Kijk over een maand opnieuw hoe het gaat, en verander wat niet werkt."
+          ],
+          "question": "Wat doe jij voor ons dat ik niet eens zie?"
+        },
+        "chacunPlus": {
+          "titre": "Ieder denkt meer te doen",
+          "resume": "Bij meerdere dagelijkse taken denkt ieder van jullie meer te doen dan de ander.",
+          "souvent": "Dat is heel gewoon, en geen kwade wil: je ziet alles wat je zelf doet, en maar een deel van wat de ander doet. Het risico is dat ieder zich te weinig gezien voelt, en dat het een bron van verwijten wordt.",
+          "sortir": [
+            "Schrijf een week lang ieder op wat je voor het huishouden doet, en vergelijk daarna jullie lijstjes.",
+            "Noem ieder één ding dat de ander doet en dat je nog niet had gezien.",
+            "Verdeel de taken daarna in hele blokken, en schrijf op wie wat doet."
+          ],
+          "question": "Wat zou je willen dat ik vaker opmerk?"
+        },
+        "desir": {
+          "titre": "Jullie verlangen heeft niet hetzelfde tempo",
+          "resume": "Op dit moment zou {{plus}} vaker seks willen dan {{moins}}.",
+          "souvent": "Het is een van de meest voorkomende situaties bij stellen die lang samen zijn, en op zich geen probleem. Het gaat erom hoe je ermee omgaat. Wie meer zin heeft, kan zich afgewezen voelen, en wie minder zin heeft, kan zich onder druk gezet voelen. En hoe meer je het onderwerp ontwijkt, hoe groter het verschil wordt.",
+          "sortir": [
+            "Praat erover buiten de slaapkamer, op een rustig moment, zonder de ander te willen overtuigen.",
+            "Maak tederheid los van seks: knuffels die niets meer vragen, halen veel druk weg.",
+            "Zeg ieder wat je zin geeft, en wat je zin wegneemt."
+          ],
+          "question": "Waar krijg je zin in mij van, en wat neemt die zin weg?"
+        },
+        "deuxVitesses": {
+          "titre": "Jullie beleven de relatie niet hetzelfde",
+          "resume": "Op dit moment beleeft {{bas}} de relatie minder goed dan {{haut}} ({{nBas}} tegenover {{nHaut}}).",
+          "souvent": "Dat gebeurt vaak, en meestal merkt degene die zich goed voelt het niet. Niet uit onverschilligheid: wie zich slechter voelt, praat er weinig over, of niet op het goede moment. De antwoorden met het grootste verschil laten zien waar je kunt beginnen.",
+          "sortir": [
+            "{{haut}}, vraag {{bas}} hoe het echt gaat, en luister tot het einde zonder jezelf te verdedigen.",
+            "{{bas}}, noem één concreet ding dat je deze maand goed zou doen.",
+            "Doe deze balans over een maand opnieuw, met dezelfde vragen."
+          ],
+          "question": "Wat zou je helpen om je nu beter te voelen in onze relatie?"
+        },
+        "difficile": {
+          "titre": "Een moeilijke periode",
+          "resume": "Jullie gaan door een moeilijke periode, en dat zegt ieder van jullie ({{paire}}).",
+          "souvent": "Veel stellen gaan door zo'n periode, en veel komen er weer uit. Maar als het met jullie tegelijk slecht gaat, is het moeilijk om er zonder hulp uit te komen. Dit is het moment om hulp te zoeken, voordat gewoontes zich vastzetten.",
+          "sortir": [
+            "Maak een afspraak bij een relatietherapeut: daar is die voor.",
+            "Kies intussen één ding uit dit rapport om te veranderen, niet meer.",
+            "Houd één moment per week waarop jullie niet over de problemen praten."
+          ],
+          "question": "Wat deed ons goed, de laatste keer dat het beter ging?"
+        },
+        "avenir": {
+          "titre": "De vraag naar de toekomst",
+          "resume": {
+            "doute": "{{doute}} heeft het gevoel meer in de relatie te investeren dan {{autre}}.",
+            "incertain": "{{doute}} twijfelt aan jullie toekomst samen.",
+            "croise": "{{doute}} heeft het gevoel meer in de relatie te investeren dan {{autre}}, en {{autre}} twijfelt aan jullie toekomst samen.",
+            "deux": "Ieder van jullie twijfelt aan jullie toekomst samen."
+          },
+          "souvent": "Dit is waarschijnlijk het belangrijkste onderwerp van dit rapport. Als de een twijfelt, voelt de ander dat vaak zonder het te kunnen benoemen, en ieder beschermt zich door zich wat minder in te zetten. Die twijfels zeggen niet wat er gaat gebeuren. Ze zeggen dat het tijd is om er eerlijk over te praten, in plaats van te wachten tot het vanzelf overgaat.",
+          "sortir": [
+            "Praat er direct over, op een rustig moment: waardoor je twijfelt, en sinds wanneer.",
+            "Zeg ook wat je vasthoudt en wat je mooi vindt aan jullie relatie. De twijfels zeggen niet alles.",
+            "Als het gesprek te zwaar is om zonder hulp te voeren, kan een relatietherapeut helpen."
+          ],
+          "question": "Wat zou je nodig hebben om in ons te geloven?"
+        },
+        "appels": {
+          "titre": "Er in het dagelijks leven voor elkaar zijn",
+          "resume": {
+            "un": "{{manque}} heeft het gevoel dat {{autre}} er in het dagelijks leven niet altijd is: om te luisteren, om goed nieuws te delen, om te weten wat er speelt.",
+            "deux": "Ieder van jullie heeft het gevoel dat de ander er in het dagelijks leven niet altijd is: om te luisteren, om goed nieuws te delen, om te weten wat er speelt."
+          },
+          "souvent": "Een relatie speelt zich voor een groot deel af in kleine momenten: goed nieuws dat je vertelt, een opmerking over je dag, een vraag. Elke keer kan de ander zich naar je toe keren of eraan voorbijgaan. Hoe je reageert op het goede nieuws van de ander, telt zelfs meer dan steun in moeilijke tijden. Het zijn reflexen, en die komen snel terug.",
+          "sortir": [
+            "Als de ander je goed nieuws vertelt, stel dan twee vragen voordat je over iets anders begint.",
+            "Neem elke avond tien minuten om elkaar over je dag te vertellen, met de telefoon weggelegd.",
+            "Vraag de ander één keer per week wat er op dit moment speelt."
+          ],
+          "question": "De laatste keer dat je me iets wilde vertellen, was ik er toen echt?"
+        },
+        "reparation": {
+          "titre": "Weer naar elkaar toe komen",
+          "resume": "Na een ruzie lukt het jullie niet altijd om het weer goed te maken.",
+          "premier": "En meestal zet {{premier}} de eerste stap.",
+          "souvent": "Stellen die lang samen blijven, maken niet minder ruzie dan anderen. Wat hen onderscheidt: ze vinden elkaar daarna weer, met een gebaar, een grapje, een “sorry”. Als die kleine gebaren ontbreken, laat elke ruzie een spoor na, en die sporen tellen op.",
+          "sortir": [
+            "Kies samen jullie zinnen om het goed te maken, om ze te zeggen ook als je nog een beetje boos bent: “Zullen we opnieuw beginnen?”, “Dat had ik niet moeten zeggen.”",
+            "Neem de uitgestoken hand aan, ook als die onhandig is. Het gebaar telt.",
+            "Als de eerste stap altijd van dezelfde kant komt, wissel dan de volgende keer."
+          ],
+          "question": "Wat helpt jou het meest om het na een ruzie weer goed te maken?"
+        },
+        "argent": {
+          "titre": "De een spaart, de ander geniet",
+          "resume": "{{econome}} denkt eerst aan sparen, {{depense}} eerst aan genieten van het geld.",
+          "souvent": "Spaarders en uitgevers vinden elkaar vaak, en dat verschil hoort bij de meest voorkomende bronnen van ruzie. Ruzie over geld heeft ook iets bijzonders: die komt vaker terug dan andere ruzies en wordt slechter opgelost. Achter geld zit vaak zekerheid voor de een en vrijheid voor de ander.",
+          "sortir": [
+            "Verdeel jullie geld in drie delen: een voor de relatie, een voor jullie plannen, en een dat ieder uitgeeft zonder uitleg te hoeven geven.",
+            "Spreek een bedrag af waarboven jullie eerst overleggen voordat je iets koopt.",
+            "Bespreek elke maand kort jullie geld, altijd op dezelfde dag, zodat het onderwerp niet als ruzie terugkomt."
+          ],
+          "question": "Wat betekent geld voor jou: zekerheid, vrijheid, iets anders?"
+        },
+        "argentTabou": {
+          "titre": "Geld, een onderwerp dat jullie vermijden",
+          "resume": "Over geld praten voelt voor jullie ongemakkelijk.",
+          "souvent": "Veel stellen vermijden het onderwerp om geen ruzie te krijgen. Maar het geld komt toch terug, met een aankoop, een rekening of een plan. En een ruzie over geld waar je niet op voorbereid bent, wordt slechter opgelost dan andere.",
+          "sortir": [
+            "Begin met het eenvoudigste: wat ieder per maand verdient en uitgeeft, zonder te oordelen.",
+            "Plan één keer per maand een geldmoment van twintig minuten, altijd op dezelfde dag.",
+            "Spreek een bedrag af waarboven jullie eerst overleggen voordat je iets koopt."
+          ],
+          "question": "Wat vind je ongemakkelijk als we over geld praten?"
+        },
+        "espace": {
+          "titre": "Samen, en ieder apart",
+          "resume": "{{proche}} zou graag meer als stel delen, terwijl {{bulle}} tijd en vrienden voor zichzelf nodig heeft.",
+          "souvent": "De behoefte aan nabijheid en de behoefte om jezelf te zijn trekken bij alle stellen in twee richtingen. Als jullie niet op hetzelfde punt staan, kan ieder de ander verkeerd begrijpen: tijd voor jezelf lijkt een afwijzing, en de vraag om nabijheid een gebrek aan vertrouwen. Het is geen van beide.",
+          "sortir": [
+            "Zet beide in jullie agenda: een vaste avond als stel, en tijd voor ieder, vooraf aangekondigd.",
+            "{{bulle}}, als je tijd voor jezelf neemt, zeg het gewoon, en zeg wanneer je terug bent.",
+            "{{proche}}, gebruik die tijd voor iets wat je goed doet, alleen voor jezelf."
+          ],
+          "question": "Wat heb je nodig om je dicht bij me te voelen, en wat om je vrij te voelen?"
+        },
+        "familles": {
+          "titre": "De plaats van de families",
+          "resume": "Familie telt voor {{famille}} veel meer dan voor {{couple}}: de bezoekjes, de feestdagen, dichtbij wonen.",
+          "souvent": "Dit onderwerp groeit met de tijd: de feestdagen en de vakanties, en ooit kinderen en grootouders, of een ouder die hulp nodig heeft. Elke familie heeft eigen gewoontes en verwachtingen. Als jullie je eigen regels niet vastleggen, doen de families het, en komt een van jullie klem te zitten.",
+          "sortir": [
+            "Spreek samen af hoe vaak jullie op bezoek gaan en hoe jullie de feestdagen volgend jaar verdelen.",
+            "Bij een probleem praat ieder met de eigen familie, nooit met die van de ander.",
+            "Sta tegenover jullie families achter elkaar, en bewaar jullie meningsverschillen voor als jullie alleen zijn."
+          ],
+          "question": "Wat zou je willen dat mijn familie weet, of anders doet?"
+        },
+        "defendre": {
+          "titre": "Tegenover de families",
+          "resume": {
+            "un": "Als de familie van {{nom}} kritiek heeft op {{autre}}, komt {{nom}} niet altijd meteen voor {{autre}} op.",
+            "deux": "Als jullie familie kritiek heeft op de ander, komen jullie niet altijd meteen voor elkaar op."
+          },
+          "souvent": "Geen ruzie willen met je eigen familie is begrijpelijk. Maar wie bekritiseerd wordt waar de ander bij is, zonder dat de ander reageert, ervaart dat vaak als in de steek gelaten worden. Dat zijn momenten die je lang onthoudt.",
+          "sortir": [
+            "Zeg tegen de ander wat je de volgende keer doet. Eén woord op het moment zelf is genoeg, de rest kan wachten.",
+            "Praat daarna met je eigen familie, zonder de ander erbij.",
+            "Spreek af wat er niet gezegd wordt waar een van jullie bij is."
+          ],
+          "question": "Was er een moment met mijn familie waarop je nodig had dat ik voor je opkwam?"
+        },
+        "rythmes": {
+          "titre": "De een wil iets nieuws, de ander de gewoontes",
+          "resume": "{{aventure}} heeft behoefte aan iets nieuws en aan verandering, terwijl {{habitudes}} liever bij de gewoontes blijft.",
+          "souvent": "Zo'n verschil is vaak een geluk: de een trekt de ander mee, de ander geeft houvast. Het wordt lastig als de een zich verveelt en de ander zich opgejaagd voelt. Samen iets nieuws doen brengt jullie dichter bij elkaar, ook kleine dingen, zolang ieder er zin in heeft.",
+          "sortir": [
+            "Doe één keer per maand iets wat jullie nog nooit samen hebben gedaan, om de beurt gekozen.",
+            "{{habitudes}}, kies jij het eerste: iets nieuws waar je zin in hebt.",
+            "{{aventure}}, houd een of twee gewoontes aan die voor de ander belangrijk zijn, zonder eraan te tornen."
+          ],
+          "question": "Wat zou je graag voor het eerst samen met mij doen?"
+        }
+      },
+      "forces": {
+        "projets": {
+          "titre": "Jullie willen hetzelfde leven",
+          "phrase": "Bij de onderwerpen die een leven bepalen, gaven jullie bijna overal hetzelfde antwoord. Dat is de stevigste basis die een stel kan hebben."
+        },
+        "admiration": {
+          "titre": "Jullie bewonderen elkaar",
+          "phrase": "Jullie hebben veel bewondering voor elkaar. Dat beschermt een relatie het best in gespannen momenten."
+        },
+        "reparation": {
+          "titre": "Jullie kunnen het goedmaken",
+          "phrase": "Na een ruzie lukt het jullie bijna altijd om het weer goed te maken. Stellen die lang samen blijven, maken niet minder ruzie dan anderen: ze vinden elkaar daarna beter terug.",
+          "premier": "Meestal zet {{premier}} de eerste stap."
+        },
+        "disputesPropres": {
+          "titre": "Jullie ruzies blijven respectvol",
+          "phrase": "Wat een relatie het meest uitput, zoals verwijten die op de persoon gericht zijn, spot of een muur van stilte, komt bij jullie weinig voor."
+        },
+        "appels": {
+          "titre": "Jullie zijn er voor elkaar",
+          "phrase": "Jullie reageren enthousiast op het goede nieuws van de ander, en jullie weten wat er in het leven van de ander speelt. Juist die kleine momenten houden een stel bij elkaar."
+        },
+        "etreSoi": {
+          "titre": "Jullie blijven jezelf",
+          "phrase": "Jullie voelen je vrij om jezelf te zijn bij de ander. Dat klinkt eenvoudig, maar het is een van de basissen van een relatie die goed gaat."
+        },
+        "partage": {
+          "titre": "Jullie delen het dagelijks leven",
+          "phrase": "Jullie zijn het erover eens dat jullie de taken eerlijk verdelen. Dat is zeldzaam, en het scheelt veel ruzie."
+        },
+        "intimite": {
+          "titre": "Jullie voelen je goed in de intimiteit",
+          "phrase": "Het verlangen is er aan beide kanten, en jullie intieme leven maakt ieder van jullie tevreden."
+        },
+        "regler": {
+          "titre": "Jullie laten niets aanslepen",
+          "phrase": "Als er iets niet goed zit, praten jullie er snel over, en zonder dat het uit de hand loopt."
+        }
+      }
+    },
+    "plan": {
+      "intro": "Jullie komende vier weken, opgebouwd uit wat dit rapport heeft gevonden. Elke week een gesprek over een onderwerp waarop jullie niet hetzelfde antwoorden, en een korte oefening om samen te doen. Houd van week tot week dezelfde avond aan.",
+      "semaine": "Week {{n}}",
+      "conversation": "Het gesprek",
+      "conversationTexte": "Jullie gesprek nr. {{n}}, uitgelegd in hoofdstuk {{chap}}.",
+      "conversationAucune": "Geen nieuw onderwerp deze week: neem de tijd voor de oefening.",
+      "exercice": "De oefening",
+      "pourquoi": "Waarom voor jullie",
+      "comment": "Zo doe je het",
+      "ensuite": "En daarna",
+      "troisMois": "Lees dit plan over drie maanden opnieuw, en herhaal de oefening die jullie het meest goed heeft gedaan.",
+      "sixMois": "Doe de relatiecheck over zes maanden opnieuw, om te zien wat er tussen jullie is veranderd.",
+      "signal": {
+        "critique": "Verwijten die op de persoon gericht zijn, komen in jullie ruzies steeds terug.",
+        "defense": "Als de een een verwijt maakt, verdedigt de ander zich vaak in plaats van te luisteren.",
+        "mepris": "Spot of ironie duikt soms op in jullie ruzies, en juist dat put een relatie het meest uit.",
+        "retrait": "Soms klapt een van jullie tijdens een ruzie helemaal dicht."
+      },
+      "envie": {
+        "tps1": "{{nom}} zou veel meer tijd als stel willen.",
+        "tps1Deux": "Jullie zouden veel meer tijd als stel willen.",
+        "tps9": "{{nom}} zou graag meer nieuwe dingen als stel doen.",
+        "tps9Deux": "Jullie zouden graag meer nieuwe dingen als stel doen."
+      },
+      "defaut": {
+        "appreciation": "Om te koesteren wat goed gaat: elkaar zeggen wat je in de ander waardeert, beschermt een relatie het best.",
+        "rendezvous": "Om tijd voor elkaar te houden, ook als alles goed gaat.",
+        "point": "Zodat kleine dingen gezegd worden voordat ze groot worden.",
+        "nouveaute": "Om samen nieuwe dingen te blijven beleven.",
+        "appels": "Om in het dagelijks leven aandacht voor elkaar te houden."
+      }
+    },
+    "exercices": {
+      "pause": {
+        "titre": "De pauze van twintig minuten",
+        "duree": "15 minuten om voor te bereiden",
+        "quoi": "Als een ruzie oploopt, schiet je lichaam in een hogere versnelling en luister je niet meer. Een pauze van minstens twintig minuten laat de rust terugkomen. Het werkt als jullie die vooraf afspreken, met een tijdstip waarop jullie verder praten.",
+        "etapes": [
+          "Kies een woord of een gebaar dat ‘pauze’ betekent, en dat ieder van jullie kan gebruiken.",
+          "Doe tijdens de pauze iets anders: wandelen, opruimen, muziek luisteren. Pieker niet over wat je gaat antwoorden.",
+          "Kom op het afgesproken tijdstip terug, en begin bij het meest terechte wat de ander zei."
+        ]
+      },
+      "douceur": {
+        "titre": "Zacht beginnen",
+        "duree": "Een week lang, bij elk meningsverschil",
+        "quoi": "Hoe een ruzie begint, zegt vaak al hoe hij eindigt. Een verwijt dat op de persoon gericht is (“jij doet altijd …”) roept verdediging op. Een zin over een voorval en een gevoel opent het gesprek.",
+        "etapes": [
+          "Vervang “jij doet altijd” door een concreet voorval: “gisteravond bleef de afwas staan”.",
+          "Zeg wat je voelt: “ik werd er moe van om het alleen te doen”.",
+          "Eindig met wat je nodig hebt: “ik zou graag de avonden verdelen”.",
+          "Als de ander praat, zoek dan wat er klopt aan wat er gezegd wordt, voordat je antwoordt."
+        ]
+      },
+      "point": {
+        "titre": "Het zondagmoment",
+        "duree": "20 minuten per week",
+        "quoi": "Een korte, vaste afspraak om te praten over wat goed gaat en wat stoort, voordat het zich opstapelt. Kleine dingen die op tijd gezegd worden, worden geen grote ruzies.",
+        "etapes": [
+          "Kies een vast moment in de week, altijd hetzelfde, met de telefoon weggelegd.",
+          "Begin ieder met iets wat je deze week fijn vond, en daarna met iets wat moeilijk was.",
+          "Spreek één klein ding af om de week erna te doen."
+        ]
+      },
+      "inventaire": {
+        "titre": "De lijst van alle taken",
+        "duree": "45 minuten, en elke maand even checken",
+        "quoi": "Je kunt alleen goed verdelen wat je ziet. Als jullie alles opschrijven wat het huishouden draaiende houdt, wordt het onzichtbare werk zichtbaar: het werk van aan alles denken.",
+        "etapes": [
+          "Schrijf alles op wat er in huis moet gebeuren, ook wat je niet ziet: afspraken, cadeaus, papierwerk, wat op is.",
+          "Noteer wie er nu voor elke taak zorgt, van begin tot eind.",
+          "Verdeel hele taken: wie een taak op zich neemt, houdt die ook in het hoofd, zonder dat iemand eraan hoeft te herinneren.",
+          "Kijk over een maand opnieuw hoe het gaat."
+        ]
+      },
+      "desir": {
+        "titre": "Over verlangen praten, buiten de slaapkamer",
+        "duree": "30 minuten, op een rustig moment",
+        "quoi": "In bed, op het moment dat de een nee zegt, praat je slecht over verlangen. Het gaat beter ergens anders, in alle rust, zonder iets van het gesprek te verwachten.",
+        "etapes": [
+          "Kies een rustig moment, ver van de slaapkamer: een wandeling, een autorit.",
+          "Zeg ieder wat je zin geeft, en wat je zin wegneemt.",
+          "Praat ook over tederheid: knuffels die niets meer vragen.",
+          "Beslis die avond niets. Het gaat erom de ander te begrijpen."
+        ]
+      },
+      "ecoute": {
+        "titre": "“En hoe gaat het met jou?”",
+        "duree": "15 minuten, twee keer per week",
+        "quoi": "Een moment waarop de een vertelt wat er speelt en de ander luistert, zonder zich te verdedigen en zonder oplossingen voor te stellen. Dat ontbreekt vaak het meest als het met de een slechter gaat dan met de ander.",
+        "etapes": [
+          "Een van jullie vertelt tien minuten lang wat er nu goed gaat en wat minder goed.",
+          "De ander luistert tot het einde en vat daarna in één zin samen wat er gezegd is.",
+          "Geen adviezen en geen verdediging: het gaat er alleen om dat je het begrijpt.",
+          "Wissel de volgende keer van rol."
+        ]
+      },
+      "avenir": {
+        "titre": "Jullie relatie over vijf jaar",
+        "duree": "1 uur, op een avond zonder haast",
+        "quoi": "Je leven over vijf jaar voor je zien laat zien wat ieder hoopt, en wat iemand doet twijfelen. Over de toekomst praat je makkelijker als je haar vertelt dan als je je afvraagt: “hebben we een toekomst?”",
+        "etapes": [
+          "Schrijf ieder apart op hoe een dag in jullie leven er over vijf jaar uitziet: waar, met wie, wat jullie doen.",
+          "Lees elkaars tekst voor, zonder meteen commentaar te geven.",
+          "Noteer wat in beide teksten terugkomt, en wat niet op elkaar lijkt.",
+          "Bespreek de verschillen een voor een, en begin bij het makkelijkste."
+        ]
+      },
+      "appels": {
+        "titre": "Het goede nieuws",
+        "duree": "Elke dag, een week lang",
+        "quoi": "Als de ander iets goeds vertelt, telt jullie reactie net zo veel als de grote momenten. Een enthousiaste, nieuwsgierige reactie brengt je dichter bij elkaar, een afwezige reactie drijft je uit elkaar, ook als je dat niet wilt.",
+        "etapes": [
+          "Als de ander je goed nieuws vertelt, leg dan weg waar je mee bezig bent.",
+          "Stel twee vragen: “Hoe hoorde je het?”, “Wat verandert het voor jou?”",
+          "Vertel elkaar 's avonds het mooiste moment van de dag."
+        ]
+      },
+      "reparation": {
+        "titre": "Jullie zinnen om het goed te maken",
+        "duree": "20 minuten, één keer",
+        "quoi": "Wat een ruzie redt, is een gebaar om weer naar elkaar toe te komen. Die gebaren werken het best als je ze vooraf in alle rust kiest.",
+        "etapes": [
+          "Schrijf samen vijf zinnen op die betekenen ‘we maken het goed’: “Zullen we opnieuw beginnen?”, “Dat had ik niet moeten zeggen”, “Daar heb je gelijk in”.",
+          "Bewaar ze op een plek die je elke dag ziet.",
+          "Gebruik er de volgende keer dat het misgaat een, ook als de boosheid nog niet helemaal over is.",
+          "Als de ander er een gebruikt, neem die dan aan."
+        ]
+      },
+      "budget": {
+        "titre": "Het budget in drie delen",
+        "duree": "1 uur, daarna 20 minuten per maand",
+        "quoi": "Een duidelijk budget voorkomt dat elke aankoop een discussie wordt. De verdeling in drie delen laat ieder de eigen vrijheid, en beschermt tegelijk de plannen van het stel.",
+        "etapes": [
+          "Schrijf jullie inkomsten en vaste lasten op.",
+          "Spreek drie delen af: de gezamenlijke uitgaven, sparen voor jullie plannen, en een bedrag voor ieder, om uit te geven zonder uitleg te geven.",
+          "Spreek een bedrag af waarboven jullie eerst overleggen voordat je iets koopt.",
+          "Neem elke maand twintig minuten voor jullie geld, altijd op dezelfde dag."
+        ]
+      },
+      "agenda": {
+        "titre": "Tijd als stel en tijd voor jezelf",
+        "duree": "15 minuten elke zondag",
+        "quoi": "Als de een meer tijd samen wil en de ander meer tijd voor zichzelf, los je beide behoeften beter op in een agenda dan in een ruzie.",
+        "etapes": [
+          "Plan elke zondag één avond in de week alleen voor jullie als stel.",
+          "Plan ook een moment voor ieder, zonder de ander, vooraf aangekondigd.",
+          "Bescherm die momenten zoals een afspraak: je zegt ze niet voor het minste of geringste af."
+        ]
+      },
+      "familles": {
+        "titre": "Jullie regels met de families",
+        "duree": "45 minuten, één keer per jaar",
+        "quoi": "Elke familie heeft eigen gewoontes en verwachtingen. Als jullie je eigen regels vastleggen, komt niemand klem te zitten tussen de eigen familie en de partner.",
+        "etapes": [
+          "Spreek af hoe vaak jullie op bezoek willen en hoe vaak jullie bellen.",
+          "Verdeel de feestdagen van volgend jaar: waar, met wie, hoe lang.",
+          "Als er nee gezegd moet worden, zegt ieder dat tegen de eigen familie.",
+          "Toon je tegenover de families eensgezind. Meningsverschillen los je samen op."
+        ]
+      },
+      "appreciation": {
+        "titre": "Wat ik in jou waardeer",
+        "duree": "2 minuten per dag, twee weken lang",
+        "quoi": "Wie zich gewaardeerd voelt, let beter op de ander en zet zich meer in. Het beschermt een relatie ook het best tegen minachting, die haar meer uitput dan al het andere.",
+        "etapes": [
+          "Zeg elke dag tegen de ander één concreet ding dat je hebt gewaardeerd: een gebaar, een zin, een gunst.",
+          "Noem één keer per week een eigenschap die je in de ander bewondert, met een voorbeeld.",
+          "Als jij degene bent die bedankt wordt, wuif het niet weg: zeg gewoon dankjewel."
+        ]
+      },
+      "rendezvous": {
+        "titre": "Het afspraakje van de week",
+        "duree": "Eén avond per week",
+        "quoi": "Stellen die elke week tijd voor elkaar vrijmaken, zeggen vaker dat ze heel gelukkig zijn. Uitgaan hoeft niet: een beschermd moment alleen voor jullie is genoeg.",
+        "etapes": [
+          "Kies een vaste avond, zonder kinderen, zonder vrienden, zonder schermen.",
+          "Kies de activiteit om de beurt.",
+          "Praat in die tijd niet over regelzaken en niet over problemen."
+        ]
+      },
+      "nouveaute": {
+        "titre": "Eén keer per maand iets voor het eerst",
+        "duree": "Eén uitje per maand",
+        "quoi": "Samen iets nieuws doen brengt je dichter bij elkaar, omdat je samen iets ontdekt. Het hoeft niet groot te zijn: een nieuwe wijk, een gerecht dat je nog nooit hebt geproefd, een activiteit.",
+        "etapes": [
+          "Maak ieder een lijstje van vijf dingen die jullie nog nooit samen hebben gedaan.",
+          "Kies er elke maand één, om de beurt.",
+          "Maak elke keer een foto: over een jaar hebben jullie twaalf herinneringen."
+        ]
+      }
+    },
+    "domaine": {
+      "ressort": "Wat opvalt",
+      "accord": "Jullie sterkste overeenkomst",
+      "ecart": "Jullie grootste verschil",
+      "lien": "Wat het over jullie relatie zegt",
+      "lienTexte": "Hoofdstuk {{n}}: ‘{{titre}}’"
+    },
+    "roles": {
+      "titre": "De verdeling, volgens ieder van jullie",
+      "selon": "Volgens {{nom}}",
+      "plutot": "Eerder {{nom}}",
+      "egal": "Gelijk verdeeld",
+      "meme": "Bij {{n}} van de {{total}} onderwerpen zien jullie dezelfde verdeling.",
+      "chacunPlus": "Bij {{n}} van deze onderwerpen denkt ieder van jullie meer te doen dan de ander. Dat is heel gewoon: je ziet alles wat je zelf doet, en maar een deel van wat de ander doet."
+    },
+    "conversations": {
+      "methode": "Voor elk gesprek geldt één regel: je luistert tot het einde naar de ander voordat je antwoordt, en je zoekt pas een oplossing als ieder zich begrepen voelt.",
+      "ouvrir": "Om te beginnen",
+      "ouvrirTexte": "{{premier}} begint en legt het eigen antwoord uit: ‘{{repPremier}}’. {{second}} luistert tot het einde, vat het samen in één zin, en legt dan het eigen antwoord uit: ‘{{repSecond}}’."
+    },
+    "nature": {
+      "sansMilieu": "Een onderwerp zonder middenweg: het moet beslist worden, en liefst vroeg.",
+      "negocie": "Een onderwerp waarover je kunt onderhandelen: het moment, de plek, de manier. Zoek wat er voor ieder echt toe doet achter het antwoord."
+    }
   }
 }

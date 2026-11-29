@@ -100,6 +100,8 @@
   --foret: #1f5c44;
   --violet-page: #4d3380;
   --encre-page: #1d1a24;
+  --aubergine: #5c2346;
+  --sarcelle: #1d5560;
   --titre: 'QC Fraunces', Georgia, 'Times New Roman', serif;
   --texte: 'QC Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   color-scheme: light;
@@ -187,6 +189,8 @@
 .rap-ouv--foret { background: var(--foret); }
 .rap-ouv--violet { background: var(--violet-page); }
 .rap-ouv--encre { background: var(--encre-page); }
+.rap-ouv--aubergine { background: var(--aubergine); }
+.rap-ouv--sarcelle { background: var(--sarcelle); }
 .rap--pdf .rap-ouv { min-height: 52mm; break-inside: avoid; break-after: avoid; }
 .rap--ecran .rap-ouv { border-radius: 0; grid-template-columns: minmax(0, 1fr); gap: .15em; align-items: start; padding: 1.7em 1.75em 1.5em; }
 @media (max-width: 480px) { .rap--ecran .rap-ouv { padding: 1.4em 1.15em 1.25em; } }
@@ -624,6 +628,154 @@
 
 .rap-sig-et { color: rgba(255, 255, 255, .6); }
 .rap-editeur { font-size: .74em; color: var(--encre-3); margin-top: 2em; }
+
+/* ── La lecture du couple (version 5, 29 novembre 2026) ──────────────────
+   La lettre du début, les axes des profils, les cartes des cercles, les
+   semaines du plan, ce qui ressort de chaque domaine. Mêmes règles que le
+   reste : des grilles en minmax(0, 1fr), aucun texte en position absolue
+   (seules les pastilles des axes le sont, sans texte), et break-inside:
+   avoid sur ce qui ne doit pas se couper. */
+
+.rap em { font-style: italic; }
+
+/* La lettre */
+.rap-lettre { max-width: 46em; }
+.rap-lettre > p { margin-bottom: .85em; line-height: 1.62; }
+.rap-lettre .rap-lettre-bonjour { font-family: var(--titre); font-size: 1.5em; font-weight: 500; line-height: 1.25; margin-bottom: .6em; }
+.rap-lettre-titre { display: flex; align-items: center; gap: .55em; font-family: var(--titre); font-weight: 500; font-size: 1.3em; line-height: 1.2; margin: 1.35em 0 .6em; break-after: avoid; }
+.rap-lettre-titre::before { content: ''; flex: none; width: .72em; height: .72em; border-radius: 3px; background: var(--trait-fort); }
+.rap-lettre-titre--porte::before { background: var(--accord); }
+.rap-lettre-titre--attention::before { background: var(--ecart); }
+.rap-lettre-titre--commencer::before { background: var(--violet); }
+.rap-lettre-titre--distingue::before { background: var(--proche); }
+.rap-lettre-liste--distingue li::before { background: var(--proche); }
+.rap-lettre-liste { list-style: none; display: grid; gap: .6em; margin-bottom: .9em; }
+.rap-lettre-liste li { position: relative; padding-left: 1.25em; line-height: 1.55; break-inside: avoid; }
+.rap-lettre-liste li::before { content: ''; position: absolute; left: 0; top: .55em; width: .52em; height: .52em; border-radius: 50%; background: var(--trait-fort); }
+.rap-lettre-liste--porte li::before { background: var(--accord); }
+.rap-lettre-liste--attention li::before { background: var(--ecart); }
+.rap-lettre .rap-lettre-sous { font-size: .9em; font-weight: 600; color: var(--encre-2); margin: .5em 0 .45em; break-after: avoid; }
+.rap-lettre-accords { list-style: none; display: grid; gap: .4em; margin-bottom: 1em; padding: .8em 1em; border-radius: 10px; background: var(--accord-fond); break-inside: avoid; }
+.rap-lettre-ecart { display: grid; gap: .35em; margin-bottom: 1em; padding: .8em 1em; border-radius: 10px; background: var(--ecart-fond); break-inside: avoid; }
+.rap-lettre-reps { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .2em 1em; font-size: .95em; }
+.rap-lettre-rep, .rap-preuve-rep, .rap-ressort-rep { display: block; }
+.rap-lettre .rap-lettre-fin { font-family: var(--titre); font-style: italic; font-size: 1.05em; color: var(--encre-2); border-top: 1px solid var(--trait); padding-top: .9em; margin-top: 1.3em; }
+@media (max-width: 560px) { .rap--ecran .rap-lettre-reps { grid-template-columns: minmax(0, 1fr); } }
+
+/* Les axes des profils : le nom, les deux côtés, la piste et la place de
+   chacun (deux pastilles, ou une seule à deux couleurs quand elles se
+   touchent), puis ce que dit la distance. */
+.rap-axes { display: grid; margin-top: .3em; }
+.rap-axe { padding: .95em 0 1.05em; border-bottom: 1px solid var(--trait); break-inside: avoid; }
+.rap-axe:first-child { padding-top: .4em; }
+.rap-axe-titre { font-family: var(--titre); font-weight: 500; font-size: 1.15em; line-height: 1.25; margin-bottom: .6em; }
+.rap-axe-ligne { display: grid; grid-template-columns: minmax(0, 8.5em) minmax(0, 1fr) minmax(0, 8.5em); gap: .9em; align-items: center; }
+.rap-axe-pole { font-size: .8em; font-weight: 600; line-height: 1.3; color: var(--encre-2); }
+.rap-axe-pole--droite { text-align: right; }
+.rap-axe-piste { position: relative; height: 1.5em; margin: 0 .7em; }
+.rap-axe-piste::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 4px; margin-top: -2px; border-radius: 4px; background: var(--trait); }
+.rap-axe-lien { position: absolute; top: 50%; height: 6px; margin-top: -3px; border-radius: 6px; background: var(--trait-fort); }
+.rap-axe-point { position: absolute; top: 50%; width: 1.3em; height: 1.3em; border-radius: 50%; transform: translate(-50%, -50%); box-shadow: 0 0 0 2.5px #fff; }
+.rap-axe-point--rose { background: var(--rose); }
+.rap-axe-point--violet { background: var(--violet); }
+.rap-axe-point--deux.rap-axe-point--rose-violet { background: linear-gradient(90deg, var(--rose) 50%, var(--violet) 50%); }
+.rap-axe-point--deux.rap-axe-point--violet-rose { background: linear-gradient(90deg, var(--violet) 50%, var(--rose) 50%); }
+.rap-axe-texte { font-size: .92em; color: var(--encre-2); margin-top: .65em; max-width: 46em; }
+.rap-axe--loin .rap-axe-texte { color: var(--encre); }
+@media (max-width: 560px) {
+  .rap--ecran .rap-axe-ligne { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .4em .8em; }
+  .rap--ecran .rap-axe-piste { grid-column: 1 / -1; grid-row: 2; }
+  .rap--ecran .rap-axe-pole--droite { grid-column: 2; grid-row: 1; }
+}
+
+/* Les traits de chacun et le mode d'emploi de chacun */
+.rap-portraits, .rap-modes { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1em; margin-top: .5em; }
+.rap-portraits--un, .rap-modes--un { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 640px) { .rap--ecran .rap-portraits, .rap--ecran .rap-modes { grid-template-columns: minmax(0, 1fr); } }
+.rap-portrait { border-radius: 12px; padding: .95em 1.1em 1.05em; border: 1px solid var(--trait); border-top: 4px solid var(--trait-fort); background: var(--papier-2); break-inside: avoid; }
+.rap-portrait--rose { border-color: var(--rose-trait); border-top-color: var(--rose); background: var(--rose-fond); }
+.rap-portrait--violet { border-color: var(--violet-trait); border-top-color: var(--violet); background: var(--violet-fond); }
+.rap-portrait-nom, .rap-mode-nom { font-family: var(--titre); font-weight: 500; font-size: 1.2em; line-height: 1.2; margin-bottom: .55em; }
+.rap-puces--rose li::before { background: var(--rose); }
+.rap-puces--violet li::before { background: var(--violet); }
+.rap-mode { border-radius: 12px; border: 1px solid var(--trait); background: var(--papier); padding: .95em 1.1em .35em; break-inside: avoid; }
+.rap-mode-nom { padding-bottom: .45em; border-bottom: 3px solid var(--trait-fort); }
+.rap-mode--rose .rap-mode-nom { border-bottom-color: var(--rose); }
+.rap-mode--violet .rap-mode-nom { border-bottom-color: var(--violet); }
+.rap-mode-lignes { list-style: none; }
+.rap-mode-ligne { padding: .55em 0 .6em; border-bottom: 1px solid var(--trait); break-inside: avoid; }
+.rap-mode-ligne:last-child { border-bottom: 0; }
+.rap-mode-q { font-size: .72em; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: var(--encre-3); }
+.rap-mode-rep { font-weight: 600; margin-top: .15em; }
+.rap-mode-conseil { font-size: .88em; color: var(--encre-2); margin-top: .3em; }
+.rap-mode-conseil-lib { font-weight: 700; color: var(--accord-texte); margin-right: .25em; }
+
+/* Ce qui vous porte, et les cercles à surveiller */
+.rap-forces { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .6em .8em; margin: .5em 0 .4em; }
+@media (max-width: 560px) { .rap--ecran .rap-forces { grid-template-columns: minmax(0, 1fr); } }
+.rap-force { display: grid; grid-template-columns: 1.35em minmax(0, 1fr); gap: .6em; align-items: start; padding: .8em .9em; border-radius: 10px; background: var(--accord-fond); break-inside: avoid; }
+.rap-force-titre { font-weight: 700; color: var(--accord-texte); margin-bottom: .15em; }
+.rap-force-texte { font-size: .9em; color: var(--encre-2); }
+.rap-dyn { border: 1px solid var(--trait); border-radius: 12px; overflow: hidden; margin: 0 0 1em; background: var(--papier); break-inside: avoid; }
+.rap-dyn-bande { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .8em; align-items: center; padding: .8em 1.15em; background: var(--ocre); color: #fff; }
+.rap-dyn--fort .rap-dyn-bande { background: var(--ecart-texte); }
+.rap-dyn-titre { font-family: var(--titre); font-weight: 500; font-size: 1.28em; line-height: 1.2; }
+.rap-dyn-tag { font-size: .7em; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: .32em .75em; border-radius: 999px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .55); white-space: nowrap; hyphens: none; -webkit-hyphens: none; }
+.rap-dyn-corps { padding: 1em 1.15em 1.05em; }
+.rap-dyn-resume { font-size: 1.04em; font-weight: 600; line-height: 1.45; margin-bottom: .85em; }
+.rap-dyn-lib { display: block; font-size: .72em; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--encre-3); margin-bottom: .4em; break-after: avoid; }
+.rap-preuves { list-style: none; display: grid; gap: .55em; margin-bottom: .95em; padding: .75em .9em; border-radius: 10px; background: var(--papier-2); }
+.rap-preuve { break-inside: avoid; }
+.rap-preuve-q { font-size: .82em; font-weight: 700; color: var(--encre-2); margin-bottom: .1em; }
+.rap-preuve-reps { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .1em 1em; font-size: .92em; }
+.rap-dyn-deux { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.1em; }
+@media (max-width: 560px) { .rap--ecran .rap-dyn-deux, .rap--ecran .rap-preuve-reps { grid-template-columns: minmax(0, 1fr); } }
+.rap-dyn-bloc > p { font-size: .92em; }
+.rap-etapes { list-style: none; counter-reset: etape; display: grid; gap: .5em; }
+.rap-etapes li { counter-increment: etape; display: grid; grid-template-columns: 1.65em minmax(0, 1fr); gap: .45em; font-size: .92em; align-items: start; break-inside: avoid; }
+.rap-etapes li::before { content: counter(etape); display: flex; align-items: center; justify-content: center; width: 1.4em; height: 1.4em; border-radius: 50%;
+  background: var(--violet); color: #fff; font-size: .85em; font-weight: 700; line-height: 1; margin-top: .12em; }
+.rap-dyn-question { margin-top: 1em; padding: .8em 1em; border-left: 4px solid var(--violet); border-radius: 0 10px 10px 0; background: var(--violet-fond);
+  font-family: var(--titre); font-style: italic; font-size: 1.04em; line-height: 1.4; }
+.rap-dyn-question .rap-dyn-lib { font-family: var(--texte); font-style: normal; }
+
+/* Le plan : une semaine par carte */
+.rap-semaine { border: 1px solid var(--trait); border-radius: 14px; overflow: hidden; margin-bottom: 1em; background: var(--papier); break-inside: avoid; }
+.rap-semaine-tete { padding: .85em 1.15em .9em; background: var(--sarcelle); color: #fff; }
+.rap-semaine-n { font-size: .72em; letter-spacing: .16em; text-transform: uppercase; font-weight: 700; color: rgba(255, 255, 255, .78); }
+.rap-semaine-titre { font-family: var(--titre); font-weight: 500; font-size: 1.35em; line-height: 1.2; margin-top: .15em; }
+.rap-semaine-duree { font-size: .82em; color: rgba(255, 255, 255, .86); margin-top: .25em; }
+.rap-semaine-corps { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 1.1em; padding: 1em 1.15em 1.05em; align-items: start; }
+@media (max-width: 640px) { .rap--ecran .rap-semaine-corps { grid-template-columns: minmax(0, 1fr); } }
+.rap-semaine-pourquoi { font-weight: 600; line-height: 1.45; margin-bottom: .7em; }
+.rap-semaine-quoi { font-size: .92em; color: var(--encre-2); margin-bottom: .75em; }
+.rap-semaine-conv { padding: .85em .95em; border-radius: 10px; background: var(--rose-fond); }
+.rap-semaine-sujet { font-family: var(--titre); font-weight: 500; font-size: 1.1em; line-height: 1.25; margin-bottom: .35em; }
+.rap-semaine-conv .rap-aide { margin-bottom: 0; }
+
+/* Ce qui ressort d'un domaine */
+.rap-ressort { margin-top: 1em; border-radius: 12px; border: 1px solid var(--trait); background: var(--papier-2); padding: .8em 1em .45em; break-inside: avoid; }
+.rap-ressort-titre { font-size: .74em; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--encre-2); margin-bottom: .45em; }
+.rap-ressort-ligne { display: grid; grid-template-columns: minmax(0, 10.5em) minmax(0, 1fr); gap: .8em; padding: .5em 0; border-top: 1px solid var(--trait); font-size: .92em; }
+@media (max-width: 560px) { .rap--ecran .rap-ressort-ligne { grid-template-columns: minmax(0, 1fr); gap: .15em; } }
+.rap-ressort-lib { font-weight: 700; font-size: .92em; color: var(--encre-2); }
+.rap-ressort-ligne--accord .rap-ressort-lib { color: var(--accord-texte); }
+.rap-ressort-ligne--ecart .rap-ressort-lib { color: var(--ecart-texte); }
+.rap-ressort-ligne--lien .rap-ressort-lib { color: var(--violet-texte); }
+.rap-ressort-reps { display: grid; gap: .1em; margin-top: .2em; }
+
+/* La répartition des tâches, vue par chacun */
+.rap-repart { background: var(--papier-2); border: 1px solid var(--trait); border-radius: 12px; padding: 1em 1.1em .75em; margin-bottom: 1.3em; break-inside: avoid; }
+.rap-repart-grille { display: grid; grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr)); gap: .4em .6em; align-items: center; margin-bottom: .7em; }
+.rap-repart-col { font-size: .76em; font-weight: 700; line-height: 1.25; color: var(--encre-2); text-align: center; }
+.rap-repart-lig { font-size: .88em; font-weight: 600; }
+.rap-repart-n { font-family: var(--titre); font-weight: 500; font-size: 1.45em; line-height: 1.2; text-align: center; background: #fff; border: 1px solid var(--trait); border-radius: 8px; padding: .15em 0; }
+
+/* L'ouverture d'une conversation, la nature d'un sujet décisif */
+.rap-note--methode { margin: 0 0 1.2em; }
+.rap-ouvrir { margin-top: .85em; padding: .75em .95em; border-radius: 10px; background: var(--violet-fond); font-size: .92em; break-inside: avoid; }
+.rap-nature { margin-top: .75em; font-size: .88em; color: var(--encre-2); padding-left: .8em; border-left: 3px solid var(--ecart-trait); }
 
 /* ── Le point sur ma relation (seul(e), depuis le 4 novembre 2026) ─────
    rapport-point.mjs : les mêmes ouvertures de chapitre, cartes et aplats que
