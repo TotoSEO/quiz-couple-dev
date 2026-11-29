@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-11-28T11:45:40.866Z",
+  "genere_le": "2026-11-29T03:16:06.881Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-11-28",
+  "aujourdhui": "2026-11-29",
   "melange": {
     "midi": {
       "1": "choisirait",
@@ -28,39 +28,12 @@
     },
     "matin": "choisirait"
   },
-  "reserve_jours": 124,
+  "reserve_jours": 123,
   "a_remplir": [],
   "a_corriger": [],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-10-29",
-      "creneau": "matin",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2026-10-29",
-      "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2026-10-29",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "publie",
-      "texte": "Would you rather: hard mode",
-      "erreur": null
-    },
     {
       "jour": "2026-10-30",
       "creneau": "matin",
@@ -867,7 +840,7 @@
       "creneau": "soir",
       "gabarit": "baton",
       "categorie": "baton",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": null,
       "erreur": null
     },
@@ -912,7 +885,7 @@
       "creneau": "midi",
       "gabarit": "choisirait",
       "categorie": "choisirait",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": "What would she choose?",
       "erreur": null
     },
@@ -921,7 +894,7 @@
       "creneau": "soir",
       "gabarit": "tu-preferes",
       "categorie": "tu-preferes",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": "Would you rather: couple edition",
       "erreur": null
     },
@@ -4505,7 +4478,7 @@
     "bd": null,
     "dix-mais": null,
     "baton": {
-      "jour": "2026-11-28",
+      "jour": "2026-12-05",
       "creneau": "soir"
     }
   },
@@ -6075,6 +6048,24 @@
       "jour": "2026-11-21",
       "creneau": "midi",
       "theme": null
+    },
+    {
+      "variante_id": "c10da00d-9b06-41ff-9ddd-98ebe7202988",
+      "releve": "j7",
+      "vues": 234,
+      "portee": 204,
+      "likes": 1,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 0,
+      "releve_le": "2026-11-29T03:15:58.934308+00:00",
+      "publie_le": "2026-11-21T15:30:09.932+00:00",
+      "categorie": "baton",
+      "format": "reel",
+      "gabarit": "baton",
+      "jour": "2026-11-21",
+      "creneau": "soir",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
@@ -6091,13 +6082,13 @@
     },
     {
       "categorie": "baton",
-      "posts": 12,
-      "vues_mediane": 1385,
-      "vues_moyenne": 1327,
+      "posts": 13,
+      "vues_mediane": 1342,
+      "vues_moyenne": 1243,
       "vues_max": 1647,
       "partages": 40,
       "enregistrements": 21,
-      "likes": 217,
+      "likes": 218,
       "commentaires": 0
     },
     {
