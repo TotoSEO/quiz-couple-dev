@@ -359,18 +359,20 @@ jobs:
               from v join j using (visite_id), c where j.t0 < c.d0 or j.t0 >= c.d1
               group by 1, 2 order by 1, 2"
 
-            sql "Les 40 premières pages d'entrée, avant et après le $COUPURE" "$BASE, j as (
+            sql "Les 60 premières pages d'entrée, avant et après le $COUPURE (pages : sans les écrans de résultat ; vues : avec)" "$BASE, j as (
                 select visite_id, min(created_at) as t0 from pv group by visite_id), $C
               select entree,
                 case when max(entree_cle) in ($PORTE) then 'porte' else '' end as porte,
                 count(*) filter (where j.t0 < c.d0) as visites_avant,
                 round(avg(pages) filter (where j.t0 < c.d0), 2) as pages_avant,
+                round(avg(vues) filter (where j.t0 < c.d0), 2) as vues_avant,
                 round(100.0 * avg((pages <= 1)::int) filter (where j.t0 < c.d0), 1) as une_page_avant,
                 count(*) filter (where j.t0 >= c.d1) as visites_apres,
                 round(avg(pages) filter (where j.t0 >= c.d1), 2) as pages_apres,
+                round(avg(vues) filter (where j.t0 >= c.d1), 2) as vues_apres,
                 round(100.0 * avg((pages <= 1)::int) filter (where j.t0 >= c.d1), 1) as une_page_apres
               from v join j using (visite_id), c
-              group by entree order by count(*) desc limit 40"
+              group by entree order by count(*) desc limit 60"
 
             sql "Après un écran de résultat, test par test, avant et après le $COUPURE (les 45 plus vus ; autre test : ni le retour sur sa page ni la revanche)" "$SUITE, $C, t as (
                 select regexp_replace(path, 'resultat/\$', '') as test,
