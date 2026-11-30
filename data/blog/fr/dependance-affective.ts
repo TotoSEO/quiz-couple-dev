@@ -57,7 +57,7 @@ const article: BlogArticleData = {
           id: 'perte-identite',
           title: "La perte d'identité progressive",
           content: `<p>C'est un des aspects les plus insidieux. Ça ne se fait pas d'un coup. Tu commences par adapter tes goûts. Puis tes horaires. Puis tes amitiés. Puis tes opinions. Au bout de quelques mois, tu ne sais plus très bien ce que tu aimes, ce que tu veux, ce que tu penses indépendamment de l'autre.</p>
-<p>Ce n'est pas un compromis de couple. C'est un effacement. Et le pire, c'est que <a href="/blog/dependance-affective-rupture/">tu ne t'en rends souvent compte qu'après la rupture</a>, quand tu te retrouves face à toi-même et que tu réalises que tu ne sais plus qui tu es. Si tu te sens dans cette situation, regarder <a href="/tester-son-couple/">ce que vous répondez chacun sur votre couple</a> peut t'aider à y voir plus clair.</p>`,
+<p>Ce n'est pas un compromis de couple. C'est un effacement. Et le pire, c'est que <a href="/blog/dependance-affective-rupture/">tu ne t'en rends souvent compte qu'après la rupture</a>, quand tu te retrouves face à toi-même et que tu réalises que tu ne sais plus qui tu es.</p>`,
         },
       ],
     },
@@ -113,7 +113,7 @@ const article: BlogArticleData = {
 <tr><td>Tu cherches la validation en permanence</td><td>Tu sais que tu as de la valeur, avec ou sans lui/elle</td></tr>
 <tr><td>La relation te consume</td><td>La relation t'enrichit</td></tr>
 </tbody></table></div>
-<p>Ce tableau n'est pas là pour te culpabiliser. Il est là pour te donner une grille de lecture. Si tu te reconnais dans la colonne de gauche, ce n'est pas une condamnation, c'est un point de départ. D'ailleurs, pour compléter cette réflexion, <a href="/test-couple-sain/">les bases saines d'une relation</a> se vérifient point par point.</p>`,
+<p>Ce tableau n'est pas là pour te culpabiliser. Il est là pour te donner une grille de lecture. Si tu te reconnais dans la colonne de gauche, ce n'est pas une condamnation, c'est un point de départ.</p>`,
     },
     {
       id: 'comment-s-en-sortir',
@@ -150,7 +150,7 @@ const article: BlogArticleData = {
       id: 'conclusion',
       title: "Ce qu'il faut retenir",
       content: `<p>La dépendance affective n'est pas une fatalité. C'est un schéma puissant, enraciné, parfois douloureux, mais un schéma que tu peux transformer. Pas en un jour, pas en lisant un article, mais en acceptant de regarder en face ce qui se joue et en faisant le choix, jour après jour, de te choisir toi aussi.</p>
-<p>Tu mérites une relation où tu es libre. Pas libre de partir, mais libre d'être là par choix, pas par peur du vide. Et si tu te demandes si ta relation actuelle présente <a href="/test-couple-toxique/">des dynamiques toxiques</a>, c'est peut-être un bon point de départ pour avancer.</p>
+<p>Tu mérites <a href="/test-couple-sain/">une relation où tu es libre</a>. Pas libre de partir, mais libre d'être là par choix, pas par peur du vide.</p>
 <a href="/blog/femme-malheureuse-en-couple/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Les signes d'une femme malheureuse en couple : comment la reconnaître</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

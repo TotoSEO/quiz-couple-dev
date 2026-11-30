@@ -129,8 +129,7 @@ const article: BlogArticleData = {
 <li>¿Prefieres un finde sorpresa o un plan que preparemos juntos?</li>
 <li>¿Cuál es el piropo que te hice y que nunca has olvidado?</li>
 <li>Ahora mismo: ¿qué te haría ilusión?</li>
-</ol>
-<p>Verás que esta serie abre puertas. Si os apetece ir más lejos en la confidencia, las <a href="/es/blog/preguntas-intimas-pareja/">preguntas íntimas para hacerse en pareja</a> toman el relevo desde ahí, con la subida de temperatura quelas acompaña.</p>`,
+</ol>`,
     },
     {
       id: 'cotidiano-y-futuro',

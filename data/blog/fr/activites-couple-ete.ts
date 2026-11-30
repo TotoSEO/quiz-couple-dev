@@ -64,7 +64,7 @@ const article: BlogArticleData = {
 <li>Une petite enceinte, à volume bas par respect pour les voisins de pelouse</li>
 <li>De la crème solaire, parce qu'on s'endort et on le regrette</li>
 </ul>
-<p><strong>Pas de programme, pas d'heure de fin.</strong> Vous allez lire vingt minutes, discuter, somnoler, redécouvrir que le silence à deux est agréable quand il n'est pas gênant. Si l'ambiance devient bavarde, un <a href="/quiz-couple-marrant/">quiz un peu débile à faire à voix haute</a> prolonge très bien le moment. On vous garantit que ces deux ou trois heures compteront parmi les meilleures de votre été.</p>`,
+<p><strong>Pas de programme, pas d'heure de fin.</strong> Vous allez lire vingt minutes, discuter, somnoler, redécouvrir que le silence à deux est agréable quand il n'est pas gênant. Si l'ambiance devient bavarde, un quiz un peu débile à faire à voix haute prolonge très bien le moment. On vous garantit que ces deux ou trois heures compteront parmi les meilleures de votre été.</p>`,
         },
         {
           id: 'touriste-chez-vous',
@@ -183,7 +183,7 @@ const article: BlogArticleData = {
       content: `<p>Ça arrive, et ce n'est pas forcément grave. Mais ça vaut le coup de comprendre pourquoi avant de forcer.</p>
 <p>Dans la majorité des cas, le « j'ai pas envie » ne porte pas sur l'activité elle-même. Il porte sur l'effort de sortir, de se préparer, de gérer. Quand quelqu'un est cramé par son boulot, une proposition à cinq étapes ressemble à une charge supplémentaire, pas à une détente. <strong>La bonne réaction n'est pas d'insister, c'est de baisser le niveau d'exigence :</strong> la nappe dans le parc et la soirée questions demandent quinze minutes de préparation, pas plus.</p>
 <p>Deuxième piste, moins agréable mais réelle : parfois vous ne voulez tout simplement pas les mêmes choses. L'un veut du mouvement, l'autre veut du calme, et chaque sortie devient une négociation déguisée. Il n'y a rien d'anormal là-dedans, à condition de le nommer. <strong>Alterner franchement</strong> (aujourd'hui c'est ton idée, la prochaine fois la mienne, et l'autre ne râle pas) règle 80 % du problème.</p>
-<p>Et si vous avez l'impression de proposer des choses systématiquement à côté de la plaque, testez <a href="/quiz-qui-connait-mieux-partenaire/">à quel point vous connaissez réellement ses goûts</a>. Les résultats sont parfois vexants... et très instructifs.</p>
+
 <p>On a mis du temps à l'accepter, avec Mathieu : <strong>une bonne activité de couple, ce n'est pas celle qui a l'air la plus belle en photo. C'est celle où on est tous les deux contents d'être là.</strong></p>
 <p>Prenez-en une dans la liste. Une seule. Faites-la ce week-end, sans attendre la fenêtre parfaite qui n'arrivera pas. Et si elle vous plaît, elle deviendra probablement votre truc à vous.</p>`,
     },

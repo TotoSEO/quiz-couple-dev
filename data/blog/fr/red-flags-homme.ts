@@ -43,7 +43,7 @@ const article: BlogArticleData = {
 <li><a href="#tu-doutes-de-toi">Tu doutes de toi depuis que tu es avec lui</a></li>
 </ol>
 
-<p>Ils sont rangés en trois familles : ce qu'il fait de tes émotions, ce qu'il fait tout court, et ce que la relation devient avec le temps. Les derniers de la liste sont les plus sérieux.</p>`,
+<p>Ils sont rangés en trois familles : ce qu'il fait de tes émotions, ce qu'il fait tout court, et <a href="/test-couple-toxique/">ce que la relation devient avec le temps</a>. Les derniers de la liste sont les plus sérieux.</p>`,
     },
     {
       id: 'ce-qu-il-fait-de-tes-emotions',
@@ -59,7 +59,7 @@ const article: BlogArticleData = {
         {
           id: 'ses-humeurs-ton-probleme',
           title: "2. Ses humeurs deviennent ton problème",
-          content: `<p>Il rentre de mauvaise humeur, et c'est toi qui t'adaptes : tu marches sur des œufs, tu remets à plus tard ce que tu voulais lui dire, tu attends « le bon moment ». Bref, tu gères son humeur à sa place.</p>
+          content: `<p>Il rentre de mauvaise humeur, et c'est toi qui t'adaptes : <a href="/blog/homme-toxique-en-amour/">tu marches sur des œufs</a>, tu remets à plus tard ce que tu voulais lui dire, tu attends « le bon moment ». Bref, tu gères son humeur à sa place.</p>
 <p>Et si tu le fais remarquer, tu es « toujours en train de te plaindre ». C'est une charge que tu portes seule, et elle finit par peser lourd.</p>`,
         },
         {
@@ -139,8 +139,8 @@ const article: BlogArticleData = {
     {
       id: 'et-maintenant',
       title: "Tu en as reconnu plusieurs : et maintenant ?",
-      content: `<p>D'abord, un ou deux points sur une liste ne font pas de quelqu'un un mauvais partenaire. Tout le monde a des défauts et des mauvaises périodes. Ce qui fait un red flag, c'est la répétition, et surtout sa réaction quand tu lui en parles. Est-ce qu'il reconnaît le problème ? Est-ce qu'il fait des efforts qui durent, ou des efforts le temps que tu te calmes ? Si tu coches plusieurs cases et que la réponse est non, tu peux faire confiance à ce que tu ressens.</p>
-<p>Pour y voir plus clair, tu peux mesurer en quelques minutes <a href="/test-red-flag/">à quel point il est un red flag</a>, avec vingt situations comme celles de cette liste, chacune pesée selon sa gravité. Et si vous êtes ensemble depuis longtemps, que la question est plutôt « est-ce que ce que je vis est normal », ce qu'il faut regarder, c'est <a href="/test-couple-toxique/">si votre relation est devenue toxique</a>, et pas seulement ses défauts à lui. Et si ce sont surtout les derniers signes de la liste que tu as reconnus, l'isolement et le doute sur toi-même, l'article qui raconte <a href="/blog/homme-toxique-en-amour/">ce qu'un homme toxique fait subir au quotidien</a> explique aussi comment on s'en sort.</p>
+      content: `<p>D'abord, un ou deux points sur une liste ne font pas de quelqu'un un mauvais partenaire. Tout le monde a des défauts et des mauvaises périodes. <a href="/test-red-flag/">Ce qui fait un red flag</a>, c'est la répétition, et surtout sa réaction quand tu lui en parles. Est-ce qu'il reconnaît le problème ? Est-ce qu'il fait des efforts qui durent, ou des efforts le temps que tu te calmes ? Si tu coches plusieurs cases et que la réponse est non, tu peux faire confiance à ce que tu ressens.</p>
+
 <a href="/blog/femme-malheureuse-en-couple/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Les signes d'une femme malheureuse en couple : comment la reconnaître</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

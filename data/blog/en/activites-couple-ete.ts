@@ -64,7 +64,7 @@ const article: BlogArticleData = {
 <li>A small speaker, at low volume out of respect for your lawn neighbours</li>
 <li>Sunscreen, because you fall asleep and regret it</li>
 </ul>
-<p><strong>No program, no end time.</strong> You'll read for twenty minutes, chat, doze off, rediscover that silence together is pleasant when it isn't awkward. If the mood turns chatty, a <a href="/en/funny-couple-quiz/">slightly silly quiz to play out loud</a> extends the moment perfectly. We guarantee these two or three hours will be among the best of your summer.</p>`,
+<p><strong>No program, no end time.</strong> You'll read for twenty minutes, chat, doze off, rediscover that silence together is pleasant when it isn't awkward. If the mood turns chatty, a slightly silly quiz to play out loud extends the moment perfectly. We guarantee these two or three hours will be among the best of your summer.</p>`,
         },
         {
           id: 'touriste-chez-vous',
@@ -183,7 +183,7 @@ const article: BlogArticleData = {
       content: `<p>It happens, and it's not necessarily serious. But it's worth understanding why before pushing.</p>
 <p>In most cases, "I don't feel like it" isn't about the activity itself. It's about the effort of going out, getting ready, managing. When someone is fried by their job, a five-step proposal feels like an extra load, not like relaxation. <strong>The right reaction isn't to insist, it's to lower the bar:</strong> the tablecloth in the park and the questions evening take fifteen minutes of prep, no more.</p>
 <p>Second angle, less pleasant but real: sometimes you simply don't want the same things. One wants movement, the other wants calm, and every outing becomes a disguised negotiation. There's nothing abnormal about that, as long as you name it. <strong>Alternating honestly</strong> (today it's your idea, next time mine, and the other doesn't grumble) solves 80% of the problem.</p>
-<p>And if you feel like you're constantly suggesting things that miss the mark, test <a href="/en/who-knows-partner-best-quiz/">how well you really know their tastes</a>. The results are sometimes stinging... and very instructive.</p>
+
 <p>It took us a while to accept it, with Mathieu: <strong>a good couple activity isn't the one that looks nicest in a photo. It's the one where we're both happy to be there.</strong></p>
 <p>Take one from the list. Just one. Do it this weekend, without waiting for the perfect window that won't come. And if you like it, it'll probably become your thing.</p>`,
     },

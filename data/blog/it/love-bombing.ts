@@ -128,14 +128,14 @@ const article: BlogArticleData = {
 <p><strong>Nei primissimi giorni:</strong> un ritmo di contatto che non lascia nessun vuoto, complimenti su ciò che rappresenti più che su ciò che fai, la sensazione di essere eccezionale rispetto alle sue ex, sistematicamente descritte come pazze o tossiche.</p>
 <p><strong>Nelle prime settimane:</strong> regali sproporzionati rispetto a da quanto vi conoscete, dichiarazioni definitive molto presto, progetti di futuro prima ancora del primo litigio, insistenza per ufficializzare in fretta.</p>
 <p><strong>Poi:</strong> il fastidio quando non sei disponibile, le osservazioni sulle persone a cui tieni, la tua vita sociale riformulata come ostacolo, e la prima volta in cui ti sorprendi a non dire qualcosa per evitare una reazione.</p>
-<p>Molti di questi comportamenti compaiono anche negli elenchi più ampi di segnali d'allarme, che abbiamo dettagliato sul versante delle <a href="/it/blog/red-flag-in-un-uomo/">red flag in un uomo</a> e delle <a href="/it/blog/red-flag-in-una-donna/">red flag in una donna</a>. Il love bombing è semplicemente quello che arriva per primo, e meglio travestito.</p>`,
+<p>Molti di questi comportamenti sono classici segnali d'allarme. Il love bombing è semplicemente quello che arriva per primo, e meglio travestito.</p>`,
     },
     {
       id: 'perche-e-difficile-andarsene',
       title: "Perché è così difficile andarsene, anche quando si è capito",
       content: `<p>È la domanda che fa più danni, perché ce la poniamo contro noi stesse: «so cosa sta succedendo, allora perché resto?».</p>
-<p>Perché non resti per la relazione com'è. Resti per quella che hai conosciuto nelle prime tre settimane e che speri di recuperare. Il love bombing ti ha dato un ricordo di come poteva essere, e quel ricordo diventa una promessa. Ogni briciola di attenzione ritrovata riaccende la speranza che la versione ideale torni per davvero.</p>
-<p>A questo si aggiunge un'erosione progressiva della fiducia nel tuo stesso giudizio. Quando qualcuno ti ha ripetuto che esageravi, che eri troppo sensibile, che ti inventavi le cose, finisci per non osare più decidere da sola. Questo meccanismo di aggancio, e il modo per uscirne, l'abbiamo dettagliato nel nostro articolo sulla <a href="/it/blog/dipendenza-affettiva-nella-coppia/">dipendenza affettiva</a>.</p>
+<p>Perché non resti per la relazione com'è. Resti per quella che hai conosciuto nelle prime tre settimane e che speri di recuperare. Il love bombing ti ha dato un ricordo di come poteva essere, e quel ricordo diventa una promessa. <a href="/it/blog/dipendenza-affettiva-nella-coppia/">Ogni briciola di attenzione ritrovata riaccende la speranza</a> che la versione ideale torni per davvero.</p>
+<p>A questo si aggiunge un'erosione progressiva della fiducia nel tuo stesso giudizio. Quando qualcuno ti ha ripetuto che esageravi, che eri troppo sensibile, che ti inventavi le cose, finisci per non osare più decidere da sola.</p>
 <p>La cosa più importante da tenere a mente: la difficoltà ad andarsene non è una debolezza di carattere. È il risultato atteso del meccanismo. È fatto apposta.</p>`,
     },
     {

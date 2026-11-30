@@ -93,7 +93,7 @@ const article: BlogArticleData = {
           id: 'quand-les-styles-se-heurtent',
           title: "Quand vos deux styles se heurtent",
           content: `<p>Un passif avec un agressif, ça donne un couple où l'un domine et l'autre subit. Deux agressifs ensemble, c'est une guerre permanente. Un passif-agressif avec n'importe qui, c'est un brouillard constant où personne ne sait vraiment ce qui se passe.</p>
-<p>Le plus toxique, c'est quand les deux styles se renforcent mutuellement. Plus tu te tais, plus l'autre hausse le ton. Plus l'autre hausse le ton, plus tu te tais. C'est une spirale descendante, et elle ne s'arrête pas toute seule. Pour comprendre comment tu fonctionnes en relation, <a href="/test-langage-amour-couple/">identifier ton langage de l'amour</a> peut être un bon point de départ.</p>`,
+<p>Le plus toxique, c'est quand les deux styles se renforcent mutuellement. Plus tu te tais, plus l'autre hausse le ton. Plus l'autre hausse le ton, plus tu te tais. C'est une spirale descendante, et elle ne s'arrête pas toute seule.</p>`,
         },
         {
           id: 'vers-assertivite',
@@ -174,7 +174,7 @@ const article: BlogArticleData = {
           id: 'therapie-de-couple',
           title: "La thérapie de couple : ce que c'est",
           content: `<p>Beaucoup de gens voient la thérapie de couple comme un dernier recours, un aveu d'échec. C'est exactement l'inverse. <strong>C'est un outil pour les couples qui veulent encore se battre pour leur relation.</strong> Les couples qui ont vraiment abandonné ne prennent pas de rendez-vous.</p>
-<p>Un thérapeute de couple ne prend pas parti. Il crée un cadre où chacun peut s'exprimer sans que ça dégénère. Il identifie les patterns de communication toxiques et aide à en construire de nouveaux. Si ton couple ne communique plus et que vos tentatives en autonomie échouent, c'est probablement le meilleur investissement que tu puisses faire. Pas pour « sauver » la relation à tout prix, mais pour comprendre si elle peut fonctionner différemment. Pour faire le point, <a href="/test-couple-sain/">les bases d'une relation saine</a> se vérifient une par une, et ça aide à évaluer où vous en êtes objectivement.</p>`,
+<p>Un thérapeute de couple ne prend pas parti. Il crée un cadre où chacun peut s'exprimer sans que ça dégénère. Il identifie les patterns de communication toxiques et aide à en construire de nouveaux. Si ton couple ne communique plus et que vos tentatives en autonomie échouent, c'est probablement le meilleur investissement que tu puisses faire. Pas pour « sauver » la relation à tout prix, mais pour comprendre si elle peut fonctionner différemment.</p>`,
         },
         {
           id: 'quand-le-silence-est-une-reponse',

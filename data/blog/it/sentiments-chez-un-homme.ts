@@ -40,7 +40,7 @@ const article: BlogArticleData = {
 
 <li><p><strong>La curiosità:</strong> comincia a voler sapere. Non per educazione: trattiene quello che dici e ci torna sopra tre giorni dopo. È la prima fase che conta davvero, perché richiede uno sforzo.</p></li>
 
-<li><p><strong>L'agio:</strong> si rilassa. Osa essere stanco, di cattivo umore, ridicolo davanti a te. Molti uomini hanno imparato a non mostrare questi stati, quindi mostrarli è un segnale forte anche se non somiglia per niente al romanticismo.</p></li>
+<li><p><strong>L'agio:</strong> si rilassa. Osa essere stanco, di cattivo umore, ridicolo davanti a te. Molti uomini <a href="/it/mi-ama-in-segreto-test/">hanno imparato a non mostrare questi stati</a>, quindi mostrarli è un segnale forte anche se non somiglia per niente al romanticismo.</p></li>
 
 <li><p><strong>L'abitudine:</strong> entri nei suoi automatismi. Ti include nelle sue frasi senza pensarci, ti racconta la giornata prima di sapere perché. È la fase più silenziosa e la più decisiva.</p></li>
 
@@ -112,7 +112,7 @@ const article: BlogArticleData = {
 
 <p><strong>«Bisogna farlo ingelosire per accelerare.»</strong> Questo produce agitazione, non attaccamento. L'agitazione cade in tre giorni; l'attaccamento si costruisce per ripetizione tranquilla.</p>
 
-<p><strong>«Se fosse quello giusto, sarebbe evidente.»</strong> Per alcuni sì, per molti no. Il dubbio all'inizio è normale e non dice niente su quello che viene dopo. Se la domanda va nell'altro senso, mettere parole su <a href="/it/test-sono-innamorato/">quello che provi tu, amore o semplice attrazione</a>, a volte aiuta più di una notte passata a rigirare il problema.</p>`,
+<p><strong>«Se fosse quello giusto, sarebbe evidente.»</strong> Per alcuni sì, per molti no. Il dubbio all'inizio è normale e non dice niente su quello che viene dopo.</p>`,
     },
     {
       id: 'domande-frequenti',
@@ -121,7 +121,7 @@ const article: BlogArticleData = {
 Le forbici variano enormemente da persona a persona. Quello che ricorre di più sono alcune settimane per l'agio e due o quattro mesi per la mancanza. Un uomo che «lo sa» dopo tre giorni? Di solito confonde attrazione e sentimento.</p>
 
 <p><strong>Come capire se prova qualcosa senza chiederglielo?</strong><br>
-Guardando cosa fa quando non c'è niente da guadagnare: un messaggio senza motivo, un favore senza pubblico. Se il dubbio resta e lui non dice niente, <a href="/it/mi-ama-in-segreto-test/">i segnali che ti ama in segreto</a> si possono elencare, e sono concreti.</p>
+Guardando cosa fa quando non c'è niente da guadagnare: un messaggio senza motivo, un favore senza pubblico.</p>
 
 <p><strong>I sentimenti possono nascere dopo un'amicizia?</strong><br>
 Sì, ed è anzi una delle strade più solide, perché le fasi 2, 3 e 4 sono già superate. Quello che manca è il ribaltamento, e spesso lo innesca un'assenza.</p>

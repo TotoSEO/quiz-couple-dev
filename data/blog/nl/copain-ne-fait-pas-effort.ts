@@ -33,7 +33,7 @@ const article: BlogArticleData = {
 <tr><td>Je voelt je alleen in de relatie</td><td>Lichamelijk aanwezig zijn vervangt geen emotionele inzet.</td></tr>
 <tr><td>Hij doet wel moeite voor zijn vrienden en zijn werk, maar niet voor jou</td><td>Het vermogen is er. De motivatie niet.</td></tr>
 </tbody></table></div>
-<p>Op die eerste regel bestaat een variant die vaak terugkomt: jij stelt iets voor, hij zegt ja, en een uur van tevoren zegt hij af. Eén keer betekent dat niets. Wordt het een gewoonte, dan vertelt <a href="/nl/blog/hij-zegt-op-het-laatste-moment-af/">wat er vlak na het afzeggen gebeurt</a> je meer dan het afzeggen zelf.</p>`,
+<p>Op die eerste regel bestaat een variant die vaak terugkomt: jij stelt iets voor, hij zegt ja, en <a href="/nl/blog/hij-zegt-op-het-laatste-moment-af/">een uur van tevoren zegt hij af</a>. Eén keer betekent dat niets. Wordt het een gewoonte, dan vertelt wat er vlak na het afzeggen gebeurt je meer dan het afzeggen zelf.</p>`,
     },
     {
       id: 'waarom-mannen-stoppen-met-moeite-doen',

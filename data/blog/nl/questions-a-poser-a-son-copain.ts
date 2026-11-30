@@ -124,8 +124,7 @@ const article: BlogArticleData = {
         {
           id: 'weten-of-hij-van-je-houdt',
           title: "En wat vraag je om te weten of hij van je houdt?",
-          content: `<p>Geen enkele magische vraag laat iemand “ik hou van je” zeggen als hij het niet meent. Wel geven de antwoorden op vraag 46 tot 60 een heel duidelijk beeld: iemand die zich in het gesprek stort, die dingen onthoudt, die vooruitkijkt, geeft je een antwoord dat veel verder gaat dan woorden.</p>
-<p>En blijft de twijfel ondanks zijn antwoorden, dan heb je niet nog een vraag nodig, maar een manier om het te lezen: <a href="/nl/stiekem-verliefd-op-mij/">of hij stiekem verliefd op je is</a>, zie je aan zijn gedrag, niet aan wat hij verklaart.</p>`,
+          content: `<p>Geen enkele magische vraag laat iemand “ik hou van je” zeggen als hij het niet meent. Wel geven de antwoorden op vraag 46 tot 60 een heel duidelijk beeld: iemand die zich in het gesprek stort, die dingen onthoudt, die vooruitkijkt, geeft je een antwoord dat veel verder gaat dan woorden.</p>`,
         },
       ],
     },

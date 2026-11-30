@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'voor-het-samenwonen',
       title: "Voordat jullie gaan samenwonen (1-15)",
-      content: `<p>Samenwonen is de eerste echte test of jullie bij elkaar passen, en de meest onderschatte. Je besluit samen te wonen op gevoel, maar samenleven doe je op gewoontes!</p>
+      content: `<p>Samenwonen is de eerste echte test of jullie bij elkaar passen, en de meest onderschatte. <a href="/nl/samenwonen-test/">Je besluit samen te wonen op gevoel</a>, maar samenleven doe je op gewoontes!</p>
 <ol>
 <li>Hoeveel tijd voor jezelf heb je nodig in een gewone week, in eerlijke uren?</li>
 <li>Opgeruimd of rommelig: waar zit jij, en wat kun je hebben bij de ander?</li>
@@ -43,12 +43,12 @@ const article: BlogArticleData = {
 <li>Wat is voor jou een fijn ‘thuis’, in drie woorden?</li>
 <li>En als de eerste zes maanden tegenvallen, wat spreken we nu al af voor dat moment?</li>
 </ol>
-<p>Verrast de helft van de antwoorden je? Dat is geen slecht teken, integendeel: dat ontdek je maar beter nu. Kijk vooral of jullie <a href="/nl/samenwonen-test/">klaar zijn om onder één dak te wonen</a> voordat de dozen worden ingepakt, en leg jullie antwoorden punt voor punt naast elkaar. Dan zie je de verschillen niet pas als alles al is uitgepakt.</p>`,
+<p>Verrast de helft van de antwoorden je? Dat is geen slecht teken, integendeel: dat ontdek je maar beter nu.</p>`,
     },
     {
       id: 'voor-je-te-binden',
       title: "Voordat jullie je aan elkaar binden (16-30)",
-      content: `<p>Trouwen, een geregistreerd partnerschap of je binden zonder papieren: de vorm maakt niet uit, hier gaat het om de inhoud. Dit zijn de vijftien vragen waarvan stellen achteraf zeggen: hadden we die maar gesteld.</p>
+      content: `<p><a href="/nl/klaar-om-te-trouwen-test/">Trouwen, een geregistreerd partnerschap</a> of je binden zonder papieren: de vorm maakt niet uit, hier gaat het om de inhoud. Dit zijn de vijftien vragen waarvan stellen achteraf zeggen: hadden we die maar gesteld.</p>
 <ol start="16">
 <li>Wat betekent je binden voor jou, in gewone woorden, niet als gedicht?</li>
 <li>Trouwen: zin in, maakt niet uit, of een principe? En waarom?</li>
@@ -66,12 +66,12 @@ const article: BlogArticleData = {
 <li>Wat heb je nodig om je vrij te voelen <em>binnen</em> een vaste relatie?</li>
 <li>En als we allebei opschrijven wat ‘wij’ betekent? Wedden dat het niet hetzelfde is?</li>
 </ol>
-<p>Vraag 20 en 26 verdienen elk een eigen avond. Speelt <a href="/nl/klaar-om-te-trouwen-test/">de vraag of jullie gaan trouwen</a> al, leg jullie antwoorden dan eens zwart op wit naast elkaar: het is verrassend wat je dan ontdekt.</p>`,
+<p>Vraag 20 en 26 verdienen elk een eigen avond.</p>`,
     },
     {
       id: 'voor-een-kind',
       title: "Voor een kind (31-45)",
-      content: `<p>Het onderwerp dat jullie het meest aan elkaar bindt, en waar zwijgen het duurst uitvalt. Deze vragen stel je niet allemaal op één avond, maar ze moeten wel allemaal op tafel zijn geweest voor de grote sprong.</p>
+      content: `<p>Het onderwerp dat jullie het meest aan elkaar bindt, en waar zwijgen het duurst uitvalt. Deze vragen stel je niet allemaal op één avond, maar ze moeten wel allemaal op tafel zijn geweest <a href="/nl/klaar-voor-een-baby-test/">voor de grote sprong</a>.</p>
 <ol start="31">
 <li>Een kind: is dat een plan met een datum, een vaag verlangen, of een open vraag?</li>
 <li>Waarom wil jij een kind? Het echte antwoord, niet het sociaal wenselijke.</li>
@@ -89,7 +89,7 @@ const article: BlogArticleData = {
 <li>Waar wonen we in dit scenario? Dicht bij wie?</li>
 <li>En als een van ons van gedachten verandert over kinderen, wat beloven we elkaar dan, nu, vandaag?</li>
 </ol>
-<p>Geen enkel stel is het hier ‘over alles eens’, wees gerust. Het doel is dat er geen blinde vlek overblijft, zeker als <a href="/nl/klaar-voor-een-baby-test/">de kinderwens concreet wordt</a>: leg de onderwerpen dan één voor één naast elkaar.</p>`,
+<p>Geen enkel stel is het hier ‘over alles eens’, wees gerust. Het doel is dat er geen blinde vlek overblijft.</p>`,
     },
     {
       id: 'geld-en-grote-beslissingen',
@@ -121,9 +121,9 @@ const article: BlogArticleData = {
 </ol>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 Het ritueel dat alles verandert</p>
-<p>De antwoorden op deze 60 vragen liggen niet vast: ze veranderen met de jaren en met wat je meemaakt. Stellen die lang samenblijven, lopen de grote vragen geregeld opnieuw langs, één keer per jaar, bijvoorbeeld op de verjaardag van hun eerste ontmoeting. Die afspraak is meer waard dan alle contracten ter wereld.</p>
+<p>De antwoorden op deze 60 vragen liggen niet vast: ze veranderen met de jaren en met wat je meemaakt. Stellen die lang samenblijven, <a href="/nl/vragen-voor-koppels/">lopen de grote vragen geregeld opnieuw langs</a>, één keer per jaar, bijvoorbeeld op de verjaardag van hun eerste ontmoeting. Die afspraak is meer waard dan alle contracten ter wereld.</p>
 </aside>
-<p>En hebben deze gesprekken over de toekomst je de smaak van <a href="/nl/vragen-voor-koppels/">lange gesprekken met z’n tweeën</a> te pakken gegeven? Er zijn nog honderden andere vragen, van de luchtigste tot de diepste. Genoeg voor jaren aan avonden.</p>
+
 <div><table><thead><tr><th>De stap</th><th>Het onderwerp dat je te laat ontdekt</th></tr></thead><tbody>
 <tr><td>Voor het samenwonen</td><td>Wie wat betaalt, en wat er gebeurt als een van beiden zijn baan verliest</td></tr>
 <tr><td>Voor je je bindt</td><td>Wat ieder bedoelt met het woord ‘binden’</td></tr>

@@ -75,8 +75,7 @@ const article: BlogArticleData = {
     {
       id: 'partager-ou-surveiller',
       title: "Partager son téléphone ou surveiller l'autre",
-      content: `<p>Se donner ses codes peut très bien se passer, tant que les deux sont d'accord et que chacun peut dire non. Ça se complique quand l'un des deux regarde en cachette, ou quand il exige de voir le téléphone de l'autre. On appelle ça une <a href="/test-jalousie-couple/">jalousie qui passe aux actes</a> : la personne ne se contente plus d'avoir un doute, elle fouille.</p>
-<p>Si vous en êtes là, le plus utile est de vous demander si vous <a href="/test-confiance-couple/">faites confiance à votre partenaire</a>, et d'où vient le doute.</p>
+      content: `<p>Se donner ses codes peut très bien se passer, tant que les deux sont d'accord et que chacun peut dire non. Ça se complique quand l'un des deux regarde en cachette, ou quand il exige de voir le téléphone de l'autre. On appelle ça une <a href="/test-jalousie-couple/">jalousie qui passe aux actes</a> : la personne ne se contente plus d'<a href="/test-confiance-couple/">avoir un doute</a>, elle fouille.</p>
 <aside class="blog-tip-box" role="note">
 <p class="blog-tip-box-title">💡 Bon à savoir</p>
 <p>En France, lire les messages de quelqu'un sans son accord peut être puni par la loi. L'article 226-15 du Code pénal prévoit jusqu'à <strong>1 an de prison et 45 000 euros d'amende</strong> pour celui qui ouvre ou lit, de mauvaise foi, une correspondance adressée à quelqu'un d'autre. La peine monte à 2 ans et 60 000 euros quand c'est le conjoint, le concubin ou le partenaire de pacs.</p>

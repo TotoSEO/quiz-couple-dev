@@ -68,7 +68,7 @@ const article: BlogArticleData = {
         {
           id: 'buiten-proportie',
           title: "4. Haar uitbarstingen staan in geen verhouding",
-          content: `<p>Een onschuldige opmerking zorgt voor een storm. Twintig minuten te laat wordt een discussie over de hele relatie. Je weet nooit welke versie je thuis aantreft, en ook niet waarom het deze keer misgaat. Iedereen heeft slechte dagen. Wat telt, is hoe vaak het gebeurt: loop je elke week op eieren, dan is het geen karaktertrek meer, dan draait de relatie om haar uitbarstingen.</p>`,
+          content: `<p>Een onschuldige opmerking zorgt voor een storm. Twintig minuten te laat wordt een discussie over de hele relatie. Je weet nooit welke versie je thuis aantreft, en ook niet waarom het deze keer misgaat. Iedereen heeft slechte dagen. Wat telt, is hoe vaak het gebeurt: <a href="/nl/blog/toxische-vrouw-in-een-relatie/">loop je elke week op eieren</a>, dan is het geen karaktertrek meer, dan draait de relatie om haar uitbarstingen.</p>`,
         },
       ],
     },
@@ -123,15 +123,15 @@ const article: BlogArticleData = {
         {
           id: 'minder-goed-in-je-vel',
           title: "12. Je voelt je minder goed in je vel sinds jullie samen zijn",
-          content: `<p>Dit is misschien het meest veelzeggende signaal. Vroeger wist je wat je waard was en wat je wilde. Nu twijfel je aan jezelf over dingen waar je vroeger nooit over twijfelde, je zegt vaker sorry, je vraagt je af of je wel ‘goed genoeg’ voor haar bent. Dat komt niet uit het niets: met de ene opmerking na de andere heeft de relatie je zelfvertrouwen aangevreten. En ga je ook nog twijfelen aan wat je hebt gezien of gehoord, dan heeft dat een naam: <a href="/nl/blog/gaslighting-signalen/">gaslighting</a>.</p>`,
+          content: `<p>Dit is misschien het meest veelzeggende signaal. Vroeger wist je wat je waard was en wat je wilde. Nu twijfel je aan jezelf over dingen waar je vroeger nooit over twijfelde, je zegt vaker sorry, je vraagt je af of je wel ‘goed genoeg’ voor haar bent. Dat komt niet uit het niets: met de ene opmerking na de andere <a href="/nl/toxische-relatie-test/">heeft de relatie je zelfvertrouwen aangevreten</a>. En ga je ook nog twijfelen aan wat je hebt gezien of gehoord, dan heeft dat een naam: <a href="/nl/blog/gaslighting-signalen/">gaslighting</a>.</p>`,
         },
       ],
     },
     {
       id: 'en-nu',
       title: "Je herkent er een paar: en nu?",
-      content: `<p>Eerst dit: twee of drie van deze gedragingen herkennen, maakt van haar nog geen slecht mens. Sommige komen voort uit oude wonden, uit reflexen van voor jouw tijd, uit dingen waar je met de tijd aan kunt werken. Wat een red flag maakt, is de herhaling, en vooral wat ze doet als je er rustig over begint. Erkent ze het probleem? Verandert er iets, al is het maar een beetje, of wacht je op een verandering die nooit komt? Voel je je beter of slechter dan voor deze relatie?</p>
-<p>Vink je meerdere vakjes aan en zitten de eerlijke antwoorden op die vragen je dwars, vertrouw dan op wat je voelt. Om het helderder te zien, kun je in een paar minuten meten <a href="/nl/red-flag-test/">hoe groot een red flag zij is</a>, met twintig situaties zoals die van deze lijst, elk gewogen naar hoe ernstig het is. Zijn jullie al lang samen en is de vraag eerder “is wat ik meemaak normaal?”, kijk dan <a href="/nl/toxische-relatie-test/">of jullie relatie toxisch is geworden</a>, en niet alleen naar haar gebreken. En herken je vooral de laatste signalen van de lijst? Dan beschrijft het artikel over <a href="/nl/blog/toxische-vrouw-in-een-relatie/">wat een toxische vrouw je elke dag aandoet</a> hoe het zich ontwikkelt, en hoe je eruit komt.</p>
+      content: `<p>Eerst dit: twee of drie van deze gedragingen herkennen, maakt van haar nog geen slecht mens. Sommige komen voort uit oude wonden, uit reflexen van voor jouw tijd, uit dingen waar je met de tijd aan kunt werken. <a href="/nl/red-flag-test/">Wat een red flag maakt</a>, is de herhaling, en vooral wat ze doet als je er rustig over begint. Erkent ze het probleem? Verandert er iets, al is het maar een beetje, of wacht je op een verandering die nooit komt? Voel je je beter of slechter dan voor deze relatie?</p>
+<p>Vink je meerdere vakjes aan en zitten de eerlijke antwoorden op die vragen je dwars, vertrouw dan op wat je voelt.</p>
 <a href="/nl/blog/red-flags-bij-een-man/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Red flags bij een man: de lijst met 13 signalen om serieus te nemen</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

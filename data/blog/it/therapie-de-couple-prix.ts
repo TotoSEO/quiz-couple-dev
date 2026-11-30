@@ -32,12 +32,12 @@ const article: BlogArticleData = {
 <li><strong>In videochiamata:</strong> spesso 10 o 20 € in meno rispetto allo studio, con lo stesso terapeuta.</li>
 </ul>
 <p>Perché più cara di una seduta individuale? Perché è più lunga. Una seduta di coppia dura <strong>dai 45 ai 90 minuti</strong>, il tempo che serve per ascoltare due persone invece di una. Riportata all'ora, la differenza non è così grande.</p>
-<p>Conta anche il tipo di professionista. Uno psicoterapeuta chiede in genere più di un consulente di coppia, le cui tariffe stanno piuttosto tra i 50 e gli 80 €. Non vuol dire che uno sia meglio dell'altro: cosa fa ognuno lo spiega <a href="/it/blog/terapia-di-coppia/">la guida alla terapia di coppia</a>.</p>`,
+<p>Conta anche il tipo di professionista. Uno psicoterapeuta chiede in genere più di <a href="/it/blog/terapia-di-coppia/">un consulente di coppia</a>, le cui tariffe stanno piuttosto tra i 50 e gli 80 €. Non vuol dire che uno sia meglio dell'altro.</p>`,
     },
     {
       id: "il-costo-totale",
       title: "Il costo totale di una terapia",
-      content: `<p>Una terapia di coppia non è una seduta, è una serie. Ci si va ogni due o tre settimane, e dura da tre mesi a un anno. Ecco con cosa devi fare i conti:</p>
+      content: `<p>Una terapia di coppia non è una seduta, è una serie. Ci si va ogni due o tre settimane, e <a href="/it/blog/come-funziona-la-terapia-di-coppia/">dura da tre mesi a un anno</a>. Ecco con cosa devi fare i conti:</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">Quanto costa in tutto</p>
 <ul class="blog-chiffres-grille">
@@ -47,8 +47,7 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">0 €</span>di rimborso dal Servizio sanitario nazionale</li>
 </ul>
 </div>
-<p>È una cifra. Ma riportata al mese, su sei mesi, fa dai 150 ai 300 € a coppia, cioè dai 75 ai 150 € a testa. Molte coppie li spendono in uscite o in abbonamenti senza pensarci. E resta molto lontana da quello che costa una separazione, tra trasloco, secondo affitto e, se si è sposati, la procedura.</p>
-<p>Come si svolge un percorso, dalla prima telefonata all'ultima seduta, lo racconta l'articolo su <a href="/it/blog/come-funziona-la-terapia-di-coppia/">come funziona una terapia di coppia</a>.</p>`,
+<p>È una cifra. Ma riportata al mese, su sei mesi, fa dai 150 ai 300 € a coppia, cioè dai 75 ai 150 € a testa. Molte coppie li spendono in uscite o in abbonamenti senza pensarci. E resta molto lontana da quello che costa una separazione, tra trasloco, secondo affitto e, se si è sposati, la procedura.</p>`,
     },
     {
       id: "ssn-e-detrazioni",
@@ -73,17 +72,17 @@ const article: BlogArticleData = {
 <li><strong>I consultori:</strong> vedi sopra, gratuiti o con ticket.</li>
 <li><strong>Le scuole di specializzazione:</strong> gli psicoterapeuti in formazione ricevono coppie sotto la supervisione di un professionista esperto, a tariffe ridotte. La qualità è di solito molto buona, proprio perché sono supervisionati.</li>
 <li><strong>Le tariffe agevolate:</strong> molti terapeuti abbassano il prezzo per studenti, disoccupati o coppie con un reddito basso. Bisogna chiederlo, non lo scrivono sempre.</li>
-<li><strong>La videochiamata:</strong> meno cara con lo stesso terapeuta, e apre a terapeuti di città con tariffe più basse. Cosa controllare prima è nell'articolo sulla <a href="/it/blog/terapia-di-coppia-online/">terapia di coppia online</a>.</li>
+<li><strong>La videochiamata:</strong> meno cara con lo stesso terapeuta. <a href="/it/blog/terapia-di-coppia-online/">Una terapia in videochiamata</a> apre anche a terapeuti di città con tariffe più basse.</li>
 <li><strong>I gruppi e i weekend per coppie:</strong> alcuni terapeuti organizzano incontri per più coppie insieme, molto meno cari a coppia delle sedute individuali.</li>
 </ul>
-<p>Un'ultima strada, che non sostituisce una terapia ma costa molto meno: fare il punto in due prima di andarci. Il sito propone una <a href="/it/valutazione-di-coppia/" data-bilan-src="article-therapie">valutazione di coppia in cento domande, ognuno per conto suo</a>, con un rapporto che mostra dove siete d'accordo e dove no. Ad alcune coppie basta per ricominciare a parlarsi. Ad altre serve per arrivare dal terapeuta sapendo già di cosa vogliono parlare, e risparmiare due o tre sedute.</p>`,
+<p>Un'ultima strada, che non sostituisce una terapia ma costa molto meno: <a href="/it/valutazione-di-coppia/" data-bilan-src="article-therapie">fare il punto in due prima di andarci</a>. Ad alcune coppie basta per ricominciare a parlarsi. Ad altre serve per arrivare dal terapeuta sapendo già di cosa vogliono parlare, e risparmiare due o tre sedute.</p>`,
     },
     {
       id: "ne-vale-la-pena",
       title: "Vale il prezzo?",
       content: `<p>Difficile rispondere al posto di qualcun altro. Ma due cose aiutano a decidere.</p>
 <p>Primo, cosa dicono gli studi: secondo una rassegna pubblicata nel 2012, <strong>circa sette coppie su dieci stanno meglio alla fine di una terapia</strong>. Non è una garanzia, è una probabilità, e piuttosto buona.</p>
-<p>Secondo, il momento. Una terapia che comincia quando i litigi girano a vuoto da sei mesi costa meno, in sedute e in energie, di una che comincia quando uno dei due ha già un piede fuori. I segnali che è ora sono nell'articolo su <a href="/it/blog/quando-fare-terapia-di-coppia/">quando fare una terapia di coppia</a>. Più si aspetta, più dura... e più costa.</p>
+<p>Secondo, il momento. Una terapia che comincia <a href="/it/blog/quando-fare-terapia-di-coppia/">quando i litigi girano a vuoto</a> da sei mesi costa meno, in sedute e in energie, di una che comincia quando uno dei due ha già un piede fuori. Più si aspetta, più dura... e più costa.</p>
 <a href="/it/blog/terapia-di-coppia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Terapia di coppia: come funziona, quanto costa e da dove cominciare</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

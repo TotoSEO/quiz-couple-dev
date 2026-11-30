@@ -118,8 +118,8 @@ const article: BlogArticleData = {
       id: 'faire-de-la-distance-un-jeu',
       title: "Et pour les soirs où parler ne suffit pas",
       content: `<p>Même avec les meilleures questions du monde, il y a des soirs où les appels tournent en rond, pas par manque d'amour, mais par manque de MATIÈRE. Ces soirs-là, ce qu'il faut au couple, ce n'est pas une conversation de plus, c'est une activité commune.</p>
-<p>C'est exactement le créneau du <a href="/quiz-couple-distance/">quiz spécial couple à distance</a> : chacun sur son écran, des questions à deviner l'un sur l'autre, des points, de la mauvaise foi, bref une vraie soirée à deux, à 800 kilomètres d'écart. Les couples à distance en ont fait leur rituel du dimanche, et franchement, on les comprend.</p>
-<p>Et si vous êtes plutôt du genre à faire monter la température par écrit, les dernières questions des <a href="/blog/questions-intimes-couple/">questions intimes</a> ont une section spéciale messages, pensée exactement pour ça. On ne dira rien de plus ici !</p>
+
+
 <div><table><thead><tr><th>Le format</th><th>Ce qui marche</th><th>Ce qui tombe à plat</th></tr></thead><tbody>
 <tr><td>L'appel du soir</td><td>Une question ouverte, et du silence pour la réponse</td><td>Le récapitulatif de la journée, minute par minute</td></tr>
 <tr><td>Le message dans la journée</td><td>Court, une seule question, sans urgence</td><td>Le sujet lourd envoyé à 14h</td></tr>
@@ -132,7 +132,7 @@ const article: BlogArticleData = {
 <a class="blog-cta-btn" href="/quiz-couple-distance/">Lancer le quiz à distance</a>
 <p class="blog-cta-note">Gratuit &middot; Sans inscription &middot; À jouer à deux écrans</p>
 </div>
-<p>Garde cette liste dans tes favoris, et pioche UNE question par jour. Pas dix. Une. Dans un mois, vous aurez eu trente conversations que les « tu fais quoi ? » ne vous auraient jamais données. C'est comme ça qu'on tient à distance : une vraie question à la fois. Et pour les soirées en présentiel, les <a href="/questions-couple/">120 questions classées par thème</a> prennent le relais dès que vous êtes dans la même pièce !</p>
+<p>Garde cette liste dans tes favoris, et pioche UNE question par jour. Pas dix. Une. Dans un mois, vous aurez eu trente conversations que les « tu fais quoi ? » ne vous auraient jamais données. C'est comme ça qu'on tient à distance : une vraie question à la fois.</p>
 <a href="/blog/questions-a-poser-a-son-copain/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">100 questions à poser à son copain, des plus légères aux grandes conversations</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

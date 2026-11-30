@@ -68,7 +68,7 @@ const article: BlogArticleData = {
         {
           id: 'las-crisis-son-desproporcionadas',
           title: "4. Las crisis son desproporcionadas",
-          content: `<p>Un comentario inofensivo desata una tormenta. Un retraso de veinte minutos se convierte en un cuestionamiento de toda la relación. Nunca sabes qué versión te vas a encontrar, ni por qué se va a descarrilar. Todo el mundo tiene días malos. Lo que cuenta es la frecuencia: cuando caminas con pies de plomo todas las semanas, ya no es un rasgo de carácter, es la relación girando alrededor de sus explosiones.</p>`,
+          content: `<p>Un comentario inofensivo desata una tormenta. Un retraso de veinte minutos se convierte en un cuestionamiento de toda la relación. Nunca sabes qué versión te vas a encontrar, ni por qué se va a descarrilar. Todo el mundo tiene días malos. Lo que cuenta es la frecuencia: cuando <a href="/es/blog/mujer-toxica-en-el-amor/">caminas con pies de plomo</a> todas las semanas, ya no es un rasgo de carácter, es la relación girando alrededor de sus explosiones.</p>`,
         },
       ],
     },
@@ -123,15 +123,15 @@ const article: BlogArticleData = {
         {
           id: 'te-sientes-peor-contigo-mismo',
           title: "12. Te sientes peor contigo mismo desde que estáis juntos",
-          content: `<p>Puede que sea la señal más clara. Antes sabías lo que valías y lo que querías. Hoy dudas de ti en cosas que antes no te cuestionabas, pides perdón más a menudo, te preguntas si eres «suficiente» para ella. No sale de la nada: un comentario tras otro, la relación ha ido royendo tu confianza. Y cuando encima acabas dudando de lo que has visto u oído, eso tiene nombre: <a href="/es/blog/gaslighting-senales/">gaslighting</a>.</p>`,
+          content: `<p>Puede que sea la señal más clara. Antes sabías lo que valías y lo que querías. Hoy dudas de ti en cosas que antes no te cuestionabas, pides perdón más a menudo, te preguntas si eres «suficiente» para ella. No sale de la nada: un comentario tras otro, <a href="/es/test-relacion-toxica/">la relación ha ido royendo tu confianza</a>. Y cuando encima acabas dudando de lo que has visto u oído, eso tiene nombre: <a href="/es/blog/gaslighting-senales/">gaslighting</a>.</p>`,
         },
       ],
     },
     {
       id: 'y-ahora-que',
       title: "Has reconocido varias: ¿y ahora qué?",
-      content: `<p>Primero, reconocer dos o tres de estos comportamientos no la convierte en una mala persona. Algunos vienen de heridas antiguas, de reflejos construidos antes de ti, de cosas que se trabajan con tiempo. Lo que hace una red flag es la repetición, y sobre todo lo que hace ella cuando se lo dices con calma. ¿Reconoce el problema? ¿Cambian las cosas, aunque sea un poco, o estás esperando un cambio que nunca llega? ¿Te sientes mejor o peor que antes de esta relación?</p>
-<p>Si hay varias casillas marcadas y las respuestas honestas a esas preguntas te pesan, fíate de lo que sientes. Para verlo más claro, puedes medir en unos minutos <a href="/es/test-red-flag/">hasta qué punto ella es una red flag</a>, con veinte situaciones como las de esta lista, cada una pesada según su gravedad. Y si lleváis mucho tiempo juntos y la pregunta es más bien «¿lo que vivo es normal?», lo que hay que mirar es <a href="/es/test-relacion-toxica/">si vuestra relación se ha vuelto tóxica</a>, y no solo sus defectos. Y si lo que has reconocido son sobre todo las últimas señales de la lista, el artículo sobre <a href="/es/blog/mujer-toxica-en-el-amor/">lo que una mujer tóxica te hace vivir a diario</a> cuenta cómo evoluciona, y cómo se sale de ahí.</p>
+      content: `<p>Primero, reconocer dos o tres de estos comportamientos no la convierte en una mala persona. Algunos vienen de heridas antiguas, de reflejos construidos antes de ti, de cosas que se trabajan con tiempo. <a href="/es/test-red-flag/">Lo que hace una red flag</a> es la repetición, y sobre todo lo que hace ella cuando se lo dices con calma. ¿Reconoce el problema? ¿Cambian las cosas, aunque sea un poco, o estás esperando un cambio que nunca llega? ¿Te sientes mejor o peor que antes de esta relación?</p>
+<p>Si hay varias casillas marcadas y las respuestas honestas a esas preguntas te pesan, fíate de lo que sientes.</p>
 <a href="/es/blog/red-flags-en-un-hombre/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Red flags en un hombre: la lista de las 13 señales que hay que tomarse en serio</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

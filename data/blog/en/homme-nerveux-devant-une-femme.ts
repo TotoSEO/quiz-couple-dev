@@ -66,7 +66,7 @@ const article: BlogArticleData = {
 <tr><td>He is nervous and he asks you questions about yourself</td><td>Good sign. He wants to know you despite the discomfort.</td></tr>
 <tr><td>He is nervous and he mostly talks about himself</td><td>He is managing his image more than he is interested in you. See how he is next time.</td></tr>
 </tbody></table></div>
-<p>There is also the man who is so nervous that he cancels at the last minute. It is not that he does not want to come, it is that the pressure got too high. If that happens to you, <a href="/en/blog/he-cancelled-last-minute/">what he does in the minutes that follow</a> will tell you far more than the cancellation itself.</p>
+<p>There is also the man who is so nervous that <a href="/en/blog/he-cancelled-last-minute/">he cancels at the last minute</a>. It is not that he does not want to come, it is that the pressure got too high. If that happens to you, what he does in the minutes that follow will tell you far more than the cancellation itself.</p>
 <p>And some men will never say it first. A man can be attentive, nervous, around for months, and still <a href="/en/does-he-she-secretly-love-me-test/">keep his feelings to himself</a> while he waits for a sign from you. With the very shy ones, that is actually the most common scenario.</p>`,
     },
     {

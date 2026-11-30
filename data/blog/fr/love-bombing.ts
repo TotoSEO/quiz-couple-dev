@@ -128,14 +128,14 @@ const article: BlogArticleData = {
 <p><strong>Dans les tout premiers jours :</strong> un rythme de contact qui ne laisse aucun creux, des compliments qui portent sur ce que tu représentes plutôt que sur ce que tu fais, le sentiment d'être exceptionnelle par comparaison avec ses ex, systématiquement décrites comme folles ou toxiques.</p>
 <p><strong>Dans les premières semaines :</strong> des cadeaux sans proportion avec l'ancienneté de la relation, des déclarations définitives très tôt, des projets d'avenir avant même la première dispute, une insistance à officialiser vite.</p>
 <p><strong>Ensuite :</strong> l'agacement quand tu es indisponible, les remarques sur tes proches, la reformulation de ta vie sociale en obstacle, et la première fois où tu te surprends à ne pas dire quelque chose pour éviter une réaction.</p>
-<p>Beaucoup de ces comportements figurent aussi dans les inventaires plus larges de signaux d'alerte, qu'on a détaillés côté <a href="/blog/red-flags-homme/">red flags chez un homme</a> et côté <a href="/blog/red-flags-femme/">red flags chez une femme</a>. Le love bombing est simplement celui qui arrive le plus tôt, et le plus déguisé.</p>`,
+<p>Beaucoup de ces comportements sont des signaux d'alerte classiques. Le love bombing est simplement celui qui arrive le plus tôt, et le plus déguisé.</p>`,
     },
     {
       id: 'pourquoi-difficile-de-partir',
       title: "Pourquoi c'est si difficile de partir, même quand on a compris",
       content: `<p>C'est la question qui fait le plus de dégâts, parce qu'on se la pose contre soi-même : « je sais ce qui se passe, alors pourquoi je reste ? »</p>
-<p>Parce que tu ne restes pas pour la relation telle qu'elle est. Tu restes pour celle que tu as connue les trois premières semaines, et que tu espères récupérer. Le love bombing t'a donné un souvenir de ce que ça pouvait être, et ce souvenir devient une promesse. Chaque miette d'attention retrouvée ravive l'espoir que la version idéale revienne pour de bon.</p>
-<p>S'ajoute à ça une érosion progressive de la confiance en ton propre jugement. Quand quelqu'un t'a répété que tu exagérais, que tu étais trop sensible, que tu inventais, tu finis par ne plus oser trancher seule. Ce mécanisme d'accroche, et la manière d'en sortir, sont détaillés ici : <a href="/blog/dependance-affective/">la dépendance affective</a>.</p>
+<p>Parce que tu ne restes pas pour la relation telle qu'elle est. Tu restes pour celle que tu as connue les trois premières semaines, et que tu espères récupérer. Le love bombing t'a donné un souvenir de ce que ça pouvait être, et ce souvenir devient une promesse. <a href="/blog/dependance-affective/">Chaque miette d'attention retrouvée ravive l'espoir</a> que la version idéale revienne pour de bon.</p>
+<p>S'ajoute à ça une érosion progressive de la confiance en ton propre jugement. Quand quelqu'un t'a répété que tu exagérais, que tu étais trop sensible, que tu inventais, tu finis par ne plus oser trancher seule.</p>
 <p>Le plus important à retenir : la difficulté à partir n'est pas une faiblesse de caractère. C'est le résultat attendu du mécanisme. Il est conçu pour ça.</p>`,
     },
     {

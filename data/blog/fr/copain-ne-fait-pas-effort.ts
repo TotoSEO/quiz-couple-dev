@@ -33,7 +33,7 @@ const article: BlogArticleData = {
 <tr><td>Tu te sens seule dans la relation</td><td>La présence physique ne remplace pas l'investissement émotionnel.</td></tr>
 <tr><td>Il fait des efforts pour ses amis, son travail, mais pas pour toi</td><td>La capacité est là. La motivation, non.</td></tr>
 </tbody></table></div>
-<p>Une variante revient souvent dans cette première ligne : tu proposes, il dit oui, et il annule une heure avant. Une fois, ça ne veut rien dire. Quand ça devient une habitude, <a href="/blog/il-annule-au-dernier-moment/">ce qui se passe juste après l'annulation</a> te renseigne mieux que l'annulation elle-même.</p>`,
+<p>Une variante revient souvent dans cette première ligne : tu proposes, il dit oui, et <a href="/blog/il-annule-au-dernier-moment/">il annule une heure avant</a>. Une fois, ça ne veut rien dire. Quand ça devient une habitude, ce qui se passe juste après l'annulation te renseigne mieux que l'annulation elle-même.</p>`,
     },
     {
       id: 'pourquoi-les-hommes-arretent',

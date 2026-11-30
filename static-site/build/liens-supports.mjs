@@ -186,17 +186,17 @@ const CONSIGNE = [
 // avant », « [les questions à se poser] en ont une série » : l'autre page
 // présentée comme ce qu'il faut aller voir.
 const RENVOI = [
-  /\bon peut (aussi|également|même)\s(\S+\s){0,2}⟦/i, /\bon peut (aborder|partir de|calculer|mesurer|lire)\b[^⟦]{0,15}⟦/i, /\bon peut (aussi |également |même )?⟦(partir de|aborder|calculer|mesurer|compter|lire)\b/i, /\bmieux vaut (\S+\s){0,2}⟦/i, /⟧\s*(se vérifie|se mesure|se calcule)\b/i,
+  /\bon peut (aussi|également|même)\s(\S+\s){0,2}⟦/i, /\bon peut (aborder|partir de|calculer|mesurer|lire)\b[^⟦]{0,15}⟦/i, /\bon peut (aussi |également |même )?⟦(partir de|aborder|calculer|mesurer|compter|lire)\b/i, /\bmieux vaut (\S+\s){0,2}⟦/i, /⟧\s*(se vérifient?|se mesurent?|se calculent?)\b/i, /⟧[^.]{0,30}\baider à y voir (plus )?clair\b/i, /⟧\s*(ont|a) (une|leur) (section|partie|rubrique)\b/i,
   /⟧\s*en (ont|a|propose|proposent|donne|donnent|rassemble|rassemblent) (une série|une liste|\d+|deux|trois|vingt|trente|quarante|cinquante|soixante|cent|des dizaines)\b/i,
   /\byou can (also )?(look at|start from|go by|work it out|calculate it)\b/i, /\bbetter to (look at|start with|read)\b/i,
-  /⟧\s*(can be|is) (checked|measured|calculated)\b/i, /⟧\s*(has|have|offers?|gives?|collects?) (a series|a list|\d+|sixty|a hundred|dozens)\b/i,
-  /\bse puede (también )?(abordar|mirar|partir de|calcular)\b/i, /\bmejor (mirar|empezar por|leer)\b/i, /⟧\s*se (comprueba|mide|calcula)\b/i,
+  /⟧\s*(can be|is|are) (checked|measured|calculated)\b/i, /⟧\s*(have|has) (a|their own) (special )?(section|part)\b/i, /⟧[^.]{0,30}\bhelp you see (things )?more clearly\b/i, /⟧\s*(has|have|offers?|gives?|collects?) (a series|a list|\d+|sixty|a hundred|dozens)\b/i,
+  /\bse puede (también )?(abordar|mirar|partir de|calcular)\b/i, /\bmejor (mirar|empezar por|leer)\b/i, /⟧\s*se (comprueban?|miden?|calculan?)\b/i, /⟧\s*tienen? una sección\b/i, /⟧[^.]{0,30}\bayudarte a ver (las cosas )?(más claro|con más claridad)\b/i,
   /⟧\s*(tiene|tienen|reúne|reúnen|propone|proponen) (una serie|una lista|\d+|sesenta|cien|decenas)\b/i,
-  /\bbesser (ist es|schaut man)\b/i, /⟧\s*(lässt sich|kann man) (prüfen|messen|berechnen)\b/i, /⟧\s*(hat|haben|bietet|bieten|sammelt) (eine Reihe|eine Liste|\d+|sechzig|hundert|Dutzende)\b/i,
-  /\bsi può (anche )?(affrontare|guardare|partire da|calcolare)\b/i, /\bmeglio (guardare|cominciare da|leggere)\b/i, /⟧\s*si (verifica|misura|calcola)\b/i,
+  /\bbesser (ist es|schaut man)\b/i, /⟧\s*(lässt sich|lassen sich|kann man) (prüfen|messen|berechnen)\b/i, /⟧\s*(hat|haben) (einen eigenen|einen) (Abschnitt|Teil|Nachrichtenabschnitt)\b/i, /⟧,?\s*helfen, klarer zu sehen\b/i, /⟧\s*(hat|haben|bietet|bieten|sammelt) (eine Reihe|eine Liste|\d+|sechzig|hundert|Dutzende)\b/i,
+  /\bsi può (anche )?(affrontare|guardare|partire da|calcolare)\b/i, /\bmeglio (guardare|cominciare da|leggere)\b/i, /⟧\s*si (verificano?|misurano?|calcolano?)\b/i, /⟧\s*(ha|hanno) una sezione\b/i, /⟧[^.]{0,30}\baiutarti a vederci (più )?chiaro\b/i,
   /⟧\s*(ne )?(ha|hanno|propone|propongono|raccoglie) (una serie|una lista|\d+|sessanta|cento|decine)\b/i,
   /\bkönnt ihr (sie |es )?(auch )?⟦[^⟧]*⟧( oder ⟦[^⟧]*⟧)? (berechnen|ausrechnen)\b/i, /\bist das Einfachste\b/i, /\bkun je het (ook )?(berekenen|uitrekenen)\b/i,
-  /\bje kunt beter (kijken|beginnen)\b/i, /⟧\s*(kun je|valt te) (meten|berekenen|controleren)\b/i, /⟧\s*(heeft|hebben|biedt|bieden) (een reeks|een lijst|\d+|zestig|honderd|tientallen)\b/i,
+  /\bje kunt beter (kijken|beginnen)\b/i, /⟧\s*(kun je|valt te) (meten|berekenen|controleren|nagaan)\b/i, /⟧\s*(heeft|hebben) een (apart|eigen) (deel|onderdeel|stuk)\b/i, /⟧\s*punt voor punt nagaan\b/i, /⟧\s*(heeft|hebben|biedt|bieden) (een reeks|een lijst|\d+|zestig|honderd|tientallen)\b/i,
   // « Les signes sont dans l'article [X] », « c'est [X] qui le raconte »,
   // « il y a une dizaine d'exercices de ce genre... dans [X] » (le pilier de la
   // thérapie de couple, 30 novembre 2026).
@@ -306,9 +306,16 @@ function tousLesFichiers() {
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const fichiers = process.argv.length > 2 ? process.argv.slice(2) : tousLesFichiers();
+  // Un chemin introuvable fait échouer le contrôle : ignoré sans rien dire, un
+  // chemin écrit depuis le mauvais dossier laissait tout passer au vert.
+  const absents = fichiers.filter((f) => !fs.existsSync(f));
+  if (absents.length) {
+    for (const f of absents) console.log(`introuvable : ${f}`);
+    console.log(`\n${absents.length} fichier(s) introuvable(s), rien n'a été contrôlé (les chemins se lisent depuis ${process.cwd()}).`);
+    process.exit(2);
+  }
   let n = 0;
   for (const f of fichiers) {
-    if (!fs.existsSync(f)) continue;
     for (const t of supportsDuFichier(f)) {
       n++;
       console.log(`${path.relative(process.cwd(), f)} | ${t.chemin} | ${t.cible} | ${t.raison}\n    ${t.phrase}`);

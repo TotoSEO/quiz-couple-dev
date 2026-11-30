@@ -118,8 +118,8 @@ const article: BlogArticleData = {
       id: 'turning-distance-into-a-game',
       title: "And for the evenings when talking isn't enough",
       content: `<p>Even with the best questions in the world, there are evenings when the calls go round in circles, not for lack of love, but for lack of MATERIAL. On those evenings, what the couple needs isn't one more conversation, it's a shared activity.</p>
-<p>That's exactly the slot for the <a href="/en/long-distance-relationship-quiz/">quiz made for long-distance couples</a>: each on your own screen, questions to guess about each other, points, bad faith, in short a real evening together, 800 kilometres apart. Long-distance couples have made it their Sunday ritual, and honestly, we understand why.</p>
-<p>And if you're more the type to raise the temperature in writing, the last questions of the <a href="/en/blog/intimate-questions-for-couples/">intimate questions</a> have a special messages section, designed for exactly that. We'll say no more here!</p>
+
+
 <div><table><thead><tr><th>The format</th><th>What works</th><th>What falls flat</th></tr></thead><tbody>
 <tr><td>The evening call</td><td>An open question, and silence for the answer</td><td>The day's recap, minute by minute</td></tr>
 <tr><td>The daytime message</td><td>Short, a single question, no urgency</td><td>The heavy subject sent at 2pm</td></tr>
@@ -132,7 +132,7 @@ const article: BlogArticleData = {
 <a class="blog-cta-btn" href="/en/long-distance-relationship-quiz/">Start the long-distance quiz</a>
 <p class="blog-cta-note">Free &middot; No sign-up &middot; To play on two screens</p>
 </div>
-<p>Keep this list in your favourites, and pick ONE question a day. Not ten. One. In a month you'll have had thirty conversations the «what are you up to?» would never have given you. That's how you hold on at a distance: one real question at a time. And for evenings in person, the <a href="/en/couple-questions/">120 questions sorted by theme</a> take over as soon as you're in the same room!</p>
+<p>Keep this list in your favourites, and pick ONE question a day. Not ten. One. In a month you'll have had thirty conversations the «what are you up to?» would never have given you. That's how you hold on at a distance: one real question at a time.</p>
 <a href="/en/blog/questions-to-ask-your-boyfriend/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">100 questions to ask your boyfriend, from the lightest to the big conversations</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

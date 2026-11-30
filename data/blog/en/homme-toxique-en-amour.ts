@@ -65,7 +65,7 @@ const article: BlogArticleData = {
 <p><strong>Can he change?</strong> Be clear-eyed: established, systematic «protective» control is the entrance to coercive control, and it shares its mechanics with the <a href="/en/blog/narcissistic-man-signs/">signs of the narcissistic man</a>. At that stage the question is no longer «can he change?» but «what am I losing, week after week, waiting for him to change?».</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">⚠️ Several profiles at once? Change your reading grid</p>
-<p>A man who combines victimhood, belittling AND control isn't «accumulating flaws»: he's running a system. At that level you're no longer facing a toxic man but a coercive relationship, and the course of action is no longer the same. The full portrait is in the guide to the <a href="/en/blog/narcissist-in-love-signs/">narcissist's hold</a>.</p>
+<p>A man who combines victimhood, belittling AND control isn't «accumulating flaws»: he's running a system. At that level you're no longer facing a toxic man but <a href="/en/blog/narcissist-in-love-signs/">a coercive relationship</a>, and the course of action is no longer the same.</p>
 </aside>`,
     },
     {

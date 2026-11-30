@@ -66,7 +66,7 @@ const article: BlogArticleData = {
 <tr><td>Er ist nervös und stellt dir Fragen über dich</td><td>Gutes Zeichen. Er will dich trotz des Unbehagens kennenlernen.</td></tr>
 <tr><td>Er ist nervös und redet vor allem über sich</td><td>Er verwaltet sein Bild, statt sich für dich zu interessieren. Beim nächsten Mal prüfen.</td></tr>
 </tbody></table></div>
-<p>Es gibt auch den Mann, der so nervös ist, dass er in letzter Minute absagt. Nicht weil er keine Lust hat, sondern weil der Druck zu groß geworden ist. Wenn dir das passiert, sagt dir <a href="/de/blog/er-sagt-in-letzter-minute-ab/">das, was er in den Minuten danach tut</a>, weit mehr als die Absage selbst.</p>
+<p>Es gibt auch den Mann, der so nervös ist, dass <a href="/de/blog/er-sagt-in-letzter-minute-ab/">er in letzter Minute absagt</a>. Nicht weil er keine Lust hat, sondern weil der Druck zu groß geworden ist. Wenn dir das passiert, sagt dir das, was er in den Minuten danach tut, weit mehr als die Absage selbst.</p>
 <p>Und manche sagen es nie von selbst. Ein Mann kann aufmerksam sein, nervös, seit Monaten da, und trotzdem <a href="/de/liebt-er-sie-mich-heimlich-test/">seine Gefühle für sich behalten</a>, während er auf ein Zeichen von dir wartet. Bei den ganz Schüchternen ist das sogar das häufigste Szenario.</p>`,
     },
     {

@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'vor-dem-zusammenziehen',
       title: "Vor dem Zusammenziehen (1-15)",
-      content: `<p>Das Zusammenleben ist der erste echte Test konkreter Passung, und der am meisten unterschätzte. Man zieht wegen eines Gefühls zusammen und lebt mit Gewohnheiten!</p>
+      content: `<p>Das Zusammenleben ist der erste echte Test konkreter Passung, und der am meisten unterschätzte. <a href="/de/zusammenziehen-test-paare/">Man zieht wegen eines Gefühls zusammen</a> und lebt mit Gewohnheiten!</p>
 <ol>
 <li>Wie viel Alleinsein brauchst du in einer normalen Woche, in ehrlichen Stunden?</li>
 <li>Ordentlich oder chaotisch: Wo stehst du, und was erträgst du beim anderen?</li>
@@ -43,12 +43,12 @@ const article: BlogArticleData = {
 <li>Was ist deine Definition eines gelungenen gemeinsamen Zuhauses, in drei Worten?</li>
 <li>Und wenn die ersten sechs Monate schlecht laufen, was vereinbaren wir jetzt für diesen Fall?</li>
 </ol>
-<p>Wenn dich die Hälfte dieser Antworten überrascht, ist das kein schlechtes Zeichen, im Gegenteil: besser jetzt entdecken. Und um daraus eine überlegte Entscheidung zu machen, gleicht der <a href="/de/zusammenziehen-test-paare/">Test «bereit zusammenzuziehen»</a> eure Antworten Punkt für Punkt ab, und das erspart, die Unterschiede erst mit ausgepackten Kisten zu entdecken.</p>`,
+<p>Wenn dich die Hälfte dieser Antworten überrascht, ist das kein schlechtes Zeichen, im Gegenteil: besser jetzt entdecken.</p>`,
     },
     {
       id: 'vor-der-bindung',
       title: "Vor der endgültigen Bindung (16-30)",
-      content: `<p>Heirat, eingetragene Partnerschaft oder Bindung ohne Papiere: Egal in welcher Form, hier wird der Kern geprüft. Diese fünfzehn Fragen sind die, die Paare bereuen, sich nicht gestellt zu haben.</p>
+      content: `<p><a href="/de/ehe-kompatibilitaetstest/">Heirat, eingetragene Partnerschaft oder Bindung ohne Papiere</a>: Egal in welcher Form, hier wird der Kern geprüft. Diese fünfzehn Fragen sind die, die Paare bereuen, sich nicht gestellt zu haben.</p>
 <ol start="16">
 <li>Was bedeutet Bindung für dich, konkret, nicht als Gedicht?</li>
 <li>Heirat: Wunsch, Gleichgültigkeit oder Prinzip? Und warum?</li>
@@ -66,12 +66,12 @@ const article: BlogArticleData = {
 <li>Was brauchst du, um dich IN der Bindung frei zu fühlen?</li>
 <li>Und wenn jeder von uns seine Definition von «wir» aufschreibt? Wetten, dass sie verschieden sind?</li>
 </ol>
-<p>Die 20 und die 26 verdienen einen eigenen Abend. Und wenn ihr durch seid, stellt der <a href="/de/ehe-kompatibilitaetstest/">Test «bereit für die Ehe»</a> eure Antworten einander gegenüber, schwarz auf weiß, und es ist erstaunlich, was dabei herauskommt.</p>`,
+<p>Die 20 und die 26 verdienen einen eigenen Abend.</p>`,
     },
     {
       id: 'vor-einem-kind',
       title: "Vor einem Kind (31-45)",
-      content: `<p>Das verbindlichste Thema überhaupt, und das, bei dem das Unausgesprochene am teuersten wird. Diese Fragen stellt man nicht auf einmal, aber sie sollten alle vor dem großen Sprung gestellt worden sein.</p>
+      content: `<p>Das verbindlichste Thema überhaupt, und das, bei dem das Unausgesprochene am teuersten wird. Diese Fragen stellt man nicht auf einmal, aber sie sollten alle <a href="/de/elternschafts-bereitschaftstest/">vor dem großen Sprung</a> gestellt worden sein.</p>
 <ol start="31">
 <li>Ein Kind: ein Plan mit Datum, ein vager Wunsch oder eine offene Frage?</li>
 <li>Warum willst du ein Kind? Die echte Antwort, nicht die gesellschaftliche.</li>
@@ -89,7 +89,7 @@ const article: BlogArticleData = {
 <li>Wo wohnen wir in diesem Szenario? In der Nähe von wem?</li>
 <li>Und wenn einer von uns seine Meinung zu Kindern ändert, was versprechen wir uns heute, hier?</li>
 </ol>
-<p>Kein Paar ist hier «in allem einer Meinung», keine Sorge. Das Ziel sind null blinde Flecken, und der <a href="/de/elternschafts-bereitschaftstest/">Test «bereit für ein Baby»</a> macht genau diese Abgleicharbeit, Thema für Thema.</p>`,
+<p>Kein Paar ist hier «in allem einer Meinung», keine Sorge. Das Ziel sind null blinde Flecken.</p>`,
     },
     {
       id: 'geld-und-grosse-entscheidungen',
@@ -121,9 +121,9 @@ const article: BlogArticleData = {
 </ol>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 Das Ritual, das alles verändert</p>
-<p>Die Antworten auf diese 60 Fragen sind nicht in Stein gemeißelt: Sie bewegen sich mit den Jahren und den Ereignissen. Paare, die halten, gehen die großen Fragen regelmäßig neu durch, einmal im Jahr, zum Beispiel am Jahrestag des Kennenlernens. Dieser Termin ist mehr wert als alle Verträge der Welt.</p>
+<p>Die Antworten auf diese 60 Fragen sind nicht in Stein gemeißelt: Sie bewegen sich mit den Jahren und den Ereignissen. Paare, die halten, <a href="/de/fragen-fuer-paare/">gehen die großen Fragen regelmäßig neu durch</a>, einmal im Jahr, zum Beispiel am Jahrestag des Kennenlernens. Dieser Termin ist mehr wert als alle Verträge der Welt.</p>
 </aside>
-<p>Und wenn dir diese Zukunftsgespräche Lust auf die großen Diskussionen gemacht haben, deckt die <a href="/de/fragen-fuer-paare/">vollständige Sammlung an Fragen für zwei</a> alle anderen Register ab, von den leichtesten bis zu den tiefsten. Es reicht für Jahre voller Abende.</p>
+
 <div><table><thead><tr><th>Die Etappe</th><th>Das Thema, das man zu spät entdeckt</th></tr></thead><tbody>
 <tr><td>Vor dem Zusammenziehen</td><td>Wer was zahlt, und was passiert, wenn einer den Job verliert</td></tr>
 <tr><td>Vor der Bindung</td><td>Was jeder hinter dem Wort «Bindung» versteht</td></tr>

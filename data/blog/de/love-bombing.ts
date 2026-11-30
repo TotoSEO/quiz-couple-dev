@@ -128,14 +128,14 @@ const article: BlogArticleData = {
 <p><strong>In den allerersten Tagen:</strong> ein Kontaktrhythmus, der keine Lücke lässt, Komplimente über das, was du darstellst, statt über das, was du tust, das Gefühl, außergewöhnlich zu sein im Vergleich zu seinen Ex-Partnerinnen, die durchweg als verrückt oder toxisch beschrieben werden.</p>
 <p><strong>In den ersten Wochen:</strong> Geschenke ohne jedes Verhältnis dazu, wie lange ihr euch kennt, endgültige Erklärungen sehr früh, Zukunftspläne noch vor dem ersten Streit, Drängen auf eine schnelle Offizialisierung.</p>
 <p><strong>Danach:</strong> Verärgerung, wenn du nicht verfügbar bist, Bemerkungen über deine Menschen, deine sozialen Kontakte umgedeutet als Hindernis, und das erste Mal, dass du dich dabei ertappst, etwas nicht zu sagen, um eine Reaktion zu vermeiden.</p>
-<p>Viele dieser Verhaltensweisen finden sich auch in den umfassenderen Listen von Warnsignalen, die wir auf der Seite zu den <a href="/de/blog/red-flags-bei-einem-mann/">Red Flags bei einem Mann</a> und den <a href="/de/blog/red-flags-bei-einer-frau/">Red Flags bei einer Frau</a> aufgeschlüsselt haben. Love Bombing ist schlicht dasjenige, das am frühesten kommt und am besten getarnt ist.</p>`,
+<p>Viele dieser Verhaltensweisen sind klassische Warnsignale. Love Bombing ist schlicht dasjenige, das am frühesten kommt und am besten getarnt ist.</p>`,
     },
     {
       id: 'warum-gehen-so-schwer-faellt',
       title: "Warum das Gehen so schwerfällt, selbst wenn man es verstanden hat",
       content: `<p>Das ist die Frage, die den größten Schaden anrichtet, weil wir sie gegen uns selbst stellen: „ich weiß, was hier passiert, warum bleibe ich also?"</p>
-<p>Weil du nicht wegen der Beziehung bleibst, wie sie ist. Du bleibst wegen der, die du in den ersten drei Wochen erlebt hast und zurückhaben willst. Love Bombing hat dir eine Erinnerung daran gegeben, wie es sein könnte, und diese Erinnerung wird zum Versprechen. Jeder zurückgewonnene Krümel Aufmerksamkeit belebt die Hoffnung, dass die ideale Version endgültig wiederkommt.</p>
-<p>Dazu kommt eine allmähliche Erosion des Vertrauens in dein eigenes Urteil. Wenn dir jemand immer wieder gesagt hat, du übertreibst, du bist zu empfindlich, du bildest dir das ein, traust du dich am Ende nicht mehr, allein zu entscheiden. Diesen Bindungsmechanismus und den Weg heraus haben wir in unserem Artikel über <a href="/de/blog/emotionale-abhaengigkeit-in-beziehungen/">emotionale Abhängigkeit</a> ausführlich beschrieben.</p>
+<p>Weil du nicht wegen der Beziehung bleibst, wie sie ist. Du bleibst wegen der, die du in den ersten drei Wochen erlebt hast und zurückhaben willst. Love Bombing hat dir eine Erinnerung daran gegeben, wie es sein könnte, und diese Erinnerung wird zum Versprechen. <a href="/de/blog/emotionale-abhaengigkeit-in-beziehungen/">Jeder zurückgewonnene Krümel Aufmerksamkeit belebt die Hoffnung</a>, dass die ideale Version endgültig wiederkommt.</p>
+<p>Dazu kommt eine allmähliche Erosion des Vertrauens in dein eigenes Urteil. Wenn dir jemand immer wieder gesagt hat, du übertreibst, du bist zu empfindlich, du bildest dir das ein, traust du dich am Ende nicht mehr, allein zu entscheiden.</p>
 <p>Das Wichtigste zum Mitnehmen: Die Schwierigkeit zu gehen ist keine Charakterschwäche. Sie ist das erwartete Ergebnis des Mechanismus. Genau dafür ist er gemacht.</p>`,
     },
     {

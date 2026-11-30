@@ -27,7 +27,7 @@ const article: BlogArticleData = {
       title: "Why nobody ever talks about it (and why that suits her)",
       content: `<p>Let's start with the taboo, because it's part of the problem. A man who says his partner belittles him, controls him and makes him doubt his own sanity, what does he generally hear back? «She's got character!», «Aren't you being a bit dramatic?», or the great classic: «What did you do to get her into that state?»</p>
 <p>The result: men keep quiet. And that silence isn't a detail, it's a playing field. <strong>A female manipulator knows perfectly well that her victim's word will count for less than hers.</strong> It is, as we're about to see, a central piece of her system.</p>
-<p>Fundamentally, the pattern is identical to the one described in the guide to the <a href="/en/blog/narcissist-in-love-signs/">narcissist in love</a>: a structural need to dominate in order to exist, the other person used as fuel, the idealisation-devaluation-rejection cycle. What changes is the packaging, and it's worth the detour.</p>`,
+<p>Fundamentally, it works the same way as in a man: a structural need to dominate in order to exist, the other person used as fuel, <a href="/en/blog/narcissist-in-love-signs/">the idealisation-devaluation-rejection cycle</a>. What changes is the packaging, and it's worth the detour.</p>`,
     },
     {
       id: 'her-masks',

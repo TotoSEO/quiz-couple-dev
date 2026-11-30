@@ -32,12 +32,12 @@ const article: BlogArticleData = {
 <li><strong>En visio :</strong> souvent 10 à 20 € de moins qu'en cabinet, chez le même praticien.</li>
 </ul>
 <p>Pourquoi plus cher qu'une séance individuelle ? Parce qu'elle est plus longue. Une séance de couple dure <strong>de 45 minutes à 1 h 30</strong>, le temps d'écouter deux personnes au lieu d'une. Rapporté à l'heure, ce n'est pas si différent.</p>
-<p>Le type de professionnel joue aussi. Un psychologue ou un psychothérapeute facture en général plus qu'un conseiller conjugal et familial, dont les tarifs tournent plutôt autour de 50 à 80 €. Ça ne veut pas dire que l'un vaut mieux que l'autre : ce que chacun fait est expliqué dans <a href="/blog/therapie-de-couple/">le dossier sur la thérapie de couple</a>.</p>`,
+<p>Le type de professionnel joue aussi. Un psychologue ou un psychothérapeute facture en général plus qu'<a href="/blog/therapie-de-couple/">un conseiller conjugal et familial</a>, dont les tarifs tournent plutôt autour de 50 à 80 €. Ça ne veut pas dire que l'un vaut mieux que l'autre.</p>`,
     },
     {
       id: "le-cout-total",
       title: "Le coût total d'une thérapie",
-      content: `<p>Une thérapie de couple, ce n'est pas une séance, c'est une série. On y va toutes les deux ou trois semaines, et ça dure de trois mois à un an. Voici à quoi t'attendre :</p>
+      content: `<p>Une thérapie de couple, ce n'est pas une séance, c'est une série. On y va toutes les deux ou trois semaines, et <a href="/blog/therapie-de-couple-comment-ca-se-passe/">ça dure de trois mois à un an</a>. Voici à quoi t'attendre :</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">Ce que ça coûte, au total</p>
 <ul class="blog-chiffres-grille">
@@ -47,8 +47,7 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">0 €</span>remboursés par la Sécurité sociale, dans la plupart des cas</li>
 </ul>
 </div>
-<p>Ça fait une somme. Mais ramené au mois, sur six mois, ça fait 150 à 300 € par couple, soit 75 à 150 € chacun. Beaucoup de couples dépensent ça en sorties ou en abonnements sans y penser. Et ça reste très loin de ce que coûte une séparation, entre le déménagement, le deuxième loyer et, s'il y a mariage, la procédure.</p>
-<p>Le déroulé d'un suivi, du premier appel à la dernière séance, est raconté dans l'article <a href="/blog/therapie-de-couple-comment-ca-se-passe/">comment se passe une thérapie de couple</a>.</p>`,
+<p>Ça fait une somme. Mais ramené au mois, sur six mois, ça fait 150 à 300 € par couple, soit 75 à 150 € chacun. Beaucoup de couples dépensent ça en sorties ou en abonnements sans y penser. Et ça reste très loin de ce que coûte une séparation, entre le déménagement, le deuxième loyer et, s'il y a mariage, la procédure.</p>`,
     },
     {
       id: "securite-sociale",
@@ -78,17 +77,17 @@ const article: BlogArticleData = {
 <li><strong>Les centres de planification et d'éducation familiale :</strong> ils proposent des entretiens de conseil conjugal, souvent gratuits ou à tarif très réduit. Renseigne-toi auprès de ton département.</li>
 <li><strong>Les associations familiales :</strong> plusieurs réseaux proposent du conseil conjugal avec une participation selon les revenus, parfois de l'ordre de 20 à 40 € la séance.</li>
 <li><strong>Les écoles de thérapie :</strong> des thérapeutes en fin de formation reçoivent des couples sous la supervision d'un professionnel, à prix réduit. La qualité est en général très bonne, justement parce qu'ils sont supervisés.</li>
-<li><strong>La visio :</strong> moins chère chez le même praticien, et elle ouvre à des thérapeutes installés dans des villes où les tarifs sont plus bas. Ce qu'il faut vérifier avant est dans l'article sur <a href="/blog/therapie-de-couple-en-ligne/">la thérapie de couple en ligne</a>.</li>
+<li><strong>La visio :</strong> moins chère chez le même praticien. <a href="/blog/therapie-de-couple-en-ligne/">Une thérapie en visio</a> ouvre aussi à des thérapeutes installés dans des villes où les tarifs sont plus bas.</li>
 <li><strong>Le tarif adapté :</strong> beaucoup de thérapeutes baissent leur prix pour les étudiants, les demandeurs d'emploi ou les couples à petit budget. Il faut le demander, ils ne l'affichent pas toujours.</li>
 </ul>
-<p>Une dernière piste, qui ne remplace pas une thérapie mais qui coûte bien moins cher : faire le point à deux avant de consulter. Le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-therapie">évaluation de couple de cent questions, chacun de son côté</a>, avec un rapport qui montre où vous êtes d'accord et où vous ne l'êtes pas. Pour certains couples, ça suffit à relancer la discussion. Pour d'autres, ça permet d'arriver chez le thérapeute en sachant déjà de quoi parler, et de gagner deux ou trois séances.</p>`,
+<p>Une dernière piste, qui ne remplace pas une thérapie mais qui coûte bien moins cher : <a href="/evaluation-de-couple/" data-bilan-src="article-therapie">faire le point à deux avant de consulter</a>. Pour certains couples, ça suffit à relancer la discussion. Pour d'autres, ça permet d'arriver chez le thérapeute en sachant déjà de quoi parler, et de gagner deux ou trois séances.</p>`,
     },
     {
       id: "est-ce-que-ca-vaut-le-prix",
       title: "Est-ce que ça vaut le prix ?",
       content: `<p>Difficile de répondre à la place de quelqu'un. Mais deux choses aident à décider.</p>
 <p>D'abord, ce que disent les études : d'après une revue de la recherche publiée en 2012, <strong>environ sept couples sur dix vont mieux à la fin d'une thérapie</strong>. Ce n'est pas une garantie, c'est une probabilité, et elle est plutôt bonne.</p>
-<p>Ensuite, le moment. Une thérapie commencée quand les disputes tournent en rond depuis six mois coûte moins cher, en séances et en énergie, qu'une thérapie commencée quand l'un des deux a déjà un pied dehors. Les signes qui disent que c'est le moment sont dans l'article sur <a href="/blog/quand-faire-une-therapie-de-couple/">quand faire une thérapie de couple</a>. Plus on attend, plus c'est long... et plus c'est cher.</p>
+<p>Ensuite, le moment. Une thérapie commencée <a href="/blog/quand-faire-une-therapie-de-couple/">quand les disputes tournent en rond</a> depuis six mois coûte moins cher, en séances et en énergie, qu'une thérapie commencée quand l'un des deux a déjà un pied dehors. Plus on attend, plus c'est long... et plus c'est cher.</p>
 <a href="/blog/therapie-de-couple/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Thérapie de couple : comment ça se passe, ce que ça coûte, et par où commencer</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

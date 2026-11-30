@@ -128,14 +128,14 @@ const article: BlogArticleData = {
 <p><strong>In de allereerste dagen:</strong> zoveel contact dat er geen gat overblijft, complimenten over wat je voor hem betekent in plaats van over wat je doet, het gevoel dat je uitzonderlijk bent vergeleken met zijn exen, die steevast gek of toxisch zijn.</p>
 <p><strong>In de eerste weken:</strong> cadeaus die in geen verhouding staan tot hoe lang jullie elkaar kennen, definitieve verklaringen heel vroeg, toekomstplannen nog voor de eerste ruzie, aandringen om het snel officieel te maken.</p>
 <p><strong>Daarna:</strong> geïrriteerd zijn als je niet beschikbaar bent, opmerkingen over je naasten, je sociale leven dat als obstakel wordt neergezet, en de eerste keer dat je merkt dat je iets niet zegt om een reactie te voorkomen.</p>
-<p>Veel van dit gedrag staat ook in de bredere lijsten met waarschuwingssignalen, die we uitwerkten voor <a href="/nl/blog/red-flags-bij-een-man/">red flags bij mannen</a> en voor <a href="/nl/blog/red-flags-bij-een-vrouw/">red flags bij vrouwen</a>. Love bombing is gewoon het signaal dat het vroegst komt, en het best vermomd.</p>`,
+<p>Veel van dit gedrag hoort bij de klassieke waarschuwingssignalen. Love bombing is gewoon het signaal dat het vroegst komt, en het best vermomd.</p>`,
     },
     {
       id: 'waarom-weggaan-moeilijk-is',
       title: "Waarom weggaan zo moeilijk is, ook als je het doorhebt",
       content: `<p>Dit is de vraag die de meeste schade doet, omdat je haar tegen jezelf stelt: “ik weet wat er gebeurt, dus waarom blijf ik?”</p>
-<p>Omdat je niet blijft voor de relatie zoals die nu is. Je blijft voor de relatie die je de eerste drie weken kende, en die je terug hoopt te krijgen. Love bombing heeft je een herinnering gegeven aan hoe het kon zijn, en die herinnering wordt een belofte. Elk kruimeltje aandacht dat terugkomt, wakkert de hoop aan dat de ideale versie voorgoed terugkomt.</p>
-<p>Daar komt bij dat je vertrouwen in je eigen oordeel langzaam afbrokkelt. Als iemand je steeds heeft gezegd dat je overdreef, te gevoelig was, dingen verzon, durf je uiteindelijk zelf geen knoop meer door te hakken. Dat mechanisme van vastzitten, en hoe je eruit komt, lees je hier: <a href="/nl/blog/emotionele-afhankelijkheid/">emotionele afhankelijkheid</a>.</p>
+<p>Omdat je niet blijft voor de relatie zoals die nu is. Je blijft voor de relatie die je de eerste drie weken kende, en die je terug hoopt te krijgen. Love bombing heeft je een herinnering gegeven aan hoe het kon zijn, en die herinnering wordt een belofte. <a href="/nl/blog/emotionele-afhankelijkheid/">Elk kruimeltje aandacht dat terugkomt</a>, wakkert de hoop aan dat de ideale versie voorgoed terugkomt.</p>
+<p>Daar komt bij dat je vertrouwen in je eigen oordeel langzaam afbrokkelt. Als iemand je steeds heeft gezegd dat je overdreef, te gevoelig was, dingen verzon, durf je uiteindelijk zelf geen knoop meer door te hakken.</p>
 <p>Het belangrijkste om te onthouden: dat weggaan moeilijk is, is geen karakterzwakte. Het is het verwachte gevolg van het mechanisme. Het is er precies voor gemaakt.</p>`,
     },
     {

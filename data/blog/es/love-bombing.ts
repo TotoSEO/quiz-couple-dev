@@ -128,14 +128,14 @@ const article: BlogArticleData = {
 <p><strong>En los primerísimos días:</strong> un ritmo de contacto que no deja ningún hueco, cumplidos sobre lo que representas más que sobre lo que haces, la sensación de ser excepcional en comparación con sus ex, sistemáticamente descritas como locas o tóxicas.</p>
 <p><strong>En las primeras semanas:</strong> regalos sin proporción con el tiempo que lleváis, declaraciones definitivas muy pronto, planes de futuro antes incluso de la primera discusión, insistencia en oficializarlo rápido.</p>
 <p><strong>Después:</strong> el fastidio cuando no estás disponible, los comentarios sobre tu gente, tu vida social reformulada como obstáculo, y la primera vez que te sorprendes callándote algo para evitar una reacción.</p>
-<p>Muchos de estos comportamientos figuran también en los inventarios más amplios de señales de alarma, que detallamos por el lado de las <a href="/es/blog/red-flags-en-un-hombre/">red flags en un hombre</a> y de las <a href="/es/blog/red-flags-en-una-mujer/">red flags en una mujer</a>. El love bombing es sencillamente el que llega antes, y mejor disfrazado.</p>`,
+<p>Muchos de estos comportamientos son señales de alarma clásicas. El love bombing es sencillamente el que llega antes, y mejor disfrazado.</p>`,
     },
     {
       id: 'por-que-cuesta-irse',
       title: "Por qué cuesta tanto irse, incluso cuando lo has entendido",
       content: `<p>Es la pregunta que más daño hace, porque nos la hacemos contra nosotras mismas: «sé lo que está pasando, entonces ¿por qué sigo aquí?».</p>
-<p>Porque no te quedas por la relación tal como es. Te quedas por la que conociste las tres primeras semanas y esperas recuperar. El love bombing te dio un recuerdo de lo que podía ser, y ese recuerdo se convierte en promesa. Cada migaja de atención recuperada reaviva la esperanza de que la versión ideal vuelva del todo.</p>
-<p>A eso se añade una erosión progresiva de la confianza en tu propio criterio. Cuando alguien te ha repetido que exagerabas, que eras demasiado sensible, que te lo inventabas, acabas por no atreverte a decidir sola. Ese mecanismo de enganche, y la manera de salir de él, lo detallamos en nuestro artículo sobre la <a href="/es/blog/dependencia-emocional-en-la-pareja/">dependencia emocional</a>.</p>
+<p>Porque no te quedas por la relación tal como es. Te quedas por la que conociste las tres primeras semanas y esperas recuperar. El love bombing te dio un recuerdo de lo que podía ser, y ese recuerdo se convierte en promesa. <a href="/es/blog/dependencia-emocional-en-la-pareja/">Cada migaja de atención recuperada reaviva la esperanza</a> de que la versión ideal vuelva del todo.</p>
+<p>A eso se añade una erosión progresiva de la confianza en tu propio criterio. Cuando alguien te ha repetido que exagerabas, que eras demasiado sensible, que te lo inventabas, acabas por no atreverte a decidir sola.</p>
 <p>Lo más importante que hay que retener: la dificultad para irse no es una debilidad de carácter. Es el resultado esperado del mecanismo. Está diseñado para eso.</p>`,
     },
     {

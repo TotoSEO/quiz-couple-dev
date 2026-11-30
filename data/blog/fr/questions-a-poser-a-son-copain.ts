@@ -124,8 +124,7 @@ const article: BlogArticleData = {
         {
           id: 'savoir-s-il-t-aime',
           title: "Et pour savoir s'il t'aime, on demande quoi ?",
-          content: `<p>Aucune question magique ne fera dire « je t'aime » à quelqu'un qui ne le pense pas. En revanche, les réponses aux questions 46 à 60 dessinent un tableau très net : quelqu'un qui investit la conversation, qui se souvient, qui se projette, te répond bien au-delà des mots.</p>
-<p>Et si le doute persiste malgré ses réponses, ce n'est plus une question supplémentaire qu'il te faut, c'est une grille de lecture : savoir <a href="/test-m-aime-t-il-elle-en-secret/">s'il t'aime en secret</a> se lit dans les comportements, pas dans les déclarations.</p>`,
+          content: `<p>Aucune question magique ne fera dire « je t'aime » à quelqu'un qui ne le pense pas. En revanche, les réponses aux questions 46 à 60 dessinent un tableau très net : quelqu'un qui investit la conversation, qui se souvient, qui se projette, te répond bien au-delà des mots.</p>`,
         },
       ],
     },

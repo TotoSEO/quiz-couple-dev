@@ -56,7 +56,7 @@ const article: BlogArticleData = {
           id: 'loss-of-identity',
           title: "The Gradual Loss of Identity",
           content: `<p>This is one of the most insidious aspects. It doesn't happen overnight. You start by adapting your tastes. Then your schedule. Then your friendships. Then your opinions. After a few months, you can barely tell what you like, what you want, what you think independently of the other person.</p>
-<p>This isn't relationship compromise, it's erasure. And the worst part is that you usually only realize it after the breakup, when you're face to face with yourself and discover you no longer know who you are. If you feel stuck in this situation, looking at <a href="/en/couple-compatibility-test/">what each of you answers about your relationship</a> can help you see things more clearly.</p>`,
+<p>This isn't relationship compromise, it's erasure. And the worst part is that you usually only realize it after the breakup, when you're face to face with yourself and discover you no longer know who you are.</p>`,
         },
       ],
     },
@@ -149,7 +149,7 @@ const article: BlogArticleData = {
       id: 'conclusion',
       title: "The Bottom Line",
       content: `<p>Emotional dependency is not a life sentence. It's a pattern, powerful, deeply rooted, sometimes painful, but a pattern you can transform. Not in a day, not by reading an article, but by accepting to look at what's really going on and choosing, day after day, to also choose yourself.</p>
-<p>You deserve a relationship where you're free. Not free to leave, but free to be there by choice, not out of fear of the void. And if you're wondering whether your current relationship has <a href="/en/toxic-relationship-test/">toxic dynamics</a>, that might be a good starting point to move forward.</p>
+<p>You deserve <a href="/en/healthy-relationship-test/">a relationship where you're free</a>. Not free to leave, but free to be there by choice, not out of fear of the void.</p>
 <a href="/en/blog/unhappy-woman-in-relationship-signs/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">The signs of an unhappy woman in a relationship: how to recognise them</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

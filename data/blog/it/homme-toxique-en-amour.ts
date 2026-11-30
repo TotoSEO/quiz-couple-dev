@@ -65,7 +65,7 @@ const article: BlogArticleData = {
 <p><strong>Può cambiare?</strong> Sii lucida: il controllo «protettivo» installato e sistematico è la porta d'ingresso del controllo coercitivo, e condivide la sua meccanica con i <a href="/it/blog/uomo-narcisista-segnali/">segnali dell'uomo narcisista</a>. A questo stadio la domanda non è più «può cambiare?» ma «cosa perdo, settimana dopo settimana, ad aspettare che cambi?».</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">⚠️ Più profili insieme? Cambia griglia di lettura</p>
-<p>Un uomo che somma vittimismo, svalutazione E controllo non «somma difetti»: srotola un sistema. A quel livello non hai davanti un uomo tossico ma una relazione di controllo, e il da farsi cambia. Il ritratto completo è nella guida al <a href="/it/blog/narcisista-in-amore/">controllo del narcisista</a>.</p>
+<p>Un uomo che somma vittimismo, svalutazione E controllo non «somma difetti»: srotola un sistema. A quel livello non hai davanti un uomo tossico ma <a href="/it/blog/narcisista-in-amore/">una relazione di controllo</a>, e il da farsi cambia.</p>
 </aside>`,
     },
     {

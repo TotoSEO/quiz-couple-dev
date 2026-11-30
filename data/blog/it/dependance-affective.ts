@@ -56,7 +56,7 @@ const article: BlogArticleData = {
           id: 'perdita-identita',
           title: "La perdita progressiva di identità",
           content: `<p>È uno degli aspetti più insidiosi. Non succede da un giorno all'altro. Inizi ad adattare i tuoi gusti. Poi i tuoi orari. Poi le tue amicizie. Poi le tue opinioni. Dopo qualche mese, non sai più bene cosa ti piace, cosa vuoi, cosa pensi indipendentemente dall'altro.</p>
-<p>Non è un compromesso di coppia, è una cancellazione. E il peggio è che di solito te ne rendi conto solo dopo la rottura, quando ti ritrovi di fronte a te stesso/a e scopri di non sapere più chi sei. Se ti senti intrappolato/a in questa situazione, guardare <a href="/it/test-compatibilita-coppia/">quello che rispondete ognuno sulla vostra relazione</a> può aiutarti a vederci più chiaro.</p>`,
+<p>Non è un compromesso di coppia, è una cancellazione. E il peggio è che di solito te ne rendi conto solo dopo la rottura, quando ti ritrovi di fronte a te stesso/a e scopri di non sapere più chi sei.</p>`,
         },
       ],
     },
@@ -149,7 +149,7 @@ const article: BlogArticleData = {
       id: 'conclusione',
       title: "Quello che devi ricordare",
       content: `<p>La dipendenza affettiva non è una fatalità. È un pattern, potente, radicato, a volte doloroso, ma un pattern che puoi trasformare. Non in un giorno, non leggendo un articolo, ma accettando di guardare in faccia quello che succede e scegliendo, giorno dopo giorno, di scegliere anche te stesso/a.</p>
-<p>Meriti una relazione in cui sei libero/a. Non libero/a di andartene, libero/a di essere lì per scelta, non per paura del vuoto. E se ti chiedi se la tua relazione attuale presenta <a href="/it/test-relazione-tossica/">dinamiche tossiche</a>, questo può essere un buon punto di partenza per andare avanti.</p>
+<p>Meriti <a href="/it/test-relazione-sana/">una relazione in cui sei libero/a</a>. Non libero/a di andartene, libero/a di essere lì per scelta, non per paura del vuoto.</p>
 <a href="/it/blog/donna-infelice-in-coppia-segnali/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">I segnali di una donna infelice in coppia: come riconoscerla</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

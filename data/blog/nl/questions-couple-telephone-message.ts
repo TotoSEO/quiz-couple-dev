@@ -118,8 +118,8 @@ const article: BlogArticleData = {
       id: 'van-de-afstand-een-spel-maken',
       title: "En voor de avonden dat praten niet genoeg is",
       content: `<p>Zelfs met de beste vragen ter wereld zijn er avonden waarop het gesprek in rondjes draait. Aan de liefde ligt het niet, eerder aan stof om over te praten. Op zo’n avond heb je meer aan iets wat je samen doet dan aan nog een gesprek.</p>
-<p>Jullie kunnen bijvoorbeeld <a href="/nl/lange-afstandsrelatie-test/">jullie afstandsrelatie samen onder de loep nemen</a>, ieder op zijn eigen scherm: dezelfde vragen, jullie antwoorden naast elkaar en een score aan het eind. Zo heb je toch een avond met z’n tweeën, op 800 kilometer van elkaar, en daarna meteen weer genoeg om over te praten.</p>
-<p>En zijn jullie eerder het type dat via de app de temperatuur laat oplopen? Dan hebben <a href="/nl/blog/intieme-vragen-voor-koppels/">de gewaagdere vragen voor stellen</a> een apart deel voor berichtjes, precies daarvoor bedoeld. Meer zeggen we hier niet!</p>
+
+
 <div><table><thead><tr><th>Het formaat</th><th>Wat werkt</th><th>Wat niet werkt</th></tr></thead><tbody>
 <tr><td>Het telefoontje van de avond</td><td>Een open vraag, en stilte voor het antwoord</td><td>Het verslag van de dag, minuut voor minuut</td></tr>
 <tr><td>Het berichtje overdag</td><td>Kort, één vraag, zonder haast</td><td>Het zware onderwerp dat je om 14.00 uur stuurt</td></tr>
@@ -132,7 +132,7 @@ const article: BlogArticleData = {
 <a class="blog-cta-btn" href="/nl/lange-afstandsrelatie-test/">Doe de test samen op afstand</a>
 <p class="blog-cta-note">Gratis &middot; Zonder account &middot; Op twee schermen</p>
 </div>
-<p>Bewaar deze lijst bij je favorieten en kies elke dag één vraag, geen tien. Over een maand hebben jullie dan dertig gesprekken gehad die de ‘wat doe je?’-appjes jullie nooit hadden gegeven. Zo hou je het vol op afstand: één goede vraag tegelijk. En zitten jullie weer in dezelfde kamer, dan nemen <a href="/nl/vragen-voor-koppels/">de 120 vragen per thema</a> het over!</p>
+<p>Bewaar deze lijst bij je favorieten en kies elke dag één vraag, geen tien. Over een maand hebben jullie dan dertig gesprekken gehad die de ‘wat doe je?’-appjes jullie nooit hadden gegeven. Zo hou je het vol op afstand: één goede vraag tegelijk.</p>
 <a href="/nl/blog/vragen-om-aan-je-vriend-te-stellen/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">100 vragen om aan je vriend te stellen, van luchtig tot diepgaand</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

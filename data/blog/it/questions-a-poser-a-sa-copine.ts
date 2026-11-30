@@ -129,8 +129,7 @@ const article: BlogArticleData = {
 <li>Preferisci un weekend a sorpresa o un progetto che prepariamo insieme?</li>
 <li>Qual è il complimento che ti ho fatto e che non hai mai dimenticato?</li>
 <li>Adesso, subito: cosa ti farebbe piacere?</li>
-</ol>
-<p>Noterai che questa serie apre delle porte. Se avete voglia di andare oltre nella confidenza, le <a href="/it/blog/domande-intime-di-coppia/">domande intime da farsi in coppia</a> prendono il testimone da lì, con la salita di temperatura che ne consegue.</p>`,
+</ol>`,
     },
     {
       id: 'quotidiano-e-futuro',

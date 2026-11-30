@@ -43,7 +43,7 @@ const article: BlogArticleData = {
 <li><a href="#dudas-de-ti-misma">Dudas de ti misma desde que estás con él</a></li>
 </ol>
 
-<p>Van en tres familias: lo que hace con tus emociones, lo que hace sin más, y en qué se convierte la relación con el tiempo. Las últimas de la lista son las más serias.</p>`,
+<p>Van en tres familias: lo que hace con tus emociones, lo que hace sin más, y <a href="/es/test-relacion-toxica/">en qué se convierte la relación con el tiempo</a>. Las últimas de la lista son las más serias.</p>`,
     },
     {
       id: 'lo-que-hace-con-tus-emociones',
@@ -59,7 +59,7 @@ const article: BlogArticleData = {
         {
           id: 'su-humor-se-convierte-en-tu-problema',
           title: "2. Su humor se convierte en tu problema",
-          content: `<p>Llega a casa de mal humor, y eres tú quien se adapta: andas con pies de plomo, dejas para más tarde lo que querías decirle, esperas «el buen momento». En resumen, gestionas su humor por él.</p>
+          content: `<p>Llega a casa de mal humor, y eres tú quien se adapta: <a href="/es/blog/hombre-toxico-en-el-amor/">andas con pies de plomo</a>, dejas para más tarde lo que querías decirle, esperas «el buen momento». En resumen, gestionas su humor por él.</p>
 <p>Y si se lo haces notar, es que «siempre te estás quejando». Es una carga que llevas sola, y acaba pesando mucho.</p>`,
         },
         {
@@ -139,8 +139,8 @@ const article: BlogArticleData = {
     {
       id: 'y-ahora-que',
       title: "Has reconocido varias: ¿y ahora qué?",
-      content: `<p>Primero, uno o dos puntos de una lista no convierten a nadie en una mala pareja. Todo el mundo tiene defectos y malas rachas. Lo que hace una red flag es la repetición, y sobre todo su reacción cuando se lo dices. ¿Reconoce el problema? ¿Hace esfuerzos que duran, o esfuerzos hasta que te calmas? Si marcas varias casillas y la respuesta es no, puedes fiarte de lo que sientes.</p>
-<p>Para verlo más claro, puedes medir en unos minutos <a href="/es/test-red-flag/">hasta qué punto él es una red flag</a>, con veinte situaciones como las de esta lista, cada una pesada según su gravedad. Y si lleváis mucho tiempo juntos y la pregunta es más bien «¿lo que vivo es normal?», lo que hay que mirar es <a href="/es/test-relacion-toxica/">si vuestra relación se ha vuelto tóxica</a>, y no solo sus defectos. Y si lo que has reconocido son sobre todo las últimas señales de la lista, el aislamiento y la duda sobre ti misma, el artículo que cuenta <a href="/es/blog/hombre-toxico-en-el-amor/">lo que un hombre tóxico te hace vivir a diario</a> explica también cómo se sale de ahí.</p>
+      content: `<p>Primero, uno o dos puntos de una lista no convierten a nadie en una mala pareja. Todo el mundo tiene defectos y malas rachas. <a href="/es/test-red-flag/">Lo que hace una red flag</a> es la repetición, y sobre todo su reacción cuando se lo dices. ¿Reconoce el problema? ¿Hace esfuerzos que duran, o esfuerzos hasta que te calmas? Si marcas varias casillas y la respuesta es no, puedes fiarte de lo que sientes.</p>
+
 <a href="/es/blog/mujer-infeliz-en-pareja-senales/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Las señales de una mujer infeliz en pareja: cómo reconocerla</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

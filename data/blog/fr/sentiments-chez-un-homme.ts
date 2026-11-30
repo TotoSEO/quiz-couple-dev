@@ -40,7 +40,7 @@ const article: BlogArticleData = {
 
 <li><p><strong>La curiosité :</strong> il commence à vouloir savoir. Pas par politesse : il retient ce que vous dites, il revient dessus trois jours plus tard. C'est la première étape qui compte vraiment, parce qu'elle demande un effort.</p></li>
 
-<li><p><strong>Le confort :</strong> il se détend. Il ose être fatigué, de mauvaise humeur, ridicule devant vous. Beaucoup d'hommes ont appris à ne pas montrer ces états, donc les montrer est un signal fort, même s'il ne ressemble à rien de romantique.</p></li>
+<li><p><strong>Le confort :</strong> il se détend. Il ose être fatigué, de mauvaise humeur, ridicule devant vous. Beaucoup d'hommes <a href="/test-m-aime-t-il-elle-en-secret/">ont appris à ne pas montrer ces états</a>, donc les montrer est un signal fort, même s'il ne ressemble à rien de romantique.</p></li>
 
 <li><p><strong>L'habitude :</strong> vous entrez dans ses automatismes. Il vous inclut dans ses phrases sans y penser, il vous raconte sa journée avant même de savoir pourquoi. C'est l'étape la plus silencieuse et la plus décisive.</p></li>
 
@@ -112,7 +112,7 @@ const article: BlogArticleData = {
 
 <p><strong>« Il faut le rendre jaloux pour accélérer. »</strong> Ça produit de l'agitation, pas de l'attachement. L'agitation retombe en trois jours ; l'attachement, lui, se construit par la répétition tranquille.</p>
 
-<p><strong>« Si c'était le bon, ce serait évident. »</strong> Pour certains oui, pour beaucoup non. Le doute au début est banal, et il ne dit rien de la suite. Si la question vous travaille dans l'autre sens, mettre des mots sur <a href="/test-suis-je-amoureux/">ce que vous ressentez vous, amour ou simple attirance</a>, aide parfois plus qu'une nuit à retourner le problème.</p>`,
+<p><strong>« Si c'était le bon, ce serait évident. »</strong> Pour certains oui, pour beaucoup non. Le doute au début est banal, et il ne dit rien de la suite.</p>`,
     },
     {
       id: 'questions-frequentes',
@@ -121,7 +121,7 @@ const article: BlogArticleData = {
 Les fourchettes varient énormément selon les personnes. Ce qui revient le plus souvent, c'est quelques semaines pour le confort, deux à quatre mois pour le manque. Un homme qui « sait » au bout de trois jours ? Il confond en général attirance et sentiment.</p>
 
 <p><strong>Comment savoir s'il ressent quelque chose sans lui demander ?</strong><br>
-En regardant ce qu'il fait quand il n'y a rien à gagner : un message sans raison, un service rendu sans public. Si le doute persiste et qu'il ne dit rien, <a href="/test-m-aime-t-il-elle-en-secret/">les signes qu'il vous aime en secret</a> se listent, et ils sont concrets.</p>
+En regardant ce qu'il fait quand il n'y a rien à gagner : un message sans raison, un service rendu sans public.</p>
 
 <p><strong>Est-ce que les sentiments peuvent naître après l'amitié ?</strong><br>
 Oui, et c'est même l'un des chemins les plus solides, parce que les étapes 2, 3 et 4 sont déjà franchies. Ce qui manque, c'est le basculement, et il se déclenche souvent par une absence.</p>

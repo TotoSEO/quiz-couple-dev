@@ -118,8 +118,8 @@ const article: BlogArticleData = {
       id: 'fare-della-distanza-un-gioco',
       title: "E per le sere in cui parlare non basta",
       content: `<p>Anche con le migliori domande del mondo ci sono sere in cui le telefonate girano a vuoto, non per mancanza d'amore, ma per mancanza di MATERIA. Quelle sere, alla coppia non serve una conversazione in più, serve un'attività comune.</p>
-<p>È esattamente lo spazio del <a href="/it/quiz-coppia-distanza/">quiz speciale per coppie a distanza</a>: ciascuno sul suo schermo, domande da indovinare l'uno sull'altra, punti, faccia tosta, insomma una vera serata a due, a 800 chilometri di distanza. Le coppie a distanza ne hanno fatto il loro rituale della domenica, e francamente si capisce.</p>
-<p>E se siete più tipi da far salire la temperatura per iscritto, le ultime domande delle <a href="/it/blog/domande-intime-di-coppia/">domande intime</a> hanno una sezione speciale messaggi, pensata proprio per questo. Qui non diciamo altro!</p>
+
+
 <div><table><thead><tr><th>Il formato</th><th>Cosa funziona</th><th>Cosa cade nel vuoto</th></tr></thead><tbody>
 <tr><td>La telefonata serale</td><td>Una domanda aperta e silenzio per la risposta</td><td>Il resoconto della giornata, minuto per minuto</td></tr>
 <tr><td>Il messaggio della giornata</td><td>Corto, una sola domanda, senza urgenza</td><td>L'argomento pesante mandato alle due del pomeriggio</td></tr>
@@ -132,7 +132,7 @@ const article: BlogArticleData = {
 <a class="blog-cta-btn" href="/it/quiz-coppia-distanza/">Lanciare il quiz a distanza</a>
 <p class="blog-cta-note">Gratis &middot; Senza registrazione &middot; Da giocare su due schermi</p>
 </div>
-<p>Tieni questa lista nei preferiti e pesca UNA domanda al giorno. Non dieci. Una. Tra un mese avrete avuto trenta conversazioni che i «che fai?» non vi avrebbero mai dato. È così che si regge a distanza: una domanda vera alla volta. E per le serate in presenza, le <a href="/it/domande-coppia/">120 domande classificate per tema</a> prendono il testimone appena siete nella stessa stanza!</p>
+<p>Tieni questa lista nei preferiti e pesca UNA domanda al giorno. Non dieci. Una. Tra un mese avrete avuto trenta conversazioni che i «che fai?» non vi avrebbero mai dato. È così che si regge a distanza: una domanda vera alla volta.</p>
 <a href="/it/blog/domande-da-fare-al-tuo-ragazzo/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">100 domande da fare al tuo ragazzo, dalle più leggere alle grandi conversazioni</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

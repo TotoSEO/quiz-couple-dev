@@ -139,7 +139,7 @@ const article: BlogArticleData = {
 <a class="blog-cta-btn" href="/en/love-or-friendship-test/">Untangle what I feel</a>
 <p class="blog-cta-note">Free &middot; No sign-up &middot; Instant result</p>
 </div>
-<p>And the day the early relationship officially becomes a relationship, the questionnaire changes register. The <a href="/en/blog/questions-to-ask-your-boyfriend/">questions to ask your boyfriend</a> and the <a href="/en/blog/questions-to-ask-your-girlfriend/">questions to ask your girlfriend</a> take over, with the huge collection of <a href="/en/couple-questions/">couple questions</a> in reserve for every evening after that. You'll see: the best conversations are still ahead of you.</p>
+<p>And the day the early relationship officially becomes a relationship, the questionnaire changes register. You'll see: the best conversations are still ahead of you.</p>
 <a href="/en/blog/questions-to-ask-your-crush/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">100 questions to ask your crush, from the first message to the first date</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -27,7 +27,7 @@ const article: BlogArticleData = {
       title: "Pourquoi on n'en parle jamais (et pourquoi ça l'arrange)",
       content: `<p>Commençons par le tabou, parce qu'il fait partie du problème. Un homme qui raconte que sa compagne le rabaisse, le contrôle et le fait douter de sa santé mentale... s'entend répondre quoi, en général ? « Elle a du caractère ! », « T'es pas un peu dramatique ? », ou le grand classique : « Qu'est-ce que t'as fait pour la mettre dans cet état ? »</p>
 <p>Résultat : les hommes se taisent. Et ce silence n'est pas un détail, c'est un terrain de jeu. <strong>Une manipulatrice sait parfaitement que la parole de sa victime vaudra moins que la sienne.</strong> C'est même, on va le voir, une pièce centrale de son système.</p>
-<p>Sur le fond, le fonctionnement est identique à celui qu'on décrit dans le guide du <a href="/blog/pervers-narcissique-amour/">pervers narcissique en amour</a> : un besoin structurel de dominer pour exister, l'autre utilisé comme carburant, le cycle idéalisation-dévaluation-rejet. Ce qui change, c'est l'habillage, et il mérite qu'on s'y arrête.</p>`,
+<p>Sur le fond, le fonctionnement est le même que chez un homme : un besoin structurel de dominer pour exister, l'autre utilisé comme carburant, <a href="/blog/pervers-narcissique-amour/">le cycle idéalisation-dévaluation-rejet</a>. Ce qui change, c'est l'habillage, et il mérite qu'on s'y arrête.</p>`,
     },
     {
       id: 'les-masques',

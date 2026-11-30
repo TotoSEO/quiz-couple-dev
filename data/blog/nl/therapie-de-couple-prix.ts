@@ -32,12 +32,12 @@ const article: BlogArticleData = {
 <li><strong>Via video:</strong> vaak 10 tot 20 euro minder dan in de praktijk, bij dezelfde therapeut.</li>
 </ul>
 <p>Waarom duurder dan een individuele sessie? Omdat ze langer is. Een relatiesessie duurt <strong>45 tot 90 minuten</strong>, de tijd die het kost om naar twee mensen te luisteren in plaats van één. Per uur gerekend is het verschil niet zo groot.</p>
-<p>Ook het soort professional speelt mee. Een psycholoog vraagt in de regel meer dan een relatiecoach, wiens tarieven eerder tussen de 60 en 100 euro liggen. Dat betekent niet dat de een beter is dan de ander: wat ieder doet, legt <a href="/nl/blog/relatietherapie/">de gids over relatietherapie</a> uit.</p>`,
+<p>Ook het soort professional speelt mee. Een psycholoog vraagt in de regel meer dan <a href="/nl/blog/relatietherapie/">een relatiecoach</a>, wiens tarieven eerder tussen de 60 en 100 euro liggen. Dat betekent niet dat de een beter is dan de ander.</p>`,
     },
     {
       id: "de-totale-kosten",
       title: "De totale kosten van een therapie",
-      content: `<p>Relatietherapie is geen sessie, het is een reeks. Je gaat om de twee of drie weken, en het duurt drie maanden tot een jaar. Hier moet je rekening mee houden:</p>
+      content: `<p>Relatietherapie is geen sessie, het is een reeks. Je gaat om de twee of drie weken, en <a href="/nl/blog/hoe-gaat-relatietherapie/">het duurt drie maanden tot een jaar</a>. Hier moet je rekening mee houden:</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">Wat het in totaal kost</p>
 <ul class="blog-chiffres-grille">
@@ -47,8 +47,7 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">0 euro</span>vergoeding uit de basisverzekering</li>
 </ul>
 </div>
-<p>Dat is een bedrag. Maar per maand gerekend, over zes maanden, is het 180 tot 370 euro per stel, dus 90 tot 185 euro voor ieder. Veel stellen geven dat uit aan uitgaan of abonnementen zonder erbij na te denken. En het blijft ver verwijderd van wat een scheiding kost, tussen verhuizing, tweede huur en, als je getrouwd bent, de procedure.</p>
-<p>Hoe een traject verloopt, van het eerste telefoontje tot de laatste sessie, vertelt het artikel over <a href="/nl/blog/hoe-gaat-relatietherapie/">hoe relatietherapie gaat</a>.</p>`,
+<p>Dat is een bedrag. Maar per maand gerekend, over zes maanden, is het 180 tot 370 euro per stel, dus 90 tot 185 euro voor ieder. Veel stellen geven dat uit aan uitgaan of abonnementen zonder erbij na te denken. En het blijft ver verwijderd van wat een scheiding kost, tussen verhuizing, tweede huur en, als je getrouwd bent, de procedure.</p>`,
     },
     {
       id: "verzekering",
@@ -73,17 +72,17 @@ const article: BlogArticleData = {
 <li><strong>Het CAW en het welzijnswerk:</strong> zie hierboven, gratis of bijna gratis.</li>
 <li><strong>De opleidingsinstituten:</strong> therapeuten aan het eind van hun opleiding ontvangen stellen onder supervisie van een ervaren professional, tegen verlaagde tarieven. De kwaliteit is meestal heel goed, juist omdat ze gesuperviseerd worden.</li>
 <li><strong>Het sociaal tarief:</strong> veel therapeuten verlagen hun prijs voor studenten, werkzoekenden of stellen met een klein budget. Je moet ernaar vragen, ze zetten het niet altijd op hun site.</li>
-<li><strong>Video:</strong> goedkoper bij dezelfde therapeut, en het opent de deur naar therapeuten in regio's met lagere tarieven. Waar je vooraf op let, staat in het artikel over <a href="/nl/blog/online-relatietherapie/">online relatietherapie</a>.</li>
+<li><strong>Video:</strong> goedkoper bij dezelfde therapeut. <a href="/nl/blog/online-relatietherapie/">Therapie via video</a> opent ook de deur naar therapeuten in regio's met lagere tarieven.</li>
 <li><strong>Relatieweekends en groepen:</strong> sommige therapeuten organiseren bijeenkomsten voor meerdere stellen tegelijk, per stel veel goedkoper dan losse sessies.</li>
 </ul>
-<p>Een laatste optie, die geen therapie vervangt maar veel minder kost: samen de balans opmaken voordat je gaat. De site biedt een <a href="/nl/relatiecheck/" data-bilan-src="article-therapie">relatiecheck van honderd vragen, ieder voor zich</a>, met een rapport dat laat zien waar jullie het eens zijn en waar niet. Voor sommige stellen is dat genoeg om weer met elkaar te praten. Anderen weten daardoor bij de therapeut al waar ze het over willen hebben, en besparen zo twee of drie sessies.</p>`,
+<p>Een laatste optie, die geen therapie vervangt maar veel minder kost: <a href="/nl/relatiecheck/" data-bilan-src="article-therapie">samen de balans opmaken voordat je gaat</a>. Voor sommige stellen is dat genoeg om weer met elkaar te praten. Anderen weten daardoor bij de therapeut al waar ze het over willen hebben, en besparen zo twee of drie sessies.</p>`,
     },
     {
       id: "is-het-de-prijs-waard",
       title: "Is het de prijs waard?",
       content: `<p>Moeilijk om dat voor iemand anders te beantwoorden. Maar twee dingen helpen bij het beslissen.</p>
 <p>Ten eerste wat de onderzoeken zeggen: volgens een overzicht uit 2012 <strong>gaat het met ongeveer zeven op de tien stellen beter aan het eind van een therapie</strong>. Dat is geen garantie, het is een kans, en een behoorlijk goede.</p>
-<p>Ten tweede het moment. Een therapie die begint als de ruzies al zes maanden in kringetjes draaien, kost minder, in sessies en in energie, dan een die begint als een van de twee al met één been buiten staat. De signalen dat het tijd is, staan in het artikel over <a href="/nl/blog/wanneer-relatietherapie/">wanneer je relatietherapie doet</a>. Hoe langer je wacht, hoe langer het duurt... en hoe duurder het wordt.</p>
+<p>Ten tweede het moment. Een therapie die begint als <a href="/nl/blog/wanneer-relatietherapie/">de ruzies al zes maanden in kringetjes draaien</a>, kost minder, in sessies en in energie, dan een die begint als een van de twee al met één been buiten staat. Hoe langer je wacht, hoe langer het duurt... en hoe duurder het wordt.</p>
 <a href="/nl/blog/relatietherapie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Relatietherapie: hoe het werkt, wat het kost en hoe je begint</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

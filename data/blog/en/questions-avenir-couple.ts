@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'before-moving-in',
       title: "Before moving in together (1-15)",
-      content: `<p>Living together is the first real test of concrete compatibility, and the most underestimated. You move in on a feeling, you cohabit on habits!</p>
+      content: `<p>Living together is the first real test of concrete compatibility, and the most underestimated. You move in on a feeling, <a href="/en/moving-in-together-test/">you cohabit on habits</a>!</p>
 <ol>
 <li>How much solitude do you need in a normal week, in honest hours?</li>
 <li>Tidy or chaotic: where do you stand, and what can you tolerate in someone else?</li>
@@ -43,12 +43,12 @@ const article: BlogArticleData = {
 <li>What's your definition of a successful shared home, in three words?</li>
 <li>And if the first six months go badly, what do we agree now, for that moment?</li>
 </ol>
-<p>If half of these answers surprise you, that isn't a bad sign, quite the opposite: better to discover them now. And to turn it into a considered decision, the <a href="/en/moving-in-together-test/">«ready to live together» test</a> cross-checks your answers point by point, and it saves you discovering the gaps with the boxes already unpacked.</p>`,
+<p>If half of these answers surprise you, that isn't a bad sign, quite the opposite: better to discover them now.</p>`,
     },
     {
       id: 'before-committing',
       title: "Before committing for good (16-30)",
-      content: `<p>Marriage, civil partnership, or commitment without paperwork: whatever the form, it's the substance that gets checked here. These fifteen questions are the ones couples regret not having asked.</p>
+      content: `<p><a href="/en/marriage-compatibility-test/">Marriage, civil partnership, or commitment without paperwork</a>: whatever the form, it's the substance that gets checked here. These fifteen questions are the ones couples regret not having asked.</p>
 <ol start="16">
 <li>What does commitment mean to you, concretely, not in poetry?</li>
 <li>Marriage: desire, indifference, or principle? And why?</li>
@@ -66,12 +66,12 @@ const article: BlogArticleData = {
 <li>What do you need in order to feel free WITHIN commitment?</li>
 <li>What if we each wrote our own definition of «us»? Want to bet they're different?</li>
 </ol>
-<p>Numbers 20 and 26 deserve an evening of their own. And once you've been through it all, the <a href="/en/marriage-compatibility-test/">«ready for marriage» test</a> puts your answers side by side, in black and white, and it's surprising what comes up.</p>`,
+<p>Numbers 20 and 26 deserve an evening of their own.</p>`,
     },
     {
       id: 'before-a-child',
       title: "Before a child (31-45)",
-      content: `<p>The most committing subject of all, and the one where the unsaid costs the most. These questions don't get asked in one go, but they should all have been asked before the big leap.</p>
+      content: `<p>The most committing subject of all, and the one where the unsaid costs the most. These questions don't get asked in one go, but they should all have been asked <a href="/en/parenthood-readiness-test/">before the big leap</a>.</p>
 <ol start="31">
 <li>A child: a dated plan, a vague desire, or an open question?</li>
 <li>Why do you want a child? The honest answer, not the social one.</li>
@@ -89,7 +89,7 @@ const article: BlogArticleData = {
 <li>Where do we live, in that scenario? Near whom?</li>
 <li>And if one of us changes their mind about children, what do we promise each other, right now, today?</li>
 </ol>
-<p>No couple «agrees on everything» here, don't worry. The goal is zero blind spots, and the <a href="/en/parenthood-readiness-test/">«ready for a baby» test</a> does exactly that cross-checking work, subject by subject.</p>`,
+<p>No couple «agrees on everything» here, don't worry. The goal is zero blind spots.</p>`,
     },
     {
       id: 'money-and-big-decisions',
@@ -121,9 +121,9 @@ const article: BlogArticleData = {
 </ol>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 The ritual that changes everything</p>
-<p>The answers to these 60 questions aren't carved in stone: they move, with the years and with events. Couples that last go back over the big questions regularly, once a year, on the anniversary of when you met for example. That appointment is worth all the contracts in the world.</p>
+<p>The answers to these 60 questions aren't carved in stone: they move, with the years and with events. Couples that last <a href="/en/couple-questions/">go back over the big questions</a> regularly, once a year, on the anniversary of when you met for example. That appointment is worth all the contracts in the world.</p>
 </aside>
-<p>And if these conversations about the future have given you a taste for the big discussions, the <a href="/en/couple-questions/">full collection of questions for two</a> covers every other register, from the lightest to the deepest. There's enough for years of evenings.</p>
+
 <div><table><thead><tr><th>The milestone</th><th>The subject discovered too late</th></tr></thead><tbody>
 <tr><td>Before moving in</td><td>Who pays what, and what happens if one of you loses their job</td></tr>
 <tr><td>Before committing</td><td>What each of you puts behind the word «commitment»</td></tr>

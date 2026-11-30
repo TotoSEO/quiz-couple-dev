@@ -43,7 +43,7 @@ const article: BlogArticleData = {
 <li><a href="#je-twijfelt-aan-jezelf">Je twijfelt aan jezelf sinds je met hem bent</a></li>
 </ol>
 
-<p>Ze zijn verdeeld in drie groepen: wat hij met je gevoelens doet, wat hij gewoon doet, en wat de relatie met de tijd wordt. De laatste van de lijst zijn het ernstigst.</p>`,
+<p>Ze zijn verdeeld in drie groepen: wat hij met je gevoelens doet, wat hij gewoon doet, en <a href="/nl/toxische-relatie-test/">wat de relatie met de tijd wordt</a>. De laatste van de lijst zijn het ernstigst.</p>`,
     },
     {
       id: 'wat-hij-met-je-gevoelens-doet',
@@ -59,7 +59,7 @@ const article: BlogArticleData = {
         {
           id: 'zijn-buien-jouw-probleem',
           title: "2. Zijn buien worden jouw probleem",
-          content: `<p>Hij komt chagrijnig thuis, en jij past je aan: je loopt op eieren, je stelt uit wat je hem wilde vertellen, je wacht op ‘het goede moment’. Zo regel jij eigenlijk zijn humeur voor hem.</p>
+          content: `<p>Hij komt chagrijnig thuis, en jij past je aan: <a href="/nl/blog/toxische-man-in-een-relatie/">je loopt op eieren</a>, je stelt uit wat je hem wilde vertellen, je wacht op ‘het goede moment’. Zo regel jij eigenlijk zijn humeur voor hem.</p>
 <p>En zeg je er iets van, dan ben je ‘altijd aan het klagen’. Dat is een last die je alleen draagt, en die wordt op den duur zwaar.</p>`,
         },
         {
@@ -139,8 +139,8 @@ const article: BlogArticleData = {
     {
       id: 'en-nu',
       title: "Je herkent er een paar: en nu?",
-      content: `<p>Eerst dit: een of twee punten op een lijst maken van iemand nog geen slechte partner. Iedereen heeft gebreken en slechte periodes. Wat een red flag maakt, is de herhaling, en vooral hoe hij reageert als je erover begint. Erkent hij het probleem? Doet hij moeite die blijft, of moeite tot jij weer bent gekalmeerd? Vink je meerdere vakjes aan en is het antwoord nee, dan mag je vertrouwen op wat je voelt.</p>
-<p>Om het helderder te zien, kun je in een paar minuten meten <a href="/nl/red-flag-test/">hoe groot een red flag hij is</a>, met twintig situaties zoals die van deze lijst, elk gewogen naar hoe ernstig het is. Zijn jullie al lang samen en is de vraag eerder “is wat ik meemaak normaal?”, kijk dan <a href="/nl/toxische-relatie-test/">of jullie relatie toxisch is geworden</a>, en niet alleen naar zijn gebreken. En herken je vooral de laatste signalen van de lijst, het isolement en de twijfel aan jezelf? Dan legt het artikel over <a href="/nl/blog/toxische-man-in-een-relatie/">wat een toxische man je elke dag aandoet</a> ook uit hoe je eruit komt.</p>
+      content: `<p>Eerst dit: een of twee punten op een lijst maken van iemand nog geen slechte partner. Iedereen heeft gebreken en slechte periodes. <a href="/nl/red-flag-test/">Wat een red flag maakt</a>, is de herhaling, en vooral hoe hij reageert als je erover begint. Erkent hij het probleem? Doet hij moeite die blijft, of moeite tot jij weer bent gekalmeerd? Vink je meerdere vakjes aan en is het antwoord nee, dan mag je vertrouwen op wat je voelt.</p>
+
 <a href="/nl/blog/ongelukkige-vrouw-in-een-relatie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">De signalen van een ongelukkige vrouw in een relatie: zo herken je ze</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

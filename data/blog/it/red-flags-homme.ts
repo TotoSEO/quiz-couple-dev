@@ -43,7 +43,7 @@ const article: BlogArticleData = {
 <li><a href="#dubiti-di-te-stessa">Dubiti di te stessa da quando state insieme</a></li>
 </ol>
 
-<p>Sono divisi in tre famiglie: quello che fa con le tue emozioni, quello che fa e basta, e quello che la relazione diventa col tempo. Gli ultimi della lista sono i più seri.</p>`,
+<p>Sono divisi in tre famiglie: quello che fa con le tue emozioni, quello che fa e basta, e <a href="/it/test-relazione-tossica/">quello che la relazione diventa col tempo</a>. Gli ultimi della lista sono i più seri.</p>`,
     },
     {
       id: 'quello-che-fa-con-le-tue-emozioni',
@@ -59,7 +59,7 @@ const article: BlogArticleData = {
         {
           id: 'il-suo-umore-diventa-un-problema-tuo',
           title: "2. Il suo umore diventa un problema tuo",
-          content: `<p>Torna a casa di cattivo umore, e sei tu che ti adatti: cammini sulle uova, rimandi quello che volevi dirgli, aspetti «il momento giusto». Insomma, gestisci il suo umore al posto suo.</p>
+          content: `<p>Torna a casa di cattivo umore, e sei tu che ti adatti: <a href="/it/blog/uomo-tossico-in-amore/">cammini sulle uova</a>, rimandi quello che volevi dirgli, aspetti «il momento giusto». Insomma, gestisci il suo umore al posto suo.</p>
 <p>E se glielo fai notare, «ti lamenti sempre». È un peso che porti da sola, e alla lunga pesa parecchio.</p>`,
         },
         {
@@ -139,8 +139,8 @@ const article: BlogArticleData = {
     {
       id: 'e-adesso',
       title: "Ne hai riconosciuti parecchi: e adesso?",
-      content: `<p>Prima di tutto, uno o due punti di una lista non fanno di qualcuno un cattivo partner. Tutti hanno difetti e periodi no. Quello che fa un red flag è la ripetizione, e soprattutto la sua reazione quando gliene parli. Riconosce il problema? Fa sforzi che durano, o sforzi finché non ti calmi? Se spunti parecchie caselle e la risposta è no, puoi fidarti di quello che senti.</p>
-<p>Per vederci più chiaro, puoi misurare in pochi minuti <a href="/it/test-red-flag/">quanto lui sia un red flag</a>, con venti situazioni come quelle di questa lista, ognuna pesata in base alla gravità. E se state insieme da tanto e la domanda è piuttosto «quello che vivo è normale?», quello da guardare è <a href="/it/test-relazione-tossica/">se la vostra relazione è diventata tossica</a>, e non solo i suoi difetti. E se quelli che hai riconosciuto sono soprattutto gli ultimi segnali della lista, l'isolamento e il dubbio su te stessa, l'articolo che racconta <a href="/it/blog/uomo-tossico-in-amore/">quello che un uomo tossico ti fa vivere ogni giorno</a> spiega anche come se ne esce.</p>
+      content: `<p>Prima di tutto, uno o due punti di una lista non fanno di qualcuno un cattivo partner. Tutti hanno difetti e periodi no. <a href="/it/test-red-flag/">Quello che fa un red flag</a> è la ripetizione, e soprattutto la sua reazione quando gliene parli. Riconosce il problema? Fa sforzi che durano, o sforzi finché non ti calmi? Se spunti parecchie caselle e la risposta è no, puoi fidarti di quello che senti.</p>
+
 <a href="/it/blog/donna-infelice-in-coppia-segnali/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">I segnali di una donna infelice in coppia: come riconoscerla</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

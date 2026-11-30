@@ -27,7 +27,7 @@ const article: BlogArticleData = {
       title: "Por qué nunca se habla de esto (y por qué a ella le viene bien)",
       content: `<p>Empecemos por el tabú, porque forma parte del problema. Un hombre que cuenta que su pareja lo rebaja, lo controla y le hace dudar de su salud mental, ¿qué suele oír como respuesta? «¡Tiene carácter!», «¿No estás siendo un poco dramático?», o el gran clásico: «¿Qué has hecho tú para ponerla así?»</p>
 <p>Resultado: los hombres se callan. Y ese silencio no es un detalle, es un terreno de juego. <strong>Una manipuladora sabe perfectamente que la palabra de su víctima valdrá menos que la suya.</strong> Es incluso, como veremos, una pieza central de su sistema.</p>
-<p>En el fondo, el funcionamiento es idéntico al que se describe en la guía del <a href="/es/blog/narcisista-en-el-amor/">narcisista en el amor</a>: una necesidad estructural de dominar para existir, el otro usado como combustible, el ciclo idealización-devaluación-rechazo. Lo que cambia es el envoltorio, y merece el rodeo.</p>`,
+<p>En el fondo, funciona igual que en un hombre: una necesidad estructural de dominar para existir, el otro usado como combustible, <a href="/es/blog/narcisista-en-el-amor/">el ciclo idealización-devaluación-rechazo</a>. Lo que cambia es el envoltorio, y merece el rodeo.</p>`,
     },
     {
       id: 'sus-mascaras',
