@@ -3384,6 +3384,18 @@
     document.head.appendChild(l);
   }
 
+  // Les personnages de la charte (/js/mascottes.js, chargé par la page) pour
+  // la couverture, les ouvertures et la fin du rapport ; sans eux, le rapport
+  // se dessine sans personnages. Jamais déguisés : c'est un document.
+  function optionsRapport() {
+    var o = { format: 'ecran' };
+    if (typeof window.mascotte === 'function' && window.POSES_MASCOTTES) {
+      o.mascotte = window.mascotte;
+      o.poses = window.POSES_MASCOTTES;
+    }
+    return o;
+  }
+
   function rapport(entree, res, message) {
     MODE = res.mode === 'solo' ? 'solo' : 'duo';
     FORMULE = res.formule === 'point' ? 'point' : null;
@@ -3394,7 +3406,7 @@
       Promise.all([preparerPoint(), scriptRapportPoint()]).then(function () {
         var corps;
         try {
-          corps = window.QCBilanRapportPoint.rapportPointHtml(res, QP, { format: 'ecran' }).html;
+          corps = window.QCBilanRapportPoint.rapportPointHtml(res, QP, optionsRapport()).html;
         } catch (e) {
           return messageErreur('serveur', function () { ouvrirResultat(entree, message); });
         }
@@ -3406,7 +3418,7 @@
     if (!R) return messageErreur('serveur', function () { ouvrirResultat(entree, message); });
     var corps;
     try {
-      corps = R.rapportHtml(res, T, Q, { format: 'ecran' }).html;
+      corps = R.rapportHtml(res, T, Q, optionsRapport()).html;
     } catch (e) {
       return messageErreur('serveur', function () { ouvrirResultat(entree, message); });
     }

@@ -616,6 +616,7 @@
       "garde": "Questo report resta online per sei mesi. Il suo link è nell'email che avete ricevuto dopo il pagamento."
     },
     "rappel": "Secondo l'astrologia, da leggere come un gioco: questo report non predice niente.",
+    "dos": "Conservate questo rapporto e rileggetelo insieme tra un anno.",
     "credits": "Posizioni dei pianeti calcolate con astronomy-engine (Don Cross, licenza MIT). Costellazioni disegnate a partire da d3-celestial (Olaf Frohn, licenza BSD).",
     "haut": "Torna su"
   }

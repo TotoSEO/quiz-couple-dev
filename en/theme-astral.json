@@ -616,6 +616,7 @@
       "garde": "This report stays online for six months. Its link is in the email you got after payment."
     },
     "rappel": "Based on astrology, to read as a game: this report doesn't predict anything.",
+    "dos": "Keep this report and read it again together in a year.",
     "credits": "Planet positions calculated with astronomy-engine (Don Cross, MIT license). Constellations drawn from d3-celestial (Olaf Frohn, BSD license).",
     "haut": "Back to top"
   }

@@ -53,7 +53,8 @@ test('un prénom avec des balises reste du texte', () => {
   const Q = lire('fr', 'bilan-questions.json');
   const d = jeuxDEssai('fr')[0].d;
   const { html } = rapportHtml({ ...d, a: { ...d.a, prenom: '<img src=x onerror=alert(1)>' } }, T, Q, { format: 'pdf' });
-  assert.ok(!html.includes('<img'));
+  // Les seules images : le logo de la couverture et de la quatrième.
+  assert.ok(!/<img(?! class="rap-(couv|dos)-logo")/.test(html));
   assert.ok(html.includes('&lt;img src=x onerror=alert(1)&gt;'));
 });
 

@@ -6,6 +6,8 @@ import fs from 'node:fs';
 import { chromium } from 'playwright-core';
 
 const LOCAUX = [
+  '/opt/pw-browsers/chromium_headless_shell',
+  '/opt/pw-browsers/chromium',
   '/opt/pw-browsers/chromium_headless_shell-1194/chrome-linux/headless_shell',
   '/opt/pw-browsers/chromium-1194/chrome-linux/chrome',
 ];

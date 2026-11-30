@@ -69,7 +69,8 @@ test('un prénom avec des balises reste du texte', () => {
   const TP = lire('fr');
   const d = point({ lang: 'fr', prenoms: ['<img src=x onerror=alert(1)>', '<b>B</b>'] });
   const { html } = rapportPointHtml(d, TP, { format: 'pdf' });
-  assert.ok(!html.includes('<img'));
+  // Les seules images : le logo de la couverture et de la quatrième.
+  assert.ok(!/<img(?! class="rap-(couv|dos)-logo")/.test(html));
   assert.ok(!html.includes('<b>B</b>'));
   assert.ok(html.includes('&lt;img src=x onerror=alert(1)&gt;'));
 });

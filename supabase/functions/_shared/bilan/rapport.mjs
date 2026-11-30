@@ -60,12 +60,97 @@ export const VERSION_RAPPORT = 5;
 
 const LOCALES = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL' };
 
-// La couleur d'ouverture de chaque chapitre (fond sombre, texte blanc).
+// La couleur de chaque chapitre (maquette du 30 novembre 2026) : son bloc
+// d'ouverture, son numéro dans le sommaire, et dans le PDF son pied de page
+// et son onglet sur la tranche (styleDePage). Six couleurs de la charte, où le
+// blanc tient 4,8:1 au moins, et jamais deux fois la même à la suite, à deux,
+// seul(e) ou sans la lecture du couple.
 export const TEINTES = {
-  lecture: 'aubergine', synthese: 'nuit', carte: 'prune', profils: 'sarcelle', dynamiques: 'violet',
-  conversations: 'framboise', bloquants: 'brique', ombre: 'ardoise', climat: 'marine', signaux: 'ocre',
-  roles: 'foret', domaines: 'violet', fin: 'encre', plan: 'sarcelle', suite: 'nuit',
+  lecture: 'rose', synthese: 'violet', carte: 'nuit', profils: 'sarcelle', dynamiques: 'aubergine',
+  conversations: 'violet', bloquants: 'ambre', ombre: 'nuit', climat: 'sarcelle', signaux: 'rose',
+  roles: 'nuit', domaines: 'violet', fin: 'aubergine', plan: 'rose', suite: 'nuit',
 };
+// Les mêmes couleurs que la feuille (--t-<teinte> de rapport.css).
+export const COULEURS_TEINTES = {
+  rose: '#b12559', violet: '#7f4db3', nuit: '#2d1c3b', sarcelle: '#16737e', aubergine: '#6b2150', ambre: '#a8580e',
+};
+
+// Les deux personnages de la charte (reseaux/charte/mascottes.js) : un
+// dessin sans texte, ou rien. La fabrique du PDF passe le dessin (o.mascotte)
+// et les poses (o.poses) ; la page du bilan les a sur window, chargés par
+// /js/mascottes.js. Sans eux, le rapport se dessine sans personnages. Les
+// identifiants internes du dessin (qc-rose-1-c...) prennent le préfixe
+// rapm- : la page du bilan dessine aussi les personnages du site.
+export function personnage(o, nom, pose, extra) {
+  const g = typeof globalThis !== 'undefined' ? globalThis : {};
+  const dessin = o && typeof o.mascotte === 'function' ? o.mascotte : (typeof g.mascotte === 'function' ? g.mascotte : null);
+  const poses = (o && o.poses) || g.POSES_MASCOTTES || null;
+  if (!dessin || !poses || (nom !== 'rose' && nom !== 'violet')) return '';
+  let svg = '';
+  try {
+    svg = String(dessin(nom, Object.assign({}, poses[pose] || poses.repos || {}, { couleurs: 'hex' }, extra || {})));
+  } catch (e) {
+    return '';
+  }
+  if (!/^<svg /.test(svg)) return '';
+  const classe = 'rap-masc rap-masc--' + nom + (extra && extra.imagine ? ' rap-masc--imagine' : '');
+  return svg.replace(/qc-(rose|violet)-(\d+)/g, 'rapm-$1-$2')
+    .replace(/^<svg /, '<svg class="' + classe + '" aria-hidden="true" focusable="false" ');
+}
+
+// Le personnage d'une personne : une femme est la rose, un homme le violet
+// (la règle de Thomas pour tout le site) ; sans genre, la couleur de la
+// personne dans le rapport.
+export function personnageDe(genre, couleur) {
+  if (genre === 'f') return 'rose';
+  if (genre === 'h') return 'violet';
+  return couleur === 'violet' ? 'violet' : 'rose';
+}
+
+// Une étincelle à quatre branches, celle du logo (décor, sans texte).
+export function etincelle(teinte, style) {
+  return '<svg class="rap-etincelle rap-etincelle--' + teinte + '" style="' + style + '" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
+    + '<path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>';
+}
+
+// Un titre (et ce qui l'accompagne : légende, aide) garde sur sa page la
+// première rangée de cartes qui le suit. Sans cela, Chrome laissait le titre
+// seul en bas d'une page quand la première carte, insécable, passait à la
+// suivante : `break-after: avoid` ne tient pas devant une grille.
+// `classe` : la grille où vont les cartes (rien : les cartes se suivent) ;
+// `parRang` : combien de cartes tient la première rangée.
+export function teteEtCartes(tete, cartes, classe, parRang) {
+  if (!cartes.length) return tete;
+  const n = Math.max(1, parRang || 1);
+  const grille = (liste, suite) => (classe ? '<div class="' + classe + (suite ? ' rap-suite' : '') + '">' + liste.join('') + '</div>' : liste.join(''));
+  return '<div class="rap-tete-suite">' + tete + grille(cartes.slice(0, n)) + '</div>'
+    + (cartes.length > n ? grille(cartes.slice(n), true) : '');
+}
+
+// Les dégradés de la marque, posés une fois en tête du rapport (anneau de
+// l'alignement, du climat, contour du radar).
+export const DEFS = '<svg class="rap-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs>'
+  + '<linearGradient id="rap-degrade-marque" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e17398"/><stop offset="1" stop-color="#7f4db3"/></linearGradient>'
+  + '<linearGradient id="rap-degrade-climat" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7f4db3"/><stop offset="1" stop-color="#16737e"/></linearGradient>'
+  + '</defs></svg>';
+
+// Le logo de la marque : celui du site, ou celui que passe la fabrique du
+// PDF (en data: URI, rien ne se charge pendant l'impression).
+export const LOGO = '/bilan/marque/logo-quiz-couple.png';
+
+// La quatrième de couverture (30 novembre 2026), commune au rapport à deux et
+// au point : la nuit de la couverture, les personnages qui font au revoir
+// devant un disque de papier, la marque, et l'éditeur dans le PDF. Elle n'a
+// pas de data-chap : ce n'est pas un chapitre.
+export function quatrieme(o, persos, logo) {
+  return '<section class="rap-dos">'
+    + '<div class="rap-dos-scene" aria-hidden="true"><span class="rap-dos-disque"></span>'
+    + etincelle('or', 'left:18%;top:14%') + etincelle('rose', 'right:20%;top:24%;font-size:1.2em') + etincelle('blanc', 'left:30%;top:58%;font-size:.7em')
+    + (persos ? '<div class="rap-dos-persos">' + persos + '</div>' : '') + '</div>'
+    + '<p class="rap-dos-marque"><img class="rap-dos-logo" src="' + esc(logo || LOGO) + '" alt="" width="48" height="48"><span>Quiz Couple</span></p>'
+    + (o && o.editeur ? '<p class="rap-dos-editeur">' + esc(o.editeur) + '</p>' : '')
+    + '</section>';
+}
 
 export function esc(s) {
   return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -257,6 +342,9 @@ export function rapportHtml(d, T, Q, o) {
   };
   P.a.autre = P.b;
   P.b.autre = P.a;
+  P.a.perso = personnageDe(P.a.genre, P.a.couleur);
+  P.b.perso = personnageDe(P.b.genre, P.b.couleur);
+  const logo = o.logo || LOGO;
   // La lecture du couple (version 5) : profils, cercles, forces, plan. Sans
   // elle (un calcul plus ancien resté en cache dans le navigateur, ou des
   // textes sans partie `analyse`), le rapport garde ses chapitres d'avant.
@@ -413,16 +501,45 @@ export function rapportHtml(d, T, Q, o) {
   // Un chapitre : son bloc d'ouverture (numéro géant, titre, une phrase,
   // sur un aplat de couleur ; en tête de sa première page dans le PDF, en
   // bandeau à l'écran), puis l'intro et le contenu.
+  // Les deux personnages de chaque ouverture, dans une pose qui va avec le
+  // chapitre, jamais une fête : un chapitre peut porter une mauvaise
+  // nouvelle. Seul(e), le seul personnage de la personne qui a répondu, sauf
+  // pour les zones d'ombre, où l'autre est vu de dos.
+  const SCENES = {
+    lecture: ['salut', 'mignon'], synthese: ['surprise', 'repos'], carte: ['profil', 'profil'], profils: ['mignon', 'rire'],
+    dynamiques: ['salut', 'rire'], conversations: ['rire', 'mignon'], bloquants: ['gene', 'gene'], ombre: ['repos', 'dos'],
+    climat: ['mignon', 'repos'], signaux: ['surprise', 'surprise'], roles: ['salut', 'repos'], domaines: ['salut', 'salut'],
+    fin: ['amoureux', 'amoureux'], plan: ['salut', 'mignon'], suite: ['salut', 'salut'],
+  };
+  // Les yeux en cœur seulement pour un couple qui va plutôt bien : un
+  // alignement d'au moins 65 % et un climat d'au moins 50 % (« Pas de fête
+  // sous une mauvaise nouvelle »). Sinon, la couverture et la fin sourient
+  // sans plus.
+  const tendre = (analyse.global === null || analyse.global >= 65) && (analyse.meteo === null || analyse.meteo >= 50);
+  if (!tendre) SCENES.fin = ['mignon', 'repos'];
+  function scene(cle) {
+    const poses = SCENES[cle] || ['salut', 'salut'];
+    const persos = solo && cle !== 'ombre'
+      ? personnage(o, P.a.perso, poses[0])
+      : personnage(o, P.a.perso, poses[0]) + personnage(o, P.b.perso, poses[1], solo ? { imagine: true } : null);
+    return '<div class="rap-ouv-scene" aria-hidden="true"><span class="rap-ouv-disque"></span>'
+      + etincelle('or', 'left:.9em;top:1.4em') + etincelle('blanc', 'left:3.2em;top:3.4em;font-size:.7em')
+      + (persos ? '<div class="rap-ouv-persos">' + persos + '</div>' : '') + '</div>';
+  }
+
+  // Un chapitre : son bloc d'ouverture (numéro, titre, une phrase, les
+  // personnages sur un disque de papier, sur l'aplat de sa couleur ; en tête
+  // de sa première page dans le PDF, en bandeau à l'écran), puis l'intro et
+  // le contenu.
   function chapitre(cle, numero, contenu, intro) {
     const teinte = TEINTES[cle] || 'nuit';
     const num = String(numero).padStart(2, '0');
-    return '<section class="rap-chap rap-chap--' + cle + '" data-chap="' + cle + '">'
+    return '<section class="rap-chap rap-teinte--' + teinte + ' rap-chap--' + cle + '" data-chap="' + cle + '">'
       + '<header class="rap-ouv rap-ouv--' + teinte + '" data-chap="ouv-' + cle + '">'
-      + '<div class="rap-ouv-deco" aria-hidden="true"><svg viewBox="0 0 300 300" preserveAspectRatio="xMaxYMax slice"><circle cx="210" cy="190" r="150" class="rap-ouv-cercle"/><circle cx="260" cy="120" r="150" class="rap-ouv-cercle"/><circle cx="235" cy="155" r="70" class="rap-ouv-cercle rap-ouv-cercle--plein"/></svg></div>'
-      + '<p class="rap-ouv-num" aria-hidden="true">' + num + '</p>'
-      + '<div class="rap-ouv-texte"><h2 class="rap-ouv-titre">' + tx('rapport.chapitres.' + cle) + '</h2>'
+      + '<div class="rap-ouv-texte"><p class="rap-ouv-num" aria-hidden="true">' + num + '</p>'
+      + '<h2 class="rap-ouv-titre">' + tx('rapport.chapitres.' + cle) + '</h2>'
       + (brut('rapport.ouvertures.' + cle) ? '<p class="rap-ouv-accroche">' + tx('rapport.ouvertures.' + cle, { a: P.a.nom, b: P.b.nom }) + '</p>' : '')
-      + '</div></header>'
+      + '</div>' + scene(cle) + '</header>'
       + '<div class="rap-chap-corps">'
       + (intro ? '<p class="rap-chap-intro">' + intro + '</p>' : '')
       + contenu + '</div></section>';
@@ -687,13 +804,19 @@ export function rapportHtml(d, T, Q, o) {
   // ── Couverture ──
 
   const taille = tailleCouverture(P.a.nom, solo ? '' : P.b.nom);
+  // La couverture : la nuit de la charte, la marque en haut, les deux
+  // personnages amoureux devant un disque de papier (seul(e), l'autre tel
+  // qu'on l'imagine, plus pâle), puis les prénoms en grand.
+  const persosCouv = solo
+    ? personnage(o, P.a.perso, 'salut') + personnage(o, P.b.perso, 'repos', { imagine: true })
+    : personnage(o, P.a.perso, tendre ? 'amoureux' : 'mignon') + personnage(o, P.b.perso, tendre ? 'amoureux' : 'mignon');
   const couverture = '<section class="rap-couv" data-chap="couverture">'
-    + '<div class="rap-couv-deco" aria-hidden="true"><svg viewBox="0 0 400 400" preserveAspectRatio="xMaxYMin slice">'
-    + '<circle cx="250" cy="170" r="150" class="rap-couv-rond rap-couv-rond--' + P.a.couleur + '"/>'
-    + '<circle cx="' + (solo ? 250 : 330) + '" cy="' + (solo ? 170 : 230) + '" r="' + (solo ? 110 : 150) + '" class="rap-couv-rond rap-couv-rond--' + (solo ? 'blanc' : P.b.couleur) + '"/>'
-    + '</svg></div>'
+    + '<div class="rap-couv-haut"><p class="rap-couv-marque"><img class="rap-couv-logo" src="' + esc(logo) + '" alt="" width="42" height="42"><span>Quiz Couple</span></p>'
+    + '<p class="rap-couv-sur">' + tx('rapport.surtitre') + '</p></div>'
+    + '<div class="rap-couv-scene" aria-hidden="true"><span class="rap-couv-disque"></span>'
+    + etincelle('or', 'left:14%;top:16%') + etincelle('rose', 'right:15%;top:10%;font-size:1.3em') + etincelle('blanc', 'left:24%;top:42%;font-size:.8em') + etincelle('or', 'right:22%;top:46%;font-size:.9em')
+    + (persosCouv ? '<div class="rap-couv-persos">' + persosCouv + '</div>' : '') + '</div>'
     + '<div class="rap-couv-corps">'
-    + '<p class="rap-couv-sur">' + tx('rapport.surtitre') + '</p>'
     + '<p class="rap-couv-de">' + tx('rapport.couverture.de') + '</p>'
     + '<h1 class="rap-couv-noms rap-couv-noms--' + taille + '"><span class="rap-couv-nom">' + esc(P.a.nom) + '</span>'
     + (solo ? '' : '<span class="rap-couv-nom"><span class="rap-couv-et">' + tx('rapport.couverture.et') + '</span> ' + esc(P.b.nom) + '</span>') + '</h1>'
@@ -701,7 +824,7 @@ export function rapportHtml(d, T, Q, o) {
     + '<p class="rap-couv-date">' + tx('rapport.couverture.date', { date: dateLongue(d.finiLe, lang) }) + '</p>'
     + '<p class="rap-couv-chiffres">' + tx('rapport.couverture.chiffres', { domaines: domainesNotes.length + 1, questions: nombreFormate(nbQuestions, lang) }) + '</p>'
     + '</div>'
-    + '<div class="rap-couv-pied"><p class="rap-couv-marque">Quiz Couple</p><p class="rap-couv-conf">' + tx('rapport.couverture.confidentiel') + '</p></div>'
+    + '<div class="rap-couv-pied"><p class="rap-couv-conf">' + tx('rapport.couverture.confidentiel') + '</p></div>'
     + '</section>';
 
   // ── Comment lire ──
@@ -712,8 +835,10 @@ export function rapportHtml(d, T, Q, o) {
     ? [...(solo ? [] : ['lecture']), 'synthese', 'carte', 'profils', 'dynamiques', 'conversations', 'bloquants', ...(solo ? ['ombre'] : []), 'climat', 'signaux', 'roles', 'domaines', 'fin', 'plan', 'suite']
     : ['synthese', 'carte', 'conversations', 'bloquants', ...(solo ? ['ombre'] : []), 'climat', 'signaux', 'roles', 'domaines', 'fin', 'suite'];
   const numeroDe = (cle) => chapitresListe.indexOf(cle) + 1;
-  const lire = '<section class="rap-chap rap-chap--lire" data-chap="lire"><div class="rap-chap-corps">'
-    + '<div class="rap-chap-tete"><h2 class="rap-chap-titre">' + tx('rapport.lire.titre') + '</h2></div>'
+  const persosLire = solo ? personnage(o, P.a.perso, 'salut') : personnage(o, P.a.perso, 'salut') + personnage(o, P.b.perso, 'mignon');
+  const lire = '<section class="rap-chap rap-teinte--rose rap-chap--lire" data-chap="lire"><div class="rap-chap-corps">'
+    + '<div class="rap-chap-tete"><div><p class="rap-lire-sur">Quiz Couple</p><h2 class="rap-chap-titre">' + tx('rapport.lire.titre') + '</h2></div>'
+    + (persosLire ? '<div class="rap-lire-persos" aria-hidden="true">' + persosLire + '</div>' : '') + '</div>'
     + '<div class="rap-texte"><p>' + tx('rapport.lire.p1', { a: P.a.nom, b: P.b.nom }) + '</p><p>' + tx('rapport.lire.p2') + '</p><p>' + tx('rapport.lire.p3') + '</p></div>'
     + '<div class="rap-deux-cols">'
     + '<div class="rap-encadre"><p class="rap-encadre-titre">' + tx('rapport.lire.reperes') + '</p>'
@@ -725,7 +850,7 @@ export function rapportHtml(d, T, Q, o) {
     + (solo ? '<li><span class="rap-tag rap-tag--inconnu">' + tx('rapport.solo.inconnuTag') + '</span><span>' + tx('rapport.solo.inconnuLire') + '</span></li>' : '')
     + '</ul></div>'
     + '<div class="rap-encadre"><p class="rap-encadre-titre">' + tx('rapport.lire.sommaire') + '</p><ol class="rap-sommaire">'
-    + chapitresListe.map((c, i) => '<li><span class="rap-sommaire-num">' + String(i + 1).padStart(2, '0') + '</span><span>' + tx('rapport.chapitres.' + c) + '</span></li>').join('')
+    + chapitresListe.map((c, i) => '<li class="rap-teinte--' + (TEINTES[c] || 'nuit') + '"><span class="rap-sommaire-num">' + String(i + 1).padStart(2, '0') + '</span><span class="rap-sommaire-titre">' + tx('rapport.chapitres.' + c) + '</span></li>').join('')
     + '</ol></div></div></div></section>';
 
   // ── 1. Synthèse ──
@@ -826,14 +951,14 @@ export function rapportHtml(d, T, Q, o) {
       + '<p class="rap-score-titre">' + tx('rapport.ombre.bandes.' + bandeO + '.titre') + '</p>'
       + '<p class="rap-score-desc">' + tx('rapport.ombre.bandes.' + bandeO + '.texte', { n: analyse.compte.inconnus, nom: P.b.nom }) + '</p></div></div>'
       + (parDomaine.length
-        ? '<h3 class="rap-h3 rap-h3--espace">' + tx('rapport.ombre.listeTitre') + '</h3><p class="rap-aide">' + tx('rapport.ombre.listeAide', { nom: P.b.nom }) + '</p>'
-          + parDomaine.map((x) => '<div class="rap-ombre-dom"><p class="rap-h4">' + tl(titreDomaine(x.id)) + '</p><ul class="rap-puces rap-puces--inconnu">'
+        ? teteEtCartes('<h3 class="rap-h3 rap-h3--espace">' + tx('rapport.ombre.listeTitre') + '</h3><p class="rap-aide">' + tx('rapport.ombre.listeAide', { nom: P.b.nom }) + '</p>',
+          parDomaine.map((x) => '<div class="rap-ombre-dom"><p class="rap-h4">' + tl(titreDomaine(x.id)) + '</p><ul class="rap-puces rap-puces--inconnu">'
             + x.ids.map((id) => {
               const inc = analyse.inconnus.filter((i) => i.id === id)[0];
               return '<li><strong>' + tl(court(id)) + '</strong>'
                 + (inc && inc.poids === 3 ? ' <span class="rap-tag rap-tag--poids">' + tx('rapport.poidsFort') + '</span>' : '')
                 + '<br><span class="rap-puce-rep">' + tl(enonce(id)) + '</span></li>';
-            }).join('') + '</ul></div>').join('')
+            }).join('') + '</ul></div>'))
         : '<p class="rap-vide">' + tx('rapport.ombre.aucune', { nom: P.b.nom }) + '</p>'),
       tx('rapport.ombre.intro', { nom: P.b.nom }));
   }
@@ -881,19 +1006,24 @@ export function rapportHtml(d, T, Q, o) {
   // Les cartes d'état : celles qui appellent un guide (écart, ou l'un des
   // deux qui ne va pas bien) d'abord, en pleine largeur, les écarts en tête
   // (« Vous ne le vivez pas pareil » avant « À surveiller ») ; les autres,
-  // plus basses, par deux.
-  function cartesEtats(etats) {
+  // plus basses, par deux. Le titre qui les annonce reste avec la première
+  // rangée (teteEtCartes).
+  function cartesEtats(etats, tete) {
     const aGuide = (e) => !!(e.ecart || e.attentionA || e.attentionB);
     const fortes = etats.filter(aGuide).sort((u, v) => (v.ecart ? 1 : 0) - (u.ecart ? 1 : 0));
     const simples = etats.filter((e) => !aGuide(e));
-    return (fortes.length ? '<div class="rap-etats">' + fortes.map(carteEtat).join('') + '</div>' : '')
-      + (simples.length ? '<div class="rap-etats' + (simples.length > 1 ? ' rap-etats--deux' : '') + '">' + simples.map(carteEtat).join('') + '</div>' : '');
+    const groupes = [];
+    if (fortes.length) groupes.push({ classe: 'rap-etats', cartes: fortes.map(carteEtat), parRang: 1 });
+    if (simples.length) groupes.push({ classe: 'rap-etats' + (simples.length > 1 ? ' rap-etats--deux' : ''), cartes: simples.map(carteEtat), parRang: simples.length > 1 ? 2 : 1 });
+    if (!groupes.length) return tete || '';
+    return teteEtCartes(tete || '', groupes[0].cartes, groupes[0].classe, groupes[0].parRang)
+      + groupes.slice(1).map((g) => '<div class="' + g.classe + '">' + g.cartes.join('') + '</div>').join('');
   }
   const etatsMeteo = analyse.etats.filter((e) => e.domaine === 'meteo');
   const climat = chapitre('climat', numeroDe('climat'),
     halteres
-    + '<h3 class="rap-h3 rap-h3--espace">' + tx('rapport.climat.questions') + '</h3>'
-    + legendeDuo + '<p class="rap-aide">' + tx('rapport.climat.sens') + '</p>' + cartesEtats(etatsMeteo),
+    + cartesEtats(etatsMeteo, '<h3 class="rap-h3 rap-h3--espace">' + tx('rapport.climat.questions') + '</h3>'
+      + legendeDuo + '<p class="rap-aide">' + tx('rapport.climat.sens') + '</p>'),
     tx('rapport.climat.intro'));
 
   // ── 6. Les signaux de vigilance ──
@@ -923,7 +1053,7 @@ export function rapportHtml(d, T, Q, o) {
     }).join('') + '</div>'
     : '';
   const signaux = chapitre('signaux', numeroDe('signaux'),
-    tableauSignaux + legendeDuo + analyse.signaux.map(carteSignal).join('')
+    tableauSignaux + teteEtCartes(legendeDuo, analyse.signaux.map(carteSignal))
     + '<p class="rap-note">' + tx('rapport.signaux.fin') + '</p>',
     tx('rapport.signaux.intro'));
 
@@ -956,9 +1086,10 @@ export function rapportHtml(d, T, Q, o) {
   const nbRoles = quis.length + quisSeules.length;
   const roles = chapitre('roles', numeroDe('roles'),
     (nbRoles
-      ? repartition(quis) + '<div class="rap-role-axe"><p class="rap-role-bout">' + pastille(P.a) + tx('rapport.roles.surtout', { nom: P.a.nom }) + '</p>'
-        + '<p class="rap-role-bout rap-role-bout--droite">' + tx('rapport.roles.surtout', { nom: P.b.nom }) + pastille(P.b) + '</p></div>'
-        + '<div class="rap-etats' + (nbRoles > 1 ? ' rap-etats--deux' : '') + '">' + quis.map(ligneRole).join('') + quisSeules.map(ligneRoleSeule).join('') + '</div>'
+      ? repartition(quis)
+        + teteEtCartes('<div class="rap-role-axe"><p class="rap-role-bout">' + pastille(P.a) + tx('rapport.roles.surtout', { nom: P.a.nom }) + '</p>'
+          + '<p class="rap-role-bout rap-role-bout--droite">' + tx('rapport.roles.surtout', { nom: P.b.nom }) + pastille(P.b) + '</p></div>',
+        quis.map(ligneRole).concat(quisSeules.map(ligneRoleSeule)), 'rap-etats' + (nbRoles > 1 ? ' rap-etats--deux' : ''), nbRoles > 1 ? 2 : 1)
       : '<p class="rap-vide">' + tx('rapport.roles.aucun') + '</p>'),
     tx('rapport.roles.intro', { a: P.a.nom, b: P.b.nom }));
 
@@ -1073,11 +1204,14 @@ export function rapportHtml(d, T, Q, o) {
   // ── 10. Et maintenant ──
 
   const conseils = brut(chemin('rapport.suite.conseils'));
+  // La quatrième de couverture : les deux personnages qui font signe, la
+  // marque, et l'éditeur dans le PDF.
+  const persosDos = solo ? personnage(o, P.a.perso, 'salut') : personnage(o, P.a.perso, 'salut') + personnage(o, P.b.perso, 'salut');
+  const dos = quatrieme(o, persosDos, logo);
   const suite = chapitre('suite', numeroDe('suite'),
     '<ol class="rap-conseils">' + (Array.isArray(conseils) ? conseils : []).map((c) => '<li>' + tl(remplir2(c, { nom: P.b.nom })) + '</li>').join('') + '</ol>'
     + '<div class="rap-texte"><p>' + tx('rapport.suite.refaire', { nom: P.b.nom }) + '</p></div>'
-    + '<div class="rap-encadre rap-encadre--doux"><p>' + tx('rapport.suite.aide') + '</p><p>' + tx('rapport.suite.violence') + '</p></div>'
-    + (o.editeur ? '<p class="rap-editeur">' + esc(o.editeur) + '</p>' : ''),
+    + '<div class="rap-encadre rap-encadre--doux"><p>' + tx('rapport.suite.aide') + '</p><p>' + tx('rapport.suite.violence') + '</p></div>',
     tx('rapport.suite.p1'));
 
   // ── La lecture du couple : les quatre chapitres (version 5) ──
@@ -1218,12 +1352,12 @@ export function rapportHtml(d, T, Q, o) {
     const detail = L.alertes.slice(0, 4);
     const reste = L.alertes.slice(4);
     return (solo ? '<p class="rap-note">' + ta('dynamiques.solo', { nom: P.b.nom }) + '</p>' : '')
-      + '<h3 class="rap-h3">' + ta('dynamiques.forcesTitre') + '</h3>'
-      + (forces.length
-        ? '<div class="rap-forces">' + forces.map((f) => '<div class="rap-force"><span class="rap-accord-coche">' + COCHE + '</span><div><p class="rap-force-titre">' + titreForce(f) + '</p><p class="rap-force-texte">' + phraseForce(f) + '</p></div></div>').join('') + '</div>'
-        : '<p class="rap-vide">' + ta('dynamiques.forcesAucune') + '</p>')
-      + '<h3 class="rap-h3 rap-h3--espace">' + ta('dynamiques.cerclesTitre') + '</h3>'
-      + (detail.length ? detail.map(carteAlerte).join('') : '<p class="rap-vide">' + ta('dynamiques.aucunCercle') + '</p>')
+      + teteEtCartes('<h3 class="rap-h3">' + ta('dynamiques.forcesTitre') + '</h3>',
+        [forces.length
+          ? '<div class="rap-forces">' + forces.map((f) => '<div class="rap-force"><span class="rap-accord-coche">' + COCHE + '</span><div><p class="rap-force-titre">' + titreForce(f) + '</p><p class="rap-force-texte">' + phraseForce(f) + '</p></div></div>').join('') + '</div>'
+          : '<p class="rap-vide">' + ta('dynamiques.forcesAucune') + '</p>'])
+      + teteEtCartes('<h3 class="rap-h3 rap-h3--espace">' + ta('dynamiques.cerclesTitre') + '</h3>',
+        detail.length ? detail.map(carteAlerte) : ['<p class="rap-vide">' + ta('dynamiques.aucunCercle') + '</p>'])
       + (reste.length
         ? '<div class="rap-encadre rap-encadre--doux"><p class="rap-encadre-titre">' + ta('dynamiques.aussi') + '</p><ul class="rap-puces">'
           + reste.map((x) => '<li><strong>' + titreAlerte(x) + '.</strong> ' + resumeAlerte(x) + '</li>').join('') + '</ul></div>'
@@ -1273,15 +1407,33 @@ export function rapportHtml(d, T, Q, o) {
     blocs.plan = chapitre('plan', numeroDe('plan'), chapPlan(), ta('plan.intro'));
   }
 
-  const corps = couverture + lire + chapitresListe.map((c) => blocs[c] || '').join('');
+  const corps = DEFS + couverture + lire + chapitresListe.map((c) => blocs[c] || '').join('') + dos;
   const html = '<div class="rap rap--' + format + (solo ? ' rap--solo' : '') + '" lang="' + esc(lang) + '">' + corps + '</div>';
   return { html, analyse, chapitres: ['couverture', 'lire', ...chapitresListe] };
 }
 
 // Le pied de page du PDF (boîtes de marge de Chrome), dans la langue du
-// rapport : une règle @page à mettre dans le <style> du document.
-export function styleDePage(T) {
+// rapport : des règles @page à mettre dans le <style> du document. Avec la
+// liste des chapitres (`chapitres` de rapportHtml), chaque chapitre a sa page
+// nommée (rapport.css) : « Quiz Couple · <titre du chapitre> » en pied de
+// page, dans sa couleur, et son onglet sur la tranche droite, avec son
+// numéro, plus bas d'un chapitre à l'autre comme le répertoire d'un carnet.
+// La forme des onglets (largeur, police, coins) est dans la règle @page de
+// bilan/document.mjs.
+export function styleDePage(T, chapitres) {
+  const chaine = (s) => '"' + String(s).replace(/\\/g, '\\\\').replace(/"/g, '\\"') + '"';
   const pied = (T && T.rapport && T.rapport.pied) || '';
-  const chaine = '"' + String(pied).replace(/\\/g, '\\\\').replace(/"/g, '\\"') + '"';
-  return '@page { @bottom-left { content: ' + chaine + '; } }';
+  let css = '@page { @bottom-left { content: ' + chaine(pied) + '; } }';
+  if (!Array.isArray(chapitres)) return css;
+  const liste = chapitres.filter((c) => c !== 'couverture' && c !== 'lire');
+  // 263 mm de hauteur utile, un onglet de 14 mm : le dernier finit au-dessus
+  // du pied de page.
+  const pas = Math.min(17, Math.floor((246 / Math.max(1, liste.length)) * 10) / 10);
+  liste.forEach((c, i) => {
+    const couleur = COULEURS_TEINTES[TEINTES[c]] || COULEURS_TEINTES.nuit;
+    const titre = (T && T.rapport && T.rapport.chapitres && T.rapport.chapitres[c]) || '';
+    css += '\n@page rap-' + c + ' { @bottom-left { content: ' + chaine('Quiz Couple · ' + titre) + '; color: ' + couleur + '; }'
+      + ' @right-top { content: "' + String(i + 1).padStart(2, '0') + '"; background: ' + couleur + '; margin-top: ' + (Math.round(i * pas * 10) / 10) + 'mm; } }';
+  });
+  return css;
 }

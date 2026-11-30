@@ -176,6 +176,41 @@
       return o.join('');
     }
 
+    // ── La marque et les personnages de Quiz Couple ───────────
+    // Le logo et le nom, en haut de la couverture et sur la dernière page.
+    function marque(classe) {
+      return '<p class="' + classe + '"><img src="/assets/logo-quiz-couple.png" alt="" width="34" height="36"><span>Quiz Couple</span></p>';
+    }
+    // Les deux personnages de la charte (/js/mascottes.js, chargé avec le
+    // rapport) : une femme est la rose, un homme le violet. Sans le module,
+    // la dernière page reste un ciel sans personnages.
+    function perso(p, rang, pose) {
+      if (typeof window.mascotte !== 'function' || !window.POSES_MASCOTTES) return '';
+      var nom = p.genre === 'm' ? 'violet' : p.genre === 'f' ? 'rose' : (rang ? 'violet' : 'rose');
+      var svg = '';
+      try { svg = String(window.mascotte(nom, Object.assign({}, window.POSES_MASCOTTES[pose] || {}, { couleurs: 'hex' }))); } catch (e) { return ''; }
+      if (!/^<svg /.test(svg)) return '';
+      return svg.replace(/qc-(rose|violet)-(\d+)/g, 'arm' + rang + '-$1-$2').replace(/^<svg /, '<svg class="ar-masc ar-masc--' + nom + '" aria-hidden="true" focusable="false" ');
+    }
+    // La dernière page : vos deux personnages de dos, sous une grande lune,
+    // qui regardent le même ciel. À l'impression, la quatrième de couverture.
+    function dos() {
+      var r = graine(B.prenom + A.prenom + 'dos');
+      var etoiles = [];
+      for (var i = 0; i < 90; i++) {
+        var t = r();
+        etoiles.push('<circle cx="' + f1(r() * 1000) + '" cy="' + f1(r() * 620) + '" r="' + (t > 0.94 ? 1.8 : t > 0.8 ? 1.1 : 0.6) + '" fill="#fff" opacity="' + f1(0.25 + r() * 0.6) + '"/>');
+      }
+      var persos = perso(A, 0, 'dos') + perso(B, 1, 'dos');
+      return '<section class="ar-dos" aria-label="Quiz Couple">' +
+        '<svg class="ar-dos-ciel" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + etoiles.join('') + '</svg>' +
+        '<div class="ar-dos-scene" aria-hidden="true"><span class="ar-dos-lune"></span>' +
+        (persos ? '<div class="ar-dos-persos">' + persos + '</div>' : '') + '</div>' +
+        '<p class="ar-dos-phrase">' + esc(lire('dos', '')) + '</p>' +
+        marque('ar-marque ar-marque--dos') +
+        '<p class="ar-dos-site">quiz-couple.com</p></section>';
+    }
+
     // ── La couverture ─────────────────────────────────────────
     function couverture(donnees) {
       var r = graine(A.prenom + A.date + B.prenom + B.date);
@@ -209,6 +244,7 @@
       }
       return '<div class="ar-couv' + (portrait ? ' ar-couv--portrait' : '') + '">' +
         '<svg class="ar-couv-ciel" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + etoiles.join('') + '</svg>' +
+        marque('ar-marque ar-marque--couv') +
         '<div class="ar-couv-dessin" aria-hidden="true"><svg viewBox="' + vb + '">' +
         '<defs><radialGradient id="ar-halo-a"><stop offset="0" stop-color="#ff9cc6" stop-opacity="0.85"/><stop offset="1" stop-color="#ff9cc6" stop-opacity="0"/></radialGradient>' +
         '<radialGradient id="ar-halo-b"><stop offset="0" stop-color="#b9a4ff" stop-opacity="0.85"/><stop offset="1" stop-color="#b9a4ff" stop-opacity="0"/></radialGradient>' +
@@ -540,11 +576,23 @@
           return '<li><a href="#' + s.id + '"><span class="ar-somm-n">' + ROMAINS[s.n - 1] + '</span><span class="ar-somm-t">' + esc(s.titre) + '</span>' + (s.glyphe ? '<span class="ar-somm-g" aria-hidden="true">' + g(s.glyphe) + '</span>' : '') + '</a></li>';
         }).join('') + '</ol></nav>';
       var barre = '<div class="ar-barre-lecture" aria-hidden="true"><div class="ar-barre-lecture-in"><span class="ar-barre-lecture-n"></span><span class="ar-barre-lecture-t"></span><a href="#ar-sommaire" class="ar-barre-lecture-somm">' + esc(lire('sommaire', '')) + '</a></div><i></i></div>';
-      zone.innerHTML = '<div class="ar' + (reduit ? '' : ' ar-anim') + '" lang="' + esc(R.lang || 'fr') + '">' + barre + couverture(donnees) + somm + corps.join('') + fin() + '</div>';
+      zone.innerHTML = '<div class="ar' + (reduit ? '' : ' ar-anim') + '" lang="' + esc(R.lang || 'fr') + '">' + barre + couverture(donnees) + somm + corps.join('') + fin() + dos() + '</div>';
+      styleImpression();
       apres();
     }
 
     var reduit = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Le pied des pages imprimées : « Quiz Couple · Thème astral de couple ·
+    // Léa & Nathan » et le numéro de page. Les marges de page ne se règlent
+    // qu'en CSS : la règle est écrite ici, avec les prénoms échappés.
+    function styleImpression() {
+      var chaine = function (t) { return '"' + String(t).replace(/[\\"]/g, '\\$&').replace(/[\r\n]+/g, ' ') + '"'; };
+      var pied = 'Quiz Couple · ' + lire('kicker', '') + ' · ' + A.prenom + ' & ' + B.prenom;
+      var st = document.getElementById('ar-impression');
+      if (!st) { st = document.createElement('style'); st.id = 'ar-impression'; document.head.appendChild(st); }
+      st.textContent = '@media print { @page { @bottom-left { content: ' + chaine(pied) + '; } @bottom-right { content: counter(page) " / " counter(pages); } } }';
+    }
 
     // ── Ce qui bouge : entrées à l'écran, barre de lecture, boutons ─
     function apres() {

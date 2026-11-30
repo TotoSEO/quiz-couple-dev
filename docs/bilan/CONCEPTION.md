@@ -2991,3 +2991,39 @@ soixante PDF d'exemple des six langues passent les deux contrôles de mise en
 page), et une évaluation rejouée de bout en bout contre le site construit et
 la fonction en mémoire, payée puis rouverte par le lien personnel sur les
 deux téléphones (`scratchpad/rapport5/ecran.mjs` de la session).
+
+## 30 novembre 2026 : le rapport à la charte de Quiz Couple
+
+Thomas, après la planche des rapports dessinés par des designers (les
+rapports annuels de Nicholas Felton, Spotify Wrapped 2024, le rapport Gen Z
+de Hinge, le rapport annuel 2020 de Mailchimp, Culture Next 2020 de Spotify,
+Oatly, IKEA, Pinterest, Apple et le manuel graphique de la NASA) :
+« améliore les PDF du bilan et du
+thème astral avec un nouveau design INCROYABLE qui donne envie, à la charte
+de quiz couple, sans bug, parfait ».
+
+Ce que la planche montrait, et ce qu'on en a gardé :
+
+- **Une couleur par chapitre**, en grand, au début de chaque chapitre : six
+  teintes tirées de la charte (rose, violet, nuit, sarcelle, aubergine,
+  ambre), toutes à 4,8:1 au moins avec un texte blanc. Dans le PDF, le
+  numéro du chapitre revient sur la tranche droite, dans un onglet à sa
+  couleur qui descend d'un chapitre à l'autre, comme les onglets de Culture
+  Next : on retrouve un chapitre en feuilletant.
+- **Les personnages de la marque** sur chaque ouverture, dans une pose qui
+  va avec le chapitre, jamais une fête sur un chapitre qui peut porter une
+  mauvaise nouvelle, et les yeux en cœur seulement pour un couple qui va
+  plutôt bien (alignement de 65 % au moins, climat de 50 % au moins).
+- **La voix de la marque dans la typographie** : Fredoka pour les titres,
+  comme sur le site ; Playfair Display en italique pour ce qu'on lit comme
+  une parole (la question, les pistes pour en parler) ; Inter pour le reste.
+- **Un papier** : le crème de la charte sur toute la feuille, des cartes
+  blanches posées dessus, et la nuit pour la couverture et la dernière page.
+
+Rien ne change dans le calcul ni dans les textes. Les deux contrôles de
+mise en page passent sur les soixante PDF d'exemple ; le contrôle du PDF
+sait que le numéro de l'onglet est le seul texte hors des marges.
+
+Le même jour, le thème astral a reçu la même attention pour son
+impression : un livret A4 sur le même papier, la couverture et une
+dernière page de nuit où les deux personnages regardent la lune.
