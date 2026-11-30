@@ -61,6 +61,11 @@ select table_name from information_schema.tables where table_schema='public' ord
 select count(*) from reviews where is_approved;   -- attendu : 11
 ```
 
+Puis, de la même façon, **`supabase/dilemme_votes.sql`** : la table des votes
+du jeu des dilemmes et ses deux fonctions de lecture (`get_dilemme_counts`,
+`get_dilemme_total`), créées en août 2026 en dehors des migrations, avant
+les trois migrations qui y posent des bornes, un frein et des droits.
+
 **Ensuite, tout ce qui est venu après juillet 2026** (mesure d'audience, quiz
 personnalisés, votes, mode à distance, réseaux sociaux, sécurité) : coller dans
 le SQL Editor, dans l'ordre des noms, chaque migration de `supabase/migrations/`
@@ -83,11 +88,11 @@ publique (statistiques de l'admin, purges).
 > explicites des tables** la rejoue sur demande.
 
 > ⚠️ Quelques objets ont été créés à la main dans le tableau de bord et ne sont
-> dans **aucun fichier du dépôt** : les tables `quiz_completions` et
-> `dilemme_votes`, et les fonctions `get_quiz_counts`, `get_quiz_total`,
-> `get_dilemme_counts`, `get_dilemme_total`. Avant toute restauration, relever
-> leur définition sur la base en place (`pg_dump --schema-only`), sinon le
-> compteur de parties et le jeu des dilemmes n'auront plus rien à lire.
+> dans **aucun fichier du dépôt** : la table `quiz_completions` et les
+> fonctions `get_quiz_counts`, `get_quiz_total`. Avant toute restauration,
+> relever leur définition sur la base en place (`pg_dump --schema-only`),
+> sinon le compteur de parties n'aura plus rien à lire. Le jeu des dilemmes,
+> lui, a son fichier (`supabase/dilemme_votes.sql`, ci-dessus).
 
 ---
 

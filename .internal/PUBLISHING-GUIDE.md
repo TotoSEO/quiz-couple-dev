@@ -23,7 +23,7 @@ const article: BlogArticleData = {
   featuredImage: '/blog/<image-name>.webp',  // Image dans public/blog/
   featuredImageAlt: `description alt de l'image`,
   publishedAt: 'YYYY-MM-DD',
-  author: AUTHORS['thomas'],        // ou AUTHORS['thomas']
+  author: AUTHORS['thomas'],        // remplacé au build par AUTHORS de static-site/build/config.js
   excerpt: `Chapeau court (1-2 phrases)`,
   introduction: `<p>Paragraphes HTML d'introduction...</p>`,
   quickSummary: [
@@ -84,6 +84,7 @@ Ajouter dans le tableau `BLOG_ARTICLES` :
     es: '<slug-es>',
     de: '<slug-de>',
     it: '<slug-it>',
+    nl: '<slug-nl>',
   },
   publishedAt: 'YYYY-MM-DD',
 },
@@ -91,13 +92,14 @@ Ajouter dans le tableau `BLOG_ARTICLES` :
 
 ---
 
-## 4. Créer les traductions (4 langues)
+## 4. Créer les traductions (5 langues)
 
 Créer les fichiers dans :
 - `data/blog/en/<slug-interne>.ts`
 - `data/blog/es/<slug-interne>.ts`
 - `data/blog/de/<slug-interne>.ts`
 - `data/blog/it/<slug-interne>.ts`
+- `data/blog/nl/<slug-interne>.ts`
 
 ### Règles de traduction
 - **Structure identique** au fichier FR (mêmes champs, même ordre)
@@ -112,7 +114,9 @@ Créer les fichiers dans :
   - ES : "en France" → "en España", "Paris" → "Madrid/Barcelona"
   - DE : "en France" → "in Deutschland", "Paris" → "Berlin/München"
   - IT : "en France" → "in Italia", "Paris" → "Milano/Roma"
-- **Prix** : garder en €
+  - NL : "en France" → "in Nederland" (ou en Belgique), "Paris" → "Amsterdam/Antwerpen"
+- **Prix, lois, numéros d'aide** : ceux du pays de la langue (voir les cocons
+  dans docs/blog/COCONS.md), jamais la traduction des chiffres français
 
 ---
 
@@ -123,11 +127,11 @@ cd static-site && node build/generate.js
 ```
 
 Le build va :
-- Générer les pages article pour les 5 langues
+- Générer les pages article pour les 6 langues
 - Mettre à jour le listing blog (automatique)
 - Mettre à jour la homepage (3 derniers articles, automatique)
 - Générer les JSON-LD (BreadcrumbList + Article schema)
-- Générer les hreflang entre les 5 versions linguistiques
+- Générer les hreflang entre les 6 versions linguistiques
 
 ---
 
@@ -135,7 +139,7 @@ Le build va :
 
 - L'article apparaît dans `/blog/` (listing)
 - L'article est accessible via son slug
-- Les 5 versions linguistiques existent
+- Les 6 versions linguistiques existent
 - Les JSON-LD sont présents et valides
 - L'image à la une s'affiche
 - Le sommaire fonctionne
@@ -148,6 +152,6 @@ Le build va :
 - [ ] Fichier FR créé dans `data/blog/fr/`
 - [ ] Image `.webp` dans `public/blog/`
 - [ ] Article ajouté dans `config.js` > `BLOG_ARTICLES`
-- [ ] 4 traductions créées (en, es, de, it)
+- [ ] 5 traductions créées (en, es, de, it, nl)
 - [ ] Build réussi sans erreur
 - [ ] Commit + push
