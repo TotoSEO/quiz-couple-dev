@@ -26,7 +26,7 @@ const article: BlogArticleData = {
       title: "Por qué los ahorradores se casan con gastadores",
       content: `<p>En 2011, tres investigadores estadounidenses preguntaron a más de mil personas casadas por su relación con el dinero: ¿gastar les duele, o les cuesta contenerse? Luego miraron con quién estaban casadas. <strong>Los ahorradores estaban más a menudo casados con gastadores de lo que el azar habría querido, y al revés.</strong> Su explicación: a cada uno no le gusta su propia relación con el dinero, y le atrae alguien que parece tener lo que le falta, la ligereza para uno, la seguridad para el otro.</p>
 <p>El problema es lo que sigue en el estudio: cuanto mayor era la diferencia entre los dos, más discutía la pareja por dinero, y menos feliz se decía. Lo que atrajo al principio se convierte en lo que exaspera al cabo de cinco años. El gastador encuentra al otro asfixiante, el ahorrador encuentra al otro irresponsable, y cada uno tiene la sensación de ser el único adulto de la casa.</p>
-<p>Eso no significa que haya que juntarse con un doble de uno mismo. Significa que una pareja ahorrador-gastador tiene que darse reglas que las demás no necesitan escribir, y es uno de los puntos de la guía sobre <a href="/es/blog/dinero-y-pareja/">el dinero en la pareja</a>.</p>`,
+<p>Eso no significa que haya que juntarse con un doble de uno mismo. Significa que una pareja ahorrador-gastador tiene que darse reglas que las demás no necesitan escribir.</p>`,
     },
     {
       id: "diferencia-o-problema",
@@ -35,7 +35,7 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>El mes acaba en descubierto</strong>, o el ahorro sirve para tapar agujeros.</li>
 <li><strong>Hay deudas:</strong> un préstamo al consumo, un pago a plazos que se suma a los otros, un descubierto que nunca se cubre.</li>
-<li><strong>Las compras se esconden</strong>, los paquetes llegan cuando el otro no está, los extractos ya no se enseñan.</li>
+<li><strong><a href="/es/blog/infidelidad-financiera/">Las compras se esconden</a></strong>, los paquetes llegan cuando el otro no está, los extractos ya no se enseñan.</li>
 <li><strong>Los gastos de la pareja lo sufren:</strong> el alquiler pasa después de los pedidos, las vacaciones se caen, el otro paga más que su parte sin que se haya decidido.</li>
 </ul>
 <p>Si ninguna de las cuatro es verdad, no es que tu pareja gaste demasiado. Es que gasta de otra manera que tú, con su dinero, y eso se respeta. Si una sola es verdad, es un problema de pareja. Si lo son las cuatro, lee hasta el final.</p>
@@ -48,7 +48,7 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>Una cifra, no un adjetivo:</strong> « el mes pasado hubo 480 € de pedidos por internet » es un hecho. Se puede discutir. « Pides cosas todo el rato » es una acusación, uno se defiende.</li>
 <li><strong>Lo que te hace a ti, no lo que es él:</strong> « cuando veo la cuenta a cero el día 20, no consigo dormir » abre la conversación. « Eres un irresponsable » la cierra.</li>
-<li><strong>El momento bueno:</strong> no cuando llega el paquete, no cuando la tarjeta no pasa. Un momento tranquilo, anunciado: « me gustaría que habláramos de dinero este fin de semana ». El artículo sobre <a href="/es/blog/hablar-de-dinero-en-pareja/">cómo hablar de dinero en pareja</a> detalla cómo fijar esa cita.</li>
+<li><strong>El momento bueno:</strong> no cuando llega el paquete, no cuando la tarjeta no pasa. Un momento tranquilo, anunciado: « me gustaría que <a href="/es/blog/hablar-de-dinero-en-pareja/">habláramos de dinero</a> este fin de semana ».</li>
 <li><strong>Y al revés también:</strong> si el gastador eres tú, di lo que te hace el control del otro. « Cuando miras mi ticket de compra, me siento como si tuviera quince años » es una frase que muchos ahorradores nunca han oído, y que les sorprende.</li>
 </ul>`,
       tip: "Pregúntale al otro qué le hace gastar, y qué le hace guardar. Para muchos gastadores, comprar calma una angustia; para muchos ahorradores, ahorrar calma la misma angustia. Descubriréis que tenéis el mismo miedo, con dos remedios opuestos.",
@@ -58,7 +58,7 @@ const article: BlogArticleData = {
       title: "Las reglas que hacen convivir a los dos",
       content: `<p>Una pareja ahorrador-gastador no se arregla convirtiendo al otro. Se arregla con tres cosas escritas:</p>
 <ul>
-<li><strong>Un presupuesto común:</strong> el alquiler, la compra, el ahorro, las vacaciones, puestos una vez al mes entre los dos. El ahorrador sabe que lo esencial está cubierto y respira; el gastador sabe lo que queda y deja de que le llamen la atención. El método está en el artículo sobre <a href="/es/blog/presupuesto-en-pareja/">el presupuesto en pareja</a>.</li>
+<li><strong><a href="/es/blog/presupuesto-en-pareja/">Un presupuesto común</a>:</strong> el alquiler, la compra, el ahorro, las vacaciones, puestos una vez al mes entre los dos. El ahorrador sabe que lo esencial está cubierto y respira; el gastador sabe lo que queda y deja de que le llamen la atención.</li>
 <li><strong>Un dinero de bolsillo cada uno, que el otro no mira:</strong> la misma cantidad para los dos, o proporcional a los ingresos, en una cuenta propia. El gastador hace con él lo que quiere, el ahorrador lo ahorra si quiere, y nadie comenta. Es la regla que más discusiones arregla, porque saca los pequeños gastos del debate.</li>
 <li><strong>Una cantidad a partir de la cual se avisa:</strong> 100 €, 200 €, 500 €, vosotros decidís. Por debajo, libertad. Por encima, un mensaje antes. No un permiso: una información, para que nadie se entere después.</li>
 </ul>
@@ -68,8 +68,7 @@ const article: BlogArticleData = {
       id: "cuando-supera-a-la-pareja",
       title: "Cuando supera a la pareja",
       content: `<p>Hay un momento en que « mi pareja gasta demasiado » ya no es una cuestión de relación con el dinero. Cuando las compras son compulsivas (comprar alivia, luego da vergüenza, luego se vuelve a empezar), cuando hay deudas que el otro descubre, cuando los extractos desaparecen, cuando se trata de juegos de azar o apuestas por internet. <strong>En ese punto, el problema ya no está entre vosotros: está en la cabeza de uno de los dos, y se trata</strong>, con un médico, un psicólogo, o una asociación de consumidores para la parte de las deudas.</p>
-<p>Lo que no funciona en ese punto: vigilar, confiscar la tarjeta, hacer las cuentas por él. Alivia al ahorrador tres semanas y humilla al otro, sin arreglar nada. Lo que funciona: nombrar el problema sin acusar, y pedir ayuda entre los dos. Y si descubres deudas o compras que te han ocultado, el artículo sobre <a href="/es/blog/infidelidad-financiera/">la infidelidad financiera</a> explica cómo se reacciona, y cómo se reconstruye después.</p>
-<p>Para saber dónde estáis en este tema, sin que la conversación se desmande, la <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-argent">evaluación de pareja, cada uno en su móvil</a>, pregunta a cada uno qué hace con una compra de más de 300 € solo para él (sin decirlo, avisando, hablándolo antes, decidiendo entre los dos) y qué representa para él ahorrar. Dos respuestas distintas, leídas una al lado de la otra, valen más que una discusión.</p>
+<p>Lo que no funciona en ese punto: vigilar, confiscar la tarjeta, hacer las cuentas por él. Alivia al ahorrador tres semanas y humilla al otro, sin arreglar nada. Lo que funciona: nombrar el problema sin acusar, y pedir ayuda entre los dos.</p>
 <a href="/es/blog/dinero-y-pareja/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Dinero y pareja: cómo gestionar el dinero a dos sin que acabe en discusión</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

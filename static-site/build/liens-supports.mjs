@@ -72,7 +72,7 @@ export const PHRASE = [
   /\bdie anderen (Quiz|Tests|Spiele)\b/i, /\bunsere (Dilemmas|Quiz|Tests|Spiele|Artikel)\b/i, /\bwenn euch das Format gefällt\b/i, /\bgefällt euch (wahrscheinlich )?auch\b/i,
   // italien
   /\bun altro (test|quiz|gioco|articolo)\b/i, /\bun'altra domanda\b/i, /\b(c'è|esiste) (anche )?(un|una) (test|quiz|gioco|lista)\b/i, /\bce n'è un altro\b/i,
-  /\babbiamo (un|una) (test|quiz|gioco|lista)\b/i, /\bil sito (ha|propone)\b/i, /\bl'articolo su\b/i, /\bil nostro (test|quiz|articolo|gioco)\b/i,
+  /\babbiamo (un|una) (test|quiz|gioco|lista)\b/i, /\bil sito (ha|propone)\b/i, /\bl'articolo (su|sul|sulla|sui|sugli|sulle)(?![A-Za-z0-9_À-ÿ])/i, /\bl'articolo sull'/i, /\bil nostro (test|quiz|articolo|gioco)\b/i,
   /\bper (approfondire|andare oltre)\b/i, /\bun (buon|altro) punto di partenza\b/i,
   /\baiutano? a vederci (più )?chiaro\b/i, /\bfa (la|questa) domanda\b/i, /\b(sono )?riuniti in (un'unica pagina|un solo posto|una sola pagina)\b/i,
   /\b(due|tre|altri) (test|quiz|giochi|articoli) (se ne occupano|guardano|rispondono|misurano|vanno)\b/i,
@@ -113,7 +113,7 @@ const EXISTE = [
 ];
 const GENRES = /\b(tests?|quiz|articles?|pages?|jeux?|listes?|questions|situations|affirmations|exercices|façons|manières|ways|signs|exercises|games?|lists?|formas|maneras|señales|ejercicios|juegos?|Wege|Möglichkeiten|Anzeichen|Übungen|Spiele?|Listen?|modi|segnali|esercizi|giochi|gioco|lista|manieren|signalen|oefeningen|spel(len)?|lijst)\b/i;
 // Une ancre qui nomme la page au lieu de dire son sujet.
-const ANCRE = /(?<![\p{L}\p{N}_])(tests?|quiz|quizz|article|articles|artículo|artikel|articolo|cuestionario|évaluation de couple|relationship assessment|evaluación de pareja|beziehungscheck|valutazione di coppia|relatiecheck)(?![\p{L}\p{N}_])/iu;
+const ANCRE = /(?<![\p{L}\p{N}_])(tests?|quiz|quizz|article|articles|artículo|artikel|articolo|cuestionario|évaluation de couple|relationship assessment|evaluación de pareja|beziehungscheck|beziehungsanalyse|valutazione di coppia|relatiecheck)(?![\p{L}\p{N}_])/iu;
 
 function existeAvant(nette) {
   // nette : la phrase, les ancres entre ⟦ ⟧
@@ -221,6 +221,28 @@ const RENVOI = [
   // « Les signes sont dans l'article [X] », « c'est [X] qui le raconte »,
   // « il y a une dizaine d'exercices de ce genre... dans [X] » (le pilier de la
   // thérapie de couple, 30 novembre 2026).
+  // « The article [my partner earns more than me] looks at that slide » : « l'article [X] »
+  // sans « sur » dans les cinq autres langues, et la phrase qui commence par le
+  // lien suivi d'un verbe qui présente (« [Le partage des dépenses] met les deux
+  // colonnes sur la table », l'argent, 30 novembre 2026).
+  /\bthe article ⟦/i, /\bel artículo ⟦/i, /\b(der|den|im) Artikel ⟦/i, /\bl'articolo ⟦/i, /\bhet artikel ⟦/i,
+  /^\s*(le |la |les |l'|un |une |des )?⟦[^⟧]*⟧,?\s+(donne|donnent|explique|expliquent|détaille|détaillent|raconte|racontent|décrit|décrivent|présente|présentent|liste|listent|répond|répondent)(?![A-Za-z0-9_À-ÿ])/i,
+  /^\s*(the |a |an )?⟦[^⟧]*⟧,?\s+(gives|explains|details|describes|lists|covers|walks you|answers|lays out)\b/i,
+  /^\s*(el |la |los |las |un |una )?⟦[^⟧]*⟧,?\s+(explica|explican|detalla|detallan|describe|describen|presenta|presentan|responde|responden)(?![A-Za-z0-9_À-ÿ])/i,
+  /^\s*(der |die |das |ein |eine )?⟦[^⟧]*⟧,?\s+(gibt|geben|erklärt|erklären|beschreibt|beschreiben|erzählt|erzählen|listet|beantwortet)(?![A-Za-z0-9_À-ÿ])/i,
+  /^\s*(il |lo |la |i |gli |le |l'|un |una )?⟦[^⟧]*⟧,?\s+(dà|danno|spiega|spiegano|descrive|descrivono|racconta|raccontano|elenca|elencano|risponde|rispondono)(?![A-Za-z0-9_À-ÿ])/i,
+  /^\s*(de |het |een )?⟦[^⟧]*⟧,?\s+(geeft|geven|beschrijft|beschrijven|vertelt|vertellen|somt|beantwoordt)(?![A-Za-z0-9_À-ÿ])/i,
+  // « [amour ou habitude], et celle-là a sa propre réponse », « [sortir de la
+  // dépendance] est un chemin balisé, exercice par exercice » (amour ou
+  // dépendance, en ligne, 30 novembre 2026).
+  /\ba sa propre réponse\b/i, /\bhas its own answer\b/i, /\btiene su propia respuesta\b/i, /\bhat (ihre|seine) eigene Antwort\b/i,
+  /\bha una risposta tutta sua\b/i, /\bheeft (haar|zijn) eigen antwoord\b/i,
+  /⟧,?\s+(est|is|es|ist|è) (un|a|una|ein) (chemin|path|camino|Weg|percorso) (balisé|tracé|marked|balizado|markierter|segnalato)/i, /⟧,?\s+is een uitgestippelde weg\b/i,
+  // « le [compte commun ou séparé] dit lequel va avec quel budget » (le budget, 30 novembre 2026).
+  /⟧\s*(dit|disent) (lequel|laquelle|lesquels|lesquelles)\b/i, /⟧\s*(says|tells you) which\b/i, /⟧\s*dice (cuál|cuáles)(?![A-Za-z0-9_À-ÿ])/i,
+  /⟧,?\s*sagt,? (welches|welcher|welche)\b/i, /⟧\s*dice (quale|quali)\b/i, /\bzegt ⟦[^⟧]*⟧ (welk|welke)\b/i,
+  /⟧,?\s+(met|mettent) (les deux colonnes|tout|les chiffres) sur la table/i, /⟧,?\s+puts? (both|the two) columns on the table/i, /⟧,?\s+ponen? las dos columnas sobre la mesa/i,
+  /⟧,?\s+(legt|legen) beide Spalten auf den Tisch/i, /⟧,?\s+mettono? le due colonne sul tavolo/i, /⟧,?\s+(legt|leggen) de twee kolommen op tafel/i,
   /\bdans l'article\b/i, /\bl'article ⟦/i, /\bc'est ⟦[^⟧]*⟧ qui (le |la |les )?(raconte|racontent|explique|expliquent|détaille|détaillent|montre|montrent)\b/i,
   /\bil y a (une dizaine|une vingtaine|un certain nombre|plusieurs|beaucoup|des dizaines|toute une série) [^⟦]{0,90}\bdans ⟦/i,
   /\bin the article\b/i, /⟧ (tells|explains|describes|covers|walks you through) (it|this|that|them|all this)\b/i, /\b(are|is) in the (article|guide)\b/i,
@@ -303,6 +325,7 @@ const RENVOI = [
   // « c'est toute l'idée du dossier sur [...] », « des Leitfadens über », « della guida su »
   // (les idées de rendez-vous, 30 novembre 2026).
   /\b(du|au) (dossier|guide) sur(?![A-Za-z0-9_À-ÿ])/i, /\b(des|im|dem) Leitfadens? (über|zu|zur|zum)\b/i, /\b(della|alla|nella|sulla) guida (su|sulla|sul|alla)\b/i,
+  /\b(der|den) Leitfaden (über|zu|zur|zum)\b/i, /\b(la|della|alla|nella|sulla) guida (sui|sugli|sulle|sull')/i,
   /\bthe (whole|entire) (guide|article|piece|series) (on|about|to)\b/i, /\b(des ganzen|den ganzen|der ganze) (Leitfadens?|Artikels?|Dossiers?)\b/i, /\bde hele (gids|reeks) over\b/i,
   /⟧\s*(en )?(parle|parlent|parlera) (en détail|plus longuement)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(goes|go) into (more |much more )?detail\b/i, /⟧\s*lo (cuenta|cuentan|explica|explican) (en|con) detalle\b/i,
   /⟧\s*(erzählt|erzählen|erklärt|erklären) (es|das) (im Detail|ausführlich)\b/i, /⟧\s*ne (parla|parlano) (in dettaglio|più a lungo)\b/i, /⟧\s*(gaat|gaan) er (uitgebreid|dieper) op in\b/i,

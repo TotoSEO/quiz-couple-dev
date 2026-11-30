@@ -11,7 +11,7 @@ const article: BlogArticleData = {
   publishedAt: "2027-02-15T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Alles samen, een gezamenlijke rekening plus een eigen rekening voor ieder, of ieder zijn eigen geld: drie modellen, geen enkel juist voor iedereen. Waar een en/of-rekening je toe verplicht, wat het onderzoek zegt, en de vijf vragen om te kiezen.",
-  introduction: `<p>Gezamenlijke rekening of gescheiden rekeningen is geen keuze tussen vertrouwen en wantrouwen. <strong>Het is een keuze tussen drie manieren om het geld te organiseren, elk met zijn voordelen, zijn valkuilen en zijn moment in het leven van een koppel.</strong> Veel koppels beginnen met gescheiden rekeningen, openen een gezamenlijke bij het samenwonen, en leggen alles samen bij het eerste kind.</p>
+  introduction: `<p>Gezamenlijke rekening of gescheiden rekeningen is geen keuze tussen vertrouwen en wantrouwen. <strong>Het is een keuze tussen drie <a href="/nl/blog/geld-in-je-relatie/">manieren om het geld te organiseren</a>, elk met zijn voordelen, zijn valkuilen en zijn moment in het leven van een koppel.</strong> Veel koppels beginnen met gescheiden rekeningen, openen een gezamenlijke bij het samenwonen, en leggen alles samen bij het eerste kind.</p>
 <p>Hier zijn de drie modellen, waar een gezamenlijke rekening je toe verplicht, wat het onderzoek erover zegt, en de vragen die je jezelf stelt om jullie model te kiezen.</p>`,
   quickSummary: [
     "Drie modellen: alles samen, een gezamenlijke rekening voor de kosten van het koppel plus een eigen rekening voor ieder, of ieder zijn eigen rekening. Het tweede is het model in opmars.",
@@ -26,10 +26,10 @@ const article: BlogArticleData = {
       title: "De drie modellen, en voor wie ze werken",
       content: `<ul>
 <li><strong>Alles samen:</strong> één rekening, twee pasjes, beide salarissen erop. Voor koppels die niet willen afrekenen en het geld als dat van het gezin zien. Het is het model van de meeste getrouwde koppels en van koppels met kinderen. De valkuil: elke uitgave is zichtbaar voor de ander, en wie minder verdient vraagt op een dag toestemming, zonder dat iemand dat ooit heeft geëist.</li>
-<li><strong>Een gezamenlijke rekening plus een eigen rekening voor ieder:</strong> ieder maakt een bedrag over naar de rekening van het koppel, waar huur, boodschappen, kinderen en vakantie van betaald worden. De rest van zijn salaris blijft op zijn eigen rekening, voor wat hij wil. Het is het model in opmars, vooral onder de veertig, omdat het het probleem van de twee andere oplost: je deelt zonder elkaar te controleren. De valkuil: beslissen hoeveel ieder stort, wat terugbrengt naar de vraag van de <a href="/nl/blog/kosten-verdelen-als-koppel/">kostenverdeling als koppel</a>.</li>
+<li><strong>Een gezamenlijke rekening plus een eigen rekening voor ieder:</strong> ieder maakt een bedrag over naar de rekening van het koppel, waar huur, boodschappen, kinderen en vakantie van betaald worden. De rest van zijn salaris blijft op zijn eigen rekening, voor wat hij wil. Het is het model in opmars, vooral onder de veertig, omdat het het probleem van de twee andere oplost: je deelt zonder elkaar te controleren. De valkuil: <a href="/nl/blog/kosten-verdelen-als-koppel/">beslissen hoeveel ieder stort</a>.</li>
 <li><strong>Ieder zijn eigen rekening:</strong> geen gezamenlijke rekening, om de beurt betalen of elkaar terugbetalen. Voor koppels die niet samenwonen, voor beginners, en voor wie al een ingewikkelde scheiding heeft meegemaakt. De valkuil: het vraagt om bij te houden, en op de dag dat de een veel meer verdient of stopt met werken, houdt het geen stand meer.</li>
 </ul>
-<p>Geen van de drie is op zich beter. De gids over <a href="/nl/blog/geld-in-je-relatie/">geld in je relatie</a> herhaalt het: het juiste model is het model dat je met z'n tweeën hebt gekozen, wetend wat het inhoudt.</p>`,
+<p>Geen van de drie is op zich beter: het juiste model is het model dat je met z'n tweeën hebt gekozen, wetend wat het inhoudt.</p>`,
     },
     {
       id: "waartoe-een-gezamenlijke-rekening-verplicht",
@@ -47,28 +47,27 @@ const article: BlogArticleData = {
       id: "wat-het-onderzoek-zegt",
       title: "Wat het onderzoek zegt",
       content: `<p>Lang las je dat koppels die alles samenleggen gelukkiger zijn, zonder te weten of de rekening gelukkig maakt of gelukkige koppels een rekening openen. In 2023 hebben vier Amerikaanse onderzoekers de vraag beslecht zoals bij medicijnonderzoek: <strong>230 verloofde of pas getrouwde koppels, door loting verdeeld over alles samenleggen, gescheiden rekeningen houden, of doen wat ze wilden</strong>, twee jaar lang gevolgd.</p>
-<p>Het resultaat: de koppels met de gezamenlijke rekening hielden een relatie van dezelfde kwaliteit als aan het begin, terwijl de twee andere groepen de terugval doormaakten die in de eerste jaren de regel is. Die met de gezamenlijke rekening zeiden dat ze zich meer ‘in hetzelfde team’ voelden, en ze maakten minder ruzie over geld. Niet omdat de rekening wonderen doet: omdat ze dwingt om over uitgaven te praten en samen te beslissen.</p>
+<p>Het resultaat: de koppels met de gezamenlijke rekening hielden een relatie van dezelfde kwaliteit als aan het begin, terwijl de twee andere groepen de terugval doormaakten die in de eerste jaren de regel is. Die met de gezamenlijke rekening zeiden dat ze zich meer ‘in hetzelfde team’ voelden, en ze maakten minder ruzie over geld. Niet omdat de rekening wonderen doet: omdat ze dwingt om <a href="/nl/blog/praten-over-geld-in-je-relatie/">over uitgaven te praten</a> en samen te beslissen.</p>
 <p>Wat het onderzoek niet zegt, is dat dit voor iedereen werkt. Het ging om jonge koppels met vergelijkbare inkomens. Bij een groot inkomensverschil, schulden aan één kant, of een uitgever en een spaarder, kan de gezamenlijke rekening ook de plek van de controle worden, en precies daar helpt het model met drie rekeningen.</p>`,
     },
     {
       id: "hoe-je-kiest",
       title: "Hoe je kiest, met z'n tweeën",
-      content: `<p>Vijf vragen, ieder voor zich te beantwoorden voordat je vergelijkt:</p>
+      content: `<p>Vijf vragen, <a href="/nl/relatiecheck/" data-bilan-src="article-argent">ieder voor zich te beantwoorden voordat je vergelijkt</a>:</p>
 <ul>
 <li><strong>Wil ik dat de ander al mijn uitgaven ziet?</strong> Als het antwoord nee is, is dat geen wantrouwen maar een behoefte aan autonomie, en hebben jullie een eigen rekening nodig.</li>
 <li><strong>Stoort het me om minder te verdienen, of meer?</strong> Bij een groot verschil beschermt alles samen degene die minder verdient, maar kan het hem het gevoel geven onderhouden te worden. De gezamenlijke rekening naar inkomen, met een eigen rekening, lost vaak allebei op.</li>
 <li><strong>Heeft een van ons schulden of een ingewikkeld bankverleden?</strong> De gezamenlijke rekening verplicht allebei: wacht tot dat geregeld is.</li>
 <li><strong>Wat betalen we precies samen?</strong> Huur en boodschappen zijn duidelijk. Telefoon, auto, cadeaus voor de familie van de een, kinderkleren minder. Maak de lijst.</li>
 <li><strong>Wat zouden we doen als een van ons zes maanden niet kon werken?</strong> Het antwoord zegt alles over het model dat jullie nodig hebben.</li>
-</ul>
-<p>Als je jezelf die vragen niet kunt stellen zonder dat het verhit raakt, geeft het artikel over <a href="/nl/blog/praten-over-geld-in-je-relatie/">praten over geld in je relatie</a> het kader, en de eerste van de honderd vragen van de <a href="/nl/relatiecheck/" data-bilan-src="article-argent">relatiecheck, ieder op zijn eigen telefoon</a>, is precies deze: alles samen, een rekening voor het koppel, of ieder zijn eigen geld. In het rapport zie je of jullie hetzelfde hebben geantwoord.</p>`,
+</ul>`,
     },
     {
       id: "wanneer-je-wisselt",
       title: "Wanneer je van model wisselt",
       content: `<p>De keuze is niet definitief, en ze verandert bijna altijd op drie momenten:</p>
 <ul>
-<li><strong>Het samenwonen:</strong> daar verschijnen de eerste echte gezamenlijke kosten, en worden gescheiden rekeningen lastig. Veel koppels openen op dat moment de gezamenlijke rekening, en de <a href="/nl/samenwonen-test/">test of jullie klaar zijn om samen te wonen</a> heeft het geld onder zijn vragen.</li>
+<li><strong><a href="/nl/samenwonen-test/">Het samenwonen</a>:</strong> daar verschijnen de eerste echte gezamenlijke kosten, en worden gescheiden rekeningen lastig. Veel koppels openen op dat moment de gezamenlijke rekening.</li>
 <li><strong>Het eerste kind:</strong> de kosten exploderen, een van de twee gaat vaak minder werken, en de verdeling naar inkomen laat haar grenzen zien. Het is het moment waarop de meeste koppels overstappen op alles samen.</li>
 <li><strong>Het huwelijk:</strong> omdat daarmee verandert wat bij een breuk van wie is, en de gezamenlijke rekening een andere betekenis krijgt zodra je getrouwd bent.</li>
 </ul>

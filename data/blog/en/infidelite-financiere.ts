@@ -29,7 +29,7 @@ const article: BlogArticleData = {
 <li><strong>It's financial infidelity:</strong> a hidden purchase, or one you lied about the price of; a debt, a loan, an overdraft the other doesn't know about; an account, savings, investments the other doesn't know exist; money lent or given to your family without saying; a salary or a bonus whose amount you hid; gambling.</li>
 <li><strong>It isn't:</strong> a personal account the other knows exists, even if they don't see what goes through it; the pocket money you decided together not to justify; a surprise you hide for a few weeks for a gift; savings from before the relationship, declared once.</li>
 </ul>
-<p>The difference is simple: the other knows. A private corner is a place the other knows the door to, even if they don't go in. A hiding place is a door they don't know exists. Many arguments on this subject fall away as soon as that difference is spelled out, and the guide on <a href="/en/blog/money-and-relationships/">money and relationships</a> recommends laying it down before there's anything to hide.</p>`,
+<p>The difference is simple: the other knows. A private corner is a place the other knows the door to, even if they don't go in. A hiding place is a door they don't know exists. Many arguments on this subject fall away as soon as that difference is spelled out.</p>`,
     },
     {
       id: "how-common-it-is",
@@ -50,7 +50,7 @@ const article: BlogArticleData = {
       title: "Why people hide money from the person they love",
       content: `<p>Nobody hides money for fun. People hide for one of these four reasons, and it changes everything for what comes next:</p>
 <ul>
-<li><strong>Fear of judgement:</strong> you know the other is going to say "again?", so you say nothing. It's the most common reason, and it says as much about the one who judges as about the one who hides. The article <a href="/en/blog/my-partner-spends-too-much/">my partner spends too much, or too little</a> is about that couple.</li>
+<li><strong>Fear of judgement:</strong> you know the other is going to say "again?", so you say nothing. It's the most common reason, and it says as much about the one who judges as about the one who hides.</li>
 <li><strong>Shame:</strong> a debt you can't pay off, a loan taken out to plug a hole, purchases you're ashamed of yourself. You hide from the other what you can't bring yourself to look at.</li>
 <li><strong>Independence:</strong> a little money of your own, "just in case", because you saw your mother left with nothing after the divorce, or because you've already been through a separation where everything was in the other's name. It's a respectable reason, which should have been said.</li>
 <li><strong>The other's control:</strong> when one of you watches every dollar, forbids, demands receipts, the other ends up hiding in order to breathe. In that case the lie is a symptom, and the problem is elsewhere: in that control, which is one of the signs of a <a href="/en/coercive-control-test/">controlling relationship</a> when it spreads to the rest.</li>
@@ -79,7 +79,7 @@ const article: BlogArticleData = {
 <li><strong>The full list:</strong> before anything else, ask for everything. Not "is that all?" followed by a "yes" you'll discover was false a month later. The list, with the amounts, written down if need be. What destroys trust isn't the first discovery, it's the second.</li>
 <li><strong>The pause:</strong> 24 hours, and a set time. You decide nothing in the heat of the moment, neither to leave nor to forgive.</li>
 <li><strong>The why:</strong> at the agreed time, before the numbers, the reason. Fear, shame, independence, control. It changes everything: a debt hidden out of shame and a secret account to prepare a departure don't call for the same response.</li>
-<li><strong>What changes:</strong> a rule, written down. Statements shared for six months, an amount above which you tell each other, a monthly money check-in, and paying off the debt, together or not. The article on <a href="/en/blog/how-to-talk-about-money-with-your-partner/">how to talk about money with your partner</a> gives the framework for that session.</li>
+<li><strong>What changes:</strong> a rule, written down. Statements shared for six months, an amount above which you tell each other, <a href="/en/blog/how-to-talk-about-money-with-your-partner/">a monthly money check-in</a>, and paying off the debt, together or not.</li>
 </ol>
 <p>And one point not to forget if you're married: in a divorce, assets hidden from the other side are taken seriously by courts, which can reopen a settlement or penalise the one who hid them. It's rarely where you're at, but it says how seriously the law takes the subject.</p>`,
     },
@@ -92,7 +92,7 @@ const article: BlogArticleData = {
 <li><strong>The exact amount:</strong> not "a bit", not "a few hundred". The number. Understating while confessing is lying a second time.</li>
 <li><strong>Without pleading:</strong> "I hid a $4,000 loan from you, I didn't say because I was ashamed, and I'm ready for us to look at everything together" is enough. The "but you too" and the "you pushed me into it" may come later, not that evening.</li>
 </ul>
-<p>Trust gets rebuilt, but not quickly, and not by itself: it gets rebuilt with open statements and months without surprises. To measure where it stands on both sides, the site has <a href="/en/trust-test-couple/">a test on trust in a relationship</a>, and the <a href="/en/relationship-assessment/" data-bilan-src="article-argent">relationship assessment, done on your own phones</a>, puts money and trust in the same report: you see, question by question, where each of you stands without anyone having to reopen the subject. And if every conversation about what happened ends in shouting, the article on <a href="/en/blog/couples-therapy/">couples therapy</a> explains how a third person helps you out of the loop.</p>
+<p>Trust gets rebuilt, but not quickly, and not by itself: it gets rebuilt with open statements and months without surprises. And if every conversation about what happened ends in shouting, <a href="/en/blog/couples-therapy/">a third person helps you out of the loop</a>.</p>
 <a href="/en/blog/money-and-relationships/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Money and relationships: how to manage money as a couple without it ending in a fight</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

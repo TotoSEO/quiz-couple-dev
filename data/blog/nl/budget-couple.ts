@@ -11,7 +11,7 @@ const article: BlogArticleData = {
   publishedAt: "2027-02-27T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Een budget met z'n tweeën kost de eerste keer een uur en daarna twintig minuten per maand. De methode in vijf stappen, een voorbeeld voor een koppel met 4.000 euro, de 50/30/20-regel, de hulpmiddelen, en wat je doet als je geld leent aan je partner.",
-  introduction: `<p>Een budget voor koppels is geen tabel met beperkingen. <strong>Het is weten waar het geld met z'n tweeën naartoe gaat, om niet meer te hoeven gokken, elkaar niets meer te verwijten, en je nergens voor niets te ontzeggen.</strong> Koppels die er een hebben, maken minder ruzie over geld, niet omdat ze meer hebben, maar omdat ze weten wat er overblijft.</p>
+  introduction: `<p>Een budget voor koppels is geen tabel met beperkingen. <strong>Het is <a href="/nl/blog/geld-in-je-relatie/">weten waar het geld met z'n tweeën naartoe gaat</a>, om niet meer te hoeven gokken, elkaar niets meer te verwijten, en je nergens voor niets te ontzeggen.</strong> Koppels die er een hebben, maken minder ruzie over geld, niet omdat ze meer hebben, maar omdat ze weten wat er overblijft.</p>
 <p>Hier is de methode in vijf stappen, een rekenvoorbeeld voor een koppel met 4.000 euro per maand, de 50/30/20-regel, de hulpmiddelen die werken, de buffer, en de afspraak die dat alles overeind houdt.</p>`,
   quickSummary: [
     "Vijf stappen: de inkomsten, de vaste lasten, de kosten die variëren, het sparen, en een zakgeld voor ieder. Een uur de eerste keer, twintig minuten per maand daarna.",
@@ -25,7 +25,7 @@ const article: BlogArticleData = {
       id: "waarom-een-budget",
       title: "Waarom een budget met z'n tweeën alles verandert",
       content: `<p>Zonder budget is elke uitgave een onderhandeling. Kunnen we dit restaurant betalen? Is de vakantie redelijk? Waarom heb je dat gekocht? En omdat niemand weet wat er overblijft, antwoordt ieder op gevoel: de spaarder zegt nee, de uitgever zegt ja, en je begint opnieuw.</p>
-<p><strong>Met een budget verandert de vraag: je vraagt je niet meer af ‘kunnen we?’, je kijkt naar de regel.</strong> Er staat deze maand nog 140 euro in uitjes, dus ja voor het restaurant, nee voor het weekend. Niemand heeft toegegeven, niemand heeft verboden. Het budget heeft beslist, en jullie hebben het samen geschreven. Daarom noemt de gids over <a href="/nl/blog/geld-in-je-relatie/">geld in je relatie</a> het het hulpmiddel dat alles kalmeert.</p>`,
+<p><strong>Met een budget verandert de vraag: je vraagt je niet meer af ‘kunnen we?’, je kijkt naar de regel.</strong> Er staat deze maand nog 140 euro in uitjes, dus ja voor het restaurant, nee voor het weekend. Niemand heeft toegegeven, niemand heeft verboden. Het budget heeft beslist, en jullie hebben het samen geschreven.</p>`,
     },
     {
       id: "de-methode",
@@ -52,7 +52,7 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">450 euro</span>zakgeld, 200 voor de een en 250 voor de ander, naar inkomen, zonder verantwoording</li>
 </ul>
 </div>
-<p>En hoe ieder die regels vult, is de vraag van <a href="/nl/blog/kosten-verdelen-als-koppel/">kosten verdelen als koppel</a>: hier naar inkomen, 45 % voor de een en 55 % voor de ander, met twee automatische overschrijvingen naar de gezamenlijke rekening. Als jullie alles samenleggen, speelt die vraag niet, en zegt <a href="/nl/blog/gezamenlijke-rekening-of-gescheiden-rekeningen/">gezamenlijke rekening of gescheiden rekeningen</a> welk model bij welk budget past.</p>`,
+<p>En hoe ieder die regels vult, is de vraag van de kostenverdeling: hier <a href="/nl/blog/kosten-verdelen-als-koppel/">naar inkomen</a>, 45 % voor de een en 55 % voor de ander, met twee automatische overschrijvingen naar de gezamenlijke rekening. Als jullie <a href="/nl/blog/gezamenlijke-rekening-of-gescheiden-rekeningen/">alles samenleggen</a>, speelt die vraag niet.</p>`,
     },
     {
       id: "de-50-30-20-regel",
@@ -69,14 +69,13 @@ const article: BlogArticleData = {
 <li><strong>De budgetapp:</strong> leest je rekeningen en deelt de uitgaven vanzelf in. Handig om te zien waar het geld naartoe gaat, minder om met z'n tweeën te beslissen: ze toont, ze bespreekt niet.</li>
 <li><strong>De enveloppen:</strong> de oude methode, in contanten of in potjes bij de bank: een potje boodschappen, een potje uitjes, een potje vakantie. Als het potje leeg is, stop je. Het is de methode die het best werkt voor uitgevers, omdat ze de grens zichtbaar maakt.</li>
 </ul>
-<p>En een punt dat voor alle hulpmiddelen geldt: <strong>de afspraak</strong>. Twintig minuten per maand, op een vaste datum, de eerste zondag bijvoorbeeld, met het budget voor je neus. Je kijkt wat is uitgeschoten, wat er volgende maand aankomt, en ieder zegt wat hem bezighoudt. Een budget waar je niet samen naar kijkt is een spreadsheet te veel. Het artikel over <a href="/nl/blog/praten-over-geld-in-je-relatie/">praten over geld in je relatie</a> legt uit hoe je die afspraak maakt zonder dat ze een klus wordt.</p>`,
+<p>En een punt dat voor alle hulpmiddelen geldt: <strong>de afspraak</strong>. <a href="/nl/blog/praten-over-geld-in-je-relatie/">Twintig minuten per maand, op een vaste datum</a>, de eerste zondag bijvoorbeeld, met het budget voor je neus. Je kijkt wat is uitgeschoten, wat er volgende maand aankomt, en ieder zegt wat hem bezighoudt. Een budget waar je niet samen naar kijkt is een spreadsheet te veel.</p>`,
     },
     {
       id: "geld-lenen-aan-je-partner",
       title: "Geld lenen aan je partner",
       content: `<p>Het gebeurt in veel koppels met gescheiden rekeningen: de een schiet de ander een groot bedrag voor, voor een auto, een aanbetaling, een schuld van vroeger. En het loopt vaker slecht af dan je denkt, niet omdat de ander niet terugbetaalt, maar omdat niemand heeft gezegd of het een lening was of een gift.</p>
-<p>Twee regels. De eerste: <strong>zeg het, in één zin, dezelfde dag</strong>. ‘Ik leen je 3.000 euro, je betaalt terug wanneer je kunt’ is niet hetzelfde als ‘ik help je even’, en allebei zijn ze prima als je weet welke van de twee het is. De tweede, boven een paar honderd euro en als jullie niet getrouwd zijn: <strong>een papiertje</strong>, een schuldbekentenis met datum en handtekening, met het bedrag en het ritme van terugbetalen. Het lijkt kil tussen twee mensen die van elkaar houden. Het is vooral wat je toelaat er niet meer aan te denken, en er over twee jaar geen ruzie van te maken. De gids over <a href="/nl/blog/geld-in-je-relatie/">geld in je relatie</a> herinnert eraan wat de wet zegt, of niet zegt, voor ongetrouwde koppels.</p>
-<p>Om te weten of jullie het sparen hetzelfde zien, een absolute prioriteit voor de een en ‘je moet ervan genieten’ voor de ander, stelt de <a href="/nl/relatiecheck/" data-bilan-src="article-argent">relatiecheck, ieder op zijn eigen telefoon</a>, de vraag aan ieder, net als de vraag wat jullie zouden doen met 1.000 euro die uit de lucht komt vallen. De twee antwoorden naast elkaar zijn vaak het vertrekpunt van het eerste budget.</p>
+<p>Twee regels. De eerste: <strong>zeg het, in één zin, dezelfde dag</strong>. ‘Ik leen je 3.000 euro, je betaalt terug wanneer je kunt’ is niet hetzelfde als ‘ik help je even’, en allebei zijn ze prima als je weet welke van de twee het is. De tweede, boven een paar honderd euro en als jullie niet getrouwd zijn: <strong>een papiertje</strong>, een schuldbekentenis met datum en handtekening, met het bedrag en het ritme van terugbetalen. Het lijkt kil tussen twee mensen die van elkaar houden. Het is vooral wat je toelaat er niet meer aan te denken, en er over twee jaar geen ruzie van te maken.</p>
 <a href="/nl/blog/geld-in-je-relatie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Geld in je relatie: hoe je het geld met z'n tweeën regelt zonder dat het op ruzie uitloopt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

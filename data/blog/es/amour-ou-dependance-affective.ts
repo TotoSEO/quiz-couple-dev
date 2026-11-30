@@ -43,18 +43,18 @@ const article: BlogArticleData = {
       content: `<p>Cierra los ojos dos minutos e imagina esto en serio: se va un fin de semana entero, con amigos, a un sitio sin cobertura. Ninguna noticia del viernes por la noche al domingo por la noche. Nada inquietante, nada oculto, solo silencio.</p>
 <p>Ahora observa lo que eso te provoca. No lo que te gustaría sentir: lo que sientes de verdad, ahora, solo con imaginarlo.</p>
 <p><strong>Escenario A:</strong> no te hace especial ilusión, lo vas a echar de menos, pero ya ves lo que harías con tu finde. Una noche con tu hermana, dormir hasta tarde, esa cosa que llevas semanas posponiendo. El domingo por la noche te alegraría reencontrarlo y contároslo todo.</p>
-<p><strong>Escenario B:</strong> solo de pensarlo se te encoge el estómago. ¿Dos días sin saber? Ya sabes que mirarías el móvil cada diez minutos, que tu finde sería una sala de espera y que el domingo estarías enfadada con él, mientras te enfadas contigo por estar enfadada.</p>
-<p>Acabas de medir algo preciso: la parte de tu apego que es seguridad y la que es miedo. El escenario B, a ese nivel, ya no es amor que desborda, es un sistema de alarma que ha tomado el mando. Los <a href="/es/blog/sintomas-dependencia-emocional/">síntomas de la dependencia emocional</a> detallan ese sistema pieza a pieza, si quieres comprobarlo con más finura.</p>`,
+<p><strong>Escenario B:</strong> solo de pensarlo se te encoge el estómago. ¿Dos días sin saber? Ya sabes que <a href="/es/blog/sintomas-dependencia-emocional/">mirarías el móvil cada diez minutos</a>, que tu finde sería una sala de espera y que el domingo estarías enfadada con él, mientras te enfadas contigo por estar enfadada.</p>
+<p>Acabas de medir algo preciso: la parte de tu apego que es seguridad y la que es miedo. El escenario B, a ese nivel, ya no es amor que desborda, es un sistema de alarma que ha tomado el mando.</p>`,
     },
     {
       id: 'ambos-conviven',
       title: "El caso más frecuente: los dos a la vez",
       content: `<p>Ahora el matiz que más importa: en la vida real casi nunca es lo uno o lo otro. <strong>Se puede querer sinceramente a alguien Y quererlo de forma dependiente.</strong> El amor es real, la pareja está bien elegida, lo que está atrapado es la manera de querer.</p>
 <p>¿Cómo saberlo? Mira lo que amplifica tu relación. Un amor seguro amplifica lo mejor de ti: te atreves más, te ríes con más facilidad. Un apego dependiente amplifica tus miedos: lo vigilas todo, te disculpas sin parar, y poco a poco te encoges. Misma persona, mismo amor quizá, pero dos direcciones opuestas.</p>
-<p>Y en realidad es una noticia excelente. Porque si el problema no es la persona sino el modo de apego, entonces no hay nada que romper: hay algo que reparar, en ti y para ti. Y <a href="/es/blog/superar-la-dependencia-emocional/">superar la dependencia emocional</a> es un camino balizado, ejercicio a ejercicio, que se hace muy bien sin dejar a nadie.</p>
+<p>Y en realidad es una noticia excelente. Porque si el problema no es la persona sino el modo de apego, entonces no hay nada que romper, sino <a href="/es/blog/superar-la-dependencia-emocional/">algo que reparar, en ti y para ti</a>. Y se hace muy bien sin dejar a nadie.</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 ¿Y si fuera solo costumbre?</p>
-<p>Existe un tercer candidato que se olvida: la costumbre. Ni miedo al vacío, ni impulso hacia el otro, solo la comodidad de un día a día que funciona. Si tu pregunta se parece más a «¿lo sigo queriendo?» que a «¿por qué tengo tanto miedo de perderlo?», es menos una historia de dependencia que una cuestión de <a href="/es/test-amor-o-costumbre/">amor o costumbre</a>, y esa tiene su propia respuesta.</p>
+<p>Existe un tercer candidato que se olvida: la costumbre. Ni miedo al vacío, ni impulso hacia el otro, solo la comodidad de <a href="/es/test-amor-o-costumbre/">un día a día que funciona</a>. Si tu pregunta se parece más a «¿lo sigo queriendo?» que a «¿por qué tengo tanto miedo de perderlo?», es menos una historia de dependencia que una cuestión de amor o costumbre.</p>
 </aside>`,
     },
     {

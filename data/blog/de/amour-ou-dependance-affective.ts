@@ -5,7 +5,7 @@ const article: BlogArticleData = {
   slug: 'liebe-oder-emotionale-abhaengigkeit',
   title: "Liebe ich ihn, oder habe ich Angst, ihn zu verlieren?",
   metaTitle: "Liebe oder emotionale Abhängigkeit: die 7 Unterschiede",
-  metaDescription: "Stark zu lieben und Angst vor Verlust zu haben verwechselt man leicht. Die 7 Unterschiede zwischen Liebe und emotionaler Abhängigkeit, und der Gedankentest, der es klärt.",
+  metaDescription: "Starke Liebe und Verlustangst verwechselt man leicht. Die 7 Unterschiede zwischen Liebe und emotionaler Abhängigkeit, und der Gedankentest, der es klärt.",
   featuredImage: '/blog/amour-ou-dependance-affective.webp',
   featuredImageAlt: "Zwei ineinander verschlungene Herzen, eines frei, das andere von einem Seil umwickelt",
   publishedAt: '2026-10-06T09:45:00+02:00',
@@ -43,18 +43,18 @@ const article: BlogArticleData = {
       content: `<p>Schließ zwei Minuten die Augen und stell dir das ernsthaft vor: Er fährt ein ganzes Wochenende weg, mit Freunden, an einen Ort ohne Empfang. Keine Nachricht von Freitagabend bis Sonntagabend. Nichts Beunruhigendes, nichts Verstecktes, einfach Stille.</p>
 <p>Jetzt beobachte, was das in dir auslöst. Nicht, was du gern fühlen würdest: was du wirklich fühlst, jetzt, allein beim Vorstellen.</p>
 <p><strong>Szenario A:</strong> Es begeistert dich nicht, er wird dir fehlen, aber du siehst schon, was du mit deinem Wochenende machen würdest. Ein Abend mit deiner Schwester, Ausschlafen, dieses Ding, das du seit Wochen vor dir herschiebst. Am Sonntagabend würdest du dich freuen, ihn wiederzusehen und alles zu erzählen.</p>
-<p><strong>Szenario B:</strong> Schon der Gedanke schnürt dir den Bauch zu. Zwei Tage ohne Wissen? Du weißt jetzt schon, dass du alle zehn Minuten aufs Handy schauen würdest, dass dein Wochenende ein Wartezimmer wäre und dass du ihm am Sonntag böse wärst, während du dir selbst böse bist, dass du ihm böse bist.</p>
-<p>Du hast gerade etwas Präzises gemessen: den Teil deiner Bindung, der Sicherheit ist, und den, der Angst ist. Szenario B ist auf dieser Stufe keine überfließende Liebe mehr, es ist ein Alarmsystem, das die Kontrolle übernommen hat. Die <a href="/de/blog/emotionale-abhaengigkeit-symptome/">Symptome emotionaler Abhängigkeit</a> schlüsseln dieses System Stück für Stück auf, falls du es genauer prüfen willst.</p>`,
+<p><strong>Szenario B:</strong> Schon der Gedanke schnürt dir den Bauch zu. Zwei Tage ohne Wissen? Du weißt jetzt schon, dass du <a href="/de/blog/emotionale-abhaengigkeit-symptome/">alle zehn Minuten aufs Handy schauen würdest</a>, dass dein Wochenende ein Wartezimmer wäre und dass du ihm am Sonntag böse wärst, während du dir selbst böse bist, dass du ihm böse bist.</p>
+<p>Du hast gerade etwas Präzises gemessen: den Teil deiner Bindung, der Sicherheit ist, und den, der Angst ist. Szenario B ist auf dieser Stufe keine überfließende Liebe mehr, es ist ein Alarmsystem, das die Kontrolle übernommen hat.</p>`,
     },
     {
       id: 'beides-zusammen',
       title: "Der häufigste Fall: beides zugleich",
       content: `<p>Jetzt die Nuance, die am meisten zählt: Im echten Leben ist es fast nie das eine oder das andere. <strong>Man kann jemanden aufrichtig lieben UND ihn auf abhängige Weise lieben.</strong> Die Liebe ist echt, der Partner gut gewählt, gefangen ist die Art zu lieben.</p>
 <p>Woran erkennt man das? Schau, was deine Beziehung verstärkt. Sichere Liebe verstärkt dein Bestes: Du traust dich mehr, lachst leichter. Abhängige Bindung verstärkt deine Ängste: Du überwachst alles, entschuldigst dich ständig, und nach und nach schrumpfst du. Dieselbe Person, vielleicht dieselbe Liebe, aber zwei entgegengesetzte Richtungen.</p>
-<p>Und das ist eigentlich eine ausgezeichnete Nachricht. Denn wenn das Problem nicht die Person ist, sondern der Bindungsstil, gibt es nichts zu zerbrechen: Es gibt etwas zu reparieren, bei dir, für dich. Und <a href="/de/blog/emotionale-abhaengigkeit-ueberwinden/">emotionale Abhängigkeit zu überwinden</a> ist ein markierter Weg, Übung für Übung, der sehr gut funktioniert, ohne jemanden zu verlassen.</p>
+<p>Und das ist eigentlich eine ausgezeichnete Nachricht. Denn wenn das Problem nicht die Person ist, sondern der Bindungsstil, gibt es nichts zu zerbrechen, sondern <a href="/de/blog/emotionale-abhaengigkeit-ueberwinden/">etwas zu reparieren, bei dir, für dich</a>. Und das funktioniert sehr gut, ohne jemanden zu verlassen.</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 Und wenn es nur Gewohnheit wäre?</p>
-<p>Es gibt einen dritten Kandidaten, den man vergisst: die Gewohnheit. Weder Angst vor der Leere noch der Schwung zum anderen hin, einfach der Komfort eines Alltags, der läuft. Wenn deine Frage eher «liebe ich ihn noch?» lautet als «warum habe ich solche Angst, ihn zu verlieren?», ist es weniger eine Geschichte von Abhängigkeit als eine Frage von <a href="/de/liebe-oder-gewohnheit-test/">Liebe oder Gewohnheit</a>, und die hat ihre eigene Antwort.</p>
+<p>Es gibt einen dritten Kandidaten, den man vergisst: die Gewohnheit. Weder Angst vor der Leere noch der Schwung zum anderen hin, einfach <a href="/de/liebe-oder-gewohnheit-test/">der Komfort eines Alltags, der läuft</a>. Wenn deine Frage eher «liebe ich ihn noch?» lautet als «warum habe ich solche Angst, ihn zu verlieren?», ist es weniger eine Geschichte von Abhängigkeit als eine Frage von Liebe oder Gewohnheit.</p>
 </aside>`,
     },
     {

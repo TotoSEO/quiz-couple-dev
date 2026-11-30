@@ -43,18 +43,18 @@ const article: BlogArticleData = {
       content: `<p>Doe je ogen twee minuten dicht en stel je dit serieus voor: hij gaat een heel weekend weg, met vrienden, naar een plek zonder bereik. Geen nieuws van vrijdagavond tot zondagavond. Niets verontrustends, niets verborgens, gewoon... stilte.</p>
 <p>Kijk nu wat dat bij je oproept. Niet wat je zou willen voelen: wat je echt voelt, nu, alleen al bij het idee.</p>
 <p><strong>Scenario A:</strong> je wordt er niet vrolijk van, je gaat hem missen, maar je ziet al wat je met je weekend zou doen. Een avond met je zus, lekker uitslapen, dat ene ding dat je al weken uitstelt. Op zondagavond ben je blij om hem weer te zien en alles te vertellen.</p>
-<p><strong>Scenario B:</strong> alleen al de gedachte knijpt je maag samen. Twee dagen niets weten? Je weet nu al dat je om de tien minuten op je telefoon zou kijken, dat je weekend een wachtkamer zou zijn, en dat je zondag boos op hem zou zijn... terwijl je boos op jezelf bent omdat je boos op hem bent.</p>
-<p>Je hebt net iets precies gemeten: welk deel van je hechting veiligheid is, en welk deel angst. Scenario B, op dat niveau, is geen liefde meer die overloopt... het is een alarmsysteem dat het stuur heeft overgenomen. <a href="/nl/blog/emotionele-afhankelijkheid-symptomen/">De signalen van afhankelijkheid</a> laten dat systeem onderdeel voor onderdeel zien, als je het preciezer wilt nagaan.</p>`,
+<p><strong>Scenario B:</strong> alleen al de gedachte knijpt je maag samen. Twee dagen niets weten? Je weet nu al dat je <a href="/nl/blog/emotionele-afhankelijkheid-symptomen/">om de tien minuten op je telefoon zou kijken</a>, dat je weekend een wachtkamer zou zijn, en dat je zondag boos op hem zou zijn... terwijl je boos op jezelf bent omdat je boos op hem bent.</p>
+<p>Je hebt net iets precies gemeten: welk deel van je hechting veiligheid is, en welk deel angst. Scenario B, op dat niveau, is geen liefde meer die overloopt... het is een alarmsysteem dat het stuur heeft overgenomen.</p>`,
     },
     {
       id: 'allebei-tegelijk',
       title: "Het vaakste geval: allebei tegelijk",
       content: `<p>Nu de nuance die het meest telt: in het echte leven is het bijna nooit het een of het ander. <strong>Je kunt oprecht van iemand houden ÉN op een afhankelijke manier van hem houden.</strong> De liefde is echt, de partner is goed gekozen... het is de manier van liefhebben die in de val zit.</p>
 <p>Hoe weet je dat? Kijk wat je relatie groter maakt. Een veilige liefde maakt het beste in je groter: je durft meer, je lacht makkelijker. Een afhankelijke hechting maakt je angsten groter: je houdt alles in de gaten, je zegt steeds sorry, en beetje bij beetje word je kleiner. Dezelfde persoon, misschien dezelfde liefde... maar twee tegenovergestelde richtingen.</p>
-<p>En dat is eigenlijk heel goed nieuws. Want als het probleem niet de persoon is maar de manier waarop je je hecht, hoef je niets kapot te maken: dan is er iets te herstellen, bij jezelf, voor jezelf. En <a href="/nl/blog/emotionele-afhankelijkheid-doorbreken/">loskomen van die afhankelijkheid</a> is een uitgestippelde weg, oefening voor oefening, die je heel goed kunt gaan zonder iemand te verlaten.</p>
+<p>En dat is eigenlijk heel goed nieuws. Want als het probleem niet de persoon is maar de manier waarop je je hecht, hoef je niets kapot te maken: dan is er <a href="/nl/blog/emotionele-afhankelijkheid-doorbreken/">iets te herstellen, bij jezelf, voor jezelf</a>. En dat kan heel goed zonder iemand te verlaten.</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 En als het gewoon gewoonte is?</p>
-<p>Er is een derde kandidaat die we vergeten: gewoonte. Geen angst voor de leegte, geen drang naar de ander... gewoon het comfort van een dagelijks leven dat loopt. Lijkt je vraag meer op “hou ik nog van hem?” dan op “waarom ben ik zo bang hem kwijt te raken?”, dan gaat het minder over afhankelijkheid en meer over <a href="/nl/liefde-of-gewoonte-test/">wat er na jaren van de liefde over is</a>, en die vraag heeft haar eigen antwoord.</p>
+<p>Er is een derde kandidaat die we vergeten: gewoonte. Geen angst voor de leegte, geen drang naar de ander... gewoon <a href="/nl/liefde-of-gewoonte-test/">het comfort van een dagelijks leven dat loopt</a>. Lijkt je vraag meer op “hou ik nog van hem?” dan op “waarom ben ik zo bang hem kwijt te raken?”, dan gaat het minder over afhankelijkheid en meer over wat er na jaren van de liefde over is.</p>
 </aside>`,
     },
     {

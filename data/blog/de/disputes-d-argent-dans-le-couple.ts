@@ -25,7 +25,7 @@ const article: BlogArticleData = {
       id: "warum-geld-mehr-streit-ausloest",
       title: "Warum Geld mehr Streit auslöst als alles andere",
       content: `<p>2009 haben Forscher rund hundert Paare gebeten, fünfzehn Tage lang jeden Abend alle ihre Streits zu notieren: das Thema, die Dauer, die Heftigkeit, und ob er gelöst wurde. Geldstreits waren nicht die häufigsten, Kinder und Hausarbeit kamen davor. <strong>Aber sie waren die längsten, die heftigsten, die, die am häufigsten wiederkamen, und die, die am seltensten in einer Einigung endeten.</strong></p>
-<p>Drei Jahre später hat ein anderes Team die Daten von mehr als 4 500 Paaren ausgewertet, die im Abstand von fünf Jahren befragt wurden, und geschaut, welche Uneinigkeiten des ersten Interviews eine Scheidung beim zweiten ankündigten. Uneinigkeit übers Geld stand an erster Stelle, vor Hausarbeit, Schwiegereltern, gemeinsamer Zeit und Sex. Der Leitfaden über <a href="/de/blog/geld-in-der-beziehung/">Geld in der Beziehung</a> geht davon aus.</p>
+<p>Drei Jahre später hat ein anderes Team die Daten von mehr als 4 500 Paaren ausgewertet, die im Abstand von fünf Jahren befragt wurden, und geschaut, welche Uneinigkeiten des ersten Interviews eine Scheidung beim zweiten ankündigten. <a href="/de/blog/geld-in-der-beziehung/">Uneinigkeit übers Geld stand an erster Stelle</a>, vor Hausarbeit, Schwiegereltern, gemeinsamer Zeit und Sex.</p>
 <p>Warum Geld, und nicht der Rest? Weil ein Streit über die Hausarbeit von der Hausarbeit handelt. Ein Streit übers Geld handelt von allem anderen, und das macht ihn so schwer zu beenden.</p>`,
     },
     {
@@ -33,7 +33,7 @@ const article: BlogArticleData = {
       title: "Was dahintersteckt",
       content: `<p>Wenn ihr über einen Kauf von 200 € streitet, streitet ihr nicht über 200 €. Ihr streitet über eines dieser vier Dinge:</p>
 <ul>
-<li><strong>Die Macht:</strong> wer entscheidet. Hat der, der mehr verdient, mehr Stimme? Hat der, der ohne Bescheid zu sagen gekauft hat, allein eine Entscheidung für zwei getroffen? Der Artikel <a href="/de/blog/mein-partner-verdient-mehr-als-ich/">Mein Partner verdient mehr als ich</a> beschreibt dieses Abrutschen.</li>
+<li><strong>Die Macht:</strong> wer entscheidet. Hat <a href="/de/blog/mein-partner-verdient-mehr-als-ich/">der, der mehr verdient</a>, mehr Stimme? Hat der, der ohne Bescheid zu sagen gekauft hat, allein eine Entscheidung für zwei getroffen?</li>
 <li><strong>Die Sicherheit:</strong> Wer Angst hat, dass es nicht reicht, sieht jede Ausgabe als Risiko. Wer sich sicher fühlt, sieht jede Absage als Entbehrung. Beide haben Angst, nicht vor demselben.</li>
 <li><strong>Die Anerkennung:</strong> „Immer zahle ich“ heißt nicht, dass der andere nichts zahlt. Es heißt „du siehst nicht, was ich tue“.</li>
 <li><strong>Die Kindheit:</strong> die Mutter, die alles zählte, der Vater, der pleiteging, der Streit am Tisch über die Rechnungen. Jeder kommt mit einem Modell, und hält es für die Norm.</li>
@@ -45,8 +45,8 @@ const article: BlogArticleData = {
       title: "Die fünf Streits, die jedes Paar kennt",
       content: `<ul>
 <li><strong>Der Kauf ohne Bescheid zu sagen:</strong> ein Fahrrad, ein Handy, eine Jacke, hinterher entdeckt. Was verletzt, ist nicht der Preis, sondern vor vollendete Tatsachen gestellt zu werden. Die Lösung hat einen Namen: ein Betrag, ab dem man sich Bescheid sagt, zu zweit festgelegt.</li>
-<li><strong>„Du gibst zu viel aus“:</strong> der Streit von Sparer und Ausgeber, der wieder anfängt, weil „zu viel“ auf beiden Seiten nicht dasselbe bedeutet. Der Artikel <a href="/de/blog/mein-partner-gibt-zu-viel-geld-aus/">Mein Partner gibt zu viel Geld aus, oder zu wenig</a> gibt den Test, der es entscheidet, und die Regeln, die beruhigen.</li>
-<li><strong>„Immer zahle ich“:</strong> im Restaurant, für Geschenke, für die Einkäufe. In Euro oft wahr, insgesamt oft falsch: Der andere macht, was nicht auf dem Kontoauszug steht. <a href="/de/blog/kosten-aufteilen-in-der-beziehung/">Kosten aufteilen in der Beziehung</a> legt beide Spalten auf den Tisch.</li>
+<li><strong>„Du gibst zu viel aus“:</strong> <a href="/de/blog/mein-partner-gibt-zu-viel-geld-aus/">der Streit von Sparer und Ausgeber</a>, der wieder anfängt, weil „zu viel“ auf beiden Seiten nicht dasselbe bedeutet.</li>
+<li><strong>„<a href="/de/blog/kosten-aufteilen-in-der-beziehung/">Immer zahle ich</a>“:</strong> im Restaurant, für Geschenke, für die Einkäufe. In Euro oft wahr, insgesamt oft falsch: Der andere macht, was nicht auf dem Kontoauszug steht.</li>
 <li><strong>Das Geld für die Familie:</strong> ein Darlehen für den Bruder, eine Überweisung an die Eltern, ein Geschenk, das als zu groß gilt. Es ist der Streit, in dem jeder seine Seite verteidigt, und er braucht eine Regel, bevor er kommt: ab welchem Betrag man zu zweit entscheidet.</li>
 <li><strong>Das Sparen:</strong> Einer will zurücklegen, der andere will leben. Beide haben recht, und ohne einen am Gehaltstag festgelegten Betrag kommt der Streit jeden Monat wieder.</li>
 </ul>`,
@@ -62,13 +62,13 @@ const article: BlogArticleData = {
 <li><strong>Die Ich-Sätze:</strong> „Ich fühle mich allein mit den Rechnungen“, „ich habe Angst, dass wir es nicht schaffen, wenn du den Job verlierst“, „ich habe das Gefühl, um Erlaubnis zu fragen“. Kein „du bist“, kein „du machst immer“. Jeder sagt, was Geld mit ihm macht, und da entdeckt man das eigentliche Thema.</li>
 <li><strong>Eine schriftliche Entscheidung:</strong> eine Regel, eine einzige, in einem Satz. „Wir sagen uns über 150 € Bescheid.“ „Wir legen am 1. 300 € zurück.“ „Das Darlehen für deine Schwester entscheiden wir zu zweit.“ Ohne Entscheidung kommt der Streit wieder. Mit ihr hat er einen Ort, an dem er aufhört.</li>
 </ol>
-<p>Und damit Streits gar nicht erst entstehen, der monatliche Geld-Termin in Ruhe, von dem der Artikel über <a href="/de/blog/ueber-geld-reden-in-der-beziehung/">Über Geld reden in der Beziehung</a> spricht: Was man sich an einem Sonntagmorgen beim Kaffee sagt, schreit man sich nicht an einem Dienstagabend an.</p>`,
+<p>Und damit Streits gar nicht erst entstehen, reicht oft <a href="/de/blog/ueber-geld-reden-in-der-beziehung/">ein monatlicher Geld-Termin in Ruhe</a>: Was man sich an einem Sonntagmorgen beim Kaffee sagt, schreit man sich nicht an einem Dienstagabend an.</p>`,
     },
     {
       id: "wenn-das-nicht-reicht",
       title: "Wenn das nicht reicht",
       content: `<p>Wenn derselbe Streit seit Monaten jede Woche wiederkommt, wenn er jedes Mal eskaliert, wenn einer von beiden inzwischen seine Ausgaben versteckt, um die Szene zu vermeiden, wird die Methode nicht reichen, weil es nicht mehr ums Geld geht. <strong>Geld ist zum Feld geworden, auf dem etwas anderes ausgetragen wird</strong>: ein Groll, ein Ungleichgewicht, fehlendes Vertrauen.</p>
-<p>Dann zwei Wege. Der erste: alle Geldfragen in Ruhe stellen, jeder für sich, und vergleichen. Die <a href="/de/beziehungsanalyse/" data-bilan-src="article-argent">Beziehungsanalyse, jeder auf seinem eigenen Handy</a>, widmet dem Geld einen ganzen Bereich, und einen weiteren dem Streit, wie er ausgelöst wird und wie er endet: Der Bericht zeigt beide nebeneinander, ohne dass jemand das Thema wieder anschneiden musste. Der zweite, wenn jeder Versuch in Geschrei endet: ein Dritter. Der Artikel über <a href="/de/blog/paartherapie/">Paartherapie</a> erklärt, wie das abläuft, und Geld ist einer der drei häufigsten Gründe, aus denen Paare hingehen.</p>
+<p>Dann zwei Wege. Der erste: alle Geldfragen in Ruhe stellen, <a href="/de/beziehungsanalyse/" data-bilan-src="article-argent">jeder für sich, und vergleichen</a>. Der zweite, wenn jeder Versuch in Geschrei endet: <a href="/de/blog/paartherapie/">sich von einem Dritten helfen lassen</a>.</p>
 <a href="/de/blog/geld-in-der-beziehung/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Geld in der Beziehung: wie ihr das Geld zu zweit regelt, ohne dass es im Streit endet</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -25,7 +25,7 @@ const article: BlogArticleData = {
       id: "perche-i-soldi-fanno-litigare-di-piu",
       title: "Perché i soldi fanno litigare più del resto",
       content: `<p>Nel 2009, dei ricercatori hanno chiesto a un centinaio di coppie di annotare ogni sera, per quindici giorni, tutti i loro litigi: l'argomento, la durata, l'intensità, e se si era risolto. I litigi per soldi non erano i più numerosi, i figli e le faccende venivano prima. <strong>Ma erano i più lunghi, i più intensi, quelli che tornavano di più, e quelli che finivano meno spesso con un accordo.</strong></p>
-<p>Tre anni dopo, un'altra équipe ha ripreso i dati di più di 4.500 coppie intervistate a cinque anni di distanza, e ha guardato quali disaccordi della prima intervista annunciavano un divorzio alla seconda. I disaccordi sui soldi erano in testa, davanti alle faccende, ai suoceri, al tempo passato insieme e al sesso. La guida sui <a href="/it/blog/soldi-e-coppia/">soldi nella coppia</a> parte da lì.</p>
+<p>Tre anni dopo, un'altra équipe ha ripreso i dati di più di 4.500 coppie intervistate a cinque anni di distanza, e ha guardato quali disaccordi della prima intervista annunciavano un divorzio alla seconda. <a href="/it/blog/soldi-e-coppia/">I disaccordi sui soldi erano in testa</a>, davanti alle faccende, ai suoceri, al tempo passato insieme e al sesso.</p>
 <p>Perché i soldi, e non il resto? Perché un litigio sulle faccende parla delle faccende. Un litigio sui soldi parla di tutto il resto, ed è questo che lo rende così difficile da finire.</p>`,
     },
     {
@@ -33,7 +33,7 @@ const article: BlogArticleData = {
       title: "Cosa si nasconde dietro",
       content: `<p>Quando litigate per un acquisto di 200 €, non litigate per 200 €. Litigate per una di queste quattro cose:</p>
 <ul>
-<li><strong>Il potere:</strong> chi decide. Chi guadagna di più ha più voce? Chi ha comprato senza avvisare ha preso da solo una decisione di due? L'articolo <a href="/it/blog/il-mio-partner-guadagna-piu-di-me/">il mio partner guadagna più di me</a> parla di questo scivolamento.</li>
+<li><strong>Il potere:</strong> chi decide. <a href="/it/blog/il-mio-partner-guadagna-piu-di-me/">Chi guadagna di più</a> ha più voce? Chi ha comprato senza avvisare ha preso da solo una decisione di due?</li>
 <li><strong>La sicurezza:</strong> chi ha paura che manchi vede ogni spesa come un rischio. Chi si sente tranquillo vede ogni rifiuto come una privazione. Tutti e due hanno paura, non della stessa cosa.</li>
 <li><strong>Il riconoscimento:</strong> « pago sempre io » non vuol dire che l'altro non paga niente. Vuol dire « non vedi quello che faccio ».</li>
 <li><strong>L'infanzia:</strong> la madre che contava tutto, il padre che ha fatto fallimento, i litigi a tavola per le bollette. Ognuno arriva con un modello, e crede che sia la norma.</li>
@@ -45,8 +45,8 @@ const article: BlogArticleData = {
       title: "I cinque litigi che tutte le coppie conoscono",
       content: `<ul>
 <li><strong>L'acquisto senza avvisare:</strong> una bici, un telefono, una giacca, scoperti dopo. Quello che ferisce non è il prezzo, è trovarsi davanti al fatto compiuto. La soluzione ha un nome: una cifra oltre la quale ci si avvisa, fissata in due.</li>
-<li><strong>« Spendi troppo »:</strong> il litigio del risparmiatore e dello spendaccione, che ricomincia perché « troppo » non ha la stessa definizione dalle due parti. L'articolo <a href="/it/blog/il-mio-partner-spende-troppo/">il mio partner spende troppo, o troppo poco</a> dà il test che decide e le regole che calmano.</li>
-<li><strong>« Pago sempre io »:</strong> al ristorante, per i regali, per la spesa. Spesso vero in euro, spesso falso nell'insieme: l'altro fa quello che non si vede sull'estratto conto. <a href="/it/blog/come-dividere-le-spese-in-coppia/">Come dividere le spese in coppia</a> mette le due colonne sul tavolo.</li>
+<li><strong>« Spendi troppo »:</strong> <a href="/it/blog/il-mio-partner-spende-troppo/">il litigio del risparmiatore e dello spendaccione</a>, che ricomincia perché « troppo » non ha la stessa definizione dalle due parti.</li>
+<li><strong>« <a href="/it/blog/come-dividere-le-spese-in-coppia/">Pago sempre io</a> »:</strong> al ristorante, per i regali, per la spesa. Spesso vero in euro, spesso falso nell'insieme: l'altro fa quello che non si vede sull'estratto conto.</li>
 <li><strong>I soldi dati alla famiglia:</strong> un prestito al fratello, un bonifico ai genitori, un regalo giudicato troppo grosso. È il litigio in cui ognuno difende il suo clan, e serve una regola prima che arrivi: oltre quale cifra si decide in due.</li>
 <li><strong>Il risparmio:</strong> uno vuole mettere da parte, l'altro vuole vivere. Hanno ragione tutti e due, e senza una cifra fissata il giorno dello stipendio, il litigio torna ogni mese.</li>
 </ul>`,
@@ -62,13 +62,13 @@ const article: BlogArticleData = {
 <li><strong>Le frasi in « io »:</strong> « mi sento sola con le bollette », « ho paura di non farcela se perdi il lavoro », « ho l'impressione di chiedere il permesso ». Niente « sei », niente « fai sempre ». Ognuno dice cosa gli fanno i soldi, ed è lì che si scopre il vero argomento.</li>
 <li><strong>Una decisione scritta:</strong> una regola, una sola, in una frase. « Ci avvisiamo sopra i 150 €. » « Mettiamo da parte 300 € il primo del mese. » « Il prestito a tua sorella lo decidiamo in due. » Senza decisione, il litigio torna. Con, ha un posto dove fermarsi.</li>
 </ol>
-<p>E perché i litigi non abbiano più occasione di nascere, l'appuntamento mensile sui soldi, a freddo, di cui parla l'articolo su <a href="/it/blog/parlare-di-soldi-in-coppia/">come parlare di soldi in coppia</a>: quello che ci si dice una domenica mattina con un caffè, non ce lo si urla un martedì sera.</p>`,
+<p>E perché i litigi non abbiano più occasione di nascere, spesso basta <a href="/it/blog/parlare-di-soldi-in-coppia/">un appuntamento mensile sui soldi, a freddo</a>: quello che ci si dice una domenica mattina con un caffè, non ce lo si urla un martedì sera.</p>`,
     },
     {
       id: "quando-non-basta",
       title: "Quando non basta",
       content: `<p>Se lo stesso litigio torna ogni settimana da mesi, se degenera ogni volta, se uno dei due ormai nasconde le sue spese per evitare la scenata, il metodo non basterà, perché non si tratta più di soldi. <strong>I soldi sono diventati il terreno su cui si gioca altro</strong>: un rancore, uno squilibrio, una mancanza di fiducia.</p>
-<p>In quel caso, due piste. La prima: fare tutte le domande sui soldi a freddo, ognuno per conto suo, e confrontare. La <a href="/it/valutazione-di-coppia/" data-bilan-src="article-argent">valutazione di coppia, ognuno sul proprio telefono</a>, dedica un intero ambito ai soldi, e un altro ai litigi, a come si innescano e a come finiscono: il rapporto mostra i due fianco a fianco, senza che nessuno abbia dovuto rilanciare l'argomento. La seconda, se ogni tentativo finisce a urla: un terzo. L'articolo sulla <a href="/it/blog/terapia-di-coppia/">terapia di coppia</a> spiega come funziona, e i soldi sono uno dei tre motivi più frequenti per cui le coppie ci vanno.</p>
+<p>In quel caso, due piste. La prima: fare tutte le domande sui soldi a freddo, <a href="/it/valutazione-di-coppia/" data-bilan-src="article-argent">ognuno per conto suo, e confrontare</a>. La seconda, se ogni tentativo finisce a urla: <a href="/it/blog/terapia-di-coppia/">farsi aiutare da un terzo</a>.</p>
 <a href="/it/blog/soldi-e-coppia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Soldi e coppia: come gestire i soldi in due senza che finisca in litigio</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

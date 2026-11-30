@@ -25,7 +25,7 @@ const article: BlogArticleData = {
       id: "why-money-causes-more-fights",
       title: "Why money causes more fights than anything else",
       content: `<p>In 2009, researchers asked about a hundred couples to note down every evening, for fifteen days, all their arguments: the topic, how long it lasted, how heated it got, and whether it got resolved. Money arguments weren't the most frequent, children and chores came first. <strong>But they were the longest, the most heated, the ones that came back most, and the ones that ended in agreement least often.</strong></p>
-<p>Three years later, another team went back to data on more than 4,500 couples interviewed five years apart, and looked at which disagreements at the first interview predicted a divorce by the second. Money disagreements came first, ahead of housework, in-laws, time together and sex. The guide on <a href="/en/blog/money-and-relationships/">money and relationships</a> starts from there.</p>
+<p>Three years later, another team went back to data on more than 4,500 couples interviewed five years apart, and looked at which disagreements at the first interview predicted a divorce by the second. <a href="/en/blog/money-and-relationships/">Money disagreements came first</a>, ahead of housework, in-laws, time together and sex.</p>
 <p>Why money, and not the rest? Because an argument about housework is about housework. An argument about money is about everything else, and that's what makes it so hard to finish.</p>`,
     },
     {
@@ -33,7 +33,7 @@ const article: BlogArticleData = {
       title: "What's hiding behind it",
       content: `<p>When you fight over a $200 purchase, you're not fighting over $200. You're fighting over one of these four things:</p>
 <ul>
-<li><strong>Power:</strong> who decides. Does the one who earns more get more of a say? Did the one who bought without telling take a decision for two on their own? The article <a href="/en/blog/my-partner-earns-more-than-me/">my partner earns more than me</a> looks at that slide.</li>
+<li><strong>Power:</strong> who decides. Does <a href="/en/blog/my-partner-earns-more-than-me/">the one who earns more</a> get more of a say? Did the one who bought without telling take a decision for two on their own?</li>
 <li><strong>Security:</strong> the one who's afraid of running short sees every expense as a risk. The one who feels safe sees every refusal as a deprivation. Both are afraid, not of the same thing.</li>
 <li><strong>Recognition:</strong> "I'm always the one paying" doesn't mean the other pays nothing. It means "you don't see what I do".</li>
 <li><strong>Childhood:</strong> the mother who counted everything, the father who went bankrupt, the fights at the table over the bills. Each of you arrives with a model, and believes it's the norm.</li>
@@ -45,8 +45,8 @@ const article: BlogArticleData = {
       title: "The five arguments every couple knows",
       content: `<ul>
 <li><strong>The purchase without telling:</strong> a bike, a phone, a jacket, discovered afterwards. What hurts isn't the price, it's being faced with a done deal. The solution has a name: an amount above which you tell each other, set by the two of you.</li>
-<li><strong>"You spend too much":</strong> the saver and spender argument, which starts again because "too much" doesn't mean the same on both sides. The article <a href="/en/blog/my-partner-spends-too-much/">my partner spends too much, or too little</a> gives the test that settles it and the rules that calm things down.</li>
-<li><strong>"I'm always the one paying":</strong> at the restaurant, for gifts, for groceries. Often true in dollars, often false overall: the other does what doesn't show on the statement. <a href="/en/blog/how-to-split-expenses-as-a-couple/">How to split expenses as a couple</a> puts both columns on the table.</li>
+<li><strong>"You spend too much":</strong> <a href="/en/blog/my-partner-spends-too-much/">the saver and spender argument</a>, which starts again because "too much" doesn't mean the same on both sides.</li>
+<li><strong>"<a href="/en/blog/how-to-split-expenses-as-a-couple/">I'm always the one paying</a>":</strong> at the restaurant, for gifts, for groceries. Often true in dollars, often false overall: the other does what doesn't show on the statement.</li>
 <li><strong>Money given to family:</strong> a loan to a brother, a transfer to parents, a gift judged too big. It's the argument where each defends their own side, and it needs a rule before it happens: above what amount you decide together.</li>
 <li><strong>Savings:</strong> one wants to put money aside, the other wants to live. Both are right, and without an amount set on payday, the argument comes back every month.</li>
 </ul>`,
@@ -62,13 +62,13 @@ const article: BlogArticleData = {
 <li><strong>The "I" sentences:</strong> "I feel alone with the bills", "I'm scared we won't manage if you lose your job", "I feel like I'm asking permission". No "you are", no "you always". Each says what money does to them, and that's where you discover the real subject.</li>
 <li><strong>A written decision:</strong> one rule, a single one, in one sentence. "We tell each other above $150." "We put $300 aside on the 1st." "The loan to your sister, we decide together." Without a decision, the argument comes back. With one, it has a place to stop.</li>
 </ol>
-<p>And so that arguments no longer get the chance to start, the monthly money session, calmly, described in the article on <a href="/en/blog/how-to-talk-about-money-with-your-partner/">how to talk about money with your partner</a>: what you say on a Sunday morning over coffee, you don't shout at each other on a Tuesday night.</p>`,
+<p>And so that arguments no longer get the chance to start, <a href="/en/blog/how-to-talk-about-money-with-your-partner/">a monthly money session, held calmly</a>, is often enough: what you say on a Sunday morning over coffee, you don't shout at each other on a Tuesday night.</p>`,
     },
     {
       id: "when-it-is-not-enough",
       title: "When that's not enough",
       content: `<p>If the same argument has come back every week for months, if it escalates every time, if one of you now hides their spending to avoid the scene, the method won't be enough, because it's no longer about money. <strong>Money has become the ground where something else is being fought over</strong>: a resentment, an imbalance, a lack of trust.</p>
-<p>In that case, two options. The first: ask all the money questions calmly, each on your own, and compare. The <a href="/en/relationship-assessment/" data-bilan-src="article-argent">relationship assessment, done on your own phones</a>, devotes a whole domain to money, and another to arguments, how they start and how they end: the report shows both side by side, without anyone having had to bring the subject up again. The second, if every attempt ends in shouting: a third person. The article on <a href="/en/blog/couples-therapy/">couples therapy</a> explains how it works, and money is one of the three most common reasons couples go.</p>
+<p>In that case, two options. The first: ask all the money questions calmly, <a href="/en/relationship-assessment/" data-bilan-src="article-argent">each on your own, and compare</a>. The second, if every attempt ends in shouting: <a href="/en/blog/couples-therapy/">getting help from a third person</a>.</p>
 <a href="/en/blog/money-and-relationships/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Money and relationships: how to manage money as a couple without it ending in a fight</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],
