@@ -124,7 +124,7 @@
     "plus": [
       {
         "titre": "What about a \"who knows me best\" quiz just about you?",
-        "texte": "<p>The questions in this quiz are the same for everyone. If you want a quiz about you, with your own questions, to send to your partner or your friends and see who knows you best, you can <a href=\"/en/create-your-own-quiz/\">write your own quiz</a> and share it with a link. It stays private and disappears after a week.</p>"
+        "texte": "<p>The questions in this quiz are the same for everyone. For questions just about you, you need to <a href=\"/en/create-your-own-quiz/\">write your own questions</a>: you send them with a link to your partner or your friends, and you see who knows you best. The quiz stays private and disappears after a week.</p>"
       }
     ]
   },

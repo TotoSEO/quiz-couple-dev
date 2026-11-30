@@ -173,11 +173,11 @@
     "title": "What a birth date can tell you about a couple",
     "p1": "This compatibility test starts from one thing only: your two dates of birth. Most of the time, a birth date is just for wishing someone a happy birthday, but three traditions also read a personality in it: numerology, Western astrology and Chinese astrology. The test runs both your dates through all three.",
     "p2": "Numerology turns the date into a number, the <strong>life path</strong>, which says how a person moves through life. Western astrology looks at the day and the month to find your sign, and Chinese astrology looks at the year to find your animal. These three readings don't say the same thing, which is exactly why we look at all three.",
-    "p3": "At the end, you get an overall score, a score for each of the three readings and explanations about the two of you. If you'd rather have <a href=\"/en/love-compatibility-test/\">a questionnaire to fill in together</a>, there's also a twenty-question test about how you each see life as a couple, another that starts <a href=\"/en/zodiac-signs-names-compatibility/\">from your first names and star signs</a>, and <a href=\"/en/love-calculator/\">a calculator that only looks at your first names</a>.",
+    "p3": "At the end, you get an overall score, a score for each of the three readings and explanations about the two of you.",
     "plus": [
       {
         "titre": "Can your date of birth tell you your love future?",
-        "texte": "<p>It's a question a lot of people ask, and the honest answer is no. A date of birth won't tell you who you'll meet, or when, or whether you'll ever get married. The test doesn't predict anything: it compares two personalities, as these three traditions describe them. Take it as a game, and as a good excuse to talk about your temperaments.</p><p>Plenty of people land on a page like this with another question in mind, and it isn't an astrology question. If that's you, you'd be better off with a test about <a href=\"/en/healthy-relationship-test/\">how you treat each other day to day</a>, or one that helps you get clear on <a href=\"/en/love-or-habit-test/\">what you still feel</a>. Those talk about what's going on between you today, not about what the stars were saying on the day you were born.</p>"
+        "texte": "<p>It's a question a lot of people ask, and the honest answer is no. A date of birth won't tell you who you'll meet, or when, or whether you'll ever get married. The test doesn't predict anything: it compares two personalities, as these three traditions describe them. Take it as a game, and as a good excuse to talk about your temperaments.</p>"
       }
     ]
   },
@@ -258,11 +258,10 @@
   },
   "section3": {
     "title": "The star sign, the sky on the day you were born",
-    "p1": "Your sun sign depends on the day and the month, not the year. It's the position of the Sun at the moment of your birth, and it's by far the best-known astrological piece of data. It describes a way of loving: what reassures you, what makes you run, the way you say things when they're difficult.",
+    "p1": "Your sun sign depends on the day and the month, not the year. It's the position of the Sun at the moment of your birth, and it's by far the best-known astrological piece of data. It describes <a href=\"/en/blog/zodiac-signs-in-love/\">a way of loving</a>: what reassures you, what makes you run, the way you say things when they're difficult.",
     "sub1Title": "The four elements, the real key",
     "sub1Text": "Before comparing sign by sign, you look at the elements. <strong>Fire</strong> (Aries, Leo, Sagittarius) charges ahead. <strong>Earth</strong> (Taurus, Virgo, Capricorn) builds. <strong>Air</strong> (Gemini, Libra, Aquarius) exchanges. <strong>Water</strong> (Cancer, Scorpio, Pisces) feels. Fire and Air feed each other, Earth and Water understand each other, and couples mixing two distant families have more translating to do for one another.",
-    "p2": "Watch out for the cusp dates. If you were born on the 20th or 21st, you might belong to the previous sign: the boundaries shift slightly from one year to the next. Our calculation uses the most common reference dates, the ones you'll find in almost every almanac.",
-    "p3": "If your sign interests you in particular, there's a full article for each of the twelve. The one on <a href=\"/en/blog/libra-love-compatibility/\">what Libra looks for in love</a> or the one on <a href=\"/en/blog/scorpio-love-compatibility/\">who can keep up with a Scorpio</a> go much further than a calculator ever could."
+    "p2": "Watch out for the cusp dates. If you were born on the 20th or 21st, you might belong to the previous sign: the boundaries shift slightly from one year to the next. Our calculation uses the most common reference dates, the ones you'll find in almost every almanac."
   },
   "section4": {
     "title": "The Chinese sign, which depends on the lunar new year",

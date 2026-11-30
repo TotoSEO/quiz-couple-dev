@@ -143,7 +143,7 @@
         </ul>
       </div>
       <% } %>
-      <p class="text-muted-foreground leading-relaxed mt-8"><%- t(ns + ':section3.apres', '') %></p>
+      <% const apres_section3 = t(ns + ':section3.apres', ''); if (apres_section3) { %><p class="text-muted-foreground leading-relaxed mt-8"><%- apres_section3 %></p><% } %>
     </section>
     <% } %>
 

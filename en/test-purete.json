@@ -80,7 +80,7 @@
           "texte": "It's no longer two people being scored, it's one story: what you did together, where you did it, and what you kept from each other. Answers are said out loud, which makes this mode considerably more dangerous."
         }
       ],
-      "p2": "The couple mode doesn't overlap with the couple test: one measures what you've done together, the other <a class=\"pu-lien-int\" href=\"{{testCouple}}\">where your relationship stands today</a>. Doing both back to back gives two very different readings of the same couple.",
+      "p2": "The couple mode measures what you've done together, not <a href=\"{{testCouple}}\">where your relationship stands today</a>.",
       "encart": {
         "titre": "One piece of advice before starting couple mode",
         "texte": "Some questions ask you to say out loud things that have never been said. If the subject is still raw between you, take the solo mode separately and compare nothing but the scores. The number is enough to start the discussion without forcing anyone into detail."

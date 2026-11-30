@@ -256,8 +256,9 @@
     <section class="mb-16">
       <h2 class="text-2xl md:text-3xl font-bold mb-6"><%= t(ns + ':section5.title', '') %></h2>
       <p class="text-muted-foreground leading-relaxed mb-4"><%- t(ns + ':section5.p1', '') %></p>
-      <p class="text-muted-foreground leading-relaxed mb-4"><%- t(ns + ':section5.p2', '') %></p>
-      <p class="text-muted-foreground leading-relaxed"><%- t(ns + ':section5.p3', '') %></p>
+      <% const s5p3 = t(ns + ':section5.p3', ''); %>
+      <p class="text-muted-foreground leading-relaxed<%= s5p3 ? ' mb-4' : '' %>"><%- t(ns + ':section5.p2', '') %></p>
+      <% if (s5p3) { %><p class="text-muted-foreground leading-relaxed"><%- s5p3 %></p><% } %>
     </section>
 
     <section class="mb-16">

@@ -80,7 +80,7 @@
           "texte": "Er worden geen twee mensen meer gescoord, maar een verhaal: wat jullie samen hebben gedaan, waar, en wat jullie voor elkaar hebben verzwegen. De antwoorden zeg je hardop, en dat maakt deze modus een stuk gevaarlijker."
         }
       ],
-      "p2": "De koppelmodus is geen dubbel werk met de relatietest: de een meet wat jullie samen hebben gedaan, de ander <a class=\"pu-lien-int\" href=\"{{testCouple}}\">hoe jullie relatie er vandaag voor staat</a>. Doe je ze na elkaar, dan krijg je twee heel verschillende blikken op hetzelfde stel.",
+      "p2": "De koppelmodus meet wat jullie samen hebben gedaan, niet <a href=\"{{testCouple}}\">hoe jullie relatie er vandaag voor staat</a>.",
       "encart": {
         "titre": "Een tip voordat je de koppelmodus start",
         "texte": "Sommige vragen vragen je om dingen hardop te zeggen die nog nooit gezegd zijn. Ligt het onderwerp nog gevoelig tussen jullie, doe dan allebei de modus alleen en vergelijk alleen de scores. Het getal is genoeg om het gesprek te beginnen zonder dat iemand details hoeft te geven."

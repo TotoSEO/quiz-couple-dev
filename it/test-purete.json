@@ -80,7 +80,7 @@
           "texte": "Qui non si valutano più due persone, si valuta una storia: quello che avete fatto insieme, dove l'avete fatto e quello che vi siete nascosti. Le risposte si dicono ad alta voce, il che rende questa modalità nettamente più pericolosa."
         }
       ],
-      "p2": "La modalità in coppia non fa doppione con il test di coppia: la prima misura quello che avete fatto insieme, il secondo <a class=\"pu-lien-int\" href=\"{{testCouple}}\">a che punto è la vostra relazione oggi</a>. Farli uno dopo l'altro dà due letture molto diverse della stessa coppia.",
+      "p2": "La modalità in coppia misura quello che avete fatto insieme, non <a href=\"{{testCouple}}\">a che punto è la vostra relazione oggi</a>.",
       "encart": {
         "titre": "Un consiglio prima di lanciare la modalità in coppia",
         "texte": "Alcune domande chiedono di dire ad alta voce cose che non sono mai state dette. Se l'argomento è ancora caldo tra voi, fate la modalità in solitaria ciascuno per conto proprio e confrontate solo i punteggi. La cifra basta ad avviare il discorso senza obbligare nessuno a entrare nei dettagli."

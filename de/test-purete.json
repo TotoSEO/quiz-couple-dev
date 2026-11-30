@@ -80,7 +80,7 @@
           "texte": "Hier werden nicht mehr zwei Menschen bewertet, sondern eine Geschichte: was ihr zusammen gemacht habt, wo ihr es gemacht habt, und was ihr voreinander verschwiegen habt. Die Antworten werden laut gesagt, was diesen Modus deutlich gefährlicher macht."
         }
       ],
-      "p2": "Der Paarmodus ist keine Wiederholung des Paartests: Der eine misst, was ihr zusammen gemacht habt, der andere, <a class=\"pu-lien-int\" href=\"{{testCouple}}\">wo eure Beziehung heute steht</a>. Wer beide hintereinander macht, bekommt zwei sehr verschiedene Blicke auf dasselbe Paar.",
+      "p2": "Der Paarmodus misst, was ihr zusammen gemacht habt, nicht, <a href=\"{{testCouple}}\">wo eure Beziehung heute steht</a>.",
       "encart": {
         "titre": "Ein Rat vor dem Start des Paarmodus",
         "texte": "Manche Fragen verlangen, Dinge laut auszusprechen, die nie gesagt wurden. Wenn das Thema zwischen euch noch heiß ist, macht den Solomodus jeder für sich und vergleicht nur die Punktzahlen. Die Zahl reicht, um das Gespräch zu starten, ohne jemanden zu Details zu zwingen."

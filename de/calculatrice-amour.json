@@ -69,7 +69,7 @@
   },
   "suite": {
     "titre": "Wie wäre es mit dem echten Test?",
-    "texte": "Dieser Prozentwert ist ein Spiel, er zählt Buchstaben. Wenn ihr messen wollt, worauf es wirklich ankommt, gibt es einen Test mit zwanzig Fragen für euch beide, zu <a href=\"/de/liebeskompatibilitaet-test/\">Geld, Kindern, Alltag oder Treue</a>. Da bedeutet das Ergebnis etwas.",
+    "texte": "Dieser Prozentwert ist ein Spiel, er zählt Buchstaben. Wenn ihr messen wollt, worauf es wirklich ankommt, gibt es einen Test mit zwanzig Fragen für euch beide, zu Geld, Kindern, Alltag oder Treue. Da bedeutet das Ergebnis etwas.",
     "bouton": "Den Test mit 20 Fragen machen",
     "autresTitre": "Diese Rechner könnten euch auch gefallen:",
     "cartesTitre": "Das könnte euch auch gefallen:",
@@ -92,7 +92,7 @@
     "title": "Bedeutet der Prozentwert etwas?",
     "p1": "Nein. Deinen Namen hast du dir nicht ausgesucht, und er sagt nichts darüber, wie du liebst, wie du streitest oder wie du Pläne schmiedest. Zwei Menschen bei 38 % können dreißig Jahre zusammen verbringen, und zwei Menschen bei 97 % können sich nach sechs Monaten trennen.",
     "p2": "Was die Zahl dagegen gut kann, ist ein Gespräch eröffnen. Man tippt die beiden Namen ein, lacht über das Ergebnis, probiert die Spitznamen, und von einem zum anderen redet man plötzlich über ernstere Dinge. So tauchen <a href=\"/de/fragen-fuer-paare/\">die guten Fragen meistens in einem Gespräch auf</a>, ohne dass sie jemand vorbereitet hätte.",
-    "p3": "Wenn ihr eine Zahl wollt, die auf etwas Echtem beruht, müsst ihr Fragen zu eurem gemeinsamen Leben beantworten, nicht zu euren Namen. Genau das macht unser Test mit zwanzig Fragen, und das ist eine völlig andere Übung."
+    "p3": "Wenn ihr eine Zahl wollt, die auf etwas Echtem beruht, müsst ihr <a href=\"/de/liebeskompatibilitaet-test/\">Fragen zu eurem gemeinsamen Leben</a> beantworten, nicht zu euren Namen."
   },
   "section4": {
     "title": "Die berühmten Paare im Rechner",
@@ -102,8 +102,7 @@
   "section5": {
     "title": "Euer Ergebnis ist niedrig, na und?",
     "p1": "Versucht es zuerst mit euren Spitznamen. Der Rechner schaut auf Buchstaben, also ergeben «Tom» und «Lisa» nicht dasselbe wie «Thomas» und «Elisa». Viele Paare finden ihr bestes Ergebnis mit den Kosenamen, die sie wirklich benutzen.",
-    "p2": "Und denkt daran, woher die Zahl kommt. Ein niedriges Ergebnis heißt, dass eure Namen wenige Buchstaben teilen und dass ihre Rhythmen auseinandergehen. Mehr sagt es nicht. Wenn euch die eigentliche Frage umtreibt, bringen euch <a href=\"/de/liebeskompatibilitaet-test/\">zwanzig Fragen zu euren Werten und euren Plänen</a> viel mehr als eine Rechnung über Buchstaben.",
-    "p3": "Und wenn ihr im Spielerischen bleiben wollt, haben wir zwei weitere Werkzeuge im selben Geist: die <a href=\"/de/sternzeichen-vornamen-kompatibilitaet/\">Kompatibilität nach Vornamen und Sternzeichen</a>, und die <a href=\"/de/liebeskompatibilitaet-geburtsdatum/\">Verknüpfung eurer beiden Geburtsdaten</a>. Und wer schon ein Paar ist, kann auch <a href=\"/de/beziehungszaehler/\">die Tage seit dem Anfang der Geschichte zählen</a>, jeden Morgen aktualisiert."
+    "p2": "Und denkt daran, woher die Zahl kommt. Ein niedriges Ergebnis heißt, dass eure Namen wenige Buchstaben teilen und dass ihre Rhythmen auseinandergehen. Mehr sagt es nicht."
   },
   "faq": {
     "title": "Die Fragen, die uns gestellt werden",

@@ -173,11 +173,11 @@
     "title": "Was ein Geburtsdatum über ein Paar sagen kann",
     "p1": "Dieser Test geht von einer einzigen Angabe aus: euren beiden Geburtsdaten. Meistens braucht man ein Geburtsdatum nur, um zum Geburtstag zu gratulieren, aber drei Traditionen lesen darin auch einen Charakter: die Numerologie, die westliche Astrologie und die chinesische Astrologie. Der Test lässt eure beiden Daten durch alle drei laufen.",
     "p2": "Die Numerologie macht daraus eine Zahl, die <strong>Lebenszahl</strong>, die sagt, wie ein Mensch durchs Leben geht. Die westliche Astrologie schaut auf Tag und Monat, um euer Sternzeichen zu finden, und die chinesische Astrologie auf das Jahr, um euer Tier zu finden. Diese drei Lesarten sagen nicht dasselbe, und genau deshalb schauen wir uns alle drei an.",
-    "p3": "Am Ende habt ihr eine Gesamtwertung, eine Wertung für jede der drei Lesarten und Erklärungen, die von euch beiden handeln. Wenn ihr lieber <a href=\"/de/liebeskompatibilitaet-test/\">einen Fragebogen zu zweit ausfüllt</a>, gibt es auch einen Test mit zwanzig Fragen dazu, wie ihr euer Leben als Paar seht, einen, der <a href=\"/de/sternzeichen-vornamen-kompatibilitaet/\">von euren Vornamen und Sternzeichen</a> ausgeht, und <a href=\"/de/liebesrechner/\">einen Rechner, der nur eure Vornamen vergleicht</a>.",
+    "p3": "Am Ende habt ihr eine Gesamtwertung, eine Wertung für jede der drei Lesarten und Erklärungen, die von euch beiden handeln.",
     "plus": [
       {
         "titre": "Kann man seine Liebeszukunft am Geburtsdatum ablesen?",
-        "texte": "<p>Diese Frage stellen sich viele, und die ehrliche Antwort ist nein. Ein Geburtsdatum verrät nicht, wen man kennenlernt, wann das passiert oder ob man eines Tages heiratet. Der Test sagt nichts voraus: Er vergleicht zwei Charaktere, so wie diese drei Traditionen sie beschreiben. Nehmt ihn als Spiel und als guten Anlass, über eure Temperamente zu reden.</p><p>Viele Menschen landen mit einer anderen Frage im Kopf auf so einer Seite, und es ist keine Frage der Astrologie. Wenn das auf euch zutrifft, passt ein Test besser, der fragt, <a href=\"/de/gesunde-beziehung-test/\">wie ihr im Alltag miteinander umgeht</a>, oder einer, der klärt, <a href=\"/de/liebe-oder-gewohnheit-test/\">was ihr noch füreinander empfindet</a>. Die sprechen über das, was heute zwischen euch passiert, nicht über das, was die Sterne am Tag eurer Geburt sagten.</p>"
+        "texte": "<p>Diese Frage stellen sich viele, und die ehrliche Antwort ist nein. Ein Geburtsdatum verrät nicht, wen man kennenlernt, wann das passiert oder ob man eines Tages heiratet. Der Test sagt nichts voraus: Er vergleicht zwei Charaktere, so wie diese drei Traditionen sie beschreiben. Nehmt ihn als Spiel und als guten Anlass, über eure Temperamente zu reden.</p>"
       }
     ]
   },
@@ -258,11 +258,10 @@
   },
   "section3": {
     "title": "Das Sternzeichen, der Himmel am Tag eurer Geburt",
-    "p1": "Euer Sonnenzeichen hängt vom Tag und vom Monat ab, nicht vom Jahr. Es ist der Stand der Sonne im Moment eurer Geburt und mit Abstand die bekannteste astrologische Angabe. Es beschreibt eine Art zu lieben: was euch beruhigt, was euch fliehen lässt, wie ihr Dinge sagt, wenn sie schwierig werden.",
+    "p1": "Euer Sonnenzeichen hängt vom Tag und vom Monat ab, nicht vom Jahr. Es ist der Stand der Sonne im Moment eurer Geburt und mit Abstand die bekannteste astrologische Angabe. Es beschreibt <a href=\"/de/blog/sternzeichen-in-der-liebe/\">eine Art zu lieben</a>: was euch beruhigt, was euch fliehen lässt, wie ihr Dinge sagt, wenn sie schwierig werden.",
     "sub1Title": "Die vier Elemente, der eigentliche Schlüssel",
     "sub1Text": "Noch bevor man Zeichen für Zeichen vergleicht, schaut man auf die Elemente. Das <strong>Feuer</strong> (Widder, Löwe, Schütze) prescht vor. Die <strong>Erde</strong> (Stier, Jungfrau, Steinbock) baut auf. Die <strong>Luft</strong> (Zwillinge, Waage, Wassermann) tauscht sich aus. Das <strong>Wasser</strong> (Krebs, Skorpion, Fische) fühlt. Feuer und Luft nähren einander, Erde und Wasser verstehen sich, und Paare aus zwei weit entfernten Familien müssen einander mehr übersetzen.",
-    "p2": "Achtung bei den Grenzdaten. Wer am 20. oder 21. geboren ist, gehört womöglich zum vorherigen Zeichen: Die Grenzen verschieben sich von Jahr zu Jahr leicht. Unsere Berechnung nutzt die gängigsten Referenzdaten, die in nahezu jedem Kalender stehen.",
-    "p3": "Wenn euch euer Zeichen besonders interessiert, gibt es zu jedem der zwölf einen ausführlichen Artikel. Der über <a href=\"/de/blog/liebeskompatibilitaet-waage/\">das, was die Waage in der Liebe sucht</a>, oder der darüber, <a href=\"/de/blog/liebeskompatibilitaet-skorpion/\">wer mit einem Skorpion mithalten kann</a>, gehen viel weiter, als es ein Rechner je könnte."
+    "p2": "Achtung bei den Grenzdaten. Wer am 20. oder 21. geboren ist, gehört womöglich zum vorherigen Zeichen: Die Grenzen verschieben sich von Jahr zu Jahr leicht. Unsere Berechnung nutzt die gängigsten Referenzdaten, die in nahezu jedem Kalender stehen."
   },
   "section4": {
     "title": "Das chinesische Sternzeichen, das vom Mondneujahr abhängt",
