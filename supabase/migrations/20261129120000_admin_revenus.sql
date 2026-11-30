@@ -5,15 +5,12 @@
 -- que quand je vais sur une slide de mon admin ça ne charge que cette
 -- dernière »). Trois choses, appliquées par admin-base.yml ; idempotente.
 --
--- 1. Le montant des ventes du thème astral dans ses compteurs. Jusque-là,
---    astro_compteurs ne gardait que le nombre de ventes, et le montant se
---    lisait sur les commandes, qu'astro_menage efface six mois après le
---    paiement : le revenu de l'onglet aurait fondu à partir de mai 2027. Un
---    déclencheur ajoute désormais le montant payé (puis remboursé) à la ligne
---    du jour, sans toucher au nombre, que la fonction astro compte elle-même
---    (astro_compte, appelée juste après la mise à jour de la commande). Les
---    ventes d'avant sont reprises une fois, sur les lignes qui n'ont encore
---    aucun montant : rejouer la migration après le ménage ne retire rien.
+-- 1. Le montant des ventes du thème astral dans ses compteurs : la colonne,
+--    que get_revenus_globaux lit. Depuis le 30 novembre 2026, c'est la base
+--    qui compte chaque vente du thème astral, nombre et montant ensemble
+--    (astro_compte_vente, dans 20261124120000_astro_rapports.sql, appliquée
+--    par astro-base.yml) ; le déclencheur du 29 novembre, qui n'ajoutait que
+--    le montant, en est parti.
 --
 -- 2. get_revenus_globaux() : les ventes jour par jour de l'évaluation à deux,
 --    de l'évaluation seul(e) (le point sur ma relation et l'ancien seul(e))
@@ -36,50 +33,6 @@
 
 -- ── 1. Le montant des ventes du thème astral ────────────────────────────
 alter table public.astro_compteurs add column if not exists montant integer not null default 0;
-
-create or replace function public.astro_compte_montant()
-returns trigger
-language plpgsql
-security definer
-set search_path = public
-as $$
-declare
-  jour_paris date := (now() at time zone 'Europe/Paris')::date;
-begin
-  if old.paye_le is null and new.paye_le is not null and coalesce(new.paiement_montant, 0) > 0 then
-    insert into public.astro_compteurs (jour, etape, n, montant)
-    values (jour_paris, 'paye', 0, new.paiement_montant)
-    on conflict (jour, etape) do update set montant = astro_compteurs.montant + excluded.montant;
-  end if;
-  if old.rembourse_le is null and new.rembourse_le is not null and coalesce(new.paiement_montant, 0) > 0 then
-    insert into public.astro_compteurs (jour, etape, n, montant)
-    values (jour_paris, 'rembourse', 0, new.paiement_montant)
-    on conflict (jour, etape) do update set montant = astro_compteurs.montant + excluded.montant;
-  end if;
-  return new;
-end
-$$;
-revoke all on function public.astro_compte_montant() from public, anon, authenticated;
-
-drop trigger if exists astro_rapports_montant on public.astro_rapports;
-create trigger astro_rapports_montant
-  after update of paye_le, rembourse_le on public.astro_rapports
-  for each row execute function public.astro_compte_montant();
-
--- Les ventes et les remboursements d'avant le déclencheur, une seule fois.
-update public.astro_compteurs c set montant = s.m
-from (
-  select (paye_le at time zone 'Europe/Paris')::date as jour, sum(coalesce(paiement_montant, 0)) as m
-  from public.astro_rapports where paye_le is not null group by 1
-) s
-where c.etape = 'paye' and c.jour = s.jour and c.montant = 0 and s.m > 0;
-
-update public.astro_compteurs c set montant = s.m
-from (
-  select (rembourse_le at time zone 'Europe/Paris')::date as jour, sum(coalesce(paiement_montant, 0)) as m
-  from public.astro_rapports where rembourse_le is not null group by 1
-) s
-where c.etape = 'rembourse' and c.jour = s.jour and c.montant = 0 and s.m > 0;
 
 -- ── 2. Les ventes jour par jour ─────────────────────────────────────────
 create or replace function public.get_revenus_globaux()
@@ -159,5 +112,4 @@ notify pgrst, 'reload schema';
 select to_regprocedure('public.get_revenus_globaux()') is not null as revenus_ok,
        to_regprocedure('public.get_admin_pastilles(timestamptz)') is not null as pastilles_ok,
        has_function_privilege('anon', 'public.get_revenus_globaux()', 'execute') as anon_revenus,
-       has_function_privilege('anon', 'public.get_admin_pastilles(timestamptz)', 'execute') as anon_pastilles,
-       (select count(*) from pg_trigger where tgname = 'astro_rapports_montant') as declencheur;
+       has_function_privilege('anon', 'public.get_admin_pastilles(timestamptz)', 'execute') as anon_pastilles;

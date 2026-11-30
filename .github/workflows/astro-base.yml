@@ -4,9 +4,11 @@ name: Thème astral · base
 # Supabase, comme livre-base.yml, avec les secrets déjà là
 # (SUPABASE_ACCESS_TOKEN et SUPABASE_PROJECT_REF) : la table astro_rapports
 # (les commandes, écrites par la fonction astro avec la clé de service), ses
-# compteurs (astro_compte), le ménage de chaque nuit (pg_cron astro-menage)
-# et get_astro_tableau, que l'onglet Thème astral de l'admin lit par
-# admin-stats. Puis 20261128150000_preuves_achats.sql : get_preuves_achats,
+# compteurs (astro_compte pour les étapes de la page ; depuis le 30 novembre
+# 2026, le déclencheur astro_rapports_vente compte chaque vente, une seule
+# fois, au moment où la commande passe à payée), le ménage de chaque nuit
+# (pg_cron astro-menage) et get_astro_tableau, que l'onglet Thème astral de
+# l'admin lit par admin-stats. Puis 20261128150000_preuves_achats.sql : get_preuves_achats,
 # les personnes qui ont débloqué leur évaluation et les couples qui ont
 # débloqué leur thème astral, que les pages de vente affichent (lue par le
 # site à la construction, avec la clé publique). Idempotentes : les relancer
@@ -50,7 +52,7 @@ jobs:
             head -c 800 reponse.json; echo
             if [ "$code" -ge 300 ]; then exit 1; fi
           done
-      - name: Vérifier les tables, les droits et le ménage
+      - name: Vérifier les tables, les droits, le déclencheur des ventes et le ménage
         run: |
           q="select to_regclass('public.astro_rapports') is not null as table_ok,
                     to_regclass('public.astro_compteurs') is not null as compteurs_ok,
@@ -60,6 +62,9 @@ jobs:
                     has_function_privilege('anon', 'public.astro_compte(text)', 'execute') as anon_compte,
                     has_function_privilege('anon', 'public.get_astro_tableau(integer)', 'execute') as anon_tableau,
                     has_function_privilege('anon', 'public.get_preuves_achats()', 'execute') as anon_preuves,
+                    has_function_privilege('anon', 'public.astro_compte_vente()', 'execute') as anon_vente,
+                    (select count(*) from pg_trigger where tgname = 'astro_rapports_vente') as declencheur,
+                    (select count(*) from pg_trigger where tgname = 'astro_rapports_montant') as ancien_declencheur,
                     (select count(*) from cron.job where jobname = 'astro-menage') as menage"
           jq -n --arg q "$q" '{query: $q}' > requete.json
           curl -sS -X POST "https://api.supabase.com/v1/projects/$SUPABASE_PROJECT_REF/database/query" \
@@ -67,7 +72,8 @@ jobs:
             --data @requete.json | tee reponse.json; echo
           jq -e '.[0].table_ok == true and .[0].compteurs_ok == true and .[0].anon_lit == false and .[0].anon_ecrit == false
                  and .[0].service_ecrit == true and .[0].anon_compte == false and .[0].anon_tableau == false
-                 and .[0].anon_preuves == true and .[0].menage == 1' reponse.json > /dev/null
+                 and .[0].anon_preuves == true and .[0].anon_vente == false and .[0].declencheur == 1
+                 and .[0].ancien_declencheur == 0 and .[0].menage == 1' reponse.json > /dev/null
 
   # La fonction astro arrive par deploy-functions.yml, lancé par le même push :
   # la sonde attend qu'elle réponde, puis ouvre une page de paiement sans

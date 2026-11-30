@@ -2,14 +2,15 @@ name: Admin · revenus globaux et pastilles
 
 # Applique 20261129120000_admin_revenus.sql par l'API de gestion de Supabase,
 # comme astro-base.yml, avec les secrets déjà là (SUPABASE_ACCESS_TOKEN et
-# SUPABASE_PROJECT_REF) : le montant des ventes du thème astral gardé dans
-# ses compteurs (un déclencheur sur astro_rapports), get_revenus_globaux,
-# que lit l'onglet « Revenus globaux » de l'admin, et get_admin_pastilles,
-# les trois nombres des pastilles du menu. Les deux fonctions passent par
-# admin-stats et sont fermées à la clé publique. Idempotente : la relancer
-# (« Run workflow ») est sans risque. Le journal est public : il ne dit que
-# si les fonctions, le déclencheur et les droits sont en place, jamais un
-# compte.
+# SUPABASE_PROJECT_REF) : la colonne du montant des ventes du thème astral
+# dans ses compteurs (le déclencheur qui compte chaque vente est dans la
+# migration du thème astral, astro-base.yml, depuis le 30 novembre 2026),
+# get_revenus_globaux, que lit l'onglet « Revenus globaux » de l'admin, et
+# get_admin_pastilles, les trois nombres des pastilles du menu. Les deux
+# fonctions passent par admin-stats et sont fermées à la clé publique.
+# Idempotente : la relancer (« Run workflow ») est sans risque. Le journal
+# est public : il ne dit que si les fonctions et les droits sont en place,
+# jamais un compte.
 
 on:
   push:
@@ -25,7 +26,7 @@ concurrency:
 
 jobs:
   migration:
-    name: Revenus globaux, montant du thème astral et pastilles
+    name: Revenus globaux et pastilles
     runs-on: ubuntu-latest
     env:
       SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
@@ -43,7 +44,7 @@ jobs:
           echo "$f : réponse $code"
           head -c 800 reponse.json; echo
           if [ "$code" -ge 300 ]; then exit 1; fi
-      - name: Vérifier les fonctions, le déclencheur et les droits
+      - name: Vérifier les fonctions et les droits
         run: |
           q="select to_regprocedure('public.get_revenus_globaux()') is not null as revenus_ok,
                     to_regprocedure('public.get_admin_pastilles(timestamptz)') is not null as pastilles_ok,
@@ -51,14 +52,13 @@ jobs:
                     has_function_privilege('anon', 'public.get_admin_pastilles(timestamptz)', 'execute') as anon_pastilles,
                     has_function_privilege('service_role', 'public.get_revenus_globaux()', 'execute') as service_revenus,
                     has_function_privilege('service_role', 'public.get_admin_pastilles(timestamptz)', 'execute') as service_pastilles,
-                    (select count(*) from pg_trigger where tgname = 'astro_rapports_montant') as declencheur,
                     exists (select 1 from information_schema.columns where table_schema = 'public' and table_name = 'astro_compteurs' and column_name = 'montant') as colonne"
           jq -n --arg q "$q" '{query: $q}' > requete.json
           curl -sS -X POST "https://api.supabase.com/v1/projects/$SUPABASE_PROJECT_REF/database/query" \
             -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" -H 'Content-Type: application/json' \
             --data @requete.json | tee reponse.json; echo
           jq -e '.[0].revenus_ok == true and .[0].pastilles_ok == true and .[0].anon_revenus == false and .[0].anon_pastilles == false
-                 and .[0].service_revenus == true and .[0].service_pastilles == true and .[0].declencheur == 1 and .[0].colonne == true' reponse.json > /dev/null
+                 and .[0].service_revenus == true and .[0].service_pastilles == true and .[0].colonne == true' reponse.json > /dev/null
       # Les remboursements notés en base, en comptes seulement (29 novembre
       # 2026 : l'onglet « Revenus globaux » a montré une ligne de
       # remboursement alors que Stripe n'en a aucun). Ne fait jamais échouer
