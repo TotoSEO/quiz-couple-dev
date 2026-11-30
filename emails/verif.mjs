@@ -210,6 +210,37 @@ await etape('Les e-mails transactionnels, en chiffres', async () => {
   }
 });
 
+// L'e1 dans la minute, jour par jour (30 novembre 2026) : les cumuls du
+// dessus ne disent pas quand les ouvertures ont bougé. Brevo compte chaque
+// événement le jour où il arrive (une ouverture du lendemain va au
+// lendemain) ; le taux d'un jour se lit donc à volume d'envoi stable.
+await etape('L\'e1 dans la minute, jour par jour', async () => {
+  const fin = new Date().toISOString().slice(0, 10);
+  const debut = new Date(Date.now() - 27 * 864e5).toISOString().slice(0, 10);
+  const champs = ['requests', 'delivered', 'uniqueOpens', 'uniqueClicks', 'hardBounces', 'softBounces', 'spamReports'];
+  const jours = new Map();
+  for (const version of ['a', 'b']) {
+    try {
+      const r = await brevo.statsParJour({ debut, fin, tag: etiquette(version, 'e1') });
+      for (const j of (r && r.reports) || []) {
+        const cle = String(j.date || '').slice(0, 10);
+        if (!cle) continue;
+        const s = jours.get(cle) || { a: 0, b: 0, ...Object.fromEntries(champs.map((f) => [f, 0])) };
+        for (const f of champs) s[f] += Number(j[f]) || 0;
+        s[version] += Number(j.requests) || 0;
+        jours.set(cle, s);
+      }
+    } catch (e) {
+      return info(`statistiques par jour illisibles (${e.message})`);
+    }
+  }
+  if (!jours.size) return info('aucun jour lu');
+  const pct = (n, d) => (d ? `${(Math.round((1000 * n) / d) / 10).toLocaleString('fr-FR')} %` : '-');
+  for (const [jour, s] of [...jours].sort(([x], [y]) => (x < y ? -1 : 1))) {
+    info(`${jour} : ${s.requests} envoyés (maquette ${s.a}, sobre ${s.b}) · ${s.delivered} remis · ${s.uniqueOpens} ouvertures (${pct(s.uniqueOpens, s.delivered)}) · ${s.uniqueClicks} clics (${pct(s.uniqueClicks, s.delivered)}) · ${s.hardBounces + s.softBounces} rebonds · ${s.spamReports} spam`);
+  }
+});
+
 await etape('La file du soir', async () => {
   if (!avecSupabase) return info('SUPABASE_ACCESS_TOKEN et SUPABASE_PROJECT_REF absents : pas lue');
   const { connexion } = await import('./base.mjs');
