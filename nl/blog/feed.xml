@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/nl/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>De artikelen van Quiz Couple over relaties, psychologie en liefdesverhalen.</description>
     <language>nl</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/nl/blog/</link>
     </image>
+    <item>
+      <title>Hoe gaat relatietherapie? Van het eerste telefoontje tot de laatste sessie</title>
+      <link>https://quiz-couple.com/nl/blog/hoe-gaat-relatietherapie/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/hoe-gaat-relatietherapie/</guid>
+      <pubDate>Mon, 30 Nov 2026 07:30:00 GMT</pubDate>
+      <category>Relatie</category>
+      <description>Hoe relatietherapie gaat: de eerste afspraak, wat de therapeut vraagt, hoe vaak je gaat, de oefeningen tussen de sessies door en hoe het eindigt.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple-comment-ca-se-passe.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Relatietherapie: hoe het werkt, wat het kost en hoe je begint</title>
       <link>https://quiz-couple.com/nl/blog/relatietherapie/</link>
@@ -272,15 +281,6 @@
       <category>Relatie</category>
       <description>Intimiteit zit niet alleen onder de dekens: ook in de vragen die je elkaar durft te stellen. 65 intieme vragen voor koppels, van teder tot heet.</description>
       <media:content url="https://quiz-couple.com/blog/questions-intimes-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>De narcistische manipulator: hoe herken je hem?</title>
-      <link>https://quiz-couple.com/nl/blog/narcistische-manipulator/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/narcistische-manipulator/</guid>
-      <pubDate>Tue, 15 Sep 2026 11:53:00 GMT</pubDate>
-      <category>Psychologie</category>
-      <description>De technieken van een narcistische manipulator op volgorde, zijn zwakke plekken, wat stilte met hem doet en hoe hij reageert als je hem doorziet.</description>
-      <media:content url="https://quiz-couple.com/blog/manipulateur-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

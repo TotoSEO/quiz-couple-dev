@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Los artículos de Quiz Couple sobre la vida en pareja, la psicología y las historias de amor.</description>
     <language>es</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/es/blog/</link>
     </image>
+    <item>
+      <title>¿Cómo es una terapia de pareja? De la primera llamada a la última sesión</title>
+      <link>https://quiz-couple.com/es/blog/como-es-una-terapia-de-pareja/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/es/blog/como-es-una-terapia-de-pareja/</guid>
+      <pubDate>Mon, 30 Nov 2026 07:30:00 GMT</pubDate>
+      <category>Vida en pareja</category>
+      <description>Cómo es una terapia de pareja: la primera cita, lo que pregunta el terapeuta, cada cuánto se va, los ejercicios entre sesiones y cómo termina.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple-comment-ca-se-passe.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Terapia de pareja: cómo funciona, cuánto cuesta y por dónde empezar</title>
       <link>https://quiz-couple.com/es/blog/terapia-de-pareja/</link>
@@ -272,15 +281,6 @@
       <category>Vida en pareja</category>
       <description>La intimidad no está solo debajo de las sábanas: está también en las preguntas que uno se atreve a hacer. 65 preguntas íntimas, de lo tierno a lo ardiente.</description>
       <media:content url="https://quiz-couple.com/blog/questions-intimes-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>El manipulador narcisista: cómo detectarlo fácilmente</title>
-      <link>https://quiz-couple.com/es/blog/manipulador-narcisista/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/es/blog/manipulador-narcisista/</guid>
-      <pubDate>Tue, 15 Sep 2026 11:53:00 GMT</pubDate>
-      <category>Psicología</category>
-      <description>Sus técnicas en el orden en que las saca, sus puntos débiles reales, el efecto del silencio sobre él y sus reacciones cuando lo desenmascaran. El manual completo.</description>
-      <media:content url="https://quiz-couple.com/blog/manipulateur-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

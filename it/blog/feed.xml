@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/it/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Gli articoli di Quiz Couple sulla vita di coppia, la psicologia e le storie d&#39;amore.</description>
     <language>it</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/it/blog/</link>
     </image>
+    <item>
+      <title>Come funziona una terapia di coppia? Dalla prima telefonata all&#39;ultima seduta</title>
+      <link>https://quiz-couple.com/it/blog/come-funziona-la-terapia-di-coppia/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/it/blog/come-funziona-la-terapia-di-coppia/</guid>
+      <pubDate>Mon, 30 Nov 2026 07:30:00 GMT</pubDate>
+      <category>Vita di coppia</category>
+      <description>Come funziona una terapia di coppia: il primo appuntamento, cosa chiede il terapeuta, ogni quanto si va, gli esercizi tra una seduta e l&#39;altra e come finisce.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple-comment-ca-se-passe.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Terapia di coppia: come funziona, quanto costa e da dove cominciare</title>
       <link>https://quiz-couple.com/it/blog/terapia-di-coppia/</link>
@@ -272,15 +281,6 @@
       <category>Vita di coppia</category>
       <description>L&#39;intimità non è solo sotto le coperte: è anche nelle domande che si osa farsi. 65 domande intime, graduate dal tenero al bollente.</description>
       <media:content url="https://quiz-couple.com/blog/questions-intimes-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Il manipolatore narcisista: come riconoscerlo facilmente</title>
-      <link>https://quiz-couple.com/it/blog/manipolatore-narcisista/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/it/blog/manipolatore-narcisista/</guid>
-      <pubDate>Tue, 15 Sep 2026 11:53:00 GMT</pubDate>
-      <category>Psicologia</category>
-      <description>Le sue tecniche nell&#39;ordine in cui le tira fuori, i suoi veri punti deboli, l&#39;effetto del silenzio su di lui e le sue reazioni quando viene smascherato.</description>
-      <media:content url="https://quiz-couple.com/blog/manipulateur-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

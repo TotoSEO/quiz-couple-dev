@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Les articles de Quiz Couple sur la vie de couple, la psychologie et les histoires d&#39;amour.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Le blog</title>
       <link>https://quiz-couple.com/blog/</link>
     </image>
+    <item>
+      <title>Comment se passe une thérapie de couple ? Du premier appel à la dernière séance</title>
+      <link>https://quiz-couple.com/blog/therapie-de-couple-comment-ca-se-passe/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/blog/therapie-de-couple-comment-ca-se-passe/</guid>
+      <pubDate>Mon, 30 Nov 2026 07:30:00 GMT</pubDate>
+      <category>Vie de couple</category>
+      <description>Comment se passe une thérapie de couple : le premier rendez-vous, ce que le thérapeute demande, le rythme des séances, les exercices, et comment ça se termine.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple-comment-ca-se-passe.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Thérapie de couple : comment ça se passe, ce que ça coûte, et par où commencer</title>
       <link>https://quiz-couple.com/blog/therapie-de-couple/</link>
@@ -272,15 +281,6 @@
       <category>Vie de couple</category>
       <description>Après des années ensemble, on croit avoir fait le tour. Erreur ! 60 questions à vous poser à deux pour vérifier... et vous redécouvrir au passage.</description>
       <media:content url="https://quiz-couple.com/blog/questions-pour-mieux-se-connaitre-en-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Est-ce que je l&#39;aime, ou est-ce que j&#39;ai peur de le perdre ?</title>
-      <link>https://quiz-couple.com/blog/amour-ou-dependance-affective/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/blog/amour-ou-dependance-affective/</guid>
-      <pubDate>Tue, 06 Oct 2026 07:45:00 GMT</pubDate>
-      <category>Psychologie</category>
-      <description>On confond facilement aimer fort et avoir peur de perdre. Les 7 différences entre amour et dépendance affective, et le test mental qui départage les deux.</description>
-      <media:content url="https://quiz-couple.com/blog/amour-ou-dependance-affective.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

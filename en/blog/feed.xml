@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Quiz Couple articles on relationships, psychology and love stories.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/en/blog/</link>
     </image>
+    <item>
+      <title>What happens in couples therapy? From the first call to the last session</title>
+      <link>https://quiz-couple.com/en/blog/what-happens-in-couples-therapy/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/en/blog/what-happens-in-couples-therapy/</guid>
+      <pubDate>Mon, 30 Nov 2026 07:30:00 GMT</pubDate>
+      <category>Relationship</category>
+      <description>What happens in couples therapy: the first appointment, what the therapist asks, how often you go, the exercises between sessions, and how it ends.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple-comment-ca-se-passe.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Couples therapy: how it works, what it costs, and where to start</title>
       <link>https://quiz-couple.com/en/blog/couples-therapy/</link>
@@ -272,15 +281,6 @@
       <category>Relationship</category>
       <description>Intimacy isn&#39;t only under the covers: it&#39;s also in the questions you dare to ask. 65 intimate questions, graded from tender to scorching.</description>
       <media:content url="https://quiz-couple.com/blog/questions-intimes-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>The narcissistic manipulator: how to spot him easily</title>
-      <link>https://quiz-couple.com/en/blog/narcissistic-manipulator/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/en/blog/narcissistic-manipulator/</guid>
-      <pubDate>Tue, 15 Sep 2026 11:53:00 GMT</pubDate>
-      <category>Psychology</category>
-      <description>His techniques in the order he uses them, his real weak points, the effect of silence on him and his reactions when unmasked. The complete manual.</description>
-      <media:content url="https://quiz-couple.com/blog/manipulateur-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>
