@@ -124,7 +124,7 @@
     "plus": [
       {
         "titre": "E un quiz \"chi mi conosce meglio\" solo su di te?",
-        "texte": "<p>Le domande di questo quiz sono le stesse per tutti. Se vuoi un quiz su di te, con le tue domande, da mandare al partner o agli amici per vedere chi ti conosce meglio, puoi <a href=\"/it/crea-il-tuo-quiz/\">scrivere il tuo quiz</a> e condividerlo con un link. Resta privato e sparisce dopo una settimana.</p>"
+        "texte": "<p>Le domande di questo quiz sono le stesse per tutti. Per delle domande solo su di te, devi <a href=\"/it/crea-il-tuo-quiz/\">scrivere le tue domande</a>: le mandi con un link al partner o agli amici, e vedi chi ti conosce meglio. Il quiz resta privato e sparisce dopo una settimana.</p>"
       }
     ]
   },

@@ -227,7 +227,7 @@
       </div>
       <div class="space-y-4 text-muted-foreground leading-relaxed mt-6">
         <p><%- t(ns + ':section3.p2') %></p>
-        <p><%- t(ns + ':section3.p3') %></p>
+        <% const s3p3 = t(ns + ':section3.p3', ''); if (s3p3) { %><p><%- s3p3 %></p><% } %>
       </div>
     </section>
 

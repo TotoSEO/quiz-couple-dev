@@ -502,7 +502,23 @@ test qui... », « il existe des [X] », « il y a aussi [X] », « on a un test
 pour ça », « le site propose... », « l'article sur [X]... », « pour aller
 plus loin », « c'est un bon point de départ », « tous nos quiz sont réunis
 au même endroit », et toute ancre qui nomme la page (« le test de couple »,
-« l'évaluation de couple »). Le lien va sur des mots déjà écrits plus haut ;
+« l'évaluation de couple »).
+
+Les mêmes annonces, déguisées, sont interdites aussi :
+
+    INTERDIT : Ce test parle du moment. Il ne dit pas [pourquoi vos
+               rencontres n'aboutissent pas], ni [si la vie à deux est
+               faite pour vous].   (ce que la page ne fait pas = un renvoi)
+    INTERDIT : Il ne vous dit pas [lequel a été le plus sage cette année].
+               Pour ça, il y a un autre test.   (l'annonce juste à côté)
+    INTERDIT : [Ce qui vous retient au moment de la rencontre] est l'étape
+               suivante.
+    INTERDIT : [Vingt questions sur vos valeurs et vos projets] vous
+               apprendront beaucoup plus qu'un calcul sur des lettres.
+    INTERDIT : Ce sont deux tests différents, et le second prend le relais
+               du premier.
+
+Le lien va sur des mots déjà écrits plus haut ;
 la phrase qui ne servait qu'à le porter disparaît. S'il n'y a nulle part où
 le poser, on renonce au lien. Contrôle : node build/liens-supports.mjs (depuis
 static-site), passé aussi par chaque PR (workflow contenus-liens.yml).

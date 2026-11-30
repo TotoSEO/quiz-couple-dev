@@ -69,7 +69,7 @@
   },
   "suite": {
     "titre": "E se faceste il test vero?",
-    "texte": "Questa percentuale è un gioco, conta lettere. Se volete misurare quello che conta davvero, c'è un test di venti domande da fare in due, su <a href=\"/it/test-compatibilita-amorosa/\">soldi, figli, quotidiano o fedeltà</a>. Lì il punteggio significa qualcosa.",
+    "texte": "Questa percentuale è un gioco, conta lettere. Se volete misurare quello che conta davvero, c'è un test di venti domande da fare in due, su soldi, figli, quotidiano o fedeltà. Lì il punteggio significa qualcosa.",
     "bouton": "Fare il test in 20 domande",
     "autresTitre": "Potrebbero piacervi anche queste calcolatrici:",
     "cartesTitre": "Potrebbero piacervi anche:",
@@ -92,7 +92,7 @@
     "title": "La percentuale significa qualcosa?",
     "p1": "No. Il nome non l'avete scelto voi, e non dice nulla di come amate, di come litigate o di come fate progetti. Due persone al 38 % possono passare trent'anni insieme, e due persone al 97 % possono lasciarsi in sei mesi.",
     "p2": "Quello che il numero fa bene, invece, è aprire una conversazione. Si scrivono i due nomi, si ride del risultato, si provano i soprannomi, e di parola in parola si finisce a parlare di cose più serie. È spesso così che <a href=\"/it/domande-coppia/\">le domande giuste arrivano in una conversazione</a>, senza averle preparate.",
-    "p3": "Se volete un numero che poggi su qualcosa di reale, bisogna rispondere a domande sulla vostra vita in due, non sui vostri nomi. È quello che fa il nostro test in venti domande, ed è un esercizio completamente diverso."
+    "p3": "Se volete un numero che poggi su qualcosa di reale, bisogna rispondere a <a href=\"/it/test-compatibilita-amorosa/\">domande sulla vostra vita in due</a>, non sui vostri nomi."
   },
   "section4": {
     "title": "Le coppie celebri nascoste nella calcolatrice",
@@ -102,8 +102,7 @@
   "section5": {
     "title": "Il vostro punteggio è basso, e allora?",
     "p1": "Prima di tutto, provate con i vostri soprannomi. La calcolatrice guarda le lettere, quindi «Tom» e «Lisa» non danno la stessa cosa di «Thomas» ed «Elisa». Molte coppie trovano il loro punteggio migliore con i nomignoli che usano davvero.",
-    "p2": "Poi ricordatevi da dove esce il numero. Un punteggio basso vuol dire che i vostri nomi non hanno molte lettere in comune e che i loro ritmi si allontanano. Non dice altro. Se la domanda di fondo vi gira in testa, venti <a href=\"/it/test-compatibilita-amorosa/\">domande sui vostri valori e i vostri progetti</a> vi insegneranno molto di più di un calcolo sulle lettere.",
-    "p3": "E se volete restare sul terreno del gioco, abbiamo altri due strumenti dello stesso spirito: la <a href=\"/it/segni-zodiacali-nomi-compatibilita/\">compatibilità per nomi e segni zodiacali</a>, e l'<a href=\"/it/compatibilita-amorosa-data-di-nascita/\">incrocio delle due date di nascita</a>. E per chi è già in coppia, si possono anche <a href=\"/it/contatore-di-coppia/\">contare i giorni dall'inizio della storia</a>, aggiornati ogni mattina."
+    "p2": "Poi ricordatevi da dove esce il numero. Un punteggio basso vuol dire che i vostri nomi non hanno molte lettere in comune e che i loro ritmi si allontanano. Non dice altro."
   },
   "faq": {
     "title": "Le domande che ci fate",

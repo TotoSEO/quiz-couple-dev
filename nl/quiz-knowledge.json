@@ -124,7 +124,7 @@
     "plus": [
       {
         "titre": "En een quiz ‘wie kent mij het best’ alleen over jou?",
-        "texte": "<p>De vragen in deze quiz zijn voor iedereen hetzelfde. Wil je een quiz over jezelf, met je eigen vragen, om naar je partner of je vrienden te sturen en te zien wie je het best kent, dan kun je <a href=\"/nl/maak-je-eigen-quiz/\">je eigen quiz schrijven</a> en met een link delen. Hij blijft privé en verdwijnt na een week.</p>"
+        "texte": "<p>De vragen in deze quiz zijn voor iedereen hetzelfde. Voor vragen alleen over jou moet je <a href=\"/nl/maak-je-eigen-quiz/\">je eigen vragen schrijven</a>: je stuurt ze met een link naar je partner of je vrienden, en je ziet wie je het best kent. De quiz blijft privé en verdwijnt na een week.</p>"
       }
     ]
   },

@@ -173,11 +173,11 @@
     "title": "Che cosa può dire una data di nascita su una coppia",
     "p1": "Questo test parte da un solo dato: le vostre due date di nascita. Di solito una data di nascita serve per fare gli auguri, ma tre tradizioni ci leggono anche un carattere: la numerologia, l'astrologia occidentale e l'astrologia cinese. Il test fa passare le vostre due date da tutte e tre.",
     "p2": "La numerologia ne ricava un numero, il <strong>cammino di vita</strong>, che dice come una persona va avanti nella vita. L'astrologia occidentale guarda il giorno e il mese per trovare il vostro segno, e l'astrologia cinese guarda l'anno per trovare il vostro animale. Queste tre letture non dicono la stessa cosa, ed è proprio per questo che le guardiamo tutte e tre.",
-    "p3": "Alla fine avete un punteggio globale, un punteggio per ognuna delle tre letture e delle spiegazioni che parlano di voi due. Se invece cercate <a href=\"/it/test-compatibilita-amorosa/\">un questionario da compilare in due</a>, c'è anche un test di venti domande sul vostro modo di vedere la vita di coppia, un altro che parte <a href=\"/it/segni-zodiacali-nomi-compatibilita/\">dai vostri nomi e dai vostri segni</a>, e <a href=\"/it/calcolatrice-dell-amore/\">un calcolatore che guarda solo i vostri nomi</a>.",
+    "p3": "Alla fine avete un punteggio globale, un punteggio per ognuna delle tre letture e delle spiegazioni che parlano di voi due.",
     "plus": [
       {
         "titre": "Si può conoscere il proprio futuro amoroso con la data di nascita?",
-        "texte": "<p>È una domanda che si fanno in tanti, e la risposta onesta è no. Una data di nascita non dice chi si incontrerà, né quando, né se ci si sposerà un giorno. Il test non prevede niente: confronta due caratteri, così come li descrivono queste tre tradizioni. Prendetelo come un gioco, e come una buona occasione per parlare dei vostri temperamenti.</p><p>Molte persone arrivano su una pagina del genere con un'altra domanda in testa, e non è una domanda di astrologia. Se è il vostro caso, vi servirà di più un test su <a href=\"/it/test-relazione-sana/\">come vi trattate ogni giorno</a>, o uno che vi aiuti a capire <a href=\"/it/test-amore-o-abitudine/\">cosa provate ancora</a>. Quelli parlano di ciò che succede tra voi oggi, non di ciò che dicevano gli astri il giorno della vostra nascita.</p>"
+        "texte": "<p>È una domanda che si fanno in tanti, e la risposta onesta è no. Una data di nascita non dice chi si incontrerà, né quando, né se ci si sposerà un giorno. Il test non prevede niente: confronta due caratteri, così come li descrivono queste tre tradizioni. Prendetelo come un gioco, e come una buona occasione per parlare dei vostri temperamenti.</p>"
       }
     ]
   },
@@ -258,11 +258,10 @@
   },
   "section3": {
     "title": "Il segno zodiacale, il cielo del giorno in cui siete nati",
-    "p1": "Il vostro segno solare dipende dal giorno e dal mese, non dall'anno. È la posizione del Sole nel momento della vostra nascita, ed è di gran lunga il dato astrologico più conosciuto. Descrive un modo di amare: ciò che vi rassicura, ciò che vi fa scappare, il modo in cui dite le cose quando sono difficili.",
+    "p1": "Il vostro segno solare dipende dal giorno e dal mese, non dall'anno. È la posizione del Sole nel momento della vostra nascita, ed è di gran lunga il dato astrologico più conosciuto. Descrive <a href=\"/it/blog/segni-zodiacali-in-amore/\">un modo di amare</a>: ciò che vi rassicura, ciò che vi fa scappare, il modo in cui dite le cose quando sono difficili.",
     "sub1Title": "I quattro elementi, la vera chiave di lettura",
     "sub1Text": "Prima ancora di confrontare segno per segno, si guardano gli elementi. Il <strong>Fuoco</strong> (Ariete, Leone, Sagittario) si lancia. La <strong>Terra</strong> (Toro, Vergine, Capricorno) costruisce. L'<strong>Aria</strong> (Gemelli, Bilancia, Acquario) scambia. L'<strong>Acqua</strong> (Cancro, Scorpione, Pesci) sente. Fuoco e Aria si alimentano, Terra e Acqua si capiscono, e le coppie che mescolano due famiglie lontane hanno più cose da tradursi a vicenda.",
-    "p2": "Attenzione alle date di passaggio. Se siete nati il 20 o il 21, potreste essere del segno precedente: i confini si spostano leggermente da un anno all'altro. Il nostro calcolo usa le date di riferimento più comuni, quelle che trovate in quasi tutti gli almanacchi.",
-    "p3": "Se il vostro segno vi interessa in particolare, c'è un articolo completo per ognuno dei dodici. Quello su <a href=\"/it/blog/compatibilita-amorosa-bilancia/\">cosa cerca la Bilancia in amore</a> o quello su <a href=\"/it/blog/compatibilita-amorosa-scorpione/\">chi riesce a stare con uno Scorpione</a> vanno molto più a fondo di quanto possa fare un calcolatore."
+    "p2": "Attenzione alle date di passaggio. Se siete nati il 20 o il 21, potreste essere del segno precedente: i confini si spostano leggermente da un anno all'altro. Il nostro calcolo usa le date di riferimento più comuni, quelle che trovate in quasi tutti gli almanacchi."
   },
   "section4": {
     "title": "Il segno cinese, che dipende dal capodanno lunare",

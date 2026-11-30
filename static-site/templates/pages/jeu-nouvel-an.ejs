@@ -136,7 +136,7 @@
         <% }) %>
       </ol>
       <% }) %>
-      <p class="text-muted-foreground leading-relaxed"><%- t(ns + ':section2.apres', '') %></p>
+      <% const apres_section2 = t(ns + ':section2.apres', ''); if (apres_section2) { %><p class="text-muted-foreground leading-relaxed"><%- apres_section2 %></p><% } %>
     </section>
 
     <section class="mb-16">

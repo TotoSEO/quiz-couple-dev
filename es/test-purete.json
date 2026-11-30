@@ -80,7 +80,7 @@
           "texte": "Ya no se puntúa a dos personas, se puntúa una historia: lo que habéis hecho juntos, dónde lo habéis hecho y lo que os habéis ocultado. Las respuestas se dicen en voz alta, lo que hace este modo bastante más peligroso."
         }
       ],
-      "p2": "El modo en pareja no repite el test de pareja: uno mide lo que habéis hecho juntos, el otro <a class=\"pu-lien-int\" href=\"{{testCouple}}\">en qué punto está vuestra relación hoy</a>. Hacerlos seguidos da dos lecturas muy distintas de la misma pareja.",
+      "p2": "El modo en pareja mide lo que habéis hecho juntos, no <a href=\"{{testCouple}}\">en qué punto está vuestra relación hoy</a>.",
       "encart": {
         "titre": "Un consejo antes de lanzar el modo en pareja",
         "texte": "Algunas preguntas obligan a decir en voz alta cosas que nunca se han dicho. Si el tema todavía quema entre vosotros, haced el modo solo cada uno por su lado y comparad únicamente las puntuaciones. La cifra basta para arrancar la conversación sin obligar a nadie a dar detalles."
