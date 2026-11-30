@@ -113,6 +113,182 @@ export function etincelle(teinte, style) {
     + '<path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></svg>';
 }
 
+// ── Les illustrations au trait (30 novembre 2026, version adulte) ────────
+// Thomas, devant la maquette : « c'est vraiment top, beaucoup mieux, [...]
+// un peu trop enfantin, rends-le plus mature ». Les scènes de dessin animé
+// (soleil, collines fleuries, cerf-volant) et les personnages en tête de
+// chaque chapitre laissent la place à de petites illustrations d'édition :
+// un objet par domaine et par chapitre, dessiné d'un trait d'encre régulier,
+// avec une ou deux teintes douces posées un peu à côté (l'effet d'une
+// impression riso). Un dessin sans texte, dans un carré de 120, couleurs
+// écrites dans le dessin : l'écran et le PDF n'ont rien à charger.
+const ENCRE_ILL = '#2a1d26';
+const PAPIER_ILL = '#faf6f1';
+const TEINTES_ILL = { rose: '#efc3d2', lilas: '#d9cdea', sauge: '#cde0d3', or: '#ecd3a0', ciel: '#cddbe9', peche: '#f3d2c2' };
+const traitIll = (s, w) => '<g fill="none" stroke="' + ENCRE_ILL + '" stroke-width="' + (w || 2.2) + '" stroke-linecap="round" stroke-linejoin="round">' + s + '</g>';
+const teinteIll = (s, c, dx, dy) => '<g fill="' + c + '" transform="translate(' + (dx === undefined ? 3 : dx) + ' ' + (dy === undefined ? 3 : dy) + ')">' + s + '</g>';
+const NUAGE_ILL = '<path d="M46 90 H96 a13 13 0 0 0 1 -26 a17 17 0 0 0 -32 -6 a12 12 0 0 0 -19 9 a11.5 11.5 0 0 0 0 23 Z"/>';
+function pilePieces(x, n) {
+  const h = 7;
+  const bas = 100;
+  const haut = bas - n * h;
+  let s = '<path d="M' + (x - 14) + ' ' + haut + ' V' + bas + ' a14 4 0 0 0 28 0 V' + haut + '"/>';
+  for (let i = 1; i < n; i++) s += '<path d="M' + (x - 14) + ' ' + (haut + i * h) + ' a14 4 0 0 0 28 0"/>';
+  s += '<ellipse cx="' + x + '" cy="' + haut + '" rx="14" ry="4"/>';
+  return { fond: '<path d="M' + (x - 14) + ' ' + haut + ' V' + bas + ' a14 4 0 0 0 28 0 V' + haut + ' Z"/><ellipse cx="' + x + '" cy="' + haut + '" rx="14" ry="4"/>', trait: s };
+}
+function fleurIll() {
+  let fonds = '';
+  let traits = '';
+  for (let i = 0; i < 6; i++) {
+    const a = (i * 60 - 90) * Math.PI / 180;
+    const x = (60 + 26 * Math.cos(a)).toFixed(1);
+    const y = (56 + 26 * Math.sin(a)).toFixed(1);
+    const p = '<ellipse cx="' + x + '" cy="' + y + '" rx="10" ry="17" transform="rotate(' + (i * 60) + ' ' + x + ' ' + y + ')"/>';
+    fonds += '<g fill="' + (i % 2 ? TEINTES_ILL.lilas : TEINTES_ILL.rose) + '">' + p + '</g>';
+    traits += p;
+  }
+  return fonds + '<circle cx="60" cy="56" r="9" fill="' + TEINTES_ILL.or + '"/>'
+    + traitIll(traits + '<circle cx="60" cy="56" r="9"/><path d="M60 92 V112 M60 104 q-10 -2 -14 -10"/>');
+}
+const T_ILL = TEINTES_ILL;
+export const ILLUSTRATIONS = {
+  // Les domaines
+  brosses: () => '<g transform="rotate(-9 50 64)"><rect x="45" y="14" width="10" height="18" rx="3" fill="' + T_ILL.rose + '"/>'
+    + traitIll('<path d="M50 32 V100"/><rect x="45" y="14" width="10" height="18" rx="3"/><path d="M55 17 h4 M55 21 h4 M55 25 h4 M55 29 h4"/>', 2) + '</g>'
+    + '<g transform="rotate(10 70 64)"><rect x="65" y="12" width="10" height="18" rx="3" fill="' + T_ILL.lilas + '"/>'
+    + traitIll('<path d="M70 30 V100"/><rect x="65" y="12" width="10" height="18" rx="3"/><path d="M65 15 h-4 M65 19 h-4 M65 23 h-4 M65 27 h-4"/>', 2) + '</g>'
+    + teinteIll('<path d="M38 58 L43 106 H77 L82 58 Z"/>', T_ILL.ciel)
+    + '<path d="M38 58 L43 106 H77 L82 58 Z" fill="' + T_ILL.ciel + '" fill-opacity=".55"/>'
+    + traitIll('<path d="M36 58 H84"/><path d="M38 58 L43 106 H77 L82 58"/><path d="M47 98 H73" stroke-width="1.4"/>'),
+  banc: () => '<path d="M70 66 A16 16 0 0 1 102 66 Z" fill="' + T_ILL.or + '"/>'
+    + traitIll('<path d="M70 66 A16 16 0 0 1 102 66"/><path d="M8 66 H112"/><path d="M86 44 v-6 M70 50 l-4 -4 M102 50 l4 -4"/>')
+    + teinteIll('<rect x="20" y="76" width="66" height="14" rx="2"/>', T_ILL.peche)
+    + traitIll('<path d="M20 76 H86 M20 84 H86"/><path d="M16 94 H90"/><path d="M24 76 V94 M82 76 V94"/><path d="M22 94 V108 M84 94 V108 M28 94 L26 108 M78 94 L80 108"/>'),
+  cadres: () => teinteIll('<rect x="22" y="36" width="34" height="40"/>', T_ILL.rose) + teinteIll('<circle cx="84" cy="40" r="11"/>', T_ILL.ciel)
+    + teinteIll('<rect x="70" y="64" width="26" height="24"/>', T_ILL.sauge)
+    + traitIll('<rect x="16" y="30" width="46" height="52" rx="2"/><rect x="22" y="36" width="34" height="40"/><path d="M33 30 L39 22 L45 30"/>'
+      + '<circle cx="84" cy="40" r="15"/><path d="M84 25 V18"/><rect x="66" y="60" width="34" height="32" rx="2"/>')
+    + traitIll('<circle cx="33" cy="52" r="4"/><path d="M26 66 a7 7 0 0 1 14 0"/><circle cx="46" cy="55" r="3.4"/><path d="M40 67 a6 6 0 0 1 12 0"/>'
+      + '<path d="M83 84 V76 M78 80 l5 -6 l5 6 M76 76 l7 -9 l7 9"/>', 1.6),
+  lampe: () => '<path d="M60 44 L86 88 L106 74 Z" fill="' + T_ILL.or + '" fill-opacity=".5"/>'
+    + teinteIll('<rect x="48" y="56" width="50" height="32" rx="3"/>', T_ILL.ciel)
+    + traitIll('<rect x="48" y="56" width="50" height="32" rx="3"/><path d="M40 92 H106 L100 98 H46 Z"/>'
+      + '<ellipse cx="20" cy="98" rx="10" ry="3"/><path d="M20 95 L28 62 L50 40"/><circle cx="28" cy="62" r="2.4"/><path d="M44 33 L60 28 L66 46 Z"/>'),
+  pieces: () => {
+    const p = [pilePieces(30, 4), pilePieces(60, 7), pilePieces(90, 5)];
+    return teinteIll(p.map((q) => q.fond).join(''), T_ILL.or) + traitIll(p.map((q) => q.trait).join(''));
+  },
+  maison: () => teinteIll('<path d="M32 60 L60 36 L88 60 V96 H32 Z"/>', T_ILL.rose)
+    + '<rect x="66" y="64" width="14" height="13" fill="' + T_ILL.or + '"/>'
+    + traitIll('<path d="M12 96 H108"/><path d="M32 60 V96 M88 60 V96"/><path d="M24 64 L60 33 L96 64"/>'
+      + '<path d="M76 48 V36 H84 V55"/><path d="M80 30 c-5 -4 4 -7 0 -12"/>'
+      + '<path d="M44 96 V76 a6 6 0 0 1 12 0 V96"/><rect x="66" y="64" width="14" height="13"/><path d="M73 64 V77 M66 70.5 H80"/>'),
+  balancoire: () => teinteIll('<ellipse cx="30" cy="24" rx="15" ry="8"/><ellipse cx="62" cy="17" rx="17" ry="8"/><ellipse cx="94" cy="26" rx="14" ry="8"/>', T_ILL.sauge, 2, 2)
+    + '<rect x="38" y="86" width="44" height="7" rx="2" fill="' + T_ILL.or + '"/>'
+    + traitIll('<ellipse cx="30" cy="24" rx="15" ry="8"/><ellipse cx="62" cy="17" rx="17" ry="8"/><ellipse cx="94" cy="26" rx="14" ry="8"/>', 1.4)
+    + traitIll('<path d="M6 33 C 38 20, 80 20, 114 36"/><path d="M44 26 V86 M76 27 V86"/><rect x="38" y="86" width="44" height="7" rx="2"/>'
+      + '<path d="M18 108 H102"/><path d="M30 108 l-2 -5 M36 108 l1 -5 M84 108 l-1 -5 M90 108 l2 -5"/>'),
+  boussole: () => teinteIll('<circle cx="60" cy="62" r="34"/>', T_ILL.lilas)
+    + '<path d="M60 36 L67 62 H53 Z" fill="' + T_ILL.rose + '"/>'
+    + traitIll('<circle cx="60" cy="62" r="36"/><path d="M56 26 a4 4 0 1 1 8 0"/>')
+    + traitIll('<circle cx="60" cy="62" r="29"/><path d="M60 36 v5 M60 83 v5 M34 62 h5 M81 62 h5"/>', 1.4)
+    + traitIll('<path d="M60 36 L67 62 L60 88 L53 62 Z"/><circle cx="60" cy="62" r="2.2" fill="' + ENCRE_ILL + '"/>'),
+  bulles: () => teinteIll('<rect x="14" y="20" width="58" height="38" rx="11"/>', T_ILL.rose)
+    + '<rect x="46" y="52" width="58" height="36" rx="11" fill="' + PAPIER_ILL + '"/>'
+    + teinteIll('<rect x="46" y="52" width="58" height="36" rx="11"/>', T_ILL.lilas)
+    + traitIll('<path d="M26 58 L22 71 L38 58"/><rect x="14" y="20" width="58" height="38" rx="11"/>')
+    + traitIll('<rect x="46" y="52" width="58" height="36" rx="11"/><path d="M90 88 L96 100 L80 88"/><path d="M25 32 H60 M25 43 H48"/><path d="M57 64 H93 M57 75 H80"/>'),
+  cadenas: () => teinteIll('<rect x="30" y="54" width="48" height="40" rx="6"/>', T_ILL.sauge)
+    + traitIll('<path d="M39 54 V43 a15 15 0 0 1 30 0 V54"/><rect x="30" y="54" width="48" height="40" rx="6"/>'
+      + '<circle cx="54" cy="70" r="4"/><path d="M54 74 V82"/><circle cx="93" cy="92" r="7"/><path d="M100 92 H113 M107 92 V97 M111 92 V96"/>'),
+  bougie: () => '<circle cx="60" cy="34" r="18" fill="' + T_ILL.or + '" fill-opacity=".45"/>'
+    + teinteIll('<rect x="49" y="50" width="22" height="42" rx="2"/>', T_ILL.rose)
+    + '<path d="M60 20 C 67 28, 67 37, 60 42 C 53 37, 53 28, 60 20 Z" fill="' + T_ILL.or + '"/>'
+    + traitIll('<path d="M60 20 C 67 28, 67 37, 60 42 C 53 37, 53 28, 60 20 Z"/><path d="M60 42 V50"/><path d="M49 92 V50 H71 V92"/>'
+      + '<path d="M49 58 c3 0 3 6 6 6 c3 0 2 -6 5 -6"/><path d="M30 92 H90 a4 4 0 0 1 -4 6 H34 a4 4 0 0 1 -4 -6 Z"/>'),
+  meteo: () => teinteIll('<circle cx="46" cy="46" r="17"/>', T_ILL.or)
+    + traitIll('<circle cx="46" cy="46" r="17"/><path d="M46 18 v-7 M46 74 v7 M18 46 h-7 M26 26 l-5 -5 M66 26 l5 -5 M26 66 l-5 5"/>')
+    + NUAGE_ILL.replace('<path ', '<path fill="' + PAPIER_ILL + '" ')
+    + teinteIll(NUAGE_ILL, T_ILL.ciel) + traitIll(NUAGE_ILL),
+  // Les chapitres
+  enveloppe: () => teinteIll('<rect x="32" y="22" width="56" height="44"/>', T_ILL.peche)
+    + traitIll('<rect x="32" y="22" width="56" height="44"/><path d="M40 33 H80 M40 42 H74 M40 51 H70"/>', 1.6)
+    + '<path d="M22 52 H98 V98 H22 Z" fill="' + PAPIER_ILL + '"/>' + teinteIll('<path d="M22 52 H98 V98 H22 Z"/>', T_ILL.ciel)
+    + traitIll('<path d="M22 52 H98 V98 H22 Z"/><path d="M22 52 L60 80 L98 52"/><path d="M22 98 L50 74 M98 98 L70 74"/>')
+    + '<path d="M60 86 c-6 -5 -9 -8 -6 -12 c2 -3 5 -2 6 1 c1 -3 4 -4 6 -1 c3 4 0 7 -6 12 Z" fill="' + T_ILL.rose + '"/>'
+    + traitIll('<path d="M60 86 c-6 -5 -9 -8 -6 -12 c2 -3 5 -2 6 1 c1 -3 4 -4 6 -1 c3 4 0 7 -6 12 Z"/>', 1.6),
+  venn: () => '<circle cx="46" cy="60" r="27" fill="' + T_ILL.rose + '"/><circle cx="74" cy="60" r="27" fill="' + T_ILL.lilas + '" fill-opacity=".85"/>'
+    + traitIll('<circle cx="46" cy="60" r="27"/><circle cx="74" cy="60" r="27"/>'),
+  fleur: fleurIll,
+  portraits: () => teinteIll('<ellipse cx="38" cy="60" rx="19" ry="26"/>', T_ILL.rose) + teinteIll('<ellipse cx="82" cy="60" rx="19" ry="26"/>', T_ILL.lilas)
+    + traitIll('<ellipse cx="38" cy="60" rx="19" ry="26"/><ellipse cx="82" cy="60" rx="19" ry="26"/><path d="M38 34 V26 M82 34 V26"/>')
+    + traitIll('<circle cx="38" cy="54" r="7"/><path d="M26 78 a12 11 0 0 1 24 0"/><circle cx="82" cy="54" r="7"/><path d="M70 78 a12 11 0 0 1 24 0"/>', 1.8),
+  cycle: () => '<circle cx="28" cy="60" r="7" fill="' + T_ILL.rose + '"/><circle cx="92" cy="60" r="7" fill="' + T_ILL.lilas + '"/>'
+    + traitIll('<path d="M32 46 A32 32 0 0 1 88 46"/><path d="M88 74 A32 32 0 0 1 32 74"/><path d="M80 40 L88 46 L90 36"/><path d="M40 80 L32 74 L30 84"/><circle cx="28" cy="60" r="7"/><circle cx="92" cy="60" r="7"/>'),
+  chaises: () => teinteIll('<rect x="18" y="66" width="24" height="5"/><rect x="78" y="66" width="24" height="5"/>', T_ILL.rose)
+    + '<ellipse cx="60" cy="68" rx="14" ry="4" fill="' + T_ILL.or + '"/>'
+    + traitIll('<path d="M18 40 V100 M18 66 H42 V100 M18 71 H42"/><path d="M102 40 V100 M102 66 H78 V100 M102 71 H78"/>'
+      + '<ellipse cx="60" cy="68" rx="14" ry="4"/><path d="M60 72 V100 M52 100 H68"/><path d="M57 64 c-1 -8 1 -12 3 -14 c2 2 4 6 3 14"/>'),
+  panneau: () => teinteIll('<path d="M58 28 H26 L18 36 L26 44 H58 Z"/>', T_ILL.rose) + teinteIll('<path d="M62 52 H94 L102 60 L94 68 H62 Z"/>', T_ILL.lilas)
+    + traitIll('<path d="M60 18 V106"/><path d="M58 28 H26 L18 36 L26 44 H58 Z"/><path d="M62 52 H94 L102 60 L94 68 H62 Z"/><path d="M36 106 H84"/><circle cx="60" cy="16" r="2"/>'),
+  lune: () => '<path d="M72 22 A38 38 0 1 0 100 84 A30 30 0 1 1 72 22 Z" fill="' + T_ILL.or + '"/>'
+    + traitIll('<path d="M72 22 A38 38 0 1 0 100 84 A30 30 0 1 1 72 22 Z"/><path d="M92 26 v8 M88 30 h8 M100 54 v6 M97 57 h6 M24 24 v6 M21 27 h6"/>', 1.8),
+  phare: () => '<path d="M60 34 L14 24 L14 44 Z M60 34 L106 24 L106 44 Z" fill="' + T_ILL.or + '" fill-opacity=".55"/>'
+    + teinteIll('<path d="M50 100 L54 46 H66 L70 100 Z"/>', T_ILL.rose)
+    + traitIll('<path d="M50 100 L54 46 H66 L70 100"/><path d="M52 74 H68 M51 88 H69 M53 60 H67"/><rect x="53" y="36" width="14" height="10"/><path d="M50 36 L60 26 L70 36 Z"/>'
+      + '<path d="M18 104 q6 -4 12 0 t12 0 M78 104 q6 -4 12 0 t12 0"/>'),
+  balance: () => teinteIll('<path d="M14 66 Q28 78 42 66 Z"/>', T_ILL.rose) + teinteIll('<path d="M78 66 Q92 78 106 66 Z"/>', T_ILL.lilas)
+    + traitIll('<path d="M60 28 V100 M44 100 H76"/><path d="M24 38 H96"/><circle cx="60" cy="26" r="3"/>'
+      + '<path d="M28 38 L16 66 M28 38 L40 66 M92 38 L80 66 M92 38 L104 66"/><path d="M14 66 Q28 78 42 66 Z M78 66 Q92 78 106 66 Z"/>'),
+  livre: () => teinteIll('<path d="M60 40 C 46 32, 30 32, 16 36 V90 C 30 86, 46 86, 60 94 Z"/>', T_ILL.rose) + teinteIll('<path d="M60 40 C 74 32, 90 32, 104 36 V90 C 90 86, 74 86, 60 94 Z"/>', T_ILL.lilas)
+    + traitIll('<path d="M60 40 C 46 32, 30 32, 16 36 V90 C 30 86, 46 86, 60 94 Z"/><path d="M60 40 C 74 32, 90 32, 104 36 V90 C 90 86, 74 86, 60 94 Z"/>')
+    + traitIll('<path d="M26 48 C 34 46, 42 46, 50 48 M26 58 C 34 56, 42 56, 50 58 M26 68 C 34 66, 40 66, 46 68 M70 48 C 78 46, 86 46, 94 48 M70 58 C 78 56, 86 56, 94 58"/>', 1.4),
+  aube: () => '<path d="M38 86 A22 22 0 0 1 82 86 Z" fill="' + T_ILL.or + '"/>'
+    + traitIll('<path d="M38 86 A22 22 0 0 1 82 86"/><path d="M60 54 v-10 M38 64 l-7 -7 M82 64 l7 -7 M30 82 h-9 M90 82 h9"/>')
+    + teinteIll('<path d="M4 92 Q36 74 66 90 T116 86 V108 H4 Z"/>', T_ILL.sauge, 0, 0)
+    + traitIll('<path d="M4 92 Q36 74 66 90 T116 86"/><path d="M4 102 Q44 92 76 102 T116 100" stroke-width="1.6"/>'),
+  calendrier: () => teinteIll('<rect x="24" y="30" width="72" height="66" rx="6"/>', T_ILL.ciel)
+    + '<path d="M24 36 a6 6 0 0 1 6 -6 H90 a6 6 0 0 1 6 6 V46 H24 Z" fill="' + T_ILL.rose + '"/>'
+    + traitIll('<rect x="24" y="30" width="72" height="66" rx="6"/><path d="M24 46 H96"/><path d="M40 24 V36 M80 24 V36"/>')
+    + traitIll('<circle cx="38" cy="60" r="1.6"/><circle cx="53" cy="60" r="1.6"/><circle cx="68" cy="60" r="1.6"/><circle cx="83" cy="60" r="1.6"/><circle cx="38" cy="74" r="1.6"/><circle cx="68" cy="74" r="1.6"/><circle cx="83" cy="74" r="1.6"/><circle cx="38" cy="86" r="1.6"/><circle cx="53" cy="86" r="1.6"/>', 1.4)
+    + traitIll('<path d="M48 74 l4 4 l8 -9"/><circle cx="68" cy="86" r="6"/>'),
+  chemin: () => teinteIll('<path d="M22 108 L56 50 H64 L98 108 Z"/>', T_ILL.peche, 0, 0)
+    + traitIll('<path d="M8 50 H112"/><path d="M22 108 L56 50"/><path d="M98 108 L64 50"/>')
+    + traitIll('<path d="M60 102 V93 M60 84 V78 M60 70 V66 M60 60 V57"/><path d="M12 50 Q28 38 46 50 M74 50 Q92 36 108 50"/>', 1.6),
+  // Le point sur ma relation
+  arrosoir: () => teinteIll('<path d="M30 54 H74 V94 a4 4 0 0 1 -4 4 H34 a4 4 0 0 1 -4 -4 Z"/>', T_ILL.ciel)
+    + traitIll('<path d="M30 54 H74 V94 a4 4 0 0 1 -4 4 H34 a4 4 0 0 1 -4 -4 Z"/><path d="M74 66 L100 44"/><path d="M96 40 l8 8"/><path d="M30 62 C 14 62, 14 84, 30 84"/><path d="M40 54 C 40 40, 64 40, 64 54"/>'
+      + '<path d="M104 52 v6 M108 56 v6 M100 58 v6" stroke-width="1.6"/>'),
+  ancre: () => teinteIll('<circle cx="60" cy="66" r="32"/>', T_ILL.lilas, 0, 0)
+    + traitIll('<circle cx="60" cy="24" r="7"/><path d="M60 31 V100"/><path d="M46 44 H74"/><path d="M26 76 C 30 98, 90 98, 94 76"/><path d="M20 82 L26 74 L34 80 M100 82 L94 74 L86 80"/>'),
+};
+// Le dessin d'un domaine et celui de l'ouverture de chaque chapitre.
+export const ILLUSTRATION_DOMAINE = {
+  quotidien: 'brosses', temps: 'banc', entourage: 'cadres', travail: 'lampe', argent: 'pieces', logement: 'maison',
+  enfants: 'balancoire', valeurs: 'boussole', disputes: 'bulles', confiance: 'cadenas', intimite: 'bougie', meteo: 'meteo',
+};
+export const ILLUSTRATION_CHAPITRE = {
+  lecture: 'enveloppe', synthese: 'venn', carte: 'fleur', profils: 'portraits', dynamiques: 'cycle', conversations: 'chaises',
+  bloquants: 'panneau', ombre: 'lune', climat: 'meteo', signaux: 'phare', roles: 'balance', domaines: 'livre', fin: 'aube',
+  plan: 'calendrier', suite: 'chemin',
+};
+// Un dessin dans son cadre (une boîte sans texte), ou rien.
+export function illustration(nom, classe) {
+  const f = ILLUSTRATIONS[nom];
+  if (!f) return '';
+  return '<div class="rap-ill ' + (classe || '') + '" aria-hidden="true"><svg viewBox="0 0 120 120" focusable="false">' + f() + '</svg></div>';
+}
+
+// Le décor de nuit de la couverture et de la quatrième : une grande lune au
+// trait d'or, un horizon, quelques étoiles. Des formes sans texte, posées en
+// absolu derrière les personnages.
+export function decorNuit(classe) {
+  const etoiles = [[14, 18, 1.2], [26, 9, .8], [71, 14, 1], [86, 31, .7], [9, 44, .7], [93, 8, .9], [57, 6, .6]]
+    .map(([x, y, r]) => '<span class="rap-etoile" style="left:' + x + '%;top:' + y + '%;--r:' + r + '"></span>').join('');
+  return '<span class="' + classe + '-lune"></span><span class="' + classe + '-sol"></span>' + etoiles;
+}
+
 // Un titre (et ce qui l'accompagne : légende, aide) garde sur sa page la
 // première rangée de cartes qui le suit. Sans cela, Chrome laissait le titre
 // seul en bas d'une page quand la première carte, insécable, passait à la
@@ -138,15 +314,15 @@ export const DEFS = '<svg class="rap-defs" width="0" height="0" aria-hidden="tru
 // PDF (en data: URI, rien ne se charge pendant l'impression).
 export const LOGO = '/bilan/marque/logo-quiz-couple.png';
 
-// La quatrième de couverture (30 novembre 2026), commune au rapport à deux et
-// au point : la nuit de la couverture, les personnages qui font au revoir
-// devant un disque de papier, la marque, et l'éditeur dans le PDF. Elle n'a
-// pas de data-chap : ce n'est pas un chapitre.
-export function quatrieme(o, persos, logo) {
+// La quatrième de couverture, commune au rapport à deux et au point : la nuit
+// de la couverture, une grande lune au trait d'or, les personnages vus de dos
+// qui la regardent, une phrase, la marque, et l'éditeur dans le PDF. Elle n'a
+// pas de data-chap : ce n'est pas un chapitre. `phrase` est déjà échappée.
+export function quatrieme(o, persos, logo, phrase) {
   return '<section class="rap-dos">'
-    + '<div class="rap-dos-scene" aria-hidden="true"><span class="rap-dos-disque"></span>'
-    + etincelle('or', 'left:18%;top:14%') + etincelle('rose', 'right:20%;top:24%;font-size:1.2em') + etincelle('blanc', 'left:30%;top:58%;font-size:.7em')
+    + '<div class="rap-dos-scene" aria-hidden="true">' + decorNuit('rap-dos')
     + (persos ? '<div class="rap-dos-persos">' + persos + '</div>' : '') + '</div>'
+    + (phrase ? '<p class="rap-dos-phrase">' + phrase + '</p>' : '')
     + '<p class="rap-dos-marque"><img class="rap-dos-logo" src="' + esc(logo || LOGO) + '" alt="" width="48" height="48"><span>Quiz Couple</span></p>'
     + (o && o.editeur ? '<p class="rap-dos-editeur">' + esc(o.editeur) + '</p>' : '')
     + '</section>';
@@ -237,17 +413,6 @@ export function anneau(valeur, classe, libelle) {
     + '</svg><p class="rap-anneau-valeur">' + pct(valeur) + '<span>%</span></p></div>';
 }
 
-// Un petit anneau (en-tête de domaine), coloré par la bande.
-function petitAnneau(valeur, bandeCle) {
-  const r = 26;
-  const tour = 2 * Math.PI * r;
-  const plein = pct(valeur) / 100 * tour;
-  return '<div class="rap-mini-anneau rap-mini-anneau--' + (bandeCle || 'neutre') + '" aria-hidden="true">'
-    + '<svg viewBox="0 0 64 64" width="64" height="64"><circle cx="32" cy="32" r="' + r + '" class="rap-mini-fond"/>'
-    + '<circle cx="32" cy="32" r="' + r + '" class="rap-mini-trait" stroke-dasharray="' + plein.toFixed(2) + ' ' + tour.toFixed(2) + '" transform="rotate(-90 32 32)"/></svg>'
-    + '<p class="rap-mini-valeur">' + pct(valeur) + '</p></div>';
-}
-
 // Le radar des domaines : un axe par domaine noté, le polygone des scores,
 // les cercles à 25, 50, 75, 100, et le nom bref de chaque domaine autour.
 // Exporté : l'écran « rapport prêt » de la page le montre avant le paiement
@@ -284,6 +449,62 @@ export function radar(domaines, brefDe, titre, serre) {
   return '<figure class="rap-radar" role="img" aria-label="' + esc(titre) + '">'
     + '<svg viewBox="' + (serre ? '0 36 460 328' : '0 0 460 400') + '" aria-hidden="true">' + grille + axes
     + '<polygon points="' + poly + '" class="rap-radar-forme"/>' + points + libelles + '</svg></figure>';
+}
+
+// La fleur des domaines (version adulte, 30 novembre 2026) : un pétale par
+// domaine noté, d'autant plus long que les réponses s'y rejoignent, teinté
+// par sa bande (très proches, assez proches, à discuter), avec autour le nom
+// bref du domaine et son score. Les cercles fins marquent 50 et 100 %. Les
+// libellés sont des noms brefs (un nom de plus de douze signes passe sur
+// deux lignes, à l'espace la plus proche du milieu).
+export function fleur(domaines, brefDe, titre, suffixe) {
+  const n = domaines.length;
+  if (n < 3) return '';
+  const cx = 320;
+  const cy = 264;
+  const r0 = 30;
+  const L = 150;
+  const f = (v) => v.toFixed(1);
+  const ang = (i) => -Math.PI / 2 + (2 * Math.PI * i) / n;
+  let guides = '';
+  for (const k of [50, 100]) guides += '<circle cx="' + cx + '" cy="' + cy + '" r="' + (r0 + L * k / 100) + '" class="rap-fleur-guide' + (k === 100 ? ' rap-fleur-guide--bord' : '') + '"/>';
+  let petales = '';
+  let libs = '';
+  domaines.forEach((d, i) => {
+    const a = ang(i);
+    const s = pct(d.score);
+    const long = Math.max(18, L * s / 100);
+    const ux = Math.cos(a);
+    const uy = Math.sin(a);
+    const px = -uy;
+    const py = ux;
+    const w = Math.min(24, 0.42 * (2 * Math.PI * (r0 + long * 0.55) / n));
+    const at = (r, dw) => f(cx + r * ux + px * dw) + ' ' + f(cy + r * uy + py * dw);
+    petales += '<path d="M' + at(r0, 0) + ' C' + at(r0 + long * 0.22, w) + ' ' + at(r0 + long * 0.86, w * 0.86) + ' ' + at(r0 + long, 0)
+      + ' C' + at(r0 + long * 0.86, -w * 0.86) + ' ' + at(r0 + long * 0.22, -w) + ' ' + at(r0, 0) + 'Z" class="rap-fleur-petale rap-fleur-petale--' + (d.bande || 'moyen') + '"/>';
+    // Le libellé : le nom bref (une ou deux lignes), puis le score.
+    const nom = String(brefDe(d.id));
+    let lignes = [nom];
+    if (nom.length > 12 && nom.includes(' ')) {
+      const milieu = nom.length / 2;
+      let coupe = -1;
+      for (let k = 0; k < nom.length; k++) if (nom[k] === ' ' && (coupe < 0 || Math.abs(k - milieu) < Math.abs(coupe - milieu))) coupe = k;
+      lignes = [nom.slice(0, coupe), nom.slice(coupe + 1)];
+    }
+    const rl = r0 + L + 22;
+    const lx = cx + rl * ux;
+    const ly = cy + rl * uy;
+    const anchor = ux > 0.3 ? 'start' : ux < -0.3 ? 'end' : 'middle';
+    const pas = 17;
+    const hauteur = (lignes.length + 1) * pas;
+    const y0 = uy < -0.5 ? ly - hauteur + pas * 0.7 : uy > 0.5 ? ly + pas * 0.6 : ly - hauteur / 2 + pas * 0.75;
+    libs += '<text x="' + f(lx) + '" y="' + f(y0) + '" text-anchor="' + anchor + '" class="rap-fleur-lib">'
+      + lignes.map((l, k) => '<tspan x="' + f(lx) + '" dy="' + (k ? pas : 0) + '">' + esc(l) + '</tspan>').join('')
+      + '<tspan x="' + f(lx) + '" dy="' + (pas + 1) + '" class="rap-fleur-val">' + s + esc(suffixe || ' %') + '</tspan></text>';
+  });
+  return '<figure class="rap-fleur" role="img" aria-label="' + esc(titre) + '">'
+    + '<svg viewBox="0 0 640 532" aria-hidden="true">' + guides + petales
+    + '<circle cx="' + cx + '" cy="' + cy + '" r="' + (r0 - 6) + '" class="rap-fleur-coeur"/>' + libs + '</svg></figure>';
 }
 
 // L'anneau de répartition : accords, proches, écarts, chacun son arc, avec
@@ -498,39 +719,18 @@ export function rapportHtml(d, T, Q, o) {
 
   // ── Petits blocs ──
 
-  // Un chapitre : son bloc d'ouverture (numéro géant, titre, une phrase,
-  // sur un aplat de couleur ; en tête de sa première page dans le PDF, en
-  // bandeau à l'écran), puis l'intro et le contenu.
-  // Les deux personnages de chaque ouverture, dans une pose qui va avec le
-  // chapitre, jamais une fête : un chapitre peut porter une mauvaise
-  // nouvelle. Seul(e), le seul personnage de la personne qui a répondu, sauf
-  // pour les zones d'ombre, où l'autre est vu de dos.
-  const SCENES = {
-    lecture: ['salut', 'mignon'], synthese: ['surprise', 'repos'], carte: ['profil', 'profil'], profils: ['mignon', 'rire'],
-    dynamiques: ['salut', 'rire'], conversations: ['rire', 'mignon'], bloquants: ['gene', 'gene'], ombre: ['repos', 'dos'],
-    climat: ['mignon', 'repos'], signaux: ['surprise', 'surprise'], roles: ['salut', 'repos'], domaines: ['salut', 'salut'],
-    fin: ['amoureux', 'amoureux'], plan: ['salut', 'mignon'], suite: ['salut', 'salut'],
-  };
-  // Les yeux en cœur seulement pour un couple qui va plutôt bien : un
-  // alignement d'au moins 65 % et un climat d'au moins 50 % (« Pas de fête
-  // sous une mauvaise nouvelle »). Sinon, la couverture et la fin sourient
-  // sans plus.
+  // Les yeux en cœur ne sont plus dessinés nulle part (version adulte, 30
+  // novembre 2026) : un couple qui va plutôt bien (un alignement d'au moins
+  // 65 % et un climat d'au moins 50 %) a deux personnages qui sourient en
+  // rougissant sur la couverture, les autres deux personnages au repos
+  // (« Pas de fête sous une mauvaise nouvelle »).
   const tendre = (analyse.global === null || analyse.global >= 65) && (analyse.meteo === null || analyse.meteo >= 50);
-  if (!tendre) SCENES.fin = ['mignon', 'repos'];
-  function scene(cle) {
-    const poses = SCENES[cle] || ['salut', 'salut'];
-    const persos = solo && cle !== 'ombre'
-      ? personnage(o, P.a.perso, poses[0])
-      : personnage(o, P.a.perso, poses[0]) + personnage(o, P.b.perso, poses[1], solo ? { imagine: true } : null);
-    return '<div class="rap-ouv-scene" aria-hidden="true"><span class="rap-ouv-disque"></span>'
-      + etincelle('or', 'left:.9em;top:1.4em') + etincelle('blanc', 'left:3.2em;top:3.4em;font-size:.7em')
-      + (persos ? '<div class="rap-ouv-persos">' + persos + '</div>' : '') + '</div>';
-  }
 
-  // Un chapitre : son bloc d'ouverture (numéro, titre, une phrase, les
-  // personnages sur un disque de papier, sur l'aplat de sa couleur ; en tête
-  // de sa première page dans le PDF, en bandeau à l'écran), puis l'intro et
-  // le contenu.
+  // Un chapitre : son ouverture (le numéro, le titre, une phrase, et à
+  // droite l'illustration au trait du chapitre ; en tête de sa première page
+  // dans le PDF), puis l'intro et le contenu. Plus de personnages en tête de
+  // chapitre depuis la version adulte : ils restent sur la couverture et la
+  // dernière page.
   function chapitre(cle, numero, contenu, intro) {
     const teinte = TEINTES[cle] || 'nuit';
     const num = String(numero).padStart(2, '0');
@@ -539,7 +739,7 @@ export function rapportHtml(d, T, Q, o) {
       + '<div class="rap-ouv-texte"><p class="rap-ouv-num" aria-hidden="true">' + num + '</p>'
       + '<h2 class="rap-ouv-titre">' + tx('rapport.chapitres.' + cle) + '</h2>'
       + (brut('rapport.ouvertures.' + cle) ? '<p class="rap-ouv-accroche">' + tx('rapport.ouvertures.' + cle, { a: P.a.nom, b: P.b.nom }) + '</p>' : '')
-      + '</div>' + scene(cle) + '</header>'
+      + '</div>' + illustration(ILLUSTRATION_CHAPITRE[cle], 'rap-ouv-ill') + '</header>'
       + '<div class="rap-chap-corps">'
       + (intro ? '<p class="rap-chap-intro">' + intro + '</p>' : '')
       + contenu + '</div></section>';
@@ -804,18 +1004,22 @@ export function rapportHtml(d, T, Q, o) {
   // ── Couverture ──
 
   const taille = tailleCouverture(P.a.nom, solo ? '' : P.b.nom);
-  // La couverture : la nuit de la charte, la marque en haut, les deux
-  // personnages amoureux devant un disque de papier (seul(e), l'autre tel
-  // qu'on l'imagine, plus pâle), puis les prénoms en grand.
+  // La couverture (version adulte, 30 novembre 2026) : la nuit de la charte,
+  // la marque en haut, les prénoms en grand dans un romain à empattements,
+  // la date et les chiffres, puis une grande lune au trait d'or et les deux
+  // personnages, petits, debout sur l'horizon (seul(e), l'autre tel qu'on
+  // l'imagine, plus pâle). Jamais de cœurs dans les yeux.
+  // Sans les yeux heureux d'un couple qui va bien, ils se regardent : le
+  // regard tourné vers l'autre dit le lien sans rien fêter.
+  const poseCouv = tendre ? 'mignon' : 'repos';
+  const versB = { regard: [3, 0] };
+  const versA = { regard: [-3, 0] };
   const persosCouv = solo
-    ? personnage(o, P.a.perso, 'salut') + personnage(o, P.b.perso, 'repos', { imagine: true })
-    : personnage(o, P.a.perso, tendre ? 'amoureux' : 'mignon') + personnage(o, P.b.perso, tendre ? 'amoureux' : 'mignon');
+    ? personnage(o, P.a.perso, 'repos', versB) + personnage(o, P.b.perso, 'repos', { imagine: true, regard: [-3, 0] })
+    : personnage(o, P.a.perso, poseCouv, tendre ? null : versB) + personnage(o, P.b.perso, poseCouv, tendre ? null : versA);
   const couverture = '<section class="rap-couv" data-chap="couverture">'
     + '<div class="rap-couv-haut"><p class="rap-couv-marque"><img class="rap-couv-logo" src="' + esc(logo) + '" alt="" width="42" height="42"><span>Quiz Couple</span></p>'
     + '<p class="rap-couv-sur">' + tx('rapport.surtitre') + '</p></div>'
-    + '<div class="rap-couv-scene" aria-hidden="true"><span class="rap-couv-disque"></span>'
-    + etincelle('or', 'left:14%;top:16%') + etincelle('rose', 'right:15%;top:10%;font-size:1.3em') + etincelle('blanc', 'left:24%;top:42%;font-size:.8em') + etincelle('or', 'right:22%;top:46%;font-size:.9em')
-    + (persosCouv ? '<div class="rap-couv-persos">' + persosCouv + '</div>' : '') + '</div>'
     + '<div class="rap-couv-corps">'
     + '<p class="rap-couv-de">' + tx('rapport.couverture.de') + '</p>'
     + '<h1 class="rap-couv-noms rap-couv-noms--' + taille + '"><span class="rap-couv-nom">' + esc(P.a.nom) + '</span>'
@@ -824,6 +1028,8 @@ export function rapportHtml(d, T, Q, o) {
     + '<p class="rap-couv-date">' + tx('rapport.couverture.date', { date: dateLongue(d.finiLe, lang) }) + '</p>'
     + '<p class="rap-couv-chiffres">' + tx('rapport.couverture.chiffres', { domaines: domainesNotes.length + 1, questions: nombreFormate(nbQuestions, lang) }) + '</p>'
     + '</div>'
+    + '<div class="rap-couv-scene" aria-hidden="true">' + decorNuit('rap-couv')
+    + (persosCouv ? '<div class="rap-couv-persos">' + persosCouv + '</div>' : '') + '</div>'
     + '<div class="rap-couv-pied"><p class="rap-couv-conf">' + tx('rapport.couverture.confidentiel') + '</p></div>'
     + '</section>';
 
@@ -835,10 +1041,9 @@ export function rapportHtml(d, T, Q, o) {
     ? [...(solo ? [] : ['lecture']), 'synthese', 'carte', 'profils', 'dynamiques', 'conversations', 'bloquants', ...(solo ? ['ombre'] : []), 'climat', 'signaux', 'roles', 'domaines', 'fin', 'plan', 'suite']
     : ['synthese', 'carte', 'conversations', 'bloquants', ...(solo ? ['ombre'] : []), 'climat', 'signaux', 'roles', 'domaines', 'fin', 'suite'];
   const numeroDe = (cle) => chapitresListe.indexOf(cle) + 1;
-  const persosLire = solo ? personnage(o, P.a.perso, 'salut') : personnage(o, P.a.perso, 'salut') + personnage(o, P.b.perso, 'mignon');
   const lire = '<section class="rap-chap rap-teinte--rose rap-chap--lire" data-chap="lire"><div class="rap-chap-corps">'
     + '<div class="rap-chap-tete"><div><p class="rap-lire-sur">Quiz Couple</p><h2 class="rap-chap-titre">' + tx('rapport.lire.titre') + '</h2></div>'
-    + (persosLire ? '<div class="rap-lire-persos" aria-hidden="true">' + persosLire + '</div>' : '') + '</div>'
+    + illustration('boussole', 'rap-lire-ill') + '</div>'
     + '<div class="rap-texte"><p>' + tx('rapport.lire.p1', { a: P.a.nom, b: P.b.nom }) + '</p><p>' + tx('rapport.lire.p2') + '</p><p>' + tx('rapport.lire.p3') + '</p></div>'
     + '<div class="rap-deux-cols">'
     + '<div class="rap-encadre"><p class="rap-encadre-titre">' + tx('rapport.lire.reperes') + '</p>'
@@ -886,13 +1091,20 @@ export function rapportHtml(d, T, Q, o) {
     + '<div class="rap-tuiles">' + tuile('accords', analyse.compte.accords) + tuile('proches', analyse.compte.proches)
     + tuile('ecarts', analyse.compte.ecarts) + tuile('bloquants', analyse.compte.bloquants)
     + (solo ? tuile('inconnus', analyse.compte.inconnus) : tuile('vigilance', analyse.compte.vigilance)) + '</div>'
-    + '<div class="rap-bloc rap-bloc--radar"><div class="rap-radar-grille-page">'
-    + radar(domainesNotes, brefDomaine, brut('rapport.synthese.radar'))
-    + '<div><h3 class="rap-h3">' + tx('rapport.synthese.radar') + '</h3><p class="rap-aide">' + tx('rapport.synthese.radarAide') + '</p>'
+    // Ce qui vous rassemble vient avant la fleur : dans le PDF, la fleur et
+    // ses deux listes forment un bloc insécable d'une demi-page qui, placé
+    // juste après les chiffres, laissait la première page à moitié vide.
+    + rassemble
+    // La fleur des domaines, puis les domaines les plus et les moins proches
+    // (version adulte : elle remplace le radar ; l'écran « rapport prêt »
+    // garde le radar, qu'il dessine avec radar()).
+    + '<div class="rap-bloc rap-bloc--fleur"><h3 class="rap-h3">' + tx('rapport.synthese.radar') + '</h3><p class="rap-aide">' + tx('rapport.synthese.fleurAide') + '</p>'
+    + fleur(domainesNotes, brefDomaine, brut('rapport.synthese.radar'), pcSuffixe)
+    + '<p class="rap-fleur-cles">' + ['fort', 'moyen', 'faible'].map((b) => '<span class="rap-fleur-cle rap-fleur-cle--' + b + '">' + tx('rapport.carte.bandes.' + b) + '</span>').join('') + '</p>'
+    + '<div class="rap-deux-cols rap-deux-cols--haut">'
     + '<div class="rap-encadre rap-encadre--accord"><p class="rap-encadre-titre">' + tx('rapport.synthese.forts') + '</p>' + listeDomaines(analyse.forces) + '</div>'
     + '<div class="rap-encadre rap-encadre--ecart"><p class="rap-encadre-titre">' + tx('rapport.synthese.faibles') + '</p>' + listeDomaines(analyse.chantiers) + '</div>'
-    + '</div></div></div>'
-    + rassemble,
+    + '</div></div>',
     tx('rapport.synthese.intro'));
 
   // ── 2. Carte des domaines ──
@@ -1089,7 +1301,10 @@ export function rapportHtml(d, T, Q, o) {
       ? repartition(quis)
         + teteEtCartes('<div class="rap-role-axe"><p class="rap-role-bout">' + pastille(P.a) + tx('rapport.roles.surtout', { nom: P.a.nom }) + '</p>'
           + '<p class="rap-role-bout rap-role-bout--droite">' + tx('rapport.roles.surtout', { nom: P.b.nom }) + pastille(P.b) + '</p></div>',
-        quis.map(ligneRole).concat(quisSeules.map(ligneRoleSeule)), 'rap-etats' + (nbRoles > 1 ? ' rap-etats--deux' : ''), nbRoles > 1 ? 2 : 1)
+        // Dans le PDF, trois sujets par rangée : à deux par rangée, le
+        // septième passait seul sur une page.
+        quis.map(ligneRole).concat(quisSeules.map(ligneRoleSeule)), 'rap-etats rap-etats--roles' + (nbRoles > 1 ? ' rap-etats--deux' : ''),
+        nbRoles > 1 ? (format === 'pdf' ? 3 : 2) : 1)
       : '<p class="rap-vide">' + tx('rapport.roles.aucun') + '</p>'),
     tx('rapport.roles.intro', { a: P.a.nom, b: P.b.nom }));
 
@@ -1120,13 +1335,17 @@ export function rapportHtml(d, T, Q, o) {
       const accordsDansTete = accords.length <= 6;
       return '<div class="rap-dom">'
         + '<div class="rap-dom-tete">'
+        // L'en-tête d'un domaine (version adulte) : son illustration au
+        // trait, son nom, sa bande, et à droite son score en grand avec la
+        // barre de ses accords, réponses proches et écarts.
         + '<div class="rap-dom-bandeau rap-dom-bandeau--' + (x.bande || 'neutre') + '">'
-        + (x.score !== null ? petitAnneau(x.score, x.bande) : '')
+        + illustration(ILLUSTRATION_DOMAINE[x.id], 'rap-dom-ill')
         + '<div class="rap-dom-bandeau-texte"><p class="rap-dom-sur">' + tx('rapport.domaines.domaine') + '</p><h3 class="rap-dom-titre">' + tl(titreDomaine(x.id)) + '</h3>'
         + (x.score !== null ? '<p class="rap-dom-bande"><span class="rap-tag rap-tag--' + x.bande + '">' + tx('rapport.carte.bandes.' + x.bande) + '</span></p>' : '')
         + '</div>'
-        + '<div class="rap-dom-pile">' + barreEmpilee(x.accords, x.proches, x.ecarts)
-        + '<p class="rap-barre-compte rap-barre-compte--clair"><span class="rap-compte rap-compte--accord">' + x.accords + '</span><span class="rap-compte rap-compte--proche">' + x.proches + '</span><span class="rap-compte rap-compte--ecart">' + x.ecarts + '</span></p></div>'
+        + '<div class="rap-dom-pile">' + (x.score !== null ? '<p class="rap-dom-n">' + x.score + '<span>' + pcSuffixe + '</span></p>' : '')
+        + barreEmpilee(x.accords, x.proches, x.ecarts)
+        + '<p class="rap-barre-compte"><span class="rap-compte rap-compte--accord">' + x.accords + '</span><span class="rap-compte rap-compte--proche">' + x.proches + '</span><span class="rap-compte rap-compte--ecart">' + x.ecarts + '</span></p></div>'
         + '</div>'
         + (texteDom ? '<p class="rap-dom-texte">' + texteDom + '</p>' : '')
         + blocRessort(x, accords, diffs)
@@ -1204,10 +1423,11 @@ export function rapportHtml(d, T, Q, o) {
   // ── 10. Et maintenant ──
 
   const conseils = brut(chemin('rapport.suite.conseils'));
-  // La quatrième de couverture : les deux personnages qui font signe, la
-  // marque, et l'éditeur dans le PDF.
-  const persosDos = solo ? personnage(o, P.a.perso, 'salut') : personnage(o, P.a.perso, 'salut') + personnage(o, P.b.perso, 'salut');
-  const dos = quatrieme(o, persosDos, logo);
+  // La quatrième de couverture : les deux personnages vus de dos, qui
+  // regardent la lune, une phrase pour la suite, la marque, et l'éditeur
+  // dans le PDF.
+  const persosDos = solo ? personnage(o, P.a.perso, 'dos') : personnage(o, P.a.perso, 'dos') + personnage(o, P.b.perso, 'dos');
+  const dos = quatrieme(o, persosDos, logo, brut(chemin('rapport.dos')) ? tx('rapport.dos') : '');
   const suite = chapitre('suite', numeroDe('suite'),
     '<ol class="rap-conseils">' + (Array.isArray(conseils) ? conseils : []).map((c) => '<li>' + tl(remplir2(c, { nom: P.b.nom })) + '</li>').join('') + '</ol>'
     + '<div class="rap-texte"><p>' + tx('rapport.suite.refaire', { nom: P.b.nom }) + '</p></div>'
@@ -1382,7 +1602,15 @@ export function rapportHtml(d, T, Q, o) {
       const conv = convId
         ? '<p class="rap-semaine-sujet">' + tl(court(convId)) + '</p><p class="rap-aide">' + ta('plan.conversationTexte', { n: k + 1, chap: numeroDe('conversations') }) + '</p>'
         : '<p class="rap-aide">' + ta('plan.conversationAucune') + '</p>';
+      // Une semaine (version adulte) : son numéro en grand, l'exercice, et à
+      // droite la conversation de la semaine, avec la case à cocher « Fait
+      // le » et deux traits pour la date, à remplir sur le PDF imprimé.
+      const fait = brutA('plan.fait')
+        ? '<p class="rap-fait"><span class="rap-fait-case" aria-hidden="true"></span><span class="rap-fait-texte">' + ta('plan.fait') + '</span><span class="rap-fait-date" aria-hidden="true"><span></span><span></span></span></p>'
+        : '';
       return '<article class="rap-semaine">'
+        + '<p class="rap-semaine-num" aria-hidden="true">' + (k + 1) + '</p>'
+        + '<div class="rap-semaine-contenu">'
         + '<header class="rap-semaine-tete"><p class="rap-semaine-n">' + ta('plan.semaine', { n: k + 1 }) + '</p>'
         + '<h3 class="rap-semaine-titre">' + ta(ex + 'titre') + '</h3><p class="rap-semaine-duree">' + ta(ex + 'duree') + '</p></header>'
         + '<div class="rap-semaine-corps"><div class="rap-semaine-ex">'
@@ -1390,10 +1618,17 @@ export function rapportHtml(d, T, Q, o) {
         + '<p class="rap-semaine-quoi">' + ta(ex + 'quoi') + '</p>'
         + '<p class="rap-dyn-lib">' + ta('plan.comment') + '</p><ol class="rap-etapes">'
         + (Array.isArray(etapes) ? etapes : []).map((e) => '<li>' + taTexte(e) + '</li>').join('') + '</ol></div>'
-        + '<div class="rap-semaine-conv"><p class="rap-dyn-lib">' + ta('plan.conversation') + '</p>' + conv + '</div>'
-        + '</div></article>';
+        + '<div class="rap-semaine-conv"><p class="rap-dyn-lib">' + ta('plan.conversation') + '</p>' + conv + fait + '</div>'
+        + '</div></div></article>';
     }).join('');
-    return semaines
+    // Le pacte du mois (à deux seulement) : trois lignes à remplir ensemble
+    // et la signature de chacun, sur le PDF imprimé.
+    const pacte = !solo && brutA('plan.pacte')
+      ? '<div class="rap-pacte"><p class="rap-pacte-titre">' + ta('plan.pacte') + '</p><p class="rap-pacte-texte">' + ta('plan.pacteTexte') + '</p>'
+        + '<div class="rap-pacte-lignes" aria-hidden="true"><span></span><span></span><span></span></div>'
+        + '<div class="rap-pacte-signatures"><p class="rap-pacte-sig">' + nomSeul(P.a) + '</p><p class="rap-pacte-sig">' + nomSeul(P.b) + '</p></div></div>'
+      : '';
+    return semaines + pacte
       + '<div class="rap-encadre rap-encadre--doux"><p class="rap-encadre-titre">' + ta('plan.ensuite') + '</p><ul class="rap-puces">'
       + (solo && analyse.inconnus.length ? '<li>' + tx('rapport.fin.ombreEtape', { n: analyse.compte.inconnus, nom: P.b.nom }) + '</li>' : '')
       + '<li>' + ta('plan.troisMois') + '</li><li>' + ta('plan.sixMois') + '</li></ul></div>';

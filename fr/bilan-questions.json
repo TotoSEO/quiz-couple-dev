@@ -2503,7 +2503,10 @@
         "point": "Pour que les petites choses se disent avant de devenir grandes.",
         "nouveaute": "Pour continuer à vivre des choses nouvelles ensemble.",
         "appels": "Pour rester attentifs l'un à l'autre au quotidien."
-      }
+      },
+      "fait": "Fait le",
+      "pacte": "Notre pacte",
+      "pacteTexte": "Ce mois-ci, nous nous engageons à :"
     },
     "exercices": {
       "pause": {

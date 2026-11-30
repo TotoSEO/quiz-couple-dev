@@ -3027,3 +3027,67 @@ sait que le numéro de l'onglet est le seul texte hors des marges.
 Le même jour, le thème astral a reçu la même attention pour son
 impression : un livret A4 sur le même papier, la couverture et une
 dernière page de nuit où les deux personnages regardent la lune.
+
+## 30 novembre 2026 au soir : la version adulte du rapport
+
+Thomas, le soir même, devant le premier PDF : « le pdf du bilan de couple
+est toujours aussi moche ! [...] Pourquoi tu fou des cards partout,
+pourquoi les textes sont ultra mal organisé au point de perdre la
+hiérarchie visuel des informations, pourquoi rien ne paraît clair ? », et
+l'envie d'images illustrées quand le rapport parle de l'avenir ou de la
+famille. Des maquettes de huit pages A4 ont été faites d'abord
+(https://claude.ai/artifact/AWL78UFkbTBmYAVjbdJ98K) ; sa réponse : « c'est
+vraiment top Beaucoup mieux ! Je dirai juste que c'est un peu trop
+enfantin, rend le plus mature et on est parfait ».
+
+### Ce qui n'allait pas
+
+- **Des cartes partout** : chaque question, chaque accord, chaque conseil
+  était une boîte blanche à coins arrondis posée sur le papier. Tout avait
+  le même poids, et l'œil ne savait plus où commencer.
+- **Une voix trop enfantine** pour un document sur sa vie de couple :
+  Fredoka partout dans les titres, les personnages en grand sur chaque
+  ouverture, des aplats de couleur vive.
+
+### Ce qui a changé
+
+- **Une typographie de livre** : Fraunces, un romain à empattements, pour
+  les titres, les grands chiffres, les questions et les réponses ; Inter
+  pour le texte ; Fredoka ne reste que pour la marque, à côté du logo.
+  La hiérarchie se lit dans les tailles, les capitales espacées des
+  étiquettes et les filets, plus dans des boîtes.
+- **Des illustrations au trait** : vingt-huit petits dessins à l'encre aux
+  aplats pâles, un pour chaque chapitre (une enveloppe pour la lettre, une
+  balance pour « qui fait quoi », une aube pour ce qu'il faut retenir...)
+  et un pour chaque domaine (des brosses à dents pour le quotidien, une
+  balançoire pour les enfants, un cadenas pour la confiance...).
+- **Les personnages, petits et calmes** : seulement sur la couverture, où
+  ils se regardent devant une lune au trait d'or, et sur la dernière page,
+  de dos, devant la même lune. Les yeux heureux ne vont qu'à un couple qui
+  va plutôt bien ; plus aucun cœur dans les yeux.
+- **Une palette plus sourde** : l'accord en vert sapin, les réponses
+  proches en ocre, l'écart en terre cuite, l'or des couvertures, sur un
+  papier ivoire.
+- **La fleur des domaines** à la place du radar dans la synthèse : un
+  pétale par domaine, d'autant plus long que les réponses se rejoignent.
+  L'écran « rapport prêt » garde le radar.
+- **Le plan qu'on coche** : chaque semaine a sa case « Fait le », et le
+  plan finit, à deux, sur « Notre pacte », trois lignes à remplir et deux
+  signatures.
+
+### Ce que la mise en page a demandé
+
+Sur les soixante PDF d'exemple, aucune page ne doit rester presque vide en
+milieu de chapitre : « Ce qui vous rassemble » passe avant la fleur (la
+fleur et ses deux listes forment un bloc d'une demi-page qui laissait la
+première page de la synthèse à moitié vide), les onze lignes de la carte
+des domaines tiennent sur leur page, « Qui fait quoi » met trois sujets par
+rangée (à deux, le septième passait seul), un cercle de « Votre façon de
+fonctionner » peut se couper entre ses parties, et les encadrés de fin de
+chapitre emmènent avec eux la fin de ce qui les précède. Il reste des fins
+de chapitre courtes, comme dans un livre.
+
+Rien ne change dans le calcul ni dans les textes, sauf les quelques
+phrases nouvelles (la légende de la fleur, la phrase de la dernière page,
+la case et le pacte du plan), écrites dans les six langues. Les PDF déjà
+envoyés restent ceux d'avant.

@@ -447,6 +447,7 @@
         },
         "radar": "Vuestras áreas de un vistazo",
         "radarAide": "Cuanto más se acerca el trazo al borde, más coinciden vuestras respuestas en esa área. Las cifras exactas están en el capítulo siguiente.",
+        "fleurAide": "Un pétalo por área: cuanto más largo, más coinciden vuestras respuestas. El detalle está en el capítulo siguiente.",
         "forts": "Donde estáis más cerca",
         "faibles": "Donde lo estáis menos",
         "rassemble": "Lo que os une",
@@ -649,7 +650,8 @@
           "intro": "Dos cifras resumen tu evaluación. La primera dice hasta qué punto, según tú, queréis la misma vida en pareja: compara tus respuestas con las que le atribuyes a tu pareja. La segunda dice cómo te sientes en la pareja ahora mismo, y cómo crees que se siente tu pareja.",
           "alignement": "Tu alineación, vista por ti",
           "alignementAide": "El acuerdo entre tus respuestas y las que imaginas. Los temas decisivos cuentan el triple.",
-          "climatAide": "Cómo vives la pareja ahora mismo, y cómo crees que la vive tu pareja."
+          "climatAide": "Cómo vives la pareja ahora mismo, y cómo crees que la vive tu pareja.",
+          "fleurAide": "Un pétalo por área: cuanto más largo, más coinciden tus respuestas con las que le atribuyes a tu pareja."
         },
         "carte": {
           "intro": "Cada barra muestra el acuerdo entre tus respuestas y las que le atribuyes a tu pareja, de 0 a 100 %. Los temas en los que no sabías responder no entran en la puntuación: se cuentan aparte."
@@ -692,7 +694,8 @@
             "Si {{nom}} no quiere hablarlo por ahora, este informe te sirve igualmente: dice lo que cuenta para ti, y lo que no pasa. Un consejero de pareja también puede recibirte a solas."
           ],
           "refaire": "Repetir la evaluación en pareja, cuando {{nom}} esté de acuerdo, sustituirá tus hipótesis por sus respuestas. Muchas parejas la hacen en cada gran etapa: irse a vivir juntos, casarse, tener un hijo."
-        }
+        },
+        "dos": "Guarda este informe y vuelve a leerlo dentro de seis meses."
       },
       "ecran": {
         "telecharger": "Descargar el PDF",
@@ -714,7 +717,8 @@
         "garde": "Este informe sigue disponible seis meses en esta página, para los dos.",
         "envoiSans": "El enlace al PDF saldrá por correo en cuanto esté listo.",
         "emailAutre": "Recibirlo en otra dirección"
-      }
+      },
+      "dos": "Guardad este informe y volved a leerlo juntos dentro de seis meses."
     },
     "situation": {
       "resume": "Situación",

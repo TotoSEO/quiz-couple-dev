@@ -137,13 +137,13 @@ export function verifierDansLaPage(hauteurPagePx) {
   for (const f of document.fonts) {
     if (f.status === 'error') pbs.push({ type: 'police', detail: f.family + ' ' + f.style + ' ' + f.weight });
   }
-  // Les polices de la charte (30 novembre 2026) : Fredoka pour les titres et
-  // les chiffres, Inter pour le texte, Playfair en italique pour les
-  // questions. Fredoka et Inter servent toujours ; chaque police que demande
-  // un texte du rapport doit s'être chargée.
+  // Les polices du rapport (version adulte, 30 novembre 2026 au soir) :
+  // Fraunces pour les titres, les chiffres et les citations, Inter pour le
+  // texte, Fredoka pour la seule marque. Les trois servent toujours ; chaque
+  // police que demande un texte du rapport doit s'être chargée.
   const chargees = new Set();
   for (const f of document.fonts) if (f.status === 'loaded') chargees.add(f.family.replace(/["']/g, ''));
-  const demandees = new Set(['QC Fredoka', 'QC Inter']);
+  const demandees = new Set(['QC Fraunces', 'QC Inter', 'QC Fredoka']);
   const lecteur = document.createTreeWalker(racine, NodeFilter.SHOW_TEXT);
   while (lecteur.nextNode()) {
     const el = lecteur.currentNode.parentElement;

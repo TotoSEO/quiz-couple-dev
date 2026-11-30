@@ -56,8 +56,8 @@ const LARGEUR = 240;
 
 function documentApercu(lang, html) {
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><style>${feuilleEnLigne()}
-html, body { margin: 0; background: #fcf6f3; }
-.feuille { width: 210mm; height: 297mm; box-sizing: border-box; overflow: hidden; position: relative; background: #fcf6f3; }
+html, body { margin: 0; background: #faf6f1; }
+.feuille { width: 210mm; height: 297mm; box-sizing: border-box; overflow: hidden; position: relative; background: #faf6f1; }
 .feuille--marges { padding: 16mm 16mm 18mm; }
 .feuille .rap-chap { break-before: auto; }
 </style></head><body>${html}</body></html>`;

@@ -5,7 +5,7 @@
 // La couverture (première page) n'a ni marge ni pied de page ; depuis le
 // 20 octobre 2026, l'ouverture d'un chapitre est un bloc en haut de sa
 // première page, dans les marges, plus une page pleine à part. Depuis le
-// 30 novembre 2026, la feuille entière est du papier crème de la charte, les
+// 30 novembre 2026, la feuille entière est du papier ivoire du rapport, les
 // personnages et le logo sont dans le document, et chaque chapitre a son
 // onglet et son pied de page (styleDePage de rapport.mjs).
 
@@ -77,23 +77,24 @@ export function feuilleEnLigne() {
 // Les marges du PDF, en millimètres : reprises par le contrôle du PDF.
 export const MARGES = { haut: 16, droite: 16, bas: 18, gauche: 16 };
 
-// Le papier crème de la charte sur toute la feuille, marges comprises ; le
-// pied de page ; et la forme des onglets de chapitre sur la tranche droite
+// Le papier ivoire du rapport (--page de rapport.css) sur toute la feuille,
+// marges comprises ; le pied de page ; et la forme des onglets de chapitre
+// sur la tranche droite
 // (leur couleur, leur numéro et leur hauteur viennent de styleDePage). Le
 // numéro de l'onglet est le seul texte hors des marges, et le contrôle du
 // PDF le sait (controle-pdf.mjs).
 function regleDePage(stylePied) {
   const m = MARGES;
-  const pied = 'font-family: "QC Inter", Helvetica, Arial, sans-serif; font-size: 7.5pt; font-weight: 600; color: #735a68; vertical-align: top; padding-top: 5mm;';
-  return `@page { size: A4; margin: ${m.haut}mm ${m.droite}mm ${m.bas}mm ${m.gauche}mm; background: #fcf6f3;
+  const pied = 'font-family: "QC Inter", Helvetica, Arial, sans-serif; font-size: 7pt; font-weight: 600; letter-spacing: .06em; color: #75636d; vertical-align: top; padding-top: 5mm;';
+  return `@page { size: A4; margin: ${m.haut}mm ${m.droite}mm ${m.bas}mm ${m.gauche}mm; background: #faf6f1;
   @bottom-left { ${pied} }
   @bottom-right { content: counter(page) " / " counter(pages); ${pied} text-align: right; }
-  @right-top { content: none; width: 10mm; height: 14mm; margin-left: ${m.droite - 10}mm; color: #fff; text-align: center; vertical-align: middle;
-    font-family: "QC Fredoka", "QC Inter", Arial, sans-serif; font-size: 8.5pt; font-weight: 600; border-radius: 3.5mm 0 0 3.5mm; } }
+  @right-top { content: none; width: 8mm; height: 13mm; margin-left: ${m.droite - 8}mm; color: #fff; text-align: center; vertical-align: middle;
+    font-family: "QC Fraunces", "QC Inter", Georgia, serif; font-size: 9pt; font-weight: 400; border-radius: 1.2mm 0 0 1.2mm; } }
 @page :first { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } @right-top { content: none; } }
 @page rap-dos { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } @right-top { content: none; } }
 ${stylePied}
-html, body { margin: 0; padding: 0; background: #fcf6f3; }`;
+html, body { margin: 0; padding: 0; background: #faf6f1; }`;
 }
 
 // donnees : ce que rend l'action « resultat » (lang, situation, a, b, finiLe,

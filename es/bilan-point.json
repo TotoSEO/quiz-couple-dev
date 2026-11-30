@@ -1123,6 +1123,7 @@
    "avertissement": "Este informe es una herramienta para verlo claro, no un diagnóstico. No sustituye a un psicólogo, ni a un terapeuta de pareja, ni a un médico, y no predice el futuro de tu relación: dice lo que tus respuestas dicen hoy.",
    "confidentialite": "Tus respuestas solo sirven para este informe. Nadie más que tú lo ve, y no se ha enviado nada a {{autre}}."
   },
-  "pied": "Mi relación, en claro · confidencial"
+  "pied": "Mi relación, en claro · confidencial",
+  "dos": "Guarda este informe y vuelve a leerlo dentro de unos meses."
  }
 }
