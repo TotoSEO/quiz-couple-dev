@@ -795,6 +795,7 @@
       bilan: statsRpc('get_bilan_tableau', { p_jours: n }),
       bilan_celibataires: statsRpc('get_bilan_celib', { p_jours: n }),
       bilan_point: statsRpc('get_bilan_point', { p_jours: n }),
+      bilan_offres: statsRpc('get_bilan_offres', { p_jours: n }),
       livre: statsRpc('get_livre_stats', { p_jours: n }),
       theme_astral: statsRpc('get_astro_tableau', { p_jours: n }),
       revenus: statsRpc('get_revenus_globaux')
@@ -809,7 +810,7 @@
         exporte_le: new Date().toISOString(),
         periode_jours: n,
         fuseau: tz,
-        lecture: 'Export de l\'admin de quiz-couple.com. parties_* : parties terminées (depuis toujours par test, par jour sur la période) ; lancements_* : parties commencées, depuis le 21 août 2026 ; le taux de finition d\'un test = finies / lancées. trafic_* : visites et pages vues par jour, sources des visites, sur la période. distance_par_test : parties à distance arrivées au résultat, par test, depuis le 7 septembre 2026 (fins = téléphones arrivés au résultat, deux par partie ; departs n\'est plus alimenté depuis le 20 octobre 2026). instagram_clics : clics vers Instagram depuis le site. bilan : l\'évaluation de couple payante (visites de sa page, entonnoir, ventes en centimes, sources, domaines). bilan_celibataires : au départ seul(e), les réponses à « Où en êtes-vous ? » (statuts, comptées une fois par visite) et ce que les célibataires voudraient dans une évaluation pour eux (interets, autres, et depuis le 4 novembre 2026 sources et situations : d\'où vient la réponse, l\'évaluation ou la carte d\'un test célibataire), depuis le 25 octobre 2026, sans aucune adresse. bilan_point : « Le point sur ma relation », le seul(e) depuis le 4 novembre 2026 (serie : formulaires ouverts, créés, commencés, écrans de l\'adresse, finis, écrans « prêt », clics sans la case, pages Stripe ouvertes, payés, revenu en centimes ; cles : les réponses du départ (point_motif, point_priorite, point_duree), ce que dit le rapport (point_etat, point_attachement, point_engagement, point_securite), les parties entrées et finies, les erreurs du départ, et les vues et clics de la carte des tests célibataires ; carte_celib : la carte page par page, avec les réponses et les adresses venues d\'elle). livre : la page du livre « 100 aventures à deux », depuis le 14 novembre 2026 (totaux : visites, pages vues, clics vers Amazon et visites qui ont cliqué ; serie : par jour ; emplacements : les clics par bouton, hero, cadeau, fin, barre ; sources : d\'où arrive chaque visite, menu, menu-mobile, pied, bandeau (la barre collée sous le menu du téléphone, depuis le 15 novembre 2026), encart-* (les encarts de l\'évaluation), suite-* (la carte du livre dans « Et maintenant ? » à l\'écran de résultat, depuis le 19 novembre 2026 : suite-score après un bon score, suite-jeu après un jeu ou un quiz à deux, suite-compteur, suite-noces, suite-pause sur la pause des jeux sans fin), email-e1 (le PS du premier e-mail du parcours, depuis le 22 novembre 2026), page:<chemin> pour une autre page du site, un moteur, un réseau ou direct ; gestes : les parties de la page vues (section), les pages du livre ouvertes en grand (page), les questions ouvertes (faq), la page avant/après glissée (avap), le livre qui se tourne (carrousel : sans détail, feuilleté à la main ; fin, jusqu\'au dos à la main ; auto, la lecture automatique allée jusqu\'au bout ; avant le 14 novembre 2026 au soir, l\'ancien carrousel d\'images), la liste des 100 aventures, le lien « Feuilleter » et la barre collée apparue, avec fois et visites). theme_astral : le thème astral de couple, depuis le 24 novembre 2026 (totaux : les étapes comptées une fois par page chargée, page_vue et page_vue_test (arrivée avec les prénoms du test des signes), ciel_vu, paiement_clic, rapport_vu, carte_vue et carte_clic (la carte sous le test des signes), et depuis le 24 novembre 2026 au soir page_vue_<entrée>, carte_vue_<entrée> et carte_clic_<entrée> pour la date de naissance (date), les signes chinois (chinois) et les articles d\'astrologie (article), page_vue_test comptant alors les arrivées par la carte du test, paye et rembourse ; ventes : n, montant et montant_rembourse en centimes, rembourses, depuis_test, latam, comptés par la base au paiement, les mêmes que dans revenus, une vente restant comptée quand l\'acheteur supprime son rapport ; commandes : commandes créées ; par_source : commandes, ventes et montant en centimes par entrée (test, date, chinois, article, direct, et inconnue pour une vente d\'avant le 30 novembre 2026 dont le rapport a été supprimé) ; par_langue : la même chose par langue de la page, depuis le 24 novembre 2026 au soir ; serie : par jour). revenus : depuis la première vente, les jours qui ont une vente ou un remboursement (duo : l\'évaluation à deux, solo : seul(e), le point sur ma relation compris, astro : le thème astral ; nombres de ventes et montants en centimes ; les remboursements à part, ceux de l\'évaluation sans leur façon de faire), premiere_vente : le premier jour d\'une vente de l\'évaluation. Une entrée { erreur } ou { code, message } = fonction absente ou refusée.',
+        lecture: 'Export de l\'admin de quiz-couple.com. parties_* : parties terminées (depuis toujours par test, par jour sur la période) ; lancements_* : parties commencées, depuis le 21 août 2026 ; le taux de finition d\'un test = finies / lancées. trafic_* : visites et pages vues par jour, sources des visites, sur la période. distance_par_test : parties à distance arrivées au résultat, par test, depuis le 7 septembre 2026 (fins = téléphones arrivés au résultat, deux par partie ; departs n\'est plus alimenté depuis le 20 octobre 2026). instagram_clics : clics vers Instagram depuis le site. bilan : l\'évaluation de couple payante (visites de sa page, entonnoir, ventes en centimes, sources, domaines). bilan_celibataires : au départ seul(e), les réponses à « Où en êtes-vous ? » (statuts, comptées une fois par visite) et ce que les célibataires voudraient dans une évaluation pour eux (interets, autres, et depuis le 4 novembre 2026 sources et situations : d\'où vient la réponse, l\'évaluation ou la carte d\'un test célibataire), depuis le 25 octobre 2026, sans aucune adresse. bilan_point : « Le point sur ma relation », le seul(e) depuis le 4 novembre 2026 (serie : formulaires ouverts, créés, commencés, écrans de l\'adresse, finis, écrans « prêt », clics sans la case, pages Stripe ouvertes, payés, revenu en centimes ; cles : les réponses du départ (point_motif, point_priorite, point_duree), ce que dit le rapport (point_etat, point_attachement, point_engagement, point_securite), les parties entrées et finies, les erreurs du départ, et les vues et clics de la carte des tests célibataires ; carte_celib : la carte page par page, avec les réponses et les adresses venues d\'elle). bilan_offres : l\'offre personnelle de l\'évaluation, depuis le 30 novembre 2026 (15 % pendant 48 heures, un seul e-mail six heures après que le rapport est prêt, s\'il n\'est pas payé, à qui a coché la case des offres) : lignes par événement et par formule (cle : duo, solo, point), n et montant en centimes sur la période, n_total et montant_total depuis le début ; offre_accord (cases cochées), offre_envoyee (évaluations qui ont reçu l\'offre), offre_mail (e-mails partis), offre_perso_vue (écran « prêt » vu pendant l\'offre, une fois par visite ; _solo et _point en plus), offre_payee (ventes au prix de l\'offre). livre : la page du livre « 100 aventures à deux », depuis le 14 novembre 2026 (totaux : visites, pages vues, clics vers Amazon et visites qui ont cliqué ; serie : par jour ; emplacements : les clics par bouton, hero, cadeau, fin, barre ; sources : d\'où arrive chaque visite, menu, menu-mobile, pied, bandeau (la barre collée sous le menu du téléphone, depuis le 15 novembre 2026), encart-* (les encarts de l\'évaluation), suite-* (la carte du livre dans « Et maintenant ? » à l\'écran de résultat, depuis le 19 novembre 2026 : suite-score après un bon score, suite-jeu après un jeu ou un quiz à deux, suite-compteur, suite-noces, suite-pause sur la pause des jeux sans fin), email-e1 (le PS du premier e-mail du parcours, depuis le 22 novembre 2026), page:<chemin> pour une autre page du site, un moteur, un réseau ou direct ; gestes : les parties de la page vues (section), les pages du livre ouvertes en grand (page), les questions ouvertes (faq), la page avant/après glissée (avap), le livre qui se tourne (carrousel : sans détail, feuilleté à la main ; fin, jusqu\'au dos à la main ; auto, la lecture automatique allée jusqu\'au bout ; avant le 14 novembre 2026 au soir, l\'ancien carrousel d\'images), la liste des 100 aventures, le lien « Feuilleter » et la barre collée apparue, avec fois et visites). theme_astral : le thème astral de couple, depuis le 24 novembre 2026 (totaux : les étapes comptées une fois par page chargée, page_vue et page_vue_test (arrivée avec les prénoms du test des signes), ciel_vu, paiement_clic, rapport_vu, carte_vue et carte_clic (la carte sous le test des signes), et depuis le 24 novembre 2026 au soir page_vue_<entrée>, carte_vue_<entrée> et carte_clic_<entrée> pour la date de naissance (date), les signes chinois (chinois) et les articles d\'astrologie (article), page_vue_test comptant alors les arrivées par la carte du test, paye et rembourse ; ventes : n, montant et montant_rembourse en centimes, rembourses, depuis_test, latam, comptés par la base au paiement, les mêmes que dans revenus, une vente restant comptée quand l\'acheteur supprime son rapport ; commandes : commandes créées ; par_source : commandes, ventes et montant en centimes par entrée (test, date, chinois, article, direct, et inconnue pour une vente d\'avant le 30 novembre 2026 dont le rapport a été supprimé) ; par_langue : la même chose par langue de la page, depuis le 24 novembre 2026 au soir ; serie : par jour). revenus : depuis la première vente, les jours qui ont une vente ou un remboursement (duo : l\'évaluation à deux, solo : seul(e), le point sur ma relation compris, astro : le thème astral ; nombres de ventes et montants en centimes ; les remboursements à part, ceux de l\'évaluation sans leur façon de faire), premiere_vente : le premier jour d\'une vente de l\'évaluation. Une entrée { erreur } ou { code, message } = fonction absente ou refusée.',
         donnees: donnees
       };
       var blob = new Blob([JSON.stringify(fichier, null, 2)], { type: 'application/json' });
@@ -1293,6 +1294,58 @@
       [el, carte].forEach(function (x) { if (x) x.innerHTML = msg; });
     });
   }
+  // L'offre personnelle (30 novembre 2026 : get_bilan_offres par
+  // admin-stats, migration 20261130120000) : sa propre lecture, comme le
+  // point ; sans la fonction, le reste de l'onglet s'affiche quand même.
+  var OFFRE_FORMULES_ADMIN = [['duo', 'À deux'], ['point', 'Le point'], ['solo', 'Seul(e), avant le point']];
+  function loadBilanOffre() {
+    var el = document.getElementById('admin-bilan-offre');
+    if (!el) return;
+    el.innerHTML = '<p class="text-center text-muted-foreground py-6">Chargement...</p>';
+    statsRpc('get_bilan_offres', { p_jours: bilanJours }).then(function (d) {
+      if (!d || typeof d !== 'object' || !Array.isArray(d.lignes)) throw new Error((d && (d.message || d.erreur)) || 'réponse inattendue');
+      var ev = {};
+      d.lignes.forEach(function (l) {
+        var e = ev[l.evenement] || (ev[l.evenement] = { n: 0, montant: 0, nTotal: 0, montantTotal: 0, cles: {} });
+        e.n += Number(l.n) || 0;
+        e.montant += Number(l.montant) || 0;
+        e.nTotal += Number(l.n_total) || 0;
+        e.montantTotal += Number(l.montant_total) || 0;
+        e.cles[l.cle] = { n: Number(l.n) || 0, montant: Number(l.montant) || 0 };
+      });
+      var v = function (nom) { return ev[nom] || { n: 0, montant: 0, nTotal: 0, montantTotal: 0, cles: {} }; };
+      var accords = v('offre_accord'), offres = v('offre_envoyee'), mails = v('offre_mail'), payees = v('offre_payee');
+      var vues = v('offre_perso_vue').n;
+      if (!accords.nTotal && !offres.nTotal && !payees.nTotal) {
+        el.innerHTML = '<p class="bil-vide">Aucune case cochée pour l\'instant.</p>';
+        return;
+      }
+      var faits = [
+        [accords.n, 'case' + (accords.n > 1 ? 's' : '') + ' cochée' + (accords.n > 1 ? 's' : ''), ''],
+        [offres.n, 'offre' + (offres.n > 1 ? 's' : '') + ' envoyée' + (offres.n > 1 ? 's' : ''), nombreBilan(mails.n) + ' e-mail' + (mails.n > 1 ? 's' : '')],
+        [vues, 'écran' + (vues > 1 ? 's' : '') + ' « prêt » vu' + (vues > 1 ? 's' : '') + ' pendant l\'offre', ''],
+        [payees.n, 'vente' + (payees.n > 1 ? 's' : '') + ' · ' + eurosBilan(payees.montant), offres.n ? partBilan(payees.n, offres.n) + ' des offres' : '']
+      ];
+      var html = '<div class="bil-faits">' + faits.map(function (f) {
+        return '<div class="bil-fait"><div class="bil-fait-n">' + nombreBilan(f[0]) + (f[2] ? ' <small>' + esc(f[2]) + '</small>' : '') + '</div><div class="bil-fait-l">' + esc(f[1]) + '</div></div>';
+      }).join('') + '</div>';
+      var lignes = OFFRE_FORMULES_ADMIN.filter(function (f) {
+        return accords.cles[f[0]] || offres.cles[f[0]] || payees.cles[f[0]];
+      }).map(function (f) {
+        var c = function (e) { return (e.cles[f[0]] || { n: 0, montant: 0 }); };
+        return '<tr><td class="bil-gauche">' + esc(f[1]) + '</td><td>' + nombreBilan(c(accords).n) + '</td><td>' + nombreBilan(c(offres).n) + '</td><td>' +
+          nombreBilan(c(payees).n) + '</td><td>' + eurosBilan(c(payees).montant) + '</td></tr>';
+      }).join('');
+      if (lignes) {
+        html += '<div class="adm-table-defile"><table class="adm-table"><thead><tr><th class="bil-gauche">Formule</th><th>Cases</th><th>Offres</th><th>Ventes</th><th>Revenu</th></tr></thead><tbody>' + lignes + '</tbody></table></div>';
+      }
+      html += '<ul class="bil-faits-etapes"><li>' + esc('Depuis le début : ' + nombreBilan(offres.nTotal) + ' offre' + (offres.nTotal > 1 ? 's' : '') + ', ' +
+        nombreBilan(payees.nTotal) + ' vente' + (payees.nTotal > 1 ? 's' : '') + ' · ' + eurosBilan(payees.montantTotal)) + '</li></ul>';
+      el.innerHTML = html;
+    }).catch(function (e) {
+      el.innerHTML = '<p class="text-center text-muted-foreground py-6">Ces chiffres ne répondent pas (' + esc(String((e && e.message) || e)) + '). La migration 20261130120000 est-elle appliquée, et admin-stats déployée avec get_bilan_offres ?</p>';
+    });
+  }
   function loadBilan() {
     var ids = ['admin-bilan-entonnoir', 'admin-bilan-domaines', 'admin-bilan-sources', 'admin-bilan-delais', 'admin-bilan-attente', 'admin-bilan-list'];
     ids.forEach(function (id) { var e = document.getElementById(id); if (e) e.innerHTML = '<p class="text-center text-muted-foreground py-6">Chargement...</p>'; });
@@ -1305,6 +1358,7 @@
     var celib = document.getElementById('admin-bilan-celib-details');
     if (celib && celib.open) loadBilanCelib();
     loadBilanPoint();
+    loadBilanOffre();
     statsRpc('get_bilan_tableau', { p_jours: bilanJours }).then(function (d) {
       if (!d || typeof d !== 'object' || !Array.isArray(d.serie)) {
         throw new Error((d && (d.message || d.erreur)) || 'réponse inattendue');

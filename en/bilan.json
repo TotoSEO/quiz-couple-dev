@@ -184,7 +184,9 @@
       "paireEmail": "{{nom}}'s email",
       "paireEmailFacultatif": "{{nom}}'s email (optional)",
       "paireAide": "The link to the PDF report will be sent to these addresses. They also let you find the assessment again if you close the page.",
-      "paireAideAutre": "Without an address for {{autre}}, the link only goes to {{moi}}'s."
+      "paireAideAutre": "Without an address for {{autre}}, the link only goes to {{moi}}'s.",
+      "offres": "I agree to receive emails from Quiz Couple with offers on this report.",
+      "paireOffres": "{{nom}} agrees to receive emails from Quiz Couple with offers on this report."
     },
     "pause": {
       "titre": "It's saved",
@@ -293,6 +295,16 @@
         "latam": "Latin America price",
         "avant": "Instead of",
         "apres": "Latin America price:"
+      },
+      "offre": {
+        "badge": "{{pourcent}}% off · {{temps}} left",
+        "temps": "{{h}} hr {{m}} min",
+        "tempsH": "{{h}} hr",
+        "tempsMin": "{{m}} min",
+        "heure": "{{h}}:{{mm}}",
+        "fin": "Your offer ends on {{date}} at {{heure}}.",
+        "avant": "Usual price:",
+        "apres": "Price with your offer:"
       }
     },
     "paiement": {

@@ -35,7 +35,7 @@
     "s2_3Item3Text": "To identify the content you requested",
     "s2_3Important": "Important:",
     "s2_3ImportantText": "You can withdraw your consent at any time by contacting us at the address indicated below. Your data will then be deleted within 30 days. If you don't ask, they are deleted three years after your request, and after 30 days if the address was never confirmed.",
-    "lastUpdated": "Last updated: 4 November 2026",
+    "lastUpdated": "Last updated: 30 November 2026",
     "s2_4Title": "2.4 Site audience measurement",
     "s2_4Intro": "To know which pages are read and which are not, we count visits ourselves, without going through an outside service. Each page displayed records three pieces of information, and nothing else:",
     "s2_4Item1Label": "The page address:",
@@ -97,7 +97,7 @@
       "<strong>How long:</strong> an unpaid assessment is erased 60 days after the last answer, a paid one six months after payment, together with the PDF report and the email addresses. Either of you can delete it straight away from the report. Only anonymous counters (page visits, assessments created, finished and paid per day) are kept beyond that.",
       "<strong>Payment:</strong> it goes through Stripe (Stripe Payments Europe, Ltd., Dublin, Ireland), which processes payment data under its own privacy policy. We never see your card: we keep the payment session number, its amount and the receipt email address, to send you the report and be able to answer a refund request.",
       "<strong>Sending the report:</strong> the PDF report is kept in private storage with our host (Supabase). The addresses given receive a personal link to the report through our email provider, Resend (Resend, Inc., United States, European Commission standard contractual clauses): the report itself does not go through Resend and does not stay in inboxes. The link that downloads the PDF is only valid for a few minutes, and the page gives a new one for as long as the assessment exists.",
-      "<strong>Emails about the assessment:</strong> when the second person has finished answering, the first gets an email saying the report is ready. Apart from the report link and the links you ask for, it's the only email we send about the assessment. It has a link to stop receiving it. It isn't sent if the report has already been paid for, and it contains nothing of your answers.",
+      "<strong>Emails about the assessment:</strong> when the second person has finished answering, the first gets an email saying the report is ready. If, when you give your address, you tick the optional box accepting Quiz Couple offers on this report, you also get, once only, a discount offer a few hours after the report is ready, if it hasn't been paid for yet; we keep the date you ticked that box, as proof of your consent, and it is erased with the assessment. Apart from these emails, the report link and the links you ask for, we send nothing about the assessment. Each one has a link to stop receiving them, which also withdraws your consent to the offer. They aren't sent if the report has already been paid for, and they contain nothing of your answers.",
       "<strong>A fingerprint of the IP address:</strong> salted and impossible to reverse, kept with the assessment to limit the number of assessments created per hour from the same connection."
     ],
     "emailsTitle": "Emails from Quiz Couple",

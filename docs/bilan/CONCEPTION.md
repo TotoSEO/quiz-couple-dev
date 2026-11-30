@@ -3091,3 +3091,121 @@ Rien ne change dans le calcul ni dans les textes, sauf les quelques
 phrases nouvelles (la légende de la fleur, la phrase de la dernière page,
 la case et le pacte du plan), écrites dans les six langues. Les PDF déjà
 envoyés restent ceux d'avant.
+
+## 30 novembre 2026 : l'offre personnelle
+
+Thomas : « Est ce que dans les mails qui visent à faire revenir les gens, on
+peut pas leur donner un code promo ? Genre un couple fait le test jusqu'à
+100 questions, au paiement ils vont pas jusqu'au bout, 6h plus tard ils
+reçoivent un mail 15% de réduction à utiliser dans les 48 prochaines heures
+sur le test », puis, sur la proposition qui suit : « Oui attention aucun
+bug ».
+
+Pourquoi là : depuis le 27 octobre, sept couples sur dix allés au bout
+repartaient de l'écran « rapport prêt » sans ouvrir la page de paiement
+(section du 10 novembre), et le 17 novembre 7 % des couples au bout payaient.
+Le rappel du lendemain, qui redisait seulement que le rapport attendait,
+n'avait été suivi d'aucun paiement en 174 envois (section du 22 novembre).
+L'offre ajoute ce que le rappel n'avait pas : une raison de payer maintenant.
+
+### Ce qui part, et à qui
+
+- **Un seul e-mail par évaluation**, six heures après que le rapport est
+  prêt (les deux ont fini, ou la personne seule ; `OFFRE_APRES_H`), s'il n'est
+  toujours pas payé, et jamais après 72 heures (`OFFRE_JUSQUA_H` : un passage
+  manqué ne l'envoie pas des jours plus tard). Il propose 15 % de réduction
+  pendant 48 heures (`OFFRE_POURCENT`, `OFFRE_HEURES` de coeur.mjs).
+- **À qui l'a accepté**, et à personne d'autre : une case à part sous
+  l'adresse, à la fin de ses propres questions (« J'accepte de recevoir par
+  e-mail les offres de Quiz Couple sur ce rapport », `fin.offres` ; sur
+  l'écran des deux adresses d'un seul téléphone, une case pour chacun,
+  `fin.paireOffres`). Jamais cochée d'avance. Elle n'annonce aucune
+  réduction : on ne doit pas attendre l'offre pour payer. Une réduction
+  envoyée à quelqu'un qui n'a pas encore acheté est de la prospection
+  commerciale, qui demande un consentement préalable et à part (article
+  L34-5 du code des postes et des communications électroniques) ; la date de
+  l'accord est gardée (`a_offres`, `b_offres`) comme preuve. La page ne
+  montre pas la case quand rien ne pourrait partir : rapport déjà payé, ou
+  point sur ma relation dont une réponse de sécurité donne un signal
+  (`offresPossibles` de bilan.js, la même règle que le serveur).
+- **Le prix** : 6,72 € au lieu de 7,90 € à deux (3,36 € chacun), 4,17 € au
+  lieu de 4,90 € pour le point, 3,38 € et 1,69 € en Amérique latine
+  (`prixOffre`). L'e-mail ne dit aucun montant, seulement « −15 % » et les
+  48 heures : le prix dépend de la zone du téléphone, que l'e-mail ne
+  connaît pas. La page montre le prix exact.
+- **Rien de plus** : pas pour le thème astral, pas quand un seul des deux a
+  fini (le rapport n'existe pas encore), pas après « ne plus recevoir »
+  (`rappels_off`), qui retire aussi l'accord.
+
+### Comment c'est fait
+
+- **L'envoi** : `offrir()` de serveur.mjs, appelée par l'action interne
+  `relancer`, que lance `bilan-relance.yml`, que lance la base :
+  `bilan_relances_dues()` (`20261130120000_bilan_offre.sql`) compte les
+  offres dues, et la tâche pg_cron `bilan-relance` (17 et 47 de chaque
+  heure) ne lance le workflow que s'il y en a. L'offre est réservée en base
+  avant l'envoi (`reserverOffre` : `offre_le` n'est posé que s'il est vide,
+  donc jamais deux fois, même avec deux passages en même temps), part à
+  chaque adresse qui y a droit (une adresse commune aux deux ne reçoit qu'un
+  e-mail), et se ferme sans envoi (`offre_fin` = `offre_le`) quand Resend
+  refuse les adresses ; un refus passager rend la réservation pour le
+  passage suivant. Son plafond à elle (`OFFRES_PAR_JOUR`, 30 e-mails par
+  jour), et rien quand la réserve du jour des e-mails de l'évaluation est
+  atteinte : le lien d'un rapport payé passe d'abord.
+- **L'e-mail** : `messageOffre` de courriel.mjs, dans la carte commune des
+  e-mails, six langues, à deux, seul(e) et le point ; le lien personnel
+  (un jeton de `jetons_mail`) et le lien d'arrêt.
+- **La page** : pendant les 48 heures, `paiementPour` donne `offre`
+  (`pourcent`, `fin`, `restant` en secondes, `avant`) et le prix de l'offre ;
+  l'écran « prêt » met la pastille « -15 % · il reste 47 h 59 min » sous son
+  titre et dans le bloc du prix, barre le prix sans l'offre, écrit l'heure de
+  la fin à l'heure du téléphone, et compte les minutes à partir des secondes
+  que donne le serveur (`prixAvecOffre`, `pastilleOffre`, `suivreOffre` ;
+  textes `paywall.offre.*`). À la fin, la page se redessine au prix habituel.
+- **Le paiement** : la page Stripe est créée au prix de l'offre, sans
+  réduction ni champ des codes, avec la métadonnée `offre` ; `marquerPaye`
+  pose `paiement_offre`, et le déclencheur `bilans_compte_offre` compte la
+  vente (`offre_payee`, avec son montant, par formule), une seule fois.
+
+### Le prix barré, et les réductions pour tous
+
+Le prix barré est le prix habituel, 7,90 € (4,90 € pour le point, le prix de
+la région en Amérique latine) : c'est le plus bas des trente jours d'avant
+(article L112-1-1 du Code de la consommation), LOVE20 (7,92 €) s'étant
+arrêté le 10 novembre. Une réduction pour tous changerait ce prix de
+référence pendant trente jours. D'où : aucune offre ne part pendant une
+réduction pour tous ni pendant les trente jours qui suivent son dernier jour
+(`offresEnPause` de coeur.mjs, `OFFRE_PAUSE_APRES_PROMO_J`), et les offres
+dues sont alors fermées sans envoi. Après une réduction, on ne vide donc pas
+`PROMO_*` avant ces trente jours. Une offre déjà partie quand une réduction
+commence reste valable jusqu'à sa fin ; le moins cher des deux prix
+s'applique, jamais les deux ensemble.
+
+### Ce que disent les textes
+
+Les CGV (section 2, six langues), la politique de confidentialité
+(`privacy.bilanItems`, l'e-mail de l'offre, la case, la preuve de l'accord
+et son retrait), le registre des traitements (traitements 1 et 3) et
+l'analyse d'impact.
+
+### Le suivi
+
+Panneau « L'offre −15 % » de l'onglet Évaluation (`get_bilan_offres` par
+admin-stats : cases cochées, offres et e-mails partis, écrans « prêt » vus
+pendant l'offre, ventes et revenu, par formule), l'export de l'admin
+(`bilan_offres`) et `bilan-chiffres.yml` (sans montant). À relire trois
+semaines après la mise en ligne : combien cochent la case, combien de
+couples paient après l'offre, et si les ventes sans offre baissent (des gens
+qui attendraient la réduction).
+
+**L'arrêter** : `OFFRES_ACTIVES` à faux dans serveur.mjs, et, dans une
+nouvelle migration, un `bilan_relances_dues()` qui ne compte plus les
+offres.
+
+Vérification : `node --test supabase/functions/_shared/bilan/test/*.test.mjs`
+(dont `offre.test.mjs`), `scratchpad/pglite/sql-offre.mjs <dépôt>` de la
+session (la migration sur un Postgres en mémoire, rejouée deux fois) et
+`scratchpad/offre/essai.mjs <dépôt> <port> <duo|sans|latam|point|secu|expire|paire> <lang> <L> <H> <clair|sombre> [captures]`
+(le site construit et la fonction en mémoire, avec une horloge qu'on avance :
+la case, l'e-mail six heures après, l'écran de l'offre, le paiement à son
+prix, la fin au bout de 48 heures sur la page).

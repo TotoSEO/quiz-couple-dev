@@ -63,6 +63,38 @@ export const PROMO_CODE = '';
 export const PROMO_STRIPE = '';
 export const PROMO_POURCENT = 0;
 export const PROMO_FIN = '';
+// L'offre personnelle (30 novembre 2026, Thomas : « un couple fait le test
+// jusqu'à 100 questions, au paiement ils vont pas jusqu'au bout, 6h plus tard
+// ils reçoivent un mail 15% de réduction à utiliser dans les 48 prochaines
+// heures sur le test », puis « Oui attention aucun bug ») : OFFRE_APRES_H
+// heures après que le rapport est prêt (les deux ont fini, ou la personne
+// seule), s'il n'est toujours pas payé, un seul e-mail propose
+// OFFRE_POURCENT % de réduction pendant OFFRE_HEURES heures, à qui a coché la
+// case qui le permet en donnant son adresse (a_offres, b_offres). Pendant ces
+// heures, la page montre le prix habituel barré et le prix réduit, et la page
+// de paiement est créée à ce prix (serveur.mjs, paiementPour) ; ensuite, le
+// prix habituel revient. Une seule offre par évaluation. Après
+// OFFRE_JUSQUA_H heures, plus aucune offre ne part (un passage manqué ne
+// l'envoie pas des jours plus tard). Pendant une réduction pour tous
+// (PROMO_*) et les OFFRE_PAUSE_APRES_PROMO_J jours qui suivent sa fin
+// (offresEnPause), aucune offre ne part ni ne s'applique : le prix barré doit
+// être le plus bas des trente jours d'avant (L112-1-1), 7,90 € depuis le
+// 10 novembre 2026, ce qu'une réduction pour tous change pendant trente
+// jours. D'où : après une réduction, ne pas vider PROMO_* avant trente jours
+// passés après PROMO_FIN (l'offre les lit). Le prix d'une région prend la
+// même réduction, depuis son prix.
+export const OFFRE_POURCENT = 15;
+export const OFFRE_HEURES = 48;
+export const OFFRE_APRES_H = 6;
+export const OFFRE_JUSQUA_H = 72;
+export const OFFRE_PAUSE_APRES_PROMO_J = 30;
+// Le prix de l'offre, en centimes, arrondi au centime le plus proche, depuis
+// le prix qu'on paierait sans elle : 7,90 € → 6,72 € (3,36 € chacun), 4,90 €
+// → 4,17 €, 3,98 € → 3,38 €, 1,99 € → 1,69 €.
+export function prixOffre(centimes, pourcent = OFFRE_POURCENT) {
+  return Math.round(centimes * (100 - pourcent) / 100);
+}
+
 // Durées de conservation, en jours (reprises par la migration et la page).
 export const CONSERVATION = { nonPaye: 60, paye: 183 };
 
@@ -81,6 +113,17 @@ export function promoEnCours(instant = new Date(), graceHeures = 0, fin = PROMO_
   if (!(pourcent > 0 && pourcent < 100) || !stripe) return false;
   if (!fin) return true;
   return jourParis(new Date(instant.getTime() - graceHeures * 3600e3)) <= fin;
+}
+// L'offre personnelle est-elle en pause à cet instant ? Pendant une réduction
+// pour tous (prolongée de `graceHeures`, comme sur la page de paiement) et
+// les OFFRE_PAUSE_APRES_PROMO_J jours qui suivent son dernier jour : le prix
+// le plus bas des trente jours d'avant est alors celui de la réduction, et le
+// prix habituel barré de l'offre ne le serait plus (L112-1-1). Une réduction
+// sans fin déclarée garde l'offre en pause tant qu'elle est déclarée.
+export function offresEnPause(instant = new Date(), graceHeures = 0, fin = PROMO_FIN, pourcent = PROMO_POURCENT, stripe = PROMO_STRIPE) {
+  if (promoEnCours(instant, graceHeures, fin, pourcent, stripe)) return true;
+  if (!(pourcent > 0 && pourcent < 100) || !stripe || !fin) return false;
+  return jourParis(new Date(instant.getTime() - graceHeures * 3600e3 - OFFRE_PAUSE_APRES_PROMO_J * 86400e3)) <= fin;
 }
 
 // Le prix de l'Amérique latine (27 octobre 2026, Thomas : « ok vas-y » sur

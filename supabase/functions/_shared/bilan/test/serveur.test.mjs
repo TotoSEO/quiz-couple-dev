@@ -1113,7 +1113,7 @@ test('le rappel et la reprise arrêtés (22 novembre 2026) : relancer n\'envoie 
   const avant = courriel.envoyes.length;
   // Personne ne répond : 72 heures plus tard, une reprise serait due à chacun.
   plus(72);
-  assert.deepEqual((await appel({ action: 'relancer' }, true)).json, { relances: 0, reprises: 0, arretes: true });
+  assert.deepEqual((await appel({ action: 'relancer' }, true)).json, { relances: 0, reprises: 0, arretes: true, offres: 0, offresMails: 0 });
   assert.equal(courriel.envoyes.length, avant, 'aucun e-mail');
   const l = stockage.lignes.get(c.id);
   assert.equal(l.a_reprise_le ?? null, null);

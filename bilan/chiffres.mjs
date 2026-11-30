@@ -4,7 +4,8 @@
 // l'onglet évaluation pour analyser ? ») : get_bilan_tableau,
 // get_bilan_celib (« Où en êtes-vous ? » au départ seul(e) et l'enquête des
 // célibataires, 25 octobre 2026), get_bilan_point (« Le point sur ma
-// relation » et la carte des tests célibataires, 4 novembre 2026) et
+// relation » et la carte des tests célibataires, 4 novembre 2026),
+// get_bilan_offres (l'offre personnelle, 30 novembre 2026, sans montant) et
 // get_emails_tableau, les mêmes lectures que l'admin, écrites au journal.
 // Lecture seule. Rien de personnel : l'adresse des évaluations payées en
 // attente du partenaire (attente[].email) est retirée, une adresse tapée dans
@@ -374,6 +375,20 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     console.log(JSON.stringify(restePoint, null, 1));
   } catch (e) {
     console.log(`\nLe point sur ma relation : ${e.message}`);
+  }
+  // L'offre personnelle (30 novembre 2026, migration 20261130120000) : les
+  // cases cochées, les offres et les e-mails partis, l'écran « prêt » vu
+  // pendant l'offre et les ventes faites avec elle, par formule (duo, solo,
+  // point), sur la période et depuis le début. Que des nombres, sans montant.
+  try {
+    const offres = await base.rpc('get_bilan_offres', { p_jours: jours });
+    console.log(`\nL'offre personnelle, ${jours} derniers jours (get_bilan_offres), événement · formule : période (depuis le début) :`);
+    const lignes = Array.isArray(offres && offres.lignes) ? offres.lignes : [];
+    if (!lignes.length) console.log('  rien encore');
+    for (const l of lignes) console.log(`  ${l.evenement} · ${l.cle || '-'} : ${l.n} (${l.n_total})`);
+    if (offres && offres.debut) console.log(`  premier jour compté : ${offres.debut}`);
+  } catch (e) {
+    console.log(`\nL'offre personnelle : ${e.message}`);
   }
   try {
     const emails = await base.rpc('get_emails_tableau', { p_jours: jours });

@@ -26,7 +26,7 @@
 // Un seul(e) commencé avant (sans formule) se finit et se paie comme avant.
 
 import * as C from './coeur.mjs';
-import { emailPropre, masquerEmail, messageRapport, messageLien, messagePret, messageRelance, messageReprise, nomFichier } from './courriel.mjs';
+import { emailPropre, masquerEmail, messageRapport, messageLien, messagePret, messageRelance, messageReprise, messageOffre, nomFichier } from './courriel.mjs';
 
 export const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'nl'];
 export const SITE = 'https://quiz-couple.com';
@@ -178,17 +178,32 @@ export const ENVOIS_AVANT_RESERVE = 60;
 // les tests de la mécanique.
 export const RELANCES_ACTIVES = false;
 export const REPRISES_ACTIVES = false;
+// L'offre personnelle (30 novembre 2026, coeur.mjs : OFFRE_POURCENT,
+// OFFRE_HEURES, OFFRE_APRES_H) : une seule par évaluation, envoyée par
+// l'action interne `relancer` (bilan/relance.mjs, workflow bilan-relance.yml,
+// lancé par la base quand une offre est due : bilan_relances_dues() de
+// 20261130120000_bilan_offre.sql), seulement aux adresses données avec la
+// case qui le permet (a_offres, b_offres), jamais après un paiement ni après
+// « ne plus recevoir » (rappels_off, posé aussi pour le point quand les
+// réponses parlent de peur ou de violence), ni pendant une réduction pour
+// tous et les trente jours qui suivent (coeur.mjs, offresEnPause). Son
+// plafond quotidien à elle, et la réserve du jour comme la reprise : le lien
+// d'un rapport payé passe d'abord. creerServeur la prend aussi en option
+// (`offres`), pour les tests.
+export const OFFRES_ACTIVES = true;
+export const OFFRES_PAR_JOUR = 30;
 // Ce que l'évaluation envoie par Resend, compté jour par jour dans
 // bilan_compteurs.
-const ENVOIS_DU_JOUR = ['pret_envoye', 'relance_envoye', 'reprise_envoye', 'lien_envoye', 'retrouver_envoye', 'retrouver_aucun', 'envoi_ok', 'envoi_echec'];
+const ENVOIS_DU_JOUR = ['pret_envoye', 'relance_envoye', 'reprise_envoye', 'offre_mail', 'lien_envoye', 'retrouver_envoye', 'retrouver_aucun', 'envoi_ok', 'envoi_echec'];
 // Les liens personnels écrits dans ces e-mails ont leur propre jeton
 // (jetons_mail : rôle et empreinte), pour ne pas toucher au lien gardé sur le
 // téléphone. Au plus quatre par évaluation, les plus anciens tombent.
 // Depuis le 22 octobre 2026, l'e-mail du rapport porte lui aussi un lien
 // personnel par adresse, valable six mois : la place pour tous les envois du
 // rapport (ENVOIS_MAX) plus le « prêt » (un), le rappel (deux, un par
-// personne) et la reprise (deux), pour qu'aucun lien ne tombe.
-export const JETONS_MAIL_MAX = ENVOIS_MAX + 5;
+// personne), la reprise (deux) et, depuis le 30 novembre 2026, l'offre
+// (deux), pour qu'aucun lien ne tombe.
+export const JETONS_MAIL_MAX = ENVOIS_MAX + 7;
 // Ce que la page compte elle-même, en plus de la visite et du clic sur
 // « Commencer » (21 octobre 2026, Thomas devant l'entonnoir : « comment cette
 // stat prend en compte les gens qui répondent seul ? »). Chaque écran du
@@ -211,10 +226,12 @@ export const JETONS_MAIL_MAX = ENVOIS_MAX + 5;
 // arrivé à l'écran, l'appui sur la barre collée qui y descend, la case de la
 // renonciation cochée. La clé `attente` : l'offre repliée de l'écran
 // d'attente, quand l'autre n'a pas fini ; sans clé, l'écran « rapport prêt ».
-export const ETAPES_PAGE = ['depart', 'depart_erreur', 'invitation_vue', 'situation_vue', 'email_vue', 'offre_vue', 'attente_vue', 'case_manquante', 'statut_solo', 'celib_carte_vue', 'celib_carte_clic', 'un_telephone', 'achat_vu', 'colle_clic', 'case_cochee'];
+// `offre_perso_vue` (30 novembre 2026) : l'écran « rapport prêt » vu pendant
+// l'offre personnelle (coeur.mjs, OFFRE_POURCENT), une fois par visite.
+export const ETAPES_PAGE = ['depart', 'depart_erreur', 'invitation_vue', 'situation_vue', 'email_vue', 'offre_vue', 'attente_vue', 'case_manquante', 'statut_solo', 'celib_carte_vue', 'celib_carte_clic', 'un_telephone', 'achat_vu', 'colle_clic', 'case_cochee', 'offre_perso_vue'];
 // Les écrans comptés une seconde fois avec `_point` pour le point sur ma
 // relation (la page envoie `formule: 'point'`).
-const ETAPES_POINT = ['depart', 'depart_erreur', 'email_vue', 'offre_vue', 'case_manquante', 'achat_vu', 'colle_clic', 'case_cochee'];
+const ETAPES_POINT = ['depart', 'depart_erreur', 'email_vue', 'offre_vue', 'case_manquante', 'achat_vu', 'colle_clic', 'case_cochee', 'offre_perso_vue'];
 // L'identifiant d'une page du site (routeKey), pour la carte des célibataires.
 const PAGE_SITE = /^[A-Za-z0-9-]{1,40}$/;
 // Les réponses des célibataires (action `celib`) : par adresse IP et par
@@ -267,6 +284,8 @@ const ok = (json) => ({ statut: 200, json });
 const estSolo = (ligne) => ligne.mode === 'solo';
 // « Le point sur ma relation » : le seul(e) depuis le 4 novembre 2026.
 const estPoint = (ligne) => ligne.formule === 'point';
+// La clé des compteurs de l'offre : la formule de l'évaluation.
+const formuleCle = (ligne) => (estPoint(ligne) ? 'point' : estSolo(ligne) ? 'solo' : 'duo');
 // Le bilan est figé : les deux ont fini, ou la personne seule a fini.
 const estVerrouille = (ligne) => (estSolo(ligne) ? !!ligne.a_fini : !!(ligne.a_fini && ligne.b_fini));
 // La date où tout a été répondu.
@@ -372,7 +391,7 @@ function sansCle(message) {
 }
 const PROMO_COEUR = { code: C.PROMO_CODE, stripe: C.PROMO_STRIPE, pourcent: C.PROMO_POURCENT, fin: C.PROMO_FIN };
 
-export function creerServeur({ stockage, stripe = null, stripeTest = false, courriel = null, sel = '', maintenant = () => new Date(), promo: P = PROMO_COEUR, relances: RELANCES = RELANCES_ACTIVES, reprises: REPRISES = REPRISES_ACTIVES }) {
+export function creerServeur({ stockage, stripe = null, stripeTest = false, courriel = null, sel = '', maintenant = () => new Date(), promo: P = PROMO_COEUR, relances: RELANCES = RELANCES_ACTIVES, reprises: REPRISES = REPRISES_ACTIVES, offres: OFFRES = OFFRES_ACTIVES }) {
 
   // Un compteur qui rate ne doit jamais faire échouer une réponse.
   async function compter(evenement, cle, montant) {
@@ -410,21 +429,51 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
   // la fin affichée (coeur.mjs, PROMO_FIN), le temps que le site soit
   // reconstruit sans elle.
   const promoActive = () => C.promoEnCours(maintenant(), 12, P.fin, P.pourcent, P.stripe);
+  // L'offre personnelle attend pendant une réduction pour tous et les trente
+  // jours qui suivent (coeur.mjs, offresEnPause : le prix barré de l'offre
+  // doit être le plus bas des trente jours d'avant).
+  const offresEnPause = () => C.offresEnPause(maintenant(), 12, P.fin, P.pourcent, P.stripe);
+
+  // L'offre personnelle de cette évaluation, en cours à cet instant : sa fin
+  // et les secondes qui restent (la page en tire son compte à rebours, sans
+  // dépendre de l'heure du téléphone). Rien une fois payé. Une offre partie
+  // reste valable jusqu'à sa fin, même si une réduction pour tous commence
+  // entre-temps (paiementPour prend alors la moins chère des deux) : aucune
+  // ne part pendant la pause (offrir), une offre fermée sans envoi a sa fin
+  // à son début.
+  function offreEnCours(ligne) {
+    if (!ligne || ligne.paye_le || !ligne.offre_le || !ligne.offre_fin) return null;
+    const fin = Date.parse(ligne.offre_fin);
+    const t = maintenant().getTime();
+    if (!Number.isFinite(fin) || !(t < fin)) return null;
+    return { fin: new Date(fin).toISOString(), restant: Math.max(1, Math.floor((fin - t) / 1000)) };
+  }
 
   // Ce que la page sait du paiement et du rapport. `zone` : celle que la page
   // envoie (coeur.mjs, PRIX_REGIONS) ; tant que rien n'est payé, le prix de
   // la région remplace le prix et la réduction (`region`, la zone retenue).
+  // `offre` : l'offre personnelle en cours ({ pourcent, fin, restant,
+  // avant }, `avant` étant le prix sans elle, barré par la page), qui fixe
+  // alors `prix`, celui que la page de paiement demandera.
   function paiementPour(ligne, role, zone) {
     const paye = !!ligne.paye_le;
     const region = paye ? '' : C.zoneValide(zone);
     // Le point se paie sans réduction (PRIX_POINT_CENTIMES), au prix de la
     // région quand il y en a une (PRIX_POINT_REGIONS).
     const point = estPoint(ligne);
-    const promo = !region && !point && promoActive();
+    const reduction = !region && !point && promoActive();
+    const base = point ? C.prixPoint(region) : region ? C.PRIX_REGIONS[region] : C.PRIX_CENTIMES;
+    const o = offreEnCours(ligne);
+    // Jamais l'offre et une réduction pour tous ensemble : la moins chère des
+    // deux (à égalité, la réduction pour tous).
+    const offre = o && !(reduction && C.prixPromo(P.pourcent) <= C.prixOffre(base))
+      ? { pourcent: C.OFFRE_POURCENT, fin: o.fin, restant: o.restant, avant: base } : null;
+    const promo = reduction && !offre;
     return {
-      prix: point ? C.prixPoint(region) : region ? C.PRIX_REGIONS[region] : promo ? C.prixPromo(P.pourcent) : C.PRIX_CENTIMES,
+      prix: offre ? C.prixOffre(base) : promo ? C.prixPromo(P.pourcent) : base,
       prixBase: point ? C.PRIX_POINT_CENTIMES : C.PRIX_CENTIMES,
       promo: promo ? { code: P.code, pourcent: P.pourcent } : null,
+      offre,
       region: region || null,
       garantie: C.GARANTIE_JOURS,
       paiementOuvert: !!stripe,
@@ -471,6 +520,9 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
         // rappel : sinon la fin des questions la redemande (une adresse venue
         // de « Recevoir mon lien par e-mail » n'a pas cette phrase).
         rappel: !!ligne[role + '_rappel'],
+        // La case de l'offre cochée avec l'adresse (30 novembre 2026) : la
+        // page la montre cochée si l'écran de l'adresse revient.
+        offres: !!ligne[role + '_offres'],
         // Prévenu(e) par e-mail quand le rapport est prêt (attente à deux).
         prevenu: prevenu(ligne, role),
       },
@@ -831,15 +883,19 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     const base = SITE + CHEMINS[lang];
     const email = emailPropre(corps.email) || ligne[role + '_email'] || null;
     const zone = C.zoneValide(corps.zone);
+    // L'offre personnelle en cours : la page de paiement est créée à son prix,
+    // celui que la page vient d'afficher (paiementPour), sans réduction ni
+    // champ des codes par-dessus.
+    const offre = !!paiementPour(ligne, role, zone).offre;
     let ouverte;
     try {
       ouverte = await ouvrirSession((avecPromo, champCodes) => sessionStripe({
-        lang, solo, point, email, avecPromo, champCodes, zone,
+        lang, solo, point, email, avecPromo, champCodes, zone, offre,
         reference: ligne.id,
-        metadata: { bilan: ligne.id, role, mode: solo ? 'solo' : 'duo', ...(point ? { formule: 'point' } : {}), ...(zone ? { zone } : {}) },
+        metadata: { bilan: ligne.id, role, mode: solo ? 'solo' : 'duo', ...(point ? { formule: 'point' } : {}), ...(zone ? { zone } : {}), ...(offre ? { offre: String(C.OFFRE_POURCENT) } : {}) },
         succes: base + '?paiement={CHECKOUT_SESSION_ID}&b=' + ligne.id,
         annule: base + '?annule=1&b=' + ligne.id,
-      }), !!zone || point);
+      }), !!zone || point || offre);
     } catch (e) {
       return non(502, 'stripe', { detail: String(e.message || e).slice(0, 200) });
     }
@@ -853,14 +909,17 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     // Les pages de paiement ouvertes au prix d'une région (le paiement, lui,
     // se lit dans paiement_montant).
     if (zone) await compter('paiement_region', zone);
-    return ok({ url: session.url, promo, region: zone || null, total: totalSession(session) });
+    return ok({ url: session.url, promo, offre, region: zone || null, total: totalSession(session) });
   }
 
   // La page de paiement de Stripe, la même pour un client (payer) et pour
   // l'aperçu de l'admin (apercuPaiement) : prix, réduction, textes.
-  function sessionStripe({ lang, solo, point, email, avecPromo, champCodes, zone, reference, metadata, succes, annule }) {
+  // `offre` : l'offre personnelle en cours, qui prend OFFRE_POURCENT % du
+  // prix qu'on paierait sans elle (celui de la région compris).
+  function sessionStripe({ lang, solo, point, email, avecPromo, champCodes, zone, offre, reference, metadata, succes, annule }) {
     const t = PRODUIT[lang];
     const region = C.zoneValide(zone);
+    const prix = point ? C.prixPoint(region) : region ? C.PRIX_REGIONS[region] : C.PRIX_CENTIMES;
     return {
       mode: 'payment',
       locale: lang,
@@ -873,8 +932,9 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
       // champ des codes ne vient que si Stripe a refusé la réduction affichée
       // (`champCodes`, ouvrirSession) : sans réduction, un champ vide fait
       // chercher un code ailleurs (10 novembre 2026). Le prix d'une région se
-      // paie tel quel, sans l'une ni l'autre, comme le point sur ma relation.
-      ...(region || point ? {}
+      // paie tel quel, sans l'une ni l'autre, comme le point sur ma relation
+      // et l'offre personnelle.
+      ...(region || point || offre ? {}
         : avecPromo ? { discounts: [{ promotion_code: P.stripe }] }
         : champCodes ? { allow_promotion_codes: 'true' } : {}),
       metadata,
@@ -884,7 +944,7 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
         quantity: 1,
         price_data: {
           currency: 'eur',
-          unit_amount: point ? C.prixPoint(region) : region ? C.PRIX_REGIONS[region] : C.PRIX_CENTIMES,
+          unit_amount: offre ? C.prixOffre(prix) : prix,
           product_data: point ? { name: t.nomPoint, description: t.descriptionPoint }
             : { name: t.nom, description: solo ? t.descriptionSolo : t.description },
         },
@@ -977,13 +1037,19 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     const intent = typeof session.payment_intent === 'string' ? session.payment_intent
       : (session.payment_intent && typeof session.payment_intent.id === 'string' ? session.payment_intent.id : null);
     const email = emailPropre(session.customer_details?.email) || emailPropre(session.customer_email);
-    await stockage.maj(id, {
+    // Payé avec l'offre personnelle (la session en porte la marque) : la base
+    // le compte avec le montant (offre_payee, 20261130120000_bilan_offre.sql).
+    // La colonne n'est écrite que dans ce cas, et un paiement n'attend jamais
+    // une colonne que la base n'aurait pas encore (majSure).
+    const offre = !!(session.metadata && session.metadata.offre);
+    await majSure(id, {
       paye_le: maintenant().toISOString(),
       paiement_session: typeof session.id === 'string' ? session.id.slice(0, 255) : null,
       paiement_intent: intent ? intent.slice(0, 255) : null,
       paiement_montant: Number.isInteger(session.amount_total) ? session.amount_total : null,
       paiement_role: role,
       paiement_email: email,
+      ...(offre ? { paiement_offre: true } : {}),
       // Le bilan payé est gardé six mois à partir d'ici (bilan_menage).
       maj_le: maintenant().toISOString(),
     });
@@ -1061,16 +1127,18 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     return { envoyes, echecs: restants.length - envoyes };
   }
 
-  // Une adresse ne se perd jamais pour une information en plus : si la base
-  // n'a pas encore les colonnes de la reprise (migration pas encore passée
-  // quand la fonction est déjà déployée), l'adresse est gardée sans elles.
+  // Une adresse ou un paiement ne se perd jamais pour une information en
+  // plus : si la base n'a pas encore les colonnes de la reprise ou de l'offre
+  // (migration pas encore passée quand la fonction est déjà déployée), la
+  // mise à jour repart sans elles.
+  const FACULTATIVES = /^(?:[ab]_reprise|[ab]_offres|paiement_offre)$/;
   async function majSure(id, champs) {
     try {
       return await stockage.maj(id, champs);
     } catch (e) {
-      const sans = Object.fromEntries(Object.entries(champs).filter(([k]) => !/_reprise$/.test(k)));
-      if (Object.keys(sans).length === Object.keys(champs).length || !/PGRST204|_reprise/.test(String(e && e.message))) throw e;
-      console.error('[bilan] reprise', String(e && e.message || e).slice(0, 200));
+      const sans = Object.fromEntries(Object.entries(champs).filter(([k]) => !FACULTATIVES.test(k)));
+      if (Object.keys(sans).length === Object.keys(champs).length || !/PGRST204|_reprise|_offres|paiement_offre/.test(String(e && e.message))) throw e;
+      console.error('[bilan] colonne absente', String(e && e.message || e).slice(0, 200));
       return stockage.maj(id, sans);
     }
   }
@@ -1093,7 +1161,20 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     // Depuis le 24 octobre 2026, la phrase annonce aussi la reprise (un mot
     // si l'autre tarde à finir) : la page envoie alors `reprise: true`.
     if (e && corps.reprise === true) champs[role + '_reprise'] = true;
+    // La case de l'offre (30 novembre 2026), sous le champ de l'adresse à la
+    // fin de ses propres questions : cochée, la date de l'accord (sa preuve) ;
+    // décochée, l'accord retiré. Une page qui ne la montre pas n'envoie rien,
+    // et l'accord déjà donné reste.
+    let accordNeuf = false;
+    if (typeof corps.offres === 'boolean') {
+      if (corps.offres && e) {
+        if (!ligne[role + '_offres']) { champs[role + '_offres'] = maintenant().toISOString(); accordNeuf = true; }
+      } else if (ligne[role + '_offres']) {
+        champs[role + '_offres'] = null;
+      }
+    }
     const maj = await majSure(ligne.id, champs);
+    if (accordNeuf && maj && maj[role + '_offres']) await compter('offre_accord', formuleCle(ligne));
     const envoi = e ? await envoyerA(maj) : { envoyes: 0 };
     const relu = envoi.envoyes ? await stockage.lire(ligne.id) : maj;
     return ok({ email: e, envoi, etat: etatPour(relu, role, corps.zone) });
@@ -1227,9 +1308,11 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     return { jeton, jetons: liste.slice(-JETONS_MAIL_MAX) };
   }
 
+  // Le prix que disent les e-mails (« prêt », rappel, reprise) : jamais celui
+  // de l'offre personnelle, que seul son e-mail annonce.
   function prixPour(ligne) {
     const p = paiementPour(ligne, 'a');
-    return { prix: p.prix, prixBase: p.prixBase, promo: p.promo ? { pourcent: p.promo.pourcent } : null };
+    return { prix: p.offre ? p.offre.avant : p.prix, prixBase: p.prixBase, promo: p.promo ? { pourcent: p.promo.pourcent } : null };
   }
 
   async function envoyerRappel(ligne, role, quoi, jetons, reprise) {
@@ -1269,9 +1352,12 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
   async function relancer(corps, ctx) {
     if (!ctx?.interne) return non(403, 'interne');
     if (!courriel) return non(503, 'courriel');
-    if (!RELANCES && !REPRISES) return ok({ relances: 0, reprises: 0, arretes: true });
-    if (!RELANCES) return ok({ relances: 0, ...(await reprendre()) });
-    if (!stockage.aRelancer) return ok({ relances: 0 });
+    // L'offre personnelle d'abord (30 novembre 2026), le rappel et la reprise
+    // ensuite, arrêtés depuis le 22 novembre 2026.
+    const offres = OFFRES ? await offrir() : { offres: 0, offresArretees: true };
+    if (!RELANCES && !REPRISES) return ok({ relances: 0, reprises: 0, arretes: true, ...offres });
+    if (!RELANCES) return ok({ relances: 0, ...(await reprendre()), ...offres });
+    if (!stockage.aRelancer) return ok({ relances: 0, ...offres });
     const avant = new Date(maintenant().getTime() - RELANCE_APRES_H * 3600e3).toISOString();
     const lignes = await stockage.aRelancer(avant, 25);
     let envoyes = 0;
@@ -1296,7 +1382,133 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
       await stockage.maj(ligne.id, { jetons_mail: jetons, relance_le: maintenant().toISOString() });
     }
     const reprises = REPRISES ? await reprendre() : { reprises: 0 };
-    return ok({ relances: envoyes, vus, ...reprises });
+    return ok({ relances: envoyes, vus, ...reprises, ...offres });
+  }
+
+  // ── L'offre personnelle (30 novembre 2026) ────────────────────────────
+  // coeur.mjs : OFFRE_POURCENT, OFFRE_HEURES, OFFRE_APRES_H, OFFRE_JUSQUA_H.
+
+  // Une offre est due sur cette ligne : le rapport est prêt depuis
+  // OFFRE_APRES_H heures (et pas plus de OFFRE_JUSQUA_H), rien n'est payé,
+  // personne n'a demandé à ne plus rien recevoir, aucune offre n'est partie.
+  // La même règle que stockage.aOffrir et bilan_relances_dues(), revérifiée
+  // ici ligne par ligne.
+  function offreDue(ligne, avant, depuis) {
+    if (!ligne || ligne.paye_le || ligne.rappels_off || ligne.offre_le || !estVerrouille(ligne)) return false;
+    const f = Date.parse(finiLe(ligne));
+    return Number.isFinite(f) && f <= avant && f > depuis;
+  }
+
+  // Les rôles qui la reçoivent : une adresse donnée avec la case de l'offre
+  // cochée, et l'évaluation acceptée ; une adresse commune aux deux ne reçoit
+  // qu'un e-mail.
+  function rolesOffre(ligne) {
+    const vues = new Set();
+    const roles = [];
+    for (const role of estSolo(ligne) ? ['a'] : ['a', 'b']) {
+      const e = ligne[role + '_email'];
+      if (!e || !ligne[role + '_offres'] || !ligne[role + '_consent']) continue;
+      const cle = String(e).toLowerCase();
+      if (vues.has(cle)) continue;
+      vues.add(cle);
+      roles.push(role);
+    }
+    return roles;
+  }
+
+  // Son plafond à elle, puis la réserve du jour, comme la reprise : des
+  // compteurs illisibles la retiennent (elle repartira au passage suivant)
+  // plutôt que de risquer le lien d'un rapport payé.
+  async function plafondOffresAtteint() {
+    if (!stockage.compteDuJour) return false;
+    try {
+      if ((await stockage.compteDuJour(['offre_mail'])) >= OFFRES_PAR_JOUR) return true;
+      return (await stockage.compteDuJour(ENVOIS_DU_JOUR)) >= ENVOIS_AVANT_RESERVE;
+    } catch (e) {
+      console.error('[bilan] compteurs', String(e && e.message || e).slice(0, 200));
+      return true;
+    }
+  }
+
+  async function envoyerOffre(ligne, role, jetons) {
+    const autre = role === 'a' ? 'b' : 'a';
+    const j = await jetonMail(jetons, role);
+    const url = lienDe(ligne, j.jeton);
+    const msg = messageOffre({
+      lang: ligne.lang, mode: estSolo(ligne) ? 'solo' : 'duo', formule: ligne.formule || null,
+      moi: ligne[role + '_prenom'], autre: ligne[autre + '_prenom'],
+      url, arret: url + '&arret=1', pourcent: C.OFFRE_POURCENT, heures: C.OFFRE_HEURES,
+    });
+    await courriel.envoyer({ a: ligne[role + '_email'], sujet: msg.sujet, html: msg.html, texte: msg.texte, lang: ligne.lang });
+    return j.jetons;
+  }
+
+  // Les offres dues, au plus vingt-cinq évaluations par passage. L'offre est
+  // d'abord réservée (offre_le et offre_fin posés seulement s'ils étaient
+  // vides : deux passages en même temps n'envoient jamais deux fois), puis
+  // envoyée ; si aucun e-mail n'est parti, la réservation est rendue et
+  // l'offre repartira au passage suivant. Rien ne part pendant une
+  // réduction pour tous (coeur.mjs).
+  async function offrir() {
+    if (!stockage.aOffrir || !stockage.reserverOffre) return { offres: 0 };
+    const t = maintenant().getTime();
+    const avant = t - C.OFFRE_APRES_H * 3600e3;
+    const depuis = t - C.OFFRE_JUSQUA_H * 3600e3;
+    const lignes = await stockage.aOffrir(new Date(avant).toISOString(), new Date(depuis).toISOString(), 25);
+    // Pendant une réduction pour tous et les trente jours qui suivent, aucune
+    // offre ne part : celles qui seraient dues sont fermées sans envoi (leur
+    // fin à leur début), et la base ne relance plus le workflow pour elles.
+    if (offresEnPause()) {
+      let fermees = 0;
+      const le = maintenant().toISOString();
+      for (const ligne of lignes || []) {
+        if (!offreDue(ligne, avant, depuis) || !rolesOffre(ligne).length) continue;
+        if (await stockage.reserverOffre(ligne.id, { offre_le: le, offre_fin: le })) fermees++;
+      }
+      return { offres: 0, offresPromo: true, offresFermees: fermees };
+    }
+    let offres = 0;
+    let mails = 0;
+    for (const ligne of lignes || []) {
+      if (!offreDue(ligne, avant, depuis)) continue;
+      const roles = rolesOffre(ligne);
+      if (!roles.length) continue;
+      if (await plafondOffresAtteint()) return { offres, offresMails: mails, offresPlafond: true };
+      const le = maintenant().toISOString();
+      const reservee = await stockage.reserverOffre(ligne.id, { offre_le: le, offre_fin: new Date(Date.parse(le) + C.OFFRE_HEURES * 3600e3).toISOString() });
+      if (!reservee) continue;
+      let jetons = reservee.jetons_mail;
+      let partis = 0;
+      let passager = false;
+      for (const role of roles) {
+        try {
+          jetons = await envoyerOffre(reservee, role, jetons);
+          partis++;
+          await compter('offre_mail', formuleCle(reservee));
+        } catch (e) {
+          const m = String(e && e.message || e);
+          console.error('[bilan] offre', m.slice(0, 200));
+          // Une adresse refusée par Resend (4xx, sauf 429) ne repassera pas ;
+          // une panne (429, 5xx, réseau) si.
+          if (!/^resend 4(?!29)\d\d/.test(m)) passager = true;
+        }
+      }
+      if (partis) {
+        // maj_le ne bouge pas : l'e-mail n'est pas une activité de la personne.
+        await stockage.maj(ligne.id, { jetons_mail: jetons });
+        await compter('offre_envoyee', formuleCle(reservee));
+        offres++;
+        mails += partis;
+      } else if (passager) {
+        // Rien n'est parti : la réservation est rendue, l'offre repartira.
+        await stockage.maj(ligne.id, { offre_le: null, offre_fin: null });
+      } else {
+        // Les adresses sont refusées : l'offre se ferme tout de suite (sa fin
+        // à son début), sans changer le prix, et ne repart pas.
+        await stockage.maj(ligne.id, { offre_fin: le });
+      }
+    }
+    return { offres, offresMails: mails };
   }
 
   // Qui reçoit la reprise sur cette ligne, et laquelle : 'moi' quand ses

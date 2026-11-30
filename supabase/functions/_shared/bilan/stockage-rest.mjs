@@ -107,6 +107,51 @@ export function creerStockageRest({ url, cle, fetch: f = fetch }) {
         + '&select=*&order=maj_le.desc&limit=' + n, { headers: entetes() });
       return r.json();
     },
+    // Les évaluations où l'offre personnelle est due (action `relancer`,
+    // 30 novembre 2026) : rapport prêt avant `avantIso` et après `depuisIso`
+    // (fini des deux côtés en duo, de la personne seule en solo), pas payé,
+    // sans arrêt demandé, aucune offre partie, et une case de l'offre cochée.
+    // La même règle que bilan_relances_dues() ; le serveur revérifie tout
+    // ligne par ligne. Les plus récentes d'abord.
+    // La fenêtre est bornée des deux côtés dans la base (deux filtres sur la
+    // même colonne s'ajoutent), pour qu'une évaluation due ne soit jamais
+    // cachée derrière des lignes trop anciennes ; en duo, la seconde fin est
+    // dans la fenêtre si l'une des deux y est (deux lectures, réunies).
+    async aOffrir(avantIso, depuisIso, limite) {
+      const n = limite || 25;
+      const t = encodeURIComponent(avantIso);
+      const d = encodeURIComponent(depuisIso);
+      const commun = '?paye_le=is.null&offre_le=is.null&rappels_off=is.false';
+      const duo = commun + '&mode=eq.duo&or=(a_offres.not.is.null,b_offres.not.is.null)&a_fini=lt.' + t + '&b_fini=lt.' + t;
+      const lire = (q) => appel(base + q + '&select=*&limit=' + n, { headers: entetes() }).then((r) => r.json());
+      const lots = await Promise.all([
+        lire(commun + '&mode=eq.solo&a_offres=not.is.null&a_fini=lt.' + t + '&a_fini=gt.' + d + '&order=a_fini.desc'),
+        lire(duo + '&a_fini=gt.' + d + '&order=a_fini.desc'),
+        lire(duo + '&b_fini=gt.' + d + '&order=b_fini.desc'),
+      ]);
+      // Prêt dans la fenêtre : la seconde fin en duo, la seule en solo.
+      const pret = (l) => (l.mode === 'solo' ? Date.parse(l.a_fini) : Math.max(Date.parse(l.a_fini), Date.parse(l.b_fini)));
+      const avant = Date.parse(avantIso);
+      const depuis = Date.parse(depuisIso);
+      const vus = new Set();
+      return lots.flat().filter((l) => {
+        if (!l || vus.has(l.id)) return false;
+        vus.add(l.id);
+        return pret(l) < avant && pret(l) > depuis;
+      }).sort((x, y) => pret(y) - pret(x)).slice(0, n);
+    },
+    // Réserve l'offre d'une évaluation : offre_le et offre_fin ne sont posés
+    // que si aucune offre n'est encore partie. La ligne, ou null si un autre
+    // passage l'a déjà prise.
+    async reserverOffre(id, champs) {
+      const r = await appel(base + '?id=eq.' + encodeURIComponent(id) + '&offre_le=is.null', {
+        method: 'PATCH',
+        headers: entetes({ Prefer: 'return=representation' }),
+        body: JSON.stringify(champs),
+      });
+      const rows = await r.json();
+      return rows[0] || null;
+    },
     async compter(evenement, cleCompteur, montant) {
       await appel(racine + '/rest/v1/rpc/bilan_compte_evenement', {
         method: 'POST',
@@ -184,6 +229,7 @@ export function creerStockageMemoire() {
         rapport_erreur: null, rapport_pages: null, envois: [],
         a_rappel: false, b_rappel: false, rappels_off: false, jetons_mail: [], pret_mail_le: null, relance_le: null,
         a_reprise: false, b_reprise: false, a_reprise_le: null, b_reprise_le: null,
+        a_offres: null, b_offres: null, offre_le: null, offre_fin: null, paiement_offre: false,
         ...copie(ligne),
       };
       lignes.set(id, complete);
@@ -230,6 +276,21 @@ export function creerStockageMemoire() {
       const b = (l) => duo(l) && l.b_reprise && !l.b_reprise_le && l.b_email && l.b_consent && (!l.b_fini || !l.a_fini);
       return [...lignes.values()].filter((l) => !l.paye_le && !l.rappels_off && l.maj_le < avantIso && l.cree_le > depuisIso && (a(l) || b(l)))
         .sort((x, y) => y.maj_le.localeCompare(x.maj_le)).slice(0, limite || 25).map(copie);
+    },
+    async aOffrir(avantIso, depuisIso, limite) {
+      const avant = Date.parse(avantIso);
+      const depuis = Date.parse(depuisIso);
+      const pret = (l) => (l.mode === 'solo' ? Date.parse(l.a_fini) : Math.max(Date.parse(l.a_fini), Date.parse(l.b_fini)));
+      return [...lignes.values()].filter((l) => !l.paye_le && !l.offre_le && !l.rappels_off && l.a_fini
+        && (l.mode === 'solo' ? !!l.a_offres : (!!l.b_fini && (!!l.a_offres || !!l.b_offres)))
+        && Date.parse(l.a_fini) < avant && (l.mode === 'solo' || Date.parse(l.b_fini) < avant) && pret(l) > depuis)
+        .sort((x, y) => pret(y) - pret(x)).slice(0, limite || 25).map(copie);
+    },
+    async reserverOffre(id, champs) {
+      const l = lignes.get(id);
+      if (!l || l.offre_le) return null;
+      Object.assign(l, copie(champs));
+      return copie(l);
     },
     async compter(evenement, cle, montant) { compteurs.push({ evenement, cle: cle || '', montant: montant || 0 }); },
     async enregistrerCelib(ligne) {

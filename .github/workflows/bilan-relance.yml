@@ -1,20 +1,22 @@
-name: Évaluation de couple · rappel
+name: Évaluation de couple · offre et rappels
 
-# Le rappel unique des évaluations dont le rapport est prêt depuis 24 heures
-# et toujours pas débloqué (bilan/relance.mjs, qui appelle l'action interne
-# `relancer` de la fonction bilan ; docs/bilan/CONCEPTION.md).
+# L'offre personnelle de l'évaluation, depuis le 30 novembre 2026 : six heures
+# après que le rapport est prêt, s'il n'est pas payé, un seul e-mail propose
+# 15 % de réduction pendant 48 heures, à qui a coché la case des offres
+# (bilan/relance.mjs, qui appelle l'action interne `relancer` de la fonction
+# bilan ; docs/bilan/CONCEPTION.md, section du 30 novembre 2026).
 #
-# Qui le lance : la base elle-même, par pg_cron deux fois par heure,
-# seulement quand un rappel est dû (bilan_lancer_relance →
-# social_declencher_workflow, le même jeton que l'horloge des réseaux). Le
-# relancer à la main est sans risque : un rappel ne part jamais deux fois
-# (relance_le).
+# Qui le lance : la base elle-même, par pg_cron deux fois par heure
+# (« bilan-relance », 17 et 47 de chaque heure), seulement quand une offre est
+# due (bilan_lancer_relance → social_declencher_workflow, le même jeton que
+# l'horloge des réseaux ; bilan_relances_dues() de
+# 20261130120000_bilan_offre.sql). Le relancer à la main est sans risque :
+# une offre ne part jamais deux fois (offre_le, posé avant l'envoi).
 #
-# Arrêté depuis le 22 novembre 2026 : le rappel et la reprise ne partent plus
-# (RELANCES_ACTIVES et REPRISES_ACTIVES de serveur.mjs), bilan_relances_dues()
-# ne compte plus rien (20261122130000_bilan_sans_rappel.sql), donc pg_cron ne
-# le lance plus, et son horaire de secours (« schedule », quatre passages par
-# jour) est retiré. Le lancer à la main ne fait rien.
+# Le rappel du lendemain et la reprise, qu'il envoyait du 21 octobre au
+# 22 novembre 2026, restent arrêtés (RELANCES_ACTIVES et REPRISES_ACTIVES de
+# serveur.mjs). Son horaire de secours (« schedule ») est retiré depuis ce
+# jour-là : seule la base le lance.
 
 on:
   workflow_dispatch:
@@ -39,5 +41,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Rappels
+      - name: Offres et rappels dus
         run: node bilan/relance.mjs
