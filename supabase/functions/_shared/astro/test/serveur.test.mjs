@@ -93,7 +93,22 @@ test('le webhook : session payée, puis remboursement', async () => {
   assert.equal(await marquerRembourse({ payment_intent: 'pi_1', refunded: false }), false);
   assert.equal(await marquerRembourse({ payment_intent: 'pi_1', refunded: true }), true);
   assert.ok(stockage.lignes.get(ligne.id).rembourse_le);
+  assert.equal(stockage.compteurs.rembourse, 1);
   assert.equal(await marquerPaye({ metadata: { bilan: ligne.id }, payment_status: 'paid' }), false);
+});
+
+// La page (au retour de Stripe) et le webhook marquent la même commande en
+// même temps : une seule vente (30 novembre 2026).
+test('la page et le webhook en même temps : une seule vente', async () => {
+  const stockage = creerStockageMemoire();
+  const { marquerPaye } = creerPaiement({ stockage });
+  const ligne = await stockage.inserer({ a_prenom: 'A', b_prenom: 'B' });
+  const session = { id: 'cs_test_2', metadata: { astro: ligne.id }, payment_status: 'paid', payment_intent: 'pi_2', amount_total: 490 };
+  assert.deepEqual(await Promise.all([marquerPaye(session), marquerPaye(session)]), [true, true]);
+  assert.equal(stockage.compteurs.paye, 1);
+  // Le rapport supprimé par l'acheteur : la vente reste comptée.
+  await stockage.supprimer(ligne.id);
+  assert.equal(stockage.compteurs.paye, 1);
 });
 
 test('les compteurs de la page', async () => {
