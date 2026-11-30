@@ -3,7 +3,11 @@
 // éphémérides ni les textes : une session payée débloque la commande qu'elle
 // porte en métadonnée (`astro`), un remboursement est noté sur la commande.
 // Le webhook passe aussi `envoyerLien` (lien.mjs) : le lien du rapport part
-// alors par e-mail même si l'acheteur ne revient pas sur la page.
+// alors par e-mail même si l'acheteur ne revient pas sur la page. La vente et
+// le remboursement sont comptés par la base, au moment où la commande change
+// (déclencheur astro_rapports_vente, 20261124120000_astro_rapports.sql) :
+// une seule fois, même quand la page et le webhook marquent la commande en
+// même temps, et sans rien à faire ici.
 export const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 
 export function emailPropre(e) {
@@ -12,10 +16,6 @@ export function emailPropre(e) {
 }
 
 export function creerPaiement({ stockage, maintenant = () => new Date(), envoyerLien = null }) {
-  async function compter(etape) {
-    try { await stockage.compter(etape); } catch (e) { console.warn('[astro] compteur', String(e.message || e).slice(0, 120)); }
-  }
-
   // Une session Stripe payée débloque la commande qu'elle porte, et garde
   // l'adresse donnée à Stripe pour l'envoi du lien du rapport.
   async function marquerPaye(session) {
@@ -36,7 +36,6 @@ export function creerPaiement({ stockage, maintenant = () => new Date(), envoyer
         paiement_email: email,
       };
       ligne = (await stockage.maj(id, champs)) || { ...ligne, ...champs };
-      await compter('paye');
     }
     // Le lien par e-mail, s'il n'est pas déjà parti (un webhook rejoué le
     // rattrape aussi) ; une panne d'envoi ne fait pas échouer le paiement.
@@ -55,7 +54,6 @@ export function creerPaiement({ stockage, maintenant = () => new Date(), envoyer
     if (!ligne) return false;
     if (!ligne.rembourse_le) {
       await stockage.maj(ligne.id, { rembourse_le: maintenant().toISOString() });
-      await compter('rembourse');
     }
     return true;
   }

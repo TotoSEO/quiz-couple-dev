@@ -74,6 +74,26 @@ jobs:
                  and .[0].service_ecrit == true and .[0].anon_compte == false and .[0].anon_tableau == false
                  and .[0].anon_preuves == true and .[0].anon_vente == false and .[0].declencheur == 1
                  and .[0].ancien_declencheur == 0 and .[0].menage == 1' reponse.json > /dev/null
+      # Les ventes du thème astral, les mêmes partout (30 novembre 2026 :
+      # l'onglet Thème astral en voyait trois, les Revenus globaux quatre). Le
+      # journal est public : des vrais ou faux, jamais un nombre.
+      - name: Les ventes, les mêmes dans l'onglet et dans les Revenus globaux
+        run: |
+          q="with t as (select public.get_astro_tableau(400) as t),
+                  r as (select coalesce(sum((j->>'astro')::int), 0) as n, coalesce(sum((j->>'astro_montant')::int), 0) as m
+                        from jsonb_array_elements(public.get_revenus_globaux()->'jours') j
+                        where (j->>'jour')::date > (now() at time zone 'Europe/Paris')::date - 400)
+             select (t.t->'ventes'->>'n')::int = r.n as onglet_egal_revenus,
+                    (t.t->'ventes'->>'montant')::int = r.m as montant_egal,
+                    (t.t->'ventes'->>'n')::int = coalesce((select sum((v->>'ventes')::int) from jsonb_each(t.t->'par_source') e(k, v)), 0) as entrees_completes,
+                    (t.t->'ventes'->>'n')::int = coalesce((select sum((v->>'ventes')::int) from jsonb_each(t.t->'par_langue') e(k, v)), 0) as langues_completes
+             from t, r"
+          jq -n --arg q "$q" '{query: $q}' > requete.json
+          curl -sS -X POST "https://api.supabase.com/v1/projects/$SUPABASE_PROJECT_REF/database/query" \
+            -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" -H 'Content-Type: application/json' \
+            --data @requete.json | tee reponse.json; echo
+          jq -e '.[0].onglet_egal_revenus == true and .[0].montant_egal == true
+                 and .[0].entrees_completes == true and .[0].langues_completes == true' reponse.json > /dev/null
 
   # La fonction astro arrive par deploy-functions.yml, lancé par le même push :
   # la sonde attend qu'elle réponde, puis ouvre une page de paiement sans

@@ -61,10 +61,21 @@ export function creerStockageMemoire() {
     lignes, compteurs,
     async inserer(l) { const id = crypto.randomUUID(); const ligne = { id, cree_le: new Date().toISOString(), ...l }; lignes.set(id, ligne); return { ...ligne }; },
     async lire(id) { const l = lignes.get(id); return l ? { ...l } : null; },
-    async maj(id, champs) { const l = lignes.get(id); if (!l) return null; Object.assign(l, champs); return { ...l }; },
+    // Comme le déclencheur astro_rapports_vente de la base : la vente, puis le
+    // remboursement, comptés une fois, au moment où la commande change.
+    async maj(id, champs) {
+      const l = lignes.get(id);
+      if (!l) return null;
+      const avant = { paye: l.paye_le, rembourse: l.rembourse_le };
+      Object.assign(l, champs);
+      if (!avant.paye && l.paye_le) compteurs.paye = (compteurs.paye || 0) + 1;
+      if (!avant.rembourse && l.rembourse_le && l.paye_le) compteurs.rembourse = (compteurs.rembourse || 0) + 1;
+      return { ...l };
+    },
     async supprimer(id) { lignes.delete(id); },
     async reserverEnvoi(id, quand) { const l = lignes.get(id); if (!l || l.lien_envoye_le) return false; l.lien_envoye_le = quand; return true; },
     async trouverParIntent(intent) { for (const l of lignes.values()) if (l.paiement_intent === intent) return { ...l }; return null; },
-    async compter(etape) { compteurs[etape] = (compteurs[etape] || 0) + 1; },
+    // Comme astro_compte : les étapes de la page, jamais une vente.
+    async compter(etape) { if (etape === 'paye' || etape === 'rembourse') return; compteurs[etape] = (compteurs[etape] || 0) + 1; },
   };
 }
