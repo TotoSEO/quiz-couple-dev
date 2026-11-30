@@ -52,15 +52,15 @@ const article: BlogArticleData = {
 <li><strong>La convivenza:</strong> la quotidianità, le pulizie, i soldi, il bagno da dividere. Molte coppie scoprono lì cosa non sopportano.</li>
 <li><strong>Un periodo difficile:</strong> un lutto, una malattia, la disoccupazione. L'altro c'è stato, o è sparito?</li>
 <li><strong>Un vero litigio, risolto:</strong> non un broncio, un litigio di sostanza, e il modo in cui ne siete usciti.</li>
-<li><strong>Le conversazioni sul futuro:</strong> i figli, i soldi, dove vivere, la religione, la famiglia dell'altro. Ci sono <a href="/it/blog/domande-sul-futuro-di-coppia/">domande sul futuro che una coppia deve essersi fatta</a> prima di fidanzarsi, non dopo.</li>
+<li><strong><a href="/it/blog/domande-sul-futuro-di-coppia/">Le conversazioni sul futuro</a>:</strong> i figli, i soldi, dove vivere, la religione, la famiglia dell'altro. Si fanno prima di fidanzarsi, non dopo.</li>
 <li><strong>Le famiglie:</strong> hai conosciuto la sua, ha conosciuto la tua, e sapete a cosa somiglierà il Natale.</li>
 </ul>
-<p>Se avete spuntato queste cinque caselle, il tempo ha poca importanza. Se dopo tre anni non ne avete spuntata nessuna, nemmeno: non è il tempo che manca, è il vissuto. E per misurarlo in un modo diverso dall'istinto, il sito propone <a href="/it/test-compatibilita-matrimonio/">un test per sapere se siete pronti a sposarvi</a>, che ognuno fa per conto suo prima di confrontare.</p>`,
+<p>Se avete spuntato queste cinque caselle, il tempo ha poca importanza. Se dopo tre anni non ne avete spuntata nessuna, nemmeno: non è il tempo che manca, è il vissuto.</p>`,
     },
     {
       id: "i-segnali-che-e-il-momento",
       title: "I segnali che è il momento",
-      content: `<p>Qualche segnale che il momento è arrivato, o quasi:</p>
+      content: `<p>Qualche segnale che <a href="/it/test-compatibilita-matrimonio/">il momento è arrivato</a>, o quasi:</p>
 <ul>
 <li><strong>Parlate di futuro al « noi »:</strong> « quando avremo dei figli », « quando compreremo casa », senza che nessuno corregga.</li>
 <li><strong>Il matrimonio è già stato tirato in ballo, senza drammi:</strong> al matrimonio di un amico, davanti a un film, e l'altro non ha cambiato argomento.</li>
@@ -68,7 +68,7 @@ const article: BlogArticleData = {
 <li><strong>Non hai domande in sospeso:</strong> nessun « però ». Se ne hai uno, è quello da risolvere, non la data.</li>
 <li><strong>Non lo fai per una ragione esterna:</strong> non per i genitori, non per l'età, non per stare dietro a un'amica che si è appena sposata.</li>
 </ul>
-<p>Se aspetti che l'altro si decida e spii gli indizi, esistono: <a href="/it/blog/segnali-che-sta-per-fare-la-proposta/">i segnali che una proposta si sta preparando</a> sono abbastanza riconoscibili, dall'improvvisa curiosità per la misura del tuo dito ai risparmi senza spiegazione.</p>`,
+<p>Se aspetti che l'altro si decida e spii gli indizi, esistono: i segnali che una proposta si sta preparando sono abbastanza riconoscibili, dall'<a href="/it/blog/segnali-che-sta-per-fare-la-proposta/">improvvisa curiosità per la misura del tuo dito</a> ai risparmi senza spiegazione.</p>`,
     },
     {
       id: "i-segnali-che-e-troppo-presto",
@@ -81,8 +81,7 @@ const article: BlogArticleData = {
 <li><strong>Non siete d'accordo sui figli:</strong> è il disaccordo più serio che esista, e non si sistema dopo.</li>
 <li><strong>La proposta viene da fuori:</strong> i genitori, l'orologio, gli amici. Se la voglia non è tua, aspetta che lo diventi.</li>
 </ul>
-<p>In questi casi, la cosa più utile non è rimandare senza fare niente, è farsi le domande. Il sito propone una <a href="/it/valutazione-di-coppia/" data-bilan-src="article-mariage">valutazione di coppia in cento domande, ognuno sul proprio telefono</a>, il cui rapporto mostra ambito per ambito dove vedete le cose allo stesso modo, e dove restano argomenti da aprire. Molte coppie la fanno proprio prima di fidanzarsi, per non scoprire in Comune che non volevano lo stesso numero di figli.</p>
-<p>E il giorno in cui sei sicuro, resta da muoversi bene: i passaggi sono nell'articolo su <a href="/it/blog/come-fare-la-proposta-di-matrimonio/">come fare la proposta di matrimonio</a>.</p>
+<p>In questi casi, la cosa più utile non è rimandare senza fare niente, è farsi le domande.</p>
 <a href="/it/blog/proposta-di-matrimonio/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Proposta di matrimonio: come farla, quando, e tutto quello che viene dopo</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

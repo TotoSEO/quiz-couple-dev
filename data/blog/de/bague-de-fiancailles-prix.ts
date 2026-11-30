@@ -65,7 +65,7 @@ const article: BlogArticleData = {
       id: "der-preis-und-die-beziehung",
       title: "Der Preis des Rings und die Stabilität der Beziehung",
       content: `<p>Da ein Verkäufer die Regel erfunden hat, schauen wir lieber, was die Forscher sagen. 2014 haben zwei Ökonomen der Emory University mehr als 3 000 verheiratete Amerikaner zu ihrem Ring, ihrer Hochzeit und dem, was aus der Ehe geworden war, befragt. <strong>Wer zwischen 2 000 und 4 000 Dollar für den Ring ausgegeben hatte, ließ sich etwas häufiger scheiden als wer zwischen 500 und 2 000 ausgegeben hatte.</strong> Dasselbe bei der Feier: Die teuersten Hochzeiten waren nicht die haltbarsten, eher im Gegenteil.</p>
-<p>Die Autoren bieten eine einfache Erklärung: Paare, die sich für den Ring und die Feier verschulden, beginnen ihre Ehe mit finanziellem Stress, und Geld ist eines der ersten Streitthemen. Was in derselben Studie mit weniger Scheidungen einherging, war, eine Hochzeitsreise gemacht zu haben, und sich vor der Verlobung lange gekannt zu haben. Die Zeit, nicht die Karat: Der Artikel über <a href="/de/blog/wann-heiratsantrag-machen/">die Zeit vor einem Heiratsantrag</a> greift diese Zahlen auf.</p>`,
+<p>Die Autoren bieten eine einfache Erklärung: Paare, die sich für den Ring und die Feier verschulden, beginnen ihre Ehe mit finanziellem Stress, und Geld ist eines der ersten Streitthemen. Was in derselben Studie mit weniger Scheidungen einherging, war, eine Hochzeitsreise gemacht zu haben, und <a href="/de/blog/wann-heiratsantrag-machen/">sich vor der Verlobung lange gekannt zu haben</a>.</p>`,
     },
     {
       id: "waehlen-ohne-danebenzuliegen",
@@ -77,14 +77,13 @@ const article: BlogArticleData = {
 <li><strong>Der vorläufige Ring:</strong> ein bescheidener Ring für den Antrag, und der echte in der Woche darauf gemeinsam ausgesucht. Immer mehr Paare machen das, und niemand findet es weniger romantisch.</li>
 <li><strong>Der Familienring:</strong> der einer Großmutter, zum Anpassen. Kostenlos, voller Geschichte, und oft schöner als Neues.</li>
 <li><strong>Der Juwelier, der umtauscht:</strong> Frag vor dem Kauf, ob der Ring kostenlos umgetauscht oder angepasst werden kann. Die meisten tun das innerhalb eines Monats.</li>
-</ul>
-<p>Und wenn du den Ring gewählt hast, aber noch nicht weißt, wie du die Frage angehst, stehen die Schritte im Artikel darüber, <a href="/de/blog/heiratsantrag-machen/">wie man einen Heiratsantrag macht</a>, und die Orte und Szenarien in dem über <a href="/de/blog/heiratsantrag-ideen/">Ideen für den Antrag</a>.</p>`,
+</ul>`,
     },
     {
       id: "und-der-ring-fuer-ihn",
       title: "Und der Ring für ihn?",
-      content: `<p>Wenn eine Frau den Antrag macht, oder in einem Paar aus zwei Männern, stellt sich die Frage andersherum, und es gibt keine Tradition, die sie beantwortet. Ein Siegelring, ein schlichter Ring, eine Uhr, oder gar nichts bis zu den Eheringen. Das Budget folgt denselben Regeln: was du kannst, was zu ihm passt. Der Artikel über <a href="/de/blog/frau-macht-heiratsantrag/">den Heiratsantrag von einer Frau</a> spricht davon.</p>
-<p>Eine letzte Sache, bevor du die Karte zückst. Der Ring ist das sichtbarste Detail eines Antrags, und das unwichtigste. Was zählt, ist, dass ihr dasselbe Leben wollt. Wenn du daran zweifelst, nicht am Ring, sondern an dem, was danach kommt, bietet die Seite eine <a href="/de/beziehungsanalyse/" data-bilan-src="article-mariage">Beziehungsanalyse mit hundert Fragen, jeder auf seinem eigenen Handy</a>, die eure Antworten zu Geld, Kindern, Alltag und dem Rest vergleicht. Das kostet weniger als ein Ring, und es sagt mehr.</p>
+      content: `<p>Wenn <a href="/de/blog/frau-macht-heiratsantrag/">eine Frau den Antrag macht</a>, oder in einem Paar aus zwei Männern, stellt sich die Frage andersherum, und es gibt keine Tradition, die sie beantwortet. Ein Siegelring, ein schlichter Ring, eine Uhr, oder gar nichts bis zu den Eheringen. Das Budget folgt denselben Regeln: was du kannst, was zu ihm passt.</p>
+<p>Eine letzte Sache, bevor du die Karte zückst. Der Ring ist das sichtbarste Detail eines Antrags, und das unwichtigste. Was zählt, ist, dass <a href="/de/beziehungsanalyse/" data-bilan-src="article-mariage">ihr dasselbe Leben wollt</a>.</p>
 <a href="/de/blog/heiratsantrag/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Heiratsantrag: wie du ihn machst, wann, und alles, was danach kommt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

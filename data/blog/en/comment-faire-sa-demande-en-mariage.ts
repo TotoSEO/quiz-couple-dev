@@ -38,8 +38,7 @@ const article: BlogArticleData = {
       id: "be-sure-of-the-answer",
       title: "1. Be sure of the answer",
       content: `<p>It sounds obvious, and yet it's the step people skip. A proposal isn't a way of finding out whether the other person wants to get married. <strong>It's a way of asking them officially, when you already know.</strong></p>
-<p>How do you know? By listening. Have they ever said 'when we're married'? Do they look at other people's weddings with envy or with a sigh? Has the subject come up, even as a joke, and how did it end? If you have no idea of the answer, a conversation is missing before the proposal. Not a conversation about 'will you marry me', but about 'do you see yourself married one day'.</p>
-<p>And if you sense you're not at the same point, the article on <a href="/en/blog/he-doesnt-want-to-get-married/">what's behind an 'I don't want to get married'</a> helps you understand before you push.</p>`,
+<p>How do you know? By listening. Have they ever said 'when we're married'? Do they look at other people's weddings with envy or with a sigh? Has the subject come up, even as a joke, and how did it end? If you have no idea of the answer, a conversation is missing before the proposal. Not a conversation about 'will you marry me', but about 'do you see yourself married one day'.</p>`,
     },
     {
       id: "choose-the-moment",
@@ -52,9 +51,9 @@ const article: BlogArticleData = {
     {
       id: "choose-the-place",
       title: "3. Choose the place",
-      content: `<p>A place that matters to the two of you always beats a beautiful place. The café from the first time, the bridge where you kissed, the sofa in the living room. A loaded place gives you a ready-made sentence to start with: 'this is where...'.</p>
+      content: `<p>A place that matters to the two of you always beats a beautiful place. <a href="/en/blog/proposal-ideas/">The café from the first time</a>, the bridge where you kissed, the sofa in the living room. A loaded place gives you a ready-made sentence to start with: 'this is where...'.</p>
 <p>Second rule: <strong>no audience during the question</strong>. Friends hiding who appear afterwards, why not, if your partner likes that. But at the moment you ask, there are just the two of you. Lots of people hate being watched when they cry, and a proposal in the middle of a restaurant, with the waiters waiting, puts terrible pressure on an answer that ought to be free.</p>
-<p>And a last point, silly but important: check the place is accessible that day. The viewpoint closed for works, the beach in the rain, the restaurant fully booked. Have a plan B, or choose a place that doesn't depend on the weather. There are plenty of examples, from the simplest to the most ambitious, in the article on <a href="/en/blog/proposal-ideas/">proposal ideas</a>.</p>`,
+<p>And a last point, silly but important: check the place is accessible that day. The viewpoint closed for works, the beach in the rain, the restaurant fully booked. Have a plan B, or choose a place that doesn't depend on the weather.</p>`,
     },
     {
       id: "prepare-your-words",
@@ -73,7 +72,7 @@ const article: BlogArticleData = {
       id: "the-ring",
       title: "5. The ring, or not",
       content: `<p>It's written nowhere that you need a ring at the moment of the proposal. Lots of couples choose it together the week after, and it's often safer: <strong>your partner is going to wear that ring every day for years</strong>, so it had better be one they like.</p>
-<p>If you still want to have one on the day, three options: a family ring (a grandmother's, to be resized), a ring chosen on the quiet with the help of a friend or sister who knows their taste, or a modest placeholder ring that will be replaced together. The budget question always comes up, and the famous two months' salary rule is an advertising invention: the real figures are in the article on <a href="/en/blog/engagement-ring-cost/">how much an engagement ring costs</a>.</p>
+<p>If you still want to have one on the day, three options: a family ring (a grandmother's, to be resized), a ring chosen on the quiet with the help of a friend or sister who knows their taste, or a modest placeholder ring that will be replaced together. The budget question always comes up, and <a href="/en/blog/engagement-ring-cost/">the famous two months' salary rule</a> is an advertising invention.</p>
 <p>One thing to know if you buy beforehand: the size. A ring they already wear, measured on the quiet, or a jeweller who resizes for free afterwards. And keep the receipt.</p>`,
     },
     {
@@ -88,7 +87,7 @@ const article: BlogArticleData = {
       content: `<p>You're going to be scared. Everyone is, even those who are a hundred per cent sure of the answer. The shaking hands, the voice that cracks, the forgotten sentences: that's part of the memory, and it's even what your partner will tell people about for years.</p>
 <p>A few practical details: eat beforehand, not too much. Put the ring in a closed pocket, not the one where you keep your keys. Plan how you're going to begin: one sentence to bring on the moment, 'come on, I feel like a walk', is enough. And once the question is asked, <strong>let the other person answer</strong>. Don't fill the silence, even if it lasts ten seconds. Ten seconds is long, but it belongs to them.</p>
 <p>Going down on one knee? Up to you. It's pretty, it's recognisable, and it makes some people laugh. If you're not comfortable, stay standing, take their hands, and look at them. Nobody has ever said no because of a knee.</p>
-<p>And after the yes, don't go straight to planning. Keep the evening for yourselves. The rest, the date, the venue, who pays, will come soon enough: the article on <a href="/en/blog/how-long-should-an-engagement-be/">how long an engagement lasts</a> tells you what's waiting. And if you want to check, before all that, that you see the future the same way, the site offers a <a href="/en/relationship-assessment/" data-bilan-src="article-mariage">relationship assessment of a hundred questions, each on your own phone</a>: lots of couples take it between the proposal and the wedding.</p>
+<p>And after the yes, don't go straight to planning. Keep the evening for yourselves. The rest, <a href="/en/blog/how-long-should-an-engagement-be/">the date, the venue, who pays</a>, will come soon enough.</p>
 <a href="/en/blog/marriage-proposal/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Marriage proposal: how to do it, when to do it, and everything that comes after</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

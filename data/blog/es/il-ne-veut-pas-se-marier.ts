@@ -39,8 +39,8 @@ const article: BlogArticleData = {
       id: "un-no-al-matrimonio-o-a-vosotros",
       title: "¿Un no al matrimonio, o un no a vosotros dos?",
       content: `<p>Es la cuestión que hay que resolver primero, y tiene una respuesta bastante sencilla: <strong>mira todo lo demás</strong>. Un hombre que no quiere casarse pero que vive contigo, que habla de comprar, que quiere hijos, que te lleva con su familia y que hace planes a diez años, dice no al matrimonio. Su compromiso está en otro sitio, y es real.</p>
-<p>Un hombre que no quiere casarse, y que tampoco quiere vivir contigo, ni hijos «por ahora», ni presentarte a sus amigos, ni hablar del verano que viene, no dice no al matrimonio. Dice no al compromiso, en todas sus formas, y el matrimonio solo es la más visible. En ese caso, el tema de verdad es <a href="/es/blog/miedo-al-compromiso/">el miedo al compromiso, que se ve en todo lo demás</a>, y es a eso a lo que hay que mirar de frente.</p>
-<p>Entre los dos está el hombre que duda. Te quiere, pero no está seguro de que sea «para toda la vida», y el matrimonio le pediría decidir. Es el caso más doloroso, y el más útil de conocer pronto: si te preguntas si esa duda es suya o tuya, <a href="/es/test-es-la-persona-adecuada/">las señales de que es la persona adecuada</a> ayudan a verlo claro, en los dos sentidos.</p>`,
+<p>Un hombre que no quiere casarse, y que tampoco quiere vivir contigo, ni hijos «por ahora», ni presentarte a sus amigos, ni hablar del verano que viene, no dice no al matrimonio. Dice no al compromiso, en todas sus formas, y el matrimonio solo es la más visible. En ese caso, el tema de verdad es <a href="/es/blog/miedo-al-compromiso/">el miedo al compromiso</a>, que se ve en todo lo demás, y es a eso a lo que hay que mirar de frente.</p>
+<p>Entre los dos está el hombre que duda. Te quiere, pero <a href="/es/test-es-la-persona-adecuada/">no está seguro de que sea «para toda la vida»</a>, y el matrimonio le pediría decidir. Es el caso más doloroso, y el más útil de conocer pronto.</p>`,
       tip: "Un hombre que lleva tres años diciendo «más adelante» sin decir nunca cuándo no está diciendo «más adelante». Está diciendo «no», en versión suave. Vale la pena pedirle que elija la palabra.",
     },
     {
@@ -52,7 +52,7 @@ const article: BlogArticleData = {
 <li><strong>Lo que el matrimonio significa para ti:</strong> no «quiero casarme», sino lo que hay detrás. ¿La seguridad? ¿El reconocimiento delante de las familias? ¿La fiesta? ¿Un apellido común para los hijos? ¿Una protección si uno de los dos muere? Cuando sabes lo que buscas, puedes explicarlo, y a veces conseguirlo de otra manera.</li>
 <li><strong>Lo que el matrimonio significa para él:</strong> haz la pregunta, y escucha sin corregir. «¿Qué ves, cuando piensas en casarte?» Muchas veces descubrirás que rechaza una imagen, no un compromiso.</li>
 </ul>
-<p>Una vez puestas las dos imágenes sobre la mesa, se puede negociar: una boda civil con diez personas, sin fiesta; una ceremonia laica sin pasar por el juzgado; la pareja de hecho; o un plazo, con una fecha de verdad. Y para poner en claro todo lo que cuenta para cada uno, no solo la boda, la web propone una <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-mariage">evaluación de pareja de cien preguntas, cada uno en su móvil</a>, cuyo informe muestra dónde veis las cosas igual y dónde no. Muchas parejas bloqueadas en la boda descubren que están de acuerdo en casi todo lo demás, y eso cambia la conversación.</p>`,
+<p>Una vez puestas las dos imágenes sobre la mesa, se puede negociar: una boda civil con diez personas, sin fiesta; una ceremonia laica sin pasar por el juzgado; la pareja de hecho; o un plazo, con una fecha de verdad.</p>`,
     },
     {
       id: "matrimonio-o-pareja-de-hecho",
@@ -72,9 +72,9 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>Rechaza todo compromiso:</strong> ni convivencia, ni proyectos, ni presentaciones. La boda es la menor de tus preocupaciones.</li>
 <li><strong>Te hace esperar para retenerte:</strong> «más adelante» desde hace años, y cada vez que hablas de irte, promete. Es una forma de no dar nada sin perder nada.</li>
-<li><strong>No está seguro de vosotros:</strong> y lo dice, o lo deja entrever. Ahí la cuestión ya no es «boda o no», sino «juntos o no».</li>
+<li><strong>No está seguro de vosotros:</strong> y lo dice, o lo deja entrever. Ahí la cuestión ya no es «boda o no», sino «<a href="/es/blog/dejarlo-o-seguir-pareja/">juntos o no</a>».</li>
 </ul>
-<p>En esos casos, tienes derecho a decidir que el matrimonio te importa lo bastante como para no renunciar a él. No es un capricho: es una elección de vida, tan legítima como la suya. Y si has llegado a preguntarte si quedarte, <a href="/es/blog/dejarlo-o-seguir-pareja/">las señales que dicen si hay que cortar o seguir</a> te ayudarán a decidir, sin que sea el anillo quien decida por ti.</p>
+<p>En esos casos, tienes derecho a decidir que el matrimonio te importa lo bastante como para no renunciar a él. No es un capricho: es una elección de vida, tan legítima como la suya.</p>
 <p>Y en todos los demás casos, los que te quiere, se compromete, y solo dice no a una ceremonia, casi siempre hay una forma que os encaja a los dos. Rara vez es la de la película, y muchas veces así está muy bien.</p>
 <a href="/es/blog/pedida-de-mano/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Pedida de mano: cómo hacerla, cuándo, y todo lo que viene después</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

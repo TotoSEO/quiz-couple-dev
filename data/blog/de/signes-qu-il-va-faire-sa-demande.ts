@@ -52,7 +52,7 @@ const article: BlogArticleData = {
     {
       id: "er-spart",
       title: "3. Er spart, ohne zu sagen wofür",
-      content: `<p>Weniger Ausgehen, ein gekündigtes Abo, ein „mal sehen, später“ bei Käufen, die er früher gemacht hätte. Wenn du ihn fragst, bleibt es vage: „Ich leg was zurück.“ Ein Verlobungsring kostet meist zwischen 500 und 3 000 €, und ein Mann, der einen Antrag vorbereitet, denkt Monate vorher daran. Was er wirklich kostet, und warum die Regel der zwei Monatsgehälter eine Erfindung ist, steht im Artikel über <a href="/de/blog/verlobungsring-kosten/">die Kosten eines Verlobungsrings</a>.</p>`,
+      content: `<p>Weniger Ausgehen, ein gekündigtes Abo, ein „mal sehen, später“ bei Käufen, die er früher gemacht hätte. Wenn du ihn fragst, bleibt es vage: „Ich leg was zurück.“ <a href="/de/blog/verlobungsring-kosten/">Ein Verlobungsring kostet meist</a> zwischen 500 und 3 000 €, und ein Mann, der einen Antrag vorbereitet, denkt Monate vorher daran.</p>`,
     },
     {
       id: "das-handy",
@@ -116,8 +116,8 @@ const article: BlogArticleData = {
     {
       id: "und-wenn-nichts-kommt",
       title: "Und wenn nichts kommt?",
-      content: `<p>Du beobachtest seit Monaten, hast diese Liste zehnmal gelesen, und nichts. Zwei Möglichkeiten. Entweder ist er nicht so weit, und dafür gibt es Gründe, die sich verstehen und besprechen lassen: Der Artikel darüber, <a href="/de/blog/er-will-nicht-heiraten/">was hinter einem Mann steckt, der nicht heiraten will</a>, geht sie durch. Oder er wartet auf ein Zeichen von dir, weil er auch nicht sicher ist, ob du willst.</p>
-<p>In beiden Fällen ist die Lösung nicht, schärfer zu beobachten. Sondern darüber zu reden, an einem ruhigen Tag: „Siehst du dich irgendwann verheiratet?“ Kein Antrag, kein Ultimatum, eine Frage. Die Antwort wird dir mehr sagen als alle Zeichen zusammen. Und wenn du prüfen willst, ob ihr am selben Punkt seid, nicht nur bei der Ehe, sondern bei dem, was dahintersteckt, Kinder, Geld, wo wohnen, bietet die Seite eine <a href="/de/beziehungsanalyse/" data-bilan-src="article-mariage">Beziehungsanalyse mit hundert Fragen, jeder auf seinem eigenen Handy</a>, deren Bericht eure Antworten vergleicht, ohne dass jemand den ersten Schritt machen muss.</p>
+      content: `<p>Du beobachtest seit Monaten, hast diese Liste zehnmal gelesen, und nichts. Zwei Möglichkeiten. Entweder <a href="/de/blog/er-will-nicht-heiraten/">ist er nicht so weit</a>, und dafür gibt es Gründe, die sich verstehen und besprechen lassen. Oder er wartet auf ein Zeichen von dir, weil er auch nicht sicher ist, ob du willst.</p>
+<p>In beiden Fällen ist die Lösung nicht, schärfer zu beobachten. Sondern darüber zu reden, an einem ruhigen Tag: „Siehst du dich irgendwann verheiratet?“ Kein Antrag, kein Ultimatum, eine Frage. Die Antwort wird dir mehr sagen als alle Zeichen zusammen.</p>
 <p>Und dann gibt es eine dritte Option, die viele vergessen: <a href="/de/blog/frau-macht-heiratsantrag/">den Antrag selbst zu machen</a>. Nichts spricht dagegen, und es ist seltener als früher, dass das überrascht.</p>
 <a href="/de/blog/heiratsantrag/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Heiratsantrag: wie du ihn machst, wann, und alles, was danach kommt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

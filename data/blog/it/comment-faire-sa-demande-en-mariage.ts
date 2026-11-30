@@ -38,8 +38,7 @@ const article: BlogArticleData = {
       id: "essere-sicuri-della-risposta",
       title: "1. Essere sicuri della risposta",
       content: `<p>Sembra ovvio, eppure è il passaggio che la gente salta. Una proposta di matrimonio non è un modo per sapere se l'altro vuole sposarsi. <strong>È un modo per chiederglielo ufficialmente, quando lo si sa già.</strong></p>
-<p>Come si fa a saperlo? Ascoltando. Ha già detto « quando saremo sposati »? Guarda i matrimoni degli altri con invidia o con un sospiro? L'argomento è stato toccato, anche ridendo, e com'è finita? Se non hai nessuna idea della risposta, manca una conversazione prima della proposta. Non una conversazione su « mi vuoi sposare », ma su « ti vedi sposata un giorno ».</p>
-<p>E se senti che non siete allo stesso punto, l'articolo su <a href="/it/blog/non-vuole-sposarsi/">cosa c'è dietro un « non voglio sposarmi »</a> aiuta a capire prima di insistere.</p>`,
+<p>Come si fa a saperlo? Ascoltando. Ha già detto « quando saremo sposati »? Guarda i matrimoni degli altri con invidia o con un sospiro? L'argomento è stato toccato, anche ridendo, e com'è finita? Se non hai nessuna idea della risposta, manca una conversazione prima della proposta. Non una conversazione su « mi vuoi sposare », ma su « ti vedi sposata un giorno ».</p>`,
     },
     {
       id: "scegliere-il-momento",
@@ -52,9 +51,9 @@ const article: BlogArticleData = {
     {
       id: "scegliere-il-posto",
       title: "3. Scegliere il posto",
-      content: `<p>Un posto che conta per voi due batte sempre un posto bello. Il bar della prima volta, il ponte dove vi siete baciati, il divano del salotto. Un posto pieno di ricordi regala una frase già pronta per cominciare: « è qui che... ».</p>
+      content: `<p>Un posto che conta per voi due batte sempre un posto bello. <a href="/it/blog/idee-proposta-di-matrimonio/">Il bar della prima volta</a>, il ponte dove vi siete baciati, il divano del salotto. Un posto pieno di ricordi regala una frase già pronta per cominciare: « è qui che... ».</p>
 <p>Seconda regola: <strong>niente pubblico durante la domanda</strong>. Amici nascosti che sbucano fuori dopo, perché no, se all'altro piace. Ma nel momento in cui fai la domanda, ci siete solo voi due. Molte persone detestano essere guardate mentre piangono, e una proposta in mezzo a un ristorante, con i camerieri che aspettano, mette una pressione terribile su una risposta che dovrebbe essere libera.</p>
-<p>E un ultimo punto, banale ma importante: verifica che il posto sia accessibile quel giorno. Il belvedere chiuso per lavori, la spiaggia sotto la pioggia, il ristorante pieno. Prevedi un piano B, o scegli un posto che non dipende dal meteo. Ci sono tanti esempi, dal più semplice al più ambizioso, nell'articolo sulle <a href="/it/blog/idee-proposta-di-matrimonio/">idee per la proposta di matrimonio</a>.</p>`,
+<p>E un ultimo punto, banale ma importante: verifica che il posto sia accessibile quel giorno. Il belvedere chiuso per lavori, la spiaggia sotto la pioggia, il ristorante pieno. Prevedi un piano B, o scegli un posto che non dipende dal meteo.</p>`,
     },
     {
       id: "preparare-le-parole",
@@ -73,7 +72,7 @@ const article: BlogArticleData = {
       id: "l-anello",
       title: "5. L'anello, oppure no",
       content: `<p>Non è scritto da nessuna parte che serva un anello al momento della proposta. Molte coppie lo scelgono insieme la settimana dopo, e spesso è più sicuro: <strong>l'anello, l'altro lo porterà tutti i giorni per anni</strong>, tanto vale che gli piaccia.</p>
-<p>Se vuoi comunque averne uno il giorno X, tre opzioni: un anello di famiglia (quello di una nonna, da far adattare), un anello scelto di nascosto con l'aiuto di un'amica o di una sorella che conosce i suoi gusti, o un anello provvisorio, modesto, da sostituire insieme. La questione del budget torna sempre, e la famosa regola dei due mesi di stipendio è un'invenzione pubblicitaria: i numeri veri sono nell'articolo sul <a href="/it/blog/anello-di-fidanzamento-prezzo/">prezzo di un anello di fidanzamento</a>.</p>
+<p>Se vuoi comunque averne uno il giorno X, tre opzioni: un anello di famiglia (quello di una nonna, da far adattare), un anello scelto di nascosto con l'aiuto di un'amica o di una sorella che conosce i suoi gusti, o un anello provvisorio, modesto, da sostituire insieme. La questione del budget torna sempre, e <a href="/it/blog/anello-di-fidanzamento-prezzo/">la famosa regola dei due mesi di stipendio</a> è un'invenzione pubblicitaria.</p>
 <p>Una cosa da sapere se compri prima: la misura. Un anello che porta già, misurato di nascosto su un righello, o una gioielleria che adatta gratis dopo. E tieni lo scontrino.</p>`,
     },
     {
@@ -88,7 +87,7 @@ const article: BlogArticleData = {
       content: `<p>Avrai paura. Tutti hanno paura, anche chi è sicuro al cento per cento della risposta. Le mani che tremano, la voce che se ne va, le frasi dimenticate: fa parte del ricordo, ed è proprio quello che l'altro racconterà per anni.</p>
 <p>Qualche dettaglio pratico: mangia prima, non troppo. Metti l'anello in una tasca chiusa, non in quella dove tieni le chiavi. Prevedi come cominciare: una frase per portare il momento, « vieni, ho voglia di camminare un po' », basta. E una volta fatta la domanda, <strong>lascia rispondere l'altro</strong>. Non riempire il silenzio, anche se dura dieci secondi. Dieci secondi sono lunghi, ma sono suoi.</p>
 <p>Il ginocchio a terra? Come vuoi. È carino, è riconoscibile, e fa ridere qualcuno. Se non ti senti a tuo agio, resta in piedi, prendile le mani, e guardala. Nessuno ha mai detto no per via di un ginocchio.</p>
-<p>E dopo il sì, non passate subito all'organizzazione. Tenetevi la serata per voi. Il resto, la data, il posto, chi paga, arriverà fin troppo presto: l'articolo su <a href="/it/blog/quanto-dura-il-fidanzamento/">quanto dura il fidanzamento</a> racconta cosa vi aspetta. E se volete verificare, prima di tutto questo, che vedete il futuro allo stesso modo, il sito propone una <a href="/it/valutazione-di-coppia/" data-bilan-src="article-mariage">valutazione di coppia in cento domande, ognuno sul proprio telefono</a>: molte coppie la fanno tra la proposta e il matrimonio.</p>
+<p>E dopo il sì, non passate subito all'organizzazione. Tenetevi la serata per voi. Il resto, <a href="/it/blog/quanto-dura-il-fidanzamento/">la data, il posto, chi paga</a>, arriverà fin troppo presto.</p>
 <a href="/it/blog/proposta-di-matrimonio/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Proposta di matrimonio: come farla, quando, e tutto quello che viene dopo</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

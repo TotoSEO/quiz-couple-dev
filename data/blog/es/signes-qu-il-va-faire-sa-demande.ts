@@ -52,7 +52,7 @@ const article: BlogArticleData = {
     {
       id: "ahorra",
       title: "3. Ahorra, sin decir para qué",
-      content: `<p>Menos salidas, una suscripción cancelada, un «ya veremos» en compras que antes habría hecho. Si le preguntas, es vago: «estoy guardando». Un anillo de compromiso cuesta la mayoría de las veces entre 500 y 3 000 €, y un hombre que prepara una pedida piensa en ello meses antes. Lo que cuesta de verdad, y por qué la regla de los dos meses de sueldo es un invento, está en el artículo sobre <a href="/es/blog/precio-anillo-de-compromiso/">el precio de un anillo de compromiso</a>.</p>`,
+      content: `<p>Menos salidas, una suscripción cancelada, un «ya veremos» en compras que antes habría hecho. Si le preguntas, es vago: «estoy guardando». <a href="/es/blog/precio-anillo-de-compromiso/">Un anillo de compromiso cuesta</a> la mayoría de las veces entre 500 y 3 000 €, y un hombre que prepara una pedida piensa en ello meses antes.</p>`,
     },
     {
       id: "el-movil",
@@ -116,8 +116,8 @@ const article: BlogArticleData = {
     {
       id: "y-si-no-llega-nada",
       title: "¿Y si no llega nada?",
-      content: `<p>Llevas meses vigilando, has releído esta lista diez veces, y nada. Dos posibilidades. O no está preparado, y hay razones para ello, que se entienden y se hablan: el artículo sobre <a href="/es/blog/no-quiere-casarse/">lo que hay detrás de un hombre que no quiere casarse</a> las repasa. O espera una señal tuya, porque tampoco está seguro de que tú quieras.</p>
-<p>En los dos casos, la solución no es vigilar más fuerte. Es hablarlo, un día tranquilo: «¿te ves casado algún día?». Ni una pedida, ni un ultimátum, una pregunta. La respuesta te dirá más que todas las señales juntas. Y si quieres comprobar que estáis en el mismo punto, no solo sobre la boda sino sobre lo que hay detrás, los hijos, el dinero, dónde vivir, la web propone una <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-mariage">evaluación de pareja de cien preguntas, cada uno en su móvil</a>, cuyo informe compara vuestras respuestas sin que nadie tenga que lanzarse primero.</p>
+      content: `<p>Llevas meses vigilando, has releído esta lista diez veces, y nada. Dos posibilidades. O <a href="/es/blog/no-quiere-casarse/">no está preparado</a>, y hay razones para ello, que se entienden y se hablan. O espera una señal tuya, porque tampoco está seguro de que tú quieras.</p>
+<p>En los dos casos, la solución no es vigilar más fuerte. Es hablarlo, un día tranquilo: «¿te ves casado algún día?». Ni una pedida, ni un ultimátum, una pregunta. La respuesta te dirá más que todas las señales juntas.</p>
 <p>Y luego hay una tercera opción, que muchas olvidan: <a href="/es/blog/mujer-pide-matrimonio/">hacer tú la pedida</a>. Nada lo impide, y es menos raro que antes.</p>
 <a href="/es/blog/pedida-de-mano/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Pedida de mano: cómo hacerla, cuándo, y todo lo que viene después</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

@@ -52,7 +52,7 @@ const article: BlogArticleData = {
     {
       id: "mette-da-parte",
       title: "3. Mette da parte soldi senza dire per cosa",
-      content: `<p>Meno uscite, un abbonamento disdetto, un « vediamo, più avanti » su acquisti che prima avrebbe fatto. Se glielo chiedi, resta nel vago: « metto da parte ». Un anello di fidanzamento costa il più delle volte tra 500 e 3 000 €, e un uomo che prepara una proposta ci pensa mesi prima. Quanto costa, e perché la regola dei due mesi di stipendio è un'invenzione, è nell'articolo sul <a href="/it/blog/anello-di-fidanzamento-prezzo/">prezzo di un anello di fidanzamento</a>.</p>`,
+      content: `<p>Meno uscite, un abbonamento disdetto, un « vediamo, più avanti » su acquisti che prima avrebbe fatto. Se glielo chiedi, resta nel vago: « metto da parte ». <a href="/it/blog/anello-di-fidanzamento-prezzo/">Un anello di fidanzamento costa</a> il più delle volte tra 500 e 3 000 €, e un uomo che prepara una proposta ci pensa mesi prima.</p>`,
     },
     {
       id: "il-telefono",
@@ -116,8 +116,8 @@ const article: BlogArticleData = {
     {
       id: "e-se-non-arriva-niente",
       title: "E se non arriva niente?",
-      content: `<p>Osservi da mesi, hai letto questa lista dieci volte, e niente. Due possibilità. O non è pronto, e ci sono ragioni che si possono capire e discutere: l'articolo su <a href="/it/blog/non-vuole-sposarsi/">cosa c'è dietro un uomo che non vuole sposarsi</a> le passa in rassegna. O aspetta un segnale da te, perché nemmeno lui è sicuro che tu lo voglia.</p>
-<p>In entrambi i casi, la soluzione non è osservare meglio. È parlarne, in un giorno tranquillo: « ti vedi sposato, un giorno? ». Niente proposta, niente ultimatum, una domanda. La risposta ti dirà più di tutti i segnali messi insieme. E se vuoi verificare che siate allo stesso punto, non solo sul matrimonio, ma su quello che c'è dietro, figli, soldi, dove vivere, il sito propone una <a href="/it/valutazione-di-coppia/" data-bilan-src="article-mariage">valutazione di coppia in cento domande, ognuno sul proprio telefono</a>, il cui rapporto confronta le vostre risposte senza che nessuno debba fare il primo passo.</p>
+      content: `<p>Osservi da mesi, hai letto questa lista dieci volte, e niente. Due possibilità. O <a href="/it/blog/non-vuole-sposarsi/">non è pronto</a>, e ci sono ragioni che si possono capire e discutere. O aspetta un segnale da te, perché nemmeno lui è sicuro che tu lo voglia.</p>
+<p>In entrambi i casi, la soluzione non è osservare meglio. È parlarne, in un giorno tranquillo: « ti vedi sposato, un giorno? ». Niente proposta, niente ultimatum, una domanda. La risposta ti dirà più di tutti i segnali messi insieme.</p>
 <p>E poi c'è una terza opzione, che molte dimenticano: <a href="/it/blog/donna-che-fa-la-proposta-di-matrimonio/">fare la proposta tu</a>. Niente lo vieta, ed è più raro di una volta che sorprenda.</p>
 <a href="/it/blog/proposta-di-matrimonio/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Proposta di matrimonio: come farla, quando, e tutto quello che viene dopo</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

@@ -37,7 +37,7 @@ const article: BlogArticleData = {
     {
       id: "hoe-je-het-aanpakt",
       title: "Hoe je het aanpakt",
-      content: `<p>De stappen zijn precies dezelfde als wanneer hij vraagt. Ze staan uitgebreid in het artikel over <a href="/nl/blog/hoe-doe-je-een-huwelijksaanzoek/">hoe je een huwelijksaanzoek doet</a>; in het kort:</p>
+      content: `<p><a href="/nl/blog/hoe-doe-je-een-huwelijksaanzoek/">De stappen zijn precies dezelfde</a> als wanneer hij vraagt. In het kort:</p>
 <ul>
 <li><strong>Zeker zijn van het antwoord:</strong> hij heeft al over trouwen gepraat zonder een gezicht te trekken, hij denkt in het ‘we’, hij heeft nooit gezegd dat hij niet wil trouwen. Weet je daar niets van, dan komt het gesprek voor het aanzoek.</li>
 <li><strong>Een moment van jullie kiezen:</strong> een rustige dag, een plek die telt, en niemand eromheen op het moment van de vraag.</li>
@@ -45,7 +45,7 @@ const article: BlogArticleData = {
 <li><strong>Accepteren dat je ontroerd raakt:</strong> je gaat trillen, zoals iedereen.</li>
 <li><strong>De stilte laten:</strong> hij kan verrast zijn en tien seconden nodig hebben. Die tien seconden zijn van hem.</li>
 </ul>
-<p>Voor de plek en het scenario gelden dezelfde ideeën, van de wandeling tot het ontbijt op bed: het artikel over <a href="/nl/blog/huwelijksaanzoek-ideeen/">ideeën voor een huwelijksaanzoek</a> heeft er dertig. Eén verschil: mannen houden er gemiddeld nog minder van dan vrouwen om in het openbaar in de kijker gezet te worden. Onder vier ogen is veiliger.</p>`,
+<p>Voor de plek en het scenario gelden dezelfde ideeën, van <a href="/nl/blog/huwelijksaanzoek-ideeen/">de wandeling tot het ontbijt op bed</a>. Eén verschil: mannen houden er gemiddeld nog minder van dan vrouwen om in het openbaar in de kijker gezet te worden. Onder vier ogen is veiliger.</p>`,
     },
     {
       id: "wat-je-geeft",
@@ -58,20 +58,20 @@ const article: BlogArticleData = {
 <li><strong>Iets van jullie:</strong> een boek, een ingelijste foto, een ticket voor een reis.</li>
 <li><strong>Niets:</strong> de vraag, en de trouwringen daarna samen gekozen. Veel stellen doen dat, en het doet niets af.</li>
 </ul>
-<p>Voor het budget gelden dezelfde regels als voor een ring: wat je kunt, en wat bij hem past. Het artikel over <a href="/nl/blog/verlovingsring-prijs/">de prijs van een verlovingsring</a> gaat ook over de ring voor hem.</p>`,
+<p>Voor het budget gelden <a href="/nl/blog/verlovingsring-prijs/">dezelfde regels als voor een ring</a>: wat je kunt, en wat bij hem past.</p>`,
     },
     {
       id: "hoe-hij-reageert",
       title: "Hoe hij reageert, meestal",
       content: `<p>Dat is de grote angst: en als hij het kwalijk neemt? Als hij het gevoel heeft dat zijn rol gestolen is? In de verhalen die je leest, vallen de reacties uiteen in drie groepen, en de derde is veruit de kleinste.</p>
 <p><strong>De opgeluchte:</strong> hij dacht eraan, hij durfde niet, hij wachtte al maanden op het goede moment, en hij is vooral blij dat het gebeurd is. Dat is het meest voorkomende geval. <strong>De verraste:</strong> hij had er niet aan gedacht, hij heeft een paar seconden nodig, en hij zegt ja. Dat is geen ja dat minder waard is dan een ander. <strong>De verlegen:</strong> hij had het graag zelf gedaan, of hij is er niet klaar voor. In het eerste geval kunnen jullie beslissen dat hij het aanzoek op zijn manier ‘overdoet’, en hebben jullie twee verhalen om te vertellen. In het tweede heb je iets geleerd waar je met wachten jaren over had gedaan.</p>
-<p>En als het antwoord een nee is, of een ‘nu niet’, dan is dat niet omdat jij gevraagd hebt. Het is omdat hij er niet klaar voor is, en dat zou sowieso gebleken zijn: het artikel over <a href="/nl/blog/hij-wil-niet-trouwen/">wat er achter een man zit die niet wil trouwen</a> helpt om te begrijpen wat blokkeert.</p>`,
+<p>En als het antwoord een nee is, of een ‘nu niet’, dan is dat niet omdat jij gevraagd hebt. Het is omdat <a href="/nl/blog/hij-wil-niet-trouwen/">hij er niet klaar voor is</a>, en dat zou sowieso gebleken zijn.</p>`,
     },
     {
       id: "de-goede-reden",
       title: "De goede reden om het te doen",
       content: `<p>Iets om te checken voor je begint: wil je het aanzoek doen, of wil je dat hij het doet, en ben je het wachten beu? Dat is niet hetzelfde. In het eerste geval: ga ervoor. In het tweede riskeert een aanzoek uit frustratie, of om een antwoord af te dwingen, een bittere nasmaak, bij jou eerst.</p>
-<p>Als het wachten op je weegt, begin dan met erover te praten, op een rustige dag: ‘zie je jezelf ooit getrouwd, en met mij?’. En wil je weten waar jullie echt staan, niet over trouwen, maar over alles wat erachter zit, dan biedt de site een <a href="/nl/relatiecheck/" data-bilan-src="article-mariage">relatiecheck van honderd vragen, ieder op zijn eigen telefoon</a>, waarvan het rapport jullie antwoorden over kinderen, geld, dagelijks leven en plannen vergelijkt. Veel stellen doen die voor de verloving, wie van de twee de vraag ook stelt.</p>
+<p>Als het wachten op je weegt, begin dan met erover te praten, op een rustige dag: ‘zie je jezelf ooit getrouwd, en met mij?’.</p>
 <a href="/nl/blog/huwelijksaanzoek/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Huwelijksaanzoek: hoe je het doet, wanneer, en alles wat erna komt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

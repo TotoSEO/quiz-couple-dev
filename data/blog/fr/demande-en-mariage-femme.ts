@@ -37,7 +37,7 @@ const article: BlogArticleData = {
     {
       id: "comment-s-y-prendre",
       title: "Comment s'y prendre",
-      content: `<p>Les étapes sont exactement les mêmes que quand c'est lui qui demande. On les détaille dans l'article sur <a href="/blog/comment-faire-sa-demande-en-mariage/">la façon de faire sa demande en mariage</a> ; en résumé :</p>
+      content: `<p><a href="/blog/comment-faire-sa-demande-en-mariage/">Les étapes sont exactement les mêmes</a> que quand c'est lui qui demande. En résumé :</p>
 <ul>
 <li><strong>Être sûre de la réponse :</strong> il a déjà parlé de mariage sans grimacer, il se projette au « on », il n'a jamais dit qu'il ne voulait pas se marier. Si tu n'en sais rien, la conversation vient avant la demande.</li>
 <li><strong>Choisir un moment à vous :</strong> un jour calme, un lieu qui compte, et personne autour au moment de la question.</li>
@@ -45,7 +45,7 @@ const article: BlogArticleData = {
 <li><strong>Accepter d'être émue :</strong> tu vas trembler, comme tout le monde.</li>
 <li><strong>Laisser le silence :</strong> il peut être surpris, et prendre dix secondes. Ces dix secondes sont à lui.</li>
 </ul>
-<p>Pour le lieu et le scénario, les mêmes idées valent, de la balade au petit-déjeuner au lit : l'article sur <a href="/blog/idees-demande-en-mariage/">les idées de demande en mariage</a> en a trente. Une seule différence : les hommes aiment en moyenne encore moins que les femmes être mis en scène en public. Le tête-à-tête est plus sûr.</p>`,
+<p>Pour le lieu et le scénario, les mêmes idées valent, de <a href="/blog/idees-demande-en-mariage/">la balade au petit-déjeuner au lit</a>. Une seule différence : les hommes aiment en moyenne encore moins que les femmes être mis en scène en public. Le tête-à-tête est plus sûr.</p>`,
     },
     {
       id: "quoi-offrir",
@@ -58,20 +58,20 @@ const article: BlogArticleData = {
 <li><strong>Un objet à vous :</strong> un livre, une photo encadrée, un billet pour un voyage.</li>
 <li><strong>Rien :</strong> la question, et les alliances choisies ensemble après. C'est ce que font beaucoup de couples, et ça n'enlève rien.</li>
 </ul>
-<p>Pour le budget, les mêmes règles que pour une bague : ce que tu peux, et ce qui lui ressemble. L'article sur <a href="/blog/bague-de-fiancailles-prix/">le prix d'une bague de fiançailles</a> parle aussi de la bague pour lui.</p>`,
+<p>Pour le budget, <a href="/blog/bague-de-fiancailles-prix/">les mêmes règles que pour une bague</a> : ce que tu peux, et ce qui lui ressemble.</p>`,
     },
     {
       id: "comment-il-reagit",
       title: "Comment il réagit, en général",
       content: `<p>C'est la grande peur : et s'il le prenait mal ? S'il avait l'impression qu'on lui a volé son rôle ? Dans les récits qu'on lit, les réactions se rangent en trois groupes, et le troisième est de loin le plus petit.</p>
 <p><strong>Le soulagé :</strong> il y pensait, il n'osait pas, il attendait le bon moment depuis des mois, et il est surtout content que ce soit fait. C'est le cas le plus fréquent. <strong>Le surpris :</strong> il n'y avait pas pensé, il a besoin de quelques secondes, et il dit oui. Ce n'est pas un oui moins bon qu'un autre. <strong>Le gêné :</strong> il aurait voulu le faire lui-même, ou il n'est pas prêt. Dans le premier cas, vous pouvez décider qu'il « refera » la demande à sa façon, et ça fera deux histoires à raconter. Dans le second, tu as appris quelque chose que tu aurais mis des années à apprendre en attendant.</p>
-<p>Et si la réponse est un non, ou un « pas maintenant », ce n'est pas parce que c'est toi qui as demandé. C'est qu'il n'est pas prêt, et ça se serait vu de toute façon : l'article sur <a href="/blog/il-ne-veut-pas-se-marier/">ce qu'il y a derrière un homme qui ne veut pas se marier</a> aide à comprendre ce qui bloque.</p>`,
+<p>Et si la réponse est un non, ou un « pas maintenant », ce n'est pas parce que c'est toi qui as demandé. C'est qu'<a href="/blog/il-ne-veut-pas-se-marier/">il n'est pas prêt</a>, et ça se serait vu de toute façon.</p>`,
     },
     {
       id: "la-bonne-raison",
       title: "La bonne raison de le faire",
       content: `<p>Une chose à vérifier avant de te lancer : est-ce que tu veux faire la demande, ou est-ce que tu veux qu'il la fasse, et tu es fatiguée d'attendre ? Ce n'est pas la même chose. Dans le premier cas, fonce. Dans le second, une demande faite par dépit, ou pour forcer une réponse, risque de laisser un goût amer, à toi d'abord.</p>
-<p>Si c'est l'attente qui pèse, commence par en parler, un jour calme : « est-ce que tu te vois marié un jour, et avec moi ? ». Et si tu veux savoir où vous en êtes vraiment, pas sur le mariage mais sur tout ce qui va derrière, le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-mariage">évaluation de couple en cent questions, chacun sur son téléphone</a>, dont le rapport compare vos réponses sur les enfants, l'argent, le quotidien et les projets. Beaucoup de couples la font avant de se fiancer, quel que soit celui des deux qui pose la question.</p>
+<p>Si c'est l'attente qui pèse, commence par en parler, un jour calme : « est-ce que tu te vois marié un jour, et avec moi ? ».</p>
 <a href="/blog/demande-en-mariage/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Demande en mariage : comment s'y prendre, quand la faire, et tout ce qui vient après</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

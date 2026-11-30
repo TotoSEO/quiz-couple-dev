@@ -52,15 +52,15 @@ const article: BlogArticleData = {
 <li><strong>La convivencia:</strong> el día a día, la limpieza, el dinero, el baño que compartir. Muchas parejas descubren ahí lo que no soportan.</li>
 <li><strong>Una mala racha:</strong> un duelo, una enfermedad, el paro. ¿La otra persona estuvo ahí, o desapareció?</li>
 <li><strong>Una discusión de verdad, resuelta:</strong> no un enfado, una discusión de fondo, y la manera en que salisteis de ella.</li>
-<li><strong>Las conversaciones sobre el futuro:</strong> los hijos, el dinero, dónde vivir, la religión, la familia del otro. Hay <a href="/es/blog/preguntas-sobre-el-futuro-pareja/">preguntas sobre el futuro que una pareja tiene que haberse hecho</a> antes de comprometerse, no después.</li>
+<li><strong><a href="/es/blog/preguntas-sobre-el-futuro-pareja/">Las conversaciones sobre el futuro</a>:</strong> los hijos, el dinero, dónde vivir, la religión, la familia del otro. Se tienen antes de comprometerse, no después.</li>
 <li><strong>Las familias:</strong> tú has conocido la suya, ella la tuya, y sabéis cómo va a ser la Navidad.</li>
 </ul>
-<p>Si habéis marcado esas cinco casillas, el plazo importa poco. Si no habéis marcado ninguna después de tres años, el plazo tampoco: no es tiempo lo que falta, es vida en común. Y para medir eso de otra forma que con el instinto, la web propone <a href="/es/test-compatibilidad-matrimonio/">un test para saber si estáis preparados para casaros</a>, que cada uno hace por su lado antes de comparar.</p>`,
+<p>Si habéis marcado esas cinco casillas, el plazo importa poco. Si no habéis marcado ninguna después de tres años, el plazo tampoco: no es tiempo lo que falta, es vida en común.</p>`,
     },
     {
       id: "las-senales-de-que-es-el-momento",
       title: "Las señales de que es el momento",
-      content: `<p>Algunas señales de que ha llegado el momento, o casi:</p>
+      content: `<p>Algunas señales de que <a href="/es/test-compatibilidad-matrimonio/">ha llegado el momento</a>, o casi:</p>
 <ul>
 <li><strong>Habláis del futuro en «nosotros»:</strong> «cuando tengamos hijos», «cuando compremos», sin que nadie corrija.</li>
 <li><strong>La boda ya ha salido, sin drama:</strong> en la boda de un amigo, viendo una película, y la otra persona no cambió de tema.</li>
@@ -68,7 +68,7 @@ const article: BlogArticleData = {
 <li><strong>No tienes ninguna pregunta pendiente:</strong> ningún «pero». Si lo tienes, es eso lo que hay que resolver, no la fecha.</li>
 <li><strong>No lo haces por una razón externa:</strong> ni por los padres, ni por la edad, ni para alcanzar a una amiga que acaba de casarse.</li>
 </ul>
-<p>Si esperas a que la otra persona se lance y vigilas los indicios, existen: <a href="/es/blog/senales-de-que-va-a-pedir-matrimonio/">las señales de que se está preparando una pedida</a> se reconocen bastante bien, desde la repentina curiosidad por tu talla de dedo hasta los ahorros sin explicación.</p>`,
+<p>Si esperas a que la otra persona se lance y vigilas los indicios, existen: las señales de que se está preparando una pedida se reconocen bastante bien, desde <a href="/es/blog/senales-de-que-va-a-pedir-matrimonio/">la repentina curiosidad por tu talla de dedo</a> hasta los ahorros sin explicación.</p>`,
     },
     {
       id: "las-senales-de-que-es-pronto",
@@ -81,8 +81,7 @@ const article: BlogArticleData = {
 <li><strong>No estáis de acuerdo sobre los hijos:</strong> es el desacuerdo más serio que existe, y no se arregla después.</li>
 <li><strong>La pedida viene de fuera:</strong> los padres, el reloj, los amigos. Si las ganas no son tuyas, espera a que lo sean.</li>
 </ul>
-<p>En esos casos, lo más útil no es aplazar sin hacer nada, es hacerse las preguntas. La web propone una <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-mariage">evaluación de pareja de cien preguntas, cada uno en su móvil</a>, cuyo informe muestra ámbito por ámbito dónde veis las cosas igual, y dónde quedan temas por abrir. Muchas parejas la hacen justo antes de comprometerse, para no descubrir en el juzgado que no querían el mismo número de hijos.</p>
-<p>Y el día que estés seguro, queda hacerlo bien: los pasos están en el artículo sobre <a href="/es/blog/como-pedir-matrimonio/">cómo pedir matrimonio</a>.</p>
+<p>En esos casos, lo más útil no es aplazar sin hacer nada, es hacerse las preguntas.</p>
 <a href="/es/blog/pedida-de-mano/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Pedida de mano: cómo hacerla, cuándo, y todo lo que viene después</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -65,7 +65,7 @@ const article: BlogArticleData = {
       id: "il-prezzo-e-la-coppia",
       title: "Il prezzo dell'anello e la solidità della coppia",
       content: `<p>Visto che la regola l'ha inventata un venditore, guardiamo piuttosto cosa dicono i ricercatori. Nel 2014, due economisti della Emory University hanno intervistato più di 3 000 americani sposati sul loro anello, sul matrimonio e su com'era andata. <strong>Chi aveva speso tra 2 000 e 4 000 dollari per l'anello divorziava un po' di più di chi aveva speso tra 500 e 2 000.</strong> Lo stesso per la festa: i matrimoni più cari non erano i più duraturi, anzi.</p>
-<p>Gli autori propongono una spiegazione semplice: le coppie che si indebitano per l'anello e per la festa cominciano il matrimonio con uno stress economico, e i soldi sono uno dei primi motivi di litigio. Quello che nello stesso studio andava insieme a meno divorzi era aver fatto un viaggio di nozze, ed essersi conosciuti a lungo prima di fidanzarsi. Il tempo, non i carati: l'articolo su <a href="/it/blog/dopo-quanto-tempo-proposta-di-matrimonio/">quanto aspettare prima di una proposta di matrimonio</a> riprende questi numeri.</p>`,
+<p>Gli autori propongono una spiegazione semplice: le coppie che si indebitano per l'anello e per la festa cominciano il matrimonio con uno stress economico, e i soldi sono uno dei primi motivi di litigio. Quello che nello stesso studio andava insieme a meno divorzi era aver fatto un viaggio di nozze, ed <a href="/it/blog/dopo-quanto-tempo-proposta-di-matrimonio/">essersi conosciuti a lungo prima di fidanzarsi</a>.</p>`,
     },
     {
       id: "scegliere-senza-sbagliare",
@@ -77,14 +77,13 @@ const article: BlogArticleData = {
 <li><strong>L'anello provvisorio:</strong> un anello modesto per la proposta, e quello vero scelto insieme la settimana dopo. Sempre più coppie lo fanno, e nessuno lo trova meno romantico.</li>
 <li><strong>L'anello di famiglia:</strong> quello di una nonna, da far adattare. Gratis, pieno di storia, e spesso più bello del nuovo.</li>
 <li><strong>Il gioielliere che cambia:</strong> prima di comprare, chiedi se l'anello può essere cambiato o adattato gratis. La maggior parte lo fa entro un mese.</li>
-</ul>
-<p>E se hai scelto l'anello ma non sai ancora come affrontare la domanda, i passaggi sono nell'articolo su <a href="/it/blog/come-fare-la-proposta-di-matrimonio/">come fare la proposta di matrimonio</a>, e i posti e gli scenari in quello sulle <a href="/it/blog/idee-proposta-di-matrimonio/">idee per la proposta</a>.</p>`,
+</ul>`,
     },
     {
       id: "e-l-anello-per-lui",
       title: "E l'anello per lui?",
-      content: `<p>Quando è una donna a fare la proposta, o in una coppia di due uomini, la domanda si pone al contrario, e non c'è una tradizione che risponda. Un anello con sigillo, una fede semplice, un orologio, o niente fino alle fedi nuziali. Il budget segue le stesse regole: quello che puoi, quello che gli somiglia. L'articolo sulla <a href="/it/blog/donna-che-fa-la-proposta-di-matrimonio/">proposta di matrimonio fatta da una donna</a> ne parla.</p>
-<p>Un'ultima cosa prima di tirare fuori la carta. L'anello è il dettaglio più visibile di una proposta, e il meno importante. Quello che conta è che vogliate la stessa vita. Se hai un dubbio su questo, non sull'anello, ma su quello che viene dopo, il sito propone una <a href="/it/valutazione-di-coppia/" data-bilan-src="article-mariage">valutazione di coppia in cento domande, ognuno sul proprio telefono</a>, che confronta le vostre risposte su soldi, figli, quotidiano e il resto. Costa meno di un anello, e dice di più.</p>
+      content: `<p>Quando è <a href="/it/blog/donna-che-fa-la-proposta-di-matrimonio/">una donna a fare la proposta</a>, o in una coppia di due uomini, la domanda si pone al contrario, e non c'è una tradizione che risponda. Un anello con sigillo, una fede semplice, un orologio, o niente fino alle fedi nuziali. Il budget segue le stesse regole: quello che puoi, quello che gli somiglia.</p>
+<p>Un'ultima cosa prima di tirare fuori la carta. L'anello è il dettaglio più visibile di una proposta, e il meno importante. Quello che conta è che <a href="/it/valutazione-di-coppia/" data-bilan-src="article-mariage">vogliate la stessa vita</a>.</p>
 <a href="/it/blog/proposta-di-matrimonio/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Proposta di matrimonio: come farla, quando, e tutto quello che viene dopo</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -47,47 +47,46 @@ const article: BlogArticleData = {
 <li><strong>Een paar echte zinnen:</strong> waarom jij, waarom nu, en de vraag. Geen toespraak. Dertig seconden is genoeg, en dat is al lang als je trilt.</li>
 <li><strong>Een moment met z'n tweeën:</strong> ook als er daarna familie en vrienden komen, stel je de vraag zelf zonder publiek. Veel mensen haten het om op dat moment bekeken te worden, en een aanzoek midden in een restaurant kan een heel slechte herinnering worden.</li>
 </ul>
-<p>En iets wat niet telt: de totale verrassing. De meeste geslaagde aanzoeken zijn voorafgegaan door gesprekken over trouwen. De ander weet dat het eraan komt, niet wanneer. Dat ‘niet wanneer’ is de verrassing, en dat is ruim genoeg.</p>`,
+<p>En iets wat niet telt: de totale verrassing. De meeste geslaagde aanzoeken zijn voorafgegaan door <a href="/nl/blog/vragen-over-de-toekomst-als-koppel/">gesprekken over trouwen</a>. De ander weet dat het eraan komt, niet wanneer. Dat ‘niet wanneer’ is de verrassing, en dat is ruim genoeg.</p>`,
     },
     {
       id: "wanneer-je-het-doet",
       title: "Wanneer doe je een huwelijksaanzoek?",
-      content: `<p>Er is geen goede termijn, maar er zijn houvasten. Stellen die trouwen, hebben zich het vaakst verloofd <strong>tussen de twee en vijf jaar na het begin van hun verhaal</strong>, vaak nadat ze zijn gaan samenwonen. En een Amerikaans onderzoek uit 2014, onder meer dan 3 000 getrouwde mensen, vond dat stellen die elkaar minstens drie jaar kenden voor de verloving, duidelijk minder scheidden dan stellen die het binnen het jaar deden.</p>
-<p>Dat betekent niet dat je drie jaar moet wachten. Het betekent dat het goede moment komt als jullie al dingen samen hebben meegemaakt: een verhuizing, een moeilijke periode, een mislukte vakantie, een serieus meningsverschil dat is opgelost. Wil je een preciezere maat dan je gevoel, dan heeft de site <a href="/nl/klaar-om-te-trouwen-test/">een test om te weten of jullie klaar zijn om te trouwen</a>, die ieder voor zich doet. En het artikel over <a href="/nl/blog/na-hoe-lang-huwelijksaanzoek/">hoe lang je wacht met een huwelijksaanzoek</a> legt uit wat de cijfers zeggen.</p>
-<p>Er zijn ook momenten om te vermijden: vlak na een ruzie, midden in een crisis, of om een relatie die slecht gaat te ‘redden’. Een aanzoek is geen pleister. En als het de ander is die wacht, en je je afvraagt of hij binnenkort de stap zet, dan zijn <a href="/nl/blog/signalen-dat-hij-gaat-vragen/">de signalen dat er een aanzoek aankomt</a> vrij herkenbaar.</p>`,
+      content: `<p>Er is geen goede termijn, maar er zijn houvasten. Stellen die trouwen, hebben zich het vaakst verloofd <strong><a href="/nl/blog/na-hoe-lang-huwelijksaanzoek/">tussen de twee en vijf jaar</a> na het begin van hun verhaal</strong>, vaak nadat ze zijn gaan samenwonen. En een Amerikaans onderzoek uit 2014, onder meer dan 3 000 getrouwde mensen, vond dat stellen die elkaar minstens drie jaar kenden voor de verloving, duidelijk minder scheidden dan stellen die het binnen het jaar deden.</p>
+<p>Dat betekent niet dat je drie jaar moet wachten. Het betekent dat <a href="/nl/klaar-om-te-trouwen-test/">het goede moment</a> komt als jullie al dingen samen hebben meegemaakt: een verhuizing, een moeilijke periode, een mislukte vakantie, een serieus meningsverschil dat is opgelost.</p>
+<p>Er zijn ook momenten om te vermijden: vlak na een ruzie, midden in een crisis, of om een relatie die slecht gaat te ‘redden’. Een aanzoek is geen pleister.</p>`,
       tip: "Praat voor het aanzoek over de toekomst, zonder over trouwen te praten: kinderen, geld, waar jullie over tien jaar willen wonen. Als jullie het daarover niet eens zijn, lost het ja dat niet op.",
     },
     {
       id: "hoe-je-het-aanpakt",
       title: "Hoe je het aanpakt, in het kort",
-      content: `<p>Dit zijn de stappen, op volgorde. Elke stap staat uitgewerkt in het artikel over <a href="/nl/blog/hoe-doe-je-een-huwelijksaanzoek/">hoe je een huwelijksaanzoek doet</a>, met voorbeelden van teksten.</p>
+      content: `<p>Dit zijn de stappen, op volgorde.</p>
 <ul>
-<li><strong>Zeker zijn van het antwoord:</strong> niet door te vragen, maar door te luisteren. Praat de ander over trouwen zonder een gezicht te trekken? Heeft hij al eens ‘als we getrouwd zijn’ gezegd?</li>
+<li><strong>Zeker zijn van het antwoord:</strong> niet door te vragen, maar door te luisteren. Praat de ander over trouwen zonder een gezicht te trekken? Heeft hij <a href="/nl/blog/signalen-dat-hij-gaat-vragen/">al eens ‘als we getrouwd zijn’ gezegd</a>?</li>
 <li><strong>De plek en het moment kiezen:</strong> een plek van jullie, een dag waarop niets haast heeft, geen trein die je daarna moet halen.</li>
-<li><strong>Voorbereiden wat je gaat zeggen:</strong> drie zinnen, geleerd maar niet opgedreund. Waarom jij, waarom nu, de vraag.</li>
+<li><strong><a href="/nl/blog/hoe-doe-je-een-huwelijksaanzoek/">Voorbereiden wat je gaat zeggen</a>:</strong> drie zinnen, geleerd maar niet opgedreund. Waarom jij, waarom nu, de vraag.</li>
 <li><strong>De ring, of niet:</strong> het hoeft niet. Veel stellen kiezen hem daarna samen.</li>
 <li><strong>Het erna voorzien:</strong> een etentje, een belletje naar de ouders, of helemaal niets, alleen jullie twee.</li>
 </ul>
-<p>En voor de vrouwen die zich afvragen of ze de vraag zelf mogen stellen: ja, natuurlijk. Het is nog zeldzaam, minder dan een aanzoek op twintig, maar het gebeurt steeds vaker, en <a href="/nl/blog/vrouw-doet-huwelijksaanzoek/">het aanzoek door een vrouw</a> heeft zijn eigen artikel.</p>`,
+<p>En voor de vrouwen die zich afvragen of ze <a href="/nl/blog/vrouw-doet-huwelijksaanzoek/">de vraag zelf mogen stellen</a>: ja, natuurlijk. Het is nog zeldzaam, minder dan een aanzoek op twintig, maar het gebeurt steeds vaker.</p>`,
     },
     {
       id: "ideeen",
       title: "Ideeën, simpel of origineel",
       content: `<p>Er zijn twee scholen. Wie iets groots wil: een reis, een enscenering, een video. En wie iets simpels wil: een ochtend in bed, een etentje thuis, een wandeling. <strong>Allebei werken ze, op voorwaarde dat je kiest wat op de ander lijkt</strong>, niet op jou. Iemand die discreet is, wil geen stadion dat applaudisseert.</p>
-<p>Een paar ideeën die vaak terugkomen, omdat ze makkelijk goed gaan:</p>
+<p><a href="/nl/blog/huwelijksaanzoek-ideeen/">Een paar ideeën die vaak terugkomen</a>, omdat ze makkelijk goed gaan:</p>
 <ul>
 <li><strong>Terug naar de eerste plek:</strong> het café, het park, de stad van jullie eerste keer. Je gaat er ‘toevallig’ heen, en stelt daar de vraag.</li>
 <li><strong>Ontbijt op bed:</strong> de ring in de croissant is een cliché, maar de vraag in pyjama, op een zondag, werkt heel goed.</li>
 <li><strong>De wandeling met een stop:</strong> een uitzichtpunt, een bankje, een rustige plek in de natuur.</li>
 <li><strong>De brief:</strong> voor wie het niet gezegd krijgt. Je schrijft hem, geeft hem, en wacht. Veel mensen vinden dat fijner.</li>
 <li><strong>De reis:</strong> het aanzoek op de eerste avond, niet de laatste, om de rest als verloofden te beleven.</li>
-</ul>
-<p>Er staan er nog een dertigtal, per stijl en per budget, in het artikel over <a href="/nl/blog/huwelijksaanzoek-ideeen/">ideeën voor een huwelijksaanzoek</a>.</p>`,
+</ul>`,
     },
     {
       id: "de-ring",
       title: "De verlovingsring, en zijn prijs",
-      content: `<p>De beroemde regel van ‘twee maanden salaris’ heeft niets traditioneels: hij komt uit een reclamecampagne van diamantreus De Beers, in de Verenigde Staten, in de jaren tachtig. Hier geven we veel minder uit. <strong>De meeste verlovingsringen kosten tussen de 500 en 3 000 euro</strong>, en een familiering kost helemaal niets.</p>
+      content: `<p>De beroemde regel van ‘twee maanden salaris’ heeft niets traditioneels: hij komt uit een reclamecampagne van diamantreus De Beers, in de Verenigde Staten, in de jaren tachtig. Hier geven we veel minder uit. <strong>De meeste <a href="/nl/blog/verlovingsring-prijs/">verlovingsringen kosten tussen de 500 en 3 000 euro</a></strong>, en een familiering kost helemaal niets.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">Het huwelijksaanzoek in cijfers</p>
 <ul class="blog-chiffres-grille">
@@ -97,28 +96,27 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">12 tot 18 maanden</span>verloofd, de tijd om de bruiloft te organiseren</li>
 </ul>
 </div>
-<p>Hetzelfde Amerikaanse onderzoek uit 2014 vond iets grappigs: stellen die het meest hadden uitgegeven aan de ring en aan de bruiloft, scheidden iets vaker dan de rest, niet minder. De prijs van de ring zegt niets over de stevigheid van de relatie. Wat telt, is dat hij bevalt aan wie hem elke dag draagt, en daarvoor is hem samen kiezen na het aanzoek vaak het veiligst. De prijsklassen, de valkuilen en de alternatieven staan in het artikel over <a href="/nl/blog/verlovingsring-prijs/">de prijs van een verlovingsring</a>.</p>`,
+<p>Hetzelfde Amerikaanse onderzoek uit 2014 vond iets grappigs: stellen die het meest hadden uitgegeven aan de ring en aan de bruiloft, scheidden iets vaker dan de rest, niet minder. De prijs van de ring zegt niets over de stevigheid van de relatie. Wat telt, is dat hij bevalt aan wie hem elke dag draagt, en daarvoor is hem samen kiezen na het aanzoek vaak het veiligst.</p>`,
     },
     {
       id: "na-het-ja",
       title: "Na het ja: de verloving",
-      content: `<p>Zodra de vraag gesteld en beantwoord is, zijn jullie verloofd. Juridisch verandert dat niets, maar in je hoofd verandert alles: je begint te praten over een datum, een locatie, een budget, en de twee families. <strong>Een verloving duurt meestal een jaar tot achttien maanden</strong>, omdat de goede locaties lang van tevoren geboekt worden en een bruiloft tijd vraagt.</p>
-<p>Het is ook de periode waarin de geldvragen komen. Wie betaalt de bruiloft? De tradities zeggen het ene, de werkelijkheid het andere: tegenwoordig betalen de meeste stellen zelf, met een duwtje van de ouders. Dat alles, de duur, wie wat betaalt, wat je ondertussen doet, staat in het artikel over <a href="/nl/blog/hoe-lang-verloofd/">hoe lang je verloofd bent</a>.</p>
-<p>En een klein plezier voor daarna: als jullie niet meer weten hoe lang jullie samen zijn, rekent <a href="/nl/hoe-lang-zijn-we-samen/">de teller van jullie leven samen</a> het op de dag uit, met de volgende data om te vieren, huwelijksjubilea inbegrepen.</p>`,
+      content: `<p>Zodra de vraag gesteld en beantwoord is, zijn jullie verloofd. Juridisch verandert dat niets, maar in je hoofd verandert alles: je begint te praten over een datum, een locatie, een budget, en de twee families. <strong><a href="/nl/blog/hoe-lang-verloofd/">Een verloving duurt meestal</a> een jaar tot achttien maanden</strong>, omdat de goede locaties lang van tevoren geboekt worden en een bruiloft tijd vraagt.</p>
+<p>Het is ook de periode waarin de geldvragen komen. Wie betaalt de bruiloft? De tradities zeggen het ene, de werkelijkheid het andere: tegenwoordig betalen de meeste stellen zelf, met een duwtje van de ouders.</p>`,
     },
     {
       id: "als-hij-niet-wil-trouwen",
       title: "En als hij niet wil trouwen?",
       content: `<p>Dat is het geval dat het meeste pijn doet, en het komt vaak voor. De een wacht, de ander ontwijkt. ‘We hebben dat niet nodig’, ‘het is maar een papiertje’, ‘later’. En hoe meer tijd er verstrijkt, hoe meer wie wacht zich afvraagt of het het huwelijk is dat geweigerd wordt, of hijzelf.</p>
-<p>In de meeste gevallen <strong>is het een nee tegen het huwelijk, geen nee tegen de relatie</strong>. Gescheiden ouders, angst voor het feest, voor het geld, of gewoon het idee dat er niets hoeft te veranderen. Maar soms is het iets anders: een bindingsangst die niet alleen over trouwen gaat, of twijfel over jullie twee. Het verschil zie je aan <a href="/nl/blog/bindingsangst/">hoe iemand zich op al de rest gedraagt</a>, niet alleen bij de ring.</p>
-<p>Wat je vermijdt: het ultimatum, en het aanzoek toch doen ‘om te zien’. Wat helpt: een echt gesprek, op een rustig moment, over wat het huwelijk voor ieder betekent. Het artikel over <a href="/nl/blog/hij-wil-niet-trouwen/">wat je kunt doen als hij niet wil trouwen</a> legt uit hoe je dat gesprek voert, en wat alternatieven als het geregistreerd partnerschap waard zijn.</p>`,
+<p>In de meeste gevallen <strong>is het <a href="/nl/blog/hij-wil-niet-trouwen/">een nee tegen het huwelijk</a>, geen nee tegen de relatie</strong>. Gescheiden ouders, angst voor het feest, voor het geld, of gewoon het idee dat er niets hoeft te veranderen. Maar soms is het iets anders: <a href="/nl/blog/bindingsangst/">een bindingsangst</a> die niet alleen over trouwen gaat, of twijfel over jullie twee. Het verschil zie je aan hoe iemand zich op al de rest gedraagt, niet alleen bij de ring.</p>
+<p>Wat je vermijdt: het ultimatum, en het aanzoek toch doen ‘om te zien’. Wat helpt: een echt gesprek, op een rustig moment, over wat het huwelijk voor ieder betekent.</p>`,
     },
     {
       id: "waar-je-begint",
       title: "Waar je begint",
       content: `<p>Als je tot hier gelezen hebt, heb je waarschijnlijk al besloten. Dit is een simpele manier om het aan te pakken, op volgorde.</p>
 <ul>
-<li><strong>Check of jullie hetzelfde willen:</strong> niet het huwelijk, het leven. Kinderen, werk, waar jullie willen wonen. De <a href="/nl/blog/vragen-over-de-toekomst-als-koppel/">vragen over de toekomst van jullie relatie</a> zijn een goed vertrekpunt, en om verder te gaan biedt de site een <a href="/nl/relatiecheck/" data-bilan-src="article-mariage">relatiecheck van honderd vragen, ieder op zijn eigen telefoon</a>, waarvan het rapport per domein laat zien waar jullie de dingen hetzelfde zien en waar niet. Veel stellen doen die juist voor ze zich verloven.</li>
+<li><strong>Check of jullie hetzelfde willen:</strong> niet het huwelijk, het leven. <a href="/nl/relatiecheck/" data-bilan-src="article-mariage">Kinderen, werk, waar jullie willen wonen</a>.</li>
 <li><strong>Kies het moment en de plek:</strong> van jullie, rustig, zonder verplichting erna.</li>
 <li><strong>Bereid drie zinnen voor:</strong> en accepteer dat je ze op het moment zelf vergeet, dat overkomt iedereen.</li>
 <li><strong>De ring daarna, als je twijfelt:</strong> een voorlopige ring, of geen ring, en jullie kiezen hem samen de week erna.</li>

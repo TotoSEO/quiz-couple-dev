@@ -47,47 +47,46 @@ const article: BlogArticleData = {
 <li><strong>Quelques phrases vraies :</strong> pourquoi toi, pourquoi maintenant, et la question. Pas un discours. Trente secondes suffisent, et c'est déjà long quand on tremble.</li>
 <li><strong>Un moment à deux :</strong> même si des proches sont prévus après, la question elle-même se pose sans public. Beaucoup de gens détestent être regardés à cet instant-là, et une demande au milieu d'un restaurant peut devenir un très mauvais souvenir.</li>
 </ul>
-<p>Et une chose qui ne compte pas : la surprise totale. La plupart des demandes réussies ont été précédées de conversations sur le mariage. L'autre sait que ça va arriver, pas quand. C'est ce « pas quand » qui fait la surprise, et c'est bien suffisant.</p>`,
+<p>Et une chose qui ne compte pas : la surprise totale. La plupart des demandes réussies ont été précédées de <a href="/blog/questions-avenir-couple/">conversations sur le mariage</a>. L'autre sait que ça va arriver, pas quand. C'est ce « pas quand » qui fait la surprise, et c'est bien suffisant.</p>`,
     },
     {
       id: "quand-la-faire",
       title: "Quand faire sa demande en mariage ?",
-      content: `<p>Il n'y a pas de bon délai, mais il y a des repères. Les couples qui se marient se sont fiancés le plus souvent <strong>entre deux et cinq ans après le début de l'histoire</strong>, souvent après avoir vécu ensemble. Et une étude américaine de 2014, menée sur plus de 3 000 personnes mariées, a trouvé que les couples qui s'étaient fréquentés au moins trois ans avant de se fiancer divorçaient nettement moins que ceux qui l'avaient fait en moins d'un an.</p>
-<p>Ça ne veut pas dire qu'il faut attendre trois ans. Ça veut dire que le bon moment, c'est quand vous avez déjà traversé des choses ensemble : un déménagement, une période difficile, des vacances ratées, un désaccord sérieux réglé. Si tu veux une mesure plus précise que l'instinct, le site a <a href="/test-couple-mariage/">un test pour savoir si vous êtes prêts à vous marier</a>, à faire chacun de son côté. Et l'article sur <a href="/blog/au-bout-de-combien-de-temps-demande-en-mariage/">le délai avant une demande en mariage</a> détaille ce que disent les chiffres.</p>
-<p>Il y a aussi des moments à éviter : juste après une dispute, au milieu d'une crise, ou pour « sauver » un couple qui va mal. Une demande n'est pas un pansement. Et si c'est l'autre qui attend, et que tu te demandes s'il va bientôt se lancer, <a href="/blog/signes-qu-il-va-faire-sa-demande/">les signes qu'une demande se prépare</a> sont assez reconnaissables.</p>`,
+      content: `<p>Il n'y a pas de bon délai, mais il y a des repères. Les couples qui se marient se sont fiancés le plus souvent <strong><a href="/blog/au-bout-de-combien-de-temps-demande-en-mariage/">entre deux et cinq ans</a> après le début de l'histoire</strong>, souvent après avoir vécu ensemble. Et une étude américaine de 2014, menée sur plus de 3 000 personnes mariées, a trouvé que les couples qui s'étaient fréquentés au moins trois ans avant de se fiancer divorçaient nettement moins que ceux qui l'avaient fait en moins d'un an.</p>
+<p>Ça ne veut pas dire qu'il faut attendre trois ans. Ça veut dire que <a href="/test-couple-mariage/">le bon moment</a>, c'est quand vous avez déjà traversé des choses ensemble : un déménagement, une période difficile, des vacances ratées, un désaccord sérieux réglé.</p>
+<p>Il y a aussi des moments à éviter : juste après une dispute, au milieu d'une crise, ou pour « sauver » un couple qui va mal. Une demande n'est pas un pansement.</p>`,
       tip: "Avant la demande, parlez d'avenir, sans parler de mariage : les enfants, l'argent, où vous voulez vivre dans dix ans. Si vous n'êtes pas d'accord sur ces sujets-là, le oui ne les réglera pas.",
     },
     {
       id: "comment-s-y-prendre",
       title: "Comment s'y prendre, en résumé",
-      content: `<p>Voici les étapes, dans l'ordre. Chacune est détaillée dans l'article sur <a href="/blog/comment-faire-sa-demande-en-mariage/">la façon de faire sa demande en mariage</a>, avec des exemples de textes.</p>
+      content: `<p>Voici les étapes, dans l'ordre.</p>
 <ul>
-<li><strong>S'assurer de la réponse :</strong> pas en demandant, mais en écoutant. Est-ce que l'autre parle de mariage sans grimacer ? Est-ce qu'il a déjà dit « quand on sera mariés » ?</li>
+<li><strong>S'assurer de la réponse :</strong> pas en demandant, mais en écoutant. Est-ce que l'autre parle de mariage sans grimacer ? Est-ce qu'il <a href="/blog/signes-qu-il-va-faire-sa-demande/">a déjà dit « quand on sera mariés »</a> ?</li>
 <li><strong>Choisir le lieu et le moment :</strong> un endroit à vous, un jour où rien ne presse, pas de train à prendre après.</li>
-<li><strong>Préparer ce que tu vas dire :</strong> trois phrases, apprises mais pas récitées. Pourquoi toi, pourquoi maintenant, la question.</li>
+<li><strong><a href="/blog/comment-faire-sa-demande-en-mariage/">Préparer ce que tu vas dire</a> :</strong> trois phrases, apprises mais pas récitées. Pourquoi toi, pourquoi maintenant, la question.</li>
 <li><strong>La bague, ou pas :</strong> ce n'est pas obligatoire. Beaucoup de couples la choisissent ensemble après.</li>
 <li><strong>Prévoir l'après :</strong> un dîner, un appel aux parents, ou rien du tout, juste vous deux.</li>
 </ul>
-<p>Et pour celles qui se demandent si elles peuvent poser la question elles-mêmes : oui, bien sûr. C'est encore rare, moins d'une demande sur vingt, mais ça se fait de plus en plus, et <a href="/blog/demande-en-mariage-femme-a-homme/">la demande faite par une femme</a> a son article.</p>`,
+<p>Et pour celles qui se demandent si elles peuvent <a href="/blog/demande-en-mariage-femme-a-homme/">poser la question elles-mêmes</a> : oui, bien sûr. C'est encore rare, moins d'une demande sur vingt, mais ça se fait de plus en plus.</p>`,
     },
     {
       id: "des-idees",
       title: "Des idées, simples ou originales",
       content: `<p>Il y a deux écoles. Ceux qui veulent quelque chose de grand : un voyage, une mise en scène, une vidéo. Et ceux qui veulent quelque chose de simple : un matin au lit, un dîner à la maison, une balade. <strong>Les deux marchent, à condition de choisir celle qui ressemble à l'autre</strong>, pas à toi. Quelqu'un de discret ne veut pas d'un stade qui applaudit.</p>
-<p>Quelques idées qui reviennent souvent, parce qu'elles sont faciles à réussir :</p>
+<p><a href="/blog/idees-demande-en-mariage/">Quelques idées qui reviennent souvent</a>, parce qu'elles sont faciles à réussir :</p>
 <ul>
 <li><strong>Le retour au premier lieu :</strong> le café, le parc, la ville de votre première fois. On y retourne « par hasard », et on pose la question là.</li>
 <li><strong>Le petit-déjeuner au lit :</strong> la bague dans le croissant, c'est un cliché, mais la question posée en pyjama, un dimanche, ça marche très bien.</li>
 <li><strong>La balade avec une halte :</strong> un point de vue, un banc, un endroit calme en pleine nature.</li>
 <li><strong>La lettre :</strong> pour ceux qui n'arrivent pas à parler. On l'écrit, on la donne, on attend. Beaucoup de gens préfèrent ça.</li>
 <li><strong>Le voyage :</strong> la demande au premier soir, pas au dernier, pour profiter du reste en fiancés.</li>
-</ul>
-<p>Il y en a une trentaine d'autres, classées par style et par budget, dans l'article sur <a href="/blog/idees-demande-en-mariage/">les idées de demande en mariage</a>.</p>`,
+</ul>`,
     },
     {
       id: "la-bague",
       title: "La bague de fiançailles, et son prix",
-      content: `<p>La fameuse règle des « deux mois de salaire » n'a rien de traditionnel : elle vient d'une campagne publicitaire du diamantaire De Beers, aux États-Unis, dans les années 1980. En Europe, on dépense beaucoup moins. <strong>La plupart des bagues de fiançailles coûtent entre 500 et 3 000 €</strong>, et une bague de famille ne coûte rien du tout.</p>
+      content: `<p>La fameuse règle des « deux mois de salaire » n'a rien de traditionnel : elle vient d'une campagne publicitaire du diamantaire De Beers, aux États-Unis, dans les années 1980. En Europe, on dépense beaucoup moins. <strong>La plupart des <a href="/blog/bague-de-fiancailles-prix/">bagues de fiançailles coûtent entre 500 et 3 000 €</a></strong>, et une bague de famille ne coûte rien du tout.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">La demande en mariage en chiffres</p>
 <ul class="blog-chiffres-grille">
@@ -97,28 +96,27 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">12 à 18 mois</span>de fiançailles, le temps d'organiser le mariage</li>
 </ul>
 </div>
-<p>La même étude américaine de 2014 a trouvé quelque chose d'amusant : les couples qui avaient dépensé le plus pour la bague et pour le mariage divorçaient un peu plus que les autres, pas moins. Le prix de la bague ne dit rien de la solidité du couple. Ce qui compte, c'est qu'elle plaise à celle ou celui qui la portera tous les jours, et là, le plus sûr est souvent de la choisir à deux après la demande. Les fourchettes, les pièges et les alternatives sont dans l'article sur <a href="/blog/bague-de-fiancailles-prix/">le prix d'une bague de fiançailles</a>.</p>`,
+<p>La même étude américaine de 2014 a trouvé quelque chose d'amusant : les couples qui avaient dépensé le plus pour la bague et pour le mariage divorçaient un peu plus que les autres, pas moins. Le prix de la bague ne dit rien de la solidité du couple. Ce qui compte, c'est qu'elle plaise à celle ou celui qui la portera tous les jours, et là, le plus sûr est souvent de la choisir à deux après la demande.</p>`,
     },
     {
       id: "apres-le-oui",
       title: "Après le oui : les fiançailles",
-      content: `<p>Une fois la question posée et la réponse donnée, vous êtes fiancés. Ça ne change rien légalement, mais ça change tout dans la tête : on commence à parler de date, de lieu, de budget, et des deux familles. <strong>Les fiançailles durent en général un an à dix-huit mois</strong>, parce que les bons lieux se réservent longtemps à l'avance et qu'un mariage demande du temps.</p>
-<p>C'est aussi la période où les questions d'argent arrivent. Qui paie le mariage ? Les traditions disent une chose, la réalité en dit une autre : aujourd'hui, la plupart des couples paient eux-mêmes, avec un coup de main des parents. Tout ça, la durée, qui paie quoi, ce qu'on fait pendant, est dans l'article sur <a href="/blog/combien-de-temps-durent-les-fiancailles/">la durée des fiançailles</a>.</p>
-<p>Et un petit plaisir pour la suite : si vous ne savez plus depuis combien de temps vous êtes ensemble, <a href="/compteur-de-couple/">le compteur de votre vie à deux</a> le calcule au jour près, avec les prochaines dates à fêter, noces comprises.</p>`,
+      content: `<p>Une fois la question posée et la réponse donnée, vous êtes fiancés. Ça ne change rien légalement, mais ça change tout dans la tête : on commence à parler de date, de lieu, de budget, et des deux familles. <strong><a href="/blog/combien-de-temps-durent-les-fiancailles/">Les fiançailles durent en général</a> un an à dix-huit mois</strong>, parce que les bons lieux se réservent longtemps à l'avance et qu'un mariage demande du temps.</p>
+<p>C'est aussi la période où les questions d'argent arrivent. Qui paie le mariage ? Les traditions disent une chose, la réalité en dit une autre : aujourd'hui, la plupart des couples paient eux-mêmes, avec un coup de main des parents.</p>`,
     },
     {
       id: "s-il-ne-veut-pas",
       title: "Et s'il ne veut pas se marier ?",
       content: `<p>C'est le cas qui fait le plus mal, et il est fréquent. L'un des deux attend, l'autre esquive. « On n'en a pas besoin », « c'est juste un papier », « plus tard ». Et plus le temps passe, plus celui qui attend se demande si c'est le mariage qui est refusé, ou lui.</p>
-<p>Dans la plupart des cas, <strong>c'est un non au mariage, pas un non au couple</strong>. Des parents divorcés, la peur de la fête, de l'argent, ou simplement l'idée que rien ne doit changer. Mais parfois c'est autre chose : une peur de s'engager qui ne touche pas que le mariage, ou un doute sur vous deux. La différence se voit à <a href="/blog/peur-de-l-engagement/">la façon dont la personne se comporte sur tout le reste</a>, pas seulement sur la bague.</p>
-<p>Ce qu'il faut éviter : l'ultimatum, et la demande faite quand même « pour voir ». Ce qui aide : une vraie conversation, à froid, sur ce que le mariage représente pour chacun. L'article sur <a href="/blog/il-ne-veut-pas-se-marier/">ce que tu peux faire quand il ne veut pas se marier</a> détaille comment la mener, et ce que valent les alternatives comme le pacs.</p>`,
+<p>Dans la plupart des cas, <strong>c'est <a href="/blog/il-ne-veut-pas-se-marier/">un non au mariage</a>, pas un non au couple</strong>. Des parents divorcés, la peur de la fête, de l'argent, ou simplement l'idée que rien ne doit changer. Mais parfois c'est autre chose : <a href="/blog/peur-de-l-engagement/">une peur de s'engager</a> qui ne touche pas que le mariage, ou un doute sur vous deux. La différence se voit à la façon dont la personne se comporte sur tout le reste, pas seulement sur la bague.</p>
+<p>Ce qu'il faut éviter : l'ultimatum, et la demande faite quand même « pour voir ». Ce qui aide : une vraie conversation, à froid, sur ce que le mariage représente pour chacun.</p>`,
     },
     {
       id: "par-ou-commencer",
       title: "Par où commencer",
       content: `<p>Si tu en es à lire cette page, tu as sans doute déjà décidé. Voici une façon simple de t'y prendre, dans l'ordre.</p>
 <ul>
-<li><strong>Vérifie que vous voulez la même chose :</strong> pas le mariage, la vie. Les enfants, le travail, l'endroit où vivre. Les <a href="/blog/questions-avenir-couple/">questions à se poser sur l'avenir du couple</a> sont un bon point de départ, et pour aller plus loin, le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-mariage">évaluation de couple en cent questions, chacun sur son téléphone</a>, dont le rapport montre domaine par domaine où vous voyez les choses pareil et où non. Beaucoup de couples la font justement avant de se fiancer.</li>
+<li><strong>Vérifie que vous voulez la même chose :</strong> pas le mariage, la vie. <a href="/evaluation-de-couple/" data-bilan-src="article-mariage">Les enfants, le travail, l'endroit où vivre</a>.</li>
 <li><strong>Choisis le moment et le lieu :</strong> à vous, calme, sans contrainte derrière.</li>
 <li><strong>Prépare trois phrases :</strong> et accepte de les oublier au moment venu, ça arrive à tout le monde.</li>
 <li><strong>La bague après, si tu doutes :</strong> une bague provisoire, ou pas de bague, et vous la choisissez ensemble la semaine suivante.</li>

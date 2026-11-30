@@ -38,8 +38,7 @@ const article: BlogArticleData = {
       id: "etre-sur-de-la-reponse",
       title: "1. Être sûr de la réponse",
       content: `<p>Ça paraît évident, et pourtant c'est l'étape que les gens sautent. Une demande en mariage n'est pas une façon de savoir si l'autre veut se marier. <strong>C'est une façon de le lui demander officiellement, alors qu'on le sait déjà.</strong></p>
-<p>Comment on le sait ? En écoutant. Est-ce qu'il ou elle a déjà dit « quand on sera mariés » ? Est-ce qu'il regarde les mariages des autres avec envie ou avec un soupir ? Est-ce que le sujet a été abordé, même en riant, et comment ça s'est fini ? Si tu n'as aucune idée de la réponse, il manque une conversation avant la demande. Pas une conversation sur « veux-tu m'épouser », mais sur « est-ce que tu te vois mariée un jour ».</p>
-<p>Et si tu sens que vous n'êtes pas au même point, l'article sur <a href="/blog/il-ne-veut-pas-se-marier/">ce qu'il y a derrière un « je ne veux pas me marier »</a> aide à comprendre avant d'insister.</p>`,
+<p>Comment on le sait ? En écoutant. Est-ce qu'il ou elle a déjà dit « quand on sera mariés » ? Est-ce qu'il regarde les mariages des autres avec envie ou avec un soupir ? Est-ce que le sujet a été abordé, même en riant, et comment ça s'est fini ? Si tu n'as aucune idée de la réponse, il manque une conversation avant la demande. Pas une conversation sur « veux-tu m'épouser », mais sur « est-ce que tu te vois mariée un jour ».</p>`,
     },
     {
       id: "choisir-le-moment",
@@ -52,9 +51,9 @@ const article: BlogArticleData = {
     {
       id: "choisir-le-lieu",
       title: "3. Choisir le lieu",
-      content: `<p>Un endroit qui compte pour vous deux bat toujours un endroit beau. Le café de la première fois, le pont où vous vous êtes embrassés, le canapé du salon. Un lieu chargé donne une phrase toute faite pour commencer : « c'est ici que... ».</p>
+      content: `<p>Un endroit qui compte pour vous deux bat toujours un endroit beau. <a href="/blog/idees-demande-en-mariage/">Le café de la première fois</a>, le pont où vous vous êtes embrassés, le canapé du salon. Un lieu chargé donne une phrase toute faite pour commencer : « c'est ici que... ».</p>
 <p>Deuxième règle : <strong>pas de public pendant la question</strong>. Des amis cachés qui surgissent après, pourquoi pas, si l'autre aime ça. Mais au moment où tu poses la question, il n'y a que vous deux. Beaucoup de gens détestent qu'on les regarde quand ils pleurent, et une demande au milieu d'un restaurant, avec les serveurs qui attendent, met une pression terrible sur une réponse qui devrait être libre.</p>
-<p>Et un dernier point, bête mais important : vérifie que l'endroit est accessible ce jour-là. Le point de vue fermé pour travaux, la plage sous la pluie, le restaurant complet. Prévois un plan B, ou choisis un lieu qui ne dépend pas de la météo. Il y a plein d'exemples, du plus simple au plus ambitieux, dans l'article sur <a href="/blog/idees-demande-en-mariage/">les idées de demande en mariage</a>.</p>`,
+<p>Et un dernier point, bête mais important : vérifie que l'endroit est accessible ce jour-là. Le point de vue fermé pour travaux, la plage sous la pluie, le restaurant complet. Prévois un plan B, ou choisis un lieu qui ne dépend pas de la météo.</p>`,
     },
     {
       id: "preparer-ses-mots",
@@ -73,7 +72,7 @@ const article: BlogArticleData = {
       id: "la-bague",
       title: "5. La bague, ou pas",
       content: `<p>Il n'est écrit nulle part qu'il faut une bague au moment de la demande. Beaucoup de couples la choisissent ensemble la semaine d'après, et c'est souvent plus sûr : <strong>la bague, l'autre va la porter tous les jours pendant des années</strong>, autant qu'elle lui plaise.</p>
-<p>Si tu veux quand même en avoir une le jour J, trois options : une bague de famille (celle d'une grand-mère, à faire ajuster), une bague choisie en douce avec l'aide d'une amie ou d'une sœur qui connaît ses goûts, ou une bague provisoire, modeste, qui sera remplacée ensemble. La question du budget revient toujours, et la fameuse règle des deux mois de salaire est une invention publicitaire : les vrais chiffres sont dans l'article sur <a href="/blog/bague-de-fiancailles-prix/">le prix d'une bague de fiançailles</a>.</p>
+<p>Si tu veux quand même en avoir une le jour J, trois options : une bague de famille (celle d'une grand-mère, à faire ajuster), une bague choisie en douce avec l'aide d'une amie ou d'une sœur qui connaît ses goûts, ou une bague provisoire, modeste, qui sera remplacée ensemble. La question du budget revient toujours, et <a href="/blog/bague-de-fiancailles-prix/">la fameuse règle des deux mois de salaire</a> est une invention publicitaire.</p>
 <p>Une chose à savoir si tu achètes avant : la taille. Une bague qu'elle porte déjà, mesurée en douce sur une règle, ou une bijouterie qui ajuste gratuitement après. Et garde le ticket.</p>`,
     },
     {
@@ -88,7 +87,7 @@ const article: BlogArticleData = {
       content: `<p>Tu vas avoir peur. Tout le monde a peur, même ceux qui sont sûrs à cent pour cent de la réponse. Les mains qui tremblent, la voix qui part, les phrases oubliées : ça fait partie du souvenir, et c'est même ce que l'autre racontera pendant des années.</p>
 <p>Quelques détails pratiques : mange avant, pas trop. Mets la bague dans une poche fermée, pas dans celle où tu ranges tes clés. Prévois comment tu vas commencer : une phrase pour amener le moment, « viens, j'ai envie de marcher un peu », suffit. Et une fois la question posée, <strong>laisse l'autre répondre</strong>. Ne remplis pas le silence, même s'il dure dix secondes. Dix secondes, c'est long, mais c'est à l'autre.</p>
 <p>Le genou à terre ? Comme tu veux. C'est joli, c'est reconnaissable, et ça fait rire certains. Si tu n'es pas à l'aise, reste debout, prends ses mains, et regarde-la. Personne n'a jamais dit non à cause d'un genou.</p>
-<p>Et après le oui, ne passez pas tout de suite à l'organisation. Gardez la soirée pour vous. Le reste, la date, le lieu, qui paie, viendra bien assez vite : l'article sur <a href="/blog/combien-de-temps-durent-les-fiancailles/">la durée des fiançailles</a> raconte ce qui vous attend. Et si vous voulez vérifier, avant tout ça, que vous voyez l'avenir pareil, le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-mariage">évaluation de couple en cent questions, chacun sur son téléphone</a> : beaucoup de couples la font entre la demande et le mariage.</p>
+<p>Et après le oui, ne passez pas tout de suite à l'organisation. Gardez la soirée pour vous. Le reste, <a href="/blog/combien-de-temps-durent-les-fiancailles/">la date, le lieu, qui paie</a>, viendra bien assez vite.</p>
 <a href="/blog/demande-en-mariage/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Demande en mariage : comment s'y prendre, quand la faire, et tout ce qui vient après</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

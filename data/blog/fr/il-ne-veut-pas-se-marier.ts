@@ -39,8 +39,8 @@ const article: BlogArticleData = {
       id: "un-non-au-mariage-ou-a-vous-deux",
       title: "Un non au mariage, ou un non à vous deux ?",
       content: `<p>C'est la question à régler en premier, et elle a une réponse assez simple : <strong>regarde tout le reste</strong>. Un homme qui ne veut pas se marier mais qui vit avec toi, qui parle d'acheter, qui veut des enfants, qui t'emmène dans sa famille et qui fait des projets à dix ans, dit non au mariage. Son engagement est ailleurs, et il est réel.</p>
-<p>Un homme qui ne veut pas se marier, et qui ne veut pas non plus vivre avec toi, ni d'enfants « pour l'instant », ni te présenter à ses amis, ni parler de l'été prochain, ne dit pas non au mariage. Il dit non à l'engagement, sous toutes ses formes, et le mariage n'est que le plus visible. Dans ce cas, le vrai sujet est <a href="/blog/peur-de-l-engagement/">la peur de s'engager, qui se voit sur tout le reste</a>, et c'est elle qu'il faut regarder en face.</p>
-<p>Entre les deux, il y a l'homme qui doute. Il t'aime, mais il n'est pas sûr que ce soit « pour la vie », et le mariage lui demanderait de trancher. C'est le cas le plus douloureux, et le plus utile à connaître tôt : si tu te demandes si ce doute est le sien ou le tien, <a href="/test-est-ce-le-bon-ou-la-bonne/">les signes que c'est la bonne personne</a> aident à y voir clair, et dans les deux sens.</p>`,
+<p>Un homme qui ne veut pas se marier, et qui ne veut pas non plus vivre avec toi, ni d'enfants « pour l'instant », ni te présenter à ses amis, ni parler de l'été prochain, ne dit pas non au mariage. Il dit non à l'engagement, sous toutes ses formes, et le mariage n'est que le plus visible. Dans ce cas, le vrai sujet est <a href="/blog/peur-de-l-engagement/">la peur de s'engager</a>, qui se voit sur tout le reste, et c'est elle qu'il faut regarder en face.</p>
+<p>Entre les deux, il y a l'homme qui doute. Il t'aime, mais il n'est <a href="/test-est-ce-le-bon-ou-la-bonne/">pas sûr que ce soit « pour la vie »</a>, et le mariage lui demanderait de trancher. C'est le cas le plus douloureux, et le plus utile à connaître tôt.</p>`,
       tip: "Un homme qui dit « plus tard » depuis trois ans sans jamais dire quand ne dit pas « plus tard ». Il dit « non », en plus doux. Ça vaut la peine de lui demander de choisir le mot.",
     },
     {
@@ -52,7 +52,7 @@ const article: BlogArticleData = {
 <li><strong>Ce que le mariage représente pour toi :</strong> pas « je veux me marier », mais ce qu'il y a derrière. La sécurité ? La reconnaissance devant les familles ? La fête ? Un nom commun pour les enfants ? Une protection si l'un des deux meurt ? Quand tu sais ce que tu cherches, tu peux l'expliquer, et parfois l'obtenir autrement.</li>
 <li><strong>Ce que le mariage représente pour lui :</strong> pose la question, et écoute sans corriger. « Qu'est-ce que tu vois, quand tu penses mariage ? » Tu découvriras souvent qu'il refuse une image, pas un engagement.</li>
 </ul>
-<p>Une fois les deux images posées, on peut négocier : un mariage civil à dix, sans fête ; une cérémonie laïque sans passage à la mairie ; un pacs ; ou un délai, avec une vraie date. Et pour mettre à plat tout ce qui compte pour chacun, pas seulement le mariage, le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-mariage">évaluation de couple en cent questions, chacun sur son téléphone</a>, dont le rapport montre où vous voyez les choses pareil et où non. Beaucoup de couples bloqués sur le mariage découvrent qu'ils sont d'accord sur presque tout le reste, et ça change la conversation.</p>`,
+<p>Une fois les deux images posées, on peut négocier : un mariage civil à dix, sans fête ; une cérémonie laïque sans passage à la mairie ; un pacs ; ou un délai, avec une vraie date.</p>`,
     },
     {
       id: "mariage-ou-pacs",
@@ -72,9 +72,9 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>Il refuse tout engagement :</strong> pas de vie commune, pas de projets, pas de présentations. Le mariage est le cadet de tes soucis.</li>
 <li><strong>Il te fait attendre pour te garder :</strong> « plus tard » depuis des années, et chaque fois que tu parles de partir, il promet. C'est une façon de ne rien donner sans rien perdre.</li>
-<li><strong>Il n'est pas sûr de vous :</strong> et il le dit, ou il le laisse entendre. Là, la question n'est plus « mariage ou pas », mais « ensemble ou pas ».</li>
+<li><strong>Il n'est pas sûr de vous :</strong> et il le dit, ou il le laisse entendre. Là, la question n'est plus « mariage ou pas », mais « <a href="/blog/arreter-ou-continuer-relation/">ensemble ou pas</a> ».</li>
 </ul>
-<p>Dans ces cas-là, tu as le droit de décider que le mariage compte assez pour toi pour ne pas y renoncer. Ce n'est pas un caprice : c'est un choix de vie, aussi légitime que le sien. Et si tu en es à te demander s'il faut rester, <a href="/blog/arreter-ou-continuer-relation/">les signaux qui disent s'il faut arrêter ou continuer</a> t'aideront à décider, sans que ce soit la bague qui décide à ta place.</p>
+<p>Dans ces cas-là, tu as le droit de décider que le mariage compte assez pour toi pour ne pas y renoncer. Ce n'est pas un caprice : c'est un choix de vie, aussi légitime que le sien.</p>
 <p>Et dans tous les autres cas, ceux où il t'aime, s'engage, et dit seulement non à une cérémonie, il y a presque toujours une forme qui vous convient à tous les deux. Elle est rarement celle du film, et c'est souvent très bien comme ça.</p>
 <a href="/blog/demande-en-mariage/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Demande en mariage : comment s'y prendre, quand la faire, et tout ce qui vient après</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

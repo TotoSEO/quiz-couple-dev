@@ -38,8 +38,7 @@ const article: BlogArticleData = {
       id: "zeker-zijn-van-het-antwoord",
       title: "1. Zeker zijn van het antwoord",
       content: `<p>Het lijkt vanzelfsprekend, en toch is het de stap die mensen overslaan. Een huwelijksaanzoek is geen manier om te weten of de ander wil trouwen. <strong>Het is een manier om het officieel te vragen, terwijl je het al weet.</strong></p>
-<p>Hoe weet je het? Door te luisteren. Heeft hij of zij al eens ‘als we getrouwd zijn’ gezegd? Kijkt hij naar de bruiloften van anderen met verlangen of met een zucht? Is het onderwerp al eens ter sprake gekomen, al was het lachend, en hoe liep dat af? Als je geen idee hebt van het antwoord, ontbreekt er een gesprek voor het aanzoek. Geen gesprek over ‘wil je met me trouwen’, maar over ‘zie je jezelf ooit getrouwd’.</p>
-<p>En als je voelt dat jullie niet op hetzelfde punt staan, helpt het artikel over <a href="/nl/blog/hij-wil-niet-trouwen/">wat er achter een ‘ik wil niet trouwen’ zit</a> om het te begrijpen voor je aandringt.</p>`,
+<p>Hoe weet je het? Door te luisteren. Heeft hij of zij al eens ‘als we getrouwd zijn’ gezegd? Kijkt hij naar de bruiloften van anderen met verlangen of met een zucht? Is het onderwerp al eens ter sprake gekomen, al was het lachend, en hoe liep dat af? Als je geen idee hebt van het antwoord, ontbreekt er een gesprek voor het aanzoek. Geen gesprek over ‘wil je met me trouwen’, maar over ‘zie je jezelf ooit getrouwd’.</p>`,
     },
     {
       id: "het-moment-kiezen",
@@ -52,9 +51,9 @@ const article: BlogArticleData = {
     {
       id: "de-plek-kiezen",
       title: "3. De plek kiezen",
-      content: `<p>Een plek die voor jullie telt, wint altijd van een mooie plek. Het café van de eerste keer, de brug waar jullie elkaar kusten, de bank in de woonkamer. Een plek vol herinneringen geeft je een kant-en-klare zin om te beginnen: ‘hier was het dat...’.</p>
+      content: `<p>Een plek die voor jullie telt, wint altijd van een mooie plek. <a href="/nl/blog/huwelijksaanzoek-ideeen/">Het café van de eerste keer</a>, de brug waar jullie elkaar kusten, de bank in de woonkamer. Een plek vol herinneringen geeft je een kant-en-klare zin om te beginnen: ‘hier was het dat...’.</p>
 <p>Tweede regel: <strong>geen publiek tijdens de vraag</strong>. Verstopte vrienden die daarna tevoorschijn komen, waarom niet, als de ander daarvan houdt. Maar op het moment dat je de vraag stelt, zijn er alleen jullie twee. Veel mensen haten het om bekeken te worden als ze huilen, en een aanzoek midden in een restaurant, met obers die staan te wachten, zet een vreselijke druk op een antwoord dat vrij zou moeten zijn.</p>
-<p>En een laatste punt, dom maar belangrijk: check of de plek die dag bereikbaar is. Het uitzichtpunt dicht wegens werken, het strand in de regen, het restaurant volgeboekt. Voorzie een plan B, of kies een plek die niet van het weer afhangt. Er staan heel veel voorbeelden, van het simpelste tot het ambitieuste, in het artikel over <a href="/nl/blog/huwelijksaanzoek-ideeen/">ideeën voor een huwelijksaanzoek</a>.</p>`,
+<p>En een laatste punt, dom maar belangrijk: check of de plek die dag bereikbaar is. Het uitzichtpunt dicht wegens werken, het strand in de regen, het restaurant volgeboekt. Voorzie een plan B, of kies een plek die niet van het weer afhangt.</p>`,
     },
     {
       id: "je-woorden-voorbereiden",
@@ -73,7 +72,7 @@ const article: BlogArticleData = {
       id: "de-ring",
       title: "5. De ring, of niet",
       content: `<p>Het staat nergens geschreven dat er een ring nodig is bij het aanzoek. Veel stellen kiezen hem de week erna samen, en dat is vaak veiliger: <strong>de ring gaat de ander jarenlang elke dag dragen</strong>, dan kan hij er maar beter bij passen.</p>
-<p>Wil je er toch een hebben op de grote dag, dan heb je drie opties: een familiering (die van een oma, laten aanpassen), een ring stiekem gekozen met de hulp van een vriendin of zus die haar smaak kent, of een voorlopige ring, bescheiden, die jullie samen vervangen. De budgetvraag komt altijd terug, en de beroemde regel van twee maanden salaris is een reclameverzinsel: de echte cijfers staan in het artikel over <a href="/nl/blog/verlovingsring-prijs/">de prijs van een verlovingsring</a>.</p>
+<p>Wil je er toch een hebben op de grote dag, dan heb je drie opties: een familiering (die van een oma, laten aanpassen), een ring stiekem gekozen met de hulp van een vriendin of zus die haar smaak kent, of een voorlopige ring, bescheiden, die jullie samen vervangen. De budgetvraag komt altijd terug, en <a href="/nl/blog/verlovingsring-prijs/">de beroemde regel van twee maanden salaris</a> is een reclameverzinsel.</p>
 <p>Iets om te weten als je van tevoren koopt: de maat. Een ring die ze al draagt, stiekem opgemeten op een liniaal, of een juwelier die daarna gratis aanpast. En bewaar het bonnetje.</p>`,
     },
     {
@@ -88,7 +87,7 @@ const article: BlogArticleData = {
       content: `<p>Je gaat bang zijn. Iedereen is bang, zelfs wie honderd procent zeker is van het antwoord. Trillende handen, een stem die wegvalt, vergeten zinnen: het hoort bij de herinnering, en het is zelfs wat de ander jarenlang zal vertellen.</p>
 <p>Een paar praktische details: eet van tevoren, niet te veel. Stop de ring in een gesloten zak, niet in die waar je sleutels zitten. Bedenk hoe je begint: een zin om het moment in te leiden, ‘kom, ik heb zin om een stukje te wandelen’, is genoeg. En zodra de vraag gesteld is, <strong>laat je de ander antwoorden</strong>. Vul de stilte niet op, ook niet als ze tien seconden duurt. Tien seconden is lang, maar ze zijn van de ander.</p>
 <p>De knie op de grond? Zoals je wilt. Het is mooi, het is herkenbaar, en sommigen moeten erom lachen. Als je je er niet goed bij voelt, blijf je staan, pak je haar handen, en kijk je haar aan. Niemand heeft ooit nee gezegd vanwege een knie.</p>
-<p>En na het ja, ga niet meteen over tot de organisatie. Houd de avond voor jullie. De rest, de datum, de locatie, wie betaalt, komt snel genoeg: het artikel over <a href="/nl/blog/hoe-lang-verloofd/">hoe lang je verloofd bent</a> vertelt wat jullie te wachten staat. En willen jullie voor dat alles checken of jullie de toekomst hetzelfde zien, dan biedt de site een <a href="/nl/relatiecheck/" data-bilan-src="article-mariage">relatiecheck van honderd vragen, ieder op zijn eigen telefoon</a>: veel stellen doen die tussen het aanzoek en de bruiloft.</p>
+<p>En na het ja, ga niet meteen over tot de organisatie. Houd de avond voor jullie. De rest, <a href="/nl/blog/hoe-lang-verloofd/">de datum, de locatie, wie betaalt</a>, komt snel genoeg.</p>
 <a href="/nl/blog/huwelijksaanzoek/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Huwelijksaanzoek: hoe je het doet, wanneer, en alles wat erna komt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

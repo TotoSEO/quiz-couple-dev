@@ -52,15 +52,15 @@ const article: BlogArticleData = {
 <li><strong>La vie commune :</strong> le quotidien, le ménage, l'argent, la salle de bain à partager. Beaucoup de couples découvrent là ce qu'ils ne supportent pas.</li>
 <li><strong>Une période difficile :</strong> un deuil, une maladie, un chômage. Est-ce que l'autre a été là, ou est-ce qu'il a disparu ?</li>
 <li><strong>Une vraie dispute, réglée :</strong> pas une bouderie, une dispute de fond, et la façon dont vous en êtes sortis.</li>
-<li><strong>Les conversations sur l'avenir :</strong> les enfants, l'argent, où vivre, la religion, la famille de l'autre. Il y a <a href="/blog/questions-avenir-couple/">des questions sur l'avenir qu'un couple doit s'être posées</a> avant de se fiancer, pas après.</li>
+<li><strong><a href="/blog/questions-avenir-couple/">Les conversations sur l'avenir</a> :</strong> les enfants, l'argent, où vivre, la religion, la famille de l'autre. Elles se mènent avant de se fiancer, pas après.</li>
 <li><strong>Les familles :</strong> tu as rencontré la sienne, il a rencontré la tienne, et vous savez à quoi ressemblera Noël.</li>
 </ul>
-<p>Si vous avez coché ces cinq cases, le délai a peu d'importance. Si vous n'en avez coché aucune après trois ans, le délai non plus : ce n'est pas le temps qui manque, c'est le vécu. Et pour mesurer ça autrement qu'à l'instinct, le site propose <a href="/test-couple-mariage/">un test pour savoir si vous êtes prêts à vous marier</a>, que chacun fait de son côté avant de comparer.</p>`,
+<p>Si vous avez coché ces cinq cases, le délai a peu d'importance. Si vous n'en avez coché aucune après trois ans, le délai non plus : ce n'est pas le temps qui manque, c'est le vécu.</p>`,
     },
     {
       id: "les-signes-que-c-est-le-moment",
       title: "Les signes que c'est le moment",
-      content: `<p>Quelques signes que le moment est venu, ou presque :</p>
+      content: `<p>Quelques signes que <a href="/test-couple-mariage/">le moment est venu</a>, ou presque :</p>
 <ul>
 <li><strong>Vous parlez d'avenir au « on » :</strong> « quand on aura des enfants », « quand on achètera », sans que personne ne corrige.</li>
 <li><strong>Le mariage a déjà été évoqué, sans drame :</strong> au mariage d'un ami, devant un film, et l'autre n'a pas changé de sujet.</li>
@@ -68,7 +68,7 @@ const article: BlogArticleData = {
 <li><strong>Tu n'as pas de question en suspens :</strong> pas de « mais ». Si tu en as un, c'est lui qu'il faut régler, pas la date.</li>
 <li><strong>Tu ne fais pas ça pour une raison extérieure :</strong> pas pour les parents, pas pour l'âge, pas pour rattraper une amie qui vient de se marier.</li>
 </ul>
-<p>Si tu attends que l'autre se lance et que tu guettes les indices, ils existent : <a href="/blog/signes-qu-il-va-faire-sa-demande/">les signes qu'une demande se prépare</a> sont assez reconnaissables, de la soudaine curiosité pour ta taille de doigt aux économies inexpliquées.</p>`,
+<p>Si tu attends que l'autre se lance et que tu guettes les indices, ils existent : les signes qu'une demande se prépare sont assez reconnaissables, de <a href="/blog/signes-qu-il-va-faire-sa-demande/">la soudaine curiosité pour ta taille de doigt</a> aux économies inexpliquées.</p>`,
     },
     {
       id: "les-signes-que-c-est-trop-tot",
@@ -81,8 +81,7 @@ const article: BlogArticleData = {
 <li><strong>Vous n'êtes pas d'accord sur les enfants :</strong> c'est le désaccord le plus sérieux qui existe, et il ne se règle pas après.</li>
 <li><strong>La demande vient de l'extérieur :</strong> les parents, l'horloge, les amis. Si l'envie n'est pas la tienne, attends qu'elle le devienne.</li>
 </ul>
-<p>Dans ces cas-là, le plus utile n'est pas de repousser sans rien faire, c'est de se poser les questions. Le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-mariage">évaluation de couple en cent questions, chacun sur son téléphone</a>, dont le rapport montre domaine par domaine où vous voyez les choses pareil, et où il reste des sujets à ouvrir. Beaucoup de couples la font justement avant de se fiancer, pour ne pas découvrir en mairie qu'ils ne voulaient pas le même nombre d'enfants.</p>
-<p>Et le jour où tu es sûr, il reste à bien s'y prendre : les étapes sont dans l'article sur <a href="/blog/comment-faire-sa-demande-en-mariage/">la façon de faire sa demande en mariage</a>.</p>
+<p>Dans ces cas-là, le plus utile n'est pas de repousser sans rien faire, c'est de se poser les questions.</p>
 <a href="/blog/demande-en-mariage/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Demande en mariage : comment s'y prendre, quand la faire, et tout ce qui vient après</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],
