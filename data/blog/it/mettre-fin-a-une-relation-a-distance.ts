@@ -24,9 +24,9 @@ const article: BlogArticleData = {
     {
       id: "stanchezza-o-fine",
       title: "Stanchezza della distanza o fine dell'amore",
-      content: `<p>Prima di chiudere qualsiasi cosa, una domanda, perché molte coppie a distanza si separano per sfinimento quando si amano ancora. <strong>Immagina che la distanza finisca domani. Uno di voi si trasferisce dall'altro. Cosa senti per primo: voglia, o inquietudine?</strong></p>
-<p>Se è voglia, anche mista a paura, non è la relazione a essere finita, è la distanza a essere troppo lunga, e si ripara: una data, un ritmo di visite sostenibile, cose fatte insieme. L'articolo sulla <a href="/it/blog/relazione-a-distanza-si-spegne/">relazione a distanza che si spegne</a> dice da dove si comincia. Se è inquietudine, se l'idea della vita insieme ti stanca più di quanto ti attiri, la distanza non nascondeva l'amore, nascondeva la sua assenza.</p>
-<p>C'è un terzo caso, che si confessa poco: si ama la relazione a distanza in sé, la sua intensità, i suoi ritrovi, quella mancanza che fa battere il cuore, più di quanto si ami la persona nel quotidiano. Non è una colpa. Ma non è una coppia che possa un giorno vivere insieme, e la guida sulla <a href="/it/blog/relazione-a-distanza/">relazione a distanza</a> lo dice fin dall'inizio: una distanza senza fine possibile non è una tappa, è un vicolo cieco.</p>`,
+      content: `<p>Prima di chiudere qualsiasi cosa, una domanda, perché molte coppie a distanza <a href="/it/blog/lasciarsi-o-continuare-coppia/">si separano per sfinimento</a> quando si amano ancora. <strong>Immagina che la distanza finisca domani. Uno di voi si trasferisce dall'altro. Cosa senti per primo: voglia, o inquietudine?</strong></p>
+<p>Se è voglia, anche mista a paura, non è la relazione a essere finita, è <a href="/it/blog/relazione-a-distanza-si-spegne/">la distanza a essere troppo lunga</a>, e si ripara: una data, un ritmo di visite sostenibile, cose fatte insieme. Se è inquietudine, se l'idea della vita insieme ti stanca più di quanto ti attiri, la distanza non nascondeva l'amore, nascondeva la sua assenza.</p>
+<p>C'è un terzo caso, che si confessa poco: si ama la relazione a distanza in sé, la sua intensità, i suoi ritrovi, quella mancanza che fa battere il cuore, più di quanto si ami la persona nel quotidiano. Non è una colpa. Ma non è una coppia che possa un giorno vivere insieme: <a href="/it/blog/relazione-a-distanza/">una distanza senza fine possibile</a> non è una tappa, è un vicolo cieco.</p>`,
     },
     {
       id: "i-segnali-che-e-il-momento",
@@ -37,9 +37,9 @@ const article: BlogArticleData = {
 <li><strong>Non hai più voglia di raccontare la tua giornata:</strong> non è che non hai niente da dire, è che l'altro non è più la persona a cui pensi di dirlo.</li>
 <li><strong>Uno solo dei due fa gli sforzi:</strong> le chiamate, i biglietti, i messaggi. E quando smette, non succede niente.</li>
 <li><strong>Le vostre vite hanno preso direzioni che non si incontrano più:</strong> un lavoro qui, degli amici là, una città che ami, e nessuno scenario in cui i due si ritrovano nello stesso posto.</li>
-<li><strong>Hai cominciato a immaginare la tua vita senza la relazione, ed è riposante:</strong> non triste. Riposante.</li>
+<li><strong>Hai cominciato a <a href="/it/test-e-la-fine-della-mia-relazione/">immaginare la tua vita senza la relazione</a>, ed è riposante:</strong> non triste. Riposante.</li>
 </ul>
-<p>Se riconosci tre di questi segnali, non è ancora una decisione, è una conversazione da fare, e il <a href="/it/test-e-la-fine-della-mia-relazione/">test per sapere se è la fine della vostra coppia</a> aiuta a prepararla: non pone la domanda della distanza, ma quella di cosa resta.</p>`,
+<p>Se riconosci tre di questi segnali, non è ancora una decisione, è una conversazione da fare.</p>`,
       tip: "Una relazione a distanza ha una trappola che le altre non hanno: la si può lasciar morire senza chiuderla mai. Diradare le chiamate, saltare una visita, poi due. È il modo peggiore, perché l'altro non sa mai in che momento è diventato single.",
     },
     {
@@ -52,7 +52,7 @@ const article: BlogArticleData = {
 <li><strong>Niente «pausa»:</strong> la distanza è già una pausa. Proporne un'altra è lasciare l'altro ad aspettare una chiamata che non arriverà. Se sai che è finita, di' che è finita.</li>
 <li><strong>Restare in chiamata:</strong> il riflesso è riattaccare in fretta, perché è insopportabile. Ma l'altro ha delle domande, e gli devi dieci minuti di risposte. Dopo, il silenzio.</li>
 </ol>
-<p>Per il modo di dirlo, e per quello che succede in chi lascia come in chi viene lasciato, l'articolo sui <a href="/it/blog/lasciarsi-o-continuare-coppia/">segnali che dicono se bisogna lasciare o continuare una relazione</a> va più a fondo, e quello sulle <a href="/it/blog/fasi-della-rottura-nell-uomo/">fasi della rottura</a> spiega perché chi se ne va ha spesso già fatto il lutto prima, cosa che l'altro vive come un tradimento.</p>`,
+<p>Chi se ne va <a href="/it/blog/fasi-della-rottura-nell-uomo/">ha spesso già fatto il lutto prima</a>, e l'altro lo vive come un tradimento.</p>`,
     },
     {
       id: "e-dopo",
@@ -64,7 +64,6 @@ const article: BlogArticleData = {
 <li><strong>I biglietti già presi:</strong> si annullano, anche in perdita. Un'«ultima visita per salutarsi» è quasi sempre una visita in più.</li>
 <li><strong>Il conto alla rovescia, le foto, i rituali:</strong> l'app dei giorni, la foto del mattino, il vocale della sera. Sono loro che facevano la coppia, e sono loro che la prolungano dopo. Si fermano il giorno stesso.</li>
 </ul>
-<p>E se leggi questo articolo chiedendoti se è stanchezza o fine, senza riuscire a decidere, c'è un modo per saperlo in due, prima di decidere: la <a href="/it/valutazione-di-coppia/" data-bilan-src="article-distance">valutazione di coppia, ciascuno sul proprio telefono</a>, fa cento domande a ciascuno per conto suo, a distanza, senza che uno veda le risposte dell'altro prima del rapporto, tra cui quelle sul tempo, i progetti e dove ciascuno vede la coppia fra cinque anni. Il rapporto non decide al posto vostro. Mostra se vedete ancora la stessa cosa, ed è spesso quello che manca per decidere.</p>
 <a href="/it/blog/relazione-a-distanza/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Relazione a distanza: come farla durare, e come capire se ne vale la pena</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

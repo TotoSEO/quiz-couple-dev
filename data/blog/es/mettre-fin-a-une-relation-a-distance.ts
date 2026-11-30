@@ -24,9 +24,9 @@ const article: BlogArticleData = {
     {
       id: "cansancio-o-fin",
       title: "Cansancio de la distancia o fin del amor",
-      content: `<p>Antes de terminar nada, una pregunta, porque muchas parejas a distancia se separan por agotamiento cuando todavía se quieren. <strong>Imagina que la distancia se acaba mañana. Uno de los dos se muda a casa del otro. ¿Qué sientes primero: ganas, o inquietud?</strong></p>
-<p>Si son ganas, aunque sea con algo de miedo, no es la relación lo que se ha acabado, es la distancia la que es demasiado larga, y eso se arregla: una fecha, un ritmo de visitas sostenible, cosas hechas juntos. El artículo sobre <a href="/es/blog/relacion-a-distancia-se-enfria/">la relación a distancia que se enfría</a> dice por dónde empezar. Si es inquietud, si la idea de la vida juntos te cansa más de lo que te atrae, la distancia no tapaba el amor, tapaba su ausencia.</p>
-<p>Hay un tercer caso, que se confiesa poco: se quiere a la relación a distancia en sí, su intensidad, sus reencuentros, ese echar de menos que hace latir el corazón, más que a la persona en el día a día. No es una culpa. Pero no es una pareja que pueda vivir junta algún día, y la guía sobre <a href="/es/blog/relacion-a-distancia/">la relación a distancia</a> lo dice desde el principio: una distancia sin fin posible no es una etapa, es un callejón sin salida.</p>`,
+      content: `<p>Antes de terminar nada, una pregunta, porque muchas parejas a distancia <a href="/es/blog/dejarlo-o-seguir-pareja/">se separan por agotamiento</a> cuando todavía se quieren. <strong>Imagina que la distancia se acaba mañana. Uno de los dos se muda a casa del otro. ¿Qué sientes primero: ganas, o inquietud?</strong></p>
+<p>Si son ganas, aunque sea con algo de miedo, no es la relación lo que se ha acabado, es <a href="/es/blog/relacion-a-distancia-se-enfria/">la distancia la que es demasiado larga</a>, y eso se arregla: una fecha, un ritmo de visitas sostenible, cosas hechas juntos. Si es inquietud, si la idea de la vida juntos te cansa más de lo que te atrae, la distancia no tapaba el amor, tapaba su ausencia.</p>
+<p>Hay un tercer caso, que se confiesa poco: se quiere a la relación a distancia en sí, su intensidad, sus reencuentros, ese echar de menos que hace latir el corazón, más que a la persona en el día a día. No es una culpa. Pero no es una pareja que pueda vivir junta algún día: <a href="/es/blog/relacion-a-distancia/">una distancia sin fin posible</a> no es una etapa, es un callejón sin salida.</p>`,
     },
     {
       id: "las-senales-de-que-es-el-momento",
@@ -37,9 +37,9 @@ const article: BlogArticleData = {
 <li><strong>Ya no tienes ganas de contar tu día:</strong> no es que no tengas nada que decir, es que el otro ya no es la persona a quien piensas decírselo.</li>
 <li><strong>Solo uno de los dos hace el esfuerzo:</strong> las llamadas, los billetes, los mensajes. Y cuando para, no pasa nada.</li>
 <li><strong>Vuestras vidas han tomado direcciones que ya no se cruzan:</strong> un trabajo aquí, amigos allí, una ciudad que te gusta, y ningún escenario en el que los dos acabéis en el mismo sitio.</li>
-<li><strong>Has empezado a imaginar tu vida sin la relación, y es un descanso:</strong> no triste. Un descanso.</li>
+<li><strong>Has empezado a <a href="/es/test-es-el-final-de-mi-relacion/">imaginar tu vida sin la relación</a>, y es un descanso:</strong> no triste. Un descanso.</li>
 </ul>
-<p>Si reconoces tres de estas señales, todavía no es una decisión, es una conversación pendiente, y el <a href="/es/test-es-el-final-de-mi-relacion/">test para saber si es el final de vuestra relación</a> ayuda a prepararla: no pregunta por la distancia, sino por lo que queda.</p>`,
+<p>Si reconoces tres de estas señales, todavía no es una decisión, es una conversación pendiente.</p>`,
       tip: "Una relación a distancia tiene una trampa que las demás no tienen: se puede dejar morir sin terminarla nunca. Espaciar las llamadas, saltarse una visita, luego dos. Es la peor manera, porque el otro nunca sabe en qué momento se ha quedado soltero.",
     },
     {
@@ -52,7 +52,7 @@ const article: BlogArticleData = {
 <li><strong>Nada de «pausa»:</strong> la distancia ya es una pausa. Proponer otra es dejar al otro esperando una llamada que no llegará. Si sabes que se ha acabado, di que se ha acabado.</li>
 <li><strong>Quedarse en la llamada:</strong> el reflejo es colgar rápido, porque es insoportable. Pero el otro tiene preguntas, y le debes diez minutos de respuestas. Después, el silencio.</li>
 </ol>
-<p>Para la manera de decirlo, y para lo que pasa en quien deja como en quien es dejado, el artículo sobre <a href="/es/blog/dejarlo-o-seguir-pareja/">las señales que dicen si hay que dejar o seguir una relación</a> va más lejos, y el de <a href="/es/blog/fases-de-la-ruptura-en-el-hombre/">las fases de la ruptura</a> explica por qué quien se va suele haber hecho el duelo antes, lo que el otro vive como una traición.</p>`,
+<p>Quien se va <a href="/es/blog/fases-de-la-ruptura-en-el-hombre/">suele haber hecho el duelo antes</a>, y el otro lo vive como una traición.</p>`,
     },
     {
       id: "y-despues",
@@ -64,7 +64,6 @@ const article: BlogArticleData = {
 <li><strong>Los billetes ya comprados:</strong> se anulan, aunque se pierda dinero. Una «última visita para despedirse» casi siempre es una visita más.</li>
 <li><strong>La cuenta atrás, las fotos, los rituales:</strong> la app de los días, la foto de la mañana, el audio de la noche. Son los que hacían la pareja, y son los que la prolongan después. Se paran el mismo día.</li>
 </ul>
-<p>Y si lees este artículo preguntándote si es cansancio o fin, sin conseguir decidirte, hay una manera de saberlo los dos, antes de decidir: la <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-distance">evaluación de pareja, cada uno en su móvil</a>, hace cien preguntas a cada uno por su lado, a distancia, sin que uno vea las respuestas del otro antes del informe, entre ellas las del tiempo, los proyectos y dónde ve cada uno la pareja dentro de cinco años. El informe no decide por vosotros. Muestra si seguís viendo lo mismo, y eso suele ser lo que falta para decidirse.</p>
 <a href="/es/blog/relacion-a-distancia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Relación a distancia: cómo hacer que dure, y cómo saber si merece la pena</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

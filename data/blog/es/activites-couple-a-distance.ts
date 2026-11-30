@@ -11,7 +11,7 @@ const article: BlogArticleData = {
   publishedAt: "2027-03-11T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Lo que falta a distancia no es hablar, es hacer cosas juntos. Veinticinco ideas de actividades en pareja a distancia: las noches sincronizadas, los juegos cada uno en su móvil, los rituales del día a día y los proyectos en común.",
-  introduction: `<p>Las actividades en pareja a distancia no son un truco para parejas que se aburren. <strong>Son lo que sustituye al día a día que no tenéis.</strong> Una pareja que vive junta hace la compra, cocina, ve una serie, sin pensarlo. Una pareja a distancia tiene que decidirlo, porque si no solo le quedan las llamadas, y las llamadas acaban convirtiéndose en informes.</p>
+  introduction: `<p>Las actividades en pareja a distancia no son un truco para parejas que se aburren. <strong>Son lo que sustituye al día a día que no tenéis.</strong> Una pareja que vive junta hace la compra, cocina, ve una serie, sin pensarlo. <a href="/es/blog/relacion-a-distancia/">Una pareja a distancia tiene que decidirlo</a>, porque si no solo le quedan las llamadas, y las llamadas acaban convirtiéndose en informes.</p>
 <p>Aquí van veinticinco ideas, ordenadas por lo que piden: noches para hacer a la vez, juegos a los que se juega cada uno en su móvil, rituales de todos los días que solo llevan dos minutos, y proyectos en común que dan una dirección.</p>`,
   quickSummary: [
     "Lo que falta a distancia no es hablar, es hacer: una actividad compartida da a la distancia el aire de una vida en pareja.",
@@ -28,25 +28,25 @@ const article: BlogArticleData = {
 <li><strong>La misma película, en el mismo momento:</strong> le dais al play a la vez, con la videollamada abierta a un lado, y comentáis como en un sofá. Las plataformas tienen funciones para ver en pareja, pero un «3, 2, 1, ya» funciona igual.</li>
 <li><strong>La misma receta:</strong> elegís el plato el lunes, cada uno hace la compra por su lado, y cocináis por videollamada el sábado. Cenáis «juntos», con el mismo plato.</li>
 <li><strong>Una cena pedida por el otro:</strong> cada uno pide la cena del otro, a domicilio, sin decirle qué. Lo descubrís a la vez.</li>
-<li><strong>Un aperitivo por videollamada con un tema de verdad:</strong> no «qué tal el día», una pregunta de verdad. Las <a href="/es/blog/preguntas-de-pareja-por-mensaje/">preguntas para hacerse por teléfono o por mensaje</a> tienen sesenta, del SMS a la gran llamada.</li>
+<li><strong>Un aperitivo por videollamada con un tema de verdad:</strong> no «qué tal el día», <a href="/es/blog/preguntas-de-pareja-por-mensaje/">una pregunta de verdad</a>.</li>
 <li><strong>Una playlist a dos:</strong> cada uno añade una canción al día, y la escucháis a la vez el viernes por la noche.</li>
 <li><strong>Un libro leído a la vez:</strong> un capítulo por semana, y lo comentáis el domingo. El libro se convierte en un lugar común.</li>
 <li><strong>Una sesión de deporte por videollamada:</strong> el mismo vídeo de yoga o de fuerza, cada uno en su esterilla. Sufrís juntos, une.</li>
-<li><strong>Una cita como es debido:</strong> os arregláis, ponéis la mesa, os encontráis por videollamada a las 20 h. Ridículo la primera vez, y sin embargo funciona. Las <a href="/es/blog/ideas-de-citas-para-parejas/">ideas de citas para parejas</a> se adaptan casi todas a la distancia.</li>
+<li><strong><a href="/es/blog/ideas-de-citas-para-parejas/">Una cita como es debido</a>:</strong> os arregláis, ponéis la mesa, os encontráis por videollamada a las 20 h. Ridículo la primera vez, y sin embargo funciona.</li>
 </ol>`,
     },
     {
       id: "los-juegos-con-dos-moviles",
       title: "Los juegos cada uno en su móvil (9 a 16)",
-      content: `<p>Es la actividad más sencilla, y la más eficaz contra las llamadas que dan vueltas. La mayoría de los <a href="/es/juegos-para-parejas/">juegos para parejas de la web se juegan cada uno en su móvil</a>, a cientos de kilómetros: uno crea la partida, el otro se une con un código, y los dos avanzan pregunta a pregunta, cada uno en su pantalla.</p>
+      content: `<p>Es la actividad más sencilla, y la más eficaz contra las llamadas que dan vueltas. La mayoría de los juegos de abajo <a href="/es/juegos-para-parejas/">se juegan cada uno en su móvil</a>, a cientos de kilómetros: uno crea la partida, el otro se une con un código, y los dos avanzan pregunta a pregunta, cada uno en su pantalla.</p>
 <ol start="9">
-<li><strong>El <a href="/es/test-compatibilidad-pareja/">test de compatibilidad de pareja</a> a dos:</strong> respondéis cada uno por su lado, y descubrís las respuestas una al lado de la otra. A distancia, es la mejor manera de haceros las preguntas que no os atrevéis a hacer por teléfono.</li>
+<li><strong>El test de compatibilidad de pareja a dos:</strong> respondéis cada uno por su lado, y descubrís las respuestas una al lado de la otra. A distancia, es la mejor manera de <a href="/es/test-compatibilidad-pareja/">haceros las preguntas que no os atrevéis a hacer</a> por teléfono.</li>
 <li><strong>Los puntos en común:</strong> el mismo principio, sobre <a href="/es/test-puntos-comunes-pareja/">lo que os gusta, lo que odiáis, lo que haríais</a>.</li>
 <li><strong>Yo nunca:</strong> <a href="/es/yo-nunca-juego-pareja/">cada uno confiesa por su lado</a>, las respuestas aparecen juntas, y la llamada de la noche se convierte en una noche.</li>
 <li><strong>Quién de los dos:</strong> <a href="/es/quien-de-los-dos-pareja/">votáis en secreto</a>, y comparáis. Los desacuerdos dan las mejores conversaciones.</li>
 <li><strong>Quién sería capaz:</strong> «<a href="/es/quien-podria-juego-pareja/">¿quién sería capaz de olvidar un cumpleaños?</a>», «¿quién sería capaz de mudarse por un impulso?». Para reír, y para conoceros.</li>
 <li><strong>Es un 10 pero...:</strong> <a href="/es/juego-es-un-10-pero/">puntuáis cada uno los mismos defectos</a>, y veis en qué no estáis de acuerdo. Sorpresas garantizadas sobre lo que el otro perdona.</li>
-<li><strong>El <a href="/es/quiz-pareja-distancia/">test de pareja a distancia</a>:</strong> quince preguntas sobre vuestra distancia, la comunicación, las visitas, la confianza y el proyecto, para hacer los dos, cada uno en su casa.</li>
+<li><strong>El test de pareja a distancia:</strong> <a href="/es/quiz-pareja-distancia/">quince preguntas sobre vuestra distancia</a>, la comunicación, las visitas, la confianza y el proyecto, para hacer los dos, cada uno en su casa.</li>
 <li><strong>Un quiz de cultura general:</strong> cualquiera, por videollamada, cada uno con su puntuación. La competición sienta bien cuando no podéis pelearos en persona.</li>
 </ol>`,
       tip: "A distancia, un juego con dos móviles tiene una ventaja que la videollamada no tiene: obliga a responder antes de ver la respuesta del otro. Descubres lo que el otro piensa, no lo que dice cuando le estás mirando.",
@@ -62,7 +62,7 @@ const article: BlogArticleData = {
 <li><strong>La palabra de la mañana:</strong> tres palabras, no más. No es el contenido lo que cuenta, es la regularidad.</li>
 <li><strong>La cuenta atrás:</strong> el número de días hasta la próxima visita, puesto en algún sitio. No cuentas en el vacío, cuentas hacia algo.</li>
 </ol>
-<p>Estos rituales son, para una pareja a distancia, lo que los <a href="/es/blog/rituales-de-pareja/">rituales de pareja</a> son para una pareja que vive junta: el día a día que nadie decide, y que hace la relación.</p>`,
+<p>Estos rituales son, para una pareja a distancia, lo que los rituales de pareja son para una pareja que vive junta: <a href="/es/blog/rituales-de-pareja/">el día a día que nadie decide</a>, y que hace la relación.</p>`,
     },
     {
       id: "los-proyectos-en-comun",
@@ -71,10 +71,9 @@ const article: BlogArticleData = {
 <li><strong>Preparar juntos la próxima visita:</strong> no solo la fecha, el programa, un restaurante que probar, un paseo. Preparar ya es vivir un poco la visita.</li>
 <li><strong>La lista de cosas que hacer juntos algún día:</strong> un documento compartido, donde cada uno añade lo que quiere hacer con el otro: un viaje, un concierto, aprender a hacer pan. Sirve también el día del reencuentro.</li>
 <li><strong>Aprender algo juntos:</strong> un idioma, la guitarra, la foto. Una lección por semana cada uno, y os lo enseñáis.</li>
-<li><strong>El proyecto de después de la distancia:</strong> el piso, la ciudad, el barrio. Hablar de ello, mirar anuncios juntos, aunque sea para dentro de dos años. Es la actividad que más cuenta, porque es la que da a la distancia un fin, y el artículo <a href="/es/blog/cuanto-dura-una-relacion-a-distancia/">cuánto puede durar una relación a distancia</a> explica por qué ese fin lo cambia todo.</li>
+<li><strong>El proyecto de después de la distancia:</strong> el piso, la ciudad, el barrio. Hablar de ello, mirar anuncios juntos, aunque sea para dentro de dos años. Es la actividad que más cuenta, porque es la que <a href="/es/blog/cuanto-dura-una-relacion-a-distancia/">da a la distancia un fin</a>, y ese fin lo cambia todo.</li>
 </ol>
-<p>Si lleváis un tiempo sin hacer nada juntos y las llamadas se acortan, suele ser la señal de que la relación empieza a girar en vacío, y el artículo sobre <a href="/es/blog/relacion-a-distancia-se-enfria/">la relación a distancia que se enfría</a> dice cómo se reaviva. La guía sobre <a href="/es/blog/relacion-a-distancia/">la relación a distancia</a> recoge todo lo demás, de la confianza al reencuentro.</p>
-<p>Y para una noche en que queráis ir más allá de un juego, la <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-distance">evaluación de pareja, cada uno en su móvil</a>, está hecha para dos personas que no están en la misma habitación: cien preguntas, cada uno a su ritmo, y un informe que pone vuestras respuestas una al lado de la otra.</p>
+<p>Si lleváis un tiempo sin hacer nada juntos y <a href="/es/blog/relacion-a-distancia-se-enfria/">las llamadas se acortan</a>, suele ser la señal de que la relación empieza a girar en vacío.</p>
 <a href="/es/blog/relacion-a-distancia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Relación a distancia: cómo hacer que dure, y cómo saber si merece la pena</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],
