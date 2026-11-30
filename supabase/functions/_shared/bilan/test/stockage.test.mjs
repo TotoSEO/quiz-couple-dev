@@ -76,3 +76,34 @@ test('compteurs, paiement retrouvé, fichiers du rapport', async () => {
   assert.deepEqual(JSON.parse(appels[4].body), { expiresIn: 600 });
   assert.equal(url, `https://x.supabase.co/storage/v1/object/sign/bilan-rapports/${id}/r.pdf?token=abc&download=bilan-de-couple-a-et-b.pdf`);
 });
+
+test('les offres dues : la fenêtre bornée dans la base, trois lectures réunies sans doublon, les plus récentes d\'abord', async () => {
+  const avant = '2026-11-30T12:00:00.000Z';
+  const depuis = '2026-11-27T18:00:00.000Z';
+  const solo = { id: 's1', mode: 'solo', a_fini: '2026-11-30T08:00:00.000Z' };
+  // A a fini en dernier (B il y a cinq jours) : due, trouvée par la lecture sur a_fini.
+  const duoA = { id: 'd1', mode: 'duo', a_fini: '2026-11-30T05:00:00.000Z', b_fini: '2026-11-25T09:00:00.000Z' };
+  // B a fini en dernier : trouvée par les deux lectures, gardée une fois.
+  const duoB = { id: 'd2', mode: 'duo', a_fini: '2026-11-29T10:00:00.000Z', b_fini: '2026-11-30T02:00:00.000Z' };
+  const { f, appels } = fauxFetch([{ corps: [solo] }, { corps: [duoA, duoB] }, { corps: [duoB] }]);
+  const s = creerStockageRest({ url: 'https://x.supabase.co', cle: 'k', fetch: f });
+  const lignes = await s.aOffrir(avant, depuis, 25);
+  assert.deepEqual(lignes.map((l) => l.id), ['s1', 'd1', 'd2']);
+  const t = encodeURIComponent(avant), d = encodeURIComponent(depuis);
+  assert.equal(appels.length, 3);
+  for (const a of appels) assert.match(a.url, /^https:\/\/x\.supabase\.co\/rest\/v1\/bilans\?paye_le=is\.null&offre_le=is\.null&rappels_off=is\.false&/);
+  assert.ok(appels[0].url.includes('&mode=eq.solo&a_offres=not.is.null&a_fini=lt.' + t + '&a_fini=gt.' + d + '&order=a_fini.desc&select=*&limit=25'));
+  assert.ok(appels[1].url.includes('&mode=eq.duo&or=(a_offres.not.is.null,b_offres.not.is.null)&a_fini=lt.' + t + '&b_fini=lt.' + t + '&a_fini=gt.' + d + '&order=a_fini.desc'));
+  assert.ok(appels[2].url.includes('&b_fini=gt.' + d + '&order=b_fini.desc'));
+});
+
+test('réserver l\'offre : seulement si aucune n\'est partie', async () => {
+  const id = '11111111-2222-4333-8444-555555555555';
+  const { f, appels } = fauxFetch([{ corps: [{ id, offre_le: 'x' }] }, { corps: [] }]);
+  const s = creerStockageRest({ url: 'https://x.supabase.co', cle: 'k', fetch: f });
+  assert.equal((await s.reserverOffre(id, { offre_le: 'x', offre_fin: 'y' })).offre_le, 'x');
+  assert.equal(await s.reserverOffre(id, { offre_le: 'x', offre_fin: 'y' }), null);
+  assert.equal(appels[0].url, `https://x.supabase.co/rest/v1/bilans?id=eq.${id}&offre_le=is.null`);
+  assert.equal(appels[0].method, 'PATCH');
+  assert.equal(appels[0].headers.Prefer, 'return=representation');
+});

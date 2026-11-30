@@ -184,7 +184,9 @@
       "paireEmail": "L'e-mail de {{nom}}",
       "paireEmailFacultatif": "L'e-mail de {{nom}} (facultatif)",
       "paireAide": "Le lien du rapport PDF partira à ces adresses. Elles servent aussi à retrouver l'évaluation si vous fermez la page.",
-      "paireAideAutre": "Sans adresse pour {{autre}}, le lien part seulement à celle de {{moi}}."
+      "paireAideAutre": "Sans adresse pour {{autre}}, le lien part seulement à celle de {{moi}}.",
+      "offres": "J'accepte de recevoir par e-mail les offres de Quiz Couple sur ce rapport.",
+      "paireOffres": "{{nom}} accepte de recevoir par e-mail les offres de Quiz Couple sur ce rapport."
     },
     "pause": {
       "titre": "C'est enregistré",
@@ -293,6 +295,16 @@
         "latam": "Prix Amérique latine",
         "avant": "Au lieu de",
         "apres": "Prix pour l'Amérique latine :"
+      },
+      "offre": {
+        "badge": "-{{pourcent}} % · il reste {{temps}}",
+        "temps": "{{h}} h {{m}} min",
+        "tempsH": "{{h}} h",
+        "tempsMin": "{{m}} min",
+        "heure": "{{h}} h {{mm}}",
+        "fin": "Votre offre se termine le {{date}} à {{heure}}.",
+        "avant": "Prix habituel :",
+        "apres": "Prix avec votre offre :"
       }
     },
     "paiement": {

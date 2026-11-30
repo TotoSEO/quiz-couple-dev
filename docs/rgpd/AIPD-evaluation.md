@@ -47,6 +47,7 @@ personnel vers lui, jamais le fichier.
 | En seul(e) : ce que la personne imagine des réponses de l'autre (ancienne formule) | le partenaire, absent | oui, pour une partie |
 | « Le point sur ma relation » (le seul(e) depuis le 4 novembre 2026) : cinquante réponses sur sa propre relation, dont la sécurité (peur, contrôle, humiliation, isolement, violences ou menaces, relations sexuelles forcées, avec « je préfère ne pas répondre ») | la personne seule | oui ; la partie sécurité décrit aussi ce que la personne vit de la part de son ou sa partenaire |
 | Adresse e-mail | chacun | non |
+| Date de l'accord pour les offres sur ce rapport (case à part, depuis le 30 novembre 2026) et l'offre envoyée | chacun | non |
 | Empreinte salée de l'adresse IP | le créateur | non |
 | Session de paiement, montant, e-mail du reçu | le payeur | non |
 | Le rapport PDF | les deux | oui |
@@ -107,7 +108,7 @@ reste.
   - chacun peut tout effacer à tout moment ;
   - les tests sur l'emprise et la manipulation ne renvoient jamais vers l'évaluation ;
   - le point sur ma relation (4 novembre 2026) : quand les réponses de sécurité donnent l'alerte, l'écran « rapport prêt » commence par les numéros d'aide du pays, gratuits, sans barre de paiement collée, et le rapport ouvre sur « Votre sécurité d'abord » ; il ne propose jamais d'aborder ces sujets avec l'autre, seulement d'en parler à quelqu'un de confiance ou à une ligne d'écoute ;
-  - dès qu'une réponse de sécurité parle de peur, de contrôle, d'humiliation, d'isolement ou de violence, ou que la personne préfère ne pas répondre, plus aucun e-mail non demandé ne part (relance, reprise : `rappels_off`), parce qu'un sujet qui dit « le point sur votre relation » peut être lu par la personne dont on a peur ; seuls partent ceux qu'elle demande (le lien du rapport payé, son lien personnel).
+  - dès qu'une réponse de sécurité parle de peur, de contrôle, d'humiliation, d'isolement ou de violence, ou que la personne préfère ne pas répondre, plus aucun e-mail non demandé ne part (relance, reprise, offre personnelle : `rappels_off`), parce qu'un sujet qui dit « le point sur votre relation » peut être lu par la personne dont on a peur ; seuls partent ceux qu'elle demande (le lien du rapport payé, son lien personnel).
 - **Ce qui reste** : le service ne peut pas savoir qui répond sous la contrainte, ni qui lit la boîte de réception de la personne.
 - **Gravité et vraisemblance** : grave, limitée. Risque résiduel **modéré**, à garder en tête dans les textes.
 
@@ -121,7 +122,7 @@ reste.
   - le lien meurt avec l'évaluation, effacée six mois après le paiement ou tout de suite à la demande ;
   - clauses contractuelles types avec Resend, qui ne voit plus que les prénoms, l'adresse et le lien ;
   - envoi seulement aux adresses données par les personnes elles-mêmes, huit au plus par évaluation ;
-  - les e-mails « rapport prêt » et le rappel ne contiennent rien du rapport.
+  - les e-mails « rapport prêt », le rappel et l'offre personnelle ne contiennent rien du rapport.
 - **Ce qui reste** : un e-mail transféré donne le lien, donc le rapport, à qui le reçoit. L'e-mail le dit (« ce lien est personnel, ne le transférez pas »). Un PDF téléchargé échappe à l'effacement, comme toute copie que la personne garde.
 - **Gravité et vraisemblance** : importante, négligeable. Risque résiduel **faible**.
 
@@ -158,6 +159,7 @@ reste.
 | Une sauvegarde de la base (plan payant de Supabase, ou export régulier chiffré) | risque 5 | Thomas | quand les ventes commencent |
 | Relire cette analyse à chaque changement de l'évaluation, et une fois par an | suivi | Thomas | octobre 2027 au plus tard |
 | Le point sur ma relation : numéros d'aide gratuits en tête en cas d'alerte, plus d'e-mail non demandé dès un signal de sécurité | risques 2 et 4 | mis en place | fait le 4 novembre 2026 (relue ce jour-là) |
+| L'offre personnelle : une case à part, facultative, jamais cochée d'avance ; un seul e-mail, sans rien des réponses ; jamais au point après un signal de sécurité, la case n'y est même pas montrée | risques 2 et 3 | mis en place | fait le 30 novembre 2026 (relue ce jour-là) |
 
 ## 5. Validation
 

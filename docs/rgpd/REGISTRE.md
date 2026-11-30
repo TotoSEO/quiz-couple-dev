@@ -41,6 +41,7 @@ du site. Pas de délégué à la protection des données (non obligatoire).
   - en seul(e), ancienne formule, ce que la personne imagine des réponses de l'autre ;
   - en seul(e) depuis le 4 novembre 2026, « Le point sur ma relation » (`bilans.formule = 'point'`) : cinquante réponses sur sa propre relation, dont six sur la sécurité (peur, contrôle, humiliation, isolement, violences ou menaces, relations sexuelles forcées), sans situation ni supposition sur l'autre ; dès qu'une réponse de sécurité donne un signal, plus aucun e-mail non demandé (`rappels_off`) ;
   - une adresse e-mail par personne ;
+  - depuis le 30 novembre 2026, la date où chacun a coché la case qui accepte les offres de Quiz Couple sur son rapport (`a_offres`, `b_offres`), et l'offre envoyée (`offre_le`, `offre_fin`, `paiement_offre`) ;
   - une empreinte salée de l'adresse IP ;
   - les empreintes des liens personnels.
 - **Base légale** : le consentement explicite de chacun pour ses propres réponses (case cochée avant la première question). L'âge de 18 ans est exigé.
@@ -68,11 +69,11 @@ du site. Pas de délégué à la protection des données (non obligatoire).
 
 ### 3. Les e-mails de l'évaluation
 
-- **Finalité** : envoyer le lien personnel du rapport (le PDF n'est plus joint depuis le 22 octobre 2026), dire que le rapport est prêt, et le lien perdu (« Recevoir mon lien », « Retrouver mon évaluation »). Du 21 octobre au 22 novembre 2026, aussi un seul rappel 24 heures après le « prêt », et du 24 octobre au 22 novembre 2026 une seule reprise 48 heures sans rien de neuf (réponses pas finies, ou l'autre qui n'a pas fini) : arrêtés ce jour-là, faute d'effet (RELANCES_ACTIVES et REPRISES_ACTIVES de serveur.mjs).
-- **Données** : l'adresse e-mail et les prénoms. Jamais une réponse.
-- **Base légale** : l'exécution du contrat pour le rapport et les liens. Pour le message « prêt » (et, jusqu'au 22 novembre 2026, le rappel et la reprise) : annoncés sous le champ de l'adresse (la reprise seulement aux adresses données sous la phrase qui l'annonce, `a_reprise`, `b_reprise`), avec un lien d'arrêt.
-- **Durée** : celle de l'évaluation.
-- **Limite** : ces adresses ne servent à rien d'autre. Le consentement donné dit « uniquement dans le but de fournir le rapport d'évaluation », elles n'entrent donc jamais dans une liste d'envoi de conseils ou de nouveautés.
+- **Finalité** : envoyer le lien personnel du rapport (le PDF n'est plus joint depuis le 22 octobre 2026), dire que le rapport est prêt, et le lien perdu (« Recevoir mon lien », « Retrouver mon évaluation »). Du 21 octobre au 22 novembre 2026, aussi un seul rappel 24 heures après le « prêt », et du 24 octobre au 22 novembre 2026 une seule reprise 48 heures sans rien de neuf (réponses pas finies, ou l'autre qui n'a pas fini) : arrêtés ce jour-là, faute d'effet (RELANCES_ACTIVES et REPRISES_ACTIVES de serveur.mjs). Depuis le 30 novembre 2026, l'offre personnelle : un seul e-mail par évaluation, six heures après que le rapport est prêt, s'il n'est pas payé, qui propose 15 % de réduction pendant 48 heures (coeur.mjs, OFFRE_* ; serveur.mjs, `offrir`), seulement aux adresses dont la personne a coché la case des offres.
+- **Données** : l'adresse e-mail et les prénoms, et pour l'offre la date de l'accord. Jamais une réponse.
+- **Base légale** : l'exécution du contrat pour le rapport et les liens. Pour le message « prêt » (et, jusqu'au 22 novembre 2026, le rappel et la reprise) : annoncés sous le champ de l'adresse (la reprise seulement aux adresses données sous la phrase qui l'annonce, `a_reprise`, `b_reprise`), avec un lien d'arrêt. Pour l'offre personnelle, de la prospection commerciale par e-mail (article L34-5 du code des postes et des communications électroniques) : le consentement préalable de la personne, par une case à part, facultative et jamais cochée d'avance, sous le champ de l'adresse (« J'accepte de recevoir par e-mail les offres de Quiz Couple sur ce rapport »), dont la date est gardée comme preuve (article 7 du RGPD) ; il se retire par le lien d'arrêt de l'e-mail (`rappels_off`) ou en écrivant depuis la page de contact. Jamais au point sur ma relation quand une réponse de sécurité donne un signal.
+- **Durée** : celle de l'évaluation, la date de l'accord comprise.
+- **Limite** : ces adresses ne servent à rien d'autre. Le consentement donné dit « uniquement dans le but de fournir le rapport d'évaluation », elles n'entrent donc jamais dans une liste d'envoi de conseils ou de nouveautés ; l'offre personnelle ne porte que sur ce rapport, et ne part qu'aux adresses qui l'ont acceptée à part.
 
 ### 4. Les abonnés e-mail
 

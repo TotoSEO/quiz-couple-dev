@@ -184,7 +184,9 @@
       "paireEmail": "E-mailadres van {{nom}}",
       "paireEmailFacultatif": "E-mailadres van {{nom}} (optioneel)",
       "paireAide": "De link naar het rapport als pdf wordt naar deze adressen gestuurd. Jullie kunnen er ook de relatiecheck mee terugvinden als je de pagina sluit.",
-      "paireAideAutre": "Zonder adres voor {{autre}} gaat de link alleen naar het adres van {{moi}}."
+      "paireAideAutre": "Zonder adres voor {{autre}} gaat de link alleen naar het adres van {{moi}}.",
+      "offres": "Ik ga akkoord met e-mails van Quiz Couple met aanbiedingen voor dit rapport.",
+      "paireOffres": "{{nom}} gaat akkoord met e-mails van Quiz Couple met aanbiedingen voor dit rapport."
     },
     "pause": {
       "titre": "Het is opgeslagen",
@@ -293,6 +295,16 @@
         "latam": "Prijs Latijns-Amerika",
         "avant": "In plaats van",
         "apres": "Prijs voor Latijns-Amerika:"
+      },
+      "offre": {
+        "badge": "-{{pourcent}}% · nog {{temps}}",
+        "temps": "{{h}} u {{m}} min",
+        "tempsH": "{{h}} u",
+        "tempsMin": "{{m}} min",
+        "heure": "{{h}}.{{mm}}",
+        "fin": "Je aanbieding loopt af op {{date}} om {{heure}} uur.",
+        "avant": "Normale prijs:",
+        "apres": "Prijs met je aanbieding:"
       }
     },
     "paiement": {

@@ -691,6 +691,14 @@ body.bilan-focus .related-tests-section, body.bilan-focus .pqx-section { display
 .bilan-scene .bilan-prix-montant .prix-promo-apres { color: hsl(var(--primary-texte)); }
 .bilan-scene .bilan-prix .bilan-prix-code { font-weight: 600; color: hsl(var(--foreground)); }
 .bilan-scene .bilan-prix-rappel .prix-promo-avant { color: hsl(var(--muted-foreground)); }
+/* L'offre personnelle (30 novembre 2026) : la case d'accord sous l'adresse,
+   à la fin de ses propres questions (jamais cochée d'avance), et l'heure de
+   la fin de l'offre sous le prix de l'écran « rapport prêt ». */
+.bilan-scene .bilan-case--offres { margin: .8rem 0 1rem; font-size: .9rem; line-height: 1.45; color: hsl(var(--foreground)); }
+.bilan-scene .bilan-case--offres input { width: 1.2rem; height: 1.2rem; margin-top: .1rem; }
+.bilan-scene .bilan-prix .bilan-offre-fin { font-weight: 600; color: hsl(var(--foreground)); }
+.bilan-scene .bilan-offre-haut { margin: .45rem 0 .7rem; text-align: center; }
+.bilan-scene .bilan-offre-haut .promo-pastille { font-size: .86rem; padding: .3rem .8rem; }
 
 /* ── L'écran « rapport prêt » (21 octobre 2026) ──────────────────────── */
 /* Titre, aperçu chiffré, prix, case et bouton dans le premier écran d'un

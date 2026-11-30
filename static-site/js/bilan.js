@@ -137,6 +137,57 @@
     return String(html).split(esc(prixPage())).join(barre ? r.html : esc(r.prix));
   }
   function texteBoutonPayer() { return avecRegion(x('paywall.bouton'), regionOffre); }
+  // L'offre personnelle (30 novembre 2026, serveur.mjs : etat.offre, que le
+  // serveur ne donne que pendant ses 48 heures et qui fixe alors etat.prix) :
+  // le prix sans elle barré devant le prix de l'offre, à la place du prix de
+  // la page, comme le prix d'une région, une pastille « −15 % · encore
+  // 41 h 12 min » qui se met à jour, et l'heure de sa fin à l'heure du
+  // téléphone. Le temps qui reste vient des secondes que le serveur donne
+  // (etat.offre.restant), jamais de l'heure du téléphone.
+  var finOffre = 0;  // la fin de l'offre affichée, en millisecondes de Date.now()
+  function prixAvecOffre(etat) {
+    var o = etat && etat.offre;
+    if (!o || etat.paye || !(etat.prix > 0) || !(o.avant > 0) || !(o.restant > 0) || !(o.pourcent > 0)) return null;
+    var ecrit = prixEcrit(etat.prix);
+    return {
+      offre: true,
+      centimes: etat.prix,
+      prix: ecrit,
+      pourcent: o.pourcent,
+      restant: o.restant,
+      html: '<span class="prix-promo"><span class="prix-promo-avant"><span class="sr-only">' + x('paywall.offre.avant') + ' </span><s>' + esc(prixEcrit(o.avant)) + '</s></span> ' +
+        '<span class="prix-promo-apres"><span class="sr-only">' + x('paywall.offre.apres') + ' </span>' + esc(ecrit) + '</span></span>',
+    };
+  }
+  // « 41 h 12 min », « 48 h » à l'heure pile, ou « 12 min » dans la
+  // dernière heure ; les minutes entamées ne comptent pas.
+  function tempsOffre(ms) {
+    var min = Math.max(1, Math.floor(ms / 60000));
+    var h = Math.floor(min / 60), m = min % 60;
+    var cle = h > 0 ? (m > 0 || !tr('paywall.offre.tempsH', '') ? 'paywall.offre.temps' : 'paywall.offre.tempsH') : 'paywall.offre.tempsMin';
+    return remplir(tr(cle, ''), { h: nombre(h), m: nombre(m) });
+  }
+  // La pastille, le temps qui reste dans un span que la page met à jour
+  // (suivreOffre). Le texte est dans un seul span : .promo-pastille est un
+  // conteneur flex, qui mangerait l'espace avant le temps (« il reste48 h »).
+  function pastilleOffre(r) {
+    var MARQUE = '\u0001';
+    return '<span class="promo-pastille bilan-offre-pastille"><span>' +
+      esc(ins(remplir(tr('paywall.offre.badge', ''), { pourcent: nombre(r.pourcent), temps: MARQUE })))
+        .replace(MARQUE, '<span data-offre-reste>' + esc(tempsOffre(finOffre - Date.now())) + '</span>') + '</span></span>';
+  }
+  // « Votre offre se termine le mardi 2 décembre à 19 h 12. », à l'heure du
+  // téléphone ; l'heure s'écrit comme la langue l'écrit (paywall.offre.heure :
+  // « 19 h 12 », « 19:12 », « 19.12 »).
+  function finOffreTexte() {
+    var d = new Date(finOffre);
+    var date;
+    try {
+      date = new Intl.DateTimeFormat(LOCALES[LANG] || 'fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }).format(d);
+    } catch (e) { date = d.toLocaleDateString(); }
+    var heure = remplir(tr('paywall.offre.heure', '{{h}}:{{mm}}'), { h: String(d.getHours()), mm: ('0' + d.getMinutes()).slice(-2) });
+    return x('paywall.offre.fin', { date: date, heure: heure });
+  }
   function nombre(n) {
     try { return new Intl.NumberFormat(LOCALES[LANG] || 'fr-FR').format(n); } catch (e) { return String(n); }
   }
@@ -347,6 +398,29 @@
   }
   function champEmailFin(valeur, autre, aide) {
     return champEmailMoi(valeur, aide || x('creation.emailAide', { autre: autre || tr('creation.autreDefaut', '') }));
+  }
+  // La case de l'offre (30 novembre 2026), sous l'adresse à la fin de ses
+  // propres questions : jamais cochée d'avance, elle ne promet aucune
+  // réduction (on ne doit pas attendre une offre pour payer), et l'accord
+  // vaut pour les seules offres de Quiz Couple sur ce rapport. `texte` déjà
+  // échappé. Cochée, un e-mail peut proposer une réduction quelques heures
+  // après que le rapport est prêt, s'il n'est pas payé (serveur.mjs, offrir).
+  function caseOffres(id, coche, texte) {
+    return '<label class="bilan-case bilan-case--offres"><input type="checkbox" id="' + id + '"' + (coche ? ' checked' : '') + '> <span>' + texte + '</span></label>';
+  }
+  // Pas de case quand aucune offre ne pourrait partir : rapport déjà payé
+  // (l'autre a réglé pendant qu'on répondait), ou point dont les réponses de
+  // sécurité parlent de peur ou de violence, ou que la personne a préféré
+  // taire (le serveur pose alors rappels_off et n'envoie plus rien de non
+  // demandé ; même règle que lui, C.analyserPoint). Dans le doute, pas de
+  // case.
+  function offresPossibles(session) {
+    if (!session || session.paye) return false;
+    if (session.formule !== 'point') return true;
+    try {
+      var sec = C.analyserPoint(session.reponses || {}).securite;
+      return !!sec && sec.niveau === 'aucune' && !(sec.refus > 0);
+    } catch (e) { return false; }
   }
   // Un domaine mal tapé (gmial.com) : la page propose le bon, comme la porte
   // des résultats (capture.js). L'adresse sert au lien du rapport et aux
@@ -1459,6 +1533,7 @@
       mode: 'duo',
       situation: etat.situation,
       moi: etat.moi, autre: etat.autre,
+      paye: !!etat.paye,
       reponses: JSON.parse(JSON.stringify(etat.moi.reponses || {})),
       percu: null,
       nn: (etat.moi.nn || []).slice(),
@@ -1882,7 +1957,9 @@
       '<h2 class="bilan-titre">' + x('fin.paireTitre') + '</h2>' +
       '<p class="bilan-texte bilan-centre">' + x('fin.paireTexte') + '</p>' +
       champ('bilan-email', x('fin.paireEmail', { nom: a.moi.prenom }), ea, true) +
+      (offresPossibles(a) ? caseOffres('bilan-offres', !!a.moi.offres, x('fin.paireOffres', { nom: a.moi.prenom })) : '') +
       champ('bilan-email-b', x('fin.paireEmailFacultatif', { nom: b.moi.prenom }), eb, false) +
+      (offresPossibles(b) ? caseOffres('bilan-offres-b', !!(eb && b.moi.offres), x('fin.paireOffres', { nom: b.moi.prenom })) : '') +
       '<p class="bilan-note">' + x('fin.paireAide') + ' ' + x('fin.paireAideAutre', v) + '</p>' +
       '<p class="bilan-alerte" id="bilan-erreur" hidden></p>' +
       '<div class="bilan-actions">' + bouton('valider', x('fin.bouton')) + '</div>' +
@@ -1911,16 +1988,23 @@
         // Sans adresse pour l'autre, le rapport part à la même : sans le
         // rappel, qui partirait deux fois à la même boîte.
         var meme = !vb || vb.toLowerCase() === va.toLowerCase();
+        // La case de chacun vaut pour son adresse : sans adresse à lui, celle
+        // de l'autre ne lui sert que pour le lien du rapport.
+        var caseA = document.getElementById('bilan-offres'), caseB = document.getElementById('bilan-offres-b');
+        var offresA = !!(caseA && caseA.checked);
+        var offresB = !meme && !!(caseB && caseB.checked);
         btn.disabled = true;
-        appel('email', { id: paire.id, jeton: a.jeton, email: va, rappel: true, reprise: false }).then(function (r1) {
+        appel('email', { id: paire.id, jeton: a.jeton, email: va, rappel: true, reprise: false, offres: offresA }).then(function (r1) {
           if (r1.statut !== 200) { btn.disabled = false; return erreur(r1.json.erreur === 'email' ? 'creation.emailFaux' : 'erreurs.serveur'); }
           a.moi.email = r1.json.email || va;
           a.moi.rappel = true;
-          return appel('email', { id: paire.id, jeton: b.jeton, email: meme ? va : vb, rappel: !meme, reprise: false }).then(function (r2) {
+          a.moi.offres = offresA;
+          return appel('email', { id: paire.id, jeton: b.jeton, email: meme ? va : vb, rappel: !meme, reprise: false, offres: offresB }).then(function (r2) {
             btn.disabled = false;
             if (r2.statut !== 200) return erreur(r2.json.erreur === 'email' ? 'creation.emailFaux' : 'erreurs.serveur', champB);
             b.moi.email = r2.json.email || (meme ? va : vb);
             b.moi.rappel = !meme;
+            b.moi.offres = offresB;
             if (P === paire) finPaire();
           });
         }).catch(function () { btn.disabled = false; erreur('erreurs.reseau'); });
@@ -1939,6 +2023,7 @@
       mode: MODE,
       situation: etat.situation,
       moi: etat.moi, autre: etat.autre,
+      paye: !!etat.paye,
       reponses: JSON.parse(JSON.stringify(etat.moi.reponses || {})),
       // En solo, ce que la personne prête à l'autre, question par question
       // (C.INCONNU pour « je ne sais pas ») ; null à deux.
@@ -2354,6 +2439,7 @@
       mode: 'solo', formule: 'point',
       situation: {},
       moi: etat.moi, autre: etat.autre,
+      paye: !!etat.paye,
       reponses: JSON.parse(JSON.stringify(etat.moi.reponses || {})),
       percu: null,
       nn: [],
@@ -2700,6 +2786,7 @@
       '<h2 class="bilan-titre">' + x('fin.titre') + '</h2>' +
       '<p class="bilan-texte">' + x('fin.texte', { autre: session.autre.prenom }) + '</p>' +
       champEmailFin(session.moi.email || '', session.autre.prenom, unTel ? x('fin.aideTel') : '') +
+      (offresPossibles(session) ? caseOffres('bilan-offres', !!session.moi.offres, x('fin.offres')) : '') +
       '<p class="bilan-alerte" id="bilan-erreur" hidden></p>' +
       '<div class="bilan-actions">' + bouton('valider', x('fin.bouton')) + '</div>' +
       '<div class="bilan-q-bas">' + bouton('precedente', '← ' + x('fin.revenir'), 'btn-link') + '</div>', 'bilan-fin-email'));
@@ -2721,13 +2808,17 @@
         if (!email) return erreur('creation.emailManque');
         if (!emailValide(email)) return erreur('creation.emailFaux');
         b.disabled = true;
+        var caseO = document.getElementById('bilan-offres');
+        var offres = !!(caseO && caseO.checked);
         // La phrase sous le champ annonce le « prêt », le rappel et, à deux,
-        // un mot si l'autre tarde à finir (`reprise`, 24 octobre 2026).
-        appel('email', { id: session.id, jeton: session.jeton, email: email, rappel: true, reprise: session.mode !== 'solo' && !unTel }).then(function (r) {
+        // un mot si l'autre tarde à finir (`reprise`, 24 octobre 2026) ; la
+        // case de l'offre part telle quelle (30 novembre 2026).
+        appel('email', { id: session.id, jeton: session.jeton, email: email, rappel: true, reprise: session.mode !== 'solo' && !unTel, offres: offres }).then(function (r) {
           b.disabled = false;
           if (r.statut !== 200) return erreur(r.json.erreur === 'email' ? 'creation.emailFaux' : 'erreurs.serveur');
           session.moi.email = r.json.email || email;
           session.moi.rappel = true;
+          session.moi.offres = offres;
           terminer();
         }).catch(function () { b.disabled = false; erreur('erreurs.reseau'); });
       },
@@ -2896,13 +2987,14 @@
   // vient du prix que la page affiche (CFG.prixCentimes, celui des textes),
   // pour que les deux colonnes fassent toujours le total écrit dessous.
   function blocPrix(etat, promo) {
-    var r = prixRegion(etat);
+    var r = prixAvecOffre(etat) || prixRegion(etat);
     var c = r ? r.centimes : (CFG.prixCentimes || etat.prix || 0);
     var deux = MODE !== 'solo' && c > 0;
     var comparaison = FORMULE === 'point' ? tr('paywall.comparaison', '') : '';
-    var pastille = r ? r.badge : promo ? promo.badge : '';
+    var pastille = r ? (r.offre ? '' : r.badge) : promo ? promo.badge : '';
     var html = '<div class="bilan-prix' + (deux ? ' bilan-prix--deux' : '') + '">' +
-      (pastille ? '<p class="bilan-prix-pastille"><span class="promo-pastille">' + esc(pastille) + '</span></p>' : '');
+      (r && r.offre ? '<p class="bilan-prix-pastille">' + pastilleOffre(r) + '</p>'
+        : pastille ? '<p class="bilan-prix-pastille"><span class="promo-pastille">' + esc(pastille) + '</span></p>' : '');
     if (deux) {
       var chacun = prixEcrit(Math.round(c / 2));
       var part = function (p, rang) {
@@ -2916,6 +3008,7 @@
     return html +
       '<p class="bilan-prix-montant">' + (deux ? '<span class="bilan-prix-egal" aria-hidden="true">=</span> ' : '') +
       (r ? avecRegion(x('paywall.prix'), r, true) : avecPromo(x('paywall.prix'), !!promo)) + '</p>' +
+      (r && r.offre ? '<p class="bilan-note bilan-offre-fin">' + finOffreTexte() + '</p>' : '') +
       (promo && !r ? '<p class="bilan-note bilan-prix-code">' + esc(promo.code) + '</p>' : '') +
       (comparaison ? '<p class="bilan-note bilan-prix-cine">' + x('paywall.comparaison') + '</p>' : '') +
       '<p class="bilan-note">' + x('paywall.prixAide', { autre: etat.autre.prenom }) + '</p></div>' +
@@ -3041,7 +3134,17 @@
     // La réduction, seulement si le serveur dit qu'il l'appliquera (une
     // fonction plus ancienne ne le dit pas : rien n'est affiché).
     var promo = promoAffichee(etat.promo ? true : false);
-    var r = regionOffre = prixRegion(etat);
+    var r = regionOffre = prixAvecOffre(etat) || prixRegion(etat);
+    if (r && r.offre) {
+      finOffre = Date.now() + r.restant * 1000;
+      // L'offre se voit dès l'arrivée, sous le titre de l'écran « prêt » :
+      // l'e-mail l'a promise.
+      if (pret) {
+        var haut = '<p class="bilan-offre-haut">' + pastilleOffre(r) + '</p>';
+        var finTitre = tete.indexOf('</h2>');
+        tete = finTitre >= 0 ? tete.slice(0, finTitre + 5) + haut + tete.slice(finTitre + 5) : haut + tete;
+      }
+    }
     var achat = '<div class="bilan-achat" id="bilan-achat">' + blocPrix(etat, promo) +
       // Sans adresse connue (évaluation d'avant le 20 octobre 2026), le champ
       // reste ici ; sinon il est replié sous le sommaire.
@@ -3243,6 +3346,7 @@
     var autre = res.role === 'a' ? res.b : res.a;
     var etat = {
       paiementOuvert: res.paiementOuvert, paiementTest: res.paiementTest, promo: res.promo || null, prix: res.prix, region: res.region || null,
+      offre: res.offre || null,
       moi: { prenom: moi.prenom, genre: moi.genre, email: res.moiEmail || null }, autre: { prenom: autre.prenom, genre: autre.genre },
     };
     var ap = res.apercu || null;
@@ -3261,6 +3365,31 @@
     ACTIONS = actionsOffre(entree, MODE);
     surveillerColle();
     surveillerAchat(entree, MODE);
+    suivreOffre(entree);
+  }
+
+  // Pendant l'offre personnelle, l'écran « rapport prêt » compte sa visite
+  // (offre_perso_vue) et tient la pastille à l'heure ; à la fin de l'offre,
+  // il se redessine avec le prix habituel (le serveur ne donne plus l'offre).
+  // Jamais sous les doigts de quelqu'un qui écrit : on attend le passage
+  // suivant.
+  function suivreOffre(entree) {
+    if (!regionOffre || !regionOffre.offre) return;
+    compterVue('offre_perso_vue', { mode: MODE, id: entree.id, formule: FORMULE });
+    var maj = function () {
+      if (!racine.querySelector('[data-offre-reste]')) return;
+      var reste = finOffre - Date.now();
+      if (reste <= 0) {
+        var actif = document.activeElement;
+        if (actif && racine.contains(actif) && /INPUT|TEXTAREA/.test(actif.tagName) && actif.type !== 'checkbox') return;
+        arreterMinuteur();
+        return ouvrirResultat(entree);
+      }
+      var t = tempsOffre(reste);
+      racine.querySelectorAll('[data-offre-reste]').forEach(function (el) { if (el.textContent !== t) el.textContent = t; });
+    };
+    minuteur = setInterval(maj, 20000);
+    verifAttente = maj;
   }
 
   // ── Le point : l'écran « votre point est prêt » ─────────────────────────
@@ -3331,6 +3460,7 @@
       var alerte = !!(ap && ap.securite === 'alerte');
       var etat = {
         paiementOuvert: res.paiementOuvert, paiementTest: res.paiementTest, promo: null, prix: res.prix, region: res.region || null,
+        offre: res.offre || null,
         moi: { prenom: moi.prenom, genre: moi.genre, email: res.moiEmail || null }, autre: { prenom: autre.prenom, genre: autre.genre },
         // Pas de barre collée qui pousse à payer quand les réponses parlent
         // de violence : les numéros d'aide passent d'abord.
@@ -3346,6 +3476,7 @@
       ACTIONS = actionsOffre(entree, 'solo');
       surveillerColle();
       surveillerAchat(entree, 'solo');
+      suivreOffre(entree);
     }).catch(function () { messageErreur('reseau', function () { aDebloquerPoint(entree, res, message); }); });
   }
 

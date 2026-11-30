@@ -1108,6 +1108,150 @@ export function messageRelance(o) { return messageRappel('relance', o); }
 // { sujet, html, texte } : la reprise, une fois, 48 heures sans rien de neuf.
 export function messageReprise(o) { return messageRappel('reprise', o); }
 
+// L'offre personnelle (30 novembre 2026, coeur.mjs : OFFRE_POURCENT,
+// OFFRE_HEURES), envoyée une fois, à une adresse donnée avec la case qui la
+// permet, quand le rapport attend depuis quelques heures. Le sujet dit
+// l'offre (L122-8 du Code de la consommation : une offre promotionnelle par
+// e-mail se reconnaît dès sa réception) ; le corps dit ses conditions : la
+// réduction, sa durée, qu'elle s'applique toute seule au paiement, puis que
+// le prix habituel revient (L122-9). Aucun montant en euros : le prix dépend
+// de la région du téléphone qui paiera (coeur.mjs, PRIX_REGIONS), et la page
+// l'affiche, barré puis réduit. Rien du contenu du rapport, comme les autres.
+// Les variantes *Solo : seul(e) et le point, là où la langue distingue.
+const TEXTES_OFFRE = {
+  fr: {
+    sujet: '−{pourcent} % sur votre rapport, pendant {heures} heures',
+    avant: 'Votre rapport vous attend : la réduction s\'applique toute seule au paiement.',
+    titre: '−{pourcent} % sur votre rapport',
+    phrase: 'Votre rapport est prêt : vos réponses et celles de {autre} sont comparées, question par question.',
+    phraseSolo: 'Votre rapport est prêt : vous avez répondu aux cent questions.',
+    phrasePoint: 'Votre rapport est prêt : vous avez répondu aux 50 questions.',
+    ticketPrix: '−{pourcent} %',
+    ticketPhrase: 'Pendant {heures} heures, sans code à taper',
+    bouton: 'Voir notre rapport à −{pourcent} %',
+    boutonSolo: 'Voir mon rapport à −{pourcent} %',
+    note: 'La réduction s\'applique toute seule au paiement. Après {heures} heures, le prix habituel revient.',
+    seul: 'C\'est la seule offre que nous vous enverrons pour ce rapport.',
+    pied: 'Vous recevez ce message parce que vous avez accepté de recevoir les offres de Quiz Couple sur ce rapport, en donnant cette adresse sur quiz-couple.com.',
+  },
+  en: {
+    sujet: '{pourcent}% off your report, for {heures} hours',
+    avant: 'Your report is waiting: the discount applies automatically at checkout.',
+    titre: '{pourcent}% off your report',
+    phrase: 'Your report is ready: your answers and {autre}\'s have been compared, question by question.',
+    phraseSolo: 'Your report is ready: you answered the hundred questions.',
+    phrasePoint: 'Your report is ready: you answered the 50 questions.',
+    ticketPrix: '−{pourcent}%',
+    ticketPhrase: 'For {heures} hours, no code needed',
+    bouton: 'See our report at {pourcent}% off',
+    boutonSolo: 'See my report at {pourcent}% off',
+    note: 'The discount applies automatically at checkout. After {heures} hours, the usual price is back.',
+    seul: 'This is the only offer we\'ll send you for this report.',
+    pied: 'You\'re receiving this email because you agreed to receive Quiz Couple offers about this report when you gave this address on quiz-couple.com.',
+  },
+  es: {
+    sujet: '−{pourcent} % en vuestro informe, durante {heures} horas',
+    sujetSolo: '−{pourcent} % en tu informe, durante {heures} horas',
+    avant: 'Vuestro informe os espera: el descuento se aplica solo al pagar.',
+    avantSolo: 'Tu informe te espera: el descuento se aplica solo al pagar.',
+    titre: '−{pourcent} % en vuestro informe',
+    titreSolo: '−{pourcent} % en tu informe',
+    phrase: 'Vuestro informe está listo: tus respuestas y las de {autre} ya están comparadas, pregunta por pregunta.',
+    phraseSolo: 'Tu informe está listo: respondiste a las cien preguntas.',
+    phrasePoint: 'Tu informe está listo: respondiste a las 50 preguntas.',
+    ticketPrix: '−{pourcent} %',
+    ticketPhrase: 'Durante {heures} horas, sin ningún código',
+    bouton: 'Ver nuestro informe con un −{pourcent} %',
+    boutonSolo: 'Ver mi informe con un −{pourcent} %',
+    note: 'El descuento se aplica solo al pagar. Pasadas {heures} horas, vuelve el precio habitual.',
+    seul: 'Es la única oferta que te enviaremos para este informe.',
+    pied: 'Recibes este mensaje porque aceptaste recibir las ofertas de Quiz Couple sobre este informe al indicar esta dirección en quiz-couple.com.',
+  },
+  de: {
+    sujet: '−{pourcent} % auf euren Bericht, {heures} Stunden lang',
+    sujetSolo: '−{pourcent} % auf deinen Bericht, {heures} Stunden lang',
+    avant: 'Euer Bericht wartet: Der Rabatt wird beim Bezahlen automatisch abgezogen.',
+    avantSolo: 'Dein Bericht wartet: Der Rabatt wird beim Bezahlen automatisch abgezogen.',
+    titre: '−{pourcent} % auf euren Bericht',
+    titreSolo: '−{pourcent} % auf deinen Bericht',
+    phrase: 'Euer Bericht ist fertig: Deine Antworten und die von {autre} sind verglichen, Frage für Frage.',
+    phraseSolo: 'Dein Bericht ist fertig: Du hast die hundert Fragen beantwortet.',
+    phrasePoint: 'Dein Bericht ist fertig: Du hast die 50 Fragen beantwortet.',
+    ticketPrix: '−{pourcent} %',
+    ticketPhrase: '{heures} Stunden lang, ohne Code',
+    bouton: 'Unseren Bericht mit −{pourcent} % ansehen',
+    boutonSolo: 'Meinen Bericht mit −{pourcent} % ansehen',
+    note: 'Der Rabatt wird beim Bezahlen automatisch abgezogen. Nach {heures} Stunden gilt wieder der normale Preis.',
+    seul: 'Das ist das einzige Angebot, das wir dir für diesen Bericht schicken.',
+    pied: 'Du bekommst diese Nachricht, weil du zugestimmt hast, Angebote von Quiz Couple zu diesem Bericht zu erhalten, als du diese Adresse auf quiz-couple.com angegeben hast.',
+  },
+  it: {
+    sujet: '−{pourcent}% sul vostro report, per {heures} ore',
+    sujetSolo: '−{pourcent}% sul tuo report, per {heures} ore',
+    avant: 'Il vostro report vi aspetta: lo sconto si applica da solo al pagamento.',
+    avantSolo: 'Il tuo report ti aspetta: lo sconto si applica da solo al pagamento.',
+    titre: '−{pourcent}% sul vostro report',
+    titreSolo: '−{pourcent}% sul tuo report',
+    phrase: 'Il vostro report è pronto: le tue risposte e quelle di {autre} sono confrontate, domanda per domanda.',
+    phraseSolo: 'Il tuo report è pronto: hai risposto alle cento domande.',
+    phrasePoint: 'Il tuo report è pronto: hai risposto alle 50 domande.',
+    ticketPrix: '−{pourcent}%',
+    ticketPhrase: 'Per {heures} ore, senza nessun codice',
+    bouton: 'Vedere il nostro report con il −{pourcent}%',
+    boutonSolo: 'Vedere il mio report con il −{pourcent}%',
+    note: 'Lo sconto si applica da solo al pagamento. Dopo {heures} ore, torna il prezzo abituale.',
+    seul: 'È l\'unica offerta che ti invieremo per questo report.',
+    pied: 'Ricevi questo messaggio perché hai accettato di ricevere le offerte di Quiz Couple su questo report, indicando questo indirizzo su quiz-couple.com.',
+  },
+  nl: {
+    sujet: '{pourcent}% korting op jullie rapport, {heures} uur lang',
+    sujetSolo: '{pourcent}% korting op je rapport, {heures} uur lang',
+    avant: 'Jullie rapport wacht op je: de korting gaat er bij het betalen vanzelf af.',
+    avantSolo: 'Je rapport wacht op je: de korting gaat er bij het betalen vanzelf af.',
+    titre: '{pourcent}% korting op jullie rapport',
+    titreSolo: '{pourcent}% korting op je rapport',
+    phrase: 'Jullie rapport is klaar: jouw antwoorden en die van {autre} zijn vergeleken, vraag voor vraag.',
+    phraseSolo: 'Je rapport is klaar: je hebt de honderd vragen beantwoord.',
+    phrasePoint: 'Je rapport is klaar: je hebt de 50 vragen beantwoord.',
+    ticketPrix: '−{pourcent}%',
+    ticketPhrase: '{heures} uur lang, zonder code',
+    bouton: 'Bekijk ons rapport met {pourcent}% korting',
+    boutonSolo: 'Bekijk mijn rapport met {pourcent}% korting',
+    note: 'De korting gaat er bij het betalen vanzelf af. Na {heures} uur geldt weer de gewone prijs.',
+    seul: 'Dit is de enige aanbieding die we je voor dit rapport sturen.',
+    pied: 'Je krijgt dit bericht omdat je hebt ingestemd met aanbiedingen van Quiz Couple over dit rapport, toen je dit adres op quiz-couple.com opgaf.',
+  },
+};
+
+// { sujet, html, texte } : l'offre personnelle. `pourcent` et `heures`
+// viennent de coeur.mjs (le serveur les passe).
+export function messageOffre(o) {
+  const { lang, mode, moi, autre, url, arret, pourcent, heures } = o;
+  const t = TEXTES_RAPPEL[lang] || TEXTES_RAPPEL.fr;
+  const f = TEXTES_OFFRE[lang] || TEXTES_OFFRE.fr;
+  const point = o.formule === 'point';
+  const solo = mode === 'solo' || point;
+  const tp = point ? textesPoint(lang).rappel : null;
+  const pick = (cle) => (solo && f[cle + 'Solo'] !== undefined ? f[cle + 'Solo'] : f[cle]);
+  const v = { moi, autre, pourcent, heures };
+  const r = (s) => remplir(s, v);
+  const tout = {
+    lang, bonjour: r(moi ? t.bonjour : t.bonjourSans), alt: t.alt, signature: t.signature,
+    pied: f.pied, arret: (tp && tp.arret) || t.arret, arretUrl: arret, url,
+    sujet: r(pick('sujet')),
+    avant: r(pick('avant')),
+    titre: r(pick('titre')),
+    phrase: r(point ? f.phrasePoint : solo ? f.phraseSolo : f.phrase),
+    puces: (tp ? tp.puces : solo ? t.pucesSolo : t.puces).map(r),
+    ticket: { barre: null, prix: r(f.ticketPrix), phrase: r(f.ticketPhrase) },
+    bouton: r(pick('bouton')),
+    note: r(f.note),
+    seul: f.seul,
+  };
+  const sujet = insec(tout.sujet, lang);
+  return { sujet, html: carte({ ...tout, sujet }), texte: texteCarte(tout) };
+}
+
 // L'envoi par l'API de Resend. Renvoie { ok, id } ou lève une erreur.
 export function creerCourriel({ cle, fetch: f = fetch }) {
   return {

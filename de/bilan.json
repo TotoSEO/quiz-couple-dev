@@ -184,7 +184,9 @@
       "paireEmail": "E-Mail von {{nom}}",
       "paireEmailFacultatif": "E-Mail von {{nom}} (freiwillig)",
       "paireAide": "Der Link zum Bericht als PDF geht an diese Adressen. Mit ihnen findet ihr die Analyse auch wieder, wenn ihr die Seite schließt.",
-      "paireAideAutre": "Ohne Adresse für {{autre}} geht der Link nur an die Adresse von {{moi}}."
+      "paireAideAutre": "Ohne Adresse für {{autre}} geht der Link nur an die Adresse von {{moi}}.",
+      "offres": "Ich bin einverstanden, per E-Mail Angebote von Quiz Couple zu diesem Bericht zu erhalten.",
+      "paireOffres": "{{nom}} ist einverstanden, per E-Mail Angebote von Quiz Couple zu diesem Bericht zu erhalten."
     },
     "pause": {
       "titre": "Ist gespeichert",
@@ -293,6 +295,16 @@
         "latam": "Preis für Lateinamerika",
         "avant": "Statt",
         "apres": "Preis für Lateinamerika:"
+      },
+      "offre": {
+        "badge": "-{{pourcent}} % · noch {{temps}}",
+        "temps": "{{h}} Std. {{m}} Min.",
+        "tempsH": "{{h}} Std.",
+        "tempsMin": "{{m}} Min.",
+        "heure": "{{h}}:{{mm}}",
+        "fin": "Dein Angebot endet am {{date}} um {{heure}} Uhr.",
+        "avant": "Normaler Preis:",
+        "apres": "Preis mit deinem Angebot:"
       }
     },
     "paiement": {

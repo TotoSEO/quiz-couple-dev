@@ -184,7 +184,9 @@
       "paireEmail": "L'e-mail di {{nom}}",
       "paireEmailFacultatif": "L'e-mail di {{nom}} (facoltativa)",
       "paireAide": "Il link al report in PDF sarà inviato a questi indirizzi. Servono anche a ritrovare la valutazione se chiudete la pagina.",
-      "paireAideAutre": "Senza indirizzo per {{autre}}, il link arriva solo a quello di {{moi}}."
+      "paireAideAutre": "Senza indirizzo per {{autre}}, il link arriva solo a quello di {{moi}}.",
+      "offres": "Accetto di ricevere via e-mail offerte di Quiz Couple su questo report.",
+      "paireOffres": "{{nom}} accetta di ricevere via e-mail offerte di Quiz Couple su questo report."
     },
     "pause": {
       "titre": "È salvato",
@@ -293,6 +295,16 @@
         "latam": "Prezzo per l'America Latina",
         "avant": "Invece di",
         "apres": "Prezzo per l'America Latina:"
+      },
+      "offre": {
+        "badge": "-{{pourcent}}% · ancora {{temps}}",
+        "temps": "{{h}} h {{m}} min",
+        "tempsH": "{{h}} h",
+        "tempsMin": "{{m}} min",
+        "heure": "{{h}}:{{mm}}",
+        "fin": "La tua offerta scade {{date}}, ore {{heure}}.",
+        "avant": "Prezzo abituale:",
+        "apres": "Prezzo con la tua offerta:"
       }
     },
     "paiement": {

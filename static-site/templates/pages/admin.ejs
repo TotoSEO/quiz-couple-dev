@@ -466,6 +466,17 @@
             <div id="admin-bilan-point" class="stats-list"><p class="text-center text-muted-foreground py-6">Chargement...</p></div>
           </div>
 
+          <%# L'offre personnelle (30 novembre 2026) : get_bilan_offres par admin-stats, sa propre lecture (loadBilanOffre, admin.js). %>
+          <div class="stats-panel">
+            <div class="stats-panel-head">
+              <div class="stats-panel-titre">
+                <h2 class="stats-panel-title">L'offre −15 %</h2>
+                <%- aide(`Depuis le 30 novembre 2026 : six heures après que le rapport est prêt, s'il n'est pas payé, un seul e-mail propose 15 % de réduction pendant 48 heures, à qui a coché la case des offres en donnant son adresse. Accords : cases cochées. Offres : évaluations qui ont reçu l'e-mail (une évaluation à deux peut en recevoir deux). Vues : l'écran « prêt » ouvert pendant l'offre, une fois par visite. Ventes : rapports payés au prix de l'offre, comptés par la base au paiement. Rien ne part pendant une réduction pour tous ni pendant les trente jours qui suivent.`) %>
+              </div>
+            </div>
+            <div id="admin-bilan-offre" class="stats-list"><p class="text-center text-muted-foreground py-6">Chargement...</p></div>
+          </div>
+
           <details class="stats-details" id="admin-bilan-celib-details">
             <summary>
               <span class="stats-details-titre">Seul(e) : où en sont-ils ?</span>
