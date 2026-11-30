@@ -2491,7 +2491,12 @@ export const BLOG_ARTICLES = [
   { internalSlug: 'ascendant-astrologique-en-amour', category: 'astrologie', featuredImage: '/blog/ascendant-astrologique-en-amour.webp', slugs: { fr: 'ascendant-astrologique-en-amour', en: 'rising-sign-in-love', es: 'ascendente-en-el-amor', de: 'aszendent-in-der-liebe', it: 'ascendente-in-amore', nl: 'ascendant-in-de-liefde' }, publishedAt: '2027-04-02T08:30:00+02:00' },
 ];
 
-// Author data
+// Author data. Les fichiers d'articles (data/blog/<langue>/*.ts) écrivent
+// `author: AUTHORS['thomas']` et importent encore `@/data/blog/authors` : ce
+// sont des restes de l'ancienne application React, que rien n'exécute.
+// generate.js lit ces fichiers comme du texte et remplace AUTHORS['…'] par
+// l'objet ci-dessous (auteurDuSite) ; data/blog/authors.ts, qui en gardait une
+// copie à tenir à jour à part, est retiré depuis le 30 novembre 2026.
 export const AUTHORS = {
   thomas: {
     id: 'thomas',

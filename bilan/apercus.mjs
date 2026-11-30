@@ -41,12 +41,13 @@ const COUPLES = {
 // rapport : la couverture, la lettre du début, la synthèse, les profils, la
 // façon de fonctionner à deux, les conversations, le climat, le début du
 // domaine par domaine et le plan (depuis la version 5 du rapport, le
-// 29 novembre 2026 ; la carte et la synthèse de fin restent faites, pour
-// l'accueil et les encarts qui les montrent). La page d'ouverture de chapitre
-// n'y est plus (20 octobre 2026, Thomas : ce n'est pas un avantage à mettre
-// en avant).
-const PAGES = ['couverture', 'lecture', 'synthese', 'carte', 'profils', 'dynamiques', 'conversations', 'climat', 'domaines', 'fin', 'plan'];
-const NOMS = { couverture: 'couverture', lecture: 'lecture', synthese: 'synthese', carte: 'carte', profils: 'profils', dynamiques: 'dynamiques', conversations: 'conversation', climat: 'climat', domaines: 'domaine', fin: 'fin', plan: 'plan' };
+// 29 novembre 2026). L'accueil et les encarts ne montrent que la synthèse
+// (et la page du point) : la carte des domaines et la synthèse de fin, que
+// plus rien n'affichait, ne sont plus faites depuis le 30 novembre 2026. La
+// page d'ouverture de chapitre n'y est plus (20 octobre 2026, Thomas : ce
+// n'est pas un avantage à mettre en avant).
+const PAGES = ['couverture', 'lecture', 'synthese', 'profils', 'dynamiques', 'conversations', 'climat', 'domaines', 'plan'];
+const NOMS = { couverture: 'couverture', lecture: 'lecture', synthese: 'synthese', profils: 'profils', dynamiques: 'dynamiques', conversations: 'conversation', climat: 'climat', domaines: 'domaine', plan: 'plan' };
 // 240 px de large, exprès (19 octobre 2026, Thomas : « ça doit rester affiché
 // en tout petit et illisible volontairement pour éviter toute copie sans
 // payer ») : la mise en page se devine, le texte ne se lit pas, même ouvert
