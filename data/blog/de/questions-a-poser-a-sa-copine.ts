@@ -129,8 +129,7 @@ const article: BlogArticleData = {
 <li>Magst du ein Überraschungswochenende lieber oder einen Plan, den wir zusammen vorbereiten?</li>
 <li>Welches Kompliment von mir hast du nie vergessen?</li>
 <li>Jetzt sofort: Was würde dir Freude machen?</li>
-</ol>
-<p>Dir wird auffallen, dass diese Reihe Türen öffnet. Wenn ihr im Vertrauen weitergehen wollt, übernehmen die <a href="/de/blog/intime-fragen-fuer-paare/">intimen Fragen für Paare</a> an dieser Stelle, mit dem Temperaturanstieg, der dazugehört.</p>`,
+</ol>`,
     },
     {
       id: 'alltag-und-zukunft',

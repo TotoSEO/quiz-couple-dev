@@ -129,8 +129,7 @@ const article: BlogArticleData = {
 <li>Do you prefer a surprise weekend or a plan we prepare together?</li>
 <li>What's the compliment I gave you that you've never forgotten?</li>
 <li>Right now, this second: what would make you happy?</li>
-</ol>
-<p>You'll notice this set opens doors. If you feel like going further into confidences, the <a href="/en/blog/intimate-questions-for-couples/">intimate questions for couples</a> take over from there, with the rise in temperature that goes with it.</p>`,
+</ol>`,
     },
     {
       id: 'daily-life-and-future',

@@ -33,7 +33,7 @@ const article: BlogArticleData = {
 <tr><td>Ti senti sola nella relazione</td><td>La presenza fisica non sostituisce l'investimento emotivo.</td></tr>
 <tr><td>Si impegna per gli amici e il lavoro, ma non per te</td><td>La capacità c'è. La motivazione no.</td></tr>
 </tbody></table></div>
-<p>C'è una variante che torna spesso in quella prima riga: proponi qualcosa, lui dice di sì, e disdice un'ora prima. Una volta non vuol dire niente. Quando diventa un'abitudine, <a href="/it/blog/annulla-all-ultimo-momento/">quello che succede subito dopo la disdetta</a> ti dice più della disdetta stessa.</p>`,
+<p>C'è una variante che torna spesso in quella prima riga: proponi qualcosa, lui dice di sì, e <a href="/it/blog/annulla-all-ultimo-momento/">disdice un'ora prima</a>. Una volta non vuol dire niente. Quando diventa un'abitudine, quello che succede subito dopo la disdetta ti dice più della disdetta stessa.</p>`,
     },
     {
       id: 'perche-gli-uomini-smettono',

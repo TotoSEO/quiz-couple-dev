@@ -124,7 +124,7 @@ const article: BlogArticleData = {
         {
           id: 'ob-er-dich-liebt',
           title: "Und um zu wissen, ob er dich liebt, was fragt man da?",
-          content: `<p>Keine Zauberfrage bringt jemanden dazu, «ich liebe dich» zu sagen, wenn er es nicht meint. Die Antworten auf die Fragen 46 bis 60 zeichnen dafür ein sehr klares Bild: wer sich in das Gespräch investiert, wer sich erinnert, wer sich mit dir in die Zukunft denkt, antwortet dir weit jenseits der Worte. Und wenn der Zweifel trotz seiner Antworten bleibt, brauchst du keine weitere Frage, sondern ein Leseraster: ob <a href="/de/liebt-er-sie-mich-heimlich-test/">er dich heimlich liebt</a>, zeigt sich im Verhalten, nicht in Erklärungen.</p>`,
+          content: `<p>Keine Zauberfrage bringt jemanden dazu, «ich liebe dich» zu sagen, wenn er es nicht meint. Die Antworten auf die Fragen 46 bis 60 zeichnen dafür ein sehr klares Bild: wer sich in das Gespräch investiert, wer sich erinnert, wer sich mit dir in die Zukunft denkt, antwortet dir weit jenseits der Worte.</p>`,
         },
       ],
     },

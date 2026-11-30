@@ -139,7 +139,7 @@ const article: BlogArticleData = {
 <a class="blog-cta-btn" href="/test-amour-ou-amitie/">Démêler ce que je ressens</a>
 <p class="blog-cta-note">Gratuit &middot; Sans inscription &middot; Résultat immédiat</p>
 </div>
-<p>Et le jour où le début de relation devient officiellement une relation, le questionnaire change de registre. Les <a href="/blog/questions-a-poser-a-son-copain/">questions à poser à son copain</a> et les <a href="/blog/questions-a-poser-a-sa-copine/">questions à poser à sa copine</a> prennent le relais, avec l'immense collection de <a href="/questions-couple/">questions pour couple</a> en réserve pour toutes les soirées d'après. Tu verras : les meilleures conversations sont encore devant vous.</p>
+<p>Et le jour où le début de relation devient officiellement une relation, le questionnaire change de registre. Tu verras : les meilleures conversations sont encore devant vous.</p>
 <a href="/blog/questions-a-poser-a-son-crush/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">100 questions à poser à son crush, du premier message au premier rendez-vous</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

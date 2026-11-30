@@ -40,7 +40,7 @@ const article: BlogArticleData = {
 
 <li><p><strong>La curiosidad:</strong> empieza a querer saber. No por cortesía: retiene lo que dices y lo retoma tres días después. Es la primera etapa que cuenta de verdad, porque exige un esfuerzo.</p></li>
 
-<li><p><strong>La comodidad:</strong> se relaja. Se atreve a estar cansado, de mal humor, ridículo delante de ti. Muchos hombres aprendieron a no mostrar esos estados, así que mostrarlos es una señal fuerte aunque no se parezca en nada a lo romántico.</p></li>
+<li><p><strong>La comodidad:</strong> se relaja. Se atreve a estar cansado, de mal humor, ridículo delante de ti. Muchos hombres <a href="/es/test-me-quiere-en-secreto/">aprendieron a no mostrar esos estados</a>, así que mostrarlos es una señal fuerte aunque no se parezca en nada a lo romántico.</p></li>
 
 <li><p><strong>La costumbre:</strong> entras en sus automatismos. Te incluye en sus frases sin pensarlo, te cuenta su día antes de saber por qué. Es la etapa más silenciosa y la más decisiva.</p></li>
 
@@ -112,7 +112,7 @@ const article: BlogArticleData = {
 
 <p><strong>«Hay que darle celos para acelerar.»</strong> Eso produce agitación, no apego. La agitación se cae en tres días; el apego se construye por repetición tranquila.</p>
 
-<p><strong>«Si fuera el bueno, sería evidente.»</strong> Para algunos sí, para muchos no. La duda al principio es normal y no dice nada de lo que viene después. Si la pregunta va en el otro sentido, poner palabras a <a href="/es/test-estoy-enamorado/">lo que sientes tú, amor o simple atracción</a>, a veces ayuda más que una noche dándole vueltas.</p>`,
+<p><strong>«Si fuera el bueno, sería evidente.»</strong> Para algunos sí, para muchos no. La duda al principio es normal y no dice nada de lo que viene después.</p>`,
     },
     {
       id: 'preguntas-frecuentes',
@@ -121,7 +121,7 @@ const article: BlogArticleData = {
 Los márgenes varían enormemente de una persona a otra. Lo más habitual son unas semanas para la comodidad y de dos a cuatro meses para la falta. ¿Un hombre que «lo sabe» a los tres días? Suele estar confundiendo atracción con sentimiento.</p>
 
 <p><strong>¿Cómo saber si siente algo sin preguntárselo?</strong><br>
-Mirando lo que hace cuando no hay nada que ganar: un mensaje sin motivo, un favor sin público. Si la duda persiste y él no dice nada, <a href="/es/test-me-quiere-en-secreto/">las señales de que te quiere en secreto</a> se pueden enumerar, y son concretas.</p>
+Mirando lo que hace cuando no hay nada que ganar: un mensaje sin motivo, un favor sin público.</p>
 
 <p><strong>¿Pueden nacer sentimientos después de la amistad?</strong><br>
 Sí, y es incluso uno de los caminos más sólidos, porque las etapas 2, 3 y 4 ya están superadas. Lo que falta es el vuelco, y suele dispararlo una ausencia.</p>

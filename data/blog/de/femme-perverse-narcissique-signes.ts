@@ -27,7 +27,7 @@ const article: BlogArticleData = {
       title: "Warum nie darüber gesprochen wird (und warum ihr das passt)",
       content: `<p>Fangen wir beim Tabu an, denn es ist Teil des Problems. Ein Mann, der erzählt, dass seine Partnerin ihn kleinmacht, kontrolliert und an seinem Verstand zweifeln lässt, was hört er normalerweise zurück? «Sie hat eben Charakter!», «Bist du nicht ein bisschen dramatisch?», oder der große Klassiker: «Was hast du gemacht, dass sie so wird?»</p>
 <p>Ergebnis: Männer schweigen. Und dieses Schweigen ist kein Detail, es ist ein Spielfeld. <strong>Eine Manipulatorin weiß genau, dass das Wort ihres Opfers weniger zählen wird als ihres.</strong> Das ist sogar, wie wir sehen werden, ein zentrales Stück ihres Systems.</p>
-<p>Im Kern ist das Funktionieren identisch mit dem, was im Leitfaden zum <a href="/de/blog/narzisst-in-der-liebe/">Narzissten in der Liebe</a> beschrieben wird: ein strukturelles Bedürfnis zu dominieren, um zu existieren, der andere als Treibstoff, der Zyklus aus Idealisierung, Abwertung und Verstoßung. Was sich ändert, ist die Verpackung, und die lohnt den Umweg.</p>`,
+<p>Im Kern funktioniert es genauso wie bei einem Mann: ein strukturelles Bedürfnis zu dominieren, um zu existieren, der andere als Treibstoff, <a href="/de/blog/narzisst-in-der-liebe/">der Zyklus aus Idealisierung, Abwertung und Verstoßung</a>. Was sich ändert, ist die Verpackung, und die lohnt den Umweg.</p>`,
     },
     {
       id: 'ihre-masken',

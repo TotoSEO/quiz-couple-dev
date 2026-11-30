@@ -186,7 +186,7 @@ const article: BlogArticleData = {
 <a class="blog-cta-btn" href="/en/does-he-she-secretly-love-me-test/">Check whether she likes me</a>
 <p class="blog-cta-note">Free &middot; No sign-up &middot; 3 minutes</p>
 </div>
-<p>Then the day she becomes your girlfriend, you'll see the register change: <a href="/en/couple-questions/">the questions couples ask each other</a> take over, and the point is no longer to shine but to build. That day, you'll be a step ahead, because you'll already know how to listen.</p>
+<p>Then the day <a href="/en/blog/questions-to-ask-your-girlfriend/">she becomes your girlfriend</a>, you'll see the register change: the point is no longer to shine but to build. That day, you'll be a step ahead, because you'll already know how to listen.</p>
 <a href="/en/blog/questions-to-ask-your-crush/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">100 questions to ask your crush, from the first message to the first date</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

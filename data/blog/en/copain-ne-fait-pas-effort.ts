@@ -33,7 +33,7 @@ const article: BlogArticleData = {
 <tr><td>You feel alone in the relationship</td><td>Physical presence doesn't replace emotional investment.</td></tr>
 <tr><td>He makes an effort for friends and work, but not for you</td><td>The ability is there. The motivation isn't.</td></tr>
 </tbody></table></div>
-<p>There is a common variant of that first row: you suggest something, he says yes, and he calls it off an hour before. Once, that means nothing. When it becomes a habit, <a href="/en/blog/he-cancelled-last-minute/">what happens in the minutes right after</a> tells you more than the cancellation itself.</p>`,
+<p>There is a common variant of that first row: you suggest something, he says yes, and <a href="/en/blog/he-cancelled-last-minute/">he calls it off an hour before</a>. Once, that means nothing. When it becomes a habit, what happens in the minutes right after tells you more than the cancellation itself.</p>`,
     },
     {
       id: 'why-men-stop',

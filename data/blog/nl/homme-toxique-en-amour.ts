@@ -65,7 +65,7 @@ const article: BlogArticleData = {
 <p><strong>Kan hij veranderen?</strong> Wees helder: ‘beschermende’ controle die vastzit en stelselmatig is, is de opstap naar dwingende controle, en ze werkt hetzelfde als <a href="/nl/blog/kenmerken-narcistische-man/">het gedrag van een narcistische man</a>. Op dat punt is de vraag niet meer “kan hij veranderen?”, maar “wat verlies ik, week na week, door te wachten tot hij verandert?”</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">⚠️ Meerdere profielen tegelijk? Kijk er dan anders naar</p>
-<p>Een man die slachtofferrol, kleineren EN controle combineert, ‘stapelt geen gebreken’: hij draait een systeem af. Op dat niveau heb je niet meer te maken met een toxische man, maar met iemand die je in zijn greep heeft, en dan pak je het anders aan. Het complete portret lees je in <a href="/nl/blog/narcist-in-de-liefde/">de greep van een narcist</a>.</p>
+<p>Een man die slachtofferrol, kleineren EN controle combineert, ‘stapelt geen gebreken’: hij draait een systeem af. Op dat niveau heb je niet meer te maken met een toxische man, maar met <a href="/nl/blog/narcist-in-de-liefde/">iemand die je in zijn greep heeft</a>, en dan pak je het anders aan.</p>
 </aside>`,
     },
     {

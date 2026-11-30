@@ -66,7 +66,7 @@ const article: BlogArticleData = {
 <tr><td>Il est nerveux et il vous pose des questions sur vous</td><td>Bon signe. Il veut vous connaître malgré l'inconfort.</td></tr>
 <tr><td>Il est nerveux et il parle surtout de lui</td><td>Il gère son image plus qu'il ne s'intéresse à vous. À voir la prochaine fois.</td></tr>
 </tbody></table></div>
-<p>Il y a aussi le cas de l'homme tellement nerveux qu'il annule à la dernière minute. Ce n'est pas qu'il n'a pas envie, c'est que la pression est devenue trop forte. Si ça vous arrive, <a href="/blog/il-annule-au-dernier-moment/">ce qu'il fait dans les minutes qui suivent</a> vous en dira beaucoup plus long que l'annulation elle-même.</p>
+<p>Il y a aussi le cas de l'homme tellement nerveux qu'<a href="/blog/il-annule-au-dernier-moment/">il annule à la dernière minute</a>. Ce n'est pas qu'il n'a pas envie, c'est que la pression est devenue trop forte. Si ça vous arrive, ce qu'il fait dans les minutes qui suivent vous en dira beaucoup plus long que l'annulation elle-même.</p>
 <p>Et puis certains ne se déclareront jamais d'eux-mêmes. Un homme peut être attentionné, nerveux, présent depuis des mois, et <a href="/test-m-aime-t-il-elle-en-secret/">garder ses sentiments pour lui</a> en attendant un signe de votre part. Chez les grands timides, c'est même le scénario le plus courant.</p>`,
     },
     {

@@ -43,7 +43,7 @@ const article: BlogArticleData = {
 <li><a href="#du-zweifelst-an-dir">Du zweifelst an dir, seit ihr zusammen seid</a></li>
 </ol>
 
-<p>Sie kommen in drei Familien: was er mit deinen Gefühlen macht, was er einfach tut, und was mit der Zeit aus der Beziehung wird. Die letzten auf der Liste sind die ernstesten.</p>`,
+<p>Sie kommen in drei Familien: was er mit deinen Gefühlen macht, was er einfach tut, und <a href="/de/toxische-beziehung-test/">was mit der Zeit aus der Beziehung wird</a>. Die letzten auf der Liste sind die ernstesten.</p>`,
     },
     {
       id: 'was-er-mit-deinen-gefuehlen-macht',
@@ -59,7 +59,7 @@ const article: BlogArticleData = {
         {
           id: 'seine-laune-wird-dein-problem',
           title: "2. Seine Laune wird dein Problem",
-          content: `<p>Er kommt schlecht gelaunt nach Hause, und du bist diejenige, die sich anpasst: Du gehst auf Zehenspitzen, du verschiebst, was du ihm sagen wolltest, du wartest auf „den richtigen Moment“. Kurz gesagt, du kümmerst dich um seine Laune, statt dass er es tut.</p>
+          content: `<p>Er kommt schlecht gelaunt nach Hause, und du bist diejenige, die sich anpasst: <a href="/de/blog/toxischer-mann-in-der-liebe/">Du gehst auf Zehenspitzen</a>, du verschiebst, was du ihm sagen wolltest, du wartest auf „den richtigen Moment“. Kurz gesagt, du kümmerst dich um seine Laune, statt dass er es tut.</p>
 <p>Und wenn du es ansprichst, „beschwerst du dich ständig“. Das ist eine Last, die du allein trägst, und sie wird mit der Zeit sehr schwer.</p>`,
         },
         {
@@ -139,8 +139,8 @@ const article: BlogArticleData = {
     {
       id: 'und-jetzt',
       title: "Du hast mehrere wiedererkannt: und jetzt?",
-      content: `<p>Erstens: Ein oder zwei Punkte auf einer Liste machen aus niemandem einen schlechten Partner. Jeder hat Schwächen und schlechte Phasen. Was eine Red Flag ausmacht, ist die Wiederholung, und vor allem seine Reaktion, wenn du es ansprichst. Erkennt er das Problem an? Bemüht er sich dauerhaft, oder nur so lange, bis du dich beruhigt hast? Wenn du mehrere Kästchen ankreuzt und die Antwort Nein ist, kannst du deinem Gefühl vertrauen.</p>
-<p>Um klarer zu sehen, kannst du in ein paar Minuten messen, <a href="/de/red-flag-test/">wie sehr er eine Red Flag ist</a>, mit zwanzig Situationen wie denen auf dieser Liste, jede nach ihrer Schwere gewichtet. Und wenn ihr schon lange zusammen seid und die Frage eher lautet „ist das, was ich erlebe, normal“, dann geht es darum, <a href="/de/toxische-beziehung-test/">ob eure Beziehung toxisch geworden ist</a>, und nicht nur um seine Schwächen. Und wenn du vor allem die letzten Signale der Liste wiedererkannt hast, die Isolation und die Selbstzweifel, erklärt der Artikel darüber, <a href="/de/blog/toxischer-mann-in-der-liebe/">was ein toxischer Mann einem im Alltag antut</a>, auch, wie man da wieder herauskommt.</p>
+      content: `<p>Erstens: Ein oder zwei Punkte auf einer Liste machen aus niemandem einen schlechten Partner. Jeder hat Schwächen und schlechte Phasen. <a href="/de/red-flag-test/">Was eine Red Flag ausmacht</a>, ist die Wiederholung, und vor allem seine Reaktion, wenn du es ansprichst. Erkennt er das Problem an? Bemüht er sich dauerhaft, oder nur so lange, bis du dich beruhigt hast? Wenn du mehrere Kästchen ankreuzt und die Antwort Nein ist, kannst du deinem Gefühl vertrauen.</p>
+
 <a href="/de/blog/unglueckliche-frau-in-beziehung-anzeichen/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Die Anzeichen einer unglücklichen Frau in der Beziehung: wie du sie erkennst</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

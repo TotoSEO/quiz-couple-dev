@@ -66,7 +66,7 @@ const article: BlogArticleData = {
 <tr><td>È nervoso e ti fa domande su di te</td><td>Buon segno. Vuole conoscerti nonostante il disagio.</td></tr>
 <tr><td>È nervoso e parla soprattutto di sé</td><td>Sta gestendo la sua immagine più che interessarsi a te. Da verificare la prossima volta.</td></tr>
 </tbody></table></div>
-<p>C'è anche l'uomo così nervoso da disdire all'ultimo momento. Non perché non abbia voglia, ma perché la pressione è diventata troppa. Se ti succede, <a href="/it/blog/annulla-all-ultimo-momento/">quello che fa nei minuti successivi</a> ti dirà molto più della disdetta stessa.</p>
+<p>C'è anche l'uomo così nervoso da <a href="/it/blog/annulla-all-ultimo-momento/">disdire all'ultimo momento</a>. Non perché non abbia voglia, ma perché la pressione è diventata troppa. Se ti succede, quello che fa nei minuti successivi ti dirà molto più della disdetta stessa.</p>
 <p>E alcuni non lo diranno mai da soli. Un uomo può essere premuroso, nervoso, presente da mesi, e comunque <a href="/it/mi-ama-in-segreto-test/">tenersi dentro quello che prova</a> aspettando un segnale da parte tua. Nei molto timidi è perfino lo scenario più comune.</p>`,
     },
     {

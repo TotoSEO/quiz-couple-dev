@@ -48,7 +48,7 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">42 %</span>sont pour tout partager à 50/50 (743 votes)</li>
 </ul>
 </div>
-<p>Le modèle préféré de nos votants est donc assez clair : un compte pour les dépenses du couple, et un compte chacun pour le reste. Garder un compte à soi ne veut pas dire cacher ses revenus, puisque 77 % se disent combien ils gagnent au centime près.</p>`,
+<p>Le modèle préféré de nos votants est donc assez clair : <a href="/blog/compte-commun-ou-compte-separe/">un compte pour les dépenses du couple</a>, et un compte chacun pour le reste. Garder un compte à soi ne veut pas dire cacher ses revenus, puisque 77 % se disent combien ils gagnent au centime près.</p>`,
     },
     {
       id: 'rembourser-un-cafe',
@@ -63,8 +63,7 @@ const article: BlogArticleData = {
 <p class="blog-sondage-votes">540 votes</p>
 </div>
 </div>
-<p>Le partage strict ne fait pas l'unanimité non plus. « Tout faire à 50/50 dans le couple » ne reçoit que 42 % de pour. Et 57 % sont d'accord pour payer les vacances au prorata des salaires.</p>
-<p>L'argent, c'est aussi une affaire de décisions. Dans beaucoup de couples, on finit par se demander <a href="/test-qui-porte-la-culotte/">qui décide des grosses dépenses</a>. Et si vous hésitez encore, le mieux est de comparer <a href="/blog/compte-commun-ou-compte-separe/">ce que chaque formule change au quotidien</a>.</p>`,
+<p>Le partage strict ne fait pas l'unanimité non plus. « Tout faire à 50/50 dans le couple » ne reçoit que 42 % de pour. Et 57 % sont d'accord pour payer les vacances au prorata des salaires.</p>`,
     },
     {
       id: 'd-ou-viennent-ces-chiffres',

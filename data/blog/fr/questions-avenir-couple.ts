@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'avant-d-emmenager',
       title: "Avant d'emménager ensemble (1-15)",
-      content: `<p>La cohabitation est le premier vrai test de compatibilité concrète, et le plus sous-estimé. On emménage sur un sentiment, on cohabite sur des habitudes !</p>
+      content: `<p>La cohabitation est le premier vrai test de compatibilité concrète, et le plus sous-estimé. On emménage sur un sentiment, <a href="/test-habiter-vivre-ensemble/">on cohabite sur des habitudes</a> !</p>
 <ol>
 <li>C'est quoi ton besoin de solitude dans une semaine normale, en heures honnêtes ?</li>
 <li>Rangé ou bordélique : tu te situes où, et tu supportes quoi chez l'autre ?</li>
@@ -43,12 +43,12 @@ const article: BlogArticleData = {
 <li>C'est quoi ta définition d'un chez-nous réussi, en trois mots ?</li>
 <li>Et si ça se passait mal les six premiers mois, on se dit quoi maintenant pour ce moment-là ?</li>
 </ol>
-<p>Si la moitié de ces réponses te surprennent, ce n'est pas un mauvais signe, au contraire : mieux vaut les découvrir maintenant. Et pour transformer l'essai en décision posée, le <a href="/test-habiter-vivre-ensemble/">test « prêts à vivre ensemble »</a> croise vos réponses point par point, et ça évite de découvrir les écarts avec les cartons déjà déballés.</p>`,
+<p>Si la moitié de ces réponses te surprennent, ce n'est pas un mauvais signe, au contraire : mieux vaut les découvrir maintenant.</p>`,
     },
     {
       id: 'avant-de-s-engager',
       title: "Avant de s'engager pour de bon (16-30)",
-      content: `<p>Mariage, pacs, ou engagement sans papier : peu importe la forme, c'est le fond qui se vérifie ici. Ces quinze questions sont celles que les couples regrettent de ne pas s'être posées.</p>
+      content: `<p><a href="/test-couple-mariage/">Mariage, pacs, ou engagement sans papier</a> : peu importe la forme, c'est le fond qui se vérifie ici. Ces quinze questions sont celles que les couples regrettent de ne pas s'être posées.</p>
 <ol start="16">
 <li>Qu'est-ce que l'engagement veut dire pour toi, concrètement, pas en poème ?</li>
 <li>Mariage : envie, indifférence, ou principe ? Et pourquoi ?</li>
@@ -66,12 +66,12 @@ const article: BlogArticleData = {
 <li>De quoi tu as besoin pour te sentir libre DANS l'engagement ?</li>
 <li>Et si on écrivait chacun notre définition de « nous » ? Tu paries qu'elles sont différentes ?</li>
 </ol>
-<p>La 20 et la 26 méritent une vraie soirée à elles seules. Et quand vous aurez fait le tour, le <a href="/test-couple-mariage/">test « prêts pour le mariage »</a> met vos réponses face à face, noir sur blanc, et c'est étonnant ce qu'on découvre.</p>`,
+<p>La 20 et la 26 méritent une vraie soirée à elles seules.</p>`,
     },
     {
       id: 'avant-un-enfant',
       title: "Avant un enfant (31-45)",
-      content: `<p>Le sujet le plus engageant de tous, et celui où le non-dit coûte le plus cher. Ces questions ne se posent pas en une fois, hein, mais elles doivent toutes avoir été posées avant le grand saut.</p>
+      content: `<p>Le sujet le plus engageant de tous, et celui où le non-dit coûte le plus cher. Ces questions ne se posent pas en une fois, hein, mais elles doivent toutes avoir été posées <a href="/test-parentalite-couple/">avant le grand saut</a>.</p>
 <ol start="31">
 <li>Un enfant : c'est un projet daté, une envie floue, ou une question ouverte ?</li>
 <li>Pourquoi tu veux un enfant, toi ? La vraie réponse, pas la réponse sociale.</li>
@@ -89,7 +89,7 @@ const article: BlogArticleData = {
 <li>On habite où, dans ce scénario ? Près de qui ?</li>
 <li>Et si l'un de nous change d'avis sur les enfants, on se promet quoi, là, aujourd'hui ?</li>
 </ol>
-<p>Aucun couple n'est « d'accord sur tout » ici, rassure-toi. L'objectif, c'est zéro angle mort, et le <a href="/test-parentalite-couple/">test « prêts pour un bébé »</a> fait exactement ce travail de vérification croisée, sujet par sujet.</p>`,
+<p>Aucun couple n'est « d'accord sur tout » ici, rassure-toi. L'objectif, c'est zéro angle mort.</p>`,
     },
     {
       id: 'l-argent-et-les-grandes-decisions',
@@ -121,9 +121,9 @@ const article: BlogArticleData = {
 </ol>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 Le rituel qui change tout</p>
-<p>Les réponses à ces 60 questions ne sont pas gravées : elles bougent, avec les années et les événements. Les couples qui durent refont le tour des grandes questions régulièrement, une fois par an, un soir d'anniversaire de rencontre par exemple. Ce rendez-vous-là vaut tous les contrats du monde.</p>
+<p>Les réponses à ces 60 questions ne sont pas gravées : elles bougent, avec les années et les événements. Les couples qui durent <a href="/questions-couple/">refont le tour des grandes questions</a> régulièrement, une fois par an, un soir d'anniversaire de rencontre par exemple. Ce rendez-vous-là vaut tous les contrats du monde.</p>
 </aside>
-<p>Et si ces conversations d'avenir t'ont donné le goût des grandes discussions, la <a href="/questions-couple/">collection complète de questions à se poser à deux</a> couvre tous les autres registres, des plus légères aux plus profondes. Il y a de quoi tenir des années de soirées.</p>
+
 <div><table><thead><tr><th>Le cap</th><th>Le sujet qu'on découvre trop tard</th></tr></thead><tbody>
 <tr><td>Avant d'emménager</td><td>Qui paie quoi, et ce qui se passe si l'un perd son travail</td></tr>
 <tr><td>Avant de s'engager</td><td>Ce que chacun met derrière le mot « engagement »</td></tr>

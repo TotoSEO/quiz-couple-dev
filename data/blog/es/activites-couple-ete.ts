@@ -64,7 +64,7 @@ const article: BlogArticleData = {
 <li>Un altavoz pequeño, a volumen bajo por respeto a los vecinos de césped</li>
 <li>Crema solar, porque te duermes y lo lamentas</li>
 </ul>
-<p><strong>Sin programa, sin hora de fin.</strong> Vais a leer veinte minutos, charlar, dormitar, redescubrir que el silencio en pareja es agradable cuando no resulta incómodo. Si el ambiente se vuelve hablador, un <a href="/es/quiz-pareja-divertido/">quiz un poco tonto para jugar en voz alta</a> alarga muy bien el momento. Te garantizamos que esas dos o tres horas estarán entre las mejores de tu verano.</p>`,
+<p><strong>Sin programa, sin hora de fin.</strong> Vais a leer veinte minutos, charlar, dormitar, redescubrir que el silencio en pareja es agradable cuando no resulta incómodo. Si el ambiente se vuelve hablador, un quiz un poco tonto para jugar en voz alta alarga muy bien el momento. Te garantizamos que esas dos o tres horas estarán entre las mejores de tu verano.</p>`,
         },
         {
           id: 'touriste-chez-vous',
@@ -183,7 +183,7 @@ const article: BlogArticleData = {
       content: `<p>Pasa, y no es forzosamente grave. Pero vale la pena entender por qué antes de forzar.</p>
 <p>En la mayoría de los casos, el "no me apetece" no va sobre la actividad en sí. Va sobre el esfuerzo de salir, de prepararse, de gestionar. Cuando alguien está reventado por su trabajo, una propuesta de cinco etapas parece una carga más, no un descanso. <strong>La reacción adecuada no es insistir, es bajar el nivel de exigencia:</strong> el mantel en el parque y la noche de preguntas piden quince minutos de preparación, no más.</p>
 <p>Segunda pista, menos agradable pero real: a veces sencillamente no queréis las mismas cosas. Uno quiere movimiento, el otro quiere calma, y cada salida se convierte en una negociación disfrazada. No hay nada anormal en ello, siempre que se nombre. <strong>Alternar con franqueza</strong> (hoy es tu idea, la próxima vez la mía, y el otro no protesta) resuelve el 80 % del problema.</p>
-<p>Y si tienes la impresión de proponer cosas siempre fuera de lugar, comprueba <a href="/es/quiz-quien-conoce-mejor-pareja/">hasta qué punto conoces de verdad sus gustos</a>. Los resultados a veces escuecen... y son muy instructivos.</p>
+
 <p>Nos costó tiempo aceptarlo, con Mathieu: <strong>una buena actividad de pareja no es la que queda más bonita en foto. Es aquella en la que los dos estamos contentos de estar ahí.</strong></p>
 <p>Coge una de la lista. Solo una. Hazla este fin de semana, sin esperar la ventana perfecta que no llegará. Y si te gusta, probablemente se convertirá en vuestra cosa.</p>`,
     },

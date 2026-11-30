@@ -139,7 +139,7 @@ const article: BlogArticleData = {
 <a class="blog-cta-btn" href="/de/liebe-oder-freundschaft-test/">Entwirren, was ich fühle</a>
 <p class="blog-cta-note">Kostenlos &middot; Ohne Anmeldung &middot; Sofortiges Ergebnis</p>
 </div>
-<p>Und an dem Tag, an dem der Beziehungsanfang offiziell eine Beziehung wird, wechselt der Fragebogen das Register. Die <a href="/de/blog/fragen-an-deinen-freund/">Fragen an deinen Freund</a> und die <a href="/de/blog/fragen-an-deine-freundin/">Fragen an deine Freundin</a> übernehmen, mit der riesigen Sammlung an <a href="/de/fragen-fuer-paare/">Paarfragen</a> in Reserve für alle Abende danach. Du wirst sehen: Die besten Gespräche liegen noch vor euch.</p>
+<p>Und an dem Tag, an dem der Beziehungsanfang offiziell eine Beziehung wird, wechselt der Fragebogen das Register. Du wirst sehen: Die besten Gespräche liegen noch vor euch.</p>
 <a href="/de/blog/fragen-an-deinen-crush/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Auch lesen</span><span class="blog-read-also-title">100 Fragen an deinen Crush, von der ersten Nachricht bis zum ersten Date</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

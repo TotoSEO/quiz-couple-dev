@@ -68,7 +68,7 @@ const article: BlogArticleData = {
         {
           id: 'the-outbursts-are-out-of-proportion',
           title: "4. The outbursts are out of proportion",
-          content: `<p>A harmless remark sets off a storm. Being twenty minutes late becomes a questioning of the whole relationship. You never know which version you're going to find, or what's going to make things go off the rails. Everyone has bad days. What counts is how often: when you're walking on eggshells every week, it's no longer a character trait, it's the relationship revolving around her explosions.</p>`,
+          content: `<p>A harmless remark sets off a storm. Being twenty minutes late becomes a questioning of the whole relationship. You never know which version you're going to find, or what's going to make things go off the rails. Everyone has bad days. What counts is how often: when <a href="/en/blog/toxic-woman-in-love/">you're walking on eggshells</a> every week, it's no longer a character trait, it's the relationship revolving around her explosions.</p>`,
         },
       ],
     },
@@ -123,15 +123,15 @@ const article: BlogArticleData = {
         {
           id: 'you-feel-worse-about-yourself',
           title: "12. You've felt worse about yourself since you got together",
-          content: `<p>This may be the most telling sign. Before, you knew what you were worth and what you wanted. Today, you doubt yourself about things you never used to question, you apologise more often, you wonder whether you're "good enough" for her. It doesn't come from nowhere: one remark after another, the relationship has chipped away at your confidence. And when on top of that you end up doubting what you saw or heard, that has a name: <a href="/en/blog/gaslighting-signs/">gaslighting</a>.</p>`,
+          content: `<p>This may be the most telling sign. Before, you knew what you were worth and what you wanted. Today, you doubt yourself about things you never used to question, you apologise more often, you wonder whether you're "good enough" for her. It doesn't come from nowhere: one remark after another, <a href="/en/toxic-relationship-test/">the relationship has chipped away at your confidence</a>. And when on top of that you end up doubting what you saw or heard, that has a name: <a href="/en/blog/gaslighting-signs/">gaslighting</a>.</p>`,
         },
       ],
     },
     {
       id: 'what-now',
       title: "You recognised several of them: what now?",
-      content: `<p>First, recognising two or three of these behaviours doesn't make her a bad person. Some come from old wounds, from reflexes built before you, from things that can be worked on with time. What makes a red flag is the repetition, and above all what she does when you bring it up calmly. Does she acknowledge the problem? Do things change, even a little, or are you waiting for a change that never comes? Do you feel better or worse than before this relationship?</p>
-<p>If several boxes are ticked and the honest answers to those questions weigh on you, trust what you feel. To see things more clearly, you can measure in a few minutes <a href="/en/red-flag-test/">how much of a red flag she is</a>, with twenty situations like the ones on this list, each weighted by how serious it is. And if you've been together a long time and the question is more "is what I'm living normal", what you need to look at is <a href="/en/toxic-relationship-test/">whether your relationship has turned toxic</a>, not just her flaws. And if what you recognised is mostly the last signs on the list, the article about <a href="/en/blog/toxic-woman-in-love/">what a toxic woman puts you through day to day</a> describes how it develops, and how people get out.</p>
+      content: `<p>First, recognising two or three of these behaviours doesn't make her a bad person. Some come from old wounds, from reflexes built before you, from things that can be worked on with time. <a href="/en/red-flag-test/">What makes a red flag</a> is the repetition, and above all what she does when you bring it up calmly. Does she acknowledge the problem? Do things change, even a little, or are you waiting for a change that never comes? Do you feel better or worse than before this relationship?</p>
+<p>If several boxes are ticked and the honest answers to those questions weigh on you, trust what you feel.</p>
 <a href="/en/blog/red-flags-in-a-man/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read next</span><span class="blog-read-also-title">Red flags in a man: the list of 13 signs to take seriously</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

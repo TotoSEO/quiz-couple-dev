@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'prima-di-convivere',
       title: "Prima di andare a vivere insieme (1-15)",
-      content: `<p>La convivenza è il primo vero test di compatibilità concreta, e il più sottovalutato. Si va a vivere insieme per un sentimento e si convive con le abitudini!</p>
+      content: `<p>La convivenza è il primo vero test di compatibilità concreta, e il più sottovalutato. <a href="/it/test-andare-a-vivere-insieme/">Si va a vivere insieme</a> per un sentimento e si convive con le abitudini!</p>
 <ol>
 <li>Di quanta solitudine hai bisogno in una settimana normale, in ore oneste?</li>
 <li>Ordinato o disordinato: dove ti collochi, e cosa sopporti nell'altro?</li>
@@ -43,12 +43,12 @@ const article: BlogArticleData = {
 <li>Qual è la tua definizione di una casa nostra riuscita, in tre parole?</li>
 <li>E se i primi sei mesi andassero male, cosa ci diciamo adesso per quel momento?</li>
 </ol>
-<p>Se metà di queste risposte ti sorprendono, non è un brutto segno, anzi: meglio scoprirle ora. E per trasformarla in una decisione serena, il <a href="/it/test-andare-a-vivere-insieme/">test «pronti a vivere insieme»</a> incrocia le vostre risposte punto per punto, ed evita di scoprire le distanze con gli scatoloni già svuotati.</p>`,
+<p>Se metà di queste risposte ti sorprendono, non è un brutto segno, anzi: meglio scoprirle ora.</p>`,
     },
     {
       id: 'prima-di-impegnarsi',
       title: "Prima di impegnarsi sul serio (16-30)",
-      content: `<p>Matrimonio, unione civile o impegno senza carte: poco importa la forma, qui si verifica la sostanza. Queste quindici domande sono quelle che le coppie rimpiangono di non essersi fatte.</p>
+      content: `<p><a href="/it/test-compatibilita-matrimonio/">Matrimonio, unione civile o impegno senza carte</a>: poco importa la forma, qui si verifica la sostanza. Queste quindici domande sono quelle che le coppie rimpiangono di non essersi fatte.</p>
 <ol start="16">
 <li>Cosa significa l'impegno per te, concretamente, non in poesia?</li>
 <li>Matrimonio: voglia, indifferenza o principio? E perché?</li>
@@ -66,12 +66,12 @@ const article: BlogArticleData = {
 <li>Di cosa hai bisogno per sentirti libero DENTRO l'impegno?</li>
 <li>E se scrivessimo ciascuno la nostra definizione di «noi»? Scommetti che sono diverse?</li>
 </ol>
-<p>La 20 e la 26 meritano una serata tutta per loro. E quando avrete fatto il giro, il <a href="/it/test-compatibilita-matrimonio/">test «pronti per il matrimonio»</a> mette le vostre risposte faccia a faccia, nero su bianco, ed è sorprendente cosa si scopre.</p>`,
+<p>La 20 e la 26 meritano una serata tutta per loro.</p>`,
     },
     {
       id: 'prima-di-un-figlio',
       title: "Prima di un figlio (31-45)",
-      content: `<p>L'argomento più impegnativo di tutti, e quello in cui il non detto costa più caro. Queste domande non si fanno in una volta, ma devono essere state tutte poste prima del grande salto.</p>
+      content: `<p>L'argomento più impegnativo di tutti, e quello in cui il non detto costa più caro. Queste domande non si fanno in una volta, ma devono essere state tutte poste <a href="/it/test-genitorialita-coppia/">prima del grande salto</a>.</p>
 <ol start="31">
 <li>Un figlio: è un progetto con una data, un desiderio vago o una domanda aperta?</li>
 <li>Perché vuoi un figlio? La risposta vera, non quella sociale.</li>
@@ -89,7 +89,7 @@ const article: BlogArticleData = {
 <li>Dove abitiamo, in quello scenario? Vicino a chi?</li>
 <li>E se uno di noi cambia idea sui figli, cosa ci promettiamo, qui, oggi?</li>
 </ol>
-<p>Nessuna coppia è «d'accordo su tutto» qui, tranquillo. L'obiettivo è zero angoli ciechi, e il <a href="/it/test-genitorialita-coppia/">test «pronti per un bambino»</a> fa esattamente questo lavoro di verifica incrociata, argomento per argomento.</p>`,
+<p>Nessuna coppia è «d'accordo su tutto» qui, tranquillo. L'obiettivo è zero angoli ciechi.</p>`,
     },
     {
       id: 'i-soldi-e-le-grandi-decisioni',
@@ -121,9 +121,9 @@ const article: BlogArticleData = {
 </ol>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 Il rituale che cambia tutto</p>
-<p>Le risposte a queste 60 domande non sono scolpite: si muovono, con gli anni e con gli eventi. Le coppie che durano rifanno il giro delle grandi domande con regolarità, una volta all'anno, la sera dell'anniversario dell'incontro per esempio. Quell'appuntamento vale tutti i contratti del mondo.</p>
+<p>Le risposte a queste 60 domande non sono scolpite: si muovono, con gli anni e con gli eventi. Le coppie che durano <a href="/it/domande-coppia/">rifanno il giro delle grandi domande</a> con regolarità, una volta all'anno, la sera dell'anniversario dell'incontro per esempio. Quell'appuntamento vale tutti i contratti del mondo.</p>
 </aside>
-<p>E se queste conversazioni sul futuro ti hanno dato il gusto delle grandi discussioni, la <a href="/it/domande-coppia/">collezione completa di domande da farsi in due</a> copre tutti gli altri registri, dalle più leggere alle più profonde, c'è di che tenere per anni di serate.</p>
+
 <div><table><thead><tr><th>La tappa</th><th>L'argomento che si scopre troppo tardi</th></tr></thead><tbody>
 <tr><td>Prima di convivere</td><td>Chi paga cosa, e cosa succede se uno perde il lavoro</td></tr>
 <tr><td>Prima di impegnarsi</td><td>Cosa ciascuno mette dietro la parola «impegno»</td></tr>

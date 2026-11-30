@@ -64,7 +64,7 @@ const article: BlogArticleData = {
 <li>Een klein speakertje, zachtjes, uit respect voor de buren op het gras</li>
 <li>Zonnebrand, want je valt in slaap en daar heb je spijt van</li>
 </ul>
-<p><strong>Geen programma, geen eindtijd.</strong> Je leest twintig minuten, je praat, je doezelt weg, en je ontdekt opnieuw dat stilte met z’n tweeën fijn is als ze niet ongemakkelijk is. Wordt het kletserig, dan rekt <a href="/nl/grappige-vragen-voor-koppels/">een gek vragenspel dat je hardop speelt</a> het moment prima op. We beloven je dat die twee of drie uur bij de mooiste van je zomer horen.</p>`,
+<p><strong>Geen programma, geen eindtijd.</strong> Je leest twintig minuten, je praat, je doezelt weg, en je ontdekt opnieuw dat stilte met z’n tweeën fijn is als ze niet ongemakkelijk is. Wordt het kletserig, dan rekt een gek vragenspel dat je hardop speelt het moment prima op. We beloven je dat die twee of drie uur bij de mooiste van je zomer horen.</p>`,
         },
         {
           id: 'toerist-in-je-eigen-stad',
@@ -183,7 +183,7 @@ const article: BlogArticleData = {
       content: `<p>Dat gebeurt, en het is niet per se erg. Maar het loont om te snappen waarom, voordat je gaat duwen.</p>
 <p>Meestal gaat “ik heb geen zin” niet over het uitje zelf. Het gaat over de moeite van de deur uitgaan, je klaarmaken, dingen regelen. Als iemand kapot is van het werk, voelt een voorstel in vijf stappen als nog meer werk, niet als ontspanning. <strong>De goede reactie is niet aandringen, maar de lat lager leggen:</strong> het kleed in het park en de vragenavond vragen een kwartier voorbereiding, niet meer.</p>
 <p>Een tweede mogelijkheid, minder leuk maar wel echt: soms willen jullie gewoon niet dezelfde dingen. De een wil beweging, de ander rust, en elk uitje wordt een verkapte onderhandeling. Daar is niets vreemds aan, als je het maar benoemt. <strong>Om de beurt kiezen</strong> (vandaag jouw idee, de volgende keer het mijne, en de ander moppert niet) lost 80% van het probleem op.</p>
-<p>En heb je het idee dat je steeds dingen voorstelt die er helemaal naast zitten, kijk dan eens <a href="/nl/hoe-goed-ken-je-je-partner/">hoe goed je zijn of haar smaak kent</a>. De uitslag is soms pijnlijk... en heel leerzaam.</p>
+
 <p>Mathieu en ik hebben er een tijd over gedaan om het te accepteren: <strong>een goed uitje met z’n tweeën is niet het uitje dat er op een foto het mooiste uitziet. Het is het uitje waarbij jullie allebei blij zijn dat jullie er zijn.</strong></p>
 <p>Kies er een uit de lijst. Eén maar. Doe het dit weekend, zonder te wachten op het perfecte moment, want dat komt toch niet. En als het jullie bevalt, wordt het waarschijnlijk jullie eigen ding.</p>`,
     },

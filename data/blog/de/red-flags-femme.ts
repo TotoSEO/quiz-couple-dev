@@ -68,7 +68,7 @@ const article: BlogArticleData = {
         {
           id: 'die-ausbrueche-stehen-in-keinem-verhaeltnis',
           title: "4. Die Ausbrüche stehen in keinem Verhältnis",
-          content: `<p>Eine harmlose Bemerkung löst einen Sturm aus. Zwanzig Minuten Verspätung werden zur Infragestellung der ganzen Beziehung. Du weißt nie, welche Version du antreffen wirst, und aus welchem Grund es diesmal kippt. Jeder hat schlechte Tage. Was zählt, ist die Häufigkeit: Wenn du jede Woche auf Zehenspitzen gehst, ist das kein Charakterzug mehr, dann dreht sich die Beziehung um ihre Explosionen.</p>`,
+          content: `<p>Eine harmlose Bemerkung löst einen Sturm aus. Zwanzig Minuten Verspätung werden zur Infragestellung der ganzen Beziehung. Du weißt nie, welche Version du antreffen wirst, und aus welchem Grund es diesmal kippt. Jeder hat schlechte Tage. Was zählt, ist die Häufigkeit: Wenn du <a href="/de/blog/toxische-frau-in-der-liebe/">jede Woche auf Zehenspitzen gehst</a>, ist das kein Charakterzug mehr, dann dreht sich die Beziehung um ihre Explosionen.</p>`,
         },
       ],
     },
@@ -123,15 +123,15 @@ const article: BlogArticleData = {
         {
           id: 'du-fuehlst-dich-schlechter',
           title: "12. Du fühlst dich schlechter in deiner Haut, seit ihr zusammen seid",
-          content: `<p>Das ist vielleicht das deutlichste Signal. Früher wusstest du, was du wert bist und was du willst. Heute zweifelst du an dir bei Dingen, die du nie infrage gestellt hast, du entschuldigst dich öfter, du fragst dich, ob du „gut genug“ für sie bist. Das kommt nicht aus dem Nichts: Eine Bemerkung nach der anderen, die Beziehung hat dein Selbstvertrauen angenagt. Und wenn du obendrein an dem zweifelst, was du gesehen und gehört hast, hat das einen Namen: <a href="/de/blog/gaslighting-anzeichen/">Gaslighting</a>.</p>`,
+          content: `<p>Das ist vielleicht das deutlichste Signal. Früher wusstest du, was du wert bist und was du willst. Heute zweifelst du an dir bei Dingen, die du nie infrage gestellt hast, du entschuldigst dich öfter, du fragst dich, ob du „gut genug“ für sie bist. Das kommt nicht aus dem Nichts: Eine Bemerkung nach der anderen, <a href="/de/toxische-beziehung-test/">die Beziehung hat dein Selbstvertrauen angenagt</a>. Und wenn du obendrein an dem zweifelst, was du gesehen und gehört hast, hat das einen Namen: <a href="/de/blog/gaslighting-anzeichen/">Gaslighting</a>.</p>`,
         },
       ],
     },
     {
       id: 'und-jetzt',
       title: "Du hast mehrere wiedererkannt: und jetzt?",
-      content: `<p>Erstens: Zwei oder drei dieser Verhaltensweisen wiederzuerkennen macht aus ihr keinen schlechten Menschen. Manche kommen aus alten Wunden, aus Reflexen, die vor dir entstanden sind, aus Dingen, an denen man mit der Zeit arbeiten kann. Was eine Red Flag ausmacht, ist die Wiederholung, und vor allem, was sie tut, wenn du es ruhig ansprichst. Erkennt sie das Problem an? Ändert sich etwas, und sei es ein wenig, oder wartest du auf eine Veränderung, die nie kommt? Fühlst du dich besser oder schlechter als vor dieser Beziehung?</p>
-<p>Wenn mehrere Kästchen angekreuzt sind und die ehrlichen Antworten auf diese Fragen dich belasten, vertrau deinem Gefühl. Um klarer zu sehen, kannst du in ein paar Minuten messen, <a href="/de/red-flag-test/">wie sehr sie eine Red Flag ist</a>, mit zwanzig Situationen wie denen auf dieser Liste, jede nach ihrer Schwere gewichtet. Und wenn ihr schon lange zusammen seid und die Frage eher lautet „ist das, was ich erlebe, normal“, dann geht es darum, <a href="/de/toxische-beziehung-test/">ob eure Beziehung toxisch geworden ist</a>, und nicht nur um ihre Schwächen. Und wenn du vor allem die letzten Signale der Liste wiedererkannt hast, beschreibt der Artikel darüber, <a href="/de/blog/toxische-frau-in-der-liebe/">was eine toxische Frau einem im Alltag antut</a>, wie es sich entwickelt, und wie man da wieder herauskommt.</p>
+      content: `<p>Erstens: Zwei oder drei dieser Verhaltensweisen wiederzuerkennen macht aus ihr keinen schlechten Menschen. Manche kommen aus alten Wunden, aus Reflexen, die vor dir entstanden sind, aus Dingen, an denen man mit der Zeit arbeiten kann. <a href="/de/red-flag-test/">Was eine Red Flag ausmacht</a>, ist die Wiederholung, und vor allem, was sie tut, wenn du es ruhig ansprichst. Erkennt sie das Problem an? Ändert sich etwas, und sei es ein wenig, oder wartest du auf eine Veränderung, die nie kommt? Fühlst du dich besser oder schlechter als vor dieser Beziehung?</p>
+<p>Wenn mehrere Kästchen angekreuzt sind und die ehrlichen Antworten auf diese Fragen dich belasten, vertrau deinem Gefühl.</p>
 <a href="/de/blog/red-flags-bei-einem-mann/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Red Flags bei einem Mann: die Liste der 13 Warnsignale, die du ernst nehmen solltest</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

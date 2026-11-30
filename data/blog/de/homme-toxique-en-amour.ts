@@ -65,7 +65,7 @@ const article: BlogArticleData = {
 <p><strong>Kann er sich ändern?</strong> Sei klarsichtig: Eingerichtete, systematische «beschützende» Kontrolle ist die Eingangstür zur Zwangskontrolle, und sie teilt ihre Mechanik mit den <a href="/de/blog/narzisstischer-mann-anzeichen/">Anzeichen des narzisstischen Manns</a>. In diesem Stadium lautet die Frage nicht mehr «kann er sich ändern?», sondern «was verliere ich, Woche für Woche, während ich darauf warte?».</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">⚠️ Mehrere Profile gleichzeitig? Wechsle das Raster</p>
-<p>Ein Mann, der Opferrolle, Abwertung UND Kontrolle vereint, «häuft keine Fehler an»: Er fährt ein System. Auf dieser Ebene hast du keinen toxischen Mann mehr vor dir, sondern ein Machtgefälle, und das Vorgehen ist ein anderes. Das vollständige Porträt steht im Leitfaden zum <a href="/de/blog/narzisst-in-der-liebe/">Griff des Narzissten</a>.</p>
+<p>Ein Mann, der Opferrolle, Abwertung UND Kontrolle vereint, «häuft keine Fehler an»: Er fährt ein System. Auf dieser Ebene hast du keinen toxischen Mann mehr vor dir, sondern <a href="/de/blog/narzisst-in-der-liebe/">ein Machtgefälle</a>, und das Vorgehen ist ein anderes.</p>
 </aside>`,
     },
     {

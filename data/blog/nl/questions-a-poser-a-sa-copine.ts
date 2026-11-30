@@ -129,8 +129,7 @@ const article: BlogArticleData = {
 <li>Liever een verrassingsweekend of een plan dat we samen voorbereiden?</li>
 <li>Welk compliment heb ik je ooit gegeven dat je nooit bent vergeten?</li>
 <li>Nu meteen: waar zou je blij van worden?</li>
-</ol>
-<p>Je merkt dat deze reeks deuren opent. Hebben jullie zin om verder te gaan in het vertrouwelijke, dan nemen <a href="/nl/blog/intieme-vragen-voor-koppels/">de vragen die nog wat intiemer worden</a> het over, met de temperatuur die erbij oploopt.</p>`,
+</ol>`,
     },
     {
       id: 'dagelijks-leven-en-toekomst',

@@ -124,7 +124,7 @@ const article: BlogArticleData = {
         {
           id: 'does-he-love-me',
           title: "And to find out whether he loves you, what do you ask?",
-          content: `<p>No magic question will make someone say "I love you" if they don't mean it. But the answers to questions 46 to 60 paint a very clear picture: someone who invests in the conversation, who remembers, who projects forward, is answering you far beyond words. And if the doubt persists despite his answers, what you need isn't one more question, it's a way of reading: whether <a href="/en/does-he-she-secretly-love-me-test/">he secretly loves you</a> shows up in behaviour, not in declarations.</p>`,
+          content: `<p>No magic question will make someone say "I love you" if they don't mean it. But the answers to questions 46 to 60 paint a very clear picture: someone who invests in the conversation, who remembers, who projects forward, is answering you far beyond words.</p>`,
         },
       ],
     },

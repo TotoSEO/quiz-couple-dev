@@ -118,8 +118,8 @@ const article: BlogArticleData = {
       id: 'hacer-de-la-distancia-un-juego',
       title: "Y para las noches en que hablar no basta",
       content: `<p>Incluso con las mejores preguntas del mundo hay noches en que las llamadas giran en vacío, no por falta de amor, sino por falta de MATERIA. Esas noches, lo que la pareja necesita no es una conversación más, es una actividad común.</p>
-<p>Ese es exactamente el hueco del <a href="/es/quiz-pareja-distancia/">quiz especial para parejas a distancia</a>: cada uno en su pantalla, preguntas que adivinar sobre el otro, puntos, morro, en resumen una noche de verdad en pareja, a 800 kilómetros de distancia. <a href="/es/blog/relacion-a-distancia/">Las parejas a distancia</a> lo han convertido en su ritual del domingo, y francamente se entiende.</p>
-<p>Y si sois más de subir la temperatura por escrito, las últimas preguntas de las <a href="/es/blog/preguntas-intimas-pareja/">preguntas íntimas</a> tienen una sección especial mensajes, pensada justo para eso. ¡Aquí no diremos más!</p>
+
+
 <div><table><thead><tr><th>El formato</th><th>Lo que funciona</th><th>Lo que cae en saco roto</th></tr></thead><tbody>
 <tr><td>La llamada de la noche</td><td>Una pregunta abierta y silencio para la respuesta</td><td>El resumen del día, minuto a minuto</td></tr>
 <tr><td>El mensaje del día</td><td>Corto, una sola pregunta, sin urgencia</td><td>El tema pesado enviado a las dos de la tarde</td></tr>
@@ -132,7 +132,7 @@ const article: BlogArticleData = {
 <a class="blog-cta-btn" href="/es/quiz-pareja-distancia/">Lanzar el quiz a distancia</a>
 <p class="blog-cta-note">Gratis &middot; Sin registro &middot; Para jugar en dos pantallas</p>
 </div>
-<p>Guarda esta lista en favoritos y coge UNA pregunta al día. No diez. Una. Dentro de un mes habréis tenido treinta conversaciones que los «¿qué haces?» no os habrían dado nunca. Así se aguanta a distancia: una pregunta de verdad cada vez. Y para las noches en presencia, las <a href="/es/preguntas-pareja/">120 preguntas clasificadas por tema</a> toman el relevo en cuanto estéis en la misma habitación.</p>
+<p>Guarda esta lista en favoritos y coge UNA pregunta al día. No diez. Una. Dentro de un mes habréis tenido treinta conversaciones que los «¿qué haces?» no os habrían dado nunca. Así se aguanta a distancia: una pregunta de verdad cada vez.</p>
 <a href="/es/blog/preguntas-para-tu-novio/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leer también</span><span class="blog-read-also-title">100 preguntas para hacerle a tu novio, de las más ligeras a las grandes conversaciones</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

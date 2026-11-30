@@ -139,7 +139,7 @@ const article: BlogArticleData = {
 <a class="blog-cta-btn" href="/it/test-amore-o-amicizia/">Districare quello che provo</a>
 <p class="blog-cta-note">Gratis &middot; Senza registrazione &middot; Risultato immediato</p>
 </div>
-<p>E il giorno in cui l'inizio di relazione diventa ufficialmente una relazione, il questionario cambia registro. Le <a href="/it/blog/domande-da-fare-al-tuo-ragazzo/">domande da fare al tuo ragazzo</a> e le <a href="/it/blog/domande-da-fare-alla-tua-ragazza/">domande da fare alla tua ragazza</a> prendono il testimone, con l'immensa collezione di <a href="/it/domande-coppia/">domande per coppie</a> in riserva per tutte le serate successive. Vedrai: le conversazioni migliori sono ancora davanti a voi.</p>
+<p>E il giorno in cui l'inizio di relazione diventa ufficialmente una relazione, il questionario cambia registro. Vedrai: le conversazioni migliori sono ancora davanti a voi.</p>
 <a href="/it/blog/domande-da-fare-al-tuo-crush/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">100 domande da fare al tuo crush, dal primo messaggio al primo appuntamento</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

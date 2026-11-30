@@ -124,7 +124,7 @@ const article: BlogArticleData = {
         {
           id: 'sapere-se-ti-ama',
           title: "E per sapere se ti ama, cosa si chiede?",
-          content: `<p>Nessuna domanda magica farà dire «ti amo» a chi non lo pensa. In compenso, le risposte alle domande dalla 46 alla 60 disegnano un quadro nitidissimo: chi investe nella conversazione, chi si ricorda, chi si proietta, ti sta rispondendo ben oltre le parole. E se il dubbio resta nonostante le sue risposte, non ti serve un'altra domanda, ti serve una chiave di lettura: se <a href="/it/mi-ama-in-segreto-test/">ti ama in segreto</a> si legge nei comportamenti, non nelle dichiarazioni.</p>`,
+          content: `<p>Nessuna domanda magica farà dire «ti amo» a chi non lo pensa. In compenso, le risposte alle domande dalla 46 alla 60 disegnano un quadro nitidissimo: chi investe nella conversazione, chi si ricorda, chi si proietta, ti sta rispondendo ben oltre le parole.</p>`,
         },
       ],
     },

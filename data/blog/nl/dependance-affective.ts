@@ -57,7 +57,7 @@ const article: BlogArticleData = {
           id: 'jezelf-kwijtraken',
           title: "Langzaam jezelf kwijtraken",
           content: `<p>Dit is een van de sluwste kanten. Het gebeurt niet in één keer. Je begint met je smaak aan te passen. Dan je tijden. Dan je vriendschappen. Dan je meningen. Na een paar maanden weet je niet goed meer wat je leuk vindt, wat je wilt, wat je denkt, los van de ander.</p>
-<p>Dat is geen compromis in een relatie. Dat is verdwijnen. En het ergste is dat <a href="/nl/blog/emotionele-afhankelijkheid-na-een-breuk/">je het vaak pas na de breuk merkt</a>, als je tegenover jezelf staat en beseft dat je niet meer weet wie je bent. Herken je jezelf daarin, dan kan het helpen om te kijken naar <a href="/nl/relatietest/">wat jullie ieder over jullie relatie antwoorden</a>.</p>`,
+<p>Dat is geen compromis in een relatie. Dat is verdwijnen. En het ergste is dat <a href="/nl/blog/emotionele-afhankelijkheid-na-een-breuk/">je het vaak pas na de breuk merkt</a>, als je tegenover jezelf staat en beseft dat je niet meer weet wie je bent.</p>`,
         },
       ],
     },
@@ -113,7 +113,7 @@ const article: BlogArticleData = {
 <tr><td>Je zoekt steeds bevestiging</td><td>Je weet dat je waarde hebt, met of zonder hem of haar</td></tr>
 <tr><td>De relatie verteert je</td><td>De relatie verrijkt je</td></tr>
 </tbody></table></div>
-<p>Deze tabel is er niet om je schuldig te laten voelen. Ze is er om je een manier van kijken te geven. Herken je jezelf in de linkerkolom, dan is dat geen veroordeling, het is een vertrekpunt. Om dit verder te bekijken, kun je trouwens <a href="/nl/gezonde-relatie-test/">de gezonde basis van een relatie</a> punt voor punt nagaan.</p>`,
+<p>Deze tabel is er niet om je schuldig te laten voelen. Ze is er om je een manier van kijken te geven. Herken je jezelf in de linkerkolom, dan is dat geen veroordeling, het is een vertrekpunt.</p>`,
     },
     {
       id: 'hoe-kom-je-eruit',
@@ -150,7 +150,7 @@ const article: BlogArticleData = {
       id: 'om-te-onthouden',
       title: "Wat je moet onthouden",
       content: `<p>Emotionele afhankelijkheid is geen noodlot. Het is een sterk, diepgeworteld, soms pijnlijk patroon, maar een patroon dat je kunt veranderen. Niet in één dag, niet door een artikel te lezen, maar door te accepteren dat je onder ogen ziet wat er speelt en dag na dag te kiezen om ook voor jezelf te kiezen.</p>
-<p>Je verdient een relatie waarin je vrij bent. Niet vrij om weg te gaan, maar vrij om er te zijn uit keuze, niet uit angst voor de leegte. En vraag je je af of je huidige relatie <a href="/nl/toxische-relatie-test/">toxische patronen</a> heeft, dan is dat misschien een goed vertrekpunt om verder te komen.</p>
+<p>Je verdient <a href="/nl/gezonde-relatie-test/">een relatie waarin je vrij bent</a>. Niet vrij om weg te gaan, maar vrij om er te zijn uit keuze, niet uit angst voor de leegte.</p>
 <a href="/nl/blog/ongelukkige-vrouw-in-een-relatie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">De signalen van een ongelukkige vrouw in een relatie: zo herken je ze</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

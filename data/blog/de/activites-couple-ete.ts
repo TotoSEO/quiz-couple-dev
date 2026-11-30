@@ -64,7 +64,7 @@ const article: BlogArticleData = {
 <li>Einen kleinen Lautsprecher, leise, aus Rücksicht auf die Rasennachbarn</li>
 <li>Sonnencreme, weil man einschläft und es bereut</li>
 </ul>
-<p><strong>Kein Programm, keine Endzeit.</strong> Ihr werdet zwanzig Minuten lesen, reden, dösen, neu entdecken, dass Stille zu zweit angenehm ist, wenn sie nicht unangenehm ist. Wenn die Stimmung gesprächig wird, verlängert ein <a href="/de/lustiges-paar-quiz/">etwas alberner Quiz zum Laut-Vorlesen</a> den Moment bestens. Wir garantieren, dass diese zwei oder drei Stunden zu den besten eures Sommers zählen werden.</p>`,
+<p><strong>Kein Programm, keine Endzeit.</strong> Ihr werdet zwanzig Minuten lesen, reden, dösen, neu entdecken, dass Stille zu zweit angenehm ist, wenn sie nicht unangenehm ist. Wenn die Stimmung gesprächig wird, verlängert ein etwas alberner Quiz zum Laut-Vorlesen den Moment bestens. Wir garantieren, dass diese zwei oder drei Stunden zu den besten eures Sommers zählen werden.</p>`,
         },
         {
           id: 'touriste-chez-vous',
@@ -183,7 +183,7 @@ const article: BlogArticleData = {
       content: `<p>Das kommt vor, und es ist nicht zwangsläufig schlimm. Aber es lohnt sich, das Warum zu verstehen, bevor man drängt.</p>
 <p>In den meisten Fällen bezieht sich das "keine Lust" nicht auf die Aktivität selbst. Es bezieht sich auf die Mühe, rauszugehen, sich fertigzumachen, zu organisieren. Wenn jemand von der Arbeit ausgelaugt ist, wirkt ein Vorschlag in fünf Schritten wie eine zusätzliche Last, nicht wie Entspannung. <strong>Die richtige Reaktion ist nicht, zu bestehen, sondern den Anspruch zu senken:</strong> die Tischdecke im Park und der Fragenabend brauchen fünfzehn Minuten Vorbereitung, nicht mehr.</p>
 <p>Zweiter Ansatz, weniger angenehm, aber real: manchmal wollt ihr einfach nicht dasselbe. Der eine will Bewegung, der andere will Ruhe, und jeder Ausflug wird zu einer verkappten Verhandlung. Daran ist nichts Ungewöhnliches, solange man es benennt. <strong>Ehrlich abzuwechseln</strong> (heute ist es deine Idee, nächstes Mal meine, und der andere meckert nicht) löst 80 % des Problems.</p>
-<p>Und wenn ihr den Eindruck habt, ständig Dinge vorzuschlagen, die danebenliegen, testet, <a href="/de/wer-kennt-partner-besser-quiz/">wie gut ihr die Vorlieben des anderen wirklich kennt</a>. Die Ergebnisse sind manchmal kränkend... und sehr aufschlussreich.</p>
+
 <p>Wir haben lange gebraucht, um es zu akzeptieren, mit Mathieu: <strong>eine gute Paar-Aktivität ist nicht die, die auf dem Foto am schönsten aussieht. Es ist die, bei der wir beide froh sind, dort zu sein.</strong></p>
 <p>Nehmt eine aus der Liste. Nur eine. Macht sie dieses Wochenende, ohne auf das perfekte Zeitfenster zu warten, das nicht kommen wird. Und wenn sie euch gefällt, wird sie wahrscheinlich zu eurem Ding.</p>`,
     },

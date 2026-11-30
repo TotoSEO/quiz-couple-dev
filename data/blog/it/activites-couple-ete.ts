@@ -64,7 +64,7 @@ const article: BlogArticleData = {
 <li>Una piccola cassa audio, a volume basso per rispetto dei vicini di prato</li>
 <li>La crema solare, perché ci si addormenta e ci si pente</li>
 </ul>
-<p><strong>Nessun programma, nessun orario di fine.</strong> Leggerete venti minuti, chiacchiererete, sonnecchierete, riscoprirete che il silenzio in due è piacevole quando non è imbarazzante. Se l'atmosfera diventa chiacchierona, un <a href="/it/quiz-coppia-divertente/">quiz un po' scemo da fare ad alta voce</a> allunga benissimo il momento. Vi garantiamo che quelle due o tre ore saranno tra le migliori della vostra estate.</p>`,
+<p><strong>Nessun programma, nessun orario di fine.</strong> Leggerete venti minuti, chiacchiererete, sonnecchierete, riscoprirete che il silenzio in due è piacevole quando non è imbarazzante. Se l'atmosfera diventa chiacchierona, un quiz un po' scemo da fare ad alta voce allunga benissimo il momento. Vi garantiamo che quelle due o tre ore saranno tra le migliori della vostra estate.</p>`,
         },
         {
           id: 'touriste-chez-vous',
@@ -183,7 +183,7 @@ const article: BlogArticleData = {
       content: `<p>Capita, e non è per forza grave. Ma vale la pena capire perché prima di forzare.</p>
 <p>Nella maggior parte dei casi, il "non ne ho voglia" non riguarda l'attività in sé. Riguarda la fatica di uscire, di prepararsi, di gestire. Quando qualcuno è distrutto dal lavoro, una proposta in cinque tappe sembra un carico in più, non un momento di relax. <strong>La reazione giusta non è insistere, è abbassare il livello di pretesa:</strong> la tovaglia al parco e la serata delle domande richiedono quindici minuti di preparazione, non di più.</p>
 <p>Seconda pista, meno piacevole ma reale: a volte semplicemente non volete le stesse cose. Uno vuole movimento, l'altro vuole calma, e ogni uscita diventa una trattativa mascherata. Non c'è niente di anormale, a patto di dargli un nome. <strong>Alternare con franchezza</strong> (oggi è la tua idea, la prossima volta la mia, e l'altro non brontola) risolve l'80 % del problema.</p>
-<p>E se avete l'impressione di proporre cose sistematicamente fuori bersaglio, mettete alla prova <a href="/it/quiz-chi-conosce-meglio-partner/">quanto conoscete davvero i suoi gusti</a>. I risultati a volte pungono... e sono molto istruttivi.</p>
+
 <p>Ci abbiamo messo un po' ad accettarlo, con Mathieu: <strong>una buona attività di coppia non è quella che sembra più bella in foto. È quella in cui siamo entrambi contenti di esserci.</strong></p>
 <p>Prendetene una dalla lista. Una sola. Fatela questo weekend, senza aspettare la finestra perfetta che non arriverà. E se vi piace, diventerà probabilmente la vostra cosa.</p>`,
     },

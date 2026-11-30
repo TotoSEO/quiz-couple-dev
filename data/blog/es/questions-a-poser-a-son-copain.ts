@@ -124,7 +124,7 @@ const article: BlogArticleData = {
         {
           id: 'saber-si-te-quiere',
           title: "¿Y para saber si te quiere, qué se pregunta?",
-          content: `<p>Ninguna pregunta mágica hará que alguien diga «te quiero» si no lo siente. En cambio, las respuestas a las preguntas 46 a 60 dibujan un cuadro clarísimo: alguien que invierte en la conversación, que se acuerda, que se proyecta, te está respondiendo mucho más allá de las palabras. Y si la duda persiste pese a sus respuestas, no necesitas una pregunta más, necesitas una clave de lectura: si <a href="/es/test-me-quiere-en-secreto/">te quiere en secreto</a> se lee en los comportamientos, no en las declaraciones.</p>`,
+          content: `<p>Ninguna pregunta mágica hará que alguien diga «te quiero» si no lo siente. En cambio, las respuestas a las preguntas 46 a 60 dibujan un cuadro clarísimo: alguien que invierte en la conversación, que se acuerda, que se proyecta, te está respondiendo mucho más allá de las palabras.</p>`,
         },
       ],
     },

@@ -186,7 +186,7 @@ const article: BlogArticleData = {
 <a class="blog-cta-btn" href="/nl/stiekem-verliefd-op-mij/">Kijk of ze je leuk vindt</a>
 <p class="blog-cta-note">Gratis &middot; Zonder account &middot; 3 minuten</p>
 </div>
-<p>En de dag dat ze je vriendin wordt, zie je dat de toon verandert: dan nemen <a href="/nl/vragen-voor-koppels/">de vragen die je elkaar als stel stelt</a> het over, en gaat het er niet meer om te schitteren, maar om samen iets op te bouwen. Die dag heb je een voorsprong, want luisteren kun je dan al.</p>
+<p>En de dag dat <a href="/nl/blog/vragen-om-aan-je-vriendin-te-stellen/">ze je vriendin wordt</a>, zie je dat de toon verandert: dan gaat het er niet meer om te schitteren, maar om samen iets op te bouwen. Die dag heb je een voorsprong, want luisteren kun je dan al.</p>
 <a href="/nl/blog/vragen-om-aan-je-crush-te-stellen/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">100 vragen om aan je crush te stellen, via berichtjes of als jullie afspreken</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

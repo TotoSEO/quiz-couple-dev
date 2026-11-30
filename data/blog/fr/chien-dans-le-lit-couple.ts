@@ -47,7 +47,7 @@ const article: BlogArticleData = {
 </ul>
 </div>
 <p>L'écart est grand et il ne vient pas de la traduction : la phrase veut dire la même chose dans les quatre langues.</p>
-<p>On retrouve d'ailleurs la même différence dans un autre de nos jeux, celui des <a href="/dilemmes-couple/">dilemmes à trancher à deux</a>. L'un d'eux propose d'adopter l'animal parfait, à condition qu'il dorme entre vous toutes les nuits. En français, 39 % acceptent (284 votes). En espagnol, c'est 60 % (181 votes).</p>`,
+<p>La même différence revient dans <a href="/dilemmes-couple/">un dilemme sur lequel les couples votent</a> : adopter l'animal parfait, à condition qu'il dorme entre vous toutes les nuits. En français, 39 % acceptent (284 votes). En espagnol, c'est 60 % (181 votes).</p>`,
     },
     {
       id: 'les-animaux',

@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'antes-de-vivir-juntos',
       title: "Antes de vivir juntos (1-15)",
-      content: `<p>La convivencia es la primera prueba real de compatibilidad concreta, y la más subestimada. ¡Se convive por un sentimiento y se sobrevive con hábitos!</p>
+      content: `<p><a href="/es/test-vivir-juntos-pareja/">La convivencia es la primera prueba real</a> de compatibilidad concreta, y la más subestimada. ¡Se convive por un sentimiento y se sobrevive con hábitos!</p>
 <ol>
 <li>¿Cuánta soledad necesitas en una semana normal, en horas honestas?</li>
 <li>Ordenado o desordenado: ¿dónde te sitúas y qué soportas del otro?</li>
@@ -43,12 +43,12 @@ const article: BlogArticleData = {
 <li>¿Cuál es tu definición de una casa nuestra lograda, en tres palabras?</li>
 <li>¿Y si los seis primeros meses fueran mal, qué nos decimos ahora para ese momento?</li>
 </ol>
-<p>Si la mitad de estas respuestas te sorprenden, no es mala señal, al contrario: mejor descubrirlas ahora. Y para convertirlo en una decisión serena, el <a href="/es/test-vivir-juntos-pareja/">test «listos para vivir juntos»</a> cruza vuestras respuestas punto por punto, y evita descubrir las diferencias con las cajas ya desmontadas.</p>`,
+<p>Si la mitad de estas respuestas te sorprenden, no es mala señal, al contrario: mejor descubrirlas ahora.</p>`,
     },
     {
       id: 'antes-de-comprometerse',
       title: "Antes de comprometerse en serio (16-30)",
-      content: `<p>Matrimonio, pareja de hecho o compromiso sin papeles: da igual la forma, aquí se comprueba el fondo. Estas quince preguntas son las que las parejas lamentan no haberse hecho.</p>
+      content: `<p><a href="/es/test-compatibilidad-matrimonio/">Matrimonio, pareja de hecho o compromiso sin papeles</a>: da igual la forma, aquí se comprueba el fondo. Estas quince preguntas son las que las parejas lamentan no haberse hecho.</p>
 <ol start="16">
 <li>¿Qué significa el compromiso para ti, en concreto, no en verso?</li>
 <li>Matrimonio: ¿ganas, indiferencia o principio? ¿Y por qué?</li>
@@ -66,12 +66,12 @@ const article: BlogArticleData = {
 <li>¿Qué necesitas para sentirte libre DENTRO del compromiso?</li>
 <li>¿Y si escribiéramos cada uno nuestra definición de «nosotros»? ¿Te apuestas a que son distintas?</li>
 </ol>
-<p>La 20 y la 26 merecen una noche entera para ellas solas. Y cuando hayáis hecho el recorrido, el <a href="/es/test-compatibilidad-matrimonio/">test «listos para el matrimonio»</a> pone vuestras respuestas cara a cara, negro sobre blanco, y es sorprendente lo que se descubre.</p>`,
+<p>La 20 y la 26 merecen una noche entera para ellas solas.</p>`,
     },
     {
       id: 'antes-de-un-hijo',
       title: "Antes de un hijo (31-45)",
-      content: `<p>El tema más comprometedor de todos, y aquel en que lo no dicho cuesta más caro. Estas preguntas no se hacen de una sentada, pero todas deben haberse hecho antes del gran salto.</p>
+      content: `<p>El tema más comprometedor de todos, y aquel en que lo no dicho cuesta más caro. Estas preguntas no se hacen de una sentada, pero todas deben haberse hecho <a href="/es/test-parentalidad-pareja/">antes del gran salto</a>.</p>
 <ol start="31">
 <li>Un hijo: ¿es un proyecto con fecha, una idea difusa o una pregunta abierta?</li>
 <li>¿Por qué quieres un hijo? La respuesta de verdad, no la social.</li>
@@ -89,7 +89,7 @@ const article: BlogArticleData = {
 <li>¿Dónde vivimos en ese escenario? ¿Cerca de quién?</li>
 <li>¿Y si uno de los dos cambia de opinión sobre los hijos, qué nos prometemos hoy, aquí?</li>
 </ol>
-<p>Ninguna pareja está «de acuerdo en todo» aquí, tranquilo. El objetivo es cero ángulos muertos, y el <a href="/es/test-parentalidad-pareja/">test «listos para un bebé»</a> hace exactamente ese trabajo de verificación cruzada, tema por tema.</p>`,
+<p>Ninguna pareja está «de acuerdo en todo» aquí, tranquilo. El objetivo es cero ángulos muertos.</p>`,
     },
     {
       id: 'el-dinero-y-las-grandes-decisiones',
@@ -121,9 +121,9 @@ const article: BlogArticleData = {
 </ol>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 El ritual que lo cambia todo</p>
-<p>Las respuestas a estas 60 preguntas no están grabadas: se mueven con los años y con los acontecimientos. Las parejas que duran repasan las grandes preguntas con regularidad, una vez al año, una noche de aniversario del encuentro por ejemplo. Esa cita vale por todos los contratos del mundo.</p>
+<p>Las respuestas a estas 60 preguntas no están grabadas: se mueven con los años y con los acontecimientos. Las parejas que duran <a href="/es/preguntas-pareja/">repasan las grandes preguntas</a> con regularidad, una vez al año, una noche de aniversario del encuentro por ejemplo. Esa cita vale por todos los contratos del mundo.</p>
 </aside>
-<p>Y si estas conversaciones sobre el futuro te han dado el gusto por las grandes discusiones, la <a href="/es/preguntas-pareja/">colección completa de preguntas para hacerse en pareja</a> cubre todos los demás registros, de las más ligeras a las más profundas. Hay para años de noches.</p>
+
 <div><table><thead><tr><th>La etapa</th><th>El tema que se descubre demasiado tarde</th></tr></thead><tbody>
 <tr><td>Antes de vivir juntos</td><td>Quién paga qué y qué pasa si uno pierde el trabajo</td></tr>
 <tr><td>Antes de comprometerse</td><td>Lo que cada uno pone detrás de la palabra «compromiso»</td></tr>

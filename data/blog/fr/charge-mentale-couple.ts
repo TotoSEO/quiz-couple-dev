@@ -112,8 +112,7 @@ const article: BlogArticleData = {
           id: 'ressentiment',
           title: "Le ressentiment qui s'installe",
           content: `<p>Tu ne le détestes pas. Mais tu commences à le regarder différemment. Quand il s'affale sur le canapé le dimanche pendant que tu ranges la cuisine, tu ressens quelque chose qui n'est pas de la colère franche. C'est plus sourd que ça. <strong>C'est du ressentiment.</strong> Le sentiment d'injustice quotidien qui s'accumule sans trouver de sortie.</p>
-<p>Le ressentiment est un poison lent pour les relations. Il ne provoque pas une explosion. Il érode. Jour après jour, tu perds un peu de tendresse, un peu de patience, un peu d'envie d'être là. Et quand tu te surprends à penser « je fais tout ici et il ne s'en rend même pas compte », ce n'est pas de l'exagération. C'est un constat.</p>
-<p>Si tu veux creuser ce que ce ressentiment produit, ce processus est décrit précisément ici : <a href="/blog/femme-malheureuse-en-couple/">la femme malheureuse en couple</a>.</p>`,
+<p>Le ressentiment est un poison lent pour les relations. Il ne provoque pas une explosion. Il érode. Jour après jour, tu perds un peu de tendresse, un peu de patience, un peu d'envie d'être là. Et quand tu te surprends à penser « je fais tout ici et il ne s'en rend même pas compte », ce n'est pas de l'exagération. C'est un constat.</p>`,
         },
         {
           id: 'libido-distance',
@@ -172,8 +171,7 @@ const article: BlogArticleData = {
 <p>« Tu veux tout contrôler. » Non, je veux que quelqu'un d'autre contrôle quelque chose.</p>
 <p>« Ma mère faisait tout et elle ne se plaignait pas. » Exactement le problème.</p>
 <p>« On n'est pas obligés d'être égalitaires sur tout. » Non, mais on est obligés d'être justes.</p>
-<p><strong>Ces réponses ne sont pas juste agaçantes. Elles sont une forme de déresponsabilisation active.</strong> Elles disent : « le problème que tu vis, ce n'est pas mon problème ». Et ça, c'est un signal qui va bien au-delà de la vaisselle.</p>
-<p>Si tu te reconnais dans cette situation, l'article sur <a href="/blog/copain-ne-fait-pas-effort/">le copain qui ne fait pas d'effort</a> aborde la question du déséquilibre global dans le couple.</p>`,
+<p><strong>Ces réponses ne sont pas juste agaçantes. Elles sont une forme de déresponsabilisation active.</strong> Elles disent : « le problème que tu vis, ce n'est pas mon problème ». Et ça, c'est un signal qui va bien au-delà de la vaisselle.</p>`,
         },
         {
           id: 'changement-temporaire',

@@ -43,7 +43,7 @@ const article: BlogArticleData = {
 <li><a href="#you-doubt-yourself">You doubt yourself since you got together</a></li>
 </ol>
 
-<p>They come in three families: what he does with your feelings, what he simply does, and what the relationship turns into over time. The last ones on the list are the most serious.</p>`,
+<p>They come in three families: what he does with your feelings, what he simply does, and <a href="/en/toxic-relationship-test/">what the relationship turns into over time</a>. The last ones on the list are the most serious.</p>`,
     },
     {
       id: 'what-he-does-with-your-feelings',
@@ -59,7 +59,7 @@ const article: BlogArticleData = {
         {
           id: 'his-moods-become-your-problem',
           title: "2. His moods become your problem",
-          content: `<p>He comes home in a bad mood, and you're the one who adapts: you walk on eggshells, you put off what you wanted to tell him, you wait for "the right moment". In short, you manage his mood for him.</p>
+          content: `<p>He comes home in a bad mood, and you're the one who adapts: <a href="/en/blog/toxic-man-in-love/">you walk on eggshells</a>, you put off what you wanted to tell him, you wait for "the right moment". In short, you manage his mood for him.</p>
 <p>And if you point it out, you're "always complaining". It's a load you carry alone, and it ends up weighing a lot.</p>`,
         },
         {
@@ -139,8 +139,8 @@ const article: BlogArticleData = {
     {
       id: 'what-now',
       title: "You recognised several of them: what now?",
-      content: `<p>First, one or two points on a list don't make someone a bad partner. Everyone has flaws and rough patches. What makes a red flag is the repetition, and above all his reaction when you bring it up. Does he acknowledge the problem? Does he make efforts that last, or efforts that last until you calm down? If you tick several boxes and the answer is no, you can trust what you feel.</p>
-<p>To see things more clearly, you can measure in a few minutes <a href="/en/red-flag-test/">how much of a red flag he is</a>, with twenty situations like the ones on this list, each weighted by how serious it is. And if you've been together a long time and the question is more "is what I'm living normal", what you need to look at is <a href="/en/toxic-relationship-test/">whether your relationship has turned toxic</a>, not just his flaws. And if the signs you recognised are mostly the last ones on the list, the isolation and the self-doubt, the article about <a href="/en/blog/toxic-man-in-love/">what a toxic man puts you through day to day</a> also explains how people get out.</p>
+      content: `<p>First, one or two points on a list don't make someone a bad partner. Everyone has flaws and rough patches. <a href="/en/red-flag-test/">What makes a red flag</a> is the repetition, and above all his reaction when you bring it up. Does he acknowledge the problem? Does he make efforts that last, or efforts that last until you calm down? If you tick several boxes and the answer is no, you can trust what you feel.</p>
+
 <a href="/en/blog/unhappy-woman-in-relationship-signs/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read next</span><span class="blog-read-also-title">The signs of an unhappy woman in a relationship: how to recognise them</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

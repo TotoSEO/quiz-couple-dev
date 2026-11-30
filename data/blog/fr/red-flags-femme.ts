@@ -68,7 +68,7 @@ const article: BlogArticleData = {
         {
           id: 'crises-disproportionnees',
           title: "4. Les crises sont disproportionnées",
-          content: `<p>Une remarque anodine déclenche une tempête. Un retard de vingt minutes devient une remise en question de toute la relation. Tu ne sais jamais quelle version tu vas retrouver, ni pour quelle raison ça va déraper. Tout le monde a des mauvais jours. Ce qui compte, c'est la fréquence : quand tu marches sur des œufs toutes les semaines, ce n'est plus un trait de caractère, c'est la relation qui tourne autour de ses explosions.</p>`,
+          content: `<p>Une remarque anodine déclenche une tempête. Un retard de vingt minutes devient une remise en question de toute la relation. Tu ne sais jamais quelle version tu vas retrouver, ni pour quelle raison ça va déraper. Tout le monde a des mauvais jours. Ce qui compte, c'est la fréquence : quand <a href="/blog/femme-toxique-en-amour/">tu marches sur des œufs</a> toutes les semaines, ce n'est plus un trait de caractère, c'est la relation qui tourne autour de ses explosions.</p>`,
         },
       ],
     },
@@ -123,15 +123,15 @@ const article: BlogArticleData = {
         {
           id: 'moins-bien-dans-ta-peau',
           title: "12. Tu te sens moins bien dans ta peau depuis que vous êtes ensemble",
-          content: `<p>C'est peut-être le signe le plus parlant. Avant, tu savais ce que tu valais et ce que tu voulais. Aujourd'hui, tu doutes de toi sur des choses que tu ne remettais pas en question, tu t'excuses plus souvent, tu te demandes si tu es « assez bien » pour elle. Ça ne vient pas de nulle part : une remarque après l'autre, c'est la relation qui a grignoté ta confiance. Et quand en plus tu finis par douter de ce que tu as vu ou entendu, ça a un nom : <a href="/blog/gaslighting/">le gaslighting</a>.</p>`,
+          content: `<p>C'est peut-être le signe le plus parlant. Avant, tu savais ce que tu valais et ce que tu voulais. Aujourd'hui, tu doutes de toi sur des choses que tu ne remettais pas en question, tu t'excuses plus souvent, tu te demandes si tu es « assez bien » pour elle. Ça ne vient pas de nulle part : une remarque après l'autre, c'est <a href="/test-couple-toxique/">la relation qui a grignoté ta confiance</a>. Et quand en plus tu finis par douter de ce que tu as vu ou entendu, ça a un nom : <a href="/blog/gaslighting/">le gaslighting</a>.</p>`,
         },
       ],
     },
     {
       id: 'et-maintenant',
       title: "Tu en as reconnu plusieurs : et maintenant ?",
-      content: `<p>D'abord, reconnaître deux ou trois de ces comportements ne fait pas d'elle une mauvaise personne. Certains viennent de blessures anciennes, de réflexes construits avant toi, de choses qui se travaillent avec du temps. Ce qui fait un red flag, c'est la répétition, et surtout ce qu'elle fait quand tu lui en parles calmement. Est-ce qu'elle reconnaît le problème ? Est-ce que les choses changent, même un peu, ou est-ce que tu attends un changement qui ne vient jamais ? Est-ce que tu te sens mieux ou moins bien qu'avant cette relation ?</p>
-<p>Si plusieurs cases sont cochées et que les réponses honnêtes à ces questions te pèsent, fais confiance à ce que tu ressens. Pour y voir plus clair, tu peux mesurer en quelques minutes <a href="/test-red-flag/">à quel point elle est un red flag</a>, avec vingt situations comme celles de cette liste, chacune pesée selon sa gravité. Et si vous êtes ensemble depuis longtemps, que la question est plutôt « est-ce que ce que je vis est normal », ce qu'il faut regarder, c'est <a href="/test-couple-toxique/">si votre relation est devenue toxique</a>, et pas seulement ses défauts à elle. Et si ce que tu as reconnu, ce sont surtout les derniers signes de la liste, l'article sur <a href="/blog/femme-toxique-en-amour/">ce qu'une femme toxique fait subir au quotidien</a> décrit comment ça évolue, et comment on en sort.</p>
+      content: `<p>D'abord, reconnaître deux ou trois de ces comportements ne fait pas d'elle une mauvaise personne. Certains viennent de blessures anciennes, de réflexes construits avant toi, de choses qui se travaillent avec du temps. <a href="/test-red-flag/">Ce qui fait un red flag</a>, c'est la répétition, et surtout ce qu'elle fait quand tu lui en parles calmement. Est-ce qu'elle reconnaît le problème ? Est-ce que les choses changent, même un peu, ou est-ce que tu attends un changement qui ne vient jamais ? Est-ce que tu te sens mieux ou moins bien qu'avant cette relation ?</p>
+<p>Si plusieurs cases sont cochées et que les réponses honnêtes à ces questions te pèsent, fais confiance à ce que tu ressens.</p>
 <a href="/blog/red-flags-homme/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Red flag chez un homme : la liste des 13 signes à prendre au sérieux</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

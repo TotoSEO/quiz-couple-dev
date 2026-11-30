@@ -66,7 +66,7 @@ const article: BlogArticleData = {
 <tr><td>Está nervioso y te hace preguntas sobre ti</td><td>Buena señal. Quiere conocerte a pesar de la incomodidad.</td></tr>
 <tr><td>Está nervioso y habla sobre todo de él</td><td>Está gestionando su imagen más que interesándose por ti. A comprobar la próxima vez.</td></tr>
 </tbody></table></div>
-<p>También está el hombre tan nervioso que cancela en el último momento. No es que no tenga ganas, es que la presión se ha hecho demasiado grande. Si te pasa, <a href="/es/blog/cancela-en-el-ultimo-momento/">lo que hace en los minutos siguientes</a> te dirá mucho más que la cancelación en sí.</p>
+<p>También está el hombre tan nervioso que <a href="/es/blog/cancela-en-el-ultimo-momento/">cancela en el último momento</a>. No es que no tenga ganas, es que la presión se ha hecho demasiado grande. Si te pasa, lo que hace en los minutos siguientes te dirá mucho más que la cancelación en sí.</p>
 <p>Y algunos no lo dirán nunca por sí solos. Un hombre puede ser atento, estar nervioso, llevar meses ahí, y aun así <a href="/es/test-me-quiere-en-secreto/">guardarse lo que siente</a> esperando una señal tuya. En los muy tímidos es incluso el escenario más habitual.</p>`,
     },
     {

@@ -129,8 +129,7 @@ const article: BlogArticleData = {
 <li>Tu préfères un week-end surprise ou un projet qu'on prépare ensemble ?</li>
 <li>C'est quoi le compliment que je t'ai fait et que tu n'as jamais oublié ?</li>
 <li>Là, tout de suite : qu'est-ce qui te ferait plaisir ?</li>
-</ol>
-<p>Tu remarqueras que cette série ouvre des portes. Si vous avez envie d'aller plus loin dans la confidence, les <a href="/blog/questions-intimes-couple/">questions intimes à se poser en couple</a> prennent le relais, avec la montée en température qui va avec.</p>`,
+</ol>`,
     },
     {
       id: 'quotidien-et-avenir',

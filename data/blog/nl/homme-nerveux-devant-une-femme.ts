@@ -66,7 +66,7 @@ const article: BlogArticleData = {
 <tr><td>Hij is zenuwachtig en stelt je vragen over jezelf</td><td>Goed teken. Hij wil je leren kennen, ook al voelt hij zich ongemakkelijk.</td></tr>
 <tr><td>Hij is zenuwachtig en praat vooral over zichzelf</td><td>Hij is meer met zijn imago bezig dan met jou. Kijk hoe het de volgende keer gaat.</td></tr>
 </tbody></table></div>
-<p>Je hebt ook de man die zo zenuwachtig is dat hij op het laatste moment afzegt. Niet omdat hij geen zin heeft, maar omdat de druk te groot is geworden. Overkomt jou dat, dan zegt <a href="/nl/blog/hij-zegt-op-het-laatste-moment-af/">wat hij in de minuten daarna doet</a> je veel meer dan het afzeggen zelf.</p>
+<p>Je hebt ook de man die zo zenuwachtig is dat <a href="/nl/blog/hij-zegt-op-het-laatste-moment-af/">hij op het laatste moment afzegt</a>. Niet omdat hij geen zin heeft, maar omdat de druk te groot is geworden. Overkomt jou dat, dan zegt wat hij in de minuten daarna doet je veel meer dan het afzeggen zelf.</p>
 <p>En dan zijn er mannen die nooit uit zichzelf zullen zeggen wat ze voelen. Een man kan al maanden attent, zenuwachtig en aanwezig zijn, en <a href="/nl/stiekem-verliefd-op-mij/">zijn gevoelens voor zich houden</a> terwijl hij wacht op een teken van jou. Bij heel verlegen mannen is dat zelfs het meest voorkomende scenario.</p>`,
     },
     {

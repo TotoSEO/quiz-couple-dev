@@ -118,8 +118,8 @@ const article: BlogArticleData = {
       id: 'aus-der-distanz-ein-spiel-machen',
       title: "Und für die Abende, an denen Reden nicht reicht",
       content: `<p>Selbst mit den besten Fragen der Welt gibt es Abende, an denen die Anrufe im Kreis laufen, nicht aus Mangel an Liebe, sondern aus Mangel an STOFF. An diesen Abenden braucht das Paar kein weiteres Gespräch, sondern eine gemeinsame Aktivität.</p>
-<p>Genau dafür gibt es das <a href="/de/fernbeziehung-quiz/">Quiz speziell für Fernbeziehungen</a>: jeder an seinem Bildschirm, Fragen, die man übereinander erraten muss, Punkte, Schummeln, kurz ein echter Abend zu zweit, 800 Kilometer voneinander entfernt. Fernbeziehungspaare haben es zu ihrem Sonntagsritual gemacht, und ehrlich gesagt versteht man sie.</p>
-<p>Und wenn ihr eher der Typ seid, der die Temperatur schriftlich steigen lässt, die letzten Fragen der <a href="/de/blog/intime-fragen-fuer-paare/">intimen Fragen</a> haben einen eigenen Nachrichtenabschnitt, genau dafür gemacht. Mehr sagen wir hier nicht!</p>
+
+
 <div><table><thead><tr><th>Das Format</th><th>Was funktioniert</th><th>Was floppt</th></tr></thead><tbody>
 <tr><td>Der Abendanruf</td><td>Eine offene Frage und Stille für die Antwort</td><td>Der Tagesbericht, Minute für Minute</td></tr>
 <tr><td>Die Nachricht tagsüber</td><td>Kurz, eine einzige Frage, ohne Dringlichkeit</td><td>Das schwere Thema um 14 Uhr geschickt</td></tr>
@@ -132,7 +132,7 @@ const article: BlogArticleData = {
 <a class="blog-cta-btn" href="/de/fernbeziehung-quiz/">Das Fernbeziehungsquiz starten</a>
 <p class="blog-cta-note">Kostenlos &middot; Ohne Anmeldung &middot; Auf zwei Bildschirmen zu spielen</p>
 </div>
-<p>Speicher dir diese Liste, und such dir EINE Frage pro Tag aus. Nicht zehn. Eine. In einem Monat habt ihr dreißig Gespräche geführt, die euch die «was machst du gerade?» nie gegeben hätten. So hält man auf Distanz durch: eine echte Frage nach der anderen. Und für die Abende vor Ort übernehmen die <a href="/de/fragen-fuer-paare/">120 nach Themen sortierten Fragen</a>, sobald ihr im selben Raum seid!</p>
+<p>Speicher dir diese Liste, und such dir EINE Frage pro Tag aus. Nicht zehn. Eine. In einem Monat habt ihr dreißig Gespräche geführt, die euch die «was machst du gerade?» nie gegeben hätten. So hält man auf Distanz durch: eine echte Frage nach der anderen.</p>
 <a href="/de/blog/fragen-an-deinen-freund/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Auch lesen</span><span class="blog-read-also-title">100 Fragen an deinen Freund, von den leichtesten bis zu den großen Gesprächen</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

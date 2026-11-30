@@ -40,7 +40,7 @@ const article: BlogArticleData = {
 
 <li><p><strong>De nieuwsgierigheid:</strong> hij wil dingen van je weten. Niet uit beleefdheid: hij onthoudt wat je zegt en komt er drie dagen later op terug. Dit is de eerste fase die echt telt, omdat ze moeite kost.</p></li>
 
-<li><p><strong>Op je gemak:</strong> hij ontspant. Hij durft moe, chagrijnig of belachelijk te zijn bij jou. Veel mannen hebben geleerd die kanten niet te laten zien, dus ze laten zien is een sterk signaal, ook al lijkt het in niets op romantiek.</p></li>
+<li><p><strong>Op je gemak:</strong> hij ontspant. Hij durft moe, chagrijnig of belachelijk te zijn bij jou. Veel mannen <a href="/nl/stiekem-verliefd-op-mij/">hebben geleerd die kanten niet te laten zien</a>, dus ze laten zien is een sterk signaal, ook al lijkt het in niets op romantiek.</p></li>
 
 <li><p><strong>De gewoonte:</strong> je wordt deel van zijn automatismen. Hij neemt je zonder erbij na te denken mee in zijn zinnen, hij vertelt je over zijn dag nog voor hij weet waarom. Het is de stilste fase, en de belangrijkste.</p></li>
 
@@ -112,7 +112,7 @@ const article: BlogArticleData = {
 
 <p><strong>“Je moet hem jaloers maken om het te versnellen.”</strong> Dat zorgt voor onrust, niet voor gehechtheid. Onrust zakt in drie dagen weer weg; gehechtheid bouw je op door rustige herhaling.</p>
 
-<p><strong>“Als hij de ware was, zou het vanzelf duidelijk zijn.”</strong> Voor sommigen wel, voor veel mensen niet. Twijfel in het begin is heel gewoon, en zegt niets over hoe het verdergaat. Speelt de vraag bij jou de andere kant op, dan helpt het soms meer om woorden te geven aan <a href="/nl/ben-ik-verliefd-test/">wat jij zelf voelt, liefde of gewoon aantrekking</a>, dan een nacht te liggen piekeren.</p>`,
+<p><strong>“Als hij de ware was, zou het vanzelf duidelijk zijn.”</strong> Voor sommigen wel, voor veel mensen niet. Twijfel in het begin is heel gewoon, en zegt niets over hoe het verdergaat.</p>`,
     },
     {
       id: 'veelgestelde-vragen',
@@ -121,7 +121,7 @@ const article: BlogArticleData = {
 Dat verschilt enorm van persoon tot persoon. Wat het vaakst terugkomt: een paar weken om zich op zijn gemak te voelen, twee tot vier maanden voor het gemis. Een man die het na drie dagen ‘weet’? Die verwart meestal aantrekking met gevoelens.</p>
 
 <p><strong>Hoe weet je of hij iets voelt zonder het te vragen?</strong><br>
-Door te kijken naar wat hij doet als er niets te winnen valt: een berichtje zonder reden, een gunst zonder publiek. Blijf je twijfelen en zegt hij niets, dan kun je <a href="/nl/stiekem-verliefd-op-mij/">de signalen dat hij stiekem verliefd op je is</a> nalopen, en die zijn concreet.</p>
+Door te kijken naar wat hij doet als er niets te winnen valt: een berichtje zonder reden, een gunst zonder publiek.</p>
 
 <p><strong>Kunnen gevoelens ontstaan na vriendschap?</strong><br>
 Ja, en dat is zelfs een van de stevigste wegen, omdat fase 2, 3 en 4 al achter de rug zijn. Wat ontbreekt, is het omslagpunt, en dat komt vaak door een afwezigheid.</p>

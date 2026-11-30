@@ -27,7 +27,7 @@ const article: BlogArticleData = {
       title: "Perché non se ne parla mai (e perché a lei fa comodo)",
       content: `<p>Cominciamo dal tabù, perché fa parte del problema. Un uomo che racconta che la sua compagna lo sminuisce, lo controlla e gli fa dubitare della sua salute mentale, cosa si sente rispondere di solito? «Ha carattere!», «Non stai esagerando un po'?», o il grande classico: «Cos'hai fatto per ridurla così?»</p>
 <p>Risultato: gli uomini tacciono. E quel silenzio non è un dettaglio, è un campo da gioco. <strong>Una manipolatrice sa perfettamente che la parola della sua vittima varrà meno della sua.</strong> È anzi, come vedremo, un pezzo centrale del suo sistema.</p>
-<p>In sostanza il funzionamento è identico a quello descritto nella guida al <a href="/it/blog/narcisista-in-amore/">narcisista in amore</a>: un bisogno strutturale di dominare per esistere, l'altro usato come carburante, il ciclo idealizzazione-svalutazione-rifiuto. Quello che cambia è la confezione, e vale la deviazione.</p>`,
+<p>In sostanza funziona come nell'uomo: un bisogno strutturale di dominare per esistere, l'altro usato come carburante, <a href="/it/blog/narcisista-in-amore/">il ciclo idealizzazione-svalutazione-rifiuto</a>. Quello che cambia è la confezione, e vale la deviazione.</p>`,
     },
     {
       id: 'le-sue-maschere',

@@ -128,14 +128,14 @@ const article: BlogArticleData = {
 <p><strong>In the very first days:</strong> a contact rhythm that leaves no gaps, compliments about what you represent rather than what you do, the feeling of being exceptional by comparison with his exes, who are systematically described as crazy or toxic.</p>
 <p><strong>In the first weeks:</strong> gifts out of all proportion with how long you've known each other, definitive declarations very early, plans for the future before the first argument, insistence on making it official fast.</p>
 <p><strong>After that:</strong> irritation when you're unavailable, remarks about the people close to you, your social life reframed as an obstacle, and the first time you catch yourself not saying something in order to avoid a reaction.</p>
-<p>Many of these behaviours also appear in the broader inventories of warning signals, which we've detailed on the <a href="/en/blog/red-flags-in-a-man/">red flags in a man</a> and <a href="/en/blog/red-flags-in-a-woman/">red flags in a woman</a> side. Love bombing is simply the one that arrives earliest, and in the best disguise.</p>`,
+<p>Many of these behaviours are classic warning signals. Love bombing is simply the one that arrives earliest, and in the best disguise.</p>`,
     },
     {
       id: 'why-its-hard-to-leave',
       title: "Why it's so hard to leave, even once you've understood",
       content: `<p>This is the question that does the most damage, because we ask it against ourselves: "I know what's going on, so why am I staying?"</p>
-<p>Because you're not staying for the relationship as it is. You're staying for the one you knew in the first three weeks, and hope to get back. Love bombing gave you a memory of what it could be, and that memory becomes a promise. Every crumb of attention you get back revives the hope that the ideal version will return for good.</p>
-<p>Added to that is a gradual erosion of trust in your own judgement. When someone has repeatedly told you that you were exaggerating, that you were too sensitive, that you were making things up, you end up no longer daring to decide anything on your own. We've detailed that hooking mechanism, and how to get out of it, in our article on <a href="/en/blog/emotional-dependency-in-relationships/">emotional dependency</a>.</p>
+<p>Because you're not staying for the relationship as it is. You're staying for the one you knew in the first three weeks, and hope to get back. Love bombing gave you a memory of what it could be, and that memory becomes a promise. <a href="/en/blog/emotional-dependency-in-relationships/">Every crumb of attention you get back</a> revives the hope that the ideal version will return for good.</p>
+<p>Added to that is a gradual erosion of trust in your own judgement. When someone has repeatedly told you that you were exaggerating, that you were too sensitive, that you were making things up, you end up no longer daring to decide anything on your own.</p>
 <p>The most important thing to hold on to: struggling to leave isn't a character weakness. It's the expected result of the mechanism. That's what it's designed for.</p>`,
     },
     {

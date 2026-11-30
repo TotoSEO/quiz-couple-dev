@@ -56,7 +56,7 @@ const article: BlogArticleData = {
           id: 'identitaetsverlust',
           title: "Der schleichende Identitätsverlust",
           content: `<p>Das ist einer der tückischsten Aspekte. Es passiert nicht über Nacht. Du fängst an, deinen Geschmack anzupassen. Dann deinen Zeitplan. Dann deine Freundschaften. Dann deine Meinungen. Nach ein paar Monaten weißt du kaum noch, was dir gefällt, was du willst, was du unabhängig vom anderen denkst.</p>
-<p>Das ist kein Beziehungskompromiss. Das ist Auslöschung. Und das Schlimmste ist, dass du es meist erst nach der Trennung bemerkst, wenn du dir selbst gegenüberstehst und feststellst, dass du nicht mehr weißt, wer du bist. Wenn du in dieser Situation steckst, kann dir <a href="/de/paar-kompatibilitaetstest/">das, was ihr beide über eure Beziehung antwortet</a>, helfen, klarer zu sehen.</p>`,
+<p>Das ist kein Beziehungskompromiss. Das ist Auslöschung. Und das Schlimmste ist, dass du es meist erst nach der Trennung bemerkst, wenn du dir selbst gegenüberstehst und feststellst, dass du nicht mehr weißt, wer du bist.</p>`,
         },
       ],
     },
@@ -149,7 +149,7 @@ const article: BlogArticleData = {
       id: 'fazit',
       title: "Das Wichtigste zum Mitnehmen",
       content: `<p>Emotionale Abhängigkeit ist kein Schicksal. Es ist ein Muster, mächtig, tief verwurzelt, manchmal schmerzhaft, aber ein Muster, das du verändern kannst. Nicht an einem Tag, nicht durch das Lesen eines Artikels, aber indem du akzeptierst, dem ins Auge zu sehen, was wirklich passiert, und dich Tag für Tag auch für dich selbst entscheidest.</p>
-<p>Du verdienst eine Beziehung, in der du frei bist. Nicht frei zu gehen, frei, da zu sein aus freiem Willen, nicht aus Angst vor der Leere. Und wenn du dich fragst, ob deine aktuelle Beziehung <a href="/de/toxische-beziehung-test/">toxische Dynamiken</a> aufweist, kann das ein guter Ausgangspunkt sein, um weiterzukommen.</p>
+<p>Du verdienst <a href="/de/gesunde-beziehung-test/">eine Beziehung, in der du frei bist</a>. Nicht frei zu gehen, frei, da zu sein aus freiem Willen, nicht aus Angst vor der Leere.</p>
 <a href="/de/blog/unglueckliche-frau-in-beziehung-anzeichen/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Die Anzeichen einer unglücklichen Frau in der Beziehung: wie du sie erkennst</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],
