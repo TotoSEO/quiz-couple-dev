@@ -107,6 +107,11 @@ export function clientBrevo(cle, { fetch: f = globalThis.fetch, pause = attendre
     // (requests, delivered, uniqueOpens, uniqueClicks...), jamais par personne.
     statsTransactionnelles: ({ debut, fin, tag }) => appel('GET',
       `/smtp/statistics/aggregatedReport?startDate=${enc(debut)}&endDate=${enc(fin)}${tag ? '&tag=' + enc(tag) : ''}`),
+    // Les mêmes chiffres d'ensemble, jour par jour ({ reports: [{ date,
+    // requests, delivered, uniqueOpens, uniqueClicks... }] }, trente jours au
+    // plus par appel), jamais par personne.
+    statsParJour: ({ debut, fin, tag }) => appel('GET',
+      `/smtp/statistics/reports?startDate=${enc(debut)}&endDate=${enc(fin)}&limit=30&sort=asc${tag ? '&tag=' + enc(tag) : ''}`),
   };
 }
 
