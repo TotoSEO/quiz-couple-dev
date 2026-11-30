@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "L'astrologia non prevede niente, e lo sappiamo. Ma dà le parole per parlare del modo in cui si ama, e questo è utile. Come ama ogni segno, cosa fanno i quattro elementi, le classifiche (il più fedele, il più geloso, il più romantico...), le coppie che fanno scintille e cosa cambia l'ascendente.",
   introduction: `<p>I segni zodiacali in amore sono l'argomento che salta fuori a ogni primo appuntamento. «Di che segno sei?» E dietro la domanda ce n'è un'altra: funzionerà tra noi? <strong>Onestamente, le stelle non ne hanno idea. Ma parlare del proprio segno è spesso il modo più semplice per dire come si ama</strong>, ed è per questo che tutti continuano a farlo.</p>
-<p>Ecco cosa dice la ricerca sull'astrologia (senza barare), come ama ognuno dei dodici segni e cosa fanno i quattro elementi.</p>`,
+<p>Questa guida fa il giro completo: cosa dice la ricerca sull'astrologia (senza barare), come ama ognuno dei dodici segni, cosa fanno i quattro elementi, e poi otto articoli per andare oltre: il segno più fedele, il più geloso, il più romantico, il più infedele, il più possessivo, il più passionale, i segni incompatibili e l'ascendente.</p>`,
   quickSummary: [
     "Su dieci milioni di coppie sposate in Inghilterra e Galles, il segno dei due coniugi non ha alcun effetto su chi sposa chi o su chi resta insieme.",
     "Eppure l'astrologia funziona su di noi, e si sa perché: un ritratto abbastanza vago da far riconoscere chiunque prende 4,26 su 5 da persone convinte di leggere il proprio.",
@@ -24,7 +24,8 @@ const article: BlogArticleData = {
     {
       id: "la-guida",
       title: "La guida, articolo per articolo",
-      content: `<ol class="blog-liste-reperes">
+      content: `<p>Questa pagina fa il giro dei segni in amore. Ogni domanda ha anche il suo articolo, più dettagliato, se vuoi andare dritto a quello che ti interessa:</p>
+<ol class="blog-liste-reperes">
 <li><a href="/it/blog/segno-zodiacale-piu-fedele/">Il segno zodiacale più fedele</a></li>
 <li><a href="/it/blog/segno-zodiacale-piu-geloso/">Il segno zodiacale più geloso</a></li>
 <li><a href="/it/blog/segno-zodiacale-piu-romantico/">Il segno zodiacale più romantico</a></li>

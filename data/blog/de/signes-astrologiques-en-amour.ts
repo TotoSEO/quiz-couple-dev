@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Astrologie sagt nichts voraus, und das wissen wir alle. Aber sie gibt uns Wörter, um darüber zu reden, wie wir lieben, und das ist nützlich. Wie jedes Zeichen liebt, was die vier Elemente tun, die Rankings (das treueste, das eifersüchtigste, das romantischste...), die Paare, die aneinandergeraten, und was der Aszendent ändert.",
   introduction: `<p>Sternzeichen in der Liebe: Das Thema kommt bei jedem ersten Date auf den Tisch. „Welches Sternzeichen bist du?“ Und hinter der Frage steckt eine zweite: Wird das mit uns was? <strong>Ganz ehrlich, die Sterne haben keine Ahnung. Aber über sein Sternzeichen zu reden ist oft die einfachste Art zu sagen, wie man liebt</strong>, und genau deshalb machen es alle weiter.</p>
-<p>Hier erfährst du, was die Forschung über Astrologie sagt (ohne zu schummeln), wie jedes der zwölf Zeichen liebt und was die vier Elemente tun.</p>`,
+<p>Dieser Leitfaden geht alles durch: was die Forschung über Astrologie sagt (ohne zu schummeln), wie jedes der zwölf Zeichen liebt, was die vier Elemente tun, und dann acht Artikel zum Weiterlesen: das treueste Sternzeichen, das eifersüchtigste, das romantischste, das untreueste, das besitzergreifendste, das leidenschaftlichste, die Zeichen, die nicht zusammenpassen, und der Aszendent.</p>`,
   quickSummary: [
     "Bei zehn Millionen Ehepaaren in England und Wales hatte das Sternzeichen der beiden Partner keinerlei Einfluss darauf, wer wen heiratet oder wer zusammenbleibt.",
     "Trotzdem wirkt Astrologie auf uns, und man weiß, warum: Ein Porträt, das vage genug ist, damit sich jeder darin wiedererkennt, bekommt von Leuten, die glauben, ihres zu lesen, 4,26 von 5 Punkten.",
@@ -24,7 +24,8 @@ const article: BlogArticleData = {
     {
       id: "der-leitfaden",
       title: "Der Leitfaden, Artikel für Artikel",
-      content: `<ol class="blog-liste-reperes">
+      content: `<p>Diese Seite geht die Sternzeichen in der Liebe durch. Jede Frage hat außerdem ihren eigenen, ausführlicheren Artikel, falls du direkt zu dem willst, was dich interessiert:</p>
+<ol class="blog-liste-reperes">
 <li><a href="/de/blog/treuestes-sternzeichen/">Das treueste Sternzeichen</a></li>
 <li><a href="/de/blog/eifersuechtigstes-sternzeichen/">Das eifersüchtigste Sternzeichen</a></li>
 <li><a href="/de/blog/romantischstes-sternzeichen/">Das romantischste Sternzeichen</a></li>

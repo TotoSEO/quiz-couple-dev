@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Una relación a distancia no aguanta peor que otra: aguanta de otra manera. Lo que la investigación sabe de las parejas a distancia, las cuatro cosas que las hacen durar, cuánto puede durar, y ocho artículos para cada momento, de las ideas para una noche al final de la distancia.",
   introduction: `<p>Una relación a distancia es una pareja que se quiere, que se lo dice, y que no duerme en la misma cama. A veces a 200 kilómetros, a veces a diez horas de avión. <strong>Y al contrario de lo que se repite, no funciona peor que una pareja que vive junta. Funciona de otra manera</strong>, con reglas que no os podéis permitir ignorar.</p>
-<p>Aquí tienes lo que la investigación sabe de verdad de las parejas a distancia, lo que las mantiene unidas y cuánto puede durar.</p>`,
+<p>Esta guía cuenta lo que la investigación sabe de verdad de las parejas a distancia, lo que las mantiene unidas, cuánto puede durar, y remite a ocho artículos: los consejos, la duración, las señales de que se enfría, los celos y la confianza, las actividades en pareja, los regalos, el reencuentro y el final de la distancia, y el momento en que es mejor dejarlo.</p>`,
   quickSummary: [
     "Las parejas a distancia se sienten al menos tan unidas como las demás: en un estudio de la Universidad de Cornell, se abrían más y idealizaban más a su pareja.",
     "Entre 870 personas con pareja, las que estaban a distancia describían una relación de la misma calidad, con más compromiso y menos discusiones que acaban mal.",
@@ -24,7 +24,8 @@ const article: BlogArticleData = {
     {
       id: "la-guia",
       title: "La guía, artículo por artículo",
-      content: `<ol class="blog-liste-reperes">
+      content: `<p>Esta página recorre todo el tema. Cada momento de una relación a distancia tiene también su artículo, más detallado, si quieres ir directamente a lo que te toca:</p>
+<ol class="blog-liste-reperes">
 <li><a href="/es/blog/consejos-relacion-a-distancia/">Consejos para una relación a distancia que la hacen durar</a></li>
 <li><a href="/es/blog/cuanto-dura-una-relacion-a-distancia/">Cuánto puede durar una relación a distancia</a></li>
 <li><a href="/es/blog/relacion-a-distancia-se-enfria/">Una relación a distancia que se enfría: las señales, y lo que aún se puede hacer</a></li>

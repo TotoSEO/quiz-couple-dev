@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Een lange-afstandsrelatie houdt niet slechter stand dan een andere: hij houdt anders stand. Wat het onderzoek weet over koppels op afstand, de vier dingen die ze laten duren, hoe lang het kan duren, en acht artikelen voor elk moment, van ideeën voor een avond tot het einde van de afstand.",
   introduction: `<p>Een lange-afstandsrelatie is een koppel dat van elkaar houdt, het tegen elkaar zegt, en niet in hetzelfde bed slaapt. Soms 200 kilometer uit elkaar, soms tien uur vliegen. <strong>En anders dan iedereen herhaalt, werkt het niet slechter dan bij een koppel dat samenwoont. Het werkt anders</strong>, met regels die je je niet kunt veroorloven te negeren.</p>
-<p>Hier lees je wat het onderzoek echt weet over koppels op afstand, wat ze bij elkaar houdt en hoe lang het kan duren.</p>`,
+<p>Deze gids vertelt wat het onderzoek echt weet over koppels op afstand, wat ze bij elkaar houdt, hoe lang het kan duren, en verwijst naar acht artikelen: de tips, de duur, de tekenen dat het verwatert, jaloezie en vertrouwen, dingen samen doen, cadeaus, het weerzien en het einde van de afstand, en het moment waarop je beter kunt stoppen.</p>`,
   quickSummary: [
     "Koppels op afstand voelen zich minstens zo hecht als andere koppels: in een onderzoek van Cornell University vertelden ze meer over zichzelf en idealiseerden ze hun partner meer.",
     "Van 870 mensen met een relatie beschreven degenen op afstand een relatie van dezelfde kwaliteit, met meer toewijding en minder ruzies die uit de hand lopen.",
@@ -24,7 +24,8 @@ const article: BlogArticleData = {
     {
       id: "de-gids",
       title: "De gids, artikel per artikel",
-      content: `<ol class="blog-liste-reperes">
+      content: `<p>Deze pagina behandelt het hele onderwerp. Elk moment van een lange-afstandsrelatie heeft ook zijn eigen, uitgebreidere artikel, als je meteen naar wat jou aangaat wilt:</p>
+<ol class="blog-liste-reperes">
 <li><a href="/nl/blog/tips-lange-afstandsrelatie/">Tips voor een lange-afstandsrelatie die hem laten duren</a></li>
 <li><a href="/nl/blog/hoe-lang-houdt-een-lange-afstandsrelatie-stand/">Hoe lang een lange-afstandsrelatie kan duren</a></li>
 <li><a href="/nl/blog/lange-afstandsrelatie-verwatert/">Een lange-afstandsrelatie die verwatert: de tekenen, en wat je nog kunt doen</a></li>

@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Une relation à distance ne tient pas moins bien qu'une autre : elle tient autrement. Ce que la recherche sait des couples à distance, les quatre choses qui les font durer, combien de temps ça peut durer, et huit articles pour chaque moment, des idées de soirées à la fin de la distance.",
   introduction: `<p>Une relation à distance, c'est un couple qui s'aime, qui se le dit, et qui ne dort pas dans le même lit. Parfois à 200 kilomètres, parfois à dix heures d'avion. <strong>Et contrairement à ce qu'on répète, ça ne marche pas moins bien qu'un couple qui vit ensemble. Ça marche autrement</strong>, avec des règles qu'on ne peut pas se permettre d'ignorer.</p>
-<p>Voici ce que la recherche sait vraiment des couples à distance, ce qui les fait tenir, et combien de temps ça peut durer.</p>`,
+<p>Ce guide dit ce que la recherche sait vraiment des couples à distance, ce qui les fait tenir, combien de temps ça peut durer, et renvoie vers huit articles : les conseils, la durée, les signes que ça s'essouffle, la jalousie et la confiance, les activités à deux, les cadeaux, les retrouvailles et la fin de la distance, et le moment où il vaut mieux arrêter.</p>`,
   quickSummary: [
     "Les couples à distance se disent au moins aussi proches que les autres : dans une étude de l'université Cornell, ils se confiaient plus et idéalisaient davantage leur partenaire.",
     "Sur 870 personnes en couple, celles à distance décrivaient une relation d'aussi bonne qualité, avec plus d'engagement et moins de disputes qui tournent mal.",
@@ -24,7 +24,8 @@ const article: BlogArticleData = {
     {
       id: "le-guide",
       title: "Le guide, article par article",
-      content: `<ol class="blog-liste-reperes">
+      content: `<p>Cette page fait le tour du sujet. Chaque moment d'une relation à distance a aussi son article, plus détaillé, si tu veux aller directement à ce qui te concerne :</p>
+<ol class="blog-liste-reperes">
 <li><a href="/blog/relation-a-distance-conseils/">Relation à distance : les conseils qui la font durer</a></li>
 <li><a href="/blog/relation-a-distance-combien-de-temps/">Combien de temps peut durer une relation à distance</a></li>
 <li><a href="/blog/relation-a-distance-qui-s-essouffle/">Une relation à distance qui s'essouffle : les signes, et ce qu'on peut encore faire</a></li>

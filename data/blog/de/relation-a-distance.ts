@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Eine Fernbeziehung hält nicht schlechter als eine andere: Sie hält anders. Was die Forschung über Paare auf Distanz weiß, die vier Dinge, die sie halten lassen, wie lange es gehen kann, und acht Artikel für jeden Moment, von Ideen für den Abend bis zum Ende der Distanz.",
   introduction: `<p>Eine Fernbeziehung ist ein Paar, das sich liebt, das es sich sagt, und das nicht im selben Bett schläft. Manchmal 200 Kilometer entfernt, manchmal zehn Flugstunden. <strong>Und anders als immer behauptet wird, funktioniert sie nicht schlechter als ein Paar, das zusammenwohnt. Sie funktioniert anders</strong>, mit Regeln, die ihr euch nicht leisten könnt zu ignorieren.</p>
-<p>Hier erfährst du, was die Forschung über Paare auf Distanz wirklich weiß, was sie zusammenhält und wie lange es gehen kann.</p>`,
+<p>Dieser Leitfaden sagt, was die Forschung über Paare auf Distanz wirklich weiß, was sie zusammenhält, wie lange es gehen kann, und verweist auf acht Artikel: die Tipps, die Dauer, die Zeichen, dass es einschläft, Eifersucht und Vertrauen, gemeinsame Aktivitäten, Geschenke, das Wiedersehen und das Ende der Distanz, und der Moment, in dem man besser aufhört.</p>`,
   quickSummary: [
     "Paare auf Distanz fühlen sich mindestens so nah wie andere: In einer Studie der Cornell University öffneten sie sich mehr und idealisierten ihren Partner stärker.",
     "Unter 870 Menschen in Beziehungen beschrieben die auf Distanz eine Beziehung von gleicher Qualität, mit mehr Verbindlichkeit und weniger Streit, der eskaliert.",
@@ -24,7 +24,8 @@ const article: BlogArticleData = {
     {
       id: "der-leitfaden",
       title: "Der Leitfaden, Artikel für Artikel",
-      content: `<ol class="blog-liste-reperes">
+      content: `<p>Diese Seite behandelt das ganze Thema. Jeder Moment einer Fernbeziehung hat außerdem seinen eigenen, ausführlicheren Artikel, wenn ihr direkt zu dem wollt, was euch betrifft:</p>
+<ol class="blog-liste-reperes">
 <li><a href="/de/blog/fernbeziehung-tipps/">Fernbeziehung-Tipps, die sie halten lassen</a></li>
 <li><a href="/de/blog/wie-lange-haelt-eine-fernbeziehung/">Wie lange eine Fernbeziehung halten kann</a></li>
 <li><a href="/de/blog/fernbeziehung-schlaeft-ein/">Eine Fernbeziehung, die einschläft: die Zeichen, und was noch geht</a></li>
