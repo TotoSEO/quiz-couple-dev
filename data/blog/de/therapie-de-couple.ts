@@ -41,14 +41,14 @@ const article: BlogArticleData = {
       title: "Was ist eine Paartherapie?",
       content: `<p>Eine Reihe von Terminen, zu zweit, bei jemandem, der dafür ausgebildet ist. Ihr kommt mit einem Problem (die Streits, das Schweigen, eine Affäre, Uneinigkeit über ein Kind oder einen Umzug), und der Therapeut hilft euch, anders darüber zu reden als zu Hause. <strong>Er ist nicht da, um zu sagen, wer recht hat.</strong> Er ist da, damit jeder endlich hört, was der andere seit Monaten zu sagen versucht.</p>
 <p>So gesagt, klingt das einfach. In Wirklichkeit kommen die meisten Paare mit einem Streit, den sie schon hundertmal hatten, und stellen in der Sitzung fest, dass sie gar nicht vom selben Problem geredet haben. Er dachte, sie wirft ihm vor, spät nach Hause zu kommen; was sie verletzt hat, war, dass er nicht Bescheid gesagt hat.</p>
-<p>Das macht ein Paartherapeut:</p>
+<p><a href="/de/blog/paartherapie-ablauf/">Das macht ein Paartherapeut</a>:</p>
 <ul>
 <li><strong>Er stellt Fragen:</strong> zu eurer Geschichte, zu dem, was sich verändert hat, zu dem, was jeder vom anderen erwartet.</li>
 <li><strong>Er stoppt die Spiralen:</strong> wenn das Gespräch in Vorwürfe kippt, unterbricht er und lässt euch umformulieren.</li>
 <li><strong>Er gibt Übungen mit:</strong> für zwischen den Sitzungen, zu Hause.</li>
 <li><strong>Er benennt, was passiert:</strong> „Gerade verteidigen Sie sich, statt zuzuhören“, was man allein nie merkt.</li>
 </ul>
-<p>Wenn du wissen willst, wie eine erste Sitzung im Detail abläuft, vom ersten Anruf bis zu dem Moment, in dem ihr die Praxis verlasst, erzählt das der Artikel über <a href="/de/blog/paartherapie-ablauf/">den Ablauf einer Paartherapie</a>.</p>`,
+`,
     },
     {
       id: "psychologe-oder-paarberater",
@@ -62,7 +62,7 @@ const article: BlogArticleData = {
     {
       id: "was-kostet-es",
       title: "Was kostet eine Paartherapie?",
-      content: `<p><strong>Zwischen 80 und 150 € pro Sitzung</strong>, meistens. In München, Hamburg oder Frankfurt liegen die Preise höher, per Video etwas niedriger. Eine Sitzung dauert zwischen 45 und 90 Minuten, und ein Verlauf findet in der Regel alle zwei bis drei Wochen statt.</p>
+      content: `<p><strong><a href="/de/blog/paartherapie-kosten/">Zwischen 80 und 150 € pro Sitzung</a></strong>, meistens. In München, Hamburg oder Frankfurt liegen die Preise höher, per Video etwas niedriger. Eine Sitzung dauert zwischen 45 und 90 Minuten, und ein Verlauf findet in der Regel alle zwei bis drei Wochen statt.</p>
 <p>Über sechs Monate Therapie sind das zehn bis fünfzehn Sitzungen, also ungefähr 800 bis 2 000 €. Das ist nicht wenig, aber man sollte es dem gegenüberstellen, was eine Trennung kostet, finanziell und sonst.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">Paartherapie in Zahlen</p>
@@ -73,7 +73,7 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">45 bis 90 min</span>pro Sitzung, länger als eine Einzelsitzung</li>
 </ul>
 </div>
-<p>Die gesetzliche Krankenkasse zahlt keine Paartherapie, weil es keine Krankheit zu behandeln gibt. Dafür bieten die Ehe-, Familien- und Lebensberatungsstellen von Kirchen, Wohlfahrtsverbänden und pro familia Paarberatung kostenlos oder gegen eine Spende an. All das steht im Artikel über <a href="/de/blog/paartherapie-kosten/">die Kosten einer Paartherapie und was übernommen werden kann</a>.</p>`,
+<p>Die gesetzliche Krankenkasse zahlt keine Paartherapie, weil es keine Krankheit zu behandeln gibt. Dafür bieten die Ehe-, Familien- und Lebensberatungsstellen von Kirchen, Wohlfahrtsverbänden und pro familia Paarberatung kostenlos oder gegen eine Spende an.</p>`,
     },
     {
       id: "bringt-es-was",
@@ -85,7 +85,7 @@ const article: BlogArticleData = {
     {
       id: "wann-hingehen",
       title: "Wann sollte man eine Paartherapie machen?",
-      content: `<p>Der richtige Zeitpunkt ist, <strong>wenn dieselben Streits immer wiederkommen und sich nichts klärt</strong>. Nicht beim ersten Krach wegen des Abwaschs. Aber wenn seit sechs Monaten jedes ernstere Gespräch mit einer zugeknallten Tür endet, oder mit zwei Tagen Schweigen.</p>
+      content: `<p>Der richtige Zeitpunkt ist, <strong><a href="/de/blog/wann-paartherapie/">wenn dieselben Streits immer wiederkommen</a> und sich nichts klärt</strong>. Nicht beim ersten Krach wegen des Abwaschs. Aber wenn seit sechs Monaten jedes ernstere Gespräch mit einer zugeknallten Tür endet, oder mit zwei Tagen Schweigen.</p>
 <p>Ein paar <a href="/de/paartherapie-test/">Situationen, in denen Hingehen sehr hilft</a>:</p>
 <ul>
 <li><strong>Ihr redet nicht mehr wirklich:</strong> die Kinder, der Einkauf, das Wochenende bei deinen Eltern, und das war's.</li>
@@ -94,29 +94,29 @@ const article: BlogArticleData = {
 <li><strong>Ein neuer Lebensabschnitt:</strong> die Geburt eines Kindes, die Rente, eine Krankheit, der Auszug der Kinder.</li>
 <li><strong>Du denkst ans Gehen, aber nicht zu hundert Prozent:</strong> genau das ist der Moment, bevor die Entscheidung gefallen ist.</li>
 </ul>
-<p>Viele Paare warten viel zu lange. John Gottman, der in seinem Labor in Seattle Tausende Paare untersucht hat, schätzt, dass sie im Schnitt sechs Jahre Schwierigkeiten abwarten, bevor sie Hilfe suchen. Sechs Jahre sind lang für einen Streit, der sich im Kreis dreht. Die Anzeichen, dass es Zeit ist, stehen im Artikel über <a href="/de/blog/wann-paartherapie/">wann man eine Paartherapie machen sollte</a>.</p>
-<p>Und wenn ihr noch nicht so weit seid, wenn du erst mal wissen willst, wo ihr beide steht, bietet die Seite eine <a href="/de/beziehungsanalyse/" data-bilan-src="article-therapie">Beziehungsanalyse mit hundert Fragen, jeder auf seinem eigenen Handy</a>, mit einem Bericht, der eure Antworten Bereich für Bereich vergleicht. Das ist keine Therapie, aber eine gute Art zu sehen, worüber ihr reden müsstet.</p>`,
+<p>Viele Paare warten viel zu lange. John Gottman, der in seinem Labor in Seattle Tausende Paare untersucht hat, schätzt, dass sie im Schnitt sechs Jahre Schwierigkeiten abwarten, bevor sie Hilfe suchen. Sechs Jahre sind lang für einen Streit, der sich im Kreis dreht.</p>
+`,
     },
     {
       id: "wenn-der-partner-nicht-will",
       title: "Wenn dein Partner nicht hingehen will",
-      content: `<p>Das ist der häufigste Fall, und der entmutigendste. Einer von beiden möchte hingehen, der andere sagt, das bringe nichts, das sei für Paare, bei denen es wirklich schlimm steht, oder er habe keine Lust, „einem Fremden sein Leben zu erzählen“.</p>
-<p>Zwei Dinge solltest du wissen. Erstens: <strong>Ein Nein am Anfang ist fast nie ein endgültiges Nein.</strong> Die meisten, die sich weigern, haben Angst, verurteilt zu werden, oder eine Stunde lang vor einem Dritten beschuldigt zu werden. Wenn man ihnen erklärt, dass der Therapeut keine Partei ergreift, lassen sich viele auf eine erste Sitzung „zum Ausprobieren“ ein. Zweitens: Du kannst ohne ihn oder sie anfangen. Ein Paartherapeut nimmt auch eine einzelne Person, und <a href="/de/blog/paartherapie-alleine/">eine Paartherapie alleine zu machen</a> verändert schon, wie du auf Streit reagierst, und damit den Streit selbst.</p>
-<p>Was du vermeiden solltest: das Ultimatum nach dem Muster „Entweder du kommst mit, oder ich gehe“. Das funktioniert manchmal, aber wer unter Druck kommt, kommt, um sich zu verteidigen, nicht um zu arbeiten. Es gibt Arten, das Thema anzusprechen, die besser ankommen, und die stehen im Artikel darüber, <a href="/de/blog/partner-will-keine-paartherapie/">was du tun kannst, wenn dein Partner die Paartherapie ablehnt</a>.</p>`,
+      content: `<p>Das ist der häufigste Fall, und der entmutigendste. Einer von beiden möchte hingehen, <a href="/de/blog/partner-will-keine-paartherapie/">der andere sagt, das bringe nichts</a>, das sei für Paare, bei denen es wirklich schlimm steht, oder er habe keine Lust, „einem Fremden sein Leben zu erzählen“.</p>
+<p>Zwei Dinge solltest du wissen. Erstens: <strong>Ein Nein am Anfang ist fast nie ein endgültiges Nein.</strong> Die meisten, die sich weigern, haben Angst, verurteilt zu werden, oder eine Stunde lang vor einem Dritten beschuldigt zu werden. Wenn man ihnen erklärt, dass der Therapeut keine Partei ergreift, lassen sich viele auf eine erste Sitzung „zum Ausprobieren“ ein. Zweitens: Du kannst ohne ihn oder sie anfangen. Ein Paartherapeut <a href="/de/blog/paartherapie-alleine/">nimmt auch eine einzelne Person</a>, und eine Paartherapie alleine zu machen verändert schon, wie du auf Streit reagierst, und damit den Streit selbst.</p>
+<p>Was du vermeiden solltest: das Ultimatum nach dem Muster „Entweder du kommst mit, oder ich gehe“. Das funktioniert manchmal, aber wer unter Druck kommt, kommt, um sich zu verteidigen, nicht um zu arbeiten.</p>`,
     },
     {
       id: "online",
       title: "Paartherapie online: was taugt das?",
-      content: `<p>Seit 2020 arbeiten viele Therapeuten per Video, und Plattformen bieten Paarsitzungen über den Bildschirm an. Für ein Paar, das weit ab vom Schuss wohnt, keine Betreuung für die Kinder hat oder einen Teil des Jahres getrennt lebt, ist das oft der einzige Weg, überhaupt anzufangen.</p>
+      content: `<p>Seit 2020 arbeiten viele Therapeuten per Video, und Plattformen bieten <a href="/de/blog/paartherapie-online/">Paarsitzungen über den Bildschirm</a> an. Für ein Paar, das weit ab vom Schuss wohnt, keine Betreuung für die Kinder hat oder einen Teil des Jahres getrennt lebt, ist das oft der einzige Weg, überhaupt anzufangen.</p>
 <p>Ist es genauso wirksam? Die verfügbaren Studien sind eher beruhigend. Ein Online-Programm für Paare, OurRelationship, wurde 2016 an 300 amerikanischen Paaren getestet: Wer es durchlaufen hatte, war deutlich zufriedener mit der Beziehung als die Paare auf der Warteliste. Und Therapeuten, die auf Video umgestiegen sind, sehen in der Sache keinen großen Unterschied, vorausgesetzt, beide sitzen vernünftig, in einem ruhigen Raum, ohne Kind, das hinten durchs Bild läuft.</p>
-<p>Die Fallen gibt es trotzdem: Plattformen, die „Coaches“ ohne Ausbildung beschäftigen, Abos, die man schwer wieder loswird, Sitzungen von zwanzig Minuten. Worauf man vor der Anmeldung achten sollte, steht im Artikel über <a href="/de/blog/paartherapie-online/">Paartherapie online</a>.</p>`,
+<p>Die Fallen gibt es trotzdem: Plattformen, die „Coaches“ ohne Ausbildung beschäftigen, Abos, die man schwer wieder loswird, Sitzungen von zwanzig Minuten.</p>`,
     },
     {
       id: "zu-hause",
       title: "Was ihr zu Hause tun könnt",
-      content: `<p>Eine Therapie ist eine Stunde alle zwei Wochen. Der Rest passiert bei euch. Und vieles von dem, was Therapeuten machen, lässt sich zu zweit, zu Hause, machen, ohne auf einen Termin zu warten.</p>
+      content: `<p>Eine Therapie ist eine Stunde alle zwei Wochen. Der Rest passiert bei euch. Und vieles von dem, was Therapeuten machen, <a href="/de/blog/paartherapie-uebungen/">lässt sich zu zweit, zu Hause, machen</a>, ohne auf einen Termin zu warten.</p>
 <p>Zum Beispiel: Jeder redet fünf Minuten, ohne unterbrochen zu werden, und der andere wiederholt, was er verstanden hat, bevor er antwortet. Klingt albern. Probiert es heute Abend bei einem Thema aus, das Ärger macht, und ihr werdet sehen, wie schwer es ist, nicht dazwischenzugehen. Anderes Beispiel: Sagt euch jeden Tag eine Sache, die ihr am anderen geschätzt habt, und sei sie klein. Paare, denen es gut geht, sagen sich ganz von selbst viel mehr Positives als Negatives; Paare, denen es schlecht geht, haben das verlernt, und man kann es wieder lernen.</p>
-<p>Ungefähr zehn solcher Übungen, mit Anleitung, stehen in <a href="/de/blog/paartherapie-uebungen/">den Paartherapie-Übungen für zu Hause</a>. Und für die Momente, in denen plötzlich alles schiefläuft, in denen du dich fragst, ob noch etwas zu retten ist, gibt es <a href="/de/blog/beziehungskrise-was-tun/">die Schritte bei einer Beziehungskrise</a>, einen nach dem anderen.</p>`,
+`,
       tip: "Sobald bei einem Streit einer von euch merkt, dass das Herz rast, macht zwanzig Minuten Pause, wirklich getrennt, ohne zu grübeln. Der Körper braucht diese Zeit, um runterzukommen. Das ist einer der am besten belegten Ratschläge der Gottman-Methode.",
     },
     {
@@ -129,7 +129,7 @@ const article: BlogArticleData = {
 <li><strong>Macht eine erste Sitzung „zum Ausprobieren“ aus:</strong> ohne euch auf sechs Monate festzulegen. Wenn die Chemie nicht stimmt, wechselt: Das ist normal und nimmt dem Schritt nichts.</li>
 <li><strong>Gebt euch ein paar Sitzungen:</strong> die erste dient vor allem dem Erzählen, ab der dritten oder vierten bewegt sich etwas.</li>
 </ul>
-<p>Und wenn ihr noch nicht so weit seid, fangt damit an, <a href="/de/paar-kompatibilitaetstest/">zu schauen, wo ihr beide steht</a> bei dem, was euch wichtig ist, oder mit der Analyse, von der ich oben gesprochen habe. Oft stellt man fest, dass das Problem kleiner ist als gedacht... oder dass es woanders liegt.</p>`,
+`,
     },
   ],
 };

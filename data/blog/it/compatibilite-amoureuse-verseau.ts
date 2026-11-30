@@ -13,7 +13,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: `L'Acquario con ciascuno dei 12 segni, un voto su 10 e cosa funziona o stride in ogni coppia.`,
   introduction: `<p>L'Acquario è forse <a href="/it/blog/segni-zodiacali-in-amore/">il segno più frainteso in amore</a>. Lo dicono distante, distaccato, incapace di impegnarsi. In realtà ama, ma non come gli dicono di amare: niente fusione, niente «sei tutto per me». Vuole un partner che sia prima di tutto un amico, con cui rifare il mondo alle tre di notte, e ha bisogno d'aria per tornare verso l'altro.</p>
-<p>Se provi a trattenerlo, si allontana. Se lo lasci libero, torna. Ecco cosa dà con ciascuno dei 12 segni, con un voto su 10. E se volete una risposta per voi due senza aspettare, potete calcolarla <a href="/it/compatibilita-amorosa-data-di-nascita/">a partire dalle vostre due date di nascita</a> o <a href="/it/segni-zodiacali-nomi-compatibilita/">dai nomi e dai segni</a>.</p>`,
+<p>Se provi a trattenerlo, si allontana. Se lo lasci libero, torna. Ecco cosa dà con ciascuno dei 12 segni, con un voto su 10.</p>`,
   quickSummary: [
     `Gemelli e Bilancia sono le sue anime gemelle, Aria con Aria, libertà condivisa.`,
     `Il Sagittario lo capisce al volo: entrambi mettono l'indipendenza prima di tutto.`,
@@ -165,7 +165,7 @@ const article: BlogArticleData = {
         {
           id: 'se-i-nostri-segni-non-sono-compatibili',
           title: `E se i nostri segni non sono compatibili?`,
-          content: `<p>Questi voti descrivono tendenze, non verdetti: ci sono coppie Toro-Acquario che durano vent'anni e coppie Gemelli-Bilancia che non arrivano a fine estate. Per vedere come va tra voi due, la cosa più semplice è guardare <a href="/it/test-compatibilita-amorosa/">quanto i vostri valori e i vostri caratteri si accordano</a>, rispondendo ognuno per conto suo.</p>`,
+          content: `<p>Questi voti descrivono tendenze, non verdetti: ci sono coppie Toro-Acquario che durano vent'anni e coppie Gemelli-Bilancia che non arrivano a fine estate. A fare la differenza è soprattutto <a href="/it/test-compatibilita-amorosa/">quanto i vostri valori e i vostri caratteri si accordano</a>.</p>`,
         },
       ],
     },

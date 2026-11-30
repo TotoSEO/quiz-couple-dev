@@ -13,7 +13,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: `Leo con cada uno de los 12 signos, una nota sobre 10 y lo que funciona o chirría en cada pareja.`,
   introduction: `<p>Se dice a menudo que Leo solo piensa en sí mismo. Es más simple que eso: necesita ver que su presencia cuenta, que la otra persona lo mira, que lo que aporta se reconoce. No es vanidad, es <a href="/es/blog/signos-del-zodiaco-en-el-amor/">su manera de querer</a>. Quien se borra delante de él lo aburre, quien quiere ocupar su sitio lo agota.</p>
-<p>Lo ideal es alguien con luz propia que admire la suya a cambio. Aquí tienes lo que da con cada uno de los 12 signos, con una nota sobre 10. Y si queréis una respuesta para vosotros dos sin esperar, podéis calcularla <a href="/es/compatibilidad-amorosa-fecha-de-nacimiento/">a partir de vuestras dos fechas de nacimiento</a> o <a href="/es/signos-astrologicos-nombres-compatibilidad/">por los nombres y los signos</a>.</p>`,
+<p>Lo ideal es alguien con luz propia que admire la suya a cambio. Aquí tienes lo que da con cada uno de los 12 signos, con una nota sobre 10.</p>`,
   quickSummary: [
     `Sagitario y Aries comparten su energía de Fuego, sus relaciones rara vez son tibias.`,
     `Libra le aporta lo que a él le falta: dulzura y perspectiva.`,
@@ -165,7 +165,7 @@ const article: BlogArticleData = {
         {
           id: 'si-nuestros-signos-no-son-compatibles',
           title: `¿Y si nuestros signos no son compatibles?`,
-          content: `<p>Estas notas describen tendencias, no veredictos: hay parejas Tauro-Acuario que duran veinte años y parejas Géminis-Libra que no pasan del verano. Para ver qué pasa con vosotros dos, lo más sencillo es mirar <a href="/es/test-compatibilidad-amorosa/">hasta qué punto vuestros valores y caracteres encajan</a>, respondiendo cada uno por su lado.</p>`,
+          content: `<p>Estas notas describen tendencias, no veredictos: hay parejas Tauro-Acuario que duran veinte años y parejas Géminis-Libra que no pasan del verano. Lo que marca la diferencia es sobre todo <a href="/es/test-compatibilidad-amorosa/">hasta qué punto vuestros valores y caracteres encajan</a>.</p>`,
         },
       ],
     },

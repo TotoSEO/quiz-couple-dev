@@ -25,9 +25,9 @@ const article: BlogArticleData = {
     {
       id: "het-eerste-telefoontje",
       title: "Het eerste telefoontje",
-      content: `<p>Alles begint met een bericht of een telefoontje, bijna altijd van degene die het meeste zin heeft om te gaan. De therapeut vraagt meestal twee of drie dingen: hoe lang jullie samen zijn, wat jullie in één zin bij hem brengt, en of jullie met z'n tweeën komen. Dat duurt vijf minuten. Hij noemt je ook zijn tarief en de duur van een sessie.</p>
+      content: `<p>Alles begint met een bericht of een telefoontje, bijna altijd van degene die het meeste zin heeft om te gaan. De therapeut vraagt meestal twee of drie dingen: hoe lang jullie samen zijn, wat jullie in één zin bij hem brengt, en of jullie met z'n tweeën komen. Dat duurt vijf minuten. Hij noemt je ook <a href="/nl/blog/relatietherapie-kosten/">zijn tarief</a> en de duur van een sessie.</p>
 <p>Een detail dat telt: <strong>de meeste therapeuten willen het stel vanaf de eerste sessie samen zien.</strong> Kom je alleen naar de eerste afspraak, dan zien sommigen je daarna als “hun” cliënt en kunnen ze het stel niet meer neutraal ontvangen. Anderen hebben daar geen moeite mee. Vraag het aan de telefoon, dat scheelt misverstanden.</p>
-<p>Weet je niet bij wie je moet aankloppen, dan legt <a href="/nl/blog/relatietherapie/">de gids over relatietherapie</a> het verschil uit tussen psycholoog, relatietherapeut en relatiecoach, en waar je vóór de afspraak op let.</p>`,
+`,
     },
     {
       id: "de-eerste-sessie",
@@ -56,21 +56,21 @@ const article: BlogArticleData = {
       id: "het-ritme",
       title: "In welk ritme, en hoe lang",
       content: `<p>Een sessie duurt 45 tot 90 minuten, langer dan een individuele sessie, omdat naar twee mensen luisteren tijd kost. Het gebruikelijke ritme is <strong>een sessie om de twee of drie weken</strong>: dicht genoeg op elkaar om de draad niet kwijt te raken, ver genoeg uit elkaar om tussendoor dingen te kunnen uitproberen.</p>
-<p>In het begin, zeker als het heel slecht gaat, stellen sommigen een sessie per week voor. Tegen het einde rek je het uit naar een maand, en dan stop je. Een volledige relatietherapie telt meestal tien tot twintig sessies, dus drie maanden tot een jaar. Wat dat over de hele duur kost, staat in het artikel over <a href="/nl/blog/relatietherapie-kosten/">de kosten van relatietherapie</a>.</p>
+<p>In het begin, zeker als het heel slecht gaat, stellen sommigen een sessie per week voor. Tegen het einde rek je het uit naar een maand, en dan stop je. Een volledige relatietherapie telt meestal tien tot twintig sessies, dus drie maanden tot een jaar.</p>
 <p>En dan zijn er de sessies “als het nodig is”: stellen die hun therapie hebben afgerond en twee jaar later één keer terugkomen, omdat een bepaald onderwerp klemt. Dat is gebruikelijk, en eerder een goed teken.</p>`,
     },
     {
       id: "tussen-de-sessies",
       title: "Tussen de sessies: de oefeningen",
-      content: `<p>Bijna alle therapeuten geven iets mee voor thuis. Dat kan heel eenvoudig zijn: elke avond één ding zeggen dat je aan de ander waardeerde, twintig minuten per dag over je dag vertellen zonder advies te geven, of de momenten opschrijven waarop een ruzie bijna begon en wat die heeft voorkomen.</p>
-<p><strong>Daar verandert het stel.</strong> Een uur om de twee weken is niet genoeg; wat telt, is wat jullie de andere dertien dagen doen. Stellen die de oefeningen doen, gaan veel sneller vooruit dan stellen die “alleen komen praten”. En als je zin hebt om te beginnen nog voordat je een afspraak hebt, zijn er <a href="/nl/blog/relatietherapie-oefeningen/">een stuk of tien oefeningen uit de relatietherapie voor thuis</a>, stap voor stap uitgelegd.</p>`,
+      content: `<p>Bijna alle therapeuten <a href="/nl/blog/relatietherapie-oefeningen/">geven iets mee voor thuis</a>. Dat kan heel eenvoudig zijn: elke avond één ding zeggen dat je aan de ander waardeerde, twintig minuten per dag over je dag vertellen zonder advies te geven, of de momenten opschrijven waarop een ruzie bijna begon en wat die heeft voorkomen.</p>
+<p><strong>Daar verandert het stel.</strong> Een uur om de twee weken is niet genoeg; wat telt, is wat jullie de andere dertien dagen doen. Stellen die de oefeningen doen, gaan veel sneller vooruit dan stellen die “alleen komen praten”.</p>`,
     },
     {
       id: "hoe-het-eindigt",
       title: "Hoe het eindigt",
       content: `<p>Er is geen afsluitingsceremonie. Op een dag komen jullie in de sessie en hebben jullie niet veel te vertellen, omdat jullie de ruzie van die week zelf hebben opgelost, met wat jullie hebben geleerd. De therapeut stelt dan voor om de afspraken verder uit elkaar te zetten, en daarna te stoppen, met de deur open.</p>
 <p>Er zijn ook therapieën die eindigen met een scheiding. Dat is niet zeldzaam, en het is geen mislukking: een stel dat pratend uit elkaar gaat, nadat het heeft begrepen wat er niet werkte, gaat oneindig veel beter uit elkaar dan een stel dat de deur dichtslaat. Sommige therapeuten begeleiden die fase zelfs, vooral als er kinderen zijn.</p>
-<p>En als je nog niet zover bent om een afspraak te maken, als je je eerst afvraagt waar jullie staan, dan biedt de site <a href="/nl/relatiecheck/" data-bilan-src="article-therapie">een relatiecheck van honderd vragen, ieder op zijn eigen telefoon</a>, die jullie antwoorden punt voor punt vergelijkt. Het is geen therapie, maar het geeft een heel precies beeld van waar jullie over zouden moeten praten.</p>
+
 <a href="/nl/blog/relatietherapie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Relatietherapie: hoe het werkt, wat het kost en hoe je begint</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

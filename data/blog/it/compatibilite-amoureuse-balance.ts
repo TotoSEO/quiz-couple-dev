@@ -13,7 +13,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: `La Bilancia con ciascuno dei 12 segni, un voto su 10 e cosa funziona o stride in ogni coppia.`,
   introduction: `<p>La Bilancia ha fama di indecisa. Non è che eviti le scelte, è che cerca la scelta giusta, quella che non ferisce nessuno. <a href="/it/blog/segni-zodiacali-in-amore/">Pensa in due quasi per natura</a>, il che la rende premurosa, e anche qualcuno che può dimenticare i propri bisogni a forza di cercare l'equilibrio.</p>
-<p>Quello che vuole è qualcuno con cui sta bene, e che sappia decidere a volte al posto suo, senza forzarla. Ecco cosa dà con ciascuno dei 12 segni, con un voto su 10. E se volete una risposta per voi due senza aspettare, potete calcolarla <a href="/it/compatibilita-amorosa-data-di-nascita/">a partire dalle vostre due date di nascita</a> o <a href="/it/segni-zodiacali-nomi-compatibilita/">dai nomi e dai segni</a>.</p>`,
+<p>Quello che vuole è qualcuno con cui sta bene, e che sappia decidere a volte al posto suo, senza forzarla. Ecco cosa dà con ciascuno dei 12 segni, con un voto su 10.</p>`,
   quickSummary: [
     `Gemelli e Acquario sono i partner che la capiscono al primo sguardo, armonia d'Aria.`,
     `Con il Leone forma una coppia magnetica, fatta di ammirazione reciproca e presenza scenica.`,
@@ -165,7 +165,7 @@ const article: BlogArticleData = {
         {
           id: 'se-i-nostri-segni-non-sono-compatibili',
           title: `E se i nostri segni non sono compatibili?`,
-          content: `<p>Questi voti descrivono tendenze, non verdetti: ci sono coppie Toro-Acquario che durano vent'anni e coppie Gemelli-Bilancia che non arrivano a fine estate. Per vedere come va tra voi due, la cosa più semplice è guardare <a href="/it/test-compatibilita-amorosa/">quanto i vostri valori e i vostri caratteri si accordano</a>, rispondendo ognuno per conto suo.</p>`,
+          content: `<p>Questi voti descrivono tendenze, non verdetti: ci sono coppie Toro-Acquario che durano vent'anni e coppie Gemelli-Bilancia che non arrivano a fine estate. A fare la differenza è soprattutto <a href="/it/test-compatibilita-amorosa/">quanto i vostri valori e i vostri caratteri si accordano</a>.</p>`,
         },
       ],
     },

@@ -25,9 +25,9 @@ const article: BlogArticleData = {
     {
       id: "the-first-call",
       title: "The first call",
-      content: `<p>It all starts with a message or a phone call, usually made by whichever of you most wants to go. The therapist generally asks two or three things: how long you've been together, what brings you in one sentence, and whether you're both coming. It takes five minutes. They'll also tell you their fee and how long a session lasts.</p>
+      content: `<p>It all starts with a message or a phone call, usually made by whichever of you most wants to go. The therapist generally asks two or three things: how long you've been together, what brings you in one sentence, and whether you're both coming. It takes five minutes. They'll also tell you <a href="/en/blog/couples-therapy-cost/">their fee</a> and how long a session lasts.</p>
 <p>One detail that matters: <strong>most therapists want to see the couple together from the very first session</strong>. If you come alone the first time, some consider that you become "their" client and that they can no longer see the couple neutrally. Others are fine with it. Ask on the phone, it avoids misunderstandings.</p>
-<p>If you don't know who to turn to, the <a href="/en/blog/couples-therapy/">guide to couples therapy</a> explains the difference between a psychologist, a licensed therapist and a relationship counsellor, and what to look at before booking.</p>`,
+`,
     },
     {
       id: "the-first-session",
@@ -56,21 +56,21 @@ const article: BlogArticleData = {
       id: "how-often",
       title: "How often, and for how long",
       content: `<p>A session lasts between 45 and 90 minutes, longer than an individual session because there are two people to listen to. The usual rhythm is <strong>one session every two or three weeks</strong>: close enough to keep the thread, spaced enough for you to try things in between.</p>
-<p>At the start, especially if things are very bad, some suggest a session a week. Towards the end, you space out to once a month, then stop. A complete course of couples therapy is generally between ten and twenty sessions, so three months to a year. What that costs over the whole period is detailed in the article on <a href="/en/blog/couples-therapy-cost/">the cost of couples therapy</a>.</p>
+<p>At the start, especially if things are very bad, some suggest a session a week. Towards the end, you space out to once a month, then stop. A complete course of couples therapy is generally between ten and twenty sessions, so three months to a year.</p>
 <p>And then there are "as needed" sessions: couples who finished their therapy and come back once, two years later, because one specific subject is stuck. That's common, and rather a good sign.</p>`,
     },
     {
       id: "between-sessions",
       title: "Between sessions: the exercises",
-      content: `<p>Almost all therapists give something to do at home. It can be very simple: telling each other every evening one thing you appreciated about the other, taking twenty minutes a day to talk about your day without giving advice, or noting the moments when an argument nearly started and what avoided it.</p>
-<p><strong>That's where the couple changes.</strong> An hour every two weeks isn't enough; what counts is what you do the other thirteen days. Couples who do the exercises move forward much faster than those who come "just to talk". And if you feel like starting before you even have an appointment, there are <a href="/en/blog/couples-therapy-exercises/">ten or so couples therapy exercises to do at home</a>, with how to go about them.</p>`,
+      content: `<p>Almost all therapists <a href="/en/blog/couples-therapy-exercises/">give something to do at home</a>. It can be very simple: telling each other every evening one thing you appreciated about the other, taking twenty minutes a day to talk about your day without giving advice, or noting the moments when an argument nearly started and what avoided it.</p>
+<p><strong>That's where the couple changes.</strong> An hour every two weeks isn't enough; what counts is what you do the other thirteen days. Couples who do the exercises move forward much faster than those who come "just to talk".</p>`,
     },
     {
       id: "how-it-ends",
       title: "How it ends",
       content: `<p>There's no closing ceremony. One day, you arrive at a session with not much to report, because the argument of the week, you settled on your own, using what you've learned. The therapist then suggests spacing out, then stopping, leaving the door open.</p>
 <p>There are also therapies that end in a separation. It's not rare, and it's not a failure: a couple that parts while still talking, having understood what didn't work, parts infinitely better than a couple that leaves slamming the door. Some therapists actually support that stage, especially when there are children.</p>
-<p>And if you're not at the point of booking yet, if you first want to know where you stand, the site offers <a href="/en/relationship-assessment/" data-bilan-src="article-therapie">a 100-question relationship assessment, each of you on your own phone</a>, which compares your answers point by point. It isn't therapy, but it gives a very precise idea of what you'd have to talk about.</p>
+
 <a href="/en/blog/couples-therapy/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Couples therapy: how it works, what it costs, and where to start</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -13,7 +13,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: `Il Toro con ciascuno dei 12 segni, un voto su 10 e cosa funziona o stride in ogni coppia.`,
   introduction: `<p>Chiedete a un Toro <a href="/it/blog/segni-zodiacali-in-amore/">cosa cerca in amore</a>, vi risponderà qualcosa come «qualcuno che resta». Niente routine, niente noia: la certezza che domani l'altro sarà ancora lì. Per lui l'amore è una buona cena in due, un divano comodo e il calore di qualcuno che conosce a memoria.</p>
-<p>Questa solidità non la reggono tutti i segni: alcuni hanno bisogno che le cose si muovano, e il Toro ha bisogno che tengano. Ecco cosa dà con ciascuno dei 12 segni, ogni volta con un voto su 10. Per una risposta che riguarda voi due, potete anche calcolarla <a href="/it/compatibilita-amorosa-data-di-nascita/">a partire dalle vostre due date di nascita</a> o <a href="/it/segni-zodiacali-nomi-compatibilita/">dai nomi e dai segni</a>.</p>`,
+<p>Questa solidità non la reggono tutti i segni: alcuni hanno bisogno che le cose si muovano, e il Toro ha bisogno che tengano. Ecco cosa dà con ciascuno dei 12 segni, ogni volta con un voto su 10.</p>`,
   quickSummary: [
     `Toro x Toro, Vergine o Capricorno: le unioni più durature dello zodiaco. A volte fin troppo tranquille.`,
     `Con il Cancro è velluto puro, due segni che vogliono esattamente la stessa cosa.`,
@@ -165,7 +165,7 @@ const article: BlogArticleData = {
         {
           id: 'se-i-nostri-segni-non-sono-compatibili',
           title: `E se i nostri segni non sono compatibili?`,
-          content: `<p>Questi voti descrivono tendenze, non verdetti: ci sono coppie Toro-Acquario che durano vent'anni e coppie Gemelli-Bilancia che non arrivano a fine estate. Per vedere come va tra voi due, la cosa più semplice è guardare <a href="/it/test-compatibilita-amorosa/">quanto i vostri valori e i vostri caratteri si accordano</a>, rispondendo ognuno per conto suo.</p>`,
+          content: `<p>Questi voti descrivono tendenze, non verdetti: ci sono coppie Toro-Acquario che durano vent'anni e coppie Gemelli-Bilancia che non arrivano a fine estate. A fare la differenza è soprattutto <a href="/it/test-compatibilita-amorosa/">quanto i vostri valori e i vostri caratteri si accordano</a>.</p>`,
         },
       ],
     },

@@ -13,7 +13,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: `Acuario con cada uno de los 12 signos, una nota sobre 10 y lo que funciona o chirría en cada pareja.`,
   introduction: `<p>Acuario es seguramente <a href="/es/blog/signos-del-zodiaco-en-el-amor/">el signo peor entendido en el amor</a>. Dicen que es distante, desapegado, incapaz de comprometerse. En realidad quiere, pero no como le dicen que quiera: nada de fusión, nada de «lo eres todo para mí». Quiere una pareja que sea antes que nada un amigo, con quien arreglar el mundo a las tres de la mañana, y necesita aire para volver hacia el otro.</p>
-<p>Si intentas retenerlo, se aleja. Si lo dejas libre, vuelve. Aquí tienes lo que da con cada uno de los 12 signos, con una nota sobre 10. Y si queréis una respuesta para vosotros dos sin esperar, podéis calcularla <a href="/es/compatibilidad-amorosa-fecha-de-nacimiento/">a partir de vuestras dos fechas de nacimiento</a> o <a href="/es/signos-astrologicos-nombres-compatibilidad/">por los nombres y los signos</a>.</p>`,
+<p>Si intentas retenerlo, se aleja. Si lo dejas libre, vuelve. Aquí tienes lo que da con cada uno de los 12 signos, con una nota sobre 10.</p>`,
   quickSummary: [
     `Géminis y Libra: los compañeros de Aire que le entienden sin intentar retenerle.`,
     `Leo, su opuesto, le fascina por su calidez, pero el choque de voluntades es real.`,
@@ -165,7 +165,7 @@ const article: BlogArticleData = {
         {
           id: 'si-nuestros-signos-no-son-compatibles',
           title: `¿Y si nuestros signos no son compatibles?`,
-          content: `<p>Estas notas describen tendencias, no veredictos: hay parejas Tauro-Acuario que duran veinte años y parejas Géminis-Libra que no pasan del verano. Para ver qué pasa con vosotros dos, lo más sencillo es mirar <a href="/es/test-compatibilidad-amorosa/">hasta qué punto vuestros valores y caracteres encajan</a>, respondiendo cada uno por su lado.</p>`,
+          content: `<p>Estas notas describen tendencias, no veredictos: hay parejas Tauro-Acuario que duran veinte años y parejas Géminis-Libra que no pasan del verano. Lo que marca la diferencia es sobre todo <a href="/es/test-compatibilidad-amorosa/">hasta qué punto vuestros valores y caracteres encajan</a>.</p>`,
         },
       ],
     },

@@ -13,7 +13,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: `Sagittarius with each of the 12 signs, a score out of 10 and what works or grates in each couple.`,
   introduction: `<p>Sagittarius can't sit still, not out of instability, but because they're hungry for life. They don't run from commitment, <a href="/en/blog/zodiac-signs-in-love/">they run from boredom</a>, and for them boredom starts when routine settles in without anyone questioning it. They say what they think, no filter: with them, you always know where you stand.</p>
-<p>What they want is a travel companion, literally and figuratively. Here's what it gives with each of the 12 signs, with a score out of 10. And if you want an answer for the two of you right away, you can work it out <a href="/en/birth-date-love-compatibility/">from your two birth dates</a> or <a href="/en/zodiac-signs-names-compatibility/">from your first names and your signs</a>.</p>`,
+<p>What they want is a travel companion, literally and figuratively. Here's what it gives with each of the 12 signs, with a score out of 10.</p>`,
   quickSummary: [
     `Aries, Leo, Aquarius: their three most natural and enthusiastic matches.`,
     `With Gemini, their opposite, they form an intellectually stimulating but sometimes unstable duo.`,
@@ -165,7 +165,7 @@ const article: BlogArticleData = {
         {
           id: 'if-our-signs-are-not-compatible',
           title: `What if our signs aren't compatible?`,
-          content: `<p>These scores describe tendencies, not verdicts: there are Taurus-Aquarius couples that last twenty years and Gemini-Libra couples that don't make it through the summer. To see where the two of you stand, the simplest thing is to look at <a href="/en/love-compatibility-test/">how well your values and characters fit together</a>, each answering on your own.</p>`,
+          content: `<p>These scores describe tendencies, not verdicts: there are Taurus-Aquarius couples that last twenty years and Gemini-Libra couples that don't make it through the summer. What makes the difference is mostly <a href="/en/love-compatibility-test/">how well your values and characters fit together</a>.</p>`,
         },
       ],
     },

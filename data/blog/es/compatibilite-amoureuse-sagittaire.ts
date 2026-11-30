@@ -13,7 +13,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: `Sagitario con cada uno de los 12 signos, una nota sobre 10 y lo que funciona o chirría en cada pareja.`,
   introduction: `<p>Sagitario no para quieto, no por inestabilidad, sino porque tiene sed de vivir. <a href="/es/blog/signos-del-zodiaco-en-el-amor/">No huye del compromiso, huye del aburrimiento</a>, y para él el aburrimiento empieza cuando la rutina se instala sin que nadie la cuestione. Dice lo que piensa, sin filtro: con él, siempre sabes a qué atenerte.</p>
-<p>Lo que quiere es un compañero de viaje, en sentido literal y figurado. Aquí tienes lo que da con cada uno de los 12 signos, con una nota sobre 10. Y si queréis una respuesta para vosotros dos sin esperar, podéis calcularla <a href="/es/compatibilidad-amorosa-fecha-de-nacimiento/">a partir de vuestras dos fechas de nacimiento</a> o <a href="/es/signos-astrologicos-nombres-compatibilidad/">por los nombres y los signos</a>.</p>`,
+<p>Lo que quiere es un compañero de viaje, en sentido literal y figurado. Aquí tienes lo que da con cada uno de los 12 signos, con una nota sobre 10.</p>`,
   quickSummary: [
     `Aries y Leo: fuego con fuego. Relaciones intensas, vibrantes, que nunca se estancan.`,
     `Géminis, su opuesto, le estimula intelectualmente como nadie, si ambos aceptan sus diferencias.`,
@@ -165,7 +165,7 @@ const article: BlogArticleData = {
         {
           id: 'si-nuestros-signos-no-son-compatibles',
           title: `¿Y si nuestros signos no son compatibles?`,
-          content: `<p>Estas notas describen tendencias, no veredictos: hay parejas Tauro-Acuario que duran veinte años y parejas Géminis-Libra que no pasan del verano. Para ver qué pasa con vosotros dos, lo más sencillo es mirar <a href="/es/test-compatibilidad-amorosa/">hasta qué punto vuestros valores y caracteres encajan</a>, respondiendo cada uno por su lado.</p>`,
+          content: `<p>Estas notas describen tendencias, no veredictos: hay parejas Tauro-Acuario que duran veinte años y parejas Géminis-Libra que no pasan del verano. Lo que marca la diferencia es sobre todo <a href="/es/test-compatibilidad-amorosa/">hasta qué punto vuestros valores y caracteres encajan</a>.</p>`,
         },
       ],
     },

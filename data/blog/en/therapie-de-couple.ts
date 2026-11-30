@@ -41,14 +41,14 @@ const article: BlogArticleData = {
       title: "What is couples therapy?",
       content: `<p>It's a series of appointments, as a couple, with someone trained for this. You come in with a problem (the arguments, the silence, an affair, a disagreement about a child or a move) and the therapist helps you talk about it differently than you do at home. <strong>They are not there to say who's right.</strong> They are there so that each of you finally hears what the other has been trying to say for months.</p>
 <p>It sounds simple, put like that. In practice, most couples arrive with an argument they've already had a hundred times, and discover in the session that they weren't talking about the same problem. He thought she was blaming him for coming home late; what actually hurt her was that he didn't let her know.</p>
-<p>Here is what a couples therapist does:</p>
+<p>Here is <a href="/en/blog/what-happens-in-couples-therapy/">what a couples therapist does</a>:</p>
 <ul>
 <li><strong>They ask questions:</strong> about your history, about what changed, about what each of you expects from the other.</li>
 <li><strong>They stop the spirals:</strong> when the conversation turns into accusations, they cut in and get you to rephrase.</li>
 <li><strong>They give exercises:</strong> things to do between sessions, at home.</li>
 <li><strong>They name what's happening:</strong> "right now you're defending yourself instead of listening", which you never notice on your own.</li>
 </ul>
-<p>If you want the detail of a first session, from the first phone call to the moment you walk out of the office, <a href="/en/blog/what-happens-in-couples-therapy/">what happens in couples therapy</a> tells it in order.</p>`,
+`,
     },
     {
       id: "psychologist-or-counsellor",
@@ -62,7 +62,7 @@ const article: BlogArticleData = {
     {
       id: "how-much-it-costs",
       title: "How much does couples therapy cost?",
-      content: `<p><strong>Between $100 and $250 a session in the US, and £50 to £120 in the UK</strong>, most of the time. Rates go up in big cities and come down a little over video. A session lasts 45 to 90 minutes, and couples usually go every two or three weeks.</p>
+      content: `<p><strong><a href="/en/blog/couples-therapy-cost/">Between $100 and $250 a session</a> in the US, and £50 to £120 in the UK</strong>, most of the time. Rates go up in big cities and come down a little over video. A session lasts 45 to 90 minutes, and couples usually go every two or three weeks.</p>
 <p>Over six months of therapy, that's ten to fifteen sessions. It's not nothing, but it's worth setting against what a separation costs, financially and otherwise.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">Couples therapy in numbers</p>
@@ -73,7 +73,7 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">2 to 3 weeks</span>between sessions, in most cases</li>
 </ul>
 </div>
-<p>In the US, health insurance rarely covers couples therapy as such, because "relationship problems" is not a diagnosis; some plans cover it when one partner has a diagnosed condition, and many employee assistance programs offer a few free sessions. In the UK, the NHS doesn't provide couples therapy in most areas, but charities offer fees based on income. All of this is detailed in the article on <a href="/en/blog/couples-therapy-cost/">the cost of couples therapy and what can be covered</a>.</p>`,
+<p>In the US, health insurance rarely covers couples therapy as such, because "relationship problems" is not a diagnosis; some plans cover it when one partner has a diagnosed condition, and many employee assistance programs offer a few free sessions. In the UK, the NHS doesn't provide couples therapy in most areas, but charities offer fees based on income.</p>`,
     },
     {
       id: "does-it-work",
@@ -85,7 +85,7 @@ const article: BlogArticleData = {
     {
       id: "when-to-go",
       title: "When should you go to couples therapy?",
-      content: `<p>The right time is <strong>when the same arguments keep coming back and nothing gets settled</strong>. Not the first time you fight about the dishes. But when every serious conversation has ended with a slammed door, or two days of silence, for six months.</p>
+      content: `<p>The right time is <strong><a href="/en/blog/when-to-go-to-couples-therapy/">when the same arguments keep coming back</a> and nothing gets settled</strong>. Not the first time you fight about the dishes. But when every serious conversation has ended with a slammed door, or two days of silence, for six months.</p>
 <p>A few <a href="/en/do-we-need-couples-therapy-quiz/">situations where going helps a lot</a>:</p>
 <ul>
 <li><strong>You don't really talk anymore:</strong> the kids, the shopping, the weekend at your parents', and that's it.</li>
@@ -94,29 +94,29 @@ const article: BlogArticleData = {
 <li><strong>A life stage:</strong> a baby arriving, retirement, an illness, the children leaving home.</li>
 <li><strong>You're thinking about leaving, but not a hundred percent:</strong> that's exactly the moment, before the decision is made.</li>
 </ul>
-<p>Many couples wait far too long. John Gottman, who studied thousands of couples in his Seattle lab, estimates that they wait on average six years of difficulties before seeking help. Six years is a long time for an argument that goes round in circles. The signs that say it's time are in the article on <a href="/en/blog/when-to-go-to-couples-therapy/">when to go to couples therapy</a>.</p>
-<p>And if you're not there yet, if you first want to know where the two of you stand, the site offers a <a href="/en/relationship-assessment/" data-bilan-src="article-therapie">100-question relationship assessment, each of you on your own phone</a>, with a report that compares your answers area by area. It isn't therapy, but it's a good way to see what you'd need to talk about.</p>`,
+<p>Many couples wait far too long. John Gottman, who studied thousands of couples in his Seattle lab, estimates that they wait on average six years of difficulties before seeking help. Six years is a long time for an argument that goes round in circles.</p>
+`,
     },
     {
       id: "if-your-partner-refuses",
       title: "If your partner refuses to go",
-      content: `<p>It's the most common situation, and the most discouraging. One of you wants to go, the other says it's pointless, that it's for couples who are really in trouble, or that they don't want to "tell their life story to a stranger".</p>
-<p>Two things to know. First, <strong>a no at the start is rarely a final no</strong>: most people who refuse are afraid of being judged, or of being blamed for an hour in front of a third person. When you explain that the therapist doesn't take sides, many agree to a first session "just to see". Second, you can start without them. A couples therapist also sees one person, and <a href="/en/blog/couples-therapy-alone/">doing couples therapy alone</a> already changes how you react to arguments, and therefore the arguments themselves.</p>
-<p>What to avoid: the ultimatum, "either you come or I leave". It sometimes works, but the person who comes under threat comes to defend themselves, not to work. There are ways of bringing it up that land better, and they're in the article on <a href="/en/blog/partner-refuses-couples-therapy/">what you can do when your partner refuses therapy</a>.</p>`,
+      content: `<p>It's the most common situation, and the most discouraging. One of you wants to go, <a href="/en/blog/partner-refuses-couples-therapy/">the other says it's pointless</a>, that it's for couples who are really in trouble, or that they don't want to "tell their life story to a stranger".</p>
+<p>Two things to know. First, <strong>a no at the start is rarely a final no</strong>: most people who refuse are afraid of being judged, or of being blamed for an hour in front of a third person. When you explain that the therapist doesn't take sides, many agree to a first session "just to see". Second, you can start without them. A couples therapist <a href="/en/blog/couples-therapy-alone/">also sees one person</a>, and doing couples therapy alone already changes how you react to arguments, and therefore the arguments themselves.</p>
+<p>What to avoid: the ultimatum, "either you come or I leave". It sometimes works, but the person who comes under threat comes to defend themselves, not to work.</p>`,
     },
     {
       id: "online",
       title: "Is online couples therapy any good?",
-      content: `<p>Since 2020, many therapists see couples over video, and platforms offer couples sessions by screen. For a couple who lives far from everything, who has no childcare, or who spends part of the year apart, it's often the only way to get started.</p>
+      content: `<p>Since 2020, many therapists see couples over video, and platforms offer <a href="/en/blog/online-couples-therapy/">couples sessions by screen</a>. For a couple who lives far from everything, who has no childcare, or who spends part of the year apart, it's often the only way to get started.</p>
 <p>Is it as effective? The studies available are fairly reassuring. An online programme for couples, OurRelationship, was tested in 2016 on 300 American couples: those who had followed it reported being clearly more satisfied with their relationship than those on the waiting list. And therapists who moved to video don't see much difference in substance, provided both partners are properly set up, in a quiet room, without a child wandering through in the background.</p>
-<p>The traps are real too: platforms that employ "coaches" with no training, subscriptions that are hard to cancel, twenty-minute sessions. What to check before signing up is in the article on <a href="/en/blog/online-couples-therapy/">online couples therapy</a>.</p>`,
+<p>The traps are real too: platforms that employ "coaches" with no training, subscriptions that are hard to cancel, twenty-minute sessions.</p>`,
     },
     {
       id: "at-home",
       title: "What you can do at home",
-      content: `<p>Therapy is an hour every two weeks. The rest happens at home. And a lot of what therapists do can be done as a couple, at home, without waiting for an appointment.</p>
+      content: `<p>Therapy is an hour every two weeks. The rest happens at home. And a lot of what therapists do <a href="/en/blog/couples-therapy-exercises/">can be done as a couple, at home</a>, without waiting for an appointment.</p>
 <p>For example: each of you talks for five minutes without being interrupted, and the other repeats back what they understood before answering. It sounds silly. Try it tonight on a touchy subject and you'll see how hard it is not to cut in. Another example: tell each other every day one thing you appreciated about the other, even something small. Couples who are doing well naturally say far more positive things than negative ones to each other; couples who are struggling have lost the habit, and it can be relearned.</p>
-<p>There are about ten exercises like these, with how to do them, in <a href="/en/blog/couples-therapy-exercises/">couples therapy exercises to do at home</a>. And for the moments when everything goes wrong at once, when you wonder whether there's anything left to save, there is <a href="/en/blog/relationship-crisis-what-to-do/">what to do in a relationship crisis</a>, step by step.</p>`,
+`,
       tip: "During an argument, as soon as one of you feels your heart racing, take a twenty-minute break, properly apart, without stewing. The body needs that time to come back down. It's one of the best-supported pieces of advice in the Gottman method.",
     },
     {
@@ -129,7 +129,7 @@ const article: BlogArticleData = {
 <li><strong>Book a first session "just to see":</strong> without committing to six months. If it doesn't click, change: that's normal and takes nothing away from the decision.</li>
 <li><strong>Give it a few sessions:</strong> the first one is mostly for telling the story; things start moving from the third or fourth.</li>
 </ul>
-<p>And if you're not there yet, start by <a href="/en/couple-compatibility-test/">seeing where the two of you stand</a> on what matters to you, or with the assessment I mentioned above. Often, you discover the problem is smaller than you thought... or that it isn't where you thought it was.</p>`,
+`,
     },
   ],
 };
