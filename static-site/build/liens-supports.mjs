@@ -146,6 +146,43 @@ function negationAvant(nette) {
   return NEGATION.find((rx) => rx.test(nette));
 }
 
+// Une consigne qui envoie lire ou faire l'autre page, juste avant le lien :
+// « regardez [où en est la relation] », « demandez-vous si [...] », « le plus
+// simple est de regarder [...] », « vous pouvez la calculer [...] ».
+const CONSIGNE = [
+  // l'ancre elle-même est la consigne : « [regardez où en est la relation] »
+  /⟦\s*(regardez|regarde|vérifiez|vérifie|découvrez|découvre|faites|fais|testez|teste|lisez|lis|mesurez|évaluez|look at|check|find out|read|mira|mirad|comprueba|descubre|lee|leed|schau|schaut|prüf|prüft|lies|lest|guarda|guardate|verifica|scopri|leggi|kijk|ontdek|lees)\b/i,
+  /\b(regardez|regarde|vérifiez|vérifie|demandez-vous|demande-toi|testez|teste|découvrez|découvre|essayez|essaie|lisez|lis|mesurez|mesure|évaluez|évalue|commencez par|commence par|n'hésitez pas à|n'hésite pas à)\b(\s(aussi|plutôt|d'abord|donc|bien|déjà|ensuite|alors))?(\s(si|où|comment|ce que|ce qui|quel|quelle|à quel point|de quel côté|les|le|la|l'|des|vos|votre|tes|ta|ton))?\s*⟦/i,
+  /\b(le plus simple|le mieux|le plus utile|la meilleure façon) (est|reste|c'est) (de|d')\s?(\S+\s*)?(si |où |comment |ce que |ce qui |à quel point )?⟦/i,
+  /\bvous pouvez (aussi |même )?(la |le |les |l')?(calculer|mesurer|tester|vérifier)\b[^⟦]{0,20}⟦/i,
+  /\b(décrit|expliqué|raconté|détaillé) (précisément |en détail )?(ici|là|dans)\b/i, /\b(le guide sur|le dossier sur|la page (sur|consacrée à))\b/i,
+  /\b(look at|check|ask yourself|find out|discover|try|read|measure|start by|don't hesitate to)\b(\s(also|first|instead))?(\s(whether|if|where|how|what|which|your|the))?\s*⟦/i,
+  /\bthe (simplest|best|most useful) (thing|way) (is|would be) to (\S+\s){0,2}⟦/i, /\byou can (also |even )?(work it out|calculate it|measure it|check it|find it)\b/i, /\b(is|are) (described|explained|covered) (in detail )?(here|in)\b/i,
+  /\b(mira|mirad|comprueba|comprobad|pregúntate|preguntaos|descubre|descubrid|prueba|probad|lee|leed|mide|medid|empieza por|empezad por|no dudes en)\b(\s(también|primero|mejor))?(\s(si|dónde|cómo|qué|cuál|tu|vuestra|vuestro|la|el|los|las))?\s*⟦/i,
+  /\blo (más sencillo|mejor|más útil) es (\S+\s){0,2}⟦/i, /\bpodéis (también )?calcularla\b/i, /\bse (describe|explica|cuenta) (aquí|en)\b/i, /\bla guía (sobre|de)\b/i,
+  /\b(schau|schaut|prüf|prüft|frag dich|fragt euch|probier|probiert|lies|lest|miss|messt|fang mit|fangt mit)\b[^⟦]{0,25}\b(ob|wo|wie|was|welche[rs]?)?\s*⟦/i,
+  /\bam (einfachsten|besten) ist es,? (\S+\s){0,3}⟦/i, /\bihr könnt (sie |es |ihn )?(auch )?(berechnen|messen|testen|ausrechnen)\b/i, /\bder Ratgeber (zu|über)\b/i,
+  /\b(guarda|guardate|verifica|verificate|chiediti|chiedetevi|scopri|scoprite|prova|provate|leggi|leggete|misura|misurate|comincia da|cominciate da|non esitare a)\b(\s(anche|prima|piuttosto))?(\s(se|dove|come|cosa|quale|il|la|lo|i|gli|le|la vostra|il vostro))?\s*⟦/i,
+  /\bla cosa (più semplice|migliore|più utile) è (\S+\s){0,2}⟦/i, /\bpotete (anche )?calcolarla\b/i, /\bla guida (su|sulla|sul)\b/i,
+  /\b(kijk|kijken|check|vraag je af|vraag jezelf af|ontdek|probeer|lees|meet|begin met|aarzel niet om)\b(\s(ook|eerst|liever|dan))?(\s(of|waar|hoe|wat|welke|je|jullie|de|het))?\s*⟦/i,
+  /\bhet (simpelst|makkelijkst|best|handigst) is (om )?(\S+\s){0,2}⟦/i, /\bje kunt (het |hem |die )?(ook )?(berekenen|uitrekenen|meten|testen)\b/i, /\bde gids over\b/i,
+];
+// « on peut aussi aborder [X] », « mieux vaut regarder [X] », « [X] se vérifie
+// avant », « [les questions à se poser] en ont une série » : l'autre page
+// présentée comme ce qu'il faut aller voir.
+const RENVOI = [
+  /\bon peut (aussi|également|même)\s(\S+\s){0,2}⟦/i, /\bon peut (aborder|partir de|calculer|mesurer|lire)\b[^⟦]{0,15}⟦/i, /\bon peut (aussi |également |même )?⟦(partir de|aborder|calculer|mesurer|compter|lire)\b/i, /\bmieux vaut (\S+\s){0,2}⟦/i, /⟧\s*(se vérifie|se mesure|se calcule)\b/i,
+  /⟧\s*en (ont|a|propose|proposent|donne|donnent|rassemble|rassemblent) (une série|une liste|\d+|deux|trois|vingt|trente|quarante|cinquante|soixante|cent|des dizaines)\b/i,
+  /\byou can (also )?(look at|start from|go by|work it out|calculate it)\b/i, /\bbetter to (look at|start with|read)\b/i,
+  /⟧\s*(can be|is) (checked|measured|calculated)\b/i, /⟧\s*(has|have|offers?|gives?|collects?) (a series|a list|\d+|sixty|a hundred|dozens)\b/i,
+  /\bse puede (también )?(abordar|mirar|partir de|calcular)\b/i, /\bmejor (mirar|empezar por|leer)\b/i, /⟧\s*se (comprueba|mide|calcula)\b/i,
+  /⟧\s*(tiene|tienen|reúne|reúnen|propone|proponen) (una serie|una lista|\d+|sesenta|cien|decenas)\b/i,
+  /\bbesser (ist es|schaut man)\b/i, /⟧\s*(lässt sich|kann man) (prüfen|messen|berechnen)\b/i, /⟧\s*(hat|haben|bietet|bieten|sammelt) (eine Reihe|eine Liste|\d+|sechzig|hundert|Dutzende)\b/i,
+  /\bsi può (anche )?(affrontare|guardare|partire da|calcolare)\b/i, /\bmeglio (guardare|cominciare da|leggere)\b/i, /⟧\s*si (verifica|misura|calcola)\b/i,
+  /⟧\s*(ne )?(ha|hanno|propone|propongono|raccoglie) (una serie|una lista|\d+|sessanta|cento|decine)\b/i,
+  /\bje kunt beter (kijken|beginnen)\b/i, /⟧\s*(kun je|valt te) (meten|berekenen|controleren)\b/i, /⟧\s*(heeft|hebben|biedt|bieden) (een reeks|een lijst|\d+|zestig|honderd|tientallen)\b/i,
+];
+
 const LIEN = /<a\b([^>]*)href="(\/[^"]*)"([^>]*)>([\s\S]*?)<\/a>/g;
 const sansBalises = (s) => s.replace(/<[^>]+>/g, '');
 const decode = (s) => s.replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&middot;/g, '·').replace(/&[lr]squo;|&#39;/g, "'");
@@ -187,7 +224,8 @@ export function supportsDe(texte) {
       if (!liens.length) return;
       const phrase = decode(sansBalises(p));
       const nette = decode(p.replace(/<a\b[^>]*>/g, '⟦').replace(/<\/a>/g, '⟧').replace(/<[^>]+>/g, ''));
-      let motif = PHRASE.find((rx) => rx.test(phrase)) || existeAvant(nette) || negationAvant(nette);
+      let motif = PHRASE.find((rx) => rx.test(phrase)) || existeAvant(nette) || negationAvant(nette)
+        || CONSIGNE.find((rx) => rx.test(nette)) || RENVOI.find((rx) => rx.test(nette));
       let raison = motif ? `tournure ${motif}` : '';
       if (!motif) {
         for (const j of [i - 1, i + 1]) {
