@@ -25,9 +25,9 @@ const article: BlogArticleData = {
       id: "el-podio",
       title: "El podio de los signos infieles",
       content: `<ol>
-<li><strong>Géminis:</strong> regido por Mercurio, el planeta de la curiosidad. Géminis se enamora de una conversación, y siempre hay una conversación nueva en alguna parte. No engaña por cálculo: se deja llevar por una historia, una risa, alguien que lo sorprende. Su infidelidad empieza casi siempre con palabras, mucho antes que el resto. Y se sorprende sinceramente de que se lo reprochen. <a href="/es/blog/compatibilidad-amorosa-geminis/">Géminis con cada uno de los 12 signos</a>.</li>
-<li><strong>Sagitario:</strong> el signo de las salidas. Necesita horizonte, viaje, libertad, y en cuanto se siente encerrado, busca la puerta. Su infidelidad rara vez es una aventura organizada: es un encuentro en otro país, una noche que «no contaba», una forma de comprobar que sigue siendo libre. Se va más a menudo de lo que engaña. Pero hace las dos cosas. <a href="/es/blog/compatibilidad-amorosa-sagitario/">Sagitario con cada uno de los 12 signos</a>.</li>
-<li><strong>Aries:</strong> regido por Marte, el signo de la conquista. A Aries le encanta el principio de las historias, la caza, el momento en que todo es posible. Una vez ganado, algo tiene que moverse, o mira a otro lado por reflejo. No es el más infiel en hechos, pero es el más rápido en pensarlo. <a href="/es/blog/compatibilidad-amorosa-aries/">Aries con cada uno de los 12 signos</a>.</li>
+<li><strong><a href="/es/blog/compatibilidad-amorosa-geminis/">Géminis</a>:</strong> regido por Mercurio, el planeta de la curiosidad. Géminis se enamora de una conversación, y siempre hay una conversación nueva en alguna parte. No engaña por cálculo: se deja llevar por una historia, una risa, alguien que lo sorprende. <a href="/es/test-infidelidad-pareja/">Su infidelidad empieza casi siempre con palabras</a>, mucho antes que el resto. Y se sorprende sinceramente de que se lo reprochen.</li>
+<li><strong><a href="/es/blog/compatibilidad-amorosa-sagitario/">Sagitario</a>:</strong> el signo de las salidas. Necesita horizonte, viaje, libertad, y en cuanto se siente encerrado, busca la puerta. Su infidelidad rara vez es una aventura organizada: es un encuentro en otro país, una noche que «no contaba», una forma de comprobar que sigue siendo libre. Se va más a menudo de lo que engaña. Pero hace las dos cosas.</li>
+<li><strong><a href="/es/blog/compatibilidad-amorosa-aries/">Aries</a>:</strong> regido por Marte, el signo de la conquista. A Aries le encanta el principio de las historias, la caza, el momento en que todo es posible. Una vez ganado, algo tiene que moverse, o mira a otro lado por reflejo. No es el más infiel en hechos, pero es el más rápido en pensarlo.</li>
 </ol>`,
     },
     {
@@ -47,7 +47,7 @@ const article: BlogArticleData = {
 <li><strong>Cáncer:</strong> casi nunca. Protege lo que ha construido, incluso de sí mismo.</li>
 <li><strong>Tauro:</strong> nunca, o casi. No cambia lo que funciona.</li>
 </ol>
-<p>Te habrás dado cuenta: este ranking es el reverso exacto del del <a href="/es/blog/signo-del-zodiaco-mas-fiel/">signo más fiel</a>. Los dos dicen lo mismo. <strong>Según la astrología, la infidelidad de un signo se resume en su forma de llevar el aburrimiento.</strong> A los que les gustan las costumbres se quedan. Los que se ahogan en ellas buscan una salida.</p>`,
+<p>Este ranking es el reverso exacto del ranking del <a href="/es/blog/signo-del-zodiaco-mas-fiel/">signo más fiel</a>. Los dos dicen lo mismo. <strong>Según la astrología, la infidelidad de un signo se resume en su forma de llevar el aburrimiento.</strong> A los que les gustan las costumbres se quedan. Los que se ahogan en ellas buscan una salida.</p>`,
     },
     {
       id: "que-empuja-a-cada-elemento",
@@ -58,14 +58,13 @@ const article: BlogArticleData = {
 <li><strong>El Agua (Cáncer, Escorpio, Piscis):</strong> la herida. Un signo de Agua casi nunca engaña por aburrimiento: engaña porque lo han traicionado, descuidado, o porque necesita consuelo.</li>
 <li><strong>La Tierra (Tauro, Virgo, Capricornio):</strong> casi nada, y esa es su fuerza. La Tierra se va antes de engañar, si es que se va.</li>
 </ul>
-<p>La guía sobre <a href="/es/blog/signos-del-zodiaco-en-el-amor/">los signos del zodiaco en el amor</a> describe qué espera cada elemento de una pareja, y es la mejor forma de leer este ranking: un signo no engaña porque sea malo, engaña cuando lo que necesita lleva demasiado tiempo faltando. No lo disculpa. Dice dónde mirar antes.</p>`,
+<p>Un signo no engaña porque sea malo, engaña cuando lo que necesita lleva demasiado tiempo faltando. No lo disculpa. Dice dónde mirar antes.</p>`,
       tip: "Si tu signo está arriba del ranking, la pregunta no es «¿voy a engañar?». Es «¿qué necesito para no aburrirme con la persona a la que quiero?». Dilo, antes de que el aburrimiento lo diga por ti.",
     },
     {
       id: "y-en-la-vida-real",
       title: "Y en la vida real",
       content: `<p>Hay que ser claros: ningún estudio ha demostrado nunca que un signo engañe más que otro. David Voas analizó diez millones de parejas casadas en Inglaterra y Gales sin encontrar una sola combinación de signos que dure más o menos que las demás. Lo que la investigación sobre la infidelidad sí encuentra, en cambio, es siempre lo mismo: la ocasión, la insatisfacción, y la forma en que la pareja habla, o no habla, de lo que le falta.</p>
-<p>Si la pregunta está sobre la mesa en vuestro caso, el <a href="/es/test-infidelidad-pareja/">test sobre las señales de infidelidad</a> ayuda a distinguir una duda que gira sola de una duda que tiene motivos. Y para todo lo que alimenta la infidelidad antes de que llegue, el tiempo que falta, la intimidad que se apaga, las conversaciones que ya no se tienen, la <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-astro">evaluación de pareja, cada uno en su móvil</a>, os hace cien preguntas a cada uno y pone vuestras respuestas una al lado de la otra: lo que os falta, lo que ya no os decís, y lo que cada uno considera una traición, porque eso tampoco es igual para todo el mundo.</p>
 <p>El signo no dice quién va a engañar. Dice, como mucho, qué necesita cada uno para no tener ganas. Ya es una buena conversación para tener en pareja.</p>
 <a href="/es/blog/signos-del-zodiaco-en-el-amor/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Los signos del zodiaco en el amor: cómo ama cada signo, y con quién encaja</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

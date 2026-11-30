@@ -34,7 +34,7 @@ const article: BlogArticleData = {
 <li><strong>El vacío de las épocas flojas:</strong> Cuando está menos disponible, una relación nueva, un trabajo absorbente, un bebé, no sientes una falta normal: sientes un abandono. Con esa mezcla de tristeza y rabia que solemos reservar a las rupturas.</li>
 <li><strong>El vínculo que se ha comido a los demás:</strong> De tanto ser «la» persona la una de la otra, vuestros mundos se han encogido alrededor del dúo. Menos encuentros nuevos, menos vínculos cultivados, y una fragilidad enorme: todo tu equilibrio descansa sobre un solo hilo.</li>
 </ol>
-<p>Notarás que el mecanismo de fondo es exactamente el que se observa <a href="/es/blog/sintomas-dependencia-emocional/">síntoma a síntoma en la pareja</a>: el otro se ha convertido en tu regulador emocional. Solo ha cambiado el decorado.</p>
+<p>El mecanismo de fondo es exactamente el de <a href="/es/blog/sintomas-dependencia-emocional/">la dependencia emocional en la pareja</a>: el otro se ha convertido en tu regulador emocional. Solo ha cambiado el decorado.</p>
 <div class="blog-verdict">
 <div class="blog-verdict-col blog-verdict-col--oui">
 <p class="blog-verdict-titre"><span aria-hidden="true">👍</span> Una amistad fuerte</p>

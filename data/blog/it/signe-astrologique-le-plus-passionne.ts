@@ -25,9 +25,9 @@ const article: BlogArticleData = {
       id: "il-podio",
       title: "Il podio dei segni passionali",
       content: `<ol>
-<li><strong>Lo Scorpione:</strong> governato da Marte e Plutone, segno d'Acqua fisso: la profondità che non si muove. Lo Scorpione ama tutto intero, con il corpo, la testa e quello che c'è sotto, e si aspetta lo stesso in cambio. La sua passione non è rumorosa: è uno sguardo che dura troppo, una lealtà assoluta, un'intensità che può far paura a chi ama più leggero. Con lui non ci si annoia mai. Ci si riposa di rado. <a href="/it/blog/compatibilita-amorosa-scorpione/">Lo Scorpione con ognuno dei 12 segni</a>.</li>
-<li><strong>L'Ariete:</strong> governato da Marte, il primo segno dello zodiaco, quello che si lancia. La sua passione è uno slancio: ama in fretta, lo dice in fretta, vuole subito, e mette nei primi tre mesi quello che altri mettono in tre anni. Il suo rischio è noto: una volta vinta, bisogna che qualcosa si muova, altrimenti si spegne in fretta come si è acceso. <a href="/it/blog/compatibilita-amorosa-ariete/">L'Ariete con ognuno dei 12 segni</a>.</li>
-<li><strong>Il Leone:</strong> governato dal Sole, segno di Fuoco fisso: lo slancio che tiene. Il Leone ama in grande, dà tantissimo e vuole che lo si veda dare. La sua passione ha bisogno di pubblico, di gesti, di una storia da raccontare. È il più generoso dei tre, e il più facile da ferire: che non lo si guardi più, e si spegne. <a href="/it/blog/compatibilita-amorosa-leone/">Il Leone con ognuno dei 12 segni</a>.</li>
+<li><strong><a href="/it/blog/compatibilita-amorosa-scorpione/">Lo Scorpione</a>:</strong> governato da Marte e Plutone, segno d'Acqua fisso: la profondità che non si muove. Lo Scorpione ama tutto intero, con il corpo, la testa e quello che c'è sotto, e si aspetta lo stesso in cambio. La sua passione non è rumorosa: è uno sguardo che dura troppo, una lealtà assoluta, un'intensità che può far paura a chi ama più leggero. Con lui non ci si annoia mai. Ci si riposa di rado.</li>
+<li><strong><a href="/it/blog/compatibilita-amorosa-ariete/">L'Ariete</a>:</strong> governato da Marte, il primo segno dello zodiaco, quello che si lancia. La sua passione è uno slancio: ama in fretta, lo dice in fretta, vuole subito, e mette nei primi tre mesi quello che altri mettono in tre anni. Il suo rischio è noto: una volta vinta, bisogna che qualcosa si muova, altrimenti si spegne in fretta come si è acceso.</li>
+<li><strong><a href="/it/blog/compatibilita-amorosa-leone/">Il Leone</a>:</strong> governato dal Sole, segno di Fuoco fisso: lo slancio che tiene. Il Leone ama in grande, dà tantissimo e vuole che lo si veda dare. La sua passione ha bisogno di pubblico, di gesti, di una storia da raccontare. È il più generoso dei tre, e il più facile da ferire: che non lo si guardi più, e si spegne.</li>
 </ol>`,
     },
     {
@@ -47,7 +47,7 @@ const article: BlogArticleData = {
 <li><strong>Capricorno:</strong> contenuto. Ama a lungo e in profondità, senza mai gridarlo.</li>
 <li><strong>Acquario:</strong> cerebrale. Amico prima che amante, guarda la passione con un po' di diffidenza.</li>
 </ol>
-<p>Confronta con la classifica del <a href="/it/blog/segno-zodiacale-piu-romantico/">segno più romantico</a>: non è la stessa. <strong>I Pesci sono primi in romanticismo e sesti in passione; lo Scorpione è primo in passione e sesto in romanticismo.</strong> Il romantico ama l'amore, le sue parole, i suoi gesti e i suoi simboli. Il passionale ama la persona, con un'intensità che fa a meno delle candele.</p>`,
+<p>Questa classifica non è quella del romanticismo. <strong>I Pesci sono <a href="/it/blog/segno-zodiacale-piu-romantico/">primi in romanticismo</a> e sesti in passione; lo Scorpione è primo in passione e sesto in romanticismo.</strong> Il romantico ama l'amore, le sue parole, i suoi gesti e i suoi simboli. Il passionale ama la persona, con un'intensità che fa a meno delle candele.</p>`,
     },
     {
       id: "la-passione-di-ogni-elemento",
@@ -55,17 +55,16 @@ const article: BlogArticleData = {
       content: `<ul>
 <li><strong>Il Fuoco (Ariete, Leone, Sagittario):</strong> la passione dello slancio. Si accende in fretta, brucia forte, e ha bisogno di essere nutrita: movimento, progetti, sorprese. Il suo nemico è la routine.</li>
 <li><strong>L'Acqua (Cancro, Scorpione, Pesci):</strong> la passione della profondità. Ci mette tempo ad aprirsi, e una volta aperta va lontano, con vette e cadute. Il suo nemico è la leggerezza: un segno d'Acqua si sente tradito quando lo si ama meno forte di quanto ami lui.</li>
-<li><strong>La Terra (Toro, Vergine, Capricorno):</strong> la passione dei sensi. Discreta in pubblico, carnale in privato. Non ha bisogno di parole, e il suo nemico è la fretta.</li>
+<li><strong>La Terra (Toro, Vergine, Capricorno):</strong> la passione dei sensi. Discreta in pubblico, <a href="/it/test-compatibilita-sessuale/">carnale in privato</a>. Non ha bisogno di parole, e il suo nemico è la fretta.</li>
 <li><strong>L'Aria (Gemelli, Bilancia, Acquario):</strong> la passione delle idee. Nasce da una conversazione e tiene finché ci si sorprende. Il suo nemico è il silenzio.</li>
 </ul>
-<p>Due Fuochi insieme sono un incendio, e una coppia che litiga forte e fa pace forte. Un Fuoco con un'Acqua è uno che trova l'altro troppo intenso e l'altro che trova l'uno troppo leggero, a turno. La guida sui <a href="/it/blog/segni-zodiacali-in-amore/">segni zodiacali in amore</a> descrive questi incroci nel dettaglio, e la <a href="/it/blog/segni-zodiacali-incompatibili-in-amore/">classifica delle coppie di segni che fanno scintille</a> spiega perché i più passionali non sono sempre quelli che durano.</p>`,
+<p>Due Fuochi insieme sono un incendio, e una coppia che litiga forte e fa pace forte. <a href="/it/blog/segni-zodiacali-incompatibili-in-amore/">Un Fuoco con un'Acqua</a> è uno che trova l'altro troppo intenso e l'altro che trova l'uno troppo leggero, a turno. Le coppie più passionali, quindi, non sono sempre quelle che durano.</p>`,
       tip: "Se stai con un segno di Fuoco e trovi che la cosa cali, non è la passione che manca, è il movimento. Un progetto, una partenza, una sorpresa riaccendono un Fuoco molto più sicuramente di una discussione su «cosa siamo diventati».",
     },
     {
       id: "la-passione-che-dura",
       title: "La passione che dura",
       content: `<p>Siamo onesti: la passione degli inizi non dura a nessuno, Scorpione compreso. Cala tra il primo e il secondo anno, in tutte le coppie, e chi la vive come la fine dell'amore si sbaglia. <strong>Quello che può durare è il desiderio, e il desiderio non si legge nel segno: si costruisce, con novità, distanza e attenzione.</strong> Le coppie ancora passionali a dieci anni non sono quelle nate sotto il segno giusto, sono quelle che continuano a sorprendersi.</p>
-<p>Per sapere a che punto è la vostra, il <a href="/it/test-compatibilita-sessuale/">test di compatibilità sessuale, ciascuno per conto suo</a>, confronta le vostre risposte su voglia, tenerezza, parola, audacia e ritmo, e dice su cosa siete accordati e di cosa bisognerebbe parlare. E la <a href="/it/valutazione-di-coppia/" data-bilan-src="article-astro">valutazione di coppia, ciascuno sul proprio telefono</a>, dedica un intero ambito all'intimità, tra le sue cento domande: cosa ognuno si aspetta, cosa manca, cosa non si osa dire. Il rapporto mette le vostre due risposte fianco a fianco, ed è spesso lì che una passione che si stava addormentando ritrova di che parlare.</p>
 <a href="/it/blog/segni-zodiacali-in-amore/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">I segni zodiacali in amore: come ama ogni segno, e con chi funziona</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

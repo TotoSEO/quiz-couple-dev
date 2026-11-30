@@ -25,9 +25,9 @@ const article: BlogArticleData = {
       id: "das-podium",
       title: "Das Podium der romantischen Zeichen",
       content: `<ol>
-<li><strong>Die Fische:</strong> von Neptun regiert, dem Planeten des Traums. Sie verlieben sich gleichzeitig in einen Menschen und in die Idee der Liebe, schreiben Nachrichten über drei Seiten, weinen bei Filmen und erinnern sich an alles. Sie müssen ab und zu auf den Boden zurückgeholt werden, aber sie sind das einzige Zeichen, für das Romantik keine Anstrengung ist: Es ist ihr Normalzustand. <a href="/de/blog/liebeskompatibilitaet-fische/">Die Fische mit jedem der 12 Zeichen</a>.</li>
-<li><strong>Die Waage:</strong> von Venus regiert, liebt sie das Schöne, das Sanfte, die Harmonie. Sie deckt an einem Dienstag den Tisch mit Kerzen, wählt das Restaurant nach dem Licht aus und hasst Konflikte so sehr, dass sie eine zärtliche Geste einem Gespräch vorzieht. Ihr Risiko: das Zusammensein mehr zu lieben als den Menschen. <a href="/de/blog/liebeskompatibilitaet-waage/">Die Waage mit jedem der 12 Zeichen</a>.</li>
-<li><strong>Der Krebs:</strong> der Romantiker der Erinnerungen. Er bewahrt den ersten Brief auf, das Datum des ersten Kaffees, die Karte vom ersten Konzert. Seine Romantik besteht aus kleinen Aufmerksamkeiten, die „ich erinnere mich“ sagen, und er erwartet dasselbe zurück. Vergiss einen Jahrestag, und du hörst ein Jahr lang davon. <a href="/de/blog/liebeskompatibilitaet-krebs/">Der Krebs mit jedem der 12 Zeichen</a>.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-fische/">Die Fische</a>:</strong> von Neptun regiert, dem Planeten des Traums. Sie verlieben sich gleichzeitig in einen Menschen und in die Idee der Liebe, schreiben Nachrichten über drei Seiten, weinen bei Filmen und erinnern sich an alles. Sie müssen ab und zu auf den Boden zurückgeholt werden, aber sie sind das einzige Zeichen, für das Romantik keine Anstrengung ist: Es ist ihr Normalzustand.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-waage/">Die Waage</a>:</strong> von Venus regiert, liebt sie das Schöne, das Sanfte, die Harmonie. Sie deckt an einem Dienstag den Tisch mit Kerzen, wählt das Restaurant nach dem Licht aus und hasst Konflikte so sehr, dass sie eine zärtliche Geste einem Gespräch vorzieht. Ihr Risiko: das Zusammensein mehr zu lieben als den Menschen.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-krebs/">Der Krebs</a>:</strong> der Romantiker der Erinnerungen. Er bewahrt den ersten Brief auf, das Datum des ersten Kaffees, die Karte vom ersten Konzert. Seine Romantik besteht aus kleinen Aufmerksamkeiten, die „ich erinnere mich“ sagen, und er erwartet dasselbe zurück. Vergiss einen Jahrestag, und du hörst ein Jahr lang davon.</li>
 </ol>`,
     },
     {
@@ -39,7 +39,7 @@ const article: BlogArticleData = {
 <li><strong>Krebs:</strong> aufbewahrte Erinnerungen, nie vergessene Jahrestage.</li>
 <li><strong>Löwe:</strong> die große Geste. Das Geschenk, das Eindruck macht, die Erklärung vor allen. Er liebt groß, und will dabei gesehen werden.</li>
 <li><strong>Stier:</strong> der Romantiker der Sinne: ein gutes Abendessen, eine Massage, eine Decke auf dem Sofa. Er sagt nicht, er lässt spüren.</li>
-<li><strong>Skorpion:</strong> intensiv statt romantisch. Keine Blumen, aber ein Blick, der zu lange dauert, und absolute Loyalität.</li>
+<li><strong>Skorpion:</strong> <a href="/de/blog/leidenschaftlichstes-sternzeichen/">intensiv statt romantisch</a>. Keine Blumen, aber ein Blick, der zu lange dauert, und absolute Loyalität.</li>
 <li><strong>Schütze:</strong> die Reise zu zweit, die Überraschung, der Aufbruch an einem Freitagabend, ohne zu sagen, wohin. Romantisch in Bewegung.</li>
 <li><strong>Widder:</strong> die Eroberung. Sehr romantisch in den ersten drei Monaten, dann geht er zur Tat über: Romantik ist für ihn das Mittel, nicht der Zweck.</li>
 <li><strong>Zwillinge:</strong> die Worte. Sie schreiben gut, reden gut, bringen zum Lachen. Aber sie können den Valentinstag vergessen, weil sie gerade ein spannendes Gespräch hatten.</li>
@@ -59,15 +59,13 @@ const article: BlogArticleData = {
 <li><strong>Erde (Stier, Jungfrau, Steinbock):</strong> Hilfsbereitschaft und Berührung. Machen, reparieren, versorgen, massieren.</li>
 <li><strong>Feuer (Widder, Löwe, Schütze):</strong> Geschenke und Überraschungen. Die große Geste, der spontane Aufbruch.</li>
 </ul>
-<p>Romantik ist im Grunde der Liebesbeweis, den du erkennst. Ein Erdzeichen, das den Kühlschrank eines Wasserzeichens füllt, glaubt, „Ich liebe dich“ gesagt zu haben. Das Wasserzeichen hat „Ich war einkaufen“ gehört. Der Leitfaden zu <a href="/de/blog/sternzeichen-in-der-liebe/">Sternzeichen in der Liebe</a> erklärt, was jedes Element erwartet, und das ist oft nützlicher, als zu wissen, wer auf Platz eins steht.</p>`,
+<p>Romantik ist im Grunde <a href="/de/liebessprache-test-paar/">der Liebesbeweis, den du erkennst</a>. Ein Erdzeichen, das den Kühlschrank eines Wasserzeichens füllt, glaubt, „Ich liebe dich“ gesagt zu haben. Das Wasserzeichen hat „Ich war einkaufen“ gehört.</p>`,
       tip: "Wenn du findest, dass der andere nicht romantisch ist, schau zuerst darauf, was er für dich tut, ohne dass du darum gebeten hast. Da steckt oft seine Liebeserklärung, geschrieben in einer Sprache, die du nicht gelesen hast.",
     },
     {
       id: "und-im-echten-leben",
       title: "Und im echten Leben",
-      content: `<p>Die Romantik eines Zeichens ist eine hübsche Geschichte, aber der Liebesbeweis, auf den du wartest, lässt sich messen. Der <a href="/de/liebessprache-test-paar/">Test der fünf Sprachen der Liebe</a> sagt dir in wenigen Minuten, welche der fünf du als Erste erkennst, und welche der andere spricht. Zwei Menschen, die ihn jeder für sich machen, entdecken oft, dass sie sich seit Jahren Liebeserklärungen gemacht haben, ohne sich zu verstehen.</p>
-<p>Und wenn ihr über Liebesbeweise hinausgehen wollt, zu dem, was ihr vom Alltag erwartet, von der gemeinsamen Zeit, von Gesten und Worten, stellt der <a href="/de/beziehungsanalyse/" data-bilan-src="article-astro">Beziehungscheck, jeder auf dem eigenen Handy</a>, jedem von euch hundert Fragen und stellt eure Antworten nebeneinander, darunter ein ganzer Bereich zur Zeit zu zweit und einer zur Intimität. Man sieht schwarz auf weiß, was jeder darunter versteht, geliebt zu werden, und was ihm fehlt.</p>
-<p>Für die, die groß lieben und das Zeichen suchen, das es ihnen zurückgibt, steht das <a href="/de/blog/leidenschaftlichstes-sternzeichen/">Ranking der leidenschaftlichsten Zeichen</a> gleich nebenan: Es ist nicht dasselbe, und der Unterschied zwischen den beiden erklärt so manches Paar.</p>
+      content: `<p>Die Romantik eines Zeichens ist eine hübsche Geschichte, aber der Liebesbeweis, auf den du wartest, steht in keinem Geburtsdatum. Zwei Menschen, die darüber reden, entdecken oft, dass sie sich seit Jahren Liebeserklärungen gemacht haben, ohne sich zu verstehen.</p>
 <a href="/de/blog/sternzeichen-in-der-liebe/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Sternzeichen in der Liebe: Wie jedes Zeichen liebt, und mit wem es passt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

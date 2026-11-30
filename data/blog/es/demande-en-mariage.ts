@@ -115,7 +115,7 @@ const article: BlogArticleData = {
       title: "Por dónde empezar",
       content: `<p>Si has llegado a leer esta página, seguramente ya lo has decidido. Esta es una forma sencilla de hacerlo, por orden.</p>
 <ul>
-<li><strong>Comprueba que queréis lo mismo:</strong> no la boda, la vida. <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-mariage">Los hijos, el trabajo, dónde vivir</a>.</li>
+<li><strong>Comprueba que queréis lo mismo:</strong> no la boda, la vida, con <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-mariage">los hijos, el trabajo, dónde vivir</a>.</li>
 <li><strong>Elige el momento y el sitio:</strong> vuestro, tranquilo, sin nada apremiante después.</li>
 <li><strong>Prepara tres frases:</strong> y acepta que las olvidarás llegado el momento, le pasa a todo el mundo.</li>
 <li><strong>El anillo después, si dudas:</strong> un anillo provisional, o ninguno, y lo elegís juntos la semana siguiente.</li>

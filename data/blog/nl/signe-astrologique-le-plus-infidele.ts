@@ -25,9 +25,9 @@ const article: BlogArticleData = {
       id: "het-podium",
       title: "Het podium van de ontrouwe tekens",
       content: `<ol>
-<li><strong>De Tweelingen:</strong> geregeerd door Mercurius, de planeet van de nieuwsgierigheid. De Tweelingen worden verliefd op een gesprek, en ergens is er altijd een nieuw gesprek. Ze gaan niet uit berekening vreemd: ze laten zich meeslepen door een verhaal, een lach, iemand die hen verrast. Hun ontrouw begint bijna altijd met woorden, lang voor de rest. En ze zijn oprecht verbaasd dat je het hun kwalijk neemt. <a href="/nl/blog/welk-sterrenbeeld-past-bij-tweelingen/">De Tweelingen met elk van de 12 tekens</a>.</li>
-<li><strong>De Boogschutter:</strong> het teken van de vertrekken. Hij heeft horizon nodig, reizen, vrijheid, en zodra hij zich opgesloten voelt, zoekt hij de deur. Zijn ontrouw is zelden een georganiseerde affaire: het is een ontmoeting in een ander land, een nacht die ‘niet telde’, een manier om te checken dat hij nog vrij is. Hij vertrekt vaker dan hij vreemdgaat. Maar hij doet allebei. <a href="/nl/blog/welk-sterrenbeeld-past-bij-boogschutter/">De Boogschutter met elk van de 12 tekens</a>.</li>
-<li><strong>De Ram:</strong> geregeerd door Mars, het teken van de verovering. De Ram is dol op het begin van verhalen, de jacht, het moment waarop alles mogelijk is. Eenmaal gewonnen moet er iets bewegen, anders kijkt hij uit reflex ergens anders. Hij is niet de meest ontrouwe in daden, maar wel de snelste om eraan te denken. <a href="/nl/blog/welk-sterrenbeeld-past-bij-ram/">De Ram met elk van de 12 tekens</a>.</li>
+<li><strong><a href="/nl/blog/welk-sterrenbeeld-past-bij-tweelingen/">De Tweelingen</a>:</strong> geregeerd door Mercurius, de planeet van de nieuwsgierigheid. De Tweelingen worden verliefd op een gesprek, en ergens is er altijd een nieuw gesprek. Ze gaan niet uit berekening vreemd: ze laten zich meeslepen door een verhaal, een lach, iemand die hen verrast. <a href="/nl/gaat-mijn-partner-vreemd/">Hun ontrouw begint bijna altijd met woorden</a>, lang voor de rest. En ze zijn oprecht verbaasd dat je het hun kwalijk neemt.</li>
+<li><strong><a href="/nl/blog/welk-sterrenbeeld-past-bij-boogschutter/">De Boogschutter</a>:</strong> het teken van de vertrekken. Hij heeft horizon nodig, reizen, vrijheid, en zodra hij zich opgesloten voelt, zoekt hij de deur. Zijn ontrouw is zelden een georganiseerde affaire: het is een ontmoeting in een ander land, een nacht die ‘niet telde’, een manier om te checken dat hij nog vrij is. Hij vertrekt vaker dan hij vreemdgaat. Maar hij doet allebei.</li>
+<li><strong><a href="/nl/blog/welk-sterrenbeeld-past-bij-ram/">De Ram</a>:</strong> geregeerd door Mars, het teken van de verovering. De Ram is dol op het begin van verhalen, de jacht, het moment waarop alles mogelijk is. Eenmaal gewonnen moet er iets bewegen, anders kijkt hij uit reflex ergens anders. Hij is niet de meest ontrouwe in daden, maar wel de snelste om eraan te denken.</li>
 </ol>`,
     },
     {
@@ -47,7 +47,7 @@ const article: BlogArticleData = {
 <li><strong>Kreeft:</strong> bijna nooit. Hij beschermt wat hij heeft opgebouwd, ook tegen zichzelf.</li>
 <li><strong>Stier:</strong> nooit, of bijna. Hij verandert niet wat werkt.</li>
 </ol>
-<p>Het is je opgevallen: deze ranglijst is het exacte spiegelbeeld van die van het <a href="/nl/blog/trouwste-sterrenbeeld/">trouwste sterrenbeeld</a>. Allebei zeggen ze hetzelfde. <strong>Volgens de astrologie komt de ontrouw van een teken neer op zijn manier om verveling te verdragen.</strong> Wie van gewoontes houdt, blijft. Wie erin stikt, zoekt een uitweg.</p>`,
+<p>Deze ranglijst is het exacte spiegelbeeld van die van het <a href="/nl/blog/trouwste-sterrenbeeld/">trouwste sterrenbeeld</a>. Allebei zeggen ze hetzelfde. <strong>Volgens de astrologie komt de ontrouw van een teken neer op zijn manier om verveling te verdragen.</strong> Wie van gewoontes houdt, blijft. Wie erin stikt, zoekt een uitweg.</p>`,
     },
     {
       id: "wat-elk-element-drijft",
@@ -58,14 +58,13 @@ const article: BlogArticleData = {
 <li><strong>Water (Kreeft, Schorpioen, Vissen):</strong> de wonde. Een Waterteken gaat bijna nooit vreemd uit verveling: het gaat vreemd omdat het verraden of verwaarloosd is, of omdat het troost nodig heeft.</li>
 <li><strong>Aarde (Stier, Maagd, Steenbok):</strong> bijna niets, en dat is haar kracht. Aarde vertrekt voor ze vreemdgaat, als ze al vertrekt.</li>
 </ul>
-<p>De gids over <a href="/nl/blog/sterrenbeelden-in-de-liefde/">sterrenbeelden in de liefde</a> beschrijft wat elk element van een relatie verwacht, en dat is de beste manier om deze ranglijst te lezen: een teken gaat niet vreemd omdat het slecht is, het gaat vreemd als wat het nodig heeft te lang ontbreekt. Dat is geen excuus. Het zegt waar je eerst moet kijken.</p>`,
+<p>Een teken gaat niet vreemd omdat het slecht is, het gaat vreemd als wat het nodig heeft te lang ontbreekt. Dat is geen excuus. Het zegt waar je eerst moet kijken.</p>`,
       tip: "Staat jouw teken bovenaan de ranglijst, dan is de vraag niet ‘ga ik vreemd?’. Het is ‘wat heb ik nodig om me niet te vervelen bij de persoon van wie ik hou?’. Zeg het, voor de verveling het in jouw plaats zegt.",
     },
     {
       id: "en-in-de-praktijk",
       title: "En in de praktijk",
       content: `<p>Laten we duidelijk zijn: geen enkel onderzoek heeft ooit aangetoond dat een teken vaker vreemdgaat dan een ander. David Voas heeft tien miljoen getrouwde koppels in Engeland en Wales doorgelicht zonder één combinatie van tekens te vinden die langer of korter standhoudt dan de andere. Wat het onderzoek naar ontrouw wel vindt, is altijd hetzelfde: de gelegenheid, de ontevredenheid, en de manier waarop het koppel praat, of niet praat, over wat het mist.</p>
-<p>Als de vraag bij jullie op tafel ligt, helpt de <a href="/nl/gaat-mijn-partner-vreemd/">test over de tekenen van ontrouw</a> om een twijfel die op zichzelf draait te onderscheiden van een twijfel met redenen. En voor alles wat ontrouw voedt voor ze er is, de tijd die ontbreekt, de intimiteit die dooft, de gesprekken die je niet meer voert, stelt de <a href="/nl/relatiecheck/" data-bilan-src="article-astro">relatiecheck, ieder op zijn eigen telefoon</a>, ieder honderd vragen en zet jullie antwoorden naast elkaar: wat jullie missen, wat jullie elkaar niet meer zeggen, en wat ieder als verraad beschouwt, want ook dat is niet voor iedereen hetzelfde.</p>
 <p>Het sterrenbeeld zegt niet wie zal vreemdgaan. Het zegt hoogstens wat ieder nodig heeft om er geen zin in te hebben. Dat is al een goed gesprek om samen te voeren.</p>
 <a href="/nl/blog/sterrenbeelden-in-de-liefde/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Sterrenbeelden in de liefde: hoe elk teken liefheeft, en met wie het klikt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

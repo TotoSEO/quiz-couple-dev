@@ -161,6 +161,9 @@ function negationAvant(nette) {
 const CONSIGNE = [
   // « Ce qui compte, c'est de voir si [le test] » : la consigne habillée en constat.
   /\b(ce qui compte|l'essentiel|le plus important|tout l'enjeu),? (c'est|est) (de )?(voir|savoir|vérifier|regarder|comprendre|mesurer) (si|où|comment|à quel point)\s*⟦/i,
+  // « Compare avec le classement du [signe le plus romantique] » (le plus passionné, 30 novembre 2026).
+  /\bcompare(z)?(-le|-la)? (avec|à)\b[^⟦.]{0,40}⟦/i, /\bcompare (it|this|that) (with|to)\b[^⟦.]{0,40}⟦/i, /\bcompára(lo|la)? con\b[^⟦.]{0,40}⟦/i,
+  /\bvergleiche? (es |das )?mit\b[^⟦.]{0,40}⟦/i, /\bconfronta(lo|la)? con\b[^⟦.]{0,40}⟦/i, /\bvergelijk (het )?met\b[^⟦.]{0,40}⟦/i,
   /\bwhat (really )?matters (most )?is (seeing|knowing|checking|finding out|working out|to see|to know|to check|to find out) (whether|if|where|how)\s*⟦/i,
   /\blo (que|más) (importa|cuenta|importante) es (ver|saber|comprobar|mirar|entender) (si|dónde|cómo)\s*⟦/i,
   /\b(entscheidend|wichtig) ist,? (zu (sehen|wissen|prüfen|erkennen),? )?(ob|wo|wie)\s*⟦/i,
@@ -272,8 +275,14 @@ const RENVOI = [
   // cousinage avec [...] » (l'attachement anxieux, 30 novembre 2026).
   /⟧[^.]{0,60}\b(voici|here's|here is|ecco|ist das hier|is dit (het|de))\b/i, /⟧[^.]{0,60}\baquí (está|tienes)/i,
   /\b(phase|étape|partie) \d+ (des|du|de la|de l')\s*⟦/i, /\bphase \d+ (tools )?of the\s*⟦/i, /\bfase \d+ (de los|de las|del|de la|degli|dei|delle|della|van)\s*⟦/i, /\bPhase \d+ (der|des)\s*⟦/i,
-  /\btu (auras|as) (sans doute |peut-être |sûrement )?remarqué(?![A-Za-z0-9_À-ÿ])[^⟦.]{0,40}⟦/i, /\byou('ll| will)? have noticed\b[^⟦.]{0,40}⟦/i, /\bhabrás notado\b[^⟦.]{0,40}⟦/i,
-  /\bdu hast (sicher |bestimmt |wahrscheinlich )?[^⟦.]{0,30}\bbemerkt\b[^⟦.]{0,10}⟦/i, /\bavrai notato\b[^⟦.]{0,40}⟦/i, /\bje zag vast\b[^⟦.]{0,40}⟦/i,
+  /\btu (auras|as) (sans doute |peut-être |sûrement )?remarqué(?![A-Za-z0-9_À-ÿ])[^⟦.]{0,40}⟦/i, /\byou('ll| will)? have noticed\b[^⟦.]{0,80}⟦/i, /\bhabrás notado\b[^⟦.]{0,80}⟦/i,
+  // « Tu remarqueras que le classement [...] ressemble à celui de la [fidélité] », « Tu l'auras
+  // remarqué : ce classement est l'inverse de celui du [...] » (les signes, 30 novembre 2026).
+  /\btu remarqueras (que|qu')[^⟦.]{0,80}⟦/i, /\btu l'(auras|as) (sans doute |peut-être |sûrement )?remarqué(?![A-Za-z0-9_À-ÿ])[^⟦.]{0,80}⟦/i,
+  /\byou('ll| will) notice\b[^⟦.]{0,80}⟦/i, /\bte (darás|habrás dado) cuenta\b[^⟦.]{0,80}⟦/i, /\bdir fällt (sicher |bestimmt )?auf\b[^⟦.]{0,80}⟦/i,
+  /\bdu hast es (sicher |bestimmt )?bemerkt\b[^⟦.]{0,80}⟦/i, /\bnoterai (che|come)\b[^⟦.]{0,80}⟦/i, /\bje merkt (dat|het)\b[^⟦.]{0,80}⟦/i, /\bhet is je (vast |wel )?opgevallen\b[^⟦.]{0,80}⟦/i,
+  /\bnotarás (que|cómo)\b[^⟦.]{0,80}⟦/i, /\bdir wird (sicher |bestimmt )?auffallen\b[^⟦.]{0,80}⟦/i, /\bhet valt je (misschien |vast |wel )?op (dat|hoe)\b[^⟦.]{0,80}⟦/i,
+  /\bdu hast (sicher |bestimmt |wahrscheinlich )?[^⟦.]{0,30}\bbemerkt\b[^⟦.]{0,10}⟦/i, /\bavrai notato\b[^⟦.]{0,80}⟦/i, /\bje zag vast\b[^⟦.]{0,40}⟦/i,
   // « si vous ne savez plus depuis combien de temps vous êtes ensemble, [le
   // compteur de votre vie à deux] le calcule au jour près » (la demande en
   // mariage, 30 novembre 2026) : un outil présenté pour ce qu'il calcule.
@@ -284,6 +293,10 @@ const RENVOI = [
   /⟧\s*(ti |vi )?(aiuta|aiutano|aiuterà|aiuteranno) a (decidere|scegliere|capire|vedere)\b/i, /\bhelpen\s*⟦[^⟧]*⟧\s*(je |jullie )?(om )?(te beslissen|te kiezen|te begrijpen|helder te zien)\b/i,
   /⟧\s*(te |vous |nous )?(le |la |les |l')?(calcule|calculent|calculera)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(works|work) (it|that|them) out\b/i, /⟧\s*(calculates|calculate) (it|that|them)\b/i,
   /⟧\s*(te |os )?(lo |la |los |las )?(calcula|calculan|calculará)(?![A-Za-z0-9_À-ÿ])/i, /\b(rechnet|berechnet)\s*⟦/i, /⟧\s*(ti |vi )?(lo |la |li |le )?(calcola|calcolano)\b/i, /\b(rekent|berekent)\s*⟦/i,
+  // « le calcul se fait [à partir de vos deux dates de naissance] », « rechnet man es [...] »,
+  // « dan bereken je het [...] » (les signes incompatibles, 30 novembre 2026).
+  /\b(le calcul|ça) se fait\s*⟦/i, /\bthe calculation is done\s*⟦/i, /\bel cálculo se hace\s*⟦/i, /\brechnet man (es|das)\s*⟦/i,
+  /\bil calcolo si fa\s*⟦/i, /\bbereken je (het|dat)\s*⟦/i,
   // « Les [idées de rendez-vous amoureux] sont là pour quand vous séchez », « tout le
   // guide sur [...] » dit avec « whole », « des ganzen », « de hele », et « [X] en
   // parle en détail » sans « l'article sur » devant (la routine, 30 novembre 2026).
@@ -329,6 +342,11 @@ const RENVOI = [
   /\bthe (whole|entire) (guide|article|piece|series) (on|about|to)\b/i, /\b(des ganzen|den ganzen|der ganze) (Leitfadens?|Artikels?|Dossiers?)\b/i, /\bde hele (gids|reeks) over\b/i,
   /⟧\s*(en )?(parle|parlent|parlera) (en détail|plus longuement)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(goes|go) into (more |much more )?detail\b/i, /⟧\s*lo (cuenta|cuentan|explica|explican) (en|con) detalle\b/i,
   /⟧\s*(erzählt|erzählen|erklärt|erklären) (es|das) (im Detail|ausführlich)\b/i, /⟧\s*ne (parla|parlano) (in dettaglio|più a lungo)\b/i, /⟧\s*(gaat|gaan) er (uitgebreid|dieper) op in\b/i,
+  // « le [classement des signes les plus passionnés] est juste à côté : », « is right next
+  // door: », « steht das [...] gleich nebenan: », « staat de [...] hiernaast: » (le signe le
+  // plus romantique, 30 novembre 2026) : l'autre page présentée comme voisine.
+  /⟧\s*(est|sont) (juste |tout )?à côté\s*[:.;,]/i, /⟧\s*(is|are) (right )?next door\s*[:.;,]/i, /⟧\s*(está|están) (justo )?al lado\s*[:.;,]/i,
+  /⟧\s*gleich nebenan\s*[:.;,]/i, /⟧\s*(è|sono) (proprio )?(qui )?accanto\s*[:.;,]/i, /⟧\s*hiernaast\s*[:.;,]/i,
 ];
 
 const LIEN = /<a\b([^>]*)href="(\/[^"]*)"([^>]*)>([\s\S]*?)<\/a>/g;
@@ -352,21 +370,30 @@ const VOISINE = [
   /\been (andere|aparte) (test|quiz)\b/i, /\btwee verschillende tests\b/i, /\bde tweede neemt het over\b/i, /\bde andere test\b/i, /\bonze (tests|spellen|artikelen)\b/i,
 ];
 
+// Une phrase qui n'est qu'un lien, posée en fin de paragraphe ou d'élément de
+// liste après ce qu'il dit (« Il a besoin qu'on lui résiste un peu. [Le Bélier
+// avec chacun des 12 signes]. », « [Le classement complet de la fidélité]. ») :
+// un renvoi, même sans verbe (le cocon des signes, 30 novembre 2026). En tête
+// ou au milieu d'un paragraphe, une phrase entièrement liée est une phrase du
+// texte (« [Le contrôle n'a pas toujours l'air d'un ordre]. »), et une liste de
+// liens sans ponctuation (le sommaire d'un pilier) n'en est pas une.
+export const SEUL_EN_FIN = /^\s*[«“"„]?\s*⟦[^⟧]+⟧\s*[»”"“]?\s*[.!…]\s*$/;
+
 // Une phrase sans lien qui annonce quand même d'autres pages (« Chaque point a son
 // article à part », « et renvoie vers huit articles », « le site a tout un dossier
 // dessus », 30 novembre 2026) : elle se lit sans lien, mais elle fait le même travail.
 const ANNONCE = [
-  /\b(chaque|chacun de ces) (point|question|sujet|moment|signe)\b[^.]{0,60}\ba (aussi |également )?son (propre )?article\b/i, /\brenvoie (vers|à) (huit|\d+|plusieurs|d'autres) articles\b/i,
+  /\b(chaque|chacun de ces) (point|question|sujet|moment|signe)\b[^.]{0,60}\ba (aussi |également )?(son|sa) (propre )?(article|page)\b/i, /\bet un article pour (chacun|chacune)\b/i, /\brenvoie (vers|à) (huit|\d+|plusieurs|d'autres) articles\b/i,
   /\b(huit|\d+) articles pour aller plus loin\b/i, /\ble site (a|propose) (tout un|un) (dossier|guide)\b/i, /\btout un dossier (dessus|là-dessus|sur ce sujet)\b/i,
-  /\b(each|every) (point|question|topic|subject|stage|moment|sign)\b[^.]{0,60}\bhas (also )?(its own|an)\b[^.]{0,25}\barticle\b/i, /\b(links|points) (to|towards) (eight|\d+|several|other) articles\b/i,
+  /\b(each|every) (point|question|topic|subject|stage|moment|sign)\b[^.]{0,60}\bhas (also )?(its own|an)\b[^.]{0,25}\b(article|page)\b/i, /\band an article for each\b/i, /\b(links|points) (to|towards) (eight|\d+|several|other) articles\b/i,
   /\b(eight|\d+) articles to go further\b/i, /\bthe site has (a whole|an entire) (guide|series)\b/i,
-  /\bcada (punto|pregunta|tema|asunto|cuestión|momento|signo)\b[^.]{0,60}\btiene (también |además )?su (propio )?artículo\b/i, /\b(remite|lleva) a (ocho|\d+|varios|otros) artículos\b/i,
+  /\bcada (punto|pregunta|tema|asunto|cuestión|momento|signo)\b[^.]{0,60}\btiene (también |además )?su (propio |propia )?(artículo|página)(?![A-Za-z0-9_À-ÿ])/i, /\by un artículo para cada un[oa](?![A-Za-z0-9_À-ÿ])/i, /\b(remite|lleva) a (ocho|\d+|varios|otros) artículos\b/i,
   /\b(ocho|\d+) artículos para ir más (lejos|allá)(?![A-Za-z0-9_À-ÿ])/i, /\bla web tiene toda una guía\b/i,
-  /\bjede[rs]? (Punkt|Frage|Thema|Moment|Zeichen)\b[^.]{0,60}\bhat (auch |außerdem )?(seinen|ihren) eigenen\b[^.]{0,25}\bArtikel\b/i, /\bverweist auf (acht|\d+|mehrere|weitere) Artikel\b/i,
+  /\bjede[rs]? (Punkt|Frage|Thema|Moment|Zeichen)\b[^.]{0,60}\bhat (auch |außerdem )?((seinen|ihren) eigenen\b[^.]{0,25}\bArtikel|(seine|ihre) eigene Seite)\b/i, /\bund zu jede[rm]? (davon )?ein(en)? Artikel\b/i, /\bverweist auf (acht|\d+|mehrere|weitere) Artikel\b/i,
   /\b(acht|\d+) Artikel zum Weiterlesen\b/i, /\bdie Seite hat einen ganzen Leitfaden\b/i,
-  /\bogni (punto|domanda|tema|argomento|questione|momento|segno)\b[^.]{0,60}\bha (anche )?il suo (proprio )?articolo\b/i, /\brimanda a (otto|\d+|diversi|altri) articoli\b/i,
+  /\bogni (punto|domanda|tema|argomento|questione|momento|segno)\b[^.]{0,60}\bha (anche )?(il suo (proprio )?articolo|la sua (propria )?pagina)\b/i, /\be un articolo per ciascun[oa]\b/i, /\brimanda a (otto|\d+|diversi|altri) articoli\b/i,
   /\b(otto|\d+) articoli per andare (oltre|più a fondo)\b/i, /\bil sito ha una guida intera\b/i,
-  /\belke? (punt|vraag|onderwerp|moment|teken)\b[^.]{0,60}\bheeft (ook |daarnaast )?(een |zijn |haar )?eigen\b[^.]{0,25}\bartikel\b/i, /\bverwijst naar (acht|\d+|meerdere|andere) artikelen\b/i,
+  /\belke? (punt|vraag|onderwerp|moment|teken)\b[^.]{0,60}\bheeft (ook |daarnaast )?(een |zijn |haar )?eigen\b[^.]{0,25}\b(artikel|pagina)\b/i, /\ben voor elk(e)? (ervan )?een artikel\b/i, /\bverwijst naar (acht|\d+|meerdere|andere) artikelen\b/i,
   /\b(acht|\d+) artikelen om verder te lezen\b/i, /\bde site heeft er een hele gids over\b/i,
 ];
 
@@ -396,7 +423,8 @@ export function supportsDe(texte) {
       const phrase = decode(sansBalises(p));
       const nette = decode(p.replace(/<a\b[^>]*>/g, '⟦').replace(/<\/a>/g, '⟧').replace(/<[^>]+>/g, ''));
       let motif = PHRASE.find((rx) => rx.test(phrase)) || existeAvant(nette) || negationAvant(nette)
-        || CONSIGNE.find((rx) => rx.test(nette)) || RENVOI.find((rx) => rx.test(nette));
+        || CONSIGNE.find((rx) => rx.test(nette)) || RENVOI.find((rx) => rx.test(nette))
+        || (i > 0 && i === bloc.length - 1 && SEUL_EN_FIN.test(nette) ? SEUL_EN_FIN : null);
       let raison = motif ? `tournure ${motif}` : '';
       if (!motif) {
         for (const j of [i - 1, i + 1]) {

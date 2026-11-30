@@ -34,7 +34,7 @@ const article: BlogArticleData = {
 <li><strong>The emptiness of quiet periods:</strong> When she's less available, a new relationship, a demanding job, a baby, you don't feel a normal absence: you feel abandonment. With that mixture of sadness and anger usually reserved for break-ups.</li>
 <li><strong>The bond that has eaten the others:</strong> From being «the» person for each other, your worlds have shrunk around the duo. Fewer new encounters, fewer invested bonds, and an enormous fragility: your whole balance rests on a single thread.</li>
 </ol>
-<p>You'll notice the underlying mechanism is exactly the one observed <a href="/en/blog/emotional-dependency-symptoms/">symptom by symptom in relationships</a>: the other person has become your emotional regulator. Only the setting has changed.</p>
+<p>The underlying mechanism is exactly the same as <a href="/en/blog/emotional-dependency-symptoms/">emotional dependency in a relationship</a>: the other person has become your emotional regulator. Only the setting has changed.</p>
 <div class="blog-verdict">
 <div class="blog-verdict-col blog-verdict-col--oui">
 <p class="blog-verdict-titre"><span aria-hidden="true">👍</span> A strong friendship</p>

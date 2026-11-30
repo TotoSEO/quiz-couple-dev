@@ -115,7 +115,7 @@ const article: BlogArticleData = {
       title: "Da dove cominciare",
       content: `<p>Se sei arrivato a leggere questa pagina, probabilmente hai già deciso. Ecco un modo semplice per muoverti, nell'ordine.</p>
 <ul>
-<li><strong>Verifica che vogliate la stessa cosa:</strong> non il matrimonio, la vita. <a href="/it/valutazione-di-coppia/" data-bilan-src="article-mariage">I figli, il lavoro, il posto dove vivere</a>.</li>
+<li><strong>Verifica che vogliate la stessa cosa:</strong> non il matrimonio, la vita, con <a href="/it/valutazione-di-coppia/" data-bilan-src="article-mariage">i figli, il lavoro, il posto dove vivere</a>.</li>
 <li><strong>Scegli il momento e il posto:</strong> vostro, tranquillo, senza impegni dopo.</li>
 <li><strong>Prepara tre frasi:</strong> e accetta di dimenticarle al momento buono, succede a tutti.</li>
 <li><strong>L'anello dopo, se hai dubbi:</strong> un anello provvisorio, o nessun anello, e lo scegliete insieme la settimana dopo.</li>

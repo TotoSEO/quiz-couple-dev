@@ -115,7 +115,7 @@ const article: BlogArticleData = {
       title: "Par où commencer",
       content: `<p>Si tu en es à lire cette page, tu as sans doute déjà décidé. Voici une façon simple de t'y prendre, dans l'ordre.</p>
 <ul>
-<li><strong>Vérifie que vous voulez la même chose :</strong> pas le mariage, la vie. <a href="/evaluation-de-couple/" data-bilan-src="article-mariage">Les enfants, le travail, l'endroit où vivre</a>.</li>
+<li><strong>Vérifie que vous voulez la même chose :</strong> pas le mariage, la vie, avec <a href="/evaluation-de-couple/" data-bilan-src="article-mariage">les enfants, le travail, l'endroit où vivre</a>.</li>
 <li><strong>Choisis le moment et le lieu :</strong> à vous, calme, sans contrainte derrière.</li>
 <li><strong>Prépare trois phrases :</strong> et accepte de les oublier au moment venu, ça arrive à tout le monde.</li>
 <li><strong>La bague après, si tu doutes :</strong> une bague provisoire, ou pas de bague, et vous la choisissez ensemble la semaine suivante.</li>

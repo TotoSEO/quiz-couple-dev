@@ -34,7 +34,7 @@ const article: BlogArticleData = {
 <li><strong>Die Leere in stillen Phasen:</strong> Wenn sie weniger verfügbar ist, eine neue Beziehung, ein fordernder Job, ein Baby, fühlst du kein normales Vermissen: Du fühlst Verlassenwerden. Mit dieser Mischung aus Trauer und Wut, die man sonst Trennungen vorbehält.</li>
 <li><strong>Die Bindung, die die anderen aufgefressen hat:</strong> Weil ihr «die» Person füreinander seid, sind eure Welten um das Duo herum geschrumpft. Weniger neue Begegnungen, weniger gepflegte Bindungen, und eine enorme Fragilität: Dein ganzes Gleichgewicht ruht auf einem einzigen Faden.</li>
 </ol>
-<p>Dir wird auffallen, dass der Grundmechanismus genau der ist, den man <a href="/de/blog/emotionale-abhaengigkeit-symptome/">Symptom für Symptom in der Beziehung</a> beobachtet: Die andere ist zu deinem Gefühlsregler geworden. Nur die Kulisse hat gewechselt.</p>
+<p>Der Grundmechanismus ist genau derselbe wie bei <a href="/de/blog/emotionale-abhaengigkeit-symptome/">emotionaler Abhängigkeit in der Beziehung</a>: Die andere ist zu deinem Gefühlsregler geworden. Nur die Kulisse hat gewechselt.</p>
 <div class="blog-verdict">
 <div class="blog-verdict-col blog-verdict-col--oui">
 <p class="blog-verdict-titre"><span aria-hidden="true">👍</span> Eine starke Freundschaft</p>

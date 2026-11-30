@@ -25,9 +25,9 @@ const article: BlogArticleData = {
       id: "das-podium",
       title: "Das Podium der untreuen Zeichen",
       content: `<ol>
-<li><strong>Die Zwillinge:</strong> von Merkur regiert, dem Planeten der Neugier. Die Zwillinge verlieben sich in ein Gespräch, und irgendwo gibt es immer ein neues Gespräch. Sie gehen nicht aus Berechnung fremd: Sie lassen sich von einer Geschichte mitreißen, einem Lachen, jemandem, der sie überrascht. Ihre Untreue beginnt fast immer mit Worten, lange vor allem anderen. Und sie sind aufrichtig erstaunt, dass man es ihnen übel nimmt. <a href="/de/blog/liebeskompatibilitaet-zwillinge/">Die Zwillinge mit jedem der 12 Zeichen</a>.</li>
-<li><strong>Der Schütze:</strong> das Zeichen der Aufbrüche. Er braucht Horizont, Reisen, Freiheit, und sobald er sich eingesperrt fühlt, sucht er die Tür. Seine Untreue ist selten eine organisierte Affäre: Es ist eine Begegnung in einem anderen Land, eine Nacht, die „nicht zählte“, eine Art zu prüfen, ob er noch frei ist. Er geht öfter, als er fremdgeht. Aber er tut beides. <a href="/de/blog/liebeskompatibilitaet-schuetze/">Der Schütze mit jedem der 12 Zeichen</a>.</li>
-<li><strong>Der Widder:</strong> von Mars regiert, das Zeichen der Eroberung. Der Widder liebt den Anfang von Geschichten, die Jagd, den Moment, in dem alles möglich ist. Ist es einmal gewonnen, muss sich etwas bewegen, sonst schaut er reflexartig woanders hin. Er ist nicht der untreueste in Taten, aber der schnellste im Gedanken. <a href="/de/blog/liebeskompatibilitaet-widder/">Der Widder mit jedem der 12 Zeichen</a>.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-zwillinge/">Die Zwillinge</a>:</strong> von Merkur regiert, dem Planeten der Neugier. Die Zwillinge verlieben sich in ein Gespräch, und irgendwo gibt es immer ein neues Gespräch. Sie gehen nicht aus Berechnung fremd: Sie lassen sich von einer Geschichte mitreißen, einem Lachen, jemandem, der sie überrascht. <a href="/de/untreue-test-paar/">Ihre Untreue beginnt fast immer mit Worten</a>, lange vor allem anderen. Und sie sind aufrichtig erstaunt, dass man es ihnen übel nimmt.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-schuetze/">Der Schütze</a>:</strong> das Zeichen der Aufbrüche. Er braucht Horizont, Reisen, Freiheit, und sobald er sich eingesperrt fühlt, sucht er die Tür. Seine Untreue ist selten eine organisierte Affäre: Es ist eine Begegnung in einem anderen Land, eine Nacht, die „nicht zählte“, eine Art zu prüfen, ob er noch frei ist. Er geht öfter, als er fremdgeht. Aber er tut beides.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-widder/">Der Widder</a>:</strong> von Mars regiert, das Zeichen der Eroberung. Der Widder liebt den Anfang von Geschichten, die Jagd, den Moment, in dem alles möglich ist. Ist es einmal gewonnen, muss sich etwas bewegen, sonst schaut er reflexartig woanders hin. Er ist nicht der untreueste in Taten, aber der schnellste im Gedanken.</li>
 </ol>`,
     },
     {
@@ -47,7 +47,7 @@ const article: BlogArticleData = {
 <li><strong>Krebs:</strong> fast nie. Er beschützt, was er aufgebaut hat, auch vor sich selbst.</li>
 <li><strong>Stier:</strong> nie, oder fast. Er ändert nicht, was funktioniert.</li>
 </ol>
-<p>Du hast es bemerkt: Dieses Ranking ist das exakte Spiegelbild des <a href="/de/blog/treuestes-sternzeichen/">treuesten Sternzeichens</a>. Beide sagen dasselbe. <strong>Laut Astrologie läuft die Untreue eines Zeichens auf seine Art hinaus, Langeweile zu ertragen.</strong> Wer Gewohnheiten mag, bleibt. Wer darin erstickt, sucht einen Ausweg.</p>`,
+<p>Dieses Ranking ist das exakte Gegenstück zum Ranking des <a href="/de/blog/treuestes-sternzeichen/">treuesten Sternzeichens</a>. Beide sagen dasselbe. <strong>Laut Astrologie läuft die Untreue eines Zeichens auf seine Art hinaus, Langeweile zu ertragen.</strong> Wer Gewohnheiten mag, bleibt. Wer darin erstickt, sucht einen Ausweg.</p>`,
     },
     {
       id: "was-jedes-element-treibt",
@@ -58,14 +58,13 @@ const article: BlogArticleData = {
 <li><strong>Wasser (Krebs, Skorpion, Fische):</strong> die Verletzung. Ein Wasserzeichen geht fast nie aus Langeweile fremd: Es geht fremd, weil es verraten oder vernachlässigt wurde, oder weil es Trost braucht.</li>
 <li><strong>Erde (Stier, Jungfrau, Steinbock):</strong> fast nichts, und das ist ihre Stärke. Erde geht, bevor sie fremdgeht, wenn sie überhaupt geht.</li>
 </ul>
-<p>Der Leitfaden zu <a href="/de/blog/sternzeichen-in-der-liebe/">Sternzeichen in der Liebe</a> beschreibt, was jedes Element von einer Beziehung erwartet, und das ist die beste Art, dieses Ranking zu lesen: Ein Zeichen geht nicht fremd, weil es schlecht ist, sondern wenn das, was es braucht, zu lange gefehlt hat. Das entschuldigt es nicht. Es sagt, wo man zuerst hinschauen sollte.</p>`,
+<p>Ein Zeichen geht nicht fremd, weil es schlecht ist, sondern wenn das, was es braucht, zu lange gefehlt hat. Das entschuldigt es nicht. Es sagt, wo man zuerst hinschauen sollte.</p>`,
       tip: "Wenn dein Zeichen oben im Ranking steht, lautet die Frage nicht „Werde ich fremdgehen?“. Sondern „Was brauche ich, um mich mit dem Menschen, den ich liebe, nicht zu langweilen?“. Sag es, bevor die Langeweile es für dich sagt.",
     },
     {
       id: "und-im-echten-leben",
       title: "Und im echten Leben",
       content: `<p>Um es klar zu sagen: Keine Studie hat je gezeigt, dass ein Zeichen öfter fremdgeht als ein anderes. David Voas hat zehn Millionen Ehepaare in England und Wales durchgesehen, ohne eine einzige Kombination von Zeichen zu finden, die länger oder kürzer hält als die anderen. Was die Forschung zur Untreue dagegen findet, ist immer dasselbe: die Gelegenheit, die Unzufriedenheit, und die Art, wie das Paar über das redet, was ihm fehlt, oder eben nicht.</p>
-<p>Wenn die Frage bei euch auf dem Tisch liegt, hilft der <a href="/de/untreue-test-paar/">Test über Anzeichen für Untreue</a>, einen Zweifel, der sich selbst antreibt, von einem Zweifel mit Gründen zu unterscheiden. Und für alles, was Untreue nährt, bevor sie passiert, die fehlende Zeit, die erlöschende Intimität, die Gespräche, die man nicht mehr führt, stellt der <a href="/de/beziehungsanalyse/" data-bilan-src="article-astro">Beziehungscheck, jeder auf dem eigenen Handy</a>, jedem von euch hundert Fragen und stellt eure Antworten nebeneinander: was euch fehlt, was ihr euch nicht mehr sagt, und was jeder als Verrat betrachtet, denn auch das ist nicht für alle dasselbe.</p>
 <p>Das Sternzeichen sagt nicht, wer fremdgehen wird. Es sagt höchstens, was jeder braucht, um keine Lust dazu zu haben. Das ist schon ein gutes Gespräch für zwei.</p>
 <a href="/de/blog/sternzeichen-in-der-liebe/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Sternzeichen in der Liebe: Wie jedes Zeichen liebt, und mit wem es passt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

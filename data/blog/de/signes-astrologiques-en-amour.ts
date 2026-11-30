@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Astrologie sagt nichts voraus, und das wissen wir alle. Aber sie gibt uns Wörter, um darüber zu reden, wie wir lieben, und das ist nützlich. Wie jedes Zeichen liebt, was die vier Elemente tun, die Rankings (das treueste, das eifersüchtigste, das romantischste...), die Paare, die aneinandergeraten, und was der Aszendent ändert.",
   introduction: `<p>Sternzeichen in der Liebe: Das Thema kommt bei jedem ersten Date auf den Tisch. „Welches Sternzeichen bist du?“ Und hinter der Frage steckt eine zweite: Wird das mit uns was? <strong>Ganz ehrlich, die Sterne haben keine Ahnung. Aber über sein Sternzeichen zu reden ist oft die einfachste Art zu sagen, wie man liebt</strong>, und genau deshalb machen es alle weiter.</p>
-<p>Dieser Leitfaden geht alles durch: was die Forschung über Astrologie sagt (ohne zu schummeln), wie jedes der zwölf Zeichen liebt, was die vier Elemente tun, und dann acht Artikel zum Weiterlesen: das treueste Sternzeichen, das eifersüchtigste, das romantischste, das untreueste, das besitzergreifendste, das leidenschaftlichste, die Zeichen, die nicht zusammenpassen, und der Aszendent.</p>`,
+<p>Hier erfährst du, was die Forschung über Astrologie sagt (ohne zu schummeln), wie jedes der zwölf Zeichen liebt und was die vier Elemente tun.</p>`,
   quickSummary: [
     "Bei zehn Millionen Ehepaaren in England und Wales hatte das Sternzeichen der beiden Partner keinerlei Einfluss darauf, wer wen heiratet oder wer zusammenbleibt.",
     "Trotzdem wirkt Astrologie auf uns, und man weiß, warum: Ein Porträt, das vage genug ist, damit sich jeder darin wiedererkennt, bekommt von Leuten, die glauben, ihres zu lesen, 4,26 von 5 Punkten.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "der-leitfaden",
       title: "Der Leitfaden, Artikel für Artikel",
-      content: `<p>Diese Seite geht die Sternzeichen in der Liebe durch. Jede Frage hat außerdem ihren eigenen, ausführlicheren Artikel, falls du direkt zu dem willst, was dich interessiert:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/de/blog/treuestes-sternzeichen/">Das treueste Sternzeichen</a></li>
 <li><a href="/de/blog/eifersuechtigstes-sternzeichen/">Das eifersüchtigste Sternzeichen</a></li>
 <li><a href="/de/blog/romantischstes-sternzeichen/">Das romantischste Sternzeichen</a></li>
@@ -50,25 +49,25 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">29 %</span>der erwachsenen Amerikaner sagen, sie glauben an Astrologie (Pew Research Center, 2018)</li>
 </ul>
 </div>
-<p>Warum spielen wir also trotzdem mit? Weil <strong>das Sternzeichen ein wunderbarer Vorwand ist, um über sich selbst zu reden, ohne dass es so aussieht.</strong> „Ich bin Stier, ich brauche meine Gewohnheiten“ ist leichter gesagt als „Ich habe Angst vor Veränderung“. Das Porträt ist unscharf, aber was du davon für dich behältst, sagt etwas über dich. In diesem Geist sind dieser Leitfaden und unsere drei Tools geschrieben: <a href="/de/sternzeichen-vornamen-kompatibilitaet/">mit Vornamen und Sternzeichen</a>, <a href="/de/liebeskompatibilitaet-geburtsdatum/">aus euren beiden Geburtsdaten</a> oder <a href="/de/chinesische-sternzeichen-liebeskompatibilitaet/">mit den Tieren des chinesischen Tierkreises</a>. Ein Spiel, das man so lange ernst nimmt, wie man darüber redet.</p>`,
+<p>Warum spielen wir also trotzdem mit? Weil <strong>das Sternzeichen ein wunderbarer Vorwand ist, um über sich selbst zu reden, ohne dass es so aussieht.</strong> „Ich bin Stier, ich brauche meine Gewohnheiten“ ist leichter gesagt als „Ich habe Angst vor Veränderung“. Das Porträt ist unscharf, aber was du davon für dich behältst, sagt etwas über dich. Es ist ein Spiel, das man so lange ernst nimmt, wie man darüber redet.</p>`,
     },
     {
       id: "wie-jedes-zeichen-liebt",
       title: "Wie jedes Zeichen liebt",
-      content: `<p>So beschreibt die astrologische Tradition jedes Zeichen in der Liebe, in ein paar Zeilen. Jedes Zeichen hat außerdem seine eigene Seite, mit seiner Kompatibilität zu den elf anderen und einer Note von 10.</p>
+      content: `<p>So beschreibt die astrologische Tradition jedes Zeichen in der Liebe, in ein paar Zeilen.</p>
 <ul>
-<li><strong>Widder (21. März - 19. April):</strong> stürmt los. Liebt schnell, sagt es schnell, und langweilt sich schnell, wenn sich nichts bewegt. Braucht jemanden, der ein bisschen dagegenhält und ihn nie gewinnen lässt, ohne mitzuspielen. <a href="/de/blog/liebeskompatibilitaet-widder/">Der Widder mit jedem der 12 Zeichen</a>.</li>
-<li><strong>Stier (20. April - 20. Mai):</strong> richtet sich ein. Langsam beim Festlegen, aber wenn es passiert ist, rührt er sich nicht mehr. Liebt mit den Händen: Kochen, Sofa, Gewohnheiten. <a href="/de/blog/liebeskompatibilitaet-stier/">Der Stier mit jedem der 12 Zeichen</a>.</li>
-<li><strong>Zwillinge (21. Mai - 20. Juni):</strong> reden. Verlieben sich in ein Gespräch, bevor sie sich in einen Menschen verlieben, und müssen auch im zehnten Jahr noch überrascht werden. <a href="/de/blog/liebeskompatibilitaet-zwillinge/">Die Zwillinge mit jedem der 12 Zeichen</a>.</li>
-<li><strong>Krebs (21. Juni - 22. Juli):</strong> beschützt. Liebt, indem er sich kümmert, erinnert sich an alles und ist still beleidigt. Braucht ein Zuhause, bevor er sich öffnet. <a href="/de/blog/liebeskompatibilitaet-krebs/">Der Krebs mit jedem der 12 Zeichen</a>.</li>
-<li><strong>Löwe (23. Juli - 22. August):</strong> strahlt. Gibt enorm viel und muss dabei gesehen werden. Wer neben ihm verblasst, langweilt ihn; wer seinen Platz will, erschöpft ihn. <a href="/de/blog/liebeskompatibilitaet-loewe/">Der Löwe mit jedem der 12 Zeichen</a>.</li>
-<li><strong>Jungfrau (23. August - 22. September):</strong> dient. Liebt, indem sie hilft, bemerkt, was nicht stimmt, und es repariert. Ihr „Ich liebe dich“ sieht aus wie ein voller Kühlschrank. <a href="/de/blog/liebeskompatibilitaet-jungfrau/">Die Jungfrau mit jedem der 12 Zeichen</a>.</li>
-<li><strong>Waage (23. September - 22. Oktober):</strong> sucht Harmonie. Hasst Konflikte so sehr, dass sie Ja sagt, wenn es Nein ist, und liebt zu zweit mehr, als sie allein liebt. <a href="/de/blog/liebeskompatibilitaet-waage/">Die Waage mit jedem der 12 Zeichen</a>.</li>
-<li><strong>Skorpion (23. Oktober - 21. November):</strong> liebt ganz oder gar nicht. Intensiv, loyal, eifersüchtig, verzeiht keinen Verrat und prüft, bevor er vertraut. <a href="/de/blog/liebeskompatibilitaet-skorpion/">Der Skorpion mit jedem der 12 Zeichen</a>.</li>
-<li><strong>Schütze (22. November - 21. Dezember):</strong> braucht Luft. Liebt Abenteuer, Lachen, Aufbrüche, und flieht, sobald man ihn bittet, drinnen zu bleiben. <a href="/de/blog/liebeskompatibilitaet-schuetze/">Der Schütze mit jedem der 12 Zeichen</a>.</li>
-<li><strong>Steinbock (22. Dezember - 19. Januar):</strong> baut. Langsam, ernst, wenig demonstrativ, liebt in Plänen und hat keine Geduld für das, was nirgendwohin führt. <a href="/de/blog/liebeskompatibilitaet-steinbock/">Der Steinbock mit jedem der 12 Zeichen</a>.</li>
-<li><strong>Wassermann (20. Januar - 18. Februar):</strong> liebt frei. Freund vor Liebhaber, allergisch gegen Besitzansprüche, muss seltsam sein dürfen. <a href="/de/blog/liebeskompatibilitaet-wassermann/">Der Wassermann mit jedem der 12 Zeichen</a>.</li>
-<li><strong>Fische (19. Februar - 20. März):</strong> träumen. Romantisch, intuitiv, verlieren sich im anderen und müssen sanft auf den Boden zurückgeholt werden. <a href="/de/blog/liebeskompatibilitaet-fische/">Die Fische mit jedem der 12 Zeichen</a>.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-widder/">Widder</a> (21. März - 19. April):</strong> stürmt los. Liebt schnell, sagt es schnell, und langweilt sich schnell, wenn sich nichts bewegt. Braucht jemanden, der ein bisschen dagegenhält und ihn nie gewinnen lässt, ohne mitzuspielen.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-stier/">Stier</a> (20. April - 20. Mai):</strong> richtet sich ein. Langsam beim Festlegen, aber wenn es passiert ist, rührt er sich nicht mehr. Liebt mit den Händen: Kochen, Sofa, Gewohnheiten.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-zwillinge/">Zwillinge</a> (21. Mai - 20. Juni):</strong> reden. Verlieben sich in ein Gespräch, bevor sie sich in einen Menschen verlieben, und müssen auch im zehnten Jahr noch überrascht werden.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-krebs/">Krebs</a> (21. Juni - 22. Juli):</strong> beschützt. Liebt, indem er sich kümmert, erinnert sich an alles und ist still beleidigt. Braucht ein Zuhause, bevor er sich öffnet.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-loewe/">Löwe</a> (23. Juli - 22. August):</strong> strahlt. Gibt enorm viel und muss dabei gesehen werden. Wer neben ihm verblasst, langweilt ihn; wer seinen Platz will, erschöpft ihn.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-jungfrau/">Jungfrau</a> (23. August - 22. September):</strong> dient. Liebt, indem sie hilft, bemerkt, was nicht stimmt, und es repariert. Ihr „Ich liebe dich“ sieht aus wie ein voller Kühlschrank.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-waage/">Waage</a> (23. September - 22. Oktober):</strong> sucht Harmonie. Hasst Konflikte so sehr, dass sie Ja sagt, wenn es Nein ist, und liebt zu zweit mehr, als sie allein liebt.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-skorpion/">Skorpion</a> (23. Oktober - 21. November):</strong> liebt ganz oder gar nicht. Intensiv, loyal, eifersüchtig, verzeiht keinen Verrat und prüft, bevor er vertraut.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-schuetze/">Schütze</a> (22. November - 21. Dezember):</strong> braucht Luft. Liebt Abenteuer, Lachen, Aufbrüche, und flieht, sobald man ihn bittet, drinnen zu bleiben.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-steinbock/">Steinbock</a> (22. Dezember - 19. Januar):</strong> baut. Langsam, ernst, wenig demonstrativ, liebt in Plänen und hat keine Geduld für das, was nirgendwohin führt.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-wassermann/">Wassermann</a> (20. Januar - 18. Februar):</strong> liebt frei. Freund vor Liebhaber, allergisch gegen Besitzansprüche, muss seltsam sein dürfen.</li>
+<li><strong><a href="/de/blog/liebeskompatibilitaet-fische/">Fische</a> (19. Februar - 20. März):</strong> träumen. Romantisch, intuitiv, verlieren sich im anderen und müssen sanft auf den Boden zurückgeholt werden.</li>
 </ul>`,
     },
     {
@@ -87,29 +86,28 @@ const article: BlogArticleData = {
     {
       id: "die-rankings",
       title: "Das treueste, das eifersüchtigste, das romantischste: die Rankings",
-      content: `<p>Es ist die Frage, die uns am häufigsten gestellt wird: „Welches Sternzeichen ist am ...?“ Hier die kurzen Antworten, und zu jeder ein Artikel.</p>
+      content: `<p>Es ist die Frage, die uns am häufigsten gestellt wird: „Welches Sternzeichen ist am ...?“ Hier die kurzen Antworten.</p>
 <ul>
-<li><strong>Das treueste:</strong> der Stier, vor Krebs und Steinbock. Ein fixes Zeichen, von Venus regiert, das nicht einsieht, warum es ändern sollte, was funktioniert. <a href="/de/blog/treuestes-sternzeichen/">Das komplette Ranking der Treue</a>.</li>
-<li><strong>Das eifersüchtigste:</strong> der Skorpion, ohne Diskussion, vor Stier und Krebs. Er ist nicht eifersüchtig auf das, was du tust, sondern auf das, was er sich vorstellt. <a href="/de/blog/eifersuechtigstes-sternzeichen/">Die zwölf Zeichen vom eifersüchtigsten zum gelassensten</a>.</li>
-<li><strong>Das romantischste:</strong> die Fische, vor Waage und Krebs. Das Zeichen, das bei Filmen weint, Briefe schreibt und das Datum eures ersten Kaffees kennt. <a href="/de/blog/romantischstes-sternzeichen/">Die romantischsten Zeichen</a>.</li>
-<li><strong>Das untreueste:</strong> die Zwillinge, vor Schütze und Widder, laut Tradition. Nicht aus Bosheit: aus Langeweile, und aus Neugier. <a href="/de/blog/untreuestes-sternzeichen/">Was die Astrologie über Untreue sagt, Zeichen für Zeichen</a>.</li>
-<li><strong>Das besitzergreifendste:</strong> wieder der Stier, gleichauf mit dem Skorpion. Der eine behält, was er hat, der andere bewacht, was er liebt. <a href="/de/blog/besitzergreifendstes-sternzeichen/">Die besitzergreifendsten Zeichen</a>.</li>
-<li><strong>Das leidenschaftlichste:</strong> der Skorpion, vor Widder und Löwe. Drei Zeichen, die nicht halb lieben können. <a href="/de/blog/leidenschaftlichstes-sternzeichen/">Die leidenschaftlichsten Zeichen</a>.</li>
+<li><strong><a href="/de/blog/treuestes-sternzeichen/">Das treueste</a>:</strong> der Stier, vor Krebs und Steinbock. Ein fixes Zeichen, von Venus regiert, das nicht einsieht, warum es ändern sollte, was funktioniert.</li>
+<li><strong><a href="/de/blog/eifersuechtigstes-sternzeichen/">Das eifersüchtigste</a>:</strong> der Skorpion, ohne Diskussion, vor Stier und Krebs. Er ist nicht eifersüchtig auf das, was du tust, sondern auf das, was er sich vorstellt.</li>
+<li><strong><a href="/de/blog/romantischstes-sternzeichen/">Das romantischste</a>:</strong> die Fische, vor Waage und Krebs. Das Zeichen, das bei Filmen weint, Briefe schreibt und das Datum eures ersten Kaffees kennt.</li>
+<li><strong><a href="/de/blog/untreuestes-sternzeichen/">Das untreueste</a>:</strong> die Zwillinge, vor Schütze und Widder, laut Tradition. Nicht aus Bosheit: aus Langeweile, und aus Neugier.</li>
+<li><strong><a href="/de/blog/besitzergreifendstes-sternzeichen/">Das besitzergreifendste</a>:</strong> wieder der Stier, gleichauf mit dem Skorpion. Der eine behält, was er hat, der andere bewacht, was er liebt.</li>
+<li><strong><a href="/de/blog/leidenschaftlichstes-sternzeichen/">Das leidenschaftlichste</a>:</strong> der Skorpion, vor Widder und Löwe. Drei Zeichen, die nicht halb lieben können.</li>
 </ul>
 <p>Dir fällt auf, dass dieselben Zeichen immer wiederkommen, und das ist logisch: <strong>Treue und Besitzanspruch sind zwei Seiten derselben Medaille, genau wie Leidenschaft und Eifersucht.</strong> Der Stier ist treu, weil er festhält, und besitzergreifend, weil er festhält. Der Skorpion ist leidenschaftlich, weil er ganz liebt, und eifersüchtig, weil er ganz liebt. Was du an deinem Zeichen am Montag bewunderst, nervt dich am Donnerstag.</p>`,
     },
     {
       id: "unvereinbar-und-aszendent",
       title: "Die Zeichen, die nicht zusammenpassen, und was der Aszendent ändert",
-      content: `<p>Es gibt Paare, von denen die Tradition abrät: Widder und Krebs, Stier und Wassermann, Zwillinge und Jungfrau, Löwe und Skorpion, Schütze und Fische, Waage und Steinbock. Das sind die Zeichen „im Quadrat“, drei Monate auseinander auf dem Rad, und sie haben gemeinsam, dass sie Gegensätzliches wollen: Der eine will gehen, wenn der andere bleiben will, der eine will reden, wenn der andere fühlen will. <a href="/de/blog/welche-sternzeichen-passen-nicht-zusammen/">Die Sternzeichen-Paare, die aneinandergeraten, und wie sie trotzdem halten</a>, denn viele halten, und zwar ziemlich gut.</p>
-<p>Und dann ist da der Aszendent, den alle erwähnen und den kaum jemand kennt. Es ist das Zeichen, das zur Stunde und am Ort deiner Geburt am Horizont aufging, es wechselt ungefähr alle zwei Stunden, und <strong>es beschreibt, wie du dich zeigst, also wie du verführst.</strong> Ein Krebs mit Aszendent Löwe flirtet nicht wie ein Krebs mit Aszendent Fische. <a href="/de/blog/aszendent-in-der-liebe/">Was der Aszendent in der Liebe ändert</a>, und wie man ihn berechnet, denn dafür braucht man die Geburtszeit: <a href="/de/liebeskompatibilitaet-geburtsdatum/">eure beiden Geburtsdaten</a> liefern das Sonnenzeichen, die Lebenszahl und das chinesische Zeichen, aber der Aszendent braucht die Uhr.</p>`,
+      content: `<p>Es gibt Paare, von denen die Tradition abrät: Widder und Krebs, Stier und Wassermann, Zwillinge und Jungfrau, Löwe und Skorpion, Schütze und Fische, Waage und Steinbock. Das sind <a href="/de/blog/welche-sternzeichen-passen-nicht-zusammen/">die Zeichen „im Quadrat“</a>, drei Monate auseinander auf dem Rad, und sie haben gemeinsam, dass sie Gegensätzliches wollen: Der eine will gehen, wenn der andere bleiben will, der eine will reden, wenn der andere fühlen will. Viele halten trotzdem, und zwar ziemlich gut.</p>
+<p>Und dann ist da der Aszendent, den alle erwähnen und den kaum jemand kennt. Es ist das Zeichen, das zur Stunde und am Ort deiner Geburt am Horizont aufging, es wechselt ungefähr alle zwei Stunden, und <strong>es beschreibt, wie du dich zeigst, also wie du verführst.</strong> <a href="/de/blog/aszendent-in-der-liebe/">Ein Krebs mit Aszendent Löwe</a> flirtet nicht wie ein Krebs mit Aszendent Fische. Um ihn zu berechnen, braucht man die Geburtszeit: <a href="/de/liebeskompatibilitaet-geburtsdatum/">eure beiden Geburtsdaten</a> liefern das Sonnenzeichen, die Lebenszahl und <a href="/de/chinesische-sternzeichen-liebeskompatibilitaet/">das chinesische Zeichen</a>, aber der Aszendent braucht die Uhr.</p>`,
     },
     {
       id: "was-die-sterne-nie-sagen",
       title: "Was die Sterne über eure Beziehung nie sagen werden",
-      content: `<p>Das Sternzeichen sagt dir, wie du im Allgemeinen liebst, in einem Porträt, das weit genug ist, dass du dich darin findest. Es sagt dir nicht, ob ihr beide Kinder wollt, wie ihr mit Geld umgeht, was ihr tut, wenn ihr streitet, oder ob einer von euch Angst vor der Zukunft hat. Dafür gibt es nur einen Weg, und der hat nichts mit den Sternen zu tun: sich die Fragen stellen, und die Antworten vergleichen.</p>
-<p>Wenn du eine Antwort auf „Passen wir zusammen?“ willst, die nicht von euren Geburtsdaten abhängt, macht das der <a href="/de/liebeskompatibilitaet-test/">Test, der misst, wie gut eure Werte und Charaktere zusammenpassen</a>, in zwanzig Fragen. Und wer weiter gehen will: Der <a href="/de/beziehungsanalyse/" data-bilan-src="article-astro">Beziehungscheck, jeder auf dem eigenen Handy</a>, stellt jedem von euch hundert Fragen, zu Alltag, Zeit, Geld, Kindern, Werten und Streit, ohne dass einer die Antworten des anderen vor dem Bericht sieht. Der Bericht stellt eure beiden Antworten nebeneinander, Frage für Frage. Das ist weniger poetisch als ein Geburtshoroskop. Es ist auch viel genauer.</p>
-<p>Und dazwischen bleibt das Spiel: eure beiden Zeichen anschauen, über das lachen, was stimmt, und über das reden, was danebenliegt. Das ist das, was Astrologie am besten kann, und das ist nicht nichts.</p>`,
+      content: `<p>Das Sternzeichen sagt dir, wie du im Allgemeinen liebst, in einem Porträt, das weit genug ist, dass du dich darin findest. Es sagt dir nicht, ob ihr beide Kinder wollt, wie ihr mit Geld umgeht, was ihr tut, wenn ihr streitet, oder ob einer von euch Angst vor der Zukunft hat. Dafür gibt es nur einen Weg, und der hat nichts mit den Sternen zu tun: <a href="/de/liebeskompatibilitaet-test/">sich die Fragen stellen, und die Antworten vergleichen</a>.</p>
+<p>Und daneben bleibt das Spiel: <a href="/de/sternzeichen-vornamen-kompatibilitaet/">eure beiden Zeichen anschauen</a>, über das lachen, was stimmt, und über das reden, was danebenliegt. Das ist das, was Astrologie am besten kann, und das ist nicht nichts.</p>`,
     },
   ],
 };

@@ -34,7 +34,7 @@ const article: BlogArticleData = {
 <li><strong>De leegte van stille periodes:</strong> Als ze minder beschikbaar is, een nieuwe relatie, een drukke baan, een baby, voel je geen gewoon gemis: je voelt je verlaten. Met die mengeling van verdriet en woede die je meestal voor breuken bewaart.</li>
 <li><strong>Een band die de andere heeft opgeslokt:</strong> Doordat jullie ‘de’ persoon van elkaar zijn, zijn jullie werelden rond het duo gekrompen. Minder nieuwe mensen, minder andere banden, en een enorme kwetsbaarheid: je hele evenwicht hangt aan één draad.</li>
 </ol>
-<p>Het valt je misschien op dat het mechanisme precies hetzelfde is als wat je <a href="/nl/blog/emotionele-afhankelijkheid-symptomen/">symptoom voor symptoom in een relatie</a> ziet: de ander is je emotionele regelaar geworden. Alleen het decor is veranderd.</p>
+<p>Het mechanisme is precies hetzelfde als bij <a href="/nl/blog/emotionele-afhankelijkheid-symptomen/">emotionele afhankelijkheid in een relatie</a>: de ander is je emotionele regelaar geworden. Alleen het decor is veranderd.</p>
 <div class="blog-verdict">
 <div class="blog-verdict-col blog-verdict-col--oui">
 <p class="blog-verdict-titre"><span aria-hidden="true">👍</span> Een sterke vriendschap</p>

@@ -115,7 +115,7 @@ const article: BlogArticleData = {
       title: "Waar je begint",
       content: `<p>Als je tot hier gelezen hebt, heb je waarschijnlijk al besloten. Dit is een simpele manier om het aan te pakken, op volgorde.</p>
 <ul>
-<li><strong>Check of jullie hetzelfde willen:</strong> niet het huwelijk, het leven. <a href="/nl/relatiecheck/" data-bilan-src="article-mariage">Kinderen, werk, waar jullie willen wonen</a>.</li>
+<li><strong>Check of jullie hetzelfde willen:</strong> niet het huwelijk, het leven, met <a href="/nl/relatiecheck/" data-bilan-src="article-mariage">kinderen, werk en waar jullie willen wonen</a>.</li>
 <li><strong>Kies het moment en de plek:</strong> van jullie, rustig, zonder verplichting erna.</li>
 <li><strong>Bereid drie zinnen voor:</strong> en accepteer dat je ze op het moment zelf vergeet, dat overkomt iedereen.</li>
 <li><strong>De ring daarna, als je twijfelt:</strong> een voorlopige ring, of geen ring, en jullie kiezen hem samen de week erna.</li>

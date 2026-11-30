@@ -115,7 +115,7 @@ const article: BlogArticleData = {
       title: "Where to start",
       content: `<p>If you're reading this page, you've probably already decided. Here's a simple way to go about it, in order.</p>
 <ul>
-<li><strong>Check that you want the same thing:</strong> not the wedding, the life. <a href="/en/relationship-assessment/" data-bilan-src="article-mariage">Children, work, where to live</a>.</li>
+<li><strong>Check that you want the same thing:</strong> not the wedding, the life, with <a href="/en/relationship-assessment/" data-bilan-src="article-mariage">children, work, where to live</a>.</li>
 <li><strong>Choose the moment and the place:</strong> yours, calm, with nothing pressing afterwards.</li>
 <li><strong>Prepare three sentences:</strong> and accept that you'll forget them when the time comes, it happens to everyone.</li>
 <li><strong>The ring afterwards, if you're unsure:</strong> a placeholder ring, or no ring, and you choose it together the following week.</li>
