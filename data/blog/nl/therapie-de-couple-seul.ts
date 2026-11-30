@@ -24,7 +24,7 @@ const article: BlogArticleData = {
     {
       id: "waarom-je-alleen-komt",
       title: "Waarom je alleen komt",
-      content: `<p>De meest voorkomende reden is dat de ander niet wil. Hij vindt dat het geen zin heeft, dat hij geen probleem heeft, of hij is gewoon bang. Er is een hele aanpak voor als <a href="/nl/blog/partner-wil-geen-relatietherapie/">je partner geen relatietherapie wil</a>, maar intussen hoef je niet met je armen over elkaar te blijven zitten.</p>
+      content: `<p>De meest voorkomende reden is dat <a href="/nl/blog/partner-wil-geen-relatietherapie/">de ander niet wil</a>. Hij vindt dat het geen zin heeft, dat hij geen probleem heeft, of hij is gewoon bang. Tot hij van gedachten verandert, hoef je niet met je armen over elkaar te blijven zitten.</p>
 <p>Er zijn andere gevallen. Mensen die eerst voor zichzelf helder willen zien, voordat ze de ander erbij betrekken: wil ik blijven, is wat ik voel normaal, zie ik alles zwart in. Mensen van wie de partner ver weg woont, of onmogelijke werktijden heeft. En mensen die uit een relatietherapie komen en van hun kant verder willen met wat ze over zichzelf hebben ontdekt.</p>`,
     },
     {
@@ -36,7 +36,7 @@ const article: BlogArticleData = {
 <li><strong>Wat je zegt op het moment dat het begint:</strong> de eerste zin van een ruzie bepaalt vaak de hele rest. “Je helpt me nooit” en “ik heb vanavond hulp nodig” leiden niet naar dezelfde plek.</li>
 <li><strong>Wat je verwacht zonder het ooit te hebben gezegd:</strong> veel verwijten zijn verkapte verzoeken. Je verwijt de ander dat hij niet belt, terwijl je hem nooit hebt verteld dat je nodig had dat hij belde.</li>
 </ul>
-<p>En dan is er wat je onderweg ontdekt: dat je een scène herhaalt die je bij je ouders hebt gezien, dat je bang bent om verlaten te worden en dat dat je jaloers maakt, dat je conflicten niet verdraagt en daarom overal ja op zegt tot de dag dat je ontploft. Als je <a href="/nl/blog/hechtingsstijlen-in-een-relatie/">je hechtingsstijl</a> al hebt herkend, weet je waarschijnlijk waar ik het over heb.</p>`,
+<p>En dan is er wat je onderweg ontdekt: dat je een scène herhaalt die je bij je ouders hebt gezien, <a href="/nl/blog/hechtingsstijlen-in-een-relatie/">dat je bang bent om verlaten te worden</a> en dat dat je jaloers maakt, dat je conflicten niet verdraagt en daarom overal ja op zegt tot de dag dat je ontploft.</p>`,
     },
     {
       id: "waarom-het-de-relatie-verandert",
@@ -52,14 +52,14 @@ const article: BlogArticleData = {
       content: `<p>Je moet eerlijk zijn over de grenzen, want je kunt jezelf veel pijn doen door op het onmogelijke te hopen.</p>
 <p><strong>Je verandert de ander niet tegen zijn wil.</strong> Als hij vreemdgaat en geen zin heeft om te stoppen, als hij alles wat je doet minacht en dat normaal vindt, dan is het niet jouw manier van reageren die hem zal transformeren. Het werk in de sessie helpt je om het helderder te zien, en misschien om te beslissen. Maar het maakt van hem geen ander mens.</p>
 <p>Er is ook een valkuil: therapie alleen kan jou al het gewicht laten dragen. Jij werkt, jij verandert, jij doet moeite, en de ander blijft precies hetzelfde en profiteert van je nieuwe geduld. Als er na een paar maanden aan zijn kant niets beweegt, is dat op zichzelf een antwoord.</p>
-<p>En in één geval is geen relatietherapie nodig, alleen noch samen: als je bang bent voor hem, als hij schreeuwt, dingen kapotmaakt, dreigt, of je belet om je familie en vrienden te zien. Dan is de juiste gesprekspartner Veilig Thuis op 0800-2000 (gratis, dag en nacht) in Nederland, of 1712 op werkdagen in Vlaanderen. Twijfel je, dan helpen <a href="/nl/controlerende-relatie-test/">de signalen van psychische controle</a> om er woorden voor te vinden.</p>`,
+<p>En in één geval is geen relatietherapie nodig, alleen noch samen: als je bang bent voor hem, als hij schreeuwt, dingen kapotmaakt, dreigt, of je <a href="/nl/controlerende-relatie-test/">belet om je familie en vrienden te zien</a>. Dan is de juiste gesprekspartner Veilig Thuis op 0800-2000 (gratis, dag en nacht) in Nederland, of 1712 op werkdagen in Vlaanderen.</p>`,
     },
     {
       id: "hoe-je-het-aanpakt",
       title: "Hoe je het aanpakt",
-      content: `<p>Kies een therapeut die is opgeleid in relatietherapie, geen algemene psycholoog. Het verschil is reëel: een relatietherapeut denkt in termen van relatie, hij zal je vragen hoe de ander reageert, niet alleen hoe jij je voelt. Zeg hem bij het eerste telefoontje dat je alleen komt om aan je relatie te werken; sommigen doen dat graag, anderen begeleiden liever alleen stellen, dat weet je beter meteen. De rest, bij wie je terechtkunt, wat het kost, staat in <a href="/nl/blog/relatietherapie/">de gids over relatietherapie</a>.</p>
+      content: `<p>Kies <a href="/nl/blog/relatietherapie/">een therapeut die is opgeleid in relatietherapie</a>, geen algemene psycholoog. Het verschil is reëel: een relatietherapeut denkt in termen van relatie, hij zal je vragen hoe de ander reageert, niet alleen hoe jij je voelt. Zeg hem bij het eerste telefoontje dat je alleen komt om aan je relatie te werken; sommigen doen dat graag, anderen begeleiden liever alleen stellen, dat weet je beter meteen.</p>
 <p>Tweede advies: vertel het de ander. Niet om druk te zetten, maar omdat een therapie in het geheim, bij toeval ontdekt, een verraad te meer wordt. “Ik ga naar iemand toe, voor ons, omdat ik niet wil dat we zo doorgaan” is genoeg. En laat de deur open: “als je ooit mee wilt, ben je welkom”.</p>
-<p>En als je een vertrekpunt wilt, nog vóór de eerste sessie, dan kun je op de site <a href="/nl/relatiecheck/#point" data-bilan-src="article-therapie" data-bilan-mode="solo">voor jezelf kijken waar je relatie staat</a>: vijftig vragen over wat je dagelijks beleeft, wat je mist, hoe jullie ruzies verlopen, waarom je blijft, en een rapport alleen voor jou. Je partner krijgt niets te horen. Het rapport eindigt met drie onderwerpen om aan te kaarten, elk met een manier om te beginnen. Je kunt met dat rapport onder de arm naar de sessie komen, dat scheelt tijd.</p>
+<p>En wie vóór de eerste sessie <a href="/nl/relatiecheck/#point" data-bilan-src="article-therapie" data-bilan-mode="solo">voor zichzelf kijkt waar de relatie staat</a>, wint tijd: je komt binnen terwijl je al weet wat het zwaarst weegt, zonder dat je partner iets te horen krijgt.</p>
 <a href="/nl/blog/relatietherapie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Relatietherapie: hoe het werkt, wat het kost en hoe je begint</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

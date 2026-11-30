@@ -79,7 +79,7 @@ const article: BlogArticleData = {
       id: "de-vragen",
       title: "7. De vragen die je elkaar niet meer stelt",
       content: `<p>Na een paar jaar denk je alles van de ander te weten, en stop je met vragen. Alleen verandert de ander: zijn verlangens, zijn angsten, wat hij over vijf jaar droomt te doen. Veel stellen ontdekken in de sessie dingen waar ze geen idee van hadden.</p>
-<p>De oefening: een keer per week een echte vraag, waarvan je het antwoord niet kent. “Waar was je dit jaar trots op?”, “waar ben je op dit moment bang voor?”, “wat zou je aan onze weekends veranderen?”. De site heeft er honderden, gerangschikt per thema, op de pagina met <a href="/nl/vragen-voor-koppels/">vragen om elkaar als stel te stellen</a>, met een willekeurige trekking voor wie niet weet waar te beginnen.</p>`,
+<p>De oefening: een keer per week <a href="/nl/vragen-voor-koppels/">een echte vraag aan elkaar</a>, waarvan je het antwoord niet kent. “Waar was je dit jaar trots op?”, “waar ben je op dit moment bang voor?”, “wat zou je aan onze weekends veranderen?”.</p>`,
     },
     {
       id: "het-wekelijkse-gesprek",
@@ -103,8 +103,8 @@ const article: BlogArticleData = {
       id: "waar-je-begint",
       title: "Waar je begint, en wanneer het niet genoeg is",
       content: `<p>Niet allemaal tegelijk. Kies één oefening, één, en houd ze drie weken vol voordat je er een andere aan toevoegt. De eerste twee van de lijst zijn goede vertrekpunten als jullie veel ruziemaken; de vierde en de vijfde als jullie uit elkaar zijn gegroeid zonder ruzie.</p>
-<p>Weten jullie niet waar het in jullie relatie klemt, dan is er een manier om het zwart op wit te zien: de site biedt een <a href="/nl/relatiecheck/" data-bilan-src="article-therapie">relatiecheck van honderd vragen, ieder op zijn eigen telefoon</a>, waarvan het rapport gebied voor gebied laat zien waar jullie het eens zijn en waar niet. Zo kies je de oefening die helpt, in plaats van op goed geluk te werken.</p>
-<p>En er zijn situaties waarin de oefeningen niet genoeg zijn: als een van de twee ze niet wil doen, als er vreemdgaan tussen zit, als elke poging op ruzie uitdraait. Dat is geen mislukking, het is het teken dat een derde nuttig zou zijn. <a href="/nl/blog/relatietherapie/">De gids over relatietherapie</a> legt uit hoe het gaat en hoe je er een vindt. En zitten jullie midden in de storm, dan is er eerst <a href="/nl/blog/relatiecrisis-wat-te-doen/">het stappenplan als de relatie in crisis is</a>.</p>
+<p>Weten jullie niet waar het in jullie relatie klemt, dan laat <a href="/nl/relatiecheck/" data-bilan-src="article-therapie">samen de balans opmaken</a> het zwart op wit zien, en kies je de oefening die helpt in plaats van op goed geluk te werken.</p>
+<p>En er zijn situaties waarin de oefeningen niet genoeg zijn: als een van de twee ze niet wil doen, als er vreemdgaan tussen zit, <a href="/nl/blog/relatiecrisis-wat-te-doen/">als elke poging op ruzie uitdraait</a>. Dat is geen mislukking, het is het teken dat <a href="/nl/blog/relatietherapie/">een derde nuttig zou zijn</a>.</p>
 <a href="/nl/blog/relatietherapie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Relatietherapie: hoe het werkt, wat het kost en hoe je begint</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -28,7 +28,7 @@ const article: BlogArticleData = {
       content: `<p>Le test le plus simple pour reconnaître une micro-tromperie est une question : <strong>est-ce que ce comportement survivrait à ta présence ?</strong> Ce qu'on fait pareil que tu sois là ou pas relève de la vie sociale. Ce qui change quand tu entres dans la pièce relève d'autre chose. Sur cette base, le répertoire classique :</p>
 <ul>
 <li><strong>L'attention numérique ciblée :</strong> Liker systématiquement les photos de la même personne, visionner toutes ses stories en premier, commenter avec une régularité de métronome. Un like ne veut rien dire, une constance oui, et tout le monde le sait très bien.</li>
-<li><strong>Les conversations à géométrie cachée :</strong> Des échanges anodins, qu'on efface quand même. Un écran qu'on incline, une appli qu'on ferme un peu vite, des notifications masquées pour UN contact précis. Le contenu est peut-être innocent, mais la dissimulation ne l'est jamais.</li>
+<li><strong>Les conversations à géométrie cachée :</strong> Des échanges anodins, qu'on efface quand même. Un écran qu'on incline, une appli qu'on ferme un peu vite, <a href="/blog/signes-infidelite/">des notifications masquées pour UN contact précis</a>. Le contenu est peut-être innocent, mais la dissimulation ne l'est jamais.</li>
 <li><strong>L'ex en veilleuse :</strong> Garder de bons contacts avec un ex, ça existe et c'est sain. Lui écrire aux heures des confidences, se voir sans le mentionner, comparer (« elle, elle comprenait ») : c'est autre chose. La différence entre une amitié et une braise, c'est ce qu'on en dit à la maison.</li>
 <li><strong>Le marché entretenu :</strong> L'appli de rencontre « pas supprimée, juste oubliée », le profil discrètement actif, les matchs « pour l'ego ». En couple, garder une ligne ouverte sur le marché revient à entretenir une sortie de secours.</li>
 <li><strong>La confidence déplacée :</strong> Le plus subtil, et le plus sérieux : raconter à quelqu'un d'autre ce qu'on ne raconte plus à son partenaire. Ses doutes, ses problèmes de couple, ses victoires. Le jour où le confident principal n'est plus le partenaire, l'infidélité émotionnelle a commencé, quel que soit le reste.</li>
@@ -42,7 +42,7 @@ const article: BlogArticleData = {
 <p>La différence se joue sur deux mots qu'on a déjà croisés : le secret et la constance. Un comportement social ouvert et occasionnel, c'est la vie. Le même comportement, dissimulé et répété avec la même personne, c'est un investissement. Et si le tri te semble flou dans ton cas précis, reviens au test du début : qu'est-ce qui changerait si tu étais dans la pièce ? La réponse fait le tri toute seule.</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 Et surveiller son partenaire pour « vérifier », alors ?</p>
-<p>Piège symétrique : traquer les likes de l'autre, éplucher ses abonnements, faire des captures « au cas où », c'est répondre à une éventuelle micro-tromperie par une micro-surveillance, et les deux abîment le couple. Si tu en es là, le vrai sujet est le doute, pas les likes : apprendre à trier les <a href="/blog/signes-infidelite/">signes d'infidélité</a> qui pèsent vraiment des faux indices te rendra ta tranquillité bien mieux que la surveillance.</p>
+<p>Piège symétrique : traquer les likes de l'autre, éplucher ses abonnements, faire des captures « au cas où », c'est répondre à une éventuelle micro-tromperie par une micro-surveillance, et les deux abîment le couple. Si tu en es là, le vrai sujet est le doute, pas les likes.</p>
 </aside>
 <div class="blog-verdict">
 <div class="blog-verdict-col blog-verdict-col--oui">
@@ -87,12 +87,12 @@ const article: BlogArticleData = {
         {
           id: 'definir-vos-lignes-a-deux',
           title: "Définir VOS lignes, à deux",
-          content: `<p>Voilà le vrai travail, et presque aucun couple ne le fait : la fidélité a une zone grise, et chaque couple place ses frontières différemment ! Les ex, les DM, les confidences, les applis, les soirées. Parlez-en À FROID, pas en pleine crise : « c'est quoi, pour toi, être fidèle, concrètement ? » Tu seras surpris des écarts de définition, et chaque écart découvert à froid est une crise évitée à chaud. C'est typiquement une conversation à glisser dans vos <a href="/blog/questions-avenir-couple/">questions d'avenir de couple</a>.</p>`,
+          content: `<p>Voilà le vrai travail, et presque aucun couple ne le fait : la fidélité a une zone grise, et chaque couple place ses frontières différemment ! Les ex, les DM, les confidences, les applis, les soirées. Parlez-en À FROID, pas en pleine crise : « c'est quoi, pour toi, être fidèle, concrètement ? » Tu seras surpris des écarts de définition, et chaque écart découvert à froid est une crise évitée à chaud.</p>`,
         },
         {
           id: 'et-regarder-ce-que-la-braise',
           title: "Ce que la braise dit du foyer",
-          content: `<p>Sans excuser quoi que ce soit : la micro-tromperie prospère souvent là où le couple s'est mis en veille : attention en berne, conversations réduites à la logistique, séduction interne à zéro. La meilleure protection, c'est un couple où l'attention circule encore. Si la vôtre s'est endormie, réveillez-la en premier, le reste suit étonnamment souvent.</p>
+          content: `<p>Sans excuser quoi que ce soit : la micro-tromperie prospère souvent là où le couple s'est mis en veille : attention en berne, <a href="/questions-couple/">conversations réduites à la logistique</a>, séduction interne à zéro. La meilleure protection, c'est un couple où l'attention circule encore. Si la vôtre s'est endormie, réveillez-la en premier, le reste suit étonnamment souvent.</p>
 <div class="blog-cta">
 <p class="blog-cta-titre">Votre couple est-il en zone grise ?</p>
 <p class="blog-cta-texte">Une série de questions fait le point sur la confiance, la transparence et les frontières dans votre couple, et vous dit où vous en êtes, avant que la zone grise ne fonce.</p>

@@ -79,7 +79,7 @@ const article: BlogArticleData = {
       id: "les-questions",
       title: "7. Les questions qu'on ne se pose plus",
       content: `<p>Au bout de quelques années, on croit tout savoir de l'autre, et on arrête de demander. Sauf que l'autre change : ses envies, ses peurs, ce qu'il rêve de faire dans cinq ans. Beaucoup de couples se retrouvent en séance à découvrir des choses qu'ils ignoraient complètement.</p>
-<p>L'exercice : une fois par semaine, une vraie question, à laquelle vous ne connaissez pas la réponse. « Qu'est-ce qui t'a rendu fier cette année ? », « de quoi tu as peur en ce moment ? », « qu'est-ce que tu changerais dans nos week-ends ? ». Le site en a des centaines, rangées par thème, sur la page des <a href="/questions-couple/">questions à se poser en couple</a>, avec un tirage au sort pour ceux qui ne savent pas par où commencer.</p>`,
+<p>L'exercice : une fois par semaine, <a href="/questions-couple/">une vraie question à se poser à deux</a>, à laquelle vous ne connaissez pas la réponse. « Qu'est-ce qui t'a rendu fier cette année ? », « de quoi tu as peur en ce moment ? », « qu'est-ce que tu changerais dans nos week-ends ? ».</p>`,
     },
     {
       id: "le-rendez-vous-de-la-semaine",
@@ -103,8 +103,8 @@ const article: BlogArticleData = {
       id: "par-ou-commencer",
       title: "Par où commencer, et quand ça ne suffit pas",
       content: `<p>Pas tous en même temps. Choisissez un exercice, un seul, et tenez-le trois semaines avant d'en ajouter un autre. Les deux premiers de la liste sont de bons points de départ si vous vous disputez beaucoup ; le quatrième et le cinquième si vous vous êtes éloignés sans vous disputer.</p>
-<p>Si vous ne savez pas sur quoi coince votre couple, il y a un moyen de le voir noir sur blanc : le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-therapie">évaluation de couple en cent questions, chacun sur son téléphone</a>, dont le rapport montre domaine par domaine où vous êtes d'accord et où vous ne l'êtes pas. Ça permet de choisir l'exercice qui sert, au lieu de faire au hasard.</p>
-<p>Et il y a des situations où les exercices ne suffisent pas : quand l'un des deux ne veut pas les faire, quand une infidélité est passée par là, quand chaque tentative tourne à la dispute. Ce n'est pas un échec, c'est le signe qu'un tiers serait utile. <a href="/blog/therapie-de-couple/">Le dossier sur la thérapie de couple</a> explique comment ça se passe et comment en trouver une. Et si vous êtes en pleine tempête, il y a d'abord <a href="/blog/crise-de-couple-que-faire/">la marche à suivre quand le couple est en crise</a>.</p>
+<p>Si vous ne savez pas sur quoi coince votre couple, <a href="/evaluation-de-couple/" data-bilan-src="article-therapie">faire le point à deux</a> permet de le voir noir sur blanc, et de choisir l'exercice qui sert au lieu de faire au hasard.</p>
+<p>Et il y a des situations où les exercices ne suffisent pas : quand l'un des deux ne veut pas les faire, quand une infidélité est passée par là, <a href="/blog/crise-de-couple-que-faire/">quand chaque tentative tourne à la dispute</a>. Ce n'est pas un échec, c'est le signe qu'<a href="/blog/therapie-de-couple/">un tiers serait utile</a>.</p>
 <a href="/blog/therapie-de-couple/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Thérapie de couple : comment ça se passe, ce que ça coûte, et par où commencer</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

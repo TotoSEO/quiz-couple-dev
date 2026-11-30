@@ -30,9 +30,9 @@ const article: BlogArticleData = {
 <li><strong>Silence has taken over:</strong> you talk about the kids and the shopping, and that's it.</li>
 <li><strong>Contempt has crept in:</strong> sighs, sarcasm, eye-rolling. It's the most worrying signal, far more than shouting.</li>
 <li><strong>You avoid each other:</strong> one comes home later, the other goes to bed earlier.</li>
-<li><strong>The idea of leaving is there:</strong> not every day, but more and more often, in at least one of you.</li>
+<li><strong><a href="/en/is-my-relationship-over-test/">The idea of leaving is there</a>:</strong> not every day, but more and more often, in at least one of you.</li>
 </ul>
-<p>If you recognise three of these five, you're in a crisis. It isn't a catastrophe, it's information. And if you're unsure how serious it is, <a href="/en/is-my-relationship-over-test/">the signs that a relationship is coming to its end</a> help you tell a rough patch from something else.</p>`,
+<p>If you recognise three of these five, you're in a crisis. It isn't a catastrophe, it's information.</p>`,
     },
     {
       id: "step-1-stop-doing-damage",
@@ -65,20 +65,20 @@ const article: BlogArticleData = {
 <li><strong>Routine:</strong> nothing serious, but nothing left either. Years of pleasant cohabitation, and one day one of you is bored.</li>
 <li><strong>A fundamental disagreement:</strong> a child or not, one city or another, the in-laws.</li>
 </ul>
-<p>To find yours, you each have to ask yourself the question on your own side, then compare. That's exactly what <a href="/en/relationship-assessment/" data-bilan-src="article-therapie">the site's relationship assessment does: 100 questions, each of you on your own phone</a>, and a report that shows area by area where you meet and where it catches. For many couples in crisis, seeing in black and white that the disagreement is about two subjects, not everything, is already a relief.</p>`,
+<p>To find yours, you each have to <a href="/en/relationship-assessment/" data-bilan-src="article-therapie">ask yourself the question on your own side</a>, then compare. For many couples in crisis, seeing in black and white that the disagreement is about two subjects, not everything, is already a relief.</p>`,
     },
     {
       id: "step-4-give-yourselves-a-deadline",
       title: "Step 4: give yourselves a deadline",
       content: `<p>A couple in crisis often replays the break-up in every argument. "If that's how it is, I'm leaving." And each of you lives with that threat hanging overhead, which makes any discussion impossible.</p>
-<p>What helps a lot is to <strong>set a deadline together</strong>. Three months, for instance, during which nobody talks about leaving, and during which you try for real: the rules from step 1, one calm conversation a week, maybe a few <a href="/en/blog/couples-therapy-exercises/">couples therapy exercises to do at home</a>. And at the end of the deadline, a real review: is it better, a bit, not at all?</p>
+<p>What helps a lot is to <strong>set a deadline together</strong>. Three months, for instance, during which nobody talks about leaving, and during which you try for real: the rules from step 1, one calm conversation a week, maybe a few <a href="/en/blog/couples-therapy-exercises/">exercises to do at home</a>. And at the end of the deadline, a real review: is it better, a bit, not at all?</p>
 <p>It removes the threat, and it gives a frame. A lot of couples discover that in three months without the fear of a break-up, they manage to talk to each other again.</p>`,
     },
     {
       id: "step-5-ask-for-help",
       title: "Step 5: ask for help when you can't manage alone anymore",
       content: `<p>There's a point where what you do at home is no longer enough: when every calm conversation ends in an argument, when an affair is blocking everything, when one of you can no longer speak without the other shutting down. At that point, <a href="/en/do-we-need-couples-therapy-quiz/">a couples therapist</a> isn't an admission of failure, it's a referee in a game where you can no longer see the pitch.</p>
-<p>According to a review of the research published in 2012, <strong>about seven couples in ten are doing better at the end of therapy</strong>. And contrary to what many fear, the therapist isn't looking for a culprit: they stop the spirals and get each of you to hear what the other has been trying to say for months. How it works, what it costs, how to find one: it's all in the <a href="/en/blog/couples-therapy/">guide to couples therapy</a>. And if the other refuses, you can <a href="/en/blog/couples-therapy-alone/">start on your own</a>, which already changes things between you.</p>
+<p>According to a review of the research published in 2012, <strong>about <a href="/en/blog/couples-therapy/">seven couples in ten are doing better</a> at the end of therapy</strong>. And contrary to what many fear, the therapist isn't looking for a culprit: they stop the spirals and get each of you to hear what the other has been trying to say for months. And if the other refuses, you can <a href="/en/blog/couples-therapy-alone/">start on your own</a>, which already changes things between you.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">The relationship crisis in numbers</p>
 <ul class="blog-chiffres-grille">
@@ -91,15 +91,15 @@ const article: BlogArticleData = {
     {
       id: "step-6-decide",
       title: "Step 6: decide",
-      content: `<p>At the end of the deadline, with or without a therapist, you have to take stock. Not "is everything fixed", it never is. Rather: do we talk better than three months ago? Do we want to keep trying? Has the other done their share?</p>
-<p>Three possible answers. <strong>It's better</strong>: you carry on, with the rules that worked. <strong>It's a bit better, not enough</strong>: you give yourselves more time, often with help this time. <strong>Nothing has moved, or one of you didn't try</strong>: that's an answer too, and it deserves to be looked at squarely. The article on <a href="/en/blog/stay-or-leave-relationship-signs/">the signals that tell you whether to stop or keep going</a> can help at that point.</p>
+      content: `<p>At the end of the deadline, with or without a therapist, you have to take stock. Not "is everything fixed", it never is. Rather: do we talk better than three months ago? <a href="/en/blog/stay-or-leave-relationship-signs/">Do we want to keep trying?</a> Has the other done their share?</p>
+<p>Three possible answers. <strong>It's better</strong>: you carry on, with the rules that worked. <strong>It's a bit better, not enough</strong>: you give yourselves more time, often with help this time. <strong>Nothing has moved, or one of you didn't try</strong>: that's an answer too, and it deserves to be looked at squarely.</p>
 <p>A crisis got through together often leaves a couple stronger, because they now know they can argue without losing each other. And a crisis that ends in a separation decided together, calmly, is better than a couple that wears itself out for ten more years. Either way, what matters is not staying in the middle, deciding nothing.</p>`,
     },
     {
       id: "if-you-are-afraid",
       title: "If you're afraid of him, or her",
-      content: `<p>Everything above assumes two people who can talk to each other. If you're afraid of their reaction, if they shout, break things, monitor you, stop you seeing the people close to you or make you feel like you're crazy, that isn't a relationship crisis. And couples therapy isn't what you need.</p>
-<p>In the UK, the National Domestic Abuse Helpline is on 0808 2000 247; in the US, the National Domestic Violence Hotline is 1-800-799-7233. Both are free and confidential. And if you have a doubt about what you're living, <a href="/en/coercive-control-test/">the signs of coercive control</a> help you put words on it, without anyone knowing.</p>
+      content: `<p>Everything above assumes two people who can talk to each other. If you're afraid of their reaction, if they shout, break things, monitor you, <a href="/en/coercive-control-test/">stop you seeing the people close to you</a> or make you feel like you're crazy, that isn't a relationship crisis. And couples therapy isn't what you need.</p>
+<p>In the UK, the National Domestic Abuse Helpline is on 0808 2000 247; in the US, the National Domestic Violence Hotline is 1-800-799-7233. Both are free and confidential.</p>
 <a href="/en/blog/couples-therapy/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Couples therapy: how it works, what it costs, and where to start</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

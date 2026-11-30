@@ -79,7 +79,7 @@ const article: BlogArticleData = {
       id: "le-domande",
       title: "7. Le domande che non ci si fa più",
       content: `<p>Dopo qualche anno si crede di sapere tutto dell'altro, e si smette di chiedere. Solo che l'altro cambia: le sue voglie, le sue paure, quello che sogna di fare tra cinque anni. Molte coppie si ritrovano in seduta a scoprire cose che ignoravano completamente.</p>
-<p>L'esercizio: una volta a settimana, una domanda vera, di cui non conoscete la risposta. "Di cosa sei andato fiero quest'anno?", "di cosa hai paura in questo periodo?", "cosa cambieresti dei nostri weekend?". Il sito ne ha centinaia, ordinate per tema, nella pagina delle <a href="/it/domande-coppia/">domande da farsi in coppia</a>, con un'estrazione a caso per chi non sa da dove cominciare.</p>`,
+<p>L'esercizio: una volta a settimana, <a href="/it/domande-coppia/">una domanda vera da farsi in coppia</a>, di cui non conoscete la risposta. "Di cosa sei andato fiero quest'anno?", "di cosa hai paura in questo periodo?", "cosa cambieresti dei nostri weekend?".</p>`,
     },
     {
       id: "l-appuntamento-della-settimana",
@@ -103,8 +103,8 @@ const article: BlogArticleData = {
       id: "da-dove-cominciare",
       title: "Da dove cominciare, e quando non basta",
       content: `<p>Non tutti insieme. Scegliete un esercizio, uno solo, e tenetelo per tre settimane prima di aggiungerne un altro. I primi due della lista sono buoni punti di partenza se litigate molto; il quarto e il quinto se vi siete allontanati senza litigare.</p>
-<p>Se non sapete su cosa si inceppa la vostra coppia, c'è un modo per vederlo nero su bianco: il sito propone una <a href="/it/valutazione-di-coppia/" data-bilan-src="article-therapie">valutazione di coppia in cento domande, ognuno sul proprio telefono</a>, il cui rapporto mostra ambito per ambito dove siete d'accordo e dove no. Permette di scegliere l'esercizio che serve, invece di andare a caso.</p>
-<p>E ci sono situazioni in cui gli esercizi non bastano: quando uno dei due non vuole farli, quando c'è stato un tradimento, quando ogni tentativo finisce in litigio. Non è un fallimento, è il segno che un terzo sarebbe utile. <a href="/it/blog/terapia-di-coppia/">La guida alla terapia di coppia</a> spiega come funziona e come trovarne una. E se siete in piena tempesta, ci sono prima <a href="/it/blog/crisi-di-coppia-cosa-fare/">i passi da fare quando la coppia è in crisi</a>.</p>
+<p>Se non sapete su cosa si inceppa la vostra coppia, <a href="/it/valutazione-di-coppia/" data-bilan-src="article-therapie">fare il punto in due</a> permette di vederlo nero su bianco, e di scegliere l'esercizio che serve invece di andare a caso.</p>
+<p>E ci sono situazioni in cui gli esercizi non bastano: quando uno dei due non vuole farli, quando c'è stato un tradimento, <a href="/it/blog/crisi-di-coppia-cosa-fare/">quando ogni tentativo finisce in litigio</a>. Non è un fallimento, è il segno che <a href="/it/blog/terapia-di-coppia/">un terzo sarebbe utile</a>.</p>
 <a href="/it/blog/terapia-di-coppia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Terapia di coppia: come funziona, quanto costa e da dove cominciare</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -87,7 +87,7 @@ const article: BlogArticleData = {
         {
           id: 'reforzar-tu-propia-vida',
           title: "Reforzar tu propia vida",
-          content: `<p>Los celos prosperan sobre el vacío: cuanto menos territorio propio tienes, más ES el otro tu territorio, y más te amenaza su libertad. Reinvierte en lo que te pertenece: amistades, proyectos, orgullo personal. Es la fase 2 exacta de los <a href="/es/blog/superar-la-dependencia-emocional/">ejercicios contra la dependencia emocional</a>, y hace maravillas con los celos.</p>`,
+          content: `<p>Los celos prosperan sobre el vacío: cuanto menos territorio propio tienes, más ES el otro tu territorio, y más te amenaza su libertad. <a href="/es/blog/superar-la-dependencia-emocional/">Reinvierte en lo que te pertenece</a>: amistades, proyectos, orgullo personal.</p>`,
         },
         {
           id: 'hablarlo-en-el-buen-sentido',

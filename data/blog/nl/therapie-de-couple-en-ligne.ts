@@ -24,7 +24,7 @@ const article: BlogArticleData = {
     {
       id: "hoe-het-werkt",
       title: "Hoe het werkt",
-      content: `<p>Je maakt een afspraak met een therapeut die video aanbiedt, rechtstreeks of via een platform. Op het afgesproken uur loggen jullie in, en de sessie verloopt zoals in de praktijk: hij stelt vragen, laat jullie een ruzie in slow motion naspelen, stopt de spiralen, geeft oefeningen. Wil je in detail zien hoe een sessie eruitziet, dan staat dat in het artikel over <a href="/nl/blog/hoe-gaat-relatietherapie/">hoe relatietherapie gaat</a>.</p>
+      content: `<p>Je maakt een afspraak met een therapeut die video aanbiedt, rechtstreeks of via een platform. Op het afgesproken uur loggen jullie in, en <a href="/nl/blog/hoe-gaat-relatietherapie/">de sessie verloopt zoals in de praktijk</a>: hij stelt vragen, laat jullie een ruzie in slow motion naspelen, stopt de spiralen, geeft oefeningen.</p>
 <p>Er zijn twee manieren om te gaan zitten. <strong>Allebei voor hetzelfde scherm</strong>, naast elkaar op de bank, dat lijkt het meest op de praktijk. <strong>Ieder op zijn eigen apparaat</strong>, in twee kamers of twee steden, dat maakt therapie mogelijk voor een stel dat op afstand leeft, of waarvan een van de twee onderweg is.</p>
 <p>Sommige platforms bieden ook uitwisseling via berichten, tussen twee sessies door of in plaats daarvan. Dat is flexibeler, maar het is niet hetzelfde: relatietherapie draait sterk om wat er live gebeurt, in de toon, in de stiltes, in de manier waarop de een naar de ander kijkt terwijl die praat. Een schriftelijke uitwisseling verliest bijna dat alles.</p>`,
     },
@@ -48,10 +48,10 @@ const article: BlogArticleData = {
       title: "Voor wie het de beste optie is",
       content: `<ul>
 <li><strong>Stellen ver van de stad:</strong> als de dichtstbijzijnde relatietherapeut een uur rijden is, verandert video alles.</li>
-<li><strong>Stellen op afstand:</strong> ieder op zijn eigen scherm, in twee steden, is de enige manier om samen te gaan. Voor die stellen heeft de site ook <a href="/nl/lange-afstandsrelatie-test/">een test die ieder op zijn eigen telefoon doet</a>, die een beeld geeft van waar jullie staan.</li>
+<li><strong><a href="/nl/lange-afstandsrelatie-test/">Stellen op afstand</a>:</strong> ieder op zijn eigen scherm, in twee steden, is de enige manier om samen te gaan.</li>
 <li><strong>Ouders van jonge kinderen:</strong> geen oppas te zoeken, de sessie past na het slapengaan.</li>
-<li><strong>Wie de praktijk afwijst:</strong> voor sommigen is praten van thuis uit minder intimiderend dan een psychologenpraktijk binnenstappen. Als <a href="/nl/blog/partner-wil-geen-relatietherapie/">je partner therapie weigert</a>, is video vaak het compromis dat erdoor komt.</li>
-<li><strong>Kleine budgetten:</strong> video opent de deur naar therapeuten in regio's met lagere tarieven. De marges staan in het artikel over <a href="/nl/blog/relatietherapie-kosten/">de kosten van relatietherapie</a>.</li>
+<li><strong>Wie de praktijk afwijst:</strong> voor sommigen is praten van thuis uit minder intimiderend dan een psychologenpraktijk binnenstappen. Als je partner <a href="/nl/blog/partner-wil-geen-relatietherapie/">therapie weigert</a>, is video vaak het compromis dat erdoor komt.</li>
+<li><strong>Kleine budgetten:</strong> video opent de deur naar therapeuten in regio's met <a href="/nl/blog/relatietherapie-kosten/">lagere tarieven</a>.</li>
 </ul>`,
     },
     {
@@ -75,7 +75,6 @@ const article: BlogArticleData = {
 <p><strong>Naast elkaar, niet tegenover elkaar.</strong> Zitten jullie voor hetzelfde scherm, ga dan op dezelfde bank zitten, dicht genoeg bij elkaar zodat de therapeut jullie allebei ziet. En kijk elkaar aan als je tegen elkaar praat, niet in de camera.</p>
 <p><strong>Een goede verbinding.</strong> Het klinkt flauw. Maar een verbinding die wegvalt op het moment dat een van de twee eindelijk iets moeilijks zegt, kan alles kapotmaken.</p>
 <p><strong>Tien minuten erna.</strong> In de praktijk heb je de terugweg om te bedaren. Via video klap je de laptop dicht en sta je in de keuken. Neem de tijd om even naar buiten te gaan, of gewoon vijf minuten te blijven zitten, voordat het gewone leven weer verdergaat.</p>
-<p>En als je nog niet zover bent om een therapeut te zoeken, als jullie eerst willen weten waar jullie over zouden moeten praten, dan biedt de site <a href="/nl/relatiecheck/" data-bilan-src="article-therapie">een online relatiecheck, honderd vragen, ieder op zijn eigen telefoon</a>, met een rapport dat jullie antwoorden vergelijkt. Voor een stel dat twijfelt, is dat een eerste stap die bijna niets kost.</p>
 <a href="/nl/blog/relatietherapie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Relatietherapie: hoe het werkt, wat het kost en hoe je begint</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

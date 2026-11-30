@@ -46,13 +46,13 @@ const article: BlogArticleData = {
         {
           id: 'detector-1-what-hurts-you',
           title: "Detector 1: what hurts you the most",
-          content: `<p>The dominant language shows up less in what pleases you than in what HURTS when it is missing. Dig into your recurring resentments: «he never tells me that...» (words), «we don't spend time...» (time), «I do everything around here...» (service), «he forgot again...» (gifts), «we don't touch each other any more...» (touch). Your favourite complaint is your language crying famine.</p>`,
+          content: `<p><a href="/en/love-language-test-couple/">The dominant language</a> shows up less in what pleases you than in what HURTS when it is missing. Dig into your recurring resentments: «he never tells me that...» (words), «we don't spend time...» (time), «I do everything around here...» (service), «he forgot again...» (gifts), «we don't touch each other any more...» (touch). Your favourite complaint is your language crying famine.</p>`,
         },
         {
           id: 'detector-2-what-you-give',
           title: "Detector 2: what you give spontaneously",
           content: `<p>By default we offer what we would like to receive. The one who compliments non-stop speaks «words». The one who organises weekends speaks «time». The one who repairs, prepares, handles things speaks «service». Look at what your partner gives you most: it isn't what they think you want, it is THEIR mother tongue they are speaking to you, and that is already a declaration.</p>
-<p>Do the exercise for the two of you, right now, in your head: your top 2, their top 2. If you have no language in common, you have probably just understood ten years of misunderstandings! And if you want a calmer measure than intuition, the <a href="/en/love-language-test-couple/">love languages test</a> maps your full profile, language by language, to be taken separately, obviously.</p>
+<p>Do the exercise for the two of you, right now, in your head: your top 2, their top 2. If you have no language in common, you have probably just understood ten years of misunderstandings!</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 The most frequent misunderstanding in couples</p>
 <p>Two people who love each other deeply, give a lot, and each feel unloved. He multiplies the acts of service (his language), she waits for words (hers): he exhausts himself, she dries up, and each thinks they give more than they get! It isn't a love problem, it is an exchange-rate problem: you are each paying in a currency the other doesn't convert.</p>
@@ -79,7 +79,7 @@ const article: BlogArticleData = {
           id: 'rule-3-ask-without-shame',
           title: "Rule 3: ask without shame",
           content: `<p>«If you want to make me happy, say things to me, it's silly but it's my thing.» That sentence takes away NO value from the words that follow, contrary to the legend! The myth of «if he loved me, he would know» has killed more couples than genuine incompatibilities. Nobody guesses a foreign language: you teach it.</p>
-<p>A rhythm tip: each of you picks ONE gesture a week in the other's language, just one, but deliberate. After a month, the effect is already there. It is the same principle as the <a href="/en/blog/questions-to-get-to-know-each-other/">questions to get to know each other better</a>: modest regularity beats the grand gesture.</p>`,
+<p>A rhythm tip: each of you picks ONE gesture a week in the other's language, just one, but deliberate. After a month, the effect is already there.</p>`,
         },
       ],
     },

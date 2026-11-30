@@ -87,7 +87,7 @@ const article: BlogArticleData = {
         {
           id: 'remuscler-ta-propre-vie',
           title: "Remuscler ta propre vie",
-          content: `<p>La jalousie prospère sur le vide : moins tu as de territoire à toi, plus l'autre EST ton territoire, et plus sa liberté te menace. Réinvestis ce qui t'appartient : amitiés, projets, fierté personnelle. C'est la phase 2 exacte des <a href="/blog/sortir-de-la-dependance-affective/">exercices contre la dépendance affective</a>, et elle fait des merveilles sur la jalousie.</p>`,
+          content: `<p>La jalousie prospère sur le vide : moins tu as de territoire à toi, plus l'autre EST ton territoire, et plus sa liberté te menace. <a href="/blog/sortir-de-la-dependance-affective/">Réinvestis ce qui t'appartient</a> : amitiés, projets, fierté personnelle.</p>`,
         },
         {
           id: 'et-en-parler-dans-le-bon',

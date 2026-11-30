@@ -24,7 +24,7 @@ const article: BlogArticleData = {
     {
       id: "come-funziona",
       title: "Come funziona",
-      content: `<p>Prendi un appuntamento con un terapeuta che propone la videochiamata, direttamente o attraverso una piattaforma. All'ora stabilita vi collegate, e la seduta si svolge come in studio: fa domande, vi fa rigiocare un litigio al rallentatore, ferma le spirali, dà esercizi. Se vuoi vedere nel dettaglio com'è una seduta, è nell'articolo su <a href="/it/blog/come-funziona-la-terapia-di-coppia/">come funziona una terapia di coppia</a>.</p>
+      content: `<p>Prendi un appuntamento con un terapeuta che propone la videochiamata, direttamente o attraverso una piattaforma. All'ora stabilita vi collegate, e <a href="/it/blog/come-funziona-la-terapia-di-coppia/">la seduta si svolge come in studio</a>: fa domande, vi fa rigiocare un litigio al rallentatore, ferma le spirali, dà esercizi.</p>
 <p>Ci sono due modi di sistemarsi. <strong>Tutti e due davanti allo stesso schermo</strong>, fianco a fianco sul divano, è quello che somiglia di più allo studio. <strong>Ognuno sul suo dispositivo</strong>, in due stanze o in due città, è quello che permette una terapia a una coppia che vive a distanza, o in cui uno dei due è in trasferta.</p>
 <p>Alcune piattaforme propongono anche scambi per messaggio, tra una seduta e l'altra o al posto delle sedute. È più flessibile, ma non è la stessa cosa: una terapia di coppia si gioca molto su quello che succede in diretta, nel tono, nei silenzi, nel modo in cui uno guarda l'altro mentre parla. Uno scambio scritto perde quasi tutto questo.</p>`,
     },
@@ -48,10 +48,10 @@ const article: BlogArticleData = {
       title: "Per chi è l'opzione migliore",
       content: `<ul>
 <li><strong>Le coppie lontane dalle città:</strong> quando il terapeuta di coppia più vicino è a un'ora di macchina, la videochiamata cambia tutto.</li>
-<li><strong>Le coppie a distanza:</strong> ognuno sul suo schermo, in due città, è l'unico modo per andarci insieme. Per queste coppie il sito ha anche <a href="/it/quiz-coppia-distanza/">un test da fare ognuno sul proprio telefono</a>, che dà un'idea di dove siete.</li>
+<li><strong><a href="/it/quiz-coppia-distanza/">Le coppie a distanza</a>:</strong> ognuno sul suo schermo, in due città, è l'unico modo per andarci insieme.</li>
 <li><strong>I genitori di bambini piccoli:</strong> nessuna babysitter da trovare, la seduta si incastra dopo la nanna.</li>
-<li><strong>Chi rifiuta lo studio:</strong> per alcuni parlare da casa propria intimidisce meno che entrare nello studio di uno psicologo. Quando <a href="/it/blog/partner-rifiuta-terapia-di-coppia/">il tuo partner rifiuta la terapia</a>, la videochiamata è spesso il compromesso che passa.</li>
-<li><strong>I budget piccoli:</strong> la videochiamata apre a terapeuti di città dove le tariffe sono più basse. Le fasce sono nell'articolo sul <a href="/it/blog/terapia-di-coppia-costo/">costo di una terapia di coppia</a>.</li>
+<li><strong>Chi rifiuta lo studio:</strong> per alcuni parlare da casa propria intimidisce meno che entrare nello studio di uno psicologo. Quando il tuo partner <a href="/it/blog/partner-rifiuta-terapia-di-coppia/">rifiuta la terapia</a>, la videochiamata è spesso il compromesso che passa.</li>
+<li><strong>I budget piccoli:</strong> la videochiamata apre a terapeuti di città dove <a href="/it/blog/terapia-di-coppia-costo/">le tariffe sono più basse</a>.</li>
 </ul>`,
     },
     {
@@ -75,7 +75,6 @@ const article: BlogArticleData = {
 <p><strong>Fianco a fianco, non uno di fronte all'altra.</strong> Se siete davanti allo stesso schermo, sedetevi sullo stesso divano, abbastanza vicini perché il terapeuta vi veda tutti e due. E guardatevi quando vi parlate, non la telecamera.</p>
 <p><strong>Una buona connessione.</strong> Sembra banale. Ma una connessione che cade nel momento in cui uno dei due dice finalmente qualcosa di difficile può rovinare tutto.</p>
 <p><strong>Dieci minuti dopo.</strong> In studio avete il tragitto del ritorno per calmarvi. In videochiamata chiudete il computer e siete in cucina. Prendetevi il tempo di uscire a fare due passi, o anche solo di restare seduti cinque minuti, prima di riprendere la vita normale.</p>
-<p>E se non sei ancora al punto di cercare un terapeuta, se prima volete sapere di cosa dovreste parlare, il sito propone <a href="/it/valutazione-di-coppia/" data-bilan-src="article-therapie">una valutazione di coppia online, cento domande ognuno sul proprio telefono</a>, con un rapporto che confronta le vostre risposte. Per una coppia che esita è un primo passo che non costa quasi niente.</p>
 <a href="/it/blog/terapia-di-coppia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Terapia di coppia: come funziona, quanto costa e da dove cominciare</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -28,7 +28,7 @@ const article: BlogArticleData = {
       content: `<p>Il test più semplice per riconoscere un microtradimento è una domanda: <strong>questo comportamento sopravvivrebbe alla tua presenza?</strong> Ciò che si fa uguale che tu ci sia o no appartiene alla vita sociale. Ciò che cambia quando entri nella stanza appartiene a un'altra cosa. Su questa base, il repertorio classico:</p>
 <ul>
 <li><strong>L'attenzione digitale mirata:</strong> Mettere like sistematicamente alle foto della stessa persona, guardare tutte le sue storie per prime, commentare con la regolarità di un metronomo. Un like non vuol dire niente, una costanza sì, e lo sanno benissimo tutti.</li>
-<li><strong>Le conversazioni a geometria nascosta:</strong> Scambi anodini, che però si cancellano. Uno schermo che si inclina, un'app che si chiude un po' in fretta, notifiche silenziate per UN contatto preciso. Il contenuto sarà anche innocente: la dissimulazione non lo è mai.</li>
+<li><strong>Le conversazioni a geometria nascosta:</strong> Scambi anodini, che però si cancellano. Uno schermo che si inclina, un'app che si chiude un po' in fretta, <a href="/it/blog/segnali-di-infedelta/">notifiche silenziate per UN contatto preciso</a>. Il contenuto sarà anche innocente: la dissimulazione non lo è mai.</li>
 <li><strong>L'ex in stand-by:</strong> Mantenere buoni rapporti con un ex esiste ed è sano. Scrivergli nell'ora delle confidenze, vedersi senza dirlo, fare paragoni («lei sì che mi capiva»): è un'altra cosa. La differenza tra un'amicizia e una brace è quello che se ne dice a casa.</li>
 <li><strong>Il mercato tenuto aperto:</strong> L'app di incontri «non cancellata, solo dimenticata», il profilo discretamente attivo, i match «per l'ego». In coppia, tenere una linea aperta sul mercato non è una dimenticanza: è un'uscita di sicurezza mantenuta.</li>
 <li><strong>La confidenza spostata:</strong> La più sottile e la più seria: raccontare a qualcun altro quello che non si racconta più al proprio partner. I dubbi, i problemi di coppia, le vittorie. Il giorno in cui il confidente principale non è più il partner, l'infedeltà emotiva è cominciata, qualunque sia il resto.</li>
@@ -42,7 +42,7 @@ const article: BlogArticleData = {
 <p>La differenza si gioca su due parole che abbiamo già incrociato: il segreto e la costanza. Un comportamento sociale aperto e occasionale è la vita. Lo stesso comportamento, nascosto e ripetuto con la stessa persona, è un investimento. E se la distinzione ti sembra sfumata nel tuo caso preciso, torna al test dell'inizio: cosa cambierebbe se tu fossi nella stanza? La risposta fa la selezione da sola.</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 E sorvegliare il partner per «verificare»?</p>
-<p>Trappola simmetrica: rincorrere i suoi like, spulciare i suoi profili seguiti, fare screenshot «casomai», significa rispondere a un eventuale microtradimento con una microsorveglianza, e le due cose rovinano la coppia. Se sei arrivata lì, il vero tema è il dubbio, non i like: imparare a distinguere i <a href="/it/blog/segnali-di-infedelta/">segnali di infedeltà</a> che pesano davvero dai falsi indizi ti restituirà la tranquillità molto meglio della sorveglianza.</p>
+<p>Trappola simmetrica: rincorrere i suoi like, spulciare i suoi profili seguiti, fare screenshot «casomai», significa rispondere a un eventuale microtradimento con una microsorveglianza, e le due cose rovinano la coppia. Se sei arrivata lì, il vero tema è il dubbio, non i like.</p>
 </aside>
 <div class="blog-verdict">
 <div class="blog-verdict-col blog-verdict-col--oui">
@@ -87,12 +87,12 @@ const article: BlogArticleData = {
         {
           id: 'definire-i-vostri-confini-in-due',
           title: "Definire i VOSTRI confini, in due",
-          content: `<p>Ecco il vero lavoro, e quasi nessuna coppia lo fa: la fedeltà ha una zona grigia, e ogni coppia colloca i suoi confini in modo diverso! Gli ex, i messaggi privati, le confidenze, le app, le serate. Parlatene A MENTE FREDDA, non in piena crisi: «cos'è, per te, essere fedele, concretamente?». Ti sorprenderanno gli scarti di definizione, e ogni scarto scoperto a freddo è una crisi evitata a caldo. È tipicamente una conversazione da infilare tra le vostre <a href="/it/blog/domande-sul-futuro-di-coppia/">domande sul futuro di coppia</a>.</p>`,
+          content: `<p>Ecco il vero lavoro, e quasi nessuna coppia lo fa: la fedeltà ha una zona grigia, e ogni coppia colloca i suoi confini in modo diverso! Gli ex, i messaggi privati, le confidenze, le app, le serate. Parlatene A MENTE FREDDA, non in piena crisi: «cos'è, per te, essere fedele, concretamente?». Ti sorprenderanno gli scarti di definizione, e ogni scarto scoperto a freddo è una crisi evitata a caldo.</p>`,
         },
         {
           id: 'cosa-dice-la-brace-del-focolare',
           title: "Cosa dice la brace del focolare",
-          content: `<p>Senza scusare nulla: il microtradimento prospera spesso dove la coppia si è messa in pausa: attenzione a mezz'asta, conversazioni ridotte alla logistica, seduzione interna a zero. La miglior protezione non è né la sorveglianza né le regole: è una coppia in cui l'attenzione circola ancora. Se la vostra si è addormentata, svegliatela per prima, il resto segue sorprendentemente spesso.</p>
+          content: `<p>Senza scusare nulla: il microtradimento prospera spesso dove la coppia si è messa in pausa: attenzione a mezz'asta, <a href="/it/domande-coppia/">conversazioni ridotte alla logistica</a>, seduzione interna a zero. La miglior protezione non è né la sorveglianza né le regole: è una coppia in cui l'attenzione circola ancora. Se la vostra si è addormentata, svegliatela per prima, il resto segue sorprendentemente spesso.</p>
 <div class="blog-cta">
 <p class="blog-cta-titre">La vostra coppia è in zona grigia?</p>
 <p class="blog-cta-texte">Una serie di domande fa il punto sulla fiducia, la trasparenza e i confini della vostra coppia, e vi dice a che punto siete, prima che la zona grigia si faccia più scura.</p>

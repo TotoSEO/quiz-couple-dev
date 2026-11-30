@@ -30,9 +30,9 @@ const article: BlogArticleData = {
 <li><strong>Le silence a pris la place :</strong> vous parlez des enfants et des courses, et c'est tout.</li>
 <li><strong>Le mépris s'invite :</strong> soupirs, sarcasmes, yeux au ciel. C'est le signal le plus inquiétant, bien plus que les cris.</li>
 <li><strong>Vous vous évitez :</strong> l'un rentre plus tard, l'autre se couche avant.</li>
-<li><strong>L'idée de partir est là :</strong> pas tous les jours, mais de plus en plus souvent, chez l'un des deux au moins.</li>
+<li><strong><a href="/test-est-ce-la-fin-de-mon-couple/">L'idée de partir est là</a> :</strong> pas tous les jours, mais de plus en plus souvent, chez l'un des deux au moins.</li>
 </ul>
-<p>Si tu reconnais trois de ces cinq points, vous êtes en crise. Ce n'est pas une catastrophe, c'est une information. Et si tu doutes de la gravité, <a href="/test-est-ce-la-fin-de-mon-couple/">les signes qu'un couple touche à sa fin</a> aident à faire la part entre un passage difficile et autre chose.</p>`,
+<p>Si tu reconnais trois de ces cinq points, vous êtes en crise. Ce n'est pas une catastrophe, c'est une information.</p>`,
     },
     {
       id: "etape-1-arreter-de-se-faire-du-mal",
@@ -59,26 +59,26 @@ const article: BlogArticleData = {
 <p>Les causes qui reviennent le plus souvent :</p>
 <ul>
 <li><strong>L'arrivée d'un enfant :</strong> le couple passe derrière, le sommeil disparaît, et personne n'a plus le temps de l'autre.</li>
-<li><strong>La charge mentale :</strong> l'un des deux pense à tout, et l'autre ne voit pas le problème. Si c'est votre cas, l'article sur <a href="/blog/charge-mentale-couple/">la charge mentale dans le couple</a> dit comment en parler.</li>
+<li><strong>La charge mentale :</strong> <a href="/blog/charge-mentale-couple/">l'un des deux pense à tout</a>, et l'autre ne voit pas le problème.</li>
 <li><strong>L'argent :</strong> des revenus très différents, des dettes cachées, une façon de dépenser qui agace.</li>
 <li><strong>Une infidélité :</strong> récente, ou ancienne et jamais vraiment digérée.</li>
 <li><strong>La routine :</strong> rien de grave, mais plus rien non plus. Des années de colocation agréable, et un jour l'un des deux s'ennuie.</li>
 <li><strong>Un désaccord de fond :</strong> un enfant ou pas, une ville ou une autre, la belle-famille.</li>
 </ul>
-<p>Pour trouver la vôtre, il faut se poser la question chacun de son côté, puis comparer. C'est précisément ce que fait <a href="/evaluation-de-couple/" data-bilan-src="article-therapie">l'évaluation de couple du site : cent questions, chacun sur son téléphone</a>, et un rapport qui montre domaine par domaine où vous vous rejoignez et où ça accroche. Pour beaucoup de couples en crise, voir noir sur blanc que le désaccord porte sur deux sujets, pas sur tout, est déjà un soulagement.</p>`,
+<p>Pour trouver la vôtre, il faut <a href="/evaluation-de-couple/" data-bilan-src="article-therapie">se poser la question chacun de son côté</a>, puis comparer. Pour beaucoup de couples en crise, voir noir sur blanc que le désaccord porte sur deux sujets, pas sur tout, est déjà un soulagement.</p>`,
     },
     {
       id: "etape-4-se-donner-un-delai",
       title: "Étape 4 : se donner un délai",
       content: `<p>Un couple en crise rejoue souvent la rupture à chaque dispute. « Si c'est comme ça, je m'en vais. » Et chacun vit avec cette menace au-dessus de la tête, ce qui rend toute discussion impossible.</p>
-<p>Ce qui aide beaucoup, c'est de <strong>fixer un délai à deux</strong>. Trois mois, par exemple, pendant lesquels personne ne parle de partir, et pendant lesquels vous essayez pour de bon : les règles de l'étape 1, une conversation calme par semaine, peut-être quelques <a href="/blog/exercices-therapie-de-couple/">exercices de thérapie de couple à faire à la maison</a>. Et à la fin du délai, un vrai point : est-ce que ça va mieux, un peu, pas du tout ?</p>
+<p>Ce qui aide beaucoup, c'est de <strong>fixer un délai à deux</strong>. Trois mois, par exemple, pendant lesquels personne ne parle de partir, et pendant lesquels vous essayez pour de bon : les règles de l'étape 1, une conversation calme par semaine, peut-être quelques <a href="/blog/exercices-therapie-de-couple/">exercices à faire à la maison</a>. Et à la fin du délai, un vrai point : est-ce que ça va mieux, un peu, pas du tout ?</p>
 <p>Ça enlève la menace, et ça donne un cadre. Beaucoup de couples découvrent qu'en trois mois sans la peur de la rupture, ils arrivent à se reparler.</p>`,
     },
     {
       id: "etape-5-demander-de-l-aide",
       title: "Étape 5 : demander de l'aide quand vous n'y arrivez plus seuls",
       content: `<p>Il y a un moment où ce qu'on fait à la maison ne suffit plus : quand chaque conversation calme finit en dispute, quand une infidélité bloque tout, quand l'un des deux n'arrive plus à parler sans que l'autre se ferme. À ce moment-là, <a href="/test-therapie-de-couple/">un thérapeute de couple</a> n'est pas un aveu d'échec, c'est un arbitre dans une partie où vous ne voyez plus le terrain.</p>
-<p>D'après une revue des études publiée en 2012, <strong>environ sept couples sur dix vont mieux à la fin d'une thérapie</strong>. Et contrairement à ce que beaucoup craignent, le thérapeute ne cherche pas le coupable : il arrête les engrenages et il fait entendre à chacun ce que l'autre essaie de dire depuis des mois. Comment ça se passe, ce que ça coûte, comment en trouver un : tout est dans <a href="/blog/therapie-de-couple/">le dossier sur la thérapie de couple</a>. Et si l'autre refuse, tu peux <a href="/blog/therapie-de-couple-seul/">commencer seul(e)</a>, ça change déjà des choses à deux.</p>
+<p>D'après une revue des études publiée en 2012, <strong>environ <a href="/blog/therapie-de-couple/">sept couples sur dix vont mieux</a> à la fin d'une thérapie</strong>. Et contrairement à ce que beaucoup craignent, le thérapeute ne cherche pas le coupable : il arrête les engrenages et il fait entendre à chacun ce que l'autre essaie de dire depuis des mois. Et si l'autre refuse, tu peux <a href="/blog/therapie-de-couple-seul/">commencer seul(e)</a>, ça change déjà des choses à deux.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">La crise de couple en chiffres</p>
 <ul class="blog-chiffres-grille">
@@ -91,15 +91,15 @@ const article: BlogArticleData = {
     {
       id: "etape-6-decider",
       title: "Étape 6 : décider",
-      content: `<p>Au bout du délai, avec ou sans thérapeute, il faut faire le point. Pas « est-ce que tout est réglé », ça ne l'est jamais. Plutôt : est-ce qu'on se parle mieux qu'il y a trois mois ? Est-ce qu'on a envie de continuer à essayer ? Est-ce que l'autre a fait sa part ?</p>
-<p>Trois réponses possibles. <strong>Ça va mieux</strong> : on continue, avec les règles qui ont marché. <strong>Ça va un peu mieux, pas assez</strong> : on se redonne du temps, souvent avec de l'aide cette fois. <strong>Rien n'a bougé, ou l'un des deux n'a pas essayé</strong> : c'est une réponse aussi, et elle mérite d'être regardée en face. L'article sur <a href="/blog/arreter-ou-continuer-relation/">les signaux qui disent s'il faut arrêter ou continuer</a> peut t'aider à ce moment-là.</p>
+      content: `<p>Au bout du délai, avec ou sans thérapeute, il faut faire le point. Pas « est-ce que tout est réglé », ça ne l'est jamais. Plutôt : est-ce qu'on se parle mieux qu'il y a trois mois ? <a href="/blog/arreter-ou-continuer-relation/">Est-ce qu'on a envie de continuer à essayer ?</a> Est-ce que l'autre a fait sa part ?</p>
+<p>Trois réponses possibles. <strong>Ça va mieux</strong> : on continue, avec les règles qui ont marché. <strong>Ça va un peu mieux, pas assez</strong> : on se redonne du temps, souvent avec de l'aide cette fois. <strong>Rien n'a bougé, ou l'un des deux n'a pas essayé</strong> : c'est une réponse aussi, et elle mérite d'être regardée en face.</p>
 <p>Une crise traversée à deux laisse souvent un couple plus solide, parce qu'il sait désormais qu'il peut se disputer sans se perdre. Et une crise qui finit par une séparation décidée à deux, calmement, vaut mieux qu'un couple qui s'use pendant dix ans de plus. Dans les deux cas, ce qui compte, c'est de ne pas rester au milieu, à ne rien décider.</p>`,
     },
     {
       id: "si-tu-as-peur",
       title: "Si tu as peur de lui, ou d'elle",
-      content: `<p>Tout ce qui précède suppose deux personnes qui peuvent se parler. Si tu as peur de sa réaction, s'il crie, casse des objets, te surveille, t'empêche de voir tes proches ou te fait sentir que tu es folle, ce n'est pas une crise de couple. Et ce n'est pas une thérapie de couple qu'il te faut.</p>
-<p>En France, le 3919 écoute et oriente, de façon anonyme et gratuite. Et si tu as un doute sur ce que tu vis, <a href="/test-emprise-psychologique/">les signes de l'emprise</a> permettent de mettre des mots dessus, sans que personne ne le sache.</p>
+      content: `<p>Tout ce qui précède suppose deux personnes qui peuvent se parler. Si tu as peur de sa réaction, s'il crie, casse des objets, te surveille, <a href="/test-emprise-psychologique/">t'empêche de voir tes proches</a> ou te fait sentir que tu es folle, ce n'est pas une crise de couple. Et ce n'est pas une thérapie de couple qu'il te faut.</p>
+<p>En France, le 3919 écoute et oriente, de façon anonyme et gratuite.</p>
 <a href="/blog/therapie-de-couple/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Thérapie de couple : comment ça se passe, ce que ça coûte, et par où commencer</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

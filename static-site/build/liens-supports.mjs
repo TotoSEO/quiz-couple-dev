@@ -170,7 +170,7 @@ const CONSIGNE = [
   /\bper vederci (più )?chiaro\b/i, /\b(comincia|cominciate) (col|a) (verificare|guardare)\b/i, /\b(prova|provate) a (capire|vedere)\b(\s(se|dove|come|cosa))?\s*⟦/i,
   /\bom het (duidelijker|helder) te zien\b/i, /\b(probeer|probeert) (te zien|uit te vinden|te begrijpen)\b/i,
   // l'ancre elle-même est la consigne : « [regardez où en est la relation] »
-  /⟦\s*(regardez|regarde|vérifiez|vérifie|découvrez|découvre|faites|fais|testez|teste|lisez|lis|mesurez|évaluez|look at|check|find out|read|mira|mirad|comprueba|descubre|lee|leed|schau|schaut|prüf|prüft|lies|lest|guarda|guardate|verifica|scopri|leggi|kijk|ontdek|lees)\b/i,
+  /⟦\s*(regardez|regarde|vérifiez|vérifie|découvrez|découvre|faites|fais|testez|teste|lisez|lis|mesurez|évaluez|look at|check|find out|read|mira|mirad|comprueba|descubre|lee|leed|schau|schaut|prüf|prüft|(?:lies|lest)(?=\s+(?:den|die|das|dazu|mehr|nach|hier)\b)|guarda|guardate|verifica|scopri|leggi|kijk|ontdek|lees)\b/i,
   /\b(regardez|regarde|vérifiez|vérifie|demandez-vous|demande-toi|testez|teste|découvrez|découvre|essayez|essaie|lisez|lis|mesurez|mesure|évaluez|évalue|commencez par|commence par|n'hésitez pas à|n'hésite pas à)(?![A-Za-z0-9_À-ÿ])(\s(aussi|plutôt|d'abord|donc|bien|déjà|ensuite|alors))?(\s(si|où|comment|ce que|ce qui|quel|quelle|à quel point|de quel côté|les|le|la|l'|des|vos|votre|tes|ta|ton))?\s*⟦/i,
   /\b(le plus simple|le mieux|le plus utile|la meilleure façon) (est|reste|c'est) (de|d')\s?(\S+\s*)?(si |où |comment |ce que |ce qui |à quel point )?⟦/i,
   /\bvous pouvez (aussi |même )?(la |le |les |l')?(calculer|mesurer|tester|vérifier)\b[^⟦]{0,20}⟦/i,
@@ -179,7 +179,11 @@ const CONSIGNE = [
   /\bthe (simplest|best|most useful) (thing|way) (is|would be) to (\S+\s){0,2}⟦/i, /\byou can (also |even )?(work it out|calculate it|measure it|check it|find it)\b/i, /\b(is|are) (described|explained|covered) (in detail )?(here|in)\b/i,
   /\b(mira|mirad|comprueba|comprobad|pregúntate|preguntaos|descubre|descubrid|prueba|probad|lee|leed|mide|medid|empieza por|empezad por|no dudes en)\b(\s(también|primero|mejor))?(\s(si|dónde|cómo|qué|cuál|tu|vuestra|vuestro|la|el|los|las))?\s*⟦/i,
   /\blo (más sencillo|mejor|más útil) es (\S+\s){0,2}⟦/i, /\bpodéis (también )?calcularla\b/i, /\bse (describe|explica|cuenta) (aquí|en)\b/i, /\bla guía (sobre|de)\b/i,
-  /\b(schau|schaut|prüf|prüft|frag dich|fragt euch|probier|probiert|lies|lest|miss|messt|fang mit|fangt mit)\b[^⟦]{0,25}\b(ob|wo|wie|was|welche[rs]?)?\s*⟦/i,
+  /\b(schau|schaut|prüf|prüft|frag dich|fragt euch|probier|probiert|messt|fang mit|fangt mit)\b[^⟦]{0,25}\b(ob|wo|wie|was|welche[rs]?)?\s*⟦/i,
+  // « lies », « lest » et « miss » sont aussi des mots anglais (« built on lies
+  // and control, that of the [narcissist] », 30 novembre 2026) : ils ne comptent
+  // que suivis d'un mot allemand.
+  /\b(lies|lest|miss)\b[^⟦]{0,25}\b(ob|wo|wie|welche[rs]?|nach)\s*⟦/i,
   /\bam (einfachsten|besten) ist es,? (\S+\s){0,3}⟦/i, /\bihr könnt (sie |es |ihn )?(auch )?(berechnen|messen|testen|ausrechnen)\b/i, /\bder Ratgeber (zu|über)\b/i,
   /\b(guarda|guardate|verifica|verificate|chiediti|chiedetevi|scopri|scoprite|prova|provate|leggi|leggete|misura|misurate|comincia da|cominciate da|non esitare a)\b(\s(anche|prima|piuttosto))?(\s(se|dove|come|cosa|quale|il|la|lo|i|gli|le|la vostra|il vostro))?\s*⟦/i,
   /\bla cosa (più semplice|migliore|più utile) è (\S+\s){0,2}⟦/i, /\bpotete (anche )?calcolarla\b/i, /\bla guida (su|sulla|sul)\b/i,

@@ -30,9 +30,9 @@ const article: BlogArticleData = {
 <li><strong>De stilte heeft de plaats ingenomen:</strong> jullie praten over de kinderen en de boodschappen, en dat is het.</li>
 <li><strong>De minachting nodigt zichzelf uit:</strong> zuchten, sarcasme, ogen die rollen. Dat is het zorgwekkendste signaal, veel meer dan geschreeuw.</li>
 <li><strong>Jullie ontwijken elkaar:</strong> de een komt later thuis, de ander gaat eerder naar bed.</li>
-<li><strong>Het idee om weg te gaan is er:</strong> niet elke dag, maar steeds vaker, bij minstens een van de twee.</li>
+<li><strong><a href="/nl/is-mijn-relatie-voorbij/">Het idee om weg te gaan is er</a>:</strong> niet elke dag, maar steeds vaker, bij minstens een van de twee.</li>
 </ul>
-<p>Herken je drie van deze vijf punten, dan zitten jullie in een crisis. Dat is geen ramp, dat is informatie. En twijfel je over de ernst, dan helpen <a href="/nl/is-mijn-relatie-voorbij/">de signalen dat een relatie op haar einde loopt</a> om een moeilijke periode te onderscheiden van iets anders.</p>`,
+<p>Herken je drie van deze vijf punten, dan zitten jullie in een crisis. Dat is geen ramp, dat is informatie.</p>`,
     },
     {
       id: "stap-1-stoppen-met-elkaar-pijn-doen",
@@ -65,20 +65,20 @@ const article: BlogArticleData = {
 <li><strong>De sleur:</strong> niets ernstigs, maar ook niets meer. Jaren van prettig samenwonen, en op een dag verveelt een van de twee zich.</li>
 <li><strong>Een fundamenteel meningsverschil:</strong> een kind of niet, deze stad of een andere, de schoonfamilie.</li>
 </ul>
-<p>Om de jouwe te vinden, moet ieder zich de vraag voor zichzelf stellen, en dan vergelijken. Dat is precies wat <a href="/nl/relatiecheck/" data-bilan-src="article-therapie">de relatiecheck van de site doet: honderd vragen, ieder op zijn eigen telefoon</a>, en een rapport dat gebied voor gebied laat zien waar jullie elkaar vinden en waar het hapert. Voor veel stellen in crisis is het al een opluchting om zwart op wit te zien dat het meningsverschil over twee onderwerpen gaat, niet over alles.</p>`,
+<p>Om de jouwe te vinden, <a href="/nl/relatiecheck/" data-bilan-src="article-therapie">moet ieder zich de vraag voor zichzelf stellen</a>, en dan vergelijken. Voor veel stellen in crisis is het al een opluchting om zwart op wit te zien dat het meningsverschil over twee onderwerpen gaat, niet over alles.</p>`,
     },
     {
       id: "stap-4-een-termijn-afspreken",
       title: "Stap 4: een termijn afspreken",
       content: `<p>Een stel in crisis speelt bij elke ruzie de breuk na. “Als het zo moet, ga ik weg.” En ieder leeft met die dreiging boven zijn hoofd, wat elk gesprek onmogelijk maakt.</p>
-<p>Wat veel helpt, is <strong>samen een termijn afspreken</strong>. Drie maanden bijvoorbeeld, waarin niemand over weggaan praat, en waarin jullie het serieus proberen: de regels van stap 1, één rustig gesprek per week, misschien een paar <a href="/nl/blog/relatietherapie-oefeningen/">oefeningen uit de relatietherapie voor thuis</a>. En aan het eind van de termijn een echte evaluatie: gaat het beter, een beetje, helemaal niet?</p>
+<p>Wat veel helpt, is <strong>samen een termijn afspreken</strong>. Drie maanden bijvoorbeeld, waarin niemand over weggaan praat, en waarin jullie het serieus proberen: de regels van stap 1, één rustig gesprek per week, misschien een paar <a href="/nl/blog/relatietherapie-oefeningen/">oefeningen voor thuis</a>. En aan het eind van de termijn een echte evaluatie: gaat het beter, een beetje, helemaal niet?</p>
 <p>Dat haalt de dreiging weg, en het geeft een kader. Veel stellen ontdekken dat ze in drie maanden zonder de angst voor de breuk weer met elkaar kunnen praten.</p>`,
     },
     {
       id: "stap-5-hulp-vragen",
       title: "Stap 5: hulp vragen als jullie er alleen niet meer uitkomen",
       content: `<p>Er komt een moment waarop wat je thuis doet niet meer genoeg is: als elk rustig gesprek op ruzie uitdraait, als vreemdgaan alles blokkeert, als een van de twee niet meer kan praten zonder dat de ander dichtklapt. Op dat moment is <a href="/nl/relatietherapie-test/">een relatietherapeut</a> geen bekentenis van falen, het is een scheidsrechter in een wedstrijd waarin jullie het veld niet meer zien.</p>
-<p>Volgens een overzicht van onderzoeken uit 2012 <strong>gaat het met ongeveer zeven op de tien stellen beter aan het eind van een therapie</strong>. En anders dan velen vrezen, zoekt de therapeut geen schuldige: hij stopt de spiralen en laat ieder horen wat de ander al maanden probeert te zeggen. Hoe het gaat, wat het kost, hoe je er een vindt: het staat allemaal in <a href="/nl/blog/relatietherapie/">de gids over relatietherapie</a>. En als de ander weigert, kun je <a href="/nl/blog/relatietherapie-alleen/">alleen beginnen</a>, dat verandert al iets met z'n tweeën.</p>
+<p>Volgens een overzicht van onderzoeken uit 2012 <strong>gaat het met ongeveer <a href="/nl/blog/relatietherapie/">zeven op de tien stellen beter</a> aan het eind van een therapie</strong>. En anders dan velen vrezen, zoekt de therapeut geen schuldige: hij stopt de spiralen en laat ieder horen wat de ander al maanden probeert te zeggen. En als de ander weigert, kun je <a href="/nl/blog/relatietherapie-alleen/">alleen beginnen</a>, dat verandert al iets met z'n tweeën.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">De relatiecrisis in cijfers</p>
 <ul class="blog-chiffres-grille">
@@ -91,15 +91,15 @@ const article: BlogArticleData = {
     {
       id: "stap-6-beslissen",
       title: "Stap 6: beslissen",
-      content: `<p>Aan het eind van de termijn, met of zonder therapeut, moet je de balans opmaken. Niet “is alles opgelost”, dat is het nooit. Eerder: praten we beter met elkaar dan drie maanden geleden? Hebben we zin om te blijven proberen? Heeft de ander zijn deel gedaan?</p>
-<p>Drie mogelijke antwoorden. <strong>Het gaat beter</strong>: je gaat door, met de regels die hebben gewerkt. <strong>Het gaat een beetje beter, niet genoeg</strong>: je geeft jezelf opnieuw tijd, deze keer vaak met hulp. <strong>Er is niets bewogen, of een van de twee heeft het niet geprobeerd</strong>: ook dat is een antwoord, en het verdient het om recht in de ogen te worden gekeken. Het artikel over <a href="/nl/blog/relatie-stoppen-of-doorgaan/">de signalen die zeggen of je moet stoppen of doorgaan</a> kan je op dat moment helpen.</p>
+      content: `<p>Aan het eind van de termijn, met of zonder therapeut, moet je de balans opmaken. Niet “is alles opgelost”, dat is het nooit. Eerder: praten we beter met elkaar dan drie maanden geleden? <a href="/nl/blog/relatie-stoppen-of-doorgaan/">Hebben we zin om te blijven proberen?</a> Heeft de ander zijn deel gedaan?</p>
+<p>Drie mogelijke antwoorden. <strong>Het gaat beter</strong>: je gaat door, met de regels die hebben gewerkt. <strong>Het gaat een beetje beter, niet genoeg</strong>: je geeft jezelf opnieuw tijd, deze keer vaak met hulp. <strong>Er is niets bewogen, of een van de twee heeft het niet geprobeerd</strong>: ook dat is een antwoord, en het verdient het om recht in de ogen te worden gekeken.</p>
 <p>Een crisis die je samen doorkomt, laat vaak een sterker stel achter, omdat het voortaan weet dat het ruzie kan maken zonder elkaar te verliezen. En een crisis die eindigt in een scheiding die samen, rustig, is beslist, is beter dan een stel dat nog tien jaar langer wegkwijnt. In beide gevallen telt dat je niet halverwege blijft hangen, zonder iets te beslissen.</p>`,
     },
     {
       id: "als-je-bang-bent",
       title: "Als je bang bent voor hem, of voor haar",
-      content: `<p>Alles hierboven gaat uit van twee mensen die met elkaar kunnen praten. Als je bang bent voor zijn reactie, als hij schreeuwt, dingen kapotmaakt, je controleert, je belet om je familie en vrienden te zien of je het gevoel geeft dat je gek bent, dan is dat geen relatiecrisis. En het is geen relatietherapie die je nodig hebt.</p>
-<p>In Nederland luistert Veilig Thuis op 0800-2000, gratis, dag en nacht, en helpt het je verder. In Vlaanderen bel je 1712 op werkdagen. Bij direct gevaar bel je 112. En twijfel je over wat je meemaakt, dan helpen <a href="/nl/controlerende-relatie-test/">de signalen van psychische controle</a> om er woorden voor te vinden, zonder dat iemand het weet.</p>
+      content: `<p>Alles hierboven gaat uit van twee mensen die met elkaar kunnen praten. Als je bang bent voor zijn reactie, als hij schreeuwt, dingen kapotmaakt, je controleert, je <a href="/nl/controlerende-relatie-test/">belet om je familie en vrienden te zien</a> of je het gevoel geeft dat je gek bent, dan is dat geen relatiecrisis. En het is geen relatietherapie die je nodig hebt.</p>
+<p>In Nederland luistert Veilig Thuis op 0800-2000, gratis, dag en nacht, en helpt het je verder. In Vlaanderen bel je 1712 op werkdagen. Bij direct gevaar bel je 112.</p>
 <a href="/nl/blog/relatietherapie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Relatietherapie: hoe het werkt, wat het kost en hoe je begint</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

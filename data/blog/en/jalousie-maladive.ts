@@ -87,7 +87,7 @@ const article: BlogArticleData = {
         {
           id: 'rebuild-your-own-life',
           title: "Rebuild your own life",
-          content: `<p>Jealousy thrives on emptiness: the less territory you have of your own, the more the other person IS your territory, and the more their freedom threatens you. Reinvest in what belongs to you: friendships, plans, personal pride. It is exactly phase 2 of the <a href="/en/blog/overcome-emotional-dependency/">exercises against emotional dependency</a>, and it works wonders on jealousy.</p>`,
+          content: `<p>Jealousy thrives on emptiness: the less territory you have of your own, the more the other person IS your territory, and the more their freedom threatens you. <a href="/en/blog/overcome-emotional-dependency/">Reinvest in what belongs to you</a>: friendships, plans, personal pride.</p>`,
         },
         {
           id: 'talk-about-it-the-right-way',

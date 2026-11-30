@@ -79,7 +79,7 @@ const article: BlogArticleData = {
       id: "las-preguntas",
       title: "7. Las preguntas que ya no os hacéis",
       content: `<p>Al cabo de unos años, uno cree que lo sabe todo del otro, y deja de preguntar. Solo que el otro cambia: lo que le apetece, lo que teme, lo que sueña con hacer dentro de cinco años. Muchas parejas se descubren en sesión enterándose de cosas que ignoraban por completo.</p>
-<p>El ejercicio: una vez a la semana, una pregunta de verdad, cuya respuesta no conozcas. «¿De qué te has sentido orgulloso este año?», «¿qué te da miedo ahora mismo?», «¿qué cambiarías de nuestros fines de semana?». La web tiene cientos, ordenadas por tema, en la página de <a href="/es/preguntas-pareja/">preguntas para hacerse en pareja</a>, con un sorteo para los que no saben por dónde empezar.</p>`,
+<p>El ejercicio: una vez a la semana, <a href="/es/preguntas-pareja/">una pregunta de verdad para hacerse en pareja</a>, cuya respuesta no conozcas. «¿De qué te has sentido orgulloso este año?», «¿qué te da miedo ahora mismo?», «¿qué cambiarías de nuestros fines de semana?».</p>`,
     },
     {
       id: "la-reunion-semanal",
@@ -103,8 +103,8 @@ const article: BlogArticleData = {
       id: "por-donde-empezar",
       title: "Por dónde empezar, y cuándo no basta",
       content: `<p>No todos a la vez. Elegid un ejercicio, uno solo, y mantenedlo tres semanas antes de añadir otro. Los dos primeros de la lista son buenos puntos de partida si discutís mucho; el cuarto y el quinto, si os habéis alejado sin discutir.</p>
-<p>Si no sabéis en qué se atasca vuestra pareja, hay una forma de verlo en blanco y negro: la web ofrece una <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-therapie">evaluación de pareja de cien preguntas, cada uno en su móvil</a>, cuyo informe enseña ámbito por ámbito dónde estáis de acuerdo y dónde no. Eso permite elegir el ejercicio que sirve, en vez de ir a ciegas.</p>
-<p>Y hay situaciones en las que los ejercicios no bastan: cuando uno de los dos no quiere hacerlos, cuando ha habido una infidelidad, cuando cada intento acaba en discusión. No es un fracaso, es la señal de que un tercero ayudaría. La <a href="/es/blog/terapia-de-pareja/">guía sobre la terapia de pareja</a> explica cómo funciona y cómo encontrar una. Y si estáis en plena tormenta, está primero <a href="/es/blog/crisis-de-pareja-que-hacer/">qué hacer cuando la pareja está en crisis</a>.</p>
+<p>Si no sabéis en qué se atasca vuestra pareja, <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-therapie">hacer balance entre los dos</a> permite verlo en blanco y negro, y elegir el ejercicio que sirve en vez de ir a ciegas.</p>
+<p>Y hay situaciones en las que los ejercicios no bastan: cuando uno de los dos no quiere hacerlos, cuando ha habido una infidelidad, <a href="/es/blog/crisis-de-pareja-que-hacer/">cuando cada intento acaba en discusión</a>. No es un fracaso, es la señal de que <a href="/es/blog/terapia-de-pareja/">un tercero ayudaría</a>.</p>
 <a href="/es/blog/terapia-de-pareja/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Terapia de pareja: cómo funciona, cuánto cuesta y por dónde empezar</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

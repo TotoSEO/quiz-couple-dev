@@ -24,7 +24,7 @@ const article: BlogArticleData = {
     {
       id: "como-funciona",
       title: "Cómo funciona",
-      content: `<p>Pides cita con un terapeuta que ofrezca videollamada, directamente o a través de una plataforma. A la hora acordada os conectáis, y la sesión transcurre como en consulta: hace preguntas, os hace repasar una discusión a cámara lenta, frena las escaladas, pone ejercicios. Si quieres ver cómo es una sesión en detalle, está en el artículo sobre <a href="/es/blog/como-es-una-terapia-de-pareja/">cómo es una terapia de pareja</a>.</p>
+      content: `<p>Pides cita con un terapeuta que ofrezca videollamada, directamente o a través de una plataforma. A la hora acordada os conectáis, y <a href="/es/blog/como-es-una-terapia-de-pareja/">la sesión transcurre como en consulta</a>: hace preguntas, os hace repasar una discusión a cámara lenta, frena las escaladas, pone ejercicios.</p>
 <p>Hay dos formas de instalarse. <strong>Los dos delante de la misma pantalla</strong>, juntos en el sofá, es lo que más se parece a la consulta. <strong>Cada uno con su aparato</strong>, en dos habitaciones o en dos ciudades, es lo que permite hacer terapia a una pareja que vive a distancia, o cuando uno de los dos está de viaje.</p>
 <p>Algunas plataformas ofrecen también intercambios por mensajes, entre dos sesiones o en su lugar. Es más flexible, pero no es lo mismo: una terapia de pareja se juega mucho en lo que pasa en directo, en el tono, en los silencios, en cómo mira uno al otro mientras habla. Un intercambio escrito pierde casi todo eso.</p>`,
     },
@@ -48,10 +48,10 @@ const article: BlogArticleData = {
       title: "Para quién es la mejor opción",
       content: `<ul>
 <li><strong>Las parejas lejos de las ciudades:</strong> cuando el terapeuta de pareja más cercano está a una hora en coche, la videollamada lo cambia todo.</li>
-<li><strong>Las parejas a distancia:</strong> cada uno en su pantalla, en dos ciudades, es la única manera de consultar juntos. Para esas parejas, la web tiene también <a href="/es/quiz-pareja-distancia/">un test para hacer cada uno en su móvil</a>, que da una idea de dónde estáis.</li>
+<li><strong><a href="/es/quiz-pareja-distancia/">Las parejas a distancia</a>:</strong> cada uno en su pantalla, en dos ciudades, es la única manera de consultar juntos.</li>
 <li><strong>Los padres de niños pequeños:</strong> no hay que buscar canguro, la sesión se encaja después de acostarlos.</li>
-<li><strong>El que se niega a ir a la consulta:</strong> para algunos, hablar desde casa intimida menos que entrar en la consulta de un psicólogo. Cuando <a href="/es/blog/mi-pareja-no-quiere-ir-a-terapia/">tu pareja no quiere ir a terapia</a>, la videollamada es muchas veces el compromiso que cuela.</li>
-<li><strong>Los presupuestos ajustados:</strong> la videollamada abre la puerta a terapeutas de ciudades con tarifas más bajas. Las horquillas están en el artículo sobre <a href="/es/blog/terapia-de-pareja-precio/">el precio de una terapia de pareja</a>.</li>
+<li><strong>El que se niega a ir a la consulta:</strong> para algunos, hablar desde casa intimida menos que entrar en la consulta de un psicólogo. Cuando tu pareja <a href="/es/blog/mi-pareja-no-quiere-ir-a-terapia/">no quiere ir a terapia</a>, la videollamada es muchas veces el compromiso que cuela.</li>
+<li><strong>Los presupuestos ajustados:</strong> la videollamada abre la puerta a terapeutas de ciudades con <a href="/es/blog/terapia-de-pareja-precio/">tarifas más bajas</a>.</li>
 </ul>`,
     },
     {
@@ -75,7 +75,6 @@ const article: BlogArticleData = {
 <p><strong>Juntos, no enfrentados.</strong> Si estáis delante de la misma pantalla, sentaos en el mismo sofá, lo bastante cerca para que el terapeuta os vea a los dos. Y miraos cuando os habléis, no a la cámara.</p>
 <p><strong>Buena conexión.</strong> Parece una tontería. Pero una conexión que se corta en el momento en que uno de los dos por fin dice algo difícil puede estropearlo todo.</p>
 <p><strong>Diez minutos después.</strong> En consulta, tenéis el camino de vuelta para bajar. Por videollamada, cerráis el ordenador y estáis en la cocina. Daos tiempo para salir a andar, o solo para quedaros sentados cinco minutos, antes de volver a la vida normal.</p>
-<p>Y si todavía no estás buscando terapeuta, si primero queréis saber de qué tendríais que hablar, la web ofrece <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-therapie">una evaluación de pareja online, cien preguntas cada uno en su móvil</a>, con un informe que compara vuestras respuestas. Para una pareja que duda, es un primer paso que casi no cuesta nada.</p>
 <a href="/es/blog/terapia-de-pareja/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Terapia de pareja: cómo funciona, cuánto cuesta y por dónde empezar</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

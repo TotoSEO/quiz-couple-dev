@@ -87,7 +87,7 @@ const article: BlogArticleData = {
         {
           id: 'das-eigene-leben-staerken',
           title: "Das eigene Leben stärken",
-          content: `<p>Eifersucht gedeiht auf Leere: Je weniger eigenes Terrain du hast, desto mehr IST der andere dein Terrain, und desto bedrohlicher wird seine Freiheit. Investiere wieder in das, was dir gehört: Freundschaften, Vorhaben, eigener Stolz. Das ist exakt Phase 2 der <a href="/de/blog/emotionale-abhaengigkeit-ueberwinden/">Übungen gegen emotionale Abhängigkeit</a>, und sie wirkt bei Eifersucht Wunder.</p>`,
+          content: `<p>Eifersucht gedeiht auf Leere: Je weniger eigenes Terrain du hast, desto mehr IST der andere dein Terrain, und desto bedrohlicher wird seine Freiheit. <a href="/de/blog/emotionale-abhaengigkeit-ueberwinden/">Investiere wieder in das, was dir gehört</a>: Freundschaften, Vorhaben, eigener Stolz.</p>`,
         },
         {
           id: 'darueber-reden-in-der-richtigen-richtung',

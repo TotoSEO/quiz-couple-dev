@@ -46,13 +46,13 @@ const article: BlogArticleData = {
         {
           id: 'aanwijzing-1-wat-pijn-doet',
           title: "Aanwijzing 1: wat je het meest pijn doet",
-          content: `<p>Je belangrijkste liefdestaal herken je minder aan wat je blij maakt dan aan wat PIJN doet als het ontbreekt. Kijk naar de verwijten die steeds terugkomen: ‘hij zegt nooit dat...’ (woorden), ‘we doen niks meer samen...’ (tijd), ‘ik doe hier alles...’ (dienstbaarheid), ‘hij is alweer vergeten...’ (cadeaus), ‘we raken elkaar niet meer aan...’ (aanraking). Je favoriete verwijt is je liefdestaal die om eten roept.</p>`,
+          content: `<p><a href="/nl/liefdestaal-test/">Je belangrijkste liefdestaal</a> herken je minder aan wat je blij maakt dan aan wat PIJN doet als het ontbreekt. Kijk naar de verwijten die steeds terugkomen: ‘hij zegt nooit dat...’ (woorden), ‘we doen niks meer samen...’ (tijd), ‘ik doe hier alles...’ (dienstbaarheid), ‘hij is alweer vergeten...’ (cadeaus), ‘we raken elkaar niet meer aan...’ (aanraking). Je favoriete verwijt is je liefdestaal die om eten roept.</p>`,
         },
         {
           id: 'aanwijzing-2-wat-je-geeft',
           title: "Aanwijzing 2: wat je uit jezelf geeft",
           content: `<p>Je geeft standaard wat je zelf graag zou krijgen. Wie steeds complimenten geeft, spreekt ‘woorden’. Wie weekendjes weg regelt, spreekt ‘tijd’. Wie repareert, klaarzet en regelt, spreekt ‘dienstbaarheid’. Kijk wat je partner je het meest geeft: dat is niet wat hij denkt dat jij wilt, maar ZIJN moedertaal, en dat is op zich al een liefdesverklaring.</p>
-<p>Doe de oefening voor jullie allebei, nu even in je hoofd: jouw top 2, zijn of haar top 2. Hebben jullie geen enkele taal gemeen, dan begrijp je waarschijnlijk ineens tien jaar misverstanden! En wil je meer zekerheid dan je intuïtie, laat dan <a href="/nl/liefdestaal-test/">je profiel per liefdestaal</a> opmaken, ieder voor zich natuurlijk.</p>
+<p>Doe de oefening voor jullie allebei, nu even in je hoofd: jouw top 2, zijn of haar top 2. Hebben jullie geen enkele taal gemeen, dan begrijp je waarschijnlijk ineens tien jaar misverstanden!</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 Het misverstand dat bij stellen het vaakst voorkomt</p>
 <p>Twee mensen die veel van elkaar houden, veel geven, en zich allebei te weinig geliefd voelen. Hij doet steeds meer voor haar (zijn taal), zij wacht op woorden (de hare): hij raakt uitgeput, zij droogt uit, en allebei denken ze meer te geven dan ze krijgen! Aan de liefde ligt het niet. Het is een wisselkoersprobleem: jullie betalen allebei in een munt die de ander niet kan omwisselen.</p>
@@ -79,7 +79,7 @@ const article: BlogArticleData = {
           id: 'regel-3-vraag-zonder-schaamte',
           title: "Regel 3: vraag zonder schaamte",
           content: `<p>“Als je me blij wilt maken, zeg dan dingen tegen me, het klinkt stom, maar zo zit ik in elkaar.” Die zin maakt de woorden die volgen GEEN BIT minder waard, wat de mythe ook zegt! Het idee dat ‘als hij van me hield, zou hij het weten’ heeft meer relaties gesloopt dan echte onverenigbaarheid. Niemand raadt een vreemde taal: je moet hem leren.</p>
-<p>Een tip voor het ritme: kies elk één gebaar per week in de taal van de ander, maar één, wel bewust. Na een maand merk je het effect al. Het is hetzelfde principe als <a href="/nl/blog/vragen-om-elkaar-beter-te-leren-kennen/">elkaar met een paar vragen opnieuw ontdekken</a>: een beetje, regelmatig, wint het van één grote avond.</p>`,
+<p>Een tip voor het ritme: kies elk één gebaar per week in de taal van de ander, maar één, wel bewust. Na een maand merk je het effect al.</p>`,
         },
       ],
     },
