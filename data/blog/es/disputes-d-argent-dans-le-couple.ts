@@ -25,7 +25,7 @@ const article: BlogArticleData = {
       id: "por-que-el-dinero-enfada-mas",
       title: "Por qué el dinero provoca más discusiones que el resto",
       content: `<p>En 2009, unos investigadores pidieron a un centenar de parejas que apuntaran cada noche, durante quince días, todas sus discusiones: el tema, la duración, la intensidad, y si se había resuelto. Las discusiones por dinero no eran las más numerosas, los hijos y las tareas iban por delante. <strong>Pero eran las más largas, las más intensas, las que más volvían, y las que menos veces terminaban en un acuerdo.</strong></p>
-<p>Tres años después, otro equipo retomó los datos de más de 4.500 parejas entrevistadas con cinco años de diferencia, y miró qué desacuerdos de la primera entrevista anunciaban un divorcio en la segunda. Los desacuerdos por dinero iban en cabeza, por delante de las tareas, la familia política, el tiempo juntos y el sexo. La guía sobre <a href="/es/blog/dinero-y-pareja/">el dinero en la pareja</a> parte de ahí.</p>
+<p>Tres años después, otro equipo retomó los datos de más de 4.500 parejas entrevistadas con cinco años de diferencia, y miró qué desacuerdos de la primera entrevista anunciaban un divorcio en la segunda. <a href="/es/blog/dinero-y-pareja/">Los desacuerdos por dinero iban en cabeza</a>, por delante de las tareas, la familia política, el tiempo juntos y el sexo.</p>
 <p>¿Por qué el dinero, y no el resto? Porque una discusión sobre las tareas habla de las tareas. Una discusión sobre el dinero habla de todo lo demás, y eso es lo que la hace tan difícil de terminar.</p>`,
     },
     {
@@ -33,7 +33,7 @@ const article: BlogArticleData = {
       title: "Lo que se esconde detrás",
       content: `<p>Cuando discutís por una compra de 200 €, no discutís por 200 €. Discutís por una de estas cuatro cosas:</p>
 <ul>
-<li><strong>El poder:</strong> quién decide. ¿El que gana más tiene más voz? ¿El que compró sin avisar tomó solo una decisión de dos? El artículo <a href="/es/blog/mi-pareja-gana-mas-que-yo/">mi pareja gana más que yo</a> habla de ese deslizamiento.</li>
+<li><strong>El poder:</strong> quién decide. ¿<a href="/es/blog/mi-pareja-gana-mas-que-yo/">El que gana más</a> tiene más voz? ¿El que compró sin avisar tomó solo una decisión de dos?</li>
 <li><strong>La seguridad:</strong> el que tiene miedo de que falte ve cada gasto como un riesgo. El que se siente tranquilo ve cada negativa como una privación. Los dos tienen miedo, no de lo mismo.</li>
 <li><strong>El reconocimiento:</strong> « siempre pago yo » no significa que el otro no pague nada. Significa « no ves lo que hago ».</li>
 <li><strong>La infancia:</strong> la madre que lo contaba todo, el padre que se arruinó, las discusiones en la mesa por las facturas. Cada uno llega con un modelo, y cree que es la norma.</li>
@@ -45,8 +45,8 @@ const article: BlogArticleData = {
       title: "Las cinco discusiones que todas las parejas conocen",
       content: `<ul>
 <li><strong>La compra sin avisar:</strong> una bici, un móvil, una chaqueta, descubiertos después. Lo que duele no es el precio, es encontrarse ante el hecho consumado. La solución tiene nombre: una cantidad a partir de la cual se avisa, fijada entre los dos.</li>
-<li><strong>« Gastas demasiado »:</strong> la discusión del ahorrador y el gastador, que vuelve a empezar porque « demasiado » no significa lo mismo a los dos lados. El artículo <a href="/es/blog/mi-pareja-gasta-demasiado/">mi pareja gasta demasiado, o demasiado poco</a> da la prueba que lo zanja y las reglas que calman.</li>
-<li><strong>« Siempre pago yo »:</strong> en el restaurante, para los regalos, para la compra. A menudo verdad en euros, a menudo falso en conjunto: el otro hace lo que no se ve en el extracto. <a href="/es/blog/como-repartir-los-gastos-en-pareja/">Cómo repartir los gastos en pareja</a> pone las dos columnas sobre la mesa.</li>
+<li><strong>« Gastas demasiado »:</strong> <a href="/es/blog/mi-pareja-gasta-demasiado/">la discusión del ahorrador y el gastador</a>, que vuelve a empezar porque « demasiado » no significa lo mismo a los dos lados.</li>
+<li><strong>« <a href="/es/blog/como-repartir-los-gastos-en-pareja/">Siempre pago yo</a> »:</strong> en el restaurante, para los regalos, para la compra. A menudo verdad en euros, a menudo falso en conjunto: el otro hace lo que no se ve en el extracto.</li>
 <li><strong>El dinero que se da a la familia:</strong> un préstamo al hermano, una transferencia a los padres, un regalo que se considera demasiado grande. Es la discusión en la que cada uno defiende a los suyos, y hace falta una regla antes de que llegue: a partir de qué cantidad se decide entre los dos.</li>
 <li><strong>El ahorro:</strong> uno quiere apartar, el otro quiere vivir. Los dos tienen razón, y sin una cantidad fijada el día de la nómina, la discusión vuelve cada mes.</li>
 </ul>`,
@@ -62,13 +62,13 @@ const article: BlogArticleData = {
 <li><strong>Las frases en « yo »:</strong> « me siento sola con las facturas », « tengo miedo de no llegar si pierdes el trabajo », « tengo la sensación de pedir permiso ». Nada de « eres », nada de « siempre haces ». Cada uno dice lo que el dinero le hace, y ahí es donde se descubre el tema de verdad.</li>
 <li><strong>Una decisión escrita:</strong> una regla, una sola, en una frase. « Nos avisamos por encima de 150 €. » « Apartamos 300 € el día 1. » « El préstamo a tu hermana, lo decidimos entre los dos. » Sin decisión, la discusión vuelve. Con ella, tiene un sitio donde pararse.</li>
 </ol>
-<p>Y para que las discusiones no tengan ya ocasión de nacer, la cita mensual de dinero, en frío, de la que habla el artículo sobre <a href="/es/blog/hablar-de-dinero-en-pareja/">cómo hablar de dinero en pareja</a>: lo que se dice un domingo por la mañana con un café no se grita un martes por la noche.</p>`,
+<p>Y para que las discusiones no tengan ya ocasión de nacer, <a href="/es/blog/hablar-de-dinero-en-pareja/">una cita mensual de dinero, en frío</a>, suele bastar: lo que se dice un domingo por la mañana con un café no se grita un martes por la noche.</p>`,
     },
     {
       id: "cuando-no-basta",
       title: "Cuando no basta",
       content: `<p>Si la misma discusión vuelve cada semana desde hace meses, si degenera cada vez, si uno de los dos esconde ya sus gastos para evitar la escena, el método no bastará, porque ya no se trata de dinero. <strong>El dinero se ha convertido en el terreno donde se juega otra cosa</strong>: un rencor, un desequilibrio, una falta de confianza.</p>
-<p>En ese caso, dos pistas. La primera: hacer todas las preguntas de dinero en frío, cada uno por su lado, y comparar. La <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-argent">evaluación de pareja, cada uno en su móvil</a>, dedica todo un ámbito al dinero, y otro a las discusiones, a cómo se desencadenan y cómo terminan: el informe muestra los dos uno al lado del otro, sin que nadie haya tenido que volver a sacar el tema. La segunda, si cada intento acaba a gritos: un tercero. El artículo sobre <a href="/es/blog/terapia-de-pareja/">la terapia de pareja</a> explica cómo funciona, y el dinero es uno de los tres motivos más frecuentes por los que las parejas acuden.</p>
+<p>En ese caso, dos pistas. La primera: hacer todas las preguntas de dinero en frío, <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-argent">cada uno por su lado, y comparar</a>. La segunda, si cada intento acaba a gritos: <a href="/es/blog/terapia-de-pareja/">pedir ayuda a un tercero</a>.</p>
 <a href="/es/blog/dinero-y-pareja/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Dinero y pareja: cómo gestionar el dinero a dos sin que acabe en discusión</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -29,7 +29,7 @@ const article: BlogArticleData = {
 <li><strong>C'est de l'infidélité financière :</strong> un achat caché, ou dont on a menti sur le prix ; une dette, un crédit à la consommation, un découvert que l'autre ne connaît pas ; un compte, une épargne, des placements dont l'autre ignore l'existence ; de l'argent prêté ou donné à sa famille sans le dire ; un salaire ou une prime dont on a caché le montant ; des jeux d'argent.</li>
 <li><strong>Ce n'en est pas :</strong> un compte personnel dont l'autre connaît l'existence, même s'il n'en voit pas les mouvements ; l'argent de poche qu'on a décidé à deux de ne pas se justifier ; une surprise qu'on cache quelques semaines pour un cadeau ; des économies d'avant le couple, déclarées une fois.</li>
 </ul>
-<p>La différence est simple : l'autre sait. Un jardin secret est un endroit dont l'autre connaît la porte, même s'il n'y entre pas. Une cachette, c'est une porte qu'il ne sait pas exister. Beaucoup de disputes sur ce sujet tombent dès que cette différence est dite, et le dossier sur <a href="/blog/argent-et-couple/">l'argent dans le couple</a> conseille de la poser avant qu'il y ait quoi que ce soit à cacher.</p>`,
+<p>La différence est simple : l'autre sait. Un jardin secret est un endroit dont l'autre connaît la porte, même s'il n'y entre pas. Une cachette, c'est une porte qu'il ne sait pas exister. Beaucoup de disputes sur ce sujet tombent dès que cette différence est dite.</p>`,
     },
     {
       id: "a-quel-point-c-est-frequent",
@@ -50,7 +50,7 @@ const article: BlogArticleData = {
       title: "Pourquoi on cache de l'argent à la personne qu'on aime",
       content: `<p>Personne ne cache de l'argent par plaisir. On cache pour l'une de ces quatre raisons, et elle change tout pour la suite :</p>
 <ul>
-<li><strong>La peur du jugement :</strong> on sait que l'autre va dire « encore ? », alors on ne dit rien. C'est la raison la plus fréquente, et elle en dit autant sur celui qui juge que sur celui qui cache. L'article <a href="/blog/mon-conjoint-depense-trop/">mon conjoint dépense trop, ou trop peu</a> parle de ce couple-là.</li>
+<li><strong>La peur du jugement :</strong> on sait que l'autre va dire « encore ? », alors on ne dit rien. C'est la raison la plus fréquente, et elle en dit autant sur celui qui juge que sur celui qui cache.</li>
 <li><strong>La honte :</strong> une dette qu'on n'arrive pas à rembourser, un crédit pris pour boucher un trou, des achats dont on a honte soi-même. On cache à l'autre ce qu'on n'arrive pas à se regarder.</li>
 <li><strong>L'indépendance :</strong> un peu d'argent à soi, « au cas où », parce qu'on a vu sa mère sans rien après le divorce, ou parce qu'on a déjà vécu une séparation où tout était au nom de l'autre. C'est une raison respectable, qui aurait dû être dite.</li>
 <li><strong>Le contrôle de l'autre :</strong> quand l'un des deux surveille chaque euro, interdit, exige les tickets de caisse, l'autre finit par cacher pour respirer. Dans ce cas, le mensonge est un symptôme, et le problème est ailleurs : dans ce contrôle, qui est l'un des signes d'une <a href="/test-emprise-psychologique/">relation sous emprise</a> quand il s'étend au reste.</li>
@@ -79,7 +79,7 @@ const article: BlogArticleData = {
 <li><strong>La liste complète :</strong> avant toute chose, demandez tout. Pas « c'est tout ? » suivi d'un « oui » qu'on découvrira faux dans un mois. La liste, avec les montants, écrite si besoin. Ce qui détruit la confiance, ce n'est pas la première découverte, c'est la deuxième.</li>
 <li><strong>La pause :</strong> 24 heures, et un rendez-vous. On ne décide rien à chaud, ni de partir, ni de pardonner.</li>
 <li><strong>Le pourquoi :</strong> au rendez-vous, avant les chiffres, la raison. Peur, honte, indépendance, contrôle. Elle change tout : une dette cachée par honte et un compte secret pour préparer un départ ne demandent pas la même réponse.</li>
-<li><strong>Ce qui change :</strong> une règle, écrite. Les relevés partagés pendant six mois, une somme au-delà de laquelle on se prévient, un rendez-vous d'argent mensuel, et le remboursement de la dette, à deux ou pas. L'article sur <a href="/blog/parler-d-argent-en-couple/">la façon de parler d'argent en couple</a> donne le cadre de ce rendez-vous.</li>
+<li><strong>Ce qui change :</strong> une règle, écrite. Les relevés partagés pendant six mois, une somme au-delà de laquelle on se prévient, <a href="/blog/parler-d-argent-en-couple/">un rendez-vous d'argent mensuel</a>, et le remboursement de la dette, à deux ou pas.</li>
 </ol>
 <p>Et un point à ne pas oublier si vous êtes mariés : en cas de divorce, un bien commun caché à l'autre lors du partage expose celui qui l'a caché à en perdre sa part. C'est rarement là qu'on en est, mais ça dit à quel point la loi prend le sujet au sérieux.</p>`,
     },
@@ -92,7 +92,7 @@ const article: BlogArticleData = {
 <li><strong>Le montant exact :</strong> pas « un peu », pas « quelques centaines ». Le chiffre. Minorer en avouant, c'est mentir une seconde fois.</li>
 <li><strong>Sans plaider :</strong> « je t'ai caché un crédit de 4 000 €, je ne l'ai pas dit parce que j'avais honte, et je suis prêt à ce qu'on regarde tout ensemble » suffit. Les « mais toi aussi » et les « tu m'y as poussé » viendront peut-être plus tard, pas ce soir-là.</li>
 </ul>
-<p>La confiance se reconstruit, mais pas vite, et pas toute seule : elle se reconstruit avec des relevés ouverts et des mois sans surprise. Pour mesurer où elle en est des deux côtés, le site a <a href="/test-confiance-couple/">un test sur la confiance dans le couple</a>, et l'<a href="/evaluation-de-couple/" data-bilan-src="article-argent">évaluation de couple, à faire chacun sur son téléphone</a>, met l'argent et la confiance dans le même rapport : on y voit, question par question, où chacun en est sans que personne n'ait à rouvrir le sujet. Et si chaque conversation sur ce qui s'est passé finit en cris, l'article sur <a href="/blog/therapie-de-couple/">la thérapie de couple</a> explique comment un tiers aide à sortir de la boucle.</p>
+<p>La confiance se reconstruit, mais pas vite, et pas toute seule : elle se reconstruit avec des relevés ouverts et des mois sans surprise. Et si chaque conversation sur ce qui s'est passé finit en cris, <a href="/blog/therapie-de-couple/">un tiers aide à sortir de la boucle</a>.</p>
 <a href="/blog/argent-et-couple/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Argent et couple : comment gérer l'argent à deux sans que ça finisse en dispute</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

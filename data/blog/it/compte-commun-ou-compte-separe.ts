@@ -11,7 +11,7 @@ const article: BlogArticleData = {
   publishedAt: "2027-02-15T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Conto cointestato, conti separati, o tutti e due? Le tre formule, a cosa impegna davvero un conto cointestato, cosa ha trovato un esperimento su 230 coppie, e le domande per scegliere in due.",
-  introduction: `<p>Conto cointestato o conti separati non è una scelta tra fiducia e diffidenza. <strong>È una scelta tra tre modi di organizzare i soldi, ognuno con i suoi vantaggi, le sue trappole, e il suo momento nella vita di una coppia.</strong> Molti cominciano con conti separati, aprono un conto comune quando vanno a vivere insieme e mettono tutto in comune al primo figlio.</p>
+  introduction: `<p>Conto cointestato o conti separati non è una scelta tra fiducia e diffidenza. <strong>È una scelta tra tre <a href="/it/blog/soldi-e-coppia/">modi di organizzare i soldi</a>, ognuno con i suoi vantaggi, le sue trappole, e il suo momento nella vita di una coppia.</strong> Molti cominciano con conti separati, aprono un conto comune quando vanno a vivere insieme e mettono tutto in comune al primo figlio.</p>
 <p>Ecco le tre formule, a cosa impegna un conto cointestato, cosa ne dice la ricerca, e le domande da farsi per scegliere la vostra.</p>`,
   quickSummary: [
     "Tre formule: tutto in comune, un conto comune per le spese della coppia con un conto personale ciascuno, o ognuno il suo conto. La seconda è quella che cresce di più.",
@@ -26,10 +26,10 @@ const article: BlogArticleData = {
       title: "Le tre formule, e per chi funzionano",
       content: `<ul>
 <li><strong>Tutto in comune:</strong> un solo conto, due carte, i due stipendi dentro. Per le coppie che non vogliono fare i conti e vedono i soldi come quelli della famiglia. È la formula della maggior parte delle coppie sposate e con figli. La trappola: ogni spesa è visibile all'altro, e chi guadagna meno finisce per chiedere il permesso senza che nessuno glielo abbia mai imposto.</li>
-<li><strong>Un conto comune più uno a testa:</strong> ognuno versa una cifra sul conto della coppia, che paga l'affitto, la spesa, i figli, le vacanze. Il resto del suo stipendio resta sul suo conto, per quello che vuole. È la formula che cresce di più, soprattutto sotto i quarant'anni, perché risolve il problema delle altre due: si condivide senza sorvegliarsi. La trappola: decidere quanto versa ciascuno, il che riporta alla questione di <a href="/it/blog/come-dividere-le-spese-in-coppia/">come dividere le spese in coppia</a>.</li>
+<li><strong>Un conto comune più uno a testa:</strong> ognuno versa una cifra sul conto della coppia, che paga l'affitto, la spesa, i figli, le vacanze. Il resto del suo stipendio resta sul suo conto, per quello che vuole. È la formula che cresce di più, soprattutto sotto i quarant'anni, perché risolve il problema delle altre due: si condivide senza sorvegliarsi. La trappola: <a href="/it/blog/come-dividere-le-spese-in-coppia/">decidere quanto versa ciascuno</a>.</li>
 <li><strong>Ognuno il suo conto:</strong> niente conto comune, si paga a turno o ci si restituisce i soldi. Per le coppie che non vivono insieme, quelle che cominciano, e quelle che hanno già vissuto una separazione complicata. La trappola: richiede di contare, e il giorno in cui uno guadagna molto di più o smette di lavorare, non regge più.</li>
 </ul>
-<p>Nessuna è migliore in sé. La guida sui <a href="/it/blog/soldi-e-coppia/">soldi nella coppia</a> lo ripete: la formula giusta è quella scelta in due, sapendo cosa comporta.</p>`,
+<p>Nessuna è migliore in sé: la formula giusta è quella scelta in due, sapendo cosa comporta.</p>`,
     },
     {
       id: "a-cosa-impegna-un-conto-cointestato",
@@ -47,28 +47,27 @@ const article: BlogArticleData = {
       id: "cosa-dice-la-ricerca",
       title: "Cosa dice la ricerca",
       content: `<p>Per molto tempo si è letto che le coppie che mettono tutto in comune sono più felici, senza sapere se era il conto a rendere felici o le coppie felici ad aprire un conto. Nel 2023, quattro ricercatori americani hanno tagliato la testa al toro alla maniera delle sperimentazioni sui farmaci: <strong>230 coppie fidanzate o sposate da poco, sorteggiate per mettere tutto in comune, tenere conti separati, o fare come volevano</strong>, e seguite per due anni.</p>
-<p>Risultato: le coppie assegnate al conto comune hanno mantenuto una relazione di qualità pari a quella di partenza, mentre gli altri due gruppi hanno visto calare la loro, come succede di regola nei primi anni. Quelle del conto comune dicevano di sentirsi più « nella stessa squadra », e litigavano meno per i soldi. Non perché il conto faccia miracoli: perché obbliga a parlare delle spese e a decidere insieme.</p>
+<p>Risultato: le coppie assegnate al conto comune hanno mantenuto una relazione di qualità pari a quella di partenza, mentre gli altri due gruppi hanno visto calare la loro, come succede di regola nei primi anni. Quelle del conto comune dicevano di sentirsi più « nella stessa squadra », e litigavano meno per i soldi. Non perché il conto faccia miracoli: perché obbliga a <a href="/it/blog/parlare-di-soldi-in-coppia/">parlare delle spese</a> e a decidere insieme.</p>
 <p>Quello che lo studio non dice è che funzioni per tutti. Riguardava coppie giovani con redditi vicini. Con una grande differenza di stipendio, un debito da una parte, o uno spendaccione e un risparmiatore, il conto comune può anche diventare il luogo della sorveglianza, ed è lì che la formula dei tre conti torna utile.</p>`,
     },
     {
       id: "come-scegliere",
       title: "Come scegliere, in due",
-      content: `<p>Cinque domande, da farsi ognuno per conto suo prima di confrontare:</p>
+      content: `<p>Cinque domande, da farsi <a href="/it/valutazione-di-coppia/" data-bilan-src="article-argent">ognuno per conto suo prima di confrontare</a>:</p>
 <ul>
 <li><strong>Voglio che l'altro veda ogni mia spesa?</strong> Se la risposta è no, non è diffidenza, è un bisogno di autonomia, e serve un conto proprio.</li>
 <li><strong>Mi mette a disagio guadagnare meno, o di più?</strong> Con una grande differenza, tutto in comune protegge chi guadagna meno, ma può farlo sentire mantenuto. Il conto comune in proporzione, con un conto personale, spesso risolve entrambe le cose.</li>
 <li><strong>Uno di noi ha debiti, o un passato bancario complicato?</strong> Il conto cointestato impegna tutti e due: si aspetta di aver sistemato quello.</li>
 <li><strong>Cosa paghiamo insieme, esattamente?</strong> Affitto e spesa, è ovvio. Il cellulare, la macchina, i regali alla famiglia di uno, i vestiti dei bambini, meno. Fate la lista.</li>
 <li><strong>Cosa faremmo se uno di noi smettesse di lavorare per sei mesi?</strong> La risposta dice tutto della formula che vi serve.</li>
-</ul>
-<p>Se non riuscite a farvi queste domande senza che si scaldi, l'articolo su <a href="/it/blog/parlare-di-soldi-in-coppia/">come parlare di soldi in coppia</a> dà la cornice, e la prima delle cento domande della <a href="/it/valutazione-di-coppia/" data-bilan-src="article-argent">valutazione di coppia, ognuno sul proprio telefono</a>, è proprio quella: tutto in comune, un conto per la coppia, o ognuno i suoi soldi. Vedrete nel rapporto se avete risposto allo stesso modo.</p>`,
+</ul>`,
     },
     {
       id: "quando-cambiare",
       title: "Quando cambiare formula",
       content: `<p>La scelta non è definitiva, e cambia quasi sempre in tre momenti:</p>
 <ul>
-<li><strong>Andare a vivere insieme:</strong> è lì che compaiono le prime vere spese comuni, e che i conti separati cominciano a pesare. Molti aprono il conto comune in quel momento, e il <a href="/it/test-andare-a-vivere-insieme/">test per sapere se siete pronti a vivere insieme</a> mette i soldi tra le sue domande.</li>
+<li><strong><a href="/it/test-andare-a-vivere-insieme/">Andare a vivere insieme</a>:</strong> è lì che compaiono le prime vere spese comuni, e che i conti separati cominciano a pesare. Molti aprono il conto comune in quel momento.</li>
 <li><strong>Il primo figlio:</strong> le spese esplodono, uno dei due spesso riduce l'orario di lavoro, e la divisione in proporzione mostra i suoi limiti. È il momento in cui il maggior numero di coppie passa a tutto in comune.</li>
 <li><strong>Il matrimonio:</strong> perché il regime cambia quello che è di chi, e il conto cointestato prende un altro senso quando si è sposati in comunione dei beni.</li>
 </ul>

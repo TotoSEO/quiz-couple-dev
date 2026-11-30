@@ -43,18 +43,18 @@ const article: BlogArticleData = {
       content: `<p>Chiudi gli occhi due minuti e immagina seriamente questo: parte per un intero weekend, con gli amici, in un posto senza campo. Nessuna notizia dal venerdì sera alla domenica sera. Niente di inquietante, niente di nascosto, solo silenzio.</p>
 <p>Ora osserva cosa ti scatena. Non quello che vorresti provare: quello che provi davvero, adesso, solo a immaginarlo.</p>
 <p><strong>Scenario A:</strong> non ti entusiasma, ti mancherà, ma vedi già cosa faresti del tuo weekend. Una serata con tua sorella, dormire fino a tardi, quella cosa che rimandi da settimane. La domenica sera saresti contenta di ritrovarlo e di raccontarvi tutto.</p>
-<p><strong>Scenario B:</strong> solo a pensarci ti si stringe lo stomaco. Due giorni senza sapere? Sai già che controlleresti il telefono ogni dieci minuti, che il tuo weekend sarebbe una sala d'attesa, e che domenica ce l'avresti con lui, mentre ce l'hai con te per avercela con lui.</p>
-<p>Hai appena misurato una cosa precisa: la parte del tuo attaccamento che è sicurezza e quella che è paura. Lo scenario B, a quel livello, non è più amore che trabocca, è un sistema d'allarme che ha preso i comandi. I <a href="/it/blog/sintomi-dipendenza-affettiva/">sintomi della dipendenza affettiva</a> dettagliano quel sistema pezzo per pezzo, se vuoi verificare più finemente.</p>`,
+<p><strong>Scenario B:</strong> solo a pensarci ti si stringe lo stomaco. Due giorni senza sapere? Sai già che <a href="/it/blog/sintomi-dipendenza-affettiva/">controlleresti il telefono ogni dieci minuti</a>, che il tuo weekend sarebbe una sala d'attesa, e che domenica ce l'avresti con lui, mentre ce l'hai con te per avercela con lui.</p>
+<p>Hai appena misurato una cosa precisa: la parte del tuo attaccamento che è sicurezza e quella che è paura. Lo scenario B, a quel livello, non è più amore che trabocca, è un sistema d'allarme che ha preso i comandi.</p>`,
     },
     {
       id: 'i-due-convivono',
       title: "Il caso più frequente: entrambi insieme",
       content: `<p>Ora la sfumatura che conta di più: nella vita vera non è quasi mai l'uno o l'altro. <strong>Si può amare sinceramente qualcuno E amarlo in modo dipendente.</strong> L'amore è reale, il partner è scelto bene, è il modo di amare a essere intrappolato.</p>
 <p>Come capirlo? Guarda cosa amplifica la tua relazione. Un amore sicuro amplifica il tuo meglio: osi di più, ridi più facilmente. Un attaccamento dipendente amplifica le tue paure: sorvegli tutto, ti scusi di continuo, e a poco a poco ti rimpicciolisci. Stessa persona, forse stesso amore, ma due direzioni opposte.</p>
-<p>Ed è un'ottima notizia, in fondo. Perché se il problema non è la persona ma il modo di attaccamento, allora non c'è niente da rompere: c'è qualcosa da riparare, in te, per te. E <a href="/it/blog/superare-la-dipendenza-affettiva/">superare la dipendenza affettiva</a> è un percorso segnalato, esercizio dopo esercizio, che funziona benissimo senza lasciare nessuno.</p>
+<p>Ed è un'ottima notizia, in fondo. Perché se il problema non è la persona ma il modo di attaccamento, allora non c'è niente da rompere, ma <a href="/it/blog/superare-la-dipendenza-affettiva/">qualcosa da riparare, in te, per te</a>. E funziona benissimo senza lasciare nessuno.</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 E se fosse solo abitudine?</p>
-<p>Esiste un terzo candidato che si dimentica: l'abitudine. Né la paura del vuoto, né lo slancio verso l'altro, solo il comfort di un quotidiano che gira. Se la tua domanda somiglia più a «lo amo ancora?» che a «perché ho così paura di perderlo?», è meno una storia di dipendenza che una questione di <a href="/it/test-amore-o-abitudine/">amore o abitudine</a>, e quella ha una risposta tutta sua.</p>
+<p>Esiste un terzo candidato che si dimentica: l'abitudine. Né la paura del vuoto, né lo slancio verso l'altro, solo <a href="/it/test-amore-o-abitudine/">il comfort di un quotidiano che gira</a>. Se la tua domanda somiglia più a «lo amo ancora?» che a «perché ho così paura di perderlo?», è meno una storia di dipendenza che una questione di amore o abitudine.</p>
 </aside>`,
     },
     {

@@ -11,7 +11,7 @@ const article: BlogArticleData = {
   publishedAt: "2027-02-27T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Un budget in due richiede un'ora la prima volta e venti minuti al mese dopo. Il metodo in cinque passi, un esempio per una coppia con 3.200 €, la regola 50/30/20, gli strumenti, e cosa fare quando si prestano soldi al partner.",
-  introduction: `<p>Un budget di coppia non è una tabella di vincoli. <strong>È sapere dove vanno i soldi in due, per non dover più indovinare, rimproverarsi, né privarsi per niente.</strong> Le coppie che ne hanno uno litigano meno per i soldi, non perché ne abbiano di più, ma perché sanno cosa resta.</p>
+  introduction: `<p>Un budget di coppia non è una tabella di vincoli. <strong>È <a href="/it/blog/soldi-e-coppia/">sapere dove vanno i soldi in due</a>, per non dover più indovinare, rimproverarsi, né privarsi per niente.</strong> Le coppie che ne hanno uno litigano meno per i soldi, non perché ne abbiano di più, ma perché sanno cosa resta.</p>
 <p>Ecco il metodo in cinque passi, un esempio in cifre per una coppia con 3.200 € al mese, la regola 50/30/20, gli strumenti che funzionano, il fondo di emergenza, e l'appuntamento che fa reggere tutto questo.</p>`,
   quickSummary: [
     "Cinque passi: le entrate, le spese fisse, le spese che variano, il risparmio, e una paghetta per ciascuno. Un'ora la prima volta, venti minuti al mese dopo.",
@@ -25,7 +25,7 @@ const article: BlogArticleData = {
       id: "perche-un-budget",
       title: "Perché un budget in due cambia tutto",
       content: `<p>Senza budget, ogni spesa è una trattativa. Possiamo permetterci questo ristorante? Le vacanze sono ragionevoli? Perché hai comprato quello? E siccome nessuno sa cosa resta, ognuno risponde con l'istinto: il risparmiatore dice no, lo spendaccione dice sì, e si ricomincia.</p>
-<p><strong>Con un budget, la domanda cambia: non ci si chiede più « possiamo? », si guarda la riga.</strong> Restano 140 € nel tempo libero questo mese, quindi sì al ristorante, no al weekend. Nessuno ha ceduto, nessuno ha vietato. Ha deciso il budget, e l'avete scritto insieme. È il motivo per cui la guida sui <a href="/it/blog/soldi-e-coppia/">soldi nella coppia</a> lo chiama lo strumento che calma tutto.</p>`,
+<p><strong>Con un budget, la domanda cambia: non ci si chiede più « possiamo? », si guarda la riga.</strong> Restano 140 € nel tempo libero questo mese, quindi sì al ristorante, no al weekend. Nessuno ha ceduto, nessuno ha vietato. Ha deciso il budget, e l'avete scritto insieme.</p>`,
     },
     {
       id: "il-metodo",
@@ -52,7 +52,7 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">320 €</span>di paghetta, 140 per uno e 180 per l'altro, in proporzione ai redditi, senza giustificazione</li>
 </ul>
 </div>
-<p>E come ognuno alimenta queste righe è la questione di <a href="/it/blog/come-dividere-le-spese-in-coppia/">come dividere le spese in coppia</a>: qui, in proporzione, il 44 % per uno e il 56 % per l'altro, con due bonifici automatici verso il conto comune. Se mettete tutto in comune, la questione non si pone, e <a href="/it/blog/conto-cointestato-o-conti-separati/">conto cointestato o conti separati</a> dice quale va con quale budget.</p>`,
+<p>E come ognuno alimenta queste righe è la questione della divisione delle spese: qui, <a href="/it/blog/come-dividere-le-spese-in-coppia/">in proporzione</a>, il 44 % per uno e il 56 % per l'altro, con due bonifici automatici verso il conto comune. Se <a href="/it/blog/conto-cointestato-o-conti-separati/">mettete tutto in comune</a>, la questione non si pone.</p>`,
     },
     {
       id: "la-regola-50-30-20",
@@ -69,14 +69,13 @@ const article: BlogArticleData = {
 <li><strong>L'app di budget:</strong> legge i vostri conti e classifica le spese da sola. Comoda per vedere dove vanno i soldi, meno per decidere in due: mostra, non discute.</li>
 <li><strong>Le buste:</strong> il vecchio metodo, in contanti o in sottoconti: una busta spesa, una uscite, una vacanze. Quando la busta è vuota, ci si ferma. È il metodo che funziona meglio per gli spendaccioni, perché rende visibile il limite.</li>
 </ul>
-<p>E un punto che vale per tutti gli strumenti: <strong>l'appuntamento</strong>. Venti minuti al mese, a data fissa, la prima domenica per esempio, con il budget sotto gli occhi. Si guarda cosa ha sforato, cosa arriva il mese prossimo, e ognuno dice cosa lo preoccupa. Un budget che non si guarda in due è un foglio di calcolo in più. L'articolo su <a href="/it/blog/parlare-di-soldi-in-coppia/">come parlare di soldi in coppia</a> spiega come fissare quell'appuntamento senza che diventi una seccatura.</p>`,
+<p>E un punto che vale per tutti gli strumenti: <strong>l'appuntamento</strong>. <a href="/it/blog/parlare-di-soldi-in-coppia/">Venti minuti al mese, a data fissa</a>, la prima domenica per esempio, con il budget sotto gli occhi. Si guarda cosa ha sforato, cosa arriva il mese prossimo, e ognuno dice cosa lo preoccupa. Un budget che non si guarda in due è un foglio di calcolo in più.</p>`,
     },
     {
       id: "prestare-soldi-al-partner",
       title: "Prestare soldi al partner",
       content: `<p>Succede in molte coppie che tengono conti separati: uno anticipa una grossa cifra all'altro, per una macchina, un anticipo, un debito di prima. E finisce male più spesso di quanto si creda, non perché l'altro non restituisca, ma perché nessuno ha detto se era un prestito o un regalo.</p>
-<p>Due regole. La prima: <strong>ditelo, in una frase, il giorno stesso</strong>. « Ti presto 3.000 €, me li restituisci quando puoi » non è la stessa cosa di « ti do una mano », e tutte e due sono accettabili se si sa quale delle due è. La seconda, oltre qualche centinaio di euro e se non siete sposati: <strong>un pezzo di carta</strong>, un riconoscimento di debito datato e firmato, con la cifra e il ritmo di restituzione. Sembra freddo tra due persone che si amano. È soprattutto quello che permette di non pensarci più, e di non farne un litigio tra due anni. La guida sui <a href="/it/blog/soldi-e-coppia/">soldi nella coppia</a> ricorda cosa dice la legge, o non dice, per le coppie non sposate.</p>
-<p>Per sapere se vedete il risparmio allo stesso modo, una priorità assoluta per uno e « bisogna godersela » per l'altro, la <a href="/it/valutazione-di-coppia/" data-bilan-src="article-argent">valutazione di coppia, ognuno sul proprio telefono</a>, fa la domanda a ciascuno, insieme a quella su cosa fareste con 1.000 € piovuti dal cielo. Le due risposte fianco a fianco sono spesso il punto di partenza del primo budget.</p>
+<p>Due regole. La prima: <strong>ditelo, in una frase, il giorno stesso</strong>. « Ti presto 3.000 €, me li restituisci quando puoi » non è la stessa cosa di « ti do una mano », e tutte e due sono accettabili se si sa quale delle due è. La seconda, oltre qualche centinaio di euro e se non siete sposati: <strong>un pezzo di carta</strong>, un riconoscimento di debito datato e firmato, con la cifra e il ritmo di restituzione. Sembra freddo tra due persone che si amano. È soprattutto quello che permette di non pensarci più, e di non farne un litigio tra due anni.</p>
 <a href="/it/blog/soldi-e-coppia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Soldi e coppia: come gestire i soldi in due senza che finisca in litigio</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

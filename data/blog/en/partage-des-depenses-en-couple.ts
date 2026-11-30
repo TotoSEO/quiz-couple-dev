@@ -11,7 +11,7 @@ const article: BlogArticleData = {
   publishedAt: "2027-02-17T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "50/50 seems fair, and only is if you earn the same. The three ways to split expenses as a couple, the proportional calculation with an example, who pays for what, and the costs everyone forgets.",
-  introduction: `<p>Splitting expenses as a couple almost always starts the same way: 50/50, because it's simple and it looks fair. <strong>It is, as long as you earn about the same. As soon as one of you earns clearly more, 50/50 becomes the most unfair of the three methods.</strong></p>
+  introduction: `<p>Splitting expenses as a couple almost always starts the same way: 50/50, because it's simple and it looks fair. <strong>It is, as long as you earn about the same. As soon as <a href="/en/blog/my-partner-earns-more-than-me/">one of you earns clearly more</a>, 50/50 becomes the most unfair of the three methods.</strong></p>
 <p>Here are the three methods with a worked example, what goes into shared expenses and what stays out, the proportional calculation step by step, and the costs people forget when they split.</p>`,
   quickSummary: [
     "Three methods: 50/50, in proportion to income, or without counting with everything pooled. The first is fair with equal incomes, the second as soon as they differ.",
@@ -28,7 +28,7 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>50/50:</strong> $1,250 each. The one earning $2,000 keeps $750 for everything else; the one earning $3,000 keeps $1,750. The first counts every night out, the second goes away for the weekend. It's the method that produces the most money arguments, and nobody understands why, since "it's fair".</li>
 <li><strong>In proportion to income:</strong> the first earns 40% of the couple's income, so pays 40% of shared expenses, $1,000; the second pays 60%, $1,500. That leaves $1,000 for the first and $1,500 for the second: each keeps the same share of their salary, half. It's the method to recommend as soon as incomes differ.</li>
-<li><strong>Without counting, everything pooled:</strong> the $5,000 land in a single account that pays for everything, and $2,500 are left for the rest, together. Nobody calculates. It's the method of most married couples, and it assumes you've settled the question of <a href="/en/blog/joint-account-or-separate-accounts/">joint account or separate accounts</a> first.</li>
+<li><strong>Without counting, everything pooled:</strong> the $5,000 <a href="/en/blog/joint-account-or-separate-accounts/">land in a single account</a> that pays for everything, and $2,500 are left for the rest, together. Nobody calculates. It's the method of most married couples, and it assumes you've settled the question of joint account or separate accounts first.</li>
 </ul>
 <p>There's a fourth way, somewhere in between: the one who earns more pays more, without working it out to the percentage. Rent for one, groceries for the other, and you adjust when it tilts too far. It works in couples who trust each other and don't like spreadsheets.</p>`,
     },
@@ -41,7 +41,7 @@ const article: BlogArticleData = {
 <li><strong>Each person's own:</strong> phone, clothes, sport, nights out with your own friends, gifts to your own family, debts from before the relationship, hobbies the other doesn't share.</li>
 <li><strong>To discuss:</strong> the car mostly used by one of you, health costs, help to your parents, the dog one of you wanted, subscriptions only one of you uses.</li>
 </ul>
-<p>The third list is the one that matters. Every couple settles it its own way, and the only bad choice is not to talk about it. If you don't know how to bring the subject up, the article on <a href="/en/blog/how-to-talk-about-money-with-your-partner/">how to talk about money with your partner</a> gives the questions in order.</p>`,
+<p>The third list is the one that matters. Every couple settles it its own way, and the only bad choice is not to talk about it.</p>`,
     },
     {
       id: "the-proportional-calculation",
@@ -54,7 +54,7 @@ const article: BlogArticleData = {
 <li><strong>Apply the share:</strong> 40% of 2,500 = $1,000; 60% of 2,500 = $1,500.</li>
 <li><strong>Set up an automatic transfer</strong> from each of you to the joint account, the day after payday. And you stop thinking about it.</li>
 </ol>
-<p>A common case: shared expenses are higher than what the lower earner can follow, even proportionally, because the home was chosen on the higher salary. In that case, either you lower the expenses, or the higher earner takes a share above their percentage, and you say so clearly, so it isn't a silent favour that gets paid for later. The article <a href="/en/blog/my-partner-earns-more-than-me/">my partner earns more than me</a> looks at what's at stake at that moment.</p>`,
+<p>A common case: shared expenses are higher than what the lower earner can follow, even proportionally, because the home was chosen on the higher salary. In that case, either you lower the expenses, or the higher earner takes a share above their percentage, and you say so clearly, so it isn't a silent favour that gets paid for later.</p>`,
       tip: "Review the proportions at every change: a raise, part-time work, unemployment, parental leave. A split worked out three years ago on salaries that have since changed is the quietest source of resentment in a couple.",
     },
     {
@@ -62,13 +62,13 @@ const article: BlogArticleData = {
       title: "The tools: app, joint account or notebook",
       content: `<p>For everyday expenses as a couple (a restaurant, the weekend groceries, a train ticket), <strong>an expense-splitting app</strong> does the job very well: each of you logs what you paid, the app says who owes whom how much at the end of the month, and you settle up in one transfer. You can set a percentage so the split is proportional on its own. It's the tool of couples who keep separate accounts.</p>
 <p>For rent, utilities and everything that falls due every month, the app quickly becomes a chore. A <strong>joint account fed by two automatic transfers</strong>, calculated proportionally, is simpler: everything comes out of it, and nobody owes anybody anything.</p>
-<p>And some couples do all of this in a notebook or a shared spreadsheet, once a month. The tool matters less than the habit of looking together. It's one of the points of the article on <a href="/en/blog/couple-budget/">the couple budget</a>.</p>`,
+<p>And some couples do all of this in a notebook or <a href="/en/blog/couple-budget/">a shared spreadsheet, once a month</a>. The tool matters less than the habit of looking together.</p>`,
     },
     {
       id: "what-people-forget",
       title: "What people forget when they split",
-      content: `<p>Splitting expenses is done in dollars, and that's where it cheats. Because a couple doesn't only share bills: it shares time. Doing the shopping, cooking, handling the paperwork, booking the appointments, staying home with a sick child. <strong>If one pays 60% of the expenses and the other does 80% of the rest, the split isn't 60/40.</strong></p>
-<p>That's often where the sense of unfairness a spreadsheet doesn't show is hiding, and it's what lies behind many arguments that look like they're about money. When you do your accounts, also put on the table who does what, and how long it takes. The guide on <a href="/en/blog/money-and-relationships/">money and relationships</a> comes back to it, and the <a href="/en/relationship-assessment/" data-bilan-src="article-argent">relationship assessment, done on your own phones</a>, asks the two questions side by side: how expenses should be split, in your view, and who does most of the managing of money, bills and paperwork. The two answers, put next to each other, say a lot.</p>
+      content: `<p>Splitting expenses is done in dollars, and that's where it cheats. Because a couple doesn't only share bills: it shares time. Doing the shopping, cooking, <a href="/en/mental-load-test-couples/">handling the paperwork, booking the appointments</a>, staying home with a sick child. <strong>If one pays 60% of the expenses and the other does 80% of the rest, the split isn't 60/40.</strong></p>
+<p>That's often where the sense of unfairness a spreadsheet doesn't show is hiding, and it's what lies behind many arguments that look like they're about money. When you do your accounts, also put on the table who does what, and how long it takes. Ask yourselves two questions: how you think expenses should be split, and who does most of the managing of money, bills and paperwork. The two answers, <a href="/en/relationship-assessment/" data-bilan-src="article-argent">each given on your own</a> and then put side by side, say a lot.</p>
 <a href="/en/blog/money-and-relationships/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Money and relationships: how to manage money as a couple without it ending in a fight</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

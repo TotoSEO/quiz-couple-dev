@@ -11,7 +11,7 @@ const article: BlogArticleData = {
   publishedAt: "2027-02-27T08:30:00+01:00",
   author: AUTHORS['thomas'],
   excerpt: "Ein Budget zu zweit dauert beim ersten Mal eine Stunde und danach zwanzig Minuten im Monat. Die Methode in fünf Schritten, ein Beispiel für ein Paar mit 4 000 €, die 50/30/20-Regel, die Werkzeuge, und was ihr tut, wenn ihr dem Partner Geld leiht.",
-  introduction: `<p>Ein Haushaltsbudget für Paare ist keine Tabelle voller Verbote. <strong>Es heißt zu wissen, wohin das Geld zu zweit geht, damit man nicht mehr raten, sich nichts vorwerfen und auf nichts umsonst verzichten muss.</strong> Paare, die eines haben, streiten weniger übers Geld, nicht weil sie mehr davon haben, sondern weil sie wissen, was übrig ist.</p>
+  introduction: `<p>Ein Haushaltsbudget für Paare ist keine Tabelle voller Verbote. <strong>Es heißt <a href="/de/blog/geld-in-der-beziehung/">zu wissen, wohin das Geld zu zweit geht</a>, damit man nicht mehr raten, sich nichts vorwerfen und auf nichts umsonst verzichten muss.</strong> Paare, die eines haben, streiten weniger übers Geld, nicht weil sie mehr davon haben, sondern weil sie wissen, was übrig ist.</p>
 <p>Hier ist die Methode in fünf Schritten, ein Rechenbeispiel für ein Paar mit 4 000 € im Monat, die 50/30/20-Regel, die Werkzeuge, die funktionieren, der Notgroschen, und der Termin, der das alles zusammenhält.</p>`,
   quickSummary: [
     "Fünf Schritte: die Einkünfte, die Fixkosten, die variablen Kosten, das Sparen, und ein Taschengeld für jeden. Eine Stunde beim ersten Mal, danach zwanzig Minuten im Monat.",
@@ -25,7 +25,7 @@ const article: BlogArticleData = {
       id: "warum-ein-budget",
       title: "Warum ein Budget zu zweit alles ändert",
       content: `<p>Ohne Budget ist jede Ausgabe eine Verhandlung. Können wir uns dieses Restaurant leisten? Ist der Urlaub vernünftig? Warum hast du das gekauft? Und weil niemand weiß, was übrig ist, antwortet jeder aus dem Bauch: Der Sparer sagt nein, der Ausgeber sagt ja, und es geht von vorn los.</p>
-<p><strong>Mit einem Budget ändert sich die Frage: Man fragt nicht mehr „können wir?“, man schaut auf die Zeile.</strong> Es sind noch 140 € für Freizeit übrig diesen Monat, also ja zum Restaurant, nein zum Wochenende. Niemand hat nachgegeben, niemand hat verboten. Das Budget hat entschieden, und ihr habt es zusammen geschrieben. Deshalb nennt der Leitfaden über <a href="/de/blog/geld-in-der-beziehung/">Geld in der Beziehung</a> es das Werkzeug, das alles beruhigt.</p>`,
+<p><strong>Mit einem Budget ändert sich die Frage: Man fragt nicht mehr „können wir?“, man schaut auf die Zeile.</strong> Es sind noch 140 € für Freizeit übrig diesen Monat, also ja zum Restaurant, nein zum Wochenende. Niemand hat nachgegeben, niemand hat verboten. Das Budget hat entschieden, und ihr habt es zusammen geschrieben.</p>`,
     },
     {
       id: "die-methode",
@@ -52,7 +52,7 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">450 €</span>Taschengeld, 200 für den einen und 250 für den anderen, anteilig zum Einkommen, ohne Rechtfertigung</li>
 </ul>
 </div>
-<p>Und wie jeder diese Zeilen füllt, ist die Frage der <a href="/de/blog/kosten-aufteilen-in-der-beziehung/">Kostenaufteilung in der Beziehung</a>: hier nach Einkommen, 45 % für den einen und 55 % für den anderen, mit zwei Daueraufträgen aufs Gemeinschaftskonto. Wenn ihr alles zusammenlegt, stellt sich die Frage nicht, und <a href="/de/blog/gemeinschaftskonto-oder-getrennte-konten/">Gemeinschaftskonto oder getrennte Konten</a> sagt, welches Modell zu welchem Budget passt.</p>`,
+<p>Und wie jeder diese Zeilen füllt, ist die Frage der Kostenaufteilung: hier <a href="/de/blog/kosten-aufteilen-in-der-beziehung/">nach Einkommen</a>, 45 % für den einen und 55 % für den anderen, mit zwei Daueraufträgen aufs Gemeinschaftskonto. Wenn ihr <a href="/de/blog/gemeinschaftskonto-oder-getrennte-konten/">alles zusammenlegt</a>, stellt sich die Frage nicht.</p>`,
     },
     {
       id: "die-50-30-20-regel",
@@ -69,14 +69,13 @@ const article: BlogArticleData = {
 <li><strong>Die Budget-App:</strong> Sie liest eure Konten und sortiert die Ausgaben von selbst. Praktisch, um zu sehen, wohin das Geld geht, weniger, um zu zweit zu entscheiden: Sie zeigt, sie diskutiert nicht.</li>
 <li><strong>Die Umschläge:</strong> die alte Methode, in bar oder als Unterkonten: ein Umschlag für Einkäufe, einer fürs Ausgehen, einer für den Urlaub. Wenn der Umschlag leer ist, hört man auf. Es ist die Methode, die bei Ausgebern am besten funktioniert, weil sie die Grenze sichtbar macht.</li>
 </ul>
-<p>Und ein Punkt, der alle Werkzeuge aufwiegt: <strong>der Termin</strong>. Zwanzig Minuten im Monat, an einem festen Datum, dem ersten Sonntag zum Beispiel, mit dem Budget vor Augen. Man schaut, was überschritten wurde, was nächsten Monat kommt, und jeder sagt, was ihn beschäftigt. Ein Budget, das man nicht zu zweit anschaut, ist nur eine weitere Tabelle. Der Artikel über <a href="/de/blog/ueber-geld-reden-in-der-beziehung/">Über Geld reden in der Beziehung</a> erklärt, wie man diesen Termin setzt, ohne dass er zur Pflicht wird.</p>`,
+<p>Und ein Punkt, der alle Werkzeuge aufwiegt: <strong>der Termin</strong>. <a href="/de/blog/ueber-geld-reden-in-der-beziehung/">Zwanzig Minuten im Monat, an einem festen Datum</a>, dem ersten Sonntag zum Beispiel, mit dem Budget vor Augen. Man schaut, was überschritten wurde, was nächsten Monat kommt, und jeder sagt, was ihn beschäftigt. Ein Budget, das man nicht zu zweit anschaut, ist nur eine weitere Tabelle.</p>`,
     },
     {
       id: "dem-partner-geld-leihen",
       title: "Dem Partner Geld leihen",
       content: `<p>Das passiert in vielen Paaren mit getrennten Konten: Einer streckt dem anderen eine größere Summe vor, für ein Auto, Eigenkapital, eine Schuld von früher. Und es endet öfter schlecht, als man denkt, nicht weil der andere nicht zurückzahlt, sondern weil niemand gesagt hat, ob es ein Darlehen oder ein Geschenk war.</p>
-<p>Zwei Regeln. Die erste: <strong>Sagt es, in einem Satz, am selben Tag</strong>. „Ich leihe dir 3 000 €, du gibst sie mir zurück, wenn du kannst“ ist nicht dasselbe wie „ich helfe dir“, und beides ist in Ordnung, solange man weiß, welches es ist. Die zweite, ab ein paar hundert Euro und wenn ihr nicht verheiratet seid: <strong>ein Stück Papier</strong>, ein datiertes und unterschriebenes Schuldanerkenntnis, mit Betrag und Rückzahlungsrhythmus. Es wirkt kalt zwischen zwei Menschen, die sich lieben. Vor allem erlaubt es, nicht mehr daran zu denken, und in zwei Jahren keinen Streit daraus zu machen. Der Leitfaden über <a href="/de/blog/geld-in-der-beziehung/">Geld in der Beziehung</a> erinnert daran, was das Gesetz für unverheiratete Paare sagt, oder nicht sagt.</p>
-<p>Um zu wissen, ob ihr das Sparen gleich seht, absolute Priorität für den einen und „man muss das Leben genießen“ für den anderen, stellt die <a href="/de/beziehungsanalyse/" data-bilan-src="article-argent">Beziehungsanalyse, jeder auf seinem eigenen Handy</a>, jedem die Frage, zusammen mit der, was ihr mit 1 000 € vom Himmel machen würdet. Die beiden Antworten nebeneinander sind oft der Ausgangspunkt des ersten Budgets.</p>
+<p>Zwei Regeln. Die erste: <strong>Sagt es, in einem Satz, am selben Tag</strong>. „Ich leihe dir 3 000 €, du gibst sie mir zurück, wenn du kannst“ ist nicht dasselbe wie „ich helfe dir“, und beides ist in Ordnung, solange man weiß, welches es ist. Die zweite, ab ein paar hundert Euro und wenn ihr nicht verheiratet seid: <strong>ein Stück Papier</strong>, ein datiertes und unterschriebenes Schuldanerkenntnis, mit Betrag und Rückzahlungsrhythmus. Es wirkt kalt zwischen zwei Menschen, die sich lieben. Vor allem erlaubt es, nicht mehr daran zu denken, und in zwei Jahren keinen Streit daraus zu machen.</p>
 <a href="/de/blog/geld-in-der-beziehung/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Geld in der Beziehung: wie ihr das Geld zu zweit regelt, ohne dass es im Streit endet</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

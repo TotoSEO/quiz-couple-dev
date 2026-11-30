@@ -29,7 +29,7 @@ const article: BlogArticleData = {
 <li><strong>È infedeltà finanziaria:</strong> un acquisto nascosto, o sul cui prezzo si è mentito; un debito, un prestito al consumo, uno scoperto che l'altro non conosce; un conto, dei risparmi, degli investimenti di cui l'altro ignora l'esistenza; soldi prestati o regalati alla propria famiglia senza dirlo; uno stipendio o un premio di cui si è nascosto l'importo; il gioco d'azzardo.</li>
 <li><strong>Non lo è:</strong> un conto personale di cui l'altro conosce l'esistenza, anche se non ne vede i movimenti; la paghetta che si è deciso in due di non giustificare; una sorpresa che si nasconde per qualche settimana per un regalo; dei risparmi di prima della coppia, dichiarati una volta.</li>
 </ul>
-<p>La differenza è semplice: l'altro lo sa. Un giardino segreto è un posto di cui l'altro conosce la porta, anche se non entra. Un nascondiglio è una porta che non sa esistere. Molti litigi su questo argomento cadono appena questa differenza viene detta, e la guida sui <a href="/it/blog/soldi-e-coppia/">soldi nella coppia</a> consiglia di fissarla prima che ci sia qualcosa da nascondere.</p>`,
+<p>La differenza è semplice: l'altro lo sa. Un giardino segreto è un posto di cui l'altro conosce la porta, anche se non entra. Un nascondiglio è una porta che non sa esistere. Molti litigi su questo argomento cadono appena questa differenza viene detta.</p>`,
     },
     {
       id: "quanto-e-frequente",
@@ -50,7 +50,7 @@ const article: BlogArticleData = {
       title: "Perché si nascondono soldi alla persona che si ama",
       content: `<p>Nessuno nasconde soldi per piacere. Si nasconde per uno di questi quattro motivi, e il motivo cambia tutto per il seguito:</p>
 <ul>
-<li><strong>La paura del giudizio:</strong> si sa che l'altro dirà « ancora? », quindi non si dice niente. È il motivo più frequente, e dice tanto di chi giudica quanto di chi nasconde. L'articolo <a href="/it/blog/il-mio-partner-spende-troppo/">il mio partner spende troppo, o troppo poco</a> parla di quella coppia.</li>
+<li><strong>La paura del giudizio:</strong> si sa che l'altro dirà « ancora? », quindi non si dice niente. È il motivo più frequente, e dice tanto di chi giudica quanto di chi nasconde.</li>
 <li><strong>La vergogna:</strong> un debito che non si riesce a rimborsare, un prestito preso per tappare un buco, acquisti di cui ci si vergogna da soli. Si nasconde all'altro quello che non si riesce a guardare.</li>
 <li><strong>L'indipendenza:</strong> un po' di soldi propri, « non si sa mai », perché si è vista la propria madre senza niente dopo il divorzio, o perché si è già vissuta una separazione in cui tutto era a nome dell'altro. È un motivo rispettabile, che avrebbe dovuto essere detto.</li>
 <li><strong>Il controllo dell'altro:</strong> quando uno dei due sorveglia ogni euro, vieta, pretende gli scontrini, l'altro finisce per nascondere per respirare. In quel caso, la bugia è un sintomo, e il problema è altrove: in quel controllo, che è uno dei segni di una <a href="/it/test-manipolazione-psicologica-coppia/">relazione di controllo e dipendenza</a> quando si estende al resto.</li>
@@ -79,7 +79,7 @@ const article: BlogArticleData = {
 <li><strong>La lista completa:</strong> prima di tutto, chiedete tutto. Non un « è tutto? » seguito da un « sì » che si scoprirà falso tra un mese. La lista, con le cifre, scritta se serve. Quello che distrugge la fiducia non è la prima scoperta, è la seconda.</li>
 <li><strong>La pausa:</strong> 24 ore, e un appuntamento. Non si decide niente a caldo, né di andarsene, né di perdonare.</li>
 <li><strong>Il perché:</strong> all'appuntamento, prima delle cifre, il motivo. Paura, vergogna, indipendenza, controllo. Cambia tutto: un debito nascosto per vergogna e un conto segreto per preparare una partenza non chiedono la stessa risposta.</li>
-<li><strong>Cosa cambia:</strong> una regola, scritta. Gli estratti conto condivisi per sei mesi, una cifra oltre la quale ci si avvisa, un appuntamento mensile sui soldi, e il rimborso del debito, in due o no. L'articolo su <a href="/it/blog/parlare-di-soldi-in-coppia/">come parlare di soldi in coppia</a> dà la cornice di quell'appuntamento.</li>
+<li><strong>Cosa cambia:</strong> una regola, scritta. Gli estratti conto condivisi per sei mesi, una cifra oltre la quale ci si avvisa, <a href="/it/blog/parlare-di-soldi-in-coppia/">un appuntamento mensile sui soldi</a>, e il rimborso del debito, in due o no.</li>
 </ol>
 <p>E un punto da non dimenticare se siete sposati: in caso di separazione, i beni nascosti all'altro al momento della divisione vengono presi sul serio dai tribunali, e chi li ha nascosti rischia di rimetterci. Raramente si è a quel punto, ma dice quanto la legge prenda sul serio l'argomento.</p>`,
     },
@@ -92,7 +92,7 @@ const article: BlogArticleData = {
 <li><strong>La cifra esatta:</strong> non « un po' », non « qualche centinaio ». Il numero. Abbassare mentre si confessa è mentire una seconda volta.</li>
 <li><strong>Senza difenderti:</strong> « ti ho nascosto un prestito di 4.000 €, non l'ho detto perché mi vergognavo, e sono pronto a guardare tutto insieme » basta. I « ma anche tu » e i « mi ci hai spinto » verranno forse più tardi, non quella sera.</li>
 </ul>
-<p>La fiducia si ricostruisce, ma non in fretta, e non da sola: si ricostruisce con estratti conto aperti e mesi senza sorprese. Per misurare a che punto è dalle due parti, il sito ha <a href="/it/test-fiducia-coppia/">un test sulla fiducia nella coppia</a>, e la <a href="/it/valutazione-di-coppia/" data-bilan-src="article-argent">valutazione di coppia, ognuno sul proprio telefono</a>, mette i soldi e la fiducia nello stesso rapporto: si vede, domanda per domanda, dove sta ciascuno senza che nessuno debba riaprire l'argomento. E se ogni conversazione su quello che è successo finisce a urla, l'articolo sulla <a href="/it/blog/terapia-di-coppia/">terapia di coppia</a> spiega come un terzo aiuta a uscire dal circolo.</p>
+<p>La fiducia si ricostruisce, ma non in fretta, e non da sola: si ricostruisce con estratti conto aperti e mesi senza sorprese. E se ogni conversazione su quello che è successo finisce a urla, <a href="/it/blog/terapia-di-coppia/">un terzo aiuta a uscire dal circolo</a>.</p>
 <a href="/it/blog/soldi-e-coppia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Soldi e coppia: come gestire i soldi in due senza che finisca in litigio</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

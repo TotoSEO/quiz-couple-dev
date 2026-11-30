@@ -195,7 +195,7 @@
       <div class="space-y-4 text-muted-foreground leading-relaxed">
         <p><%- t(ns + ':section5.p1', '') %></p>
         <p><%- t(ns + ':section5.p2', '') %></p>
-        <p><%- t(ns + ':section5.p3', '') %></p>
+        <% if (t(ns + ':section5.p3', '')) { %><p><%- t(ns + ':section5.p3', '') %></p><% } %>
       </div>
     </section>
 

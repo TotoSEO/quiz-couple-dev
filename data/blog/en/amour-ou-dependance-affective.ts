@@ -43,18 +43,18 @@ const article: BlogArticleData = {
       content: `<p>Close your eyes for two minutes and seriously imagine this: he goes away for a whole weekend, with friends, somewhere with no signal. No news from Friday evening to Sunday evening. Nothing worrying, nothing hidden, just silence.</p>
 <p>Now observe what that sets off in you. Not what you'd like to feel: what you actually feel, right now, just imagining it.</p>
 <p><strong>Scenario A:</strong> you're not thrilled, you'll miss him, but you can already see what you'd do with your weekend. An evening with your sister, a lie-in, that thing you've been putting off for weeks. On Sunday evening you'd be happy to see him and swap stories.</p>
-<p><strong>Scenario B:</strong> just thinking about it makes your stomach tighten. Two days without knowing? You already know you'd check your phone every ten minutes, that your weekend would be a waiting room, and that by Sunday you'd resent him, while resenting yourself for resenting him.</p>
-<p>You've just measured something precise: the part of your attachment that is security, and the part that is fear. Scenario B, at that level, isn't overflowing love, it's an alarm system that has taken over the controls. The <a href="/en/blog/emotional-dependency-symptoms/">symptoms of emotional dependency</a> break that system down piece by piece, if you want to check more finely.</p>`,
+<p><strong>Scenario B:</strong> just thinking about it makes your stomach tighten. Two days without knowing? You already know <a href="/en/blog/emotional-dependency-symptoms/">you'd check your phone every ten minutes</a>, that your weekend would be a waiting room, and that by Sunday you'd resent him, while resenting yourself for resenting him.</p>
+<p>You've just measured something precise: the part of your attachment that is security, and the part that is fear. Scenario B, at that level, isn't overflowing love, it's an alarm system that has taken over the controls.</p>`,
     },
     {
       id: 'both-coexist',
       title: "The most common case: both at once",
       content: `<p>Now for the nuance that matters most: in real life it's almost never one or the other. <strong>You can genuinely love someone AND love them in a dependent way.</strong> The love is real, the partner is well chosen, it's the way of loving that is trapped.</p>
 <p>How do you tell? Look at what your relationship amplifies. Secure love amplifies the best in you: you dare more, you laugh more easily. Dependent attachment amplifies your fears: you monitor everything, you apologise constantly, and little by little you shrink. Same person, same love perhaps, but two opposite directions.</p>
-<p>And that's excellent news, in fact. Because if the problem isn't the person but the attachment style, then there's nothing to break: there's something to repair, in you, for you. And <a href="/en/blog/overcome-emotional-dependency/">overcoming emotional dependency</a> is a marked path, exercise by exercise, that works perfectly well without leaving anyone.</p>
+<p>And that's excellent news, in fact. Because if the problem isn't the person but the attachment style, then there's nothing to break: there's <a href="/en/blog/overcome-emotional-dependency/">something to repair, in you, for you</a>. And it works perfectly well without leaving anyone.</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 What if it's just habit?</p>
-<p>There's a third candidate people forget: habit. Neither fear of emptiness nor an impulse towards the other person, just the comfort of a daily life that runs smoothly. If your question sounds more like «do I still love him?» than «why am I so afraid of losing him?», it's less a story of dependency than a question of <a href="/en/love-or-habit-test/">love or habit</a>, and that one has its own answer.</p>
+<p>There's a third candidate people forget: habit. Neither fear of emptiness nor an impulse towards the other person, just the comfort of <a href="/en/love-or-habit-test/">a daily life that runs smoothly</a>. If your question sounds more like «do I still love him?» than «why am I so afraid of losing him?», it's less a story of dependency than a question of love or habit.</p>
 </aside>`,
     },
     {

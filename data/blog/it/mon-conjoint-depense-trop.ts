@@ -26,7 +26,7 @@ const article: BlogArticleData = {
       title: "Perché i risparmiatori sposano gli spendaccioni",
       content: `<p>Nel 2011, tre ricercatori americani hanno chiesto a più di mille persone sposate del loro rapporto con i soldi: spendere fa loro male, o fanno fatica a trattenersi? Poi hanno guardato con chi erano sposate. <strong>I risparmiatori erano più spesso sposati con spendaccioni di quanto il caso avrebbe voluto, e viceversa.</strong> La loro spiegazione: a ognuno non piace il proprio rapporto con i soldi, ed è attratto da qualcuno che sembra avere quello che gli manca, la leggerezza per uno, la sicurezza per l'altro.</p>
 <p>Il problema è il seguito dello studio: più la differenza tra i due era grande, più la coppia litigava per i soldi, e meno si diceva felice. Quello che aveva attirato all'inizio diventa quello che esaspera dopo cinque anni. Lo spendaccione trova l'altro soffocante, il risparmiatore trova l'altro irresponsabile, e ognuno ha l'impressione di essere l'unico adulto di casa.</p>
-<p>Non vuol dire che bisogna mettersi con il proprio doppio. Vuol dire che una coppia risparmiatore-spendaccione deve darsi regole che le altre non hanno bisogno di scrivere, ed è uno dei punti della guida sui <a href="/it/blog/soldi-e-coppia/">soldi nella coppia</a>.</p>`,
+<p>Non vuol dire che bisogna mettersi con il proprio doppio. Vuol dire che una coppia risparmiatore-spendaccione deve darsi regole che le altre non hanno bisogno di scrivere.</p>`,
     },
     {
       id: "differenza-o-problema",
@@ -35,7 +35,7 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>Il mese finisce in rosso</strong>, o il risparmio serve a tappare i buchi.</li>
 <li><strong>Ci sono debiti:</strong> un prestito al consumo, un pagamento a rate che si somma agli altri, uno scoperto che non rientra mai.</li>
-<li><strong>Gli acquisti sono nascosti</strong>, i pacchi arrivano quando l'altro non c'è, gli estratti conto non si mostrano più.</li>
+<li><strong><a href="/it/blog/infedelta-finanziaria/">Gli acquisti sono nascosti</a></strong>, i pacchi arrivano quando l'altro non c'è, gli estratti conto non si mostrano più.</li>
 <li><strong>Le spese della coppia ne risentono:</strong> l'affitto passa dopo gli ordini, le vacanze saltano, l'altro paga più della sua parte senza che sia stato deciso.</li>
 </ul>
 <p>Se nessuna delle quattro è vera, non è che il tuo partner spende troppo. È che spende diversamente da te, con i suoi soldi, e questo si rispetta. Se una sola è vera, è un problema di coppia. Se lo sono tutte e quattro, leggi fino alla fine.</p>
@@ -48,7 +48,7 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>Una cifra, non un aggettivo:</strong> « il mese scorso ci sono stati 480 € di ordini online » è un fatto. Se ne può discutere. « Ordini in continuazione » è un'accusa, ci si difende.</li>
 <li><strong>Quello che fa a te, non quello che è lui:</strong> « quando vedo il conto a zero il 20, non riesco a dormire » apre la conversazione. « Sei un irresponsabile » la chiude.</li>
-<li><strong>Il momento giusto:</strong> non quando arriva il pacco, non quando la carta viene rifiutata. Un momento tranquillo, annunciato: « vorrei che parlassimo di soldi questo weekend ». L'articolo su <a href="/it/blog/parlare-di-soldi-in-coppia/">come parlare di soldi in coppia</a> spiega come fissare quell'appuntamento.</li>
+<li><strong>Il momento giusto:</strong> non quando arriva il pacco, non quando la carta viene rifiutata. Un momento tranquillo, annunciato: « vorrei che <a href="/it/blog/parlare-di-soldi-in-coppia/">parlassimo di soldi</a> questo weekend ».</li>
 <li><strong>E anche il contrario:</strong> se lo spendaccione sei tu, di' cosa ti fa il controllo dell'altro. « Quando guardi il mio scontrino, mi sento come a quindici anni » è una frase che molti risparmiatori non hanno mai sentito, e che li sorprende.</li>
 </ul>`,
       tip: "Chiedete all'altro cosa gli fa spendere, e cosa gli fa tenere. Per molti spendaccioni, comprare calma un'angoscia; per molti risparmiatori, risparmiare calma la stessa angoscia. Scoprirete di avere la stessa paura, con due rimedi opposti.",
@@ -58,7 +58,7 @@ const article: BlogArticleData = {
       title: "Le regole che fanno convivere i due",
       content: `<p>Una coppia risparmiatore-spendaccione non si sistema convertendo l'altro. Si sistema con tre cose scritte:</p>
 <ul>
-<li><strong>Un budget comune:</strong> l'affitto, la spesa, il risparmio, le vacanze, messi giù una volta al mese in due. Il risparmiatore sa che l'essenziale è coperto e respira; lo spendaccione sa cosa resta e smette di farsi riprendere. Il metodo è nell'articolo sul <a href="/it/blog/budget-di-coppia/">budget di coppia</a>.</li>
+<li><strong><a href="/it/blog/budget-di-coppia/">Un budget comune</a>:</strong> l'affitto, la spesa, il risparmio, le vacanze, messi giù una volta al mese in due. Il risparmiatore sa che l'essenziale è coperto e respira; lo spendaccione sa cosa resta e smette di farsi riprendere.</li>
 <li><strong>Una paghetta ciascuno, che l'altro non guarda:</strong> la stessa cifra per i due, o proporzionale ai redditi, su un conto proprio. Lo spendaccione ne fa quello che vuole, il risparmiatore la mette da parte se vuole, e nessuno commenta. È la regola che risolve più litigi, perché toglie le piccole spese dal dibattito.</li>
 <li><strong>Una cifra oltre la quale ci si avvisa:</strong> 100 €, 200 €, 500 €, decidete voi. Sotto, libertà. Sopra, un messaggio prima. Non un permesso: un'informazione, perché nessuno scopra dopo.</li>
 </ul>
@@ -68,8 +68,7 @@ const article: BlogArticleData = {
       id: "quando-va-oltre-la-coppia",
       title: "Quando va oltre la coppia",
       content: `<p>C'è un momento in cui « il mio partner spende troppo » non è più una questione di rapporto con i soldi. Quando gli acquisti sono compulsivi (comprare dà sollievo, poi vergogna, poi si ricomincia), quando ci sono debiti che l'altro scopre, quando gli estratti conto spariscono, quando si tratta di gioco d'azzardo o scommesse online. <strong>A quel punto, il problema non è più tra voi: è nella testa di uno dei due, e si cura</strong>, con un medico, uno psicologo, o un'associazione di consumatori per la parte dei debiti.</p>
-<p>Quello che non funziona a quel punto: sorvegliare, confiscare la carta, fare i conti al posto suo. Dà sollievo al risparmiatore per tre settimane e umilia l'altro, senza risolvere niente. Quello che funziona: nominare il problema senza accusare, e chiedere aiuto in due. E se scopri debiti o acquisti che ti sono stati nascosti, l'articolo sull'<a href="/it/blog/infedelta-finanziaria/">infedeltà finanziaria</a> spiega come si reagisce, e come si ricostruisce dopo.</p>
-<p>Per sapere a che punto siete su questo argomento, senza che la conversazione degeneri, la <a href="/it/valutazione-di-coppia/" data-bilan-src="article-argent">valutazione di coppia, ognuno sul proprio telefono</a>, chiede a ciascuno cosa fa per un acquisto di più di 300 € solo per sé (senza parlarne, avvisando, parlandone prima, decidendo in due) e cosa rappresenta per lui mettere i soldi da parte. Due risposte diverse, lette fianco a fianco, valgono più di un litigio.</p>
+<p>Quello che non funziona a quel punto: sorvegliare, confiscare la carta, fare i conti al posto suo. Dà sollievo al risparmiatore per tre settimane e umilia l'altro, senza risolvere niente. Quello che funziona: nominare il problema senza accusare, e chiedere aiuto in due.</p>
 <a href="/it/blog/soldi-e-coppia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Soldi e coppia: come gestire i soldi in due senza che finisca in litigio</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

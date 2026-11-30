@@ -43,18 +43,18 @@ const article: BlogArticleData = {
       content: `<p>Ferme les yeux deux minutes et imagine sérieusement ceci : il part un week-end entier, entre amis, dans un endroit sans réseau. Aucune nouvelle du vendredi soir au dimanche soir. Rien d'inquiétant, rien de caché, juste... le silence.</p>
 <p>Maintenant, observe ce que ça déclenche en toi. Pas ce que tu aimerais ressentir : ce que tu ressens vraiment, là, rien qu'à l'imaginer.</p>
 <p><strong>Scénario A :</strong> ça ne t'enchante pas, il va te manquer, mais tu vois déjà ce que tu ferais de ton week-end. Une soirée avec ta sœur, la grasse mat', ce truc que tu repousses depuis des semaines. Le dimanche soir, tu serais contente de le retrouver et de tout te raconter.</p>
-<p><strong>Scénario B :</strong> rien que d'y penser, ton ventre se serre. Deux jours sans savoir ? Tu sais déjà que tu vérifierais ton téléphone toutes les dix minutes, que ton week-end serait une salle d'attente, et que dimanche tu lui en voudrais... tout en t'en voulant de lui en vouloir.</p>
-<p>Tu viens de mesurer quelque chose de précis : la part de ton attachement qui est de la sécurité, et celle qui est de la peur. Le scénario B, à ce niveau-là, ce n'est plus de l'amour qui déborde... c'est un système d'alarme qui a pris les commandes. Les <a href="/blog/dependance-affective-symptomes/">symptômes de la dépendance affective</a> détaillent ce système pièce par pièce, si tu veux vérifier plus finement.</p>`,
+<p><strong>Scénario B :</strong> rien que d'y penser, ton ventre se serre. Deux jours sans savoir ? Tu sais déjà que <a href="/blog/dependance-affective-symptomes/">tu vérifierais ton téléphone toutes les dix minutes</a>, que ton week-end serait une salle d'attente, et que dimanche tu lui en voudrais... tout en t'en voulant de lui en vouloir.</p>
+<p>Tu viens de mesurer quelque chose de précis : la part de ton attachement qui est de la sécurité, et celle qui est de la peur. Le scénario B, à ce niveau-là, ce n'est plus de l'amour qui déborde... c'est un système d'alarme qui a pris les commandes.</p>`,
     },
     {
       id: 'les-deux-coexistent',
       title: "Le cas le plus fréquent : les deux à la fois",
       content: `<p>Maintenant, la nuance qui compte le plus : dans la vraie vie, ce n'est presque jamais l'un ou l'autre. <strong>On peut aimer sincèrement quelqu'un ET l'aimer d'une façon dépendante.</strong> L'amour est réel, le partenaire est bien choisi... c'est la manière d'aimer qui est piégée.</p>
 <p>Comment le savoir ? Regarde ce que ta relation amplifie. Un amour sécure amplifie ce que tu as de meilleur : tu oses plus, tu ris plus facilement. Un attachement dépendant amplifie tes peurs : tu surveilles tout, tu t'excuses sans arrêt, et petit à petit tu rétrécis. Même personne, même amour peut-être... mais deux directions opposées.</p>
-<p>Et c'est une excellente nouvelle, en fait. Parce que si le problème n'est pas la personne mais le mode d'attachement, alors il n'y a rien à casser : il y a quelque chose à réparer, chez toi, pour toi. Et <a href="/blog/sortir-de-la-dependance-affective/">sortir de la dépendance affective</a> est un chemin balisé, exercice par exercice, qui se fait très bien sans quitter personne.</p>
+<p>Et c'est une excellente nouvelle, en fait. Parce que si le problème n'est pas la personne mais le mode d'attachement, alors il n'y a rien à casser, mais <a href="/blog/sortir-de-la-dependance-affective/">quelque chose à réparer, chez toi, pour toi</a>. Et ça se fait très bien sans quitter personne.</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 Et si c'était juste de l'habitude ?</p>
-<p>Il existe un troisième candidat qu'on oublie : l'habitude. Ni la peur du vide, ni l'élan vers l'autre... juste le confort d'un quotidien qui roule. Si ta question ressemble plus à « est-ce que je l'aime encore ? » qu'à « pourquoi j'ai si peur de le perdre ? », c'est moins une histoire de dépendance qu'une question d'<a href="/test-amour-ou-habitude/">amour ou d'habitude</a>, et celle-là a sa propre réponse.</p>
+<p>Il existe un troisième candidat qu'on oublie : l'habitude. Ni la peur du vide, ni l'élan vers l'autre... juste <a href="/test-amour-ou-habitude/">le confort d'un quotidien qui roule</a>. Si ta question ressemble plus à « est-ce que je l'aime encore ? » qu'à « pourquoi j'ai si peur de le perdre ? », c'est moins une histoire de dépendance qu'une question d'amour ou d'habitude.</p>
 </aside>`,
     },
     {

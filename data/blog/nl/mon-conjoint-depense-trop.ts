@@ -26,7 +26,7 @@ const article: BlogArticleData = {
       title: "Waarom spaarders met uitgevers trouwen",
       content: `<p>In 2011 vroegen drie Amerikaanse onderzoekers aan meer dan duizend getrouwde mensen naar hun omgang met geld: doet uitgeven ze pijn, of kunnen ze zich moeilijk inhouden? Daarna keken ze met wie ze getrouwd waren. <strong>Spaarders waren vaker getrouwd met uitgevers dan het toeval zou willen, en omgekeerd.</strong> Hun verklaring: ieder houdt niet van zijn eigen omgang met geld, en voelt zich aangetrokken tot iemand die lijkt te hebben wat hem ontbreekt, de lichtheid voor de een, de zekerheid voor de ander.</p>
 <p>Het probleem is het vervolg van het onderzoek: hoe groter het verschil tussen de twee, hoe meer het koppel ruzie maakte over geld, en hoe minder gelukkig het zich noemde. Wat in het begin aantrok, wordt na vijf jaar wat ergert. De uitgever vindt de ander verstikkend, de spaarder vindt de ander onverantwoordelijk, en ieder heeft het gevoel de enige volwassene in huis te zijn.</p>
-<p>Dat betekent niet dat je met je dubbelganger moet samenkomen. Het betekent dat een koppel spaarder-uitgever zich regels moet geven die andere koppels niet hoeven op te schrijven, en dat is een van de punten van de gids over <a href="/nl/blog/geld-in-je-relatie/">geld in je relatie</a>.</p>`,
+<p>Dat betekent niet dat je met je dubbelganger moet samenkomen. Het betekent dat een koppel spaarder-uitgever zich regels moet geven die andere koppels niet hoeven op te schrijven.</p>`,
     },
     {
       id: "verschil-of-probleem",
@@ -35,7 +35,7 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>De maand eindigt in het rood</strong>, of het spaargeld dient om de gaten te dichten.</li>
 <li><strong>Er zijn schulden:</strong> een consumptief krediet, een achteraf betalen dat zich opstapelt, een roodstand die nooit meer wordt aangezuiverd.</li>
-<li><strong>De aankopen zijn verborgen</strong>, de pakjes komen aan als de ander er niet is, de bankafschriften worden niet meer getoond.</li>
+<li><strong><a href="/nl/blog/financiele-ontrouw/">De aankopen zijn verborgen</a></strong>, de pakjes komen aan als de ander er niet is, de bankafschriften worden niet meer getoond.</li>
 <li><strong>De kosten van het koppel lijden eronder:</strong> de huur komt na de bestellingen, de vakantie gaat niet door, de ander betaalt meer dan zijn deel zonder dat dat is afgesproken.</li>
 </ul>
 <p>Als geen van de vier klopt, geeft je partner niet te veel uit. Hij geeft anders uit dan jij, met zijn eigen geld, en dat respecteer je. Als één ervan klopt, is het een relatieprobleem. Als alle vier kloppen, lees dan door tot het einde.</p>
@@ -48,7 +48,7 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>Een cijfer, geen bijvoeglijk naamwoord:</strong> ‘vorige maand stond er 480 euro aan online bestellingen’ is een feit. Daar kun je over praten. ‘Je bestelt de hele tijd’ is een beschuldiging, daar verdedig je je tegen.</li>
 <li><strong>Wat het met jou doet, niet wat hij is:</strong> ‘als ik de rekening op de 20e op nul zie staan, slaap ik niet’ opent het gesprek. ‘Je bent onverantwoordelijk’ sluit het.</li>
-<li><strong>Het juiste moment:</strong> niet als het pakje aankomt, niet als de pas wordt geweigerd. Een rustig moment, aangekondigd: ‘ik zou dit weekend graag over geld praten’. Het artikel over <a href="/nl/blog/praten-over-geld-in-je-relatie/">praten over geld in je relatie</a> legt uit hoe je die afspraak maakt.</li>
+<li><strong>Het juiste moment:</strong> niet als het pakje aankomt, niet als de pas wordt geweigerd. Een rustig moment, aangekondigd: ‘ik zou dit weekend graag <a href="/nl/blog/praten-over-geld-in-je-relatie/">over geld praten</a>’.</li>
 <li><strong>En ook andersom:</strong> als jij de uitgever bent, zeg dan wat de controle van de ander met je doet. ‘Als je naar mijn kassabon kijkt, voel ik me weer vijftien’ is een zin die veel spaarders nooit hebben gehoord, en die ze verrast.</li>
 </ul>`,
       tip: "Vraag de ander wat hem doet uitgeven, en wat hem doet vasthouden. Voor veel uitgevers kalmeert kopen een angst; voor veel spaarders kalmeert sparen dezelfde angst. Je ontdekt dat jullie dezelfde angst hebben, met twee tegengestelde remedies.",
@@ -58,7 +58,7 @@ const article: BlogArticleData = {
       title: "De regels waarmee de twee samenleven",
       content: `<p>Een koppel spaarder-uitgever los je niet op door de ander te bekeren. Je lost het op met drie geschreven dingen:</p>
 <ul>
-<li><strong>Een gezamenlijk budget:</strong> de huur, de boodschappen, het sparen, de vakantie, één keer per maand met z'n tweeën op papier gezet. De spaarder weet dat het essentiële gedekt is en haalt adem; de uitgever weet wat er overblijft en wordt niet meer op de vingers getikt. De methode staat in het artikel over het <a href="/nl/blog/budget-voor-koppels/">budget voor koppels</a>.</li>
+<li><strong><a href="/nl/blog/budget-voor-koppels/">Een gezamenlijk budget</a>:</strong> de huur, de boodschappen, het sparen, de vakantie, één keer per maand met z'n tweeën op papier gezet. De spaarder weet dat het essentiële gedekt is en haalt adem; de uitgever weet wat er overblijft en wordt niet meer op de vingers getikt.</li>
 <li><strong>Een zakgeld voor ieder, waar de ander niet naar kijkt:</strong> hetzelfde bedrag voor allebei, of naar inkomen, op een eigen rekening. De uitgever doet ermee wat hij wil, de spaarder zet het opzij als hij wil, en niemand zegt er iets van. Het is de regel die de meeste ruzies oplost, omdat ze de kleine uitgaven uit het debat haalt.</li>
 <li><strong>Een bedrag waarboven je elkaar waarschuwt:</strong> 100 euro, 200, 500, dat bepalen jullie. Daaronder vrijheid. Daarboven eerst een berichtje. Geen toestemming: een mededeling, zodat niemand het achteraf ontdekt.</li>
 </ul>
@@ -68,8 +68,7 @@ const article: BlogArticleData = {
       id: "als-het-de-relatie-overstijgt",
       title: "Als het de relatie overstijgt",
       content: `<p>Er is een moment waarop ‘mijn partner geeft te veel uit’ geen kwestie van omgang met geld meer is. Als de aankopen dwangmatig zijn (kopen lucht op, dan schaamte, dan opnieuw), als er schulden zijn die de ander ontdekt, als de bankafschriften verdwijnen, als het om gokken of online wedden gaat. <strong>Op dat moment zit het probleem niet meer tussen jullie: het zit in het hoofd van een van de twee, en het wordt behandeld</strong>, door een huisarts, een psycholoog, of voor de schulden de schuldhulpverlening van de gemeente (in België het OCMW of een erkende schuldbemiddelaar).</p>
-<p>Wat op dat moment niet werkt: controleren, de pas afpakken, de rekeningen in zijn plaats doen. Het lucht de spaarder drie weken op en vernedert de ander, zonder iets op te lossen. Wat werkt: het probleem benoemen zonder te beschuldigen, en samen hulp vragen. En als je schulden of aankopen ontdekt die voor je verborgen zijn gehouden, legt het artikel over <a href="/nl/blog/financiele-ontrouw/">financiële ontrouw</a> uit hoe je reageert, en hoe je daarna weer opbouwt.</p>
-<p>Om te weten waar jullie staan op dit onderwerp, zonder dat het gesprek ontspoort, vraagt de <a href="/nl/relatiecheck/" data-bilan-src="article-argent">relatiecheck, ieder op zijn eigen telefoon</a>, aan ieder wat hij doet bij een aankoop van meer dan 300 euro alleen voor zichzelf (zonder erover te praten, met een waarschuwing, erover praten vooraf, samen beslissen) en wat geld opzij zetten voor hem betekent. Twee verschillende antwoorden, naast elkaar gelezen, zijn meer waard dan een ruzie.</p>
+<p>Wat op dat moment niet werkt: controleren, de pas afpakken, de rekeningen in zijn plaats doen. Het lucht de spaarder drie weken op en vernedert de ander, zonder iets op te lossen. Wat werkt: het probleem benoemen zonder te beschuldigen, en samen hulp vragen.</p>
 <a href="/nl/blog/geld-in-je-relatie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Geld in je relatie: hoe je het geld met z'n tweeën regelt zonder dat het op ruzie uitloopt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],
