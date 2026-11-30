@@ -39,8 +39,8 @@ const article: BlogArticleData = {
       id: "un-no-al-matrimonio-o-a-voi-due",
       title: "Un no al matrimonio, o un no a voi due?",
       content: `<p>È la domanda da chiarire per prima, e ha una risposta piuttosto semplice: <strong>guarda tutto il resto</strong>. Un uomo che non vuole sposarsi ma vive con te, parla di comprare casa, vuole dei figli, ti porta dalla sua famiglia e fa progetti a dieci anni, dice no al matrimonio. Il suo impegno è altrove, ed è vero.</p>
-<p>Un uomo che non vuole sposarsi, e nemmeno vivere con te, né figli « per ora », né presentarti ai suoi amici, né parlare dell'estate prossima, non dice no al matrimonio. Dice no all'impegno, in tutte le sue forme, e il matrimonio è solo la più visibile. In questo caso il vero argomento è <a href="/it/blog/paura-dell-impegno/">la paura di impegnarsi che si vede su tutto il resto</a>, e a quella bisogna guardare in faccia.</p>
-<p>In mezzo c'è l'uomo che dubita. Ti ama, ma non è sicuro che sia « per la vita », e il matrimonio gli chiederebbe di decidere. È il caso più doloroso, e il più utile da conoscere presto: se ti chiedi se quel dubbio è suo o tuo, <a href="/it/test-e-la-persona-giusta/">i segnali che è la persona giusta</a> aiutano a vedere chiaro, in entrambe le direzioni.</p>`,
+<p>Un uomo che non vuole sposarsi, e nemmeno vivere con te, né figli « per ora », né presentarti ai suoi amici, né parlare dell'estate prossima, non dice no al matrimonio. Dice no all'impegno, in tutte le sue forme, e il matrimonio è solo la più visibile. In questo caso il vero argomento è <a href="/it/blog/paura-dell-impegno/">la paura di impegnarsi</a> che si vede su tutto il resto, e a quella bisogna guardare in faccia.</p>
+<p>In mezzo c'è l'uomo che dubita. Ti ama, ma <a href="/it/test-e-la-persona-giusta/">non è sicuro che sia « per la vita »</a>, e il matrimonio gli chiederebbe di decidere. È il caso più doloroso, e il più utile da conoscere presto.</p>`,
       tip: "Un uomo che dice « più avanti » da tre anni, senza mai dire quando, non sta dicendo « più avanti ». Sta dicendo « no », in modo più dolce. Vale la pena chiedergli di scegliere la parola.",
     },
     {
@@ -52,7 +52,7 @@ const article: BlogArticleData = {
 <li><strong>Cosa rappresenta il matrimonio per te:</strong> non « voglio sposarmi », ma cosa c'è dietro. Sicurezza? Riconoscimento davanti alle famiglie? La festa? Un cognome comune per i figli? Una tutela se uno dei due muore? Se sai cosa cerchi, puoi spiegarlo, e a volte ottenerlo per un'altra strada.</li>
 <li><strong>Cosa rappresenta il matrimonio per lui:</strong> fai la domanda, e ascolta senza correggere. « Cosa vedi, quando pensi a sposarti? » Scoprirai spesso che rifiuta un'immagine, non un impegno.</li>
 </ul>
-<p>Una volta che le due immagini sono sul tavolo, si può negoziare: un matrimonio civile in dieci, senza festa; una cerimonia simbolica senza Comune; una convivenza di fatto registrata; o una scadenza, con una data vera. E per mettere sul tavolo tutto quello che conta per ciascuno, non solo il matrimonio, il sito propone una <a href="/it/valutazione-di-coppia/" data-bilan-src="article-mariage">valutazione di coppia in cento domande, ognuno sul proprio telefono</a>, il cui rapporto mostra dove vedete le cose allo stesso modo e dove no. Molte coppie bloccate sul matrimonio scoprono di essere d'accordo su quasi tutto il resto, e questo cambia la conversazione.</p>`,
+<p>Una volta che le due immagini sono sul tavolo, si può negoziare: un matrimonio civile in dieci, senza festa; una cerimonia simbolica senza Comune; una convivenza di fatto registrata; o una scadenza, con una data vera.</p>`,
     },
     {
       id: "matrimonio-o-convivenza-di-fatto",
@@ -72,9 +72,9 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>Rifiuta ogni impegno:</strong> niente convivenza, niente progetti, niente presentazioni. Il matrimonio è l'ultimo dei tuoi problemi.</li>
 <li><strong>Ti fa aspettare per tenerti:</strong> « più avanti » da anni, e ogni volta che parli di andartene promette. È un modo per non dare niente senza perdere niente.</li>
-<li><strong>Non è sicuro di voi due:</strong> e lo dice, o lo lascia capire. Allora la domanda non è più « matrimonio o no », è « insieme o no ».</li>
+<li><strong>Non è sicuro di voi due:</strong> e lo dice, o lo lascia capire. Allora la domanda non è più « matrimonio o no », è « <a href="/it/blog/lasciarsi-o-continuare-coppia/">insieme o no</a> ».</li>
 </ul>
-<p>In questi casi hai il diritto di decidere che il matrimonio per te conta abbastanza da non rinunciarci. Non è un capriccio: è una scelta di vita, legittima quanto la sua. E se ti chiedi se restare, <a href="/it/blog/lasciarsi-o-continuare-coppia/">i segnali che dicono se smettere o continuare</a> ti aiutano a decidere senza che sia l'anello a decidere per te.</p>
+<p>In questi casi hai il diritto di decidere che il matrimonio per te conta abbastanza da non rinunciarci. Non è un capriccio: è una scelta di vita, legittima quanto la sua.</p>
 <p>E in tutti gli altri casi, in cui ti ama, si impegna, e dice no solo a una cerimonia, c'è quasi sempre una forma che va bene a tutti e due. Raramente è quella del film, e spesso è un'ottima cosa.</p>
 <a href="/it/blog/proposta-di-matrimonio/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Proposta di matrimonio: come farla, quando, e tutto quello che viene dopo</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

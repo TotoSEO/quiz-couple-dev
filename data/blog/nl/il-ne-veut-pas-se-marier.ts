@@ -39,8 +39,8 @@ const article: BlogArticleData = {
       id: "een-nee-tegen-het-huwelijk-of-tegen-jullie",
       title: "Een nee tegen het huwelijk, of een nee tegen jullie twee?",
       content: `<p>Dat is de vraag die je eerst moet ophelderen, en ze heeft een vrij simpel antwoord: <strong>kijk naar al de rest</strong>. Een man die niet wil trouwen maar met je samenwoont, over een huis kopen praat, kinderen wil, je meeneemt naar zijn familie en plannen maakt voor over tien jaar, zegt nee tegen het huwelijk. Zijn engagement zit ergens anders, en het is echt.</p>
-<p>Een man die niet wil trouwen, en ook niet met je samenwonen, geen kinderen ‘voorlopig’, je niet aan zijn vrienden voorstellen, niet over volgende zomer praten, zegt geen nee tegen het huwelijk. Hij zegt nee tegen binding, in al haar vormen, en het huwelijk is alleen de zichtbaarste. In dat geval is het echte onderwerp <a href="/nl/blog/bindingsangst/">de bindingsangst die je op al de rest ziet</a>, en die moet je onder ogen zien.</p>
-<p>Daartussen zit de man die twijfelt. Hij houdt van je, maar hij is niet zeker dat het ‘voor het leven’ is, en trouwen zou van hem vragen om te beslissen. Dat is het pijnlijkste geval, en het nuttigste om vroeg te kennen: vraag je je af of die twijfel de zijne is of de jouwe, dan helpen <a href="/nl/is-hij-de-ware/">de signalen dat het de juiste persoon is</a> om helder te zien, in beide richtingen.</p>`,
+<p>Een man die niet wil trouwen, en ook niet met je samenwonen, geen kinderen ‘voorlopig’, je niet aan zijn vrienden voorstellen, niet over volgende zomer praten, zegt geen nee tegen het huwelijk. Hij zegt nee tegen binding, in al haar vormen, en het huwelijk is alleen de zichtbaarste. In dat geval is het echte onderwerp <a href="/nl/blog/bindingsangst/">de bindingsangst</a> die je op al de rest ziet, en die moet je onder ogen zien.</p>
+<p>Daartussen zit de man die twijfelt. Hij houdt van je, maar hij is <a href="/nl/is-hij-de-ware/">niet zeker dat het ‘voor het leven’ is</a>, en trouwen zou van hem vragen om te beslissen. Dat is het pijnlijkste geval, en het nuttigste om vroeg te kennen.</p>`,
       tip: "Een man die al drie jaar ‘later’ zegt, zonder ooit te zeggen wanneer, zegt niet ‘later’. Hij zegt ‘nee’, op een zachtere manier. Het loont om hem te vragen het woord te kiezen.",
     },
     {
@@ -52,7 +52,7 @@ const article: BlogArticleData = {
 <li><strong>Wat het huwelijk voor jou betekent:</strong> niet ‘ik wil trouwen’, maar wat erachter zit. Zekerheid? Erkenning tegenover de families? Het feest? Een gezamenlijke naam voor de kinderen? Een bescherming als een van de twee sterft? Als je weet wat je zoekt, kun je het uitleggen, en het soms langs een andere weg krijgen.</li>
 <li><strong>Wat het huwelijk voor hem betekent:</strong> stel de vraag, en luister zonder te corrigeren. ‘Wat zie je, als je aan trouwen denkt?’ Je zult vaak ontdekken dat hij een beeld afwijst, geen engagement.</li>
 </ul>
-<p>Liggen de twee beelden op tafel, dan kun je onderhandelen: een huwelijk voor de wet met tien mensen, zonder feest; een ceremonie zonder gemeentehuis; een geregistreerd partnerschap of een samenlevingscontract; of een termijn, met een echte datum. En om alles wat voor ieder telt op tafel te leggen, niet alleen het huwelijk, biedt de site een <a href="/nl/relatiecheck/" data-bilan-src="article-mariage">relatiecheck van honderd vragen, ieder op zijn eigen telefoon</a>, waarvan het rapport laat zien waar jullie de dingen hetzelfde zien en waar niet. Veel stellen die vastzitten op het huwelijk, ontdekken dat ze het over bijna al de rest eens zijn, en dat verandert het gesprek.</p>`,
+<p>Liggen de twee beelden op tafel, dan kun je onderhandelen: een huwelijk voor de wet met tien mensen, zonder feest; een ceremonie zonder gemeentehuis; een geregistreerd partnerschap of een samenlevingscontract; of een termijn, met een echte datum.</p>`,
     },
     {
       id: "trouwen-of-iets-anders",
@@ -72,9 +72,9 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>Hij wijst elk engagement af:</strong> geen samenwonen, geen plannen, geen voorstellen aan vrienden. Het huwelijk is de minste van je zorgen.</li>
 <li><strong>Hij laat je wachten om je te houden:</strong> ‘later’ al jaren, en elke keer dat je over weggaan praat, belooft hij. Dat is een manier om niets te geven zonder iets te verliezen.</li>
-<li><strong>Hij is niet zeker van jullie:</strong> en hij zegt het, of laat het doorschemeren. Dan is de vraag niet meer ‘trouwen of niet’, maar ‘samen of niet’.</li>
+<li><strong>Hij is niet zeker van jullie:</strong> en hij zegt het, of laat het doorschemeren. Dan is de vraag niet meer ‘trouwen of niet’, maar ‘<a href="/nl/blog/relatie-stoppen-of-doorgaan/">samen of niet</a>’.</li>
 </ul>
-<p>In die gevallen heb je het recht om te beslissen dat trouwen voor jou genoeg telt om er niet van af te zien. Dat is geen gril: het is een levenskeuze, even legitiem als de zijne. En vraag je je af of je moet blijven, dan helpen <a href="/nl/blog/relatie-stoppen-of-doorgaan/">de signalen die zeggen of je moet stoppen of doorgaan</a> je om te beslissen zonder dat de ring voor jou beslist.</p>
+<p>In die gevallen heb je het recht om te beslissen dat trouwen voor jou genoeg telt om er niet van af te zien. Dat is geen gril: het is een levenskeuze, even legitiem als de zijne.</p>
 <p>En in alle andere gevallen, waarin hij van je houdt, zich engageert, en alleen nee zegt tegen een ceremonie, is er bijna altijd een vorm die jullie allebei past. Het is zelden die uit de film, en vaak is dat heel goed zo.</p>
 <a href="/nl/blog/huwelijksaanzoek/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Huwelijksaanzoek: hoe je het doet, wanneer, en alles wat erna komt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

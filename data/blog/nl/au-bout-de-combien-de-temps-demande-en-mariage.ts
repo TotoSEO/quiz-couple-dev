@@ -52,15 +52,15 @@ const article: BlogArticleData = {
 <li><strong>Het samenwonen:</strong> het dagelijks leven, het huishouden, het geld, de badkamer delen. Veel stellen ontdekken daar wat ze niet verdragen.</li>
 <li><strong>Een moeilijke periode:</strong> een overlijden, een ziekte, werkloosheid. Was de ander er, of was hij verdwenen?</li>
 <li><strong>Een echte ruzie, opgelost:</strong> geen mokken, een ruzie over iets wezenlijks, en de manier waarop jullie eruit kwamen.</li>
-<li><strong>De gesprekken over de toekomst:</strong> kinderen, geld, waar wonen, geloof, de familie van de ander. Er zijn <a href="/nl/blog/vragen-over-de-toekomst-als-koppel/">vragen over de toekomst die een stel zich gesteld moet hebben</a> voor de verloving, niet erna.</li>
+<li><strong><a href="/nl/blog/vragen-over-de-toekomst-als-koppel/">De gesprekken over de toekomst</a>:</strong> kinderen, geld, waar wonen, geloof, de familie van de ander. Die horen vóór de verloving, niet erna.</li>
 <li><strong>De families:</strong> jij hebt de zijne ontmoet, hij de jouwe, en jullie weten hoe Kerst eruit gaat zien.</li>
 </ul>
-<p>Als jullie die vijf vakjes hebben aangevinkt, doet de termijn er weinig toe. Als jullie er na drie jaar geen enkel hebben aangevinkt, ook niet: het is niet de tijd die ontbreekt, het is het meegemaakte. En om dat anders te meten dan op gevoel, biedt de site <a href="/nl/klaar-om-te-trouwen-test/">een test om te weten of jullie klaar zijn om te trouwen</a>, die ieder voor zich doet voor jullie vergelijken.</p>`,
+<p>Als jullie die vijf vakjes hebben aangevinkt, doet de termijn er weinig toe. Als jullie er na drie jaar geen enkel hebben aangevinkt, ook niet: het is niet de tijd die ontbreekt, het is het meegemaakte.</p>`,
     },
     {
       id: "de-signalen-dat-het-het-moment-is",
       title: "De signalen dat het het moment is",
-      content: `<p>Een paar signalen dat het moment gekomen is, of bijna:</p>
+      content: `<p>Een paar signalen dat <a href="/nl/klaar-om-te-trouwen-test/">het moment gekomen is</a>, of bijna:</p>
 <ul>
 <li><strong>Jullie praten over de toekomst in het ‘we’:</strong> ‘als we kinderen hebben’, ‘als we een huis kopen’, zonder dat iemand corrigeert.</li>
 <li><strong>Trouwen is al ter sprake gekomen, zonder drama:</strong> op de bruiloft van een vriend, bij een film, en de ander veranderde niet van onderwerp.</li>
@@ -68,7 +68,7 @@ const article: BlogArticleData = {
 <li><strong>Je hebt geen open vragen:</strong> geen ‘maar’. Heb je er een, dan is dat wat je moet oplossen, niet de datum.</li>
 <li><strong>Je doet het niet om een reden van buitenaf:</strong> niet voor de ouders, niet voor de leeftijd, niet om een vriendin bij te benen die net getrouwd is.</li>
 </ul>
-<p>Wacht je tot de ander de stap zet en speur je naar aanwijzingen, dan bestaan die: <a href="/nl/blog/signalen-dat-hij-gaat-vragen/">de signalen dat er een aanzoek aankomt</a> zijn vrij herkenbaar, van de plotse nieuwsgierigheid naar je ringmaat tot onverklaarbaar sparen.</p>`,
+<p>Wacht je tot de ander de stap zet en speur je naar aanwijzingen, dan bestaan die: de signalen dat er een aanzoek aankomt zijn vrij herkenbaar, van <a href="/nl/blog/signalen-dat-hij-gaat-vragen/">de plotse nieuwsgierigheid naar je ringmaat</a> tot onverklaarbaar sparen.</p>`,
     },
     {
       id: "de-signalen-dat-het-te-vroeg-is",
@@ -81,8 +81,7 @@ const article: BlogArticleData = {
 <li><strong>Jullie zijn het niet eens over kinderen:</strong> dat is het ernstigste meningsverschil dat bestaat, en het lost zich daarna niet op.</li>
 <li><strong>Het aanzoek komt van buitenaf:</strong> de ouders, de klok, de vrienden. Als de wens niet de jouwe is, wacht dan tot hij dat wordt.</li>
 </ul>
-<p>In die gevallen is het nuttigste niet uitstellen zonder iets te doen, maar je de vragen stellen. De site biedt een <a href="/nl/relatiecheck/" data-bilan-src="article-mariage">relatiecheck van honderd vragen, ieder op zijn eigen telefoon</a>, waarvan het rapport per domein laat zien waar jullie de dingen hetzelfde zien, en waar er nog onderwerpen open liggen. Veel stellen doen die juist voor de verloving, om niet op het gemeentehuis te ontdekken dat ze niet hetzelfde aantal kinderen wilden.</p>
-<p>En op de dag dat je zeker bent, blijft nog over om het goed aan te pakken: de stappen staan in het artikel over <a href="/nl/blog/hoe-doe-je-een-huwelijksaanzoek/">hoe je een huwelijksaanzoek doet</a>.</p>
+<p>In die gevallen is het nuttigste niet uitstellen zonder iets te doen, maar je de vragen stellen.</p>
 <a href="/nl/blog/huwelijksaanzoek/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Huwelijksaanzoek: hoe je het doet, wanneer, en alles wat erna komt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -58,7 +58,7 @@ const article: BlogArticleData = {
 <li><strong>In de regen:</strong> als jullie het type zijn dat van onweer houdt. Het aanzoek dat mislukte door het weer wordt vaak de beste anekdote.</li>
 <li><strong>In de auto:</strong> op de terugweg van een weekend, stoppen op een rustige parking, en de vraag. Het lijkt banaal, het is heel intiem.</li>
 </ul>
-<p>Check in elk geval of de plek die dag open en bereikbaar is, en bedenk wat je doet als het regent. De stappen van een aanzoek dat standhoudt, van het antwoord dat je moet kennen tot de grote dag, staan in het artikel over <a href="/nl/blog/hoe-doe-je-een-huwelijksaanzoek/">hoe je een huwelijksaanzoek doet</a>.</p>`,
+<p>Check in elk geval of de plek die dag open en bereikbaar is, en bedenk wat je doet als het regent.</p>`,
       tip: "De zonsondergang is prachtig, en hij duurt tien minuten. Wil je de vraag in dat licht, wees dan een halfuur eerder ter plaatse, en stel ze aan het begin, niet als het al donker is.",
     },
     {
@@ -77,7 +77,7 @@ const article: BlogArticleData = {
     {
       id: "met-familie-en-vrienden",
       title: "Met familie en vrienden",
-      content: `<p>Sommige mensen dromen van een aanzoek omringd door familie en vrienden. Anderen zouden er een nachtmerrie van maken. Wees zeker van wat de ander wil voor je deze ideeën kiest. En zelfs met familie en vrienden stel je de vraag zelf meestal met z'n tweeën, en komen de anderen net daarna.</p>
+      content: `<p>Sommige mensen dromen van een aanzoek omringd door familie en vrienden. Anderen zouden er een nachtmerrie van maken. Wees zeker van wat de ander wil voor je deze ideeën kiest. En zelfs met familie en vrienden <a href="/nl/blog/hoe-doe-je-een-huwelijksaanzoek/">stel je de vraag zelf meestal met z'n tweeën</a>, en komen de anderen net daarna.</p>
 <ul>
 <li><strong>Het verrassingsetentje:</strong> je stelt de vraag onder vier ogen, en dan gaan jullie naar een restaurant waar iedereen wacht.</li>
 <li><strong>De familiemaaltijd:</strong> aan het eind van een maaltijd bij haar ouders of de jouwe sta je op, zeg je een paar woorden, en stel je de vraag. De ouders vooraf inlichten voorkomt verrassingen.</li>
@@ -113,8 +113,8 @@ const article: BlogArticleData = {
 <li><strong>Het briefje in een boek:</strong> gestopt bij de pagina waar ze nu is.</li>
 <li><strong>De kinderfoto:</strong> ‘zie je, dit meisje wist nog niet dat ze ja tegen mij zou zeggen’.</li>
 </ul>
-<p>En voor de ring bestaan de opties zonder je te ruïneren ook: een familiering, een gekleurde steen in plaats van een diamant, of een voorlopige ring die jullie later samen vervangen. De prijsklassen staan in het artikel over <a href="/nl/blog/verlovingsring-prijs/">de prijs van een verlovingsring</a>.</p>
-<p>Welk idee ook, het echte onderwerp blijft hetzelfde: zijn jullie zeker dat jullie hetzelfde willen? Als je twijfelt, niet over de liefde, maar over de toekomst, kinderen, geld, dan biedt de site een <a href="/nl/relatiecheck/" data-bilan-src="article-mariage">relatiecheck van honderd vragen, ieder op zijn eigen telefoon</a>, die per domein laat zien waar jullie het eens zijn en waar nog niet. Het is minder romantisch dan een luchtballon, maar het is een betere basis voor een ja.</p>
+<p>En voor de ring bestaan <a href="/nl/blog/verlovingsring-prijs/">de opties zonder je te ruïneren</a> ook: een familiering, een gekleurde steen in plaats van een diamant, of een voorlopige ring die jullie later samen vervangen.</p>
+<p>Welk idee ook, het echte onderwerp blijft hetzelfde: <a href="/nl/relatiecheck/" data-bilan-src="article-mariage">zijn jullie zeker dat jullie hetzelfde willen</a>?</p>
 <a href="/nl/blog/huwelijksaanzoek/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Huwelijksaanzoek: hoe je het doet, wanneer, en alles wat erna komt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

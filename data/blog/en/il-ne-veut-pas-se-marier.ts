@@ -39,8 +39,8 @@ const article: BlogArticleData = {
       id: "a-no-to-marriage-or-to-you",
       title: "A no to marriage, or a no to the two of you?",
       content: `<p>This is the question to settle first, and it has a fairly simple answer: <strong>look at everything else</strong>. A man who doesn't want to get married but who lives with you, talks about buying, wants children, takes you to his family and makes ten-year plans is saying no to marriage. His commitment is elsewhere, and it's real.</p>
-<p>A man who doesn't want to get married, and doesn't want to live with you either, nor have children 'for now', nor introduce you to his friends, nor talk about next summer, isn't saying no to marriage. He's saying no to commitment, in all its forms, and marriage is just the most visible one. In that case, the real subject is <a href="/en/blog/fear-of-commitment/">the fear of commitment, which shows in everything else</a>, and that's what needs facing.</p>
-<p>In between, there's the man who doubts. He loves you, but he isn't sure it's 'for life', and marriage would ask him to decide. That's the most painful case, and the most useful to know about early: if you're wondering whether the doubt is his or yours, <a href="/en/is-this-the-one-test/">the signs that this is the right person</a> help you see clearly, in both directions.</p>`,
+<p>A man who doesn't want to get married, and doesn't want to live with you either, nor have children 'for now', nor introduce you to his friends, nor talk about next summer, isn't saying no to marriage. He's saying no to commitment, in all its forms, and marriage is just the most visible one. In that case, the real subject is <a href="/en/blog/fear-of-commitment/">the fear of commitment</a>, which shows in everything else, and that's what needs facing.</p>
+<p>In between, there's the man who doubts. He loves you, but he <a href="/en/is-this-the-one-test/">isn't sure it's 'for life'</a>, and marriage would ask him to decide. That's the most painful case, and the most useful to know about early.</p>`,
       tip: "A man who's been saying 'later' for three years without ever saying when isn't saying 'later'. He's saying 'no', more gently. It's worth asking him to pick the word.",
     },
     {
@@ -52,7 +52,7 @@ const article: BlogArticleData = {
 <li><strong>What marriage means to you:</strong> not 'I want to get married', but what's behind it. Security? Recognition in front of the families? The party? A shared name for the children? Protection if one of you dies? When you know what you're after, you can explain it, and sometimes get it another way.</li>
 <li><strong>What marriage means to him:</strong> ask the question, and listen without correcting. 'What do you see, when you think of marriage?' You'll often find he's refusing an image, not a commitment.</li>
 </ul>
-<p>Once both pictures are on the table, you can negotiate: a civil ceremony for ten, with no party; a non-legal ceremony without the registry office; a civil partnership or a cohabitation agreement; or a delay, with a real date. And to lay out everything that matters to each of you, not just marriage, the site offers a <a href="/en/relationship-assessment/" data-bilan-src="article-mariage">relationship assessment of a hundred questions, each on your own phone</a>, whose report shows where you see things the same way and where you don't. Lots of couples stuck on marriage discover they agree on almost everything else, and that changes the conversation.</p>`,
+<p>Once both pictures are on the table, you can negotiate: a civil ceremony for ten, with no party; a non-legal ceremony without the registry office; a civil partnership or a cohabitation agreement; or a delay, with a real date.</p>`,
     },
     {
       id: "marriage-or-the-alternatives",
@@ -72,9 +72,9 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>He refuses all commitment:</strong> no living together, no plans, no introductions. Marriage is the least of your worries.</li>
 <li><strong>He keeps you waiting to keep you:</strong> 'later' for years, and every time you talk about leaving, he promises. It's a way of giving nothing without losing anything.</li>
-<li><strong>He isn't sure of the two of you:</strong> and he says so, or lets it show. Then the question is no longer 'marriage or not', but 'together or not'.</li>
+<li><strong>He isn't sure of the two of you:</strong> and he says so, or lets it show. Then the question is no longer 'marriage or not', but '<a href="/en/blog/stay-or-leave-relationship-signs/">together or not</a>'.</li>
 </ul>
-<p>In those cases, you have the right to decide that marriage matters enough to you not to give it up. That isn't a whim: it's a life choice, as legitimate as his. And if you've reached the point of wondering whether to stay, <a href="/en/blog/stay-or-leave-relationship-signs/">the signals that tell you whether to end it or carry on</a> will help you decide, without the ring deciding for you.</p>
+<p>In those cases, you have the right to decide that marriage matters enough to you not to give it up. That isn't a whim: it's a life choice, as legitimate as his.</p>
 <p>And in all the other cases, the ones where he loves you, commits, and is only saying no to a ceremony, there's almost always a form that suits you both. It's rarely the one from the films, and that's often just fine.</p>
 <a href="/en/blog/marriage-proposal/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Marriage proposal: how to do it, when to do it, and everything that comes after</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

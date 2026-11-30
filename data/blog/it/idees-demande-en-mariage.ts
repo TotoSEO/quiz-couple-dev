@@ -58,7 +58,7 @@ const article: BlogArticleData = {
 <li><strong>Sotto la pioggia:</strong> se siete il tipo che ama i temporali. La proposta andata male per colpa del meteo diventa spesso l'aneddoto migliore.</li>
 <li><strong>In macchina:</strong> sulla strada del ritorno da un weekend, sosta in un'area tranquilla, e la domanda. Sembra banale, è molto intimo.</li>
 </ul>
-<p>In ogni caso, verifica che il posto sia aperto e raggiungibile quel giorno, e prevedi cosa fare se piove. I passaggi di una proposta che regge, dalla risposta da conoscere in anticipo fino al giorno X, sono nell'articolo su <a href="/it/blog/come-fare-la-proposta-di-matrimonio/">come fare la proposta di matrimonio</a>.</p>`,
+<p>In ogni caso, verifica che il posto sia aperto e raggiungibile quel giorno, e prevedi cosa fare se piove.</p>`,
       tip: "Il tramonto è magnifico, e dura dieci minuti. Se vuoi la domanda nella luce, sii sul posto mezz'ora prima, e falla all'inizio, non quando è già buio.",
     },
     {
@@ -77,7 +77,7 @@ const article: BlogArticleData = {
     {
       id: "con-parenti-e-amici",
       title: "Con parenti e amici",
-      content: `<p>Alcune persone sognano una proposta circondate dalla famiglia e dagli amici. Altre ne farebbero un incubo. Prima di scegliere queste idee, sii sicuro di cosa vuole l'altro. E anche con parenti e amici, la domanda in sé si fa in genere in due, e gli altri arrivano subito dopo.</p>
+      content: `<p>Alcune persone sognano una proposta circondate dalla famiglia e dagli amici. Altre ne farebbero un incubo. Prima di scegliere queste idee, sii sicuro di cosa vuole l'altro. E anche con parenti e amici, <a href="/it/blog/come-fare-la-proposta-di-matrimonio/">la domanda in sé si fa in genere in due</a>, e gli altri arrivano subito dopo.</p>
 <ul>
 <li><strong>La cena a sorpresa:</strong> fai la domanda a tu per tu, poi raggiungete un ristorante dove tutti aspettano.</li>
 <li><strong>Il pranzo di famiglia:</strong> alla fine di un pranzo dai suoi o dai tuoi, ti alzi, dici due parole, e fai la domanda. Avvisare i genitori prima evita le sorprese.</li>
@@ -113,8 +113,8 @@ const article: BlogArticleData = {
 <li><strong>Il biglietto in un libro:</strong> infilato alla pagina che sta leggendo in questo momento.</li>
 <li><strong>La foto da bambina:</strong> « vedi, questa bambina non sapeva ancora che mi avrebbe detto sì ».</li>
 </ul>
-<p>E per l'anello, le opzioni senza rovinarsi esistono: un anello di famiglia, una pietra colorata al posto di un diamante, o un anello provvisorio da sostituire più avanti in due. Le fasce di prezzo sono nell'articolo sul <a href="/it/blog/anello-di-fidanzamento-prezzo/">prezzo di un anello di fidanzamento</a>.</p>
-<p>Qualunque sia l'idea, il vero argomento resta lo stesso: siete sicuri di volere la stessa cosa? Se hai un dubbio, non sull'amore, ma sul futuro, i figli, i soldi, il sito propone una <a href="/it/valutazione-di-coppia/" data-bilan-src="article-mariage">valutazione di coppia in cento domande, ognuno sul proprio telefono</a>, che mostra ambito per ambito dove siete d'accordo e dove non lo siete ancora. È meno romantico di una mongolfiera, ma è una base migliore per un sì.</p>
+<p>E per l'anello, <a href="/it/blog/anello-di-fidanzamento-prezzo/">le opzioni senza rovinarsi</a> esistono: un anello di famiglia, una pietra colorata al posto di un diamante, o un anello provvisorio da sostituire più avanti in due.</p>
+<p>Qualunque sia l'idea, il vero argomento resta lo stesso: <a href="/it/valutazione-di-coppia/" data-bilan-src="article-mariage">siete sicuri di volere la stessa cosa</a>?</p>
 <a href="/it/blog/proposta-di-matrimonio/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Proposta di matrimonio: come farla, quando, e tutto quello che viene dopo</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

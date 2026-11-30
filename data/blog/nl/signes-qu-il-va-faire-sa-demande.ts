@@ -52,7 +52,7 @@ const article: BlogArticleData = {
     {
       id: "hij-spaart",
       title: "3. Hij spaart zonder te zeggen waarvoor",
-      content: `<p>Minder uitgaan, een opgezegd abonnement, een ‘we zien wel, later’ bij aankopen die hij vroeger had gedaan. Als je ernaar vraagt, blijft het vaag: ‘ik zet wat opzij’. Een verlovingsring kost meestal tussen de 500 en 3 000 euro, en een man die een aanzoek voorbereidt, denkt daar maanden van tevoren aan. Wat hij echt kost, en waarom de regel van twee maanden salaris een verzinsel is, staat in het artikel over <a href="/nl/blog/verlovingsring-prijs/">de prijs van een verlovingsring</a>.</p>`,
+      content: `<p>Minder uitgaan, een opgezegd abonnement, een ‘we zien wel, later’ bij aankopen die hij vroeger had gedaan. Als je ernaar vraagt, blijft het vaag: ‘ik zet wat opzij’. <a href="/nl/blog/verlovingsring-prijs/">Een verlovingsring kost meestal</a> tussen de 500 en 3 000 euro, en een man die een aanzoek voorbereidt, denkt daar maanden van tevoren aan.</p>`,
     },
     {
       id: "de-telefoon",
@@ -116,8 +116,8 @@ const article: BlogArticleData = {
     {
       id: "en-als-er-niets-komt",
       title: "En als er niets komt?",
-      content: `<p>Je observeert al maanden, je hebt deze lijst tien keer gelezen, en niets. Twee mogelijkheden. Of hij is er niet klaar voor, en daar zijn redenen voor die te begrijpen en te bespreken zijn: het artikel over <a href="/nl/blog/hij-wil-niet-trouwen/">wat er achter een man zit die niet wil trouwen</a> loopt ze langs. Of hij wacht op een teken van jou, omdat hij ook niet zeker weet of jij wilt.</p>
-<p>In beide gevallen is de oplossing niet scherper observeren. Het is erover praten, op een rustige dag: ‘zie je jezelf ooit getrouwd?’. Geen aanzoek, geen ultimatum, een vraag. Het antwoord zal je meer zeggen dan alle signalen samen. En wil je checken of jullie op hetzelfde punt staan, niet alleen over trouwen, maar over wat erachter zit, kinderen, geld, waar wonen, dan biedt de site een <a href="/nl/relatiecheck/" data-bilan-src="article-mariage">relatiecheck van honderd vragen, ieder op zijn eigen telefoon</a>, waarvan het rapport jullie antwoorden vergelijkt zonder dat iemand de eerste stap hoeft te zetten.</p>
+      content: `<p>Je observeert al maanden, je hebt deze lijst tien keer gelezen, en niets. Twee mogelijkheden. Of <a href="/nl/blog/hij-wil-niet-trouwen/">hij is er niet klaar voor</a>, en daar zijn redenen voor die te begrijpen en te bespreken zijn. Of hij wacht op een teken van jou, omdat hij ook niet zeker weet of jij wilt.</p>
+<p>In beide gevallen is de oplossing niet scherper observeren. Het is erover praten, op een rustige dag: ‘zie je jezelf ooit getrouwd?’. Geen aanzoek, geen ultimatum, een vraag. Het antwoord zal je meer zeggen dan alle signalen samen.</p>
 <p>En dan is er een derde optie, die velen vergeten: <a href="/nl/blog/vrouw-doet-huwelijksaanzoek/">het aanzoek zelf doen</a>. Niets verbiedt het, en het is zeldzamer dan vroeger dat het verbaast.</p>
 <a href="/nl/blog/huwelijksaanzoek/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Huwelijksaanzoek: hoe je het doet, wanneer, en alles wat erna komt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

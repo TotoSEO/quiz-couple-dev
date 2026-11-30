@@ -65,7 +65,7 @@ const article: BlogArticleData = {
       id: "de-prijs-en-de-relatie",
       title: "De prijs van de ring en de stevigheid van de relatie",
       content: `<p>Omdat een verkoper de regel heeft verzonnen, kijken we liever naar wat de onderzoekers zeggen. In 2014 ondervroegen twee economen van de Emory University meer dan 3 000 getrouwde Amerikanen over hun ring, hun bruiloft en wat ervan geworden was. <strong>Wie tussen de 2 000 en 4 000 dollar aan de ring had uitgegeven, scheidde iets vaker dan wie tussen de 500 en 2 000 had uitgegeven.</strong> Hetzelfde voor het feest: de duurste bruiloften waren niet de duurzaamste, eerder integendeel.</p>
-<p>De auteurs geven een simpele verklaring: stellen die zich in de schulden steken voor de ring en het feest, beginnen hun huwelijk met financiële stress, en geld is een van de eerste ruzieonderwerpen. Wat in hetzelfde onderzoek samenging met minder scheidingen, was een huwelijksreis gemaakt hebben, en elkaar lang gekend hebben voor de verloving. De tijd, niet de karaten: het artikel over <a href="/nl/blog/na-hoe-lang-huwelijksaanzoek/">hoe lang je wacht met een huwelijksaanzoek</a> neemt die cijfers over.</p>`,
+<p>De auteurs geven een simpele verklaring: stellen die zich in de schulden steken voor de ring en het feest, beginnen hun huwelijk met financiële stress, en geld is een van de eerste ruzieonderwerpen. Wat in hetzelfde onderzoek samenging met minder scheidingen, was een huwelijksreis gemaakt hebben, en <a href="/nl/blog/na-hoe-lang-huwelijksaanzoek/">elkaar lang gekend hebben voor de verloving</a>.</p>`,
     },
     {
       id: "kiezen-zonder-mis-te-zitten",
@@ -77,14 +77,13 @@ const article: BlogArticleData = {
 <li><strong>De voorlopige ring:</strong> een bescheiden ring voor het aanzoek, en de echte samen gekozen de week erna. Steeds meer stellen doen dat, en niemand vindt het minder romantisch.</li>
 <li><strong>De familiering:</strong> die van een oma, laten aanpassen. Gratis, vol geschiedenis, en vaak mooier dan nieuw.</li>
 <li><strong>De juwelier die ruilt:</strong> vraag voor je koopt of de ring gratis geruild of aangepast kan worden. De meeste doen dat binnen een maand.</li>
-</ul>
-<p>En als je de ring hebt gekozen maar nog niet weet hoe je de vraag aanpakt, staan de stappen in het artikel over <a href="/nl/blog/hoe-doe-je-een-huwelijksaanzoek/">hoe je een huwelijksaanzoek doet</a>, en de plekken en scenario's in dat over <a href="/nl/blog/huwelijksaanzoek-ideeen/">ideeën voor het aanzoek</a>.</p>`,
+</ul>`,
     },
     {
       id: "en-de-ring-voor-hem",
       title: "En de ring voor hem?",
-      content: `<p>Als een vrouw het aanzoek doet, of in een stel van twee mannen, stelt de vraag zich andersom, en er is geen traditie die haar beantwoordt. Een zegelring, een eenvoudige ring, een horloge, of niets tot de trouwringen. Het budget volgt dezelfde regels: wat je kunt, wat bij hem past. Het artikel over <a href="/nl/blog/vrouw-doet-huwelijksaanzoek/">het huwelijksaanzoek door een vrouw</a> gaat erop in.</p>
-<p>Een laatste ding voor je de kaart bovenhaalt. De ring is het zichtbaarste detail van een aanzoek, en het minst belangrijke. Wat telt, is dat jullie hetzelfde leven willen. Als je daaraan twijfelt, niet aan de ring, maar aan wat erna komt, dan biedt de site een <a href="/nl/relatiecheck/" data-bilan-src="article-mariage">relatiecheck van honderd vragen, ieder op zijn eigen telefoon</a>, die jullie antwoorden over geld, kinderen, dagelijks leven en de rest vergelijkt. Het kost minder dan een ring, en het zegt meer.</p>
+      content: `<p>Als <a href="/nl/blog/vrouw-doet-huwelijksaanzoek/">een vrouw het aanzoek doet</a>, of in een stel van twee mannen, stelt de vraag zich andersom, en er is geen traditie die haar beantwoordt. Een zegelring, een eenvoudige ring, een horloge, of niets tot de trouwringen. Het budget volgt dezelfde regels: wat je kunt, wat bij hem past.</p>
+<p>Een laatste ding voor je de kaart bovenhaalt. De ring is het zichtbaarste detail van een aanzoek, en het minst belangrijke. Wat telt, is dat <a href="/nl/relatiecheck/" data-bilan-src="article-mariage">jullie hetzelfde leven willen</a>.</p>
 <a href="/nl/blog/huwelijksaanzoek/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Huwelijksaanzoek: hoe je het doet, wanneer, en alles wat erna komt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

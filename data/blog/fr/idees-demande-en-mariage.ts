@@ -58,7 +58,7 @@ const article: BlogArticleData = {
 <li><strong>Sous la pluie :</strong> si vous êtes du genre à aimer les orages. La demande ratée pour cause de météo devient souvent la meilleure anecdote.</li>
 <li><strong>Dans la voiture :</strong> sur le chemin du retour d'un week-end, arrêt sur une aire tranquille, et la question. Ça paraît banal, c'est très intime.</li>
 </ul>
-<p>Dans tous les cas, vérifie que le lieu est ouvert et accessible ce jour-là, et prévois quoi faire s'il pleut. Les étapes d'une demande qui tient la route, de la réponse à prévoir jusqu'au jour J, sont dans l'article sur <a href="/blog/comment-faire-sa-demande-en-mariage/">la façon de faire sa demande en mariage</a>.</p>`,
+<p>Dans tous les cas, vérifie que le lieu est ouvert et accessible ce jour-là, et prévois quoi faire s'il pleut.</p>`,
       tip: "Le coucher de soleil est magnifique, et il dure dix minutes. Si tu veux la question dans la lumière, sois sur place une demi-heure avant, et pose-la au début, pas quand il fait déjà nuit.",
     },
     {
@@ -77,7 +77,7 @@ const article: BlogArticleData = {
     {
       id: "avec-les-proches",
       title: "Avec les proches",
-      content: `<p>Certaines personnes rêvent d'une demande entourée de leur famille et de leurs amis. D'autres en feraient un cauchemar. Avant de choisir ces idées-là, sois sûr de ce que l'autre veut. Et même avec les proches, la question elle-même se pose en général à deux, et les autres arrivent juste après.</p>
+      content: `<p>Certaines personnes rêvent d'une demande entourée de leur famille et de leurs amis. D'autres en feraient un cauchemar. Avant de choisir ces idées-là, sois sûr de ce que l'autre veut. Et même avec les proches, <a href="/blog/comment-faire-sa-demande-en-mariage/">la question elle-même se pose en général à deux</a>, et les autres arrivent juste après.</p>
 <ul>
 <li><strong>Le dîner surprise :</strong> tu poses la question en tête-à-tête, puis vous rejoignez un restaurant où tout le monde attend.</li>
 <li><strong>Le repas de famille :</strong> à la fin d'un repas chez ses parents ou les tiens, tu te lèves, tu dis quelques mots, et tu poses la question. Prévenir les parents avant évite les surprises.</li>
@@ -113,8 +113,8 @@ const article: BlogArticleData = {
 <li><strong>Le mot dans un livre :</strong> glissé à la page qu'elle lit en ce moment.</li>
 <li><strong>La photo d'enfance :</strong> « tu vois, cette petite fille, elle ne savait pas encore qu'elle me dirait oui ».</li>
 </ul>
-<p>Et pour la bague, les options sans se ruiner existent aussi : une bague de famille, une pierre de couleur plutôt qu'un diamant, ou une bague provisoire remplacée plus tard à deux. Les fourchettes de prix sont dans l'article sur <a href="/blog/bague-de-fiancailles-prix/">le prix d'une bague de fiançailles</a>.</p>
-<p>Quelle que soit l'idée, le vrai sujet reste le même : êtes-vous sûrs de vouloir la même chose ? Si tu as un doute, pas sur l'amour, mais sur l'avenir, les enfants, l'argent, le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-mariage">évaluation de couple en cent questions, chacun sur son téléphone</a>, qui montre domaine par domaine où vous êtes d'accord et où vous ne l'êtes pas encore. C'est moins romantique qu'une montgolfière, mais c'est une meilleure base pour un oui.</p>
+<p>Et pour la bague, <a href="/blog/bague-de-fiancailles-prix/">les options sans se ruiner</a> existent aussi : une bague de famille, une pierre de couleur plutôt qu'un diamant, ou une bague provisoire remplacée plus tard à deux.</p>
+<p>Quelle que soit l'idée, le vrai sujet reste le même : <a href="/evaluation-de-couple/" data-bilan-src="article-mariage">êtes-vous sûrs de vouloir la même chose</a> ?</p>
 <a href="/blog/demande-en-mariage/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Demande en mariage : comment s'y prendre, quand la faire, et tout ce qui vient après</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -52,7 +52,7 @@ const article: BlogArticleData = {
     {
       id: "he-is-saving",
       title: "3. He's saving, without saying what for",
-      content: `<p>Fewer nights out, a subscription cancelled, a 'we'll see later' on purchases he'd have made before. If you ask, it's vague: 'I'm putting some aside'. An engagement ring in the US averages around $5,500, and a man planning a proposal thinks about it months ahead. What it really costs, and why the two months' salary rule is an invention, is in the article on <a href="/en/blog/engagement-ring-cost/">how much an engagement ring costs</a>.</p>`,
+      content: `<p>Fewer nights out, a subscription cancelled, a 'we'll see later' on purchases he'd have made before. If you ask, it's vague: 'I'm putting some aside'. <a href="/en/blog/engagement-ring-cost/">An engagement ring in the US averages</a> around $5,500, and a man planning a proposal thinks about it months ahead.</p>`,
     },
     {
       id: "the-phone",
@@ -116,8 +116,8 @@ const article: BlogArticleData = {
     {
       id: "and-if-nothing-comes",
       title: "And if nothing comes?",
-      content: `<p>You've been watching for months, you've read this list ten times, and nothing. Two possibilities. Either he isn't ready, and there are reasons for that, which can be understood and discussed: the article on <a href="/en/blog/he-doesnt-want-to-get-married/">what's behind a man who doesn't want to get married</a> goes through them. Or he's waiting for a sign from you, because he isn't sure you want it either.</p>
-<p>In both cases, the answer isn't to watch harder. It's to talk about it, on a calm day: 'do you see yourself married one day?'. Not a proposal, not an ultimatum, a question. The answer will tell you more than all the signs put together. And if you want to check you're at the same point, not just about marriage but about what lies behind it, children, money, where to live, the site offers a <a href="/en/relationship-assessment/" data-bilan-src="article-mariage">relationship assessment of a hundred questions, each on your own phone</a>, whose report compares your answers without anyone having to go first.</p>
+      content: `<p>You've been watching for months, you've read this list ten times, and nothing. Two possibilities. Either <a href="/en/blog/he-doesnt-want-to-get-married/">he isn't ready</a>, and there are reasons for that, which can be understood and discussed. Or he's waiting for a sign from you, because he isn't sure you want it either.</p>
+<p>In both cases, the answer isn't to watch harder. It's to talk about it, on a calm day: 'do you see yourself married one day?'. Not a proposal, not an ultimatum, a question. The answer will tell you more than all the signs put together.</p>
 <p>And then there's a third option that many people forget: <a href="/en/blog/woman-proposing-to-a-man/">proposing yourself</a>. Nothing stops you, and it's less rare than it used to be.</p>
 <a href="/en/blog/marriage-proposal/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Marriage proposal: how to do it, when to do it, and everything that comes after</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

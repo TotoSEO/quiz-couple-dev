@@ -58,7 +58,7 @@ const article: BlogArticleData = {
 <li><strong>In the rain:</strong> if you're the kind who loves storms. The proposal that went wrong because of the weather often becomes the best story.</li>
 <li><strong>In the car:</strong> on the way back from a weekend away, a stop in a quiet lay-by, and the question. It sounds ordinary, and it's very intimate.</li>
 </ul>
-<p>In every case, check the place is open and accessible that day, and plan what to do if it rains. The steps of a proposal that holds together, from the answer to expect to the day itself, are in the article on <a href="/en/blog/how-to-propose/">how to propose</a>.</p>`,
+<p>In every case, check the place is open and accessible that day, and plan what to do if it rains.</p>`,
       tip: "A sunset is magnificent, and it lasts ten minutes. If you want the question in the light, be there half an hour early, and ask at the start, not when it's already dark.",
     },
     {
@@ -77,7 +77,7 @@ const article: BlogArticleData = {
     {
       id: "with-family-and-friends",
       title: "With family and friends",
-      content: `<p>Some people dream of a proposal surrounded by their family and friends. Others would find it a nightmare. Before choosing these ideas, be sure of what your partner wants. And even with everyone around, the question itself is usually asked just the two of you, and the others arrive right after.</p>
+      content: `<p>Some people dream of a proposal surrounded by their family and friends. Others would find it a nightmare. Before choosing these ideas, be sure of what your partner wants. And even with everyone around, <a href="/en/blog/how-to-propose/">the question itself is usually asked just the two of you</a>, and the others arrive right after.</p>
 <ul>
 <li><strong>The surprise dinner:</strong> you ask the question in private, then you join a restaurant where everyone is waiting.</li>
 <li><strong>The family meal:</strong> at the end of a meal at their parents' or yours, you stand up, say a few words, and ask the question. Warning the parents beforehand avoids surprises.</li>
@@ -113,8 +113,8 @@ const article: BlogArticleData = {
 <li><strong>The note in a book:</strong> slipped into the page they're reading right now.</li>
 <li><strong>The childhood photo:</strong> 'see, this little girl didn't know yet that she'd say yes to me'.</li>
 </ul>
-<p>And for the ring, there are ways not to break the bank too: a family ring, a coloured stone rather than a diamond, or a placeholder replaced later together. The price ranges are in the article on <a href="/en/blog/engagement-ring-cost/">how much an engagement ring costs</a>.</p>
-<p>Whatever the idea, the real subject stays the same: are you sure you want the same thing? If you have a doubt, not about the love but about the future, children, money, the site offers a <a href="/en/relationship-assessment/" data-bilan-src="article-mariage">relationship assessment of a hundred questions, each on your own phone</a>, which shows area by area where you agree and where you don't yet. It's less romantic than a hot-air balloon, but it's a better basis for a yes.</p>
+<p>And for the ring, <a href="/en/blog/engagement-ring-cost/">you don't have to break the bank</a> either: a family ring, a coloured stone rather than a diamond, or a placeholder replaced later together.</p>
+<p>Whatever the idea, the real subject stays the same: <a href="/en/relationship-assessment/" data-bilan-src="article-mariage">are you sure you want the same thing</a>?</p>
 <a href="/en/blog/marriage-proposal/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Marriage proposal: how to do it, when to do it, and everything that comes after</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

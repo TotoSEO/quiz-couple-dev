@@ -52,7 +52,7 @@ const article: BlogArticleData = {
     {
       id: "il-economise",
       title: "3. Il économise, sans dire pour quoi",
-      content: `<p>Moins de sorties, un abonnement résilié, des « on verra plus tard » sur des achats qu'il aurait faits avant. Si tu lui demandes, c'est vague : « je mets de côté ». Une bague de fiançailles coûte le plus souvent entre 500 et 3 000 €, et un homme qui prépare une demande y pense des mois à l'avance. Ce que ça coûte vraiment, et pourquoi la règle des deux mois de salaire est une invention, est dans l'article sur <a href="/blog/bague-de-fiancailles-prix/">le prix d'une bague de fiançailles</a>.</p>`,
+      content: `<p>Moins de sorties, un abonnement résilié, des « on verra plus tard » sur des achats qu'il aurait faits avant. Si tu lui demandes, c'est vague : « je mets de côté ». <a href="/blog/bague-de-fiancailles-prix/">Une bague de fiançailles coûte le plus souvent</a> entre 500 et 3 000 €, et un homme qui prépare une demande y pense des mois à l'avance.</p>`,
     },
     {
       id: "le-telephone",
@@ -116,8 +116,8 @@ const article: BlogArticleData = {
     {
       id: "et-si-rien-ne-vient",
       title: "Et si rien ne vient ?",
-      content: `<p>Tu guettes depuis des mois, tu as relu cette liste dix fois, et rien. Deux possibilités. Soit il n'est pas prêt, et il y a des raisons à ça, qui se comprennent et se discutent : l'article sur <a href="/blog/il-ne-veut-pas-se-marier/">ce qu'il y a derrière un homme qui ne veut pas se marier</a> les passe en revue. Soit il attend un signe de toi, parce qu'il n'est pas sûr que tu veuilles, lui non plus.</p>
-<p>Dans les deux cas, la solution n'est pas de guetter plus fort. C'est d'en parler, un jour calme : « est-ce que tu te vois marié un jour ? ». Pas une demande, pas un ultimatum, une question. La réponse te dira plus que tous les signes réunis. Et si tu veux vérifier que vous êtes au même point, pas seulement sur le mariage mais sur ce qu'il y a derrière, les enfants, l'argent, l'endroit où vivre, le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-mariage">évaluation de couple en cent questions, chacun sur son téléphone</a>, dont le rapport compare vos réponses sans que personne n'ait à se lancer le premier.</p>
+      content: `<p>Tu guettes depuis des mois, tu as relu cette liste dix fois, et rien. Deux possibilités. Soit <a href="/blog/il-ne-veut-pas-se-marier/">il n'est pas prêt</a>, et il y a des raisons à ça, qui se comprennent et se discutent. Soit il attend un signe de toi, parce qu'il n'est pas sûr que tu veuilles, lui non plus.</p>
+<p>Dans les deux cas, la solution n'est pas de guetter plus fort. C'est d'en parler, un jour calme : « est-ce que tu te vois marié un jour ? ». Pas une demande, pas un ultimatum, une question. La réponse te dira plus que tous les signes réunis.</p>
 <p>Et puis il y a une troisième option, que beaucoup oublient : <a href="/blog/demande-en-mariage-femme-a-homme/">faire la demande toi-même</a>. Rien ne l'interdit, et c'est moins rare qu'avant.</p>
 <a href="/blog/demande-en-mariage/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Demande en mariage : comment s'y prendre, quand la faire, et tout ce qui vient après</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

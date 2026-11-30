@@ -65,7 +65,7 @@ const article: BlogArticleData = {
       id: "the-price-and-the-relationship",
       title: "The price of the ring and the strength of the relationship",
       content: `<p>Since a seller invented the rule, we might as well look at what researchers say. In 2014, two economists at Emory University surveyed more than 3,000 married Americans about their ring, their wedding and what had become of the marriage. <strong>Those who had spent between $2,000 and $4,000 on the ring divorced a little more than those who had spent between $500 and $2,000.</strong> Same for the party: the most expensive weddings weren't the most durable, rather the opposite.</p>
-<p>The authors offer a simple explanation: couples who go into debt for the ring and the party start their marriage with financial stress, and money is one of the first things couples fight about. What went with fewer divorces, in the same study, was having taken a honeymoon, and having dated for a long time before getting engaged. Time, not carats: the article on <a href="/en/blog/how-long-to-date-before-proposing/">how long to date before proposing</a> picks up those figures.</p>`,
+<p>The authors offer a simple explanation: couples who go into debt for the ring and the party start their marriage with financial stress, and money is one of the first things couples fight about. What went with fewer divorces, in the same study, was having taken a honeymoon, and having <a href="/en/blog/how-long-to-date-before-proposing/">dated for a long time before getting engaged</a>.</p>`,
     },
     {
       id: "choosing-without-getting-it-wrong",
@@ -77,14 +77,13 @@ const article: BlogArticleData = {
 <li><strong>The placeholder ring:</strong> a modest ring for the proposal, and the real one chosen together the following week. More and more couples do that, and nobody finds it less romantic.</li>
 <li><strong>The family ring:</strong> a grandmother's, to be resized. Free, full of history, and often more beautiful than new.</li>
 <li><strong>The jeweller who exchanges:</strong> ask before buying whether the ring can be exchanged or resized for free. Most do within the month.</li>
-</ul>
-<p>And if you've chosen the ring but don't yet know how to go about the question, the steps are in the article on <a href="/en/blog/how-to-propose/">how to propose</a>, and the places and scenarios in the one on <a href="/en/blog/proposal-ideas/">proposal ideas</a>.</p>`,
+</ul>`,
     },
     {
       id: "and-a-ring-for-him",
       title: "And a ring for him?",
-      content: `<p>When it's a woman proposing, or in a couple of two men, the question goes the other way, and there's no tradition to answer it. A signet ring, a plain band, a watch, or nothing at all until the wedding rings. The budget follows the same rules: what you can, what looks like him. The article on <a href="/en/blog/woman-proposing-to-a-man/">a woman proposing to a man</a> talks about it.</p>
-<p>One last thing, before you get the card out. The ring is the most visible detail of a proposal, and the least important. What counts is that you want the same life. If you have a doubt about that, not about the ring, about what comes next, the site offers a <a href="/en/relationship-assessment/" data-bilan-src="article-mariage">relationship assessment of a hundred questions, each on your own phone</a>, which compares your answers on money, children, daily life and the rest. It costs less than a ring, and it says more.</p>
+      content: `<p>When it's <a href="/en/blog/woman-proposing-to-a-man/">a woman proposing</a>, or in a couple of two men, the question goes the other way, and there's no tradition to answer it. A signet ring, a plain band, a watch, or nothing at all until the wedding rings. The budget follows the same rules: what you can, what looks like him.</p>
+<p>One last thing, before you get the card out. The ring is the most visible detail of a proposal, and the least important. What counts is that <a href="/en/relationship-assessment/" data-bilan-src="article-mariage">you want the same life</a>.</p>
 <a href="/en/blog/marriage-proposal/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Marriage proposal: how to do it, when to do it, and everything that comes after</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

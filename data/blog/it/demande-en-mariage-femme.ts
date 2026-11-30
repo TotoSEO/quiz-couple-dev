@@ -37,7 +37,7 @@ const article: BlogArticleData = {
     {
       id: "come-muoversi",
       title: "Come muoversi",
-      content: `<p>I passaggi sono esattamente gli stessi di quando è lui a chiedere. Sono spiegati nel dettaglio nell'articolo su <a href="/it/blog/come-fare-la-proposta-di-matrimonio/">come fare la proposta di matrimonio</a>; in sintesi:</p>
+      content: `<p><a href="/it/blog/come-fare-la-proposta-di-matrimonio/">I passaggi sono esattamente gli stessi</a> di quando è lui a chiedere. In sintesi:</p>
 <ul>
 <li><strong>Essere sicura della risposta:</strong> ha già parlato di matrimonio senza storcere il naso, pensa al « noi », non ha mai detto che non vuole sposarsi. Se non sai niente di tutto questo, la conversazione viene prima della proposta.</li>
 <li><strong>Scegliere un momento vostro:</strong> un giorno tranquillo, un posto che conta, e nessuno intorno al momento della domanda.</li>
@@ -45,7 +45,7 @@ const article: BlogArticleData = {
 <li><strong>Accettare di commuoversi:</strong> tremerai, come tutti.</li>
 <li><strong>Lasciare il silenzio:</strong> può essere sorpreso e aver bisogno di dieci secondi. Quei dieci secondi sono suoi.</li>
 </ul>
-<p>Per il posto e lo scenario valgono le stesse idee, dalla passeggiata alla colazione a letto: l'articolo sulle <a href="/it/blog/idee-proposta-di-matrimonio/">idee per la proposta di matrimonio</a> ne ha trenta. Una sola differenza: agli uomini, in media, piace ancora meno che alle donne essere messi al centro della scena in pubblico. A tu per tu è più sicuro.</p>`,
+<p>Per il posto e lo scenario valgono le stesse idee, dalla <a href="/it/blog/idee-proposta-di-matrimonio/">passeggiata alla colazione a letto</a>. Una sola differenza: agli uomini, in media, piace ancora meno che alle donne essere messi al centro della scena in pubblico. A tu per tu è più sicuro.</p>`,
     },
     {
       id: "cosa-regalare",
@@ -58,20 +58,20 @@ const article: BlogArticleData = {
 <li><strong>Qualcosa di vostro:</strong> un libro, una foto incorniciata, un biglietto per un viaggio.</li>
 <li><strong>Niente:</strong> la domanda, e le fedi scelte insieme dopo. Lo fanno molte coppie, e non toglie niente.</li>
 </ul>
-<p>Per il budget valgono le stesse regole di un anello: quello che puoi, e quello che gli somiglia. L'articolo sul <a href="/it/blog/anello-di-fidanzamento-prezzo/">prezzo di un anello di fidanzamento</a> parla anche dell'anello per lui.</p>`,
+<p>Per il budget valgono <a href="/it/blog/anello-di-fidanzamento-prezzo/">le stesse regole di un anello</a>: quello che puoi, e quello che gli somiglia.</p>`,
     },
     {
       id: "come-reagisce",
       title: "Come reagisce, di solito",
       content: `<p>È la grande paura: e se se la prende? Se ha l'impressione che gli abbiano rubato il suo ruolo? Nei racconti che si leggono, le reazioni si dividono in tre gruppi, e il terzo è di gran lunga il più piccolo.</p>
 <p><strong>Il sollevato:</strong> ci pensava, non osava, aspettava da mesi il momento giusto, ed è soprattutto contento che sia fatta. È il caso più frequente. <strong>Il sorpreso:</strong> non ci aveva pensato, ha bisogno di qualche secondo, e dice sì. Non è un sì che vale meno di un altro. <strong>L'imbarazzato:</strong> avrebbe voluto farlo lui, o non è pronto. Nel primo caso, potete decidere che « rifaccia » la proposta a modo suo, e avrete due storie da raccontare. Nel secondo, hai saputo qualcosa che aspettando avresti scoperto tra anni.</p>
-<p>E se la risposta è un no, o un « non adesso », non è perché hai chiesto tu. È perché non è pronto, e si sarebbe visto comunque: l'articolo su <a href="/it/blog/non-vuole-sposarsi/">cosa c'è dietro un uomo che non vuole sposarsi</a> aiuta a capire cosa blocca.</p>`,
+<p>E se la risposta è un no, o un « non adesso », non è perché hai chiesto tu. È perché <a href="/it/blog/non-vuole-sposarsi/">non è pronto</a>, e si sarebbe visto comunque.</p>`,
     },
     {
       id: "il-motivo-giusto",
       title: "Il motivo giusto per farlo",
       content: `<p>Una cosa da verificare prima di lanciarti: vuoi fare la proposta, o vuoi che la faccia lui, e sei stanca di aspettare? Non è la stessa cosa. Nel primo caso: vai. Nel secondo, una proposta fatta per frustrazione, o per forzare una risposta, rischia di lasciare un retrogusto amaro, prima di tutto a te.</p>
-<p>Se l'attesa ti pesa, comincia col parlarne, in un giorno tranquillo: « ti vedi sposato, un giorno, e con me? ». E se vuoi sapere a che punto siete davvero, non sul matrimonio, ma su tutto quello che c'è dietro, il sito propone una <a href="/it/valutazione-di-coppia/" data-bilan-src="article-mariage">valutazione di coppia in cento domande, ognuno sul proprio telefono</a>, il cui rapporto confronta le vostre risposte su figli, soldi, quotidiano e progetti. Molte coppie la fanno prima di fidanzarsi, chiunque dei due faccia la domanda.</p>
+<p>Se l'attesa ti pesa, comincia col parlarne, in un giorno tranquillo: « ti vedi sposato, un giorno, e con me? ».</p>
 <a href="/it/blog/proposta-di-matrimonio/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Proposta di matrimonio: come farla, quando, e tutto quello che viene dopo</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

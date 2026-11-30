@@ -65,7 +65,7 @@ const article: BlogArticleData = {
       id: "le-prix-et-le-couple",
       title: "Le prix de la bague et la solidité du couple",
       content: `<p>Puisqu'un vendeur a inventé la règle, autant regarder ce que disent les chercheurs. En 2014, deux économistes de l'université Emory ont interrogé plus de 3 000 Américains mariés sur leur bague, leur mariage et ce que le couple était devenu. <strong>Ceux qui avaient dépensé entre 2 000 et 4 000 dollars pour la bague divorçaient un peu plus que ceux qui avaient dépensé entre 500 et 2 000.</strong> Même chose pour la fête : les mariages les plus chers n'étaient pas les plus durables, plutôt l'inverse.</p>
-<p>Les auteurs avancent une explication simple : les couples qui s'endettent pour la bague et la fête commencent leur mariage avec un stress financier, et l'argent est l'un des premiers sujets de dispute. Ce qui allait avec moins de divorces, dans la même étude, c'était d'avoir fait un voyage de noces, et de s'être fréquentés longtemps avant de se fiancer. Le temps, pas le carat : l'article sur <a href="/blog/au-bout-de-combien-de-temps-demande-en-mariage/">le délai avant une demande en mariage</a> reprend ces chiffres.</p>`,
+<p>Les auteurs avancent une explication simple : les couples qui s'endettent pour la bague et la fête commencent leur mariage avec un stress financier, et l'argent est l'un des premiers sujets de dispute. Ce qui allait avec moins de divorces, dans la même étude, c'était d'avoir fait un voyage de noces, et de <a href="/blog/au-bout-de-combien-de-temps-demande-en-mariage/">s'être fréquentés longtemps avant de se fiancer</a>.</p>`,
     },
     {
       id: "choisir-sans-se-tromper",
@@ -77,14 +77,13 @@ const article: BlogArticleData = {
 <li><strong>La bague provisoire :</strong> une bague modeste pour la demande, et la vraie choisie ensemble la semaine suivante. De plus en plus de couples font ça, et personne ne trouve ça moins romantique.</li>
 <li><strong>La bague de famille :</strong> celle d'une grand-mère, à faire ajuster. Gratuite, chargée d'histoire, et souvent plus belle que du neuf.</li>
 <li><strong>Le bijoutier qui échange :</strong> demande avant d'acheter si la bague peut être échangée ou ajustée gratuitement. La plupart le font dans le mois.</li>
-</ul>
-<p>Et si tu as choisi la bague mais que tu ne sais pas encore comment t'y prendre pour la question, les étapes sont dans l'article sur <a href="/blog/comment-faire-sa-demande-en-mariage/">la façon de faire sa demande en mariage</a>, et les lieux et scénarios dans celui sur <a href="/blog/idees-demande-en-mariage/">les idées de demande</a>.</p>`,
+</ul>`,
     },
     {
       id: "et-la-bague-pour-lui",
       title: "Et la bague pour lui ?",
-      content: `<p>Quand c'est une femme qui fait la demande, ou dans un couple d'hommes, la question se pose dans l'autre sens, et il n'y a aucune tradition pour répondre. Une chevalière, un anneau simple, une montre, ou rien du tout jusqu'aux alliances. Le budget suit les mêmes règles : ce que tu peux, ce qui lui ressemble. L'article sur <a href="/blog/demande-en-mariage-femme-a-homme/">la demande en mariage faite par une femme</a> en parle.</p>
-<p>Une dernière chose, avant de sortir la carte bancaire. La bague est le détail le plus visible d'une demande, et le moins important. Ce qui compte, c'est que vous vouliez la même vie. Si tu as un doute là-dessus, pas sur la bague, sur la suite, le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-mariage">évaluation de couple en cent questions, chacun sur son téléphone</a>, qui compare vos réponses sur l'argent, les enfants, le quotidien et le reste. Ça coûte moins qu'une bague, et ça dit plus.</p>
+      content: `<p>Quand c'est <a href="/blog/demande-en-mariage-femme-a-homme/">une femme qui fait la demande</a>, ou dans un couple d'hommes, la question se pose dans l'autre sens, et il n'y a aucune tradition pour répondre. Une chevalière, un anneau simple, une montre, ou rien du tout jusqu'aux alliances. Le budget suit les mêmes règles : ce que tu peux, ce qui lui ressemble.</p>
+<p>Une dernière chose, avant de sortir la carte bancaire. La bague est le détail le plus visible d'une demande, et le moins important. Ce qui compte, c'est que <a href="/evaluation-de-couple/" data-bilan-src="article-mariage">vous vouliez la même vie</a>.</p>
 <a href="/blog/demande-en-mariage/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Demande en mariage : comment s'y prendre, quand la faire, et tout ce qui vient après</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

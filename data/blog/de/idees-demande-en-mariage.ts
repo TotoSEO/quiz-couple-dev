@@ -58,7 +58,7 @@ const article: BlogArticleData = {
 <li><strong>Im Regen:</strong> wenn ihr zu denen gehört, die Gewitter lieben. Der wetterbedingt misslungene Antrag wird oft zur besten Anekdote.</li>
 <li><strong>Im Auto:</strong> auf dem Rückweg von einem Wochenende, Halt auf einem ruhigen Parkplatz, und die Frage. Das klingt banal, es ist sehr intim.</li>
 </ul>
-<p>In jedem Fall: Prüf, ob der Ort an dem Tag offen und zugänglich ist, und plan, was du tust, wenn es regnet. Die Schritte eines Antrags, der hält, von der zu erwartenden Antwort bis zum großen Tag, stehen im Artikel darüber, <a href="/de/blog/heiratsantrag-machen/">wie man einen Heiratsantrag macht</a>.</p>`,
+<p>In jedem Fall: Prüf, ob der Ort an dem Tag offen und zugänglich ist, und plan, was du tust, wenn es regnet.</p>`,
       tip: "Der Sonnenuntergang ist wunderschön, und er dauert zehn Minuten. Wenn du die Frage im Licht willst, sei eine halbe Stunde vorher da, und stell sie am Anfang, nicht wenn es schon dunkel ist.",
     },
     {
@@ -77,7 +77,7 @@ const article: BlogArticleData = {
     {
       id: "mit-familie-und-freunden",
       title: "Mit Familie und Freunden",
-      content: `<p>Manche Menschen träumen von einem Antrag im Kreis ihrer Familie und Freunde. Für andere wäre das ein Albtraum. Bevor du diese Ideen wählst, sei dir sicher, was der andere will. Und selbst mit den Lieben drumherum wird die Frage selbst meist zu zweit gestellt, und die anderen kommen direkt danach.</p>
+      content: `<p>Manche Menschen träumen von einem Antrag im Kreis ihrer Familie und Freunde. Für andere wäre das ein Albtraum. Bevor du diese Ideen wählst, sei dir sicher, was der andere will. Und selbst mit den Lieben drumherum wird <a href="/de/blog/heiratsantrag-machen/">die Frage selbst meist zu zweit gestellt</a>, und die anderen kommen direkt danach.</p>
 <ul>
 <li><strong>Das Überraschungsessen:</strong> Du stellst die Frage unter vier Augen, dann geht ihr in ein Restaurant, wo alle warten.</li>
 <li><strong>Das Familienessen:</strong> Am Ende eines Essens bei ihren Eltern oder deinen stehst du auf, sagst ein paar Worte, und stellst die Frage. Die Eltern vorher einzuweihen vermeidet Überraschungen.</li>
@@ -113,8 +113,8 @@ const article: BlogArticleData = {
 <li><strong>Der Zettel im Buch:</strong> auf die Seite gelegt, die sie gerade liest.</li>
 <li><strong>Das Kinderfoto:</strong> „Siehst du, dieses kleine Mädchen wusste noch nicht, dass sie mir Ja sagen würde.“</li>
 </ul>
-<p>Und auch für den Ring gibt es Möglichkeiten, ohne sich zu ruinieren: ein Familienring, ein farbiger Stein statt eines Diamanten, oder ein vorläufiger, der später zu zweit ersetzt wird. Die Preisspannen stehen im Artikel über <a href="/de/blog/verlobungsring-kosten/">die Kosten eines Verlobungsrings</a>.</p>
-<p>Welche Idee auch immer, das eigentliche Thema bleibt dasselbe: Seid ihr sicher, dass ihr dasselbe wollt? Wenn du einen Zweifel hast, nicht an der Liebe, sondern an der Zukunft, den Kindern, dem Geld, bietet die Seite eine <a href="/de/beziehungsanalyse/" data-bilan-src="article-mariage">Beziehungsanalyse mit hundert Fragen, jeder auf seinem eigenen Handy</a>, die Bereich für Bereich zeigt, wo ihr einig seid und wo noch nicht. Das ist weniger romantisch als ein Heißluftballon, aber eine bessere Grundlage für ein Ja.</p>
+<p>Und auch für den Ring gibt es <a href="/de/blog/verlobungsring-kosten/">Möglichkeiten, ohne sich zu ruinieren</a>: ein Familienring, ein farbiger Stein statt eines Diamanten, oder ein vorläufiger, der später zu zweit ersetzt wird.</p>
+<p>Welche Idee auch immer, das eigentliche Thema bleibt dasselbe: <a href="/de/beziehungsanalyse/" data-bilan-src="article-mariage">Seid ihr sicher, dass ihr dasselbe wollt</a>?</p>
 <a href="/de/blog/heiratsantrag/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Heiratsantrag: wie du ihn machst, wann, und alles, was danach kommt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

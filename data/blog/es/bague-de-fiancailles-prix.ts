@@ -65,7 +65,7 @@ const article: BlogArticleData = {
       id: "el-precio-y-la-pareja",
       title: "El precio del anillo y la solidez de la pareja",
       content: `<p>Ya que la regla la inventó un vendedor, mejor mirar lo que dicen los investigadores. En 2014, dos economistas de la Universidad Emory preguntaron a más de 3 000 estadounidenses casados por su anillo, su boda y lo que había sido de la pareja. <strong>Los que habían gastado entre 2 000 y 4 000 dólares en el anillo se divorciaban un poco más que los que habían gastado entre 500 y 2 000.</strong> Lo mismo con la fiesta: las bodas más caras no eran las más duraderas, más bien al contrario.</p>
-<p>Los autores dan una explicación sencilla: las parejas que se endeudan por el anillo y la fiesta empiezan su matrimonio con estrés económico, y el dinero es uno de los primeros motivos de discusión. Lo que iba con menos divorcios, en el mismo estudio, era haber hecho un viaje de novios, y haber salido mucho tiempo antes de comprometerse. El tiempo, no los quilates: el artículo sobre <a href="/es/blog/cuanto-tiempo-antes-de-pedir-matrimonio/">cuánto tiempo esperar antes de pedir matrimonio</a> retoma esas cifras.</p>`,
+<p>Los autores dan una explicación sencilla: las parejas que se endeudan por el anillo y la fiesta empiezan su matrimonio con estrés económico, y el dinero es uno de los primeros motivos de discusión. Lo que iba con menos divorcios, en el mismo estudio, era haber hecho un viaje de novios, y <a href="/es/blog/cuanto-tiempo-antes-de-pedir-matrimonio/">haber salido mucho tiempo antes de comprometerse</a>.</p>`,
     },
     {
       id: "elegir-sin-equivocarse",
@@ -77,14 +77,13 @@ const article: BlogArticleData = {
 <li><strong>El anillo provisional:</strong> un anillo modesto para la pedida, y el de verdad elegido juntos la semana siguiente. Cada vez más parejas lo hacen, y nadie lo encuentra menos romántico.</li>
 <li><strong>El anillo de familia:</strong> el de una abuela, para ajustar. Gratis, cargado de historia, y a menudo más bonito que uno nuevo.</li>
 <li><strong>La joyería que cambia:</strong> pregunta antes de comprar si el anillo se puede cambiar o ajustar gratis. La mayoría lo hace en el plazo de un mes.</li>
-</ul>
-<p>Y si ya has elegido el anillo pero no sabes todavía cómo plantear la pregunta, los pasos están en el artículo sobre <a href="/es/blog/como-pedir-matrimonio/">cómo pedir matrimonio</a>, y los sitios y escenarios en el de <a href="/es/blog/ideas-pedida-de-mano/">ideas de pedida de mano</a>.</p>`,
+</ul>`,
     },
     {
       id: "y-el-anillo-para-el",
       title: "¿Y el anillo para él?",
-      content: `<p>Cuando es una mujer quien pide matrimonio, o en una pareja de hombres, la cuestión se plantea al revés, y no hay ninguna tradición para responderla. Un sello, un anillo sencillo, un reloj, o nada hasta las alianzas. El presupuesto sigue las mismas reglas: lo que puedes, lo que se parece a él. El artículo sobre <a href="/es/blog/mujer-pide-matrimonio/">la pedida de mano hecha por una mujer</a> habla de ello.</p>
-<p>Una última cosa, antes de sacar la tarjeta. El anillo es el detalle más visible de una pedida, y el menos importante. Lo que cuenta es que queráis la misma vida. Si tienes una duda sobre eso, no sobre el anillo, sobre lo que viene después, la web propone una <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-mariage">evaluación de pareja de cien preguntas, cada uno en su móvil</a>, que compara vuestras respuestas sobre el dinero, los hijos, el día a día y el resto. Cuesta menos que un anillo, y dice más.</p>
+      content: `<p>Cuando es <a href="/es/blog/mujer-pide-matrimonio/">una mujer quien pide matrimonio</a>, o en una pareja de hombres, la cuestión se plantea al revés, y no hay ninguna tradición para responderla. Un sello, un anillo sencillo, un reloj, o nada hasta las alianzas. El presupuesto sigue las mismas reglas: lo que puedes, lo que se parece a él.</p>
+<p>Una última cosa, antes de sacar la tarjeta. El anillo es el detalle más visible de una pedida, y el menos importante. Lo que cuenta es que <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-mariage">queráis la misma vida</a>.</p>
 <a href="/es/blog/pedida-de-mano/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Pedida de mano: cómo hacerla, cuándo, y todo lo que viene después</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

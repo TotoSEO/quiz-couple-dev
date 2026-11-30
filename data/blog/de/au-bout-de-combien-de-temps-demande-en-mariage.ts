@@ -52,15 +52,15 @@ const article: BlogArticleData = {
 <li><strong>Das Zusammenleben:</strong> der Alltag, der Haushalt, das Geld, das geteilte Bad. Viele Paare entdecken dort, was sie nicht ertragen.</li>
 <li><strong>Eine schwere Phase:</strong> ein Todesfall, eine Krankheit, Arbeitslosigkeit. War der andere da, oder ist er verschwunden?</li>
 <li><strong>Ein echter Streit, geklärt:</strong> kein Schmollen, ein Grundsatzstreit, und die Art, wie ihr da rausgekommen seid.</li>
-<li><strong>Die Gespräche über die Zukunft:</strong> Kinder, Geld, wo wohnen, Religion, die Familie des anderen. Es gibt <a href="/de/blog/zukunftsfragen-fuer-paare/">Fragen zur Zukunft, die ein Paar sich gestellt haben muss</a>, bevor es sich verlobt, nicht danach.</li>
+<li><strong><a href="/de/blog/zukunftsfragen-fuer-paare/">Die Gespräche über die Zukunft</a>:</strong> Kinder, Geld, wo wohnen, Religion, die Familie des anderen. Sie gehören vor die Verlobung, nicht danach.</li>
 <li><strong>Die Familien:</strong> Du hast seine kennengelernt, er deine, und ihr wisst, wie Weihnachten aussehen wird.</li>
 </ul>
-<p>Wenn ihr diese fünf Kästchen abgehakt habt, spielt der Zeitraum kaum eine Rolle. Wenn ihr nach drei Jahren keines abgehakt habt, der Zeitraum auch nicht: Es fehlt nicht an Zeit, sondern an Erlebtem. Und um das anders als nach Gefühl zu messen, bietet die Seite <a href="/de/ehe-kompatibilitaetstest/">einen Test, ob ihr bereit seid zu heiraten</a>, den jeder für sich macht, bevor ihr vergleicht.</p>`,
+<p>Wenn ihr diese fünf Kästchen abgehakt habt, spielt der Zeitraum kaum eine Rolle. Wenn ihr nach drei Jahren keines abgehakt habt, der Zeitraum auch nicht: Es fehlt nicht an Zeit, sondern an Erlebtem.</p>`,
     },
     {
       id: "die-anzeichen-dass-es-so-weit-ist",
       title: "Die Anzeichen, dass es so weit ist",
-      content: `<p>Ein paar Anzeichen, dass der Moment gekommen ist, oder fast:</p>
+      content: `<p>Ein paar Anzeichen, dass <a href="/de/ehe-kompatibilitaetstest/">der Moment gekommen ist</a>, oder fast:</p>
 <ul>
 <li><strong>Ihr redet über die Zukunft im „wir“:</strong> „wenn wir Kinder haben“, „wenn wir kaufen“, ohne dass jemand korrigiert.</li>
 <li><strong>Die Ehe kam schon zur Sprache, ohne Drama:</strong> auf der Hochzeit eines Freundes, vor einem Film, und der andere hat nicht das Thema gewechselt.</li>
@@ -68,7 +68,7 @@ const article: BlogArticleData = {
 <li><strong>Du hast keine offene Frage mehr:</strong> kein „aber“. Wenn du eins hast, ist das zu klären, nicht das Datum.</li>
 <li><strong>Du machst es nicht aus einem äußeren Grund:</strong> nicht für die Eltern, nicht wegen des Alters, nicht um eine Freundin einzuholen, die gerade geheiratet hat.</li>
 </ul>
-<p>Wenn du wartest, dass der andere loslegt, und nach Hinweisen Ausschau hältst, es gibt sie: <a href="/de/blog/anzeichen-heiratsantrag/">Die Anzeichen, dass ein Antrag in Vorbereitung ist</a>, sind ziemlich gut zu erkennen, von der plötzlichen Neugier auf deine Ringgröße bis zum unerklärten Sparen.</p>`,
+<p>Wenn du wartest, dass der andere loslegt, und nach Hinweisen Ausschau hältst, es gibt sie: Die Anzeichen, dass ein Antrag in Vorbereitung ist, sind ziemlich gut zu erkennen, von <a href="/de/blog/anzeichen-heiratsantrag/">der plötzlichen Neugier auf deine Ringgröße</a> bis zum unerklärten Sparen.</p>`,
     },
     {
       id: "die-anzeichen-dass-es-zu-frueh-ist",
@@ -81,8 +81,7 @@ const article: BlogArticleData = {
 <li><strong>Ihr seid euch bei den Kindern nicht einig:</strong> Das ist die ernsteste Uneinigkeit, die es gibt, und sie regelt sich nicht danach.</li>
 <li><strong>Der Antrag kommt von außen:</strong> die Eltern, die Uhr, die Freunde. Wenn der Wunsch nicht deiner ist, warte, bis er es wird.</li>
 </ul>
-<p>In diesen Fällen ist das Nützlichste nicht, aufzuschieben und nichts zu tun, sondern sich die Fragen zu stellen. Die Seite bietet eine <a href="/de/beziehungsanalyse/" data-bilan-src="article-mariage">Beziehungsanalyse mit hundert Fragen, jeder auf seinem eigenen Handy</a>, deren Bericht Bereich für Bereich zeigt, wo ihr die Dinge gleich seht, und wo noch Themen zu öffnen sind. Viele Paare machen sie genau vor der Verlobung, um nicht auf dem Standesamt zu entdecken, dass sie nicht dieselbe Kinderzahl wollten.</p>
-<p>Und an dem Tag, an dem du sicher bist, bleibt noch, es gut zu machen: Die Schritte stehen im Artikel darüber, <a href="/de/blog/heiratsantrag-machen/">wie man einen Heiratsantrag macht</a>.</p>
+<p>In diesen Fällen ist das Nützlichste nicht, aufzuschieben und nichts zu tun, sondern sich die Fragen zu stellen.</p>
 <a href="/de/blog/heiratsantrag/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Heiratsantrag: wie du ihn machst, wann, und alles, was danach kommt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

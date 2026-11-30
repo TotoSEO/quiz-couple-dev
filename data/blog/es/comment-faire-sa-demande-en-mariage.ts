@@ -38,8 +38,7 @@ const article: BlogArticleData = {
       id: "estar-seguro-de-la-respuesta",
       title: "1. Estar seguro de la respuesta",
       content: `<p>Parece evidente, y sin embargo es el paso que la gente se salta. Una pedida de mano no es una manera de saber si la otra persona quiere casarse. <strong>Es una manera de pedírselo oficialmente, cuando ya lo sabes.</strong></p>
-<p>¿Cómo se sabe? Escuchando. ¿Ha dicho alguna vez «cuando estemos casados»? ¿Mira las bodas de los demás con envidia o con un suspiro? ¿Ha salido el tema, aunque sea en broma, y cómo acabó? Si no tienes ni idea de la respuesta, falta una conversación antes de la pedida. No una conversación sobre «¿quieres casarte conmigo?», sino sobre «¿te ves casado algún día?».</p>
-<p>Y si notas que no estáis en el mismo punto, el artículo sobre <a href="/es/blog/no-quiere-casarse/">lo que hay detrás de un «no quiero casarme»</a> ayuda a entender antes de insistir.</p>`,
+<p>¿Cómo se sabe? Escuchando. ¿Ha dicho alguna vez «cuando estemos casados»? ¿Mira las bodas de los demás con envidia o con un suspiro? ¿Ha salido el tema, aunque sea en broma, y cómo acabó? Si no tienes ni idea de la respuesta, falta una conversación antes de la pedida. No una conversación sobre «¿quieres casarte conmigo?», sino sobre «¿te ves casado algún día?».</p>`,
     },
     {
       id: "elegir-el-momento",
@@ -52,9 +51,9 @@ const article: BlogArticleData = {
     {
       id: "elegir-el-sitio",
       title: "3. Elegir el sitio",
-      content: `<p>Un sitio que cuenta para los dos siempre gana a un sitio bonito. La cafetería de la primera vez, el puente donde os besasteis, el sofá del salón. Un lugar con carga te da una frase hecha para empezar: «aquí fue donde...».</p>
+      content: `<p>Un sitio que cuenta para los dos siempre gana a un sitio bonito. <a href="/es/blog/ideas-pedida-de-mano/">La cafetería de la primera vez</a>, el puente donde os besasteis, el sofá del salón. Un lugar con carga te da una frase hecha para empezar: «aquí fue donde...».</p>
 <p>Segunda regla: <strong>nada de público durante la pregunta</strong>. Amigos escondidos que aparecen después, por qué no, si a la otra persona le gusta. Pero en el momento de hacer la pregunta solo estáis vosotros dos. A mucha gente le horroriza que la miren cuando llora, y una pedida en medio de un restaurante, con los camareros esperando, mete una presión terrible a una respuesta que debería ser libre.</p>
-<p>Y un último punto, tonto pero importante: comprueba que el sitio es accesible ese día. El mirador cerrado por obras, la playa bajo la lluvia, el restaurante lleno. Ten un plan B, o elige un sitio que no dependa del tiempo. Hay muchos ejemplos, del más sencillo al más ambicioso, en el artículo sobre <a href="/es/blog/ideas-pedida-de-mano/">ideas de pedida de mano</a>.</p>`,
+<p>Y un último punto, tonto pero importante: comprueba que el sitio es accesible ese día. El mirador cerrado por obras, la playa bajo la lluvia, el restaurante lleno. Ten un plan B, o elige un sitio que no dependa del tiempo.</p>`,
     },
     {
       id: "preparar-tus-palabras",
@@ -73,7 +72,7 @@ const article: BlogArticleData = {
       id: "el-anillo",
       title: "5. El anillo, o no",
       content: `<p>No está escrito en ningún sitio que haga falta un anillo en el momento de la pedida. Muchas parejas lo eligen juntas la semana siguiente, y suele ser más seguro: <strong>el anillo lo va a llevar la otra persona todos los días durante años</strong>, así que más vale que le guste.</p>
-<p>Si aun así quieres tener uno el gran día, tres opciones: un anillo de familia (el de una abuela, para ajustar), un anillo elegido a escondidas con la ayuda de una amiga o una hermana que conoce sus gustos, o un anillo provisional, modesto, que se sustituirá entre los dos. La cuestión del presupuesto sale siempre, y la famosa regla de los dos meses de sueldo es un invento publicitario: las cifras reales están en el artículo sobre <a href="/es/blog/precio-anillo-de-compromiso/">el precio de un anillo de compromiso</a>.</p>
+<p>Si aun así quieres tener uno el gran día, tres opciones: un anillo de familia (el de una abuela, para ajustar), un anillo elegido a escondidas con la ayuda de una amiga o una hermana que conoce sus gustos, o un anillo provisional, modesto, que se sustituirá entre los dos. La cuestión del presupuesto sale siempre, y <a href="/es/blog/precio-anillo-de-compromiso/">la famosa regla de los dos meses de sueldo</a> es un invento publicitario.</p>
 <p>Una cosa que saber si compras antes: la talla. Un anillo que ya lleva, medido a escondidas, o una joyería que ajusta gratis después. Y guarda el ticket.</p>`,
     },
     {
@@ -88,7 +87,7 @@ const article: BlogArticleData = {
       content: `<p>Vas a tener miedo. Todo el mundo lo tiene, incluso los que están seguros al cien por cien de la respuesta. Las manos que tiemblan, la voz que se va, las frases olvidadas: forma parte del recuerdo, y es incluso lo que la otra persona contará durante años.</p>
 <p>Algunos detalles prácticos: come antes, no demasiado. Guarda el anillo en un bolsillo cerrado, no en el de las llaves. Piensa cómo vas a empezar: una frase para traer el momento, «ven, me apetece pasear un poco», basta. Y una vez hecha la pregunta, <strong>deja que la otra persona responda</strong>. No rellenes el silencio, aunque dure diez segundos. Diez segundos son largos, pero son suyos.</p>
 <p>¿La rodilla en el suelo? Como quieras. Es bonito, se reconoce, y a algunos les hace reír. Si no estás cómodo, quédate de pie, cógele las manos, y mírala. Nadie ha dicho nunca que no por una rodilla.</p>
-<p>Y después del sí, no paséis enseguida a la organización. Guardad la noche para vosotros. El resto, la fecha, el sitio, quién paga, llegará bastante rápido: el artículo sobre <a href="/es/blog/cuanto-dura-el-compromiso/">cuánto dura el compromiso</a> cuenta lo que os espera. Y si queréis comprobar, antes de todo eso, que veis el futuro igual, la web propone una <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-mariage">evaluación de pareja de cien preguntas, cada uno en su móvil</a>: muchas parejas la hacen entre la pedida y la boda.</p>
+<p>Y después del sí, no paséis enseguida a la organización. Guardad la noche para vosotros. El resto, <a href="/es/blog/cuanto-dura-el-compromiso/">la fecha, el sitio, quién paga</a>, llegará bastante rápido.</p>
 <a href="/es/blog/pedida-de-mano/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Pedida de mano: cómo hacerla, cuándo, y todo lo que viene después</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

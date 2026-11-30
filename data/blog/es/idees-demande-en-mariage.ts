@@ -58,7 +58,7 @@ const article: BlogArticleData = {
 <li><strong>Bajo la lluvia:</strong> si sois de los que disfrutan con las tormentas. La pedida fallida por culpa del tiempo suele convertirse en la mejor anécdota.</li>
 <li><strong>En el coche:</strong> a la vuelta de un fin de semana, parada en un área tranquila, y la pregunta. Parece normal, y es muy íntimo.</li>
 </ul>
-<p>En todos los casos, comprueba que el sitio está abierto y accesible ese día, y piensa qué hacer si llueve. Los pasos de una pedida bien hecha, desde la respuesta que esperar hasta el gran día, están en el artículo sobre <a href="/es/blog/como-pedir-matrimonio/">cómo pedir matrimonio</a>.</p>`,
+<p>En todos los casos, comprueba que el sitio está abierto y accesible ese día, y piensa qué hacer si llueve.</p>`,
       tip: "La puesta de sol es preciosa, y dura diez minutos. Si quieres la pregunta con esa luz, llega media hora antes, y hazla al principio, no cuando ya es de noche.",
     },
     {
@@ -77,7 +77,7 @@ const article: BlogArticleData = {
     {
       id: "con-la-familia-y-los-amigos",
       title: "Con la familia y los amigos",
-      content: `<p>Hay personas que sueñan con una pedida rodeadas de su familia y sus amigos. Para otras sería una pesadilla. Antes de elegir estas ideas, asegúrate de lo que quiere la otra persona. E incluso con la gente alrededor, la pregunta en sí se suele hacer a solas, y los demás llegan justo después.</p>
+      content: `<p>Hay personas que sueñan con una pedida rodeadas de su familia y sus amigos. Para otras sería una pesadilla. Antes de elegir estas ideas, asegúrate de lo que quiere la otra persona. E incluso con la gente alrededor, <a href="/es/blog/como-pedir-matrimonio/">la pregunta en sí se suele hacer a solas</a>, y los demás llegan justo después.</p>
 <ul>
 <li><strong>La cena sorpresa:</strong> haces la pregunta a solas, y luego vais a un restaurante donde os espera todo el mundo.</li>
 <li><strong>La comida familiar:</strong> al final de una comida en casa de sus padres o de los tuyos, te levantas, dices unas palabras, y haces la pregunta. Avisar a los padres antes evita sorpresas.</li>
@@ -113,8 +113,8 @@ const article: BlogArticleData = {
 <li><strong>La nota en un libro:</strong> metida en la página que está leyendo ahora mismo.</li>
 <li><strong>La foto de la infancia:</strong> «mira, esta niña todavía no sabía que me diría que sí».</li>
 </ul>
-<p>Y para el anillo, también hay opciones sin arruinarse: un anillo de familia, una piedra de color en vez de un diamante, o uno provisional que se cambia después entre los dos. Las horquillas de precio están en el artículo sobre <a href="/es/blog/precio-anillo-de-compromiso/">el precio de un anillo de compromiso</a>.</p>
-<p>Sea cual sea la idea, el tema de fondo es el mismo: ¿estáis seguros de querer lo mismo? Si tienes una duda, no sobre el amor, sino sobre el futuro, los hijos, el dinero, la web propone una <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-mariage">evaluación de pareja de cien preguntas, cada uno en su móvil</a>, que muestra ámbito por ámbito dónde estáis de acuerdo y dónde todavía no. Es menos romántico que un globo, pero es mejor base para un sí.</p>
+<p>Y para el anillo, <a href="/es/blog/precio-anillo-de-compromiso/">no hace falta arruinarse</a>: un anillo de familia, una piedra de color en vez de un diamante, o uno provisional que se cambia después entre los dos.</p>
+<p>Sea cual sea la idea, el tema de fondo es el mismo: ¿<a href="/es/evaluacion-de-pareja/" data-bilan-src="article-mariage">estáis seguros de querer lo mismo</a>?</p>
 <a href="/es/blog/pedida-de-mano/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Pedida de mano: cómo hacerla, cuándo, y todo lo que viene después</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

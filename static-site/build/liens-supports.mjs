@@ -30,6 +30,11 @@ export const PHRASE = [
   /\bun autre (test|quiz|jeu|article)\b/i, /\bune autre question\b/i, /\bil y en a un autre\b/i,
   /\bon a (un|une) (test|quiz|jeu|liste|article)\b/i, /\ble site (a|propose)\b/i, /\bl'article sur\b/i, /\ble dossier sur\b/i,
   /\bnotre (test|quiz|article|jeu|guide)\b/i, /\bce test-là(?![A-Za-z0-9_À-ÿ])/i, /\bmieux vaut un test\b/i,
+  // « [la demande faite par une femme] a son article », « la question du cadeau
+  // [...] a son article » (la demande en mariage, 30 novembre 2026), dans les six langues
+  /\b(a|ont) (aussi )?(son|sa|leur) (propre )?(article|page|test)\b/i, /\bhas (its|their) own (article|page)\b/i,
+  /\btienen? (también )?su (propio )?(artículo|página)\b/i, /\b(hat|haben) (auch )?(seinen|ihren) eigenen (Artikel|Test)\b/i, /\bhat (auch )?(seine|ihre) eigene Seite\b/i,
+  /\b(ha|hanno) (anche )?(il suo|la sua|il loro) (articolo|pagina)\b/i, /\bheeft (ook )?(zijn|haar) eigen (artikel|pagina)\b/i,
   /\b(un|le|ce) (test|quiz|jeu) (fait pour|pour savoir|sur |qui (vous |te )?(pose|regarde|mesure|trouve|aide|dit|note))/i,
   /\bpour aller plus loin\b/i, /\bpour en savoir plus\b/i, /\bpour en trouver d'autres\b/i,
   /\b(un bon|un autre|un premier|le meilleur) point de départ\b/i, /\baident? à y voir (plus )?clair\b/i, /\bpose (la|cette) question\b/i,
@@ -75,7 +80,7 @@ export const PHRASE = [
   // néerlandais
   /\been (andere|aparte) (test|quiz)\b/i, /\been andere vraag\b/i, /\ber (is|bestaat) (ook )?een (test|quiz|spel|lijst)\b/i, /\bwe hebben (een) (test|quiz|spel|lijst)\b/i,
   /\bde site (heeft|biedt)\b/i, /\bhet artikel over\b/i, /\bonze (test|quiz|artikel)\b/i,
-  /\bom verder te gaan\b/i, /\b(een goed|een ander|nog een) (beginpunt|vertrekpunt)\b/i, /\bstelt (de|die|deze) vraag\b/i, /\bbij elkaar op (één pagina|één plek)\b/i,
+  /\bom verder te gaan\b/i, /\b(een goed|een ander|nog een) (beginpunt|vertrekpunt)\b/i, /\bstelt (de|die|deze) vraag\b(?! zich)/i, /\bbij elkaar op (één pagina|één plek)\b/i,
   /\b(twee|drie|andere) (tests|quizzen|spellen|artikelen) (kunnen|kijken|meten|gaan)\b/i,
   /\bde andere (quizzen|tests|spellen)\b/i, /\bonze (dilemma's|quizzen|tests|spellen|artikelen)\b/i, /\bhet ook leuk vindt\b/i,
   // une autre page qui « en dira plus » que celle-ci, dans les six langues
@@ -247,6 +252,16 @@ const RENVOI = [
   /\b(phase|étape|partie) \d+ (des|du|de la|de l')\s*⟦/i, /\bphase \d+ (tools )?of the\s*⟦/i, /\bfase \d+ (de los|de las|del|de la|degli|dei|delle|della|van)\s*⟦/i, /\bPhase \d+ (der|des)\s*⟦/i,
   /\btu (auras|as) (sans doute |peut-être |sûrement )?remarqué(?![A-Za-z0-9_À-ÿ])[^⟦.]{0,40}⟦/i, /\byou('ll| will)? have noticed\b[^⟦.]{0,40}⟦/i, /\bhabrás notado\b[^⟦.]{0,40}⟦/i,
   /\bdu hast (sicher |bestimmt |wahrscheinlich )?[^⟦.]{0,30}\bbemerkt\b[^⟦.]{0,10}⟦/i, /\bavrai notato\b[^⟦.]{0,40}⟦/i, /\bje zag vast\b[^⟦.]{0,40}⟦/i,
+  // « si vous ne savez plus depuis combien de temps vous êtes ensemble, [le
+  // compteur de votre vie à deux] le calcule au jour près » (la demande en
+  // mariage, 30 novembre 2026) : un outil présenté pour ce qu'il calcule.
+  // « [les signaux qui disent s'il faut arrêter ou continuer] t'aideront à
+  // décider » (il ne veut pas se marier, 30 novembre 2026)
+  /⟧\s*(t'|vous |te )?(aide|aident|aidera|aideront) (à|a) (décider|choisir|trancher|comprendre|y voir)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(will |can )?help (you )?(to )?(decide|choose|understand)\b/i,
+  /⟧\s*(te |os )?(ayuda|ayudan|ayudará|ayudarán) a (decidir|elegir|entender|ver)\b/i, /\bhelfen (dir |euch )?⟦[^⟧]*⟧,?\s*(zu entscheiden|zu verstehen|klar zu sehen)\b/i,
+  /⟧\s*(ti |vi )?(aiuta|aiutano|aiuterà|aiuteranno) a (decidere|scegliere|capire|vedere)\b/i, /\bhelpen\s*⟦[^⟧]*⟧\s*(je |jullie )?(om )?(te beslissen|te kiezen|te begrijpen|helder te zien)\b/i,
+  /⟧\s*(te |vous |nous )?(le |la |les |l')?(calcule|calculent|calculera)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(works|work) (it|that|them) out\b/i, /⟧\s*(calculates|calculate) (it|that|them)\b/i,
+  /⟧\s*(te |os )?(lo |la |los |las )?(calcula|calculan|calculará)(?![A-Za-z0-9_À-ÿ])/i, /\b(rechnet|berechnet)\s*⟦/i, /⟧\s*(ti |vi )?(lo |la |li |le )?(calcola|calcolano)\b/i, /\b(rekent|berekent)\s*⟦/i,
 ];
 
 const LIEN = /<a\b([^>]*)href="(\/[^"]*)"([^>]*)>([\s\S]*?)<\/a>/g;
