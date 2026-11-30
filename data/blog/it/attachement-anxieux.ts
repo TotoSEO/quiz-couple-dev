@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'i-segnali-in-amore',
       title: "I segnali dell'attaccamento ansioso in amore",
-      content: `<p>Se i <a href="/it/blog/stili-di-attaccamento-in-amore/">4 stili di attaccamento</a> sono una mappa, ecco la regione ansiosa nel dettaglio. Non serve spuntare tutto, ma se la maggior parte ti suona familiare, sai da dove parti.</p>
+      content: `<p>L'attaccamento ansioso è uno dei <a href="/it/blog/stili-di-attaccamento-in-amore/">4 stili di attaccamento</a>, e si riconosce da segnali precisi. Non serve spuntare tutto, ma se la maggior parte ti suona familiare, sai da dove parti.</p>
 <ol>
 <li><strong>L'ipervigilanza sui microsegnali:</strong> Individui un cambio d'umore prima dell'interessato stesso. Un'emoji in meno, un bacio più rapido, un «ok» al posto di un «ok!». Il tuo radar è eccellente, ed è proprio questo il problema: capta tutto, compreso ciò che non significa nulla.</li>
 <li><strong>L'interpretazione catastrofe per default:</strong> Fra dieci spiegazioni possibili di un silenzio, il tuo cervello sceglie spontaneamente la peggiore: si sta stancando, sta conoscendo qualcuno, è l'inizio della fine. L'ipotesi «è impegnato» esiste, ma non prende mai il microfono.</li>
@@ -34,7 +34,7 @@ const article: BlogArticleData = {
 <li><strong>I comportamenti di protesta:</strong> È il termine dei ricercatori, ed è eloquente: quando l'allarme suona troppo forte, fai rumore per ottenere una reazione. Insistere, freddezza calcolata per «vedere se se ne accorge», gelosia messa in scena, minacce di rottura che non pensi. Tutto tranne dire semplicemente «ho bisogno di essere rassicurato, adesso».</li>
 <li><strong>Il tuo meglio riservato alle crisi:</strong> Paradosso tipico: sei il partner più attento, generoso, coinvolto che esista, soprattutto quando le cose vanno male. La paura mobilita tutto. Quando va bene non sai bene cosa fare di quella calma, e allora a volte, senza volerlo, metti alla prova.</li>
 </ol>
-<p>Avrai notato la parentela con <a href="/it/blog/sintomi-dipendenza-affettiva/">quello che vive ogni giorno un dipendente affettivo</a>: l'attaccamento ansioso ne è la base più frequente. La differenza è di grado, e il passaggio dall'uno all'altro si gioca nella spirale di cui parliamo ora.</p>`,
+<p>Questi segnali somigliano molto a <a href="/it/blog/sintomi-dipendenza-affettiva/">quello che vive ogni giorno un dipendente affettivo</a>: l'attaccamento ansioso ne è la base più frequente. La differenza è di grado, e il passaggio dall'uno all'altro si gioca nella spirale di cui parliamo ora.</p>`,
     },
     {
       id: 'la-spirale',
@@ -56,7 +56,7 @@ const article: BlogArticleData = {
         {
           id: 'regolare-l-onda-dall-interno',
           title: "Regolare l'onda dall'interno",
-          content: `<p>La competenza numero uno: quando l'allarme suona, non obbedire subito. Il termine di 30 minuti prima di qualsiasi insistenza, la respirazione di ancoraggio, il diario delle onde. Sono esattamente gli strumenti della fase 1 degli <a href="/it/blog/superare-la-dipendenza-affettiva/">esercizi per uscire dalla dipendenza affettiva</a>, e sono stati pensati per questo sistema. Ogni onda attraversata senza verificare ritara l'allarme di un punto.</p>`,
+          content: `<p>La competenza numero uno: quando l'allarme suona, non obbedire subito. <a href="/it/blog/superare-la-dipendenza-affettiva/">Aspettare 30 minuti prima di insistere</a>, la respirazione di ancoraggio, il diario delle onde. Ogni onda attraversata senza verificare ritara l'allarme di un punto.</p>`,
         },
         {
           id: 'chiedere-in-chiaro-invece-di-protestare',

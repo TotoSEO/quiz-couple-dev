@@ -41,7 +41,7 @@ const article: BlogArticleData = {
       id: "dezelfde-ruzie",
       title: "1. Dezelfde ruzie komt terug, met dezelfde zinnen",
       content: `<p>Dit is het zekerste signaal. Jullie maken ruzie over de afwas, over de agenda, over zijn moeder, en elke keer is het script hetzelfde: dezelfde verwijten, dezelfde antwoorden, hetzelfde einde. Jullie zouden de dialoog bijna van tevoren kunnen opschrijven.</p>
-<p>Wat klemt, is niet de afwas. John Gottman, die duizenden stellen heeft geobserveerd, schat dat <strong>een groot deel van de meningsverschillen van een stel nooit helemaal wordt opgelost</strong>, omdat ze teruggaan op verschillen in karakter of in waarden. Stellen met wie het goed gaat, hebben ze niet opgelost: ze hebben geleerd erover te praten zonder elkaar pijn te doen. Dat is precies wat je in de sessie leert, en dat beschrijft het artikel over <a href="/nl/blog/hoe-gaat-relatietherapie/">hoe relatietherapie gaat</a>.</p>`,
+<p>Wat klemt, is niet de afwas. John Gottman, die duizenden stellen heeft geobserveerd, schat dat <strong>een groot deel van de meningsverschillen van een stel nooit helemaal wordt opgelost</strong>, omdat ze teruggaan op verschillen in karakter of in waarden. Stellen met wie het goed gaat, hebben ze niet opgelost: ze hebben geleerd erover te praten zonder elkaar pijn te doen. Dat is precies <a href="/nl/blog/hoe-gaat-relatietherapie/">wat je in de sessie leert</a>.</p>`,
     },
     {
       id: "alleen-nog-praktisch",
@@ -84,7 +84,7 @@ const article: BlogArticleData = {
       id: "de-zin-om-weg-te-gaan",
       title: "8. De zin om weg te gaan groeit, maar je weet het niet zeker",
       content: `<p>Je denkt eraan. Niet elke dag, maar steeds vaker. En tegelijk kun je je geen leven zonder hem of haar voorstellen. <strong>Dat is precies het moment waarop therapie het nuttigst is</strong>: voordat de beslissing is genomen, zolang er aan beide kanten nog wil is.</p>
-<p>Het slechtste scenario, en het komt vaak voor, is het stel dat in de sessie komt als een van de twee al heeft besloten, en dat er alleen zit om zijn geweten te sussen. Op dat punt helpt therapie vooral om netjes uit elkaar te gaan. Dat is niet niets, maar het is niet wat je vandaag zoekt. Als je vóór het gesprek helderheid nodig hebt, helpen <a href="/nl/is-mijn-relatie-voorbij/">de signalen dat een relatie op haar einde loopt</a> om orde te scheppen.</p>`,
+<p>Het slechtste scenario, en het komt vaak voor, is het stel dat in de sessie komt als een van de twee al heeft besloten, en dat er alleen zit om zijn geweten te sussen. Op dat punt helpt therapie vooral om netjes uit elkaar te gaan. Dat is niet niets, maar het is niet wat je vandaag zoekt.</p>`,
     },
     {
       id: "het-goede-moment",
@@ -98,8 +98,7 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">4</span>gedragingen die een scheiding aankondigen: kritiek, verdediging, dichtklappen, minachting</li>
 </ul>
 </div>
-<p>Een “te vroeg” bestaat niet. Sommige stellen gaan voor een paar sessies vóór het huwelijk, vóór een baby of vóór ze gaan samenwonen, om de gevoelige onderwerpen op tafel te leggen voordat ze gevoelig worden. En veel therapeuten zien liever een stel met wie het “zo-zo” gaat dan een stel dat elkaar niets meer te zeggen heeft.</p>
-<p>Twijfel je nog, dan is er een stap vóór de afspraak: samen de balans opmaken. De site biedt een <a href="/nl/relatiecheck/" data-bilan-src="article-therapie">relatiecheck van honderd vragen, ieder op zijn eigen telefoon</a>, waarvan het rapport gebied voor gebied laat zien waar jullie het eens zijn en waar het hapert. Het is geen therapie, maar als het rapport drie of vier beslissende onderwerpen naar boven haalt waarover jullie de dingen niet hetzelfde zien, weet je dat het tijd is.</p>`,
+<p>Een “te vroeg” bestaat niet. Sommige stellen gaan voor een paar sessies vóór het huwelijk, vóór een baby of vóór ze gaan samenwonen, om <a href="/nl/relatiecheck/" data-bilan-src="article-therapie">de gevoelige onderwerpen op tafel te leggen</a> voordat ze gevoelig worden. En veel therapeuten zien liever een stel met wie het “zo-zo” gaat dan een stel dat elkaar niets meer te zeggen heeft.</p>`,
     },
     {
       id: "wanneer-het-niet-het-antwoord-is",
@@ -109,7 +108,7 @@ const article: BlogArticleData = {
 <li><strong>Als er geweld of angst in het spel is:</strong> relatietherapie gaat ervan uit dat jullie allebei vrij kunnen praten. Als je bang bent voor zijn reactie, kan dat niet, en het is ook niet wat je nodig hebt. In Nederland luistert Veilig Thuis op 0800-2000, gratis, dag en nacht; in Vlaanderen bel je 1712 op werkdagen. Bij direct gevaar bel je 112.</li>
 <li><strong>Als een affaire stiekem doorgaat:</strong> de therapie draait in het luchtledige, en de meeste therapeuten stoppen ze als ze erachter komen.</li>
 <li><strong>Als een van jullie eerst persoonlijke hulp nodig heeft:</strong> een depressie, een verslaving, een trauma. Het stel kan even wachten, de persoon niet.</li>
-<li><strong>Als een van de twee categorisch weigert:</strong> je sleept niemand mee naar een sessie. Maar er blijven mogelijkheden, en die staan in het artikel over <a href="/nl/blog/partner-wil-geen-relatietherapie/">wat je kunt doen als je partner geen relatietherapie wil</a>.</li>
+<li><strong>Als een van de twee categorisch weigert:</strong> <a href="/nl/blog/partner-wil-geen-relatietherapie/">je sleept niemand mee naar een sessie</a>.</li>
 </ul>
 <a href="/nl/blog/relatietherapie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Relatietherapie: hoe het werkt, wat het kost en hoe je begint</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

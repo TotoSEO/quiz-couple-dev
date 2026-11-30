@@ -41,7 +41,7 @@ const article: BlogArticleData = {
       id: "la-misma-discusion",
       title: "1. La misma discusión vuelve, con las mismas frases",
       content: `<p>Es la señal más segura. Discutís por los platos, por los horarios, por su madre, y cada vez el guion es el mismo: los mismos reproches, las mismas respuestas, el mismo final. Casi podríais escribir el diálogo de antemano.</p>
-<p>Lo que se atasca no son los platos. John Gottman, que ha observado a miles de parejas, calcula que <strong>buena parte de los desacuerdos de una pareja nunca se resuelven del todo</strong>, porque vienen de diferencias de carácter o de valores. Las parejas que van bien no los han arreglado: han aprendido a hablar de ellos sin hacerse daño. Eso es exactamente lo que se aprende en sesión, y es lo que cuenta el artículo sobre <a href="/es/blog/como-es-una-terapia-de-pareja/">cómo es una terapia de pareja</a>.</p>`,
+<p>Lo que se atasca no son los platos. John Gottman, que ha observado a miles de parejas, calcula que <strong>buena parte de los desacuerdos de una pareja nunca se resuelven del todo</strong>, porque vienen de diferencias de carácter o de valores. Las parejas que van bien no los han arreglado: han aprendido a hablar de ellos sin hacerse daño. Eso es exactamente <a href="/es/blog/como-es-una-terapia-de-pareja/">lo que se aprende en sesión</a>.</p>`,
     },
     {
       id: "ya-solo-hablais-de-organizacion",
@@ -84,7 +84,7 @@ const article: BlogArticleData = {
       id: "las-ganas-de-irse",
       title: "8. Las ganas de irte crecen, pero no estás seguro",
       content: `<p>Lo piensas. No todos los días, pero cada vez más. Y al mismo tiempo no consigues imaginarte sin él o sin ella. <strong>Ese es precisamente el momento en que una terapia es más útil</strong>: antes de que la decisión esté tomada, cuando todavía quedan ganas por los dos lados.</p>
-<p>El peor escenario, y es frecuente, es la pareja que llega a sesión cuando uno de los dos ya ha decidido, y viene para quedarse con la conciencia tranquila. A esas alturas, la terapia sirve sobre todo para separarse bien. No es poco, pero no es lo que buscas hoy. Si necesitas verlo más claro antes de hablarlo, <a href="/es/test-es-el-final-de-mi-relacion/">las señales de que una relación está llegando a su fin</a> ayudan a distinguir.</p>`,
+<p>El peor escenario, y es frecuente, es la pareja que llega a sesión cuando uno de los dos ya ha decidido, y viene para quedarse con la conciencia tranquila. A esas alturas, la terapia sirve sobre todo para separarse bien. No es poco, pero no es lo que buscas hoy.</p>`,
     },
     {
       id: "el-momento-bueno",
@@ -98,8 +98,7 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">4</span>comportamientos que anuncian la separación: crítica, actitud defensiva, cerrarse, desprecio</li>
 </ul>
 </div>
-<p>No existe el «demasiado pronto». Hay parejas que van unas sesiones antes de la boda, antes de un bebé o antes de irse a vivir juntos, para poner sobre la mesa los temas que enfadan antes de que enfaden. Y muchos terapeutas prefieren recibir a una pareja que va «más o menos» que a una que ya no tiene nada que decirse.</p>
-<p>Si todavía dudas, hay una etapa antes de la cita: hacer balance entre los dos. La web ofrece una <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-therapie">evaluación de pareja de cien preguntas, cada uno en su móvil</a>, cuyo informe enseña ámbito por ámbito dónde estáis de acuerdo y dónde se atasca. No es una terapia, pero si el informe saca tres o cuatro temas decisivos en los que no veis las cosas igual, sabrás que es el momento.</p>`,
+<p>No existe el «demasiado pronto». Hay parejas que van unas sesiones antes de la boda, antes de un bebé o antes de irse a vivir juntos, para <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-therapie">poner sobre la mesa los temas que enfadan</a> antes de que enfaden. Y muchos terapeutas prefieren recibir a una pareja que va «más o menos» que a una que ya no tiene nada que decirse.</p>`,
     },
     {
       id: "cuando-no-es-la-respuesta",
@@ -109,7 +108,7 @@ const article: BlogArticleData = {
 <li><strong>Cuando hay violencia o miedo:</strong> una terapia de pareja supone que los dos hablan con libertad. Si tienes miedo de su reacción, eso no es posible, y no es lo que necesitas. En España, el 016 atiende las 24 horas, de forma anónima y gratuita; en Latinoamérica, cada país tiene su línea de ayuda.</li>
 <li><strong>Cuando una aventura sigue a escondidas:</strong> la terapia gira en vacío, y la mayoría de los terapeutas se niegan a continuarla si se enteran.</li>
 <li><strong>Cuando uno de los dos necesita primero un seguimiento personal:</strong> una depresión, una adicción, un trauma. La pareja puede esperar un poco; la persona, no.</li>
-<li><strong>Cuando uno se niega en redondo:</strong> a nadie se le arrastra a una sesión. Pero quedan opciones, y están en el artículo sobre <a href="/es/blog/mi-pareja-no-quiere-ir-a-terapia/">qué hacer si tu pareja no quiere ir a terapia</a>.</li>
+<li><strong>Cuando uno se niega en redondo:</strong> <a href="/es/blog/mi-pareja-no-quiere-ir-a-terapia/">a nadie se le arrastra a una sesión</a>.</li>
 </ul>
 <a href="/es/blog/terapia-de-pareja/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Terapia de pareja: cómo funciona, cuánto cuesta y por dónde empezar</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

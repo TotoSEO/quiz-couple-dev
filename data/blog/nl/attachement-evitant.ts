@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'de-signalen',
       title: "De signalen van vermijdende hechting in een relatie",
-      content: `<p>Op de kaart van <a href="/nl/blog/hechtingsstijlen-in-een-relatie/">de vier hechtingsprofielen</a> is dit het vermijdende gebied in detail, en van dichtbij is het subtieler dan “hij wil zich niet binden”.</p>
+      content: `<p>Vermijdende hechting is een van <a href="/nl/blog/hechtingsstijlen-in-een-relatie/">de vier hechtingsprofielen</a>, en van dichtbij is het subtieler dan “hij wil zich niet binden”.</p>
 <ol>
 <li><strong>Afkoelen op de drempel van serieus:</strong> Het typische patroon: betrokken zolang het licht is, afstandelijk zodra het ertoe doet. Het officieel maken, samenwonen, de ouders ontmoeten, elke stap die jullie zetten, leidt tot een stap terug. Het is geen berekening: het is het alarm dat afgaat bij elk stukje zelfstandigheid dat hij denkt kwijt te raken.</li>
 <li><strong>Behoefte aan ruimte waar niet over te praten valt:</strong> Tijd voor zichzelf, eigen bezigheden, geheime tuintjes, en een onevenredige reactie als je daaraan komt. Ruimte is voor hem geen plezier, het is een veiligheidsventiel.</li>
@@ -49,7 +49,7 @@ const article: BlogArticleData = {
     {
       id: 'het-duo-met-de-angstige',
       title: "Het explosieve duo: vermijdend + angstig",
-      content: `<p>Daar moet je iets over zeggen, want het is HET koppel dat het vaakst in de praktijk van een relatietherapeut zit: wie vermijdend is, trekt wie angstig is aan, en andersom. In het begin is het zelfs magisch: de terughoudendheid van de een fascineert, de heftigheid van de ander verwarmt. Dan zet de dans zich vast: <a href="/nl/blog/angstige-hechting-in-een-relatie/">de angstig gehechte partner</a> zoekt nabijheid, de vermijdende deinst terug; dat terugdeinzen jaagt de angstige partner op, die er een schepje bovenop doet, waardoor de vermijdende stikt en vlucht. Ieder is de ergste trigger van de ander geworden.</p>
+      content: `<p>Daar moet je iets over zeggen, want het is HET koppel dat het vaakst in de praktijk van een relatietherapeut zit: wie vermijdend is, trekt wie angstig is aan, en andersom. In het begin is het zelfs magisch: de terughoudendheid van de een fascineert, de heftigheid van de ander verwarmt. Dan zet de dans zich vast: <a href="/nl/blog/angstige-hechting-in-een-relatie/">de angstig gehechte partner zoekt nabijheid</a>, de vermijdende deinst terug; dat terugdeinzen jaagt de angstige partner op, die er een schepje bovenop doet, waardoor de vermijdende stikt en vlucht. Ieder is de ergste trigger van de ander geworden.</p>
 <p>Wat je moet snappen: in deze dans is NIEMAND de slechterik. Allebei hebben ze pijn, allebei gaan ze met hun angst om met de middelen die ze hebben. En de uitweg gaat niet via “wie heeft gelijk” (een klassieke valkuil: de angstige partner pleit dat de vermijdende kil is, de vermijdende pleit dat de angstige verstikt, en allebei hebben ze bewijs!). Hij gaat via het erkennen van de dans zelf: twee alarmen die op elkaar reageren. De dag dat het koppel tegen elkaar zegt “hé, we zijn nu ONS ding aan het doen”, is de helft van de weg afgelegd.</p>
 <div><table><thead><tr><th>Wat de angstige partner doet</th><th>Wat dat bij de vermijdende aanzet</th><th>Wat de cyclus doorbreekt</th></tr></thead><tbody>
 <tr><td>Stuurt nog een bericht, wil meteen antwoord</td><td>Het gevoel gesommeerd te worden, zin om te vluchten</td><td>Een duidelijke vraag, met een termijn die voor allebei oké is</td></tr>

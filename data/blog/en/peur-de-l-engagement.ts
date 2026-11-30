@@ -40,7 +40,7 @@ const article: BlogArticleData = {
         {
           id: 'avoidant-attachment',
           title: "Avoidant attachment",
-          content: `<p>The most frequent root: the attachment style for which closeness itself sets off the alarm. If the cooling arrives at EVERY step crossed, with a non-negotiable need for space and discomfort in front of emotion, the subject goes well beyond commitment: it is the textbook portrait of <a href="/en/blog/avoidant-attachment-in-love/">avoidant attachment in love</a>, and it lights up everything else.</p>`,
+          content: `<p>The most frequent root: the attachment style for which closeness itself sets off the alarm. If the cooling arrives at EVERY step crossed, with <a href="/en/blog/avoidant-attachment-in-love/">a non-negotiable need for space</a> and discomfort in front of emotion, the subject goes well beyond commitment: it is the textbook portrait of avoidant attachment in love, and it lights up everything else.</p>`,
         },
         {
           id: 'the-myth-of-the-perfect-choice',
@@ -82,7 +82,7 @@ const article: BlogArticleData = {
 </div>
 </div>
 <p>The simplest way to settle it is to look at the plans themselves. With someone who is afraid, they happen, even if he drags his feet about what comes next. With someone who isn't interested, they fall through, and <a href="/en/blog/he-cancelled-last-minute/">the cancellation is never followed by a new date</a>.</p>
-<p>And there's a third case to name: the strategic «not ready», which keeps someone within reach while giving nothing. If the refusal to commit comes with calculated hot and cold, with tests, with control over your availability, you aren't facing a fear, you are facing inventory management. The <a href="/en/blog/toxic-relationship-signs/">markers of a toxic relationship</a> will help you sort it out.</p>`,
+<p>And there's a third case to name: the strategic «not ready», which keeps someone within reach while giving nothing. If the refusal to commit comes with <a href="/en/blog/toxic-relationship-signs/">calculated hot and cold</a>, with tests, with control over your availability, you aren't facing a fear, you are facing inventory management.</p>`,
     },
     {
       id: 'moving-forward-when-the-fear-is-yours',
@@ -118,7 +118,7 @@ const article: BlogArticleData = {
 <a class="blog-cta-btn" href="/en/couple-compatibility-test/">Take stock together</a>
 <p class="blog-cta-note">Free &middot; No sign-up &middot; Instant result</p>
 </div>
-<p>One last thing, for both sides of the problem. Commitment frightens people because they take it for a loss of freedom, whereas couples who last all tell the opposite story: the security of the bond is precisely what allowed them to dare more, outside as well as inside. Freedom isn't what you give up by committing: quite often, it's what you gain. And the day moving in together becomes a real question rather than a source of dread, you will know how to ask it properly: the <a href="/en/blog/future-questions-for-couples/">future questions to ask as a couple</a> are made for exactly that.</p>
+<p>One last thing, for both sides of the problem. Commitment frightens people because they take it for a loss of freedom, whereas couples who last all tell the opposite story: the security of the bond is precisely what allowed them to dare more, outside as well as inside. Freedom isn't what you give up by committing: quite often, it's what you gain.</p>
 <a href="/en/blog/avoidant-attachment-in-love/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Avoidant attachment in love: loving from afar, fleeing up close</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -38,7 +38,7 @@ const article: BlogArticleData = {
     {
       id: 'la-meme-question-en-oui-ou-non',
       title: "La même question en oui ou non : 55 % de oui",
-      content: `<p>Dans notre deuxième jeu de vote, on répond par oui ou par non à <a href="/jeu-oui-non-couple/">des situations de couple</a>. « Avoir un meilleur ami du sexe opposé » y reçoit <strong>55 % de oui</strong> sur 543 votes.</p>
+      content: `<p>« Avoir un meilleur ami du sexe opposé » fait aussi partie des <a href="/jeu-oui-non-couple/">120 situations de couple</a> auxquelles on répond par oui ou par non. Elle reçoit <strong>55 % de oui</strong> sur 543 votes.</p>
 <div class="blog-sondage">
 <p class="blog-sondage-titre">Oui ou non</p>
 <div class="blog-sondage-item">

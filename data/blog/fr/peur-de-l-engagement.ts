@@ -40,7 +40,7 @@ const article: BlogArticleData = {
         {
           id: 'l-attachement-evitant',
           title: "L'attachement évitant",
-          content: `<p>La racine la plus fréquente : ce style d'attachement pour qui la proximité elle-même déclenche l'alarme. Si le refroidissement arrive à CHAQUE étape franchie, avec un besoin d'espace non négociable et un malaise face aux émotions, le sujet dépasse l'engagement : c'est le portrait type de l'<a href="/blog/attachement-evitant/">attachement évitant en amour</a>, et il éclaire tout le reste.</p>`,
+          content: `<p>La racine la plus fréquente : ce style d'attachement pour qui la proximité elle-même déclenche l'alarme. Si le refroidissement arrive à CHAQUE étape franchie, avec <a href="/blog/attachement-evitant/">un besoin d'espace non négociable</a> et un malaise face aux émotions, le sujet dépasse l'engagement : c'est le portrait type de l'attachement évitant en amour, et il éclaire tout le reste.</p>`,
         },
         {
           id: 'le-mythe-du-choix-parfait',
@@ -82,7 +82,7 @@ const article: BlogArticleData = {
 </div>
 </div>
 <p>Le plus simple, pour trancher, c'est de regarder les rendez-vous. Chez quelqu'un qui a peur, ils ont lieu, même s'il traîne des pieds pour la suite. Chez quelqu'un qui n'a pas envie, ils sautent, et <a href="/blog/il-annule-au-dernier-moment/">l'annulation n'est jamais suivie d'une nouvelle date</a>.</p>
-<p>Et il reste un troisième cas à nommer : le « pas prêt » stratégique, qui garde quelqu'un sous la main sans rien donner. Si le refus d'engagement s'accompagne de chaud-froid calculé, de tests, d'un contrôle de ta disponibilité, tu n'es pas face à une peur, tu es face à une gestion de stock. Les <a href="/blog/relation-toxique-signes/">marqueurs d'une relation toxique</a> t'aideront à faire la part des choses.</p>`,
+<p>Et il reste un troisième cas à nommer : le « pas prêt » stratégique, qui garde quelqu'un sous la main sans rien donner. Si le refus d'engagement s'accompagne de <a href="/blog/relation-toxique-signes/">chaud-froid calculé</a>, de tests, d'un contrôle de ta disponibilité, tu n'es pas face à une peur, tu es face à une gestion de stock.</p>`,
     },
     {
       id: 'avancer-quand-on-a-peur',
@@ -118,7 +118,7 @@ const article: BlogArticleData = {
 <a class="blog-cta-btn" href="/tester-son-couple/">Faire le point à deux</a>
 <p class="blog-cta-note">Gratuit &middot; Sans inscription &middot; Résultat immédiat</p>
 </div>
-<p>Une dernière chose, pour les deux côtés du problème. L'engagement fait peur parce qu'on le prend pour une perte de liberté, alors que les couples qui durent racontent tous l'inverse : la sécurité du lien est précisément ce qui leur a permis d'oser plus, dehors comme dedans. La liberté n'est pas ce qu'on abandonne en s'engageant : assez souvent, c'est même ce qu'on y gagne. Et le jour où l'emménagement devient une vraie question plutôt qu'une angoisse, vous saurez la poser correctement : les <a href="/blog/questions-avenir-couple/">questions d'avenir à se poser en couple</a> sont exactement faites pour ça.</p>
+<p>Une dernière chose, pour les deux côtés du problème. L'engagement fait peur parce qu'on le prend pour une perte de liberté, alors que les couples qui durent racontent tous l'inverse : la sécurité du lien est précisément ce qui leur a permis d'oser plus, dehors comme dedans. La liberté n'est pas ce qu'on abandonne en s'engageant : assez souvent, c'est même ce qu'on y gagne.</p>
 <a href="/blog/attachement-evitant/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">L'attachement évitant en amour : aimer de loin, fuir de près</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'les-signes',
       title: "Les signes de l'attachement évitant en couple",
-      content: `<p>Dans la carte des <a href="/blog/styles-attachement-couple/">4 styles d'attachement</a>, voici la région évitante en détail, et de près, elle est plus subtile que « il ne veut pas s'engager ».</p>
+      content: `<p>L'attachement évitant est l'un des <a href="/blog/styles-attachement-couple/">4 styles d'attachement</a>, et de près, il est plus subtil que « il ne veut pas s'engager ».</p>
 <ol>
 <li><strong>Le refroidissement au seuil du sérieux :</strong> Le pattern signature : investi tant que c'est léger, distant dès que ça compte. Officialiser, emménager, rencontrer les parents, chaque étape franchie déclenche un recul. Ce n'est pas du calcul : c'est l'alarme qui sonne à chaque perte d'autonomie perçue.</li>
 <li><strong>Le besoin d'espace non négociable :</strong> Du temps seul, des activités à lui, des jardins secrets, et une réaction disproportionnée quand on y touche. L'espace n'est pas un plaisir chez l'évitant, c'est une soupape de sécurité.</li>
@@ -49,7 +49,7 @@ const article: BlogArticleData = {
     {
       id: 'le-duo-avec-l-anxieux',
       title: "Le duo explosif : évitant + anxieux",
-      content: `<p>Il faut en dire un mot, parce que c'est LE couple le plus fréquent des cabinets de thérapie : l'évitant attire l'anxieux, et réciproquement. Au début, c'est même magique : la réserve de l'un fascine, l'intensité de l'autre réchauffe. Puis la danse s'installe : l'<a href="/blog/attachement-anxieux/">anxieux</a> cherche la proximité, l'évitant recule ; le recul affole l'anxieux qui redouble, ce qui suffoque l'évitant qui fuit. Chacun est devenu le pire déclencheur de l'autre.</p>
+      content: `<p>Il faut en dire un mot, parce que c'est LE couple le plus fréquent des cabinets de thérapie : l'évitant attire l'anxieux, et réciproquement. Au début, c'est même magique : la réserve de l'un fascine, l'intensité de l'autre réchauffe. Puis la danse s'installe : <a href="/blog/attachement-anxieux/">l'anxieux cherche la proximité</a>, l'évitant recule ; le recul affole l'anxieux qui redouble, ce qui suffoque l'évitant qui fuit. Chacun est devenu le pire déclencheur de l'autre.</p>
 <p>Ce qu'il faut comprendre : dans cette danse, PERSONNE n'est le méchant. Les deux souffrent, les deux gèrent leur peur avec les outils qu'ils ont. Et la sortie ne passe pas par « qui a raison » (piège classique : l'anxieux plaide que l'évitant est froid, l'évitant plaide que l'anxieux est étouffant, et les deux ont des preuves !). Elle passe par la reconnaissance de la danse elle-même : deux alarmes qui se répondent. Le jour où le couple se dit « tiens, on est en train de faire NOTRE truc, là », la moitié du chemin est faite.</p>
 <div><table><thead><tr><th>Ce que fait l'anxieux</th><th>Ce que ça déclenche chez l'évitant</th><th>Ce qui casse le cycle</th></tr></thead><tbody>
 <tr><td>Relance, demande une réponse tout de suite</td><td>Sensation d'être sommé, envie de fuir</td><td>Une demande claire, avec un délai accepté des deux côtés</td></tr>

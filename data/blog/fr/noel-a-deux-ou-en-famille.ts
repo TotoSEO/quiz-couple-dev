@@ -38,7 +38,7 @@ const article: BlogArticleData = {
     {
       id: 'la-belle-famille',
       title: "Tous les Noëls dans la même belle-famille : 79 % disent non",
-      content: `<p>Notre deuxième jeu propose <a href="/jeu-oui-non-couple/">des situations de couple une par une</a> et on y répond par oui ou par non. À « Passer tous les Noëls dans la même belle-famille », <strong>79 % répondent non</strong> sur 533 votes.</p>
+      content: `<p>« Passer tous les Noëls dans la même belle-famille » fait partie des <a href="/jeu-oui-non-couple/">120 situations de couple</a> auxquelles on répond par oui ou par non, et <strong>79 % répondent non</strong> sur 533 votes.</p>
 <div class="blog-sondage">
 <p class="blog-sondage-titre">Oui ou non</p>
 <div class="blog-sondage-item">
@@ -63,7 +63,7 @@ const article: BlogArticleData = {
 </ul>
 </div>
 <p>Deux autres votes parlent de Noël. 69 % sont d'accord pour faire un cadeau commun plutôt que deux cadeaux. Et 20 % seulement diraient aux enfants dès le début que le Père Noël n'existe pas.</p>
-<p>Si vous n'êtes pas d'accord pour cette année, vous pouvez alterner d'une année sur l'autre. En attendant, vous pouvez toujours vérifier <a href="/test-liste-des-enfants-sages/">lequel a été le plus sage cette année</a>.</p>`,
+<p>Si vous n'êtes pas d'accord pour cette année, vous pouvez alterner d'une année sur l'autre.</p>`,
     },
     {
       id: 'd-ou-viennent-ces-chiffres',

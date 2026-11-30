@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'die-anzeichen-in-der-liebe',
       title: "Die Anzeichen der ängstlichen Bindung in der Liebe",
-      content: `<p>Wenn die <a href="/de/blog/bindungsstile-in-der-liebe/">4 Bindungsstile</a> eine Landkarte sind, dann ist das hier die ängstliche Region im Detail. Du musst nicht alles ankreuzen, aber wenn dir das meiste bekannt vorkommt, weißt du, wo du startest.</p>
+      content: `<p>Die ängstliche Bindung ist einer der <a href="/de/blog/bindungsstile-in-der-liebe/">4 Bindungsstile</a>, und sie zeigt sich an ganz bestimmten Anzeichen. Du musst nicht alles ankreuzen, aber wenn dir das meiste bekannt vorkommt, weißt du, wo du startest.</p>
 <ol>
 <li><strong>Die Hyperwachsamkeit für Mikrosignale:</strong> Du bemerkst einen Stimmungswechsel vor der betroffenen Person selbst. Ein Emoji weniger, ein schnellerer Kuss, ein «ok» statt eines «ok!». Dein Radar ist hervorragend, und genau das ist das Problem: Er erfasst alles, auch das, was gar nichts bedeutet.</li>
 <li><strong>Die Katastrophendeutung als Standard:</strong> Unter zehn möglichen Erklärungen für ein Schweigen wählt dein Gehirn spontan die schlimmste: Er oder sie hat genug, lernt jemanden kennen, das ist der Anfang vom Ende. Die Hypothese «hat gerade viel zu tun» existiert, greift aber nie zum Mikrofon.</li>
@@ -34,7 +34,7 @@ const article: BlogArticleData = {
 <li><strong>Das Protestverhalten:</strong> So nennen es die Forschenden, und der Begriff sagt alles: Wenn der Alarm zu laut wird, machst du Lärm, um eine Reaktion zu bekommen. Nachhaken, berechnete Kühle, um «zu sehen, ob es auffällt», inszenierte Eifersucht, Trennungsdrohungen, die du nicht ernst meinst. Alles, nur nicht einfach sagen: «ich brauche jetzt Rückversicherung».</li>
 <li><strong>Dein Bestes bleibt den Krisen vorbehalten:</strong> Typisches Paradox: Du bist der aufmerksamste, großzügigste, engagierteste Partner, den es gibt, vor allem wenn es schlecht läuft. Die Angst mobilisiert alles. Wenn es gut läuft, weißt du mit dieser Ruhe wenig anzufangen, und dann testest du manchmal, ohne es zu wollen.</li>
 </ol>
-<p>Du hast sicher die Verwandtschaft bemerkt mit <a href="/de/blog/emotionale-abhaengigkeit-symptome/">dem, was emotional abhängige Menschen täglich erleben</a>: Die ängstliche Bindung ist ihre häufigste Grundlage. Der Unterschied liegt im Grad, und der Übergang von einem zum anderen entscheidet sich in der Spirale, um die es jetzt geht.</p>`,
+<p>Diese Anzeichen ähneln stark <a href="/de/blog/emotionale-abhaengigkeit-symptome/">dem, was emotional abhängige Menschen täglich erleben</a>: Die ängstliche Bindung ist ihre häufigste Grundlage. Der Unterschied liegt im Grad, und der Übergang von einem zum anderen entscheidet sich in der Spirale, um die es jetzt geht.</p>`,
     },
     {
       id: 'die-spirale',
@@ -56,7 +56,7 @@ const article: BlogArticleData = {
         {
           id: 'die-welle-von-innen-regulieren',
           title: "Die Welle von innen regulieren",
-          content: `<p>Die Fähigkeit Nummer eins: Wenn der Alarm losgeht, ihm nicht sofort gehorchen. Die 30 Minuten Frist vor jedem Nachhaken, die Atmung zur Verankerung, das Tagebuch der Wellen. Das sind genau die Werkzeuge aus Phase 1 der <a href="/de/blog/emotionale-abhaengigkeit-ueberwinden/">Übungen zum Ausstieg aus der emotionalen Abhängigkeit</a>, und sie wurden für dieses System entwickelt. Jede durchgestandene Welle ohne Nachprüfen kalibriert den Alarm einen Punkt zurück.</p>`,
+          content: `<p>Die Fähigkeit Nummer eins: Wenn der Alarm losgeht, ihm nicht sofort gehorchen. <a href="/de/blog/emotionale-abhaengigkeit-ueberwinden/">Die 30 Minuten Frist vor jedem Nachhaken</a>, die Atmung zur Verankerung, das Tagebuch der Wellen. Jede durchgestandene Welle ohne Nachprüfen kalibriert den Alarm einen Punkt zurück.</p>`,
         },
         {
           id: 'klar-bitten-statt-protestieren',

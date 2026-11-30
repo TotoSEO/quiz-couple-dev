@@ -57,7 +57,7 @@ const article: BlogArticleData = {
       content: `<p>Zwei Dinge über den Weg, damit du unterwegs nicht den Mut verlierst.</p>
 <p><strong>Er ist länger als der Durchschnitt, und das ist strukturell:</strong> Du trauerst nicht um einen Menschen: Du trauerst um einen Menschen PLUS den Entzug von einem Regulationssystem. Zwei Baustellen zum Preis von einer. Wenn dir also jemand den Mythos «die halbe Beziehungsdauer» auftischt, lächle und geh weiter. Dein Weg wird so lange dauern, wie er braucht.</p>
 <p><strong>Er ist nicht linear, und Rückfälle in die Traurigkeit sind keine Rückschritte.</strong> Zehn Tage geht es dir gut, dann ein Lied, ein Jahrestag, ein verregneter Sonntag, und eine riesige Welle, wie am ersten Tag. Das ist das normale Funktionieren der Trauer, verstärkt durch die Abhängigkeit: Wellen, die seltener und sanfter werden, kein gleichmäßiges Gefälle. Der einzige echte Fortschrittsindikator ist der Trend über drei Monate, nie der gestrige Abend.</p>
-<p>Und um die Wellen zu durchqueren, bist du schon ausgerüstet, ohne es zu wissen: Die Werkzeuge aus Phase 1 der <a href="/de/blog/emotionale-abhaengigkeit-ueberwinden/">Ausstiegsübungen aus der Abhängigkeit</a>, die 30-Minuten-Frist, das Wellentagebuch, die Verankerung, wurden genau für diese Momente gebaut. Nach einer Trennung wirken sie sogar besser als in der Beziehung.</p>`,
+<p>Und um die Wellen zu durchqueren, wirken <a href="/de/blog/emotionale-abhaengigkeit-ueberwinden/">die 30-Minuten-Frist vor jeder Nachricht</a>, das Wellentagebuch und die Verankerung nach einer Trennung sogar besser als in der Beziehung.</p>`,
     },
     {
       id: 'das-arbeitsfenster',

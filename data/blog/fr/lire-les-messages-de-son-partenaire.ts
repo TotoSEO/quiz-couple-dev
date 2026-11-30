@@ -38,7 +38,7 @@ const article: BlogArticleData = {
     {
       id: 'code-du-telephone',
       title: "9 votants sur 10 donnent le code de leur téléphone",
-      content: `<p>Sur le code du téléphone, il n'y a presque pas de débat. À la situation « Donner le code de son téléphone à l'autre », <strong>90 % répondent oui</strong>. Cette question vient de notre autre jeu de vote, où l'on répond par oui ou par non à <a href="/jeu-oui-non-couple/">120 situations de couple</a>.</p>
+      content: `<p>Sur le code du téléphone, il n'y a presque pas de débat. « Donner le code de son téléphone à l'autre » fait partie des <a href="/jeu-oui-non-couple/">120 situations de couple</a> auxquelles on répond par oui ou par non, et <strong>90 % répondent oui</strong>.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">Le téléphone dans le couple, en chiffres</p>
 <ul class="blog-chiffres-grille">

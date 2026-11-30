@@ -57,7 +57,7 @@ const article: BlogArticleData = {
       content: `<p>Twee dingen om te weten over de weg, zodat je onderweg niet ontmoedigd raakt.</p>
 <p><strong>Het duurt langer dan gemiddeld, en dat zit in de structuur:</strong> Je rouwt niet alleen om een persoon: je rouwt om een persoon PLUS je kickt af van een regelsysteem. Twee klussen voor de prijs van één. Dus als iemand je weer de mythe voorhoudt dat het ‘de helft van de duur van de relatie’ kost, glimlach dan en loop door. Jouw weg duurt zo lang als hij duurt.</p>
 <p><strong>Het gaat niet in een rechte lijn, en een golf van verdriet is geen stap terug.</strong> Tien dagen gaat het goed, en dan een liedje, een datum, een regenachtige zondag, en een enorme golf, zoals op de eerste dag. Zo werkt rouw gewoon, versterkt door afhankelijkheid: golven die steeds verder uit elkaar komen en zachter worden, geen regelmatige helling. De enige echte maat voor vooruitgang is de lijn over drie maanden, nooit de avond van gisteren.</p>
-<p>En om door de golven te komen, ben je al uitgerust zonder het te weten: de middelen van fase 1 van <a href="/nl/blog/emotionele-afhankelijkheid-doorbreken/">de oefeningen om uit afhankelijkheid te komen</a>, de 30 minuten wachttijd, het golvendagboek, het verankeren, zijn precies voor zulke momenten gemaakt. Na een breuk werken ze nog beter dan in een relatie.</p>`,
+<p>En om door de golven te komen, werken <a href="/nl/blog/emotionele-afhankelijkheid-doorbreken/">een halfuur wachten met een bericht</a>, het golvendagboek en het verankeren na een breuk nog beter dan in een relatie.</p>`,
     },
     {
       id: 'het-beste-moment-om-te-werken',

@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'de-signalen-in-de-liefde',
       title: "De signalen van angstige hechting in de liefde",
-      content: `<p>Zijn <a href="/nl/blog/hechtingsstijlen-in-een-relatie/">de vier manieren waarop mensen zich hechten</a> een landkaart, dan is dit het angstige gebied in detail. Je hoeft niet alles te herkennen, maar spreekt het meeste je aan, dan weet je waar je vertrekt.</p>
+      content: `<p>Angstige hechting is een van <a href="/nl/blog/hechtingsstijlen-in-een-relatie/">de vier manieren waarop mensen zich hechten</a>, en ze heeft duidelijke kenmerken. Je hoeft niet alles te herkennen, maar spreekt het meeste je aan, dan weet je waar je vertrekt.</p>
 <ol>
 <li><strong>Overgevoelig voor de kleinste signalen:</strong> Je merkt een verandering in humeur nog voordat de ander het zelf doorheeft. Een emoji minder, een vluchtigere kus, een “oké” in plaats van een “oké!”. Je radar is uitstekend, en dat is nou net het probleem: hij vangt alles op, ook wat niets betekent.</li>
 <li><strong>Standaard de rampuitleg:</strong> Uit tien mogelijke verklaringen voor een stilte kiest je brein vanzelf de ergste: hij raakt op je uitgekeken, hij heeft iemand ontmoet, dit is het begin van het einde. De verklaring “hij heeft het gewoon druk” bestaat wel, maar krijgt nooit de microfoon.</li>
@@ -34,7 +34,7 @@ const article: BlogArticleData = {
 <li><strong>Protestgedrag:</strong> Zo noemen onderzoekers het, en het zegt veel: als het alarm te hard afgaat, maak je lawaai om een reactie te krijgen. Steeds weer een berichtje, berekende kilte om ‘te zien of hij het merkt’, jaloezie die je opvoert, dreigen met uit elkaar gaan terwijl je het niet meent. Alles behalve gewoon zeggen “ik heb nu even geruststelling nodig”.</li>
 <li><strong>Het beste van jezelf voor de crises:</strong> Een typische paradox: je bent de meest attente, gulle, betrokken partner die er is, vooral als het slecht gaat. De angst zet alles in beweging. Gaat het goed, dan weet je niet goed wat je met die rust moet, dus soms test je, zonder het te willen.</li>
 </ol>
-<p>Je zag vast de verwantschap met <a href="/nl/blog/emotionele-afhankelijkheid-symptomen/">wat iemand die afhankelijk is elke dag meemaakt</a>: angstige hechting is er de vaakste basis van. Het verschil zit in de mate, en de overgang van het een naar het ander gebeurt in de spiraal die volgt.</p>`,
+<p>Deze signalen lijken sterk op <a href="/nl/blog/emotionele-afhankelijkheid-symptomen/">wat iemand die afhankelijk is elke dag meemaakt</a>: angstige hechting is er de vaakste basis van. Het verschil zit in de mate, en de overgang van het een naar het ander gebeurt in de spiraal die volgt.</p>`,
     },
     {
       id: 'de-spiraal',
@@ -56,7 +56,7 @@ const article: BlogArticleData = {
         {
           id: 'de-golf-vanbinnen-reguleren',
           title: "De golf vanbinnen reguleren",
-          content: `<p>Vaardigheid nummer één: als het alarm afgaat, niet meteen gehoorzamen. De 30 minuten wachten voor je nog een berichtje stuurt, de ademhaling om je te verankeren, het golvendagboek. Dat zijn precies de middelen uit fase 1 van <a href="/nl/blog/emotionele-afhankelijkheid-doorbreken/">de oefeningen om afhankelijkheid los te laten</a>, en ze zijn voor dit systeem gemaakt. Elke golf waar je doorheen komt zonder te checken, stelt het alarm een stapje opnieuw af.</p>`,
+          content: `<p>Vaardigheid nummer één: als het alarm afgaat, niet meteen gehoorzamen. <a href="/nl/blog/emotionele-afhankelijkheid-doorbreken/">Een halfuur wachten met dat volgende berichtje</a>, de ademhaling om je te verankeren, het golvendagboek. Elke golf waar je doorheen komt zonder te checken, stelt het alarm een stapje opnieuw af.</p>`,
         },
         {
           id: 'duidelijk-vragen-in-plaats-van-protesteren',

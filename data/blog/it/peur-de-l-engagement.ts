@@ -40,7 +40,7 @@ const article: BlogArticleData = {
         {
           id: 'l-attaccamento-evitante',
           title: "L'attaccamento evitante",
-          content: `<p>La radice più frequente: quello stile di attaccamento per cui la vicinanza stessa fa scattare l'allarme. Se il raffreddamento arriva a OGNI tappa superata, con un bisogno di spazio non negoziabile e un disagio davanti alle emozioni, il tema va ben oltre l'impegno: è il ritratto tipo dell'<a href="/it/blog/attaccamento-evitante-in-amore/">attaccamento evitante in amore</a>, e illumina tutto il resto.</p>`,
+          content: `<p>La radice più frequente: quello stile di attaccamento per cui la vicinanza stessa fa scattare l'allarme. Se il raffreddamento arriva a OGNI tappa superata, con <a href="/it/blog/attaccamento-evitante-in-amore/">un bisogno di spazio non negoziabile</a> e un disagio davanti alle emozioni, il tema va ben oltre l'impegno: è il ritratto tipo dell'attaccamento evitante in amore, e illumina tutto il resto.</p>`,
         },
         {
           id: 'il-mito-della-scelta-perfetta',
@@ -82,7 +82,7 @@ const article: BlogArticleData = {
 </div>
 </div>
 <p>Il modo più semplice per capirlo è guardare gli appuntamenti. Con chi ha paura, si fanno, anche se poi tira per le lunghe sul resto. Con chi non ne ha voglia, saltano, e <a href="/it/blog/annulla-all-ultimo-momento/">alla disdetta non segue mai una nuova data</a>.</p>
-<p>E resta un terzo caso da nominare: il «non sono pronto» strategico, che tiene qualcuno a portata di mano senza dare nulla. Se il rifiuto di impegnarsi si accompagna a un caldo e freddo calcolato, a test, a un controllo della tua disponibilità, non hai davanti una paura, hai davanti una gestione di magazzino. I <a href="/it/blog/segnali-relazione-tossica/">marcatori di una relazione tossica</a> ti aiuteranno a fare chiarezza.</p>`,
+<p>E resta un terzo caso da nominare: il «non sono pronto» strategico, che tiene qualcuno a portata di mano senza dare nulla. Se il rifiuto di impegnarsi si accompagna a un <a href="/it/blog/segnali-relazione-tossica/">caldo e freddo calcolato</a>, a test, a un controllo della tua disponibilità, non hai davanti una paura, hai davanti una gestione di magazzino.</p>`,
     },
     {
       id: 'andare-avanti-quando-la-paura-e-tua',
@@ -118,7 +118,7 @@ const article: BlogArticleData = {
 <a class="blog-cta-btn" href="/it/test-compatibilita-coppia/">Fare il punto in due</a>
 <p class="blog-cta-note">Gratuito &middot; Senza registrazione &middot; Risultato immediato</p>
 </div>
-<p>Un'ultima cosa, per entrambi i lati del problema. L'impegno fa paura perché lo si prende per una perdita di libertà, mentre le coppie che durano raccontano tutte il contrario: la sicurezza del legame è precisamente ciò che ha permesso loro di osare di più, fuori come dentro. La libertà non è ciò a cui si rinuncia impegnandosi: abbastanza spesso, è ciò che ci si guadagna. E il giorno in cui andare a convivere diventerà una vera domanda invece che un'angoscia, saprete porvela come si deve: le <a href="/it/blog/domande-sul-futuro-di-coppia/">domande sul futuro da farsi in coppia</a> sono fatte esattamente per questo.</p>
+<p>Un'ultima cosa, per entrambi i lati del problema. L'impegno fa paura perché lo si prende per una perdita di libertà, mentre le coppie che durano raccontano tutte il contrario: la sicurezza del legame è precisamente ciò che ha permesso loro di osare di più, fuori come dentro. La libertà non è ciò a cui si rinuncia impegnandosi: abbastanza spesso, è ciò che ci si guadagna.</p>
 <a href="/it/blog/attaccamento-evitante-in-amore/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">L'attaccamento evitante in amore: amare da lontano, fuggire da vicino</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

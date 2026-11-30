@@ -57,7 +57,7 @@ const article: BlogArticleData = {
       content: `<p>Due cose da sapere sul tragitto, per non scoraggiarti strada facendo.</p>
 <p><strong>È più lungo della media, ed è strutturale:</strong> Non stai facendo il lutto di una persona: stai facendo il lutto di una persona PIÙ la disintossicazione da un sistema di regolazione. Due cantieri al prezzo di uno. Quindi quando ti rifilano il mito della «metà della durata della relazione», sorridi e vai avanti. Il tuo tragitto durerà quanto gli serve.</p>
 <p><strong>Non è lineare, e le ricadute di tristezza non sono passi indietro.</strong> Starai bene dieci giorni, poi una canzone, una data di anniversario, una domenica di pioggia, e un'ondata enorme, come il primo giorno. È il funzionamento normale del lutto, amplificato dalla dipendenza: onde che si diradano e si addolciscono, non una pendenza regolare. L'unico vero indicatore di progresso è la tendenza su tre mesi, mai la serata di ieri.</p>
-<p>E per attraversare le onde sei già attrezzata senza saperlo: gli strumenti della fase 1 degli <a href="/it/blog/superare-la-dipendenza-affettiva/">esercizi di uscita dalla dipendenza</a>, il ritardo di 30 minuti, il diario delle onde, l'ancoraggio, sono stati concepiti esattamente per quei momenti. Dopo una rottura funzionano ancora meglio che in coppia.</p>`,
+<p>E per attraversare le onde, <a href="/it/blog/superare-la-dipendenza-affettiva/">aspettare 30 minuti prima di scrivergli</a>, il diario delle onde e l'ancoraggio funzionano dopo una rottura ancora meglio che in coppia.</p>`,
     },
     {
       id: 'la-finestra-di-lavoro',
