@@ -41,36 +41,35 @@ const article: BlogArticleData = {
       id: "da-portare-alla-visita",
       title: "Da portare alla visita (da 11 a 16)",
       content: `<ol start="11">
-<li><strong>Il biglietto della prossima volta:</strong> il regalo più apprezzato di tutti, e di gran lunga. Un biglietto del treno o dell'aereo con la data della prossima visita, dato l'ultima sera. Non ci si saluta su un'assenza, ci si saluta su una data, ed è il primo dei <a href="/it/blog/consigli-relazione-a-distanza/">consigli per una relazione a distanza</a>.</li>
+<li><strong>Il biglietto della prossima volta:</strong> il regalo più apprezzato di tutti, e di gran lunga. Un biglietto del treno o dell'aereo con la data della prossima visita, dato l'ultima sera. Non ci si saluta su un'assenza, <a href="/it/blog/consigli-relazione-a-distanza/">ci si saluta su una data</a>.</li>
 <li><strong>Un weekend prenotato per fra tre mesi:</strong> un posto tra le vostre due città, a metà strada. Il luogo neutro fa bene a chi fa sempre il viaggio.</li>
 <li><strong>Una copia delle tue chiavi:</strong> simbolico e pratico. «Qui sei a casa tua» detto in metallo.</li>
 <li><strong>Una cosa che resta a casa tua:</strong> uno spazzolino, un cassetto, una tazza. Il regalo è il posto fatto all'altro.</li>
 <li><strong>Un album delle visite:</strong> le foto di tutti i weekend dall'inizio, stampate, con le date. Cresce a ogni visita.</li>
 <li><strong>Un oggetto per il viaggio:</strong> un cuscino da viaggio, un bel libro, delle cuffie. Per chi si fa le quattro ore di treno, dice «so quanto costa».</li>
-</ol>
-<p>Per le idee di sorprese che funzionano anche quando si vive insieme, l'articolo sulle <a href="/it/blog/sorprese-per-il-fidanzato-o-la-fidanzata/">sorprese per il fidanzato o la fidanzata</a> ne ha un'altra trentina, di cui la metà si spedisce per posta.</p>`,
+</ol>`,
       tip: "Il regalo da evitare a distanza: il grande regalo costoso che vuole recuperare l'assenza. Mette una pressione («ha speso 300 €, cosa gli regalo?») e non riempie la mancanza. Dieci piccole cose in un anno fanno più di un orologio.",
     },
     {
       id: "da-vivere-in-due",
       title: "Da vivere in due, a distanza (da 17 a 24)",
-      content: `<p>I migliori regali a distanza non sono oggetti, sono ore insieme:</p>
+      content: `<p>I migliori regali a distanza non sono oggetti, <a href="/it/blog/attivita-di-coppia-a-distanza/">sono ore insieme</a>:</p>
 <ol start="17">
 <li><strong>Un corso online in due:</strong> cucina, fotografia, disegno, una lingua. Una lezione a settimana ciascuno, e ci si mostra.</li>
 <li><strong>Un abbonamento condiviso:</strong> una piattaforma di serie, un gioco online, un giornale. Quello che si consuma insieme diventa un argomento comune.</li>
-<li><strong>Un gioco a cui si gioca ciascuno sul proprio telefono:</strong> i giochi di coppia del sito si giocano a distanza, uno crea la partita, l'altro entra, e le <a href="/it/blog/attivita-di-coppia-a-distanza/">attività di coppia a distanza</a> ne danno otto, dal test di coppia al «non ho mai».</li>
+<li><strong>Un gioco a cui si gioca ciascuno sul proprio telefono:</strong> molti giochi di coppia <a href="/it/giochi-di-coppia/">si giocano a distanza</a>, uno crea la partita, l'altro entra, dal test di coppia al «non ho mai».</li>
 <li><strong>Una serata in videochiamata «al ristorante»:</strong> ordini la cena dell'altro, consegnata alle 20, e mangiate insieme.</li>
 <li><strong>Un concerto online, o lo stesso concerto in due città:</strong> lo stesso tour, due date, e si confronta.</li>
 <li><strong>Una lista di film «da vedere insieme prima di vivere insieme»:</strong> uno a settimana, nello stesso momento.</li>
 <li><strong>Una sfida in due:</strong> correre 5 km ciascuno per conto suo la stessa domenica, imparare dieci parole di una lingua a settimana, leggere un libro al mese. La sfida fa il legame.</li>
-<li><strong>Una serata di domande:</strong> vi regalate un'ora, senza schermi intorno, e vi fate le <a href="/it/blog/domande-di-coppia-per-messaggio/">domande di coppia fatte per il telefono</a>, quelle che non ci si fa in un «che fai».</li>
+<li><strong>Una serata di domande:</strong> vi regalate un'ora, senza schermi intorno, e vi fate <a href="/it/blog/domande-di-coppia-per-messaggio/">domande vere</a>, quelle che non ci si fa in un «che fai».</li>
 </ol>`,
     },
     {
       id: "le-piccole-cose",
       title: "Le piccole cose che non costano quasi niente (da 25 a 30)",
       content: `<ol start="25">
-<li><strong>Un biglietto nascosto prima di partire:</strong> nella tasca di un cappotto, sotto il cuscino, nel pacchetto del caffè. L'altro lo trova tre giorni dopo la tua partenza.</li>
+<li><strong><a href="/it/blog/sorprese-per-il-fidanzato-o-la-fidanzata/">Un biglietto nascosto prima di partire</a>:</strong> nella tasca di un cappotto, sotto il cuscino, nel pacchetto del caffè. L'altro lo trova tre giorni dopo la tua partenza.</li>
 <li><strong>Un vocale della buonanotte registrato in anticipo:</strong> per le sere in cui non potrai chiamare.</li>
 <li><strong>Uno sfondo fatto a mano:</strong> una foto ritoccata, un disegno, una parola. L'altro lo vede cinquanta volte al giorno.</li>
 <li><strong>Una cartolina da qualsiasi posto:</strong> anche dalla tua città. La gente non manda più cartoline, è per questo che funziona.</li>
@@ -91,8 +90,7 @@ const article: BlogArticleData = {
 <li><strong>Dopo un litigio a distanza:</strong> «Ci siamo parlati male e odio finire così a 600 km. Ti chiamo fra dieci minuti, non per riprendere, per dirci buonanotte.»</li>
 <li><strong>Quando l'altro dubita:</strong> «So che è lungo. Ma non sto aspettando, sto costruendo qualcosa con te. Non è la stessa cosa.»</li>
 </ul>
-<p>Noterai che nessuno dice «mi manchi» da solo. Una mancanza detta senza niente intorno pesa sull'altro, che non può farci niente. Una mancanza accompagnata da un dettaglio, una data o un progetto diventa un regalo. È uno dei punti della guida sulla <a href="/it/blog/relazione-a-distanza/">relazione a distanza</a>: a distanza, dire la mancanza va bene; dire cosa se ne fa è meglio.</p>
-<p>E se cerchi il regalo che dica all'altro che prendi la coppia sul serio, la <a href="/it/valutazione-di-coppia/" data-bilan-src="article-distance">valutazione di coppia, ciascuno sul proprio telefono</a>, lo è, a modo suo: cento domande da fare ciascuno per conto suo, a chilometri di distanza, e un rapporto da leggere insieme alla prossima visita.</p>
+<p>Noterai che nessuno dice «mi manchi» da solo. Una mancanza detta senza niente intorno pesa sull'altro, che non può farci niente. Una mancanza accompagnata da un dettaglio, una data o un progetto diventa un regalo. A distanza, dire la mancanza va bene; dire cosa se ne fa è meglio.</p>
 <a href="/it/blog/relazione-a-distanza/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Relazione a distanza: come farla durare, e come capire se ne vale la pena</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

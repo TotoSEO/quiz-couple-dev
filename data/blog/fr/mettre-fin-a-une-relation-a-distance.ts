@@ -24,9 +24,9 @@ const article: BlogArticleData = {
     {
       id: "fatigue-ou-fin",
       title: "Fatigue de la distance ou fin de l'amour",
-      content: `<p>Avant de finir quoi que ce soit, une question, parce que beaucoup de couples à distance se séparent par épuisement alors qu'ils s'aiment encore. <strong>Imagine que la distance s'arrête demain. L'un de vous emménage chez l'autre. Qu'est-ce que tu ressens en premier : de l'envie, ou de l'inquiétude ?</strong></p>
-<p>Si c'est de l'envie, même mêlée de peur, ce n'est pas la relation qui est finie, c'est la distance qui est trop longue, et ça se répare : une date, un rythme de visites tenable, des choses faites ensemble. L'article sur <a href="/blog/relation-a-distance-qui-s-essouffle/">la relation à distance qui s'essouffle</a> dit par quoi on commence. Si c'est de l'inquiétude, si l'idée de la vie ensemble te fatigue plus qu'elle ne t'attire, la distance ne cachait pas l'amour, elle cachait son absence.</p>
-<p>Il y a un troisième cas, qu'on avoue peu : on aime la relation à distance elle-même, son intensité, ses retrouvailles, ce manque qui fait battre le cœur, plus qu'on n'aime la personne au quotidien. Ce n'est pas une faute. Mais ce n'est pas un couple qui peut un jour vivre ensemble, et le guide sur <a href="/blog/relation-a-distance/">la relation à distance</a> le dit dès le départ : une distance sans fin possible n'est pas une étape, c'est une impasse.</p>`,
+      content: `<p>Avant de finir quoi que ce soit, une question, parce que beaucoup de couples à distance <a href="/blog/arreter-ou-continuer-relation/">se séparent par épuisement</a> alors qu'ils s'aiment encore. <strong>Imagine que la distance s'arrête demain. L'un de vous emménage chez l'autre. Qu'est-ce que tu ressens en premier : de l'envie, ou de l'inquiétude ?</strong></p>
+<p>Si c'est de l'envie, même mêlée de peur, ce n'est pas la relation qui est finie, c'est <a href="/blog/relation-a-distance-qui-s-essouffle/">la distance qui est trop longue</a>, et ça se répare : une date, un rythme de visites tenable, des choses faites ensemble. Si c'est de l'inquiétude, si l'idée de la vie ensemble te fatigue plus qu'elle ne t'attire, la distance ne cachait pas l'amour, elle cachait son absence.</p>
+<p>Il y a un troisième cas, qu'on avoue peu : on aime la relation à distance elle-même, son intensité, ses retrouvailles, ce manque qui fait battre le cœur, plus qu'on n'aime la personne au quotidien. Ce n'est pas une faute. Mais ce n'est pas un couple qui peut un jour vivre ensemble : <a href="/blog/relation-a-distance/">une distance sans fin possible</a> n'est pas une étape, c'est une impasse.</p>`,
     },
     {
       id: "les-signes-que-c-est-le-moment",
@@ -37,9 +37,9 @@ const article: BlogArticleData = {
 <li><strong>Tu n'as plus envie de raconter ta journée :</strong> ce n'est pas que tu n'as rien à dire, c'est que l'autre n'est plus la personne à qui tu penses le dire.</li>
 <li><strong>Un seul des deux fait les efforts :</strong> les appels, les billets, les messages. Et quand il arrête, rien ne se passe.</li>
 <li><strong>Vos vies ont pris des directions qui ne se rejoignent plus :</strong> un travail ici, des amis là, une ville qu'on aime, et aucun scénario où les deux se retrouvent au même endroit.</li>
-<li><strong>Tu as commencé à imaginer ta vie sans la relation, et c'est reposant :</strong> pas triste. Reposant.</li>
+<li><strong>Tu as commencé à <a href="/test-est-ce-la-fin-de-mon-couple/">imaginer ta vie sans la relation</a>, et c'est reposant :</strong> pas triste. Reposant.</li>
 </ul>
-<p>Si tu reconnais trois de ces signes, ce n'est pas encore une décision, c'est une conversation à avoir, et le <a href="/test-est-ce-la-fin-de-mon-couple/">test pour savoir si c'est la fin de votre couple</a> aide à la préparer : il ne pose pas la question de la distance, mais celle de ce qui reste.</p>`,
+<p>Si tu reconnais trois de ces signes, ce n'est pas encore une décision, c'est une conversation à avoir.</p>`,
       tip: "Une relation à distance a un piège que les autres n'ont pas : on peut la laisser mourir sans jamais la finir. Espacer les appels, rater une visite, puis deux. C'est la pire façon, parce que l'autre ne sait jamais à quel moment il est devenu célibataire.",
     },
     {
@@ -52,7 +52,7 @@ const article: BlogArticleData = {
 <li><strong>Pas de « pause » :</strong> la distance est déjà une pause. Proposer d'en faire une de plus, c'est laisser l'autre attendre un appel qui ne viendra pas. Si tu sais que c'est fini, dis que c'est fini.</li>
 <li><strong>Rester sur l'appel :</strong> le réflexe est de raccrocher vite, parce que c'est insupportable. Mais l'autre a des questions, et tu lui dois dix minutes de réponses. Après, le silence.</li>
 </ol>
-<p>Pour la façon de le dire, et pour ce qui se passe chez celui qui quitte comme chez celui qui est quitté, l'article sur <a href="/blog/arreter-ou-continuer-relation/">les signaux qui disent s'il faut arrêter ou continuer une relation</a> va plus loin, et celui sur <a href="/blog/les-phases-de-la-rupture-chez-l-homme/">les phases de la rupture</a> explique pourquoi celui qui part a souvent fait son deuil avant, ce que l'autre vit comme une trahison.</p>`,
+<p>Celui qui part <a href="/blog/les-phases-de-la-rupture-chez-l-homme/">a souvent fait son deuil avant</a>, et l'autre le vit comme une trahison.</p>`,
     },
     {
       id: "et-apres",
@@ -64,7 +64,6 @@ const article: BlogArticleData = {
 <li><strong>Les billets déjà pris :</strong> on les annule, même à perte. Une « dernière visite pour se dire au revoir » est presque toujours une visite de plus.</li>
 <li><strong>Le compte à rebours, les photos, les rituels :</strong> l'appli des jours, la photo du matin, le vocal du soir. Ce sont eux qui faisaient le couple, et ce sont eux qui le prolongent après. On les arrête le jour même.</li>
 </ul>
-<p>Et si tu lis cet article en te demandant si c'est la fatigue ou la fin, sans réussir à trancher, il y a une façon de le savoir à deux, avant de décider : la <a href="/evaluation-de-couple/" data-bilan-src="article-distance">évaluation de couple, chacun sur son téléphone</a>, pose cent questions à chacun de son côté, à distance, sans que l'un voie les réponses de l'autre avant le rapport, dont celles sur le temps, les projets et où chacun voit le couple dans cinq ans. Le rapport ne décide pas à votre place. Il montre si vous voyez encore la même chose, et c'est souvent ce qui manque pour trancher.</p>
 <a href="/blog/relation-a-distance/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Relation à distance : comment la faire durer, et comment savoir si ça vaut le coup</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

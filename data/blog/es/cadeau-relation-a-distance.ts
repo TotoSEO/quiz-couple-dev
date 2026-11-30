@@ -41,36 +41,35 @@ const article: BlogArticleData = {
       id: "para-dar-en-la-visita",
       title: "Para dar en la visita (11 a 16)",
       content: `<ol start="11">
-<li><strong>El billete de la próxima vez:</strong> el regalo más valorado de todos, y de lejos. Un billete de tren o de avión con la fecha de la próxima visita, dado la última noche. No os despedís con una ausencia, os despedís con una fecha, y es el primero de los <a href="/es/blog/consejos-relacion-a-distancia/">consejos para una relación a distancia</a>.</li>
+<li><strong>El billete de la próxima vez:</strong> el regalo más valorado de todos, y de lejos. Un billete de tren o de avión con la fecha de la próxima visita, dado la última noche. No os despedís con una ausencia, <a href="/es/blog/consejos-relacion-a-distancia/">os despedís con una fecha</a>.</li>
 <li><strong>Un fin de semana reservado para dentro de tres meses:</strong> un sitio entre vuestras dos ciudades, a medio camino. El lugar neutral le sienta bien al que siempre hace el viaje.</li>
 <li><strong>Una copia de tus llaves:</strong> simbólico y práctico. «Aquí estás en tu casa» dicho en metal.</li>
 <li><strong>Una cosa que se queda en tu casa:</strong> un cepillo de dientes, un cajón, una taza. El regalo es el sitio que se le hace al otro.</li>
 <li><strong>Un álbum de las visitas:</strong> las fotos de todos los fines de semana desde el principio, impresas, con las fechas. Crece con cada visita.</li>
 <li><strong>Algo para el viaje:</strong> una almohada de viaje, un buen libro, unos auriculares. Para quien se hace las cuatro horas de tren, dice «sé lo que cuesta».</li>
-</ol>
-<p>Para las ideas de sorpresas que también funcionan cuando vivís juntos, el artículo sobre <a href="/es/blog/sorpresas-para-tu-novio-o-novia/">las sorpresas para tu novio o novia</a> tiene otras treinta, la mitad de las cuales se envían por correo.</p>`,
+</ol>`,
       tip: "El regalo que hay que evitar a distancia: el regalo grande y caro que quiere compensar la ausencia. Mete presión («se ha gastado 300 €, ¿qué le regalo yo?») y no llena el vacío. Diez pequeñas cosas en un año hacen más que un reloj.",
     },
     {
       id: "para-vivir-a-dos",
       title: "Para vivir a dos, a distancia (17 a 24)",
-      content: `<p>Los mejores regalos a distancia no son objetos, son horas juntos:</p>
+      content: `<p>Los mejores regalos a distancia no son objetos, <a href="/es/blog/actividades-pareja-a-distancia/">son horas juntos</a>:</p>
 <ol start="17">
 <li><strong>Un curso online a dos:</strong> cocina, foto, dibujo, un idioma. Una lección por semana cada uno, y os lo enseñáis.</li>
 <li><strong>Una suscripción compartida:</strong> una plataforma de series, un juego online, un periódico. Lo que consumís juntos se convierte en tema común.</li>
-<li><strong>Un juego al que jugáis cada uno en su móvil:</strong> los juegos para parejas de la web se juegan a distancia, uno crea la partida, el otro se une, y las <a href="/es/blog/actividades-pareja-a-distancia/">actividades en pareja a distancia</a> dan ocho, del test de pareja al «yo nunca».</li>
+<li><strong>Un juego al que jugáis cada uno en su móvil:</strong> muchos juegos para parejas <a href="/es/juegos-para-parejas/">se juegan a distancia</a>, uno crea la partida, el otro se une, del test de pareja al «yo nunca».</li>
 <li><strong>Una sesión de videollamada «en el restaurante»:</strong> pides la cena del otro, entregada a las 20 h, y cenáis juntos.</li>
 <li><strong>Un concierto online, o el mismo concierto en dos ciudades:</strong> la misma gira, dos fechas, y comparáis.</li>
 <li><strong>Una lista de películas «para ver juntos antes de vivir juntos»:</strong> una por semana, a la vez.</li>
 <li><strong>Un reto a dos:</strong> correr 5 km cada uno por su lado el mismo domingo, aprender diez palabras de un idioma por semana, leer un libro al mes. El reto hace el vínculo.</li>
-<li><strong>Una noche de preguntas:</strong> os regaláis una hora, sin pantallas alrededor, y os hacéis las <a href="/es/blog/preguntas-de-pareja-por-mensaje/">preguntas de pareja hechas para el teléfono</a>, las que no os hacéis en un «qué haces».</li>
+<li><strong>Una noche de preguntas:</strong> os regaláis una hora, sin pantallas alrededor, y os hacéis <a href="/es/blog/preguntas-de-pareja-por-mensaje/">preguntas de verdad</a>, las que no os hacéis en un «qué haces».</li>
 </ol>`,
     },
     {
       id: "las-pequenas-cosas",
       title: "Las pequeñas cosas que no cuestan casi nada (25 a 30)",
       content: `<ol start="25">
-<li><strong>Una nota escondida antes de irte:</strong> en el bolsillo de un abrigo, debajo de la almohada, en el paquete de café. El otro la encuentra tres días después de que te hayas ido.</li>
+<li><strong><a href="/es/blog/sorpresas-para-tu-novio-o-novia/">Una nota escondida antes de irte</a>:</strong> en el bolsillo de un abrigo, debajo de la almohada, en el paquete de café. El otro la encuentra tres días después de que te hayas ido.</li>
 <li><strong>Un audio de buenas noches grabado de antemano:</strong> para las noches en que no podrás llamar.</li>
 <li><strong>Un fondo de pantalla hecho a mano:</strong> una foto retocada, un dibujo, una palabra. El otro lo ve cincuenta veces al día.</li>
 <li><strong>Una postal desde cualquier sitio:</strong> incluso desde tu ciudad. La gente ya no envía postales, por eso funciona.</li>
@@ -91,8 +90,7 @@ const article: BlogArticleData = {
 <li><strong>Después de una discusión a distancia:</strong> «Nos hemos hablado mal y odio que acabemos así a 600 km. Te llamo en diez minutos, no para seguir, para que nos demos las buenas noches.»</li>
 <li><strong>Cuando el otro duda:</strong> «Sé que es largo. Pero no estoy esperando, estoy construyendo algo contigo. No es lo mismo.»</li>
 </ul>
-<p>Te darás cuenta de que ninguno dice «te echo de menos» a secas. Un «te echo de menos» sin nada alrededor pesa sobre el otro, que no puede hacer nada. Un «te echo de menos» acompañado de un detalle, una fecha o un proyecto se convierte en un regalo. Es uno de los puntos de la guía sobre <a href="/es/blog/relacion-a-distancia/">la relación a distancia</a>: a distancia, decir que echas de menos está bien; decir lo que haces con ello está mejor.</p>
-<p>Y si buscas el regalo que le diga al otro que te tomas la pareja en serio, la <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-distance">evaluación de pareja, cada uno en su móvil</a>, lo es, a su manera: cien preguntas para hacer cada uno por su lado, a kilómetros, y un informe que leéis juntos en la próxima visita.</p>
+<p>Te darás cuenta de que ninguno dice «te echo de menos» a secas. Un «te echo de menos» sin nada alrededor pesa sobre el otro, que no puede hacer nada. Un «te echo de menos» acompañado de un detalle, una fecha o un proyecto se convierte en un regalo. A distancia, decir que echas de menos está bien; decir lo que haces con ello está mejor.</p>
 <a href="/es/blog/relacion-a-distancia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Relación a distancia: cómo hacer que dure, y cómo saber si merece la pena</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

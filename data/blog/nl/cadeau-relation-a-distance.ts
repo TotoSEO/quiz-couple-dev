@@ -41,36 +41,35 @@ const article: BlogArticleData = {
       id: "om-mee-te-nemen-op-bezoek",
       title: "Om mee te nemen op bezoek (11 tot 16)",
       content: `<ol start="11">
-<li><strong>Het ticket voor de volgende keer:</strong> het meest gewaardeerde cadeau van allemaal, verreweg. Een trein- of vliegticket met de datum van het volgende bezoek, gegeven op de laatste avond. Je neemt geen afscheid op een afwezigheid, je neemt afscheid op een datum, en het is de eerste van de <a href="/nl/blog/tips-lange-afstandsrelatie/">tips voor een lange-afstandsrelatie</a>.</li>
+<li><strong>Het ticket voor de volgende keer:</strong> het meest gewaardeerde cadeau van allemaal, verreweg. Een trein- of vliegticket met de datum van het volgende bezoek, gegeven op de laatste avond. Je neemt geen afscheid op een afwezigheid, <a href="/nl/blog/tips-lange-afstandsrelatie/">je neemt afscheid op een datum</a>.</li>
 <li><strong>Een weekend geboekt voor over drie maanden:</strong> een plek tussen jullie twee steden, halverwege. Neutraal terrein doet goed aan wie altijd de reis maakt.</li>
 <li><strong>Een kopie van je sleutels:</strong> symbolisch en praktisch. ‘Je bent hier thuis’, gezegd in metaal.</li>
 <li><strong>Iets dat bij jou blijft:</strong> een tandenborstel, een lade, een mok. Het cadeau is de plek die je voor de ander maakt.</li>
 <li><strong>Een album van de bezoeken:</strong> de foto's van alle weekends sinds het begin, afgedrukt, met de data. Het groeit bij elk bezoek.</li>
 <li><strong>Iets voor de reis:</strong> een reiskussen, een goed boek, oortjes. Voor wie de vier uur trein maakt, zegt het ‘ik weet wat het kost’.</li>
-</ol>
-<p>Voor verrassingsideeën die ook werken als je samenwoont, heeft het artikel over <a href="/nl/blog/verrassing-voor-je-vriend-of-vriendin/">verrassingen voor je vriend of vriendin</a> er nog dertig, waarvan de helft met de post kan.</p>`,
+</ol>`,
       tip: "Het cadeau om te vermijden op afstand: het grote dure cadeau dat de afwezigheid wil goedmaken. Het zet druk (‘hij heeft 300 euro uitgegeven, wat geef ik hem?’) en vult het gemis niet. Tien kleine dingen over een jaar doen meer dan een horloge.",
     },
     {
       id: "om-samen-te-beleven",
       title: "Om samen te beleven, op afstand (17 tot 24)",
-      content: `<p>De beste cadeaus op afstand zijn geen voorwerpen, het zijn uren samen:</p>
+      content: `<p>De beste cadeaus op afstand zijn geen voorwerpen, <a href="/nl/blog/activiteiten-lange-afstandsrelatie/">het zijn uren samen</a>:</p>
 <ol start="17">
 <li><strong>Een onlinecursus voor twee:</strong> koken, fotografie, tekenen, een taal. Eén les per week ieder, en je laat het elkaar zien.</li>
 <li><strong>Een gedeeld abonnement:</strong> een streamingplatform, een onlinespel, een krant. Wat je samen consumeert, wordt een gezamenlijk onderwerp.</li>
-<li><strong>Een spel dat je elk op je eigen telefoon speelt:</strong> de spelletjes voor koppels van de site speel je op afstand, de een maakt het spel aan, de ander doet mee, en <a href="/nl/blog/activiteiten-lange-afstandsrelatie/">dingen om samen te doen op afstand</a> geeft er acht, van de relatietest tot ‘ik heb nog nooit’.</li>
+<li><strong>Een spel dat je elk op je eigen telefoon speelt:</strong> veel spelletjes voor koppels <a href="/nl/spelletjes-voor-koppels/">speel je op afstand</a>, de een maakt het spel aan, de ander doet mee, van de relatietest tot ‘ik heb nog nooit’.</li>
 <li><strong>Een video-avond ‘op restaurant’:</strong> je bestelt de maaltijd van de ander, bezorgd om 20 uur, en jullie eten samen.</li>
 <li><strong>Een onlineconcert, of hetzelfde concert in twee steden:</strong> dezelfde tournee, twee data, en je vergelijkt.</li>
 <li><strong>Een lijst films ‘om samen te zien voor we samenwonen’:</strong> één per week, op hetzelfde moment.</li>
 <li><strong>Een uitdaging voor twee:</strong> dezelfde zondag ieder 5 km lopen, tien woorden van een taal per week leren, één boek per maand lezen. De uitdaging maakt de band.</li>
-<li><strong>Een vragenavond:</strong> jullie geven elkaar een uur, zonder schermen eromheen, en stellen elkaar de <a href="/nl/blog/vragen-voor-koppels-via-berichtjes/">vragen voor koppels die voor de telefoon gemaakt zijn</a>, de vragen die je nooit stelt in een ‘wat doe je’.</li>
+<li><strong>Een vragenavond:</strong> jullie geven elkaar een uur, zonder schermen eromheen, en stellen elkaar <a href="/nl/blog/vragen-voor-koppels-via-berichtjes/">echte vragen</a>, de vragen die je nooit stelt in een ‘wat doe je’.</li>
 </ol>`,
     },
     {
       id: "de-kleine-dingen",
       title: "De kleine dingen die bijna niets kosten (25 tot 30)",
       content: `<ol start="25">
-<li><strong>Een briefje verstopt voor je vertrekt:</strong> in de zak van een jas, onder het kussen, in het pak koffie. De ander vindt het drie dagen na je vertrek.</li>
+<li><strong><a href="/nl/blog/verrassing-voor-je-vriend-of-vriendin/">Een briefje verstopt voor je vertrekt</a>:</strong> in de zak van een jas, onder het kussen, in het pak koffie. De ander vindt het drie dagen na je vertrek.</li>
 <li><strong>Een welterustenspraakbericht van tevoren opgenomen:</strong> voor de avonden waarop je niet kunt bellen.</li>
 <li><strong>Een zelfgemaakte achtergrond:</strong> een bewerkte foto, een tekening, een woord. De ander ziet hem vijftig keer per dag.</li>
 <li><strong>Een ansichtkaart van om het even waar:</strong> ook uit je eigen stad. Mensen sturen geen kaarten meer, daarom werkt het.</li>
@@ -91,8 +90,7 @@ const article: BlogArticleData = {
 <li><strong>Na een ruzie op afstand:</strong> ‘We hebben slecht tegen elkaar gepraat en ik haat het om zo te eindigen op 600 km. Ik bel je over tien minuten, niet om verder te gaan, om elkaar welterusten te zeggen.’</li>
 <li><strong>Als de ander twijfelt:</strong> ‘Ik weet dat het lang is. Maar ik ben niet aan het wachten, ik ben iets aan het bouwen met jou. Dat is niet hetzelfde.’</li>
 </ul>
-<p>Je merkt dat geen enkel berichtje alleen ‘ik mis je’ zegt. Een gemis dat gezegd wordt zonder iets eromheen, weegt op de ander, die er niets aan kan doen. Een gemis met een detail, een datum of een plan erbij wordt een cadeau. Het is een van de punten van de gids over <a href="/nl/blog/lange-afstandsrelatie/">de lange-afstandsrelatie</a>: op afstand is het gemis zeggen goed; zeggen wat je ermee doet, is beter.</p>
-<p>En als je het cadeau zoekt dat de ander zegt dat je de relatie serieus neemt, is de <a href="/nl/relatiecheck/" data-bilan-src="article-distance">relatiecheck, ieder op zijn eigen telefoon</a>, er een, op zijn manier: honderd vragen om ieder aan je eigen kant te beantwoorden, kilometers uit elkaar, en een rapport dat je samen leest bij het volgende bezoek.</p>
+<p>Je merkt dat geen enkel berichtje alleen ‘ik mis je’ zegt. Een gemis dat gezegd wordt zonder iets eromheen, weegt op de ander, die er niets aan kan doen. Een gemis met een detail, een datum of een plan erbij wordt een cadeau. Op afstand is het gemis zeggen goed; zeggen wat je ermee doet, is beter.</p>
 <a href="/nl/blog/lange-afstandsrelatie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Lange-afstandsrelatie: hoe je hem laat duren, en hoe je weet of het de moeite is</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

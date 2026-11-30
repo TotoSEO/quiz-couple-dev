@@ -24,9 +24,9 @@ const article: BlogArticleData = {
     {
       id: "muedigkeit-oder-ende",
       title: "Distanzmüdigkeit oder Ende der Liebe",
-      content: `<p>Bevor man irgendetwas beendet, eine Frage, denn viele Paare auf Distanz trennen sich aus Erschöpfung, obwohl sie sich noch lieben. <strong>Stell dir vor, die Distanz endet morgen. Einer von euch zieht beim anderen ein. Was spürst du zuerst: Lust, oder Unruhe?</strong></p>
-<p>Wenn es Lust ist, auch mit Angst vermischt, ist nicht die Beziehung vorbei, sondern die Distanz ist zu lang, und das lässt sich reparieren: ein Datum, ein tragbarer Besuchsrhythmus, Dinge, die man gemeinsam tut. Der Artikel über <a href="/de/blog/fernbeziehung-schlaeft-ein/">die Fernbeziehung, die einschläft</a> sagt, womit man anfängt. Wenn es Unruhe ist, wenn der Gedanke an das Leben zu zweit dich mehr ermüdet als anzieht, hat die Distanz nicht die Liebe verdeckt, sondern ihr Fehlen.</p>
-<p>Es gibt einen dritten Fall, den man selten zugibt: Man liebt die Fernbeziehung selbst, ihre Intensität, ihre Wiedersehen, dieses Fehlen, das das Herz schlagen lässt, mehr als die Person im Alltag. Das ist kein Fehler. Aber es ist kein Paar, das eines Tages zusammenwohnen kann, und der Leitfaden über <a href="/de/blog/fernbeziehung/">die Fernbeziehung</a> sagt es von Anfang an: Eine Distanz ohne mögliches Ende ist keine Etappe, sondern eine Sackgasse.</p>`,
+      content: `<p>Bevor man irgendetwas beendet, eine Frage, denn viele Paare auf Distanz <a href="/de/blog/beziehung-beenden-oder-weitermachen/">trennen sich aus Erschöpfung</a>, obwohl sie sich noch lieben. <strong>Stell dir vor, die Distanz endet morgen. Einer von euch zieht beim anderen ein. Was spürst du zuerst: Lust, oder Unruhe?</strong></p>
+<p>Wenn es Lust ist, auch mit Angst vermischt, ist nicht die Beziehung vorbei, sondern <a href="/de/blog/fernbeziehung-schlaeft-ein/">die Distanz ist zu lang</a>, und das lässt sich reparieren: ein Datum, ein tragbarer Besuchsrhythmus, Dinge, die man gemeinsam tut. Wenn es Unruhe ist, wenn der Gedanke an das Leben zu zweit dich mehr ermüdet als anzieht, hat die Distanz nicht die Liebe verdeckt, sondern ihr Fehlen.</p>
+<p>Es gibt einen dritten Fall, den man selten zugibt: Man liebt die Fernbeziehung selbst, ihre Intensität, ihre Wiedersehen, dieses Fehlen, das das Herz schlagen lässt, mehr als die Person im Alltag. Das ist kein Fehler. Aber es ist kein Paar, das eines Tages zusammenwohnen kann: <a href="/de/blog/fernbeziehung/">Eine Distanz ohne mögliches Ende</a> ist keine Etappe, sondern eine Sackgasse.</p>`,
     },
     {
       id: "die-zeichen-dass-es-so-weit-ist",
@@ -37,9 +37,9 @@ const article: BlogArticleData = {
 <li><strong>Du hast keine Lust mehr, von deinem Tag zu erzählen:</strong> nicht, weil du nichts zu sagen hättest, sondern weil der andere nicht mehr die Person ist, der du es erzählen willst.</li>
 <li><strong>Nur einer von beiden bemüht sich:</strong> die Anrufe, die Tickets, die Nachrichten. Und wenn er aufhört, passiert nichts.</li>
 <li><strong>Eure Leben haben Richtungen genommen, die sich nicht mehr treffen:</strong> ein Job hier, Freunde dort, eine Stadt, die man mag, und kein Szenario, in dem beide am selben Ort landen.</li>
-<li><strong>Du hast angefangen, dir dein Leben ohne die Beziehung vorzustellen, und es ist erholsam:</strong> nicht traurig. Erholsam.</li>
+<li><strong>Du hast angefangen, <a href="/de/ist-meine-beziehung-am-ende-test/">dir dein Leben ohne die Beziehung vorzustellen</a>, und es ist erholsam:</strong> nicht traurig. Erholsam.</li>
 </ul>
-<p>Wenn du drei dieser Zeichen wiedererkennst, ist das noch keine Entscheidung, sondern ein Gespräch, das ansteht, und der <a href="/de/ist-meine-beziehung-am-ende-test/">Test, ob eure Beziehung am Ende ist</a>, hilft, es vorzubereiten: Er fragt nicht nach der Distanz, sondern nach dem, was bleibt.</p>`,
+<p>Wenn du drei dieser Zeichen wiedererkennst, ist das noch keine Entscheidung, sondern ein Gespräch, das ansteht.</p>`,
       tip: "Eine Fernbeziehung hat eine Falle, die andere nicht haben: Man kann sie sterben lassen, ohne sie je zu beenden. Die Anrufe seltener werden lassen, einen Besuch auslassen, dann zwei. Das ist die schlimmste Art, denn der andere weiß nie, ab wann er Single war.",
     },
     {
@@ -52,7 +52,7 @@ const article: BlogArticleData = {
 <li><strong>Keine „Pause“:</strong> Die Distanz ist schon eine Pause. Noch eine vorzuschlagen heißt, den anderen auf einen Anruf warten zu lassen, der nicht kommt. Wenn du weißt, dass es vorbei ist, sag, dass es vorbei ist.</li>
 <li><strong>Im Anruf bleiben:</strong> Der Reflex ist, schnell aufzulegen, weil es unerträglich ist. Aber der andere hat Fragen, und du schuldest ihm zehn Minuten Antworten. Danach die Stille.</li>
 </ol>
-<p>Zur Art, es zu sagen, und zu dem, was in dem vorgeht, der geht, wie in dem, der verlassen wird, geht der Artikel über <a href="/de/blog/beziehung-beenden-oder-weitermachen/">die Zeichen, ob man eine Beziehung beenden oder weitermachen soll</a> weiter, und der über <a href="/de/blog/trennungsphasen-beim-mann/">die Phasen der Trennung</a> erklärt, warum der, der geht, oft vorher getrauert hat, was der andere als Verrat erlebt.</p>`,
+<p>Der, der geht, <a href="/de/blog/trennungsphasen-beim-mann/">hat oft vorher getrauert</a>, und der andere erlebt das als Verrat.</p>`,
     },
     {
       id: "und-danach",
@@ -64,7 +64,6 @@ const article: BlogArticleData = {
 <li><strong>Die schon gekauften Tickets:</strong> Man storniert sie, auch mit Verlust. Ein „letzter Besuch zum Abschied“ ist fast immer ein Besuch mehr.</li>
 <li><strong>Der Countdown, die Fotos, die Rituale:</strong> die Tage-App, das Morgenfoto, die Sprachnachricht am Abend. Sie haben die Beziehung ausgemacht, und sie verlängern sie danach. Man beendet sie noch am selben Tag.</li>
 </ul>
-<p>Und wenn du diesen Artikel liest und dich fragst, ob es Müdigkeit oder das Ende ist, ohne dich entscheiden zu können, gibt es eine Möglichkeit, es zu zweit herauszufinden, bevor man entscheidet: Die <a href="/de/beziehungsanalyse/" data-bilan-src="article-distance">Beziehungsanalyse, jeder auf seinem eigenen Handy</a>, stellt jedem auf seiner Seite hundert Fragen, auf Distanz, ohne dass einer die Antworten des anderen vor dem Bericht sieht, darunter die zur Zeit, zu den Plänen und dazu, wo jeder die Beziehung in fünf Jahren sieht. Der Bericht entscheidet nicht für euch. Er zeigt, ob ihr noch dasselbe seht, und genau das fehlt oft, um sich zu entscheiden.</p>
 <a href="/de/blog/fernbeziehung/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Fernbeziehung: wie sie hält, und woran ihr merkt, ob sie es wert ist</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

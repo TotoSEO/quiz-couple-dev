@@ -41,36 +41,35 @@ const article: BlogArticleData = {
       id: "a-offrir-a-la-visite",
       title: "À offrir à la visite (11 à 16)",
       content: `<ol start="11">
-<li><strong>Le billet de la prochaine fois :</strong> le cadeau le plus apprécié de tous, et de loin. Un billet de train ou d'avion avec la date de la prochaine visite, offert le dernier soir. On ne se quitte pas sur une absence, on se quitte sur une date, et c'est le premier des <a href="/blog/relation-a-distance-conseils/">conseils pour une relation à distance</a>.</li>
+<li><strong>Le billet de la prochaine fois :</strong> le cadeau le plus apprécié de tous, et de loin. Un billet de train ou d'avion avec la date de la prochaine visite, offert le dernier soir. On ne se quitte pas sur une absence, <a href="/blog/relation-a-distance-conseils/">on se quitte sur une date</a>.</li>
 <li><strong>Un week-end réservé pour dans trois mois :</strong> un endroit entre vos deux villes, à mi-chemin. Le lieu neutre fait du bien à ceux qui font toujours le trajet.</li>
 <li><strong>Un double de tes clés :</strong> symbolique et pratique. « Tu es chez toi ici » dit en métal.</li>
 <li><strong>Une chose qui reste chez toi :</strong> une brosse à dents, un tiroir, un mug. Le cadeau, c'est la place faite à l'autre.</li>
 <li><strong>Un album des visites :</strong> les photos de tous les week-ends depuis le début, imprimées, avec les dates. Il grossit à chaque visite.</li>
 <li><strong>Un objet pour le trajet :</strong> un coussin de voyage, un bon livre, des écouteurs. Pour celui qui fait les quatre heures de train, ça dit « je sais ce que ça coûte ».</li>
-</ol>
-<p>Pour les idées de surprises qui marchent aussi quand on vit ensemble, l'article sur <a href="/blog/surprise-pour-son-copain-ou-sa-copine/">les surprises pour son copain ou sa copine</a> en a une trentaine d'autres, dont la moitié s'envoie par la poste.</p>`,
+</ol>`,
       tip: "Le cadeau à éviter à distance : le gros cadeau cher qui veut rattraper l'absence. Il met une pression (« il a dépensé 300 €, qu'est-ce que je lui offre ? ») et ne remplit pas le manque. Dix petits riens sur un an font plus qu'une montre.",
     },
     {
       id: "a-vivre-a-deux",
       title: "À vivre à deux, à distance (17 à 24)",
-      content: `<p>Les meilleurs cadeaux à distance ne sont pas des objets, ce sont des heures ensemble :</p>
+      content: `<p>Les meilleurs cadeaux à distance ne sont pas des objets, <a href="/blog/activites-couple-a-distance/">ce sont des heures ensemble</a> :</p>
 <ol start="17">
 <li><strong>Un cours en ligne à deux :</strong> cuisine, photo, dessin, une langue. Une leçon par semaine chacun, et on se montre.</li>
 <li><strong>Un abonnement partagé :</strong> une plateforme de séries, un jeu en ligne, un journal. Ce qu'on consomme ensemble devient un sujet commun.</li>
-<li><strong>Un jeu auquel on joue chacun sur son téléphone :</strong> les jeux de couple du site se jouent à distance, l'un crée la partie, l'autre rejoint, et les <a href="/blog/activites-couple-a-distance/">activités en couple à distance</a> en donnent huit, du test de couple au « je n'ai jamais ».</li>
+<li><strong>Un jeu auquel on joue chacun sur son téléphone :</strong> beaucoup de jeux de couple <a href="/jeux-de-couple/">se jouent à distance</a>, l'un crée la partie, l'autre rejoint, du test de couple au « je n'ai jamais ».</li>
 <li><strong>Une séance de visio « au restaurant » :</strong> tu commandes le dîner de l'autre, livré à 20 h, et vous mangez ensemble.</li>
 <li><strong>Un concert en ligne, ou le même concert dans deux villes :</strong> la même tournée, deux dates, et on compare.</li>
 <li><strong>Une liste de films « à voir ensemble avant de vivre ensemble » :</strong> un par semaine, en même temps.</li>
 <li><strong>Un défi à deux :</strong> courir 5 km chacun de son côté le même dimanche, apprendre dix mots d'une langue par semaine, lire un livre par mois. Le défi fait le lien.</li>
-<li><strong>Une soirée questions :</strong> on s'offre une heure, sans écran autour, et on se pose les <a href="/blog/questions-couple-telephone-message/">questions de couple faites pour le téléphone</a>, celles qu'on ne se pose pas dans un « tu fais quoi ».</li>
+<li><strong>Une soirée questions :</strong> on s'offre une heure, sans écran autour, et on se pose <a href="/blog/questions-couple-telephone-message/">de vraies questions</a>, celles qu'on ne se pose pas dans un « tu fais quoi ».</li>
 </ol>`,
     },
     {
       id: "les-petits-riens",
       title: "Les petits riens qui ne coûtent presque rien (25 à 30)",
       content: `<ol start="25">
-<li><strong>Un mot caché avant de partir :</strong> dans la poche d'un manteau, sous l'oreiller, dans le paquet de café. L'autre le trouve trois jours après ton départ.</li>
+<li><strong><a href="/blog/surprise-pour-son-copain-ou-sa-copine/">Un mot caché avant de partir</a> :</strong> dans la poche d'un manteau, sous l'oreiller, dans le paquet de café. L'autre le trouve trois jours après ton départ.</li>
 <li><strong>Un vocal de bonne nuit enregistré d'avance :</strong> pour les soirs où tu ne pourras pas appeler.</li>
 <li><strong>Un fond d'écran dessiné :</strong> une photo retouchée, un dessin, un mot. L'autre le voit cinquante fois par jour.</li>
 <li><strong>Une carte postale de n'importe où :</strong> même de ta ville. Les gens n'envoient plus de cartes, c'est pour ça que ça marche.</li>
@@ -91,8 +90,7 @@ const article: BlogArticleData = {
 <li><strong>Après une dispute à distance :</strong> « On s'est mal parlé et je déteste qu'on finisse là-dessus à 600 km. Je t'appelle dans dix minutes, pas pour reprendre, pour qu'on se dise bonne nuit. »</li>
 <li><strong>Quand l'autre doute :</strong> « Je sais que c'est long. Mais je ne suis pas en train d'attendre, je suis en train de construire quelque chose avec toi. Ce n'est pas pareil. »</li>
 </ul>
-<p>Tu remarqueras qu'aucun ne dit « tu me manques » tout seul. Un manque dit sans rien autour pèse sur l'autre, qui ne peut rien y faire. Un manque accompagné d'un détail, d'une date ou d'un projet devient un cadeau. C'est un des points du guide sur <a href="/blog/relation-a-distance/">la relation à distance</a> : à distance, dire le manque, c'est bien ; dire ce qu'on en fait, c'est mieux.</p>
-<p>Et si tu cherches le cadeau qui dit à l'autre que tu prends le couple au sérieux, la <a href="/evaluation-de-couple/" data-bilan-src="article-distance">évaluation de couple, chacun sur son téléphone</a>, en est un, à sa façon : cent questions à faire chacun de son côté, à des kilomètres, et un rapport qu'on lit ensemble à la prochaine visite.</p>
+<p>Tu remarqueras qu'aucun ne dit « tu me manques » tout seul. Un manque dit sans rien autour pèse sur l'autre, qui ne peut rien y faire. Un manque accompagné d'un détail, d'une date ou d'un projet devient un cadeau. À distance, dire le manque, c'est bien ; dire ce qu'on en fait, c'est mieux.</p>
 <a href="/blog/relation-a-distance/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Relation à distance : comment la faire durer, et comment savoir si ça vaut le coup</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

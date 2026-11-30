@@ -41,36 +41,35 @@ const article: BlogArticleData = {
       id: "to-give-on-a-visit",
       title: "To give on a visit (11 to 16)",
       content: `<ol start="11">
-<li><strong>The ticket for next time:</strong> the most appreciated gift of all, by far. A train or plane ticket with the date of the next visit, given on the last evening. You don't part on an absence, you part on a date, and it's the first of the <a href="/en/blog/long-distance-relationship-tips/">long-distance relationship tips</a>.</li>
+<li><strong>The ticket for next time:</strong> the most appreciated gift of all, by far. A train or plane ticket with the date of the next visit, given on the last evening. You don't part on an absence, <a href="/en/blog/long-distance-relationship-tips/">you part on a date</a>.</li>
 <li><strong>A weekend booked for three months from now:</strong> somewhere between your two cities, halfway. Neutral ground does good to the one who always makes the trip.</li>
 <li><strong>A copy of your keys:</strong> symbolic and practical. "You're at home here", said in metal.</li>
 <li><strong>Something that stays at your place:</strong> a toothbrush, a drawer, a mug. The gift is the space made for the other.</li>
 <li><strong>An album of the visits:</strong> the photos of every weekend since the beginning, printed, with the dates. It grows with each visit.</li>
 <li><strong>Something for the journey:</strong> a travel pillow, a good book, headphones. For the one doing the four-hour train ride, it says "I know what it costs".</li>
-</ol>
-<p>For surprise ideas that also work when you live together, the article on <a href="/en/blog/surprise-ideas-for-your-boyfriend-or-girlfriend/">surprise ideas for your boyfriend or girlfriend</a> has thirty more, half of which can be mailed.</p>`,
+</ol>`,
       tip: "The gift to avoid at a distance: the big expensive present meant to make up for the absence. It creates pressure (\"they spent $300, what do I get them?\") and doesn't fill the gap. Ten little nothings over a year do more than a watch.",
     },
     {
       id: "to-share-at-a-distance",
       title: "To share, at a distance (17 to 24)",
-      content: `<p>The best gifts at a distance aren't objects, they're hours together:</p>
+      content: `<p>The best gifts at a distance aren't objects, <a href="/en/blog/long-distance-relationship-activities/">they're hours together</a>:</p>
 <ol start="17">
 <li><strong>An online class for two:</strong> cooking, photography, drawing, a language. One lesson a week each, and you show each other.</li>
 <li><strong>A shared subscription:</strong> a streaming platform, an online game, a newspaper. What you consume together becomes a shared topic.</li>
-<li><strong>A game you play each on your own phone:</strong> the site's couple games can be played at a distance, one creates the game, the other joins, and <a href="/en/blog/long-distance-relationship-activities/">things to do as a couple at a distance</a> gives eight of them, from the compatibility test to "never have I ever".</li>
+<li><strong>A game you play each on your own phone:</strong> many couple games <a href="/en/couple-games/">can be played at a distance</a>, one creates the game, the other joins, from the compatibility test to "never have I ever".</li>
 <li><strong>A video "restaurant" night:</strong> you order the other's dinner, delivered at 8 pm, and you eat together.</li>
 <li><strong>An online concert, or the same concert in two cities:</strong> the same tour, two dates, and you compare.</li>
 <li><strong>A list of films "to watch together before we live together":</strong> one a week, at the same time.</li>
 <li><strong>A challenge for two:</strong> run 5K each on your side the same Sunday, learn ten words of a language a week, read one book a month. The challenge makes the link.</li>
-<li><strong>A questions night:</strong> you give each other an hour, no screens around, and you ask each other the <a href="/en/blog/questions-for-couples-over-text/">couple questions written for the phone</a>, the ones you never ask in a "what are you up to".</li>
+<li><strong>A questions night:</strong> you give each other an hour, no screens around, and you ask each other <a href="/en/blog/questions-for-couples-over-text/">real questions</a>, the ones you never ask in a "what are you up to".</li>
 </ol>`,
     },
     {
       id: "the-little-nothings",
       title: "The little nothings that cost almost nothing (25 to 30)",
       content: `<ol start="25">
-<li><strong>A note hidden before you leave:</strong> in a coat pocket, under the pillow, in the coffee bag. They find it three days after you've gone.</li>
+<li><strong><a href="/en/blog/surprise-ideas-for-your-boyfriend-or-girlfriend/">A note hidden before you leave</a>:</strong> in a coat pocket, under the pillow, in the coffee bag. They find it three days after you've gone.</li>
 <li><strong>A goodnight voice note recorded in advance:</strong> for the evenings you won't be able to call.</li>
 <li><strong>A hand-made wallpaper:</strong> an edited photo, a drawing, a word. They see it fifty times a day.</li>
 <li><strong>A postcard from anywhere:</strong> even from your own city. People don't send postcards anymore, which is why it works.</li>
@@ -91,8 +90,7 @@ const article: BlogArticleData = {
 <li><strong>After an argument at a distance:</strong> "We spoke badly to each other and I hate ending on that 400 miles apart. I'll call in ten minutes, not to go over it again, just so we can say goodnight."</li>
 <li><strong>When the other doubts:</strong> "I know it's long. But I'm not waiting, I'm building something with you. It's not the same thing."</li>
 </ul>
-<p>You'll notice none of them says "I miss you" on its own. A missing said with nothing around it weighs on the other person, who can't do anything about it. A missing that comes with a detail, a date or a plan becomes a gift. It's one of the points of the guide on <a href="/en/blog/long-distance-relationship/">long-distance relationships</a>: at a distance, saying you miss them is good; saying what you're doing about it is better.</p>
-<p>And if you're looking for the gift that tells the other person you take the relationship seriously, the <a href="/en/relationship-assessment/" data-bilan-src="article-distance">relationship assessment, each on your own phone</a>, is one, in its own way: a hundred questions to answer each on your side, miles apart, and a report you read together at the next visit.</p>
+<p>You'll notice none of them says "I miss you" on its own. A missing said with nothing around it weighs on the other person, who can't do anything about it. A missing that comes with a detail, a date or a plan becomes a gift. At a distance, saying you miss them is good; saying what you're doing about it is better.</p>
 <a href="/en/blog/long-distance-relationship/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Long-distance relationship: how to make it last, and how to know if it's worth it</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

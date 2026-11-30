@@ -24,9 +24,9 @@ const article: BlogArticleData = {
     {
       id: "fatigue-or-the-end",
       title: "Distance fatigue or the end of love",
-      content: `<p>Before you end anything, one question, because many long-distance couples break up from exhaustion while they still love each other. <strong>Imagine the distance ends tomorrow. One of you moves in with the other. What do you feel first: wanting it, or worry?</strong></p>
-<p>If it's wanting it, even mixed with fear, it's not the relationship that's over, it's the distance that's too long, and that can be fixed: a date, a sustainable rhythm of visits, things done together. The article on <a href="/en/blog/long-distance-relationship-fading/">a long-distance relationship that's fading</a> says where to start. If it's worry, if the idea of living together tires you more than it draws you, the distance wasn't hiding love, it was hiding its absence.</p>
-<p>There's a third case, rarely admitted: you love the long-distance relationship itself, its intensity, its reunions, that longing that makes the heart beat, more than you love the person day to day. It's not a fault. But it's not a couple that can one day live together, and the guide on <a href="/en/blog/long-distance-relationship/">long-distance relationships</a> says it from the start: a distance with no possible end isn't a stage, it's a dead end.</p>`,
+      content: `<p>Before you end anything, one question, because many long-distance couples <a href="/en/blog/stay-or-leave-relationship-signs/">break up from exhaustion</a> while they still love each other. <strong>Imagine the distance ends tomorrow. One of you moves in with the other. What do you feel first: wanting it, or worry?</strong></p>
+<p>If it's wanting it, even mixed with fear, it's not the relationship that's over, it's <a href="/en/blog/long-distance-relationship-fading/">the distance that's too long</a>, and that can be fixed: a date, a sustainable rhythm of visits, things done together. If it's worry, if the idea of living together tires you more than it draws you, the distance wasn't hiding love, it was hiding its absence.</p>
+<p>There's a third case, rarely admitted: you love the long-distance relationship itself, its intensity, its reunions, that longing that makes the heart beat, more than you love the person day to day. It's not a fault. But it's not a couple that can one day live together: <a href="/en/blog/long-distance-relationship/">a distance with no possible end</a> isn't a stage, it's a dead end.</p>`,
     },
     {
       id: "the-signs-it-is-time",
@@ -37,9 +37,9 @@ const article: BlogArticleData = {
 <li><strong>You no longer feel like telling them about your day:</strong> it's not that you have nothing to say, it's that they're no longer the person you think of telling.</li>
 <li><strong>Only one of you makes the effort:</strong> the calls, the tickets, the messages. And when they stop, nothing happens.</li>
 <li><strong>Your lives have taken directions that no longer meet:</strong> a job here, friends there, a city you love, and no scenario where the two of you end up in the same place.</li>
-<li><strong>You've started imagining your life without the relationship, and it's restful:</strong> not sad. Restful.</li>
+<li><strong>You've started <a href="/en/is-my-relationship-over-test/">imagining your life without the relationship</a>, and it's restful:</strong> not sad. Restful.</li>
 </ul>
-<p>If you recognize three of these signs, it's not a decision yet, it's a conversation to have, and the <a href="/en/is-my-relationship-over-test/">test to find out whether your relationship is over</a> helps prepare it: it doesn't ask about the distance, but about what's left.</p>`,
+<p>If you recognize three of these signs, it's not a decision yet, it's a conversation to have.</p>`,
       tip: "A long-distance relationship has a trap the others don't: you can let it die without ever ending it. Space out the calls, miss a visit, then two. It's the worst way, because the other person never knows at what point they became single.",
     },
     {
@@ -52,7 +52,7 @@ const article: BlogArticleData = {
 <li><strong>No "break":</strong> the distance is already a break. Proposing one more is leaving the other person waiting for a call that won't come. If you know it's over, say it's over.</li>
 <li><strong>Stay on the call:</strong> the reflex is to hang up fast, because it's unbearable. But the other person has questions, and you owe them ten minutes of answers. After that, silence.</li>
 </ol>
-<p>For how to say it, and for what happens in the one who leaves as in the one who's left, the article on <a href="/en/blog/stay-or-leave-relationship-signs/">the signs that tell you whether to end a relationship or keep going</a> goes further, and the one on <a href="/en/blog/breakup-stages-for-men/">the stages of a breakup</a> explains why the one who leaves has often grieved beforehand, which the other experiences as a betrayal.</p>`,
+<p>The one who leaves <a href="/en/blog/breakup-stages-for-men/">has often grieved beforehand</a>, and the other experiences it as a betrayal.</p>`,
     },
     {
       id: "and-after",
@@ -64,7 +64,6 @@ const article: BlogArticleData = {
 <li><strong>Tickets already bought:</strong> you cancel them, even at a loss. A "last visit to say goodbye" is almost always one more visit.</li>
 <li><strong>The countdown, the photos, the rituals:</strong> the days app, the morning photo, the evening voice note. They're what made the relationship, and they're what prolong it afterward. You stop them the same day.</li>
 </ul>
-<p>And if you're reading this article wondering whether it's fatigue or the end, without managing to decide, there's a way to find out together, before deciding: the <a href="/en/relationship-assessment/" data-bilan-src="article-distance">relationship assessment, each on your own phone</a>, asks each of you a hundred questions on your own side, at a distance, without either seeing the other's answers before the report, including those on time, plans and where each sees the relationship in five years. The report doesn't decide for you. It shows whether you still see the same thing, and that's often what's missing to decide.</p>
 <a href="/en/blog/long-distance-relationship/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Long-distance relationship: how to make it last, and how to know if it's worth it</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

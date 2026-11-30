@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "A long-distance relationship doesn't hold up worse than any other: it holds up differently. What research knows about long-distance couples, the four things that make them last, how long it can go on, and eight articles for every stage, from date-night ideas to the end of the distance.",
   introduction: `<p>A long-distance relationship is a couple who love each other, say so, and don't sleep in the same bed. Sometimes 120 miles apart, sometimes a ten-hour flight. <strong>And despite what everyone repeats, it doesn't work worse than a couple who live together. It works differently</strong>, with rules you can't afford to ignore.</p>
-<p>This guide covers what research knows about long-distance couples, what keeps them together, how long it can last, and points to eight articles: the tips, the timeline, the signs it's fading, jealousy and trust, things to do together, gifts, reuniting and the end of the distance, and the moment it's better to stop.</p>`,
+<p>Here's what research really knows about long-distance couples, what keeps them together, and how long it can last.</p>`,
   quickSummary: [
     "Long-distance couples feel at least as close as other couples: in a Cornell University study, they opened up more and idealized their partner more.",
     "Among 870 people in relationships, those long-distance described a relationship of equal quality, with more commitment and fewer arguments that turned ugly.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "the-guide",
       title: "The guide, article by article",
-      content: `<p>This page covers the whole subject. Each stage of a long-distance relationship also has its own, more detailed article, if you want to go straight to what concerns you:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/en/blog/long-distance-relationship-tips/">Long-distance relationship tips that make it last</a></li>
 <li><a href="/en/blog/how-long-can-a-long-distance-relationship-last/">How long a long-distance relationship can last</a></li>
 <li><a href="/en/blog/long-distance-relationship-fading/">A long-distance relationship that's fading: the signs, and what you can still do</a></li>
@@ -55,47 +54,38 @@ const article: BlogArticleData = {
     {
       id: "what-makes-it-last",
       title: "The four things that keep a long-distance couple together",
-      content: `<p>The long-distance couples that last aren't the ones who call the most. They're the ones who've settled four things, often without deciding to:</p>
+      content: `<p><a href="/en/blog/long-distance-relationship-tips/">The long-distance couples that last</a> aren't the ones who call the most. They're the ones who've settled four things, often without deciding to:</p>
 <ul>
-<li><strong>Conversation with substance:</strong> not "what are you up to?" every hour, but a real moment where you tell each other things, where you say what's wrong. One good question a day beats three hours of video on Sunday, and the list of <a href="/en/blog/questions-for-couples-over-text/">questions to ask over the phone or by text</a> was written for exactly that.</li>
+<li><strong>Conversation with substance:</strong> not "what are you up to?" every hour, but a real moment where you tell each other things, where you say what's wrong. <a href="/en/blog/questions-for-couples-over-text/">One good question a day</a> beats three hours of video on Sunday.</li>
 <li><strong>Visits planned ahead:</strong> the date of the next one, set before you say goodbye. It's what makes the absence bearable: you're not counting days into a void, you're counting down to something.</li>
-<li><strong>Trust that gets built:</strong> at a distance you see nothing, and imagination fills the gaps. Trust can't be declared, it feeds on small things said before anyone asks. The article on <a href="/en/blog/trust-and-jealousy-long-distance-relationship/">trust and jealousy in a long-distance relationship</a> explains how.</li>
+<li><strong>Trust that gets built:</strong> at a distance you see nothing, and <a href="/en/blog/trust-and-jealousy-long-distance-relationship/">imagination fills the gaps</a>. Trust can't be declared, it feeds on small things said before anyone asks.</li>
 <li><strong>An end date:</strong> even a vague one, even "in two years". Couples who know they'll live together one day cope with distance far better than those who don't, and it's the finding studies come back to most often.</li>
-</ul>
-<p>The twelve tips that follow from these four points, in the order they're useful, are in the article on <a href="/en/blog/long-distance-relationship-tips/">long-distance relationship tips</a>.</p>`,
+</ul>`,
       tip: "The tip every couple who made it gives: never say goodbye without knowing when you'll see each other next. A date in the calendar, even six weeks away, changes the color of every day before it.",
     },
     {
       id: "how-long",
       title: "How long it can last",
-      content: `<p>A large US survey of long-distance couples gives some benchmarks: they live about 125 miles apart on average, see each other around one and a half times a month, and expect to live together within fourteen months. In real life, <strong>the distance usually lasts between one and two years before a decision is made</strong>: one of you moves, or you stop.</p>
-<p>What wears a couple down isn't the length itself, it's length without a horizon. Three years of distance with a known end date holds better than one year that nobody knows when it ends. The article <a href="/en/blog/how-long-can-a-long-distance-relationship-last/">how long a long-distance relationship can last</a> goes into what the numbers say, and what makes a long distance hold or not.</p>`,
+      content: `<p>A large US survey of long-distance couples gives some benchmarks: they live about 125 miles apart on average, see each other around one and a half times a month, and expect to live together within fourteen months. In real life, <strong><a href="/en/blog/how-long-can-a-long-distance-relationship-last/">the distance usually lasts</a> between one and two years before a decision is made</strong>: one of you moves, or you stop.</p>
+<p>What wears a couple down isn't the length itself, it's length without a horizon. Three years of distance with a known end date holds better than one year that nobody knows when it ends.</p>`,
     },
     {
       id: "when-it-fades",
       title: "When it fades",
-      content: `<p>It doesn't happen all at once. Calls get shorter, you reply later, you postpone a visit, you have "nothing to tell". And one day you realize you haven't had a real conversation in three weeks. <strong>A long-distance relationship doesn't die of distance, it dies of the silence that settles on top of it.</strong></p>
-<p>The signs, and what you can still do once you recognize them, are in the article on <a href="/en/blog/long-distance-relationship-fading/">a long-distance relationship that's fading</a>. And if what's fading is mostly what the other person shows you of themselves, the site has a <a href="/en/long-distance-does-he-she-still-love-me-test/">test to find out whether your partner still loves you, at a distance</a>, which reads the signs you receive rather than the ones you send.</p>
-<p>The remedy, often, isn't a big conversation: it's doing something together, even 500 miles apart. Watching the same film at the same time, cooking the same recipe, playing. <a href="/en/blog/long-distance-relationship-activities/">Things to do as a couple at a distance</a> gives twenty-five, and most of the <a href="/en/couple-games/">couple games on this site can be played each on your own phone</a>, hundreds of miles apart.</p>`,
+      content: `<p>It doesn't happen all at once. <a href="/en/blog/long-distance-relationship-fading/">Calls get shorter</a>, you reply later, you postpone a visit, you have "nothing to tell". And one day you realize you haven't had a real conversation in three weeks. <strong>A long-distance relationship doesn't die of distance, it dies of the silence that settles on top of it.</strong></p>
+<p>The remedy, often, isn't a big conversation: it's doing something together, even 500 miles apart. <a href="/en/blog/long-distance-relationship-activities/">Watching the same film at the same time</a>, cooking the same recipe, playing.</p>`,
     },
     {
       id: "reuniting",
       title: "Reuniting, and after",
-      content: `<p>The most dangerous moment of a long-distance relationship isn't the middle, it's the end. When you finally share a roof, you discover the other person's daily life, their hours, their habits, their silences, and you lose a freedom you had without knowing it. In a US study of couples who had just ended the distance, <strong>about one in three had broken up within three months</strong>.</p>
-<p>It's not inevitable, it's a stage you have to prepare for the way you prepared for the distance. The article on <a href="/en/blog/long-distance-relationship-reunion/">reuniting after a long-distance relationship</a> covers how to get the reunion weekend right, and above all the first six months under the same roof, and the <a href="/en/moving-in-together-test/">test to find out whether you're ready to move in together</a> asks the questions you forget when you've waited for this so long.</p>
-<p>And the gift that means the most at a distance is almost never the most expensive: it's the one that says "I'm thinking of you in your everyday life". The article on <a href="/en/blog/long-distance-relationship-gifts/">long-distance relationship gifts</a> gives thirty, with the messages that count just as much.</p>`,
+      content: `<p>The most dangerous moment of a long-distance relationship isn't the middle, it's the end. When <a href="/en/blog/long-distance-relationship-reunion/">you finally share a roof</a>, <a href="/en/moving-in-together-test/">you discover the other person's daily life</a>, their hours, their habits, their silences, and you lose a freedom you had without knowing it. In a US study of couples who had just ended the distance, <strong>about one in three had broken up within three months</strong>.</p>
+<p>It's not inevitable, it's a stage you have to prepare for the way you prepared for the distance.</p>
+<p>And <a href="/en/blog/long-distance-relationship-gifts/">the gift that means the most</a> at a distance is almost never the most expensive: it's the one that says "I'm thinking of you in your everyday life".</p>`,
     },
     {
       id: "when-to-stop",
       title: "When it's better to stop",
-      content: `<p>Some long-distance relationships get dragged out for fear of ending them, because ending them would mean all of it was for nothing. That's not true, and it's not a reason. <strong>When there's no end date left, no visit planned, and no urge to tell each other about your day, the distance is no longer the problem: it's become the excuse.</strong></p>
-<p>How to know if it's time, and how to do it without it ending in a text on a Tuesday night, is the article on <a href="/en/blog/how-to-end-a-long-distance-relationship/">how to end a long-distance relationship</a>.</p>`,
-    },
-    {
-      id: "where-to-start",
-      title: "Where to start",
-      content: `<p>If you're long-distance and you don't know where your relationship stands, start with the <a href="/en/long-distance-relationship-quiz/">long-distance relationship quiz</a>: fifteen questions drawn from a hundred, on communication, visits, trust and your shared plan, which you can answer together, each on your own phone, even hundreds of miles apart.</p>
-<p>And to take stock of everything, not just the distance, the <a href="/en/relationship-assessment/" data-bilan-src="article-distance">relationship assessment, each on your own phone</a>, asks a hundred questions across twelve areas, including time together, plans, trust and arguments, without either of you seeing the other's answers before the report. It was built for two people who aren't in the same room, which is exactly your situation.</p>`,
+      content: `<p>Some long-distance relationships get dragged out <a href="/en/blog/how-to-end-a-long-distance-relationship/">for fear of ending them</a>, because ending them would mean all of it was for nothing. That's not true, and it's not a reason. <strong>When there's no end date left, no visit planned, and no urge to tell each other about your day, the distance is no longer the problem: it's become the excuse.</strong></p>`,
     },
   ],
 };

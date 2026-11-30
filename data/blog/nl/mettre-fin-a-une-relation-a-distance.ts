@@ -24,9 +24,9 @@ const article: BlogArticleData = {
     {
       id: "moeheid-of-einde",
       title: "Afstandsmoeheid of het einde van de liefde",
-      content: `<p>Voor je iets beëindigt, één vraag, want veel koppels op afstand gaan uit elkaar van uitputting terwijl ze nog van elkaar houden. <strong>Stel je voor dat de afstand morgen eindigt. Een van jullie trekt bij de ander in. Wat voel je als eerste: zin, of ongerustheid?</strong></p>
-<p>Als het zin is, al is het vermengd met angst, is niet de relatie voorbij, maar is de afstand te lang, en dat is te herstellen: een datum, een houdbaar ritme van bezoeken, dingen samen doen. Het artikel over <a href="/nl/blog/lange-afstandsrelatie-verwatert/">de lange-afstandsrelatie die verwatert</a> vertelt waar je begint. Als het ongerustheid is, als het idee van samenwonen je meer vermoeit dan aantrekt, verborg de afstand niet de liefde, maar haar afwezigheid.</p>
-<p>Er is een derde geval, dat je zelden toegeeft: je houdt van de lange-afstandsrelatie zelf, haar intensiteit, haar weerziens, dat gemis dat je hart sneller laat kloppen, meer dan van de persoon in het dagelijks leven. Dat is geen fout. Maar het is geen koppel dat ooit kan samenwonen, en de gids over <a href="/nl/blog/lange-afstandsrelatie/">de lange-afstandsrelatie</a> zegt het vanaf het begin: een afstand zonder mogelijk einde is geen fase, het is een doodlopende weg.</p>`,
+      content: `<p>Voor je iets beëindigt, één vraag, want veel koppels op afstand <a href="/nl/blog/relatie-stoppen-of-doorgaan/">gaan uit elkaar van uitputting</a> terwijl ze nog van elkaar houden. <strong>Stel je voor dat de afstand morgen eindigt. Een van jullie trekt bij de ander in. Wat voel je als eerste: zin, of ongerustheid?</strong></p>
+<p>Als het zin is, al is het vermengd met angst, is niet de relatie voorbij, maar <a href="/nl/blog/lange-afstandsrelatie-verwatert/">is de afstand te lang</a>, en dat is te herstellen: een datum, een houdbaar ritme van bezoeken, dingen samen doen. Als het ongerustheid is, als het idee van samenwonen je meer vermoeit dan aantrekt, verborg de afstand niet de liefde, maar haar afwezigheid.</p>
+<p>Er is een derde geval, dat je zelden toegeeft: je houdt van de lange-afstandsrelatie zelf, haar intensiteit, haar weerziens, dat gemis dat je hart sneller laat kloppen, meer dan van de persoon in het dagelijks leven. Dat is geen fout. Maar het is geen koppel dat ooit kan samenwonen: <a href="/nl/blog/lange-afstandsrelatie/">een afstand zonder mogelijk einde</a> is geen fase, het is een doodlopende weg.</p>`,
     },
     {
       id: "de-tekenen-dat-het-tijd-is",
@@ -37,9 +37,9 @@ const article: BlogArticleData = {
 <li><strong>Je hebt geen zin meer om over je dag te vertellen:</strong> het is niet dat je niets te zeggen hebt, het is dat de ander niet meer de persoon is aan wie je het wilt vertellen.</li>
 <li><strong>Maar één van de twee doet moeite:</strong> de telefoontjes, de tickets, de berichtjes. En als hij stopt, gebeurt er niets.</li>
 <li><strong>Jullie levens hebben richtingen genomen die elkaar niet meer kruisen:</strong> een baan hier, vrienden daar, een stad waar je van houdt, en geen enkel scenario waarin jullie twee op dezelfde plek belanden.</li>
-<li><strong>Je bent je leven zonder de relatie gaan voorstellen, en het is rustgevend:</strong> niet verdrietig. Rustgevend.</li>
+<li><strong>Je bent <a href="/nl/is-mijn-relatie-voorbij/">je leven zonder de relatie gaan voorstellen</a>, en het is rustgevend:</strong> niet verdrietig. Rustgevend.</li>
 </ul>
-<p>Als je drie van deze tekenen herkent, is het nog geen beslissing, het is een gesprek dat gevoerd moet worden, en de <a href="/nl/is-mijn-relatie-voorbij/">test om te weten of jullie relatie voorbij is</a> helpt het voor te bereiden: hij vraagt niet naar de afstand, maar naar wat er nog over is.</p>`,
+<p>Als je drie van deze tekenen herkent, is het nog geen beslissing, het is een gesprek dat gevoerd moet worden.</p>`,
       tip: "Een lange-afstandsrelatie heeft een valkuil die andere relaties niet hebben: je kunt hem laten sterven zonder hem ooit te beëindigen. De telefoontjes verder uit elkaar, een bezoek overslaan, dan twee. Het is de slechtste manier, omdat de ander nooit weet op welk moment hij single is geworden.",
     },
     {
@@ -52,7 +52,7 @@ const article: BlogArticleData = {
 <li><strong>Geen ‘pauze’:</strong> de afstand is al een pauze. Er nog een voorstellen, is de ander laten wachten op een telefoontje dat niet komt. Als je weet dat het voorbij is, zeg dan dat het voorbij is.</li>
 <li><strong>Aan de lijn blijven:</strong> de reflex is snel ophangen, omdat het ondraaglijk is. Maar de ander heeft vragen, en je bent hem tien minuten antwoorden verschuldigd. Daarna, de stilte.</li>
 </ol>
-<p>Over de manier om het te zeggen, en over wat er gebeurt bij wie weggaat en bij wie verlaten wordt, gaat het artikel over <a href="/nl/blog/relatie-stoppen-of-doorgaan/">de tekenen die zeggen of je een relatie moet beëindigen of doorgaan</a> verder, en het artikel over <a href="/nl/blog/fases-van-een-breuk-bij-een-man/">de fases van een breuk</a> legt uit waarom wie weggaat vaak al vooraf heeft gerouwd, wat de ander als verraad beleeft.</p>`,
+<p>Wie weggaat, <a href="/nl/blog/fases-van-een-breuk-bij-een-man/">heeft vaak al vooraf gerouwd</a>, en de ander beleeft dat als verraad.</p>`,
     },
     {
       id: "en-daarna",
@@ -64,7 +64,6 @@ const article: BlogArticleData = {
 <li><strong>De al gekochte tickets:</strong> die annuleer je, ook met verlies. Een ‘laatste bezoek om afscheid te nemen’ is bijna altijd een bezoek te veel.</li>
 <li><strong>De aftelling, de foto's, de rituelen:</strong> de dagen-app, de ochtendfoto, het spraakbericht 's avonds. Zij maakten de relatie, en zij verlengen haar daarna. Je stopt ermee dezelfde dag.</li>
 </ul>
-<p>En als je dit artikel leest en je je afvraagt of het moeheid is of het einde, zonder te kunnen beslissen, is er een manier om het samen te weten, voor je beslist: de <a href="/nl/relatiecheck/" data-bilan-src="article-distance">relatiecheck, ieder op zijn eigen telefoon</a>, stelt ieder aan zijn eigen kant honderd vragen, op afstand, zonder dat de een de antwoorden van de ander ziet vóór het rapport, waaronder de vragen over tijd, plannen en waar ieder de relatie over vijf jaar ziet. Het rapport beslist niet in jullie plaats. Het laat zien of jullie nog hetzelfde zien, en dat is vaak wat ontbreekt om te beslissen.</p>
 <a href="/nl/blog/lange-afstandsrelatie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Lange-afstandsrelatie: hoe je hem laat duren, en hoe je weet of het de moeite is</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

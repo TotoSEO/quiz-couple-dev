@@ -41,36 +41,35 @@ const article: BlogArticleData = {
       id: "zum-besuch-mitbringen",
       title: "Zum Besuch mitbringen (11 bis 16)",
       content: `<ol start="11">
-<li><strong>Das Ticket für das nächste Mal:</strong> das meistgeschätzte Geschenk von allen, mit Abstand. Ein Bahn- oder Flugticket mit dem Datum des nächsten Besuchs, am letzten Abend überreicht. Man verabschiedet sich nicht mit einer Abwesenheit, sondern mit einem Datum, und das ist der erste der <a href="/de/blog/fernbeziehung-tipps/">Fernbeziehung-Tipps</a>.</li>
+<li><strong>Das Ticket für das nächste Mal:</strong> das meistgeschätzte Geschenk von allen, mit Abstand. Ein Bahn- oder Flugticket mit dem Datum des nächsten Besuchs, am letzten Abend überreicht. Man verabschiedet sich nicht mit einer Abwesenheit, sondern <a href="/de/blog/fernbeziehung-tipps/">mit einem Datum fürs nächste Mal</a>.</li>
 <li><strong>Ein Wochenende, gebucht für in drei Monaten:</strong> ein Ort zwischen euren beiden Städten, auf halbem Weg. Der neutrale Ort tut dem gut, der immer die Fahrt macht.</li>
 <li><strong>Ein Zweitschlüssel:</strong> symbolisch und praktisch. „Du bist hier zu Hause“, in Metall gesagt.</li>
 <li><strong>Etwas, das bei dir bleibt:</strong> eine Zahnbürste, eine Schublade, eine Tasse. Das Geschenk ist der Platz, den man dem anderen macht.</li>
 <li><strong>Ein Album der Besuche:</strong> die Fotos aller Wochenenden seit dem Anfang, gedruckt, mit Datum. Es wächst mit jedem Besuch.</li>
 <li><strong>Etwas für die Fahrt:</strong> ein Reisekissen, ein gutes Buch, Kopfhörer. Für den, der die vier Stunden Zug fährt, sagt es „ich weiß, was es kostet“.</li>
-</ol>
-<p>Für Überraschungsideen, die auch funktionieren, wenn man zusammenwohnt, hat der Artikel über <a href="/de/blog/ueberraschung-fuer-freund-oder-freundin/">Überraschungen für Freund oder Freundin</a> dreißig weitere, von denen die Hälfte per Post geht.</p>`,
+</ol>`,
       tip: "Das Geschenk, das man auf Distanz vermeiden sollte: das große teure Geschenk, das die Abwesenheit wettmachen will. Es erzeugt Druck („er hat 300 € ausgegeben, was schenke ich ihm?“) und füllt die Lücke nicht. Zehn kleine Dinge über ein Jahr bewirken mehr als eine Uhr.",
     },
     {
       id: "zu-zweit-erleben",
       title: "Zu zweit erleben, auf Distanz (17 bis 24)",
-      content: `<p>Die besten Geschenke auf Distanz sind keine Gegenstände, sondern Stunden zu zweit:</p>
+      content: `<p>Die besten Geschenke auf Distanz sind keine Gegenstände, sondern <a href="/de/blog/aktivitaeten-fernbeziehung/">Stunden zu zweit</a>:</p>
 <ol start="17">
 <li><strong>Ein Online-Kurs zu zweit:</strong> Kochen, Fotografie, Zeichnen, eine Sprache. Eine Lektion pro Woche jeder, und man zeigt es sich.</li>
 <li><strong>Ein geteiltes Abo:</strong> eine Serienplattform, ein Online-Spiel, eine Zeitung. Was man gemeinsam konsumiert, wird zum gemeinsamen Thema.</li>
-<li><strong>Ein Spiel, das man jeder auf dem eigenen Handy spielt:</strong> Die Paarspiele der Seite lassen sich auf Distanz spielen, einer erstellt die Partie, der andere tritt bei, und die <a href="/de/blog/aktivitaeten-fernbeziehung/">Aktivitäten für Paare in der Fernbeziehung</a> nennen acht davon, vom Partnertest bis zu „Ich hab noch nie“.</li>
+<li><strong>Ein Spiel, das man jeder auf dem eigenen Handy spielt:</strong> Viele Paarspiele <a href="/de/paarspiele/">lassen sich auf Distanz spielen</a>, einer erstellt die Partie, der andere tritt bei, vom Partnertest bis zu „Ich hab noch nie“.</li>
 <li><strong>Ein Video-Abend „im Restaurant“:</strong> Du bestellst das Abendessen des anderen, geliefert um 20 Uhr, und ihr esst zusammen.</li>
 <li><strong>Ein Online-Konzert, oder dasselbe Konzert in zwei Städten:</strong> dieselbe Tour, zwei Termine, und man vergleicht.</li>
 <li><strong>Eine Liste von Filmen „zusammen zu sehen, bevor wir zusammenwohnen“:</strong> einer pro Woche, zur selben Zeit.</li>
 <li><strong>Eine Herausforderung zu zweit:</strong> am selben Sonntag jeder 5 km laufen, zehn Wörter einer Sprache pro Woche lernen, ein Buch im Monat lesen. Die Herausforderung stellt die Verbindung her.</li>
-<li><strong>Ein Fragenabend:</strong> Ihr schenkt euch eine Stunde, ohne Bildschirme drumherum, und stellt euch die <a href="/de/blog/fragen-fuer-paare-per-nachricht/">Fragen für Paare, die fürs Telefon gemacht sind</a>, die man sich in einem „was machst du“ nie stellt.</li>
+<li><strong>Ein Fragenabend:</strong> Ihr schenkt euch eine Stunde, ohne Bildschirme drumherum, und stellt euch <a href="/de/blog/fragen-fuer-paare-per-nachricht/">echte Fragen</a>, die man sich in einem „was machst du“ nie stellt.</li>
 </ol>`,
     },
     {
       id: "die-kleinen-dinge",
       title: "Die kleinen Dinge, die fast nichts kosten (25 bis 30)",
       content: `<ol start="25">
-<li><strong>Ein Zettel, versteckt vor der Abreise:</strong> in einer Manteltasche, unter dem Kopfkissen, in der Kaffeepackung. Der andere findet ihn drei Tage nach deiner Abfahrt.</li>
+<li><strong><a href="/de/blog/ueberraschung-fuer-freund-oder-freundin/">Ein Zettel, versteckt vor der Abreise</a>:</strong> in einer Manteltasche, unter dem Kopfkissen, in der Kaffeepackung. Der andere findet ihn drei Tage nach deiner Abfahrt.</li>
 <li><strong>Eine Gute-Nacht-Sprachnachricht, im Voraus aufgenommen:</strong> für die Abende, an denen du nicht anrufen kannst.</li>
 <li><strong>Ein selbst gemachtes Hintergrundbild:</strong> ein bearbeitetes Foto, eine Zeichnung, ein Wort. Der andere sieht es fünfzig Mal am Tag.</li>
 <li><strong>Eine Postkarte von irgendwo:</strong> auch aus deiner eigenen Stadt. Niemand schickt mehr Postkarten, deshalb funktioniert es.</li>
@@ -91,8 +90,7 @@ const article: BlogArticleData = {
 <li><strong>Nach einem Streit auf Distanz:</strong> „Wir haben schlecht miteinander geredet und ich hasse es, 600 km entfernt so aufzuhören. Ich rufe in zehn Minuten an, nicht um weiterzumachen, sondern damit wir uns gute Nacht sagen.“</li>
 <li><strong>Wenn der andere zweifelt:</strong> „Ich weiß, dass es lang ist. Aber ich warte nicht, ich baue etwas mit dir auf. Das ist nicht dasselbe.“</li>
 </ul>
-<p>Dir fällt auf, dass keine davon nur „du fehlst mir“ sagt. Ein Fehlen, das ohne alles drumherum gesagt wird, lastet auf dem anderen, der nichts dagegen tun kann. Ein Fehlen mit einem Detail, einem Datum oder einem Plan wird zum Geschenk. Das ist einer der Punkte des Leitfadens über <a href="/de/blog/fernbeziehung/">die Fernbeziehung</a>: Auf Distanz ist es gut, das Fehlen zu sagen; besser ist, zu sagen, was man daraus macht.</p>
-<p>Und wenn du das Geschenk suchst, das dem anderen sagt, dass du die Beziehung ernst nimmst, ist die <a href="/de/beziehungsanalyse/" data-bilan-src="article-distance">Beziehungsanalyse, jeder auf seinem eigenen Handy</a>, auf ihre Art eines: hundert Fragen, jeder für sich, Kilometer entfernt, und ein Bericht, den man beim nächsten Besuch gemeinsam liest.</p>
+<p>Dir fällt auf, dass keine davon nur „du fehlst mir“ sagt. Ein Fehlen, das ohne alles drumherum gesagt wird, lastet auf dem anderen, der nichts dagegen tun kann. Ein Fehlen mit einem Detail, einem Datum oder einem Plan wird zum Geschenk. Auf Distanz ist es gut, das Fehlen zu sagen; besser ist, zu sagen, was man daraus macht.</p>
 <a href="/de/blog/fernbeziehung/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Fernbeziehung: wie sie hält, und woran ihr merkt, ob sie es wert ist</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],
