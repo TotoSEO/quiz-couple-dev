@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "A long-distance relationship doesn't hold up worse than any other: it holds up differently. What research knows about long-distance couples, the four things that make them last, how long it can go on, and eight articles for every stage, from date-night ideas to the end of the distance.",
   introduction: `<p>A long-distance relationship is a couple who love each other, say so, and don't sleep in the same bed. Sometimes 120 miles apart, sometimes a ten-hour flight. <strong>And despite what everyone repeats, it doesn't work worse than a couple who live together. It works differently</strong>, with rules you can't afford to ignore.</p>
-<p>This guide covers what research knows about long-distance couples, what keeps them together, how long it can last, and points to eight articles: the tips, the timeline, the signs it's fading, jealousy and trust, things to do together, gifts, reuniting and the end of the distance, and the moment it's better to stop.</p>`,
+<p>Here's what research really knows about long-distance couples, what keeps them together, and how long it can last.</p>`,
   quickSummary: [
     "Long-distance couples feel at least as close as other couples: in a Cornell University study, they opened up more and idealized their partner more.",
     "Among 870 people in relationships, those long-distance described a relationship of equal quality, with more commitment and fewer arguments that turned ugly.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "the-guide",
       title: "The guide, article by article",
-      content: `<p>This page covers the whole subject. Each stage of a long-distance relationship also has its own, more detailed article, if you want to go straight to what concerns you:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/en/blog/long-distance-relationship-tips/">Long-distance relationship tips that make it last</a></li>
 <li><a href="/en/blog/how-long-can-a-long-distance-relationship-last/">How long a long-distance relationship can last</a></li>
 <li><a href="/en/blog/long-distance-relationship-fading/">A long-distance relationship that's fading: the signs, and what you can still do</a></li>

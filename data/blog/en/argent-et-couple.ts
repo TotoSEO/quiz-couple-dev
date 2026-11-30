@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Money is the argument that weighs most on a couple, and the one couples talk about least. The three ways to manage money as a couple, how to split expenses, talk about it, make a budget, and what breaks trust.",
   introduction: `<p>Money in a relationship isn't about how much you have. Couples who earn little get on fine about it, and comfortable couples tear each other apart over it. <strong>It's about rules: who pays for what, what's ours, what stays each person's own, and how you talk about it.</strong> As long as those rules are unspoken, each of you follows your own, and that's where it goes wrong.</p>
-<p>This guide explains why money causes more fights than anything else, describes the three ways couples manage money, and points to eight articles: joint accounts, splitting expenses, how to talk about it, the income gap, the partner who spends too much, arguments, budgeting, and financial infidelity.</p>`,
+<p>Here's why money causes more fights than anything else, the three ways couples manage it, and what to know about splitting costs, budgeting and the law.</p>`,
   quickSummary: [
     "Money disagreements are the strongest predictor of divorce among all topics couples argue about, ahead of chores, in-laws and sex, in a study of more than 4,500 couples followed for five years.",
     "There are three ways to manage money as a couple: everything pooled, a joint account for the couple with the rest kept separate, or fully separate finances. None is the right one, but only one is chosen together.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "the-guide",
       title: "The guide, article by article",
-      content: `<p>This page covers the whole subject. Each question also has its own, more detailed article, if you want to go straight to what concerns you:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/en/blog/joint-account-or-separate-accounts/">Joint account or separate accounts: which to choose</a></li>
 <li><a href="/en/blog/how-to-split-expenses-as-a-couple/">How to split expenses as a couple: 50/50 or in proportion to income</a></li>
 <li><a href="/en/blog/how-to-talk-about-money-with-your-partner/">How to talk about money with your partner without it going wrong</a></li>

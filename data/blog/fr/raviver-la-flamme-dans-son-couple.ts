@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "La flamme ne s'éteint pas, elle s'endort. Pourquoi ça arrive à tous les couples, ce qui la rallume d'après la recherche, et huit articles pour s'y mettre : rendez-vous, surprises, rituels, désir.",
   introduction: `<p>Raviver la flamme dans son couple, ce n'est pas retrouver les papillons des trois premiers mois. Ça, personne n'y arrive, et ce n'est pas grave. <strong>C'est recommencer à se regarder, à se surprendre et à passer du temps à deux pour de vrai</strong>, pas côte à côte devant un écran.</p>
-<p>Ce dossier explique pourquoi la flamme baisse dans tous les couples, ce qui la rallume d'après les études, et par où commencer ce soir. Chaque point a son article à part : la routine, les rendez-vous, les surprises, les rituels, le désir.</p>`,
+<p>Voici pourquoi la flamme baisse dans tous les couples, ce qui la rallume d'après les études, et par où commencer ce soir.</p>`,
   quickSummary: [
     "La baisse de la flamme est normale : le cerveau s'habitue à tout, y compris à la personne qu'on aime. Ça s'appelle l'adaptation hédonique, et ça se contre.",
     "Ce qui la rallume, d'après la recherche : faire des choses nouvelles ensemble, se réserver du temps à deux chaque semaine, et répondre aux petits appels de l'autre au quotidien.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "le-dossier",
       title: "Le dossier, article par article",
-      content: `<p>Cette page fait le tour de la question. Chaque sujet a aussi son article, plus détaillé, si tu veux aller directement à ce qui vous manque :</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/blog/routine-dans-le-couple/">La routine dans le couple : pourquoi elle s'installe, et comment en sortir</a></li>
 <li><a href="/blog/idees-de-rendez-vous-amoureux/">50 idées de rendez-vous amoureux</a></li>
 <li><a href="/blog/soiree-en-amoureux-a-la-maison/">La soirée en amoureux à la maison</a></li>

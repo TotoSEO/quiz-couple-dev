@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "L'astrologie ne prédit rien, et on le sait. Mais elle donne des mots pour parler de la façon dont on aime, et ça, c'est utile. Comment chaque signe aime, ce que font les quatre éléments, les classements (le plus fidèle, le plus jaloux, le plus romantique...), les couples qui coincent et ce que change l'ascendant.",
   introduction: `<p>Le signe astrologique en amour, c'est le sujet qui revient à chaque premier rendez-vous. « T'es quel signe ? » Et derrière la question, il y en a une autre : est-ce que ça va marcher entre nous ? <strong>Honnêtement, les étoiles n'en savent rien. Mais parler de son signe, c'est souvent la façon la plus simple de dire comment on aime</strong>, et c'est pour ça que tout le monde continue à le faire.</p>
-<p>Ce guide fait le tour : ce que la recherche dit de l'astrologie (sans tricher), comment chacun des douze signes aime, ce que font les quatre éléments, puis huit articles pour aller plus loin : le signe le plus fidèle, le plus jaloux, le plus romantique, le plus infidèle, le plus possessif, le plus passionné, les signes incompatibles, et l'ascendant.</p>`,
+<p>Voici ce que la recherche dit de l'astrologie (sans tricher), comment chacun des douze signes aime, et ce que font les quatre éléments.</p>`,
   quickSummary: [
     "Sur dix millions de couples mariés en Angleterre et au pays de Galles, le signe des deux conjoints n'a aucun effet sur la probabilité de se marier ou de rester ensemble.",
     "L'astrologie marche quand même sur nous, et on sait pourquoi : un portrait assez vague pour que chacun s'y reconnaisse est noté 4,26 sur 5 par des gens qui croient lire le leur.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "le-guide",
       title: "Le guide, article par article",
-      content: `<p>Cette page fait le tour des signes en amour. Chaque question a aussi son article, plus détaillé, si tu veux aller directement à ce qui t'intéresse :</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/blog/signe-astrologique-le-plus-fidele/">Le signe astrologique le plus fidèle</a></li>
 <li><a href="/blog/signe-astrologique-le-plus-jaloux/">Le signe astrologique le plus jaloux</a></li>
 <li><a href="/blog/signe-astrologique-le-plus-romantique/">Le signe astrologique le plus romantique</a></li>

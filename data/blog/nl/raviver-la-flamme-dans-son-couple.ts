@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "De vonk dooft niet, hij valt in slaap. Waarom het elk koppel overkomt, wat hem volgens onderzoek weer aanwakkert, en acht artikelen om ermee aan de slag te gaan: dates, verrassingen, rituelen, verlangen.",
   introduction: `<p>De vonk terug in je relatie krijgen is niet de vlinders van de eerste drie maanden terugvinden. Dat lukt niemand, en dat is niet erg. <strong>Het is weer naar elkaar kijken, elkaar verrassen en echt tijd met z'n tweeën doorbrengen</strong>, niet naast elkaar voor een scherm.</p>
-<p>Deze gids legt uit waarom de vonk in elke relatie wegzakt, wat hem volgens de onderzoeken weer aanwakkert, en waar je vanavond begint. Elk punt heeft zijn eigen artikel: de sleur, de dates, de verrassingen, de rituelen, het verlangen.</p>`,
+<p>Hier lees je waarom de vonk in elke relatie wegzakt, wat hem volgens de onderzoeken weer aanwakkert, en waar je vanavond begint.</p>`,
   quickSummary: [
     "Dat de vonk wegzakt is normaal: het brein went aan alles, ook aan de persoon van wie je houdt. Dat heet hedonistische adaptatie, en je kunt er iets tegen doen.",
     "Wat hem weer aanwakkert, volgens onderzoek: nieuwe dingen samen doen, elke week tijd voor elkaar vrijhouden, en ingaan op de kleine signalen van de ander in het dagelijks leven.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "de-gids",
       title: "De gids, artikel voor artikel",
-      content: `<p>Deze pagina behandelt de hele vraag. Elk onderwerp heeft ook zijn eigen, uitgebreidere artikel, als je meteen wilt gaan naar wat jullie missen:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/nl/blog/sleur-in-je-relatie/">Sleur in je relatie: waarom hij ontstaat, en hoe je eruit komt</a></li>
 <li><a href="/nl/blog/date-ideeen-voor-koppels/">50 date-ideeën voor koppels</a></li>
 <li><a href="/nl/blog/romantische-avond-thuis/">De romantische avond thuis</a></li>

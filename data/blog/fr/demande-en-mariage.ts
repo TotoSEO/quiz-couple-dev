@@ -25,8 +25,7 @@ const article: BlogArticleData = {
     {
       id: "le-dossier",
       title: "Le dossier, article par article",
-      content: `<p>Cette page fait le tour de la question. Chaque point a aussi son article à part, plus détaillé, si tu veux aller directement à ce qui t'intéresse :</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/blog/comment-faire-sa-demande-en-mariage/">Comment faire sa demande en mariage, étape par étape</a></li>
 <li><a href="/blog/idees-demande-en-mariage/">Des idées de demande, simples ou originales</a></li>
 <li><a href="/blog/au-bout-de-combien-de-temps-demande-en-mariage/">Au bout de combien de temps faire sa demande</a></li>

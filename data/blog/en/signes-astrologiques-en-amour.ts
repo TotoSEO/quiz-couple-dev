@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Astrology doesn't predict anything, and we all know it. But it gives you words to talk about the way you love, and that's useful. How each sign loves, what the four elements do, the rankings (most loyal, most jealous, most romantic...), the couples that clash and what the rising sign changes.",
   introduction: `<p>Zodiac signs in love: it's the topic that comes up on every first date. “What's your sign?” And behind the question there's another one: is this going to work between us? <strong>Honestly, the stars have no idea. But talking about your sign is often the easiest way to say how you love</strong>, and that's why everyone keeps doing it.</p>
-<p>This guide covers it all: what research says about astrology (no cheating), how each of the twelve signs loves, what the four elements do, and then eight articles to go further: the most loyal sign, the most jealous, the most romantic, the most unfaithful, the most possessive, the most passionate, the incompatible signs, and the rising sign.</p>`,
+<p>Here's what research says about astrology (no cheating), how each of the twelve signs loves, and what the four elements do.</p>`,
   quickSummary: [
     "Across ten million married couples in England and Wales, the two partners' signs had no effect at all on who marries whom or who stays together.",
     "Astrology still works on us, and we know why: a portrait vague enough for anyone to recognize themselves gets rated 4.26 out of 5 by people who think it's about them.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "the-guide",
       title: "The guide, article by article",
-      content: `<p>This page covers the signs in love. Each question also has its own article, in more detail, if you want to go straight to what interests you:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/en/blog/most-loyal-zodiac-sign/">The most loyal zodiac sign</a></li>
 <li><a href="/en/blog/most-jealous-zodiac-sign/">The most jealous zodiac sign</a></li>
 <li><a href="/en/blog/most-romantic-zodiac-sign/">The most romantic zodiac sign</a></li>

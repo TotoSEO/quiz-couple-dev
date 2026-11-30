@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Geld ist das Streitthema, das am schwersten auf einer Beziehung lastet, und das, über das Paare am wenigsten reden. Die drei Modelle, Geld zu zweit zu regeln, wie ihr Kosten aufteilt, darüber redet, ein Budget macht, und was das Vertrauen zerstört.",
   introduction: `<p>Geld in der Beziehung ist keine Frage des Betrags. Paare, die wenig verdienen, kommen bestens damit klar, und gut situierte Paare zerfleischen sich deswegen. <strong>Es ist eine Frage der Regeln: Wer zahlt was, was gehört uns, was bleibt jedem für sich, und wie redet man darüber.</strong> Solange diese Regeln nicht ausgesprochen sind, folgt jeder seinen eigenen, und genau da hakt es.</p>
-<p>Dieser Leitfaden erklärt, warum Geld mehr Streit auslöst als alles andere, beschreibt die drei Modelle, mit denen Paare ihr Geld regeln, und verweist auf acht Artikel: das Gemeinschaftskonto, die Kostenaufteilung, das Reden übers Geld, den Gehaltsunterschied, den Partner, der zu viel ausgibt, den Streit, das Budget und die finanzielle Untreue.</p>`,
+<p>Hier erfährst du, warum Geld mehr Streit auslöst als alles andere, mit welchen drei Modellen Paare es regeln, und was ihr über die Aufteilung, das Budget und das Recht wissen solltet.</p>`,
   quickSummary: [
     "Uneinigkeit übers Geld ist der stärkste Vorbote einer Scheidung unter allen Streitthemen, vor Hausarbeit, Schwiegereltern und Sex, in einer Studie mit mehr als 4 500 Paaren über fünf Jahre.",
     "Es gibt drei Modelle, Geld zu zweit zu regeln: alles gemeinsam, ein Gemeinschaftskonto für das Paar und der Rest getrennt, oder jeder sein Geld. Keines ist das richtige, aber nur eines wird zu zweit gewählt.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "der-leitfaden",
       title: "Der Leitfaden, Artikel für Artikel",
-      content: `<p>Diese Seite behandelt das ganze Thema. Jede Frage hat außerdem ihren eigenen, ausführlicheren Artikel, wenn ihr direkt zu dem wollt, was euch betrifft:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/de/blog/gemeinschaftskonto-oder-getrennte-konten/">Gemeinschaftskonto oder getrennte Konten: was ihr wählt</a></li>
 <li><a href="/de/blog/kosten-aufteilen-in-der-beziehung/">Kosten aufteilen in der Beziehung: halbe-halbe oder nach Einkommen</a></li>
 <li><a href="/de/blog/ueber-geld-reden-in-der-beziehung/">Über Geld reden in der Beziehung, ohne dass es schiefgeht</a></li>

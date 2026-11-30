@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "I soldi sono il motivo di litigio che pesa di più su una coppia, e quello di cui si parla di meno. I tre modi di gestire i soldi in due, come dividere le spese, parlarne, fare un budget, e quello che rompe la fiducia.",
   introduction: `<p>I soldi nella coppia non sono una questione di cifre. Ci sono coppie che guadagnano poco e vanno d'accordo benissimo, e coppie agiate che si dilaniano. <strong>È una questione di regole: chi paga cosa, cosa è nostro, cosa resta a ciascuno, e come se ne parla.</strong> Finché queste regole non vengono dette, ognuno segue le sue, ed è lì che si inceppa.</p>
-<p>Questa guida spiega perché i soldi fanno litigare più di tutto il resto, descrive i tre modi di gestire i soldi in due, e rimanda a otto articoli: il conto cointestato, la divisione delle spese, come parlarne, la differenza di stipendio, il partner che spende troppo, i litigi, il budget e l'infedeltà finanziaria.</p>`,
+<p>Ecco perché i soldi fanno litigare più di tutto il resto, i tre modi di gestirli in due, e cosa sapere sulla divisione delle spese, sul budget e sulla legge.</p>`,
   quickSummary: [
     "I disaccordi sui soldi sono il miglior predittore di divorzio tra tutti gli argomenti di litigio, davanti alle faccende, ai suoceri e al sesso, in uno studio su più di 4.500 coppie seguite per cinque anni.",
     "Ci sono tre modi di gestire i soldi in due: tutto in comune, un conto comune per la coppia e il resto a ciascuno, o ognuno i suoi soldi. Nessuno è quello giusto, ma uno solo viene scelto in due.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "la-guida",
       title: "La guida, articolo per articolo",
-      content: `<p>Questa pagina fa il giro dell'argomento. Ogni questione ha anche il suo articolo, più dettagliato, se vuoi andare dritto a quello che vi riguarda:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/it/blog/conto-cointestato-o-conti-separati/">Conto cointestato o conti separati: quale scegliere</a></li>
 <li><a href="/it/blog/come-dividere-le-spese-in-coppia/">Come dividere le spese in coppia: a metà o in proporzione</a></li>
 <li><a href="/it/blog/parlare-di-soldi-in-coppia/">Parlare di soldi in coppia senza che finisca male</a></li>

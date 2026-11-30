@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Una relazione a distanza non regge peggio di un'altra: regge in un altro modo. Cosa sa la ricerca delle coppie a distanza, le quattro cose che le fanno durare, quanto può durare, e otto articoli per ogni momento, dalle idee per una serata alla fine della distanza.",
   introduction: `<p>Una relazione a distanza è una coppia che si ama, che se lo dice, e che non dorme nello stesso letto. A volte a 200 chilometri, a volte a dieci ore di aereo. <strong>E al contrario di quello che si ripete, non funziona peggio di una coppia che vive insieme. Funziona in un altro modo</strong>, con regole che non potete permettervi di ignorare.</p>
-<p>Questa guida dice cosa sa davvero la ricerca delle coppie a distanza, cosa le tiene insieme, quanto può durare, e rimanda a otto articoli: i consigli, la durata, i segnali che si sta spegnendo, la gelosia e la fiducia, le attività in due, i regali, il ritrovarsi e la fine della distanza, e il momento in cui è meglio smettere.</p>`,
+<p>Ecco cosa sa davvero la ricerca delle coppie a distanza, cosa le tiene insieme e quanto può durare.</p>`,
   quickSummary: [
     "Le coppie a distanza si sentono almeno vicine quanto le altre: in uno studio della Cornell University si confidavano di più e idealizzavano di più il partner.",
     "Su 870 persone in coppia, quelle a distanza descrivevano una relazione della stessa qualità, con più impegno e meno litigi che finiscono male.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "la-guida",
       title: "La guida, articolo per articolo",
-      content: `<p>Questa pagina fa il giro dell'argomento. Ogni momento di una relazione a distanza ha anche il suo articolo, più dettagliato, se vuoi andare dritto a quello che ti riguarda:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/it/blog/consigli-relazione-a-distanza/">Consigli per una relazione a distanza che la fanno durare</a></li>
 <li><a href="/it/blog/quanto-dura-una-relazione-a-distanza/">Quanto può durare una relazione a distanza</a></li>
 <li><a href="/it/blog/relazione-a-distanza-si-spegne/">Una relazione a distanza che si spegne: i segnali, e cosa si può ancora fare</a></li>

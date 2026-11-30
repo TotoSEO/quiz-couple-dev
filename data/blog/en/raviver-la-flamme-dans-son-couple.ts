@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "The spark doesn't die, it falls asleep. Why it happens to every couple, what brings it back according to research, and eight articles to get going: date nights, surprises, rituals, desire.",
   introduction: `<p>Rekindling the spark in your relationship doesn't mean getting the butterflies of the first three months back. Nobody manages that, and that's fine. <strong>It means starting to look at each other again, to surprise each other, and to spend real time together</strong>, not side by side in front of a screen.</p>
-<p>This guide explains why the spark fades in every couple, what brings it back according to the studies, and where to start tonight. Each point has its own article: the rut, date nights, surprises, rituals, desire.</p>`,
+<p>Here's why the spark fades in every couple, what brings it back according to the studies, and where to start tonight.</p>`,
   quickSummary: [
     "The spark fading is normal: the brain gets used to everything, including the person you love. It's called hedonic adaptation, and it can be countered.",
     "What brings it back, according to research: doing new things together, setting aside time for the two of you every week, and answering each other's small bids during the day.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "the-guide",
       title: "The guide, article by article",
-      content: `<p>This page covers the whole topic. Each subject also has its own, more detailed article, if you want to go straight to what you're missing:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/en/blog/how-to-get-out-of-a-relationship-rut/">The relationship rut: why it sets in, and how to get out</a></li>
 <li><a href="/en/blog/date-ideas-for-couples/">50 date ideas for couples</a></li>
 <li><a href="/en/blog/date-night-at-home-ideas/">Date night at home</a></li>

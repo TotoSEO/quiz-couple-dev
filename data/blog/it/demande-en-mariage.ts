@@ -25,8 +25,7 @@ const article: BlogArticleData = {
     {
       id: "il-dossier",
       title: "Il dossier, articolo per articolo",
-      content: `<p>Questa pagina fa il giro della questione. Ogni punto ha anche il suo articolo a parte, più dettagliato, se vuoi andare dritto a quello che ti interessa:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/it/blog/come-fare-la-proposta-di-matrimonio/">Come fare la proposta di matrimonio, passo dopo passo</a></li>
 <li><a href="/it/blog/idee-proposta-di-matrimonio/">Idee per la proposta, semplici o originali</a></li>
 <li><a href="/it/blog/dopo-quanto-tempo-proposta-di-matrimonio/">Dopo quanto tempo fare la proposta</a></li>

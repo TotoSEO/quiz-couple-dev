@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Geld is het ruzieonderwerp dat het zwaarst op een relatie weegt, en het onderwerp waar koppels het minst over praten. De drie manieren om je geld met z'n tweeën te regelen, hoe je de kosten verdeelt, erover praat, een budget maakt, en wat het vertrouwen breekt.",
   introduction: `<p>Geld in je relatie is geen kwestie van bedrag. Koppels die weinig verdienen komen er prima uit, en koppels met een goed inkomen maken elkaar er het leven zuur mee. <strong>Het is een kwestie van regels: wie betaalt wat, wat is van ons, wat houdt ieder voor zich, en hoe praat je erover.</strong> Zolang die regels niet uitgesproken zijn, volgt ieder zijn eigen regels, en precies daar gaat het mis.</p>
-<p>Deze gids legt uit waarom geld meer ruzie geeft dan wat ook, beschrijft de drie manieren waarop koppels hun geld regelen, en verwijst naar acht artikelen: de gezamenlijke rekening, de kostenverdeling, praten over geld, het inkomensverschil, de partner die te veel uitgeeft, de ruzies, het budget en financiële ontrouw.</p>`,
+<p>Hier lees je waarom geld meer ruzie geeft dan wat ook, op welke drie manieren koppels het regelen, en wat je moet weten over de verdeling, het budget en de wet.</p>`,
   quickSummary: [
     "Onenigheid over geld is de sterkste voorbode van een scheiding van alle ruzieonderwerpen, vóór huishouden, schoonfamilie en seks, in een onderzoek bij meer dan 4.500 koppels over vijf jaar.",
     "Er zijn drie manieren om je geld met z'n tweeën te regelen: alles samen, een gezamenlijke rekening voor het koppel en de rest apart, of ieder zijn eigen geld. Geen enkele is de juiste, maar maar één wordt met z'n tweeën gekozen.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "de-gids",
       title: "De gids, artikel per artikel",
-      content: `<p>Deze pagina behandelt het hele onderwerp. Elke vraag heeft daarnaast haar eigen, uitgebreidere artikel, als je meteen naar wat jullie aangaat wilt:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/nl/blog/gezamenlijke-rekening-of-gescheiden-rekeningen/">Gezamenlijke rekening of gescheiden rekeningen: wat je kiest</a></li>
 <li><a href="/nl/blog/kosten-verdelen-als-koppel/">Kosten verdelen als koppel: fiftyfifty of naar inkomen</a></li>
 <li><a href="/nl/blog/praten-over-geld-in-je-relatie/">Praten over geld in je relatie zonder dat het misgaat</a></li>

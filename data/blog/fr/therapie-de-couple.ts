@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "le-dossier",
       title: "Le dossier, article par article",
-      content: `<p>Cette page fait le tour du sujet. Chaque point a aussi son article à part, plus détaillé, si tu veux aller directement à ce qui te concerne :</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/blog/therapie-de-couple-comment-ca-se-passe/">Comment se passe une thérapie de couple, séance par séance</a></li>
 <li><a href="/blog/therapie-de-couple-prix/">Le prix d'une séance, et ce qui peut être remboursé</a></li>
 <li><a href="/blog/quand-faire-une-therapie-de-couple/">Quand y aller : les signes qu'il est temps</a></li>

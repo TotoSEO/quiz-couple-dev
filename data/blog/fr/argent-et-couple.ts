@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "L'argent est le sujet de dispute qui pèse le plus sur un couple, et celui dont on parle le moins. Les trois façons de gérer l'argent à deux, comment partager les dépenses, en parler, faire un budget, et ce qui casse la confiance.",
   introduction: `<p>L'argent dans le couple, ce n'est pas une question de montant. Des couples qui gagnent peu s'entendent très bien dessus, et des couples à l'aise s'y déchirent. <strong>C'est une question de règles : qui paie quoi, qu'est-ce qui est à nous, qu'est-ce qui reste à chacun, et comment on en parle.</strong> Tant que ces règles ne sont pas dites, chacun suit les siennes, et c'est là que ça coince.</p>
-<p>Ce dossier explique pourquoi l'argent fâche plus que le reste, décrit les trois façons de gérer l'argent à deux, et renvoie vers huit articles : le compte commun, le partage des dépenses, la façon d'en parler, l'écart de salaire, le conjoint qui dépense trop, les disputes, le budget et l'infidélité financière.</p>`,
+<p>Voici pourquoi l'argent fâche plus que le reste, les trois façons de le gérer à deux, et ce qu'il faut savoir sur le partage, le budget et la loi.</p>`,
   quickSummary: [
     "Les désaccords d'argent sont le meilleur prédicteur de divorce parmi tous les sujets de dispute, devant les tâches, la belle-famille et le sexe, sur plus de 4 500 couples suivis pendant cinq ans.",
     "Il y a trois façons de gérer l'argent à deux : tout en commun, un compte commun pour le couple et le reste à chacun, ou chacun son argent. Aucune n'est la bonne, mais une seule est choisie à deux.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "le-dossier",
       title: "Le dossier, article par article",
-      content: `<p>Cette page fait le tour du sujet. Chaque question a aussi son article, plus détaillé, si tu veux aller directement à ce qui vous concerne :</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/blog/compte-commun-ou-compte-separe/">Compte commun ou compte séparé : quelle solution choisir</a></li>
 <li><a href="/blog/partage-des-depenses-en-couple/">Le partage des dépenses en couple : moitié-moitié ou au prorata</a></li>
 <li><a href="/blog/parler-d-argent-en-couple/">Parler d'argent en couple sans que ça tourne mal</a></li>

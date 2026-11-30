@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "El dinero es el tema de discusión que más pesa en una pareja, y del que menos se habla. Las tres formas de gestionar el dinero a dos, cómo repartir los gastos, hablarlo, hacer un presupuesto, y lo que rompe la confianza.",
   introduction: `<p>El dinero en la pareja no es una cuestión de cantidad. Hay parejas que ganan poco y se entienden muy bien con él, y parejas desahogadas que se destrozan por él. <strong>Es una cuestión de reglas: quién paga qué, qué es de los dos, qué se queda cada uno, y cómo se habla de ello.</strong> Mientras esas reglas no se digan, cada uno sigue las suyas, y ahí es donde se atasca.</p>
-<p>Esta guía explica por qué el dinero provoca más discusiones que cualquier otra cosa, describe las tres formas de gestionar el dinero a dos, y remite a ocho artículos: la cuenta conjunta, el reparto de gastos, cómo hablarlo, la diferencia de sueldo, la pareja que gasta demasiado, las discusiones, el presupuesto y la infidelidad financiera.</p>`,
+<p>Aquí tienes por qué el dinero provoca más discusiones que cualquier otra cosa, las tres formas de gestionarlo a dos, y lo que hay que saber sobre el reparto, el presupuesto y la ley.</p>`,
   quickSummary: [
     "Los desacuerdos por dinero son el mejor predictor de divorcio entre todos los temas de discusión, por delante de las tareas, la familia política y el sexo, en un estudio con más de 4.500 parejas seguidas durante cinco años.",
     "Hay tres formas de gestionar el dinero a dos: todo en común, una cuenta conjunta para la pareja y el resto para cada uno, o cada uno su dinero. Ninguna es la buena, pero solo una se elige entre los dos.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "la-guia",
       title: "La guía, artículo por artículo",
-      content: `<p>Esta página recorre todo el tema. Cada cuestión tiene además su artículo, más detallado, si quieres ir directamente a lo que os toca:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/es/blog/cuenta-conjunta-o-cuentas-separadas/">Cuenta conjunta o cuentas separadas: qué elegir</a></li>
 <li><a href="/es/blog/como-repartir-los-gastos-en-pareja/">Cómo repartir los gastos en pareja: a medias o en proporción</a></li>
 <li><a href="/es/blog/hablar-de-dinero-en-pareja/">Hablar de dinero en pareja sin que acabe mal</a></li>

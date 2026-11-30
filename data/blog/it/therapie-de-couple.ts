@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "la-guida",
       title: "La guida, articolo per articolo",
-      content: `<p>Questa pagina fa il giro dell'argomento. Ogni punto ha anche il suo articolo a parte, più dettagliato, se vuoi andare dritto a quello che ti riguarda:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/it/blog/come-funziona-la-terapia-di-coppia/">Come funziona una terapia di coppia, seduta per seduta</a></li>
 <li><a href="/it/blog/terapia-di-coppia-costo/">Il costo di una seduta, e cosa si può recuperare</a></li>
 <li><a href="/it/blog/quando-fare-terapia-di-coppia/">Quando andarci: i segnali che è il momento</a></li>

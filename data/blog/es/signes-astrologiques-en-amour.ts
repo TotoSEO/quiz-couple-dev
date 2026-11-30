@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "La astrología no predice nada, y lo sabemos. Pero da palabras para hablar de la forma en que uno ama, y eso sí es útil. Cómo ama cada signo, qué hacen los cuatro elementos, los rankings (el más fiel, el más celoso, el más romántico...), las parejas que chocan y qué cambia el ascendente.",
   introduction: `<p>Los signos del zodiaco en el amor son el tema que sale en cada primera cita. «¿De qué signo eres?» Y detrás de la pregunta hay otra: ¿esto va a funcionar entre nosotros? <strong>Siendo sinceros, las estrellas no tienen ni idea. Pero hablar de tu signo suele ser la forma más sencilla de decir cómo amas</strong>, y por eso todo el mundo lo sigue haciendo.</p>
-<p>Esta guía lo repasa todo: lo que dice la investigación sobre la astrología (sin trampas), cómo ama cada uno de los doce signos, qué hacen los cuatro elementos, y luego ocho artículos para ir más allá: el signo más fiel, el más celoso, el más romántico, el más infiel, el más posesivo, el más apasionado, los signos incompatibles y el ascendente.</p>`,
+<p>Aquí tienes lo que dice la investigación sobre la astrología (sin trampas), cómo ama cada uno de los doce signos y qué hacen los cuatro elementos.</p>`,
   quickSummary: [
     "Entre diez millones de parejas casadas en Inglaterra y Gales, el signo de los dos cónyuges no tiene ningún efecto sobre quién se casa con quién ni sobre quién sigue junto.",
     "Aun así, la astrología funciona con nosotros, y se sabe por qué: un retrato lo bastante vago para que cualquiera se reconozca recibe un 4,26 sobre 5 de gente que cree estar leyendo el suyo.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "la-guia",
       title: "La guía, artículo por artículo",
-      content: `<p>Esta página repasa los signos en el amor. Cada pregunta tiene además su propio artículo, más detallado, por si quieres ir directamente a lo que te interesa:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/es/blog/signo-del-zodiaco-mas-fiel/">El signo del zodiaco más fiel</a></li>
 <li><a href="/es/blog/signo-del-zodiaco-mas-celoso/">El signo del zodiaco más celoso</a></li>
 <li><a href="/es/blog/signo-del-zodiaco-mas-romantico/">El signo del zodiaco más romántico</a></li>

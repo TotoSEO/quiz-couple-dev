@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "La fiamma non si spegne, si addormenta. Perché succede a tutte le coppie, cosa la riaccende secondo la ricerca, e otto articoli per mettersi all'opera: appuntamenti, sorprese, rituali, desiderio.",
   introduction: `<p>Ravvivare la fiamma nella coppia non vuol dire ritrovare le farfalle dei primi tre mesi. Quello non ci riesce nessuno, e non è grave. <strong>Vuol dire ricominciare a guardarsi, a sorprendersi e a passare del tempo in due sul serio</strong>, non fianco a fianco davanti a uno schermo.</p>
-<p>Questa guida spiega perché la fiamma si abbassa in tutte le coppie, cosa la riaccende secondo gli studi, e da dove cominciare stasera. Ogni punto ha il suo articolo a parte: la routine, gli appuntamenti, le sorprese, i rituali, il desiderio.</p>`,
+<p>Ecco perché la fiamma si abbassa in tutte le coppie, cosa la riaccende secondo gli studi, e da dove cominciare stasera.</p>`,
   quickSummary: [
     "Il calo della fiamma è normale: il cervello si abitua a tutto, anche alla persona che amiamo. Si chiama adattamento edonico, e si può contrastare.",
     "Cosa la riaccende, secondo la ricerca: fare cose nuove insieme, riservarsi del tempo in due ogni settimana, e rispondere ai piccoli richiami dell'altro ogni giorno.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "la-guida",
       title: "La guida, articolo per articolo",
-      content: `<p>Questa pagina fa il giro della questione. Ogni argomento ha anche il suo articolo, più dettagliato, se vuoi andare dritto a quello che vi manca:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/it/blog/routine-di-coppia/">La routine di coppia: perché si installa, e come uscirne</a></li>
 <li><a href="/it/blog/idee-per-appuntamenti-di-coppia/">50 idee per appuntamenti di coppia</a></li>
 <li><a href="/it/blog/serata-romantica-a-casa/">La serata romantica a casa</a></li>

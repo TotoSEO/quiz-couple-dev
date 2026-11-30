@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "La llama no se apaga, se duerme. Por qué le pasa a todas las parejas, qué la vuelve a encender según la investigación, y ocho artículos para ponerse a ello: citas, sorpresas, rituales, deseo.",
   introduction: `<p>Reavivar la llama en pareja no es recuperar las mariposas de los tres primeros meses. Eso no lo consigue nadie, y no pasa nada. <strong>Es volver a mirarse, a sorprenderse y a pasar tiempo juntos de verdad</strong>, no uno al lado del otro delante de una pantalla.</p>
-<p>Esta guía explica por qué la llama baja en todas las parejas, qué la vuelve a encender según los estudios, y por dónde empezar esta noche. Cada punto tiene su artículo aparte: la rutina, las citas, las sorpresas, los rituales, el deseo.</p>`,
+<p>Aquí tienes por qué la llama baja en todas las parejas, qué la vuelve a encender según los estudios, y por dónde empezar esta noche.</p>`,
   quickSummary: [
     "Que la llama baje es normal: el cerebro se acostumbra a todo, incluida la persona a la que quieres. Se llama adaptación hedónica, y se puede contrarrestar.",
     "Lo que la vuelve a encender, según la investigación: hacer cosas nuevas juntos, reservar tiempo para los dos cada semana, y responder a las pequeñas llamadas del otro en el día a día.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "la-guia",
       title: "La guía, artículo por artículo",
-      content: `<p>Esta página repasa todo el tema. Cada asunto tiene también su artículo, más detallado, si quieres ir directo a lo que os falta:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/es/blog/rutina-en-la-pareja/">La rutina en la pareja: por qué se instala, y cómo salir de ella</a></li>
 <li><a href="/es/blog/ideas-de-citas-para-parejas/">50 ideas de citas para parejas</a></li>
 <li><a href="/es/blog/noche-romantica-en-casa/">La noche romántica en casa</a></li>

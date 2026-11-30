@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Astrologie voorspelt niets, en dat weten we. Maar ze geeft je woorden om te praten over hoe je liefhebt, en dat is nuttig. Hoe elk teken liefheeft, wat de vier elementen doen, de ranglijsten (het trouwste, het meest jaloerse, het meest romantische...), de koppels die botsen en wat de ascendant verandert.",
   introduction: `<p>Sterrenbeelden in de liefde: het onderwerp komt op elke eerste date voorbij. ‘Welk sterrenbeeld ben jij?’ En achter die vraag zit een andere: gaat dit werken tussen ons? <strong>Eerlijk gezegd hebben de sterren geen idee. Maar over je sterrenbeeld praten is vaak de makkelijkste manier om te zeggen hoe je liefhebt</strong>, en daarom blijft iedereen het doen.</p>
-<p>Deze gids gaat alles langs: wat het onderzoek over astrologie zegt (zonder te smokkelen), hoe elk van de twaalf tekens liefheeft, wat de vier elementen doen, en dan acht artikelen om verder te lezen: het trouwste sterrenbeeld, het meest jaloerse, het meest romantische, het meest ontrouwe, het meest bezitterige, het meest gepassioneerde, de tekens die niet bij elkaar passen, en de ascendant.</p>`,
+<p>Hier lees je wat het onderzoek over astrologie zegt (zonder te smokkelen), hoe elk van de twaalf tekens liefheeft en wat de vier elementen doen.</p>`,
   quickSummary: [
     "Bij tien miljoen getrouwde koppels in Engeland en Wales had het sterrenbeeld van de twee partners geen enkel effect op wie met wie trouwt of wie bij elkaar blijft.",
     "Toch werkt astrologie op ons, en we weten waarom: een portret dat vaag genoeg is om iedereen zich erin te laten herkennen krijgt een 4,26 op 5 van mensen die denken het hunne te lezen.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "de-gids",
       title: "De gids, artikel voor artikel",
-      content: `<p>Deze pagina gaat de sterrenbeelden in de liefde langs. Elke vraag heeft ook een eigen, uitgebreider artikel, als je meteen naar wat jou interesseert wilt:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/nl/blog/trouwste-sterrenbeeld/">Het trouwste sterrenbeeld</a></li>
 <li><a href="/nl/blog/meest-jaloerse-sterrenbeeld/">Het meest jaloerse sterrenbeeld</a></li>
 <li><a href="/nl/blog/meest-romantische-sterrenbeeld/">Het meest romantische sterrenbeeld</a></li>

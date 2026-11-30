@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "der-leitfaden",
       title: "Der Leitfaden, Artikel für Artikel",
-      content: `<p>Diese Seite geht das ganze Thema durch. Jeder Punkt hat außerdem seinen eigenen, ausführlicheren Artikel, falls du direkt zu dem springen willst, was dich betrifft:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/de/blog/paartherapie-ablauf/">Wie eine Paartherapie abläuft, Sitzung für Sitzung</a></li>
 <li><a href="/de/blog/paartherapie-kosten/">Was eine Sitzung kostet, und was übernommen werden kann</a></li>
 <li><a href="/de/blog/wann-paartherapie/">Wann hingehen: die Anzeichen, dass es Zeit ist</a></li>

@@ -283,7 +283,7 @@ const RENVOI = [
   /\bdie (Spiele|Tests|Artikel) der Seite\b/i, /\bi (giochi|test|quiz|articoli) del sito\b/i, /\bde (spellen|spelletjes|tests|artikelen) van de site\b/i,
   /⟧\s*les (rassemble|rassemblent|réunit|réunissent|regroupe|regroupent)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(gathers|gather|brings|bring|collects|collect) them\b/i, /⟧\s*(los|las) (reúne|reúnen|recoge|recogen|agrupa|agrupan)\b/i,
   /⟧\s*(versammelt|versammeln|sammelt|sammeln|bündelt|bündeln) sie\b/i, /⟧\s*(li|le) (raccoglie|raccolgono|riunisce|riuniscono)\b/i, /⟧\s*(verzamelt|verzamelen|bundelt|bundelen) ze\b/i,
-  /⟧\s*(commence|commencent) par (là|ça)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(starts|start|begins|begin) (there|with that)\b/i, /⟧\s*(empieza|empiezan|comienza|comienzan) por ahí\b/i,
+  /⟧\s*(commence|commencent) par (là|ça)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(starts|start|begins|begin) (there|with that)\b/i, /⟧\s*(empieza|empiezan|comienza|comienzan) por ahí(?![A-Za-z0-9_À-ÿ])/i,
   /⟧\s*(fängt|fangen|beginnt|beginnen) (damit|da) an\b/i, /⟧\s*(comincia|cominciano|inizia|iniziano) da lì(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(begint|beginnen) (daar|daarmee)\b/i,
   // « [la soirée en amoureux à la maison] a ses règles et ses vingt-cinq idées », « L'article
   // sur [...] en donne trente autres », « les [activités de couple en été] prennent le relais »,
@@ -294,7 +294,7 @@ const RENVOI = [
   /⟧\s*(en )?(donne|donnent|propose|proposent) (dix|douze|quinze|vingt|trente|quarante|cinquante|soixante) autres(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(gives|give|has|have|offers|offer) (ten|twenty|thirty|forty|fifty|a dozen|\d+) (more|others)\b/i,
   /⟧\s*(da|dan|tiene|tienen|propone|proponen) otr[oa]s (diez|veinte|treinta|cuarenta|cincuenta|\d+)\b/i, /⟧\s*(gibt|geben|hat|haben|bietet|bieten) (zehn|zwanzig|dreißig|vierzig|fünfzig|\d+) weitere\b/i,
   /⟧\s*ne (dà|danno|ha|hanno|propone|propongono) altr[ei] (dieci|venti|trenta|quaranta|cinquanta|\d+)\b/i, /⟧\s*(geeft|geven|heeft|hebben|biedt|bieden) er nog (tien|twintig|dertig|veertig|vijftig|\d+)\b/i,
-  /⟧\s*(take|takes) over\b/i, /⟧\s*(toman|toma) el relevo\b/i, /\bübernehmen (die |das |der )?⟦/i, /\bprendono il posto (le |i |gli )?⟦/i, /\bnemen (de |het )?⟦[^⟧]*⟧ het over\b/i,
+  /⟧\s*(take|takes) over\b/i, /⟧\s*(toman|toma) el relevo\b/i, /(?<![A-Za-z0-9_À-ÿ])übernehmen (die |das |der )?⟦/i, /\bprendono il posto (le |i |gli )?⟦/i, /\bnemen (de |het )?⟦[^⟧]*⟧ het over\b/i,
   // « [Le compteur de votre vie à deux] donne les prochaines dates à fêter » (les rituels,
   // 30 novembre 2026) : un outil présenté pour ce qu'il donne.
   /⟧\s*(donne|donnent|affiche|affichent|indique|indiquent) (les |la |le )?(prochaines?|dates?|jours?)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(gives|give|shows|show|lists|list) (you )?the (next|dates|days)\b/i,
@@ -329,6 +329,24 @@ const VOISINE = [
   /\been (andere|aparte) (test|quiz)\b/i, /\btwee verschillende tests\b/i, /\bde tweede neemt het over\b/i, /\bde andere test\b/i, /\bonze (tests|spellen|artikelen)\b/i,
 ];
 
+// Une phrase sans lien qui annonce quand même d'autres pages (« Chaque point a son
+// article à part », « et renvoie vers huit articles », « le site a tout un dossier
+// dessus », 30 novembre 2026) : elle se lit sans lien, mais elle fait le même travail.
+const ANNONCE = [
+  /\b(chaque|chacun de ces) (point|question|sujet|moment|signe)\b[^.]{0,60}\ba (aussi |également )?son (propre )?article\b/i, /\brenvoie (vers|à) (huit|\d+|plusieurs|d'autres) articles\b/i,
+  /\b(huit|\d+) articles pour aller plus loin\b/i, /\ble site (a|propose) (tout un|un) (dossier|guide)\b/i, /\btout un dossier (dessus|là-dessus|sur ce sujet)\b/i,
+  /\b(each|every) (point|question|topic|subject|stage|moment|sign)\b[^.]{0,60}\bhas (also )?(its own|an)\b[^.]{0,25}\barticle\b/i, /\b(links|points) (to|towards) (eight|\d+|several|other) articles\b/i,
+  /\b(eight|\d+) articles to go further\b/i, /\bthe site has (a whole|an entire) (guide|series)\b/i,
+  /\bcada (punto|pregunta|tema|asunto|cuestión|momento|signo)\b[^.]{0,60}\btiene (también |además )?su (propio )?artículo\b/i, /\b(remite|lleva) a (ocho|\d+|varios|otros) artículos\b/i,
+  /\b(ocho|\d+) artículos para ir más (lejos|allá)(?![A-Za-z0-9_À-ÿ])/i, /\bla web tiene toda una guía\b/i,
+  /\bjede[rs]? (Punkt|Frage|Thema|Moment|Zeichen)\b[^.]{0,60}\bhat (auch |außerdem )?(seinen|ihren) eigenen\b[^.]{0,25}\bArtikel\b/i, /\bverweist auf (acht|\d+|mehrere|weitere) Artikel\b/i,
+  /\b(acht|\d+) Artikel zum Weiterlesen\b/i, /\bdie Seite hat einen ganzen Leitfaden\b/i,
+  /\bogni (punto|domanda|tema|argomento|questione|momento|segno)\b[^.]{0,60}\bha (anche )?il suo (proprio )?articolo\b/i, /\brimanda a (otto|\d+|diversi|altri) articoli\b/i,
+  /\b(otto|\d+) articoli per andare (oltre|più a fondo)\b/i, /\bil sito ha una guida intera\b/i,
+  /\belke? (punt|vraag|onderwerp|moment|teken)\b[^.]{0,60}\bheeft (ook |daarnaast )?(een |zijn |haar )?eigen\b[^.]{0,25}\bartikel\b/i, /\bverwijst naar (acht|\d+|meerdere|andere) artikelen\b/i,
+  /\b(acht|\d+) artikelen om verder te lezen\b/i, /\bde site heeft er een hele gids over\b/i,
+];
+
 // Un texte coupé en blocs (paragraphes, éléments de liste, encadrés), puis
 // chaque bloc en phrases : une phrase n'est jamais lue à cheval sur deux blocs.
 function blocsDePhrases(texte) {
@@ -346,7 +364,12 @@ export function supportsDe(texte) {
   for (const bloc of blocsDePhrases(texte)) {
     bloc.forEach((p, i) => {
       const liens = [...p.matchAll(LIEN)].filter((m) => !/blog-read-also|blog-cta-btn/.test(m[1] + m[3]));
-      if (!liens.length) return;
+      if (!liens.length) {
+        const seule = decode(sansBalises(p));
+        const rx = ANNONCE.find((r) => r.test(seule));
+        if (rx) trouves.push({ cible: '(sans lien)', ancre: '', phrase: seule.slice(0, 400), raison: `annonce sans lien ${rx}` });
+        return;
+      }
       const phrase = decode(sansBalises(p));
       const nette = decode(p.replace(/<a\b[^>]*>/g, '⟦').replace(/<\/a>/g, '⟧').replace(/<[^>]+>/g, ''));
       let motif = PHRASE.find((rx) => rx.test(phrase)) || existeAvant(nette) || negationAvant(nette)
@@ -384,7 +407,7 @@ export function supportsDuFichier(f) {
   if (f.endsWith('.json')) {
     let page;
     try { page = JSON.parse(brut); } catch { return res; }
-    for (const [chemin, s] of chaines(page, '')) if (s.includes('<a ')) for (const t of supportsDe(s)) res.push({ chemin, ...t });
+    for (const [chemin, s] of chaines(page, '')) if (s.includes('<a ') || ANNONCE.some((rx) => rx.test(s))) for (const t of supportsDe(s)) res.push({ chemin, ...t });
   } else {
     for (const t of supportsDe(brut)) res.push({ chemin: 'article', ...t });
   }

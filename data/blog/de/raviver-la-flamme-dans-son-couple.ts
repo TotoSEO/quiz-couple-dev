@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Das Feuer geht nicht aus, es schläft ein. Warum das jedem Paar passiert, was es laut Forschung wieder anfacht, und acht Artikel zum Loslegen: Dates, Überraschungen, Rituale, Lust.",
   introduction: `<p>Die Liebe neu zu entfachen heißt nicht, die Schmetterlinge der ersten drei Monate zurückzuholen. Das schafft niemand, und das ist nicht schlimm. <strong>Es heißt, sich wieder anzusehen, sich zu überraschen und wirklich Zeit zu zweit zu verbringen</strong>, nicht nebeneinander vor einem Bildschirm.</p>
-<p>Dieser Leitfaden erklärt, warum das Feuer in jeder Beziehung kleiner wird, was es laut Studien wieder anfacht, und womit ihr heute Abend anfangt. Jeder Punkt hat seinen eigenen Artikel: die Routine, die Dates, die Überraschungen, die Rituale, die Lust.</p>`,
+<p>Hier erfährst du, warum das Feuer in jeder Beziehung kleiner wird, was es laut Studien wieder anfacht, und womit ihr heute Abend anfangt.</p>`,
   quickSummary: [
     "Dass das Feuer kleiner wird, ist normal: Das Gehirn gewöhnt sich an alles, auch an den Menschen, den man liebt. Das heißt hedonische Anpassung, und man kann gegensteuern.",
     "Was es laut Forschung wieder anfacht: Neues zusammen erleben, sich jede Woche Zeit zu zweit reservieren, und im Alltag auf die kleinen Signale des anderen eingehen.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "der-leitfaden",
       title: "Der Leitfaden, Artikel für Artikel",
-      content: `<p>Diese Seite geht das ganze Thema durch. Jeder Punkt hat auch seinen eigenen, ausführlicheren Artikel, wenn du direkt zu dem willst, was euch fehlt:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/de/blog/routine-in-der-beziehung/">Routine in der Beziehung: warum sie sich einschleicht, und wie ihr rauskommt</a></li>
 <li><a href="/de/blog/date-ideen-fuer-paare/">50 Date-Ideen für Paare</a></li>
 <li><a href="/de/blog/romantischer-abend-zu-hause/">Der romantische Abend zu Hause</a></li>
