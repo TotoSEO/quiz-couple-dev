@@ -57,7 +57,7 @@ const article: BlogArticleData = {
       content: `<p>Deux choses à savoir sur le trajet, pour ne pas te décourager en route.</p>
 <p><strong>Il est plus long que la moyenne, et c'est structurel :</strong> Tu ne fais pas le deuil d'une personne : tu fais le deuil d'une personne PLUS le sevrage d'un système de régulation. Deux chantiers pour le prix d'un. Alors quand on te ressort le mythe du « la moitié de la durée de la relation », souris et passe. Ton trajet prendra le temps qu'il lui faut.</p>
 <p><strong>Il n'est pas linéaire, et les rechutes de tristesse ne sont pas des retours en arrière.</strong> Tu iras bien dix jours, puis une chanson, une date anniversaire, un dimanche pluvieux, et une vague énorme, comme au premier jour. C'est le fonctionnement normal du deuil, amplifié par la dépendance : des vagues qui s'espacent et s'adoucissent, pas une pente régulière. Le seul vrai indicateur de progrès, c'est la tendance sur trois mois, jamais la soirée d'hier.</p>
-<p>Et pour traverser les vagues, tu es déjà équipée sans le savoir : les outils de la phase 1 des <a href="/blog/sortir-de-la-dependance-affective/">exercices de sortie de dépendance</a>, le délai de 30 minutes, le journal des vagues, l'ancrage, ont été conçus exactement pour ces moments-là. Ils marchent en rupture encore mieux qu'en couple.</p>`,
+<p>Et pour traverser les vagues, <a href="/blog/sortir-de-la-dependance-affective/">le délai de 30 minutes avant de lui écrire</a>, le journal des vagues et l'ancrage marchent encore mieux en rupture qu'en couple.</p>`,
     },
     {
       id: 'la-fenetre-de-travail',

@@ -57,7 +57,7 @@ const article: BlogArticleData = {
       content: `<p>Dos cosas que saber sobre el trayecto, para no desanimarte por el camino.</p>
 <p><strong>Es más largo que la media, y es estructural:</strong> No estás haciendo el duelo de una persona: estás haciendo el duelo de una persona MÁS la desintoxicación de un sistema de regulación. Dos obras por el precio de una. Así que cuando te suelten el mito de «la mitad de la duración de la relación», sonríe y sigue. Tu trayecto durará lo que necesite.</p>
 <p><strong>No es lineal, y las recaídas de tristeza no son retrocesos.</strong> Estarás bien diez días y luego una canción, una fecha de aniversario, un domingo lluvioso, y una ola enorme, como el primer día. Es el funcionamiento normal del duelo, amplificado por la dependencia: olas que se espacian y se suavizan, no una pendiente regular. El único indicador real de progreso es la tendencia a tres meses, nunca la noche de ayer.</p>
-<p>Y para atravesar las olas ya estás equipada sin saberlo: las herramientas de la fase 1 de los <a href="/es/blog/superar-la-dependencia-emocional/">ejercicios de salida de la dependencia</a>, el plazo de 30 minutos, el diario de las olas, el anclaje, fueron diseñadas exactamente para esos momentos. Funcionan en ruptura incluso mejor que en pareja.</p>`,
+<p>Y para atravesar las olas, <a href="/es/blog/superar-la-dependencia-emocional/">esperar 30 minutos antes de escribirle</a>, el diario de las olas y el anclaje funcionan en ruptura incluso mejor que en pareja.</p>`,
     },
     {
       id: 'la-ventana-de-trabajo',

@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'las-senales',
       title: "Las señales del apego evitativo en pareja",
-      content: `<p>En el mapa de los <a href="/es/blog/estilos-de-apego-en-la-pareja/">4 estilos de apego</a>, aquí está la región evitativa en detalle, y de cerca es más sutil que «no se quiere comprometer».</p>
+      content: `<p>El apego evitativo es uno de los <a href="/es/blog/estilos-de-apego-en-la-pareja/">4 estilos de apego</a>, y de cerca es más sutil que «no se quiere comprometer».</p>
 <ol>
 <li><strong>El enfriamiento en el umbral de lo serio:</strong> El patrón estrella: implicado mientras es ligero, distante en cuanto cuenta. Oficializar, mudarse juntos, conocer a los padres, cada etapa superada dispara un retroceso. No es cálculo: es la alarma que suena en cada pérdida de autonomía percibida.</li>
 <li><strong>La necesidad de espacio no negociable:</strong> Tiempo a solas, actividades propias, jardines secretos, y una reacción desproporcionada cuando alguien los toca. El espacio no es un placer para el evitativo, es una válvula de seguridad.</li>
@@ -49,7 +49,7 @@ const article: BlogArticleData = {
     {
       id: 'el-duo-con-el-ansioso',
       title: "El dúo explosivo: evitativo + ansioso",
-      content: `<p>Hay que decirlo, porque es LA pareja más frecuente de las consultas de terapia: el evitativo atrae al ansioso, y a la inversa. Al principio incluso es mágico: la reserva de uno fascina, la intensidad del otro calienta. Luego se instala el baile: el <a href="/es/blog/apego-ansioso-en-el-amor/">ansioso</a> busca la cercanía, el evitativo retrocede; el retroceso alarma al ansioso que redobla, lo que asfixia al evitativo que huye. Cada uno se ha convertido en el peor detonante del otro.</p>
+      content: `<p>Hay que decirlo, porque es LA pareja más frecuente de las consultas de terapia: el evitativo atrae al ansioso, y a la inversa. Al principio incluso es mágico: la reserva de uno fascina, la intensidad del otro calienta. Luego se instala el baile: <a href="/es/blog/apego-ansioso-en-el-amor/">el ansioso busca la cercanía</a>, el evitativo retrocede; el retroceso alarma al ansioso que redobla, lo que asfixia al evitativo que huye. Cada uno se ha convertido en el peor detonante del otro.</p>
 <p>Lo que hay que entender: en este baile NADIE es el malo. Los dos sufren, los dos gestionan su miedo con las herramientas que tienen. Y la salida no pasa por «quién tiene razón» (trampa clásica: el ansioso alega que el evitativo es frío, el evitativo alega que el ansioso es asfixiante, ¡y los dos tienen pruebas!). Pasa por reconocer el baile en sí: dos alarmas que se responden. El día en que la pareja se dice «mira, estamos haciendo LO NUESTRO otra vez», la mitad del camino está hecha.</p>
 <div><table><thead><tr><th>Lo que hace el ansioso</th><th>Lo que dispara en el evitativo</th><th>Lo que rompe el ciclo</th></tr></thead><tbody>
 <tr><td>Insiste, pide respuesta ahora mismo</td><td>Sensación de estar requerido, ganas de huir</td><td>Una petición clara, con un plazo aceptado por los dos</td></tr>

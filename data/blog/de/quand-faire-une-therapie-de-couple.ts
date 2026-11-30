@@ -41,7 +41,7 @@ const article: BlogArticleData = {
       id: "derselbe-streit",
       title: "1. Derselbe Streit kommt wieder, mit denselben Sätzen",
       content: `<p>Das ist das sicherste Anzeichen. Ihr streitet über den Abwasch, über Termine, über seine Mutter, und jedes Mal ist das Drehbuch dasselbe: dieselben Vorwürfe, dieselben Antworten, dasselbe Ende. Ihr könntet den Dialog fast im Voraus aufschreiben.</p>
-<p>Was klemmt, ist nicht der Abwasch. John Gottman, der Tausende Paare beobachtet hat, schätzt, dass <strong>ein großer Teil der Meinungsverschiedenheiten eines Paares nie ganz gelöst wird</strong>, weil sie auf Unterschieden im Charakter oder in den Werten beruhen. Paare, denen es gut geht, haben sie nicht geklärt: Sie haben gelernt, darüber zu reden, ohne sich wehzutun. Genau das lernt man in der Sitzung, und genau das beschreibt der Artikel über <a href="/de/blog/paartherapie-ablauf/">den Ablauf einer Paartherapie</a>.</p>`,
+<p>Was klemmt, ist nicht der Abwasch. John Gottman, der Tausende Paare beobachtet hat, schätzt, dass <strong>ein großer Teil der Meinungsverschiedenheiten eines Paares nie ganz gelöst wird</strong>, weil sie auf Unterschieden im Charakter oder in den Werten beruhen. Paare, denen es gut geht, haben sie nicht geklärt: Sie haben gelernt, darüber zu reden, ohne sich wehzutun. Genau das <a href="/de/blog/paartherapie-ablauf/">lernt man in der Sitzung</a>.</p>`,
     },
     {
       id: "nur-noch-organisation",
@@ -84,7 +84,7 @@ const article: BlogArticleData = {
       id: "der-wunsch-zu-gehen",
       title: "8. Der Wunsch zu gehen wächst, aber du bist dir nicht sicher",
       content: `<p>Du denkst daran. Nicht jeden Tag, aber immer öfter. Und gleichzeitig kannst du dir ein Leben ohne ihn oder sie nicht vorstellen. <strong>Genau das ist der Moment, in dem eine Therapie am nützlichsten ist</strong>: bevor die Entscheidung gefallen ist, solange auf beiden Seiten noch Wille da ist.</p>
-<p>Das schlimmste Szenario, und es ist häufig, ist das Paar, das in die Sitzung kommt, wenn einer schon entschieden hat, und das nur da ist, um das Gewissen zu beruhigen. An diesem Punkt hilft die Therapie vor allem, sich sauber zu trennen. Das ist nicht nichts, aber es ist nicht das, was du heute suchst. Wenn du vor dem Gespräch klarer sehen musst, helfen <a href="/de/ist-meine-beziehung-am-ende-test/">die Anzeichen, dass eine Beziehung an ihr Ende kommt</a>, beim Sortieren.</p>`,
+<p>Das schlimmste Szenario, und es ist häufig, ist das Paar, das in die Sitzung kommt, wenn einer schon entschieden hat, und das nur da ist, um das Gewissen zu beruhigen. An diesem Punkt hilft die Therapie vor allem, sich sauber zu trennen. Das ist nicht nichts, aber es ist nicht das, was du heute suchst.</p>`,
     },
     {
       id: "der-richtige-zeitpunkt",
@@ -98,8 +98,7 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">4</span>Verhaltensweisen, die eine Trennung ankündigen: Kritik, Rechtfertigung, Mauern, Verachtung</li>
 </ul>
 </div>
-<p>Ein „zu früh“ gibt es nicht. Manche Paare gehen für ein paar Sitzungen vor der Hochzeit, vor einem Baby oder vor dem Zusammenziehen, um die heiklen Themen auf den Tisch zu legen, bevor sie heikel werden. Und viele Therapeuten sehen lieber ein Paar, dem es „so lala“ geht, als eines, das sich nichts mehr zu sagen hat.</p>
-<p>Wenn du noch zögerst, gibt es eine Stufe vor dem Termin: zu zweit Bilanz ziehen. Die Seite bietet eine <a href="/de/beziehungsanalyse/" data-bilan-src="article-therapie">Beziehungsanalyse mit hundert Fragen, jeder auf seinem eigenen Handy</a>, deren Bericht Bereich für Bereich zeigt, wo ihr einer Meinung seid und wo es hakt. Das ist keine Therapie, aber wenn der Bericht drei oder vier entscheidende Themen zutage fördert, bei denen ihr die Dinge nicht gleich seht, weißt du, dass es Zeit ist.</p>`,
+<p>Ein „zu früh“ gibt es nicht. Manche Paare gehen für ein paar Sitzungen vor der Hochzeit, vor einem Baby oder vor dem Zusammenziehen, um <a href="/de/beziehungsanalyse/" data-bilan-src="article-therapie">die heiklen Themen auf den Tisch zu legen</a>, bevor sie heikel werden. Und viele Therapeuten sehen lieber ein Paar, dem es „so lala“ geht, als eines, das sich nichts mehr zu sagen hat.</p>`,
     },
     {
       id: "wenn-es-nicht-die-antwort-ist",
@@ -109,7 +108,7 @@ const article: BlogArticleData = {
 <li><strong>Wenn Gewalt oder Angst im Spiel ist:</strong> Eine Paartherapie setzt voraus, dass beide frei reden können. Wenn du Angst vor seiner Reaktion hast, geht das nicht, und es ist auch nicht das, was du brauchst. Das Hilfetelefon „Gewalt gegen Frauen“ ist unter 116 016 erreichbar, rund um die Uhr, anonym und kostenlos.</li>
 <li><strong>Wenn eine Affäre heimlich weiterläuft:</strong> Die Therapie läuft ins Leere, und die meisten Therapeuten brechen sie ab, wenn sie es erfahren.</li>
 <li><strong>Wenn einer von euch erst eine eigene Begleitung braucht:</strong> eine Depression, eine Sucht, ein Trauma. Das Paar kann ein wenig warten, die Person nicht.</li>
-<li><strong>Wenn einer sich kategorisch weigert:</strong> Man schleppt niemanden in eine Sitzung. Aber es bleiben Möglichkeiten, und die stehen im Artikel darüber, <a href="/de/blog/partner-will-keine-paartherapie/">was du tun kannst, wenn dein Partner die Paartherapie ablehnt</a>.</li>
+<li><strong>Wenn einer sich kategorisch weigert:</strong> <a href="/de/blog/partner-will-keine-paartherapie/">Man schleppt niemanden in eine Sitzung</a>.</li>
 </ul>
 <a href="/de/blog/paartherapie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Paartherapie: wie sie abläuft, was sie kostet und wie ihr anfangt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

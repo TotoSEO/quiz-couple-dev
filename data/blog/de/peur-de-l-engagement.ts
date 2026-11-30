@@ -40,7 +40,7 @@ const article: BlogArticleData = {
         {
           id: 'die-vermeidende-bindung',
           title: "Die vermeidende Bindung",
-          content: `<p>Die häufigste Wurzel: jener Bindungsstil, bei dem die Nähe selbst den Alarm auslöst. Wenn die Abkühlung bei JEDER genommenen Stufe kommt, mit einem nicht verhandelbaren Bedürfnis nach Freiraum und Unbehagen vor Gefühlen, geht das Thema weit über Bindung hinaus: Das ist das Musterporträt der <a href="/de/blog/vermeidende-bindung-in-der-liebe/">vermeidenden Bindung in der Liebe</a>, und es erhellt alles Übrige.</p>`,
+          content: `<p>Die häufigste Wurzel: jener Bindungsstil, bei dem die Nähe selbst den Alarm auslöst. Wenn die Abkühlung bei JEDER genommenen Stufe kommt, mit <a href="/de/blog/vermeidende-bindung-in-der-liebe/">einem nicht verhandelbaren Bedürfnis nach Freiraum</a> und Unbehagen vor Gefühlen, geht das Thema weit über Bindung hinaus: Das ist das Musterporträt der vermeidenden Bindung in der Liebe, und es erhellt alles Übrige.</p>`,
         },
         {
           id: 'der-mythos-der-perfekten-wahl',
@@ -82,7 +82,7 @@ const article: BlogArticleData = {
 </div>
 </div>
 <p>Am einfachsten klärst du das über die Verabredungen selbst. Bei jemandem, der Angst hat, finden sie statt, auch wenn er beim Rest zögert. Bei jemandem, der keine Lust hat, platzen sie, und <a href="/de/blog/er-sagt-in-letzter-minute-ab/">auf die Absage folgt nie ein neuer Termin</a>.</p>
-<p>Und es bleibt ein dritter Fall zu benennen: das strategische «nicht bereit», das jemanden in Reichweite hält, ohne etwas zu geben. Wenn die Bindungsverweigerung mit berechnetem Wechselbad einhergeht, mit Tests, mit Kontrolle über deine Verfügbarkeit, hast du es nicht mit einer Angst zu tun, sondern mit Bestandsverwaltung. Die <a href="/de/blog/toxische-beziehung-anzeichen/">Marker einer toxischen Beziehung</a> helfen dir beim Sortieren.</p>`,
+<p>Und es bleibt ein dritter Fall zu benennen: das strategische «nicht bereit», das jemanden in Reichweite hält, ohne etwas zu geben. Wenn die Bindungsverweigerung mit <a href="/de/blog/toxische-beziehung-anzeichen/">berechnetem Wechselbad</a> einhergeht, mit Tests, mit Kontrolle über deine Verfügbarkeit, hast du es nicht mit einer Angst zu tun, sondern mit Bestandsverwaltung.</p>`,
     },
     {
       id: 'weiterkommen-wenn-die-angst-deine-ist',
@@ -118,7 +118,7 @@ const article: BlogArticleData = {
 <a class="blog-cta-btn" href="/de/paar-kompatibilitaetstest/">Zu zweit Bilanz ziehen</a>
 <p class="blog-cta-note">Kostenlos &middot; Ohne Anmeldung &middot; Sofortiges Ergebnis</p>
 </div>
-<p>Eine letzte Sache, für beide Seiten des Problems. Bindung macht Angst, weil man sie für einen Verlust an Freiheit hält, während alle Paare, die halten, das Gegenteil erzählen: Die Sicherheit der Bindung war genau das, was ihnen erlaubt hat, mehr zu wagen, draußen wie drinnen. Freiheit ist nicht das, was man mit der Bindung aufgibt: Ziemlich oft ist sie das, was man dabei gewinnt. Und an dem Tag, an dem Zusammenziehen eine echte Frage wird statt einer Angst, werdet ihr sie richtig stellen können: Die <a href="/de/blog/zukunftsfragen-fuer-paare/">Zukunftsfragen für Paare</a> sind genau dafür gemacht.</p>
+<p>Eine letzte Sache, für beide Seiten des Problems. Bindung macht Angst, weil man sie für einen Verlust an Freiheit hält, während alle Paare, die halten, das Gegenteil erzählen: Die Sicherheit der Bindung war genau das, was ihnen erlaubt hat, mehr zu wagen, draußen wie drinnen. Freiheit ist nicht das, was man mit der Bindung aufgibt: Ziemlich oft ist sie das, was man dabei gewinnt.</p>
 <a href="/de/blog/vermeidende-bindung-in-der-liebe/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Auch lesen</span><span class="blog-read-also-title">Vermeidende Bindung in der Liebe: von weitem lieben, aus der Nähe fliehen</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

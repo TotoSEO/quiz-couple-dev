@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'i-segnali',
       title: "I segnali dell'attaccamento evitante nella coppia",
-      content: `<p>Nella mappa dei <a href="/it/blog/stili-di-attaccamento-in-amore/">4 stili di attaccamento</a>, ecco la regione evitante nel dettaglio, e da vicino è più sottile di «non si vuole impegnare».</p>
+      content: `<p>L'attaccamento evitante è uno dei <a href="/it/blog/stili-di-attaccamento-in-amore/">4 stili di attaccamento</a>, e da vicino è più sottile di «non si vuole impegnare».</p>
 <ol>
 <li><strong>Il raffreddamento sulla soglia del serio:</strong> Il pattern firma: coinvolto finché è leggero, distante appena conta. Ufficializzare, andare a convivere, conoscere i genitori, ogni tappa superata innesca un arretramento. Non è calcolo: è l'allarme che suona a ogni perdita di autonomia percepita.</li>
 <li><strong>Il bisogno di spazio non negoziabile:</strong> Tempo da solo, attività sue, giardini segreti, e una reazione sproporzionata quando qualcuno ci mette mano. Lo spazio non è un piacere per l'evitante, è una valvola di sicurezza.</li>
@@ -49,7 +49,7 @@ const article: BlogArticleData = {
     {
       id: 'il-duo-con-l-ansioso',
       title: "Il duo esplosivo: evitante + ansioso",
-      content: `<p>Bisogna spenderci una parola, perché è LA coppia più frequente degli studi di terapia: l'evitante attira l'ansioso, e viceversa. All'inizio è persino magico: la riservatezza dell'uno affascina, l'intensità dell'altro scalda. Poi si installa la danza: l'<a href="/it/blog/attaccamento-ansioso-in-amore/">ansioso</a> cerca la vicinanza, l'evitante indietreggia; l'arretramento allarma l'ansioso che raddoppia, cosa che soffoca l'evitante che fugge. Ognuno è diventato il peggiore innesco dell'altro.</p>
+      content: `<p>Bisogna spenderci una parola, perché è LA coppia più frequente degli studi di terapia: l'evitante attira l'ansioso, e viceversa. All'inizio è persino magico: la riservatezza dell'uno affascina, l'intensità dell'altro scalda. Poi si installa la danza: <a href="/it/blog/attaccamento-ansioso-in-amore/">l'ansioso cerca la vicinanza</a>, l'evitante indietreggia; l'arretramento allarma l'ansioso che raddoppia, cosa che soffoca l'evitante che fugge. Ognuno è diventato il peggiore innesco dell'altro.</p>
 <p>Quello che bisogna capire: in questa danza NESSUNO è il cattivo. Soffrono entrambi, gestiscono entrambi la loro paura con gli strumenti che hanno. E l'uscita non passa da «chi ha ragione» (trappola classica: l'ansioso sostiene che l'evitante è freddo, l'evitante sostiene che l'ansioso è soffocante, e hanno prove entrambi!). Passa dal riconoscimento della danza stessa: due allarmi che si rispondono. Il giorno in cui la coppia si dice «ehi, stiamo facendo di nuovo la NOSTRA cosa», metà del cammino è fatta.</p>
 <div><table><thead><tr><th>Cosa fa l'ansioso</th><th>Cosa innesca nell'evitante</th><th>Cosa rompe il ciclo</th></tr></thead><tbody>
 <tr><td>Insiste, vuole una risposta subito</td><td>Sensazione di essere convocato, voglia di fuggire</td><td>Una richiesta chiara, con un termine accettato da entrambi</td></tr>

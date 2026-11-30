@@ -39,7 +39,7 @@ const article: BlogArticleData = {
     {
       id: 'garder-son-ex-dans-ses-contacts',
       title: "Garder son ex dans ses contacts : 73 % sont contre",
-      content: `<p>Notre autre jeu fait voter les couples sur <a href="/quiz-pour-contre-couple/">60 propositions de la vie à deux</a>. L'une d'elles est « Garder son ex dans ses contacts », et <strong>73 % sont contre</strong> (749 votes).</p>
+      content: `<p>« Garder son ex dans ses contacts » fait partie des <a href="/quiz-pour-contre-couple/">60 propositions de la vie à deux</a> sur lesquelles les couples votent, et <strong>73 % sont contre</strong> (749 votes).</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">Les ex, en chiffres</p>
 <ul class="blog-chiffres-grille">

@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'die-anzeichen',
       title: "Die Anzeichen der vermeidenden Bindung in der Beziehung",
-      content: `<p>Auf der Karte der <a href="/de/blog/bindungsstile-in-der-liebe/">4 Bindungsstile</a> ist das hier die vermeidende Region im Detail, und aus der Nähe ist sie feiner als «er will sich nicht binden».</p>
+      content: `<p>Die vermeidende Bindung ist einer der <a href="/de/blog/bindungsstile-in-der-liebe/">4 Bindungsstile</a>, und aus der Nähe ist sie feiner als «er will sich nicht binden».</p>
 <ol>
 <li><strong>Die Abkühlung an der Schwelle zum Ernst:</strong> Das Signaturmuster: engagiert, solange es leicht bleibt, distanziert, sobald es zählt. Offiziell werden, zusammenziehen, die Eltern kennenlernen, jede genommene Stufe löst einen Rückzug aus. Das ist kein Kalkül: Das ist der Alarm, der bei jedem wahrgenommenen Verlust von Autonomie anschlägt.</li>
 <li><strong>Das nicht verhandelbare Bedürfnis nach Freiraum:</strong> Zeit allein, eigene Aktivitäten, private Bereiche, und eine unverhältnismäßige Reaktion, wenn jemand daran rührt. Freiraum ist für vermeidende Menschen kein Vergnügen, sondern ein Sicherheitsventil.</li>
@@ -49,7 +49,7 @@ const article: BlogArticleData = {
     {
       id: 'das-duo-mit-der-aengstlichen-bindung',
       title: "Das explosive Duo: vermeidend + ängstlich",
-      content: `<p>Darüber muss man ein Wort verlieren, denn es ist DAS häufigste Paar in Therapiepraxen: Vermeidend zieht ängstlich an und umgekehrt. Am Anfang wirkt es sogar magisch: Die Zurückhaltung des einen fasziniert, die Intensität des anderen wärmt. Dann setzt der Tanz ein: Die <a href="/de/blog/aengstliche-bindung-in-der-liebe/">ängstliche Person</a> sucht Nähe, die vermeidende weicht zurück; der Rückzug versetzt die ängstliche Person in Panik, sie legt nach, was die vermeidende erstickt, die daraufhin flieht. Jeder ist zum schlimmsten Auslöser des anderen geworden.</p>
+      content: `<p>Darüber muss man ein Wort verlieren, denn es ist DAS häufigste Paar in Therapiepraxen: Vermeidend zieht ängstlich an und umgekehrt. Am Anfang wirkt es sogar magisch: Die Zurückhaltung des einen fasziniert, die Intensität des anderen wärmt. Dann setzt der Tanz ein: <a href="/de/blog/aengstliche-bindung-in-der-liebe/">Die ängstliche Person sucht Nähe</a>, die vermeidende weicht zurück; der Rückzug versetzt die ängstliche Person in Panik, sie legt nach, was die vermeidende erstickt, die daraufhin flieht. Jeder ist zum schlimmsten Auslöser des anderen geworden.</p>
 <p>Wichtig zu verstehen: In diesem Tanz ist NIEMAND der Böse. Beide leiden, beide bewältigen ihre Angst mit den Werkzeugen, die sie haben. Und der Ausweg führt nicht über «wer hat recht» (die klassische Falle: Die ängstliche Person argumentiert, die vermeidende sei kalt, die vermeidende argumentiert, die ängstliche sei erdrückend, und beide haben Belege!). Er führt über das Erkennen des Tanzes selbst: zwei Alarme, die einander antworten. An dem Tag, an dem ein Paar sagen kann «hey, wir machen gerade wieder UNSER Ding», ist die halbe Strecke geschafft.</p>
 <div><table><thead><tr><th>Was die ängstliche Person tut</th><th>Was das bei der vermeidenden auslöst</th><th>Was den Kreislauf durchbricht</th></tr></thead><tbody>
 <tr><td>Hakt nach, will sofort eine Antwort</td><td>Fühlt sich vorgeladen, will fliehen</td><td>Eine klare Bitte, mit einer Frist, die beide akzeptieren</td></tr>

@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'the-signs-in-love',
       title: "The signs of anxious attachment in love",
-      content: `<p>If the <a href="/en/blog/attachment-styles-in-love/">4 attachment styles</a> are a map, here's the anxious region in detail. You don't need to tick everything, but if most of it speaks to you, you know where you're starting from.</p>
+      content: `<p>Anxious attachment is one of the <a href="/en/blog/attachment-styles-in-love/">4 attachment styles</a>, and it shows in specific signs. You don't need to tick everything, but if most of it speaks to you, you know where you're starting from.</p>
 <ol>
 <li><strong>Hypervigilance to micro-signals:</strong> You detect a change of mood before the other person does. One emoji fewer, a quicker kiss, an «ok» instead of an «ok!». Your radar is excellent, and that's exactly the problem: it picks up everything, including what means nothing.</li>
 <li><strong>Catastrophic interpretation by default:</strong> Among ten possible explanations for a silence, your brain spontaneously picks the worst: he's getting tired of me, he's meeting someone, this is the beginning of the end. The hypothesis «he's just busy» exists, but it never gets the microphone.</li>
@@ -34,7 +34,7 @@ const article: BlogArticleData = {
 <li><strong>Protest behaviours:</strong> That's the researchers' term, and it's telling: when the alarm rings too loudly, you make noise to get a reaction. Repeated chasing, calculated coldness to «see if he notices», staged jealousy, break-up threats you don't mean. Anything except simply saying «I need reassurance right now».</li>
 <li><strong>The best of you saved for crises:</strong> A typical paradox: you're the most attentive, generous, invested partner, especially when things go badly. Fear mobilises everything. When things go well, you're not quite sure what to do with the calm, so sometimes, without meaning to, you test.</li>
 </ol>
-<p>You'll have noticed the family resemblance to <a href="/en/blog/emotional-dependency-symptoms/">what an emotionally dependent person lives daily</a>: anxious attachment is its most frequent foundation. The difference is one of degree, and the passage from one to the other plays out on the spiral that follows.</p>`,
+<p>These signs look a lot like <a href="/en/blog/emotional-dependency-symptoms/">what an emotionally dependent person lives daily</a>: anxious attachment is its most frequent foundation. The difference is one of degree, and the passage from one to the other plays out on the spiral that follows.</p>`,
     },
     {
       id: 'the-spiral',
@@ -56,7 +56,7 @@ const article: BlogArticleData = {
         {
           id: 'regulating-the-wave-from-inside',
           title: "Regulating the wave from the inside",
-          content: `<p>Skill number one: when the alarm rings, don't obey straight away. The 30-minute delay before any chasing, the grounding breath, the wave journal. Those are exactly the phase 1 tools of the <a href="/en/blog/overcome-emotional-dependency/">exercises for overcoming emotional dependency</a>, and they were designed for this very system. Every wave crossed without checking recalibrates the alarm by one notch.</p>`,
+          content: `<p>Skill number one: when the alarm rings, don't obey straight away. <a href="/en/blog/overcome-emotional-dependency/">The 30-minute delay before any chasing</a>, the grounding breath, the wave journal. Every wave crossed without checking recalibrates the alarm by one notch.</p>`,
         },
         {
           id: 'asking-plainly-rather-than-protesting',

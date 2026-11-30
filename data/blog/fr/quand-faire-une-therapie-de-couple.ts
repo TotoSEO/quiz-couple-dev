@@ -41,7 +41,7 @@ const article: BlogArticleData = {
       id: "la-meme-dispute",
       title: "1. La même dispute revient, avec les mêmes phrases",
       content: `<p>C'est le signe le plus sûr. Vous vous disputez pour la vaisselle, pour les horaires, pour sa mère, et à chaque fois le scénario est le même : les mêmes reproches, les mêmes réponses, la même fin. Vous pourriez presque écrire le dialogue à l'avance.</p>
-<p>Ce qui coince, ce n'est pas la vaisselle. John Gottman, qui a observé des milliers de couples, estime qu'<strong>une bonne partie des désaccords d'un couple ne se résolvent jamais tout à fait</strong>, parce qu'ils tiennent à des différences de caractère ou de valeurs. Les couples qui vont bien ne les ont pas réglés : ils ont appris à en parler sans se faire mal. C'est exactement ce qu'on apprend en séance, et c'est ce que raconte <a href="/blog/therapie-de-couple-comment-ca-se-passe/">le déroulé d'une thérapie de couple</a>.</p>`,
+<p>Ce qui coince, ce n'est pas la vaisselle. John Gottman, qui a observé des milliers de couples, estime qu'<strong>une bonne partie des désaccords d'un couple ne se résolvent jamais tout à fait</strong>, parce qu'ils tiennent à des différences de caractère ou de valeurs. Les couples qui vont bien ne les ont pas réglés : ils ont appris à en parler sans se faire mal. C'est exactement <a href="/blog/therapie-de-couple-comment-ca-se-passe/">ce qu'on apprend en séance</a>.</p>`,
     },
     {
       id: "vous-ne-vous-parlez-plus",
@@ -84,7 +84,7 @@ const article: BlogArticleData = {
       id: "l-envie-de-partir",
       title: "8. L'envie de partir monte, mais tu n'es pas sûr(e)",
       content: `<p>Tu y penses. Pas tous les jours, mais de plus en plus souvent. Et en même temps tu n'arrives pas à t'imaginer sans lui ou sans elle. <strong>C'est précisément le moment où une thérapie est la plus utile</strong> : avant que la décision soit prise, quand il reste de l'envie des deux côtés.</p>
-<p>Le pire scénario, et il est fréquent, c'est le couple qui arrive en séance quand l'un des deux a déjà décidé, et qui vient pour se donner bonne conscience. À ce stade, la thérapie sert surtout à se séparer proprement. Ce n'est pas rien, mais ce n'est pas ce que tu cherches aujourd'hui. Si tu as besoin d'y voir plus clair avant d'en parler, <a href="/test-est-ce-la-fin-de-mon-couple/">les signes qu'un couple touche à sa fin</a> aident à faire la part des choses.</p>`,
+<p>Le pire scénario, et il est fréquent, c'est le couple qui arrive en séance quand l'un des deux a déjà décidé, et qui vient pour se donner bonne conscience. À ce stade, la thérapie sert surtout à se séparer proprement. Ce n'est pas rien, mais ce n'est pas ce que tu cherches aujourd'hui.</p>`,
     },
     {
       id: "le-bon-moment",
@@ -98,8 +98,7 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">4</span>comportements qui annoncent la séparation : critique, défensive, repli, mépris</li>
 </ul>
 </div>
-<p>Il n'y a pas de « trop tôt ». Des couples consultent quelques séances avant un mariage, avant un bébé ou avant d'emménager, pour poser les sujets qui fâchent avant qu'ils fâchent. Et beaucoup de thérapeutes préfèrent recevoir un couple qui va « à peu près » qu'un couple qui n'a plus rien à se dire.</p>
-<p>Si tu hésites encore, il y a une étape avant le rendez-vous : faire le point à deux. Le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-therapie">évaluation de couple en cent questions, chacun sur son téléphone</a>, dont le rapport montre domaine par domaine où vous êtes d'accord et où ça accroche. Ce n'est pas une thérapie, mais si le rapport fait ressortir trois ou quatre sujets décisifs sur lesquels vous ne voyez pas les choses pareil, tu sauras que c'est le moment.</p>`,
+<p>Il n'y a pas de « trop tôt ». Des couples consultent quelques séances avant un mariage, avant un bébé ou avant d'emménager, pour <a href="/evaluation-de-couple/" data-bilan-src="article-therapie">poser les sujets qui fâchent</a> avant qu'ils fâchent. Et beaucoup de thérapeutes préfèrent recevoir un couple qui va « à peu près » qu'un couple qui n'a plus rien à se dire.</p>`,
     },
     {
       id: "quand-ce-n-est-pas-la-bonne-reponse",
@@ -109,7 +108,7 @@ const article: BlogArticleData = {
 <li><strong>Quand il y a de la violence ou de la peur :</strong> une thérapie de couple suppose que les deux parlent librement. Si tu as peur de sa réaction, ce n'est pas possible, et ce n'est pas ça qu'il te faut. En France, le 3919 écoute et oriente, anonymement.</li>
 <li><strong>Quand une liaison continue en cachette :</strong> la thérapie tourne à vide, et la plupart des thérapeutes refusent de la poursuivre s'ils l'apprennent.</li>
 <li><strong>Quand l'un des deux a besoin d'un suivi personnel d'abord :</strong> une dépression, une addiction, un traumatisme. Le couple peut attendre un peu, la personne non.</li>
-<li><strong>Quand l'un refuse catégoriquement :</strong> on ne traîne personne en séance. Mais il reste des options, et elles sont dans l'article sur <a href="/blog/mon-conjoint-refuse-la-therapie-de-couple/">ce que tu peux faire si ton conjoint refuse la thérapie</a>.</li>
+<li><strong>Quand l'un refuse catégoriquement :</strong> <a href="/blog/mon-conjoint-refuse-la-therapie-de-couple/">on ne traîne personne en séance</a>.</li>
 </ul>
 <a href="/blog/therapie-de-couple/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Thérapie de couple : comment ça se passe, ce que ça coûte, et par où commencer</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

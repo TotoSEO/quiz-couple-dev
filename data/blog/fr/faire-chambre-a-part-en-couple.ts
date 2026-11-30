@@ -38,7 +38,7 @@ const article: BlogArticleData = {
     {
       id: 'quand-l-autre-ronfle',
       title: "Même quand l'autre ronfle, 69 % disent non",
-      content: `<p>Dans notre deuxième jeu, on répond par oui ou par non à <a href="/jeu-oui-non-couple/">des situations de tous les jours</a>. L'une d'elles est « Dormir dans des chambres séparées quand l'un des deux ronfle ». Sur 557 votes, <strong>31 % seulement répondent oui</strong>.</p>
+      content: `<p>« Dormir dans des chambres séparées quand l'un des deux ronfle » fait partie des <a href="/jeu-oui-non-couple/">120 situations de couple</a> auxquelles on répond par oui ou par non. Sur 557 votes, <strong>31 % seulement répondent oui</strong>.</p>
 <div class="blog-sondage">
 <p class="blog-sondage-titre">Oui ou non</p>
 <div class="blog-sondage-item">

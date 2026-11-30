@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'les-signes-en-amour',
       title: "Les signes de l'attachement anxieux en amour",
-      content: `<p>Si les <a href="/blog/styles-attachement-couple/">4 styles d'attachement</a> sont une carte, voici la région anxieuse en détail. Tu n'as pas besoin de tout cocher, mais si la majorité te parle, tu sais d'où tu pars.</p>
+      content: `<p>L'attachement anxieux est l'un des <a href="/blog/styles-attachement-couple/">4 styles d'attachement</a>, et il se reconnaît à des signes précis. Tu n'as pas besoin de tout cocher, mais si la majorité te parle, tu sais d'où tu pars.</p>
 <ol>
 <li><strong>L'hypervigilance aux micro-signaux :</strong> Tu détectes un changement d'humeur avant même l'autre. Un emoji en moins, une bise plus rapide, un « ok » au lieu d'un « ok ! ». Ton radar est excellent, c'est d'ailleurs le problème : il capte tout, y compris ce qui ne veut rien dire.</li>
 <li><strong>L'interprétation catastrophe par défaut :</strong> Entre dix explications possibles d'un silence, ton cerveau choisit spontanément la pire : il se lasse, il rencontre quelqu'un, c'est le début de la fin. L'hypothèse « il est juste occupé » existe, mais elle n'a jamais le micro.</li>
@@ -34,7 +34,7 @@ const article: BlogArticleData = {
 <li><strong>Les comportements de protestation :</strong> C'est le terme des chercheurs, et il est parlant : quand l'alarme sonne trop fort, tu fais du bruit pour obtenir une réaction. Relances multiples, froid calculé pour « voir s'il remarque », jalousie mise en scène, menaces de rupture qu'on ne pense pas. Tout sauf dire simplement « j'ai besoin d'être rassurée, là ».</li>
 <li><strong>Le meilleur de toi réservé aux crises :</strong> Paradoxe typique : tu es la partenaire la plus attentionnée, généreuse, investie, surtout quand ça va mal. La peur mobilise tout. Quand ça va bien, tu ne sais pas trop quoi faire de ce calme, alors parfois, sans le vouloir, tu testes.</li>
 </ol>
-<p>Tu auras remarqué le cousinage avec <a href="/blog/dependance-affective-symptomes/">ce que vit un dépendant affectif au quotidien</a> : l'attachement anxieux en est le socle le plus fréquent. La différence est de degré, et le passage de l'un à l'autre se joue sur la spirale qui suit.</p>`,
+<p>Ces signes ressemblent beaucoup à <a href="/blog/dependance-affective-symptomes/">ce que vit un dépendant affectif au quotidien</a> : l'attachement anxieux en est le socle le plus fréquent. La différence est de degré, et le passage de l'un à l'autre se joue sur la spirale qui suit.</p>`,
     },
     {
       id: 'la-spirale',
@@ -56,7 +56,7 @@ const article: BlogArticleData = {
         {
           id: 'reguler-la-vague-de-l-interieur',
           title: "Réguler la vague de l'intérieur",
-          content: `<p>La compétence numéro un : quand l'alarme sonne, ne pas obéir tout de suite. Le délai de 30 minutes avant toute relance, la respiration d'ancrage, le journal des vagues. Ce sont exactement les outils de la phase 1 des <a href="/blog/sortir-de-la-dependance-affective/">exercices de sortie de la dépendance affective</a>, et ils ont été conçus pour ce système-là. Chaque vague traversée sans vérification recalibre l'alarme d'un cran.</p>`,
+          content: `<p>La compétence numéro un : quand l'alarme sonne, ne pas obéir tout de suite. <a href="/blog/sortir-de-la-dependance-affective/">Le délai de 30 minutes avant toute relance</a>, la respiration d'ancrage, le journal des vagues. Chaque vague traversée sans vérification recalibre l'alarme d'un cran.</p>`,
         },
         {
           id: 'demander-en-clair-plutot-que-protester',

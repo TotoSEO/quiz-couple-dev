@@ -29,11 +29,11 @@ export const PHRASE = [
   // français
   /\bun autre (test|quiz|jeu|article)\b/i, /\bune autre question\b/i, /\bil y en a un autre\b/i,
   /\bon a (un|une) (test|quiz|jeu|liste|article)\b/i, /\ble site (a|propose)\b/i, /\bl'article sur\b/i, /\ble dossier sur\b/i,
-  /\bnotre (test|quiz|article|jeu|guide)\b/i, /\bce test-là\b/i, /\bmieux vaut un test\b/i,
+  /\bnotre (test|quiz|article|jeu|guide)\b/i, /\bce test-là(?![A-Za-z0-9_À-ÿ])/i, /\bmieux vaut un test\b/i,
   /\b(un|le|ce) (test|quiz|jeu) (fait pour|pour savoir|sur |qui (vous |te )?(pose|regarde|mesure|trouve|aide|dit|note))/i,
   /\bpour aller plus loin\b/i, /\bpour en savoir plus\b/i, /\bpour en trouver d'autres\b/i,
   /\b(un bon|un autre|un premier|le meilleur) point de départ\b/i, /\baident? à y voir (plus )?clair\b/i, /\bpose (la|cette) question\b/i,
-  /\bil (existe|y a) (aussi |même |également |encore )?(un|une) (test|quiz|jeu|liste|version)\b/i, /\bun test (à part|dédié)\b/i,
+  /\bil (existe|y a) (aussi |même |également |encore )?(un|une) (test|quiz|jeu|liste|version)\b/i, /\bun test (à part|dédié)(?![A-Za-z0-9_À-ÿ])/i,
   /\b(sont|est) (tous )?réunis (au même endroit|sur une (seule )?page|ici)\b/i,
   /\b(deux|trois|d'autres|plusieurs) (tests|quiz|jeux|articles) (s'en occupent|regardent|répondent|mesurent|vont)\b/i,
   /\bil (existe|y a) (aussi |même |également |encore )?(un|une) (article|page|dossier|guide)\b/i,
@@ -54,7 +54,7 @@ export const PHRASE = [
   // espagnol
   /\botro (test|cuestionario|juego|artículo)\b/i, /\b(hay|existe) (también )?(un|una) (test|cuestionario|juego|lista)\b/i, /\botra pregunta\b/i, /\bhay otro\b/i,
   /\btenemos (un|una) (test|cuestionario|juego|lista)\b/i, /\bla web (tiene|propone)\b/i, /\bel artículo sobre\b/i,
-  /\bnuestro (test|cuestionario|artículo|juego)\b/i, /\bpara ir más (lejos|allá)\b/i, /\bpara saber más\b/i,
+  /\bnuestro (test|cuestionario|artículo|juego)\b/i, /\bpara ir más (lejos|allá)(?![A-Za-z0-9_À-ÿ])/i, /\bpara saber más\b/i,
   /\b(un buen|otro|el mejor) punto de partida\b/i, /\bayudan? a ver (más )?claro\b/i, /\b(hace|plantea) (la|esa|esta) pregunta\b/i, /\breunidos en (una (sola )?página|un (mismo|solo) (sitio|lugar))\b/i,
   /\b(dos|tres|otros|varios) (tests|cuestionarios|juegos|artículos) (se ocupan|miran|responden|miden|van)\b/i,
   /\blos otros (quiz|tests|juegos)\b/i, /\ben la misma línea\b/i, /\bnuestros (dilemas|quiz|tests|juegos|artículos)\b/i, /\bsi os gusta el formato\b/i, /\bencajan bien después\b/i, /\bos (guste|gustará) también\b/i, /\bse leen en otro sitio\b/i,
@@ -83,11 +83,15 @@ export const PHRASE = [
   /\bwill (teach|tell) you (a lot |much |far )?more\b/i, /\btells? you (a lot |much |far )?more than\b/i,
   /\bos (enseñar|dir)án? (mucho |bastante )?más\b/i, /\bdicen? (mucho |bastante )?más que\b/i,
   /\b(bringt|bringen|sagt|sagen|verrät|verraten) euch (viel |deutlich )?mehr\b/i,
-  /\bvi (insegner|dir)(à|anno) (molto |ben )?(di )?più\b/i, /\bdicono? (molto )?(di )?più di\b/i,
+  /\bvi (insegner|dir)(à|anno) (molto |ben )?(di )?più(?![A-Za-z0-9_À-ÿ])/i, /\bdicono? (molto )?(di )?più di\b/i,
   /\bleer je\b.{0,80}\b(veel )?meer dan\b/i, /\b(zegt|vertelt|vertellen|zeggen) (je|jullie) (veel )?meer\b/i,
   // « [ce qui vous retient au moment de la rencontre] est l'étape suivante »
   /\b(est|sera|c'est) (la prochaine étape|l'étape suivante)\b/i, /\b(is|would be) the next step\b/i, /\bes el (siguiente|próximo) paso\b/i,
-  /\bder nächste Schritt\b/i, /\bè il passo successivo\b/i, /\bil prossimo passo\b/i, /\bde volgende stap\b/i,
+  /\bder nächste Schritt\b/i, /(?<![A-Za-z0-9_À-ÿ])è il passo successivo\b/i, /\bil prossimo passo\b/i, /\bde volgende stap\b/i,
+  // « Notre deuxième jeu propose [...] » (Noël à deux, 30 novembre 2026)
+  /\bnotre (deuxième|second|autre|premier|troisième) (jeu|test|quiz|article)\b/i, /\bour (second|other|first|third) (game|test|quiz|article)\b/i,
+  /\bnuestro (segundo|otro|primer|tercer) (juego|test|cuestionario|artículo)\b/i, /\bunser (zweites|anderes|erstes) (Spiel|Quiz)\b/i, /\bunser (zweiter|anderer|erster) (Test|Artikel)\b/i,
+  /\bil nostro (secondo|altro|primo) (gioco|test|quiz|articolo)\b/i, /\bons (tweede|andere|eerste) (spel|artikel)\b/i, /\bonze (tweede|andere|eerste) (test|quiz)\b/i,
 ];
 // « Il existe », « il y a aussi », « there are »... : une phrase-support quand
 // le lien vient juste derrière (« il existe des [exercices] »), ou quand ce qui
@@ -167,10 +171,10 @@ const CONSIGNE = [
   /\bom het (duidelijker|helder) te zien\b/i, /\b(probeer|probeert) (te zien|uit te vinden|te begrijpen)\b/i,
   // l'ancre elle-même est la consigne : « [regardez où en est la relation] »
   /⟦\s*(regardez|regarde|vérifiez|vérifie|découvrez|découvre|faites|fais|testez|teste|lisez|lis|mesurez|évaluez|look at|check|find out|read|mira|mirad|comprueba|descubre|lee|leed|schau|schaut|prüf|prüft|lies|lest|guarda|guardate|verifica|scopri|leggi|kijk|ontdek|lees)\b/i,
-  /\b(regardez|regarde|vérifiez|vérifie|demandez-vous|demande-toi|testez|teste|découvrez|découvre|essayez|essaie|lisez|lis|mesurez|mesure|évaluez|évalue|commencez par|commence par|n'hésitez pas à|n'hésite pas à)\b(\s(aussi|plutôt|d'abord|donc|bien|déjà|ensuite|alors))?(\s(si|où|comment|ce que|ce qui|quel|quelle|à quel point|de quel côté|les|le|la|l'|des|vos|votre|tes|ta|ton))?\s*⟦/i,
+  /\b(regardez|regarde|vérifiez|vérifie|demandez-vous|demande-toi|testez|teste|découvrez|découvre|essayez|essaie|lisez|lis|mesurez|mesure|évaluez|évalue|commencez par|commence par|n'hésitez pas à|n'hésite pas à)(?![A-Za-z0-9_À-ÿ])(\s(aussi|plutôt|d'abord|donc|bien|déjà|ensuite|alors))?(\s(si|où|comment|ce que|ce qui|quel|quelle|à quel point|de quel côté|les|le|la|l'|des|vos|votre|tes|ta|ton))?\s*⟦/i,
   /\b(le plus simple|le mieux|le plus utile|la meilleure façon) (est|reste|c'est) (de|d')\s?(\S+\s*)?(si |où |comment |ce que |ce qui |à quel point )?⟦/i,
   /\bvous pouvez (aussi |même )?(la |le |les |l')?(calculer|mesurer|tester|vérifier)\b[^⟦]{0,20}⟦/i,
-  /\b(décrit|expliqué|raconté|détaillé) (précisément |en détail )?(ici|là|dans)\b/i, /\b(le guide sur|le dossier sur|la page (sur|consacrée à))\b/i,
+  /\b(décrit|expliqué|raconté|détaillé) (précisément |en détail )?(ici|là|dans)(?![A-Za-z0-9_À-ÿ])/i, /\b(le guide sur|le dossier sur|la page (sur|consacrée à))(?![A-Za-z0-9_À-ÿ])/i,
   /\b(look at|check|ask yourself|find out|discover|try|read|measure|start by|don't hesitate to)\b(\s(also|first|instead))?(\s(whether|if|where|how|what|which|your|the))?\s*⟦/i,
   /\bthe (simplest|best|most useful) (thing|way) (is|would be) to (\S+\s){0,2}⟦/i, /\byou can (also |even )?(work it out|calculate it|measure it|check it|find it)\b/i, /\b(is|are) (described|explained|covered) (in detail )?(here|in)\b/i,
   /\b(mira|mirad|comprueba|comprobad|pregúntate|preguntaos|descubre|descubrid|prueba|probad|lee|leed|mide|medid|empieza por|empezad por|no dudes en)\b(\s(también|primero|mejor))?(\s(si|dónde|cómo|qué|cuál|tu|vuestra|vuestro|la|el|los|las))?\s*⟦/i,
@@ -181,6 +185,14 @@ const CONSIGNE = [
   /\bla cosa (più semplice|migliore|più utile) è (\S+\s){0,2}⟦/i, /\bpotete (anche )?calcolarla\b/i, /\bla guida (su|sulla|sul)\b/i,
   /\b(kijk|kijken|check|vraag je af|vraag jezelf af|ontdek|probeer|lees|meet|begin met|aarzel niet om)\b(\s(ook|eerst|liever|dan))?(\s(of|waar|hoe|wat|welke|je|jullie|de|het))?\s*⟦/i,
   /\bhet (simpelst|makkelijkst|best|handigst) is (om )?(\S+\s){0,2}⟦/i, /\bje kunt (het |hem |die )?(ook )?(berekenen|uitrekenen|meten|testen)\b/i, /\bde gids over\b/i,
+  // « En attendant, vous pouvez toujours vérifier [lequel a été le plus sage] »
+  // (Noël à deux, 30 novembre 2026).
+  /\b(vous pouvez|tu peux|on peut) (toujours |aussi |encore |même |d'ailleurs |déjà )?(vérifier|regarder|tester|découvrir|mesurer|calculer|essayer|comparer|voir|savoir)\b[^⟦.]{0,40}⟦/i,
+  /\byou can (always |also |even |still )?(check|see|find out|test|try|work out|look at|measure|compare)\b[^⟦.]{0,40}⟦/i,
+  /\b(puedes|podéis|se puede) (siempre |también |incluso )?(comprobar|ver|mirar|descubrir|probar|medir|calcular|comparar)\b[^⟦.]{0,40}⟦/i,
+  /\b(du kannst|ihr könnt|man kann) (auch |immer |jederzeit |schon )?(prüfen|nachsehen|herausfinden|testen|vergleichen|nachlesen|ausprobieren)\b[^⟦.]{0,40}⟦/i,
+  /\b(puoi|potete|si può) (sempre |anche |persino )?(verificare|controllare|vedere|scoprire|provare|misurare|calcolare|confrontare)\b[^⟦.]{0,40}⟦/i,
+  /\b(je kunt|jullie kunnen|kun je) (altijd |ook |nog )?(nagaan|kijken|ontdekken|testen|meten|berekenen|vergelijken|checken)\b[^⟦.]{0,40}⟦/i,
 ];
 // « on peut aussi aborder [X] », « mieux vaut regarder [X] », « [X] se vérifie
 // avant », « [les questions à se poser] en ont une série » : l'autre page
@@ -208,6 +220,29 @@ const RENVOI = [
   /\bim Artikel\b/i, /\berzählt (das|es) (der|ein) Artikel\b/i, /\b(stehen|steht) in ⟦/i,
   /\bnell'articolo\b/i, /\blo racconta l'articolo\b/i, /\bci sono (una decina|una ventina|alcuni|alcune|diversi|diverse|molti|molte|decine) [^⟦]{0,90}\b(negli|nei|nelle|nel|nella|in) ⟦/i,
   /\bin het artikel\b/i, /\bvertelt het artikel\b/i, /\ber staan (een stuk of|zo'n|tientallen|een paar|meerdere) [^⟦]{0,90}\bin ⟦/i,
+  // « c'est ce que raconte [le déroulé d'une thérapie] », « si tu as besoin
+  // d'y voir plus clair, [les signes...] aident à faire la part des choses »
+  // (quand faire une thérapie de couple, 30 novembre 2026).
+  /\bc'est (exactement |précisément )?ce que (raconte|racontent|décrit|décrivent|explique|expliquent|détaille|détaillent|montre|montrent)\s*⟦/i,
+  /\bbesoin d'y voir (plus )?clair\b/i, /⟧\s*(t'|vous |te |nous )?(aide|aident|aidera|aideront) à (faire la part des choses|faire le tri|y voir (plus )?clair|trancher)\b/i,
+  // « [les marqueurs d'une relation toxique] t'aideront à faire la part des choses », « [les questions d'avenir] sont exactement
+  // faites pour ça » (la peur de l'engagement, 30 novembre 2026).
+  /⟧\s*(sont|est) (exactement |justement |précisément )?(faites?|fait|conçus?|conçues?) pour (ça|cela)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(are|is) made for exactly (that|this)\b/i,
+  /⟧\s*(will )?help(s)? you sort (things|it|this) out\b/i, /⟧\s*(te |os )?ayudar(á|án)? a (distinguir|ordenar|aclarar|poner orden)/i, /⟧\s*están hechas? exactamente para eso\b/i,
+  /⟧\s*helfen (dir |euch )?beim (Sortieren|Einordnen)\b/i, /⟧\s*sind genau dafür gemacht\b/i,
+  /⟧\s*(ti |vi )?aiuter(à|anno) a (fare chiarezza|fare ordine|vederci)/i, /⟧\s*sono fatt[ei] esattamente per questo\b/i, /\bhelpt een lijst met\s*⟦/i,
+  /\bit's what\s*⟦[^⟧]*⟧\s*(describes|explains|tells you|covers|shows)\b/i, /⟧\s*helps? you sort (things|it|this) out\b/i, /\bif you need to see (things )?more clearly\b/i,
+  /\b(es )?lo que (cuenta|describe|explica|detalla) el artículo\b/i, /⟧\s*(te )?ayudan? a (distinguir|ordenar|aclararte|poner orden)\b/i, /\bsi necesitas verlo (más )?claro\b/i,
+  /\b(beschreibt|erklärt|erzählt|zeigt) der Artikel\b/i, /\bhelfen\s*⟦[^⟧]*⟧,?\s*beim (Sortieren|Einordnen)\b/i, /\bwenn du (vor dem Gespräch )?klarer sehen (musst|willst)\b/i,
+  /\b(è )?quello che (descrive|racconta|spiega) l'articolo\b/i, /⟧\s*(ti )?aiutano a (fare ordine|vederci (più )?chiaro|capire)\b/i, /\bse hai bisogno di vederci (più )?chiaro\b/i,
+  /\b(dat )?beschrijft het artikel\b/i, /\bhelpen\s*⟦[^⟧]*⟧\s*om (orde te scheppen|het helder te krijgen)\b/i, /\bals je (vóór|voor) het gesprek helderheid nodig hebt\b/i,
+  // « Si les [4 styles d'attachement] sont une carte, voici la région anxieuse »,
+  // « les outils de la phase 1 des [exercices...] », « tu auras remarqué le
+  // cousinage avec [...] » (l'attachement anxieux, 30 novembre 2026).
+  /⟧[^.]{0,60}\b(voici|here's|here is|ecco|ist das hier|is dit (het|de))\b/i, /⟧[^.]{0,60}\baquí (está|tienes)/i,
+  /\b(phase|étape|partie) \d+ (des|du|de la|de l')\s*⟦/i, /\bphase \d+ (tools )?of the\s*⟦/i, /\bfase \d+ (de los|de las|del|de la|degli|dei|delle|della|van)\s*⟦/i, /\bPhase \d+ (der|des)\s*⟦/i,
+  /\btu (auras|as) (sans doute |peut-être |sûrement )?remarqué(?![A-Za-z0-9_À-ÿ])[^⟦.]{0,40}⟦/i, /\byou('ll| will)? have noticed\b[^⟦.]{0,40}⟦/i, /\bhabrás notado\b[^⟦.]{0,40}⟦/i,
+  /\bdu hast (sicher |bestimmt |wahrscheinlich )?[^⟦.]{0,30}\bbemerkt\b[^⟦.]{0,10}⟦/i, /\bavrai notato\b[^⟦.]{0,40}⟦/i, /\bje zag vast\b[^⟦.]{0,40}⟦/i,
 ];
 
 const LIEN = /<a\b([^>]*)href="(\/[^"]*)"([^>]*)>([\s\S]*?)<\/a>/g;

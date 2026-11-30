@@ -40,7 +40,7 @@ const article: BlogArticleData = {
         {
           id: 'el-apego-evitativo',
           title: "El apego evitativo",
-          content: `<p>La raíz más frecuente: ese estilo de apego para el que la cercanía misma dispara la alarma. Si el enfriamiento llega en CADA etapa superada, con una necesidad de espacio no negociable y una incomodidad ante las emociones, el tema va más allá del compromiso: es el retrato tipo del <a href="/es/blog/apego-evitativo-en-el-amor/">apego evitativo en el amor</a>, y aclara todo lo demás.</p>`,
+          content: `<p>La raíz más frecuente: ese estilo de apego para el que la cercanía misma dispara la alarma. Si el enfriamiento llega en CADA etapa superada, con <a href="/es/blog/apego-evitativo-en-el-amor/">una necesidad de espacio no negociable</a> y una incomodidad ante las emociones, el tema va más allá del compromiso: es el retrato tipo del apego evitativo en el amor, y aclara todo lo demás.</p>`,
         },
         {
           id: 'el-mito-de-la-eleccion-perfecta',
@@ -82,7 +82,7 @@ const article: BlogArticleData = {
 </div>
 </div>
 <p>Lo más simple, para decidirlo, es mirar las citas. Con alguien que tiene miedo, ocurren, aunque arrastre los pies con lo que viene después. Con alguien que no tiene ganas, se caen, y <a href="/es/blog/cancela-en-el-ultimo-momento/">la cancelación nunca va seguida de una nueva fecha</a>.</p>
-<p>Y queda un tercer caso por nombrar: el «no estoy preparado» estratégico, que mantiene a alguien a mano sin dar nada. Si la negativa a comprometerse viene con frío y calor calculado, con pruebas, con un control de tu disponibilidad, no estás ante un miedo, estás ante una gestión de existencias. Los <a href="/es/blog/senales-relacion-toxica/">marcadores de una relación tóxica</a> te ayudarán a distinguir.</p>`,
+<p>Y queda un tercer caso por nombrar: el «no estoy preparado» estratégico, que mantiene a alguien a mano sin dar nada. Si la negativa a comprometerse viene con <a href="/es/blog/senales-relacion-toxica/">frío y calor calculado</a>, con pruebas, con un control de tu disponibilidad, no estás ante un miedo, estás ante una gestión de existencias.</p>`,
     },
     {
       id: 'avanzar-cuando-el-miedo-es-tuyo',
@@ -118,7 +118,7 @@ const article: BlogArticleData = {
 <a class="blog-cta-btn" href="/es/test-compatibilidad-pareja/">Hacer balance en pareja</a>
 <p class="blog-cta-note">Gratis &middot; Sin registro &middot; Resultado inmediato</p>
 </div>
-<p>Una última cosa, para los dos lados del problema. El compromiso da miedo porque se toma por una pérdida de libertad, mientras que las parejas que duran cuentan todas lo contrario: la seguridad del vínculo es precisamente lo que les permitió atreverse a más, fuera y dentro. La libertad no es lo que se abandona al comprometerse: bastante a menudo, es lo que se gana. Y el día en que irse a vivir juntos sea una pregunta real en vez de una angustia, sabréis planteárosla bien: las <a href="/es/blog/preguntas-sobre-el-futuro-pareja/">preguntas de futuro que hacerse en pareja</a> están hechas exactamente para eso.</p>
+<p>Una última cosa, para los dos lados del problema. El compromiso da miedo porque se toma por una pérdida de libertad, mientras que las parejas que duran cuentan todas lo contrario: la seguridad del vínculo es precisamente lo que les permitió atreverse a más, fuera y dentro. La libertad no es lo que se abandona al comprometerse: bastante a menudo, es lo que se gana.</p>
 <a href="/es/blog/apego-evitativo-en-el-amor/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leer también</span><span class="blog-read-also-title">El apego evitativo en el amor: querer de lejos, huir de cerca</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

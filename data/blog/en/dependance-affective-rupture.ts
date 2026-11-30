@@ -57,7 +57,7 @@ const article: BlogArticleData = {
       content: `<p>Two things to know about the journey, so you don't get discouraged along the way.</p>
 <p><strong>It's longer than average, and that's structural:</strong> You aren't grieving a person: you're grieving a person PLUS the withdrawal from a regulation system. Two projects for the price of one. So when someone trots out the myth of «half the length of the relationship», smile and move on. Your journey will take the time it needs.</p>
 <p><strong>It isn't linear, and relapses into sadness aren't steps backwards.</strong> You'll be fine for ten days, then a song, an anniversary date, a rainy Sunday, and an enormous wave, like on day one. That's the normal functioning of grief, amplified by dependency: waves that space out and soften, not a steady slope. The only real indicator of progress is the trend over three months, never last night.</p>
-<p>And to get through the waves you're already equipped without knowing it: the phase 1 tools from the <a href="/en/blog/overcome-emotional-dependency/">dependency exit exercises</a>, the 30-minute delay, the wave journal, the grounding, were designed for exactly these moments. They work even better after a break-up than in a relationship.</p>`,
+<p>And to get through the waves, <a href="/en/blog/overcome-emotional-dependency/">the 30-minute delay before you text</a>, the wave journal and grounding work even better after a break-up than in a relationship.</p>`,
     },
     {
       id: 'the-window-for-work',

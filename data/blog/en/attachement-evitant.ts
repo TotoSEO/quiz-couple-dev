@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'the-signs',
       title: "The signs of avoidant attachment in a relationship",
-      content: `<p>On the map of the <a href="/en/blog/attachment-styles-in-love/">4 attachment styles</a>, here is the avoidant region in detail, and up close it is far subtler than «he doesn't want to commit».</p>
+      content: `<p>Avoidant attachment is one of the <a href="/en/blog/attachment-styles-in-love/">4 attachment styles</a>, and up close it is far subtler than «he doesn't want to commit».</p>
 <ol>
 <li><strong>Cooling off at the threshold of serious:</strong> The signature pattern: invested while it stays light, distant as soon as it counts. Going public, moving in, meeting the parents, every step crossed triggers a retreat. This isn't calculation: it is the alarm ringing at each perceived loss of autonomy.</li>
 <li><strong>The non-negotiable need for space:</strong> Time alone, activities of their own, private corners, and a disproportionate reaction when you touch them. Space isn't a pleasure for an avoidant person, it is a safety valve.</li>
@@ -49,7 +49,7 @@ const article: BlogArticleData = {
     {
       id: 'the-duo-with-the-anxious',
       title: "The explosive duo: avoidant + anxious",
-      content: `<p>This deserves a mention, because it is THE most frequent couple in therapy rooms: avoidant attracts anxious, and vice versa. At the start it even feels magical: one person's reserve fascinates, the other's intensity warms. Then the dance sets in: the <a href="/en/blog/anxious-attachment-in-love/">anxious partner</a> seeks closeness, the avoidant one retreats; the retreat panics the anxious partner who doubles down, which suffocates the avoidant one who flees. Each has become the other's worst trigger.</p>
+      content: `<p>This deserves a mention, because it is THE most frequent couple in therapy rooms: avoidant attracts anxious, and vice versa. At the start it even feels magical: one person's reserve fascinates, the other's intensity warms. Then the dance sets in: <a href="/en/blog/anxious-attachment-in-love/">the anxious partner seeks closeness</a>, the avoidant one retreats; the retreat panics the anxious partner who doubles down, which suffocates the avoidant one who flees. Each has become the other's worst trigger.</p>
 <p>Here is what matters: in this dance NOBODY is the villain. Both suffer, both manage their fear with the tools they have. And the way out doesn't run through «who is right» (the classic trap: the anxious one argues the avoidant is cold, the avoidant argues the anxious is smothering, and both have evidence!). It runs through recognising the dance itself: two alarms answering each other. The day a couple can say «hey, we're doing OUR thing again right now», half the road is behind them.</p>
 <div><table><thead><tr><th>What the anxious partner does</th><th>What it triggers in the avoidant one</th><th>What breaks the cycle</th></tr></thead><tbody>
 <tr><td>Follows up, wants an answer right now</td><td>Feels summoned, wants to flee</td><td>A clear request, with a delay both sides accept</td></tr>

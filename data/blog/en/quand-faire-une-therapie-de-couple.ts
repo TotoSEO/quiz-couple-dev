@@ -41,7 +41,7 @@ const article: BlogArticleData = {
       id: "the-same-argument",
       title: "1. The same argument comes back, with the same sentences",
       content: `<p>This is the surest sign. You argue about the dishes, about schedules, about his mother, and every time the script is the same: the same accusations, the same answers, the same ending. You could almost write the dialogue in advance.</p>
-<p>What's stuck isn't the dishes. John Gottman, who observed thousands of couples, estimates that <strong>a large share of a couple's disagreements never get fully resolved</strong>, because they come from differences in character or values. Couples who do well haven't settled them: they've learned to talk about them without hurting each other. That's exactly what you learn in a session, and it's what <a href="/en/blog/what-happens-in-couples-therapy/">what happens in couples therapy</a> describes.</p>`,
+<p>What's stuck isn't the dishes. John Gottman, who observed thousands of couples, estimates that <strong>a large share of a couple's disagreements never get fully resolved</strong>, because they come from differences in character or values. Couples who do well haven't settled them: they've learned to talk about them without hurting each other. That's exactly <a href="/en/blog/what-happens-in-couples-therapy/">what you learn in a session</a>.</p>`,
     },
     {
       id: "you-only-talk-logistics",
@@ -84,7 +84,7 @@ const article: BlogArticleData = {
       id: "the-urge-to-leave",
       title: "8. The urge to leave is growing, but you're not sure",
       content: `<p>You think about it. Not every day, but more and more often. And at the same time you can't picture yourself without him or her. <strong>That's precisely the moment when therapy is most useful</strong>: before the decision is made, while there's still some will on both sides.</p>
-<p>The worst scenario, and it's a frequent one, is the couple who comes in when one of them has already decided, and who's there to clear their conscience. At that stage, therapy mostly helps you separate cleanly. That's not nothing, but it's not what you're looking for today. If you need to see things more clearly before talking about it, <a href="/en/is-my-relationship-over-test/">the signs that a relationship is coming to its end</a> help you sort things out.</p>`,
+<p>The worst scenario, and it's a frequent one, is the couple who comes in when one of them has already decided, and who's there to clear their conscience. At that stage, therapy mostly helps you separate cleanly. That's not nothing, but it's not what you're looking for today.</p>`,
     },
     {
       id: "the-right-time",
@@ -98,8 +98,7 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">4</span>behaviours that predict separation: criticism, defensiveness, stonewalling, contempt</li>
 </ul>
 </div>
-<p>There's no "too early". Some couples go for a few sessions before a wedding, before a baby or before moving in together, to lay out the touchy subjects before they get touchy. And many therapists would rather see a couple who's doing "okay" than a couple with nothing left to say to each other.</p>
-<p>If you're still hesitating, there's a step before the appointment: taking stock together. The site offers a <a href="/en/relationship-assessment/" data-bilan-src="article-therapie">100-question relationship assessment, each of you on your own phone</a>, whose report shows area by area where you agree and where it catches. It isn't therapy, but if the report brings out three or four non-negotiable subjects you don't see the same way, you'll know it's time.</p>`,
+<p>There's no "too early". Some couples go for a few sessions before a wedding, before a baby or before moving in together, to <a href="/en/relationship-assessment/" data-bilan-src="article-therapie">lay out the touchy subjects</a> before they get touchy. And many therapists would rather see a couple who's doing "okay" than a couple with nothing left to say to each other.</p>`,
     },
     {
       id: "when-it-is-not-the-answer",
@@ -109,7 +108,7 @@ const article: BlogArticleData = {
 <li><strong>When there is violence or fear:</strong> couples therapy assumes both of you can speak freely. If you're afraid of their reaction, that's not possible, and it isn't what you need. In the UK, the National Domestic Abuse Helpline is on 0808 2000 247; in the US, the National Domestic Violence Hotline is 1-800-799-7233.</li>
 <li><strong>When an affair carries on in secret:</strong> the therapy runs on empty, and most therapists refuse to continue it if they find out.</li>
 <li><strong>When one of you needs individual support first:</strong> depression, an addiction, a trauma. The couple can wait a little; the person can't.</li>
-<li><strong>When one of you flatly refuses:</strong> you can't drag anyone into a session. But there are still options, and they're in the article on <a href="/en/blog/partner-refuses-couples-therapy/">what you can do if your partner refuses therapy</a>.</li>
+<li><strong>When one of you flatly refuses:</strong> <a href="/en/blog/partner-refuses-couples-therapy/">you can't drag anyone into a session</a>.</li>
 </ul>
 <a href="/en/blog/couples-therapy/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Couples therapy: how it works, what it costs, and where to start</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

@@ -41,7 +41,7 @@ const article: BlogArticleData = {
       id: "lo-stesso-litigio",
       title: "1. Lo stesso litigio torna, con le stesse frasi",
       content: `<p>È il segnale più sicuro. Litigate per i piatti, per gli orari, per sua madre, e ogni volta il copione è lo stesso: gli stessi rimproveri, le stesse risposte, la stessa fine. Potreste quasi scrivere il dialogo in anticipo.</p>
-<p>Quello che si inceppa non sono i piatti. John Gottman, che ha osservato migliaia di coppie, stima che <strong>una buona parte dei disaccordi di una coppia non si risolve mai del tutto</strong>, perché poggia su differenze di carattere o di valori. Le coppie che stanno bene non li hanno sistemati: hanno imparato a parlarne senza farsi male. È esattamente quello che si impara in seduta, ed è quello che descrive l'articolo su <a href="/it/blog/come-funziona-la-terapia-di-coppia/">come funziona una terapia di coppia</a>.</p>`,
+<p>Quello che si inceppa non sono i piatti. John Gottman, che ha osservato migliaia di coppie, stima che <strong>una buona parte dei disaccordi di una coppia non si risolve mai del tutto</strong>, perché poggia su differenze di carattere o di valori. Le coppie che stanno bene non li hanno sistemati: hanno imparato a parlarne senza farsi male. È esattamente <a href="/it/blog/come-funziona-la-terapia-di-coppia/">quello che si impara in seduta</a>.</p>`,
     },
     {
       id: "solo-organizzazione",
@@ -84,7 +84,7 @@ const article: BlogArticleData = {
       id: "la-voglia-di-andarsene",
       title: "8. La voglia di andarsene cresce, ma non ne sei sicuro",
       content: `<p>Ci pensi. Non tutti i giorni, ma sempre più spesso. E allo stesso tempo non riesci a immaginarti una vita senza di lui o di lei. <strong>È esattamente il momento in cui una terapia è più utile</strong>: prima che la decisione sia presa, finché c'è ancora volontà da tutte e due le parti.</p>
-<p>Lo scenario peggiore, ed è frequente, è la coppia che arriva in seduta quando uno ha già deciso, e che è lì solo per mettersi la coscienza a posto. A quel punto la terapia serve soprattutto a lasciarsi bene. Non è niente, ma non è quello che cerchi oggi. Se hai bisogno di vederci chiaro prima della conversazione, <a href="/it/test-e-la-fine-della-mia-relazione/">i segnali che una coppia sta arrivando alla fine</a> aiutano a fare ordine.</p>`,
+<p>Lo scenario peggiore, ed è frequente, è la coppia che arriva in seduta quando uno ha già deciso, e che è lì solo per mettersi la coscienza a posto. A quel punto la terapia serve soprattutto a lasciarsi bene. Non è niente, ma non è quello che cerchi oggi.</p>`,
     },
     {
       id: "il-momento-giusto",
@@ -98,8 +98,7 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">4</span>comportamenti che annunciano una separazione: critica, difesa, muro, disprezzo</li>
 </ul>
 </div>
-<p>Un "troppo presto" non esiste. Alcune coppie fanno qualche seduta prima del matrimonio, prima di un bambino o prima di andare a vivere insieme, per mettere sul tavolo gli argomenti delicati prima che diventino delicati. E molti terapeuti preferiscono vedere una coppia che sta "così così" piuttosto che una che non ha più niente da dirsi.</p>
-<p>Se esiti ancora, c'è un gradino prima dell'appuntamento: fare il punto in due. Il sito propone una <a href="/it/valutazione-di-coppia/" data-bilan-src="article-therapie">valutazione di coppia in cento domande, ognuno sul proprio telefono</a>, il cui rapporto mostra ambito per ambito dove siete d'accordo e dove si inceppa. Non è una terapia, ma se il rapporto fa emergere tre o quattro argomenti decisivi su cui non vedete le cose allo stesso modo, sai che è ora.</p>`,
+<p>Un "troppo presto" non esiste. Alcune coppie fanno qualche seduta prima del matrimonio, prima di un bambino o prima di andare a vivere insieme, per <a href="/it/valutazione-di-coppia/" data-bilan-src="article-therapie">mettere sul tavolo gli argomenti delicati</a> prima che diventino delicati. E molti terapeuti preferiscono vedere una coppia che sta "così così" piuttosto che una che non ha più niente da dirsi.</p>`,
     },
     {
       id: "quando-non-e-la-risposta",
@@ -109,7 +108,7 @@ const article: BlogArticleData = {
 <li><strong>Se c'è violenza o paura:</strong> una terapia di coppia presuppone che tutti e due possano parlare liberamente. Se hai paura della sua reazione, non è possibile, e non è nemmeno quello di cui hai bisogno. Il 1522 ascolta e orienta, ventiquattr'ore su ventiquattro, in modo anonimo e gratuito.</li>
 <li><strong>Se una relazione continua di nascosto:</strong> la terapia gira a vuoto, e la maggior parte dei terapeuti la interrompe quando lo scopre.</li>
 <li><strong>Se uno di voi due ha prima bisogno di un percorso personale:</strong> una depressione, una dipendenza, un trauma. La coppia può aspettare un po', la persona no.</li>
-<li><strong>Se uno rifiuta categoricamente:</strong> non si trascina nessuno in seduta. Ma restano delle possibilità, e sono nell'articolo su <a href="/it/blog/partner-rifiuta-terapia-di-coppia/">cosa fare quando il partner rifiuta la terapia di coppia</a>.</li>
+<li><strong>Se uno rifiuta categoricamente:</strong> <a href="/it/blog/partner-rifiuta-terapia-di-coppia/">non si trascina nessuno in seduta</a>.</li>
 </ul>
 <a href="/it/blog/terapia-di-coppia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Terapia di coppia: come funziona, quanto costa e da dove cominciare</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },

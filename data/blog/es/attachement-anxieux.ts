@@ -25,7 +25,7 @@ const article: BlogArticleData = {
     {
       id: 'las-senales-en-el-amor',
       title: "Las señales del apego ansioso en el amor",
-      content: `<p>Si los <a href="/es/blog/estilos-de-apego-en-la-pareja/">4 estilos de apego</a> son un mapa, aquí está la región ansiosa en detalle. No hace falta que marques todo, pero si la mayoría te suena, ya sabes de dónde partes.</p>
+      content: `<p>El apego ansioso es uno de los <a href="/es/blog/estilos-de-apego-en-la-pareja/">4 estilos de apego</a>, y se reconoce por señales precisas. No hace falta que marques todo, pero si la mayoría te suena, ya sabes de dónde partes.</p>
 <ol>
 <li><strong>La hipervigilancia a las microseñales:</strong> Detectas un cambio de humor antes que el propio interesado. Un emoji de menos, un beso más rápido, un «ok» en lugar de un «ok!». Tu radar es excelente, y ese es justo el problema: capta todo, incluido lo que no significa nada.</li>
 <li><strong>La interpretación catástrofe por defecto:</strong> Entre diez explicaciones posibles de un silencio, tu cerebro elige espontáneamente la peor: se está cansando, está conociendo a alguien, es el principio del fin. La hipótesis «está ocupado» existe, pero nunca coge el micrófono.</li>
@@ -34,7 +34,7 @@ const article: BlogArticleData = {
 <li><strong>Los comportamientos de protesta:</strong> Es el término de los investigadores, y es elocuente: cuando la alarma suena demasiado fuerte, haces ruido para obtener una reacción. Insistir, frialdad calculada para «ver si se da cuenta», celos escenificados, amenazas de ruptura que no piensas. Todo menos decir simplemente «necesito que me tranquilices, ahora».</li>
 <li><strong>Lo mejor de ti reservado a las crisis:</strong> Paradoja típica: eres la pareja más atenta, generosa, implicada, sobre todo cuando va mal. El miedo lo moviliza todo. Cuando va bien no sabes muy bien qué hacer con esa calma, así que a veces, sin querer, pones a prueba.</li>
 </ol>
-<p>Habrás notado el parentesco con <a href="/es/blog/sintomas-dependencia-emocional/">lo que vive a diario un dependiente emocional</a>: el apego ansioso es su base más frecuente. La diferencia es de grado, y el paso de uno a otro se juega en la espiral que viene ahora.</p>`,
+<p>Estas señales se parecen mucho a <a href="/es/blog/sintomas-dependencia-emocional/">lo que vive a diario un dependiente emocional</a>: el apego ansioso es su base más frecuente. La diferencia es de grado, y el paso de uno a otro se juega en la espiral que viene ahora.</p>`,
     },
     {
       id: 'la-espiral',
@@ -56,7 +56,7 @@ const article: BlogArticleData = {
         {
           id: 'regular-la-ola-desde-dentro',
           title: "Regular la ola desde dentro",
-          content: `<p>La competencia número uno: cuando suena la alarma, no obedecer enseguida. El plazo de 30 minutos antes de cualquier insistencia, la respiración de anclaje, el diario de las olas. Son exactamente las herramientas de la fase 1 de los <a href="/es/blog/superar-la-dependencia-emocional/">ejercicios de salida de la dependencia emocional</a>, y fueron diseñadas para este sistema. Cada ola atravesada sin comprobar recalibra la alarma un punto.</p>`,
+          content: `<p>La competencia número uno: cuando suena la alarma, no obedecer enseguida. <a href="/es/blog/superar-la-dependencia-emocional/">Esperar 30 minutos antes de insistir</a>, la respiración de anclaje, el diario de las olas. Cada ola atravesada sin comprobar recalibra la alarma un punto.</p>`,
         },
         {
           id: 'pedir-en-claro-en-vez-de-protestar',
