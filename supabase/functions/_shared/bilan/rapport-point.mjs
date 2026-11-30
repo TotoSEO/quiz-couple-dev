@@ -18,10 +18,18 @@
 import * as C from './coeur.mjs';
 import * as R from './rapport.mjs';
 
-// La couleur d'ouverture de chaque chapitre.
+// La couleur de chaque chapitre (les couleurs de la charte, TEINTES de
+// rapport.mjs), jamais deux fois la même à la suite.
 export const TEINTES_POINT = {
-  securite: 'brique', essentiel: 'nuit', climat: 'marine', besoins: 'prune', disputes: 'ocre',
-  equilibre: 'foret', attachement: 'violet', retient: 'ardoise', plan: 'framboise', deux: 'encre', methode: 'nuit',
+  securite: 'ambre', essentiel: 'violet', climat: 'sarcelle', besoins: 'rose', disputes: 'nuit',
+  equilibre: 'aubergine', attachement: 'violet', retient: 'sarcelle', plan: 'rose', deux: 'nuit', methode: 'aubergine',
+};
+// Le personnage de la personne dans chaque ouverture : des poses calmes, le
+// point peut porter une mauvaise nouvelle ; en cas d'alerte, toujours au
+// repos.
+const POSES_POINT = {
+  securite: 'repos', essentiel: 'salut', climat: 'repos', besoins: 'mignon', disputes: 'repos', equilibre: 'salut',
+  attachement: 'mignon', retient: 'repos', plan: 'salut', deux: 'salut', methode: 'repos',
 };
 
 // d : { lang, finiLe, a: { prenom, genre, reponses }, b: { prenom, genre } }
@@ -42,6 +50,10 @@ export function rapportPointHtml(d, TP, o) {
   const nomA = (d.a && d.a.prenom) || '';
   const nomB = (d.b && d.b.prenom) || '';
   const RT = TP.rapport || {};
+  // Le personnage de la personne (la rose pour une femme, le violet pour un
+  // homme, la rose sans genre), et le logo.
+  const perso = R.personnageDe(genre, 'rose');
+  const logo = o.logo || R.LOGO;
 
   // ── Les textes ──
   function brut(chemin) {
@@ -91,14 +103,17 @@ export function rapportPointHtml(d, TP, o) {
   function chapitre(cle, contenu, intro) {
     const teinte = TEINTES_POINT[cle] || 'nuit';
     const num = String(numeroDe(cle)).padStart(2, '0');
-    return '<section class="rap-chap rap-chap--' + cle + ' rpt-chap" data-chap="' + cle + '">'
+    const dessin = R.personnage(o, perso, alerte ? 'repos' : (POSES_POINT[cle] || 'repos'));
+    return '<section class="rap-chap rap-teinte--' + teinte + ' rpt-chap rap-chap--' + cle + '" data-chap="' + cle + '">'
       + '<div class="rpt-tete">'
       + '<header class="rap-ouv rap-ouv--' + teinte + '" data-chap="ouv-' + cle + '">'
-      + '<div class="rap-ouv-deco" aria-hidden="true"><svg viewBox="0 0 300 300" preserveAspectRatio="xMaxYMax slice"><circle cx="210" cy="190" r="150" class="rap-ouv-cercle"/><circle cx="260" cy="120" r="150" class="rap-ouv-cercle"/><circle cx="235" cy="155" r="70" class="rap-ouv-cercle rap-ouv-cercle--plein"/></svg></div>'
-      + '<p class="rap-ouv-num" aria-hidden="true">' + num + '</p>'
-      + '<div class="rap-ouv-texte"><h2 class="rap-ouv-titre">' + tx('chapitres.' + cle) + '</h2>'
+      + '<div class="rap-ouv-texte"><p class="rap-ouv-num" aria-hidden="true">' + num + '</p>'
+      + '<h2 class="rap-ouv-titre">' + tx('chapitres.' + cle) + '</h2>'
       + (brut('ouvertures.' + cle) ? '<p class="rap-ouv-accroche">' + tx('ouvertures.' + cle) + '</p>' : '')
-      + '</div></header>'
+      + '</div>'
+      + '<div class="rap-ouv-scene" aria-hidden="true"><span class="rap-ouv-disque"></span>'
+      + R.etincelle('or', 'left:.9em;top:1.4em') + R.etincelle('blanc', 'left:3.2em;top:3.4em;font-size:.7em')
+      + (dessin ? '<div class="rap-ouv-persos">' + dessin + '</div>' : '') + '</div></header>'
       + (intro ? '<p class="rap-chap-intro rpt-intro">' + intro + '</p>' : '')
       + '</div>'
       + '<div class="rap-chap-corps' + (intro ? ' rpt-corps--suite' : '') + '">'
@@ -135,20 +150,21 @@ export function rapportPointHtml(d, TP, o) {
 
   // ── La couverture ──
   const taille = R.tailleCouverture(nomA, '');
+  const persoCouv = R.personnage(o, perso, alerte ? 'repos' : 'salut');
   const couverture = '<section class="rap-couv rpt-couv" data-chap="couverture">'
-    + '<div class="rap-couv-deco" aria-hidden="true"><svg viewBox="0 0 400 400" preserveAspectRatio="xMaxYMin slice">'
-    + '<circle cx="250" cy="170" r="150" class="rap-couv-rond rap-couv-rond--violet"/>'
-    + '<circle cx="250" cy="170" r="110" class="rap-couv-rond rap-couv-rond--blanc"/>'
-    + '</svg></div>'
+    + '<div class="rap-couv-haut"><p class="rap-couv-marque"><img class="rap-couv-logo" src="' + R.esc(logo) + '" alt="" width="42" height="42"><span>Quiz Couple</span></p>'
+    + '<p class="rap-couv-sur">' + tx('surtitre') + '</p></div>'
+    + '<div class="rap-couv-scene" aria-hidden="true"><span class="rap-couv-disque"></span>'
+    + R.etincelle('or', 'left:16%;top:16%') + R.etincelle('rose', 'right:17%;top:12%;font-size:1.3em') + R.etincelle('blanc', 'left:26%;top:44%;font-size:.8em')
+    + (persoCouv ? '<div class="rap-couv-persos">' + persoCouv + '</div>' : '') + '</div>'
     + '<div class="rap-couv-corps">'
-    + '<p class="rap-couv-sur">' + tx('surtitre') + '</p>'
     + '<h1 class="rap-couv-noms rap-couv-noms--' + taille + '"><span class="rap-couv-nom">' + R.esc(nomA) + '</span></h1>'
     + '<p class="rap-couv-solo">' + tx('couverture.avec') + '</p>'
     + '<div class="rpt-couv-etat rpt-couv-etat--' + analyse.etat + '"><p class="rpt-couv-etat-lib">' + tx('couverture.etat') + '</p>'
     + '<p class="rpt-couv-etat-titre">' + tx('etats.' + analyse.etat + '.titre') + '</p></div>'
     + '<p class="rap-couv-date">' + tx('couverture.date', { date: R.dateLongue(d.finiLe, lang) }) + '</p>'
     + '</div>'
-    + '<div class="rap-couv-pied"><p class="rap-couv-marque">Quiz Couple</p><p class="rap-couv-conf">' + tx('couverture.confidentiel') + '</p></div>'
+    + '<div class="rap-couv-pied"><p class="rap-couv-conf">' + tx('couverture.confidentiel') + '</p></div>'
     + '</section>';
 
   // ── Votre sécurité d'abord (en cas d'alerte) ──
@@ -357,15 +373,15 @@ export function rapportPointHtml(d, TP, o) {
   const sources = brut('methode.sources');
   const chapMethode = chapitre('methode',
     '<ul class="rap-puces">' + (Array.isArray(sources) ? sources : []).map((t) => '<li>' + txs(t) + '</li>').join('') + '</ul>'
-    + '<div class="rap-encadre rap-encadre--doux"><p>' + tx('methode.avertissement') + '</p><p>' + tx('methode.confidentialite') + '</p></div>'
-    + (o.editeur ? '<p class="rap-editeur">' + R.esc(o.editeur) + '</p>' : ''),
+    + '<div class="rap-encadre rap-encadre--doux"><p>' + tx('methode.avertissement') + '</p><p>' + tx('methode.confidentialite') + '</p></div>',
     tx('methode.intro'));
 
   const parCle = {
     securite: chapSecurite, essentiel, climat: chapClimat, besoins: chapBesoins, disputes: chapDisputes,
     equilibre: chapEquilibre, attachement: chapAttachement, retient: chapRetient, plan: chapPlan, deux: chapDeux, methode: chapMethode,
   };
-  const corps = couverture + analyse.chapitres.map((c) => parCle[c] || '').join('');
+  const corps = R.DEFS + couverture + analyse.chapitres.map((c) => parCle[c] || '').join('')
+    + R.quatrieme(o, R.personnage(o, perso, alerte ? 'repos' : 'salut'), logo);
   const html = '<div class="rap rap--' + format + ' rap--solo rap--point" lang="' + R.esc(lang) + '">' + corps + '</div>';
   return { html, analyse, chapitres: ['couverture', ...analyse.chapitres] };
 }

@@ -616,6 +616,7 @@
       "garde": "Ce rapport reste en ligne pendant six mois. Son lien est dans l'e-mail que vous avez reçu après le paiement."
     },
     "rappel": "D'après l'astrologie, à lire comme un jeu : ce rapport ne prédit rien.",
+    "dos": "Gardez ce rapport et relisez-le ensemble dans un an.",
     "credits": "Positions des planètes calculées avec astronomy-engine (Don Cross, licence MIT). Constellations dessinées d'après d3-celestial (Olaf Frohn, licence BSD).",
     "haut": "Haut du rapport"
   }

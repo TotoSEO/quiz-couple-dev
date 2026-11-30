@@ -18,7 +18,7 @@ import path from 'node:path';
 import { createRequire } from 'node:module';
 import { lancer } from './navigateur.mjs';
 import { couple, point } from './exemples.mjs';
-import { feuilleEnLigne, textes, textesPoint, RACINE } from './document.mjs';
+import { feuilleEnLigne, textes, textesPoint, RACINE, logoEnLigne, personnages } from './document.mjs';
 import { rapportHtml } from '../supabase/functions/_shared/bilan/rapport.mjs';
 import { rapportPointHtml } from '../supabase/functions/_shared/bilan/rapport-point.mjs';
 import { couperPour } from './cesure.mjs';
@@ -56,8 +56,8 @@ const LARGEUR = 240;
 
 function documentApercu(lang, html) {
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><style>${feuilleEnLigne()}
-html, body { margin: 0; background: #fff; }
-.feuille { width: 210mm; height: 297mm; box-sizing: border-box; overflow: hidden; position: relative; background: #fff; }
+html, body { margin: 0; background: #fcf6f3; }
+.feuille { width: 210mm; height: 297mm; box-sizing: border-box; overflow: hidden; position: relative; background: #fcf6f3; }
 .feuille--marges { padding: 16mm 16mm 18mm; }
 .feuille .rap-chap { break-before: auto; }
 </style></head><body>${html}</body></html>`;
@@ -68,7 +68,7 @@ html, body { margin: 0; background: #fff; }
 // page.
 async function apercuPoint(navigateur, lang) {
   const d = point({ lang, graine: 31, biais: 0.4, genres: ['f', 'h'], prenoms: COUPLES[lang], autres: { pd2: 3, pp1: 2, pp2: 1 } });
-  const r = rapportPointHtml(d, textesPoint(lang), { format: 'pdf', couper: couperPour(lang) });
+  const r = rapportPointHtml(d, textesPoint(lang), { format: 'pdf', couper: couperPour(lang), logo: logoEnLigne(), ...personnages() });
   const page = await navigateur.newPage({ viewport: { width: 794, height: 1123 }, deviceScaleFactor: 1.5 });
   await page.setContent(documentApercu(lang, r.html), { waitUntil: 'load' });
   await page.evaluate(() => document.fonts.ready);
@@ -109,7 +109,7 @@ async function principal() {
       if (seulPoint) continue;
       const d = couple({ lang, graine: 13, pareil: 0.58, voisin: 0.27, climat: 0.82, prenoms: COUPLES[lang], genres: ['f', 'h'] });
       const { T, Q } = textes(lang);
-      const r = rapportHtml(d, T, Q, { format: 'pdf', couper: couperPour(lang) });
+      const r = rapportHtml(d, T, Q, { format: 'pdf', couper: couperPour(lang), logo: logoEnLigne(), ...personnages() });
       console.log(`${lang} : alignement ${r.analyse.global} %, climat ${r.analyse.meteo} %, ${r.analyse.compte.bloquants} bloquant(s)`);
       const page = await navigateur.newPage({ viewport: { width: 794, height: 1123 }, deviceScaleFactor: 1.5 });
       // Une feuille par aperçu : la couverture telle quelle, chaque chapitre

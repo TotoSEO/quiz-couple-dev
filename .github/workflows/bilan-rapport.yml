@@ -38,6 +38,8 @@ jobs:
             bilan
             supabase/functions/_shared/bilan
             public/fonts/bilan
+            public/bilan/marque
+            reseaux/charte
             fr
             en
             es

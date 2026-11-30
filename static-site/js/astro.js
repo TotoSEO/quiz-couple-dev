@@ -569,7 +569,15 @@
       s.src = '/js/astro-rapport.js' + v; s.onload = ok; s.onerror = ko;
       document.head.appendChild(s);
     });
-    return Promise.all([css, js]);
+    // Les personnages de Quiz Couple, pour la dernière page du rapport ; sans
+    // eux, le rapport s'affiche quand même.
+    var persos = new Promise(function (ok) {
+      if (typeof window.mascotte === 'function') return ok();
+      var s = document.createElement('script');
+      s.src = '/js/mascottes.js' + v; s.onload = ok; s.onerror = ok;
+      document.head.appendChild(s);
+    });
+    return Promise.all([css, js, persos]);
   }
   function ouvrirRapport(id, jeton, apresPaiement) {
     page.classList.add('as-mode-rapport');

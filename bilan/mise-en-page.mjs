@@ -38,6 +38,14 @@ export function verifierDansLaPage(hauteurPagePx) {
   };
   const dansSvg = (el) => !!el.closest('svg');
   const estLigne = (el) => getComputedStyle(el).display.startsWith('inline') && getComputedStyle(el).display !== 'inline-block' && getComputedStyle(el).display !== 'inline-flex' && getComputedStyle(el).display !== 'inline-grid';
+  // Un élément en display: contents n'a pas de boîte : ses enfants sont posés
+  // dans celle de son parent (la valeur d'une barre de la carte des domaines).
+  const sansBoite = (el) => getComputedStyle(el).display === 'contents';
+  const conteneur = (el) => {
+    let p = el.parentElement;
+    while (p && p !== racine && sansBoite(p)) p = p.parentElement;
+    return p;
+  };
 
   // 1. Les textes restent dans leur boîte.
   const marcheur = document.createTreeWalker(racine, NodeFilter.SHOW_TEXT);
@@ -46,7 +54,7 @@ export function verifierDansLaPage(hauteurPagePx) {
     if (!n.textContent.trim()) continue;
     let boite = n.parentElement;
     if (!boite || dansSvg(boite)) continue;
-    while (boite && boite !== racine && estLigne(boite)) boite = boite.parentElement;
+    while (boite && boite !== racine && (estLigne(boite) || sansBoite(boite))) boite = boite.parentElement;
     const c = contenu(boite);
     // En hauteur, le dessin des lettres dépasse la ligne quand l'interligne
     // est serré (titres en interligne 1) : on tolère un tiers de corps.
@@ -68,8 +76,9 @@ export function verifierDansLaPage(hauteurPagePx) {
     if (dansSvg(el) && el.tagName.toLowerCase() !== 'svg') continue;
     const cs = getComputedStyle(el);
     if (cs.display === 'none' || cs.position === 'absolute' || cs.position === 'fixed') continue;
-    if (el.classList.contains('rap-couv') || el.classList.contains('rap-ouv')) continue; // pleine page, jusqu'aux bords de la feuille
-    const parent = el.parentElement;
+    if (el.classList.contains('rap-couv') || el.classList.contains('rap-ouv') || el.classList.contains('rap-dos')) continue; // pleine page, jusqu'aux bords de la feuille
+    if (cs.display === 'contents') continue;
+    const parent = conteneur(el);
     if (!parent || estLigne(el)) continue;
     const r = el.getBoundingClientRect();
     if (r.width === 0 && r.height === 0) continue;
@@ -105,7 +114,7 @@ export function verifierDansLaPage(hauteurPagePx) {
   // 4. Un bloc insécable ne dépasse pas une page.
   if (hauteurPagePx) {
     for (const el of racine.querySelectorAll('*')) {
-      if (el.classList.contains('rap-couv') || el.classList.contains('rap-ouv') || dansSvg(el)) continue;
+      if (el.classList.contains('rap-couv') || el.classList.contains('rap-ouv') || el.classList.contains('rap-dos') || dansSvg(el)) continue;
       const cs = getComputedStyle(el);
       if (cs.breakInside !== 'avoid' && cs.pageBreakInside !== 'avoid') continue;
       const h = el.getBoundingClientRect().height;
@@ -128,8 +137,22 @@ export function verifierDansLaPage(hauteurPagePx) {
   for (const f of document.fonts) {
     if (f.status === 'error') pbs.push({ type: 'police', detail: f.family + ' ' + f.style + ' ' + f.weight });
   }
-  if (!document.fonts.check('500 16px "QC Fraunces"') || !document.fonts.check('400 16px "QC Inter"')) {
-    pbs.push({ type: 'police', detail: 'Fraunces ou Inter non chargée' });
+  // Les polices de la charte (30 novembre 2026) : Fredoka pour les titres et
+  // les chiffres, Inter pour le texte, Playfair en italique pour les
+  // questions. Fredoka et Inter servent toujours ; chaque police que demande
+  // un texte du rapport doit s'être chargée.
+  const chargees = new Set();
+  for (const f of document.fonts) if (f.status === 'loaded') chargees.add(f.family.replace(/["']/g, ''));
+  const demandees = new Set(['QC Fredoka', 'QC Inter']);
+  const lecteur = document.createTreeWalker(racine, NodeFilter.SHOW_TEXT);
+  while (lecteur.nextNode()) {
+    const el = lecteur.currentNode.parentElement;
+    if (!el || !lecteur.currentNode.textContent.trim() || dansSvg(el)) continue;
+    const premiere = getComputedStyle(el).fontFamily.split(',')[0].trim().replace(/["']/g, '');
+    if (premiere.startsWith('QC ')) demandees.add(premiere);
+  }
+  for (const famille of demandees) {
+    if (!chargees.has(famille)) pbs.push({ type: 'police', detail: famille + ' non chargée' });
   }
   return pbs;
 }

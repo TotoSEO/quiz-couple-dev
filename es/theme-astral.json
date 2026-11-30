@@ -616,6 +616,7 @@
       "garde": "Este informe sigue en línea durante seis meses. Su enlace está en el correo que recibisteis después del pago."
     },
     "rappel": "Según la astrología, para leer como un juego: este informe no predice nada.",
+    "dos": "Guardad este informe y releedlo dentro de un año.",
     "credits": "Posiciones de los planetas calculadas con astronomy-engine (Don Cross, licencia MIT). Constelaciones dibujadas a partir de d3-celestial (Olaf Frohn, licencia BSD).",
     "haut": "Volver arriba"
   }

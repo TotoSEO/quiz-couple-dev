@@ -4,10 +4,14 @@
 // l'impression), les marges A4 et le pied de page dans la langue du rapport.
 // La couverture (première page) n'a ni marge ni pied de page ; depuis le
 // 20 octobre 2026, l'ouverture d'un chapitre est un bloc en haut de sa
-// première page, dans les marges, plus une page pleine à part.
+// première page, dans les marges, plus une page pleine à part. Depuis le
+// 30 novembre 2026, la feuille entière est du papier crème de la charte, les
+// personnages et le logo sont dans le document, et chaque chapitre a son
+// onglet et son pied de page (styleDePage de rapport.mjs).
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { rapportHtml, styleDePage } from '../supabase/functions/_shared/bilan/rapport.mjs';
 import { rapportPointHtml, styleDePagePoint } from '../supabase/functions/_shared/bilan/rapport-point.mjs';
@@ -17,6 +21,27 @@ const ici = path.dirname(fileURLToPath(import.meta.url));
 export const RACINE = path.resolve(ici, '..');
 const BILAN = path.join(RACINE, 'supabase', 'functions', '_shared', 'bilan');
 const POLICES = path.join(RACINE, 'public', 'fonts', 'bilan');
+const MARQUE = path.join(RACINE, 'public', 'bilan', 'marque');
+
+// Les deux personnages de la charte (le même fichier que le site sert en
+// /js/mascottes.js) et le logo, en data: URI : rien ne se charge pendant
+// l'impression. Sans le fichier des personnages, le rapport sort sans eux.
+let charte = null;
+export function personnages() {
+  if (charte === null) {
+    try {
+      charte = createRequire(import.meta.url)(path.join(RACINE, 'reseaux', 'charte', 'mascottes.js'));
+    } catch (e) {
+      charte = false;
+    }
+  }
+  return charte ? { mascotte: charte.mascotte, poses: charte.POSES } : {};
+}
+let logoCache = null;
+export function logoEnLigne() {
+  if (!logoCache) logoCache = 'data:image/png;base64,' + fs.readFileSync(path.join(MARQUE, 'logo-quiz-couple.png')).toString('base64');
+  return logoCache;
+}
 
 // Les mentions de l'éditeur, en bas de la dernière page.
 export const EDITEUR = 'Quiz Couple · quiz-couple.com · Visibilitea, entreprise individuelle · 4 rue de Bruges, 67000 Strasbourg · SIRET 940 106 800 00011';
@@ -52,15 +77,23 @@ export function feuilleEnLigne() {
 // Les marges du PDF, en millimètres : reprises par le contrôle du PDF.
 export const MARGES = { haut: 16, droite: 16, bas: 18, gauche: 16 };
 
+// Le papier crème de la charte sur toute la feuille, marges comprises ; le
+// pied de page ; et la forme des onglets de chapitre sur la tranche droite
+// (leur couleur, leur numéro et leur hauteur viennent de styleDePage). Le
+// numéro de l'onglet est le seul texte hors des marges, et le contrôle du
+// PDF le sait (controle-pdf.mjs).
 function regleDePage(stylePied) {
   const m = MARGES;
-  const pied = 'font-family: "QC Inter", Helvetica, Arial, sans-serif; font-size: 7.5pt; color: #85798b; vertical-align: top; padding-top: 5mm;';
-  return `@page { size: A4; margin: ${m.haut}mm ${m.droite}mm ${m.bas}mm ${m.gauche}mm;
+  const pied = 'font-family: "QC Inter", Helvetica, Arial, sans-serif; font-size: 7.5pt; font-weight: 600; color: #735a68; vertical-align: top; padding-top: 5mm;';
+  return `@page { size: A4; margin: ${m.haut}mm ${m.droite}mm ${m.bas}mm ${m.gauche}mm; background: #fcf6f3;
   @bottom-left { ${pied} }
-  @bottom-right { content: counter(page) " / " counter(pages); ${pied} text-align: right; } }
-@page :first { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+  @bottom-right { content: counter(page) " / " counter(pages); ${pied} text-align: right; }
+  @right-top { content: none; width: 10mm; height: 14mm; margin-left: ${m.droite - 10}mm; color: #fff; text-align: center; vertical-align: middle;
+    font-family: "QC Fredoka", "QC Inter", Arial, sans-serif; font-size: 8.5pt; font-weight: 600; border-radius: 3.5mm 0 0 3.5mm; } }
+@page :first { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } @right-top { content: none; } }
+@page rap-dos { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } @right-top { content: none; } }
 ${stylePied}
-html, body { margin: 0; padding: 0; background: #fff; }`;
+html, body { margin: 0; padding: 0; background: #fcf6f3; }`;
 }
 
 // donnees : ce que rend l'action « resultat » (lang, situation, a, b, finiLe,
@@ -73,15 +106,15 @@ export function documentPdf(donnees) {
   let pied;
   if (donnees.formule === 'point') {
     const TP = textesPoint(lang);
-    r = rapportPointHtml(donnees, TP, { format: 'pdf', couper: couperPour(lang), editeur: EDITEUR });
+    r = rapportPointHtml(donnees, TP, { format: 'pdf', couper: couperPour(lang), editeur: EDITEUR, logo: logoEnLigne(), ...personnages() });
     titre = (TP.rapport && TP.rapport.surtitre ? TP.rapport.surtitre + ' · ' : '') + donnees.a.prenom;
     pied = styleDePagePoint(TP);
   } else {
     const { T, Q } = textes(lang);
-    r = rapportHtml(donnees, T, Q, { format: 'pdf', couper: couperPour(lang), editeur: EDITEUR });
+    r = rapportHtml(donnees, T, Q, { format: 'pdf', couper: couperPour(lang), editeur: EDITEUR, logo: logoEnLigne(), ...personnages() });
     titre = (T.rapport && T.rapport.surtitre ? T.rapport.surtitre + ' · ' : '') + donnees.a.prenom
       + (donnees.mode === 'solo' ? '' : ' & ' + donnees.b.prenom);
-    pied = styleDePage(T);
+    pied = styleDePage(T, r.chapitres);
   }
   const html = `<!doctype html>
 <html lang="${esc(lang)}"><head><meta charset="utf-8"><title>${esc(titre)}</title>
