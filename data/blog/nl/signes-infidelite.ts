@@ -91,8 +91,8 @@ const article: BlogArticleData = {
         {
           id: 'stap-3-trek-je-conclusies',
           title: "Stap 3: trek je conclusies uit het antwoord",
-          content: `<p>Kloppen de verklaringen, dan wordt de twijfel zelf het werk: je onzekerheid, jullie communicatie, en dat is mooi werk voor een stel. Ontwijkt het antwoord of draait het de rollen om, dan heb je nog geen bewijs, maar wel belangrijke informatie over hoe open je partner is, en je hebt het recht daar een hoofdonderwerp van te maken. En komt de waarheid naar boven: pijnlijk, maar je krijgt eindelijk de macht terug om te beslissen, en die was van jou.</p>
-<p>Hoe het ook afloopt, onthoud dit: langdurige twijfel is geen leefbare toestand. Je hebt recht op een relatie waarin je geen detective hoeft te zijn. Dat recht hangt niet af van wat je partner wel of niet heeft gedaan, het hoort bij de basis. En roept het antwoord uiteindelijk de vraag op hoe het verder moet, dan verdient de keuze tussen <a href="/nl/blog/relatie-stoppen-of-doorgaan/">stoppen of toch doorgaan</a> dezelfde eerlijkheid.</p>
+          content: `<p>Kloppen de verklaringen, dan wordt de twijfel zelf het werk: je onzekerheid, jullie communicatie, en dat is mooi werk voor een stel. Ontwijkt het antwoord of draait het de rollen om, dan heb je nog geen bewijs, maar wel belangrijke informatie over hoe open je partner is, en je hebt het recht daar een hoofdonderwerp van te maken. En komt de waarheid naar boven: pijnlijk, maar je krijgt eindelijk <a href="/nl/blog/relatie-stoppen-of-doorgaan/">de macht terug om te beslissen</a>, en die was van jou.</p>
+<p>Hoe het ook afloopt, onthoud dit: langdurige twijfel is geen leefbare toestand. Je hebt recht op een relatie waarin je geen detective hoeft te zijn. Dat recht hangt niet af van wat je partner wel of niet heeft gedaan, het hoort bij de basis.</p>
 <div class="blog-cta">
 <p class="blog-cta-titre">Zet je twijfel op een rij, vóór het gesprek</p>
 <p class="blog-cta-texte">Een reeks vragen loopt de concrete veranderingen in je relatie langs, echte signalen tegenover losse indrukken, en laat zien of je ongerustheid gegrond is of dat de twijfel zichzelf voedt.</p>

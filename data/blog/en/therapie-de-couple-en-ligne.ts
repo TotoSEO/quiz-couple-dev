@@ -24,7 +24,7 @@ const article: BlogArticleData = {
     {
       id: "how-it-works",
       title: "How it works",
-      content: `<p>You book with a therapist who offers video, either directly or through a platform. At the agreed time, you connect, and the session runs as it would in an office: they ask questions, have you go back over an argument in slow motion, stop the spirals, give exercises. If you want to see what a session looks like in detail, it's in the article on <a href="/en/blog/what-happens-in-couples-therapy/">what happens in couples therapy</a>.</p>
+      content: `<p>You book with a therapist who offers video, either directly or through a platform. At the agreed time, you connect, and <a href="/en/blog/what-happens-in-couples-therapy/">the session runs as it would in an office</a>: they ask questions, have you go back over an argument in slow motion, stop the spirals, give exercises.</p>
 <p>There are two ways to set up. <strong>Both of you in front of the same screen</strong>, side by side on the sofa, is what looks most like the office. <strong>Each on your own device</strong>, in two rooms or two cities, is what makes therapy possible for a couple living apart, or when one of you travels for work.</p>
 <p>Some platforms also offer messaging, between sessions or instead of them. It's more flexible, but it isn't the same thing: couples therapy plays out largely in what happens live, in the tone, in the silences, in the way one looks at the other while they speak. A written exchange loses almost all of that.</p>`,
     },
@@ -48,10 +48,10 @@ const article: BlogArticleData = {
       title: "Who it's the best option for",
       content: `<ul>
 <li><strong>Couples far from the cities:</strong> when the nearest couples therapist is an hour's drive away, video changes everything.</li>
-<li><strong>Long-distance couples:</strong> each on your own screen, in two cities, it's the only way to see someone together. For those couples, the site also has <a href="/en/long-distance-relationship-quiz/">a test to take each on your own phone</a>, which gives you an idea of where you stand.</li>
+<li><strong><a href="/en/long-distance-relationship-quiz/">Long-distance couples</a>:</strong> each on your own screen, in two cities, it's the only way to see someone together.</li>
 <li><strong>Parents of young children:</strong> no babysitter to find, the session fits in after bedtime.</li>
-<li><strong>The one who refuses the office:</strong> for some people, talking from home is less intimidating than walking into a therapist's office. When <a href="/en/blog/partner-refuses-couples-therapy/">your partner refuses therapy</a>, video is often the compromise that goes through.</li>
-<li><strong>Small budgets:</strong> video opens the door to therapists based where rates are lower. The ranges are in the article on <a href="/en/blog/couples-therapy-cost/">the cost of couples therapy</a>.</li>
+<li><strong>The one who refuses the office:</strong> for some people, talking from home is less intimidating than walking into a therapist's office. When your partner <a href="/en/blog/partner-refuses-couples-therapy/">refuses therapy</a>, video is often the compromise that goes through.</li>
+<li><strong>Small budgets:</strong> video opens the door to therapists based where <a href="/en/blog/couples-therapy-cost/">rates are lower</a>.</li>
 </ul>`,
     },
     {
@@ -75,7 +75,6 @@ const article: BlogArticleData = {
 <p><strong>Side by side, not face to face.</strong> If you're in front of the same screen, sit on the same sofa, close enough for the therapist to see you both. And look at each other when you speak to each other, not at the camera.</p>
 <p><strong>A good connection.</strong> It sounds silly. But a connection that drops just as one of you finally says something difficult can wreck everything.</p>
 <p><strong>Ten minutes afterwards.</strong> In an office, you have the journey home to come back down. Over video, you close the laptop and you're in the kitchen. Take the time to go for a walk, or just to sit for five minutes, before going back to normal life.</p>
-<p>And if you're not at the stage of looking for a therapist yet, if you first want to know what you'd have to talk about, the site offers <a href="/en/relationship-assessment/" data-bilan-src="article-therapie">an online relationship assessment, 100 questions each on your own phone</a>, with a report that compares your answers. For a couple that's hesitating, it's a first step that costs next to nothing.</p>
 <a href="/en/blog/couples-therapy/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Couples therapy: how it works, what it costs, and where to start</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

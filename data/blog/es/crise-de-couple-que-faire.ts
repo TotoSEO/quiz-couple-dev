@@ -30,9 +30,9 @@ const article: BlogArticleData = {
 <li><strong>El silencio ha ocupado el sitio:</strong> habláis de los niños y de la compra, y ya.</li>
 <li><strong>El desprecio se cuela:</strong> suspiros, sarcasmo, ojos en blanco. Es la señal más preocupante, mucho más que los gritos.</li>
 <li><strong>Os evitáis:</strong> uno llega más tarde, el otro se acuesta antes.</li>
-<li><strong>La idea de irse está ahí:</strong> no todos los días, pero cada vez más, en uno de los dos por lo menos.</li>
+<li><strong><a href="/es/test-es-el-final-de-mi-relacion/">La idea de irse está ahí</a>:</strong> no todos los días, pero cada vez más, en uno de los dos por lo menos.</li>
 </ul>
-<p>Si reconoces tres de estos cinco puntos, estáis en crisis. No es una catástrofe, es información. Y si dudas de la gravedad, <a href="/es/test-es-el-final-de-mi-relacion/">las señales de que una relación está llegando a su fin</a> ayudan a distinguir un bache de otra cosa.</p>`,
+<p>Si reconoces tres de estos cinco puntos, estáis en crisis. No es una catástrofe, es información.</p>`,
     },
     {
       id: "paso-1-dejar-de-haceros-dano",
@@ -65,20 +65,20 @@ const article: BlogArticleData = {
 <li><strong>La rutina:</strong> nada grave, pero tampoco nada. Años de convivencia agradable, y un día uno de los dos se aburre.</li>
 <li><strong>Un desacuerdo de fondo:</strong> un hijo o no, una ciudad u otra, la familia política.</li>
 </ul>
-<p>Para encontrar la vuestra, hay que hacerse la pregunta cada uno por su lado, y luego comparar. Eso es precisamente lo que hace <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-therapie">la evaluación de pareja de la web: cien preguntas, cada uno en su móvil</a>, y un informe que enseña ámbito por ámbito dónde coincidís y dónde se atasca. Para muchas parejas en crisis, ver en blanco y negro que el desacuerdo es sobre dos temas, y no sobre todo, ya es un alivio.</p>`,
+<p>Para encontrar la vuestra, hay que <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-therapie">hacerse la pregunta cada uno por su lado</a>, y luego comparar. Para muchas parejas en crisis, ver en blanco y negro que el desacuerdo es sobre dos temas, y no sobre todo, ya es un alivio.</p>`,
     },
     {
       id: "paso-4-daros-un-plazo",
       title: "Paso 4: daros un plazo",
       content: `<p>Una pareja en crisis repite muchas veces la ruptura en cada discusión. «Si es así, me voy.» Y cada uno vive con esa amenaza sobre la cabeza, lo que hace imposible cualquier conversación.</p>
-<p>Lo que ayuda mucho es <strong>fijar un plazo entre los dos</strong>. Tres meses, por ejemplo, durante los que nadie habla de irse, y durante los que lo intentáis en serio: las reglas del paso 1, una conversación tranquila a la semana, quizá unos <a href="/es/blog/ejercicios-terapia-de-pareja/">ejercicios de terapia de pareja para hacer en casa</a>. Y al final del plazo, un balance de verdad: ¿va mejor, un poco, nada?</p>
+<p>Lo que ayuda mucho es <strong>fijar un plazo entre los dos</strong>. Tres meses, por ejemplo, durante los que nadie habla de irse, y durante los que lo intentáis en serio: las reglas del paso 1, una conversación tranquila a la semana, quizá unos <a href="/es/blog/ejercicios-terapia-de-pareja/">ejercicios para hacer en casa</a>. Y al final del plazo, un balance de verdad: ¿va mejor, un poco, nada?</p>
 <p>Eso quita la amenaza, y da un marco. Muchas parejas descubren que en tres meses sin el miedo a la ruptura, consiguen volver a hablarse.</p>`,
     },
     {
       id: "paso-5-pedir-ayuda",
       title: "Paso 5: pedir ayuda cuando ya no podéis solos",
       content: `<p>Hay un momento en que lo que se hace en casa ya no basta: cuando cada conversación tranquila acaba en discusión, cuando una infidelidad lo bloquea todo, cuando uno de los dos ya no consigue hablar sin que el otro se cierre. En ese momento, <a href="/es/test-terapia-de-pareja/">un terapeuta de pareja</a> no es reconocer un fracaso, es un árbitro en un partido en el que ya no veis el campo.</p>
-<p>Según una revisión de los estudios publicada en 2012, <strong>alrededor de siete parejas de cada diez están mejor al terminar una terapia</strong>. Y al contrario de lo que muchos temen, el terapeuta no busca culpables: frena las escaladas y hace que cada uno oiga lo que el otro lleva meses intentando decir. Cómo es, cuánto cuesta, cómo encontrar uno: todo está en la <a href="/es/blog/terapia-de-pareja/">guía sobre la terapia de pareja</a>. Y si el otro se niega, puedes <a href="/es/blog/terapia-de-pareja-solo/">empezar solo o sola</a>, eso ya cambia cosas entre los dos.</p>
+<p>Según una revisión de los estudios publicada en 2012, <strong>alrededor de <a href="/es/blog/terapia-de-pareja/">siete parejas de cada diez están mejor</a> al terminar una terapia</strong>. Y al contrario de lo que muchos temen, el terapeuta no busca culpables: frena las escaladas y hace que cada uno oiga lo que el otro lleva meses intentando decir. Y si el otro se niega, puedes <a href="/es/blog/terapia-de-pareja-solo/">empezar solo o sola</a>, eso ya cambia cosas entre los dos.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">La crisis de pareja en cifras</p>
 <ul class="blog-chiffres-grille">
@@ -91,15 +91,15 @@ const article: BlogArticleData = {
     {
       id: "paso-6-decidir",
       title: "Paso 6: decidir",
-      content: `<p>Al final del plazo, con terapeuta o sin él, hay que hacer balance. No «está todo arreglado», nunca lo está. Más bien: ¿nos hablamos mejor que hace tres meses? ¿Tenemos ganas de seguir intentándolo? ¿Ha hecho el otro su parte?</p>
-<p>Tres respuestas posibles. <strong>Va mejor</strong>: se sigue, con las reglas que han funcionado. <strong>Va un poco mejor, no lo bastante</strong>: os dais más tiempo, muchas veces con ayuda esta vez. <strong>Nada se ha movido, o uno de los dos no lo ha intentado</strong>: eso también es una respuesta, y merece mirarse de frente. El artículo sobre <a href="/es/blog/dejarlo-o-seguir-pareja/">las señales que dicen si hay que parar o seguir</a> puede ayudarte en ese momento.</p>
+      content: `<p>Al final del plazo, con terapeuta o sin él, hay que hacer balance. No «está todo arreglado», nunca lo está. Más bien: ¿nos hablamos mejor que hace tres meses? <a href="/es/blog/dejarlo-o-seguir-pareja/">¿Tenemos ganas de seguir intentándolo?</a> ¿Ha hecho el otro su parte?</p>
+<p>Tres respuestas posibles. <strong>Va mejor</strong>: se sigue, con las reglas que han funcionado. <strong>Va un poco mejor, no lo bastante</strong>: os dais más tiempo, muchas veces con ayuda esta vez. <strong>Nada se ha movido, o uno de los dos no lo ha intentado</strong>: eso también es una respuesta, y merece mirarse de frente.</p>
 <p>Una crisis atravesada entre los dos deja muchas veces una pareja más sólida, porque ahora sabe que puede discutir sin perderse. Y una crisis que termina en una separación decidida entre los dos, con calma, vale más que una pareja que se desgasta diez años más. En los dos casos, lo que cuenta es no quedarse en medio, sin decidir nada.</p>`,
     },
     {
       id: "si-tienes-miedo",
       title: "Si le tienes miedo",
-      content: `<p>Todo lo anterior supone dos personas que pueden hablar. Si tienes miedo de su reacción, si grita, rompe cosas, te vigila, te impide ver a los tuyos o te hace sentir que estás loca, eso no es una crisis de pareja. Y no es una terapia de pareja lo que necesitas.</p>
-<p>En España, el 016 atiende las 24 horas, de forma anónima y gratuita; en Latinoamérica, cada país tiene su línea de ayuda. Y si tienes dudas sobre lo que vives, <a href="/es/test-manipulacion-psicologica-pareja/">las señales de la manipulación y el control</a> permiten ponerle palabras, sin que nadie lo sepa.</p>
+      content: `<p>Todo lo anterior supone dos personas que pueden hablar. Si tienes miedo de su reacción, si grita, rompe cosas, te vigila, <a href="/es/test-manipulacion-psicologica-pareja/">te impide ver a los tuyos</a> o te hace sentir que estás loca, eso no es una crisis de pareja. Y no es una terapia de pareja lo que necesitas.</p>
+<p>En España, el 016 atiende las 24 horas, de forma anónima y gratuita; en Latinoamérica, cada país tiene su línea de ayuda.</p>
 <a href="/es/blog/terapia-de-pareja/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Terapia de pareja: cómo funciona, cuánto cuesta y por dónde empezar</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

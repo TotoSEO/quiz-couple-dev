@@ -46,13 +46,13 @@ const article: BlogArticleData = {
         {
           id: 'detektor-1-was-dich-verletzt',
           title: "Detektor 1: was dich am meisten verletzt",
-          content: `<p>Die dominante Sprache erkennt man weniger an dem, was Freude macht, als an dem, was WEHTUT, wenn es fehlt. Durchsuche deine wiederkehrenden Vorwürfe: «er sagt mir nie, dass...» (Worte), «wir verbringen keine Zeit mehr...» (Zeit), «ich mache hier alles...» (Hilfsbereitschaft), «er hat schon wieder vergessen...» (Geschenke), «wir berühren uns nicht mehr...» (Nähe). Dein Lieblingsvorwurf ist deine Sprache, die Hunger schreit.</p>`,
+          content: `<p><a href="/de/liebessprache-test-paar/">Die dominante Sprache</a> erkennt man weniger an dem, was Freude macht, als an dem, was WEHTUT, wenn es fehlt. Durchsuche deine wiederkehrenden Vorwürfe: «er sagt mir nie, dass...» (Worte), «wir verbringen keine Zeit mehr...» (Zeit), «ich mache hier alles...» (Hilfsbereitschaft), «er hat schon wieder vergessen...» (Geschenke), «wir berühren uns nicht mehr...» (Nähe). Dein Lieblingsvorwurf ist deine Sprache, die Hunger schreit.</p>`,
         },
         {
           id: 'detektor-2-was-du-gibst',
           title: "Detektor 2: was du spontan gibst",
           content: `<p>Wir schenken von Haus aus das, was wir gern bekommen würden. Wer ununterbrochen Komplimente macht, spricht «Worte». Wer Wochenenden organisiert, spricht «Zeit». Wer repariert, vorbereitet, regelt, spricht «Hilfsbereitschaft». Schau, was dein Partner dir am meisten gibt: Es ist nicht das, wovon er glaubt, dass du es willst, sondern SEINE Muttersprache, die er mit dir spricht, und das ist schon eine Erklärung.</p>
-<p>Macht die Übung jetzt für euch beide, im Kopf: deine Top 2, seine Top 2. Wenn ihr keine gemeinsame Sprache habt, hast du vermutlich gerade zehn Jahre Missverständnisse verstanden! Und wenn du ein ruhigeres Maß als die Intuition willst: Der <a href="/de/liebessprache-test-paar/">Test der Sprachen der Liebe</a> erstellt dein vollständiges Profil, Sprache für Sprache, natürlich jeder für sich.</p>
+<p>Macht die Übung jetzt für euch beide, im Kopf: deine Top 2, seine Top 2. Wenn ihr keine gemeinsame Sprache habt, hast du vermutlich gerade zehn Jahre Missverständnisse verstanden!</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 Das häufigste Missverständnis in Paaren</p>
 <p>Zwei Menschen, die sich sehr lieben, viel geben und sich beide ungeliebt fühlen. Er häuft die Hilfeleistungen (seine Sprache), sie wartet auf Worte (ihre): Er erschöpft sich, sie vertrocknet, und beide denken, sie geben mehr, als sie bekommen! Das ist kein Liebesproblem, das ist ein Wechselkursproblem: Jeder zahlt in einer Währung, die der andere nicht umrechnet.</p>
@@ -79,7 +79,7 @@ const article: BlogArticleData = {
           id: 'regel-3-ohne-scham-bitten',
           title: "Regel 3: man bittet ohne Scham",
           content: `<p>«Wenn du mir eine Freude machen willst, sag mir Dinge, das ist albern, aber es ist mein Ding.» Dieser Satz nimmt den folgenden Worten KEINEN Wert, entgegen der Legende! Der Mythos «wenn er mich lieben würde, wüsste er es» hat mehr Beziehungen getötet als echte Unvereinbarkeiten. Niemand errät eine Fremdsprache: Man bringt sie bei.</p>
-<p>Ein Rhythmus-Trick: Wählt jeder EINE Geste pro Woche in der Sprache des anderen, nur eine, aber bewusst. Nach einem Monat ist die Wirkung schon da. Es ist dasselbe Prinzip wie bei den <a href="/de/blog/fragen-um-sich-besser-kennenzulernen/">Fragen, um euch besser kennenzulernen</a>: bescheidene Regelmäßigkeit schlägt den großen Auftritt.</p>`,
+<p>Ein Rhythmus-Trick: Wählt jeder EINE Geste pro Woche in der Sprache des anderen, nur eine, aber bewusst. Nach einem Monat ist die Wirkung schon da.</p>`,
         },
       ],
     },

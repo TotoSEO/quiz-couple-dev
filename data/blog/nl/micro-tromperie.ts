@@ -28,7 +28,7 @@ const article: BlogArticleData = {
       content: `<p>De simpelste test om micro-cheating te herkennen is één vraag: <strong>zou dit gedrag hetzelfde blijven als jij erbij was?</strong> Wat iemand hetzelfde doet of jij er nu bij bent of niet, hoort bij een sociaal leven. Wat verandert zodra jij de kamer binnenkomt, is iets anders. Op basis daarvan de bekende voorbeelden:</p>
 <ul>
 <li><strong>Gerichte aandacht online:</strong> Steeds de foto’s van dezelfde persoon liken, al haar stories als eerste bekijken, met de regelmaat van een metronoom reageren. Eén like betekent niets, een vast patroon wel, en dat weet iedereen heel goed.</li>
-<li><strong>Gesprekken die verborgen blijven:</strong> Onschuldige gesprekken, die toch worden gewist. Een scherm dat wordt weggedraaid, een app die net iets te snel dichtgaat, meldingen die voor ÉÉN bepaald contact verborgen zijn. De inhoud is misschien onschuldig, het verbergen is dat nooit.</li>
+<li><strong>Gesprekken die verborgen blijven:</strong> Onschuldige gesprekken, die toch worden gewist. Een scherm dat wordt weggedraaid, een app die net iets te snel dichtgaat, <a href="/nl/blog/tekenen-van-vreemdgaan/">meldingen die voor ÉÉN bepaald contact verborgen zijn</a>. De inhoud is misschien onschuldig, het verbergen is dat nooit.</li>
 <li><strong>De ex op een laag pitje:</strong> Goed contact houden met een ex bestaat, en dat is gezond. Haar schrijven op de uren van de vertrouwelijke gesprekken, afspreken zonder het te vertellen, vergelijken (‘zij begreep me tenminste’): dat is iets anders. Het verschil tussen een vriendschap en een smeulend vuurtje is wat je er thuis over vertelt.</li>
 <li><strong>De datingmarkt openhouden:</strong> De dating-app die ‘niet verwijderd is, gewoon vergeten’, het profiel dat stilletjes actief blijft, de matches ‘voor het ego’. In een relatie een lijntje naar de datingmarkt openhouden, is een nooduitgang openhouden.</li>
 <li><strong>Vertrouwelijkheden op de verkeerde plek:</strong> De subtielste, en de ernstigste: aan iemand anders vertellen wat je je partner niet meer vertelt. Je twijfels, je relatieproblemen, je successen. Op de dag dat je partner niet meer degene is die alles als eerste hoort, is de emotionele ontrouw begonnen, wat er verder ook is.</li>
@@ -42,7 +42,7 @@ const article: BlogArticleData = {
 <p>Het verschil zit in twee woorden die we al tegenkwamen: het geheim en de regelmaat. Open en af en toe sociaal gedrag, dat is het leven. Hetzelfde gedrag, verborgen en steeds weer met dezelfde persoon, is een investering. En vind je het in jouw geval moeilijk om het onderscheid te maken, ga dan terug naar de test van het begin: wat zou er veranderen als jij in de kamer was? Het antwoord maakt het onderscheid vanzelf.</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 En je partner in de gaten houden om het te ‘checken’?</p>
-<p>Dat is dezelfde valkuil, andersom: de likes van de ander bijhouden, zijn volglijst uitpluizen, screenshots maken ‘voor het geval dat’. Dan beantwoord je mogelijke micro-cheating met micro-controle, en allebei beschadigen ze de relatie. Ben je zover, dan is de twijfel het echte onderwerp, niet de likes: leren onderscheiden <a href="/nl/blog/tekenen-van-vreemdgaan/">welke signalen van vreemdgaan zwaar wegen</a> en welke niets bewijzen, geeft je je rust veel beter terug dan controleren.</p>
+<p>Dat is dezelfde valkuil, andersom: de likes van de ander bijhouden, zijn volglijst uitpluizen, screenshots maken ‘voor het geval dat’. Dan beantwoord je mogelijke micro-cheating met micro-controle, en allebei beschadigen ze de relatie. Ben je zover, dan is de twijfel het echte onderwerp, niet de likes.</p>
 </aside>
 <div class="blog-verdict">
 <div class="blog-verdict-col blog-verdict-col--oui">
@@ -87,12 +87,12 @@ const article: BlogArticleData = {
         {
           id: 'bepaal-jullie-grenzen',
           title: "Bepaal JULLIE grenzen, samen",
-          content: `<p>Dat is het echte werk, en bijna geen stel doet het: trouw heeft een grijs gebied, en elk stel legt de grenzen anders! Exen, DM’s, vertrouwelijke gesprekken, apps, avondjes uit. Praat erover als het rustig is, niet midden in een crisis: “wat is trouw zijn voor jou, heel concreet?” Je zult verbaasd zijn over de verschillen, en elk verschil dat je rustig ontdekt, is een crisis die je later bespaard blijft. Het is precies zo’n gesprek dat je kunt meenemen in <a href="/nl/blog/vragen-over-de-toekomst-als-koppel/">de gesprekken over waar jullie samen heen willen</a>.</p>`,
+          content: `<p>Dat is het echte werk, en bijna geen stel doet het: trouw heeft een grijs gebied, en elk stel legt de grenzen anders! Exen, DM’s, vertrouwelijke gesprekken, apps, avondjes uit. Praat erover als het rustig is, niet midden in een crisis: “wat is trouw zijn voor jou, heel concreet?” Je zult verbaasd zijn over de verschillen, en elk verschil dat je rustig ontdekt, is een crisis die je later bespaard blijft.</p>`,
         },
         {
           id: 'wat-het-vuurtje-zegt',
           title: "Wat het smeulende vuurtje over jullie relatie zegt",
-          content: `<p>Zonder iets goed te praten: micro-cheating gedijt vaak waar de relatie op de waakvlam is gezet: weinig aandacht, gesprekken die alleen nog over planning gaan, nul flirten met elkaar. De beste bescherming is een relatie waarin de aandacht nog rondgaat. Is die bij jullie ingeslapen, maak haar dan eerst wakker, de rest volgt verrassend vaak.</p>
+          content: `<p>Zonder iets goed te praten: micro-cheating gedijt vaak waar de relatie op de waakvlam is gezet: weinig aandacht, <a href="/nl/vragen-voor-koppels/">gesprekken die alleen nog over planning gaan</a>, nul flirten met elkaar. De beste bescherming is een relatie waarin de aandacht nog rondgaat. Is die bij jullie ingeslapen, maak haar dan eerst wakker, de rest volgt verrassend vaak.</p>
 <div class="blog-cta">
 <p class="blog-cta-titre">Zitten jullie in het grijze gebied?</p>
 <p class="blog-cta-texte">Een reeks vragen loopt de signalen in jullie relatie langs, van vertrouwen tot openheid, en laat zien waar je staat, voordat het grijze gebied donkerder wordt.</p>

@@ -28,7 +28,7 @@ const article: BlogArticleData = {
       content: `<p>La prueba más sencilla para reconocer una microinfidelidad es una pregunta: <strong>¿ese comportamiento sobreviviría a tu presencia?</strong> Lo que se hace igual estés o no estés pertenece a la vida social. Lo que cambia cuando entras en la habitación pertenece a otra cosa. Sobre esa base, el repertorio clásico:</p>
 <ul>
 <li><strong>La atención digital dirigida:</strong> Dar like sistemáticamente a las fotos de la misma persona, ver todas sus stories primero, comentar con regularidad de metrónomo. Un like no significa nada, una constancia sí, y todo el mundo lo sabe perfectamente.</li>
-<li><strong>Las conversaciones de geometría oculta:</strong> Intercambios anodinos, que aun así se borran. Una pantalla que se inclina, una app que se cierra un poco rápido, notificaciones silenciadas para UN contacto concreto. El contenido quizá sea inocente: la ocultación nunca lo es.</li>
+<li><strong>Las conversaciones de geometría oculta:</strong> Intercambios anodinos, que aun así se borran. Una pantalla que se inclina, una app que se cierra un poco rápido, <a href="/es/blog/senales-de-infidelidad/">notificaciones silenciadas para UN contacto concreto</a>. El contenido quizá sea inocente: la ocultación nunca lo es.</li>
 <li><strong>El ex en modo espera:</strong> Mantener buen contacto con un ex existe y es sano. Escribirle a la hora de las confidencias, verse sin mencionarlo, comparar («ella sí que me entendía»): eso es otra cosa. La diferencia entre una amistad y una brasa es lo que se cuenta en casa.</li>
 <li><strong>El mercado abierto:</strong> La app de citas «no borrada, solo olvidada», el perfil discretamente activo, los matches «para el ego». En pareja, mantener una línea abierta en el mercado equivale a mantener una salida de emergencia.</li>
 <li><strong>La confidencia desplazada:</strong> Lo más sutil y lo más serio: contarle a otra persona lo que ya no le cuentas a tu pareja. Sus dudas, sus problemas de pareja, sus victorias. El día en que el confidente principal deja de ser la pareja, la infidelidad emocional ha empezado, pase lo que pase con lo demás.</li>
@@ -42,7 +42,7 @@ const article: BlogArticleData = {
 <p>La diferencia se juega en dos palabras que ya nos hemos cruzado: el secreto y la constancia. Un comportamiento social abierto y ocasional es la vida. El mismo comportamiento, ocultado y repetido con la misma persona, es una inversión. Y si la clasificación te parece difusa en tu caso concreto, vuelve a la prueba del principio: ¿qué cambiaría si estuvieras en la habitación? La respuesta hace la selección sola.</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 ¿Y vigilar a tu pareja para «comprobar»?</p>
-<p>Trampa simétrica: rastrear los likes del otro, repasar sus seguidos, hacer capturas «por si acaso», es responder a una posible microinfidelidad con una microvigilancia, y las dos dañan a la pareja. Si estás ahí, el verdadero tema es la duda, no los likes: aprender a separar las <a href="/es/blog/senales-de-infidelidad/">señales de infidelidad</a> que pesan de verdad de los falsos indicios te devolverá la tranquilidad mucho mejor que la vigilancia.</p>
+<p>Trampa simétrica: rastrear los likes del otro, repasar sus seguidos, hacer capturas «por si acaso», es responder a una posible microinfidelidad con una microvigilancia, y las dos dañan a la pareja. Si estás ahí, el verdadero tema es la duda, no los likes.</p>
 </aside>
 <div class="blog-verdict">
 <div class="blog-verdict-col blog-verdict-col--oui">
@@ -87,12 +87,12 @@ const article: BlogArticleData = {
         {
           id: 'definir-vuestras-lineas-entre-los-dos',
           title: "Definir VUESTRAS líneas, entre los dos",
-          content: `<p>Este es el trabajo de verdad, y casi ninguna pareja lo hace: ¡la fidelidad tiene una zona gris y cada pareja coloca sus fronteras de forma distinta! Los ex, los mensajes privados, las confidencias, las apps, las noches fuera. Habladlo EN FRÍO, no en plena crisis: «¿qué es para ti ser fiel, en concreto?». Te sorprenderán las diferencias de definición, y cada diferencia descubierta en frío es una crisis evitada en caliente. Es típicamente una conversación para deslizar entre vuestras <a href="/es/blog/preguntas-sobre-el-futuro-pareja/">preguntas de futuro en pareja</a>.</p>`,
+          content: `<p>Este es el trabajo de verdad, y casi ninguna pareja lo hace: ¡la fidelidad tiene una zona gris y cada pareja coloca sus fronteras de forma distinta! Los ex, los mensajes privados, las confidencias, las apps, las noches fuera. Habladlo EN FRÍO, no en plena crisis: «¿qué es para ti ser fiel, en concreto?». Te sorprenderán las diferencias de definición, y cada diferencia descubierta en frío es una crisis evitada en caliente.</p>`,
         },
         {
           id: 'lo-que-la-brasa-dice-del-hogar',
           title: "Lo que la brasa dice del hogar",
-          content: `<p>Sin excusar nada: la microinfidelidad prospera a menudo allí donde la pareja se ha puesto en pausa: atención a media asta, conversaciones reducidas a la logística, seducción interna a cero. La mejor protección es una pareja en la que la atención sigue circulando. Si la vuestra se ha dormido, despertadla primero, el resto viene después sorprendentemente a menudo.</p>
+          content: `<p>Sin excusar nada: la microinfidelidad prospera a menudo allí donde la pareja se ha puesto en pausa: atención a media asta, <a href="/es/preguntas-pareja/">conversaciones reducidas a la logística</a>, seducción interna a cero. La mejor protección es una pareja en la que la atención sigue circulando. Si la vuestra se ha dormido, despertadla primero, el resto viene después sorprendentemente a menudo.</p>
 <div class="blog-cta">
 <p class="blog-cta-titre">¿Vuestra pareja está en zona gris?</p>
 <p class="blog-cta-texte">Una serie de preguntas hace balance de la confianza, la transparencia y las fronteras en vuestra pareja, y os dice dónde estáis, antes de que la zona gris se oscurezca.</p>

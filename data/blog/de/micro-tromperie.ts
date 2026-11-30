@@ -28,7 +28,7 @@ const article: BlogArticleData = {
       content: `<p>Der einfachste Test, um Micro-Cheating zu erkennen, ist eine Frage: <strong>Würde dieses Verhalten deine Anwesenheit überleben?</strong> Was jemand gleich tut, ob du dabei bist oder nicht, gehört zum sozialen Leben. Was sich ändert, sobald du den Raum betrittst, gehört zu etwas anderem. Auf dieser Grundlage das klassische Repertoire:</p>
 <ul>
 <li><strong>Die gezielte digitale Aufmerksamkeit:</strong> Systematisch die Fotos derselben Person liken, alle ihre Storys zuerst ansehen, mit der Regelmäßigkeit eines Metronoms kommentieren. Ein Like heißt nichts, Beständigkeit schon, und das weiß jeder ganz genau.</li>
-<li><strong>Die Gespräche mit variabler Geometrie:</strong> Harmlose Nachrichten, die trotzdem gelöscht werden. Ein Bildschirm, der weggekippt wird, eine App, die etwas zu schnell schließt, stummgeschaltete Benachrichtigungen für EINEN bestimmten Kontakt. Der Inhalt mag unschuldig sein, aber das Verbergen ist es nie.</li>
+<li><strong>Die Gespräche mit variabler Geometrie:</strong> Harmlose Nachrichten, die trotzdem gelöscht werden. Ein Bildschirm, der weggekippt wird, eine App, die etwas zu schnell schließt, <a href="/de/blog/anzeichen-fuer-untreue/">stummgeschaltete Benachrichtigungen für EINEN bestimmten Kontakt</a>. Der Inhalt mag unschuldig sein, aber das Verbergen ist es nie.</li>
 <li><strong>Die Ex im Standby:</strong> Guten Kontakt zu einer Ex zu halten gibt es, und es ist gesund. Ihr zur Stunde der Vertraulichkeiten zu schreiben, sich zu treffen, ohne es zu erwähnen, zu vergleichen («sie hat mich verstanden»): Das ist etwas anderes. Der Unterschied zwischen einer Freundschaft und einer Glut ist das, was man zu Hause darüber sagt.</li>
 <li><strong>Der offen gehaltene Markt:</strong> Die Dating-App, «nicht gelöscht, nur vergessen», das diskret aktive Profil, die Matches «fürs Ego». In einer Beziehung eine Leitung zum Markt offen zu halten heißt, sich einen Notausgang offenzuhalten.</li>
 <li><strong>Die verschobene Vertraulichkeit:</strong> Das Feinste und das Ernsteste: jemand anderem zu erzählen, was man dem eigenen Partner nicht mehr erzählt. Zweifel, Beziehungsprobleme, Erfolge. An dem Tag, an dem die wichtigste Vertrauensperson nicht mehr der Partner ist, hat die emotionale Untreue begonnen, unabhängig von allem anderen.</li>
@@ -42,7 +42,7 @@ const article: BlogArticleData = {
 <p>Der Unterschied hängt an zwei Worten, die uns schon begegnet sind: Heimlichkeit und Beständigkeit. Offenes, gelegentliches Sozialverhalten ist Leben. Dasselbe Verhalten, verborgen und mit derselben Person wiederholt, ist eine Investition. Und wenn dir die Einordnung in deinem konkreten Fall unklar erscheint, komm zum Test vom Anfang zurück: Was würde sich ändern, wenn du im Raum wärst? Die Antwort sortiert von allein.</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 Und den Partner überwachen, um zu «prüfen»?</p>
-<p>Die symmetrische Falle: seine Likes verfolgen, seine Abos durchgehen, «für alle Fälle» Screenshots machen. Das heißt, auf mögliches Micro-Cheating mit Mikroüberwachung zu antworten, und beides schadet der Beziehung. Wenn du dort angekommen bist, ist das eigentliche Thema der Zweifel, nicht die Likes: zu lernen, die wirklich schwerwiegenden <a href="/de/blog/anzeichen-fuer-untreue/">Anzeichen für Untreue</a> von falschen Hinweisen zu trennen, gibt dir deine Ruhe weit besser zurück als Überwachung.</p>
+<p>Die symmetrische Falle: seine Likes verfolgen, seine Abos durchgehen, «für alle Fälle» Screenshots machen. Das heißt, auf mögliches Micro-Cheating mit Mikroüberwachung zu antworten, und beides schadet der Beziehung. Wenn du dort angekommen bist, ist das eigentliche Thema der Zweifel, nicht die Likes.</p>
 </aside>
 <div class="blog-verdict">
 <div class="blog-verdict-col blog-verdict-col--oui">
@@ -87,12 +87,12 @@ const article: BlogArticleData = {
         {
           id: 'eure-eigenen-grenzen-zu-zweit-festlegen',
           title: "EURE Grenzen festlegen, zu zweit",
-          content: `<p>Das ist die eigentliche Arbeit, und fast kein Paar macht sie: Treue hat eine Grauzone, und jedes Paar zieht seine Grenzen anders! Die Exfreunde, die Direktnachrichten, die Vertraulichkeiten, die Apps, die Abende. Sprecht darüber IN RUHE, nicht mitten in der Krise: «was heißt für dich treu sein, ganz konkret?» Du wirst über die Definitionsunterschiede staunen, und jeder in Ruhe entdeckte Unterschied ist eine im Zorn vermiedene Krise. Das ist typischerweise ein Gespräch für eure <a href="/de/blog/zukunftsfragen-fuer-paare/">Zukunftsfragen als Paar</a>.</p>`,
+          content: `<p>Das ist die eigentliche Arbeit, und fast kein Paar macht sie: Treue hat eine Grauzone, und jedes Paar zieht seine Grenzen anders! Die Exfreunde, die Direktnachrichten, die Vertraulichkeiten, die Apps, die Abende. Sprecht darüber IN RUHE, nicht mitten in der Krise: «was heißt für dich treu sein, ganz konkret?» Du wirst über die Definitionsunterschiede staunen, und jeder in Ruhe entdeckte Unterschied ist eine im Zorn vermiedene Krise.</p>`,
         },
         {
           id: 'was-die-glut-ueber-den-herd-sagt',
           title: "Was die Glut über den Herd sagt",
-          content: `<p>Ohne irgendetwas zu entschuldigen: Micro-Cheating gedeiht oft dort, wo die Beziehung in den Standby-Modus gegangen ist, Aufmerksamkeit auf halbmast, Gespräche auf Logistik reduziert, interne Verführung bei null. Der beste Schutz ist eine Beziehung, in der Aufmerksamkeit noch zirkuliert. Wenn eure eingeschlafen ist, weckt zuerst sie, der Rest folgt erstaunlich oft.</p>
+          content: `<p>Ohne irgendetwas zu entschuldigen: Micro-Cheating gedeiht oft dort, wo die Beziehung in den Standby-Modus gegangen ist, Aufmerksamkeit auf halbmast, <a href="/de/fragen-fuer-paare/">Gespräche auf Logistik reduziert</a>, interne Verführung bei null. Der beste Schutz ist eine Beziehung, in der Aufmerksamkeit noch zirkuliert. Wenn eure eingeschlafen ist, weckt zuerst sie, der Rest folgt erstaunlich oft.</p>
 <div class="blog-cta">
 <p class="blog-cta-titre">Ist eure Beziehung in der Grauzone?</p>
 <p class="blog-cta-texte">Eine Fragenreihe zieht Bilanz über Vertrauen, Transparenz und Grenzen in eurer Beziehung und sagt euch, wo ihr steht, bevor die Grauzone dunkler wird.</p>

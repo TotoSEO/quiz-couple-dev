@@ -79,7 +79,7 @@ const article: BlogArticleData = {
       id: "the-questions",
       title: "7. The questions you've stopped asking",
       content: `<p>After a few years, you think you know everything about the other, and you stop asking. Except that the other changes: their wishes, their fears, what they dream of doing in five years. Many couples find themselves in a session discovering things they had no idea about.</p>
-<p>The exercise: once a week, a real question, one you don't know the answer to. "What made you proud this year?", "what are you afraid of right now?", "what would you change about our weekends?". The site has hundreds, sorted by theme, on the page of <a href="/en/couple-questions/">questions for couples to ask each other</a>, with a random draw for those who don't know where to start.</p>`,
+<p>The exercise: once a week, <a href="/en/couple-questions/">a real question to ask each other</a>, one you don't know the answer to. "What made you proud this year?", "what are you afraid of right now?", "what would you change about our weekends?".</p>`,
     },
     {
       id: "the-weekly-meeting",
@@ -103,8 +103,8 @@ const article: BlogArticleData = {
       id: "where-to-start",
       title: "Where to start, and when it isn't enough",
       content: `<p>Not all at once. Choose one exercise, just one, and keep it up for three weeks before adding another. The first two on the list are good starting points if you argue a lot; the fourth and fifth if you've drifted apart without arguing.</p>
-<p>If you don't know where your relationship is stuck, there's a way to see it in black and white: the site offers a <a href="/en/relationship-assessment/" data-bilan-src="article-therapie">100-question relationship assessment, each of you on your own phone</a>, whose report shows area by area where you agree and where you don't. It lets you pick the exercise that's useful, instead of guessing.</p>
-<p>And there are situations where exercises aren't enough: when one of you doesn't want to do them, when an affair has happened, when every attempt turns into an argument. That isn't a failure, it's a sign that a third person would help. The <a href="/en/blog/couples-therapy/">guide to couples therapy</a> explains how it works and how to find one. And if you're in the middle of a storm, there's first <a href="/en/blog/relationship-crisis-what-to-do/">what to do when the relationship is in crisis</a>.</p>
+<p>If you don't know where your relationship is stuck, <a href="/en/relationship-assessment/" data-bilan-src="article-therapie">taking stock as a couple</a> shows it in black and white, and lets you pick the exercise that's useful instead of guessing.</p>
+<p>And there are situations where exercises aren't enough: when one of you doesn't want to do them, when an affair has happened, <a href="/en/blog/relationship-crisis-what-to-do/">when every attempt turns into an argument</a>. That isn't a failure, it's a sign that <a href="/en/blog/couples-therapy/">a third person would help</a>.</p>
 <a href="/en/blog/couples-therapy/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Couples therapy: how it works, what it costs, and where to start</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

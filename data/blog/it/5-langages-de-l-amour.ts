@@ -46,13 +46,13 @@ const article: BlogArticleData = {
         {
           id: 'rilevatore-1-cio-che-ti-ferisce',
           title: "Rilevatore n. 1: ciò che ti ferisce di più",
-          content: `<p>Il linguaggio dominante si riconosce meno da ciò che fa piacere che da ciò che fa MALE quando manca. Fruga nei tuoi rancori ricorrenti: «non mi dice mai che...» (parole), «non passiamo più tempo...» (tempo), «qui faccio tutto io...» (servizio), «si è dimenticato di nuovo...» (regali), «non ci tocchiamo più...» (contatto). Il tuo rimprovero preferito è il tuo linguaggio che grida fame.</p>`,
+          content: `<p><a href="/it/test-linguaggio-amore-coppia/">Il linguaggio dominante</a> si riconosce meno da ciò che fa piacere che da ciò che fa MALE quando manca. Fruga nei tuoi rancori ricorrenti: «non mi dice mai che...» (parole), «non passiamo più tempo...» (tempo), «qui faccio tutto io...» (servizio), «si è dimenticato di nuovo...» (regali), «non ci tocchiamo più...» (contatto). Il tuo rimprovero preferito è il tuo linguaggio che grida fame.</p>`,
         },
         {
           id: 'rilevatore-2-cio-che-dai',
           title: "Rilevatore n. 2: ciò che dai spontaneamente",
           content: `<p>Per impostazione predefinita offriamo ciò che vorremmo ricevere. Chi fa complimenti in continuazione parla «parole». Chi organizza weekend parla «tempo». Chi ripara, prepara, gestisce, parla «servizio». Guarda cosa ti dà di più il tuo partner: non è quello che crede che tu voglia, è la SUA lingua madre che ti sta parlando, ed è già una dichiarazione.</p>
-<p>Fate l'esercizio per voi due, adesso, mentalmente: la tua top 2, la sua top 2. Se non avete nessun linguaggio in comune, probabilmente hai appena capito dieci anni di equivoci! E se vuoi una misura più serena dell'intuizione, il <a href="/it/test-linguaggio-amore-coppia/">test dei linguaggi dell'amore</a> stabilisce il tuo profilo completo, linguaggio per linguaggio, da fare ciascuno per conto proprio, ovviamente.</p>
+<p>Fate l'esercizio per voi due, adesso, mentalmente: la tua top 2, la sua top 2. Se non avete nessun linguaggio in comune, probabilmente hai appena capito dieci anni di equivoci!</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 L'equivoco più frequente delle coppie</p>
 <p>Due persone che si amano forte, che danno molto, e che si sentono entrambe poco amate. Lui moltiplica i servizi (la sua lingua), lei aspetta parole (la sua): lui si sfinisce, lei si prosciuga, e ognuno pensa di dare più di quanto riceve! Non è un problema d'amore, è un problema di cambio: pagate ciascuno in una valuta che l'altro non converte.</p>
@@ -79,7 +79,7 @@ const article: BlogArticleData = {
           id: 'regola-3-chiedere-senza-vergogna',
           title: "Regola 3: si chiede senza vergogna",
           content: `<p>«Se vuoi farmi piacere, dimmi delle cose, è sciocco ma è la mia roba.» Questa frase non toglie NESSUN valore alle parole che seguiranno, al contrario della leggenda! Il mito del «se mi amasse, lo saprebbe» ha ucciso più coppie delle vere incompatibilità. Nessuno indovina una lingua straniera: la si insegna.</p>
-<p>Un trucco di ritmo: scegliete ciascuno UN gesto a settimana nella lingua dell'altro, uno solo, ma deliberato. Dopo un mese l'effetto è già lì. È lo stesso principio delle <a href="/it/blog/domande-per-conoscersi-meglio/">domande per conoscersi meglio</a>: la regolarità modesta batte il grande gesto.</p>`,
+<p>Un trucco di ritmo: scegliete ciascuno UN gesto a settimana nella lingua dell'altro, uno solo, ma deliberato. Dopo un mese l'effetto è già lì.</p>`,
         },
       ],
     },

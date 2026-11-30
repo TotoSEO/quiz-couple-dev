@@ -24,7 +24,7 @@ const article: BlogArticleData = {
     {
       id: "por-que-se-va-solo",
       title: "Por qué se va solo",
-      content: `<p>La razón más frecuente es que el otro no quiere. Le parece que no sirve de nada, que él no tiene ningún problema, o simplemente tiene miedo. Hay toda una forma de hacerlo cuando <a href="/es/blog/mi-pareja-no-quiere-ir-a-terapia/">tu pareja no quiere ir a terapia</a>, pero mientras tanto no tienes por qué quedarte de brazos cruzados.</p>
+      content: `<p>La razón más frecuente es que <a href="/es/blog/mi-pareja-no-quiere-ir-a-terapia/">el otro no quiere</a>. Le parece que no sirve de nada, que él no tiene ningún problema, o simplemente tiene miedo. Mientras esperas a que cambie de opinión, no tienes por qué quedarte de brazos cruzados.</p>
 <p>Hay otros casos. Gente que primero quiere verlo claro para sí misma, antes de meter al otro: si quiero quedarme, si lo que siento es normal, si lo estoy viendo todo negro. Gente cuya pareja vive lejos, o trabaja con horarios imposibles. Y gente que sale de una terapia de pareja y quiere seguir por su lado con lo que ha descubierto de sí misma.</p>`,
     },
     {
@@ -36,7 +36,7 @@ const article: BlogArticleData = {
 <li><strong>Lo que dices en el momento en que arranca:</strong> la primera frase de una discusión decide muchas veces todo lo demás. «Nunca me ayudas» y «necesito que me eches una mano esta noche» no llevan al mismo sitio.</li>
 <li><strong>Lo que esperas sin haberlo dicho nunca:</strong> muchos reproches son peticiones disfrazadas. Se le reprocha al otro que no llame cuando nunca se le ha dicho que necesitabas que llamara.</li>
 </ul>
-<p>Y luego está lo que se descubre por el camino: que repites una escena vista en casa de tus padres, que tienes miedo a que te abandonen y eso te vuelve celoso, que no soportas el conflicto y por eso dices que sí a todo hasta el día en que explotas. Si ya has identificado <a href="/es/blog/estilos-de-apego-en-la-pareja/">tu estilo de apego</a>, seguramente sabes de qué hablo.</p>`,
+<p>Y luego está lo que se descubre por el camino: que repites una escena vista en casa de tus padres, <a href="/es/blog/estilos-de-apego-en-la-pareja/">que tienes miedo a que te abandonen</a> y eso te vuelve celoso, que no soportas el conflicto y por eso dices que sí a todo hasta el día en que explotas.</p>`,
     },
     {
       id: "por-que-cambia-la-pareja",
@@ -52,14 +52,14 @@ const article: BlogArticleData = {
       content: `<p>Hay que ser honesto con los límites, porque uno puede hacerse mucho daño esperando lo imposible.</p>
 <p><strong>No vas a cambiar al otro contra su voluntad.</strong> Si es infiel y no tiene ganas de parar, si desprecia todo lo que haces y le parece normal, no es tu forma de responder lo que lo va a transformar. El trabajo en sesión te ayudará a verlo más claro, y quizá a decidir. Pero no va a hacer de él otra persona.</p>
 <p>Hay también una trampa: la terapia en solitario puede hacerte cargar con todo el peso. Trabajas, cambias, te esfuerzas, y el otro sigue exactamente igual, aprovechándose de tu nueva paciencia. Al cabo de unos meses, si nada se mueve por su lado, eso es una respuesta en sí misma.</p>
-<p>Y en un caso, no es una terapia de pareja lo que hace falta, ni solo ni acompañado: cuando le tienes miedo, cuando grita, rompe cosas, amenaza, o te impide ver a los tuyos. Ahí, el interlocutor adecuado es una asociación o el 016 en España, que escucha y orienta de forma anónima. Si tienes dudas, <a href="/es/test-manipulacion-psicologica-pareja/">las señales de la manipulación y el control</a> permiten ponerle palabras.</p>`,
+<p>Y en un caso, no es una terapia de pareja lo que hace falta, ni solo ni acompañado: cuando le tienes miedo, cuando grita, rompe cosas, amenaza, o <a href="/es/test-manipulacion-psicologica-pareja/">te impide ver a los tuyos</a>. Ahí, el interlocutor adecuado es una asociación o el 016 en España, que escucha y orienta de forma anónima.</p>`,
     },
     {
       id: "como-empezar",
       title: "Cómo empezar",
-      content: `<p>Elige un terapeuta formado en pareja, no un psicólogo generalista. La diferencia es real: un terapeuta de pareja piensa en términos de relación, te va a preguntar cómo reacciona el otro, no solo cómo te sientes tú. Dile desde la primera llamada que vas solo para trabajar tu pareja; algunos lo hacen con gusto, otros prefieren atender solo a parejas, y mejor saberlo enseguida. El resto, a quién acudir y cuánto cuesta, está en la <a href="/es/blog/terapia-de-pareja/">guía sobre la terapia de pareja</a>.</p>
+      content: `<p>Elige <a href="/es/blog/terapia-de-pareja/">un terapeuta formado en pareja</a>, no un psicólogo generalista. La diferencia es real: un terapeuta de pareja piensa en términos de relación, te va a preguntar cómo reacciona el otro, no solo cómo te sientes tú. Dile desde la primera llamada que vas solo para trabajar tu pareja; algunos lo hacen con gusto, otros prefieren atender solo a parejas, y mejor saberlo enseguida.</p>
 <p>Segundo consejo: díselo al otro. No para presionarlo, sino porque una terapia a escondidas, descubierta por casualidad, se convierte en una traición más. «Voy a ver a alguien por nosotros, porque no quiero que sigamos así» es suficiente. Y deja la puerta abierta: «si algún día quieres venir, serás bienvenido».</p>
-<p>Por último, si quieres un punto de partida antes incluso de la primera sesión, en la web puedes <a href="/es/evaluacion-de-pareja/#point" data-bilan-src="article-therapie" data-bilan-mode="solo">hacer balance de tu relación a solas</a>: cincuenta preguntas sobre lo que vives en el día a día, lo que echas en falta, vuestras discusiones, lo que te hace quedarte, y un informe solo para ti. Tu pareja no recibe ningún aviso. El informe termina con tres temas que sacar, cada uno con una forma de empezar. Puedes llegar a la sesión con ese informe bajo el brazo, y se gana tiempo.</p>
+<p>Por último, <a href="/es/evaluacion-de-pareja/#point" data-bilan-src="article-therapie" data-bilan-mode="solo">hacer balance de tu relación a solas</a> antes de la primera sesión ahorra tiempo: llegas sabiendo ya lo que más te pesa, sin que tu pareja reciba ningún aviso.</p>
 <a href="/es/blog/terapia-de-pareja/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Terapia de pareja: cómo funciona, cuánto cuesta y por dónde empezar</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

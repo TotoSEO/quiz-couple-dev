@@ -24,7 +24,7 @@ const article: BlogArticleData = {
     {
       id: "comment-ca-marche",
       title: "Comment ça marche",
-      content: `<p>Tu prends rendez-vous avec un thérapeute qui propose la visio, soit directement, soit par une plateforme. À l'heure dite, vous vous connectez, et la séance se déroule comme en cabinet : il pose des questions, vous fait reparler d'une dispute au ralenti, arrête les engrenages, donne des exercices. Si tu veux voir à quoi ressemble une séance dans le détail, c'est dans l'article <a href="/blog/therapie-de-couple-comment-ca-se-passe/">comment se passe une thérapie de couple</a>.</p>
+      content: `<p>Tu prends rendez-vous avec un thérapeute qui propose la visio, soit directement, soit par une plateforme. À l'heure dite, vous vous connectez, et <a href="/blog/therapie-de-couple-comment-ca-se-passe/">la séance se déroule comme en cabinet</a> : il pose des questions, vous fait reparler d'une dispute au ralenti, arrête les engrenages, donne des exercices.</p>
 <p>Il y a deux façons de s'installer. <strong>Tous les deux devant le même écran</strong>, côte à côte sur le canapé, c'est ce qui ressemble le plus au cabinet. <strong>Chacun sur son appareil</strong>, dans deux pièces ou deux villes, c'est ce qui permet de faire une thérapie à un couple qui vit à distance, ou dont l'un des deux est en déplacement.</p>
 <p>Certaines plateformes proposent aussi des échanges par messages, entre deux séances ou à la place. C'est plus souple, mais ce n'est pas la même chose : une thérapie de couple se joue beaucoup sur ce qui se passe en direct, dans le ton, dans les silences, dans la façon dont l'un regarde l'autre pendant qu'il parle. Un échange écrit perd presque tout ça.</p>`,
     },
@@ -48,10 +48,10 @@ const article: BlogArticleData = {
       title: "Pour qui c'est la meilleure option",
       content: `<ul>
 <li><strong>Les couples loin des villes :</strong> quand le thérapeute de couple le plus proche est à une heure de route, la visio change tout.</li>
-<li><strong>Les couples à distance :</strong> chacun sur son écran, dans deux villes, c'est la seule façon de consulter ensemble. Pour ces couples-là, le site a aussi <a href="/quiz-couple-distance/">un test à faire chacun sur son téléphone</a>, qui donne une idée de là où vous en êtes.</li>
+<li><strong><a href="/quiz-couple-distance/">Les couples à distance</a> :</strong> chacun sur son écran, dans deux villes, c'est la seule façon de consulter ensemble.</li>
 <li><strong>Les parents de jeunes enfants :</strong> pas de baby-sitter à trouver, la séance se cale après le coucher.</li>
-<li><strong>Celui qui refuse le cabinet :</strong> pour certains, parler depuis chez soi est moins intimidant que d'entrer dans un cabinet de psy. Quand <a href="/blog/mon-conjoint-refuse-la-therapie-de-couple/">ton conjoint refuse la thérapie</a>, la visio est souvent le compromis qui passe.</li>
-<li><strong>Les petits budgets :</strong> la visio ouvre à des thérapeutes installés dans des villes où les tarifs sont plus bas. Les fourchettes sont dans l'article sur <a href="/blog/therapie-de-couple-prix/">le prix d'une thérapie de couple</a>.</li>
+<li><strong>Celui qui refuse le cabinet :</strong> pour certains, parler depuis chez soi est moins intimidant que d'entrer dans un cabinet de psy. Quand ton conjoint <a href="/blog/mon-conjoint-refuse-la-therapie-de-couple/">refuse la thérapie</a>, la visio est souvent le compromis qui passe.</li>
+<li><strong>Les petits budgets :</strong> la visio ouvre à des thérapeutes installés dans des villes où <a href="/blog/therapie-de-couple-prix/">les tarifs sont plus bas</a>.</li>
 </ul>`,
     },
     {
@@ -75,7 +75,6 @@ const article: BlogArticleData = {
 <p><strong>Côte à côte, pas face à face.</strong> Si vous êtes devant le même écran, asseyez-vous sur le même canapé, assez proches pour que le thérapeute vous voie tous les deux. Et regardez-vous quand vous vous parlez, pas la caméra.</p>
 <p><strong>Un bon réseau.</strong> Ça a l'air bête. Mais une connexion qui coupe au moment où l'un des deux dit enfin quelque chose de difficile, ça peut tout casser.</p>
 <p><strong>Dix minutes après.</strong> En cabinet, vous avez le trajet du retour pour redescendre. En visio, vous fermez l'ordinateur et vous êtes dans la cuisine. Prenez le temps de sortir marcher, ou juste de rester assis cinq minutes, avant de reprendre la vie normale.</p>
-<p>Et si tu n'en es pas encore à chercher un thérapeute, si vous voulez d'abord savoir de quoi vous auriez à parler, le site propose <a href="/evaluation-de-couple/" data-bilan-src="article-therapie">une évaluation de couple en ligne, cent questions chacun sur son téléphone</a>, avec un rapport qui compare vos réponses. Pour un couple qui hésite, c'est une première étape qui ne coûte presque rien.</p>
 <a href="/blog/therapie-de-couple/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Thérapie de couple : comment ça se passe, ce que ça coûte, et par où commencer</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

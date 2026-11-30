@@ -79,7 +79,7 @@ const article: BlogArticleData = {
       id: "die-fragen",
       title: "7. Die Fragen, die man sich nicht mehr stellt",
       content: `<p>Nach ein paar Jahren glaubt man, alles über den anderen zu wissen, und hört auf zu fragen. Nur verändert sich der andere: seine Wünsche, seine Ängste, das, wovon er in fünf Jahren träumt. Viele Paare entdecken in der Sitzung Dinge, von denen sie keine Ahnung hatten.</p>
-<p>Die Übung: einmal pro Woche eine echte Frage, deren Antwort ihr nicht kennt. „Worauf warst du dieses Jahr stolz?“, „Wovor hast du gerade Angst?“, „Was würdest du an unseren Wochenenden ändern?“. Die Seite hat Hunderte davon, nach Thema sortiert, auf der Seite der <a href="/de/fragen-fuer-paare/">Fragen, die man sich als Paar stellen kann</a>, mit einer Zufallsauswahl für die, die nicht wissen, wo sie anfangen sollen.</p>`,
+<p>Die Übung: einmal pro Woche <a href="/de/fragen-fuer-paare/">eine echte Frage an den anderen</a>, deren Antwort ihr nicht kennt. „Worauf warst du dieses Jahr stolz?“, „Wovor hast du gerade Angst?“, „Was würdest du an unseren Wochenenden ändern?“.</p>`,
     },
     {
       id: "das-wochengespraech",
@@ -103,8 +103,8 @@ const article: BlogArticleData = {
       id: "womit-anfangen",
       title: "Womit anfangen, und wann es nicht reicht",
       content: `<p>Nicht mit allen gleichzeitig. Sucht euch eine Übung aus, eine einzige, und haltet sie drei Wochen durch, bevor ihr eine weitere dazunehmt. Die ersten beiden der Liste sind gute Ausgangspunkte, wenn ihr viel streitet; die vierte und die fünfte, wenn ihr euch entfernt habt, ohne zu streiten.</p>
-<p>Wenn ihr nicht wisst, wo es in eurer Beziehung hakt, gibt es eine Möglichkeit, es schwarz auf weiß zu sehen: Die Seite bietet eine <a href="/de/beziehungsanalyse/" data-bilan-src="article-therapie">Beziehungsanalyse mit hundert Fragen, jeder auf seinem Handy</a>, deren Bericht Bereich für Bereich zeigt, wo ihr einer Meinung seid und wo nicht. So könnt ihr die Übung wählen, die etwas bringt, statt aufs Geratewohl zu üben.</p>
-<p>Und es gibt Situationen, in denen die Übungen nicht reichen: wenn einer von beiden sie nicht machen will, wenn eine Affäre dazwischenliegt, wenn jeder Versuch im Streit endet. Das ist kein Scheitern, es ist das Zeichen, dass ein Dritter nützlich wäre. <a href="/de/blog/paartherapie/">Der Leitfaden zur Paartherapie</a> erklärt, wie sie abläuft und wie man eine findet. Und wenn ihr mitten im Sturm steckt, gibt es zuerst <a href="/de/blog/beziehungskrise-was-tun/">die Schritte, wenn die Beziehung in der Krise ist</a>.</p>
+<p>Wenn ihr nicht wisst, wo es in eurer Beziehung hakt, zeigt es euch <a href="/de/beziehungsanalyse/" data-bilan-src="article-therapie">eine gemeinsame Bilanz</a> schwarz auf weiß, und ihr könnt die Übung wählen, die etwas bringt, statt aufs Geratewohl zu üben.</p>
+<p>Und es gibt Situationen, in denen die Übungen nicht reichen: wenn einer von beiden sie nicht machen will, wenn eine Affäre dazwischenliegt, <a href="/de/blog/beziehungskrise-was-tun/">wenn jeder Versuch im Streit endet</a>. Das ist kein Scheitern, es ist das Zeichen, dass <a href="/de/blog/paartherapie/">ein Dritter nützlich wäre</a>.</p>
 <a href="/de/blog/paartherapie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Paartherapie: wie sie abläuft, was sie kostet und wie ihr anfangt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

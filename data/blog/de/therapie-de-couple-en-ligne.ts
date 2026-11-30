@@ -24,7 +24,7 @@ const article: BlogArticleData = {
     {
       id: "wie-es-funktioniert",
       title: "Wie es funktioniert",
-      content: `<p>Du machst einen Termin bei einem Therapeuten, der Video anbietet, entweder direkt oder über eine Plattform. Zur verabredeten Zeit wählt ihr euch ein, und die Sitzung läuft wie in der Praxis: Er stellt Fragen, lässt euch einen Streit in Zeitlupe nacherzählen, stoppt die Spiralen, gibt Übungen mit. Wenn du im Detail sehen willst, wie eine Sitzung aussieht, steht das im Artikel über <a href="/de/blog/paartherapie-ablauf/">den Ablauf einer Paartherapie</a>.</p>
+      content: `<p>Du machst einen Termin bei einem Therapeuten, der Video anbietet, entweder direkt oder über eine Plattform. Zur verabredeten Zeit wählt ihr euch ein, und <a href="/de/blog/paartherapie-ablauf/">die Sitzung läuft wie in der Praxis</a>: Er stellt Fragen, lässt euch einen Streit in Zeitlupe nacherzählen, stoppt die Spiralen, gibt Übungen mit.</p>
 <p>Es gibt zwei Arten, sich hinzusetzen. <strong>Beide vor demselben Bildschirm</strong>, nebeneinander auf dem Sofa, das kommt der Praxis am nächsten. <strong>Jeder an seinem Gerät</strong>, in zwei Zimmern oder zwei Städten, das ermöglicht eine Therapie für ein Paar, das auf Distanz lebt, oder bei dem einer unterwegs ist.</p>
 <p>Manche Plattformen bieten auch Austausch per Nachricht an, zwischen zwei Sitzungen oder stattdessen. Das ist flexibler, aber nicht dasselbe: Eine Paartherapie lebt stark von dem, was live passiert, im Tonfall, im Schweigen, in der Art, wie einer den anderen ansieht, während der redet. Ein schriftlicher Austausch verliert fast alles davon.</p>`,
     },
@@ -48,10 +48,10 @@ const article: BlogArticleData = {
       title: "Für wen es die beste Option ist",
       content: `<ul>
 <li><strong>Paare fern der Städte:</strong> Wenn der nächste Paartherapeut eine Stunde Fahrt entfernt ist, ändert Video alles.</li>
-<li><strong>Paare auf Distanz:</strong> jeder vor seinem Bildschirm, in zwei Städten, das ist die einzige Art, gemeinsam hinzugehen. Für diese Paare hat die Seite auch <a href="/de/fernbeziehung-quiz/">einen Test, den jeder auf seinem eigenen Handy macht</a>, der eine Vorstellung davon gibt, wo ihr steht.</li>
+<li><strong><a href="/de/fernbeziehung-quiz/">Paare auf Distanz</a>:</strong> jeder vor seinem Bildschirm, in zwei Städten, das ist die einzige Art, gemeinsam hinzugehen.</li>
 <li><strong>Eltern kleiner Kinder:</strong> kein Babysitter zu suchen, die Sitzung passt nach dem Zubettbringen.</li>
-<li><strong>Wer die Praxis ablehnt:</strong> Für manche ist es weniger einschüchternd, von zu Hause aus zu reden, als eine Praxis zu betreten. Wenn <a href="/de/blog/partner-will-keine-paartherapie/">dein Partner die Therapie ablehnt</a>, ist Video oft der Kompromiss, der durchgeht.</li>
-<li><strong>Kleine Budgets:</strong> Video öffnet den Zugang zu Therapeuten in Städten mit niedrigeren Sätzen. Die Spannen stehen im Artikel über <a href="/de/blog/paartherapie-kosten/">die Kosten einer Paartherapie</a>.</li>
+<li><strong>Wer die Praxis ablehnt:</strong> Für manche ist es weniger einschüchternd, von zu Hause aus zu reden, als eine Praxis zu betreten. Wenn dein Partner <a href="/de/blog/partner-will-keine-paartherapie/">die Therapie ablehnt</a>, ist Video oft der Kompromiss, der durchgeht.</li>
+<li><strong>Kleine Budgets:</strong> Video öffnet den Zugang zu Therapeuten in Städten mit <a href="/de/blog/paartherapie-kosten/">niedrigeren Sätzen</a>.</li>
 </ul>`,
     },
     {
@@ -75,7 +75,6 @@ const article: BlogArticleData = {
 <p><strong>Nebeneinander, nicht gegenüber.</strong> Wenn ihr vor demselben Bildschirm sitzt, setzt euch auf dasselbe Sofa, nah genug, dass der Therapeut euch beide sieht. Und schaut euch an, wenn ihr miteinander redet, nicht in die Kamera.</p>
 <p><strong>Eine gute Verbindung.</strong> Klingt banal. Aber eine Verbindung, die genau in dem Moment abbricht, in dem einer endlich etwas Schwieriges sagt, kann alles kaputt machen.</p>
 <p><strong>Zehn Minuten danach.</strong> In der Praxis habt ihr den Heimweg, um runterzukommen. Per Video klappt ihr den Laptop zu und steht in der Küche. Nehmt euch die Zeit, rauszugehen und zu laufen, oder einfach fünf Minuten sitzen zu bleiben, bevor das normale Leben weitergeht.</p>
-<p>Und wenn du noch nicht so weit bist, einen Therapeuten zu suchen, wenn ihr erst wissen wollt, worüber ihr reden müsstet, bietet die Seite <a href="/de/beziehungsanalyse/" data-bilan-src="article-therapie">eine Beziehungsanalyse online, hundert Fragen, jeder auf seinem Handy</a>, mit einem Bericht, der eure Antworten vergleicht. Für ein Paar, das zögert, ist das ein erster Schritt, der fast nichts kostet.</p>
 <a href="/de/blog/paartherapie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Paartherapie: wie sie abläuft, was sie kostet und wie ihr anfangt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

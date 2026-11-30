@@ -46,13 +46,13 @@ const article: BlogArticleData = {
         {
           id: 'detector-1-lo-que-mas-te-duele',
           title: "Detector n.º 1: lo que más te duele",
-          content: `<p>El lenguaje dominante se detecta menos en lo que da gusto que en lo que HACE DAÑO cuando falta. Rebusca en tus rencores recurrentes: «nunca me dice que...» (palabras), «ya no pasamos tiempo...» (tiempo), «aquí lo hago todo yo...» (servicio), «se ha vuelto a olvidar de...» (regalos), «ya no nos tocamos...» (contacto). Tu reproche preferido es tu lenguaje pidiendo comida a gritos.</p>`,
+          content: `<p><a href="/es/test-lenguaje-amor-pareja/">El lenguaje dominante</a> se detecta menos en lo que da gusto que en lo que HACE DAÑO cuando falta. Rebusca en tus rencores recurrentes: «nunca me dice que...» (palabras), «ya no pasamos tiempo...» (tiempo), «aquí lo hago todo yo...» (servicio), «se ha vuelto a olvidar de...» (regalos), «ya no nos tocamos...» (contacto). Tu reproche preferido es tu lenguaje pidiendo comida a gritos.</p>`,
         },
         {
           id: 'detector-2-lo-que-das',
           title: "Detector n.º 2: lo que das espontáneamente",
           content: `<p>Por defecto ofrecemos lo que nos gustaría recibir. Quien hace cumplidos sin parar habla «palabras». Quien organiza fines de semana habla «tiempo». Quien arregla, prepara, gestiona, habla «servicio». Mira lo que más te da tu pareja: no es lo que cree que quieres, es SU lengua materna la que te habla, y eso ya es una declaración.</p>
-<p>Haz el ejercicio para los dos, ahora, mentalmente: tu top 2, su top 2. Si no tenéis ningún lenguaje en común, ¡probablemente acabes de entender diez años de malentendidos! Y si quieres una medida más serena que la intuición, el <a href="/es/test-lenguaje-amor-pareja/">test de los lenguajes del amor</a> establece tu perfil completo, lenguaje por lenguaje, para hacer cada uno por su lado, evidentemente.</p>
+<p>Haz el ejercicio para los dos, ahora, mentalmente: tu top 2, su top 2. Si no tenéis ningún lenguaje en común, ¡probablemente acabes de entender diez años de malentendidos!</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 El malentendido más frecuente de las parejas</p>
 <p>Dos personas que se quieren mucho, que dan mucho, y que se sienten cada una poco querida. Él multiplica los servicios (su idioma), ella espera palabras (el suyo): él se agota, ella se seca, ¡y cada uno piensa que da más de lo que recibe! No es un problema de amor, es un problema de cambio de divisa: cada uno paga en una moneda que el otro no convierte.</p>
@@ -79,7 +79,7 @@ const article: BlogArticleData = {
           id: 'regla-3-pedir-sin-verguenza',
           title: "Regla 3: se pide sin vergüenza",
           content: `<p>«Si quieres darme una alegría, dime cosas, es una tontería pero es lo mío.» ¡Esa frase no le quita NINGÚN valor a las palabras que vendrán después, al contrario de la leyenda! El mito del «si me quisiera, lo sabría» ha matado más parejas que las incompatibilidades reales. Nadie adivina una lengua extranjera: se enseña.</p>
-<p>Un truco de ritmo: elegid cada uno UN gesto por semana en el idioma del otro, uno solo, pero deliberado. Al cabo de un mes el efecto ya está ahí. Es el mismo principio que las <a href="/es/blog/preguntas-para-conoceros-mejor/">preguntas para conoceros mejor</a>: la regularidad modesta gana al gran gesto.</p>`,
+<p>Un truco de ritmo: elegid cada uno UN gesto por semana en el idioma del otro, uno solo, pero deliberado. Al cabo de un mes el efecto ya está ahí.</p>`,
         },
       ],
     },

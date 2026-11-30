@@ -46,13 +46,13 @@ const article: BlogArticleData = {
         {
           id: 'detecteur-n1-ce-qui-te-blesse',
           title: "Détecteur n°1 : ce qui te blesse le plus",
-          content: `<p>Le langage dominant se repère moins à ce qui fait plaisir qu'à ce qui fait MAL quand il manque. Fouille tes rancunes récurrentes : « il ne me dit jamais que... » (paroles), « on ne passe plus de temps... » (temps), « je fais tout ici... » (services), « il a encore oublié... » (cadeaux), « on ne se touche plus... » (contact). Ton reproche préféré est ton langage qui crie famine.</p>`,
+          content: `<p><a href="/test-langage-amour-couple/">Le langage dominant</a> se repère moins à ce qui fait plaisir qu'à ce qui fait MAL quand il manque. Fouille tes rancunes récurrentes : « il ne me dit jamais que... » (paroles), « on ne passe plus de temps... » (temps), « je fais tout ici... » (services), « il a encore oublié... » (cadeaux), « on ne se touche plus... » (contact). Ton reproche préféré est ton langage qui crie famine.</p>`,
         },
         {
           id: 'detecteur-n2-ce-que-tu-donnes',
           title: "Détecteur n°2 : ce que tu donnes spontanément",
           content: `<p>On offre par défaut ce qu'on aimerait recevoir. Celui qui complimente sans arrêt parle « paroles ». Celle qui organise des week-ends parle « temps ». Celui qui répare, prépare, gère, parle « services ». Regarde ce que ton partenaire te donne le plus : ce n'est pas ce qu'il croit que tu veux, c'est SA langue maternelle qu'il te parle, et c'est déjà une déclaration.</p>
-<p>Fais l'exercice pour vous deux, là, mentalement : ton top 2, son top 2. Si vous n'avez aucun langage en commun, tu viens probablement de comprendre dix ans de malentendus ! Et si tu veux une mesure plus posée que l'intuition, le <a href="/test-langage-amour-couple/">test des langages de l'amour</a> établit ton profil complet, langage par langage, à faire chacun de son côté, évidemment.</p>
+<p>Fais l'exercice pour vous deux, là, mentalement : ton top 2, son top 2. Si vous n'avez aucun langage en commun, tu viens probablement de comprendre dix ans de malentendus !</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 Le malentendu le plus fréquent des couples</p>
 <p>Deux personnes qui s'aiment fort, donnent beaucoup, et se sentent chacune mal aimées. Lui multiplie les services (sa langue), elle attend des mots (la sienne) : il s'épuise, elle se dessèche, et chacun pense donner plus qu'il ne reçoit ! Ce n'est pas un problème d'amour, c'est un problème de change : vous payez chacun dans une devise que l'autre ne convertit pas.</p>
@@ -79,7 +79,7 @@ const article: BlogArticleData = {
           id: 'regle-3-on-demande-sans-honte',
           title: "Règle 3 : on demande sans honte",
           content: `<p>« Si tu veux me faire plaisir, dis-moi des choses, c'est bête mais c'est mon truc ». Cette phrase n'enlève AUCUNE valeur aux mots qui suivront, contrairement à la légende ! Le mythe du « s'il m'aimait, il saurait » a tué plus de couples que les vraies incompatibilités. Personne ne devine une langue étrangère : on l'enseigne.</p>
-<p>Une astuce de rythme : choisissez chacun UN geste par semaine dans la langue de l'autre, un seul, mais délibéré. Au bout d'un mois, l'effet est déjà là. C'est le même principe que les <a href="/blog/questions-pour-mieux-se-connaitre-en-couple/">questions pour mieux se connaître</a> : la régularité modeste bat le grand soir.</p>`,
+<p>Une astuce de rythme : choisissez chacun UN geste par semaine dans la langue de l'autre, un seul, mais délibéré. Au bout d'un mois, l'effet est déjà là.</p>`,
         },
       ],
     },

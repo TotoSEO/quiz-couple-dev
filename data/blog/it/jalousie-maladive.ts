@@ -87,7 +87,7 @@ const article: BlogArticleData = {
         {
           id: 'rafforzare-la-tua-vita',
           title: "Rafforzare la tua vita",
-          content: `<p>La gelosia prospera sul vuoto: meno territorio hai tuo, più l'altro È il tuo territorio, e più la sua libertà ti minaccia. Reinvesti in ciò che ti appartiene: amicizie, progetti, orgoglio personale. È esattamente la fase 2 degli <a href="/it/blog/superare-la-dipendenza-affettiva/">esercizi contro la dipendenza affettiva</a>, e fa meraviglie sulla gelosia.</p>`,
+          content: `<p>La gelosia prospera sul vuoto: meno territorio hai tuo, più l'altro È il tuo territorio, e più la sua libertà ti minaccia. <a href="/it/blog/superare-la-dipendenza-affettiva/">Reinvesti in ciò che ti appartiene</a>: amicizie, progetti, orgoglio personale.</p>`,
         },
         {
           id: 'parlarne-nel-verso-giusto',

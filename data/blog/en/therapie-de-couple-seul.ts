@@ -24,7 +24,7 @@ const article: BlogArticleData = {
     {
       id: "why-people-come-alone",
       title: "Why people come alone",
-      content: `<p>The most common reason is that the other won't. They think it's pointless, that they don't have a problem, or they're simply scared. There's a whole way of going about it when <a href="/en/blog/partner-refuses-couples-therapy/">your partner refuses couples therapy</a>, but in the meantime, you don't have to sit on your hands.</p>
+      content: `<p>The most common reason is that <a href="/en/blog/partner-refuses-couples-therapy/">the other won't</a>. They think it's pointless, that they don't have a problem, or they're simply scared. While you wait for them to change their mind, you don't have to sit on your hands.</p>
 <p>There are other cases. People who first want to see clearly for themselves, before bringing the other along: do I want to stay, is what I feel normal, am I seeing everything in black. People whose partner lives far away, or works impossible hours. And people coming out of couples therapy who want to carry on, on their side, with what they discovered about themselves.</p>`,
     },
     {
@@ -36,7 +36,7 @@ const article: BlogArticleData = {
 <li><strong>What you say at the moment it starts:</strong> the first sentence of an argument often decides the whole rest of it. "You never help me" and "I need a hand tonight" don't lead to the same place.</li>
 <li><strong>What you expect without ever having said it:</strong> a lot of reproaches are disguised requests. You resent the other for not calling when you've never told them you needed them to call.</li>
 </ul>
-<p>And then there's what you discover along the way: that you're replaying a scene you saw with your parents, that you're afraid of being abandoned and that it makes you jealous, that you can't stand conflict and that's why you say yes to everything until the day you explode. If you've already spotted <a href="/en/blog/attachment-styles-in-love/">your attachment style</a>, you probably see what I mean.</p>`,
+<p>And then there's what you discover along the way: that you're replaying a scene you saw with your parents, <a href="/en/blog/attachment-styles-in-love/">that you're afraid of being abandoned</a> and that it makes you jealous, that you can't stand conflict and that's why you say yes to everything until the day you explode.</p>`,
     },
     {
       id: "why-it-changes-the-relationship",
@@ -52,14 +52,14 @@ const article: BlogArticleData = {
       content: `<p>It's worth being honest about the limits, because you can hurt yourself badly by hoping for the impossible.</p>
 <p><strong>You won't change the other person against their will.</strong> If he's unfaithful and doesn't want to stop, if she looks down on everything you do and finds that normal, it isn't your way of responding that's going to transform them. The work in sessions will help you see it more clearly, and perhaps decide. But it won't make them into someone else.</p>
 <p>There's a trap too: therapy on your own can leave you carrying all the weight. You work, you change, you make the effort, and the other stays exactly the same, taking advantage of your new patience. After a few months, if nothing moves on their side, that's an answer in itself.</p>
-<p>And in one case, couples therapy isn't what you need, neither alone nor together: when you're afraid of them, when they shout, break things, threaten, or stop you seeing the people close to you. There, the right person to talk to is a helpline, 0808 2000 247 in the UK, 1-800-799-7233 in the US, which listen and point you in the right direction, anonymously. If you have a doubt, <a href="/en/coercive-control-test/">the signs of coercive control</a> help put words on it.</p>`,
+<p>And in one case, couples therapy isn't what you need, neither alone nor together: when you're afraid of them, when they shout, break things, threaten, or <a href="/en/coercive-control-test/">stop you seeing the people close to you</a>. There, the right person to talk to is a helpline, 0808 2000 247 in the UK, 1-800-799-7233 in the US, which listen and point you in the right direction, anonymously.</p>`,
     },
     {
       id: "how-to-go-about-it",
       title: "How to go about it",
-      content: `<p>Choose a therapist trained in couples work, not a general psychologist. The difference is real: a couples therapist thinks in terms of relationship, they'll ask how the other reacts, not just how you feel. Say from the first call that you're coming alone to work on your relationship; some are happy to, others prefer to only see couples, and it's better to know straight away. The rest, who to see and what it costs, is in the <a href="/en/blog/couples-therapy/">guide to couples therapy</a>.</p>
+      content: `<p>Choose <a href="/en/blog/couples-therapy/">a therapist trained in couples work</a>, not a general psychologist. The difference is real: a couples therapist thinks in terms of relationship, they'll ask how the other reacts, not just how you feel. Say from the first call that you're coming alone to work on your relationship; some are happy to, others prefer to only see couples, and it's better to know straight away.</p>
 <p>Second piece of advice: tell the other. Not to put pressure on them, but because therapy in secret, discovered by chance, becomes one more betrayal. "I'm going to see someone about us, because I don't want us to carry on like this" is enough. And leave the door open: "if one day you want to come, you'll be welcome".</p>
-<p>Finally, if you want a starting point before even the first session, you can <a href="/en/relationship-assessment/#point" data-bilan-src="article-therapie" data-bilan-mode="solo">do a check-up on your relationship on your own</a> on the site: fifty questions about what you're living day to day, what you're missing, your arguments, what makes you stay, and a report just for you. Your partner isn't told. The report ends with three topics to raise, each with a way to start. You can turn up to a session with that report under your arm, and it saves time.</p>
+<p>Finally, <a href="/en/relationship-assessment/#point" data-bilan-src="article-therapie" data-bilan-mode="solo">doing a check-up on your relationship on your own</a> before the first session saves time: you arrive already knowing what weighs on you most, without your partner being told.</p>
 <a href="/en/blog/couples-therapy/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Couples therapy: how it works, what it costs, and where to start</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

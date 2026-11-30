@@ -87,7 +87,7 @@ const article: BlogArticleData = {
         {
           id: 'je-eigen-leven-weer-opbouwen',
           title: "Bouw je eigen leven weer op",
-          content: `<p>Jaloezie gedijt bij leegte: hoe minder eigen terrein je hebt, hoe meer de ander JOUW terrein wordt, en hoe meer zijn vrijheid je bedreigt. Investeer weer in wat van jou is: vriendschappen, plannen, dingen waar je trots op bent. Het is precies fase 2 van <a href="/nl/blog/emotionele-afhankelijkheid-doorbreken/">de oefeningen om minder afhankelijk te worden</a>, en het doet wonderen tegen jaloezie.</p>`,
+          content: `<p>Jaloezie gedijt bij leegte: hoe minder eigen terrein je hebt, hoe meer de ander JOUW terrein wordt, en hoe meer zijn vrijheid je bedreigt. <a href="/nl/blog/emotionele-afhankelijkheid-doorbreken/">Investeer weer in wat van jou is</a>: vriendschappen, plannen, dingen waar je trots op bent.</p>`,
         },
         {
           id: 'praat-erover',

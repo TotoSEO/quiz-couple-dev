@@ -28,7 +28,7 @@ const article: BlogArticleData = {
       content: `<p>The simplest test for recognising micro-cheating is one question: <strong>would this behaviour survive your presence?</strong> What someone does the same whether you are there or not belongs to social life. What changes when you walk into the room belongs to something else. On that basis, the classic repertoire:</p>
 <ul>
 <li><strong>Targeted digital attention:</strong> Systematically liking the same person's photos, watching all their stories first, commenting with metronome regularity. One like means nothing, consistency does, and everybody knows it perfectly well.</li>
-<li><strong>Conversations with variable geometry:</strong> Harmless exchanges, that get deleted anyway. A screen that tilts away, an app closed a bit too fast, notifications muted for ONE specific contact. The content may well be innocent, but the concealment never is.</li>
+<li><strong>Conversations with variable geometry:</strong> Harmless exchanges, that get deleted anyway. A screen that tilts away, an app closed a bit too fast, <a href="/en/blog/signs-of-infidelity/">notifications muted for ONE specific contact</a>. The content may well be innocent, but the concealment never is.</li>
 <li><strong>The ex on standby:</strong> Staying on good terms with an ex exists and is healthy. Writing to them at confiding hours, meeting up without mentioning it, comparing («she understood me»): that is something else. The difference between a friendship and an ember is what gets said about it at home.</li>
 <li><strong>The market kept open:</strong> The dating app «not deleted, just forgotten», the discreetly active profile, the matches «for the ego». In a relationship, keeping a line open on the market amounts to maintaining an emergency exit.</li>
 <li><strong>The misplaced confidence:</strong> The subtlest and the most serious: telling someone else what you no longer tell your partner. Your doubts, your relationship problems, your victories. The day the main confidant is no longer the partner, emotional infidelity has begun, whatever else is true.</li>
@@ -42,7 +42,7 @@ const article: BlogArticleData = {
 <p>The difference comes down to two words we have already met: secrecy and consistency. Open, occasional social behaviour is life. The same behaviour, concealed and repeated with the same person, is an investment. And if the sorting feels blurry in your specific case, come back to the test at the start: what would change if you were in the room? The answer sorts it out on its own.</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">📌 And what about watching your partner to «check»?</p>
-<p>The symmetrical trap: tracking their likes, combing through their follows, taking screenshots «just in case», that is answering possible micro-cheating with micro-surveillance, and both damage the relationship. If you have got to that point, the real subject is the doubt, not the likes: learning to sort the <a href="/en/blog/signs-of-infidelity/">signs of infidelity</a> that genuinely weigh from the false clues will give you back your peace far better than surveillance.</p>
+<p>The symmetrical trap: tracking their likes, combing through their follows, taking screenshots «just in case», that is answering possible micro-cheating with micro-surveillance, and both damage the relationship. If you have got to that point, the real subject is the doubt, not the likes.</p>
 </aside>
 <div class="blog-verdict">
 <div class="blog-verdict-col blog-verdict-col--oui">
@@ -87,12 +87,12 @@ const article: BlogArticleData = {
         {
           id: 'define-your-own-lines-together',
           title: "Define YOUR lines, together",
-          content: `<p>Here is the real work, and almost no couple does it: fidelity has a grey zone, and every couple places its borders differently! The exes, the DMs, the confidences, the apps, the nights out. Talk about it WHEN THINGS ARE CALM, not mid-crisis: «what does being faithful mean to you, concretely?» You will be surprised by the gaps in definition, and every gap discovered calmly is a crisis avoided in the heat. It is exactly the kind of conversation to slip into your <a href="/en/blog/future-questions-for-couples/">future questions as a couple</a>.</p>`,
+          content: `<p>Here is the real work, and almost no couple does it: fidelity has a grey zone, and every couple places its borders differently! The exes, the DMs, the confidences, the apps, the nights out. Talk about it WHEN THINGS ARE CALM, not mid-crisis: «what does being faithful mean to you, concretely?» You will be surprised by the gaps in definition, and every gap discovered calmly is a crisis avoided in the heat.</p>`,
         },
         {
           id: 'what-the-ember-says-about-the-hearth',
           title: "What the ember says about the hearth",
-          content: `<p>Without excusing anything: micro-cheating often thrives where the relationship has gone into standby: attention at half-mast, conversations reduced to logistics, internal seduction at zero. The best protection is a relationship where attention still circulates. If yours has fallen asleep, wake it up first, the rest follows surprisingly often.</p>
+          content: `<p>Without excusing anything: micro-cheating often thrives where the relationship has gone into standby: attention at half-mast, <a href="/en/couple-questions/">conversations reduced to logistics</a>, internal seduction at zero. The best protection is a relationship where attention still circulates. If yours has fallen asleep, wake it up first, the rest follows surprisingly often.</p>
 <div class="blog-cta">
 <p class="blog-cta-titre">Is your relationship in the grey zone?</p>
 <p class="blog-cta-texte">A series of questions takes stock of trust, transparency and boundaries in your relationship, and tells you where you stand, before the grey zone gets any darker.</p>
