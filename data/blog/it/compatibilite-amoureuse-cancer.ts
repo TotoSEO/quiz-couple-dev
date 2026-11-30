@@ -13,7 +13,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: `Il Cancro con ciascuno dei 12 segni, un voto su 10 e cosa funziona o stride in ogni coppia.`,
   introduction: `<p>Dietro la corazza, perché ce n'è sempre una, il Cancro è uno de<a href="/it/blog/segni-zodiacali-in-amore/">i segni che danno di più in amore</a>. Quando si sente al sicuro, c'è tutto intero: si ricorda di tutto, sente di cosa hai bisogno prima che tu l'abbia detto. E ci sono giorni in cui si chiude in sé stesso senza preavviso, cosa che l'altro prende spesso per un rifiuto.</p>
-<p>Quello che cerca non è l'avventura, è un posto dove può essere sé stesso senza difendersi. Ecco cosa dà con ciascuno dei 12 segni, ogni volta con un voto su 10. Per una risposta che riguarda voi due, potete anche calcolarla <a href="/it/compatibilita-amorosa-data-di-nascita/">a partire dalle vostre due date di nascita</a> o <a href="/it/segni-zodiacali-nomi-compatibilita/">dai nomi e dai segni</a>.</p>`,
+<p>Quello che cerca non è l'avventura, è un posto dove può essere sé stesso senza difendersi. Ecco cosa dà con ciascuno dei 12 segni, ogni volta con un voto su 10.</p>`,
   quickSummary: [
     `Toro e Scorpione sono le sue combinazioni più forti, sicurezza emotiva e profondità.`,
     `Con i Pesci si crea una connessione quasi telepatica, fatta di sensibilità condivisa.`,
@@ -165,7 +165,7 @@ const article: BlogArticleData = {
         {
           id: 'se-i-nostri-segni-non-sono-compatibili',
           title: `E se i nostri segni non sono compatibili?`,
-          content: `<p>Questi voti descrivono tendenze, non verdetti: ci sono coppie Toro-Acquario che durano vent'anni e coppie Gemelli-Bilancia che non arrivano a fine estate. Per vedere come va tra voi due, la cosa più semplice è guardare <a href="/it/test-compatibilita-amorosa/">quanto i vostri valori e i vostri caratteri si accordano</a>, rispondendo ognuno per conto suo.</p>`,
+          content: `<p>Questi voti descrivono tendenze, non verdetti: ci sono coppie Toro-Acquario che durano vent'anni e coppie Gemelli-Bilancia che non arrivano a fine estate. A fare la differenza è soprattutto <a href="/it/test-compatibilita-amorosa/">quanto i vostri valori e i vostri caratteri si accordano</a>.</p>`,
         },
       ],
     },

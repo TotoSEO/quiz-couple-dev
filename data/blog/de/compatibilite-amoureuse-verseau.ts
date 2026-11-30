@@ -13,7 +13,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: `Der Wassermann mit jedem der 12 Sternzeichen, eine Note von 10 und was in jedem Paar passt oder hakt.`,
   introduction: `<p>Der Wassermann ist wohl <a href="/de/blog/sternzeichen-in-der-liebe/">das am meisten missverstandene Zeichen in der Liebe</a>. Man nennt ihn distanziert, unnahbar, bindungsunfähig. Dabei liebt er, nur nicht so, wie man es ihm vorschreibt: keine Verschmelzung, kein „du bist alles für mich“. Er will einen Partner, der zuerst ein Freund ist, mit dem er um drei Uhr morgens die Welt neu erfinden kann, und er braucht Luft, um zum anderen zurückzukommen.</p>
-<p>Wer ihn festhalten will, verliert ihn. Wer ihn frei lässt, bekommt ihn zurück. Hier ist, was das mit jedem der 12 Sternzeichen ergibt, mit einer Note von 10. Und wenn ihr gleich eine Antwort für euch beide wollt, könnt ihr sie <a href="/de/liebeskompatibilitaet-geburtsdatum/">aus euren beiden Geburtsdaten</a> oder <a href="/de/sternzeichen-vornamen-kompatibilitaet/">aus euren Vornamen und Sternzeichen</a> berechnen.</p>`,
+<p>Wer ihn festhalten will, verliert ihn. Wer ihn frei lässt, bekommt ihn zurück. Hier ist, was das mit jedem der 12 Sternzeichen ergibt, mit einer Note von 10.</p>`,
   quickSummary: [
     `Zwillinge und Waage sind seine natürlichen Verbündeten, intellektuell, leicht und ohne Erstickungsgefahr.`,
     `Der Schütze teilt seinen Freiheitsdrang und seine Abenteuerlust.`,
@@ -165,7 +165,7 @@ const article: BlogArticleData = {
         {
           id: 'wenn-unsere-sternzeichen-nicht-zusammenpassen',
           title: `Und wenn unsere Sternzeichen nicht zusammenpassen?`,
-          content: `<p>Diese Noten beschreiben Tendenzen, keine Urteile: Es gibt Stier-Wassermann-Paare, die zwanzig Jahre halten, und Zwillinge-Waage-Paare, die den Sommer nicht überstehen. Um zu sehen, wie es bei euch beiden aussieht, ist das Einfachste, nachzusehen, <a href="/de/liebeskompatibilitaet-test/">wie gut eure Werte und Charaktere zusammenpassen</a>, jeder für sich und dann im Vergleich.</p>`,
+          content: `<p>Diese Noten beschreiben Tendenzen, keine Urteile: Es gibt Stier-Wassermann-Paare, die zwanzig Jahre halten, und Zwillinge-Waage-Paare, die den Sommer nicht überstehen. Den Unterschied macht vor allem, <a href="/de/liebeskompatibilitaet-test/">wie gut eure Werte und Charaktere zusammenpassen</a>.</p>`,
         },
       ],
     },

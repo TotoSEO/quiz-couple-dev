@@ -13,7 +13,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: `Le Bélier avec chacun des 12 signes, une note sur 10 et ce qui marche ou coince dans chaque couple.`,
   introduction: `<p>Le Bélier n'attend pas. Il veut, il fonce, il aime, et si l'autre ne suit pas le rythme, il passe à autre chose. Ce n'est pas qu'il s'en fiche : c'est qu'il vit vite, et que tout le monde ne tient pas ce rythme-là. <a href="/blog/signes-astrologiques-en-amour/">En amour, ça donne des débuts en feu d'artifice</a>, et parfois des histoires qui s'éteignent avant d'avoir eu le temps de s'installer.</p>
-<p>Ce qu'il cherche, c'est quelqu'un qui lui répond, qui ne s'écrase pas à la première tension et qui ne s'efface pas non plus. Voici ce que ça donne avec chacun des 12 signes, avec une note sur 10. Et si vous voulez une réponse pour vous deux sans attendre, vous pouvez la calculer <a href="/compatibilite-amoureuse-date-de-naissance/">à partir de vos deux dates de naissance</a> ou <a href="/signes-astrologiques-prenoms-compatibilite/">par les prénoms et les signes</a>.</p>`,
+<p>Ce qu'il cherche, c'est quelqu'un qui lui répond, qui ne s'écrase pas à la première tension et qui ne s'efface pas non plus. Voici ce que ça donne avec chacun des 12 signes, avec une note sur 10.</p>`,
   quickSummary: [
     `Le Lion et la Balance sont ses meilleurs partenaires, pour des raisons opposées.`,
     `Avec un autre Bélier, c'est du feu. Au sens propre.`,
@@ -165,7 +165,7 @@ const article: BlogArticleData = {
         {
           id: 'si-nos-signes-ne-sont-pas-compatibles',
           title: `Et si nos signes ne sont pas compatibles ?`,
-          content: `<p>Ces notes décrivent des tendances, pas des verdicts : il y a des couples Taureau-Verseau qui durent vingt ans et des couples Gémeaux-Balance qui ne passent pas l'été. Pour voir ce qu'il en est pour vous deux, le plus simple est de regarder <a href="/test-compatibilite-amoureuse/">à quel point vos valeurs et vos caractères s'accordent</a>, en répondant chacun de votre côté.</p>`,
+          content: `<p>Ces notes décrivent des tendances, pas des verdicts : il y a des couples Taureau-Verseau qui durent vingt ans et des couples Gémeaux-Balance qui ne passent pas l'été. Ce qui fait la différence, c'est surtout <a href="/test-compatibilite-amoureuse/">l'accord entre vos valeurs et vos caractères</a>.</p>`,
         },
       ],
     },

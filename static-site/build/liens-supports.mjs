@@ -32,7 +32,7 @@ export const PHRASE = [
   /\bnotre (test|quiz|article|jeu|guide)\b/i, /\bce test-là\b/i, /\bmieux vaut un test\b/i,
   /\b(un|le|ce) (test|quiz|jeu) (fait pour|pour savoir|sur |qui (vous |te )?(pose|regarde|mesure|trouve|aide|dit|note))/i,
   /\bpour aller plus loin\b/i, /\bpour en savoir plus\b/i, /\bpour en trouver d'autres\b/i,
-  /\bun bon point de départ\b/i, /\baident? à y voir (plus )?clair\b/i, /\bpose (la|cette) question\b/i,
+  /\b(un bon|un autre|un premier|le meilleur) point de départ\b/i, /\baident? à y voir (plus )?clair\b/i, /\bpose (la|cette) question\b/i,
   /\bil (existe|y a) (aussi |même |également |encore )?(un|une) (test|quiz|jeu|liste|version)\b/i, /\bun test (à part|dédié)\b/i,
   /\b(sont|est) (tous )?réunis (au même endroit|sur une (seule )?page|ici)\b/i,
   /\b(deux|trois|d'autres|plusieurs) (tests|quiz|jeux|articles) (s'en occupent|regardent|répondent|mesurent|vont)\b/i,
@@ -46,7 +46,7 @@ export const PHRASE = [
   /\banother (test|quiz|game|article)\b/i, /\bthat's another (question|test|quiz)\b/i, /\bthere's another one\b/i,
   /\bwe have (a|an) (test|quiz|game|list|article)\b/i, /\bthe site (has|offers)\b/i, /\bthe (article|guide) (on|about)\b/i,
   /\bour (test|quiz|article|game|guide)\b/i, /\b(a|the) (test|quiz|game) (made for|to find out|on |that (asks|looks|measures|finds|helps|rates))/i,
-  /\bto go further\b/i, /\bto find out more\b/i, /\ba good (starting point|place to start)\b/i,
+  /\bto go further\b/i, /\bto find out more\b/i, /\b(a good|another|the best) (starting point|place to start)\b/i,
   /\bhelps? (you )?see (more )?clearly\b/i, /\basks (the|that|this) question\b/i, /\bthere('s| is| are) (also )?(a|an|another) (test|quiz|game|list)\b/i, /\b(are|is) (all )?(gathered|collected) (in one place|on (a|one) (single )?page)\b/i,
   /\b(two|three|other|several) (tests|quizzes|games|articles) (handle|look|answer|measure|go)\b/i, /\bthe one (on|about) (?!which)/i,
   /\bthe other (quizzes|tests|games)\b/i, /\bin the same vein\b/i, /\bworks on the same principle\b/i, /\bour (dilemmas|quizzes|tests|games|articles)\b/i,
@@ -55,27 +55,27 @@ export const PHRASE = [
   /\botro (test|cuestionario|juego|artículo)\b/i, /\b(hay|existe) (también )?(un|una) (test|cuestionario|juego|lista)\b/i, /\botra pregunta\b/i, /\bhay otro\b/i,
   /\btenemos (un|una) (test|cuestionario|juego|lista)\b/i, /\bla web (tiene|propone)\b/i, /\bel artículo sobre\b/i,
   /\bnuestro (test|cuestionario|artículo|juego)\b/i, /\bpara ir más (lejos|allá)\b/i, /\bpara saber más\b/i,
-  /\bun buen punto de partida\b/i, /\bayudan? a ver (más )?claro\b/i, /\b(hace|plantea) (la|esa|esta) pregunta\b/i, /\breunidos en (una (sola )?página|un (mismo|solo) (sitio|lugar))\b/i,
+  /\b(un buen|otro|el mejor) punto de partida\b/i, /\bayudan? a ver (más )?claro\b/i, /\b(hace|plantea) (la|esa|esta) pregunta\b/i, /\breunidos en (una (sola )?página|un (mismo|solo) (sitio|lugar))\b/i,
   /\b(dos|tres|otros|varios) (tests|cuestionarios|juegos|artículos) (se ocupan|miran|responden|miden|van)\b/i,
   /\blos otros (quiz|tests|juegos)\b/i, /\ben la misma línea\b/i, /\bnuestros (dilemas|quiz|tests|juegos|artículos)\b/i, /\bsi os gusta el formato\b/i, /\bencajan bien después\b/i, /\bos (guste|gustará) también\b/i, /\bse leen en otro sitio\b/i,
   // allemand
   /\bein (anderer|weiterer|eigener) (Test|Quiz|Artikel)\b/i, /\beine andere Frage\b/i, /\bes gibt (auch )?(einen Test|ein Quiz|ein Spiel|eine Liste)\b/i, /\bwir haben (einen|ein|eine) (Test|Quiz|Spiel|Liste)\b/i,
   /\bdie Seite (hat|bietet)\b/i, /\bder Artikel über\b/i, /\bunser(en|em|er)? (Test|Quiz|Artikel)\b/i,
-  /\bum weiterzugehen\b/i, /\bwer weitergehen will\b/i, /\bein guter Ausgangspunkt\b/i,
+  /\bum weiterzugehen\b/i, /\bwer weitergehen will\b/i, /\bein (guter|anderer|weiterer) Ausgangspunkt\b/i,
   /\bhilft, klarer zu sehen\b/i, /\bstellt (die|diese) Frage\b/i, /\b(alle )?(an einem Ort|auf einer (einzigen )?Seite) (gesammelt|versammelt)\b/i,
   /\b(zwei|drei|andere|mehrere) (Tests|Quiz|Spiele|Artikel) (kümmern|schauen|antworten|messen|gehen)\b/i,
   /\bdie anderen (Quiz|Tests|Spiele)\b/i, /\bunsere (Dilemmas|Quiz|Tests|Spiele|Artikel)\b/i, /\bwenn euch das Format gefällt\b/i, /\bgefällt euch (wahrscheinlich )?auch\b/i,
   // italien
   /\bun altro (test|quiz|gioco|articolo)\b/i, /\bun'altra domanda\b/i, /\b(c'è|esiste) (anche )?(un|una) (test|quiz|gioco|lista)\b/i, /\bce n'è un altro\b/i,
   /\babbiamo (un|una) (test|quiz|gioco|lista)\b/i, /\bil sito (ha|propone)\b/i, /\bl'articolo su\b/i, /\bil nostro (test|quiz|articolo|gioco)\b/i,
-  /\bper (approfondire|andare oltre)\b/i, /\bun buon punto di partenza\b/i,
+  /\bper (approfondire|andare oltre)\b/i, /\bun (buon|altro) punto di partenza\b/i,
   /\baiutano? a vederci (più )?chiaro\b/i, /\bfa (la|questa) domanda\b/i, /\b(sono )?riuniti in (un'unica pagina|un solo posto|una sola pagina)\b/i,
   /\b(due|tre|altri) (test|quiz|giochi|articoli) (se ne occupano|guardano|rispondono|misurano|vanno)\b/i,
   /\bgli altri (quiz|test|giochi)\b/i, /\bi nostri (dilemmi|quiz|test|giochi|articoli)\b/i, /\bse vi piace il formato\b/i, /\bvi piacerà anche\b/i, /\bsi leggono altrove\b/i,
   // néerlandais
   /\been (andere|aparte) (test|quiz)\b/i, /\been andere vraag\b/i, /\ber (is|bestaat) (ook )?een (test|quiz|spel|lijst)\b/i, /\bwe hebben (een) (test|quiz|spel|lijst)\b/i,
   /\bde site (heeft|biedt)\b/i, /\bhet artikel over\b/i, /\bonze (test|quiz|artikel)\b/i,
-  /\bom verder te gaan\b/i, /\been goed (beginpunt|vertrekpunt)\b/i, /\bstelt (de|die|deze) vraag\b/i, /\bbij elkaar op (één pagina|één plek)\b/i,
+  /\bom verder te gaan\b/i, /\b(een goed|een ander|nog een) (beginpunt|vertrekpunt)\b/i, /\bstelt (de|die|deze) vraag\b/i, /\bbij elkaar op (één pagina|één plek)\b/i,
   /\b(twee|drie|andere) (tests|quizzen|spellen|artikelen) (kunnen|kijken|meten|gaan)\b/i,
   /\bde andere (quizzen|tests|spellen)\b/i, /\bonze (dilemma's|quizzen|tests|spellen|artikelen)\b/i, /\bhet ook leuk vindt\b/i,
   // une autre page qui « en dira plus » que celle-ci, dans les six langues
@@ -150,6 +150,21 @@ function negationAvant(nette) {
 // « regardez [où en est la relation] », « demandez-vous si [...] », « le plus
 // simple est de regarder [...] », « vous pouvez la calculer [...] ».
 const CONSIGNE = [
+  // « Ce qui compte, c'est de voir si [le test] » : la consigne habillée en constat.
+  /\b(ce qui compte|l'essentiel|le plus important|tout l'enjeu),? (c'est|est) (de )?(voir|savoir|vérifier|regarder|comprendre|mesurer) (si|où|comment|à quel point)\s*⟦/i,
+  /\bwhat (really )?matters (most )?is (seeing|knowing|checking|finding out|working out|to see|to know|to check|to find out) (whether|if|where|how)\s*⟦/i,
+  /\blo (que|más) (importa|cuenta|importante) es (ver|saber|comprobar|mirar|entender) (si|dónde|cómo)\s*⟦/i,
+  /\b(entscheidend|wichtig) ist,? (zu (sehen|wissen|prüfen|erkennen),? )?(ob|wo|wie)\s*⟦/i,
+  /\b(quello che|ciò che) conta è (capire|vedere|sapere|verificare|guardare) (se|dove|come)\s*⟦/i,
+  /\bwaar het (om|op) (gaat|aankomt),? is (te (zien|weten|kijken) )?(of|waar|hoe)\s*⟦/i,
+  /\b(commencez|commence|commençons) par (vérifier|regarder|faire|lire|voir|mesurer|tester)\b(\s(si|où|comment|à quel point|ce que|ce qui))?\s*⟦/i,
+  /\b(essayez|essaie|essayons) de (voir|savoir|comprendre|mesurer|vérifier)\b(\s(si|où|comment|ce que|ce qui))?\s*⟦/i,
+  /⟧\s*(aide|aident|aidera|aideront) (souvent |parfois |beaucoup )?(plus|mieux) qu/i, /\bpour mettre des mots sur\b/i, /\bpour y voir (plus )?clair\b/i,
+  /\b(start by|try to) (checking|looking at|seeing|finding out|check|look at|see|find out)\b(\s(whether|if|where|how|what))?\s*⟦/i, /\bto see (things )?more clearly\b/i,
+  /\bpara ver (las cosas )?(más claro|con más claridad)\b/i, /\b(empieza|empezad) por (comprobar|mirar|ver)\b/i, /\b(intenta|intentad) (ver|saber|entender)\b(\s(si|dónde|cómo|qué))?\s*⟦/i,
+  /\bum klarer zu sehen\b/i, /\b(versuch|versucht),? (zu sehen|herauszufinden)\b/i,
+  /\bper vederci (più )?chiaro\b/i, /\b(comincia|cominciate) (col|a) (verificare|guardare)\b/i, /\b(prova|provate) a (capire|vedere)\b(\s(se|dove|come|cosa))?\s*⟦/i,
+  /\bom het (duidelijker|helder) te zien\b/i, /\b(probeer|probeert) (te zien|uit te vinden|te begrijpen)\b/i,
   // l'ancre elle-même est la consigne : « [regardez où en est la relation] »
   /⟦\s*(regardez|regarde|vérifiez|vérifie|découvrez|découvre|faites|fais|testez|teste|lisez|lis|mesurez|évaluez|look at|check|find out|read|mira|mirad|comprueba|descubre|lee|leed|schau|schaut|prüf|prüft|lies|lest|guarda|guardate|verifica|scopri|leggi|kijk|ontdek|lees)\b/i,
   /\b(regardez|regarde|vérifiez|vérifie|demandez-vous|demande-toi|testez|teste|découvrez|découvre|essayez|essaie|lisez|lis|mesurez|mesure|évaluez|évalue|commencez par|commence par|n'hésitez pas à|n'hésite pas à)\b(\s(aussi|plutôt|d'abord|donc|bien|déjà|ensuite|alors))?(\s(si|où|comment|ce que|ce qui|quel|quelle|à quel point|de quel côté|les|le|la|l'|des|vos|votre|tes|ta|ton))?\s*⟦/i,
@@ -180,7 +195,19 @@ const RENVOI = [
   /\bbesser (ist es|schaut man)\b/i, /⟧\s*(lässt sich|kann man) (prüfen|messen|berechnen)\b/i, /⟧\s*(hat|haben|bietet|bieten|sammelt) (eine Reihe|eine Liste|\d+|sechzig|hundert|Dutzende)\b/i,
   /\bsi può (anche )?(affrontare|guardare|partire da|calcolare)\b/i, /\bmeglio (guardare|cominciare da|leggere)\b/i, /⟧\s*si (verifica|misura|calcola)\b/i,
   /⟧\s*(ne )?(ha|hanno|propone|propongono|raccoglie) (una serie|una lista|\d+|sessanta|cento|decine)\b/i,
+  /\bkönnt ihr (sie |es )?(auch )?⟦[^⟧]*⟧( oder ⟦[^⟧]*⟧)? (berechnen|ausrechnen)\b/i, /\bist das Einfachste\b/i, /\bkun je het (ook )?(berekenen|uitrekenen)\b/i,
   /\bje kunt beter (kijken|beginnen)\b/i, /⟧\s*(kun je|valt te) (meten|berekenen|controleren)\b/i, /⟧\s*(heeft|hebben|biedt|bieden) (een reeks|een lijst|\d+|zestig|honderd|tientallen)\b/i,
+  // « Les signes sont dans l'article [X] », « c'est [X] qui le raconte »,
+  // « il y a une dizaine d'exercices de ce genre... dans [X] » (le pilier de la
+  // thérapie de couple, 30 novembre 2026).
+  /\bdans l'article\b/i, /\bl'article ⟦/i, /\bc'est ⟦[^⟧]*⟧ qui (le |la |les )?(raconte|racontent|explique|expliquent|détaille|détaillent|montre|montrent)\b/i,
+  /\bil y a (une dizaine|une vingtaine|un certain nombre|plusieurs|beaucoup|des dizaines|toute une série) [^⟦]{0,90}\bdans ⟦/i,
+  /\bin the article\b/i, /⟧ (tells|explains|describes|covers|walks you through) (it|this|that|them|all this)\b/i, /\b(are|is) in the (article|guide)\b/i,
+  /\bthere (are|is) (about |some |a few |dozens of |several |plenty of |a dozen )[^⟦]{0,90}\bin ⟦/i,
+  /\ben el artículo\b/i, /\blo cuenta\b[^⟦]{0,30}\bel artículo\b/i, /\b(hay|existen) (una decena|unos? (diez|veinte|cuantos)|varios|varias|muchos|muchas|decenas) [^⟦]{0,90}\ben ⟦/i,
+  /\bim Artikel\b/i, /\berzählt (das|es) (der|ein) Artikel\b/i, /\b(stehen|steht) in ⟦/i,
+  /\bnell'articolo\b/i, /\blo racconta l'articolo\b/i, /\bci sono (una decina|una ventina|alcuni|alcune|diversi|diverse|molti|molte|decine) [^⟦]{0,90}\b(negli|nei|nelle|nel|nella|in) ⟦/i,
+  /\bin het artikel\b/i, /\bvertelt het artikel\b/i, /\ber staan (een stuk of|zo'n|tientallen|een paar|meerdere) [^⟦]{0,90}\bin ⟦/i,
 ];
 
 const LIEN = /<a\b([^>]*)href="(\/[^"]*)"([^>]*)>([\s\S]*?)<\/a>/g;

@@ -13,7 +13,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: `Virgo with each of the 12 signs, a score out of 10 and what works or grates in each couple.`,
   introduction: `<p>Virgo doesn't make grand declarations. They remember how you take your coffee, they prepare what's needed on the day you're not doing well, they sort things out behind the scenes so your life is a little simpler. <a href="/en/blog/zodiac-signs-in-love/">Their love shows in the details</a>, and you have to know where to look.</p>
-<p>The signs that understand this naturally are the ones they open up to. The others find them distant, without ever knowing what they missed. Here's what it gives with each of the 12 signs, a score out of 10 each time. For an answer about the two of you, you can also work it out <a href="/en/birth-date-love-compatibility/">from your two birth dates</a> or <a href="/en/zodiac-signs-names-compatibility/">from your first names and your signs</a>.</p>`,
+<p>The signs that understand this naturally are the ones they open up to. The others find them distant, without ever knowing what they missed. Here's what it gives with each of the 12 signs, a score out of 10 each time.</p>`,
   quickSummary: [
     `Taurus, Capricorn, Scorpio: their strongest unions, each for different reasons.`,
     `With Pisces, their opposite, there's a mutual fascination that can become something beautiful.`,
@@ -165,7 +165,7 @@ const article: BlogArticleData = {
         {
           id: 'if-our-signs-are-not-compatible',
           title: `What if our signs aren't compatible?`,
-          content: `<p>These scores describe tendencies, not verdicts: there are Taurus-Aquarius couples that last twenty years and Gemini-Libra couples that don't make it through the summer. To see where the two of you stand, the simplest thing is to look at <a href="/en/love-compatibility-test/">how well your values and characters fit together</a>, each answering on your own.</p>`,
+          content: `<p>These scores describe tendencies, not verdicts: there are Taurus-Aquarius couples that last twenty years and Gemini-Libra couples that don't make it through the summer. What makes the difference is mostly <a href="/en/love-compatibility-test/">how well your values and characters fit together</a>.</p>`,
         },
       ],
     },

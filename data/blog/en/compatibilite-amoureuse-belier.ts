@@ -13,7 +13,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: `Aries with each of the 12 signs, a score out of 10 and what works or grates in each couple.`,
   introduction: `<p>Aries doesn't wait. They want, they go for it, they love, and if the other person doesn't keep up, they move on. It's not that they don't care: they live fast, and not everyone can keep that pace. <a href="/en/blog/zodiac-signs-in-love/">In love, that means beginnings like fireworks</a>, and sometimes stories that burn out before they've had time to settle.</p>
-<p>What they're looking for is someone who answers back, who doesn't cave at the first tension and doesn't fade away either. Here's what it gives with each of the 12 signs, with a score out of 10. And if you want an answer for the two of you right away, you can work it out <a href="/en/birth-date-love-compatibility/">from your two birth dates</a> or <a href="/en/zodiac-signs-names-compatibility/">from your first names and your signs</a>.</p>`,
+<p>What they're looking for is someone who answers back, who doesn't cave at the first tension and doesn't fade away either. Here's what it gives with each of the 12 signs, with a score out of 10.</p>`,
   quickSummary: [
     `Leo and Libra are their best matches, for completely different reasons.`,
     `Two Aries together is pure fire. Literally.`,
@@ -165,7 +165,7 @@ const article: BlogArticleData = {
         {
           id: 'if-our-signs-are-not-compatible',
           title: `What if our signs aren't compatible?`,
-          content: `<p>These scores describe tendencies, not verdicts: there are Taurus-Aquarius couples that last twenty years and Gemini-Libra couples that don't make it through the summer. To see where the two of you stand, the simplest thing is to look at <a href="/en/love-compatibility-test/">how well your values and characters fit together</a>, each answering on your own.</p>`,
+          content: `<p>These scores describe tendencies, not verdicts: there are Taurus-Aquarius couples that last twenty years and Gemini-Libra couples that don't make it through the summer. What makes the difference is mostly <a href="/en/love-compatibility-test/">how well your values and characters fit together</a>.</p>`,
         },
       ],
     },

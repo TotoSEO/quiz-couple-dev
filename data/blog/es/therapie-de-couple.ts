@@ -41,14 +41,14 @@ const article: BlogArticleData = {
       title: "¿Qué es una terapia de pareja?",
       content: `<p>Es una serie de citas, los dos juntos, con una persona formada para esto. Llegáis con un problema (las discusiones, el silencio, una infidelidad, un desacuerdo sobre tener un hijo o mudarse) y el terapeuta os ayuda a hablar de ello de otra manera que en casa. <strong>No está ahí para decir quién tiene razón.</strong> Está para que cada uno oiga por fin lo que el otro lleva meses intentando decir.</p>
 <p>Dicho así, parece sencillo. En la práctica, la mayoría de las parejas llegan con una discusión que ya han tenido cien veces, y descubren en la sesión que no estaban hablando del mismo problema. Él creía que ella le reprochaba llegar tarde; a ella lo que le dolía era que no avisara.</p>
-<p>Esto es lo que hace un terapeuta de pareja:</p>
+<p>Esto es <a href="/es/blog/como-es-una-terapia-de-pareja/">lo que hace un terapeuta de pareja</a>:</p>
 <ul>
 <li><strong>Hace preguntas:</strong> sobre vuestra historia, sobre lo que ha cambiado, sobre lo que cada uno espera del otro.</li>
 <li><strong>Frena las escaladas:</strong> cuando la conversación se convierte en reproches, corta y pide que lo digáis de otra forma.</li>
 <li><strong>Pone ejercicios:</strong> para hacer entre sesión y sesión, en casa.</li>
 <li><strong>Pone nombre a lo que pasa:</strong> «ahora mismo te estás defendiendo en vez de escuchar», algo de lo que uno nunca se da cuenta solo.</li>
 </ul>
-<p>Si quieres el detalle de una primera sesión, desde la primera llamada hasta que salís de la consulta, lo cuenta en orden el artículo sobre <a href="/es/blog/como-es-una-terapia-de-pareja/">cómo es una terapia de pareja</a>.</p>`,
+`,
     },
     {
       id: "psicologo-o-terapeuta",
@@ -62,7 +62,7 @@ const article: BlogArticleData = {
     {
       id: "cuanto-cuesta",
       title: "¿Cuánto cuesta una terapia de pareja?",
-      content: `<p><strong>Entre 50 y 90 € la sesión en España</strong>, casi siempre. Los precios suben en Madrid y Barcelona, y bajan un poco por videollamada. Una sesión dura entre 45 minutos y hora y media, y lo normal es ir cada dos o tres semanas. En Latinoamérica los precios cambian mucho de un país a otro, pero la lógica es la misma: una sesión de pareja es más larga, y por tanto algo más cara, que una individual.</p>
+      content: `<p><strong><a href="/es/blog/terapia-de-pareja-precio/">Entre 50 y 90 € la sesión</a> en España</strong>, casi siempre. Los precios suben en Madrid y Barcelona, y bajan un poco por videollamada. Una sesión dura entre 45 minutos y hora y media, y lo normal es ir cada dos o tres semanas. En Latinoamérica los precios cambian mucho de un país a otro, pero la lógica es la misma: una sesión de pareja es más larga, y por tanto algo más cara, que una individual.</p>
 <p>En una terapia de seis meses salen unas diez o quince sesiones. No es poco, pero conviene ponerlo al lado de lo que cuesta una separación, en dinero y en todo lo demás.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">La terapia de pareja en cifras</p>
@@ -73,7 +73,7 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">45 a 90 min</span>por sesión, más que una sesión individual</li>
 </ul>
 </div>
-<p>La Seguridad Social no cubre la terapia de pareja. Algunos seguros privados incluyen unas cuantas sesiones de psicología al año, y los servicios sociales de muchos ayuntamientos ofrecen orientación familiar gratuita o casi. Todo esto está detallado en el artículo sobre <a href="/es/blog/terapia-de-pareja-precio/">el precio de una terapia de pareja y lo que se puede cubrir</a>.</p>`,
+<p>La Seguridad Social no cubre la terapia de pareja. Algunos seguros privados incluyen unas cuantas sesiones de psicología al año, y los servicios sociales de muchos ayuntamientos ofrecen orientación familiar gratuita o casi.</p>`,
     },
     {
       id: "funciona",
@@ -85,7 +85,7 @@ const article: BlogArticleData = {
     {
       id: "cuando-ir",
       title: "¿Cuándo ir a terapia de pareja?",
-      content: `<p>El momento bueno es <strong>cuando las mismas discusiones vuelven y nada se arregla</strong>. No la primera vez que os peleáis por los platos. Pero sí cuando llevas seis meses en los que cada conversación medio seria acaba con un portazo, o con dos días de silencio.</p>
+      content: `<p>El momento bueno es <strong><a href="/es/blog/cuando-ir-a-terapia-de-pareja/">cuando las mismas discusiones vuelven</a> y nada se arregla</strong>. No la primera vez que os peleáis por los platos. Pero sí cuando llevas seis meses en los que cada conversación medio seria acaba con un portazo, o con dos días de silencio.</p>
 <p>Algunas <a href="/es/test-terapia-de-pareja/">situaciones en las que ir ayuda mucho</a>:</p>
 <ul>
 <li><strong>Ya no habláis de verdad:</strong> los niños, la compra, el fin de semana en casa de tus padres, y nada más.</li>
@@ -94,29 +94,29 @@ const article: BlogArticleData = {
 <li><strong>Una etapa de la vida:</strong> la llegada de un bebé, la jubilación, una enfermedad, los hijos que se van de casa.</li>
 <li><strong>Piensas en irte, pero no al cien por cien:</strong> ese es justo el momento, antes de que la decisión esté tomada.</li>
 </ul>
-<p>Muchas parejas esperan demasiado. John Gottman, que ha estudiado a miles de parejas en su laboratorio de Seattle, calcula que esperan de media seis años de dificultades antes de buscar ayuda. Seis años es mucho tiempo para una discusión que da vueltas en círculo. Las señales de que es el momento están en el artículo sobre <a href="/es/blog/cuando-ir-a-terapia-de-pareja/">cuándo ir a terapia de pareja</a>.</p>
-<p>Y si no has llegado a eso, si primero quieres saber en qué punto estáis los dos, la web ofrece una <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-therapie">evaluación de pareja de cien preguntas, cada uno en su móvil</a>, con un informe que compara vuestras respuestas ámbito por ámbito. No es una terapia, pero es una buena forma de ver de qué tendríais que hablar.</p>`,
+<p>Muchas parejas esperan demasiado. John Gottman, que ha estudiado a miles de parejas en su laboratorio de Seattle, calcula que esperan de media seis años de dificultades antes de buscar ayuda. Seis años es mucho tiempo para una discusión que da vueltas en círculo.</p>
+`,
     },
     {
       id: "si-el-otro-se-niega",
       title: "Si tu pareja se niega a ir",
-      content: `<p>Es el caso más frecuente, y el más desalentador. Uno de los dos tiene ganas de ir, y el otro dice que no sirve de nada, que eso es para parejas que están fatal, o que no le apetece «contarle su vida a un desconocido».</p>
-<p>Dos cosas que conviene saber. La primera: <strong>un no al principio casi nunca es un no definitivo</strong>. La mayoría de la gente que se niega tiene miedo de que la juzguen, o de pasarse una hora oyendo acusaciones delante de un tercero. Cuando se les explica que el terapeuta no toma partido, muchos aceptan una primera sesión «para ver». La segunda: puedes empezar sin él o sin ella. Un terapeuta de pareja también recibe a una sola persona, y <a href="/es/blog/terapia-de-pareja-solo/">hacer terapia de pareja solo o sola</a> ya cambia la forma en que reaccionas a las discusiones, y por tanto la discusión misma.</p>
-<p>Lo que hay que evitar: el ultimátum, «o vienes o me voy». A veces funciona, pero la persona que viene bajo amenaza viene a defenderse, no a trabajar. Hay maneras de plantearlo que entran mejor, y están en el artículo sobre <a href="/es/blog/mi-pareja-no-quiere-ir-a-terapia/">qué hacer cuando tu pareja no quiere ir a terapia</a>.</p>`,
+      content: `<p>Es el caso más frecuente, y el más desalentador. Uno de los dos tiene ganas de ir, y <a href="/es/blog/mi-pareja-no-quiere-ir-a-terapia/">el otro dice que no sirve de nada</a>, que eso es para parejas que están fatal, o que no le apetece «contarle su vida a un desconocido».</p>
+<p>Dos cosas que conviene saber. La primera: <strong>un no al principio casi nunca es un no definitivo</strong>. La mayoría de la gente que se niega tiene miedo de que la juzguen, o de pasarse una hora oyendo acusaciones delante de un tercero. Cuando se les explica que el terapeuta no toma partido, muchos aceptan una primera sesión «para ver». La segunda: puedes empezar sin él o sin ella. Un terapeuta de pareja <a href="/es/blog/terapia-de-pareja-solo/">también recibe a una sola persona</a>, y hacer terapia de pareja solo o sola ya cambia la forma en que reaccionas a las discusiones, y por tanto la discusión misma.</p>
+<p>Lo que hay que evitar: el ultimátum, «o vienes o me voy». A veces funciona, pero la persona que viene bajo amenaza viene a defenderse, no a trabajar.</p>`,
     },
     {
       id: "online",
       title: "La terapia de pareja online, ¿qué tal funciona?",
-      content: `<p>Desde 2020, muchos terapeutas atienden por videollamada, y hay plataformas que ofrecen sesiones de pareja a través de la pantalla. Para una pareja que vive lejos de todo, que no tiene con quién dejar a los niños, o que pasa parte del año a distancia, muchas veces es la única manera de empezar.</p>
+      content: `<p>Desde 2020, muchos terapeutas atienden por videollamada, y hay plataformas que ofrecen <a href="/es/blog/terapia-de-pareja-online/">sesiones de pareja a través de la pantalla</a>. Para una pareja que vive lejos de todo, que no tiene con quién dejar a los niños, o que pasa parte del año a distancia, muchas veces es la única manera de empezar.</p>
 <p>¿Es igual de eficaz? Los estudios disponibles son bastante tranquilizadores. Un programa online para parejas, OurRelationship, se probó en 2016 con 300 parejas estadounidenses: las que lo habían seguido se declaraban claramente más satisfechas con su relación que las de la lista de espera. Y los terapeutas que pasaron a la videollamada no ven gran diferencia en el fondo, siempre que los dos estén bien instalados, en una habitación tranquila, sin un niño pasando por detrás.</p>
-<p>Las trampas también existen: plataformas que contratan «coaches» sin formación, suscripciones difíciles de cancelar, sesiones de veinte minutos. Lo que hay que mirar antes de apuntarse está en el artículo sobre <a href="/es/blog/terapia-de-pareja-online/">la terapia de pareja online</a>.</p>`,
+<p>Las trampas también existen: plataformas que contratan «coaches» sin formación, suscripciones difíciles de cancelar, sesiones de veinte minutos.</p>`,
     },
     {
       id: "en-casa",
       title: "Lo que podéis hacer en casa",
-      content: `<p>Una terapia es una hora cada dos semanas. El resto pasa en vuestra casa. Y mucho de lo que hacen los terapeutas se puede hacer entre dos, en casa, sin esperar a tener cita.</p>
+      content: `<p>Una terapia es una hora cada dos semanas. El resto pasa en vuestra casa. Y mucho de lo que hacen los terapeutas <a href="/es/blog/ejercicios-terapia-de-pareja/">se puede hacer entre dos, en casa</a>, sin esperar a tener cita.</p>
 <p>Por ejemplo: hablar cada uno por turnos durante cinco minutos sin que el otro interrumpa, y que el otro repita con sus palabras lo que ha entendido antes de contestar. Suena tonto. Probadlo esta noche con un tema que os enfade, y veréis lo difícil que es no cortar. Otro ejemplo: deciros cada día una cosa que os ha gustado del otro, por pequeña que sea. Las parejas que van bien se dicen de forma natural muchas más cosas positivas que negativas; las que van mal han perdido la costumbre, y se vuelve a aprender.</p>
-<p>Hay una decena de ejercicios de este tipo, con la forma de hacerlos, en <a href="/es/blog/ejercicios-terapia-de-pareja/">los ejercicios de terapia de pareja para hacer en casa</a>. Y para los momentos en que todo se tuerce de golpe, en que te preguntas si queda algo que salvar, está <a href="/es/blog/crisis-de-pareja-que-hacer/">qué hacer en una crisis de pareja</a>, paso a paso.</p>`,
+`,
       tip: "En una discusión, en cuanto uno de los dos nota que se le acelera el corazón, parad veinte minutos, de verdad por separado, sin darle vueltas. El cuerpo necesita ese tiempo para bajar. Es uno de los consejos mejor respaldados del método Gottman.",
     },
     {
@@ -129,7 +129,7 @@ const article: BlogArticleData = {
 <li><strong>Pedid una primera sesión «para ver»:</strong> sin comprometeros a seis meses. Si no hay feeling, cambiad: es normal y no le quita valor a la decisión.</li>
 <li><strong>Daos unas cuantas sesiones:</strong> la primera sirve sobre todo para contar, las cosas empiezan a moverse a partir de la tercera o la cuarta.</li>
 </ul>
-<p>Y si todavía no estáis ahí, empezad por <a href="/es/test-compatibilidad-pareja/">ver en qué punto estáis los dos</a> en lo que os importa, o por la evaluación de la que hablaba más arriba. Muchas veces se descubre que el problema es más pequeño de lo que se creía... o que no está donde uno pensaba.</p>`,
+`,
     },
   ],
 };

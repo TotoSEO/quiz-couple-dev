@@ -25,9 +25,9 @@ const article: BlogArticleData = {
     {
       id: "der-erste-anruf",
       title: "Der erste Anruf",
-      content: `<p>Alles beginnt mit einer Nachricht oder einem Anruf, meistens von dem, der mehr Lust hat hinzugehen. Der Therapeut fragt in der Regel zwei oder drei Dinge: wie lange ihr zusammen seid, was euch in einem Satz herführt, und ob ihr beide kommt. Das dauert fünf Minuten. Er nennt dir auch sein Honorar und die Dauer einer Sitzung.</p>
+      content: `<p>Alles beginnt mit einer Nachricht oder einem Anruf, meistens von dem, der mehr Lust hat hinzugehen. Der Therapeut fragt in der Regel zwei oder drei Dinge: wie lange ihr zusammen seid, was euch in einem Satz herführt, und ob ihr beide kommt. Das dauert fünf Minuten. Er nennt dir auch <a href="/de/blog/paartherapie-kosten/">sein Honorar</a> und die Dauer einer Sitzung.</p>
 <p>Ein Detail, das zählt: <strong>Die meisten Therapeuten wollen das Paar von der ersten Sitzung an gemeinsam sehen.</strong> Wenn du zum ersten Termin allein kommst, sehen manche dich dann als „ihren“ Klienten und können das Paar nicht mehr neutral empfangen. Andere kommen damit klar. Frag am Telefon nach, das erspart Missverständnisse.</p>
-<p>Wenn du nicht weißt, an wen du dich wenden sollst, erklärt der <a href="/de/blog/paartherapie/">Leitfaden zur Paartherapie</a> den Unterschied zwischen Psychologe, Psychotherapeut und Paarberater, und worauf man vor dem Termin achten sollte.</p>`,
+`,
     },
     {
       id: "die-erste-sitzung",
@@ -56,21 +56,21 @@ const article: BlogArticleData = {
       id: "der-rhythmus",
       title: "In welchem Rhythmus, und wie lange",
       content: `<p>Eine Sitzung dauert zwischen 45 und 90 Minuten, länger als eine Einzelsitzung, weil zwei Personen zuzuhören ist. Der übliche Rhythmus ist <strong>eine Sitzung alle zwei bis drei Wochen</strong>: nah genug, um den Faden zu behalten, weit genug auseinander, damit ihr zwischendurch Zeit habt, Dinge auszuprobieren.</p>
-<p>Am Anfang, vor allem wenn es sehr schlecht steht, schlagen manche eine Sitzung pro Woche vor. Gegen Ende streckt man auf einen Monat, dann hört man auf. Eine vollständige Paartherapie umfasst in der Regel zehn bis zwanzig Sitzungen, also drei Monate bis ein Jahr. Was das über die Dauer kostet, steht im Artikel über <a href="/de/blog/paartherapie-kosten/">die Kosten einer Paartherapie</a>.</p>
+<p>Am Anfang, vor allem wenn es sehr schlecht steht, schlagen manche eine Sitzung pro Woche vor. Gegen Ende streckt man auf einen Monat, dann hört man auf. Eine vollständige Paartherapie umfasst in der Regel zehn bis zwanzig Sitzungen, also drei Monate bis ein Jahr.</p>
 <p>Und dann gibt es die Sitzungen „bei Bedarf“: Paare, die ihre Therapie abgeschlossen haben und zwei Jahre später einmal wiederkommen, weil ein bestimmtes Thema klemmt. Das ist üblich, und eher ein gutes Zeichen.</p>`,
     },
     {
       id: "zwischen-den-sitzungen",
       title: "Zwischen den Sitzungen: die Übungen",
-      content: `<p>Fast alle Therapeuten geben etwas für zu Hause mit. Das kann ganz einfach sein: sich jeden Abend eine Sache sagen, die man am anderen geschätzt hat, sich zwanzig Minuten am Tag vom Tag erzählen, ohne Ratschläge zu geben, oder die Momente notieren, in denen ein Streit beinahe losging und was ihn verhindert hat.</p>
-<p><strong>Dort verändert sich das Paar.</strong> Eine Stunde alle zwei Wochen reicht nicht; was zählt, ist, was ihr an den anderen dreizehn Tagen tut. Paare, die die Übungen machen, kommen viel schneller voran als die, die „nur zum Reden“ kommen. Und wenn ihr Lust habt anzufangen, bevor ihr überhaupt einen Termin habt, gibt es <a href="/de/blog/paartherapie-uebungen/">rund zehn Paartherapie-Übungen für zu Hause</a>, mit Anleitung.</p>`,
+      content: `<p>Fast alle Therapeuten <a href="/de/blog/paartherapie-uebungen/">geben etwas für zu Hause mit</a>. Das kann ganz einfach sein: sich jeden Abend eine Sache sagen, die man am anderen geschätzt hat, sich zwanzig Minuten am Tag vom Tag erzählen, ohne Ratschläge zu geben, oder die Momente notieren, in denen ein Streit beinahe losging und was ihn verhindert hat.</p>
+<p><strong>Dort verändert sich das Paar.</strong> Eine Stunde alle zwei Wochen reicht nicht; was zählt, ist, was ihr an den anderen dreizehn Tagen tut. Paare, die die Übungen machen, kommen viel schneller voran als die, die „nur zum Reden“ kommen.</p>`,
     },
     {
       id: "wie-es-endet",
       title: "Wie es endet",
       content: `<p>Es gibt keine Abschlusszeremonie. Eines Tages kommt ihr in die Sitzung und habt nicht viel zu erzählen, weil ihr den Streit der Woche allein geklärt habt, mit dem, was ihr gelernt habt. Der Therapeut schlägt dann vor, die Abstände zu vergrößern, und dann aufzuhören, mit offener Tür.</p>
 <p>Es gibt auch Therapien, die mit einer Trennung enden. Das ist nicht selten, und es ist kein Scheitern: Ein Paar, das sich im Gespräch trennt, nachdem es verstanden hat, was nicht funktioniert hat, trennt sich unendlich viel besser als eines, das die Tür zuknallt. Manche Therapeuten begleiten diese Phase sogar, besonders wenn Kinder da sind.</p>
-<p>Und wenn du noch nicht so weit bist, einen Termin auszumachen, wenn du dich erst mal fragst, wo ihr steht, bietet die Seite <a href="/de/beziehungsanalyse/" data-bilan-src="article-therapie">eine Beziehungsanalyse mit hundert Fragen, jeder auf seinem eigenen Handy</a>, die eure Antworten Punkt für Punkt vergleicht. Das ist keine Therapie, aber es gibt eine sehr genaue Vorstellung davon, worüber ihr reden müsstet.</p>
+
 <a href="/de/blog/paartherapie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Paartherapie: wie sie abläuft, was sie kostet und wie ihr anfangt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -25,9 +25,9 @@ const article: BlogArticleData = {
     {
       id: "la-prima-telefonata",
       title: "La prima telefonata",
-      content: `<p>Tutto parte da un messaggio o da una telefonata, quasi sempre di quello dei due che ha più voglia di andarci. Il terapeuta di solito chiede due o tre cose: da quanto state insieme, cosa vi porta da lui in una frase, e se venite in due. Dura cinque minuti. Vi dice anche la sua tariffa e la durata di una seduta.</p>
+      content: `<p>Tutto parte da un messaggio o da una telefonata, quasi sempre di quello dei due che ha più voglia di andarci. Il terapeuta di solito chiede due o tre cose: da quanto state insieme, cosa vi porta da lui in una frase, e se venite in due. Dura cinque minuti. Vi dice anche <a href="/it/blog/terapia-di-coppia-costo/">la sua tariffa</a> e la durata di una seduta.</p>
 <p>Un dettaglio che conta: <strong>la maggior parte dei terapeuti vuole vedere la coppia insieme fin dalla prima seduta.</strong> Se al primo appuntamento vai da solo, alcuni ti considerano poi "il loro" paziente e non riescono più a ricevere la coppia in modo neutro. Altri non hanno problemi. Chiedilo al telefono, evita malintesi.</p>
-<p>Se non sai a chi rivolgerti, <a href="/it/blog/terapia-di-coppia/">la guida alla terapia di coppia</a> spiega la differenza tra psicologo, psicoterapeuta e consulente di coppia, e cosa controllare prima dell'appuntamento.</p>`,
+`,
     },
     {
       id: "la-prima-seduta",
@@ -56,21 +56,21 @@ const article: BlogArticleData = {
       id: "il-ritmo",
       title: "Con che ritmo, e per quanto",
       content: `<p>Una seduta dura tra i 45 e i 90 minuti, più di una seduta individuale, perché ascoltare due persone richiede tempo. Il ritmo abituale è <strong>una seduta ogni due o tre settimane</strong>: abbastanza vicine da non perdere il filo, abbastanza distanti da lasciarvi il tempo di provare delle cose nel frattempo.</p>
-<p>All'inizio, soprattutto se le cose vanno molto male, alcuni propongono una seduta a settimana. Verso la fine si allunga a un mese, poi ci si ferma. Una terapia di coppia completa conta in genere dalle dieci alle venti sedute, cioè da tre mesi a un anno. Quanto costa sull'intera durata è nell'articolo sul <a href="/it/blog/terapia-di-coppia-costo/">costo di una terapia di coppia</a>.</p>
+<p>All'inizio, soprattutto se le cose vanno molto male, alcuni propongono una seduta a settimana. Verso la fine si allunga a un mese, poi ci si ferma. Una terapia di coppia completa conta in genere dalle dieci alle venti sedute, cioè da tre mesi a un anno.</p>
 <p>E poi ci sono le sedute "al bisogno": coppie che hanno finito la loro terapia e tornano una volta due anni dopo, perché un argomento preciso si è incastrato. È frequente, ed è piuttosto un buon segno.</p>`,
     },
     {
       id: "tra-una-seduta-e-l-altra",
       title: "Tra una seduta e l'altra: gli esercizi",
-      content: `<p>Quasi tutti i terapeuti danno qualcosa da fare a casa. Può essere semplicissimo: dirsi ogni sera una cosa che si è apprezzata dell'altro, raccontarsi la giornata per venti minuti senza dare consigli, oppure annotare i momenti in cui un litigio stava per partire e cosa l'ha evitato.</p>
-<p><strong>È lì che la coppia cambia.</strong> Un'ora ogni due settimane non basta; conta quello che fate negli altri tredici giorni. Le coppie che fanno gli esercizi vanno avanti molto più in fretta di quelle che vengono "solo per parlare". E se avete voglia di cominciare prima ancora di avere un appuntamento, ci sono <a href="/it/blog/esercizi-terapia-di-coppia/">una decina di esercizi di terapia di coppia da fare a casa</a>, spiegati passo dopo passo.</p>`,
+      content: `<p>Quasi tutti i terapeuti <a href="/it/blog/esercizi-terapia-di-coppia/">danno qualcosa da fare a casa</a>. Può essere semplicissimo: dirsi ogni sera una cosa che si è apprezzata dell'altro, raccontarsi la giornata per venti minuti senza dare consigli, oppure annotare i momenti in cui un litigio stava per partire e cosa l'ha evitato.</p>
+<p><strong>È lì che la coppia cambia.</strong> Un'ora ogni due settimane non basta; conta quello che fate negli altri tredici giorni. Le coppie che fanno gli esercizi vanno avanti molto più in fretta di quelle che vengono "solo per parlare".</p>`,
     },
     {
       id: "come-finisce",
       title: "Come finisce",
       content: `<p>Non c'è una cerimonia di chiusura. Un giorno arrivate in seduta e non avete molto da raccontare, perché il litigio della settimana l'avete sistemato da soli, con quello che avete imparato. Il terapeuta propone allora di distanziare gli appuntamenti, e poi di fermarsi, con la porta aperta.</p>
 <p>Ci sono anche terapie che finiscono con una separazione. Non è raro, e non è un fallimento: una coppia che si lascia parlando, dopo aver capito cosa non ha funzionato, si lascia infinitamente meglio di una che sbatte la porta. Alcuni terapeuti accompagnano perfino questa fase, soprattutto quando ci sono dei figli.</p>
-<p>E se non sei ancora al punto di prendere un appuntamento, se prima ti chiedi a che punto siete, il sito propone <a href="/it/valutazione-di-coppia/" data-bilan-src="article-therapie">una valutazione di coppia in cento domande, ognuno sul proprio telefono</a>, che confronta le vostre risposte punto per punto. Non è una terapia, ma dà un'idea molto precisa di cosa dovreste parlare.</p>
+
 <a href="/it/blog/terapia-di-coppia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Terapia di coppia: come funziona, quanto costa e da dove cominciare</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

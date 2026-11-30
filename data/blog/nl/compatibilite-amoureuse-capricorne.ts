@@ -13,7 +13,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: `De Steenbok met elk van de 12 sterrenbeelden: een cijfer van 1 tot 10 en wat goed gaat of schuurt in elk koppel.`,
   introduction: `<p>Een Steenbok <a href="/nl/blog/sterrenbeelden-in-de-liefde/">staat bekend als koel in de liefde</a>. Hij is niet koel, hij is serieus, en in een wereld waarin liefde vaak als vermaak wordt behandeld, lijkt dat afstandelijk. Hij wordt niet snel verliefd, maar als hij iemand kiest, komt hij daar niet op terug.</p>
-<p>Hij verwacht geen blinde passie, maar iemand op wie hij kan rekenen, die zijn beloftes nakomt en die niet verdwijnt als het ingewikkeld wordt. Hieronder zie je hoe dat gaat met elk van de 12 sterrenbeelden, elke keer met een cijfer van 1 tot 10. Voor een antwoord over jullie tweeën kun je het ook berekenen <a href="/nl/compatibiliteit-geboortedatum/">op basis van jullie twee geboortedata</a> of <a href="/nl/sterrenbeelden-match/">met jullie namen en sterrenbeelden</a>.</p>`,
+<p>Hij verwacht geen blinde passie, maar iemand op wie hij kan rekenen, die zijn beloftes nakomt en die niet verdwijnt als het ingewikkeld wordt. Hieronder zie je hoe dat gaat met elk van de 12 sterrenbeelden, elke keer met een cijfer van 1 tot 10.</p>`,
   quickSummary: [
     `Stier, Maagd, Schorpioen: zijn drie sterkste en duurzaamste combinaties.`,
     `Met de Kreeft, zijn tegenpool, vormt hij een koppel dat elkaar aanvult: stabiliteit tegenover gevoel.`,
@@ -165,7 +165,7 @@ const article: BlogArticleData = {
         {
           id: 'als-jullie-tekens-niet-passen',
           title: `En als onze sterrenbeelden niet bij elkaar passen?`,
-          content: `<p>Deze cijfers beschrijven neigingen, geen vonnissen: er zijn koppels van een Stier en een Waterman die twintig jaar samen blijven, en koppels van een Tweelingen en een Weegschaal die de zomer niet halen. Wil je weten hoe het bij jullie zit, kijk dan <a href="/nl/passen-we-bij-elkaar/">hoe goed jullie waarden en karakters bij elkaar passen</a>, door ieder apart de vragen te beantwoorden.</p>`,
+          content: `<p>Deze cijfers beschrijven neigingen, geen vonnissen: er zijn koppels van een Stier en een Waterman die twintig jaar samen blijven, en koppels van een Tweelingen en een Weegschaal die de zomer niet halen. Het verschil zit vooral in <a href="/nl/passen-we-bij-elkaar/">hoe goed jullie waarden en karakters bij elkaar passen</a>.</p>`,
         },
       ],
     },

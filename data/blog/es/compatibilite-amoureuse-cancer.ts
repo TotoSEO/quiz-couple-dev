@@ -13,7 +13,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: `Cáncer con cada uno de los 12 signos, una nota sobre 10 y lo que funciona o chirría en cada pareja.`,
   introduction: `<p>Detrás del caparazón, porque siempre hay uno, Cáncer es uno de <a href="/es/blog/signos-del-zodiaco-en-el-amor/">los signos que más dan en el amor</a>. Cuando se siente seguro, está ahí por completo: se acuerda de todo, siente lo que necesitas antes de que lo digas. Y hay días en que se encierra en sí mismo sin avisar, algo que la otra persona suele tomar por rechazo.</p>
-<p>Lo que busca no es aventura, es un sitio donde pueda ser él mismo sin defenderse. Aquí tienes lo que da con cada uno de los 12 signos, una nota sobre 10 cada vez. Para una respuesta sobre vosotros dos, también podéis calcularla <a href="/es/compatibilidad-amorosa-fecha-de-nacimiento/">a partir de vuestras dos fechas de nacimiento</a> o <a href="/es/signos-astrologicos-nombres-compatibilidad/">por los nombres y los signos</a>.</p>`,
+<p>Lo que busca no es aventura, es un sitio donde pueda ser él mismo sin defenderse. Aquí tienes lo que da con cada uno de los 12 signos, una nota sobre 10 cada vez.</p>`,
   quickSummary: [
     `Escorpio, Tauro y Capricornio: tres asociaciones sólidas, cada una por una razón distinta.`,
     `Con Piscis, es una burbuja de dulzura, cuidado con perder pie en la realidad.`,
@@ -165,7 +165,7 @@ const article: BlogArticleData = {
         {
           id: 'si-nuestros-signos-no-son-compatibles',
           title: `¿Y si nuestros signos no son compatibles?`,
-          content: `<p>Estas notas describen tendencias, no veredictos: hay parejas Tauro-Acuario que duran veinte años y parejas Géminis-Libra que no pasan del verano. Para ver qué pasa con vosotros dos, lo más sencillo es mirar <a href="/es/test-compatibilidad-amorosa/">hasta qué punto vuestros valores y caracteres encajan</a>, respondiendo cada uno por su lado.</p>`,
+          content: `<p>Estas notas describen tendencias, no veredictos: hay parejas Tauro-Acuario que duran veinte años y parejas Géminis-Libra que no pasan del verano. Lo que marca la diferencia es sobre todo <a href="/es/test-compatibilidad-amorosa/">hasta qué punto vuestros valores y caracteres encajan</a>.</p>`,
         },
       ],
     },

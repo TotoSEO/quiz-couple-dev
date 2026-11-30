@@ -41,14 +41,14 @@ const article: BlogArticleData = {
       title: "C'est quoi, une thérapie de couple ?",
       content: `<p>C'est une suite de rendez-vous, à deux, avec une personne formée pour ça. Vous arrivez avec un problème (les disputes, le silence, une infidélité, un désaccord sur un enfant ou un déménagement) et le thérapeute vous aide à en parler autrement que chez vous. <strong>Il n'est pas là pour dire qui a raison.</strong> Il est là pour que chacun entende enfin ce que l'autre essaie de dire depuis des mois.</p>
 <p>Ça peut paraître simple, dit comme ça. En vrai, la plupart des couples arrivent avec une dispute qu'ils ont déjà eue cent fois, et ils découvrent en séance qu'ils ne parlaient pas du même problème. Lui pensait qu'elle lui reprochait de rentrer tard ; elle, ce qui la blessait, c'est qu'il ne prévienne pas.</p>
-<p>Concrètement, voici ce que fait un thérapeute de couple :</p>
+<p>Concrètement, voici <a href="/blog/therapie-de-couple-comment-ca-se-passe/">ce que fait un thérapeute de couple</a> :</p>
 <ul>
 <li><strong>Il pose des questions :</strong> sur votre histoire, sur ce qui a changé, sur ce que chacun attend de l'autre.</li>
 <li><strong>Il arrête les engrenages :</strong> quand la discussion part en reproches, il coupe et il fait reformuler.</li>
 <li><strong>Il donne des exercices :</strong> à faire entre deux séances, à la maison.</li>
 <li><strong>Il nomme ce qui se passe :</strong> « là, vous êtes en train de vous défendre au lieu d'écouter », et on ne s'en rend jamais compte seul.</li>
 </ul>
-<p>Si tu veux le détail d'une première séance, du premier appel jusqu'au moment où vous ressortez du cabinet, c'est <a href="/blog/therapie-de-couple-comment-ca-se-passe/">le déroulé d'une thérapie de couple</a> qui le raconte.</p>`,
+`,
     },
     {
       id: "psychologue-ou-conseiller-conjugal",
@@ -62,7 +62,7 @@ const article: BlogArticleData = {
     {
       id: "combien-ca-coute",
       title: "Combien coûte une thérapie de couple ?",
-      content: `<p><strong>Entre 60 et 120 € la séance</strong>, le plus souvent. Les tarifs montent à Paris et dans les grandes villes, et descendent un peu en visio. Une séance dure entre 45 minutes et 1 h 30, et un suivi se fait en général toutes les deux ou trois semaines.</p>
+      content: `<p><strong><a href="/blog/therapie-de-couple-prix/">Entre 60 et 120 € la séance</a></strong>, le plus souvent. Les tarifs montent à Paris et dans les grandes villes, et descendent un peu en visio. Une séance dure entre 45 minutes et 1 h 30, et un suivi se fait en général toutes les deux ou trois semaines.</p>
 <p>Sur une thérapie de six mois, ça fait dans les dix à quinze séances, donc entre 600 et 1 800 €. Ce n'est pas rien, mais c'est à mettre en face de ce que coûte une séparation, financièrement et pour le reste.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">La thérapie de couple en chiffres</p>
@@ -73,7 +73,7 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">1 sur 2</span>mariage se termine par un divorce en France</li>
 </ul>
 </div>
-<p>La Sécurité sociale ne rembourse pas les psychologues, sauf dans le dispositif Mon soutien psy, qui ne concerne que les séances individuelles. Certaines mutuelles prennent en charge quelques séances par an, et des centres de planification ou des associations proposent des consultations conjugales à prix réduit. Tout ça est détaillé dans l'article sur <a href="/blog/therapie-de-couple-prix/">le prix d'une thérapie de couple et les remboursements possibles</a>.</p>`,
+<p>La Sécurité sociale ne rembourse pas les psychologues, sauf dans le dispositif Mon soutien psy, qui ne concerne que les séances individuelles. Certaines mutuelles prennent en charge quelques séances par an, et des centres de planification ou des associations proposent des consultations conjugales à prix réduit.</p>`,
     },
     {
       id: "est-ce-que-ca-marche",
@@ -85,7 +85,7 @@ const article: BlogArticleData = {
     {
       id: "quand-y-aller",
       title: "Quand faire une thérapie de couple ?",
-      content: `<p>Le bon moment, c'est <strong>quand les mêmes disputes reviennent et que rien ne se règle</strong>. Pas la première fois que vous vous engueulez pour la vaisselle. Mais quand ça fait six mois que chaque conversation un peu sérieuse finit en claquement de porte, ou en silence pendant deux jours.</p>
+      content: `<p>Le bon moment, c'est <strong><a href="/blog/quand-faire-une-therapie-de-couple/">quand les mêmes disputes reviennent</a> et que rien ne se règle</strong>. Pas la première fois que vous vous engueulez pour la vaisselle. Mais quand ça fait six mois que chaque conversation un peu sérieuse finit en claquement de porte, ou en silence pendant deux jours.</p>
 <p>Quelques <a href="/test-therapie-de-couple/">situations où consulter aide beaucoup</a> :</p>
 <ul>
 <li><strong>Vous ne vous parlez plus vraiment :</strong> les enfants, les courses, le week-end chez tes parents, et c'est tout.</li>
@@ -94,29 +94,29 @@ const article: BlogArticleData = {
 <li><strong>Une étape de vie :</strong> l'arrivée d'un bébé, la retraite, une maladie, le départ des enfants.</li>
 <li><strong>Vous pensez à partir, mais pas à cent pour cent :</strong> c'est exactement le moment, avant que la décision soit prise.</li>
 </ul>
-<p>Beaucoup de couples attendent trop longtemps. John Gottman, qui a étudié des milliers de couples dans son laboratoire de Seattle, estime qu'ils attendent en moyenne six ans de difficultés avant de chercher de l'aide. Six ans, c'est long pour une dispute qui tourne en rond. Les signes qui disent qu'il est temps sont dans l'article <a href="/blog/quand-faire-une-therapie-de-couple/">quand faire une thérapie de couple</a>.</p>
-<p>Et si tu n'en es pas là, si tu veux d'abord savoir où vous en êtes tous les deux, le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-therapie">évaluation de couple de cent questions, chacun sur son téléphone</a>, avec un rapport qui compare vos réponses domaine par domaine. Ce n'est pas une thérapie, mais c'est une bonne façon de voir ce dont vous auriez besoin de parler.</p>`,
+<p>Beaucoup de couples attendent trop longtemps. John Gottman, qui a étudié des milliers de couples dans son laboratoire de Seattle, estime qu'ils attendent en moyenne six ans de difficultés avant de chercher de l'aide. Six ans, c'est long pour une dispute qui tourne en rond.</p>
+`,
     },
     {
       id: "si-l-autre-refuse",
       title: "Si ton conjoint refuse d'y aller",
-      content: `<p>C'est le cas le plus fréquent, et le plus décourageant. L'un des deux a envie de consulter, l'autre dit que ça ne sert à rien, que c'est pour les couples qui vont vraiment mal, ou qu'il n'a pas envie de « raconter sa vie à un inconnu ».</p>
-<p>Deux choses à savoir. D'abord, <strong>un refus au premier abord n'est pas un refus définitif</strong> : la plupart des gens qui disent non ont peur d'être jugés, ou de se faire accuser pendant une heure devant un tiers. Quand on leur explique que le thérapeute ne prend pas parti, beaucoup acceptent une première séance « pour voir ». Ensuite, tu peux commencer sans lui ou sans elle. Un thérapeute de couple reçoit aussi une seule personne, et <a href="/blog/therapie-de-couple-seul/">faire une thérapie de couple seul(e)</a> change déjà la façon dont tu réagis aux disputes, donc la dispute elle-même.</p>
-<p>Ce qu'il faut éviter : l'ultimatum du genre « soit tu viens, soit je pars ». Ça marche parfois, mais la personne qui vient sous la menace vient pour se défendre, pas pour travailler. Il y a des façons d'en parler qui passent mieux, et elles sont dans l'article sur <a href="/blog/mon-conjoint-refuse-la-therapie-de-couple/">ce que tu peux faire quand ton conjoint refuse la thérapie</a>.</p>`,
+      content: `<p>C'est le cas le plus fréquent, et le plus décourageant. L'un des deux a envie de consulter, <a href="/blog/mon-conjoint-refuse-la-therapie-de-couple/">l'autre dit que ça ne sert à rien</a>, que c'est pour les couples qui vont vraiment mal, ou qu'il n'a pas envie de « raconter sa vie à un inconnu ».</p>
+<p>Deux choses à savoir. D'abord, <strong>un refus au premier abord n'est pas un refus définitif</strong> : la plupart des gens qui disent non ont peur d'être jugés, ou de se faire accuser pendant une heure devant un tiers. Quand on leur explique que le thérapeute ne prend pas parti, beaucoup acceptent une première séance « pour voir ». Ensuite, tu peux commencer sans lui ou sans elle. Un thérapeute de couple <a href="/blog/therapie-de-couple-seul/">reçoit aussi une seule personne</a>, et faire une thérapie de couple seul(e) change déjà la façon dont tu réagis aux disputes, donc la dispute elle-même.</p>
+<p>Ce qu'il faut éviter : l'ultimatum du genre « soit tu viens, soit je pars ». Ça marche parfois, mais la personne qui vient sous la menace vient pour se défendre, pas pour travailler.</p>`,
     },
     {
       id: "en-ligne",
       title: "La thérapie de couple en ligne, ça vaut quoi ?",
-      content: `<p>Depuis 2020, beaucoup de thérapeutes reçoivent en visio, et des plateformes proposent des séances de couple par écran. Pour un couple qui habite loin de tout, qui n'a pas de garde pour les enfants, ou qui vit une partie de l'année à distance, c'est souvent la seule façon de s'y mettre.</p>
+      content: `<p>Depuis 2020, beaucoup de thérapeutes reçoivent en visio, et des plateformes proposent <a href="/blog/therapie-de-couple-en-ligne/">des séances de couple par écran</a>. Pour un couple qui habite loin de tout, qui n'a pas de garde pour les enfants, ou qui vit une partie de l'année à distance, c'est souvent la seule façon de s'y mettre.</p>
 <p>Est-ce que c'est aussi efficace ? Les études disponibles sont plutôt rassurantes. Un programme en ligne pour couples, OurRelationship, a été testé en 2016 sur 300 couples américains : ceux qui l'avaient suivi se disaient nettement plus satisfaits de leur relation que ceux de la liste d'attente. Et les thérapeutes qui sont passés à la visio ne constatent pas de grande différence sur le fond, à condition que les deux soient bien installés, dans une pièce calme, sans enfant qui passe derrière.</p>
-<p>Les pièges existent quand même : des plateformes qui emploient des « coachs » sans formation, des abonnements difficiles à résilier, des séances de vingt minutes. Ce qu'il faut regarder avant de s'inscrire est dans l'article sur <a href="/blog/therapie-de-couple-en-ligne/">la thérapie de couple en ligne</a>.</p>`,
+<p>Les pièges existent quand même : des plateformes qui emploient des « coachs » sans formation, des abonnements difficiles à résilier, des séances de vingt minutes.</p>`,
     },
     {
       id: "a-la-maison",
       title: "Ce que vous pouvez faire à la maison",
-      content: `<p>Une thérapie, c'est une heure toutes les deux semaines. Le reste, ça se passe chez vous. Et beaucoup de ce que font les thérapeutes peut se faire à deux, à la maison, sans attendre d'avoir un rendez-vous.</p>
+      content: `<p>Une thérapie, c'est une heure toutes les deux semaines. Le reste, ça se passe chez vous. Et beaucoup de ce que font les thérapeutes <a href="/blog/exercices-therapie-de-couple/">peut se faire à deux, à la maison</a>, sans attendre d'avoir un rendez-vous.</p>
 <p>Par exemple : parler chacun son tour pendant cinq minutes sans être interrompu, et l'autre reformule ce qu'il a compris avant de répondre. Ça a l'air idiot. Essayez-le ce soir sur un sujet qui fâche, vous verrez à quel point c'est difficile de ne pas couper. Autre exemple : se dire chaque jour une chose qu'on a appréciée chez l'autre, même petite. Les couples qui vont bien se disent naturellement beaucoup plus de choses positives que négatives ; ceux qui vont mal ont perdu l'habitude, et ça se réapprend.</p>
-<p>Il y a une dizaine d'exercices de ce genre, avec la façon de les faire, dans <a href="/blog/exercices-therapie-de-couple/">les exercices de thérapie de couple à faire à la maison</a>. Et pour les moments où tout va mal d'un coup, où tu te demandes s'il reste quelque chose à sauver, il y a <a href="/blog/crise-de-couple-que-faire/">la marche à suivre en cas de crise de couple</a>, étape par étape.</p>`,
+`,
       tip: "Pendant une dispute, dès que l'un des deux sent son cœur s'emballer, faites une pause de vingt minutes, vraiment à part, sans ruminer. Le corps a besoin de ce temps pour redescendre. C'est l'un des conseils les mieux étayés de la méthode Gottman.",
     },
     {
@@ -129,7 +129,7 @@ const article: BlogArticleData = {
 <li><strong>Prenez une première séance « pour voir » :</strong> sans vous engager sur six mois. Si le courant ne passe pas, changez : c'est normal et ça n'enlève rien à la démarche.</li>
 <li><strong>Donnez-vous quelques séances :</strong> la première sert surtout à raconter, les choses bougent à partir de la troisième ou de la quatrième.</li>
 </ul>
-<p>Et si vous n'en êtes pas encore là, commencez par <a href="/tester-son-couple/">regarder comment vous vous situez tous les deux</a> sur ce qui compte pour vous, ou par l'évaluation dont je parlais plus haut. Souvent, on découvre que le problème est plus petit qu'on ne le croyait... ou qu'il n'est pas là où on le pensait.</p>`,
+`,
     },
   ],
 };

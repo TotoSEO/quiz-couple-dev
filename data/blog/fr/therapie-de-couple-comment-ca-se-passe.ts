@@ -25,9 +25,9 @@ const article: BlogArticleData = {
     {
       id: "le-premier-appel",
       title: "Le premier appel",
-      content: `<p>Tout commence par un message ou un coup de fil, souvent passé par celui des deux qui a le plus envie de consulter. Le thérapeute demande en général deux ou trois choses : depuis combien de temps vous êtes ensemble, ce qui vous amène en une phrase, et si vous venez tous les deux. Ça prend cinq minutes. Il te dira aussi son tarif et la durée d'une séance.</p>
+      content: `<p>Tout commence par un message ou un coup de fil, souvent passé par celui des deux qui a le plus envie de consulter. Le thérapeute demande en général deux ou trois choses : depuis combien de temps vous êtes ensemble, ce qui vous amène en une phrase, et si vous venez tous les deux. Ça prend cinq minutes. Il te dira aussi <a href="/blog/therapie-de-couple-prix/">son tarif</a> et la durée d'une séance.</p>
 <p>Un détail qui compte : <strong>la plupart des thérapeutes veulent voir le couple ensemble dès la première fois</strong>. Si tu viens seul(e) à la première séance, certains considèrent que tu deviens « leur » patient et qu'ils ne pourront plus recevoir le couple de façon neutre. D'autres s'en accommodent. Pose la question au téléphone, ça évite les malentendus.</p>
-<p>Si tu ne sais pas vers qui te tourner, le <a href="/blog/therapie-de-couple/">dossier sur la thérapie de couple</a> explique la différence entre psychologue, psychothérapeute et conseiller conjugal, et ce qu'il faut regarder avant de prendre rendez-vous.</p>`,
+`,
     },
     {
       id: "la-premiere-seance",
@@ -56,21 +56,21 @@ const article: BlogArticleData = {
       id: "le-rythme",
       title: "À quel rythme, et pendant combien de temps",
       content: `<p>Une séance dure entre 45 minutes et 1 h 30, c'est plus long qu'une séance individuelle parce qu'il y a deux personnes à écouter. Le rythme habituel, c'est <strong>une séance toutes les deux ou trois semaines</strong> : assez proche pour garder le fil, assez espacé pour que vous ayez le temps d'essayer des choses entre deux.</p>
-<p>Au début, surtout si ça va très mal, certains proposent une séance par semaine. Vers la fin, on espace à un mois, puis on arrête. Une thérapie de couple complète, c'est en général entre dix et vingt séances, soit trois mois à un an. Ce que ça coûte sur la durée est détaillé dans l'article sur <a href="/blog/therapie-de-couple-prix/">le prix d'une thérapie de couple</a>.</p>
+<p>Au début, surtout si ça va très mal, certains proposent une séance par semaine. Vers la fin, on espace à un mois, puis on arrête. Une thérapie de couple complète, c'est en général entre dix et vingt séances, soit trois mois à un an.</p>
 <p>Et il y a les séances « à la demande » : des couples qui ont terminé leur thérapie et qui reviennent une fois, deux ans plus tard, parce qu'un sujet précis coince. C'est courant, et plutôt bon signe.</p>`,
     },
     {
       id: "entre-les-seances",
       title: "Entre les séances : les exercices",
-      content: `<p>Presque tous les thérapeutes donnent quelque chose à faire à la maison. Ça peut être très simple : vous dire chaque soir une chose que vous avez appréciée chez l'autre, prendre vingt minutes par jour pour parler de votre journée sans donner de conseil, ou noter les moments où la dispute a failli partir et ce qui l'a évitée.</p>
-<p><strong>C'est là que le couple change.</strong> Une heure toutes les deux semaines, ça ne suffit pas ; ce qui compte, c'est ce que vous faites les treize autres jours. Les couples qui font les exercices avancent beaucoup plus vite que ceux qui viennent « juste parler ». Et si vous avez envie de commencer avant même d'avoir un rendez-vous, il y a <a href="/blog/exercices-therapie-de-couple/">une dizaine d'exercices de thérapie de couple à faire chez soi</a>, avec la façon de s'y prendre.</p>`,
+      content: `<p>Presque tous les thérapeutes <a href="/blog/exercices-therapie-de-couple/">donnent quelque chose à faire à la maison</a>. Ça peut être très simple : vous dire chaque soir une chose que vous avez appréciée chez l'autre, prendre vingt minutes par jour pour parler de votre journée sans donner de conseil, ou noter les moments où la dispute a failli partir et ce qui l'a évitée.</p>
+<p><strong>C'est là que le couple change.</strong> Une heure toutes les deux semaines, ça ne suffit pas ; ce qui compte, c'est ce que vous faites les treize autres jours. Les couples qui font les exercices avancent beaucoup plus vite que ceux qui viennent « juste parler ».</p>`,
     },
     {
       id: "comment-ca-se-termine",
       title: "Comment ça se termine",
       content: `<p>Il n'y a pas de cérémonie de fin. Un jour, vous arrivez en séance et vous n'avez pas grand-chose à raconter, parce que la dispute de la semaine, vous l'avez réglée seuls, en vous servant de ce que vous avez appris. Le thérapeute propose alors d'espacer, puis d'arrêter, en laissant la porte ouverte.</p>
 <p>Il y a aussi des thérapies qui se terminent par une séparation. Ce n'est pas rare, et ce n'est pas un échec : un couple qui se quitte en se parlant, en ayant compris ce qui n'a pas marché, se quitte infiniment mieux qu'un couple qui part en claquant la porte. Certains thérapeutes accompagnent d'ailleurs cette étape, surtout quand il y a des enfants.</p>
-<p>Et si tu n'en es pas encore à prendre rendez-vous, si tu te demandes d'abord où vous en êtes, le site propose <a href="/evaluation-de-couple/" data-bilan-src="article-therapie">une évaluation de couple en cent questions, chacun sur son téléphone</a>, qui compare vos réponses point par point. Ce n'est pas une thérapie, mais ça donne une idée très précise de ce dont vous auriez à parler.</p>
+
 <a href="/blog/therapie-de-couple/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Thérapie de couple : comment ça se passe, ce que ça coûte, et par où commencer</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],
