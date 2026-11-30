@@ -25,9 +25,9 @@ const article: BlogArticleData = {
       id: "el-podio",
       title: "El podio de los signos románticos",
       content: `<ol>
-<li><strong>Piscis:</strong> regido por Neptuno, el planeta del sueño. Se enamora de una persona y de la idea del amor a la vez, escribe mensajes de tres páginas, llora con las películas y se acuerda de todo. Necesita que lo devuelvan a la tierra de vez en cuando, pero es el único signo para el que el romanticismo no es un esfuerzo: es su estado normal. <a href="/es/blog/compatibilidad-amorosa-piscis/">Piscis con cada uno de los 12 signos</a>.</li>
-<li><strong>Libra:</strong> regida por Venus, ama lo bello, lo suave, la armonía. Pone la mesa con velas un martes, elige el restaurante por la luz, y odia tanto el conflicto que prefiere un gesto tierno a una conversación. Su riesgo: amar estar en pareja más de lo que ama a la persona. <a href="/es/blog/compatibilidad-amorosa-libra/">Libra con cada uno de los 12 signos</a>.</li>
-<li><strong>Cáncer:</strong> el romántico de los recuerdos. Guarda la primera carta, la fecha del primer café, la entrada del primer concierto. Su romanticismo está hecho de pequeñas atenciones que dicen «me acuerdo», y espera las mismas a cambio. Olvida un aniversario y lo sabrás durante un año. <a href="/es/blog/compatibilidad-amorosa-cancer/">Cáncer con cada uno de los 12 signos</a>.</li>
+<li><strong><a href="/es/blog/compatibilidad-amorosa-piscis/">Piscis</a>:</strong> regido por Neptuno, el planeta del sueño. Se enamora de una persona y de la idea del amor a la vez, escribe mensajes de tres páginas, llora con las películas y se acuerda de todo. Necesita que lo devuelvan a la tierra de vez en cuando, pero es el único signo para el que el romanticismo no es un esfuerzo: es su estado normal.</li>
+<li><strong><a href="/es/blog/compatibilidad-amorosa-libra/">Libra</a>:</strong> regida por Venus, ama lo bello, lo suave, la armonía. Pone la mesa con velas un martes, elige el restaurante por la luz, y odia tanto el conflicto que prefiere un gesto tierno a una conversación. Su riesgo: amar estar en pareja más de lo que ama a la persona.</li>
+<li><strong><a href="/es/blog/compatibilidad-amorosa-cancer/">Cáncer</a>:</strong> el romántico de los recuerdos. Guarda la primera carta, la fecha del primer café, la entrada del primer concierto. Su romanticismo está hecho de pequeñas atenciones que dicen «me acuerdo», y espera las mismas a cambio. Olvida un aniversario y lo sabrás durante un año.</li>
 </ol>`,
     },
     {
@@ -39,7 +39,7 @@ const article: BlogArticleData = {
 <li><strong>Cáncer:</strong> los recuerdos guardados, los aniversarios nunca olvidados.</li>
 <li><strong>Leo:</strong> el gran gesto. El regalo que impresiona, la declaración delante de todos. Ama a lo grande, y quiere que se vea.</li>
 <li><strong>Tauro:</strong> el romántico de los sentidos: una buena cena, un masaje, una manta en el sofá. No dice, hace sentir.</li>
-<li><strong>Escorpio:</strong> intenso más que romántico. Nada de flores, pero una mirada que dura demasiado, y una lealtad absoluta.</li>
+<li><strong>Escorpio:</strong> <a href="/es/blog/signo-del-zodiaco-mas-apasionado/">intenso más que romántico</a>. Nada de flores, pero una mirada que dura demasiado, y una lealtad absoluta.</li>
 <li><strong>Sagitario:</strong> el viaje a dos, la sorpresa, irse un viernes por la noche sin decir adónde. Romántico en movimiento.</li>
 <li><strong>Aries:</strong> la conquista. Muy romántico los tres primeros meses, luego pasa a la acción: para él, el romanticismo es el medio, no el fin.</li>
 <li><strong>Géminis:</strong> las palabras. Escribe bien, habla bien, hace reír. Pero puede olvidar San Valentín porque tenía una conversación apasionante.</li>
@@ -59,15 +59,13 @@ const article: BlogArticleData = {
 <li><strong>La Tierra (Tauro, Virgo, Capricornio):</strong> los favores y el contacto. Hacer, arreglar, alimentar, dar un masaje.</li>
 <li><strong>El Fuego (Aries, Leo, Sagitario):</strong> los regalos y las sorpresas. El gran gesto, la escapada improvisada.</li>
 </ul>
-<p>El romanticismo, en el fondo, es la prueba de amor que tú reconoces. Un signo de Tierra que llena la nevera de un signo de Agua cree haber dicho «te quiero». El signo de Agua ha oído «he hecho la compra». La guía sobre <a href="/es/blog/signos-del-zodiaco-en-el-amor/">los signos del zodiaco en el amor</a> explica qué espera cada elemento, y suele ser más útil que saber quién es el primero.</p>`,
+<p>El romanticismo, en el fondo, es <a href="/es/test-lenguaje-amor-pareja/">la prueba de amor que tú reconoces</a>. Un signo de Tierra que llena la nevera de un signo de Agua cree haber dicho «te quiero». El signo de Agua ha oído «he hecho la compra».</p>`,
       tip: "Si te parece que tu pareja no es romántica, mira primero lo que hace por ti sin que se lo hayas pedido. Ahí suele estar su declaración, escrita en un idioma que no estabas leyendo.",
     },
     {
       id: "y-en-la-vida-real",
       title: "Y en la vida real",
-      content: `<p>El romanticismo de un signo es una historia bonita, pero la prueba de amor que tú esperas sí se mide. El <a href="/es/test-lenguaje-amor-pareja/">test de los lenguajes del amor</a> dice en unos minutos cuál de los cinco reconoces primero, y cuál habla el otro. Dos personas que lo hacen cada una por su lado descubren muchas veces que llevaban años declarándose sin entenderse.</p>
-<p>Y si queréis ir más allá de las pruebas de amor, a lo que esperáis del día a día, del tiempo juntos, de los gestos y las palabras, la <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-astro">evaluación de pareja, cada uno en su móvil</a>, os hace cien preguntas a cada uno y pone vuestras respuestas una al lado de la otra, con todo un ámbito sobre el tiempo en pareja y otro sobre la intimidad. Se ve en blanco y negro lo que cada uno llama sentirse querido, y lo que le falta.</p>
-<p>Para los que aman a lo grande y quieren el signo que se lo devuelva, el <a href="/es/blog/signo-del-zodiaco-mas-apasionado/">ranking de los signos más apasionados</a> está justo al lado: no es el mismo, y la diferencia entre los dos explica bastantes parejas.</p>
+      content: `<p>El romanticismo de un signo es una historia bonita, pero la prueba de amor que tú esperas no se lee en una fecha de nacimiento. Dos personas que hablan de ello descubren muchas veces que llevaban años declarándose sin entenderse.</p>
 <a href="/es/blog/signos-del-zodiaco-en-el-amor/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Los signos del zodiaco en el amor: cómo ama cada signo, y con quién encaja</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

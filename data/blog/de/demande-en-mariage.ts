@@ -115,7 +115,7 @@ const article: BlogArticleData = {
       title: "Womit du anfängst",
       content: `<p>Wenn du diese Seite liest, hast du dich wahrscheinlich schon entschieden. Hier ist eine einfache Art vorzugehen, der Reihe nach.</p>
 <ul>
-<li><strong>Prüf, ob ihr dasselbe wollt:</strong> nicht die Hochzeit, das Leben. <a href="/de/beziehungsanalyse/" data-bilan-src="article-mariage">Kinder, Arbeit, wo ihr wohnt</a>.</li>
+<li><strong>Prüf, ob ihr dasselbe wollt:</strong> nicht die Hochzeit, das Leben, mit <a href="/de/beziehungsanalyse/" data-bilan-src="article-mariage">Kindern, Arbeit und Wohnort</a>.</li>
 <li><strong>Wähl den Moment und den Ort:</strong> eurer, ruhig, ohne Zwang danach.</li>
 <li><strong>Bereite drei Sätze vor:</strong> und akzeptier, dass du sie im entscheidenden Moment vergisst, das passiert allen.</li>
 <li><strong>Der Ring danach, wenn du zweifelst:</strong> ein vorläufiger Ring, oder keiner, und ihr sucht ihn in der Woche darauf gemeinsam aus.</li>

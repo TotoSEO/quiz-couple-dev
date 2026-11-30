@@ -24,8 +24,8 @@ const article: BlogArticleData = {
     {
       id: "sun-sign-and-rising-sign",
       title: "Sun sign and rising sign: the difference",
-      content: `<p>The sun sign is the inside: what you want, how you love, what you need in order to stay. The rising sign is the front: what you show people who don't know you yet, the way you walk into a room, the way you talk on a first date. <strong>According to astrology, you attract with your rising sign and love with your sun sign.</strong> And that's why couples sometimes get a surprise after a few months: the person you met isn't quite the one you live with.</p>
-<p>A classic example: a Cancer with Leo rising. At a party, they shine, they make people laugh, they take up space. That's Leo, the rising sign. Three months later, they want to stay home, they need reassuring, they sulk in silence. That's Cancer, the inside. Nobody lied: they're the two faces of the same person, and the guide to <a href="/en/blog/zodiac-signs-in-love/">zodiac signs in love</a> describes the inside of each sign, meaning what's left once the front has dropped.</p>`,
+      content: `<p>The sun sign is the inside: what you want, <a href="/en/blog/zodiac-signs-in-love/">how you love</a>, what you need in order to stay. The rising sign is the front: what you show people who don't know you yet, the way you walk into a room, the way you talk on a first date. <strong>According to astrology, you attract with your rising sign and love with your sun sign.</strong> And that's why couples sometimes get a surprise after a few months: the person you met isn't quite the one you live with.</p>
+<p>A classic example: a Cancer with Leo rising. At a party, they shine, they make people laugh, they take up space. That's Leo, the rising sign. Three months later, they want to stay home, they need reassuring, they sulk in silence. That's Cancer, the inside. Nobody lied: they're the two faces of the same person, and the inside is what's left once the front has dropped.</p>`,
     },
     {
       id: "how-to-find-it",
@@ -34,7 +34,7 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>The birth time:</strong> it's on your birth certificate, and often in the baby book. Within ten minutes is enough, unless you were born right at the boundary between two rising signs.</li>
 <li><strong>The place:</strong> the city is enough. Latitude changes how fast the signs rise.</li>
-<li><strong>The calculation:</strong> it needs astronomical tables, and any online birth chart calculator does it for free once you enter those three details. Our tools don't calculate it, because they don't ask for the time: <a href="/en/birth-date-love-compatibility/">your two birth dates</a> give the sun sign, the life path and the Chinese sign, and that's already plenty for an evening.</li>
+<li><strong>The calculation:</strong> it needs astronomical tables, and any online birth chart calculator does it for free once you enter those three details. Without the time, all you get is the sun sign, <a href="/en/birth-date-love-compatibility/">the life path and the Chinese sign</a>, and that's already plenty for an evening.</li>
 </ul>
 <p>A reference point to check: if you were born around sunrise, your rising sign is usually the same as your sun sign. Born around noon, it's about three signs further along. Born at sunset, it's the opposite sign.</p>`,
     },
@@ -55,7 +55,7 @@ const article: BlogArticleData = {
 <li><strong>Aquarius rising:</strong> you attract through difference. You're a bit off to the side, you surprise, and you almost always start with friendship.</li>
 <li><strong>Pisces rising:</strong> you attract through dreaminess. Soft, a bit vague, a very good listener, you give the impression of understanding without being told.</li>
 </ul>
-<p>If the way you attract doesn't look anything like your sun sign, the rising sign is usually the reason. A Scorpio with Libra rising is liked by everyone at a party and wants only one person, whole, at home. And the <a href="/en/blog/most-passionate-zodiac-sign/">ranking of the most passionate signs</a> is about the inside, not the front: someone with Scorpio rising isn't necessarily passionate, they look it.</p>`,
+<p>If the way you attract doesn't look anything like your sun sign, the rising sign is usually the reason. A Scorpio with Libra rising is liked by everyone at a party and wants only one person, whole, at home. <a href="/en/blog/most-passionate-zodiac-sign/">Passion comes from the inside</a>, not the front: someone with Scorpio rising isn't necessarily passionate, they look it.</p>`,
       tip: "The game to play as a couple: each of you guesses the other's rising sign from the way they attract, before working it out. You'll learn more about what you show each other than from any birth chart.",
     },
     {
@@ -63,7 +63,6 @@ const article: BlogArticleData = {
       title: "The rising sign as a couple",
       content: `<p>Tradition says something amusing: <strong>you're often attracted to someone whose sun sign is your rising sign, or the other way round.</strong> As if you fell for the other person's front because it looks like yours, and then lived with an inside you didn't know. It's not measured, and never will be, but it's a good question to ask yourself: what did I like at the start, and is that still what I'm living with?</p>
 <p>There's also a useful way to read your partner's rising sign: it's what they show when they're performing, at work, at a party, with your family. If their rising sign and their sun sign are very different (a Capricorn with Sagittarius rising, a Pisces with Aries rising), you live with two people, and the second one only appears at home. A lot of “you've changed” comes from there: the other person hasn't changed, they've stopped playing their rising sign.</p>
-<p>For everything the rising sign doesn't say, which is almost everything that makes a couple hold, the <a href="/en/love-compatibility-test/">test that measures how well your values and personalities match</a> does it in twenty questions, no birth time needed. And the <a href="/en/relationship-assessment/" data-bilan-src="article-astro">relationship assessment, each on your own phone</a>, asks each of you a hundred, about daily life, time, money, children, values, arguments, trust and intimacy, and puts your two answers side by side in the report. The rising sign says how you came to like each other. The assessment says how you live together, and what you've never checked.</p>
 <a href="/en/blog/zodiac-signs-in-love/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">Zodiac signs in love: how each sign loves, and who it clicks with</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

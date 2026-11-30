@@ -34,7 +34,7 @@ const article: BlogArticleData = {
 <li><strong>Il vuoto dei periodi vuoti:</strong> Quando è meno disponibile, una nuova relazione, un lavoro impegnativo, un bambino, non senti una mancanza normale: senti un abbandono. Con quella miscela di tristezza e rabbia che di solito si riserva alle rotture.</li>
 <li><strong>Il legame che si è mangiato gli altri:</strong> A forza di essere «la» persona l'una dell'altra, i vostri mondi si sono ristretti attorno al duo. Meno incontri nuovi, meno legami coltivati, e una fragilità enorme: tutto il tuo equilibrio poggia su un solo filo.</li>
 </ol>
-<p>Noterai che il meccanismo di fondo è esattamente quello che si osserva <a href="/it/blog/sintomi-dipendenza-affettiva/">sintomo per sintomo nella coppia</a>: l'altra è diventata il tuo regolatore emotivo. È cambiata solo la scenografia.</p>
+<p>Il meccanismo di fondo è esattamente quello della <a href="/it/blog/sintomi-dipendenza-affettiva/">dipendenza affettiva nella coppia</a>: l'altra è diventata il tuo regolatore emotivo. È cambiata solo la scenografia.</p>
 <div class="blog-verdict">
 <div class="blog-verdict-col blog-verdict-col--oui">
 <p class="blog-verdict-titre"><span aria-hidden="true">👍</span> Un'amicizia forte</p>

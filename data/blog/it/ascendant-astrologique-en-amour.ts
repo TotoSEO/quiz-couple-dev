@@ -24,8 +24,8 @@ const article: BlogArticleData = {
     {
       id: "segno-solare-e-ascendente",
       title: "Segno solare e ascendente: la differenza",
-      content: `<p>Il segno solare è il fondo: quello che vuoi, come ami, di cosa hai bisogno per restare. L'ascendente è la facciata: quello che mostri alle persone che non ti conoscono ancora, il modo in cui entri in una stanza, in cui parli a un primo appuntamento. <strong>Secondo l'astrologia, si seduce con l'ascendente e si ama con il segno solare.</strong> Ed è per questo che le coppie hanno a volte una sorpresa dopo qualche mese: la persona che si è conosciuta non è esattamente quella con cui si vive.</p>
-<p>Un esempio classico: un Cancro ascendente Leone. A una festa brilla, fa ridere, occupa la scena. È il Leone, l'ascendente. Tre mesi dopo vuole restare a casa, ha bisogno di essere rassicurato, si offende in silenzio. È il Cancro, il fondo. Nessuno ha mentito: sono le due facce della stessa persona, e la guida sui <a href="/it/blog/segni-zodiacali-in-amore/">segni zodiacali in amore</a> descrive il fondo di ogni segno, cioè quello che resta quando la facciata è caduta.</p>`,
+      content: `<p>Il segno solare è il fondo: quello che vuoi, <a href="/it/blog/segni-zodiacali-in-amore/">come ami</a>, di cosa hai bisogno per restare. L'ascendente è la facciata: quello che mostri alle persone che non ti conoscono ancora, il modo in cui entri in una stanza, in cui parli a un primo appuntamento. <strong>Secondo l'astrologia, si seduce con l'ascendente e si ama con il segno solare.</strong> Ed è per questo che le coppie hanno a volte una sorpresa dopo qualche mese: la persona che si è conosciuta non è esattamente quella con cui si vive.</p>
+<p>Un esempio classico: un Cancro ascendente Leone. A una festa brilla, fa ridere, occupa la scena. È il Leone, l'ascendente. Tre mesi dopo vuole restare a casa, ha bisogno di essere rassicurato, si offende in silenzio. È il Cancro, il fondo. Nessuno ha mentito: sono le due facce della stessa persona, e il fondo è quello che resta quando la facciata è caduta.</p>`,
     },
     {
       id: "come-calcolarlo",
@@ -34,7 +34,7 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>L'ora di nascita:</strong> è sul tuo atto di nascita, e spesso nel libretto sanitario. A dieci minuti di precisione basta, a meno che tu non sia nato proprio al confine tra due ascendenti.</li>
 <li><strong>Il luogo:</strong> la città basta. La latitudine cambia la velocità con cui sorgono i segni.</li>
-<li><strong>Il calcolo:</strong> richiede tavole astronomiche, e qualsiasi calcolatore di tema natale online lo fa gratis inserendo questi tre dati. I nostri strumenti non lo calcolano, perché non chiedono l'ora: <a href="/it/compatibilita-amorosa-data-di-nascita/">le vostre due date di nascita</a> danno il segno solare, il cammino di vita e il segno cinese, ed è già tanto per una serata.</li>
+<li><strong>Il calcolo:</strong> richiede tavole astronomiche, e qualsiasi calcolatore di tema natale online lo fa gratis inserendo questi tre dati. Senza l'ora si hanno solo il segno solare, <a href="/it/compatibilita-amorosa-data-di-nascita/">il cammino di vita e il segno cinese</a>, ed è già tanto per una serata.</li>
 </ul>
 <p>Un riferimento per verificare: se sei nato verso l'alba, il tuo ascendente è in genere lo stesso del tuo segno solare. Nato verso mezzogiorno, è circa tre segni più in là. Nato al tramonto, è il segno opposto.</p>`,
     },
@@ -55,7 +55,7 @@ const article: BlogArticleData = {
 <li><strong>Ascendente Acquario:</strong> seduci con la differenza. Sei un po' fuori dagli schemi, sorprendi, e cominci quasi sempre dall'amicizia.</li>
 <li><strong>Ascendente Pesci:</strong> seduci con il sogno. Dolce, un po' sfumato, molto in ascolto, dai l'impressione di capire senza che ti si spieghi.</li>
 </ul>
-<p>Se il tuo modo di sedurre non somiglia per niente al tuo segno solare, l'ascendente è in genere la ragione. Uno Scorpione ascendente Bilancia piace a tutti a una festa e vuole una sola persona, intera, a casa. E la <a href="/it/blog/segno-zodiacale-piu-passionale/">classifica dei segni più passionali</a> parla del fondo, non della facciata: un ascendente Scorpione non è per forza passionale, ne ha l'aria.</p>`,
+<p>Se il tuo modo di sedurre non somiglia per niente al tuo segno solare, l'ascendente è in genere la ragione. Uno Scorpione ascendente Bilancia piace a tutti a una festa e vuole una sola persona, intera, a casa. <a href="/it/blog/segno-zodiacale-piu-passionale/">La passione viene dal fondo</a>, non dalla facciata: un ascendente Scorpione non è per forza passionale, ne ha l'aria.</p>`,
       tip: "Il gioco da fare in due: ognuno indovina l'ascendente dell'altro dal suo modo di sedurre, prima di calcolarlo. Imparerete di più su quello che vi mostrate l'un l'altro che da qualsiasi tema natale.",
     },
     {
@@ -63,7 +63,6 @@ const article: BlogArticleData = {
       title: "L'ascendente in due",
       content: `<p>La tradizione dice una cosa divertente: <strong>si è spesso attratti da qualcuno il cui segno solare è il nostro ascendente, o il contrario.</strong> Come se ci si innamorasse della facciata dell'altro perché somiglia alla nostra, e poi si vivesse con un fondo che non si conosceva. Non è misurato, e non lo sarà mai, ma è una buona domanda da farsi: cosa mi è piaciuto all'inizio, ed è ancora quello con cui vivo?</p>
 <p>C'è anche un modo utile di leggere l'ascendente dell'altro: è quello che mostra quando è in rappresentazione, al lavoro, a una festa, con la tua famiglia. Se il suo ascendente e il suo segno solare sono molto diversi (un Capricorno ascendente Sagittario, un Pesci ascendente Ariete), vivi con due persone, e la seconda appare solo a casa. Molti «sei cambiato» vengono da lì: l'altro non è cambiato, ha smesso di recitare il suo ascendente.</p>
-<p>Per tutto quello che l'ascendente non dice, cioè quasi tutto quello che fa reggere una coppia, il <a href="/it/test-compatibilita-amorosa/">test che misura quanto i vostri valori e i vostri caratteri vanno d'accordo</a> lo fa in venti domande, senza ora di nascita. E la <a href="/it/valutazione-di-coppia/" data-bilan-src="article-astro">valutazione di coppia, ciascuno sul proprio telefono</a>, ne fa cento a ognuno, su vita quotidiana, tempo, soldi, figli, valori, litigi, fiducia e intimità, e mette le vostre due risposte fianco a fianco nel rapporto. L'ascendente dice come vi siete piaciuti. La valutazione dice come vivete insieme, e quello che non avete mai verificato.</p>
 <a href="/it/blog/segni-zodiacali-in-amore/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">I segni zodiacali in amore: come ama ogni segno, e con chi funziona</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

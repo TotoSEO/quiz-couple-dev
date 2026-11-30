@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "L'astrologie ne prédit rien, et on le sait. Mais elle donne des mots pour parler de la façon dont on aime, et ça, c'est utile. Comment chaque signe aime, ce que font les quatre éléments, les classements (le plus fidèle, le plus jaloux, le plus romantique...), les couples qui coincent et ce que change l'ascendant.",
   introduction: `<p>Le signe astrologique en amour, c'est le sujet qui revient à chaque premier rendez-vous. « T'es quel signe ? » Et derrière la question, il y en a une autre : est-ce que ça va marcher entre nous ? <strong>Honnêtement, les étoiles n'en savent rien. Mais parler de son signe, c'est souvent la façon la plus simple de dire comment on aime</strong>, et c'est pour ça que tout le monde continue à le faire.</p>
-<p>Ce guide fait le tour : ce que la recherche dit de l'astrologie (sans tricher), comment chacun des douze signes aime, ce que font les quatre éléments, puis huit articles pour aller plus loin : le signe le plus fidèle, le plus jaloux, le plus romantique, le plus infidèle, le plus possessif, le plus passionné, les signes incompatibles, et l'ascendant.</p>`,
+<p>Voici ce que la recherche dit de l'astrologie (sans tricher), comment chacun des douze signes aime, et ce que font les quatre éléments.</p>`,
   quickSummary: [
     "Sur dix millions de couples mariés en Angleterre et au pays de Galles, le signe des deux conjoints n'a aucun effet sur la probabilité de se marier ou de rester ensemble.",
     "L'astrologie marche quand même sur nous, et on sait pourquoi : un portrait assez vague pour que chacun s'y reconnaisse est noté 4,26 sur 5 par des gens qui croient lire le leur.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "le-guide",
       title: "Le guide, article par article",
-      content: `<p>Cette page fait le tour des signes en amour. Chaque question a aussi son article, plus détaillé, si tu veux aller directement à ce qui t'intéresse :</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/blog/signe-astrologique-le-plus-fidele/">Le signe astrologique le plus fidèle</a></li>
 <li><a href="/blog/signe-astrologique-le-plus-jaloux/">Le signe astrologique le plus jaloux</a></li>
 <li><a href="/blog/signe-astrologique-le-plus-romantique/">Le signe astrologique le plus romantique</a></li>
@@ -50,25 +49,25 @@ const article: BlogArticleData = {
 <li><span class="blog-chiffres-nombre">29 %</span>des adultes américains disent croire à l'astrologie (Pew Research Center, 2018)</li>
 </ul>
 </div>
-<p>Alors pourquoi on joue quand même ? Parce que <strong>le signe est un prétexte formidable pour parler de soi sans avoir l'air de le faire.</strong> Dire « je suis Taureau, j'ai besoin de mes habitudes » est plus facile que « j'ai peur du changement ». Le portrait est flou, mais ce que tu choisis d'y garder, lui, dit quelque chose de toi. C'est dans cet esprit que ce guide et nos trois outils sont écrits : <a href="/signes-astrologiques-prenoms-compatibilite/">par les prénoms et les signes</a>, <a href="/compatibilite-amoureuse-date-de-naissance/">à partir de vos deux dates de naissance</a>, ou <a href="/compatibilite-amoureuse-signes-chinois/">avec les animaux du zodiaque chinois</a>. Un jeu, qu'on prend au sérieux le temps d'en parler.</p>`,
+<p>Alors pourquoi on joue quand même ? Parce que <strong>le signe est un prétexte formidable pour parler de soi sans avoir l'air de le faire.</strong> Dire « je suis Taureau, j'ai besoin de mes habitudes » est plus facile que « j'ai peur du changement ». Le portrait est flou, mais ce que tu choisis d'y garder, lui, dit quelque chose de toi. C'est un jeu, qu'on prend au sérieux le temps d'en parler.</p>`,
     },
     {
       id: "comment-chaque-signe-aime",
       title: "Comment chaque signe aime",
-      content: `<p>Voici comment la tradition astrologique décrit chaque signe en amour, en une poignée de lignes. Chaque signe a aussi sa page, avec sa compatibilité avec les onze autres et une note sur 10.</p>
+      content: `<p>Voici comment la tradition astrologique décrit chaque signe en amour, en une poignée de lignes.</p>
 <ul>
-<li><strong>Bélier (21 mars - 19 avril) :</strong> il fonce. Il aime vite, le dit vite, et s'ennuie vite si rien ne bouge. Il a besoin qu'on lui résiste un peu, et qu'on ne le laisse jamais gagner sans jouer. <a href="/blog/compatibilite-amoureuse-belier/">Le Bélier avec chacun des 12 signes</a>.</li>
-<li><strong>Taureau (20 avril - 20 mai) :</strong> il s'installe. Lent à s'engager, mais une fois qu'il l'a fait, il ne bouge plus. Il aime avec les mains, la cuisine, le canapé, les habitudes. <a href="/blog/compatibilite-amoureuse-taureau/">Le Taureau avec chacun des 12 signes</a>.</li>
-<li><strong>Gémeaux (21 mai - 20 juin) :</strong> il parle. Il tombe amoureux d'une conversation avant de tomber amoureux d'une personne, et a besoin qu'on le surprenne encore à la dixième année. <a href="/blog/compatibilite-amoureuse-gemeaux/">Les Gémeaux avec chacun des 12 signes</a>.</li>
-<li><strong>Cancer (21 juin - 22 juillet) :</strong> il protège. Il aime en prenant soin, se souvient de tout, et se vexe en silence. Il lui faut un foyer avant de se livrer. <a href="/blog/compatibilite-amoureuse-cancer/">Le Cancer avec chacun des 12 signes</a>.</li>
-<li><strong>Lion (23 juillet - 22 août) :</strong> il brille. Il donne énormément et a besoin qu'on le voie donner. Quelqu'un qui s'efface l'ennuie, quelqu'un qui veut prendre sa place l'épuise. <a href="/blog/compatibilite-amoureuse-lion/">Le Lion avec chacun des 12 signes</a>.</li>
-<li><strong>Vierge (23 août - 22 septembre) :</strong> elle sert. Elle aime en rendant service, en remarquant ce qui cloche, en réparant. Ses « je t'aime » ressemblent à un frigo rempli. <a href="/blog/compatibilite-amoureuse-vierge/">La Vierge avec chacun des 12 signes</a>.</li>
-<li><strong>Balance (23 septembre - 22 octobre) :</strong> elle cherche l'harmonie. Elle déteste le conflit au point de dire oui quand c'est non, et aime à deux plus qu'elle n'aime seule. <a href="/blog/compatibilite-amoureuse-balance/">La Balance avec chacun des 12 signes</a>.</li>
-<li><strong>Scorpion (23 octobre - 21 novembre) :</strong> il aime tout entier ou pas du tout. Intense, loyal, jaloux, il ne pardonne pas la trahison et teste avant de faire confiance. <a href="/blog/compatibilite-amoureuse-scorpion/">Le Scorpion avec chacun des 12 signes</a>.</li>
-<li><strong>Sagittaire (22 novembre - 21 décembre) :</strong> il a besoin d'air. Il aime l'aventure, le rire, les départs, et fuit dès qu'on lui demande de rester enfermé. <a href="/blog/compatibilite-amoureuse-sagittaire/">Le Sagittaire avec chacun des 12 signes</a>.</li>
-<li><strong>Capricorne (22 décembre - 19 janvier) :</strong> il construit. Lent, sérieux, peu démonstratif, il aime en projetant, et n'a aucune patience pour ce qui ne mène nulle part. <a href="/blog/compatibilite-amoureuse-capricorne/">Le Capricorne avec chacun des 12 signes</a>.</li>
-<li><strong>Verseau (20 janvier - 18 février) :</strong> il aime librement. Ami avant d'être amant, allergique à la possessivité, il a besoin qu'on le laisse être bizarre. <a href="/blog/compatibilite-amoureuse-verseau/">Le Verseau avec chacun des 12 signes</a>.</li>
-<li><strong>Poissons (19 février - 20 mars) :</strong> il rêve. Romantique, intuitif, il se perd dans l'autre et a besoin qu'on le ramène doucement sur terre. <a href="/blog/compatibilite-amoureuse-poissons/">Les Poissons avec chacun des 12 signes</a>.</li>
+<li><strong><a href="/blog/compatibilite-amoureuse-belier/">Bélier</a> (21 mars - 19 avril) :</strong> il fonce. Il aime vite, le dit vite, et s'ennuie vite si rien ne bouge. Il a besoin qu'on lui résiste un peu, et qu'on ne le laisse jamais gagner sans jouer.</li>
+<li><strong><a href="/blog/compatibilite-amoureuse-taureau/">Taureau</a> (20 avril - 20 mai) :</strong> il s'installe. Lent à s'engager, mais une fois qu'il l'a fait, il ne bouge plus. Il aime avec les mains, la cuisine, le canapé, les habitudes.</li>
+<li><strong><a href="/blog/compatibilite-amoureuse-gemeaux/">Gémeaux</a> (21 mai - 20 juin) :</strong> il parle. Il tombe amoureux d'une conversation avant de tomber amoureux d'une personne, et a besoin qu'on le surprenne encore à la dixième année.</li>
+<li><strong><a href="/blog/compatibilite-amoureuse-cancer/">Cancer</a> (21 juin - 22 juillet) :</strong> il protège. Il aime en prenant soin, se souvient de tout, et se vexe en silence. Il lui faut un foyer avant de se livrer.</li>
+<li><strong><a href="/blog/compatibilite-amoureuse-lion/">Lion</a> (23 juillet - 22 août) :</strong> il brille. Il donne énormément et a besoin qu'on le voie donner. Quelqu'un qui s'efface l'ennuie, quelqu'un qui veut prendre sa place l'épuise.</li>
+<li><strong><a href="/blog/compatibilite-amoureuse-vierge/">Vierge</a> (23 août - 22 septembre) :</strong> elle sert. Elle aime en rendant service, en remarquant ce qui cloche, en réparant. Ses « je t'aime » ressemblent à un frigo rempli.</li>
+<li><strong><a href="/blog/compatibilite-amoureuse-balance/">Balance</a> (23 septembre - 22 octobre) :</strong> elle cherche l'harmonie. Elle déteste le conflit au point de dire oui quand c'est non, et aime à deux plus qu'elle n'aime seule.</li>
+<li><strong><a href="/blog/compatibilite-amoureuse-scorpion/">Scorpion</a> (23 octobre - 21 novembre) :</strong> il aime tout entier ou pas du tout. Intense, loyal, jaloux, il ne pardonne pas la trahison et teste avant de faire confiance.</li>
+<li><strong><a href="/blog/compatibilite-amoureuse-sagittaire/">Sagittaire</a> (22 novembre - 21 décembre) :</strong> il a besoin d'air. Il aime l'aventure, le rire, les départs, et fuit dès qu'on lui demande de rester enfermé.</li>
+<li><strong><a href="/blog/compatibilite-amoureuse-capricorne/">Capricorne</a> (22 décembre - 19 janvier) :</strong> il construit. Lent, sérieux, peu démonstratif, il aime en projetant, et n'a aucune patience pour ce qui ne mène nulle part.</li>
+<li><strong><a href="/blog/compatibilite-amoureuse-verseau/">Verseau</a> (20 janvier - 18 février) :</strong> il aime librement. Ami avant d'être amant, allergique à la possessivité, il a besoin qu'on le laisse être bizarre.</li>
+<li><strong><a href="/blog/compatibilite-amoureuse-poissons/">Poissons</a> (19 février - 20 mars) :</strong> il rêve. Romantique, intuitif, il se perd dans l'autre et a besoin qu'on le ramène doucement sur terre.</li>
 </ul>`,
     },
     {
@@ -87,29 +86,28 @@ const article: BlogArticleData = {
     {
       id: "les-classements",
       title: "Le plus fidèle, le plus jaloux, le plus romantique : les classements",
-      content: `<p>C'est la question qu'on nous pose le plus : « quel est le signe le plus... ? » Voici les réponses courtes, et un article pour chacune.</p>
+      content: `<p>C'est la question qu'on nous pose le plus : « quel est le signe le plus... ? » Voici les réponses courtes.</p>
 <ul>
-<li><strong>Le plus fidèle :</strong> le Taureau, devant le Cancer et le Capricorne. Un signe fixe, gouverné par Vénus, qui ne voit pas pourquoi il changerait ce qui marche. <a href="/blog/signe-astrologique-le-plus-fidele/">Le classement complet de la fidélité</a>.</li>
-<li><strong>Le plus jaloux :</strong> le Scorpion, sans discussion, devant le Taureau et le Cancer. Il n'est pas jaloux de ce que tu fais, il est jaloux de ce qu'il imagine. <a href="/blog/signe-astrologique-le-plus-jaloux/">Les douze signes du plus jaloux au moins jaloux</a>.</li>
-<li><strong>Le plus romantique :</strong> les Poissons, devant la Balance et le Cancer. Le signe qui pleure aux films, écrit des lettres et se souvient de la date de votre premier café. <a href="/blog/signe-astrologique-le-plus-romantique/">Les signes les plus romantiques</a>.</li>
-<li><strong>Le plus infidèle :</strong> les Gémeaux, devant le Sagittaire et le Bélier, d'après la tradition. Pas par méchanceté : par ennui, et par curiosité. <a href="/blog/signe-astrologique-le-plus-infidele/">Ce que l'astrologie dit de l'infidélité, signe par signe</a>.</li>
-<li><strong>Le plus possessif :</strong> le Taureau encore, à égalité avec le Scorpion. L'un garde ce qu'il a, l'autre surveille ce qu'il aime. <a href="/blog/signe-astrologique-le-plus-possessif/">Les signes les plus possessifs</a>.</li>
-<li><strong>Le plus passionné :</strong> le Scorpion, devant le Bélier et le Lion. Trois signes qui ne savent pas aimer à moitié. <a href="/blog/signe-astrologique-le-plus-passionne/">Les signes les plus passionnés</a>.</li>
+<li><strong><a href="/blog/signe-astrologique-le-plus-fidele/">Le plus fidèle</a> :</strong> le Taureau, devant le Cancer et le Capricorne. Un signe fixe, gouverné par Vénus, qui ne voit pas pourquoi il changerait ce qui marche.</li>
+<li><strong><a href="/blog/signe-astrologique-le-plus-jaloux/">Le plus jaloux</a> :</strong> le Scorpion, sans discussion, devant le Taureau et le Cancer. Il n'est pas jaloux de ce que tu fais, il est jaloux de ce qu'il imagine.</li>
+<li><strong><a href="/blog/signe-astrologique-le-plus-romantique/">Le plus romantique</a> :</strong> les Poissons, devant la Balance et le Cancer. Le signe qui pleure aux films, écrit des lettres et se souvient de la date de votre premier café.</li>
+<li><strong><a href="/blog/signe-astrologique-le-plus-infidele/">Le plus infidèle</a> :</strong> les Gémeaux, devant le Sagittaire et le Bélier, d'après la tradition. Pas par méchanceté : par ennui, et par curiosité.</li>
+<li><strong><a href="/blog/signe-astrologique-le-plus-possessif/">Le plus possessif</a> :</strong> le Taureau encore, à égalité avec le Scorpion. L'un garde ce qu'il a, l'autre surveille ce qu'il aime.</li>
+<li><strong><a href="/blog/signe-astrologique-le-plus-passionne/">Le plus passionné</a> :</strong> le Scorpion, devant le Bélier et le Lion. Trois signes qui ne savent pas aimer à moitié.</li>
 </ul>
 <p>Tu remarqueras que les mêmes signes reviennent, et c'est logique : <strong>la fidélité et la possessivité sont les deux faces d'une même pièce, comme la passion et la jalousie.</strong> Le Taureau est fidèle parce qu'il garde, et possessif parce qu'il garde. Le Scorpion est passionné parce qu'il aime entier, et jaloux parce qu'il aime entier. Ce que tu admires chez ton signe le lundi est ce qui t'agace le jeudi.</p>`,
     },
     {
       id: "incompatibles-et-ascendant",
       title: "Les signes qui ne vont pas ensemble, et ce que change l'ascendant",
-      content: `<p>Il y a des couples que la tradition déconseille : Bélier et Cancer, Taureau et Verseau, Gémeaux et Vierge, Lion et Scorpion, Sagittaire et Poissons, Balance et Capricorne. Ce sont les signes « en carré », à trois mois d'écart sur la roue, et ils ont en commun de vouloir des choses opposées : l'un veut partir quand l'autre veut rester, l'un veut parler quand l'autre veut sentir. <a href="/blog/signes-astrologiques-incompatibles-en-amour/">Les couples de signes qui coincent, et comment ils tiennent quand même</a>, parce que beaucoup tiennent, et plutôt bien.</p>
-<p>Et puis il y a l'ascendant, que tout le monde cite et que peu de gens connaissent. C'est le signe qui se levait à l'horizon à l'heure et au lieu de ta naissance, il change toutes les deux heures environ, et <strong>c'est lui qui décrit comment tu te montres, donc comment tu séduis.</strong> Un Cancer ascendant Lion ne drague pas comme un Cancer ascendant Poissons. <a href="/blog/ascendant-astrologique-en-amour/">Ce que l'ascendant change en amour</a>, et comment le calculer, parce qu'il faut l'heure de naissance : <a href="/compatibilite-amoureuse-date-de-naissance/">nos deux dates de naissance</a> donnent le signe, le chemin de vie et le signe chinois, mais l'ascendant, lui, demande la montre.</p>`,
+      content: `<p>Il y a des couples que la tradition déconseille : Bélier et Cancer, Taureau et Verseau, Gémeaux et Vierge, Lion et Scorpion, Sagittaire et Poissons, Balance et Capricorne. Ce sont <a href="/blog/signes-astrologiques-incompatibles-en-amour/">les signes « en carré »</a>, à trois mois d'écart sur la roue, et ils ont en commun de vouloir des choses opposées : l'un veut partir quand l'autre veut rester, l'un veut parler quand l'autre veut sentir. Beaucoup tiennent quand même, et plutôt bien.</p>
+<p>Et puis il y a l'ascendant, que tout le monde cite et que peu de gens connaissent. C'est le signe qui se levait à l'horizon à l'heure et au lieu de ta naissance, il change toutes les deux heures environ, et <strong>c'est lui qui décrit comment tu te montres, donc comment tu séduis.</strong> <a href="/blog/ascendant-astrologique-en-amour/">Un Cancer ascendant Lion</a> ne drague pas comme un Cancer ascendant Poissons. Pour le calculer, il faut l'heure de naissance : <a href="/compatibilite-amoureuse-date-de-naissance/">vos deux dates de naissance</a> donnent le signe, le chemin de vie et <a href="/compatibilite-amoureuse-signes-chinois/">le signe chinois</a>, mais l'ascendant, lui, demande la montre.</p>`,
     },
     {
       id: "ce-que-les-etoiles-ne-diront-pas",
       title: "Ce que les étoiles ne diront jamais de votre couple",
-      content: `<p>Le signe te dit comment tu aimes en général, dans un portrait assez large pour que tu t'y retrouves. Il ne te dit pas si vous voulez des enfants tous les deux, comment vous gérez l'argent, ce que vous faites quand vous vous disputez, ni si l'un des deux a peur de l'avenir. Pour ça, il n'y a qu'un moyen, et il n'a rien à voir avec les étoiles : se poser les questions, et comparer les réponses.</p>
-<p>Si tu veux une réponse à « est-ce qu'on va ensemble » qui ne dépende pas de vos dates de naissance, le <a href="/test-compatibilite-amoureuse/">test qui mesure à quel point vos valeurs et vos caractères s'accordent</a> le fait en vingt questions. Et pour aller plus loin, <a href="/evaluation-de-couple/" data-bilan-src="article-astro">l'évaluation de couple, chacun sur son téléphone</a>, pose cent questions à chacun de vous deux, sur le quotidien, le temps, l'argent, les enfants, les valeurs et les disputes, sans que l'un voie les réponses de l'autre avant le rapport. Le rapport met vos deux réponses côte à côte, question par question. C'est moins poétique qu'un thème astral. C'est aussi beaucoup plus précis.</p>
-<p>Et entre les deux, il reste le jeu : regarder vos deux signes, rire de ce qui tombe juste, et discuter de ce qui tombe à côté. C'est ce que fait l'astrologie de mieux, et ce n'est pas rien.</p>`,
+      content: `<p>Le signe te dit comment tu aimes en général, dans un portrait assez large pour que tu t'y retrouves. Il ne te dit pas si vous voulez des enfants tous les deux, comment vous gérez l'argent, ce que vous faites quand vous vous disputez, ni si l'un des deux a peur de l'avenir. Pour ça, il n'y a qu'un moyen, et il n'a rien à voir avec les étoiles : <a href="/test-compatibilite-amoureuse/">se poser les questions, et comparer les réponses</a>.</p>
+<p>Et à côté, il reste le jeu : <a href="/signes-astrologiques-prenoms-compatibilite/">regarder vos deux signes</a>, rire de ce qui tombe juste, et discuter de ce qui tombe à côté. C'est ce que fait l'astrologie de mieux, et ce n'est pas rien.</p>`,
     },
   ],
 };

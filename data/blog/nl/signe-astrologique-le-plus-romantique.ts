@@ -25,9 +25,9 @@ const article: BlogArticleData = {
       id: "het-podium",
       title: "Het podium van de romantische tekens",
       content: `<ol>
-<li><strong>De Vissen:</strong> geregeerd door Neptunus, de planeet van de droom. Ze worden tegelijk verliefd op een persoon en op het idee van de liefde, schrijven berichten van drie pagina's, huilen bij films en onthouden alles. Ze moeten af en toe terug naar de aarde gehaald worden, maar ze zijn het enige teken voor wie romantiek geen inspanning is: het is hun normale toestand. <a href="/nl/blog/welk-sterrenbeeld-past-bij-vissen/">De Vissen met elk van de 12 tekens</a>.</li>
-<li><strong>De Weegschaal:</strong> geregeerd door Venus, houdt ze van het mooie, het zachte, de harmonie. Ze dekt de tafel met kaarsen op een dinsdag, kiest het restaurant om het licht, en haat conflict zo erg dat ze een teder gebaar verkiest boven een gesprek. Haar risico: meer houden van het samenzijn dan van de persoon. <a href="/nl/blog/welk-sterrenbeeld-past-bij-weegschaal/">De Weegschaal met elk van de 12 tekens</a>.</li>
-<li><strong>De Kreeft:</strong> de romanticus van de herinneringen. Hij bewaart de eerste brief, de datum van de eerste koffie, het kaartje van het eerste concert. Zijn romantiek bestaat uit kleine attenties die ‘ik weet het nog’ zeggen, en hij verwacht dezelfde terug. Vergeet een verjaardag en je hoort het een jaar lang. <a href="/nl/blog/welk-sterrenbeeld-past-bij-kreeft/">De Kreeft met elk van de 12 tekens</a>.</li>
+<li><strong><a href="/nl/blog/welk-sterrenbeeld-past-bij-vissen/">De Vissen</a>:</strong> geregeerd door Neptunus, de planeet van de droom. Ze worden tegelijk verliefd op een persoon en op het idee van de liefde, schrijven berichten van drie pagina's, huilen bij films en onthouden alles. Ze moeten af en toe terug naar de aarde gehaald worden, maar ze zijn het enige teken voor wie romantiek geen inspanning is: het is hun normale toestand.</li>
+<li><strong><a href="/nl/blog/welk-sterrenbeeld-past-bij-weegschaal/">De Weegschaal</a>:</strong> geregeerd door Venus, houdt ze van het mooie, het zachte, de harmonie. Ze dekt de tafel met kaarsen op een dinsdag, kiest het restaurant om het licht, en haat conflict zo erg dat ze een teder gebaar verkiest boven een gesprek. Haar risico: meer houden van het samenzijn dan van de persoon.</li>
+<li><strong><a href="/nl/blog/welk-sterrenbeeld-past-bij-kreeft/">De Kreeft</a>:</strong> de romanticus van de herinneringen. Hij bewaart de eerste brief, de datum van de eerste koffie, het kaartje van het eerste concert. Zijn romantiek bestaat uit kleine attenties die ‘ik weet het nog’ zeggen, en hij verwacht dezelfde terug. Vergeet een verjaardag en je hoort het een jaar lang.</li>
 </ol>`,
     },
     {
@@ -39,7 +39,7 @@ const article: BlogArticleData = {
 <li><strong>Kreeft:</strong> de bewaarde herinneringen, de nooit vergeten verjaardagen.</li>
 <li><strong>Leeuw:</strong> het grote gebaar. Het cadeau dat indruk maakt, de verklaring waar iedereen bij is. Hij heeft groots lief, en wil dat het gezien wordt.</li>
 <li><strong>Stier:</strong> de romanticus van de zintuigen: een goed etentje, een massage, een deken op de bank. Hij zegt niet, hij laat voelen.</li>
-<li><strong>Schorpioen:</strong> intens eerder dan romantisch. Geen bloemen, maar een blik die te lang duurt, en absolute loyaliteit.</li>
+<li><strong>Schorpioen:</strong> <a href="/nl/blog/meest-gepassioneerde-sterrenbeeld/">intens eerder dan romantisch</a>. Geen bloemen, maar een blik die te lang duurt, en absolute loyaliteit.</li>
 <li><strong>Boogschutter:</strong> de reis met z'n tweeën, de verrassing, op een vrijdagavond vertrekken zonder te zeggen waarheen. Romantisch in beweging.</li>
 <li><strong>Ram:</strong> de verovering. Heel romantisch de eerste drie maanden, daarna gaat hij over tot actie: voor hem is romantiek het middel, niet het doel.</li>
 <li><strong>Tweelingen:</strong> de woorden. Ze schrijven goed, praten goed, laten je lachen. Maar ze kunnen Valentijn vergeten omdat ze een boeiend gesprek hadden.</li>
@@ -59,15 +59,13 @@ const article: BlogArticleData = {
 <li><strong>Aarde (Stier, Maagd, Steenbok):</strong> dienstbaarheid en aanraking. Doen, repareren, voeden, masseren.</li>
 <li><strong>Vuur (Ram, Leeuw, Boogschutter):</strong> cadeaus en verrassingen. Het grote gebaar, het spontane vertrek.</li>
 </ul>
-<p>Romantiek is uiteindelijk het liefdesbewijs dat jij herkent. Een Aardeteken dat de koelkast van een Waterteken vult, denkt ‘ik hou van je’ gezegd te hebben. Het Waterteken heeft ‘ik heb boodschappen gedaan’ gehoord. De gids over <a href="/nl/blog/sterrenbeelden-in-de-liefde/">sterrenbeelden in de liefde</a> legt uit wat elk element verwacht, en dat is vaak nuttiger dan weten wie eerste staat.</p>`,
+<p>Romantiek is uiteindelijk <a href="/nl/liefdestaal-test/">het liefdesbewijs dat jij herkent</a>. Een Aardeteken dat de koelkast van een Waterteken vult, denkt ‘ik hou van je’ gezegd te hebben. Het Waterteken heeft ‘ik heb boodschappen gedaan’ gehoord.</p>`,
       tip: "Vind je dat je partner niet romantisch is, kijk dan eerst naar wat hij of zij voor jou doet zonder dat je erom gevraagd hebt. Daar zit vaak de liefdesverklaring, geschreven in een taal die je niet las.",
     },
     {
       id: "en-in-de-praktijk",
       title: "En in de praktijk",
-      content: `<p>De romantiek van een teken is een mooi verhaal, maar het liefdesbewijs waarop jij wacht, dat is te meten. De <a href="/nl/liefdestaal-test/">test van de vijf liefdestalen</a> zegt in een paar minuten welke van de vijf jij het eerst herkent, en welke de ander spreekt. Twee mensen die hem elk apart doen, ontdekken vaak dat ze elkaar al jaren liefdesverklaringen deden zonder elkaar te begrijpen.</p>
-<p>En als jullie verder willen gaan dan liefdesbewijzen, naar wat jullie verwachten van het dagelijks leven, van de tijd samen, van gebaren en woorden, stelt de <a href="/nl/relatiecheck/" data-bilan-src="article-astro">relatiecheck, ieder op zijn eigen telefoon</a>, ieder honderd vragen en zet jullie antwoorden naast elkaar, met een heel domein over tijd samen en een ander over intimiteit. Je ziet zwart op wit wat ieder bemind worden noemt, en wat hem ontbreekt.</p>
-<p>Voor wie groots liefheeft en het teken wil dat het teruggeeft, staat de <a href="/nl/blog/meest-gepassioneerde-sterrenbeeld/">ranglijst van de meest gepassioneerde tekens</a> hiernaast: het is niet dezelfde, en het verschil tussen de twee verklaart heel wat koppels.</p>
+      content: `<p>De romantiek van een teken is een mooi verhaal, maar het liefdesbewijs waarop jij wacht, staat in geen enkele geboortedatum. Twee mensen die erover praten, ontdekken vaak dat ze elkaar al jaren liefdesverklaringen deden zonder elkaar te begrijpen.</p>
 <a href="/nl/blog/sterrenbeelden-in-de-liefde/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">Sterrenbeelden in de liefde: hoe elk teken liefheeft, en met wie het klikt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

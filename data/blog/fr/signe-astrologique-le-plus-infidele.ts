@@ -25,9 +25,9 @@ const article: BlogArticleData = {
       id: "le-podium",
       title: "Le podium des signes infidèles",
       content: `<ol>
-<li><strong>Les Gémeaux :</strong> gouvernés par Mercure, la planète de la curiosité. Les Gémeaux tombent amoureux d'une conversation, et il y a toujours une nouvelle conversation quelque part. Ils ne trompent pas par calcul : ils se laissent emmener par une histoire, un rire, quelqu'un qui les surprend. Leur infidélité commence presque toujours par des mots, bien avant le reste. Et ils sont sincèrement étonnés qu'on leur en veuille. <a href="/blog/compatibilite-amoureuse-gemeaux/">Les Gémeaux avec chacun des 12 signes</a>.</li>
-<li><strong>Le Sagittaire :</strong> le signe des départs. Il a besoin d'horizon, de voyage, de liberté, et dès qu'il se sent enfermé, il cherche la porte. Son infidélité est rarement une liaison organisée : c'est une rencontre dans un autre pays, une nuit qui « ne comptait pas », une façon de vérifier qu'il est encore libre. Il quitte plus souvent qu'il ne trompe. Mais il fait les deux. <a href="/blog/compatibilite-amoureuse-sagittaire/">Le Sagittaire avec chacun des 12 signes</a>.</li>
-<li><strong>Le Bélier :</strong> gouverné par Mars, le signe de la conquête. Le Bélier adore le début des histoires, la chasse, le moment où tout est possible. Une fois que c'est gagné, il faut que quelque chose bouge, sinon il regarde ailleurs par réflexe. Il n'est pas le plus infidèle en actes, mais il est le plus prompt à y penser. <a href="/blog/compatibilite-amoureuse-belier/">Le Bélier avec chacun des 12 signes</a>.</li>
+<li><strong><a href="/blog/compatibilite-amoureuse-gemeaux/">Les Gémeaux</a> :</strong> gouvernés par Mercure, la planète de la curiosité. Les Gémeaux tombent amoureux d'une conversation, et il y a toujours une nouvelle conversation quelque part. Ils ne trompent pas par calcul : ils se laissent emmener par une histoire, un rire, quelqu'un qui les surprend. <a href="/test-infidelite-couple/">Leur infidélité commence presque toujours par des mots</a>, bien avant le reste. Et ils sont sincèrement étonnés qu'on leur en veuille.</li>
+<li><strong><a href="/blog/compatibilite-amoureuse-sagittaire/">Le Sagittaire</a> :</strong> le signe des départs. Il a besoin d'horizon, de voyage, de liberté, et dès qu'il se sent enfermé, il cherche la porte. Son infidélité est rarement une liaison organisée : c'est une rencontre dans un autre pays, une nuit qui « ne comptait pas », une façon de vérifier qu'il est encore libre. Il quitte plus souvent qu'il ne trompe. Mais il fait les deux.</li>
+<li><strong><a href="/blog/compatibilite-amoureuse-belier/">Le Bélier</a> :</strong> gouverné par Mars, le signe de la conquête. Le Bélier adore le début des histoires, la chasse, le moment où tout est possible. Une fois que c'est gagné, il faut que quelque chose bouge, sinon il regarde ailleurs par réflexe. Il n'est pas le plus infidèle en actes, mais il est le plus prompt à y penser.</li>
 </ol>`,
     },
     {
@@ -47,7 +47,7 @@ const article: BlogArticleData = {
 <li><strong>Cancer :</strong> presque jamais. Il protège ce qu'il a construit, y compris contre lui-même.</li>
 <li><strong>Taureau :</strong> jamais, ou presque. Il ne change pas ce qui marche.</li>
 </ol>
-<p>Tu l'auras remarqué : ce classement est l'inverse exact de celui du <a href="/blog/signe-astrologique-le-plus-fidele/">signe le plus fidèle</a>. Les deux disent la même chose. <strong>D'après l'astrologie, l'infidélité d'un signe se résume à sa façon de supporter l'ennui.</strong> Ceux qui aiment les habitudes restent. Ceux qui s'y étouffent cherchent une sortie.</p>`,
+<p>Ce classement est l'inverse exact de celui du <a href="/blog/signe-astrologique-le-plus-fidele/">signe le plus fidèle</a>. Les deux disent la même chose. <strong>D'après l'astrologie, l'infidélité d'un signe se résume à sa façon de supporter l'ennui.</strong> Ceux qui aiment les habitudes restent. Ceux qui s'y étouffent cherchent une sortie.</p>`,
     },
     {
       id: "ce-qui-pousse-chacun",
@@ -58,14 +58,13 @@ const article: BlogArticleData = {
 <li><strong>L'Eau (Cancer, Scorpion, Poissons) :</strong> la blessure. Un signe d'Eau ne trompe presque jamais par ennui : il trompe parce qu'il a été trahi, négligé, ou parce qu'il a besoin d'être consolé.</li>
 <li><strong>La Terre (Taureau, Vierge, Capricorne) :</strong> presque rien, et c'est leur force. La Terre quitte avant de tromper, si elle quitte.</li>
 </ul>
-<p>Le guide sur <a href="/blog/signes-astrologiques-en-amour/">les signes astrologiques en amour</a> décrit ce que chaque élément attend d'un couple, et c'est la meilleure façon de lire ce classement : un signe ne trompe pas parce qu'il est mauvais, il trompe quand ce dont il a besoin manque depuis trop longtemps. Ça ne l'excuse pas. Ça dit où regarder avant.</p>`,
+<p>Un signe ne trompe pas parce qu'il est mauvais, il trompe quand ce dont il a besoin manque depuis trop longtemps. Ça ne l'excuse pas. Ça dit où regarder avant.</p>`,
       tip: "Si ton signe est en haut du classement, la question n'est pas « vais-je tromper ? ». C'est « de quoi j'ai besoin pour ne pas m'ennuyer avec la personne que j'aime ? ». Dis-le, avant que l'ennui ne le dise à ta place.",
     },
     {
       id: "et-dans-la-vraie-vie",
       title: "Et dans la vraie vie",
       content: `<p>Il faut être clair : aucune étude n'a jamais montré qu'un signe trompait plus qu'un autre. David Voas a passé au crible dix millions de couples mariés en Angleterre et au pays de Galles sans trouver la moindre combinaison de signes qui dure plus ou moins que les autres. Ce que la recherche sur l'infidélité trouve, en revanche, c'est toujours la même chose : l'occasion, l'insatisfaction, et la façon dont le couple parle, ou ne parle pas, de ce qui lui manque.</p>
-<p>Si la question se pose chez vous, le <a href="/test-infidelite-couple/">test sur les signes d'infidélité</a> aide à distinguer un doute qui tourne tout seul d'un doute qui a des raisons. Et pour tout ce qui nourrit l'infidélité avant qu'elle n'arrive, le temps qui manque, l'intimité qui s'éteint, les conversations qu'on ne tient plus, <a href="/evaluation-de-couple/" data-bilan-src="article-astro">l'évaluation de couple, chacun sur son téléphone</a>, pose cent questions à chacun et met vos réponses côte à côte : ce qui vous manque, ce que vous ne dites plus, et ce que chacun considère comme une trahison, parce que ça non plus, ce n'est pas le même pour tout le monde.</p>
 <p>Le signe ne dit pas qui va tromper. Il dit, au mieux, ce dont chacun a besoin pour ne pas en avoir envie. C'est déjà une bonne conversation à avoir à deux.</p>
 <a href="/blog/signes-astrologiques-en-amour/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Les signes astrologiques en amour : comment chaque signe aime, et avec qui ça colle</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
