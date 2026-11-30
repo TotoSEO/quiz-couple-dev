@@ -26,7 +26,7 @@ const article: BlogArticleData = {
       title: "Why rituals matter more than surprises",
       content: `<p>John Gottman has been observing couples for forty years in his lab in Seattle, and he ended up able to predict, by watching a couple for fifteen minutes, whether they'd still be together six years later. What he looks at isn't holidays or gifts. It's the small moments: <strong>do the two of them turn toward each other, several times a day, for nothing much?</strong> A coffee brought over, a remark about the weather, a look when the other one speaks. The couples who lasted answered those small bids 86 times out of 100. The ones who split, 33 times out of 100.</p>
 <p>Rituals are the way to guarantee those moments. Gottman calls them rituals of connection, and he recommends them to every couple he sees: things that come back at a set time, and that force you to look at each other. A review of fifty years of research on family routines and rituals, published in 2002 by psychologist Barbara Fiese, points the same way: families with rituals, meals, celebrations, bedtime habits, have more satisfied couples and children who do better.</p>
-<p>And there's a simpler reason. A surprise is once. A ritual is three hundred times a year. At the end of the year, it's the three hundred times that made the relationship. That's why the guide on <a href="/en/blog/rekindle-the-spark-in-your-relationship/">how to rekindle the spark in your relationship</a> puts them before grand gestures.</p>`,
+<p>And there's a simpler reason. A surprise is once. A ritual is three hundred times a year. At the end of the year, it's the three hundred times that made the relationship.</p>`,
     },
     {
       id: "in-the-morning",
@@ -66,7 +66,7 @@ const article: BlogArticleData = {
       id: "the-week",
       title: "Five weekly rituals",
       content: `<ul>
-<li><strong>The weekly date:</strong> a fixed evening, blocked, for the two of you, out or in. Couples who keep it are about three and a half times more likely to say they're very happy together, according to a study of more than 1,600 married couples. The <a href="/en/blog/date-ideas-for-couples/">date ideas for couples</a> are there for the weeks without an idea.</li>
+<li><strong><a href="/en/blog/date-ideas-for-couples/">The weekly date</a>:</strong> a fixed evening, blocked, for the two of you, out or in. Couples who keep it are about three and a half times more likely to say they're very happy together, according to a study of more than 1,600 married couples.</li>
 <li><strong>The Sunday walk:</strong> the same path or a new one, but every Sunday, rain or not.</li>
 <li><strong>The Sunday-night check-in:</strong> ten minutes with the diary: who's doing what this week, the kids, the evenings. It avoids the "you didn't tell me".</li>
 <li><strong>The evening apart:</strong> one evening a week with friends, sport, or alone. It gives you something to tell each other.</li>
@@ -78,7 +78,7 @@ const article: BlogArticleData = {
       title: "Five yearly rituals",
       content: `<ul>
 <li><strong>The anniversary of meeting:</strong> celebrated every year, even without a gift, going back to where it started when possible.</li>
-<li><strong>The wedding anniversaries:</strong> each year of marriage has its name, cotton, leather, wood, and a gift to go with it. <a href="/en/relationship-counter/">The counter of your life together</a> gives the next dates to celebrate, anniversaries included.</li>
+<li><strong>The wedding anniversaries:</strong> <a href="/en/wedding-anniversaries-by-year/">each year of marriage has its name</a>, cotton, leather, wood, and a gift to go with it.</li>
 <li><strong>The January weekend:</strong> a night away, every year in the same month, to talk about the year ahead.</li>
 <li><strong>The annual letter:</strong> each writes to the other once a year, at New Year or on the anniversary, and you keep the letters in a box.</li>
 <li><strong>The photo in the same spot:</strong> every year, the same pose in front of the same door or the same tree. After ten years, it's a treasure.</li>
@@ -88,13 +88,13 @@ const article: BlogArticleData = {
       id: "ritual-or-rut",
       title: "Ritual or rut: the difference",
       content: `<p>Morning coffee can be a ritual or a rut. It's the same coffee. <strong>The difference is that a ritual is chosen and a rut is put up with.</strong> The ritual, you care about it, you protect it, you feel bad when you skip it. The rut, you do it without thinking, and you no longer know why.</p>
-<p>A ritual becomes a rut when you stop looking at it: coffee together but each on their phone, the Sunday walk in silence, dinner in front of the TV. The cure isn't to remove the ritual, it's to put attention back into it, and sometimes to change it a little: another path, another question, another table. The article on <a href="/en/blog/how-to-get-out-of-a-relationship-rut/">the relationship rut</a> explains how to recognise it and get out without breaking everything.</p>`,
+<p><a href="/en/blog/how-to-get-out-of-a-relationship-rut/">A ritual becomes a rut</a> when you stop looking at it: coffee together but each on their phone, the Sunday walk in silence, dinner in front of the TV. The cure isn't to remove the ritual, it's to put attention back into it, and sometimes to change it a little: another path, another question, another table.</p>`,
     },
     {
       id: "build-your-own",
       title: "How to build your own",
       content: `<p>Don't take all thirty. Take three: one in the morning, one in the evening, one weekly. Do them for a month. The ones that stick become yours; the ones that fall away weren't made for you.</p>
-<p>And choose them together. A ritual imposed by one of you becomes a chore for the other. The best thing is to ask: "what's missing from our days?". The answer is often a ritual that existed at the start and disappeared without anyone deciding. If you want to see more broadly where you stand, on time together as on the rest, the site offers a <a href="/en/relationship-assessment/" data-bilan-src="article-flamme">relationship assessment of a hundred questions, each on your own phone</a>, whose report has a whole area on the time you spend together.</p>
+<p>And choose them together. A ritual imposed by one of you becomes a chore for the other. The best thing is to ask: "what's missing from our days?". The answer is often a ritual that existed at the start and disappeared without anyone deciding.</p>
 <a href="/en/blog/rekindle-the-spark-in-your-relationship/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">How to rekindle the spark in your relationship: what works, and where to start</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

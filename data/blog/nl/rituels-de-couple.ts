@@ -26,7 +26,7 @@ const article: BlogArticleData = {
       title: "Waarom rituelen meer tellen dan verrassingen",
       content: `<p>John Gottman observeert al veertig jaar koppels in zijn lab in Seattle, en uiteindelijk kon hij na vijftien minuten kijken voorspellen of een koppel zes jaar later nog samen zou zijn. Waar hij naar kijkt, zijn niet de vakanties of de cadeaus. Het zijn de kleine momenten: <strong>wenden de twee zich meerdere keren per dag tot elkaar, voor kleinigheden?</strong> Een koffie gebracht, een opmerking over het weer, een blik als de ander praat. De koppels die standhielden, gingen 86 van de 100 keer op die kleine signalen in. De koppels die uit elkaar gingen, 33 van de 100 keer.</p>
 <p>Rituelen zijn de manier om die momenten te garanderen. Gottman noemt ze verbindingsrituelen en raadt ze elk koppel dat hij ziet aan: dingen die op een vast moment terugkomen en je dwingen naar elkaar te kijken. Een overzicht van vijftig jaar onderzoek naar gezinsroutines en -rituelen, in 2002 gepubliceerd door psychologe Barbara Fiese, wijst in dezelfde richting: gezinnen met rituelen, maaltijden, feesten, avondgewoontes, hebben tevredener koppels en kinderen met wie het beter gaat.</p>
-<p>En er is een simpelere reden. Een verrassing is één keer. Een ritueel is driehonderd keer per jaar. Aan het eind van het jaar zijn het die driehonderd keer die de relatie hebben gemaakt. Daarom zet de gids over <a href="/nl/blog/de-vonk-terug-in-je-relatie/">hoe je de vonk terug in je relatie krijgt</a> ze vóór de grote gebaren.</p>`,
+<p>En er is een simpelere reden. Een verrassing is één keer. Een ritueel is driehonderd keer per jaar. Aan het eind van het jaar zijn het die driehonderd keer die de relatie hebben gemaakt.</p>`,
     },
     {
       id: "s-ochtends",
@@ -66,7 +66,7 @@ const article: BlogArticleData = {
       id: "de-week",
       title: "Vijf rituelen van de week",
       content: `<ul>
-<li><strong>De wekelijkse date:</strong> een vaste avond, geblokkeerd, met z'n tweeën, buiten of thuis. Koppels die dat volhouden, zeggen ongeveer drieënhalf keer zo vaak dat ze heel gelukkig zijn samen, volgens een studie bij meer dan 1 600 getrouwde koppels. De <a href="/nl/blog/date-ideeen-voor-koppels/">date-ideeën voor koppels</a> zijn er voor de weken zonder idee.</li>
+<li><strong><a href="/nl/blog/date-ideeen-voor-koppels/">De wekelijkse date</a>:</strong> een vaste avond, geblokkeerd, met z'n tweeën, buiten of thuis. Koppels die dat volhouden, zeggen ongeveer drieënhalf keer zo vaak dat ze heel gelukkig zijn samen, volgens een studie bij meer dan 1 600 getrouwde koppels.</li>
 <li><strong>De zondagswandeling:</strong> dezelfde route of een nieuwe, maar elke zondag, regen of niet.</li>
 <li><strong>Het overleg op zondagavond:</strong> tien minuten met de agenda: wie doet wat deze week, de kinderen, de avonden. Het voorkomt de ‘dat heb je me niet gezegd’.</li>
 <li><strong>De avond ieder voor zich:</strong> één avond per week met vrienden, bij de sport of alleen. Dat geeft gespreksstof.</li>
@@ -78,7 +78,7 @@ const article: BlogArticleData = {
       title: "Vijf rituelen van het jaar",
       content: `<ul>
 <li><strong>De verjaardag van de ontmoeting:</strong> elk jaar gevierd, ook zonder cadeau, als het kan met een terugkeer naar de plek van het begin.</li>
-<li><strong>De huwelijksjubilea:</strong> elk huwelijksjaar heeft zijn naam, papier, katoen, hout, en een cadeau dat erbij past. <a href="/nl/hoe-lang-zijn-we-samen/">De teller van jullie leven samen</a> geeft de volgende data om te vieren, jubilea inbegrepen.</li>
+<li><strong>De huwelijksjubilea:</strong> <a href="/nl/trouwdagen/">elk huwelijksjaar heeft zijn naam</a>, papier, katoen, hout, en een cadeau dat erbij past.</li>
 <li><strong>Het januariweekend:</strong> één nacht ergens anders, elk jaar in dezelfde maand, om over het komende jaar te praten.</li>
 <li><strong>De jaarbrief:</strong> ieder schrijft de ander één keer per jaar, met nieuwjaar of op de verjaardag, en jullie bewaren de brieven in een doos.</li>
 <li><strong>De foto op dezelfde plek:</strong> elk jaar dezelfde pose voor dezelfde deur of dezelfde boom. Na tien jaar een schat.</li>
@@ -88,13 +88,13 @@ const article: BlogArticleData = {
       id: "ritueel-of-sleur",
       title: "Ritueel of sleur: het verschil",
       content: `<p>De ochtendkoffie kan een ritueel of een sleur zijn. Het is dezelfde koffie. <strong>Het verschil is dat een ritueel gekozen is en een sleur ondergaan wordt.</strong> Aan het ritueel hecht je, je beschermt het, je baalt als je het overslaat. De sleur doe je zonder erbij na te denken, en je weet niet meer waarom.</p>
-<p>Een ritueel wordt sleur als je ophoudt ernaar te kijken: samen koffie, maar ieder op de eigen telefoon, de zondagswandeling in stilte, het avondeten voor de tv. De remedie is niet het ritueel afschaffen, maar er weer aandacht in stoppen, en het soms een beetje veranderen: een andere route, een andere vraag, een andere tafel. Het artikel over <a href="/nl/blog/sleur-in-je-relatie/">de sleur in je relatie</a> vertelt hoe je hem herkent en eruit komt zonder alles om te gooien.</p>`,
+<p><a href="/nl/blog/sleur-in-je-relatie/">Een ritueel wordt sleur</a> als je ophoudt ernaar te kijken: samen koffie, maar ieder op de eigen telefoon, de zondagswandeling in stilte, het avondeten voor de tv. De remedie is niet het ritueel afschaffen, maar er weer aandacht in stoppen, en het soms een beetje veranderen: een andere route, een andere vraag, een andere tafel.</p>`,
     },
     {
       id: "jullie-eigen-rituelen",
       title: "Hoe je jullie eigen rituelen maakt",
       content: `<p>Neem ze niet alle dertig. Neem er drie: een 's ochtends, een 's avonds, een in de week. Doe ze een maand lang. De rituelen die standhouden worden die van jullie; de rituelen die wegvallen waren niet voor jullie gemaakt.</p>
-<p>En kies ze met z'n tweeën. Een ritueel dat een van beiden oplegt, wordt voor de ander een plicht. Het beste is vragen: ‘wat mis je in onze dagen?’. Het antwoord is vaak een ritueel dat er in het begin was en dat verdwenen is zonder dat iemand het besloten heeft. Als jullie breder willen zien waar jullie staan, bij de tijd samen zoals bij de rest, biedt de site een <a href="/nl/relatiecheck/" data-bilan-src="article-flamme">relatiecheck met honderd vragen, ieder op de eigen telefoon</a>, waarvan het rapport een heel domein heeft over de tijd die jullie samen doorbrengen.</p>
+<p>En kies ze met z'n tweeën. Een ritueel dat een van beiden oplegt, wordt voor de ander een plicht. Het beste is vragen: ‘wat mis je in onze dagen?’. Het antwoord is vaak een ritueel dat er in het begin was en dat verdwenen is zonder dat iemand het besloten heeft.</p>
 <a href="/nl/blog/de-vonk-terug-in-je-relatie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">De vonk terug in je relatie: wat werkt, en waar je begint</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

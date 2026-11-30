@@ -52,7 +52,7 @@ const article: BlogArticleData = {
     {
       id: 'stap-3-loskomen',
       title: "Stap 3: loskomen (weggaan, en wegblijven)",
-      content: `<p>Dit is de stap die je ziet, die waarvan iedereen denkt dat het het hele verhaal is: de breuk, het vertrek, geen contact meer. <a href="/nl/blog/breken-met-een-narcist/">Een breuk met een narcist</a> heeft zijn eigen regels, de voorbereiding inbegrepen, dus hier alleen het belangrijkste vanuit de greep bekeken.</p>
+      content: `<p>Dit is de stap die je ziet, die waarvan iedereen denkt dat het het hele verhaal is: <a href="/nl/blog/breken-met-een-narcist/">de breuk, het vertrek, geen contact meer</a>. Hier houden we het bij het belangrijkste, vanuit de greep bekeken.</p>
 <p>Onthoud twee dingen. Het eerste: <strong>emotioneel loskomen komt niet voor het weggaan, het komt erna.</strong> Veel mensen wachten tot ze ‘niets meer voelen’ voordat ze vertrekken, maar het gaat precies andersom. Je gaat weg terwijl je nog gehecht bent, en het loskomen gebeurt op afstand, zoals bij afkicken. Wacht je tot je niet meer van hem houdt voordat je iets doet, dan wacht je lang: de afstand ontgift je, niet de tijd die je naast hem doorbrengt.</p>
 <p>Het tweede: het gemis na je vertrek is geen boodschap. Je lichaam vraagt om zijn dosis, de herinneringen komen gesorteerd boven (de mooie eerst, dat gaat vanzelf), en een stemmetje zegt dat het “misschien toch niet zo erg was”. Dat is het afkicken dat praat. De golven duren twintig minuten; lees je aantekeningen van stap 1 terug, bel iemand die je houvast geeft, en laat de golf voorbijgaan. Ze komen steeds minder vaak, dat beloof ik je.</p>
 <aside class="blog-tip-box">

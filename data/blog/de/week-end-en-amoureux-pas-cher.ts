@@ -25,7 +25,7 @@ const article: BlogArticleData = {
       id: "die-50-kilometer-regel",
       title: "Die 50-Kilometer-Regel",
       content: `<p>Wer an ein romantisches Wochenende denkt, denkt an Rom, Lissabon, ein Hotel mit Aussicht. Und weil das 600 Euro kostet, fährt man nie. <strong>Weniger als 50 Kilometer von zu Hause gibt es ein Dorf, einen Wald, einen See, eine mittelgroße Stadt, wo ihr nie geschlafen habt</strong>, und dort eine Nacht zu schlafen wirkt genau gleich: Ihr wacht woanders auf, ohne To-do-Liste, mit dem ganzen Tag vor euch.</p>
-<p>Das macht das Wochenende auch erst möglich. Kein Zug, den man drei Monate vorher buchen muss, kein Koffer: ein Rucksack, das Auto oder die Regionalbahn, und am Samstagmorgen geht es los. Die Paare, die oft wegfahren, sind nicht die mit dem meisten Geld, sondern die, die aufgehört haben, auf den Urlaub zu warten. Das ist das ganze Prinzip des Leitfadens über <a href="/de/blog/liebe-neu-entfachen/">die Liebe in der Beziehung neu entfachen</a>: regelmäßig Neues, statt alle drei Jahre eine große Reise.</p>`,
+<p>Das macht das Wochenende auch erst möglich. Kein Zug, den man drei Monate vorher buchen muss, kein Koffer: ein Rucksack, das Auto oder die Regionalbahn, und am Samstagmorgen geht es los. Die Paare, die oft wegfahren, sind nicht die mit dem meisten Geld, sondern die, die aufgehört haben, auf den Urlaub zu warten.</p>`,
     },
     {
       id: "guenstig-schlafen",
@@ -71,7 +71,7 @@ const article: BlogArticleData = {
 <p><strong>Winter:</strong></p>
 <ul>
 <li>Ein Weihnachtsmarkt in einer Stadt eine Stunde entfernt, mit einer Nacht dort, um den Abend zu genießen.</li>
-<li>Ein Bergdorf ohne Skifahren: Rodeln, Schneeschuhe, und der Kamin in der Pension. Der Artikel über <a href="/de/blog/winter-aktivitaeten-fuer-paare/">Winteraktivitäten für Paare</a> gibt dreißig weitere.</li>
+<li><a href="/de/blog/winter-aktivitaeten-fuer-paare/">Ein Bergdorf ohne Skifahren</a>: Rodeln, Schneeschuhe, und der Kamin in der Pension.</li>
 <li>Ein Wellnesswochenende in einem Landhotel, außerhalb der Schulferien, wenn die Preise fallen.</li>
 <li>Eine Großstadt im Regen, mit einem Museum am Morgen, einem Kino am Nachmittag und einem guten Restaurant am Abend.</li>
 <li>Eine Nacht auf einem Bauernhof mit Gästezimmern, Abendessen inklusive und die Tiere am Morgen.</li>
@@ -96,8 +96,8 @@ const article: BlogArticleData = {
       id: "eine-nacht-reicht",
       title: "Warum eine Nacht reicht",
       content: `<p>Man glaubt, man brauche mindestens drei Tage, um „abzuschalten“. Für ein Paar stimmt das nicht. Was wirkt, ist, woanders aufzuwachen, ohne Aufgaben, mit Zeit. <strong>Das passiert schon in der ersten Nacht.</strong> Samstag um 10 Uhr los, Sonntag um 18 Uhr zurück, und ihr hattet zwei ganze Tage füreinander.</p>
-<p>Eine Nacht hat noch einen Vorteil: Man kann sie nächsten Monat wiederholen. Ein Wochenende pro Monat für 150 Euro ist mehr wert als eine Woche pro Jahr für 1 500, weil es die regelmäßige Wiederkehr des Neuen ist, die das Feuer am Leben hält, nicht der große Wurf. Und wenn ihr euch schwer entscheidet, wohin, weil einer ans Meer will und der andere in die Berge: Wechselt euch ab. Diesen Monat wählst du, nächsten Monat der andere, und keiner diskutiert. Für die warmen Monate haben die <a href="/de/blog/paar-aktivitaeten-im-sommer/">Paar-Aktivitäten im Sommer</a> auch ihre Liste.</p>
-<p>Ein letztes Wort: Das Wochenende ist keine Medizin. Wenn ihr wegfahrt, um etwas zu „reparieren“, kommt ihr mit demselben Problem im Koffer zurück. Fahrt weg, um es euch schön zu machen. Und wenn es das Problem ist, das zuerst angesehen werden muss, bietet die Seite eine <a href="/de/beziehungsanalyse/" data-bilan-src="article-flamme">Beziehungsanalyse mit hundert Fragen, jeder auf seinem eigenen Handy</a>, die sagt, wo es hakt, bevor ihr bucht.</p>
+<p>Eine Nacht hat noch einen Vorteil: Man kann sie nächsten Monat wiederholen. Ein Wochenende pro Monat für 150 Euro ist mehr wert als eine Woche pro Jahr für 1 500, weil es die regelmäßige Wiederkehr des Neuen ist, die <a href="/de/blog/liebe-neu-entfachen/">das Feuer am Leben hält</a>, nicht der große Wurf. Und wenn ihr euch schwer entscheidet, wohin, weil einer ans Meer will und der andere in die Berge: Wechselt euch ab. Diesen Monat wählst du, nächsten Monat der andere, und keiner diskutiert.</p>
+<p>Ein letztes Wort: Das Wochenende ist keine Medizin. Wenn ihr wegfahrt, um etwas zu „reparieren“, kommt ihr mit demselben Problem im Koffer zurück. Fahrt weg, um es euch schön zu machen.</p>
 <a href="/de/blog/liebe-neu-entfachen/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Die Liebe neu entfachen: was in der Beziehung wirkt, und womit ihr anfangt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -25,7 +25,7 @@ const article: BlogArticleData = {
       id: "la-regola-dei-50-chilometri",
       title: "La regola dei 50 chilometri",
       content: `<p>Quando si pensa a un weekend romantico, si pensa a Parigi, a Lisbona, a un albergo con vista. E siccome costa 600 euro, non si parte mai. <strong>A meno di 50 chilometri da casa vostra c'è un paese, un bosco, un lago, una città di provincia dove non avete mai dormito</strong>, e dormirci una notte fa esattamente lo stesso effetto: ci si sveglia da un'altra parte, senza lista di cose da fare, con tutta la giornata davanti.</p>
-<p>È anche quello che rende il weekend possibile. Niente treno da prenotare tre mesi prima, niente valigia: uno zaino, la macchina o il regionale, e il sabato mattina si parte. Le coppie che partono spesso non sono quelle che hanno più soldi, sono quelle che hanno smesso di aspettare le vacanze. È tutto il principio della guida su <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/">come ravvivare la fiamma nella coppia</a>: del nuovo regolarmente, piuttosto che un grande viaggio ogni tre anni.</p>`,
+<p>È anche quello che rende il weekend possibile. Niente treno da prenotare tre mesi prima, niente valigia: uno zaino, la macchina o il regionale, e il sabato mattina si parte. Le coppie che partono spesso non sono quelle che hanno più soldi, sono quelle che hanno smesso di aspettare le vacanze.</p>`,
     },
     {
       id: "dormire-spendendo-poco",
@@ -71,7 +71,7 @@ const article: BlogArticleData = {
 <p><strong>Inverno:</strong></p>
 <ul>
 <li>Un mercatino di Natale in una città a un'ora, con una notte sul posto per godersi la sera.</li>
-<li>Un paese di montagna senza sciare: slittino, ciaspole, e il camino della pensione. L'articolo sulle <a href="/it/blog/attivita-di-coppia-in-inverno/">attività di coppia in inverno</a> ne dà altre trenta.</li>
+<li><a href="/it/blog/attivita-di-coppia-in-inverno/">Un paese di montagna senza sciare</a>: slittino, ciaspole, e il camino della pensione.</li>
 <li>Un weekend benessere in un agriturismo con spa, fuori dalle vacanze scolastiche, quando i prezzi scendono.</li>
 <li>Una grande città sotto la pioggia, con un museo la mattina, un cinema il pomeriggio e un buon ristorante la sera.</li>
 <li>Una notte in un agriturismo con camere, cena compresa e gli animali la mattina.</li>
@@ -96,8 +96,8 @@ const article: BlogArticleData = {
       id: "una-notte-basta",
       title: "Perché una notte basta",
       content: `<p>Si crede di aver bisogno di almeno tre giorni per « staccare ». Per una coppia non è vero. Quello che funziona è svegliarsi da un'altra parte, senza compiti, con del tempo. <strong>Succede dalla prima notte.</strong> Si parte il sabato alle 10, si torna la domenica alle 18, e avete avuto due giornate intere l'uno per l'altra.</p>
-<p>Una notte ha un altro vantaggio: si può rifare il mese prossimo. Un weekend al mese a 150 euro vale più di una settimana all'anno a 1 500, perché è il ritorno regolare della novità che tiene viva la fiamma, non il colpo grosso. E se fate fatica a decidere dove, perché uno vuole il mare e l'altra la montagna: alternatevi. Questo mese scegli tu, il prossimo sceglie l'altro, e nessuno discute. Per i mesi caldi, le <a href="/it/blog/attivita-di-coppia-in-estate/">attività di coppia in estate</a> hanno anche loro la loro lista.</p>
-<p>Un'ultima parola: il weekend non è una medicina. Se partite per « riparare » qualcosa, tornate con lo stesso problema in valigia. Partite per stare bene. E se è il problema che va guardato per primo, il sito propone una <a href="/it/valutazione-di-coppia/" data-bilan-src="article-flamme">valutazione di coppia in cento domande, ognuno sul proprio telefono</a>, che dice dove si inceppa prima di prenotare.</p>
+<p>Una notte ha un altro vantaggio: si può rifare il mese prossimo. Un weekend al mese a 150 euro vale più di una settimana all'anno a 1 500, perché è il ritorno regolare della novità che <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/">tiene viva la fiamma</a>, non il colpo grosso. E se fate fatica a decidere dove, perché uno vuole il mare e l'altra la montagna: alternatevi. Questo mese scegli tu, il prossimo sceglie l'altro, e nessuno discute.</p>
+<p>Un'ultima parola: il weekend non è una medicina. Se partite per « riparare » qualcosa, tornate con lo stesso problema in valigia. Partite per stare bene.</p>
 <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Ravvivare la fiamma nella coppia: cosa funziona, e da dove cominciare</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

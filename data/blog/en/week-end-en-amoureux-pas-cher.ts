@@ -25,7 +25,7 @@ const article: BlogArticleData = {
       id: "the-30-mile-rule",
       title: "The 30-mile rule",
       content: `<p>When people think romantic weekend, they think Rome, Lisbon, a hotel with a view. And since that costs $600, they never go. <strong>Less than 30 miles from home, there's a village, a forest, a lake, a mid-sized town where you've never slept</strong>, and sleeping there for a night has exactly the same effect: you wake up somewhere else, without the to-do list, with the whole day ahead of you.</p>
-<p>It's also what makes the weekend possible. No train to book three months ahead, no suitcase: a backpack, the car or the local train, and you leave Saturday morning. The couples who get away often aren't the ones with the most money, they're the ones who stopped waiting for the holidays. That's the whole principle of the guide on <a href="/en/blog/rekindle-the-spark-in-your-relationship/">how to rekindle the spark in your relationship</a>: something new, regularly, rather than one big trip every three years.</p>`,
+<p>It's also what makes the weekend possible. No train to book three months ahead, no suitcase: a backpack, the car or the local train, and you leave Saturday morning. The couples who get away often aren't the ones with the most money, they're the ones who stopped waiting for the holidays.</p>`,
     },
     {
       id: "sleeping-cheap",
@@ -71,7 +71,7 @@ const article: BlogArticleData = {
 <p><strong>Winter:</strong></p>
 <ul>
 <li>A Christmas market in a town an hour away, with a night there to enjoy the evening.</li>
-<li>A mountain village without skiing: sledging, snowshoes, and the fire in the lodge. The article on <a href="/en/blog/winter-activities-for-couples/">winter activities for couples</a> gives thirty more.</li>
+<li><a href="/en/blog/winter-activities-for-couples/">A mountain village without skiing</a>: sledging, snowshoes, and the fire in the lodge.</li>
 <li>A spa weekend in a country hotel, outside school holidays, when prices drop.</li>
 <li>A big city in the rain, with a museum in the morning, a cinema in the afternoon and a good restaurant at night.</li>
 <li>A night at a farm stay, with the evening meal included and the animals in the morning.</li>
@@ -96,8 +96,8 @@ const article: BlogArticleData = {
       id: "one-night-is-enough",
       title: "Why one night is enough",
       content: `<p>People think you need at least three days to "switch off". That's wrong for a couple. What does the job is waking up somewhere else, without the chores, with time. <strong>That happens from the very first night.</strong> Leave Saturday at 10 am, come back Sunday at 6 pm, and you've had two whole days for each other.</p>
-<p>One night has another advantage: you can do it again next month. One weekend a month at $150 beats one week a year at $1,500, because it's the regular return of novelty that keeps the spark going, not the big splash. And if you struggle to decide where to go, because one wants the sea and the other the mountains, take turns: this month's choice is yours, next month's is theirs, and nobody argues. For the warm months, <a href="/en/blog/summer-couple-activities/">summer activities for couples</a> have their own list too.</p>
-<p>One last word: the weekend isn't medicine. If you go away to "fix" something, you'll come back with the same problem in the suitcase. Go away to enjoy yourselves. And if it's the problem that needs looking at first, the site offers a <a href="/en/relationship-assessment/" data-bilan-src="article-flamme">relationship assessment of a hundred questions, each on your own phone</a>, which tells you where it's stuck before you book.</p>
+<p>One night has another advantage: you can do it again next month. One weekend a month at $150 beats one week a year at $1,500, because it's the regular return of novelty that <a href="/en/blog/rekindle-the-spark-in-your-relationship/">keeps the spark going</a>, not the big splash. And if you struggle to decide where to go, because one wants the sea and the other the mountains, take turns: this month's choice is yours, next month's is theirs, and nobody argues.</p>
+<p>One last word: the weekend isn't medicine. If you go away to "fix" something, you'll come back with the same problem in the suitcase. Go away to enjoy yourselves.</p>
 <a href="/en/blog/rekindle-the-spark-in-your-relationship/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">How to rekindle the spark in your relationship: what works, and where to start</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

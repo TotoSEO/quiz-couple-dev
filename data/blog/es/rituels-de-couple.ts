@@ -26,7 +26,7 @@ const article: BlogArticleData = {
       title: "Por qué los rituales cuentan más que las sorpresas",
       content: `<p>John Gottman lleva cuarenta años observando parejas en su laboratorio de Seattle, y acabó siendo capaz de predecir, mirando a una pareja quince minutos, si seguiría junta seis años después. Lo que mira no son las vacaciones ni los regalos. Son los pequeños momentos: <strong>¿se giran los dos el uno hacia el otro, varias veces al día, por nada?</strong> Un café traído, un comentario sobre el tiempo, una mirada cuando el otro habla. Las parejas que duraban respondían a esos pequeños guiños 86 veces de cada 100. Las que se separaban, 33 de cada 100.</p>
 <p>Los rituales son la forma de garantizar esos momentos. Gottman los llama rituales de conexión, y se los recomienda a todas las parejas que recibe: cosas que vuelven a una hora fija, y que obligan a mirarse. Una revisión de cincuenta años de investigación sobre las rutinas y los rituales familiares, publicada en 2002 por la psicóloga Barbara Fiese, va en el mismo sentido: las familias que tienen rituales, comidas, fiestas, costumbres de la noche, tienen parejas más satisfechas y niños que están mejor.</p>
-<p>Y hay una razón más sencilla. Una sorpresa es una vez. Un ritual son trescientas veces al año. Al final del año, son las trescientas veces las que han hecho la pareja. Por eso la guía sobre <a href="/es/blog/reavivar-la-llama-en-pareja/">cómo reavivar la llama en pareja</a> los pone por delante de los grandes gestos.</p>`,
+<p>Y hay una razón más sencilla. Una sorpresa es una vez. Un ritual son trescientas veces al año. Al final del año, son las trescientas veces las que han hecho la pareja.</p>`,
     },
     {
       id: "al-despertar",
@@ -66,7 +66,7 @@ const article: BlogArticleData = {
       id: "la-semana",
       title: "Cinco rituales de la semana",
       content: `<ul>
-<li><strong>La cita semanal:</strong> una noche fija, bloqueada, para los dos, fuera o dentro. Las parejas que la mantienen tienen unas tres veces y media más probabilidades de decir que son muy felices juntas, según un estudio con más de 1 600 parejas casadas. Las <a href="/es/blog/ideas-de-citas-para-parejas/">ideas de citas para parejas</a> están ahí para las semanas sin ideas.</li>
+<li><strong><a href="/es/blog/ideas-de-citas-para-parejas/">La cita semanal</a>:</strong> una noche fija, bloqueada, para los dos, fuera o dentro. Las parejas que la mantienen tienen unas tres veces y media más probabilidades de decir que son muy felices juntas, según un estudio con más de 1 600 parejas casadas.</li>
 <li><strong>El paseo del domingo:</strong> el mismo camino o uno nuevo, pero cada domingo, llueva o no.</li>
 <li><strong>El repaso del domingo por la noche:</strong> diez minutos con la agenda: quién hace qué esta semana, los niños, las noches. Evita los « no me lo habías dicho ».</li>
 <li><strong>La noche cada uno por su lado:</strong> una noche a la semana con los amigos, el deporte, o a solas. Da de qué hablar.</li>
@@ -78,7 +78,7 @@ const article: BlogArticleData = {
       title: "Cinco rituales del año",
       content: `<ul>
 <li><strong>El aniversario del primer encuentro:</strong> celebrado cada año, aunque sea sin regalo, volviendo al sitio del principio cuando se puede.</li>
-<li><strong>Las bodas:</strong> cada año de matrimonio tiene su nombre, de papel, de algodón, de madera, y un regalo que va con él. <a href="/es/contador-de-pareja/">El contador de vuestra vida en pareja</a> da las próximas fechas que celebrar, bodas incluidas.</li>
+<li><strong>Las bodas:</strong> <a href="/es/aniversarios-de-boda/">cada año de matrimonio tiene su nombre</a>, de papel, de algodón, de madera, y un regalo que va con él.</li>
 <li><strong>El fin de semana de enero:</strong> una noche fuera, cada año en el mismo mes, para hablar del año que empieza.</li>
 <li><strong>La carta anual:</strong> cada uno escribe al otro una vez al año, en Año Nuevo o en el aniversario, y se guardan las cartas en una caja.</li>
 <li><strong>La foto en el mismo sitio:</strong> cada año, la misma pose delante de la misma puerta o el mismo árbol. Al cabo de diez años, es un tesoro.</li>
@@ -88,13 +88,13 @@ const article: BlogArticleData = {
       id: "ritual-o-rutina",
       title: "Ritual o rutina: la diferencia",
       content: `<p>El café de la mañana puede ser un ritual o una rutina. Es el mismo café. <strong>La diferencia es que un ritual se elige y una rutina se sufre.</strong> El ritual se cuida, se protege, uno se enfada consigo mismo cuando se lo salta. La rutina se hace sin pensar, y ya no se sabe por qué.</p>
-<p>Un ritual se convierte en rutina cuando se deja de mirarlo: el café juntos pero cada uno con su móvil, el paseo del domingo en silencio, la cena delante de la tele. El remedio no es eliminar el ritual, es volver a ponerle atención, y a veces cambiarlo un poco: otro camino, otra pregunta, otra mesa. El artículo sobre <a href="/es/blog/rutina-en-la-pareja/">la rutina en la pareja</a> cuenta cómo reconocerla y salir de ella sin romperlo todo.</p>`,
+<p><a href="/es/blog/rutina-en-la-pareja/">Un ritual se convierte en rutina</a> cuando se deja de mirarlo: el café juntos pero cada uno con su móvil, el paseo del domingo en silencio, la cena delante de la tele. El remedio no es eliminar el ritual, es volver a ponerle atención, y a veces cambiarlo un poco: otro camino, otra pregunta, otra mesa.</p>`,
     },
     {
       id: "crear-el-vuestro",
       title: "Cómo crear el vuestro",
       content: `<p>No cojas los treinta. Coge tres: uno de la mañana, uno de la noche, uno de la semana. Hacedlos un mes. Los que se mantengan se vuelven vuestros; los que caigan no estaban hechos para vosotros.</p>
-<p>Y elegidlos a dos. Un ritual impuesto por uno de los dos se convierte en una tarea para el otro. Lo mejor es preguntar: « ¿qué te falta en nuestros días? ». La respuesta suele ser un ritual que existía al principio y que desapareció sin que nadie lo decidiera. Si queréis ver más en general en qué punto estáis, en el tiempo a dos como en lo demás, la web propone una <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-flamme">evaluación de pareja de cien preguntas, cada uno en su teléfono</a>, cuyo informe tiene un ámbito entero sobre el tiempo que pasáis juntos.</p>
+<p>Y elegidlos a dos. Un ritual impuesto por uno de los dos se convierte en una tarea para el otro. Lo mejor es preguntar: « ¿qué te falta en nuestros días? ». La respuesta suele ser un ritual que existía al principio y que desapareció sin que nadie lo decidiera.</p>
 <a href="/es/blog/reavivar-la-llama-en-pareja/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Reavivar la llama en pareja: lo que funciona, y por dónde empezar</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

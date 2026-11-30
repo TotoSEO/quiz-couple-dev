@@ -26,8 +26,8 @@ const article: BlogArticleData = {
       title: "What makes a good surprise",
       content: `<p>Before the list, three things to know, because the same surprise can move someone or make them cringe.</p>
 <p>The first: <strong>a surprise is proof that you listened</strong>. Not proof that you spent. The ticket for the band they've been talking about for months is worth a thousand times the perfume picked at random, and a cake from their childhood, tracked down thanks to their mother, beats every restaurant.</p>
-<p>The second: we don't all receive love the same way. Some melt at a gift, others at time spent together, a favour done, a word, or a tender gesture. The <a href="/en/blog/5-love-languages/">five love languages</a> explain this very well, and if you don't know which one is theirs, the site has <a href="/en/love-language-test-couple/">a test to find your love language</a>. A surprise in the right language lands; in the wrong one, it gets "thanks, that's sweet".</p>
-<p>The third: a surprise isn't a payment. If you organise it to be forgiven, to get something, or to "fix" a relationship that's going badly, the other person feels it, and it doesn't work. For that, the guide on <a href="/en/blog/rekindle-the-spark-in-your-relationship/">how to rekindle the spark in your relationship</a> starts somewhere else.</p>`,
+<p>The second: <a href="/en/blog/5-love-languages/">we don't all receive love the same way</a>. Some melt at a gift, others at time spent together, a favour done, a word, or a tender gesture. A surprise <a href="/en/love-language-test-couple/">in the right language</a> lands; in the wrong one, it gets "thanks, that's sweet".</p>
+<p>The third: a surprise isn't a payment. If you organise it to be forgiven, to get something, or to <a href="/en/blog/rekindle-the-spark-in-your-relationship/">"rekindle" a relationship that's going badly</a>, the other person feels it, and it doesn't work.</p>`,
     },
     {
       id: "free",
@@ -86,7 +86,7 @@ const article: BlogArticleData = {
 <li><strong>The bath drawn:</strong> the water run, the candle, the music, and the door closed for an hour.</li>
 <li><strong>Breakfast with her friends:</strong> you invite her friends over one Sunday morning, you prepare everything, and you disappear.</li>
 <li><strong>The dress or the piece of jewellery she looked at:</strong> the one she stopped in front of in a shop window, without saying anything.</li>
-<li><strong>The weekend she dreams of:</strong> booked, organised, the bag packed, and the address secret until arrival. The <a href="/en/blog/cheap-romantic-weekend-getaway/">cheap romantic weekend getaway</a> is more than enough.</li>
+<li><strong>The weekend she dreams of:</strong> booked, organised, the bag packed, and the address secret until arrival. It doesn't have to be far: <a href="/en/blog/cheap-romantic-weekend-getaway/">one night an hour from home</a> is more than enough.</li>
 <li><strong>The concert or the show:</strong> the artist she plays on repeat, tickets bought three months ago.</li>
 <li><strong>The photo album:</strong> your photos printed, in an album, with handwritten captions.</li>
 <li><strong>The dinner from her childhood:</strong> her mother's recipe, successful or not.</li>
@@ -102,7 +102,7 @@ const article: BlogArticleData = {
 <li><strong>The trip:</strong> the tickets in an envelope, for the city you've been talking about for years.</li>
 <li><strong>The surprise party:</strong> for a round birthday, with friends and family, and a single accomplice to bring them.</li>
 <li><strong>The dog, the cat:</strong> only if you've been talking about it for a long time and it's a yes for both. An animal isn't a gift, it's a decision.</li>
-<li><strong>The marriage proposal:</strong> the biggest surprise of all, and the one that takes the most preparing. It's not the subject here, but the site has a whole guide on it.</li>
+<li><strong>The marriage proposal:</strong> the biggest surprise of all, and <a href="/en/blog/how-to-propose/">the one that takes the most preparing</a>.</li>
 <li><strong>The project launched:</strong> the entry to the marathon he talks about, the quote for the work she wants, the file for next year's trip. Turning a wish into a start.</li>
 </ul>`,
     },
@@ -115,7 +115,7 @@ const article: BlogArticleData = {
 <li><strong>The surprise for you:</strong> the restaurant you like, the film you want to see, the activity you enjoy. It's a gift to yourself with an excuse.</li>
 <li><strong>The surprise at the wrong time:</strong> a tired evening, a crunch week at work, the night before an exam. The surprise adapts to the other person, not the other way round.</li>
 </ul>
-<p>And one last point: the surprise doesn't replace the rest. A couple who no longer talk don't get fixed with a weekend in Lisbon. Surprises are the dessert; the main course is the small things that come back every day, and <a href="/en/blog/couple-rituals/">couple rituals</a> are the recipe. If you feel it's the main course that's missing, the site offers a <a href="/en/relationship-assessment/" data-bilan-src="article-flamme">relationship assessment of a hundred questions, each on your own phone</a>, which tells you where you stand before you buy tickets.</p>
+<p>And one last point: the surprise doesn't replace the rest. A couple who no longer talk don't get fixed with a weekend in Lisbon. Surprises are the dessert; the main course is <a href="/en/blog/couple-rituals/">the small things that come back every day</a>.</p>
 <a href="/en/blog/rekindle-the-spark-in-your-relationship/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">How to rekindle the spark in your relationship: what works, and where to start</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

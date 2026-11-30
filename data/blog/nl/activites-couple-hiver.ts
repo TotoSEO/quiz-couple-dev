@@ -41,9 +41,9 @@ const article: BlogArticleData = {
     {
       id: "binnen",
       title: "Tien activiteiten binnen, zonder scherm",
-      content: `<p>De winter is de tijd van de avonden thuis, en daar ligt de sleur op de loer. De valkuil is niet binnen blijven, maar er niets doen. Een avond met een idee is tien serieavonden waard, en <a href="/nl/blog/romantische-avond-thuis/">de romantische avond thuis</a> heeft zijn regels en zijn vijfentwintig ideeën. Hier tien die voor de winter gemaakt zijn:</p>
+      content: `<p>De winter is de tijd van de <a href="/nl/blog/romantische-avond-thuis/">avonden thuis</a>, en daar <a href="/nl/blog/de-vonk-terug-in-je-relatie/">ligt de sleur op de loer</a>. De valkuil is niet binnen blijven, maar er niets doen. Een avond met een idee is tien serieavonden waard. Hier tien die voor de winter gemaakt zijn:</p>
 <ul>
-<li><strong>De spelletjesavond:</strong> een bordspel voor twee, of de spellen van de site: <a href="/nl/wie-van-ons-twee/">het ‘wie van ons twee’, waarbij ieder in het geheim stemt</a>, levert een uur lachen en praten op.</li>
+<li><strong>De spelletjesavond:</strong> een bordspel voor twee, of <a href="/nl/wie-van-ons-twee/">vragen waarbij ieder in het geheim stemt</a>, die een uur lachen en praten opleveren.</li>
 <li><strong>Langzaam koken:</strong> een stoofpot die drie uur pruttelt, een brood, een kerstbrood. Je kookt met z'n tweeën, en het huis ruikt lekker.</li>
 <li><strong>De puzzel van duizend stukjes:</strong> drie weken op de salontafel, tien minuten elke avond.</li>
 <li><strong>De plannen voor het jaar:</strong> een vel papier, de vakantie, de verbouwing, de wensen van ieder. De winter is daarvoor gemaakt.</li>
@@ -85,7 +85,7 @@ const article: BlogArticleData = {
       title: "De winter, de stemming, en de relatie",
       content: `<p>Er is een reden waarom koppels in januari meer ruziën dan in juni, en die zit niet in de relatie: het is het licht. <strong>Het gebrek aan daglicht drukt op de stemming van een flink deel van de mensen</strong>, een beetje bij de meesten, veel bij sommigen, en een vermoeide, prikkelbare partner die nergens zin in heeft, is vaak geen relatieprobleem, maar februari.</p>
 <p>Wat helpt, volgens artsen: 's middags naar buiten, al is het tien minuten, zolang het licht is; bewegen, liefst buiten; en een slaapritme aanhouden. Met z'n tweeën wordt dat een lunchwandeling als het kan, een wandeling in het weekend, en avonden die niet om 1 uur voor een scherm eindigen.</p>
-<p>En als de winter al meerdere seizoenen duurt, als de lusteloosheid in de lente niet weggaat, is het de winter niet meer. Dan is het tijd om de relatie in de ogen te kijken: de gids over <a href="/nl/blog/de-vonk-terug-in-je-relatie/">hoe je de vonk terug in je relatie krijgt</a> begint daar, en de site biedt een <a href="/nl/relatiecheck/" data-bilan-src="article-flamme">relatiecheck met honderd vragen, ieder op de eigen telefoon</a>, om te zien waar jullie staan zonder op juni te wachten. Als de mooie dagen terugkomen, nemen de <a href="/nl/blog/zomeruitjes-voor-koppels/">zomeractiviteiten voor koppels</a> het over.</p>
+<p>En als de winter al meerdere seizoenen duurt, als de lusteloosheid in de lente niet weggaat, is het de winter niet meer. Dan is het tijd om <a href="/nl/relatiecheck/" data-bilan-src="article-flamme">de relatie in de ogen te kijken</a>.</p>
 <a href="/nl/blog/de-vonk-terug-in-je-relatie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">De vonk terug in je relatie: wat werkt, en waar je begint</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

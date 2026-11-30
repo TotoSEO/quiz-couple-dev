@@ -52,7 +52,7 @@ const article: BlogArticleData = {
     {
       id: 'etapa-3-el-desapego',
       title: "Etapa 3: el desapego (irse y quedarse fuera)",
-      content: `<p>Es la etapa visible, la que se cree que es toda la historia: la ruptura, la marcha, el contacto cero. La <a href="/es/blog/ruptura-con-un-narcisista/">ruptura con un narcisista</a> tiene sus propias reglas, preparación incluida, así que aquí, solo lo esencial desde el punto de vista del dominio.</p>
+      content: `<p>Es la etapa visible, la que se cree que es toda la historia: <a href="/es/blog/ruptura-con-un-narcisista/">la ruptura, la marcha, el contacto cero</a>. Aquí nos quedamos con lo esencial, desde el punto de vista del dominio.</p>
 <p>Retén dos cosas. La primera: <strong>el desapego emocional no precede a la marcha, la sigue.</strong> Mucha gente espera a «no sentir ya nada» para irse, y pasa justo al revés. Uno se va todavía apegado, y el desapego se hace en la distancia, como una desintoxicación. Si esperas a dejar de quererlo para moverte, esperarás mucho: es la distancia lo que desintoxica, no el tiempo pasado a su lado.</p>
 <p>La segunda: la carencia que sigue a la marcha no es un mensaje. Tu cuerpo reclamará su dosis, los recuerdos volverán filtrados (los buenos primero, es mecánico) y una voz te dirá que «quizá no era tan grave». Es la abstinencia hablando. Las olas duran veinte minutos; relee tus notas de la etapa 1, llama a tu anclaje humano y deja pasar. Se espacian, te lo prometo.</p>
 <aside class="blog-tip-box">

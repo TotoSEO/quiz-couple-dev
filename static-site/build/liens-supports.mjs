@@ -285,6 +285,21 @@ const RENVOI = [
   /⟧\s*(versammelt|versammeln|sammelt|sammeln|bündelt|bündeln) sie\b/i, /⟧\s*(li|le) (raccoglie|raccolgono|riunisce|riuniscono)\b/i, /⟧\s*(verzamelt|verzamelen|bundelt|bundelen) ze\b/i,
   /⟧\s*(commence|commencent) par (là|ça)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(starts|start|begins|begin) (there|with that)\b/i, /⟧\s*(empieza|empiezan|comienza|comienzan) por ahí\b/i,
   /⟧\s*(fängt|fangen|beginnt|beginnen) (damit|da) an\b/i, /⟧\s*(comincia|cominciano|inizia|iniziano) da lì(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(begint|beginnen) (daar|daarmee)\b/i,
+  // « [la soirée en amoureux à la maison] a ses règles et ses vingt-cinq idées », « L'article
+  // sur [...] en donne trente autres », « les [activités de couple en été] prennent le relais »,
+  // « ont aussi leur liste » (le week-end pas cher et l'hiver, 30 novembre 2026).
+  /⟧\s*(a|ont) (aussi )?(ses|leurs|sa|leur) (règles|idées|liste|propres)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(has|have) (its|their) (own )?(rules|ideas|list)\b/i,
+  /⟧\s*(tiene|tienen) (también )?sus? (reglas|ideas|lista|propias)\b/i, /⟧\s*(hat|haben) (auch )?(seine|ihre) (Regeln|Ideen|Liste|eigenen)\b/i,
+  /⟧\s*(ha|hanno) (anche )?(loro )?(le sue|le loro|la sua|la loro) (regole|idee|lista)\b/i, /⟧\s*(heeft|hebben) (ook )?(zijn|haar|hun) (regels|ideeën|lijst|eigen)\b/i,
+  /⟧\s*(en )?(donne|donnent|propose|proposent) (dix|douze|quinze|vingt|trente|quarante|cinquante|soixante) autres(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(gives|give|has|have|offers|offer) (ten|twenty|thirty|forty|fifty|a dozen|\d+) (more|others)\b/i,
+  /⟧\s*(da|dan|tiene|tienen|propone|proponen) otr[oa]s (diez|veinte|treinta|cuarenta|cincuenta|\d+)\b/i, /⟧\s*(gibt|geben|hat|haben|bietet|bieten) (zehn|zwanzig|dreißig|vierzig|fünfzig|\d+) weitere\b/i,
+  /⟧\s*ne (dà|danno|ha|hanno|propone|propongono) altr[ei] (dieci|venti|trenta|quaranta|cinquanta|\d+)\b/i, /⟧\s*(geeft|geven|heeft|hebben|biedt|bieden) er nog (tien|twintig|dertig|veertig|vijftig|\d+)\b/i,
+  /⟧\s*(take|takes) over\b/i, /⟧\s*(toman|toma) el relevo\b/i, /\bübernehmen (die |das |der )?⟦/i, /\bprendono il posto (le |i |gli )?⟦/i, /\bnemen (de |het )?⟦[^⟧]*⟧ het over\b/i,
+  // « [Le compteur de votre vie à deux] donne les prochaines dates à fêter » (les rituels,
+  // 30 novembre 2026) : un outil présenté pour ce qu'il donne.
+  /⟧\s*(donne|donnent|affiche|affichent|indique|indiquent) (les |la |le )?(prochaines?|dates?|jours?)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(gives|give|shows|show|lists|list) (you )?the (next|dates|days)\b/i,
+  /⟧\s*(da|dan|muestra|muestran) las (próximas|fechas)\b/i, /⟧\s*(gibt|geben|zeigt|zeigen|nennt|nennen) (euch |dir )?die (nächsten|Daten)\b/i,
+  /⟧\s*(dà|danno|mostra|mostrano) le (prossime|date)\b/i, /⟧\s*(geeft|geven|toont|tonen) (je |jullie )?de (volgende|data)\b/i,
   // « c'est toute l'idée du dossier sur [...] », « des Leitfadens über », « della guida su »
   // (les idées de rendez-vous, 30 novembre 2026).
   /\b(du|au) (dossier|guide) sur(?![A-Za-z0-9_À-ÿ])/i, /\b(des|im|dem) Leitfadens? (über|zu|zur|zum)\b/i, /\b(della|alla|nella|sulla) guida (su|sulla|sul|alla)\b/i,

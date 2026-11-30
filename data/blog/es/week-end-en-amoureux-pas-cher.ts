@@ -25,7 +25,7 @@ const article: BlogArticleData = {
       id: "la-regla-de-los-50-km",
       title: "La regla de los 50 km",
       content: `<p>Cuando se piensa en una escapada romántica, se piensa en Roma, en Lisboa, en un hotel con vistas. Y como cuesta 600 €, no se va nunca. <strong>A menos de 50 km de casa hay un pueblo, un bosque, un pantano, una ciudad mediana donde nunca habéis dormido</strong>, y dormir allí una noche hace exactamente el mismo efecto: os despertáis en otro sitio, sin la lista de cosas que hacer, con todo el día por delante.</p>
-<p>Es también lo que hace posible la escapada. Ni tren que reservar con tres meses, ni maleta: una mochila, el coche o el cercanías, y se sale el sábado por la mañana. Las parejas que se escapan a menudo no son las que más dinero tienen, son las que han dejado de esperar a las vacaciones. Es todo el principio de la guía sobre <a href="/es/blog/reavivar-la-llama-en-pareja/">cómo reavivar la llama en pareja</a>: novedad, con regularidad, en vez de un gran viaje cada tres años.</p>`,
+<p>Es también lo que hace posible la escapada. Ni tren que reservar con tres meses, ni maleta: una mochila, el coche o el cercanías, y se sale el sábado por la mañana. Las parejas que se escapan a menudo no son las que más dinero tienen, son las que han dejado de esperar a las vacaciones.</p>`,
     },
     {
       id: "dormir-barato",
@@ -71,7 +71,7 @@ const article: BlogArticleData = {
 <p><strong>Invierno:</strong></p>
 <ul>
 <li>Un mercado navideño en una ciudad a una hora, con noche allí para disfrutar de la tarde.</li>
-<li>Un pueblo de montaña sin esquiar: trineo, raquetas, y la chimenea de la casa rural. El artículo sobre <a href="/es/blog/planes-de-invierno-en-pareja/">planes de invierno en pareja</a> da otros treinta.</li>
+<li><a href="/es/blog/planes-de-invierno-en-pareja/">Un pueblo de montaña sin esquiar</a>: trineo, raquetas, y la chimenea de la casa rural.</li>
 <li>Un fin de semana de spa en un hotel de campo, fuera de vacaciones escolares, cuando los precios caen.</li>
 <li>Una gran ciudad bajo la lluvia, con un museo por la mañana, un cine por la tarde y un buen restaurante por la noche.</li>
 <li>Una noche en una casa rural con granja, con la cena incluida y los animales por la mañana.</li>
@@ -96,8 +96,8 @@ const article: BlogArticleData = {
       id: "una-noche-basta",
       title: "Por qué una noche basta",
       content: `<p>Se cree que hacen falta al menos tres días para « desconectar ». Es falso para una pareja. Lo que hace el efecto es despertarse en otro sitio, sin las tareas, con tiempo. <strong>Eso pasa desde la primera noche.</strong> Salir el sábado a las 10, volver el domingo a las 18, y habéis tenido dos días enteros el uno para el otro.</p>
-<p>Una noche tiene otra ventaja: se puede repetir el mes que viene. Una escapada al mes por 150 € vale más que una semana al año por 1 500, porque es la vuelta regular de la novedad lo que mantiene la llama, no el gran golpe. Y si os cuesta decidir adónde ir, porque uno quiere mar y el otro montaña, turnaos: este mes eliges tú, el que viene elige el otro, y nadie discute. Para los días de buen tiempo, las <a href="/es/blog/actividades-en-pareja-verano/">actividades en pareja en verano</a> tienen también su lista.</p>
-<p>Una última cosa: la escapada no es una medicina. Si os vais para « arreglar » algo, volveréis con el mismo problema en la maleta. Iros para disfrutar. Y si es el problema lo que hay que mirar primero, la web propone una <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-flamme">evaluación de pareja de cien preguntas, cada uno en su teléfono</a>, que dice dónde se atasca antes de reservar.</p>
+<p>Una noche tiene otra ventaja: se puede repetir el mes que viene. Una escapada al mes por 150 € vale más que una semana al año por 1 500, porque es la vuelta regular de la novedad lo que <a href="/es/blog/reavivar-la-llama-en-pareja/">mantiene la llama</a>, no el gran golpe. Y si os cuesta decidir adónde ir, porque uno quiere mar y el otro montaña, turnaos: este mes eliges tú, el que viene elige el otro, y nadie discute.</p>
+<p>Una última cosa: la escapada no es una medicina. Si os vais para « arreglar » algo, volveréis con el mismo problema en la maleta. Iros para disfrutar.</p>
 <a href="/es/blog/reavivar-la-llama-en-pareja/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Reavivar la llama en pareja: lo que funciona, y por dónde empezar</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -52,7 +52,7 @@ const article: BlogArticleData = {
     {
       id: 'tappa-3-il-distacco',
       title: "Tappa 3: il distacco (andarsene e restare fuori)",
-      content: `<p>È la tappa visibile, quella che si crede sia tutta la storia: la rottura, la partenza, il contatto zero. La <a href="/it/blog/rottura-con-un-narcisista/">rottura con un narcisista</a> ha le sue regole, preparazione compresa, quindi qui solo l'essenziale dal punto di vista del controllo.</p>
+      content: `<p>È la tappa visibile, quella che si crede sia tutta la storia: <a href="/it/blog/rottura-con-un-narcisista/">la rottura, la partenza, il contatto zero</a>. Qui ci fermiamo all'essenziale, dal punto di vista del controllo.</p>
 <p>Tieni a mente due cose. La prima: <strong>il distacco emotivo non precede la partenza, la segue.</strong> Molti aspettano di «non provare più niente» per andarsene, ma succede l'esatto contrario. Si parte ancora attaccati, e il distacco avviene nella distanza, come un'astinenza. Se aspetti di non amarlo più per muoverti, aspetterai a lungo: è la distanza che disintossica, non il tempo passato accanto a lui.</p>
 <p>La seconda: la mancanza che segue la partenza non è un messaggio. Il tuo corpo reclamerà la sua dose, i ricordi torneranno selezionati (i belli per primi, è meccanico), e una voce ti dirà che «forse non era così grave». È l'astinenza che parla. Le onde durano venti minuti; rileggi i tuoi appunti della tappa 1, chiama il tuo ancoraggio umano e lascia passare. Si diradano, te lo prometto.</p>
 <aside class="blog-tip-box">

@@ -52,7 +52,7 @@ const article: BlogArticleData = {
     {
       id: 'etappe-3-die-abloesung',
       title: "Etappe 3: die Ablösung (gehen und weg bleiben)",
-      content: `<p>Das ist die sichtbare Etappe, die man für die ganze Geschichte hält: die Trennung, der Weggang, der Kontaktabbruch. Die <a href="/de/blog/trennung-von-einem-narzissten/">Trennung von einem Narzissten</a> hat eigene Regeln, Vorbereitung inbegriffen, hier also nur das Wesentliche aus Sicht des Griffs.</p>
+      content: `<p>Das ist die sichtbare Etappe, die man für die ganze Geschichte hält: <a href="/de/blog/trennung-von-einem-narzissten/">die Trennung, der Weggang, der Kontaktabbruch</a>. Hier geht es nur um das Wesentliche, aus Sicht des Griffs.</p>
 <p>Merk dir zwei Dinge. Erstens: <strong>Die emotionale Ablösung geht dem Weggang nicht voraus, sie folgt ihm.</strong> Viele warten darauf, «nichts mehr zu fühlen», um zu gehen, doch es passiert genau umgekehrt. Man geht noch gebunden, und die Ablösung geschieht in der Distanz, wie ein Entzug. Wenn du wartest, bis du ihn nicht mehr liebst, um dich zu bewegen, wirst du lange warten: Die Distanz entgiftet, nicht die Zeit an seiner Seite.</p>
 <p>Zweitens: Der Mangel nach dem Weggang ist keine Botschaft. Dein Körper wird seine Dosis fordern, die Erinnerungen kommen sortiert zurück (die guten zuerst, das ist mechanisch), und eine Stimme wird dir sagen, es sei «vielleicht doch nicht so schlimm» gewesen. Das ist der Entzug, der spricht. Die Wellen dauern zwanzig Minuten; lies deine Notizen aus Etappe 1, ruf deinen menschlichen Anker an und lass sie vorbeiziehen. Sie werden seltener, das verspreche ich dir.</p>
 <aside class="blog-tip-box">

@@ -41,9 +41,9 @@ const article: BlogArticleData = {
     {
       id: "indoors",
       title: "Ten activities indoors, without screens",
-      content: `<p>Winter is the season of evenings at home, and that's where the rut waits. The trap isn't staying in, it's doing nothing there. One evening with an idea is worth ten evenings of series, and <a href="/en/blog/date-night-at-home-ideas/">date night at home</a> has its rules and its twenty-five ideas. Here are ten made for winter:</p>
+      content: `<p>Winter is the season of <a href="/en/blog/date-night-at-home-ideas/">evenings at home</a>, and that's where <a href="/en/blog/rekindle-the-spark-in-your-relationship/">the rut waits</a>. The trap isn't staying in, it's doing nothing there. One evening with an idea is worth ten evenings of series. Here are ten made for winter:</p>
 <ul>
-<li><strong>Game night:</strong> a two-player board game, or the site's games: <a href="/en/which-one-of-us-couple-game/">the "which of us" game where each votes in secret</a> gets you laughing and talking for an hour.</li>
+<li><strong>Game night:</strong> a two-player board game, or <a href="/en/which-one-of-us-couple-game/">questions where each of you votes in secret</a>, which get you laughing and talking for an hour.</li>
 <li><strong>Slow cooking:</strong> a dish that simmers for three hours, a loaf of bread, a brioche. You cook together, and the house smells good.</li>
 <li><strong>The thousand-piece puzzle:</strong> on the living-room table for three weeks, ten minutes every evening.</li>
 <li><strong>Plans for the year:</strong> a sheet of paper, the holidays, the work on the house, what each of you wants. Winter is made for that.</li>
@@ -85,7 +85,7 @@ const article: BlogArticleData = {
       title: "Winter, mood, and the couple",
       content: `<p>There's a reason couples argue more in January than in June, and it isn't in the relationship: it's the light. <strong>The lack of daylight weighs on a good share of people's mood</strong>, a little for most, a lot for some, and a tired, irritable partner who doesn't feel like anything is often not a relationship problem, it's February.</p>
 <p>What helps, according to doctors: getting outside at midday, even for ten minutes, while there's daylight; moving, preferably outdoors; and keeping a sleep rhythm. For two, that becomes a lunchtime walk when possible, a walk at the weekend, and evenings that don't end at 1 am in front of a screen.</p>
-<p>And if winter has lasted several seasons, if the not feeling like anything doesn't lift in spring, it's no longer winter. It's time to look the relationship in the face: the guide on <a href="/en/blog/rekindle-the-spark-in-your-relationship/">how to rekindle the spark in your relationship</a> starts there, and the site offers a <a href="/en/relationship-assessment/" data-bilan-src="article-flamme">relationship assessment of a hundred questions, each on your own phone</a>, to see where you stand without waiting for June. When the warm days come back, <a href="/en/blog/summer-couple-activities/">summer activities for couples</a> take over.</p>
+<p>And if winter has lasted several seasons, if the not feeling like anything doesn't lift in spring, it's no longer winter. It's time to <a href="/en/relationship-assessment/" data-bilan-src="article-flamme">look the relationship in the face</a>.</p>
 <a href="/en/blog/rekindle-the-spark-in-your-relationship/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">How to rekindle the spark in your relationship: what works, and where to start</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -52,7 +52,7 @@ const article: BlogArticleData = {
     {
       id: 'etape-3-le-detachement',
       title: "Étape 3 : le détachement (partir, et rester partie)",
-      content: `<p>C'est l'étape visible, celle qu'on croit être toute l'histoire : la rupture, le départ, le no contact. La <a href="/blog/rupture-pervers-narcissique/">rupture avec un pervers narcissique</a> a ses propres règles, préparation comprise, alors ici, juste l'essentiel du point de vue de l'emprise.</p>
+      content: `<p>C'est l'étape visible, celle qu'on croit être toute l'histoire : <a href="/blog/rupture-pervers-narcissique/">la rupture, le départ, le no contact</a>. On s'en tient ici à l'essentiel, du point de vue de l'emprise.</p>
 <p>Retiens deux choses. La première : <strong>le détachement émotionnel ne précède pas le départ, il le suit.</strong> Beaucoup attendent de « ne plus rien ressentir » pour partir, mais c'est l'inverse qui se passe. On part encore attachée, et le détachement se fait dans la distance, comme un sevrage. Si tu attends de ne plus l'aimer pour bouger, tu attendras longtemps : c'est la distance qui désintoxique, pas le temps passé à côté de lui.</p>
 <p>La seconde : le manque qui suit le départ n'est pas un message. Ton corps réclamera sa dose, les souvenirs remonteront triés (les bons d'abord, c'est mécanique), et une voix te dira que « c'était peut-être pas si grave ». C'est le sevrage qui parle. Les vagues durent vingt minutes ; relis tes notes de l'étape 1, appelle ton ancrage humain, et laisse passer. Elles s'espacent, je te le promets.</p>
 <aside class="blog-tip-box">

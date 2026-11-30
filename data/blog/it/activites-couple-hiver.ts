@@ -41,9 +41,9 @@ const article: BlogArticleData = {
     {
       id: "dentro",
       title: "Dieci attività dentro, senza schermi",
-      content: `<p>L'inverno è il tempo delle serate a casa, ed è lì che aspetta la routine. La trappola non è restare dentro, è non farci niente. Una serata con un'idea vale dieci serate di serie, e <a href="/it/blog/serata-romantica-a-casa/">la serata romantica a casa</a> ha le sue regole e le sue venticinque idee. Eccone dieci fatte per l'inverno:</p>
+      content: `<p>L'inverno è il tempo delle <a href="/it/blog/serata-romantica-a-casa/">serate a casa</a>, ed è lì che <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/">aspetta la routine</a>. La trappola non è restare dentro, è non farci niente. Una serata con un'idea vale dieci serate di serie. Eccone dieci fatte per l'inverno:</p>
 <ul>
-<li><strong>La serata di giochi:</strong> un gioco da tavolo per due, o i giochi del sito: <a href="/it/chi-di-noi-due-coppia/">il « chi di noi due », in cui ognuno vota in segreto</a>, dà un'ora di risate e di chiacchiere.</li>
+<li><strong>La serata di giochi:</strong> un gioco da tavolo per due, o <a href="/it/chi-di-noi-due-coppia/">domande in cui ognuno vota in segreto</a>, che danno un'ora di risate e di chiacchiere.</li>
 <li><strong>La cucina lenta:</strong> un piatto che cuoce tre ore, un pane, una brioche. Si cucina in due, e la casa profuma.</li>
 <li><strong>Il puzzle da mille pezzi:</strong> sul tavolo del salotto per tre settimane, dieci minuti ogni sera.</li>
 <li><strong>I progetti per l'anno:</strong> un foglio, le vacanze, i lavori, i desideri di ognuno. L'inverno è fatto per questo.</li>
@@ -85,7 +85,7 @@ const article: BlogArticleData = {
       title: "L'inverno, il morale, e la coppia",
       content: `<p>C'è un motivo per cui le coppie litigano più a gennaio che a giugno, e non è nella relazione: è la luce. <strong>La mancanza di luce del giorno pesa sul morale di buona parte delle persone</strong>, un po' per la maggioranza, molto per alcuni, e un partner stanco, irritabile, che non ha voglia di niente, spesso non è un problema di coppia, è febbraio.</p>
 <p>Quello che aiuta, secondo i medici: uscire a mezzogiorno, anche solo dieci minuti, finché c'è luce; muoversi, meglio all'aperto; e tenere un ritmo di sonno. In due diventa una passeggiata a pranzo quando si può, un'escursione nel weekend, e serate che non finiscono all'una davanti a uno schermo.</p>
-<p>E se l'inverno dura già da diverse stagioni, se la mancanza di voglia non se ne va a primavera, non è più l'inverno. Allora è il momento di guardare la coppia in faccia: la guida su <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/">come ravvivare la fiamma nella coppia</a> comincia da lì, e il sito propone una <a href="/it/valutazione-di-coppia/" data-bilan-src="article-flamme">valutazione di coppia in cento domande, ognuno sul proprio telefono</a>, per vedere a che punto siete senza aspettare giugno. Quando tornano le belle giornate, prendono il posto le <a href="/it/blog/attivita-di-coppia-in-estate/">attività di coppia in estate</a>.</p>
+<p>E se l'inverno dura già da diverse stagioni, se la mancanza di voglia non se ne va a primavera, non è più l'inverno. Allora è il momento di <a href="/it/valutazione-di-coppia/" data-bilan-src="article-flamme">guardare la coppia in faccia</a>.</p>
 <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Ravvivare la fiamma nella coppia: cosa funziona, e da dove cominciare</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -26,8 +26,8 @@ const article: BlogArticleData = {
       title: "Lo que hace que una sorpresa acierte",
       content: `<p>Antes de la lista, tres cosas que hay que saber, porque la misma sorpresa puede emocionar o incomodar.</p>
 <p>La primera: <strong>una sorpresa es la prueba de que has escuchado</strong>. No la prueba de que has gastado. La entrada para el grupo del que lleva meses hablando vale mil veces más que el perfume elegido al azar, y un pastel de su infancia, recuperado gracias a su madre, vale más que todos los restaurantes.</p>
-<p>La segunda: no todos recibimos el amor igual. Unos se derriten con un regalo, otros con tiempo juntos, un favor hecho, una palabra, o un gesto tierno. Los <a href="/es/blog/5-lenguajes-del-amor/">cinco lenguajes del amor</a> lo explican muy bien, y si no sabes cuál es el suyo, la web tiene <a href="/es/test-lenguaje-amor-pareja/">un test para descubrir tu lenguaje del amor</a>. Una sorpresa en el lenguaje correcto llega; en el equivocado, se queda en « gracias, qué detalle ».</p>
-<p>La tercera: la sorpresa no es un pago. Si la organizas para que te perdonen, para conseguir algo, o para « reavivar » una pareja que va mal, el otro lo nota, y no funciona. Para eso, la guía sobre <a href="/es/blog/reavivar-la-llama-en-pareja/">cómo reavivar la llama en pareja</a> empieza de otra manera.</p>`,
+<p>La segunda: <a href="/es/blog/5-lenguajes-del-amor/">no todos recibimos el amor igual</a>. Unos se derriten con un regalo, otros con tiempo juntos, un favor hecho, una palabra, o un gesto tierno. Una sorpresa <a href="/es/test-lenguaje-amor-pareja/">en el lenguaje correcto</a> llega; en el equivocado, se queda en « gracias, qué detalle ».</p>
+<p>La tercera: la sorpresa no es un pago. Si la organizas para que te perdonen, para conseguir algo, o para <a href="/es/blog/reavivar-la-llama-en-pareja/">« reavivar » una pareja que va mal</a>, el otro lo nota, y no funciona.</p>`,
     },
     {
       id: "gratis",
@@ -86,7 +86,7 @@ const article: BlogArticleData = {
 <li><strong>El baño preparado:</strong> el agua puesta, la vela, la música, y la puerta cerrada durante una hora.</li>
 <li><strong>El desayuno con sus amigas:</strong> invitas a sus amigas un domingo por la mañana, lo preparas todo, y desapareces.</li>
 <li><strong>El vestido o la joya que miró:</strong> ese ante el que se paró en un escaparate, sin decir nada.</li>
-<li><strong>La escapada con la que sueña:</strong> reservada, organizada, la bolsa hecha, y la dirección en secreto hasta llegar. La <a href="/es/blog/escapada-romantica-barata/">escapada romántica sin arruinarse</a> basta de sobra.</li>
+<li><strong>La escapada con la que sueña:</strong> reservada, organizada, la bolsa hecha, y la dirección en secreto hasta llegar. No hace falta que sea lejos: <a href="/es/blog/escapada-romantica-barata/">una noche a una hora de casa</a> basta de sobra.</li>
 <li><strong>El concierto o el espectáculo:</strong> la artista que escucha en bucle, las entradas compradas hace tres meses.</li>
 <li><strong>El álbum de fotos:</strong> vuestras fotos impresas, en un álbum, con pies de foto a mano.</li>
 <li><strong>La cena de su plato de infancia:</strong> la receta de su madre, lograda o no.</li>
@@ -102,7 +102,7 @@ const article: BlogArticleData = {
 <li><strong>El viaje:</strong> los billetes en un sobre, para la ciudad de la que lleváis años hablando.</li>
 <li><strong>La fiesta sorpresa:</strong> para un cumpleaños redondo, con los amigos y la familia, y un solo cómplice para traerle.</li>
 <li><strong>El perro, el gato:</strong> solo si lleváis mucho tiempo hablándolo y es un sí de los dos. Un animal no es un regalo, es una decisión.</li>
-<li><strong>La pedida de mano:</strong> la mayor de las sorpresas, y la que más se prepara. No es el tema aquí, pero la web tiene toda una guía sobre ello.</li>
+<li><strong>La pedida de mano:</strong> la mayor de las sorpresas, y <a href="/es/blog/como-pedir-matrimonio/">la que más se prepara</a>.</li>
 <li><strong>El proyecto en marcha:</strong> la inscripción al maratón del que habla, el presupuesto de la reforma que ella quiere, el dosier del viaje del año que viene. Convertir unas ganas en un comienzo.</li>
 </ul>`,
     },
@@ -115,7 +115,7 @@ const article: BlogArticleData = {
 <li><strong>La sorpresa para ti:</strong> el restaurante que te gusta a ti, la película que quieres ver tú, la actividad que te apetece a ti. Es un regalo que te haces con una excusa.</li>
 <li><strong>La sorpresa en mal momento:</strong> una noche de cansancio, una semana de locura en el trabajo, la víspera de un examen. La sorpresa se adapta al otro, no al revés.</li>
 </ul>
-<p>Y un último punto: la sorpresa no sustituye al resto. Una pareja que ya no se habla no se arregla con un fin de semana en Lisboa. Las sorpresas son el postre; el plato son las pequeñas cosas que vuelven cada día, y <a href="/es/blog/rituales-de-pareja/">los rituales de pareja</a> son la receta. Si notas que lo que falta es el plato, la web propone una <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-flamme">evaluación de pareja de cien preguntas, cada uno en su teléfono</a>, que dice en qué punto estáis antes de comprar billetes.</p>
+<p>Y un último punto: la sorpresa no sustituye al resto. Una pareja que ya no se habla no se arregla con un fin de semana en Lisboa. Las sorpresas son el postre; el plato son <a href="/es/blog/rituales-de-pareja/">las pequeñas cosas que vuelven cada día</a>.</p>
 <a href="/es/blog/reavivar-la-llama-en-pareja/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Reavivar la llama en pareja: lo que funciona, y por dónde empezar</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

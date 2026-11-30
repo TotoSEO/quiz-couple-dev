@@ -26,14 +26,14 @@ const article: BlogArticleData = {
       title: "Pourquoi le désir baisse quand on s'installe",
       content: `<p>Au début, on se voit deux fois par semaine, on se prépare, on se manque entre deux. Puis on vit ensemble, on se voit en pyjama, on partage la salle de bain, on parle de la machine à laver. <strong>Tout ce qui fait la sécurité d'un couple enlève un peu de ce qui faisait le désir</strong> : la distance, le mystère, l'effort.</p>
 <p>La thérapeute Esther Perel, qui a écrit le livre de référence sur le sujet, le résume en une idée : l'amour veut la proximité, le désir veut un peu d'espace. On désire ce qu'on ne possède pas complètement, ce qu'on voit de loin, ce qui nous échappe un peu. Dans un couple où tout est partagé, les comptes, le lit, les tâches, les enfants, il ne reste plus grand-chose à désirer, sauf si on recrée de l'espace exprès.</p>
-<p>Et puis il y a la fatigue, les enfants, le travail, le téléphone au lit, le corps qui change, et parfois un reproche jamais dit. Le désir est la première chose qui s'éteint quand un couple va mal, bien avant que les gens s'en rendent compte. C'est pour ça que le dossier sur <a href="/blog/raviver-la-flamme-dans-son-couple/">la façon de raviver la flamme dans son couple</a> ne commence pas par la chambre.</p>`,
+<p>Et puis il y a la fatigue, les enfants, le travail, le téléphone au lit, le corps qui change, et parfois un reproche jamais dit. Le désir est <a href="/blog/raviver-la-flamme-dans-son-couple/">la première chose qui s'éteint</a> quand un couple va mal, bien avant que les gens s'en rendent compte.</p>`,
     },
     {
       id: "ce-que-disent-les-etudes",
       title: "Ce que disent les études, et qui rassure",
       content: `<p>Deux choses à savoir, parce qu'elles enlèvent beaucoup de pression.</p>
 <p>La première : <strong>pas besoin de battre des records</strong>. En 2016, des chercheurs de l'université de Toronto ont analysé les réponses de plus de 30 000 Américains sur vingt ans. Le bonheur dans le couple montait avec la fréquence des rapports jusqu'à une fois par semaine, et ne montait plus du tout au-delà. Une fois par semaine suffit ; le problème, c'est quand les mois passent.</p>
-<p>La seconde : <strong>avoir des envies différentes est la norme</strong>, pas l'exception. Dans la plupart des couples, l'un a plus envie que l'autre, et ça change avec les années, les enfants, le travail. Les études sur le sujet trouvent que ce n'est pas l'écart qui abîme le couple, c'est la façon d'en parler : avec des reproches, ça use ; avec de la curiosité, ça se règle. Si vous voulez savoir où vous en êtes, à deux et sans gêne, le site a <a href="/test-compatibilite-sexuelle/">un test de compatibilité sexuelle en vingt questions</a>, que chacun fait de son côté avant de comparer.</p>
+<p>La seconde : <strong><a href="/test-compatibilite-sexuelle/">avoir des envies différentes</a> est la norme</strong>, pas l'exception. Dans la plupart des couples, l'un a plus envie que l'autre, et ça change avec les années, les enfants, le travail. Les études sur le sujet trouvent que ce n'est pas l'écart qui abîme le couple, c'est la façon d'en parler : avec des reproches, ça use ; avec de la curiosité, ça se règle.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">Le désir en chiffres</p>
 <ul class="blog-chiffres-grille">
@@ -62,9 +62,9 @@ const article: BlogArticleData = {
       title: "Les jeux, pour en parler en riant",
       content: `<p>Le plus difficile n'est pas d'avoir des envies, c'est de les dire. Dire ce qu'on aimerait, ce qui nous plaît, ce qui nous plaît moins, sans vexer et sans rougir. Les jeux sont là pour ça : ils donnent une excuse pour poser des questions qu'on ne poserait jamais à froid.</p>
 <ul>
-<li><strong>Le quiz coquin :</strong> chacun devine ce que l'autre répondrait, et on compare. Le site a <a href="/quiz-couple-coquin/">un quiz coquin à faire à deux</a>, qui reste drôle et qui fait parler.</li>
-<li><strong>Action ou vérité, version adulte :</strong> les vérités comptent plus que les actions. Le <a href="/action-ou-verite-coquin/">jeu d'action ou vérité pour couple</a> a sa version plus osée, à doser.</li>
-<li><strong>Les questions intimes :</strong> une liste, un soir, et on y répond à tour de rôle. Les <a href="/blog/questions-intimes-couple/">questions intimes à se poser en couple</a> donnent par où commencer.</li>
+<li><strong>Le quiz coquin :</strong> <a href="/quiz-couple-coquin/">chacun devine ce que l'autre répondrait</a>, et on compare.</li>
+<li><strong>Action ou vérité, <a href="/action-ou-verite-coquin/">version adulte</a> :</strong> les vérités comptent plus que les actions.</li>
+<li><strong><a href="/blog/questions-intimes-couple/">Les questions intimes</a> :</strong> une liste, un soir, et on y répond à tour de rôle.</li>
 <li><strong>Le « tu préfères » :</strong> léger, mais il révèle des envies qu'on n'aurait pas devinées.</li>
 <li><strong>La liste à trois colonnes :</strong> chacun écrit, seul, ce qu'il adore, ce qu'il aimerait essayer, et ce qu'il ne veut pas. On échange les feuilles. C'est le jeu le plus simple, et celui qui apprend le plus.</li>
 </ul>`,
@@ -84,7 +84,7 @@ const article: BlogArticleData = {
       id: "ce-qui-ne-marche-pas",
       title: "Ce qui ne marche pas, et quand c'est plus profond",
       content: `<p>Ce qui ne marche pas : la pression (« il faudrait qu'on... »), les reproches, la comparaison avec avant ou avec d'autres, et les accessoires achetés pour remplacer une conversation. Le désir fuit tout ce qui ressemble à une obligation.</p>
-<p>Et parfois, il ne revient pas parce qu'autre chose bloque : une rancune, une répartition des tâches qui épuise l'un des deux, une dispute qui revient en boucle, un reproche jamais dit. <strong>On ne retrouve pas le désir pour quelqu'un à qui on en veut.</strong> Dans ce cas, le sujet n'est pas la chambre, et il faut commencer par ce qui fâche. Le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-flamme">évaluation de couple en cent questions, chacun sur son téléphone</a>, dont le rapport a un domaine sur l'intimité, mais aussi sur le quotidien, les disputes et la confiance : c'est souvent là que la réponse se trouve. Et si la conversation ne passe pas à deux, <a href="/blog/therapie-de-couple/">la thérapie de couple</a> est faite pour ça, bien plus souvent qu'on ne croit.</p>
+<p>Et parfois, il ne revient pas parce qu'autre chose bloque : une rancune, une répartition des tâches qui épuise l'un des deux, une dispute qui revient en boucle, un reproche jamais dit. <strong>On ne retrouve pas le désir pour quelqu'un à qui on en veut.</strong> Dans ce cas, le sujet n'est pas la chambre, et il faut commencer par <a href="/evaluation-de-couple/" data-bilan-src="article-flamme">ce qui fâche</a>. Et si la conversation ne passe pas à deux, c'est le moment de <a href="/blog/therapie-de-couple/">se faire aider</a>.</p>
 <a href="/blog/raviver-la-flamme-dans-son-couple/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Raviver la flamme dans son couple : ce qui marche, et par où commencer</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],
