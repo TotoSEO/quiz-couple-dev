@@ -25,8 +25,7 @@ const article: BlogArticleData = {
     {
       id: "het-dossier",
       title: "Het dossier, artikel voor artikel",
-      content: `<p>Deze pagina loopt alles langs. Elk punt heeft ook zijn eigen, uitgebreidere artikel, als je meteen naar wat je interesseert wilt:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/nl/blog/hoe-doe-je-een-huwelijksaanzoek/">Hoe je een huwelijksaanzoek doet, stap voor stap</a></li>
 <li><a href="/nl/blog/huwelijksaanzoek-ideeen/">Ideeën voor het aanzoek, simpel of origineel</a></li>
 <li><a href="/nl/blog/na-hoe-lang-huwelijksaanzoek/">Na hoe lang je het aanzoek doet</a></li>

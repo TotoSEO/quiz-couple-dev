@@ -26,14 +26,14 @@ const article: BlogArticleData = {
       title: "Perché il desiderio cala quando ci si sistema",
       content: `<p>All'inizio vi vedete due volte a settimana, vi fate belli, vi mancate nel frattempo. Poi vivete insieme, vi vedete in pigiama, condividete il bagno, parlate della lavatrice. <strong>Tutto ciò che dà sicurezza a una coppia toglie un po' di quello che faceva il desiderio</strong>: la distanza, il mistero, lo sforzo.</p>
 <p>La terapeuta Esther Perel, che ha scritto il libro di riferimento sull'argomento, lo riassume in un'idea: l'amore vuole vicinanza, il desiderio vuole un po' di spazio. Si desidera quello che non si possiede del tutto, quello che si vede da lontano, quello che sfugge un po'. In una coppia in cui tutto è condiviso, i conti, il letto, i compiti, i figli, non resta molto da desiderare, a meno di non ricreare dello spazio apposta.</p>
-<p>E poi c'è la stanchezza, i figli, il lavoro, il telefono a letto, il corpo che cambia, e a volte un rimprovero mai detto. Il desiderio è la prima cosa che si spegne quando una coppia va male, molto prima che le persone se ne accorgano. Per questo la guida su <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/">come ravvivare la fiamma nella coppia</a> non comincia dalla camera da letto.</p>`,
+<p>E poi c'è la stanchezza, i figli, il lavoro, il telefono a letto, il corpo che cambia, e a volte un rimprovero mai detto. Il desiderio è <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/">la prima cosa che si spegne</a> quando una coppia va male, molto prima che le persone se ne accorgano.</p>`,
     },
     {
       id: "cosa-dicono-gli-studi",
       title: "Cosa dicono gli studi, e perché rassicura",
       content: `<p>Due cose da sapere, perché tolgono molta pressione.</p>
 <p>Primo: <strong>non servono record</strong>. Nel 2016 dei ricercatori dell'Università di Toronto hanno analizzato le risposte di più di 30 000 americani su vent'anni. La felicità nella coppia saliva con la frequenza dei rapporti fino a una volta a settimana, e più per niente oltre. Una volta a settimana basta; il problema è quando passano i mesi.</p>
-<p>Secondo: <strong>non avere lo stesso desiderio è la norma</strong>, non l'eccezione. Nella maggior parte delle coppie uno dei due ha più voglia dell'altro, e cambia con gli anni, i figli, il lavoro. Gli studi sull'argomento trovano che non è la differenza a danneggiare la coppia, è il modo di parlarne: con i rimproveri, logora; con la curiosità, si risolve. Se volete sapere a che punto siete, in due e senza imbarazzo, il sito ha <a href="/it/test-compatibilita-sessuale/">un test di compatibilità sessuale in venti domande</a>, che ognuno fa per conto suo prima di confrontare.</p>
+<p>Secondo: <strong><a href="/it/test-compatibilita-sessuale/">non avere lo stesso desiderio</a> è la norma</strong>, non l'eccezione. Nella maggior parte delle coppie uno dei due ha più voglia dell'altro, e cambia con gli anni, i figli, il lavoro. Gli studi sull'argomento trovano che non è la differenza a danneggiare la coppia, è il modo di parlarne: con i rimproveri, logora; con la curiosità, si risolve.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">Il desiderio in cifre</p>
 <ul class="blog-chiffres-grille">
@@ -62,9 +62,9 @@ const article: BlogArticleData = {
       title: "I giochi per parlarne ridendo",
       content: `<p>La cosa più difficile non è avere dei desideri, è dirli. Dire cosa si vorrebbe, cosa piace, cosa piace meno, senza ferire e senza arrossire. I giochi servono a questo: danno un pretesto per fare domande che a freddo non si farebbero mai.</p>
 <ul>
-<li><strong>Il quiz piccante:</strong> ognuno indovina cosa risponderebbe l'altro, e si confronta. Il sito ha <a href="/it/quiz-coppia-piccante/">un quiz piccante per coppie</a> che resta divertente e fa parlare.</li>
-<li><strong>Obbligo o verità, versione adulti:</strong> le verità contano più degli obblighi. Il <a href="/it/obbligo-o-verita-piccante-coppia/">gioco di obbligo o verità per coppie</a> ha la sua versione più audace, da dosare.</li>
-<li><strong>Le domande intime:</strong> una lista, una sera, e si risponde a turno. Le <a href="/it/blog/domande-intime-di-coppia/">domande intime per coppie</a> dicono da dove cominciare.</li>
+<li><strong>Il quiz piccante:</strong> <a href="/it/quiz-coppia-piccante/">ognuno indovina cosa risponderebbe l'altro</a>, e si confronta.</li>
+<li><strong>Obbligo o verità, <a href="/it/obbligo-o-verita-piccante-coppia/">versione adulti</a>:</strong> le verità contano più degli obblighi.</li>
+<li><strong><a href="/it/blog/domande-intime-di-coppia/">Le domande intime</a>:</strong> una lista, una sera, e si risponde a turno.</li>
 <li><strong>Il « preferiresti »:</strong> leggero, ma rivela desideri che non si sarebbero immaginati.</li>
 <li><strong>La lista a tre colonne:</strong> ognuno scrive da solo quello che adora, quello che vorrebbe provare, e quello che non vuole. Vi scambiate i fogli. Il gioco più semplice, e quello in cui si impara di più.</li>
 </ul>`,
@@ -84,7 +84,7 @@ const article: BlogArticleData = {
       id: "cosa-non-funziona",
       title: "Cosa non funziona, e quando è più profondo",
       content: `<p>Cosa non funziona: la pressione (« dovremmo... »), i rimproveri, il confronto con prima o con gli altri, e gli accessori comprati per sostituire una conversazione. Il desiderio scappa da tutto ciò che somiglia a un obbligo.</p>
-<p>E a volte non torna perché qualcos'altro blocca: un rancore, una divisione dei compiti che sfinisce uno dei due, una lite che gira in tondo, un rimprovero mai detto. <strong>Non si ritrova il desiderio per qualcuno a cui si rimprovera qualcosa.</strong> Allora l'argomento non è la camera da letto, e bisogna cominciare da quello che blocca. Il sito propone una <a href="/it/valutazione-di-coppia/" data-bilan-src="article-flamme">valutazione di coppia in cento domande, ognuno sul proprio telefono</a>, il cui rapporto ha un ambito sull'intimità, ma anche sul quotidiano, le liti e la fiducia: spesso la risposta è lì. E se la conversazione in due non ce la fa, la <a href="/it/blog/terapia-di-coppia/">terapia di coppia</a> serve a questo, molto più spesso di quanto si creda.</p>
+<p>E a volte non torna perché qualcos'altro blocca: un rancore, una divisione dei compiti che sfinisce uno dei due, una lite che gira in tondo, un rimprovero mai detto. <strong>Non si ritrova il desiderio per qualcuno a cui si rimprovera qualcosa.</strong> Allora l'argomento non è la camera da letto, e bisogna cominciare da <a href="/it/valutazione-di-coppia/" data-bilan-src="article-flamme">quello che blocca</a>. E se la conversazione in due non ce la fa, è il momento di <a href="/it/blog/terapia-di-coppia/">farsi aiutare</a>.</p>
 <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Ravvivare la fiamma nella coppia: cosa funziona, e da dove cominciare</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

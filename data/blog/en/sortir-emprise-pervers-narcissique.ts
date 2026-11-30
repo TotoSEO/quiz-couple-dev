@@ -52,7 +52,7 @@ const article: BlogArticleData = {
     {
       id: 'stage-3-detachment',
       title: "Stage 3: detachment (leaving, and staying gone)",
-      content: `<p>This is the visible stage, the one people think is the whole story: the break-up, the departure, the no contact. <a href="/en/blog/breaking-up-with-a-narcissist/">Breaking up with a narcissist</a> has its own rules, preparation included, so here, just the essentials from the point of view of the hold.</p>
+      content: `<p>This is the visible stage, the one people think is the whole story: <a href="/en/blog/breaking-up-with-a-narcissist/">the break-up, the departure, the no contact</a>. Here we stick to the essentials, from the point of view of the hold.</p>
 <p>Remember two things. First: <strong>emotional detachment doesn't precede leaving, it follows it.</strong> Many people wait until they «feel nothing any more» to leave, but it happens the other way round. You leave still attached, and the detachment happens in the distance, like a withdrawal. If you wait until you no longer love him to move, you'll wait a long time: it's the distance that detoxifies, not the time spent beside him.</p>
 <p>Second: the craving that follows leaving isn't a message. Your body will demand its dose, the memories will come back sorted (the good ones first, that's mechanical), and a voice will tell you that «maybe it wasn't so bad». That's the withdrawal talking. The waves last twenty minutes; reread your stage 1 notes, call your human anchor, and let it pass. They space out, I promise you.</p>
 <aside class="blog-tip-box">

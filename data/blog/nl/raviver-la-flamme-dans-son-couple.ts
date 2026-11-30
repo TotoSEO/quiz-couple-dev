@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "De vonk dooft niet, hij valt in slaap. Waarom het elk koppel overkomt, wat hem volgens onderzoek weer aanwakkert, en acht artikelen om ermee aan de slag te gaan: dates, verrassingen, rituelen, verlangen.",
   introduction: `<p>De vonk terug in je relatie krijgen is niet de vlinders van de eerste drie maanden terugvinden. Dat lukt niemand, en dat is niet erg. <strong>Het is weer naar elkaar kijken, elkaar verrassen en echt tijd met z'n tweeën doorbrengen</strong>, niet naast elkaar voor een scherm.</p>
-<p>Deze gids legt uit waarom de vonk in elke relatie wegzakt, wat hem volgens de onderzoeken weer aanwakkert, en waar je vanavond begint. Elk punt heeft zijn eigen artikel: de sleur, de dates, de verrassingen, de rituelen, het verlangen.</p>`,
+<p>Hier lees je waarom de vonk in elke relatie wegzakt, wat hem volgens de onderzoeken weer aanwakkert, en waar je vanavond begint.</p>`,
   quickSummary: [
     "Dat de vonk wegzakt is normaal: het brein went aan alles, ook aan de persoon van wie je houdt. Dat heet hedonistische adaptatie, en je kunt er iets tegen doen.",
     "Wat hem weer aanwakkert, volgens onderzoek: nieuwe dingen samen doen, elke week tijd voor elkaar vrijhouden, en ingaan op de kleine signalen van de ander in het dagelijks leven.",
@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "de-gids",
       title: "De gids, artikel voor artikel",
-      content: `<p>Deze pagina behandelt de hele vraag. Elk onderwerp heeft ook zijn eigen, uitgebreidere artikel, als je meteen wilt gaan naar wat jullie missen:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/nl/blog/sleur-in-je-relatie/">Sleur in je relatie: waarom hij ontstaat, en hoe je eruit komt</a></li>
 <li><a href="/nl/blog/date-ideeen-voor-koppels/">50 date-ideeën voor koppels</a></li>
 <li><a href="/nl/blog/romantische-avond-thuis/">De romantische avond thuis</a></li>
@@ -39,9 +38,9 @@ const article: BlogArticleData = {
     {
       id: "waarom-de-vonk-wegzakt",
       title: "Waarom de vonk wegzakt, ook als je van elkaar houdt",
-      content: `<p>In het begin is alles nieuw: hoe hij lacht, haar appartement, zijn vrienden, haar stiltes. Het brein is dol op nieuwigheid, en beloont het. Dan went het. Rond het tweede jaar is de ander meestal het decor geworden, en naar het decor kijk je niet meer. <strong>Dat betekent niet dat de liefde minder wordt. Het betekent dat de aandacht minder wordt.</strong></p>
+      content: `<p>In het begin is alles nieuw: hoe hij lacht, haar appartement, zijn vrienden, haar stiltes. Het brein is dol op nieuwigheid, en beloont het. Dan went het. Rond het tweede jaar is <a href="/nl/liefde-of-gewoonte-test/">de ander meestal het decor geworden</a>, en naar het decor kijk je niet meer. <strong>Dat betekent niet dat de liefde minder wordt. Het betekent dat de aandacht minder wordt.</strong></p>
 <p>Psychologen noemen dat hedonistische adaptatie: we wennen aan alles wat goed is, de nieuwe auto, de nieuwe baan, de nieuwe persoon. Sonja Lyubomirsky, die er twintig jaar aan heeft gewerkt aan de University of California, heeft laten zien dat de tevredenheid in een relatie gemiddeld daalt in de eerste twee jaar van een huwelijk, niet omdat mensen zich vergist hebben, maar omdat het verrassingseffect weg is. En ze heeft nog iets laten zien, iets nuttigers: <strong>afwisseling vertraagt die gewenning</strong>. Een koppel dat verschillende dingen doet, went minder snel dan een koppel dat altijd hetzelfde doet.</p>
-<p>Daar komt het dagelijks leven bij. Het werk, de kinderen, het huishouden, de schermen. Je praat over het boodschappenlijstje en over school, niet meer over wat je met je leven wilt. Je valt elk op je eigen telefoon in slaap. Het is niemands schuld, en het is precies wat het artikel over <a href="/nl/blog/sleur-in-je-relatie/">de sleur die in een relatie sluipt</a> beschrijft. Als je je afvraagt waar jullie staan, heeft de site <a href="/nl/liefde-of-gewoonte-test/">een test om te zien of het nog liefde is of al gewoonte</a>, elk apart te doen.</p>`,
+<p>Daar komt het dagelijks leven bij. Het werk, de kinderen, het huishouden, de schermen. Je praat over het boodschappenlijstje en over school, niet meer over wat je met je leven wilt. <a href="/nl/blog/sleur-in-je-relatie/">Je valt elk op je eigen telefoon in slaap</a>. Het is niemands schuld.</p>`,
     },
     {
       id: "wat-hem-weer-aanwakkert",
@@ -67,9 +66,9 @@ const article: BlogArticleData = {
       title: "Waar je begint, vanavond",
       content: `<p>Niet met een weekend Venetië. Met drie dingen die niets kosten en de week veranderen:</p>
 <ul>
-<li><strong>Een maaltijd zonder scherm:</strong> de telefoons in een andere kamer, en een echte vraag. Niet ‘hoe was je dag?’, maar ‘wat heeft je vandaag blij gemaakt?’. Als jullie niet meer weten wat je elkaar moet vragen, geven de <a href="/nl/vragen-voor-koppels/">vragen voor koppels</a> er een honderdtal, per thema.</li>
+<li><strong>Een maaltijd zonder scherm:</strong> de telefoons in een andere kamer, en een echte vraag. Niet ‘hoe was je dag?’, maar ‘<a href="/nl/vragen-voor-koppels/">wat heeft je vandaag blij gemaakt?</a>’.</li>
 <li><strong>Een date in de agenda:</strong> een avond volgende week, geblokkeerd, als een afspraak bij de dokter. Wat jullie doen telt minder dan dat het genoteerd staat.</li>
-<li><strong>Iets nieuws:</strong> een restaurant waar jullie nooit zijn geweest, een spel, een wandeling door een onbekende buurt. De site heeft daar spellen voor, en <a href="/nl/zou-je-liever-vragen/">dilemma's waarbij jullie ontdekken dat jullie het niet eens zijn</a> doen meer praten dan een film.</li>
+<li><strong>Iets nieuws:</strong> een restaurant waar jullie nooit zijn geweest, een spel, een wandeling door een onbekende buurt.</li>
 </ul>
 <p>En één ding om niet te doen: aankondigen dat ‘we de vonk terug moeten krijgen’. Dat zet druk, en maakt van een zin een plicht. Je doet het, je kondigt het niet af.</p>`,
       tip: "De kus van zes seconden, aanbevolen door Gottman: een kus die zes seconden duurt, elke dag, bij het vertrekken of het thuiskomen. Lang genoeg om iets te laten gebeuren, kort genoeg om het elke dag te doen. Probeer het een week.",
@@ -77,30 +76,29 @@ const article: BlogArticleData = {
     {
       id: "de-dates",
       title: "De dates: eropuit, of thuisblijven",
-      content: `<p>Een date is de simpelste manier om nieuwigheid te maken. Je hebt er geen geld voor nodig: <strong>wat telt, is dat het besloten is, en anders</strong>. Een dinsdag in de bioscoop is evenveel waard als een zaterdag in een restaurant. Er staan vijftig ideeën, gesorteerd op budget en op stemming, in het artikel met <a href="/nl/blog/date-ideeen-voor-koppels/">date-ideeën voor koppels</a>.</p>
+      content: `<p>Een date is de simpelste manier om nieuwigheid te maken. Je hebt er geen geld voor nodig: <strong>wat telt, is dat het besloten is, en anders</strong>. <a href="/nl/blog/date-ideeen-voor-koppels/">Een dinsdag in de bioscoop</a> is evenveel waard als een zaterdag in een restaurant.</p>
 <p>En als je niet weg kunt, door de kinderen, de vermoeidheid of de bankrekening, dan wordt het een avond thuis. Niet ‘we eten op de bank’, dat is elke avond. Een echte <a href="/nl/blog/romantische-avond-thuis/">romantische avond thuis</a>, met een idee, een begintijd en de telefoons ergens anders.</p>
-<p>Wie verder wil, kan met een <a href="/nl/blog/romantisch-weekendje-weg-goedkoop/">romantisch weekendje weg zonder je blauw te betalen</a> alle kanten op: één nacht op vijftig kilometer is genoeg om van lucht te veranderen. En als je dit midden in de winter leest: de <a href="/nl/blog/winteractiviteiten-voor-koppels/">winteractiviteiten voor koppels</a> hebben hun eigen artikel, want de kou is geen excuus.</p>`,
+<p>Een romantisch weekendje weg ligt binnen ieders bereik: <a href="/nl/blog/romantisch-weekendje-weg-goedkoop/">één nacht op vijftig kilometer</a> is genoeg om er even tussenuit te zijn. En midden in de winter geldt: <a href="/nl/blog/winteractiviteiten-voor-koppels/">de kou is geen excuus</a>.</p>`,
     },
     {
       id: "de-kleine-dingen",
       title: "De kleine dingen: verrassingen en rituelen",
       content: `<p>Je denkt dat de vonk terugkomt met een groot gebaar. In werkelijkheid maken grote gebaren mooie herinneringen, en maken kleine dingen het dagelijks leven. Allebei nuttig, maar niet op dezelfde manier.</p>
-<p><strong>De verrassing</strong> is wat de gewoonte doorbreekt: een briefje in de jaszak, een ontbijt op een dinsdag, een kaartje voor het concert waar hij het al maanden over heeft. Er staan er een vijftigtal, voor hem en voor haar, in het artikel over <a href="/nl/blog/verrassing-voor-je-vriend-of-vriendin/">verrassingen voor je vriend of vriendin</a>. En om raak te schieten, kun je beter weten wat de ander raakt: de <a href="/nl/blog/de-5-liefdestalen/">vijf liefdestalen</a> leggen uit waarom een cadeau de een doet smelten en de ander onverschillig laat.</p>
-<p><strong>Het ritueel</strong> is het omgekeerde: iets wat terugkomt, altijd hetzelfde, en waardoor je elkaar weer vindt. Samen koffie 's ochtends, de zondagswandeling, de vraag 's avonds. Gottman noemt dat verbindingsrituelen, en zet ze boven al het andere. Het artikel over <a href="/nl/blog/rituelen-voor-koppels/">rituelen voor koppels</a> geeft er een dertigtal, van het simpelste tot het meest betrokken.</p>`,
+<p><strong>De verrassing</strong> is wat de gewoonte doorbreekt: <a href="/nl/blog/verrassing-voor-je-vriend-of-vriendin/">een briefje in de jaszak</a>, een ontbijt op een dinsdag, een kaartje voor het concert waar hij het al maanden over heeft. En om raak te schieten, kun je beter weten <a href="/nl/blog/de-5-liefdestalen/">wat de ander raakt</a>: een cadeau doet de een smelten en laat de ander onverschillig.</p>
+<p><strong>Het ritueel</strong> is het omgekeerde: iets wat terugkomt, altijd hetzelfde, en waardoor je elkaar weer vindt. Samen koffie 's ochtends, de zondagswandeling, de vraag 's avonds. Gottman noemt dat <a href="/nl/blog/rituelen-voor-koppels/">verbindingsrituelen</a>, en zet ze boven al het andere.</p>`,
     },
     {
       id: "en-het-verlangen",
       title: "En het verlangen?",
-      content: `<p>Laten we niet doen alsof: als je ‘de vonk terug’ zegt, denk je ook daaraan. Het verlangen zakt weg in de meeste relaties die standhouden, en het zakt sneller weg als je elkaar alleen nog ziet als de huisgenoot die het vuilnis buitenzet. Het is geen noodlot, en het is niet alleen een kwestie van de slaapkamer.</p>
-<p>Wat de onderzoeken zeggen is behoorlijk geruststellend. Een studie bij meer dan 30 000 mensen vond dat het geluk in de relatie toenam met de frequentie van seks tot één keer per week, en daarboven helemaal niet meer: <strong>je hoeft geen records te breken, je moet de maanden niet laten verstrijken</strong>. En therapeut Esther Perel, die het standaardwerk over dit onderwerp schreef, vat de rest goed samen: verlangen heeft een beetje afstand, mysterie en spel nodig, drie dingen die het samenleven platdrukt als je het laat gebeuren.</p>
-<p>Hoe je dat aanpakt, zonder dat het geforceerd of belachelijk wordt, is het onderwerp van het artikel over <a href="/nl/blog/passie-terug-in-je-relatie/">de passie terug in je relatie krijgen en het verlangen terugvinden</a>.</p>`,
+      content: `<p>Laten we niet doen alsof: als je ‘de vonk terug’ zegt, denk je ook daaraan. <a href="/nl/blog/passie-terug-in-je-relatie/">Het verlangen zakt weg in de meeste relaties die standhouden</a>, en het zakt sneller weg als je elkaar alleen nog ziet als de huisgenoot die het vuilnis buitenzet. Het is geen noodlot, en het is niet alleen een kwestie van de slaapkamer.</p>
+<p>Wat de onderzoeken zeggen is behoorlijk geruststellend. Een studie bij meer dan 30 000 mensen vond dat het geluk in de relatie toenam met de frequentie van seks tot één keer per week, en daarboven helemaal niet meer: <strong>je hoeft geen records te breken, je moet de maanden niet laten verstrijken</strong>. En therapeut Esther Perel, die het standaardwerk over dit onderwerp schreef, vat de rest goed samen: verlangen heeft een beetje afstand, mysterie en spel nodig, drie dingen die het samenleven platdrukt als je het laat gebeuren.</p>`,
     },
     {
       id: "als-het-niet-genoeg-is",
       title: "Als het niet genoeg is",
-      content: `<p>Soms doe je dit allemaal en slaat niets aan. De dates vallen plat, de verrassingen zijn ongemakkelijk, het ritueel wordt een klusje erbij. In dat geval <strong>is het niet de vonk die ontbreekt, maar iets anders dat blokkeert</strong>: een wrok die nooit is uitgesproken, een ruzie die steeds terugkomt, een onderwerp dat je al jaren vermijdt, geld, kinderen, schoonfamilie.</p>
-<p>Je steekt geen vuur aan in de regen. Eerst moet het onderwerp op tafel. De site biedt een <a href="/nl/relatiecheck/" data-bilan-src="article-flamme">relatiecheck met honderd vragen, ieder op de eigen telefoon</a>, waarvan het rapport per domein laat zien waar jullie de dingen hetzelfde zien en waar het vastloopt, zonder dat iemand het gesprek hoeft te beginnen. Veel koppels ontdekken daar dat het probleem niet zat waar ze het zochten.</p>
-<p>En als het gesprek met z'n tweeën niet opschiet, als elke poging in ruzie eindigt, is het tijd om hulp te zoeken: het artikel over <a href="/nl/blog/relatietherapie/">relatietherapie</a> legt uit hoe dat gaat, en het artikel over <a href="/nl/blog/relatiecrisis-wat-te-doen/">wat je doet tijdens een relatiecrisis</a> geeft de eerste stappen. Op de vonk komen we daarna terug. Die wacht wel.</p>`,
+      content: `<p>Soms doe je dit allemaal en slaat niets aan. De dates vallen plat, de verrassingen zijn ongemakkelijk, het ritueel wordt een klusje erbij. In dat geval <strong>is het niet de vonk die ontbreekt, maar iets anders dat blokkeert</strong>: een wrok die nooit is uitgesproken, een ruzie die steeds terugkomt, <a href="/nl/relatiecheck/" data-bilan-src="article-flamme">een onderwerp dat je al jaren vermijdt</a>, geld, kinderen, schoonfamilie.</p>
+<p>Je steekt geen vuur aan in de regen. Eerst moet het onderwerp op tafel.</p>
+<p>En als het gesprek met z'n tweeën niet opschiet, <a href="/nl/blog/relatiecrisis-wat-te-doen/">als elke poging in ruzie eindigt</a>, is het tijd om <a href="/nl/blog/relatietherapie/">hulp te zoeken</a>. Op de vonk komen we daarna terug. Die wacht wel.</p>`,
     },
   ],
 };

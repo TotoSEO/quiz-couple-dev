@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Une soirée en amoureux à la maison, ce n'est pas le canapé de tous les soirs. Trois règles, et vingt-cinq idées : dîners, jeux, détente, soirées créatives, même quand les enfants dorment à côté.",
   introduction: `<p>Une soirée en amoureux à la maison, c'est tout sauf le canapé, la série et les téléphones. <strong>La différence avec un soir ordinaire, c'est une heure de début, une idée, et pas d'écran.</strong> Avec ces trois règles, le salon devient un endroit où il se passe quelque chose.</p>
-<p>Voici les règles, puis vingt-cinq idées : des dîners, des jeux à deux, des soirées détente et des soirées créatives, y compris quand les enfants dorment dans la pièce d'à côté.</p>`,
+<p>Voici les règles, puis vingt-cinq idées : des dîners, <a href="/jeux-de-couple/">des jeux à deux</a>, des soirées détente et des soirées créatives, y compris quand les enfants dorment dans la pièce d'à côté.</p>`,
   quickSummary: [
     "Ce qui transforme un soir en soirée : une heure de début décidée, une idée choisie, et les téléphones dans une autre pièce.",
     "Le dîner à la maison marche si c'est un repas qu'on ne fait jamais, pas les pâtes du mardi.",
@@ -30,7 +30,7 @@ const article: BlogArticleData = {
 <li><strong>Une idée :</strong> décidée avant, par l'un des deux, à tour de rôle. Le plateau télé n'est pas une idée, c'est l'absence d'idée.</li>
 <li><strong>Pas d'écran :</strong> les téléphones dans la chambre, la télé éteinte, sauf si le film est l'idée. Un écran allumé dans la pièce prend l'attention même quand on ne le regarde pas.</li>
 </ul>
-<p>C'est la même logique que pour un rendez-vous dehors : prévu, à deux, différent. L'article sur <a href="/blog/idees-de-rendez-vous-amoureux/">les idées de rendez-vous amoureux</a> explique pourquoi ça marche, chiffres à l'appui. À la maison, c'est juste plus facile de tricher, d'où les règles.</p>`,
+<p>C'est la même logique que pour <a href="/blog/idees-de-rendez-vous-amoureux/">un rendez-vous dehors</a> : prévu, à deux, différent. À la maison, c'est juste plus facile de tricher, d'où les règles.</p>`,
     },
     {
       id: "les-diners",
@@ -46,13 +46,13 @@ const article: BlogArticleData = {
     {
       id: "les-jeux",
       title: "Cinq soirées jeux à deux",
-      content: `<p>C'est la catégorie la plus efficace pour parler d'autre chose que des enfants et des courses. Un jeu donne une raison de poser des questions qu'on ne pose plus.</p>
+      content: `<p>C'est la catégorie la plus efficace pour parler d'autre chose que des enfants et des courses. Un jeu donne une raison de <a href="/questions-couple/">poser des questions qu'on ne pose plus</a>.</p>
 <ul>
-<li><strong>Les questions :</strong> une liste, et on y répond à tour de rôle. Les <a href="/questions-couple/">questions à se poser en couple</a> en donnent plus de cent, par thème, du léger au sérieux.</li>
-<li><strong>Le « je n'ai jamais » :</strong> on lève la main quand on l'a déjà fait, et on raconte. Vous apprendrez des choses après dix ans. Le site a <a href="/je-nai-jamais-jeu-couple/">un « je n'ai jamais » pour deux</a>, avec les phrases prêtes.</li>
-<li><strong>Action ou vérité :</strong> la version adulte, celle où les actions se font dans le salon et où les vérités comptent. Le <a href="/jeu-action-ou-verite-couple/">jeu d'action ou vérité à deux</a> tire les cartes pour vous.</li>
+<li><strong>Les questions :</strong> une liste, et on y répond à tour de rôle.</li>
+<li><strong>Le « je n'ai jamais » :</strong> on <a href="/je-nai-jamais-jeu-couple/">lève la main quand on l'a déjà fait</a>, et on raconte. Vous apprendrez des choses après dix ans.</li>
+<li><strong>Action ou vérité :</strong> <a href="/jeu-action-ou-verite-couple/">la version adulte</a>, celle où les actions se font dans le salon et où les vérités comptent.</li>
 <li><strong>Le jeu de société à deux :</strong> un jeu à deux joueurs, pas un jeu pour six joué à deux. Il y en a des dizaines, et un bar à jeux vous conseillera.</li>
-<li><strong>Le quiz sur l'autre :</strong> « quel est mon plat préféré, ma peur, mon premier concert ? ». Celui qui se trompe le plus fait la vaisselle une semaine. Les jeux du site sont faits pour ça, et le hub des <a href="/jeux-de-couple/">jeux pour couples</a> les rassemble.</li>
+<li><strong>Le quiz sur l'autre :</strong> « quel est mon plat préféré, ma peur, mon premier concert ? ». Celui qui se trompe le plus fait la vaisselle une semaine.</li>
 </ul>`,
     },
     {
@@ -84,7 +84,7 @@ const article: BlogArticleData = {
       title: "Quand les enfants dorment à côté",
       content: `<p>Avec des enfants, la soirée en amoureux commence à 21 h et dure une heure, parfois moins. <strong>Ça suffit, à condition que ce soit prévu.</strong> Le piège, c'est de se dire qu'une heure ne vaut pas la peine et de la passer sur le canapé avec les téléphones. Une heure de pique-nique dans le salon, de questions, ou de massage, vaut plus que trois heures de série.</p>
 <p>Deux choses aident : préparer pendant la journée (la nappe, le jeu, la bougie), et dire aux enfants que c'est la soirée des parents, dès qu'ils ont l'âge de comprendre. Ils apprennent au passage que leurs parents forment un couple, et ça les rassure plus que ça ne les vexe.</p>
-<p>Et si vous vous rendez compte, en cherchant une idée, que vous n'avez plus très envie de passer la soirée ensemble, ce n'est pas un problème de soirée. Le dossier sur <a href="/blog/raviver-la-flamme-dans-son-couple/">la façon de raviver la flamme dans son couple</a> commence par là, et le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-flamme">évaluation de couple en cent questions, chacun sur son téléphone</a>, pour voir où vous en êtes sans avoir à lancer la conversation.</p>
+<p>Et si vous vous rendez compte, en cherchant une idée, que vous n'avez <a href="/blog/raviver-la-flamme-dans-son-couple/">plus très envie de passer la soirée ensemble</a>, ce n'est pas un problème de soirée.</p>
 <a href="/blog/raviver-la-flamme-dans-son-couple/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Raviver la flamme dans son couple : ce qui marche, et par où commencer</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -26,8 +26,8 @@ const article: BlogArticleData = {
       title: "Ce qui fait une bonne surprise",
       content: `<p>Avant la liste, trois choses à savoir, parce que la même surprise peut émouvoir ou gêner.</p>
 <p>La première : <strong>une surprise, c'est la preuve qu'on a écouté</strong>. Pas la preuve qu'on a dépensé. Le billet pour le groupe dont il parle depuis des mois vaut mille fois le parfum choisi au hasard, et un gâteau de son enfance, retrouvé grâce à sa mère, vaut tous les restaurants.</p>
-<p>La deuxième : on ne reçoit pas tous l'amour pareil. Certains fondent devant un cadeau, d'autres devant du temps passé ensemble, un service rendu, un mot, ou un geste tendre. Les <a href="/blog/5-langages-de-l-amour/">cinq langages de l'amour</a> expliquent ça très bien, et si tu ne sais pas lequel est le sien, le site a <a href="/test-langage-amour-couple/">un test pour trouver son langage de l'amour</a>. Une surprise dans le bon langage touche ; dans le mauvais, elle fait « merci, c'est gentil ».</p>
-<p>La troisième : la surprise n'est pas un paiement. Si tu l'organises pour te faire pardonner, pour obtenir quelque chose, ou pour « raviver » un couple qui va mal, l'autre le sent, et ça ne marche pas. Pour ça, le dossier sur <a href="/blog/raviver-la-flamme-dans-son-couple/">la façon de raviver la flamme dans son couple</a> commence autrement.</p>`,
+<p>La deuxième : <a href="/blog/5-langages-de-l-amour/">on ne reçoit pas tous l'amour pareil</a>. Certains fondent devant un cadeau, d'autres devant du temps passé ensemble, un service rendu, un mot, ou un geste tendre. Une surprise <a href="/test-langage-amour-couple/">dans le bon langage</a> touche ; dans le mauvais, elle fait « merci, c'est gentil ».</p>
+<p>La troisième : la surprise n'est pas un paiement. Si tu l'organises pour te faire pardonner, pour obtenir quelque chose, ou pour <a href="/blog/raviver-la-flamme-dans-son-couple/">« raviver » un couple qui va mal</a>, l'autre le sent, et ça ne marche pas.</p>`,
     },
     {
       id: "gratuites",
@@ -86,7 +86,7 @@ const article: BlogArticleData = {
 <li><strong>Le bain préparé :</strong> l'eau coulée, la bougie, la musique, et la porte fermée pendant une heure.</li>
 <li><strong>Le petit-déjeuner avec ses amies :</strong> tu invites ses copines un dimanche matin, tu prépares tout, et tu disparais.</li>
 <li><strong>La robe ou le bijou qu'elle a regardé :</strong> celui devant lequel elle s'est arrêtée en vitrine, sans rien dire.</li>
-<li><strong>Le week-end dont elle rêve :</strong> réservé, organisé, le sac fait, et l'adresse secrète jusqu'à l'arrivée. Le <a href="/blog/week-end-en-amoureux-pas-cher/">week-end en amoureux sans se ruiner</a> suffit largement.</li>
+<li><strong>Le week-end dont elle rêve :</strong> réservé, organisé, le sac fait, et l'adresse secrète jusqu'à l'arrivée. Il n'a pas besoin d'être loin : <a href="/blog/week-end-en-amoureux-pas-cher/">une nuit à une heure de chez vous</a> suffit largement.</li>
 <li><strong>Le concert ou le spectacle :</strong> l'artiste qu'elle écoute en boucle, les places prises il y a trois mois.</li>
 <li><strong>L'album photo :</strong> vos photos imprimées, dans un album, avec des légendes à la main.</li>
 <li><strong>Le dîner de son plat d'enfance :</strong> la recette de sa mère, réussie ou pas.</li>
@@ -102,7 +102,7 @@ const article: BlogArticleData = {
 <li><strong>Le voyage :</strong> les billets dans une enveloppe, pour la ville dont vous parlez depuis des années.</li>
 <li><strong>La fête surprise :</strong> pour un anniversaire rond, avec les amis et la famille, et un seul complice pour l'amener.</li>
 <li><strong>Le chien, le chat :</strong> seulement si vous en parlez depuis longtemps et que c'est un oui à deux. Un animal n'est pas un cadeau, c'est une décision.</li>
-<li><strong>La demande en mariage :</strong> la plus grande des surprises, et celle qui se prépare le plus. Ce n'est pas le sujet ici, mais le site a tout un dossier dessus.</li>
+<li><strong>La demande en mariage :</strong> la plus grande des surprises, et <a href="/blog/comment-faire-sa-demande-en-mariage/">celle qui se prépare le plus</a>.</li>
 <li><strong>Le projet lancé :</strong> l'inscription au marathon dont il parle, le devis des travaux qu'elle veut, le dossier du voyage de l'année prochaine. Transformer une envie en un début.</li>
 </ul>`,
     },
@@ -115,7 +115,7 @@ const article: BlogArticleData = {
 <li><strong>La surprise pour toi :</strong> le restaurant que tu aimes, le film que tu veux voir, l'activité qui te plaît. C'est un cadeau que tu te fais avec un prétexte.</li>
 <li><strong>La surprise qui tombe mal :</strong> un soir de fatigue, une semaine de rush au travail, la veille d'un examen. La surprise s'adapte à l'autre, pas l'inverse.</li>
 </ul>
-<p>Et un dernier point : la surprise ne remplace pas le reste. Un couple qui ne se parle plus ne se répare pas avec un week-end à Lisbonne. Les surprises sont le dessert ; le plat, ce sont les petites choses qui reviennent chaque jour, et <a href="/blog/rituels-de-couple/">les rituels de couple</a> en sont la recette. Si tu sens que c'est le plat qui manque, le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-flamme">évaluation de couple en cent questions, chacun sur son téléphone</a>, qui dit où vous en êtes avant d'acheter des billets.</p>
+<p>Et un dernier point : la surprise ne remplace pas le reste. Un couple qui ne se parle plus ne se répare pas avec un week-end à Lisbonne. Les surprises sont le dessert ; le plat, ce sont <a href="/blog/rituels-de-couple/">les petites choses qui reviennent chaque jour</a>.</p>
 <a href="/blog/raviver-la-flamme-dans-son-couple/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Raviver la flamme dans son couple : ce qui marche, et par où commencer</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

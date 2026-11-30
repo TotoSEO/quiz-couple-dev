@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Ein romantischer Abend zu Hause ist nicht das Sofa von jedem Abend. Drei Regeln, und fünfundzwanzig Ideen: Abendessen, Spiele, Entspannung, Kreativabende, auch wenn die Kinder nebenan schlafen.",
   introduction: `<p>Ein romantischer Abend zu Hause ist alles außer Sofa, Serie und Handys. <strong>Der Unterschied zu einem gewöhnlichen Abend ist eine Anfangszeit, eine Idee, und kein Bildschirm.</strong> Mit diesen drei Regeln wird das Wohnzimmer zu einem Ort, an dem etwas passiert.</p>
-<p>Hier sind die Regeln, dann fünfundzwanzig Ideen: Abendessen, Spiele zu zweit, Entspannungsabende und Kreativabende, auch wenn die Kinder im Zimmer nebenan schlafen.</p>`,
+<p>Hier sind die Regeln, dann fünfundzwanzig Ideen: Abendessen, <a href="/de/paarspiele/">Spiele zu zweit</a>, Entspannungsabende und Kreativabende, auch wenn die Kinder im Zimmer nebenan schlafen.</p>`,
   quickSummary: [
     "Was einen Abend zu einem Date-Abend macht: eine beschlossene Anfangszeit, eine gewählte Idee, und die Handys in einem anderen Zimmer.",
     "Das Abendessen zu Hause funktioniert, wenn es ein Gericht ist, das ihr nie macht, nicht die Nudeln vom Dienstag.",
@@ -30,7 +30,7 @@ const article: BlogArticleData = {
 <li><strong>Eine Idee:</strong> vorher beschlossen, von einem von euch, abwechselnd. Das Essen vor dem Fernseher ist keine Idee, es ist das Fehlen einer Idee.</li>
 <li><strong>Kein Bildschirm:</strong> die Handys im Schlafzimmer, der Fernseher aus, außer der Film ist die Idee. Ein eingeschalteter Bildschirm im Raum zieht die Aufmerksamkeit, auch wenn niemand hinschaut.</li>
 </ul>
-<p>Es ist dieselbe Logik wie bei einem Date draußen: geplant, zu zweit, anders. Der Artikel über <a href="/de/blog/date-ideen-fuer-paare/">Date-Ideen für Paare</a> erklärt mit Zahlen, warum das funktioniert. Zu Hause ist es nur leichter zu schummeln, daher die Regeln.</p>`,
+<p>Es ist dieselbe Logik wie bei <a href="/de/blog/date-ideen-fuer-paare/">einem Date draußen</a>: geplant, zu zweit, anders. Zu Hause ist es nur leichter zu schummeln, daher die Regeln.</p>`,
     },
     {
       id: "die-abendessen",
@@ -46,13 +46,13 @@ const article: BlogArticleData = {
     {
       id: "die-spiele",
       title: "Fünf Spieleabende zu zweit",
-      content: `<p>Das ist die wirksamste Kategorie, um über etwas anderes als Kinder und Einkäufe zu reden. Ein Spiel gibt einen Grund, Fragen zu stellen, die man nicht mehr stellt.</p>
+      content: `<p>Das ist die wirksamste Kategorie, um über etwas anderes als Kinder und Einkäufe zu reden. Ein Spiel gibt einen Grund, <a href="/de/fragen-fuer-paare/">Fragen zu stellen, die man nicht mehr stellt</a>.</p>
 <ul>
-<li><strong>Die Fragen:</strong> eine Liste, und ihr antwortet abwechselnd. Die <a href="/de/fragen-fuer-paare/">Fragen für Paare</a> geben mehr als hundert, nach Themen, von leicht bis ernst.</li>
-<li><strong>„Ich hab noch nie“:</strong> Ihr hebt die Hand, wenn ihr es schon getan habt, und erzählt. Nach zehn Jahren lernt ihr noch Dinge. Die Seite hat <a href="/de/ich-hab-noch-nie-paar-spiel/">ein „Ich hab noch nie“ für zwei</a>, mit fertigen Sätzen.</li>
-<li><strong>Wahrheit oder Pflicht:</strong> die Erwachsenenversion, bei der die Aufgaben im Wohnzimmer stattfinden und die Wahrheiten zählen. Das <a href="/de/wahrheit-oder-pflicht-paar/">Wahrheit-oder-Pflicht-Spiel für zwei</a> zieht die Karten für euch.</li>
+<li><strong>Die Fragen:</strong> eine Liste, und ihr antwortet abwechselnd.</li>
+<li><strong>„Ich hab noch nie“:</strong> Ihr hebt <a href="/de/ich-hab-noch-nie-paar-spiel/">die Hand, wenn ihr es schon getan habt</a>, und erzählt. Nach zehn Jahren lernt ihr noch Dinge.</li>
+<li><strong>Wahrheit oder Pflicht:</strong> <a href="/de/wahrheit-oder-pflicht-paar/">die Erwachsenenversion</a>, bei der die Aufgaben im Wohnzimmer stattfinden und die Wahrheiten zählen.</li>
 <li><strong>Das Brettspiel für zwei:</strong> ein Spiel für zwei Spieler, nicht ein Spiel für sechs, das zu zweit gespielt wird. Es gibt Dutzende, und ein Spielecafé berät euch.</li>
-<li><strong>Das Quiz übereinander:</strong> „Was ist mein Lieblingsgericht, meine Angst, mein erstes Konzert?“. Wer am meisten danebenliegt, spült eine Woche. Die Spiele der Seite sind dafür gemacht, und die Übersicht der <a href="/de/paarspiele/">Spiele für Paare</a> versammelt sie.</li>
+<li><strong>Das Quiz übereinander:</strong> „Was ist mein Lieblingsgericht, meine Angst, mein erstes Konzert?“. Wer am meisten danebenliegt, spült eine Woche.</li>
 </ul>`,
     },
     {
@@ -84,7 +84,7 @@ const article: BlogArticleData = {
       title: "Wenn die Kinder nebenan schlafen",
       content: `<p>Mit Kindern beginnt der romantische Abend um 21 Uhr und dauert eine Stunde, manchmal weniger. <strong>Das reicht, solange er geplant ist.</strong> Die Falle ist, sich zu sagen, eine Stunde lohne sich nicht, und sie mit den Handys auf dem Sofa zu verbringen. Eine Stunde Wohnzimmerpicknick, Fragen oder Massage ist mehr wert als drei Stunden Serie.</p>
 <p>Zwei Dinge helfen: tagsüber vorbereiten (die Tischdecke, das Spiel, die Kerze), und den Kindern sagen, dass es der Abend der Eltern ist, sobald sie alt genug sind, es zu verstehen. Sie lernen nebenbei, dass ihre Eltern ein Paar sind, und das beruhigt sie mehr, als es sie kränkt.</p>
-<p>Und wenn du beim Suchen einer Idee merkst, dass du gar nicht mehr so viel Lust hast, den Abend zusammen zu verbringen, ist das kein Abendproblem. Der Leitfaden über <a href="/de/blog/liebe-neu-entfachen/">die Liebe in der Beziehung neu entfachen</a> fängt damit an, und die Seite bietet eine <a href="/de/beziehungsanalyse/" data-bilan-src="article-flamme">Beziehungsanalyse mit hundert Fragen, jeder auf seinem eigenen Handy</a>, um zu sehen, wo ihr steht, ohne das Gespräch anfangen zu müssen.</p>
+<p>Und wenn du beim Suchen einer Idee merkst, dass du <a href="/de/blog/liebe-neu-entfachen/">gar nicht mehr so viel Lust hast</a>, den Abend zusammen zu verbringen, ist das kein Abendproblem.</p>
 <a href="/de/blog/liebe-neu-entfachen/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Die Liebe neu entfachen: was in der Beziehung wirkt, und womit ihr anfangt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

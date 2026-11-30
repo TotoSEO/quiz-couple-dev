@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "la-guia",
       title: "La guía, artículo por artículo",
-      content: `<p>Esta página repasa todo el tema. Cada punto tiene además su propio artículo, más detallado, por si quieres ir directamente a lo que te interesa:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/es/blog/como-es-una-terapia-de-pareja/">Cómo es una terapia de pareja, sesión a sesión</a></li>
 <li><a href="/es/blog/terapia-de-pareja-precio/">El precio de una sesión, y qué se puede cubrir</a></li>
 <li><a href="/es/blog/cuando-ir-a-terapia-de-pareja/">Cuándo ir: las señales de que es el momento</a></li>

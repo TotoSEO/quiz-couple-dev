@@ -26,14 +26,14 @@ const article: BlogArticleData = {
       title: "Why desire fades when you settle down",
       content: `<p>At the start, you see each other twice a week, you get ready, you miss each other in between. Then you live together, you see each other in pyjamas, you share the bathroom, you talk about the washing machine. <strong>Everything that makes a couple secure takes away a bit of what made the desire</strong>: distance, mystery, effort.</p>
 <p>Therapist Esther Perel, who wrote the reference book on the subject, sums it up in one idea: love wants closeness, desire wants a bit of space. We desire what we don't completely possess, what we see from afar, what escapes us a little. In a couple where everything is shared, the accounts, the bed, the chores, the kids, there isn't much left to desire, unless you recreate space on purpose.</p>
-<p>And then there's tiredness, the kids, work, the phone in bed, the body changing, and sometimes a reproach never spoken. Desire is the first thing to go out when a relationship is going badly, long before people notice. That's why the guide on <a href="/en/blog/rekindle-the-spark-in-your-relationship/">how to rekindle the spark in your relationship</a> doesn't start with the bedroom.</p>`,
+<p>And then there's tiredness, the kids, work, the phone in bed, the body changing, and sometimes a reproach never spoken. Desire is <a href="/en/blog/rekindle-the-spark-in-your-relationship/">the first thing to go out</a> when a relationship is going badly, long before people notice.</p>`,
     },
     {
       id: "what-the-studies-say",
       title: "What the studies say, and why it's reassuring",
       content: `<p>Two things to know, because they take a lot of pressure off.</p>
 <p>The first: <strong>no need to break records</strong>. In 2016, researchers at the University of Toronto analysed the answers of more than 30,000 Americans over twenty years. Happiness in the relationship rose with how often couples had sex up to once a week, and didn't rise at all beyond that. Once a week is enough; the problem is when the months go by.</p>
-<p>The second: <strong>wanting different things is the norm</strong>, not the exception. In most couples, one wants it more than the other, and that changes with the years, the kids, work. The studies on the subject find that it's not the gap that damages the relationship, it's how you talk about it: with reproaches, it wears; with curiosity, it gets sorted. If you want to know where you stand, as a couple and without embarrassment, the site has <a href="/en/sexual-compatibility-test/">a sexual compatibility test in twenty questions</a>, which each takes separately before comparing.</p>
+<p>The second: <strong><a href="/en/sexual-compatibility-test/">wanting different things</a> is the norm</strong>, not the exception. In most couples, one wants it more than the other, and that changes with the years, the kids, work. The studies on the subject find that it's not the gap that damages the relationship, it's how you talk about it: with reproaches, it wears; with curiosity, it gets sorted.</p>
 <div class="blog-chiffres">
 <p class="blog-chiffres-titre">Desire in numbers</p>
 <ul class="blog-chiffres-grille">
@@ -62,9 +62,9 @@ const article: BlogArticleData = {
       title: "Games, to talk about it while laughing",
       content: `<p>The hardest part isn't wanting things, it's saying them. Saying what you'd like, what you enjoy, what you enjoy less, without offending and without blushing. Games are there for that: they give an excuse to ask questions you'd never ask cold.</p>
 <ul>
-<li><strong>The naughty quiz:</strong> each guesses what the other would answer, and you compare. The site has <a href="/en/spicy-couple-quiz/">a naughty quiz to play as a couple</a>, which stays funny and gets you talking.</li>
-<li><strong>Truth or dare, adult version:</strong> the truths count more than the dares. The <a href="/en/dirty-truth-or-dare-couples/">truth or dare game for couples</a> has its spicier version, to be dosed.</li>
-<li><strong>The intimate questions:</strong> a list, an evening, and you answer in turns. The <a href="/en/blog/intimate-questions-for-couples/">intimate questions for couples</a> give you where to start.</li>
+<li><strong>The naughty quiz:</strong> <a href="/en/spicy-couple-quiz/">each guesses what the other would answer</a>, and you compare.</li>
+<li><strong>Truth or dare, <a href="/en/dirty-truth-or-dare-couples/">adult version</a>:</strong> the truths count more than the dares.</li>
+<li><strong><a href="/en/blog/intimate-questions-for-couples/">The intimate questions</a>:</strong> a list, an evening, and you answer in turns.</li>
 <li><strong>"Would you rather":</strong> light, but it reveals wishes you wouldn't have guessed.</li>
 <li><strong>The three-column list:</strong> each writes, alone, what they love, what they'd like to try, and what they don't want. You swap sheets. It's the simplest game, and the one that teaches the most.</li>
 </ul>`,
@@ -84,7 +84,7 @@ const article: BlogArticleData = {
       id: "what-doesnt-work",
       title: "What doesn't work, and when it's deeper",
       content: `<p>What doesn't work: pressure ("we should..."), reproaches, comparing with before or with others, and accessories bought to replace a conversation. Desire flees anything that looks like an obligation.</p>
-<p>And sometimes it doesn't come back because something else is blocking: a grudge, a sharing of chores that exhausts one of you, an argument that keeps coming back, a reproach never spoken. <strong>You don't get desire back for someone you resent.</strong> In that case, the subject isn't the bedroom, and you have to start with what's upsetting you. The site offers a <a href="/en/relationship-assessment/" data-bilan-src="article-flamme">relationship assessment of a hundred questions, each on your own phone</a>, whose report has an area on intimacy, but also on daily life, arguments and trust: that's often where the answer is. And if the conversation doesn't get through between the two of you, <a href="/en/blog/couples-therapy/">couples therapy</a> is made for that, far more often than people think.</p>
+<p>And sometimes it doesn't come back because something else is blocking: a grudge, a sharing of chores that exhausts one of you, an argument that keeps coming back, a reproach never spoken. <strong>You don't get desire back for someone you resent.</strong> In that case, the subject isn't the bedroom, and you have to start with <a href="/en/relationship-assessment/" data-bilan-src="article-flamme">what's upsetting you</a>. And if the conversation doesn't get through between the two of you, it's time to <a href="/en/blog/couples-therapy/">get help</a>.</p>
 <a href="/en/blog/rekindle-the-spark-in-your-relationship/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">How to rekindle the spark in your relationship: what works, and where to start</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

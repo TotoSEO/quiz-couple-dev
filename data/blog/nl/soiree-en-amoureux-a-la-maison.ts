@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Een romantische avond thuis is niet de bank van elke avond. Drie regels, en vijfentwintig ideeën: diners, spellen, ontspanning, creatieve avonden, ook als de kinderen ernaast slapen.",
   introduction: `<p>Een romantische avond thuis is alles behalve de bank, de serie en de telefoons. <strong>Het verschil met een gewone avond is een begintijd, een idee, en geen scherm.</strong> Met die drie regels wordt de woonkamer een plek waar iets gebeurt.</p>
-<p>Hier zijn de regels, en dan vijfentwintig ideeën: diners, spellen voor twee, ontspanningsavonden en creatieve avonden, ook als de kinderen in de kamer ernaast slapen.</p>`,
+<p>Hier zijn de regels, en dan vijfentwintig ideeën: diners, <a href="/nl/spelletjes-voor-koppels/">spellen voor twee</a>, ontspanningsavonden en creatieve avonden, ook als de kinderen in de kamer ernaast slapen.</p>`,
   quickSummary: [
     "Wat van een avond een avondje maakt: een afgesproken begintijd, een gekozen idee, en de telefoons in een andere kamer.",
     "Het diner thuis werkt als het een maaltijd is die jullie nooit maken, niet de pasta van dinsdag.",
@@ -30,7 +30,7 @@ const article: BlogArticleData = {
 <li><strong>Een idee:</strong> van tevoren bedacht, door een van de twee, om de beurt. Eten op de bank is geen idee, het is het ontbreken van een idee.</li>
 <li><strong>Geen scherm:</strong> de telefoons in de slaapkamer, de tv uit, tenzij de film het idee is. Een scherm dat aanstaat in de kamer trekt de aandacht, ook als je er niet naar kijkt.</li>
 </ul>
-<p>Het is dezelfde logica als bij een date buiten de deur: gepland, met z'n tweeën, anders. Het artikel met <a href="/nl/blog/date-ideeen-voor-koppels/">date-ideeën voor koppels</a> legt uit waarom het werkt, met cijfers erbij. Thuis is het alleen makkelijker om vals te spelen, vandaar de regels.</p>`,
+<p>Het is dezelfde logica als bij <a href="/nl/blog/date-ideeen-voor-koppels/">een date buiten de deur</a>: gepland, met z'n tweeën, anders. Thuis is het alleen makkelijker om vals te spelen, vandaar de regels.</p>`,
     },
     {
       id: "de-diners",
@@ -46,13 +46,13 @@ const article: BlogArticleData = {
     {
       id: "de-spellen",
       title: "Vijf spelavonden voor twee",
-      content: `<p>Dit is de meest effectieve categorie om over iets anders te praten dan de kinderen en de boodschappen. Een spel geeft een reden om vragen te stellen die je niet meer stelt.</p>
+      content: `<p>Dit is de meest effectieve categorie om over iets anders te praten dan de kinderen en de boodschappen. Een spel geeft een reden om <a href="/nl/vragen-voor-koppels/">vragen te stellen die je niet meer stelt</a>.</p>
 <ul>
-<li><strong>De vragen:</strong> een lijst, en je beantwoordt ze om de beurt. De <a href="/nl/vragen-voor-koppels/">vragen voor koppels</a> geven er meer dan honderd, per thema, van licht tot serieus.</li>
-<li><strong>Het ‘ik heb nog nooit’:</strong> je steekt je hand op als je het al gedaan hebt, en je vertelt. Je leert dingen na tien jaar. De site heeft <a href="/nl/ik-heb-nog-nooit-vragen/">een ‘ik heb nog nooit’ voor twee</a>, met de zinnen klaar.</li>
-<li><strong>Doen of durven:</strong> de volwassen versie, waarbij de opdrachten in de woonkamer gebeuren en de waarheden tellen. Het <a href="/nl/waarheid-of-durven-koppels/">doen-of-durven-spel voor twee</a> trekt de kaarten voor jullie.</li>
+<li><strong>De vragen:</strong> een lijst, en je beantwoordt ze om de beurt.</li>
+<li><strong>Het ‘ik heb nog nooit’:</strong> je steekt je hand op <a href="/nl/ik-heb-nog-nooit-vragen/">als je het al gedaan hebt</a>, en je vertelt. Je leert dingen na tien jaar.</li>
+<li><strong>Doen of durven:</strong> <a href="/nl/waarheid-of-durven-koppels/">de volwassen versie</a>, waarbij de opdrachten in de woonkamer gebeuren en de waarheden tellen.</li>
 <li><strong>Het bordspel voor twee:</strong> een spel voor twee spelers, geen spel voor zes dat je met z'n tweeën speelt. Er zijn er tientallen, en een spellencafé adviseert je graag.</li>
-<li><strong>De quiz over de ander:</strong> ‘wat is mijn lievelingsgerecht, mijn angst, mijn eerste concert?’. Wie de meeste fouten maakt, doet een week de afwas. De spellen van de site zijn daarvoor gemaakt, en de pagina met <a href="/nl/spelletjes-voor-koppels/">spelletjes voor koppels</a> verzamelt ze.</li>
+<li><strong>De quiz over de ander:</strong> ‘wat is mijn lievelingsgerecht, mijn angst, mijn eerste concert?’. Wie de meeste fouten maakt, doet een week de afwas.</li>
 </ul>`,
     },
     {
@@ -84,7 +84,7 @@ const article: BlogArticleData = {
       title: "Als de kinderen ernaast slapen",
       content: `<p>Met kinderen begint de romantische avond om 21 uur en duurt hij een uur, soms minder. <strong>Dat is genoeg, als hij maar gepland is.</strong> De valkuil is denken dat een uur de moeite niet waard is en het op de bank met de telefoons doorbrengen. Een uur picknick in de woonkamer, vragen, of massage is meer waard dan drie uur serie.</p>
 <p>Twee dingen helpen: overdag voorbereiden (het tafelkleed, het spel, de kaars), en de kinderen vertellen dat het de avond van de ouders is, zodra ze oud genoeg zijn om het te begrijpen. Ze leren meteen dat hun ouders een stel zijn, en dat stelt ze meer gerust dan dat het ze stoort.</p>
-<p>En als je, terwijl je een idee zoekt, merkt dat je niet veel zin meer hebt om de avond samen door te brengen, dan is het geen avondprobleem. De gids over <a href="/nl/blog/de-vonk-terug-in-je-relatie/">hoe je de vonk terug in je relatie krijgt</a> begint daar, en de site biedt een <a href="/nl/relatiecheck/" data-bilan-src="article-flamme">relatiecheck met honderd vragen, ieder op de eigen telefoon</a>, om te zien waar jullie staan zonder het gesprek te hoeven beginnen.</p>
+<p>En als je, terwijl je een idee zoekt, merkt dat je <a href="/nl/blog/de-vonk-terug-in-je-relatie/">niet veel zin meer hebt</a> om de avond samen door te brengen, dan is het geen avondprobleem.</p>
 <a href="/nl/blog/de-vonk-terug-in-je-relatie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">De vonk terug in je relatie: wat werkt, en waar je begint</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

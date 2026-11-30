@@ -25,7 +25,7 @@ const article: BlogArticleData = {
       id: "de-50-kilometerregel",
       title: "De 50-kilometerregel",
       content: `<p>Wie aan een romantisch weekend denkt, denkt aan Parijs, Lissabon, een hotel met uitzicht. En omdat dat 600 euro kost, ga je nooit. <strong>Op minder dan 50 kilometer van jullie huis ligt een dorp, een bos, een meer, een middelgrote stad waar jullie nooit geslapen hebben</strong>, en daar een nacht slapen doet precies hetzelfde: je wordt ergens anders wakker, zonder to-dolijst, met de hele dag voor je.</p>
-<p>Het is ook wat het weekend mogelijk maakt. Geen trein die je drie maanden van tevoren moet boeken, geen koffer: een rugzak, de auto of de stoptrein, en zaterdagochtend vertrek je. De koppels die vaak weggaan zijn niet de koppels met het meeste geld, het zijn de koppels die gestopt zijn met wachten op de vakantie. Dat is het hele principe van de gids over <a href="/nl/blog/de-vonk-terug-in-je-relatie/">hoe je de vonk terug in je relatie krijgt</a>: regelmatig iets nieuws, in plaats van elke drie jaar een grote reis.</p>`,
+<p>Het is ook wat het weekend mogelijk maakt. Geen trein die je drie maanden van tevoren moet boeken, geen koffer: een rugzak, de auto of de stoptrein, en zaterdagochtend vertrek je. De koppels die vaak weggaan zijn niet de koppels met het meeste geld, het zijn de koppels die gestopt zijn met wachten op de vakantie.</p>`,
     },
     {
       id: "goedkoop-slapen",
@@ -71,7 +71,7 @@ const article: BlogArticleData = {
 <p><strong>Winter:</strong></p>
 <ul>
 <li>Een kerstmarkt in een stad op een uur rijden, met een nacht ter plekke om van de avond te genieten.</li>
-<li>Een dorp in de Eifel of de Ardennen zonder skiën: sleeën, sneeuwschoenen, en de open haard van het pension. Het artikel over <a href="/nl/blog/winteractiviteiten-voor-koppels/">winteractiviteiten voor koppels</a> geeft er nog dertig.</li>
+<li>Een dorp <a href="/nl/blog/winteractiviteiten-voor-koppels/">in de Eifel of de Ardennen zonder skiën</a>: sleeën, sneeuwschoenen, en de open haard van het pension.</li>
 <li>Een wellnessweekend in een landhotel, buiten de schoolvakanties, als de prijzen dalen.</li>
 <li>Een grote stad in de regen, met een museum 's ochtends, een bioscoop 's middags en een goed restaurant 's avonds.</li>
 <li>Een nacht op een boerderij met gastenkamers, avondeten inbegrepen en de dieren 's ochtends.</li>
@@ -96,8 +96,8 @@ const article: BlogArticleData = {
       id: "een-nacht-is-genoeg",
       title: "Waarom één nacht genoeg is",
       content: `<p>Je denkt dat je minstens drie dagen nodig hebt om ‘los te komen’. Voor een koppel klopt dat niet. Wat werkt, is ergens anders wakker worden, zonder taken, met tijd. <strong>Dat gebeurt al vanaf de eerste nacht.</strong> Zaterdag om 10 uur weg, zondag om 18 uur terug, en jullie hebben twee hele dagen voor elkaar gehad.</p>
-<p>Eén nacht heeft nog een voordeel: je kunt het volgende maand opnieuw doen. Eén weekend per maand voor 150 euro is meer waard dan één week per jaar voor 1 500, omdat het de regelmatige terugkeer van het nieuwe is die de vonk levend houdt, niet de grote klap. En als jullie er moeilijk uitkomen waarheen, omdat de een naar zee wil en de ander naar de bergen: wissel af. Deze maand kies jij, volgende maand de ander, en niemand discussieert. Voor de warme maanden hebben de <a href="/nl/blog/zomeruitjes-voor-koppels/">zomeractiviteiten voor koppels</a> ook hun lijst.</p>
-<p>Een laatste woord: het weekend is geen medicijn. Als jullie weggaan om iets te ‘repareren’, komen jullie met hetzelfde probleem in de koffer terug. Ga weg om het fijn te hebben. En als het het probleem is dat eerst bekeken moet worden, biedt de site een <a href="/nl/relatiecheck/" data-bilan-src="article-flamme">relatiecheck met honderd vragen, ieder op de eigen telefoon</a>, die zegt waar het vastloopt voordat je boekt.</p>
+<p>Eén nacht heeft nog een voordeel: je kunt het volgende maand opnieuw doen. Eén weekend per maand voor 150 euro is meer waard dan één week per jaar voor 1 500, omdat het de regelmatige terugkeer van het nieuwe is die <a href="/nl/blog/de-vonk-terug-in-je-relatie/">de vonk levend houdt</a>, niet de grote klap. En als jullie er moeilijk uitkomen waarheen, omdat de een naar zee wil en de ander naar de bergen: wissel af. Deze maand kies jij, volgende maand de ander, en niemand discussieert.</p>
+<p>Een laatste woord: het weekend is geen medicijn. Als jullie weggaan om iets te ‘repareren’, komen jullie met hetzelfde probleem in de koffer terug. Ga weg om het fijn te hebben.</p>
 <a href="/nl/blog/de-vonk-terug-in-je-relatie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">De vonk terug in je relatie: wat werkt, en waar je begint</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

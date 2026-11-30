@@ -26,7 +26,7 @@ const article: BlogArticleData = {
       title: "Pourquoi les rituels comptent plus que les surprises",
       content: `<p>John Gottman observe des couples depuis quarante ans dans son laboratoire de Seattle, et il a fini par prédire, en regardant un couple quinze minutes, s'il serait encore ensemble six ans plus tard. Ce qu'il regarde, ce ne sont pas les vacances ni les cadeaux. Ce sont les petits moments : <strong>est-ce que les deux se tournent l'un vers l'autre, plusieurs fois par jour, pour un rien ?</strong> Un café apporté, une remarque sur la météo, un regard quand l'autre parle. Les couples qui tenaient répondaient à ces petits appels 86 fois sur 100. Ceux qui se séparaient, 33 fois sur 100.</p>
 <p>Les rituels, c'est la façon de garantir ces moments. Gottman les appelle les rituels de connexion, et il les recommande à tous les couples qu'il reçoit : des choses qui reviennent à heure fixe, et qui obligent à se regarder. Une revue de cinquante ans de recherches sur les routines et les rituels familiaux, publiée en 2002 par la psychologue Barbara Fiese, va dans le même sens : les familles qui ont des rituels, repas, fêtes, habitudes du soir, ont des couples plus satisfaits et des enfants qui vont mieux.</p>
-<p>Et il y a une raison plus simple. Une surprise, c'est une fois. Un rituel, c'est trois cents fois par an. À la fin de l'année, ce sont les trois cents fois qui ont fait le couple. C'est pour ça que le dossier sur <a href="/blog/raviver-la-flamme-dans-son-couple/">la façon de raviver la flamme dans son couple</a> les met avant les grands gestes.</p>`,
+<p>Et il y a une raison plus simple. Une surprise, c'est une fois. Un rituel, c'est trois cents fois par an. À la fin de l'année, ce sont les trois cents fois qui ont fait le couple.</p>`,
     },
     {
       id: "au-reveil",
@@ -66,7 +66,7 @@ const article: BlogArticleData = {
       id: "la-semaine",
       title: "Cinq rituels de la semaine",
       content: `<ul>
-<li><strong>Le rendez-vous hebdomadaire :</strong> un soir fixe, bloqué, à deux, dehors ou dedans. Les couples qui le tiennent ont environ trois fois et demie plus de chances de se dire très heureux ensemble, d'après une étude sur plus de 1 600 couples mariés. Les <a href="/blog/idees-de-rendez-vous-amoureux/">idées de rendez-vous amoureux</a> sont là pour les semaines sans idée.</li>
+<li><strong><a href="/blog/idees-de-rendez-vous-amoureux/">Le rendez-vous hebdomadaire</a> :</strong> un soir fixe, bloqué, à deux, dehors ou dedans. Les couples qui le tiennent ont environ trois fois et demie plus de chances de se dire très heureux ensemble, d'après une étude sur plus de 1 600 couples mariés.</li>
 <li><strong>La balade du dimanche :</strong> le même chemin ou un nouveau, mais chaque dimanche, qu'il pleuve ou pas.</li>
 <li><strong>Le point du dimanche soir :</strong> dix minutes avec l'agenda : qui fait quoi cette semaine, les enfants, les soirées. Ça évite les « tu ne m'avais pas dit ».</li>
 <li><strong>Le soir chacun de son côté :</strong> un soir par semaine avec ses amis, son sport, ou seul. Ça donne de quoi se raconter.</li>
@@ -78,7 +78,7 @@ const article: BlogArticleData = {
       title: "Cinq rituels de l'année",
       content: `<ul>
 <li><strong>L'anniversaire de rencontre :</strong> fêté chaque année, même sans cadeau, en retournant à l'endroit du début quand c'est possible.</li>
-<li><strong>Les noces :</strong> chaque année de mariage a son nom, coton, cuir, bois, et un cadeau qui va avec. <a href="/compteur-de-couple/">Le compteur de votre vie à deux</a> donne les prochaines dates à fêter, noces comprises.</li>
+<li><strong>Les noces :</strong> <a href="/noces-de-mariage/">chaque année de mariage a son nom</a>, coton, cuir, bois, et un cadeau qui va avec.</li>
 <li><strong>Le week-end de janvier :</strong> une nuit ailleurs, chaque année au même mois, pour parler de l'année qui vient.</li>
 <li><strong>La lettre annuelle :</strong> chacun écrit à l'autre une fois par an, au Nouvel An ou à l'anniversaire, et on garde les lettres dans une boîte.</li>
 <li><strong>La photo au même endroit :</strong> chaque année, la même pose devant la même porte ou le même arbre. Au bout de dix ans, c'est un trésor.</li>
@@ -88,13 +88,13 @@ const article: BlogArticleData = {
       id: "rituel-ou-routine",
       title: "Rituel ou routine : la différence",
       content: `<p>Le café du matin peut être un rituel ou une routine. C'est le même café. <strong>La différence, c'est qu'un rituel est choisi et qu'une routine est subie.</strong> Le rituel, on y tient, on le protège, on s'en veut quand on le saute. La routine, on la fait sans y penser, et on ne sait plus pourquoi.</p>
-<p>Un rituel devient routine quand on arrête de le regarder : le café ensemble mais chacun sur son téléphone, la balade du dimanche en silence, le dîner devant la télé. Le remède n'est pas de supprimer le rituel, c'est d'y remettre de l'attention, et parfois de le changer un peu : un autre chemin, une autre question, une autre table. L'article sur <a href="/blog/routine-dans-le-couple/">la routine dans le couple</a> raconte comment la reconnaître et en sortir sans tout casser.</p>`,
+<p><a href="/blog/routine-dans-le-couple/">Un rituel devient routine</a> quand on arrête de le regarder : le café ensemble mais chacun sur son téléphone, la balade du dimanche en silence, le dîner devant la télé. Le remède n'est pas de supprimer le rituel, c'est d'y remettre de l'attention, et parfois de le changer un peu : un autre chemin, une autre question, une autre table.</p>`,
     },
     {
       id: "creer-le-votre",
       title: "Comment créer le vôtre",
       content: `<p>Ne prends pas les trente. Prends-en trois : un du matin, un du soir, un de la semaine. Fais-les un mois. Ceux qui tiennent deviennent les vôtres ; ceux qui tombent n'étaient pas faits pour vous.</p>
-<p>Et choisissez-les à deux. Un rituel imposé par l'un des deux devient une corvée pour l'autre. Le mieux est de demander : « qu'est-ce qui te manque dans nos journées ? ». La réponse est souvent un rituel qui existait au début et qui a disparu sans que personne ne décide. Si vous voulez voir plus largement où vous en êtes, sur le temps à deux comme sur le reste, le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-flamme">évaluation de couple en cent questions, chacun sur son téléphone</a>, dont le rapport a un domaine entier sur le temps que vous passez ensemble.</p>
+<p>Et choisissez-les à deux. Un rituel imposé par l'un des deux devient une corvée pour l'autre. Le mieux est de demander : « qu'est-ce qui te manque dans nos journées ? ». La réponse est souvent un rituel qui existait au début et qui a disparu sans que personne ne décide.</p>
 <a href="/blog/raviver-la-flamme-dans-son-couple/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Raviver la flamme dans son couple : ce qui marche, et par où commencer</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

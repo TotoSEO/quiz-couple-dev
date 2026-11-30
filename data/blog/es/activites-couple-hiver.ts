@@ -41,9 +41,9 @@ const article: BlogArticleData = {
     {
       id: "dentro",
       title: "Diez planes dentro, sin pantallas",
-      content: `<p>El invierno es la estación de las noches en casa, y ahí es donde espera la rutina. La trampa no es quedarse dentro, es no hacer nada ahí. Una noche con una idea vale por diez noches de serie, y <a href="/es/blog/noche-romantica-en-casa/">la noche romántica en casa</a> tiene sus reglas y sus veinticinco ideas. Aquí van diez hechas para el invierno:</p>
+      content: `<p>El invierno es la estación de <a href="/es/blog/noche-romantica-en-casa/">las noches en casa</a>, y ahí es donde <a href="/es/blog/reavivar-la-llama-en-pareja/">espera la rutina</a>. La trampa no es quedarse dentro, es no hacer nada ahí. Una noche con una idea vale por diez noches de serie. Aquí van diez hechas para el invierno:</p>
 <ul>
-<li><strong>La noche de juegos:</strong> un juego de mesa para dos, o los juegos de la web: <a href="/es/quien-de-los-dos-pareja/">el « quién de los dos » en el que cada uno vota en secreto</a> hace reír y hablar durante una hora.</li>
+<li><strong>La noche de juegos:</strong> un juego de mesa para dos, o <a href="/es/quien-de-los-dos-pareja/">preguntas en las que cada uno vota en secreto</a>, que hacen reír y hablar durante una hora.</li>
 <li><strong>La cocina lenta:</strong> un guiso que se hace tres horas, un pan, una bollería. Se cocina a dos, y la casa huele bien.</li>
 <li><strong>El puzle de mil piezas:</strong> en la mesa del salón durante tres semanas, diez minutos cada noche.</li>
 <li><strong>Los proyectos del año:</strong> una hoja, las vacaciones, las obras, las ganas de cada uno. El invierno está hecho para eso.</li>
@@ -85,7 +85,7 @@ const article: BlogArticleData = {
       title: "El invierno, el ánimo, y la pareja",
       content: `<p>Hay una razón por la que las parejas discuten más en enero que en junio, y no está en la pareja: es la luz. <strong>La falta de día pesa en el humor de buena parte de la gente</strong>, un poco en la mayoría, mucho en algunos, y una pareja cansada, irritable, sin ganas de nada, a menudo no es un problema de relación, es febrero.</p>
 <p>Lo que ayuda, según los médicos: salir a mediodía, aunque sean diez minutos, cuando hay luz; moverse, mejor al aire libre; y mantener un ritmo de sueño. A dos, eso se convierte en un paseo a mediodía cuando se puede, una caminata el fin de semana, y noches que no acaban a la una delante de una pantalla.</p>
-<p>Y si el invierno dura varias estaciones, si las pocas ganas no se van en primavera, ya no es el invierno. Es el momento de mirar a la pareja de frente: la guía sobre <a href="/es/blog/reavivar-la-llama-en-pareja/">cómo reavivar la llama en pareja</a> empieza por ahí, y la web propone una <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-flamme">evaluación de pareja de cien preguntas, cada uno en su teléfono</a>, para ver en qué punto estáis sin esperar a junio. Cuando vuelva el buen tiempo, las <a href="/es/blog/actividades-en-pareja-verano/">actividades en pareja en verano</a> toman el relevo.</p>
+<p>Y si el invierno dura varias estaciones, si las pocas ganas no se van en primavera, ya no es el invierno. Es el momento de <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-flamme">mirar a la pareja de frente</a>.</p>
 <a href="/es/blog/reavivar-la-llama-en-pareja/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Reavivar la llama en pareja: lo que funciona, y por dónde empezar</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

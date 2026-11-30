@@ -41,9 +41,9 @@ const article: BlogArticleData = {
     {
       id: "dedans",
       title: "Dix activités dedans, sans écran",
-      content: `<p>L'hiver est la saison des soirées à la maison, et c'est là que la routine attend. Le piège n'est pas de rester dedans, c'est de ne rien y faire. Une soirée avec une idée vaut dix soirées de série, et <a href="/blog/soiree-en-amoureux-a-la-maison/">la soirée en amoureux à la maison</a> a ses règles et ses vingt-cinq idées. En voici dix faites pour l'hiver :</p>
+      content: `<p>L'hiver est la saison <a href="/blog/soiree-en-amoureux-a-la-maison/">des soirées à la maison</a>, et c'est là que <a href="/blog/raviver-la-flamme-dans-son-couple/">la routine attend</a>. Le piège n'est pas de rester dedans, c'est de ne rien y faire. Une soirée avec une idée vaut dix soirées de série. En voici dix faites pour l'hiver :</p>
 <ul>
-<li><strong>La soirée jeux :</strong> un jeu de société à deux, ou les jeux du site : <a href="/qui-de-nous-deux/">le « qui de nous deux » où chacun vote en secret</a> fait rire et parler pendant une heure.</li>
+<li><strong>La soirée jeux :</strong> un jeu de société à deux, ou <a href="/qui-de-nous-deux/">des questions où chacun vote en secret</a>, qui font rire et parler pendant une heure.</li>
 <li><strong>La cuisine lente :</strong> un plat qui mijote trois heures, un pain, une brioche. On cuisine à deux, et la maison sent bon.</li>
 <li><strong>Le puzzle de mille pièces :</strong> sur la table du salon pendant trois semaines, dix minutes chaque soir.</li>
 <li><strong>Les projets de l'année :</strong> une feuille, les vacances, les travaux, les envies de chacun. L'hiver est fait pour ça.</li>
@@ -85,7 +85,7 @@ const article: BlogArticleData = {
       title: "L'hiver, le moral, et le couple",
       content: `<p>Il y a une raison pour laquelle les couples se disputent plus en janvier qu'en juin, et elle n'est pas dans le couple : c'est la lumière. <strong>Le manque de jour pèse sur l'humeur d'une bonne partie des gens</strong>, un peu pour la plupart, beaucoup pour certains, et un partenaire fatigué, irritable, qui n'a envie de rien, ce n'est souvent pas un problème de couple, c'est février.</p>
 <p>Ce qui aide, d'après les médecins : sortir le midi, même dix minutes, quand il y a du jour ; bouger, dehors de préférence ; et garder un rythme de sommeil. À deux, ça devient une balade du midi quand c'est possible, une marche le week-end, et des soirées qui ne finissent pas à 1 h devant un écran.</p>
-<p>Et si l'hiver dure depuis plusieurs saisons, si l'envie de rien ne s'en va pas au printemps, ce n'est plus l'hiver. C'est le moment de regarder le couple en face : le dossier sur <a href="/blog/raviver-la-flamme-dans-son-couple/">la façon de raviver la flamme dans son couple</a> commence par là, et le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-flamme">évaluation de couple en cent questions, chacun sur son téléphone</a>, pour voir où vous en êtes sans attendre juin. Quand les beaux jours reviennent, les <a href="/blog/activites-couple-ete/">activités de couple en été</a> prennent le relais.</p>
+<p>Et si l'hiver dure depuis plusieurs saisons, si l'envie de rien ne s'en va pas au printemps, ce n'est plus l'hiver. C'est le moment de <a href="/evaluation-de-couple/" data-bilan-src="article-flamme">regarder le couple en face</a>.</p>
 <a href="/blog/raviver-la-flamme-dans-son-couple/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Raviver la flamme dans son couple : ce qui marche, et par où commencer</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

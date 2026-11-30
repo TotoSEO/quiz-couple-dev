@@ -26,7 +26,7 @@ const article: BlogArticleData = {
       title: "Warum Rituale mehr zählen als Überraschungen",
       content: `<p>John Gottman beobachtet seit vierzig Jahren Paare in seinem Labor in Seattle, und am Ende konnte er nach fünfzehn Minuten Beobachtung vorhersagen, ob ein Paar sechs Jahre später noch zusammen sein würde. Was er anschaut, sind nicht Urlaube oder Geschenke. Es sind die kleinen Momente: <strong>Wenden sich die beiden mehrmals am Tag einander zu, für Kleinigkeiten?</strong> Ein gebrachter Kaffee, eine Bemerkung übers Wetter, ein Blick, wenn der andere redet. Die Paare, die hielten, gingen in 86 von 100 Fällen auf diese kleinen Signale ein. Die, die sich trennten, in 33 von 100.</p>
 <p>Rituale sind der Weg, diese Momente zu garantieren. Gottman nennt sie Verbindungsrituale und empfiehlt sie jedem Paar, das er sieht: Dinge, die zu fester Zeit wiederkommen und einen zwingen, sich anzusehen. Ein Überblick über fünfzig Jahre Forschung zu Familienroutinen und -ritualen, 2002 von der Psychologin Barbara Fiese veröffentlicht, weist in dieselbe Richtung: Familien mit Ritualen, Mahlzeiten, Festen, Abendgewohnheiten, haben zufriedenere Paare und Kinder, denen es besser geht.</p>
-<p>Und es gibt einen einfacheren Grund. Eine Überraschung ist einmal. Ein Ritual ist dreihundertmal im Jahr. Am Ende des Jahres sind es die dreihundert Male, die die Beziehung ausgemacht haben. Deshalb stellt der Leitfaden über <a href="/de/blog/liebe-neu-entfachen/">die Liebe in der Beziehung neu entfachen</a> sie vor die großen Gesten.</p>`,
+<p>Und es gibt einen einfacheren Grund. Eine Überraschung ist einmal. Ein Ritual ist dreihundertmal im Jahr. Am Ende des Jahres sind es die dreihundert Male, die die Beziehung ausgemacht haben.</p>`,
     },
     {
       id: "am-morgen",
@@ -66,7 +66,7 @@ const article: BlogArticleData = {
       id: "die-woche",
       title: "Fünf Rituale der Woche",
       content: `<ul>
-<li><strong>Das wöchentliche Date:</strong> ein fester Abend, geblockt, zu zweit, draußen oder drinnen. Paare, die es halten, sagen etwa dreieinhalbmal so oft, dass sie sehr glücklich miteinander sind, laut einer Studie mit mehr als 1 600 Ehepaaren. Die <a href="/de/blog/date-ideen-fuer-paare/">Date-Ideen für Paare</a> sind für die Wochen ohne Idee da.</li>
+<li><strong><a href="/de/blog/date-ideen-fuer-paare/">Das wöchentliche Date</a>:</strong> ein fester Abend, geblockt, zu zweit, draußen oder drinnen. Paare, die es halten, sagen etwa dreieinhalbmal so oft, dass sie sehr glücklich miteinander sind, laut einer Studie mit mehr als 1 600 Ehepaaren.</li>
 <li><strong>Der Sonntagsspaziergang:</strong> derselbe Weg oder ein neuer, aber jeden Sonntag, bei Regen oder nicht.</li>
 <li><strong>Die Sonntagabend-Besprechung:</strong> zehn Minuten mit dem Kalender: Wer macht was diese Woche, die Kinder, die Abende. Das verhindert die „das hast du mir nicht gesagt“.</li>
 <li><strong>Der Abend jeder für sich:</strong> ein Abend pro Woche mit Freunden, beim Sport oder allein. Das gibt Gesprächsstoff.</li>
@@ -78,7 +78,7 @@ const article: BlogArticleData = {
       title: "Fünf Rituale des Jahres",
       content: `<ul>
 <li><strong>Der Jahrestag des Kennenlernens:</strong> jedes Jahr gefeiert, auch ohne Geschenk, wenn möglich mit einer Rückkehr an den Ort des Anfangs.</li>
-<li><strong>Die Hochzeitstage:</strong> Jedes Ehejahr hat seinen Namen, Papier, Baumwolle, Holz, und ein Geschenk, das dazu passt. <a href="/de/beziehungszaehler/">Der Zähler eures Lebens zu zweit</a> gibt die nächsten Daten zum Feiern, Hochzeitstage inklusive.</li>
+<li><strong>Die Hochzeitstage:</strong> <a href="/de/hochzeitstage/">Jedes Ehejahr hat seinen Namen</a>, Papier, Baumwolle, Holz, und ein Geschenk, das dazu passt.</li>
 <li><strong>Das Januar-Wochenende:</strong> eine Nacht woanders, jedes Jahr im selben Monat, um über das kommende Jahr zu reden.</li>
 <li><strong>Der Jahresbrief:</strong> Jeder schreibt dem anderen einmal im Jahr, an Neujahr oder am Jahrestag, und ihr bewahrt die Briefe in einer Kiste auf.</li>
 <li><strong>Das Foto am selben Ort:</strong> jedes Jahr dieselbe Pose vor derselben Tür oder demselben Baum. Nach zehn Jahren ein Schatz.</li>
@@ -88,13 +88,13 @@ const article: BlogArticleData = {
       id: "ritual-oder-routine",
       title: "Ritual oder Routine: der Unterschied",
       content: `<p>Der Morgenkaffee kann ein Ritual oder eine Routine sein. Es ist derselbe Kaffee. <strong>Der Unterschied ist, dass ein Ritual gewählt und eine Routine erduldet wird.</strong> Am Ritual hängt man, man schützt es, man ärgert sich, wenn man es auslässt. Die Routine macht man, ohne nachzudenken, und weiß nicht mehr, warum.</p>
-<p>Ein Ritual wird zur Routine, wenn man aufhört, es anzusehen: der Kaffee zusammen, aber jeder am Handy, der Sonntagsspaziergang schweigend, das Abendessen vor dem Fernseher. Das Heilmittel ist nicht, das Ritual abzuschaffen, sondern wieder Aufmerksamkeit hineinzulegen, und es manchmal ein wenig zu ändern: ein anderer Weg, eine andere Frage, ein anderer Tisch. Der Artikel über <a href="/de/blog/routine-in-der-beziehung/">die Routine in der Beziehung</a> erzählt, wie man sie erkennt und rauskommt, ohne alles zu zerbrechen.</p>`,
+<p><a href="/de/blog/routine-in-der-beziehung/">Ein Ritual wird zur Routine</a>, wenn man aufhört, es anzusehen: der Kaffee zusammen, aber jeder am Handy, der Sonntagsspaziergang schweigend, das Abendessen vor dem Fernseher. Das Heilmittel ist nicht, das Ritual abzuschaffen, sondern wieder Aufmerksamkeit hineinzulegen, und es manchmal ein wenig zu ändern: ein anderer Weg, eine andere Frage, ein anderer Tisch.</p>`,
     },
     {
       id: "eures-schaffen",
       title: "Wie ihr eures schafft",
       content: `<p>Nehmt nicht alle dreißig. Nehmt drei: eins am Morgen, eins am Abend, eins in der Woche. Macht sie einen Monat lang. Die, die halten, werden eure; die, die wegfallen, waren nicht für euch gemacht.</p>
-<p>Und wählt sie zu zweit. Ein Ritual, das einer von beiden auferlegt, wird für den anderen zur Pflicht. Am besten fragt man: „Was fehlt dir in unseren Tagen?“. Die Antwort ist oft ein Ritual, das es am Anfang gab und das verschwunden ist, ohne dass jemand es beschlossen hätte. Wenn ihr umfassender sehen wollt, wo ihr steht, bei der Zeit zu zweit wie beim Rest, bietet die Seite eine <a href="/de/beziehungsanalyse/" data-bilan-src="article-flamme">Beziehungsanalyse mit hundert Fragen, jeder auf seinem eigenen Handy</a>, deren Bericht einen ganzen Bereich über die Zeit hat, die ihr zusammen verbringt.</p>
+<p>Und wählt sie zu zweit. Ein Ritual, das einer von beiden auferlegt, wird für den anderen zur Pflicht. Am besten fragt man: „Was fehlt dir in unseren Tagen?“. Die Antwort ist oft ein Ritual, das es am Anfang gab und das verschwunden ist, ohne dass jemand es beschlossen hätte.</p>
 <a href="/de/blog/liebe-neu-entfachen/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Die Liebe neu entfachen: was in der Beziehung wirkt, und womit ihr anfangt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -25,8 +25,7 @@ const article: BlogArticleData = {
     {
       id: "la-guia",
       title: "La guía, artículo por artículo",
-      content: `<p>Esta página repasa el tema entero. Cada punto tiene además su artículo aparte, más detallado, si quieres ir directamente a lo que te interesa:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/es/blog/como-pedir-matrimonio/">Cómo pedir matrimonio, paso a paso</a></li>
 <li><a href="/es/blog/ideas-pedida-de-mano/">Ideas de pedida, sencillas u originales</a></li>
 <li><a href="/es/blog/cuanto-tiempo-antes-de-pedir-matrimonio/">Cuánto tiempo esperar antes de pedir matrimonio</a></li>

@@ -25,8 +25,7 @@ const article: BlogArticleData = {
     {
       id: "the-guide",
       title: "The guide, article by article",
-      content: `<p>This page covers the whole subject. Each point also has its own, more detailed article, if you want to go straight to what interests you:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/en/blog/how-to-propose/">How to propose, step by step</a></li>
 <li><a href="/en/blog/proposal-ideas/">Proposal ideas, simple or original</a></li>
 <li><a href="/en/blog/how-long-to-date-before-proposing/">How long to date before proposing</a></li>

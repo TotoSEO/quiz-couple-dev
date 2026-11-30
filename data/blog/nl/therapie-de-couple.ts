@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "de-gids",
       title: "De gids, artikel voor artikel",
-      content: `<p>Deze pagina behandelt het hele onderwerp. Elk punt heeft ook zijn eigen artikel, uitgebreider, als je meteen naar wat jou aangaat wilt:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/nl/blog/hoe-gaat-relatietherapie/">Hoe relatietherapie gaat, sessie voor sessie</a></li>
 <li><a href="/nl/blog/relatietherapie-kosten/">Wat een sessie kost, en wat vergoed kan worden</a></li>
 <li><a href="/nl/blog/wanneer-relatietherapie/">Wanneer je gaat: de signalen dat het tijd is</a></li>

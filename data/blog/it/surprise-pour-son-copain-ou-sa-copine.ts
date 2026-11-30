@@ -26,8 +26,8 @@ const article: BlogArticleData = {
       title: "Cosa fa una buona sorpresa",
       content: `<p>Prima della lista, tre cose da sapere, perché la stessa sorpresa può commuovere o mettere a disagio.</p>
 <p>Primo: <strong>una sorpresa è la prova che si è ascoltato</strong>. Non la prova che si sono spesi dei soldi. Il biglietto per il gruppo di cui parla da mesi vale mille volte più del profumo scelto a caso, e una torta della sua infanzia, ritrovata grazie a sua madre, batte qualsiasi ristorante.</p>
-<p>Secondo: non riceviamo tutti l'amore allo stesso modo. Alcuni si sciolgono per un regalo, altri per del tempo insieme, un servizio reso, una parola o un gesto tenero. I <a href="/it/blog/5-linguaggi-dell-amore/">cinque linguaggi dell'amore</a> lo spiegano molto bene, e se non sai qual è il suo, il sito ha <a href="/it/test-linguaggio-amore-coppia/">un test sul linguaggio dell'amore</a>. Una sorpresa nel linguaggio giusto centra il bersaglio; in quello sbagliato, riceve un « grazie, carino ».</p>
-<p>Terzo: la sorpresa non è un pagamento. Se la organizzi per farti perdonare, per ottenere qualcosa, o per « rimettere a nuovo » una coppia che va male, l'altro lo sente, e non funziona. Per quello, la guida su <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/">come ravvivare la fiamma nella coppia</a> comincia diversamente.</p>`,
+<p>Secondo: <a href="/it/blog/5-linguaggi-dell-amore/">non riceviamo tutti l'amore allo stesso modo</a>. Alcuni si sciolgono per un regalo, altri per del tempo insieme, un servizio reso, una parola o un gesto tenero. Una sorpresa <a href="/it/test-linguaggio-amore-coppia/">nel linguaggio giusto</a> centra il bersaglio; in quello sbagliato, riceve un « grazie, carino ».</p>
+<p>Terzo: la sorpresa non è un pagamento. Se la organizzi per farti perdonare, per ottenere qualcosa, o per <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/">« rimettere a nuovo » una coppia che va male</a>, l'altro lo sente, e non funziona.</p>`,
     },
     {
       id: "gratis",
@@ -86,7 +86,7 @@ const article: BlogArticleData = {
 <li><strong>Il bagno preparato:</strong> l'acqua fatta scorrere, la candela, la musica, e la porta chiusa per un'ora.</li>
 <li><strong>La colazione con le sue amiche:</strong> inviti le sue amiche una domenica mattina, prepari tutto, e sparisci.</li>
 <li><strong>Il vestito o il gioiello che ha guardato:</strong> quello davanti a cui si è fermata in vetrina senza dire niente.</li>
-<li><strong>Il weekend che sogna:</strong> prenotato, organizzato, la borsa pronta, e l'indirizzo segreto fino all'arrivo. Il <a href="/it/blog/weekend-romantico-economico/">weekend romantico senza spendere una fortuna</a> basta e avanza.</li>
+<li><strong>Il weekend che sogna:</strong> prenotato, organizzato, la borsa pronta, e l'indirizzo segreto fino all'arrivo. Non serve andare lontano: <a href="/it/blog/weekend-romantico-economico/">una notte a un'ora da casa</a> basta e avanza.</li>
 <li><strong>Il concerto o lo spettacolo:</strong> l'artista che ascolta in loop, i biglietti presi tre mesi prima.</li>
 <li><strong>L'album di foto:</strong> le vostre foto stampate, in un album, con le didascalie scritte a mano.</li>
 <li><strong>Il piatto della sua infanzia:</strong> la ricetta di sua madre, riuscita o no.</li>
@@ -102,7 +102,7 @@ const article: BlogArticleData = {
 <li><strong>Il viaggio:</strong> i biglietti in una busta, per la città di cui parlate da anni.</li>
 <li><strong>La festa a sorpresa:</strong> per un compleanno tondo, con amici e famiglia, e un solo complice che lo porta lì.</li>
 <li><strong>Il cane, il gatto:</strong> solo se ne parlate da tempo e se è un sì di tutti e due. Un animale non è un regalo, è una decisione.</li>
-<li><strong>La proposta di matrimonio:</strong> la più grande di tutte le sorprese, e quella che richiede più preparazione. Non è l'argomento qui, ma il sito ha una guida intera a riguardo.</li>
+<li><strong>La proposta di matrimonio:</strong> la più grande di tutte le sorprese, e <a href="/it/blog/come-fare-la-proposta-di-matrimonio/">quella che richiede più preparazione</a>.</li>
 <li><strong>Il progetto avviato:</strong> l'iscrizione alla maratona di cui parla, il preventivo per i lavori che vuole, i documenti per il viaggio dell'anno prossimo. Trasformare un desiderio in un inizio.</li>
 </ul>`,
     },
@@ -115,7 +115,7 @@ const article: BlogArticleData = {
 <li><strong>La sorpresa per te:</strong> il ristorante che piace a te, il film che vuoi vedere tu, l'attività che piace a te. È un regalo a te stesso con un pretesto.</li>
 <li><strong>La sorpresa nel momento sbagliato:</strong> una sera di stanchezza, una settimana di stress al lavoro, la vigilia di un esame. La sorpresa si adatta all'altro, non il contrario.</li>
 </ul>
-<p>E un ultimo punto: la sorpresa non sostituisce il resto. Una coppia che non si parla più non si ripara con un weekend a Lisbona. Le sorprese sono il dolce; il piatto principale sono le piccole cose che tornano ogni giorno, e i <a href="/it/blog/rituali-di-coppia/">rituali di coppia</a> ne sono la ricetta. Se senti che manca il piatto principale, il sito propone una <a href="/it/valutazione-di-coppia/" data-bilan-src="article-flamme">valutazione di coppia in cento domande, ognuno sul proprio telefono</a>, che dice a che punto siete prima di comprare dei biglietti.</p>
+<p>E un ultimo punto: la sorpresa non sostituisce il resto. Una coppia che non si parla più non si ripara con un weekend a Lisbona. Le sorprese sono il dolce; il piatto principale sono <a href="/it/blog/rituali-di-coppia/">le piccole cose che tornano ogni giorno</a>.</p>
 <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Ravvivare la fiamma nella coppia: cosa funziona, e da dove cominciare</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

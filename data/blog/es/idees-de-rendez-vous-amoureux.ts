@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Cincuenta ideas de citas para parejas, ordenadas por presupuesto y por ganas: gratis, baratas, activas, originales, y las grandes noches. Y la regla que hace que una cita funcione.",
   introduction: `<p>Una idea de cita para parejas no tiene por qué ser un restaurante. <strong>Es un momento decidido de antemano, para los dos, distinto de lo de siempre</strong>. Un martes en la pista de hielo cuenta tanto como un sábado con velas, y a menudo más, porque se recuerda.</p>
-<p>Aquí tienes cincuenta, ordenadas por presupuesto y por ganas, de las salidas gratis a las grandes noches, con la regla sencilla que hace que una cita encienda algo en vez de quedarse en nada.</p>`,
+<p>Aquí tienes cincuenta, ordenadas por presupuesto y por ganas, de las salidas gratis a las grandes noches, con la regla sencilla que hace que <a href="/es/blog/reavivar-la-llama-en-pareja/">una cita encienda algo</a> en vez de quedarse en nada.</p>`,
   quickSummary: [
     "Una buena cita tiene tres ingredientes: está prevista, es para los dos sin móviles, y es distinta de la semana.",
     "Las parejas que reservan un momento de verdad para los dos cada semana tienen unas tres veces y media más probabilidades de decir que son muy felices juntas.",
@@ -28,7 +28,7 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>Prevista:</strong> una fecha en la agenda, no « un día de estos ». Un estudio de la Universidad de Virginia con más de 1 600 parejas casadas encontró que las que tenían un momento de verdad a solas al menos una vez por semana tenían unas tres veces y media más probabilidades de decir que eran muy felices juntas. No una vez al mes cuando se tercia: una vez por semana, decidida.</li>
 <li><strong>Para los dos:</strong> sin los niños, sin los amigos, sin los móviles. Una cena en la que cada uno mira su pantalla no es una cita, es una cena.</li>
-<li><strong>Distinta:</strong> ni el restaurante de siempre ni la serie de la noche. El cerebro solo se despierta ante lo que no conoce, esa es toda la idea de la guía sobre <a href="/es/blog/reavivar-la-llama-en-pareja/">cómo reavivar la llama en pareja</a>.</li>
+<li><strong>Distinta:</strong> ni el restaurante de siempre ni la serie de la noche. El cerebro solo se despierta ante lo que no conoce.</li>
 </ul>
 <p>Y un último punto, el más útil: alternad quién organiza. Una semana tú, una semana el otro, sin consultarlo. Cada uno descubre lo que el otro ha elegido, y la sorpresa es la mitad del gusto.</p>`,
     },
@@ -106,15 +106,15 @@ const article: BlogArticleData = {
 <li><strong>El restaurante del que lleváis meses hablando:</strong> ese que « un día haremos ». Reserva, y ya está.</li>
 <li><strong>El concierto o el espectáculo:</strong> el artista que el otro adora, las entradas compradas tres meses antes, el secreto guardado hasta la noche.</li>
 <li><strong>La noche insólita:</strong> cabaña en los árboles, burbuja, barco, caravana. Las hay a una hora de casa.</li>
-<li><strong>El fin de semana a dos:</strong> no tiene por qué ser lejos ni caro, la <a href="/es/blog/escapada-romantica-barata/">escapada romántica sin arruinarse</a> está al alcance de todo el mundo.</li>
+<li><strong>El fin de semana a dos:</strong> <a href="/es/blog/escapada-romantica-barata/">no tiene por qué ser lejos ni caro</a>, y está al alcance de todo el mundo.</li>
 <li><strong>La cita de hace diez años:</strong> repetir, idéntica, vuestra primera cita de verdad. Mismo sitio, mismo plato si se puede, y comparar.</li>
 </ul>`,
     },
     {
       id: "en-casa",
       title: "Y cuando no se puede salir",
-      content: `<p>Los niños, el cansancio, la cuenta del banco, la lluvia: hay semanas en que salir no es posible. No es una razón para dejar caer la cita. Se hace en casa, con las mismas reglas: una hora de inicio, sin pantallas, y una idea, no el plan sofá de todas las noches. Hay veinticinco formas de hacerlo en el artículo sobre <a href="/es/blog/noche-romantica-en-casa/">la noche romántica en casa</a>, y para los meses en que anochece a las seis, los <a href="/es/blog/planes-de-invierno-en-pareja/">planes de invierno en pareja</a> tienen los suyos.</p>
-<p>Un último consejo, el más importante: no busques la idea perfecta. La cita que salió mal porque llovía, el restaurante cerrado, la película malísima, esas son las que se recuerdan. Lo que cuenta es que esté prevista, y que vayáis. Y si queréis saber qué le gustaría al otro, en vez de adivinarlo, la web propone <a href="/es/quiz-preferirias-pareja/">un juego de « qué prefieres » para hacer en pareja</a>: en diez minutos aprenderéis que él prefiere la montaña y tú el mar.</p>
+      content: `<p>Los niños, el cansancio, la cuenta del banco, la lluvia: hay semanas en que salir no es posible. No es una razón para dejar caer la cita. <a href="/es/blog/noche-romantica-en-casa/">Se hace en casa</a>, con las mismas reglas: una hora de inicio, sin pantallas, y una idea, no el plan sofá de todas las noches.</p>
+<p>Un último consejo, el más importante: no busques la idea perfecta. La cita que salió mal porque llovía, el restaurante cerrado, la película malísima, esas son las que se recuerdan. Lo que cuenta es que esté prevista, y que vayáis.</p>
 <a href="/es/blog/reavivar-la-llama-en-pareja/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Reavivar la llama en pareja: lo que funciona, y por dónde empezar</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

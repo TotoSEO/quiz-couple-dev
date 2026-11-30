@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Cinquanta idee per appuntamenti di coppia, divise per budget e per umore: gratis, economiche, attive, originali, e le grandi serate. E la regola che fa funzionare un appuntamento.",
   introduction: `<p>Un'idea per un appuntamento di coppia non è per forza un ristorante. <strong>È un momento deciso in anticipo, in due, diverso dal solito</strong>. Un martedì sulla pista di pattinaggio conta quanto un sabato a lume di candela, e spesso di più, perché ce lo si ricorda.</p>
-<p>Eccone cinquanta, divise per budget e per voglia, dalle uscite gratis alle grandi serate, con la regola semplice che fa sì che un appuntamento riaccenda qualcosa invece di cadere nel vuoto.</p>`,
+<p>Eccone cinquanta, divise per budget e per voglia, dalle uscite gratis alle grandi serate, con la regola semplice che fa sì che <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/">un appuntamento riaccenda qualcosa</a> invece di cadere nel vuoto.</p>`,
   quickSummary: [
     "Un buon appuntamento ha tre ingredienti: è previsto, è in due senza telefono, ed è diverso dalla settimana.",
     "Le coppie che si riservano un vero momento in due ogni settimana hanno circa tre volte e mezzo più probabilità di dirsi molto felici insieme.",
@@ -28,7 +28,7 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>Previsto:</strong> una data in agenda, non « uno di questi giorni ». Uno studio dell'Università della Virginia su più di 1 600 coppie sposate ha trovato che quelle che avevano un vero momento a tu per tu almeno una volta a settimana avevano circa tre volte e mezzo più probabilità di dirsi molto felici insieme. Non una volta al mese quando capita: una volta a settimana, deciso.</li>
 <li><strong>In due:</strong> senza i figli, senza gli amici, senza i telefoni. Una cena in cui ognuno guarda il suo schermo non è un appuntamento, è una cena.</li>
-<li><strong>Diverso:</strong> non il ristorante di sempre né la serie della sera. Il cervello si sveglia solo davanti a ciò che non conosce, è tutta l'idea della guida su <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/">come ravvivare la fiamma nella coppia</a>.</li>
+<li><strong>Diverso:</strong> non il ristorante di sempre né la serie della sera. Il cervello si sveglia solo davanti a ciò che non conosce.</li>
 </ul>
 <p>E un ultimo punto, il più utile: alternate chi organizza. Una settimana tu, una settimana l'altro, senza consultarsi. Ognuno scopre cosa ha scelto l'altro, e la sorpresa fa metà del piacere.</p>`,
     },
@@ -106,15 +106,15 @@ const article: BlogArticleData = {
 <li><strong>Il ristorante di cui parlate da mesi:</strong> quello che « un giorno ci andiamo ». Prenota, tutto qui.</li>
 <li><strong>Il concerto o lo spettacolo:</strong> l'artista che l'altro adora, i biglietti presi tre mesi prima, il segreto tenuto fino alla sera.</li>
 <li><strong>La notte insolita:</strong> casa sull'albero, bolla trasparente, casa galleggiante, roulotte. Ce ne sono a un'ora da casa vostra.</li>
-<li><strong>Il weekend in due:</strong> non per forza lontano né caro, il <a href="/it/blog/weekend-romantico-economico/">weekend romantico senza spendere una fortuna</a> è alla portata di tutti.</li>
+<li><strong>Il weekend in due:</strong> <a href="/it/blog/weekend-romantico-economico/">non per forza lontano né caro</a>, ed è alla portata di tutti.</li>
 <li><strong>L'appuntamento di dieci anni fa:</strong> rifare, identico, il vostro primo vero appuntamento. Stesso posto, stesso piatto se possibile, e confrontare.</li>
 </ul>`,
     },
     {
       id: "a-casa",
       title: "E quando non si può uscire",
-      content: `<p>I figli, la stanchezza, il conto in banca, la pioggia: ci sono settimane in cui uscire non è possibile. Non è un motivo per lasciar perdere l'appuntamento. Si fa a casa, con le stesse regole: un'ora di inizio, niente schermi, e un'idea, non la cena davanti alla tv di tutte le sere. Ci sono venticinque modi di fare nell'articolo sulla <a href="/it/blog/serata-romantica-a-casa/">serata romantica a casa</a>, e per i mesi in cui fa buio alle 17, le <a href="/it/blog/attivita-di-coppia-in-inverno/">attività di coppia in inverno</a> hanno le loro.</p>
-<p>Un ultimo consiglio, il più importante: non cercare l'idea perfetta. L'appuntamento andato male perché pioveva, il ristorante chiuso, il film brutto, sono quelli che ci si ricorda. Quello che conta è che sia previsto, e che ci andiate. E se volete sapere cosa piacerebbe all'altro, invece di indovinare, il sito propone <a href="/it/preferiresti-quiz-coppia/">un gioco di « preferiresti » da fare in due</a>: ci scoprirete in dieci minuti che lui preferisce la montagna e tu il mare.</p>
+      content: `<p>I figli, la stanchezza, il conto in banca, la pioggia: ci sono settimane in cui uscire non è possibile. Non è un motivo per lasciar perdere l'appuntamento. <a href="/it/blog/serata-romantica-a-casa/">Si fa a casa</a>, con le stesse regole: un'ora di inizio, niente schermi, e un'idea, non la cena davanti alla tv di tutte le sere.</p>
+<p>Un ultimo consiglio, il più importante: non cercare l'idea perfetta. L'appuntamento andato male perché pioveva, il ristorante chiuso, il film brutto, sono quelli che ci si ricorda. Quello che conta è che sia previsto, e che ci andiate.</p>
 <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Ravvivare la fiamma nella coppia: cosa funziona, e da dove cominciare</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -25,8 +25,7 @@ const article: BlogArticleData = {
     {
       id: "der-leitfaden",
       title: "Der Leitfaden, Artikel für Artikel",
-      content: `<p>Diese Seite behandelt das ganze Thema. Jeder Punkt hat auch seinen eigenen, ausführlicheren Artikel, wenn du direkt zu dem willst, was dich interessiert:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/de/blog/heiratsantrag-machen/">Wie du einen Heiratsantrag machst, Schritt für Schritt</a></li>
 <li><a href="/de/blog/heiratsantrag-ideen/">Ideen für den Antrag, einfach oder originell</a></li>
 <li><a href="/de/blog/wann-heiratsantrag-machen/">Nach wie langer Zeit du den Antrag machst</a></li>

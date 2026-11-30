@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Vijftig date-ideeën voor koppels, gesorteerd op budget en stemming: gratis, goedkoop, actief, origineel, en de grote avonden. En de regel die maakt dat een date werkt.",
   introduction: `<p>Een date-idee is niet per se een restaurant. <strong>Het is een moment dat van tevoren is afgesproken, met z'n tweeën, anders dan anders</strong>. Een dinsdag op de schaatsbaan telt evenveel als een zaterdag bij kaarslicht, en vaak meer, omdat je het je herinnert.</p>
-<p>Hier zijn er vijftig, gesorteerd op budget en op zin, van gratis uitjes tot grote avonden, met de simpele regel die maakt dat een date iets aanwakkert in plaats van plat te vallen.</p>`,
+<p>Hier zijn er vijftig, gesorteerd op budget en op zin, van gratis uitjes tot grote avonden, met de simpele regel die maakt dat <a href="/nl/blog/de-vonk-terug-in-je-relatie/">een date iets aanwakkert</a> in plaats van plat te vallen.</p>`,
   quickSummary: [
     "Een goede date heeft drie ingrediënten: hij is gepland, hij is met z'n tweeën zonder telefoon, en hij is anders dan de rest van de week.",
     "Koppels die elke week een echt moment voor elkaar vrijhouden, zeggen ongeveer drieënhalf keer zo vaak dat ze heel gelukkig zijn samen.",
@@ -28,7 +28,7 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>Gepland:</strong> een datum in de agenda, niet ‘een van deze dagen’. Een studie van de University of Virginia bij meer dan 1 600 getrouwde koppels vond dat wie minstens één keer per week een echt moment onder vier ogen had, ongeveer drieënhalf keer zo vaak zei heel gelukkig te zijn samen. Niet één keer per maand als het zo uitkomt: één keer per week, afgesproken.</li>
 <li><strong>Met z'n tweeën:</strong> zonder de kinderen, zonder de vrienden, zonder de telefoons. Een etentje waarbij ieder naar het eigen scherm kijkt is geen date, het is een etentje.</li>
-<li><strong>Anders:</strong> niet het restaurant van altijd en niet de serie van 's avonds. Het brein wordt alleen wakker van wat het niet kent, dat is het hele idee van de gids over <a href="/nl/blog/de-vonk-terug-in-je-relatie/">hoe je de vonk terug in je relatie krijgt</a>.</li>
+<li><strong>Anders:</strong> niet het restaurant van altijd en niet de serie van 's avonds. Het brein wordt alleen wakker van wat het niet kent.</li>
 </ul>
 <p>En een laatste punt, het nuttigste: wissel af wie organiseert. De ene week jij, de andere week de ander, zonder overleg. Ieder ontdekt wat de ander gekozen heeft, en de verrassing is de helft van het plezier.</p>`,
     },
@@ -106,15 +106,15 @@ const article: BlogArticleData = {
 <li><strong>Het restaurant waar jullie het al maanden over hebben:</strong> dat ene dat jullie ‘ooit eens doen’. Reserveer, meer niet.</li>
 <li><strong>Het concert of de voorstelling:</strong> de artiest op wie de ander dol is, de kaartjes drie maanden eerder gekocht, het geheim bewaard tot de avond zelf.</li>
 <li><strong>De bijzondere overnachting:</strong> boomhut, bubbeltent, woonboot, pipowagen. Die zijn er op een uur rijden van jullie huis.</li>
-<li><strong>Het weekendje met z'n tweeën:</strong> niet per se ver of duur, het <a href="/nl/blog/romantisch-weekendje-weg-goedkoop/">romantische weekendje weg zonder je blauw te betalen</a> is voor iedereen haalbaar.</li>
+<li><strong>Het weekendje met z'n tweeën:</strong> <a href="/nl/blog/romantisch-weekendje-weg-goedkoop/">niet per se ver of duur</a>, en voor iedereen haalbaar.</li>
 <li><strong>De date van tien jaar geleden:</strong> jullie eerste echte date precies overdoen. Dezelfde plek, hetzelfde gerecht als het kan, en vergelijken.</li>
 </ul>`,
     },
     {
       id: "thuis",
       title: "En als je niet weg kunt",
-      content: `<p>De kinderen, de vermoeidheid, de bankrekening, de regen: er zijn weken waarin eropuit gaan niet lukt. Dat is geen reden om de date te laten vallen. Hij vindt thuis plaats, met dezelfde regels: een begintijd, geen scherm, en een idee, niet het eten op de bank van elke avond. Er staan vijfentwintig manieren in het artikel over <a href="/nl/blog/romantische-avond-thuis/">de romantische avond thuis</a>, en voor de maanden waarin het om 17 uur donker is, hebben de <a href="/nl/blog/winteractiviteiten-voor-koppels/">winteractiviteiten voor koppels</a> hun eigen lijst.</p>
-<p>Een laatste tip, de belangrijkste: zoek niet naar het perfecte idee. De mislukte date omdat het regende, het gesloten restaurant, de slechte film, dat zijn de dates die je je herinnert. Wat telt, is dat het gepland is, en dat jullie gaan. En als je wilt weten wat de ander leuk zou vinden, in plaats van te raden, biedt de site <a href="/nl/zou-je-liever-vragen/">een ‘zou je liever’-spel om samen te doen</a>: je leert er in tien minuten dat hij de bergen verkiest en jij de zee.</p>
+      content: `<p>De kinderen, de vermoeidheid, de bankrekening, de regen: er zijn weken waarin eropuit gaan niet lukt. Dat is geen reden om de date te laten vallen. <a href="/nl/blog/romantische-avond-thuis/">Hij vindt thuis plaats</a>, met dezelfde regels: een begintijd, geen scherm, en een idee, niet het eten op de bank van elke avond.</p>
+<p>Een laatste tip, de belangrijkste: zoek niet naar het perfecte idee. De mislukte date omdat het regende, het gesloten restaurant, de slechte film, dat zijn de dates die je je herinnert. Wat telt, is dat het gepland is, en dat jullie gaan.</p>
 <a href="/nl/blog/de-vonk-terug-in-je-relatie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">De vonk terug in je relatie: wat werkt, en waar je begint</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

@@ -24,8 +24,7 @@ const article: BlogArticleData = {
     {
       id: "the-guide",
       title: "The guide, article by article",
-      content: `<p>This page covers the whole subject. Each point also has its own article, in more detail, if you want to go straight to what concerns you:</p>
-<ol class="blog-liste-reperes">
+      content: `<ol class="blog-liste-reperes">
 <li><a href="/en/blog/what-happens-in-couples-therapy/">What happens in couples therapy, session by session</a></li>
 <li><a href="/en/blog/couples-therapy-cost/">What a session costs, and what might be covered</a></li>
 <li><a href="/en/blog/when-to-go-to-couples-therapy/">When to go: the signs it's time</a></li>

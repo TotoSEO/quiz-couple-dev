@@ -26,8 +26,8 @@ const article: BlogArticleData = {
       title: "Was eine gute Überraschung ausmacht",
       content: `<p>Vor der Liste drei Dinge, die man wissen sollte, denn dieselbe Überraschung kann rühren oder peinlich sein.</p>
 <p>Erstens: <strong>Eine Überraschung ist der Beweis, dass man zugehört hat</strong>. Nicht der Beweis, dass man Geld ausgegeben hat. Die Karte für die Band, von der er seit Monaten redet, ist tausendmal mehr wert als das zufällig gewählte Parfum, und ein Kuchen aus ihrer Kindheit, dank ihrer Mutter aufgetrieben, schlägt jedes Restaurant.</p>
-<p>Zweitens: Wir empfangen Liebe nicht alle gleich. Manche schmelzen bei einem Geschenk dahin, andere bei gemeinsamer Zeit, einem erledigten Dienst, einem Wort oder einer zärtlichen Geste. Die <a href="/de/blog/5-sprachen-der-liebe/">fünf Sprachen der Liebe</a> erklären das sehr gut, und wenn du nicht weißt, welche seine ist, hat die Seite <a href="/de/liebessprache-test-paar/">einen Test für die Sprache der Liebe</a>. Eine Überraschung in der richtigen Sprache trifft; in der falschen kommt „danke, lieb von dir“.</p>
-<p>Drittens: Die Überraschung ist keine Bezahlung. Wenn du sie organisierst, um Verzeihung zu bekommen, um etwas zu erreichen, oder um eine Beziehung, die schlecht läuft, „aufzufrischen“, spürt der andere das, und es funktioniert nicht. Dafür fängt der Leitfaden über <a href="/de/blog/liebe-neu-entfachen/">die Liebe in der Beziehung neu entfachen</a> anders an.</p>`,
+<p>Zweitens: <a href="/de/blog/5-sprachen-der-liebe/">Wir empfangen Liebe nicht alle gleich</a>. Manche schmelzen bei einem Geschenk dahin, andere bei gemeinsamer Zeit, einem erledigten Dienst, einem Wort oder einer zärtlichen Geste. Eine Überraschung <a href="/de/liebessprache-test-paar/">in der richtigen Sprache</a> trifft; in der falschen kommt „danke, lieb von dir“.</p>
+<p>Drittens: Die Überraschung ist keine Bezahlung. Wenn du sie organisierst, um Verzeihung zu bekommen, um etwas zu erreichen, oder um <a href="/de/blog/liebe-neu-entfachen/">eine Beziehung, die schlecht läuft, „aufzufrischen“</a>, spürt der andere das, und es funktioniert nicht.</p>`,
     },
     {
       id: "kostenlos",
@@ -86,7 +86,7 @@ const article: BlogArticleData = {
 <li><strong>Das vorbereitete Bad:</strong> das Wasser eingelassen, die Kerze, die Musik, und die Tür eine Stunde lang zu.</li>
 <li><strong>Das Frühstück mit ihren Freundinnen:</strong> Du lädst ihre Freundinnen an einem Sonntagmorgen ein, bereitest alles vor, und verschwindest.</li>
 <li><strong>Das Kleid oder der Schmuck, den sie angesehen hat:</strong> das, vor dem sie im Schaufenster stehen geblieben ist, ohne etwas zu sagen.</li>
-<li><strong>Das Wochenende, von dem sie träumt:</strong> gebucht, organisiert, die Tasche gepackt, und die Adresse geheim bis zur Ankunft. Das <a href="/de/blog/romantisches-wochenende-guenstig/">romantische Wochenende ohne großes Budget</a> reicht völlig.</li>
+<li><strong>Das Wochenende, von dem sie träumt:</strong> gebucht, organisiert, die Tasche gepackt, und die Adresse geheim bis zur Ankunft. Es muss nicht weit weg sein: <a href="/de/blog/romantisches-wochenende-guenstig/">Eine Nacht eine Stunde von zu Hause</a> reicht völlig.</li>
 <li><strong>Das Konzert oder die Show:</strong> die Künstlerin, die sie in Dauerschleife hört, die Karten vor drei Monaten gekauft.</li>
 <li><strong>Das Fotoalbum:</strong> eure Fotos gedruckt, in einem Album, mit handgeschriebenen Bildunterschriften.</li>
 <li><strong>Das Essen ihrer Kindheit:</strong> das Rezept ihrer Mutter, gelungen oder nicht.</li>
@@ -102,7 +102,7 @@ const article: BlogArticleData = {
 <li><strong>Die Reise:</strong> die Tickets in einem Umschlag, für die Stadt, von der ihr seit Jahren redet.</li>
 <li><strong>Die Überraschungsparty:</strong> zu einem runden Geburtstag, mit Freunden und Familie, und einem einzigen Komplizen, der ihn hinbringt.</li>
 <li><strong>Der Hund, die Katze:</strong> nur wenn ihr schon lange darüber redet und es ein Ja von beiden ist. Ein Tier ist kein Geschenk, es ist eine Entscheidung.</li>
-<li><strong>Der Heiratsantrag:</strong> die größte aller Überraschungen, und die, die am meisten Vorbereitung braucht. Nicht das Thema hier, aber die Seite hat einen ganzen Leitfaden dazu.</li>
+<li><strong>Der Heiratsantrag:</strong> die größte aller Überraschungen, und die, <a href="/de/blog/heiratsantrag-machen/">die am meisten Vorbereitung braucht</a>.</li>
 <li><strong>Das angestoßene Projekt:</strong> die Anmeldung zum Marathon, von dem er redet, der Kostenvoranschlag für den Umbau, den sie will, die Unterlagen für die Reise im nächsten Jahr. Einen Wunsch in einen Anfang verwandeln.</li>
 </ul>`,
     },
@@ -115,7 +115,7 @@ const article: BlogArticleData = {
 <li><strong>Die Überraschung für dich selbst:</strong> das Restaurant, das du magst, der Film, den du sehen willst, die Aktivität, die dir gefällt. Das ist ein Geschenk an dich mit einem Vorwand.</li>
 <li><strong>Die Überraschung zur falschen Zeit:</strong> ein müder Abend, eine Stresswoche bei der Arbeit, der Abend vor einer Prüfung. Die Überraschung passt sich dem anderen an, nicht umgekehrt.</li>
 </ul>
-<p>Und ein letzter Punkt: Die Überraschung ersetzt nicht den Rest. Ein Paar, das nicht mehr miteinander redet, repariert man nicht mit einem Wochenende in Lissabon. Überraschungen sind der Nachtisch; das Hauptgericht sind die kleinen Dinge, die jeden Tag wiederkommen, und <a href="/de/blog/paar-rituale/">Paar-Rituale</a> sind das Rezept. Wenn du spürst, dass das Hauptgericht fehlt, bietet die Seite eine <a href="/de/beziehungsanalyse/" data-bilan-src="article-flamme">Beziehungsanalyse mit hundert Fragen, jeder auf seinem eigenen Handy</a>, die sagt, wo ihr steht, bevor ihr Tickets kauft.</p>
+<p>Und ein letzter Punkt: Die Überraschung ersetzt nicht den Rest. Ein Paar, das nicht mehr miteinander redet, repariert man nicht mit einem Wochenende in Lissabon. Überraschungen sind der Nachtisch; das Hauptgericht sind <a href="/de/blog/paar-rituale/">die kleinen Dinge, die jeden Tag wiederkommen</a>.</p>
 <a href="/de/blog/liebe-neu-entfachen/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Die Liebe neu entfachen: was in der Beziehung wirkt, und womit ihr anfangt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

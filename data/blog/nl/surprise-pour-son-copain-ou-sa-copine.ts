@@ -26,8 +26,8 @@ const article: BlogArticleData = {
       title: "Wat een goede verrassing maakt",
       content: `<p>Vóór de lijst drie dingen om te weten, want dezelfde verrassing kan ontroeren of pijnlijk zijn.</p>
 <p>Ten eerste: <strong>een verrassing is het bewijs dat je geluisterd hebt</strong>. Niet het bewijs dat je geld hebt uitgegeven. Het kaartje voor de band waar hij het al maanden over heeft, is duizend keer meer waard dan het willekeurig gekozen parfum, en een taart uit haar jeugd, opgespoord dankzij haar moeder, verslaat elk restaurant.</p>
-<p>Ten tweede: we ontvangen liefde niet allemaal op dezelfde manier. Sommigen smelten bij een cadeau, anderen bij tijd samen, een geregelde klus, een woord of een teder gebaar. De <a href="/nl/blog/de-5-liefdestalen/">vijf liefdestalen</a> leggen dat heel goed uit, en als je niet weet welke de zijne is, heeft de site <a href="/nl/liefdestaal-test/">een test voor je liefdestaal</a>. Een verrassing in de juiste taal komt aan; in de verkeerde krijg je ‘dankjewel, lief van je’.</p>
-<p>Ten derde: de verrassing is geen betaling. Als je ze organiseert om vergeving te krijgen, om iets gedaan te krijgen, of om een relatie die slecht loopt ‘op te frissen’, voelt de ander dat, en werkt het niet. Daarvoor begint de gids over <a href="/nl/blog/de-vonk-terug-in-je-relatie/">hoe je de vonk terug in je relatie krijgt</a> anders.</p>`,
+<p>Ten tweede: <a href="/nl/blog/de-5-liefdestalen/">we ontvangen liefde niet allemaal op dezelfde manier</a>. Sommigen smelten bij een cadeau, anderen bij tijd samen, een geregelde klus, een woord of een teder gebaar. Een verrassing <a href="/nl/liefdestaal-test/">in de juiste taal</a> komt aan; in de verkeerde krijg je ‘dankjewel, lief van je’.</p>
+<p>Ten derde: de verrassing is geen betaling. Als je ze organiseert om vergeving te krijgen, om iets gedaan te krijgen, of om <a href="/nl/blog/de-vonk-terug-in-je-relatie/">een relatie die slecht loopt ‘op te frissen’</a>, voelt de ander dat, en werkt het niet.</p>`,
     },
     {
       id: "gratis",
@@ -86,7 +86,7 @@ const article: BlogArticleData = {
 <li><strong>Het klaargemaakte bad:</strong> het water ingelaten, de kaars, de muziek, en de deur een uur dicht.</li>
 <li><strong>Het ontbijt met haar vriendinnen:</strong> je nodigt haar vriendinnen uit op een zondagochtend, zet alles klaar, en verdwijnt.</li>
 <li><strong>De jurk of het sieraad waar ze naar gekeken heeft:</strong> dat waar ze voor de etalage bleef staan zonder iets te zeggen.</li>
-<li><strong>Het weekend waar ze van droomt:</strong> geboekt, georganiseerd, de tas gepakt, en het adres geheim tot de aankomst. Het <a href="/nl/blog/romantisch-weekendje-weg-goedkoop/">romantische weekendje weg zonder groot budget</a> is ruim voldoende.</li>
+<li><strong>Het weekend waar ze van droomt:</strong> geboekt, georganiseerd, de tas gepakt, en het adres geheim tot de aankomst. Het hoeft niet ver weg te zijn: <a href="/nl/blog/romantisch-weekendje-weg-goedkoop/">één nacht op een uur van huis</a> is ruim voldoende.</li>
 <li><strong>Het concert of de voorstelling:</strong> de artiest die ze op repeat luistert, de kaartjes drie maanden eerder gekocht.</li>
 <li><strong>Het fotoalbum:</strong> jullie foto's afgedrukt, in een album, met handgeschreven bijschriften.</li>
 <li><strong>Het gerecht uit haar jeugd:</strong> het recept van haar moeder, gelukt of niet.</li>
@@ -102,7 +102,7 @@ const article: BlogArticleData = {
 <li><strong>De reis:</strong> de tickets in een envelop, voor de stad waar jullie het al jaren over hebben.</li>
 <li><strong>Het verrassingsfeest:</strong> voor een kroonjaar, met vrienden en familie, en één medeplichtige die hem erheen brengt.</li>
 <li><strong>De hond, de kat:</strong> alleen als jullie er al lang over praten en het een ja van allebei is. Een dier is geen cadeau, het is een beslissing.</li>
-<li><strong>Het huwelijksaanzoek:</strong> de grootste van alle verrassingen, en de verrassing die de meeste voorbereiding vraagt. Niet het onderwerp hier, maar de site heeft er een hele gids over.</li>
+<li><strong>Het huwelijksaanzoek:</strong> de grootste van alle verrassingen, en <a href="/nl/blog/hoe-doe-je-een-huwelijksaanzoek/">de verrassing die de meeste voorbereiding vraagt</a>.</li>
 <li><strong>Het in gang gezette project:</strong> de inschrijving voor de marathon waar hij het over heeft, de offerte voor de verbouwing die zij wil, de papieren voor de reis van volgend jaar. Een wens in een begin veranderen.</li>
 </ul>`,
     },
@@ -115,7 +115,7 @@ const article: BlogArticleData = {
 <li><strong>De verrassing voor jezelf:</strong> het restaurant dat jij lekker vindt, de film die jij wilt zien, de activiteit die jij leuk vindt. Dat is een cadeau aan jezelf met een smoes.</li>
 <li><strong>De verrassing op het verkeerde moment:</strong> een vermoeide avond, een stressweek op het werk, de avond voor een examen. De verrassing past zich aan de ander aan, niet andersom.</li>
 </ul>
-<p>En een laatste punt: de verrassing vervangt de rest niet. Een koppel dat niet meer met elkaar praat, repareer je niet met een weekend Lissabon. Verrassingen zijn het toetje; het hoofdgerecht zijn de kleine dingen die elke dag terugkomen, en de <a href="/nl/blog/rituelen-voor-koppels/">rituelen voor koppels</a> zijn daar het recept van. Als je voelt dat het hoofdgerecht ontbreekt, biedt de site een <a href="/nl/relatiecheck/" data-bilan-src="article-flamme">relatiecheck met honderd vragen, ieder op de eigen telefoon</a>, die zegt waar jullie staan voordat je tickets koopt.</p>
+<p>En een laatste punt: de verrassing vervangt de rest niet. Een koppel dat niet meer met elkaar praat, repareer je niet met een weekend Lissabon. Verrassingen zijn het toetje; het hoofdgerecht zijn <a href="/nl/blog/rituelen-voor-koppels/">de kleine dingen die elke dag terugkomen</a>.</p>
 <a href="/nl/blog/de-vonk-terug-in-je-relatie/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lees ook</span><span class="blog-read-also-title">De vonk terug in je relatie: wat werkt, en waar je begint</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

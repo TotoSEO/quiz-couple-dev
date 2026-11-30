@@ -25,7 +25,7 @@ const article: BlogArticleData = {
       id: "la-regle-des-50-km",
       title: "La règle des 50 km",
       content: `<p>Quand on pense week-end en amoureux, on pense Rome, Lisbonne, un hôtel avec vue. Et comme ça coûte 600 €, on ne part jamais. <strong>À moins de 50 km de chez vous, il y a un village, une forêt, un lac, une ville moyenne où vous n'avez jamais dormi</strong>, et dormir là-bas une nuit fait exactement le même effet : on se réveille ailleurs, sans la liste des choses à faire, avec toute la journée devant soi.</p>
-<p>C'est aussi ce qui rend le week-end possible. Pas de train à réserver trois mois avant, pas de valise : un sac à dos, la voiture ou le TER, et on part samedi matin. Les couples qui partent souvent ne sont pas ceux qui ont le plus d'argent, ce sont ceux qui ont arrêté d'attendre les vacances. C'est tout le principe du dossier sur <a href="/blog/raviver-la-flamme-dans-son-couple/">la façon de raviver la flamme dans son couple</a> : du neuf, régulièrement, plutôt qu'un grand voyage tous les trois ans.</p>`,
+<p>C'est aussi ce qui rend le week-end possible. Pas de train à réserver trois mois avant, pas de valise : un sac à dos, la voiture ou le TER, et on part samedi matin. Les couples qui partent souvent ne sont pas ceux qui ont le plus d'argent, ce sont ceux qui ont arrêté d'attendre les vacances.</p>`,
     },
     {
       id: "dormir-pas-cher",
@@ -71,7 +71,7 @@ const article: BlogArticleData = {
 <p><strong>Hiver :</strong></p>
 <ul>
 <li>Un marché de Noël dans une ville à une heure, avec une nuit sur place pour profiter du soir.</li>
-<li>Un village de montagne sans skier : luge, raquettes, et le feu de cheminée du gîte. L'article sur les <a href="/blog/activites-couple-hiver/">activités de couple en hiver</a> en donne trente autres.</li>
+<li><a href="/blog/activites-couple-hiver/">Un village de montagne sans skier</a> : luge, raquettes, et le feu de cheminée du gîte.</li>
 <li>Un week-end spa dans un hôtel de campagne, hors vacances scolaires, quand les prix tombent.</li>
 <li>Une grande ville sous la pluie, avec un musée le matin, un cinéma l'après-midi et un bon restaurant le soir.</li>
 <li>Une nuit dans une ferme-auberge, avec le repas du soir compris et les animaux le matin.</li>
@@ -96,8 +96,8 @@ const article: BlogArticleData = {
       id: "une-nuit-suffit",
       title: "Pourquoi une nuit suffit",
       content: `<p>On croit qu'il faut au moins trois jours pour « décrocher ». C'est faux pour un couple. Ce qui fait l'effet, c'est de se réveiller ailleurs, sans les tâches, avec du temps. <strong>Ça arrive dès la première nuit.</strong> Partir samedi à 10 h, rentrer dimanche à 18 h, et vous avez eu deux jours entiers l'un pour l'autre.</p>
-<p>Une nuit a un autre avantage : on peut la refaire le mois prochain. Un week-end par mois à 150 € vaut mieux qu'une semaine par an à 1 500, parce que c'est le retour régulier de la nouveauté qui entretient la flamme, pas le grand coup. Pour les beaux jours, les <a href="/blog/activites-couple-ete/">activités de couple en été</a> ont aussi leur liste.</p>
-<p>Un dernier mot : le week-end n'est pas un médicament. Si vous partez pour « réparer » quelque chose, vous rentrerez avec le même problème dans la valise. Partez pour vous faire plaisir. Et si c'est le problème qu'il faut regarder d'abord, le site propose une <a href="/evaluation-de-couple/" data-bilan-src="article-flamme">évaluation de couple en cent questions, chacun sur son téléphone</a>, qui dit où ça coince avant de réserver.</p>
+<p>Une nuit a un autre avantage : on peut la refaire le mois prochain. Un week-end par mois à 150 € vaut mieux qu'une semaine par an à 1 500, parce que c'est le retour régulier de la nouveauté qui <a href="/blog/raviver-la-flamme-dans-son-couple/">entretient la flamme</a>, pas le grand coup.</p>
+<p>Un dernier mot : le week-end n'est pas un médicament. Si vous partez pour « réparer » quelque chose, vous rentrerez avec le même problème dans la valise. Partez pour vous faire plaisir.</p>
 <a href="/blog/raviver-la-flamme-dans-son-couple/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Raviver la flamme dans son couple : ce qui marche, et par où commencer</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

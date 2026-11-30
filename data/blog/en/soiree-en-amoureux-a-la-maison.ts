@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "A date night at home isn't the sofa of every night. Three rules, and twenty-five ideas: dinners, games, relaxing, creative evenings, even when the kids are asleep next door.",
   introduction: `<p>A date night at home is anything but the sofa, the series and the phones. <strong>The difference from an ordinary night is a start time, an idea, and no screens.</strong> With those three rules, the living room becomes a place where something happens.</p>
-<p>Here are the rules, then twenty-five ideas: dinners, games for two, relaxing evenings and creative ones, including when the kids are asleep in the next room.</p>`,
+<p>Here are the rules, then twenty-five ideas: dinners, <a href="/en/couple-games/">games for two</a>, relaxing evenings and creative ones, including when the kids are asleep in the next room.</p>`,
   quickSummary: [
     "What turns a night into a date night: a decided start time, a chosen idea, and the phones in another room.",
     "Dinner at home works if it's a meal you never make, not Tuesday's pasta.",
@@ -30,7 +30,7 @@ const article: BlogArticleData = {
 <li><strong>An idea:</strong> decided beforehand, by one of you, taking turns. The TV dinner isn't an idea, it's the absence of one.</li>
 <li><strong>No screens:</strong> phones in the bedroom, TV off, unless the film is the idea. A screen on in the room takes the attention even when nobody is watching.</li>
 </ul>
-<p>It's the same logic as for a date out: planned, the two of you, different. The article on <a href="/en/blog/date-ideas-for-couples/">date ideas for couples</a> explains why it works, with the numbers. At home, it's just easier to cheat, hence the rules.</p>`,
+<p>It's the same logic as for <a href="/en/blog/date-ideas-for-couples/">a date out</a>: planned, the two of you, different. At home, it's just easier to cheat, hence the rules.</p>`,
     },
     {
       id: "dinners",
@@ -46,13 +46,13 @@ const article: BlogArticleData = {
     {
       id: "games",
       title: "Five game nights for two",
-      content: `<p>This is the most effective category for talking about something other than the kids and the shopping. A game gives you a reason to ask questions you no longer ask.</p>
+      content: `<p>This is the most effective category for talking about something other than the kids and the shopping. A game gives you a reason to <a href="/en/couple-questions/">ask questions you no longer ask</a>.</p>
 <ul>
-<li><strong>The questions:</strong> a list, and you answer in turns. The <a href="/en/couple-questions/">questions for couples to ask each other</a> give more than a hundred, by theme, from light to serious.</li>
-<li><strong>"Never have I ever":</strong> you raise your hand when you've done it, and you tell the story. You'll learn things after ten years. The site has <a href="/en/never-have-i-ever-couples-game/">a "never have I ever" for two</a>, with the statements ready.</li>
-<li><strong>Truth or dare:</strong> the adult version, where the dares happen in the living room and the truths count. The <a href="/en/truth-or-dare-couple-game/">truth or dare game for two</a> draws the cards for you.</li>
+<li><strong>The questions:</strong> a list, and you answer in turns.</li>
+<li><strong>"Never have I ever":</strong> <a href="/en/never-have-i-ever-couples-game/">you raise your hand when you've done it</a>, and you tell the story. You'll learn things after ten years.</li>
+<li><strong>Truth or dare:</strong> <a href="/en/truth-or-dare-couple-game/">the adult version</a>, where the dares happen in the living room and the truths count.</li>
 <li><strong>The two-player board game:</strong> a game for two players, not a game for six played by two. There are dozens, and a board game café will advise you.</li>
-<li><strong>The quiz about each other:</strong> "what's my favourite dish, my fear, my first concert?". Whoever gets the most wrong does the dishes for a week. The site's games are made for this, and the hub of <a href="/en/couple-games/">games for couples</a> gathers them.</li>
+<li><strong>The quiz about each other:</strong> "what's my favourite dish, my fear, my first concert?". Whoever gets the most wrong does the dishes for a week.</li>
 </ul>`,
     },
     {
@@ -84,7 +84,7 @@ const article: BlogArticleData = {
       title: "When the kids are asleep next door",
       content: `<p>With kids, the date night starts at 9 pm and lasts an hour, sometimes less. <strong>That's enough, as long as it's planned.</strong> The trap is telling yourself an hour isn't worth it and spending it on the sofa with the phones. An hour of living-room picnic, of questions, or of massage is worth more than three hours of series.</p>
 <p>Two things help: preparing during the day (the tablecloth, the game, the candle), and telling the kids it's the parents' night, as soon as they're old enough to understand. They learn along the way that their parents are a couple, and it reassures them more than it upsets them.</p>
-<p>And if you realise, while looking for an idea, that you don't much feel like spending the evening together anymore, that's not a date night problem. The guide on <a href="/en/blog/rekindle-the-spark-in-your-relationship/">how to rekindle the spark in your relationship</a> starts there, and the site offers a <a href="/en/relationship-assessment/" data-bilan-src="article-flamme">relationship assessment of a hundred questions, each on your own phone</a>, to see where you stand without having to start the conversation.</p>
+<p>And if you realise, while looking for an idea, that you <a href="/en/blog/rekindle-the-spark-in-your-relationship/">don't much feel like spending the evening together</a> anymore, that's not a date night problem.</p>
 <a href="/en/blog/rekindle-the-spark-in-your-relationship/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">How to rekindle the spark in your relationship: what works, and where to start</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],
