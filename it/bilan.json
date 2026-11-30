@@ -447,6 +447,7 @@
         },
         "radar": "Le vostre aree a colpo d'occhio",
         "radarAide": "Più il tracciato si avvicina al bordo, più le vostre risposte si incontrano in quell'area. I numeri esatti sono nel capitolo seguente.",
+        "fleurAide": "Un petalo per area: più è lungo, più le vostre risposte si incontrano. Il dettaglio è nel capitolo successivo.",
         "forts": "Dove siete più vicini",
         "faibles": "Dove lo siete meno",
         "rassemble": "Ciò che vi unisce",
@@ -649,7 +650,8 @@
           "intro": "Due numeri riassumono la tua valutazione. Il primo dice fino a che punto, secondo te, volete la stessa vita insieme: confronta le tue risposte con quelle che attribuisci al tuo partner. Il secondo dice come ti senti nella coppia in questo momento, e come pensi che si senta il tuo partner.",
           "alignement": "Il vostro allineamento, visto da te",
           "alignementAide": "L'accordo tra le tue risposte e quelle che immagini. I temi decisivi contano il triplo.",
-          "climatAide": "Come vivi la coppia in questo momento, e come pensi che la viva il tuo partner."
+          "climatAide": "Come vivi la coppia in questo momento, e come pensi che la viva il tuo partner.",
+          "fleurAide": "Un petalo per area: più è lungo, più le tue risposte si avvicinano a quelle che attribuisci al tuo partner."
         },
         "carte": {
           "intro": "Ogni barra mostra l'accordo tra le tue risposte e quelle che attribuisci al tuo partner, da 0 a 100%. Gli argomenti su cui non sapevi rispondere non entrano nel punteggio: sono contati a parte."
@@ -692,7 +694,8 @@
             "Se {{nom}} per ora non vuole parlarne, questo report ti serve comunque: dice cosa conta per te, e cosa non va. Un consulente di coppia può ricevere anche te da solo o da sola."
           ],
           "refaire": "Rifare la valutazione in due, quando {{nom}} sarà d'accordo, sostituirà le tue ipotesi con le sue risposte. Molte coppie la fanno a ogni grande passo: andare a vivere insieme, sposarsi, avere un figlio."
-        }
+        },
+        "dos": "Conserva questo report e rileggilo tra sei mesi."
       },
       "ecran": {
         "telecharger": "Scarica il PDF",
@@ -714,7 +717,8 @@
         "garde": "Questo report resta disponibile per sei mesi su questa pagina, per tutti e due.",
         "envoiSans": "Il link al PDF partirà via e-mail appena sarà pronto.",
         "emailAutre": "Riceverlo a un altro indirizzo"
-      }
+      },
+      "dos": "Conservate questo report e rileggetelo insieme tra sei mesi."
     },
     "situation": {
       "resume": "Situazione",

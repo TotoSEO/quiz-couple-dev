@@ -1123,6 +1123,7 @@
    "avertissement": "This report is a tool to see clearly, not a diagnosis. It doesn't replace a psychologist, a couples counselor or a doctor, and it doesn't predict the future of your relationship: it says what your answers say today.",
    "confidentialite": "Your answers are only used for this report. Nobody but you sees it, and nothing has been sent to {{autre}}."
   },
-  "pied": "My Relationship Check-Up · confidential"
+  "pied": "My Relationship Check-Up · confidential",
+  "dos": "Keep this report, and read it again in a few months."
  }
 }

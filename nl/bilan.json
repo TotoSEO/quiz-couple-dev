@@ -443,6 +443,7 @@
         },
         "radar": "Jullie thema's in één oogopslag",
         "radarAide": "Hoe dichter de lijn bij de rand komt, hoe meer jullie antwoorden in dat thema overeenkomen. De precieze cijfers staan in het volgende hoofdstuk.",
+        "fleurAide": "Eén blaadje per thema: hoe langer het is, hoe meer jullie antwoorden overeenkomen. Het detail staat in het volgende hoofdstuk.",
         "forts": "Waar jullie het dichtst bij elkaar staan",
         "faibles": "Waar jullie het verst uit elkaar liggen",
         "rassemble": "Wat jullie verbindt",
@@ -645,7 +646,8 @@
           "intro": "Twee cijfers vatten je relatiecheck samen. Het eerste zegt hoe sterk jullie volgens jou hetzelfde leven samen willen: het vergelijkt je antwoorden met de antwoorden die je je partner toeschrijft. Het tweede zegt hoe jij je op dit moment in de relatie voelt, en hoe je denkt dat je partner zich voelt.",
           "alignement": "Jullie overeenstemming, volgens jou",
           "alignementAide": "Hoe je antwoorden overeenkomen met de antwoorden die je je partner toeschrijft. Beslissende onderwerpen tellen drie keer.",
-          "climatAide": "Hoe jij de relatie op dit moment beleeft, en hoe je denkt dat je partner die beleeft."
+          "climatAide": "Hoe jij de relatie op dit moment beleeft, en hoe je denkt dat je partner die beleeft.",
+          "fleurAide": "Eén blaadje per thema: hoe langer het is, hoe meer je antwoorden overeenkomen met de antwoorden die je je partner toeschrijft."
         },
         "carte": {
           "intro": "Elke balk laat zien hoe je antwoorden overeenkomen met de antwoorden die je je partner toeschrijft, van 0 tot 100%. De onderwerpen waarbij je het antwoord niet wist, tellen niet mee in de score: ze worden apart geteld."
@@ -688,7 +690,8 @@
             "Wil {{nom}} er voorlopig niet over praten, dan heb je toch iets aan dit rapport: het zegt wat voor jou telt, en wat niet goed zit. Een relatietherapeut kan je ook alleen ontvangen."
           ],
           "refaire": "Doe de relatiecheck samen als {{nom}} er klaar voor is: dan worden je vermoedens vervangen door de antwoorden van {{nom}}. Veel stellen doen hem bij elke grote stap: samenwonen, trouwen, een kind krijgen."
-        }
+        },
+        "dos": "Bewaar dit rapport en lees het over zes maanden nog eens."
       },
       "ecran": {
         "telecharger": "Download de pdf",
@@ -710,7 +713,8 @@
         "garde": "Dit rapport blijft zes maanden op deze pagina beschikbaar, voor jullie allebei.",
         "envoiSans": "De link naar de pdf gaat per e-mail zodra hij klaar is.",
         "emailAutre": "Op een ander adres ontvangen"
-      }
+      },
+      "dos": "Bewaar dit rapport en lees het over zes maanden samen nog eens."
     },
     "situation": {
       "resume": "Situatie",

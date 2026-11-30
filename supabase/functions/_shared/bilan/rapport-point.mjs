@@ -1,9 +1,10 @@
 // Le rapport du « point sur ma relation » (le seul(e) depuis le 4 novembre
 // 2026) : un gabarit HTML pour l'écran (la page, une fois payé) et pour le
 // PDF (bilan/fabrique.mjs). Même système que le rapport à deux (rapport.mjs,
-// rapport.css) : une couverture pleine couleur, chaque chapitre ouvert par un
-// grand bloc de couleur, des cartes, des aplats pleins, rien qui se coupe
-// entre deux pages ; les classes propres au point commencent par `rpt-`.
+// rapport.css, version adulte du 30 novembre 2026) : une couverture de nuit,
+// chaque chapitre ouvert par son numéro, son titre et une illustration au
+// trait, des filets plutôt que des cartes, rien qui se coupe entre deux
+// pages ; les classes propres au point commencent par `rpt-`.
 //
 // Le générateur du site sert ce fichier en /js/bilan-rapport-point.js, sans
 // les `import` ni les `export`, sous window.QCBilanRapportPoint (le calcul
@@ -24,12 +25,12 @@ export const TEINTES_POINT = {
   securite: 'ambre', essentiel: 'violet', climat: 'sarcelle', besoins: 'rose', disputes: 'nuit',
   equilibre: 'aubergine', attachement: 'violet', retient: 'sarcelle', plan: 'rose', deux: 'nuit', methode: 'aubergine',
 };
-// Le personnage de la personne dans chaque ouverture : des poses calmes, le
-// point peut porter une mauvaise nouvelle ; en cas d'alerte, toujours au
-// repos.
-const POSES_POINT = {
-  securite: 'repos', essentiel: 'salut', climat: 'repos', besoins: 'mignon', disputes: 'repos', equilibre: 'salut',
-  attachement: 'mignon', retient: 'repos', plan: 'salut', deux: 'salut', methode: 'repos',
+// L'illustration au trait de chaque ouverture (version adulte, 30 novembre
+// 2026 : plus de personnage en tête de chapitre, il reste sur la couverture
+// et la dernière page).
+export const ILLUSTRATIONS_POINT = {
+  securite: 'phare', essentiel: 'boussole', climat: 'meteo', besoins: 'arrosoir', disputes: 'bulles', equilibre: 'balance',
+  attachement: 'venn', retient: 'ancre', plan: 'calendrier', deux: 'chaises', methode: 'livre',
 };
 
 // d : { lang, finiLe, a: { prenom, genre, reponses }, b: { prenom, genre } }
@@ -103,7 +104,6 @@ export function rapportPointHtml(d, TP, o) {
   function chapitre(cle, contenu, intro) {
     const teinte = TEINTES_POINT[cle] || 'nuit';
     const num = String(numeroDe(cle)).padStart(2, '0');
-    const dessin = R.personnage(o, perso, alerte ? 'repos' : (POSES_POINT[cle] || 'repos'));
     return '<section class="rap-chap rap-teinte--' + teinte + ' rpt-chap rap-chap--' + cle + '" data-chap="' + cle + '">'
       + '<div class="rpt-tete">'
       + '<header class="rap-ouv rap-ouv--' + teinte + '" data-chap="ouv-' + cle + '">'
@@ -111,9 +111,7 @@ export function rapportPointHtml(d, TP, o) {
       + '<h2 class="rap-ouv-titre">' + tx('chapitres.' + cle) + '</h2>'
       + (brut('ouvertures.' + cle) ? '<p class="rap-ouv-accroche">' + tx('ouvertures.' + cle) + '</p>' : '')
       + '</div>'
-      + '<div class="rap-ouv-scene" aria-hidden="true"><span class="rap-ouv-disque"></span>'
-      + R.etincelle('or', 'left:.9em;top:1.4em') + R.etincelle('blanc', 'left:3.2em;top:3.4em;font-size:.7em')
-      + (dessin ? '<div class="rap-ouv-persos">' + dessin + '</div>' : '') + '</div></header>'
+      + R.illustration(ILLUSTRATIONS_POINT[cle], 'rap-ouv-ill') + '</header>'
       + (intro ? '<p class="rap-chap-intro rpt-intro">' + intro + '</p>' : '')
       + '</div>'
       + '<div class="rap-chap-corps' + (intro ? ' rpt-corps--suite' : '') + '">'
@@ -150,13 +148,13 @@ export function rapportPointHtml(d, TP, o) {
 
   // ── La couverture ──
   const taille = R.tailleCouverture(nomA, '');
-  const persoCouv = R.personnage(o, perso, alerte ? 'repos' : 'salut');
+  // La couverture : la nuit, le prénom en grand, l'état de la relation, la
+  // date, puis la lune au trait d'or et le personnage de la personne, petit
+  // et au repos, debout sur l'horizon.
+  const persoCouv = R.personnage(o, perso, 'repos');
   const couverture = '<section class="rap-couv rpt-couv" data-chap="couverture">'
     + '<div class="rap-couv-haut"><p class="rap-couv-marque"><img class="rap-couv-logo" src="' + R.esc(logo) + '" alt="" width="42" height="42"><span>Quiz Couple</span></p>'
     + '<p class="rap-couv-sur">' + tx('surtitre') + '</p></div>'
-    + '<div class="rap-couv-scene" aria-hidden="true"><span class="rap-couv-disque"></span>'
-    + R.etincelle('or', 'left:16%;top:16%') + R.etincelle('rose', 'right:17%;top:12%;font-size:1.3em') + R.etincelle('blanc', 'left:26%;top:44%;font-size:.8em')
-    + (persoCouv ? '<div class="rap-couv-persos">' + persoCouv + '</div>' : '') + '</div>'
     + '<div class="rap-couv-corps">'
     + '<h1 class="rap-couv-noms rap-couv-noms--' + taille + '"><span class="rap-couv-nom">' + R.esc(nomA) + '</span></h1>'
     + '<p class="rap-couv-solo">' + tx('couverture.avec') + '</p>'
@@ -164,6 +162,8 @@ export function rapportPointHtml(d, TP, o) {
     + '<p class="rpt-couv-etat-titre">' + tx('etats.' + analyse.etat + '.titre') + '</p></div>'
     + '<p class="rap-couv-date">' + tx('couverture.date', { date: R.dateLongue(d.finiLe, lang) }) + '</p>'
     + '</div>'
+    + '<div class="rap-couv-scene" aria-hidden="true">' + R.decorNuit('rap-couv')
+    + (persoCouv ? '<div class="rap-couv-persos">' + persoCouv + '</div>' : '') + '</div>'
     + '<div class="rap-couv-pied"><p class="rap-couv-conf">' + tx('couverture.confidentiel') + '</p></div>'
     + '</section>';
 
@@ -381,7 +381,7 @@ export function rapportPointHtml(d, TP, o) {
     equilibre: chapEquilibre, attachement: chapAttachement, retient: chapRetient, plan: chapPlan, deux: chapDeux, methode: chapMethode,
   };
   const corps = R.DEFS + couverture + analyse.chapitres.map((c) => parCle[c] || '').join('')
-    + R.quatrieme(o, R.personnage(o, perso, alerte ? 'repos' : 'salut'), logo);
+    + R.quatrieme(o, R.personnage(o, perso, 'dos'), logo, brut('dos') ? tx('dos') : '');
   const html = '<div class="rap rap--' + format + ' rap--solo rap--point" lang="' + R.esc(lang) + '">' + corps + '</div>';
   return { html, analyse, chapitres: ['couverture', ...analyse.chapitres] };
 }

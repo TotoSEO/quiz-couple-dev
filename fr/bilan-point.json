@@ -1123,6 +1123,7 @@
    "avertissement": "Ce rapport est un outil pour y voir clair, pas un diagnostic. Il ne remplace ni un psychologue, ni un conseiller conjugal, ni un médecin, et il ne prédit pas l'avenir de votre relation : il dit ce que vos réponses disent aujourd'hui.",
    "confidentialite": "Vos réponses ne servent qu'à ce rapport. Personne d'autre que vous ne le voit, et rien n'a été envoyé à {{autre}}."
   },
-  "pied": "Le point sur ma relation · confidentiel"
+  "pied": "Le point sur ma relation · confidentiel",
+  "dos": "Gardez ce rapport, et relisez-le dans quelques mois."
  }
 }

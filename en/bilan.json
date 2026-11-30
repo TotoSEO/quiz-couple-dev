@@ -443,6 +443,7 @@
         },
         "radar": "Your areas at a glance",
         "radarAide": "The closer the shape gets to the edge, the more your answers meet in that area. The exact figures are in the next chapter.",
+        "fleurAide": "One petal per area: the longer it is, the closer your answers. The detail is in the next chapter.",
         "forts": "Where you're closest",
         "faibles": "Where you're furthest apart",
         "rassemble": "What brings you together",
@@ -645,7 +646,8 @@
           "intro": "Two numbers sum up your assessment. The first says how much, as far as you can tell, you want the same life together: it compares your answers with the ones you attribute to your partner. The second says how you feel in the relationship right now, and how you think your partner feels in it.",
           "alignement": "Your alignment, as you see it",
           "alignementAide": "How closely your answers match the ones you imagine. Decisive topics count triple.",
-          "climatAide": "How you're experiencing the relationship right now, and how you think your partner is."
+          "climatAide": "How you're experiencing the relationship right now, and how you think your partner is.",
+          "fleurAide": "One petal per area: the longer it is, the closer your answers are to the ones you attribute to your partner."
         },
         "carte": {
           "intro": "Each bar shows how closely your answers match the ones you attribute to your partner, from 0 to 100%. The topics where you didn't know don't count in the score: they're counted separately."
@@ -688,7 +690,8 @@
             "If {{nom}} doesn't want to talk about it for now, this report still serves you: it says what matters to you, and what doesn't sit right. A relationship counsellor can also see you on your own."
           ],
           "refaire": "Doing the assessment together, when {{nom}} is willing, will replace your guesses with their answers. Lots of couples do it at every big step: moving in together, getting married, having a baby."
-        }
+        },
+        "dos": "Keep this report, and read it again in six months."
       },
       "ecran": {
         "telecharger": "Download the PDF",
@@ -710,7 +713,8 @@
         "garde": "This report stays available on this page for six months, for both of you.",
         "envoiSans": "The PDF link will go out by email as soon as it's ready.",
         "emailAutre": "Receive it at another address"
-      }
+      },
+      "dos": "Keep this report, and read it again together in six months."
     },
     "situation": {
       "resume": "Situation",
