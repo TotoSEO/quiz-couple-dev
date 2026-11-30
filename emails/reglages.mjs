@@ -82,15 +82,19 @@ export const REGLAGES = {
   // e-mails remis du 25 au 27 octobre, le signe que Gmail (huit adresses sur
   // dix) range nos e-mails dans les spams. Envoyer plus dans les spams
   // enfonce le domaine. On l'enlève par une PR quand les ouvertures
-  // reviennent (« verif »).
-  retenue: 100,
+  // reviennent (« verif »). Abaissée à 20 le 30 novembre 2026 : l'e1 part
+  // presque toujours dans la minute (`immediat.parJour`, juste dessous), et
+  // le soir ne sert plus qu'aux quelques adresses de trop d'un jour chargé ;
+  // ses campagnes faisaient environ 1,5 % de clics, l'e1 dans la minute 5 %.
+  retenue: 20,
   // L'e-mail 1 envoyé dans la minute (29 octobre 2026, Thomas : « Vas-y et
   // non pour brevo payant ») : lead-capture l'envoie par l'API
   // transactionnelle de Brevo une minute après l'adresse laissée (ou dès que
   // le prénom est donné), au lieu d'attendre un soir ; l'envoi du soir garde
   // les e2 et ce que l'envoi immédiat n'a pas fait. `parJour` (jour de Paris)
   // laisse au soir sa place dans les 300 envois quotidiens de l'offre
-  // gratuite : 180 + la retenue (100) + la marge (10) = 290. `langues` :
+  // gratuite : 270 + la retenue (20) + la marge (10) = 300 (180 + 100 + 10
+  // jusqu'au 30 novembre 2026). `langues` :
   // l'espagnol n'y était pas, l'e-mail ne pouvant pas dire son prix (celui
   // de l'Amérique latine, 27 octobre 2026), et ses e1 passaient le soir après
   // les e2, en campagne, ouverts par 2 % des gens ; depuis le 3 novembre
@@ -104,7 +108,14 @@ export const REGLAGES = {
   // Depuis le même jour, la file du soir ne garde un e1 que sept jours après
   // l'adresse (migration 20261029120000_emails_immediat.sql). Le néerlandais
   // depuis le 31 octobre 2026 (emails/textes/nl.json), au prix habituel.
-  immediat: { actif: true, parJour: 180, langues: ['en', 'fr', 'it', 'de', 'nl', 'es'] },
+  // Relevé de 180 à 270 le 30 novembre 2026 (270 + la retenue, 20, + la
+  // marge, 10 = 300) : avec 180, une adresse sur quatre environ (55 par jour
+  // en moyenne du 23 au 30 novembre) attendait le soir suivant, souvent près
+  // d'un jour, pour un e-mail en campagne que presque personne n'ouvrait
+  // (Gmail : 30 ouvertures pour 1 731 e-mails remis depuis le 24 octobre).
+  // Le même nombre d'e-mails part, mais au moment où la personne l'attend.
+  // Section du 30 novembre 2026 de docs/emailing/CONCEPTION.md.
+  immediat: { actif: true, parJour: 270, langues: ['en', 'fr', 'it', 'de', 'nl', 'es'] },
   // Les e-mails que le soir envoie par l'API transactionnelle de Brevo, une
   // requête par personne, au lieu d'une liste et d'une campagne (3 novembre
   // 2026, Thomas : « Ok pour les mails ») : le même e1 était ouvert par 44 %

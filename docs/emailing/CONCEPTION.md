@@ -1084,3 +1084,77 @@ l'ouverture de l'`e1` dans `verif`. Si les ouvertures du soir ne remontent
 pas, les `e1` du soir peuvent passer par l'API transactionnelle comme l'`e2`
 l'a fait (`transactionnel`), mais l'`e1` dans la minute en couvre déjà
 presque tous.
+
+## 30 novembre 2026 : les ouvertures ne se comptent plus, les clics si
+
+Thomas : « Ça dit quoi les campagnes mail ? Ça fonctionne ? ». Lu le
+30 novembre par l'action `verif` de `brevo-reglages.yml`, `bilan-chiffres.yml`
+(30 jours) et `livre-chiffres.yml`.
+
+### Les chiffres
+
+- **Les e-mails arrivent.** L'`e1` dans la minute : 95 % remis chaque jour,
+  aucune plainte depuis le 22 novembre, 3 à 14 rebonds par jour (des
+  adresses mal tapées). Les désinscriptions se comptent sur les doigts d'une
+  main (2 le 25 novembre, 1 le 26).
+- **Les ouvertures ont décroché le 24 novembre, pas les clics.** Jour par
+  jour (`verif`, étape « L'e1 dans la minute, jour par jour », ajoutée ce
+  jour-là) :
+
+  | Jours | Remis par jour | Ouvertures | Clics |
+  |---|---|---|---|
+  | du 3 au 22 novembre (maquette et sobre) | 172 | 14,2 % | 4,8 % (8,3 par jour) |
+  | 23 novembre (sobre pour tous) | 184 | 10,9 % | 5,4 % (10) |
+  | du 24 au 30 novembre (sobre) | 170 | 4,4 % (2 à 6 % selon le jour) | 5,6 % (9,6 par jour) |
+
+  Les visites venues de l'e-mail suivent les clics : sur la page de
+  l'évaluation, environ 9 par jour depuis le 22 novembre (77 en un peu plus
+  de huit jours, source `email-e1-sobre`), contre 6 avant (178 du 25 octobre
+  au 22 novembre, les deux versions). Si les e-mails étaient partis dans les
+  spams, les clics et les visites seraient tombés avec les ouvertures. C'est
+  le comptage des ouvertures qui a changé : l'image de suivi n'est plus
+  chargée, ou n'est plus comptée, pour une bonne partie des lecteurs (chez
+  Gmail ou chez Brevo ; rien n'a changé de notre côté le 24 novembre, le
+  dernier changement des e-mails datant du 22). Un e-mail se juge donc sur
+  ses clics et sur les visites de sa source, jamais sur son taux d'ouverture
+  seul.
+- **Les `e1` du soir, en campagne, ne marchent pas.** Depuis le 24 octobre :
+  2 172 remis, 133 vues (dont 64 ouvertures automatiques d'Apple Mail), 81
+  clics, la plupart les premiers soirs ; chez Gmail, 30 vues pour 1 731
+  remis. Du 23 au 29 novembre, environ 270 remis, une vingtaine de vues
+  (pour moitié automatiques) et 4 clics. Ils partaient pour les adresses que
+  l'envoi immédiat n'avait pas prises, le plafond de 180 par jour étant
+  atteint : 441 en huit soirs, 55 par soir en moyenne et jusqu'à 100, le
+  lendemain soir, souvent près d'un jour après l'adresse laissée.
+- **Ce que ça rapporte.** Sur 30 jours, l'évaluation a fait 28 ventes et
+  164,94 € ; les e-mails en ont amené une (le point, 4,90 €, le 21
+  novembre), et aucune depuis le 22 novembre (77 visites, 12 « Commencer »,
+  6 évaluations). Le PS du livre (français et anglais) : 8 visites de la
+  page du livre et un clic vers Amazon en huit jours, sur 737 visites et 21
+  clics de la page en tout depuis le 14 novembre.
+
+### Ce qui change
+
+- **L'`e1` part dans la minute pour presque tout le monde** :
+  `immediat.parJour` passe de 180 à 270 et la retenue du soir de 100 à 20
+  (270 + 20 + la marge de 10 = 300, l'offre gratuite de Brevo). Le même
+  nombre d'e-mails part, au moment où la personne l'attend et par l'API
+  transactionnelle, plutôt qu'un soir plus tard en campagne. Le soir ne sert
+  plus qu'aux quelques adresses de trop d'un jour chargé. La base relit le
+  plafond au passage du soir ; l'action « installer » l'écrit tout de suite.
+- **`verif` écrit l'`e1` dans la minute jour par jour** (`statsParJour` de
+  emails/brevo.mjs, `/smtp/statistics/reports` de Brevo, maquette et sobre
+  réunies), parce que les cumuls depuis le 29 octobre cachaient le
+  décrochage du 24 novembre.
+
+### À savoir pour Noël
+
+Seul l'e-mail qui arrive juste après le test est lu. Une campagne envoyée à
+toute la base partirait par le canal des `e1` du soir, que Gmail range dans
+les spams (huit adresses sur dix sont chez Gmail), et l'`e2`, parti trois
+jours après l'adresse par l'API transactionnelle du 3 au 22 novembre, n'était
+ouvert que par une personne sur cent (1 150 remis, 10 ouvertures, 3 clics).
+Un e-mail de Noël à toute la base toucherait donc peu de monde, et l'offre
+gratuite de Brevo (300 envois par jour, que l'`e1` occupe déjà presque
+entière) ne permettrait de l'envoyer que par petits lots. Pour le livre, le
+PS de l'`e1` dans la minute (français et anglais) reste le moment qui marche.
