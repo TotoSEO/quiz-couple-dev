@@ -262,6 +262,35 @@ const RENVOI = [
   /⟧\s*(ti |vi )?(aiuta|aiutano|aiuterà|aiuteranno) a (decidere|scegliere|capire|vedere)\b/i, /\bhelpen\s*⟦[^⟧]*⟧\s*(je |jullie )?(om )?(te beslissen|te kiezen|te begrijpen|helder te zien)\b/i,
   /⟧\s*(te |vous |nous )?(le |la |les |l')?(calcule|calculent|calculera)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(works|work) (it|that|them) out\b/i, /⟧\s*(calculates|calculate) (it|that|them)\b/i,
   /⟧\s*(te |os )?(lo |la |los |las )?(calcula|calculan|calculará)(?![A-Za-z0-9_À-ÿ])/i, /\b(rechnet|berechnet)\s*⟦/i, /⟧\s*(ti |vi )?(lo |la |li |le )?(calcola|calcolano)\b/i, /\b(rekent|berekent)\s*⟦/i,
+  // « Les [idées de rendez-vous amoureux] sont là pour quand vous séchez », « tout le
+  // guide sur [...] » dit avec « whole », « des ganzen », « de hele », et « [X] en
+  // parle en détail » sans « l'article sur » devant (la routine, 30 novembre 2026).
+  /⟧\s*(sont|est) là pour(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(are|is) there for\b/i, /⟧\s*(están|está) ahí para\b/i,
+  /⟧\s*(sind|ist) (für die (Wochen|Tage|Abende|Momente)|da,? (für|wenn))\b/i, /⟧\s*(sono|è) lì per(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(zijn|is) er voor (als|wanneer)\b/i,
+  // « Les [questions à se poser en couple] en donnent plus de cent », « Le [jeu d'action ou
+  // vérité à deux] tire les cartes pour vous », « Les jeux du site sont faits pour ça, et le
+  // hub des [jeux pour couples] les rassemble », « Le dossier sur [...] commence par là » (la
+  // soirée à la maison, 30 novembre 2026) : l'autre page présentée pour ce qu'elle contient ou fait.
+  /⟧\s*(en )?(donnent|donne|proposent|propose|comptent|compte|rassemblent|rassemble) (plus de |près de |une |des )?(cent|centaines?|dizaines?|vingtaine|trentaine|cinquantaine|série|liste|\d+)(?![A-Za-z0-9_À-ÿ])/i,
+  /⟧\s*(give|gives|offer|offers|have|has|list|lists) (more than|over|nearly|about) (a hundred|hundreds|dozens|fifty|\d+)\b/i,
+  /⟧\s*(dan|da|tienen|tiene|ofrecen|ofrece|reúnen|reúne) (más de |casi |unas? )?(cien|cientos|docenas|cincuenta|\d+)\b/i,
+  /⟧\s*(geben|gibt|bieten|bietet|haben|hat|sammeln|sammelt) (mehr als |über |fast )?(hundert|Hunderte|Dutzende|fünfzig|\d+)\b/i,
+  /⟧\s*(ne )?(danno|dà|offrono|offre|hanno|ha|raccolgono|raccoglie) (più di |quasi |una )?(cento|centinaia|decine|cinquanta|\d+)\b/i,
+  /⟧\s*(geven|geeft|bieden|biedt|hebben|heeft|verzamelen|verzamelt) (er )?(meer dan |ruim |bijna )?(honderd|honderden|tientallen|vijftig|\d+)\b/i,
+  /⟧\s*(tire|tirent|choisit|choisissent) les (cartes|questions)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(draws|draw|picks|pick|deals|deal) the (cards|questions)\b/i, /⟧\s*(saca|sacan|elige|eligen) las (cartas|preguntas)\b/i,
+  /⟧\s*(zieht|ziehen|wählt|wählen) die (Karten|Fragen)\b/i, /⟧\s*(pesca|pescano|sceglie|scelgono) le (carte|domande)\b/i, /⟧\s*(trekt|trekken|kiest|kiezen) de (kaarten|vragen)\b/i,
+  /\bles (jeux|tests|quiz|articles) du site\b/i, /\bthe site's (games|tests|quizzes|articles)\b/i, /\blos (juegos|tests|artículos) de la web\b/i,
+  /\bdie (Spiele|Tests|Artikel) der Seite\b/i, /\bi (giochi|test|quiz|articoli) del sito\b/i, /\bde (spellen|spelletjes|tests|artikelen) van de site\b/i,
+  /⟧\s*les (rassemble|rassemblent|réunit|réunissent|regroupe|regroupent)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(gathers|gather|brings|bring|collects|collect) them\b/i, /⟧\s*(los|las) (reúne|reúnen|recoge|recogen|agrupa|agrupan)\b/i,
+  /⟧\s*(versammelt|versammeln|sammelt|sammeln|bündelt|bündeln) sie\b/i, /⟧\s*(li|le) (raccoglie|raccolgono|riunisce|riuniscono)\b/i, /⟧\s*(verzamelt|verzamelen|bundelt|bundelen) ze\b/i,
+  /⟧\s*(commence|commencent) par (là|ça)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(starts|start|begins|begin) (there|with that)\b/i, /⟧\s*(empieza|empiezan|comienza|comienzan) por ahí\b/i,
+  /⟧\s*(fängt|fangen|beginnt|beginnen) (damit|da) an\b/i, /⟧\s*(comincia|cominciano|inizia|iniziano) da lì(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(begint|beginnen) (daar|daarmee)\b/i,
+  // « c'est toute l'idée du dossier sur [...] », « des Leitfadens über », « della guida su »
+  // (les idées de rendez-vous, 30 novembre 2026).
+  /\b(du|au) (dossier|guide) sur(?![A-Za-z0-9_À-ÿ])/i, /\b(des|im|dem) Leitfadens? (über|zu|zur|zum)\b/i, /\b(della|alla|nella|sulla) guida (su|sulla|sul|alla)\b/i,
+  /\bthe (whole|entire) (guide|article|piece|series) (on|about|to)\b/i, /\b(des ganzen|den ganzen|der ganze) (Leitfadens?|Artikels?|Dossiers?)\b/i, /\bde hele (gids|reeks) over\b/i,
+  /⟧\s*(en )?(parle|parlent|parlera) (en détail|plus longuement)(?![A-Za-z0-9_À-ÿ])/i, /⟧\s*(goes|go) into (more |much more )?detail\b/i, /⟧\s*lo (cuenta|cuentan|explica|explican) (en|con) detalle\b/i,
+  /⟧\s*(erzählt|erzählen|erklärt|erklären) (es|das) (im Detail|ausführlich)\b/i, /⟧\s*ne (parla|parlano) (in dettaglio|più a lungo)\b/i, /⟧\s*(gaat|gaan) er (uitgebreid|dieper) op in\b/i,
 ];
 
 const LIEN = /<a\b([^>]*)href="(\/[^"]*)"([^>]*)>([\s\S]*?)<\/a>/g;

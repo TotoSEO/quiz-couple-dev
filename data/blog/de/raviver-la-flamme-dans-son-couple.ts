@@ -39,9 +39,9 @@ const article: BlogArticleData = {
     {
       id: "warum-das-feuer-kleiner-wird",
       title: "Warum das Feuer kleiner wird, obwohl ihr euch liebt",
-      content: `<p>Am Anfang ist alles neu: sein Lachen, seine Wohnung, seine Freunde, sein Schweigen. Das Gehirn liebt Neues, und es belohnt es. Dann gewöhnt es sich daran. Im zweiten Jahr ist der Mensch meist zur Kulisse geworden, und Kulissen sieht man nicht mehr an. <strong>Das heißt nicht, dass die Liebe weniger wird. Es heißt, dass die Aufmerksamkeit weniger wird.</strong></p>
+      content: `<p>Am Anfang ist alles neu: sein Lachen, seine Wohnung, seine Freunde, sein Schweigen. Das Gehirn liebt Neues, und es belohnt es. Dann gewöhnt es sich daran. Im zweiten Jahr ist <a href="/de/liebe-oder-gewohnheit-test/">der Mensch meist zur Kulisse geworden</a>, und Kulissen sieht man nicht mehr an. <strong>Das heißt nicht, dass die Liebe weniger wird. Es heißt, dass die Aufmerksamkeit weniger wird.</strong></p>
 <p>Psychologen nennen das hedonische Anpassung: Wir gewöhnen uns an alles Gute, das neue Auto, den neuen Job, den neuen Menschen. Sonja Lyubomirsky, die zwanzig Jahre lang an der University of California daran geforscht hat, zeigte, dass die Zufriedenheit in der Ehe in den ersten zwei Jahren im Schnitt sinkt, nicht weil die Leute sich geirrt hätten, sondern weil der Überraschungseffekt weg ist. Und sie zeigte etwas Nützlicheres: <strong>Abwechslung bremst diese Gewöhnung</strong>. Ein Paar, das verschiedene Dinge unternimmt, gewöhnt sich langsamer aneinander als eins, das immer dasselbe macht.</p>
-<p>Dazu kommt der Alltag. Arbeit, Kinder, Haushalt, Bildschirme. Man redet über die Einkaufsliste und die Schule, nicht mehr über das, was man mit seinem Leben anfangen will. Man schläft jeder über seinem Handy ein. Es ist niemandes Schuld, und es ist genau das, was der Artikel über <a href="/de/blog/routine-in-der-beziehung/">die Routine, die sich in eine Beziehung einschleicht</a>, beschreibt. Wenn du dich fragst, wo ihr steht, hat die Seite <a href="/de/liebe-oder-gewohnheit-test/">einen Test, ob es noch Liebe oder schon Gewohnheit ist</a>, den jeder für sich macht.</p>`,
+<p>Dazu kommt der Alltag. Arbeit, Kinder, Haushalt, Bildschirme. Man redet über die Einkaufsliste und die Schule, nicht mehr über das, was man mit seinem Leben anfangen will. <a href="/de/blog/routine-in-der-beziehung/">Man schläft jeder über seinem Handy ein</a>. Es ist niemandes Schuld.</p>`,
     },
     {
       id: "was-es-wieder-anfacht",
@@ -67,9 +67,9 @@ const article: BlogArticleData = {
       title: "Womit ihr anfangt, heute Abend",
       content: `<p>Nicht mit einem Wochenende in Venedig. Mit drei Dingen, die nichts kosten und die Woche verändern:</p>
 <ul>
-<li><strong>Eine Mahlzeit ohne Bildschirm:</strong> die Handys in einem anderen Zimmer, und eine echte Frage. Nicht „wie war dein Tag?“, sondern „was hat dir heute Freude gemacht?“. Wenn ihr nicht mehr wisst, was ihr euch fragen sollt, geben die <a href="/de/fragen-fuer-paare/">Fragen für Paare</a> euch hundert, nach Themen.</li>
+<li><strong>Eine Mahlzeit ohne Bildschirm:</strong> die Handys in einem anderen Zimmer, und eine echte Frage. Nicht „wie war dein Tag?“, sondern „<a href="/de/fragen-fuer-paare/">was hat dir heute Freude gemacht?</a>“.</li>
 <li><strong>Ein Date im Kalender:</strong> ein Abend nächste Woche, geblockt, wie ein Arzttermin. Was ihr macht, zählt weniger als die Tatsache, dass es eingetragen ist.</li>
-<li><strong>Eine neue Sache:</strong> ein Restaurant, in dem ihr nie wart, ein Spiel, ein Spaziergang durch ein unbekanntes Viertel. Die Seite hat Spiele dafür, und <a href="/de/was-wuerdest-du-lieber-paar-quiz/">Dilemmas, bei denen ihr merkt, dass ihr nicht einer Meinung seid</a>, bringen mehr Gespräch als ein Film.</li>
+<li><strong>Eine neue Sache:</strong> ein Restaurant, in dem ihr nie wart, ein Spiel, ein Spaziergang durch ein unbekanntes Viertel.</li>
 </ul>
 <p>Und eine Sache, die ihr nicht tun solltet: ankündigen, „wir müssen die Liebe neu entfachen“. Das macht Druck und verwandelt Lust in Pflicht. Man macht es, man verordnet es nicht.</p>`,
       tip: "Der Sechs-Sekunden-Kuss, von Gottman empfohlen: ein Kuss, der sechs Sekunden dauert, jeden Tag, beim Gehen oder beim Heimkommen. Lang genug, dass etwas passiert, kurz genug, um es täglich zu tun. Probiert es eine Woche.",
@@ -77,30 +77,29 @@ const article: BlogArticleData = {
     {
       id: "die-dates",
       title: "Die Dates: ausgehen oder bleiben",
-      content: `<p>Das Date ist der einfachste Weg, wieder Neues zu schaffen. Geld braucht es keins: <strong>Was zählt, ist, dass es beschlossen und anders ist</strong>. Ein Dienstag im Kino ist so viel wert wie ein Samstag im Restaurant. Fünfzig Ideen, nach Budget und Stimmung sortiert, stehen im Artikel über <a href="/de/blog/date-ideen-fuer-paare/">Date-Ideen für Paare</a>.</p>
+      content: `<p>Das Date ist der einfachste Weg, wieder Neues zu schaffen. Geld braucht es keins: <strong>Was zählt, ist, dass es beschlossen und anders ist</strong>. <a href="/de/blog/date-ideen-fuer-paare/">Ein Dienstag im Kino</a> ist so viel wert wie ein Samstag im Restaurant.</p>
 <p>Und wenn ihr nicht rauskönnt, wegen der Kinder, der Müdigkeit oder des Kontostands, findet der Abend zu Hause statt. Nicht „wir machen uns was vor dem Fernseher“, das ist jeder Abend. Ein echter <a href="/de/blog/romantischer-abend-zu-hause/">romantischer Abend zu Hause</a>, mit einer Idee, einer Anfangszeit und den Handys woanders.</p>
-<p>Wer weitergehen will: Das <a href="/de/blog/romantisches-wochenende-guenstig/">romantische Wochenende ohne großes Budget</a> ist für alle erreichbar, eine Nacht fünfzig Kilometer entfernt reicht für Luftveränderung. Und wenn du das mitten im Winter liest, haben die <a href="/de/blog/winter-aktivitaeten-fuer-paare/">Winteraktivitäten für Paare</a> ihren eigenen Artikel, denn Kälte ist keine Ausrede.</p>`,
+<p>Ein romantisches Wochenende ist für alle erreichbar: <a href="/de/blog/romantisches-wochenende-guenstig/">Eine Nacht fünfzig Kilometer entfernt</a> reicht schon für einen Tapetenwechsel. Und mitten im Winter gilt: <a href="/de/blog/winter-aktivitaeten-fuer-paare/">Kälte ist keine Ausrede</a>.</p>`,
     },
     {
       id: "die-kleinen-dinge",
       title: "Die kleinen Dinge: Überraschungen und Rituale",
       content: `<p>Man stellt sich vor, das Feuer gehe mit einer großen Geste wieder an. In Wahrheit machen große Gesten schöne Erinnerungen, und kleine Dinge machen den Alltag. Beides nützt, aber nicht auf dieselbe Weise.</p>
-<p><strong>Die Überraschung</strong> bricht die Gewohnheit: ein Zettel in der Manteltasche, ein Frühstück an einem Dienstag, eine Karte für das Konzert, von dem er seit Monaten redet. Rund fünfzig davon, für ihn und für sie, stehen im Artikel über <a href="/de/blog/ueberraschung-fuer-freund-oder-freundin/">Überraschungen für Freund oder Freundin</a>. Und um richtig zu treffen, hilft es zu wissen, was den anderen berührt: Die <a href="/de/blog/5-sprachen-der-liebe/">fünf Sprachen der Liebe</a> erklären, warum ein Geschenk den einen dahinschmelzen lässt und den anderen kaltlässt.</p>
-<p><strong>Das Ritual</strong> ist das Gegenteil: etwas, das wiederkommt, immer gleich, und bei dem ihr euch wiederfindet. Der Morgenkaffee zu zweit, der Sonntagsspaziergang, die Frage am Abend. Gottman nennt das Verbindungsrituale, und er stellt sie vor alles andere. Der Artikel über <a href="/de/blog/paar-rituale/">Paar-Rituale</a> gibt rund dreißig, vom einfachsten bis zum anspruchsvollsten.</p>`,
+<p><strong>Die Überraschung</strong> bricht die Gewohnheit: <a href="/de/blog/ueberraschung-fuer-freund-oder-freundin/">ein Zettel in der Manteltasche</a>, ein Frühstück an einem Dienstag, eine Karte für das Konzert, von dem er seit Monaten redet. Und um richtig zu treffen, hilft es zu wissen, <a href="/de/blog/5-sprachen-der-liebe/">was den anderen berührt</a>: Ein Geschenk lässt den einen dahinschmelzen und den anderen kalt.</p>
+<p><strong>Das Ritual</strong> ist das Gegenteil: etwas, das wiederkommt, immer gleich, und bei dem ihr euch wiederfindet. Der Morgenkaffee zu zweit, der Sonntagsspaziergang, die Frage am Abend. Gottman nennt das <a href="/de/blog/paar-rituale/">Verbindungsrituale</a>, und er stellt sie vor alles andere.</p>`,
     },
     {
       id: "und-die-lust",
       title: "Und die Lust?",
-      content: `<p>Machen wir uns nichts vor: Wer „die Liebe neu entfachen“ sagt, denkt auch daran. Die Lust lässt in den meisten Beziehungen nach, die halten, und sie lässt schneller nach, wenn man im anderen nur noch den Mitbewohner sieht, der den Müll rausbringt. Das ist kein Schicksal, und es ist nicht nur eine Frage des Schlafzimmers.</p>
-<p>Was die Studien sagen, ist ziemlich beruhigend. Eine Untersuchung mit mehr als 30 000 Menschen fand, dass das Glück in der Beziehung mit der Häufigkeit des Sex bis einmal pro Woche steigt, und darüber hinaus gar nicht mehr: <strong>keine Rekorde nötig, nur die Monate nicht verstreichen lassen</strong>. Und die Therapeutin Esther Perel, die das Standardwerk zum Thema geschrieben hat, fasst den Rest gut zusammen: Begehren braucht ein bisschen Distanz, Geheimnis und Spiel, drei Dinge, die das Zusammenleben erdrückt, wenn man es lässt.</p>
-<p>Wie man das angeht, ohne dass es gezwungen oder albern wird, ist das Thema des Artikels über <a href="/de/blog/mehr-leidenschaft-in-der-beziehung/">mehr Leidenschaft in der Beziehung und die Lust zurück</a>.</p>`,
+      content: `<p>Machen wir uns nichts vor: Wer „die Liebe neu entfachen“ sagt, denkt auch daran. <a href="/de/blog/mehr-leidenschaft-in-der-beziehung/">Die Lust lässt in den meisten Beziehungen nach</a>, die halten, und sie lässt schneller nach, wenn man im anderen nur noch den Mitbewohner sieht, der den Müll rausbringt. Das ist kein Schicksal, und es ist nicht nur eine Frage des Schlafzimmers.</p>
+<p>Was die Studien sagen, ist ziemlich beruhigend. Eine Untersuchung mit mehr als 30 000 Menschen fand, dass das Glück in der Beziehung mit der Häufigkeit des Sex bis einmal pro Woche steigt, und darüber hinaus gar nicht mehr: <strong>keine Rekorde nötig, nur die Monate nicht verstreichen lassen</strong>. Und die Therapeutin Esther Perel, die das Standardwerk zum Thema geschrieben hat, fasst den Rest gut zusammen: Begehren braucht ein bisschen Distanz, Geheimnis und Spiel, drei Dinge, die das Zusammenleben erdrückt, wenn man es lässt.</p>`,
     },
     {
       id: "wenn-es-nicht-reicht",
       title: "Wenn es nicht reicht",
-      content: `<p>Manchmal macht man all das, und nichts zündet. Die Dates verpuffen, die Überraschungen sind peinlich, das Ritual wird zu einer Pflicht mehr. Dann <strong>fehlt nicht das Feuer, sondern etwas anderes blockiert</strong>: ein nie ausgesprochener Groll, ein Streit, der sich im Kreis dreht, ein Thema, das ihr seit Jahren meidet, Geld, Kinder, die Schwiegereltern.</p>
-<p>Man macht kein Feuer im Regen. Erst muss das Thema auf den Tisch. Die Seite bietet eine <a href="/de/beziehungsanalyse/" data-bilan-src="article-flamme">Beziehungsanalyse mit hundert Fragen, jeder auf seinem eigenen Handy</a>, deren Bericht Bereich für Bereich zeigt, wo ihr die Dinge gleich seht und wo es hakt, ohne dass jemand das Gespräch anfangen muss. Viele Paare entdecken, dass das Problem nicht da lag, wo sie gesucht hatten.</p>
-<p>Und wenn das Gespräch zu zweit nicht vorankommt, wenn jeder Versuch im Streit endet, ist es Zeit, sich Hilfe zu holen: Der Artikel über <a href="/de/blog/paartherapie/">die Paartherapie</a> erklärt, wie sie abläuft, und der über <a href="/de/blog/beziehungskrise-was-tun/">was man in einer Beziehungskrise tut</a> gibt die ersten Schritte. Das Feuer kann warten. Es bleibt da.</p>`,
+      content: `<p>Manchmal macht man all das, und nichts zündet. Die Dates verpuffen, die Überraschungen sind peinlich, das Ritual wird zu einer Pflicht mehr. Dann <strong>fehlt nicht das Feuer, sondern etwas anderes blockiert</strong>: ein nie ausgesprochener Groll, ein Streit, der sich im Kreis dreht, <a href="/de/beziehungsanalyse/" data-bilan-src="article-flamme">ein Thema, das ihr seit Jahren meidet</a>, Geld, Kinder, die Schwiegereltern.</p>
+<p>Man macht kein Feuer im Regen. Erst muss das Thema auf den Tisch.</p>
+<p>Und wenn das Gespräch zu zweit nicht vorankommt, <a href="/de/blog/beziehungskrise-was-tun/">wenn jeder Versuch im Streit endet</a>, ist es Zeit, <a href="/de/blog/paartherapie/">sich Hilfe zu holen</a>. Das Feuer kann warten. Es bleibt da.</p>`,
     },
   ],
 };

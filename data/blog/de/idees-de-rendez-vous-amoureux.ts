@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Fünfzig Date-Ideen für Paare, nach Budget und Stimmung sortiert: kostenlos, günstig, aktiv, originell, und die großen Abende. Und die Regel, die ein Date gelingen lässt.",
   introduction: `<p>Eine Date-Idee für Paare ist nicht unbedingt ein Restaurant. <strong>Es ist ein im Voraus beschlossener Moment, zu zweit, anders als sonst</strong>. Ein Dienstag auf der Eisbahn zählt so viel wie ein Samstag bei Kerzenlicht, und oft mehr, weil man sich daran erinnert.</p>
-<p>Hier sind fünfzig, nach Budget und Lust sortiert, vom kostenlosen Ausflug bis zum großen Abend, mit der einfachen Regel, die dafür sorgt, dass ein Date etwas entzündet, statt zu verpuffen.</p>`,
+<p>Hier sind fünfzig, nach Budget und Lust sortiert, vom kostenlosen Ausflug bis zum großen Abend, mit der einfachen Regel, die dafür sorgt, dass <a href="/de/blog/liebe-neu-entfachen/">ein Date etwas entzündet</a>, statt zu verpuffen.</p>`,
   quickSummary: [
     "Ein gutes Date hat drei Zutaten: Es ist geplant, es ist zu zweit ohne Handy, und es ist anders als die Woche.",
     "Paare, die sich jede Woche echte Zeit zu zweit reservieren, sagen etwa dreieinhalbmal so oft, dass sie sehr glücklich miteinander sind.",
@@ -28,7 +28,7 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>Geplant:</strong> ein Termin im Kalender, nicht „irgendwann mal“. Eine Studie der University of Virginia mit mehr als 1 600 Ehepaaren fand, dass Paare mit echter Zeit zu zweit mindestens einmal pro Woche etwa dreieinhalbmal so oft sagten, sie seien sehr glücklich miteinander. Nicht einmal im Monat, wenn es sich ergibt: einmal pro Woche, beschlossen.</li>
 <li><strong>Zu zweit:</strong> ohne Kinder, ohne Freunde, ohne Handys. Ein Abendessen, bei dem jeder auf seinen Bildschirm schaut, ist kein Date, es ist ein Abendessen.</li>
-<li><strong>Anders:</strong> nicht das übliche Restaurant und nicht die Abendserie. Das Gehirn wacht nur vor dem auf, was es nicht kennt, das ist die ganze Idee des Leitfadens über <a href="/de/blog/liebe-neu-entfachen/">die Liebe in der Beziehung neu entfachen</a>.</li>
+<li><strong>Anders:</strong> nicht das übliche Restaurant und nicht die Abendserie. Das Gehirn wacht nur vor dem auf, was es nicht kennt.</li>
 </ul>
 <p>Und ein letzter Punkt, der nützlichste: Wechselt euch beim Organisieren ab. Eine Woche du, eine Woche der andere, ohne Absprache. Jeder entdeckt, was der andere gewählt hat, und die Überraschung ist die halbe Freude.</p>`,
     },
@@ -106,15 +106,15 @@ const article: BlogArticleData = {
 <li><strong>Das Restaurant, von dem ihr seit Monaten redet:</strong> das, das ihr „irgendwann“ macht. Reservier, das ist alles.</li>
 <li><strong>Das Konzert oder die Show:</strong> der Künstler, den der andere liebt, die Karten drei Monate vorher gekauft, das Geheimnis bis zum Abend gewahrt.</li>
 <li><strong>Die ungewöhnliche Nacht:</strong> Baumhaus, Bubble, Hausboot, Zirkuswagen. Gibt es eine Stunde von euch entfernt.</li>
-<li><strong>Das Wochenende zu zweit:</strong> nicht unbedingt weit oder teuer, das <a href="/de/blog/romantisches-wochenende-guenstig/">romantische Wochenende ohne großes Budget</a> ist für alle erreichbar.</li>
+<li><strong>Das Wochenende zu zweit:</strong> <a href="/de/blog/romantisches-wochenende-guenstig/">nicht unbedingt weit oder teuer</a>, und für alle erreichbar.</li>
 <li><strong>Das Date von vor zehn Jahren:</strong> euer erstes richtiges Date identisch wiederholen. Gleicher Ort, gleiches Gericht, wenn möglich, und vergleichen.</li>
 </ul>`,
     },
     {
       id: "zu-hause",
       title: "Und wenn ihr nicht rauskönnt",
-      content: `<p>Kinder, Müdigkeit, Kontostand, Regen: Es gibt Wochen, in denen Ausgehen nicht geht. Das ist kein Grund, das Date fallen zu lassen. Es findet zu Hause statt, mit denselben Regeln: eine Anfangszeit, kein Bildschirm, und eine Idee, nicht das Abendessen vor dem Fernseher wie jeden Abend. Fünfundzwanzig Möglichkeiten stehen im Artikel über <a href="/de/blog/romantischer-abend-zu-hause/">den romantischen Abend zu Hause</a>, und für die Monate, in denen es um 17 Uhr dunkel wird, haben die <a href="/de/blog/winter-aktivitaeten-fuer-paare/">Winteraktivitäten für Paare</a> ihre eigenen.</p>
-<p>Ein letzter Rat, der wichtigste: Such nicht die perfekte Idee. Das Date, das wegen Regen schiefging, das geschlossene Restaurant, der miese Film, das sind die, an die man sich erinnert. Was zählt, ist, dass es geplant ist, und dass ihr hingeht. Und wenn ihr wissen wollt, was dem anderen gefallen würde, statt zu raten, bietet die Seite <a href="/de/was-wuerdest-du-lieber-paar-quiz/">ein „Würdest du eher“-Spiel für Paare</a>: In zehn Minuten lernt ihr, dass er die Berge vorzieht und du das Meer.</p>
+      content: `<p>Kinder, Müdigkeit, Kontostand, Regen: Es gibt Wochen, in denen Ausgehen nicht geht. Das ist kein Grund, das Date fallen zu lassen. <a href="/de/blog/romantischer-abend-zu-hause/">Es findet zu Hause statt</a>, mit denselben Regeln: eine Anfangszeit, kein Bildschirm, und eine Idee, nicht das Abendessen vor dem Fernseher wie jeden Abend.</p>
+<p>Ein letzter Rat, der wichtigste: Such nicht die perfekte Idee. Das Date, das wegen Regen schiefging, das geschlossene Restaurant, der miese Film, das sind die, an die man sich erinnert. Was zählt, ist, dass es geplant ist, und dass ihr hingeht.</p>
 <a href="/de/blog/liebe-neu-entfachen/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lies auch</span><span class="blog-read-also-title">Die Liebe neu entfachen: was in der Beziehung wirkt, und womit ihr anfangt</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

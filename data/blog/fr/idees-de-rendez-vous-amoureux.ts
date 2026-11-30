@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Cinquante idées de rendez-vous amoureux, classées par budget et par humeur : gratuites, pas chères, actives, originales, et les grands soirs. Et la règle qui fait qu'un date marche.",
   introduction: `<p>Une idée de rendez-vous amoureux, ce n'est pas forcément un restaurant. <strong>C'est un moment décidé à l'avance, à deux, différent de d'habitude</strong>. Un mardi à la patinoire compte autant qu'un samedi aux chandelles, et souvent plus, parce qu'on s'en souvient.</p>
-<p>En voici cinquante, classées par budget et par envie, des sorties gratuites aux grands soirs, avec la règle simple qui fait qu'un rendez-vous rallume quelque chose au lieu de tomber à plat.</p>`,
+<p>En voici cinquante, classées par budget et par envie, des sorties gratuites aux grands soirs, avec la règle simple qui fait qu'<a href="/blog/raviver-la-flamme-dans-son-couple/">un rendez-vous rallume quelque chose</a> au lieu de tomber à plat.</p>`,
   quickSummary: [
     "Un bon rendez-vous a trois ingrédients : c'est prévu, c'est à deux sans téléphone, et c'est différent de la semaine.",
     "Les couples qui se réservent un vrai moment à deux chaque semaine ont environ trois fois et demie plus de chances de se dire très heureux ensemble.",
@@ -28,7 +28,7 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>Prévu :</strong> une date dans l'agenda, pas « un de ces jours ». Une étude de l'université de Virginie sur plus de 1 600 couples mariés a trouvé que ceux qui avaient un vrai moment en tête-à-tête au moins une fois par semaine avaient environ trois fois et demie plus de chances de se dire très heureux ensemble. Pas une fois par mois quand ça tombe : une fois par semaine, décidé.</li>
 <li><strong>À deux :</strong> sans les enfants, sans les amis, sans les téléphones. Un dîner où chacun regarde son écran n'est pas un rendez-vous, c'est un dîner.</li>
-<li><strong>Différent :</strong> pas le restaurant de toujours ni la série du soir. Le cerveau ne se réveille que devant ce qu'il ne connaît pas, c'est toute l'idée du dossier sur <a href="/blog/raviver-la-flamme-dans-son-couple/">la façon de raviver la flamme dans son couple</a>.</li>
+<li><strong>Différent :</strong> pas le restaurant de toujours ni la série du soir. Le cerveau ne se réveille que devant ce qu'il ne connaît pas.</li>
 </ul>
 <p>Et un dernier point, le plus utile : alternez qui organise. Une semaine toi, une semaine l'autre, sans se concerter. Chacun découvre ce que l'autre a choisi, et la surprise fait la moitié du plaisir.</p>`,
     },
@@ -106,15 +106,15 @@ const article: BlogArticleData = {
 <li><strong>Le restaurant dont on parle depuis des mois :</strong> celui qu'on « se fera un jour ». Réserve, c'est tout.</li>
 <li><strong>Le concert ou le spectacle :</strong> l'artiste que l'autre adore, les places prises trois mois avant, le secret gardé jusqu'au soir.</li>
 <li><strong>La nuit insolite :</strong> cabane dans les arbres, bulle, péniche, roulotte. Il y en a à une heure de chez vous.</li>
-<li><strong>Le week-end à deux :</strong> pas forcément loin ni cher, le <a href="/blog/week-end-en-amoureux-pas-cher/">week-end en amoureux sans se ruiner</a> est à portée de tout le monde.</li>
+<li><strong>Le week-end à deux :</strong> <a href="/blog/week-end-en-amoureux-pas-cher/">pas forcément loin ni cher</a>, il est à portée de tout le monde.</li>
 <li><strong>Le rendez-vous d'il y a dix ans :</strong> refaire, à l'identique, votre premier vrai rendez-vous. Même lieu, même plat si possible, et comparer.</li>
 </ul>`,
     },
     {
       id: "a-la-maison",
       title: "Et quand on ne peut pas sortir",
-      content: `<p>Les enfants, la fatigue, le compte en banque, la pluie : il y a des semaines où sortir n'est pas possible. Ce n'est pas une raison pour laisser tomber le rendez-vous. Il se fait à la maison, avec les mêmes règles : une heure de début, pas d'écran, et une idée, pas le plateau télé de tous les soirs. Il y a vingt-cinq façons de faire dans l'article sur <a href="/blog/soiree-en-amoureux-a-la-maison/">la soirée en amoureux à la maison</a>, et pour les mois où il fait nuit à 17 h, les <a href="/blog/activites-couple-hiver/">activités de couple en hiver</a> ont les leurs.</p>
-<p>Un dernier conseil, le plus important : ne cherche pas l'idée parfaite. Le rendez-vous raté parce qu'il pleuvait, le restaurant fermé, le film nul, ce sont ceux dont on se souvient. Ce qui compte, c'est que ce soit prévu, et que vous y alliez. Et si vous voulez savoir ce que l'autre aimerait, au lieu de deviner, le site propose <a href="/tu-preferes-couple-quiz/">un jeu de « tu préfères » à faire à deux</a> : vous y apprendrez en dix minutes qu'il préfère la montagne et vous la mer.</p>
+      content: `<p>Les enfants, la fatigue, le compte en banque, la pluie : il y a des semaines où sortir n'est pas possible. Ce n'est pas une raison pour laisser tomber le rendez-vous. <a href="/blog/soiree-en-amoureux-a-la-maison/">Il se fait à la maison</a>, avec les mêmes règles : une heure de début, pas d'écran, et une idée, pas le plateau télé de tous les soirs.</p>
+<p>Un dernier conseil, le plus important : ne cherche pas l'idée parfaite. Le rendez-vous raté parce qu'il pleuvait, le restaurant fermé, le film nul, ce sont ceux dont on se souvient. Ce qui compte, c'est que ce soit prévu, et que vous y alliez.</p>
 <a href="/blog/raviver-la-flamme-dans-son-couple/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">Raviver la flamme dans son couple : ce qui marche, et par où commencer</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

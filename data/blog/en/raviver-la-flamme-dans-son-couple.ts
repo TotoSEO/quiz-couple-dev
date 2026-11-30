@@ -39,9 +39,9 @@ const article: BlogArticleData = {
     {
       id: "why-the-spark-fades",
       title: "Why the spark fades, even when you love each other",
-      content: `<p>At the start, everything is new: the way they laugh, their flat, their friends, their silences. The brain loves novelty, and it rewards it. Then it gets used to it. By the second year, usually, the person has become part of the scenery, and nobody looks at the scenery. <strong>That doesn't mean love is fading. It means attention is fading.</strong></p>
+      content: `<p>At the start, everything is new: the way they laugh, their flat, their friends, their silences. The brain loves novelty, and it rewards it. Then it gets used to it. By the second year, usually, <a href="/en/love-or-habit-test/">the person has become part of the scenery</a>, and nobody looks at the scenery. <strong>That doesn't mean love is fading. It means attention is fading.</strong></p>
 <p>Psychologists call it hedonic adaptation: we get used to everything good, the new car, the new job, the new person. Sonja Lyubomirsky, who spent twenty years on it at the University of California, showed that relationship satisfaction drops on average during the first two years of marriage, not because people chose wrong, but because the surprise is gone. And she showed something more useful: <strong>variety slows that adaptation down</strong>. A couple who does different things gets used to each other more slowly than one who always does the same.</p>
-<p>Add daily life on top. Work, kids, chores, screens. You talk about the shopping list and school pickups, not about what you want to do with your lives. You fall asleep each on your own phone. It's nobody's fault, and it's exactly what the article on <a href="/en/blog/how-to-get-out-of-a-relationship-rut/">the rut that sets into a relationship</a> describes. If you're wondering where you stand, the site has <a href="/en/love-or-habit-test/">a test to tell whether it's still love or already habit</a>, taken separately.</p>`,
+<p>Add daily life on top. Work, kids, chores, screens. You talk about the shopping list and school pickups, not about what you want to do with your lives. <a href="/en/blog/how-to-get-out-of-a-relationship-rut/">You fall asleep each on your own phone</a>. It's nobody's fault.</p>`,
     },
     {
       id: "what-brings-it-back",
@@ -67,9 +67,9 @@ const article: BlogArticleData = {
       title: "Where to start, tonight",
       content: `<p>Not with a weekend in Venice. With three things that cost nothing and change the week:</p>
 <ul>
-<li><strong>A meal without screens:</strong> phones in another room, and a real question. Not "how was your day?", but "what made you happy today?". If you don't know what to ask each other anymore, the <a href="/en/couple-questions/">questions for couples to ask each other</a> give you a hundred, by theme.</li>
+<li><strong>A meal without screens:</strong> phones in another room, and a real question. Not "how was your day?", but "<a href="/en/couple-questions/">what made you happy today?</a>".</li>
 <li><strong>A date in the calendar:</strong> one evening next week, blocked, like a doctor's appointment. What you do matters less than the fact that it's written down.</li>
-<li><strong>One new thing:</strong> a restaurant you've never been to, a game, a walk in a part of town you don't know. The site has games for that, and <a href="/en/would-you-rather-couple-quiz/">dilemmas where you find out you don't agree</a> get you talking more than a film.</li>
+<li><strong>One new thing:</strong> a restaurant you've never been to, a game, a walk in a part of town you don't know.</li>
 </ul>
 <p>And one thing not to do: announce "we need to rekindle the spark". It adds pressure, and it turns a wish into a duty. You do it, you don't decree it.</p>`,
       tip: "The six-second kiss, recommended by Gottman: a kiss that lasts six seconds, every day, when leaving or coming home. Long enough for something to happen, short enough to do it daily. Try it for a week.",
@@ -77,30 +77,29 @@ const article: BlogArticleData = {
     {
       id: "date-nights",
       title: "Date nights: going out, or staying in",
-      content: `<p>The date night is the simplest way to recreate novelty. No money needed: <strong>what matters is that it's decided, and different</strong>. A Tuesday at the cinema is worth a Saturday at a restaurant. There are fifty ideas, sorted by budget and mood, in the article on <a href="/en/blog/date-ideas-for-couples/">date ideas for couples</a>.</p>
+      content: `<p>The date night is the simplest way to recreate novelty. No money needed: <strong>what matters is that it's decided, and different</strong>. <a href="/en/blog/date-ideas-for-couples/">A Tuesday at the cinema</a> is worth a Saturday at a restaurant.</p>
 <p>And when you can't go out, because of the kids, the tiredness or the bank account, the evening happens at home. Not "let's eat in front of the TV", that's every night. A real <a href="/en/blog/date-night-at-home-ideas/">date night at home</a>, with an idea, a start time and the phones elsewhere.</p>
-<p>To go further, the <a href="/en/blog/cheap-romantic-weekend-getaway/">cheap romantic weekend getaway</a> is within everyone's reach: one night thirty miles away is enough for a change of air. And if you're reading this in the middle of winter, <a href="/en/blog/winter-activities-for-couples/">winter activities for couples</a> have their own article, because the cold is no excuse.</p>`,
+<p>A romantic weekend is within everyone's reach: <a href="/en/blog/cheap-romantic-weekend-getaway/">one night thirty miles away</a> is enough for a change of scenery. And in the middle of winter, <a href="/en/blog/winter-activities-for-couples/">the cold is no excuse</a>.</p>`,
     },
     {
       id: "the-small-things",
       title: "The small things: surprises and rituals",
       content: `<p>People imagine the spark comes back with a grand gesture. In reality, grand gestures make good memories, and small things make everyday life. Both are useful, but not in the same way.</p>
-<p><strong>The surprise</strong> is what breaks the habit: a note in the coat pocket, breakfast on a Tuesday, a ticket to the concert they've been talking about for months. There are about fifty, for him and for her, in the article on <a href="/en/blog/surprise-ideas-for-your-boyfriend-or-girlfriend/">surprise ideas for your boyfriend or girlfriend</a>. And to aim right, it helps to know what moves the other person: the <a href="/en/blog/5-love-languages/">five love languages</a> explain why a gift melts one person and leaves the other cold.</p>
-<p><strong>The ritual</strong> is the opposite: something that comes back, always the same, and that brings you together. Morning coffee together, the Sunday walk, the evening question. Gottman calls them rituals of connection, and he puts them before everything else. The article on <a href="/en/blog/couple-rituals/">couple rituals</a> gives about thirty, from the simplest to the most committed.</p>`,
+<p><strong>The surprise</strong> is what breaks the habit: <a href="/en/blog/surprise-ideas-for-your-boyfriend-or-girlfriend/">a note in the coat pocket</a>, breakfast on a Tuesday, a ticket to the concert they've been talking about for months. And to aim right, it helps to know <a href="/en/blog/5-love-languages/">what moves the other person</a>: a gift melts one person and leaves the other cold.</p>
+<p><strong>The ritual</strong> is the opposite: something that comes back, always the same, and that brings you together. Morning coffee together, the Sunday walk, the evening question. Gottman calls them <a href="/en/blog/couple-rituals/">rituals of connection</a>, and he puts them before everything else.</p>`,
     },
     {
       id: "and-desire",
       title: "And desire?",
-      content: `<p>Let's not pretend: when people say "rekindle the spark", they're also thinking about that. Desire drops in most couples who last, and it drops faster when you only see each other as the flatmate who takes the bins out. It's not inevitable, and it isn't only about the bedroom.</p>
-<p>What the studies say is fairly reassuring. Research on more than 30,000 people found that happiness in the relationship rose with how often couples had sex up to once a week, and not at all beyond that: <strong>no need to break records, just don't let the months slip by</strong>. And therapist Esther Perel, who wrote the reference book on the subject, sums up the rest well: desire needs a bit of distance, mystery and play, three things that living together crushes if you let it.</p>
-<p>How to go about it, without it being forced or ridiculous, is the subject of the article on <a href="/en/blog/spice-up-your-relationship/">how to spice up your relationship and get desire back</a>.</p>`,
+      content: `<p>Let's not pretend: when people say "rekindle the spark", they're also thinking about that. <a href="/en/blog/spice-up-your-relationship/">Desire drops in most couples who last</a>, and it drops faster when you only see each other as the flatmate who takes the bins out. It's not inevitable, and it isn't only about the bedroom.</p>
+<p>What the studies say is fairly reassuring. Research on more than 30,000 people found that happiness in the relationship rose with how often couples had sex up to once a week, and not at all beyond that: <strong>no need to break records, just don't let the months slip by</strong>. And therapist Esther Perel, who wrote the reference book on the subject, sums up the rest well: desire needs a bit of distance, mystery and play, three things that living together crushes if you let it.</p>`,
     },
     {
       id: "when-it-is-not-enough",
       title: "When it's not enough",
-      content: `<p>Sometimes you do all that and nothing catches. The dates fall flat, the surprises feel awkward, the ritual becomes one more chore. In that case, <strong>it's not the spark that's missing, it's something else that's blocking</strong>: a grudge never spoken, an argument that keeps coming back, a subject you've avoided for years, money, children, the in-laws.</p>
-<p>You can't light a fire in the rain. The subject has to go on the table first. The site offers a <a href="/en/relationship-assessment/" data-bilan-src="article-flamme">relationship assessment of a hundred questions, each on your own phone</a>, whose report shows, area by area, where you see things the same way and where it's stuck, without anyone having to start the conversation. Many couples discover the problem wasn't where they were looking.</p>
-<p>And if the conversation doesn't move forward between the two of you, if every attempt ends in an argument, it's time to get help: the article on <a href="/en/blog/couples-therapy/">couples therapy</a> explains how it works, and the one on <a href="/en/blog/relationship-crisis-what-to-do/">what to do during a relationship crisis</a> gives the first steps. The spark can wait. It'll still be there.</p>`,
+      content: `<p>Sometimes you do all that and nothing catches. The dates fall flat, the surprises feel awkward, the ritual becomes one more chore. In that case, <strong>it's not the spark that's missing, it's something else that's blocking</strong>: a grudge never spoken, an argument that keeps coming back, <a href="/en/relationship-assessment/" data-bilan-src="article-flamme">a subject you've avoided for years</a>, money, children, the in-laws.</p>
+<p>You can't light a fire in the rain. The subject has to go on the table first.</p>
+<p>And if the conversation doesn't move forward between the two of you, <a href="/en/blog/relationship-crisis-what-to-do/">if every attempt ends in an argument</a>, it's time to <a href="/en/blog/couples-therapy/">get help</a>. The spark can wait. It'll still be there.</p>`,
     },
   ],
 };

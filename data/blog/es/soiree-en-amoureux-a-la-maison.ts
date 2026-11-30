@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Una noche romántica en casa no es el sofá de todas las noches. Tres reglas, y veinticinco ideas: cenas, juegos, relax, noches creativas, incluso con los niños dormidos al lado.",
   introduction: `<p>Una noche romántica en casa es todo menos el sofá, la serie y los móviles. <strong>La diferencia con una noche cualquiera es una hora de inicio, una idea, y nada de pantallas.</strong> Con esas tres reglas, el salón se convierte en un sitio donde pasa algo.</p>
-<p>Aquí tienes las reglas, y luego veinticinco ideas: cenas, juegos para dos, noches de relax y noches creativas, incluso cuando los niños duermen en la habitación de al lado.</p>`,
+<p>Aquí tienes las reglas, y luego veinticinco ideas: cenas, <a href="/es/juegos-para-parejas/">juegos para dos</a>, noches de relax y noches creativas, incluso cuando los niños duermen en la habitación de al lado.</p>`,
   quickSummary: [
     "Lo que convierte una noche en una cita: una hora de inicio decidida, una idea elegida, y los móviles en otra habitación.",
     "La cena en casa funciona si es un plato que nunca hacéis, no la pasta del martes.",
@@ -30,7 +30,7 @@ const article: BlogArticleData = {
 <li><strong>Una idea:</strong> decidida antes, por uno de los dos, por turnos. El plan sofá no es una idea, es la ausencia de idea.</li>
 <li><strong>Nada de pantallas:</strong> los móviles en el dormitorio, la tele apagada, salvo que la película sea la idea. Una pantalla encendida en la habitación se lleva la atención aunque nadie la mire.</li>
 </ul>
-<p>Es la misma lógica que para una cita fuera: prevista, para los dos, distinta. El artículo sobre <a href="/es/blog/ideas-de-citas-para-parejas/">ideas de citas para parejas</a> explica por qué funciona, con cifras. En casa, simplemente es más fácil hacer trampa, de ahí las reglas.</p>`,
+<p>Es la misma lógica que para <a href="/es/blog/ideas-de-citas-para-parejas/">una cita fuera</a>: prevista, para los dos, distinta. En casa, simplemente es más fácil hacer trampa, de ahí las reglas.</p>`,
     },
     {
       id: "las-cenas",
@@ -46,13 +46,13 @@ const article: BlogArticleData = {
     {
       id: "los-juegos",
       title: "Cinco noches de juegos para dos",
-      content: `<p>Es la categoría más eficaz para hablar de algo que no sean los niños y la compra. Un juego da una razón para hacer preguntas que ya no se hacen.</p>
+      content: `<p>Es la categoría más eficaz para hablar de algo que no sean los niños y la compra. Un juego da una razón para <a href="/es/preguntas-pareja/">hacer preguntas que ya no se hacen</a>.</p>
 <ul>
-<li><strong>Las preguntas:</strong> una lista, y se responde por turnos. Las <a href="/es/preguntas-pareja/">preguntas para hacerse en pareja</a> dan más de cien, por temas, de lo ligero a lo serio.</li>
-<li><strong>El « yo nunca »:</strong> se levanta la mano cuando ya lo has hecho, y se cuenta. Aprenderéis cosas después de diez años. La web tiene <a href="/es/yo-nunca-juego-pareja/">un « yo nunca » para dos</a>, con las frases preparadas.</li>
-<li><strong>Verdad o reto:</strong> la versión adulta, en la que los retos se hacen en el salón y las verdades cuentan. El <a href="/es/juego-verdad-o-reto-pareja/">juego de verdad o reto para dos</a> saca las cartas por vosotros.</li>
+<li><strong>Las preguntas:</strong> una lista, y se responde por turnos.</li>
+<li><strong>El « yo nunca »:</strong> se <a href="/es/yo-nunca-juego-pareja/">levanta la mano cuando ya lo has hecho</a>, y se cuenta. Aprenderéis cosas después de diez años.</li>
+<li><strong>Verdad o reto:</strong> <a href="/es/juego-verdad-o-reto-pareja/">la versión adulta</a>, en la que los retos se hacen en el salón y las verdades cuentan.</li>
 <li><strong>El juego de mesa para dos:</strong> un juego de dos jugadores, no uno para seis jugado a dos. Hay decenas, y en un bar de juegos os aconsejarán.</li>
-<li><strong>El quiz sobre el otro:</strong> « ¿cuál es mi plato favorito, mi miedo, mi primer concierto? ». El que más falle friega una semana. Los juegos de la web están hechos para eso, y el hub de <a href="/es/juegos-para-parejas/">juegos para parejas</a> los reúne.</li>
+<li><strong>El quiz sobre el otro:</strong> « ¿cuál es mi plato favorito, mi miedo, mi primer concierto? ». El que más falle friega una semana.</li>
 </ul>`,
     },
     {
@@ -84,7 +84,7 @@ const article: BlogArticleData = {
       title: "Cuando los niños duermen al lado",
       content: `<p>Con niños, la noche romántica empieza a las 21 h y dura una hora, a veces menos. <strong>Es suficiente, siempre que esté prevista.</strong> La trampa es decirse que una hora no merece la pena y pasarla en el sofá con los móviles. Una hora de pícnic en el salón, de preguntas, o de masaje, vale más que tres horas de serie.</p>
 <p>Dos cosas ayudan: preparar durante el día (el mantel, el juego, la vela), y decir a los niños que es la noche de los padres, en cuanto tienen edad para entenderlo. De paso aprenden que sus padres son una pareja, y eso les tranquiliza más de lo que les molesta.</p>
-<p>Y si te das cuenta, buscando una idea, de que ya no te apetece mucho pasar la noche juntos, eso no es un problema de noche. La guía sobre <a href="/es/blog/reavivar-la-llama-en-pareja/">cómo reavivar la llama en pareja</a> empieza por ahí, y la web propone una <a href="/es/evaluacion-de-pareja/" data-bilan-src="article-flamme">evaluación de pareja de cien preguntas, cada uno en su teléfono</a>, para ver en qué punto estáis sin tener que empezar la conversación.</p>
+<p>Y si te das cuenta, buscando una idea, de que ya <a href="/es/blog/reavivar-la-llama-en-pareja/">no te apetece mucho pasar la noche juntos</a>, eso no es un problema de noche.</p>
 <a href="/es/blog/reavivar-la-llama-en-pareja/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lee también</span><span class="blog-read-also-title">Reavivar la llama en pareja: lo que funciona, y por dónde empezar</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

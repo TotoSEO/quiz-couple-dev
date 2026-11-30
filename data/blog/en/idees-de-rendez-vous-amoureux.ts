@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Fifty date ideas for couples, sorted by budget and mood: free, cheap, active, original, and the big nights out. And the rule that makes a date work.",
   introduction: `<p>A date idea for couples isn't necessarily a restaurant. <strong>It's a moment decided in advance, for the two of you, different from the usual</strong>. A Tuesday at the ice rink counts as much as a candlelit Saturday, and often more, because you remember it.</p>
-<p>Here are fifty, sorted by budget and mood, from free outings to big nights out, with the simple rule that makes a date light something up instead of falling flat.</p>`,
+<p>Here are fifty, sorted by budget and mood, from free outings to big nights out, with the simple rule that makes <a href="/en/blog/rekindle-the-spark-in-your-relationship/">a date light something up</a> instead of falling flat.</p>`,
   quickSummary: [
     "A good date has three ingredients: it's planned, it's the two of you without phones, and it's different from the rest of the week.",
     "Couples who set aside real one-on-one time every week are about three and a half times more likely to say they're very happy together.",
@@ -28,7 +28,7 @@ const article: BlogArticleData = {
 <ul>
 <li><strong>Planned:</strong> a date in the calendar, not "one of these days". A University of Virginia study of more than 1,600 married couples found that those who had real one-on-one time at least once a week were about three and a half times more likely to say they were very happy together. Not once a month when it happens: once a week, decided.</li>
 <li><strong>The two of you:</strong> without the kids, without friends, without phones. A dinner where each of you looks at a screen isn't a date, it's a dinner.</li>
-<li><strong>Different:</strong> not the usual restaurant or the evening series. The brain only wakes up in front of what it doesn't know, which is the whole idea of the guide on <a href="/en/blog/rekindle-the-spark-in-your-relationship/">how to rekindle the spark in your relationship</a>.</li>
+<li><strong>Different:</strong> not the usual restaurant or the evening series. The brain only wakes up in front of what it doesn't know.</li>
 </ul>
 <p>And one last point, the most useful: take turns organising. One week you, one week the other, without consulting. Each discovers what the other chose, and the surprise is half the pleasure.</p>`,
     },
@@ -106,15 +106,15 @@ const article: BlogArticleData = {
 <li><strong>The restaurant you've been talking about for months:</strong> the one you'll "do one day". Book it, that's all.</li>
 <li><strong>The concert or the show:</strong> the artist the other one loves, tickets bought three months ahead, the secret kept until the night.</li>
 <li><strong>The unusual night:</strong> treehouse, bubble, houseboat, caravan. There are some an hour from where you live.</li>
-<li><strong>The weekend away:</strong> not necessarily far or expensive, the <a href="/en/blog/cheap-romantic-weekend-getaway/">cheap romantic weekend getaway</a> is within everyone's reach.</li>
+<li><strong>The weekend away:</strong> <a href="/en/blog/cheap-romantic-weekend-getaway/">not necessarily far or expensive</a>, it's within everyone's reach.</li>
 <li><strong>The date from ten years ago:</strong> redo, identically, your first real date. Same place, same dish if possible, and compare.</li>
 </ul>`,
     },
     {
       id: "at-home",
       title: "And when you can't go out",
-      content: `<p>Kids, tiredness, the bank account, rain: there are weeks when going out isn't possible. That's no reason to drop the date. It happens at home, with the same rules: a start time, no screens, and an idea, not the TV dinner of every night. There are twenty-five ways in the article on <a href="/en/blog/date-night-at-home-ideas/">date night at home</a>, and for the months when it's dark at 5 pm, <a href="/en/blog/winter-activities-for-couples/">winter activities for couples</a> have their own.</p>
-<p>One last piece of advice, the most important: don't look for the perfect idea. The date that failed because it rained, the restaurant that was closed, the terrible film, those are the ones you remember. What matters is that it's planned, and that you go. And if you want to know what the other would enjoy, instead of guessing, the site offers <a href="/en/would-you-rather-couple-quiz/">a "would you rather" game to play as a couple</a>: in ten minutes you'll learn that he prefers the mountains and you the sea.</p>
+      content: `<p>Kids, tiredness, the bank account, rain: there are weeks when going out isn't possible. That's no reason to drop the date. <a href="/en/blog/date-night-at-home-ideas/">It happens at home</a>, with the same rules: a start time, no screens, and an idea, not the TV dinner of every night.</p>
+<p>One last piece of advice, the most important: don't look for the perfect idea. The date that failed because it rained, the restaurant that was closed, the terrible film, those are the ones you remember. What matters is that it's planned, and that you go.</p>
 <a href="/en/blog/rekindle-the-spark-in-your-relationship/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Read also</span><span class="blog-read-also-title">How to rekindle the spark in your relationship: what works, and where to start</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],

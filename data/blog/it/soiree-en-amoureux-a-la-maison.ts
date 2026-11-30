@@ -12,7 +12,7 @@ const article: BlogArticleData = {
   author: AUTHORS['thomas'],
   excerpt: "Una serata romantica a casa non è il divano di tutte le sere. Tre regole, e venticinque idee: cene, giochi, relax, serate creative, anche quando i bambini dormono nella stanza accanto.",
   introduction: `<p>Una serata romantica a casa è tutto tranne il divano, la serie e i telefoni. <strong>La differenza con una sera qualsiasi è un'ora di inizio, un'idea, e niente schermi.</strong> Con queste tre regole, il salotto diventa un posto in cui succede qualcosa.</p>
-<p>Ecco le regole, poi venticinque idee: cene, giochi in due, serate relax e serate creative, anche quando i bambini dormono nella stanza accanto.</p>`,
+<p>Ecco le regole, poi venticinque idee: cene, <a href="/it/giochi-di-coppia/">giochi in due</a>, serate relax e serate creative, anche quando i bambini dormono nella stanza accanto.</p>`,
   quickSummary: [
     "Quello che trasforma una sera in una serata: un'ora di inizio decisa, un'idea scelta, e i telefoni in un'altra stanza.",
     "La cena a casa funziona se è un pasto che non fate mai, non la pasta del martedì.",
@@ -30,7 +30,7 @@ const article: BlogArticleData = {
 <li><strong>Un'idea:</strong> decisa prima, da uno dei due, a turno. La cena davanti alla tv non è un'idea, è l'assenza di idea.</li>
 <li><strong>Niente schermi:</strong> i telefoni in camera, la tv spenta, a meno che il film non sia l'idea. Uno schermo acceso nella stanza prende l'attenzione anche quando non lo si guarda.</li>
 </ul>
-<p>È la stessa logica di un appuntamento fuori: previsto, in due, diverso. L'articolo sulle <a href="/it/blog/idee-per-appuntamenti-di-coppia/">idee per appuntamenti di coppia</a> spiega perché funziona, cifre alla mano. A casa è solo più facile barare, da qui le regole.</p>`,
+<p>È la stessa logica di <a href="/it/blog/idee-per-appuntamenti-di-coppia/">un appuntamento fuori</a>: previsto, in due, diverso. A casa è solo più facile barare, da qui le regole.</p>`,
     },
     {
       id: "le-cene",
@@ -46,13 +46,13 @@ const article: BlogArticleData = {
     {
       id: "i-giochi",
       title: "Cinque serate di giochi in due",
-      content: `<p>È la categoria più efficace per parlare d'altro che non siano i figli e la spesa. Un gioco dà una ragione per fare domande che non si fanno più.</p>
+      content: `<p>È la categoria più efficace per parlare d'altro che non siano i figli e la spesa. Un gioco dà una ragione per <a href="/it/domande-coppia/">fare domande che non si fanno più</a>.</p>
 <ul>
-<li><strong>Le domande:</strong> una lista, e si risponde a turno. Le <a href="/it/domande-coppia/">domande da farsi in coppia</a> ne danno più di cento, per tema, dal leggero al serio.</li>
-<li><strong>Il « non ho mai »:</strong> si alza la mano quando lo si è già fatto, e si racconta. Imparerete delle cose dopo dieci anni. Il sito ha <a href="/it/non-ho-mai-gioco-coppia/">un « non ho mai » per due</a>, con le frasi pronte.</li>
-<li><strong>Obbligo o verità:</strong> la versione adulta, quella in cui gli obblighi si fanno in salotto e le verità contano. Il <a href="/it/gioco-obbligo-o-verita-coppia/">gioco di obbligo o verità in due</a> pesca le carte per voi.</li>
+<li><strong>Le domande:</strong> una lista, e si risponde a turno.</li>
+<li><strong>Il « non ho mai »:</strong> si <a href="/it/non-ho-mai-gioco-coppia/">alza la mano quando lo si è già fatto</a>, e si racconta. Imparerete delle cose dopo dieci anni.</li>
+<li><strong>Obbligo o verità:</strong> <a href="/it/gioco-obbligo-o-verita-coppia/">la versione adulta</a>, quella in cui gli obblighi si fanno in salotto e le verità contano.</li>
 <li><strong>Il gioco da tavolo per due:</strong> un gioco per due giocatori, non un gioco da sei giocato in due. Ce ne sono decine, e un bar con i giochi vi consiglierà.</li>
-<li><strong>Il quiz sull'altro:</strong> « qual è il mio piatto preferito, la mia paura, il mio primo concerto? ». Chi sbaglia di più lava i piatti per una settimana. I giochi del sito sono fatti per questo, e la pagina dei <a href="/it/giochi-di-coppia/">giochi per coppie</a> li raccoglie tutti.</li>
+<li><strong>Il quiz sull'altro:</strong> « qual è il mio piatto preferito, la mia paura, il mio primo concerto? ». Chi sbaglia di più lava i piatti per una settimana.</li>
 </ul>`,
     },
     {
@@ -84,7 +84,7 @@ const article: BlogArticleData = {
       title: "Quando i bambini dormono accanto",
       content: `<p>Con dei figli, la serata romantica comincia alle 21 e dura un'ora, a volte meno. <strong>Basta, a condizione che sia prevista.</strong> La trappola è dirsi che un'ora non vale la pena e passarla sul divano con i telefoni. Un'ora di picnic in salotto, di domande, o di massaggio, vale più di tre ore di serie.</p>
 <p>Due cose aiutano: preparare durante il giorno (la tovaglia, il gioco, la candela), e dire ai bambini che è la serata dei genitori, appena hanno l'età per capire. Imparano di passaggio che i loro genitori sono una coppia, e questo li rassicura più di quanto li offenda.</p>
-<p>E se vi accorgete, cercando un'idea, che non avete più tanta voglia di passare la serata insieme, non è un problema di serata. La guida su <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/">come ravvivare la fiamma nella coppia</a> comincia da lì, e il sito propone una <a href="/it/valutazione-di-coppia/" data-bilan-src="article-flamme">valutazione di coppia in cento domande, ognuno sul proprio telefono</a>, per vedere a che punto siete senza dover aprire la conversazione.</p>
+<p>E se vi accorgete, cercando un'idea, che non avete <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/">più tanta voglia di passare la serata insieme</a>, non è un problema di serata.</p>
 <a href="/it/blog/ravvivare-la-fiamma-nella-coppia/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Leggi anche</span><span class="blog-read-also-title">Ravvivare la fiamma nella coppia: cosa funziona, e da dove cominciare</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>`,
     },
   ],
