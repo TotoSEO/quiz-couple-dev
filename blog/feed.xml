@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Les articles de Quiz Couple sur la vie de couple, la psychologie et les histoires d&#39;amour.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:20:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Le blog</title>
       <link>https://quiz-couple.com/blog/</link>
     </image>
+    <item>
+      <title>L&#39;attachement anxieux en amour : quand aimer rime avec surveiller</title>
+      <link>https://quiz-couple.com/blog/attachement-anxieux/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/blog/attachement-anxieux/</guid>
+      <pubDate>Tue, 01 Dec 2026 11:20:00 GMT</pubDate>
+      <category>Psychologie</category>
+      <description>Peur de l&#39;abandon, messages relus, besoin d&#39;être rassuré en boucle... L&#39;attachement anxieux expliqué : ses signes en amour, sa spirale, et comment l&#39;apaiser vraiment.</description>
+      <media:content url="https://quiz-couple.com/blog/attachement-anxieux.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Noël rien qu&#39;à deux : 56 % des votants sont pour</title>
       <link>https://quiz-couple.com/blog/noel-a-deux-ou-en-famille/</link>
@@ -272,15 +281,6 @@
       <category>Psychologie</category>
       <description>Quitter un pervers narcissique ne ressemble à aucune autre rupture. Ce qu&#39;il faut préparer avant, ce qu&#39;il va faire après, et comment tenir le no contact.</description>
       <media:content url="https://quiz-couple.com/blog/rupture-pervers-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>La dépendance affective chez l&#39;homme : le mal d&#39;amour que personne ne voit</title>
-      <link>https://quiz-couple.com/blog/dependance-affective-chez-l-homme/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/blog/dependance-affective-chez-l-homme/</guid>
-      <pubDate>Tue, 13 Oct 2026 15:47:00 GMT</pubDate>
-      <category>Psychologie</category>
-      <description>Jalousie, colère, besoin de contrôle, relations en chaîne... La dépendance affective masculine ne ressemble pas au cliché, et c&#39;est pour ça qu&#39;on la rate.</description>
-      <media:content url="https://quiz-couple.com/blog/dependance-affective-chez-l-homme.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

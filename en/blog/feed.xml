@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Quiz Couple articles on relationships, psychology and love stories.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:20:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/en/blog/</link>
     </image>
+    <item>
+      <title>Anxious attachment in love: when loving means monitoring</title>
+      <link>https://quiz-couple.com/en/blog/anxious-attachment-in-love/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/en/blog/anxious-attachment-in-love/</guid>
+      <pubDate>Tue, 01 Dec 2026 11:20:00 GMT</pubDate>
+      <category>Psychology</category>
+      <description>Fear of abandonment, messages reread, needing reassurance on a loop... Anxious attachment explained: its signs in love, its spiral, and how to genuinely soothe it.</description>
+      <media:content url="https://quiz-couple.com/blog/attachement-anxieux.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>What happens in couples therapy? From the first call to the last session</title>
       <link>https://quiz-couple.com/en/blog/what-happens-in-couples-therapy/</link>
@@ -272,15 +281,6 @@
       <category>Psychology</category>
       <description>A 3-phase plan with 12 concrete exercises to overcome emotional dependency, week after week, with the traps to know along the way.</description>
       <media:content url="https://quiz-couple.com/blog/sortir-de-la-dependance-affective.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>65 intimate questions to ask your partner, from the gentlest to the boldest</title>
-      <link>https://quiz-couple.com/en/blog/intimate-questions-for-couples/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/en/blog/intimate-questions-for-couples/</guid>
-      <pubDate>Sat, 19 Sep 2026 07:26:00 GMT</pubDate>
-      <category>Relationship</category>
-      <description>Intimacy isn&#39;t only under the covers: it&#39;s also in the questions you dare to ask. 65 intimate questions, graded from tender to scorching.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-intimes-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

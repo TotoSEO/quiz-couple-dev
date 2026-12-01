@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Los artículos de Quiz Couple sobre la vida en pareja, la psicología y las historias de amor.</description>
     <language>es</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:20:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/es/blog/</link>
     </image>
+    <item>
+      <title>El apego ansioso en el amor: cuando querer rima con vigilar</title>
+      <link>https://quiz-couple.com/es/blog/apego-ansioso-en-el-amor/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/es/blog/apego-ansioso-en-el-amor/</guid>
+      <pubDate>Tue, 01 Dec 2026 11:20:00 GMT</pubDate>
+      <category>Psicología</category>
+      <description>Miedo al abandono, mensajes releídos, necesidad de que te tranquilicen en bucle... El apego ansioso explicado: sus señales en el amor, su espiral y cómo calmarlo de verdad.</description>
+      <media:content url="https://quiz-couple.com/blog/attachement-anxieux.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>¿Cómo es una terapia de pareja? De la primera llamada a la última sesión</title>
       <link>https://quiz-couple.com/es/blog/como-es-una-terapia-de-pareja/</link>
@@ -272,15 +281,6 @@
       <category>Psicología</category>
       <description>Un plan en 3 fases con 12 ejercicios concretos para superar la dependencia emocional, semana a semana, con las trampas que conviene conocer por el camino.</description>
       <media:content url="https://quiz-couple.com/blog/sortir-de-la-dependance-affective.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>65 preguntas íntimas para tu pareja, de las más dulces a las más atrevidas</title>
-      <link>https://quiz-couple.com/es/blog/preguntas-intimas-pareja/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/es/blog/preguntas-intimas-pareja/</guid>
-      <pubDate>Sat, 19 Sep 2026 07:26:00 GMT</pubDate>
-      <category>Vida en pareja</category>
-      <description>La intimidad no está solo debajo de las sábanas: está también en las preguntas que uno se atreve a hacer. 65 preguntas íntimas, de lo tierno a lo ardiente.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-intimes-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

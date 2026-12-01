@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/nl/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>De artikelen van Quiz Couple over relaties, psychologie en liefdesverhalen.</description>
     <language>nl</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:20:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/nl/blog/</link>
     </image>
+    <item>
+      <title>Angstige hechting in de liefde: als liefhebben neerkomt op in de gaten houden</title>
+      <link>https://quiz-couple.com/nl/blog/angstige-hechting-in-een-relatie/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/angstige-hechting-in-een-relatie/</guid>
+      <pubDate>Tue, 01 Dec 2026 11:20:00 GMT</pubDate>
+      <category>Psychologie</category>
+      <description>Verlatingsangst, berichtjes teruglezen, steeds geruststelling nodig... Angstige hechting in een relatie: de signalen, de spiraal en wat echt helpt.</description>
+      <media:content url="https://quiz-couple.com/blog/attachement-anxieux.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Hoe gaat relatietherapie? Van het eerste telefoontje tot de laatste sessie</title>
       <link>https://quiz-couple.com/nl/blog/hoe-gaat-relatietherapie/</link>
@@ -272,15 +281,6 @@
       <category>Psychologie</category>
       <description>Een plan in 3 fases en 12 concrete oefeningen om emotionele afhankelijkheid te doorbreken, week na week, met de valkuilen die je onderweg tegenkomt.</description>
       <media:content url="https://quiz-couple.com/blog/sortir-de-la-dependance-affective.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>65 intieme vragen om aan je vriend te stellen, van lief tot gewaagd</title>
-      <link>https://quiz-couple.com/nl/blog/intieme-vragen-voor-koppels/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/intieme-vragen-voor-koppels/</guid>
-      <pubDate>Sat, 19 Sep 2026 07:26:00 GMT</pubDate>
-      <category>Relatie</category>
-      <description>Intimiteit zit niet alleen onder de dekens: ook in de vragen die je elkaar durft te stellen. 65 intieme vragen voor koppels, van teder tot heet.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-intimes-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

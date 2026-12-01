@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/it/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Gli articoli di Quiz Couple sulla vita di coppia, la psicologia e le storie d&#39;amore.</description>
     <language>it</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:20:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/it/blog/</link>
     </image>
+    <item>
+      <title>L&#39;attaccamento ansioso in amore: quando amare fa rima con sorvegliare</title>
+      <link>https://quiz-couple.com/it/blog/attaccamento-ansioso-in-amore/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/it/blog/attaccamento-ansioso-in-amore/</guid>
+      <pubDate>Tue, 01 Dec 2026 11:20:00 GMT</pubDate>
+      <category>Psicologia</category>
+      <description>Paura dell&#39;abbandono, messaggi riletti cento volte, bisogno continuo di rassicurazione: l&#39;attaccamento ansioso spiegato. I suoi segnali in amore, la sua spirale e cosa lo calma davvero.</description>
+      <media:content url="https://quiz-couple.com/blog/attachement-anxieux.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Come funziona una terapia di coppia? Dalla prima telefonata all&#39;ultima seduta</title>
       <link>https://quiz-couple.com/it/blog/come-funziona-la-terapia-di-coppia/</link>
@@ -272,15 +281,6 @@
       <category>Psicologia</category>
       <description>Un piano in 3 fasi con 12 esercizi concreti per superare la dipendenza affettiva, settimana dopo settimana, con le trappole da conoscere lungo la strada.</description>
       <media:content url="https://quiz-couple.com/blog/sortir-de-la-dependance-affective.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>65 domande intime da fare al tuo partner, dalle più dolci alle più osate</title>
-      <link>https://quiz-couple.com/it/blog/domande-intime-di-coppia/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/it/blog/domande-intime-di-coppia/</guid>
-      <pubDate>Sat, 19 Sep 2026 07:26:00 GMT</pubDate>
-      <category>Vita di coppia</category>
-      <description>L&#39;intimità non è solo sotto le coperte: è anche nelle domande che si osa farsi. 65 domande intime, graduate dal tenero al bollente.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-intimes-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>
