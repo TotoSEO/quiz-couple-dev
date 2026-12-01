@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-11-30T13:34:03.792Z",
+  "genere_le": "2026-12-01T03:17:49.231Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-11-30",
+  "aujourdhui": "2026-12-01",
   "melange": {
     "midi": {
       "1": "choisirait",
@@ -28,39 +28,12 @@
     },
     "matin": "choisirait"
   },
-  "reserve_jours": 122,
+  "reserve_jours": 121,
   "a_remplir": [],
   "a_corriger": [],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-10-31",
-      "creneau": "matin",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2026-10-31",
-      "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "publie",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2026-10-31",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "publie",
-      "texte": null,
-      "erreur": null
-    },
     {
       "jour": "2026-11-01",
       "creneau": "matin",
@@ -867,7 +840,7 @@
       "creneau": "soir",
       "gabarit": "tu-preferes",
       "categorie": "tu-preferes",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": "Would you rather: couple edition",
       "erreur": null
     },
@@ -921,7 +894,7 @@
       "creneau": "soir",
       "gabarit": "tu-preferes",
       "categorie": "tu-preferes",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": "Would you rather: couple edition",
       "erreur": null
     },
@@ -6093,18 +6066,36 @@
       "jour": "2026-11-23",
       "creneau": "midi",
       "theme": null
+    },
+    {
+      "variante_id": "287153fd-3592-4645-bacc-ab71241e0200",
+      "releve": "j7",
+      "vues": 4215,
+      "portee": 3412,
+      "likes": 47,
+      "commentaires": 0,
+      "partages": 92,
+      "enregistrements": 42,
+      "releve_le": "2026-12-01T03:17:45.078124+00:00",
+      "publie_le": "2026-11-23T15:50:11.098+00:00",
+      "categorie": "tu-preferes",
+      "format": "reel",
+      "gabarit": "tu-preferes",
+      "jour": "2026-11-23",
+      "creneau": "soir",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
     {
       "categorie": "tu-preferes",
-      "posts": 31,
+      "posts": 32,
       "vues_mediane": 2075,
-      "vues_moyenne": 10401,
+      "vues_moyenne": 10208,
       "vues_max": 107713,
-      "partages": 10951,
-      "enregistrements": 4134,
-      "likes": 4206,
+      "partages": 11043,
+      "enregistrements": 4176,
+      "likes": 4253,
       "commentaires": 8
     },
     {
