@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Los artículos de Quiz Couple sobre la vida en pareja, la psicología y las historias de amor.</description>
     <language>es</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/es/blog/</link>
     </image>
+    <item>
+      <title>Terapia de pareja: el precio de una sesión, qué se cubre y cómo pagar menos</title>
+      <link>https://quiz-couple.com/es/blog/terapia-de-pareja-precio/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/es/blog/terapia-de-pareja-precio/</guid>
+      <pubDate>Wed, 02 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Vida en pareja</category>
+      <description>El precio de una terapia de pareja en España: de 50 a 90 € la sesión, qué cubren la Seguridad Social y los seguros, y las opciones más baratas que existen.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple-prix.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>El apego ansioso en el amor: cuando querer rima con vigilar</title>
       <link>https://quiz-couple.com/es/blog/apego-ansioso-en-el-amor/</link>
@@ -272,15 +281,6 @@
       <category>Psicología</category>
       <description>Adorable en público, demoledora en privado. Las 10 señales de la mujer narcisista, sus máscaras y por qué los hombres que la sufren nunca hablan de ello.</description>
       <media:content url="https://quiz-couple.com/blog/femme-perverse-narcissique-signes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Cómo superar la dependencia emocional: 12 ejercicios concretos</title>
-      <link>https://quiz-couple.com/es/blog/superar-la-dependencia-emocional/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/es/blog/superar-la-dependencia-emocional/</guid>
-      <pubDate>Tue, 22 Sep 2026 09:32:00 GMT</pubDate>
-      <category>Psicología</category>
-      <description>Un plan en 3 fases con 12 ejercicios concretos para superar la dependencia emocional, semana a semana, con las trampas que conviene conocer por el camino.</description>
-      <media:content url="https://quiz-couple.com/blog/sortir-de-la-dependance-affective.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

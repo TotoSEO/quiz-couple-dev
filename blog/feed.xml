@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Les articles de Quiz Couple sur la vie de couple, la psychologie et les histoires d&#39;amour.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Le blog</title>
       <link>https://quiz-couple.com/blog/</link>
     </image>
+    <item>
+      <title>Thérapie de couple : le prix d&#39;une séance, ce qui est remboursé, et comment payer moins</title>
+      <link>https://quiz-couple.com/blog/therapie-de-couple-prix/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/blog/therapie-de-couple-prix/</guid>
+      <pubDate>Wed, 02 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Vie de couple</category>
+      <description>Le prix d&#39;une thérapie de couple en France : de 60 à 120 € la séance, ce que la Sécu et les mutuelles remboursent, et les solutions moins chères qui existent.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple-prix.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>L&#39;attachement anxieux en amour : quand aimer rime avec surveiller</title>
       <link>https://quiz-couple.com/blog/attachement-anxieux/</link>
@@ -272,15 +281,6 @@
       <category>Vie de couple</category>
       <description>Les premières semaines, on n&#39;ose rien demander de peur de tout casser. Erreur : voici les 60 questions de début de relation, dosées pour ne griller aucune étape.</description>
       <media:content url="https://quiz-couple.com/blog/questions-debut-de-relation.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Rompre avec un pervers narcissique : comment s&#39;y prendre</title>
-      <link>https://quiz-couple.com/blog/rupture-pervers-narcissique/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/blog/rupture-pervers-narcissique/</guid>
-      <pubDate>Sat, 17 Oct 2026 07:54:00 GMT</pubDate>
-      <category>Psychologie</category>
-      <description>Quitter un pervers narcissique ne ressemble à aucune autre rupture. Ce qu&#39;il faut préparer avant, ce qu&#39;il va faire après, et comment tenir le no contact.</description>
-      <media:content url="https://quiz-couple.com/blog/rupture-pervers-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

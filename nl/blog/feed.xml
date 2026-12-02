@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/nl/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>De artikelen van Quiz Couple over relaties, psychologie en liefdesverhalen.</description>
     <language>nl</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/nl/blog/</link>
     </image>
+    <item>
+      <title>Relatietherapie: wat een sessie kost, wie betaalt, en hoe je minder kwijt bent</title>
+      <link>https://quiz-couple.com/nl/blog/relatietherapie-kosten/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/relatietherapie-kosten/</guid>
+      <pubDate>Wed, 02 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Relatie</category>
+      <description>Wat relatietherapie kost: 90 tot 150 euro per sessie in Nederland, iets minder in Vlaanderen, wat verzekering en CAW vergoeden, en de goedkopere opties.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple-prix.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Angstige hechting in de liefde: als liefhebben neerkomt op in de gaten houden</title>
       <link>https://quiz-couple.com/nl/blog/angstige-hechting-in-een-relatie/</link>
@@ -272,15 +281,6 @@
       <category>Psychologie</category>
       <description>Lief in gezelschap, afbrekend thuis. De 10 kenmerken van een narcistische vrouw, haar maskers, en waarom mannen die het meemaken er nooit over praten.</description>
       <media:content url="https://quiz-couple.com/blog/femme-perverse-narcissique-signes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Hoe kom je uit een emotionele afhankelijkheid? 12 concrete oefeningen</title>
-      <link>https://quiz-couple.com/nl/blog/emotionele-afhankelijkheid-doorbreken/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/emotionele-afhankelijkheid-doorbreken/</guid>
-      <pubDate>Tue, 22 Sep 2026 09:32:00 GMT</pubDate>
-      <category>Psychologie</category>
-      <description>Een plan in 3 fases en 12 concrete oefeningen om emotionele afhankelijkheid te doorbreken, week na week, met de valkuilen die je onderweg tegenkomt.</description>
-      <media:content url="https://quiz-couple.com/blog/sortir-de-la-dependance-affective.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>
