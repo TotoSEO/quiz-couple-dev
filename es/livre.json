@@ -1,0 +1,383 @@
+{
+  "seo": {
+    "title": "Libro para parejas para rellenar: 100 aventuras en pareja",
+    "descriptionNoel": "Un libro para parejas para rellenar: 100 aventuras para vivir en pareja y una página para el recuerdo de cada una. Idea de regalo de Navidad para tu pareja.",
+    "description": "Un libro para parejas para rellenar: 100 aventuras para vivir en pareja y una página para el recuerdo de cada una. Una idea de regalo para tu pareja."
+  },
+  "fil": "Libro para parejas",
+  "menu": {
+    "lien": "Nuestro libro para parejas",
+    "titre": "100 aventuras en pareja",
+    "haut": "100 aventuras",
+    "bas": "en pareja",
+    "sous": "¡El regalo ideal para parejas!",
+    "evaluerSous": "En pareja o a solas"
+  },
+  "encart": {
+    "sur": "El libro de Quiz Couple",
+    "titre": "100 aventuras en pareja",
+    "texte": "El libro que se rellena en pareja: una aventura por página, y vuestros recuerdos dentro.",
+    "bouton": "Ver el libro",
+    "badgeNoel": "¡El regalo de Navidad ideal!",
+    "badge": "Una idea de regalo para tu pareja"
+  },
+  "suite": {
+    "raison": {
+      "score": "¡Vuestra relación va muy bien! Para lo que viene, nuestro libro propone 100 aventuras para vivir en pareja, con una página para contar cada una.",
+      "jeu": "¿Os gusta hacer cosas en pareja? Nuestro libro propone 100 aventuras para vivir juntos, con una página para contar cada una.",
+      "compteur": "Y para el resto de vuestra historia, nuestro libro propone 100 aventuras para vivir en pareja, con una página para contar cada una.",
+      "noces": "¿Buscas un regalo de aniversario? Nuestro libro propone 100 aventuras para vivir en pareja, con una página para contar cada una."
+    }
+  },
+  "bandeau": {
+    "ligne1": "Un libro de actividades",
+    "ligne2": "para rellenar <em>en pareja</em>",
+    "badge": "¡Os va a encantar!"
+  },
+  "ogAlt": "El libro de Quiz Couple 100 aventuras en pareja, con la portada amarilla y sus dos personajes",
+  "livre": {
+    "titre": "100 aventuras en pareja",
+    "sousTitre": "El libro de recuerdos a cuatro manos, con vuestras fotos"
+  },
+  "barreTitre": "100 aventuras en pareja",
+  "guillemets": [
+    "«",
+    "»"
+  ],
+  "hero": {
+    "pastilleNoel": "Idea de regalo de Navidad",
+    "pastille": "Una idea de regalo para tu pareja",
+    "mot1": "aventuras",
+    "mot2": "en pareja",
+    "sousTitre": "El libro para parejas que rellenáis con vuestras fotos",
+    "texte": "Cada página os propone una aventura para vivir en pareja. Cuando la hayáis vivido, contáis en ella cómo fue.",
+    "format": "Tapa blanda, cuadrado de 21,6 cm",
+    "bouton": "Ver en Amazon",
+    "vendu": "Vendido y enviado por Amazon",
+    "feuilleter": "Hojear el libro",
+    "etiquette": "Para ti",
+    "altLivre": "El libro para parejas 100 aventuras en pareja, con la portada amarilla, tres fotos instantáneas y los dos personajes de Quiz Couple"
+  },
+  "chiffres": [
+    {
+      "n": "100",
+      "t": "aventuras para vivir en pareja"
+    },
+    {
+      "n": "10",
+      "t": "páginas para vuestras propias ideas"
+    },
+    {
+      "n": "10",
+      "t": "páginas para vuestros viajes"
+    },
+    {
+      "n": "136",
+      "t": "páginas a color"
+    }
+  ],
+  "principe": {
+    "titre": "¿Y si dejamos de decir «algún día lo haremos»?",
+    "etapes": [
+      {
+        "titre": "Elegid una aventura",
+        "texte": "De la lista o al azar, según vuestro presupuesto y la época del año."
+      },
+      {
+        "titre": "Vividla en pareja",
+        "texte": "Un martes por la noche, un domingo o en vacaciones."
+      },
+      {
+        "titre": "Rellenad su página",
+        "texte": "La fecha, el sitio, vuestra foto y lo que cada uno quiere recordar."
+      }
+    ],
+    "avant": "Antes",
+    "apres": "Después",
+    "aide": "Desliza para ver la página rellenada",
+    "curseur": "Comparar la página en blanco y la página rellenada",
+    "legende": "La aventura 01, antes y después del pícnic de Lucía y Pablo",
+    "altVide": "La página de la aventura 01, Un pícnic de verdad en el parque, todavía en blanco",
+    "altRemplie": "La misma página rellenada a mano por Lucía y Pablo, con una foto de su pícnic, sus notas y una flor seca"
+  },
+  "dixAns": {
+    "titre": "El libro que releeréis dentro de diez años",
+    "texte": "Un día, todas las páginas estarán llenas. Se lo enseñaréis a vuestros amigos, a vuestra familia y quizás a vuestros hijos.",
+    "etapes": [
+      {
+        "quandNoel": "Estas Navidades",
+        "quand": "Hoy",
+        "quoi": "Un libro nuevo y 100 aventuras por marcar"
+      },
+      {
+        "quand": "Dentro de un año",
+        "quoi": "Vuestras primeras páginas, llenas de fotos"
+      },
+      {
+        "quand": "Dentro de diez años",
+        "quoi": "El álbum de vuestra historia, para volver a abrirlo en pareja"
+      }
+    ],
+    "citation": "Guardad este libro en algún sitio donde lo volváis a encontrar dentro de diez años.",
+    "source": "La última página del libro",
+    "altFin": "La última página del libro, «Cien aventuras después...», con sitio para unas palabras de Rosa y unas palabras de Lila"
+  },
+  "feuilleter": {
+    "titre": "Hojea el libro",
+    "texte": "Se hojea solo. Tócalo para pasar tú las páginas.",
+    "livre": "El libro 100 aventuras en pareja, para hojear",
+    "precedent": "Página anterior",
+    "suivant": "Página siguiente",
+    "agrandir": "Ver en grande",
+    "pause": "Pausa",
+    "lire": "Reproducir",
+    "texteFixe": "Toca el libro o arrastra la esquina de una página para hojearlo.",
+    "pages": [
+      {
+        "img": "couverture",
+        "dossier": "livre",
+        "legende": "La portada",
+        "alt": "La portada de 100 aventuras en pareja, amarilla, con tres fotos instantáneas y los dos personajes"
+      },
+      {
+        "blanc": true
+      },
+      {
+        "img": "a-nous-remplie",
+        "legende": "«Este libro es nuestro», rellenada por Lucía y Pablo",
+        "alt": "La página «Este libro es nuestro» rellenada a mano: Lucía y Pablo, un regalo de Lucía el 25/12/2026, con una dedicatoria de Navidad"
+      },
+      {
+        "img": "comment-ca-marche",
+        "legende": "Cómo funciona",
+        "double": "Cómo funciona, y las seis familias de aventuras",
+        "alt": "La página Cómo funciona: elegid quién es quién, elegid una aventura, vividla y rellenad su página"
+      },
+      {
+        "img": "six-familles",
+        "legende": "Las seis familias de aventuras",
+        "alt": "La página de las seis familias de aventuras: en casa, al aire libre, salidas, adrenalina, romántico y risas"
+      },
+      {
+        "img": "liste-1",
+        "legende": "Las aventuras 1 a 50",
+        "double": "Las 100 aventuras, para ir marcándolas",
+        "alt": "La lista de las aventuras 1 a 50, con una casilla para marcar, el precio y la página de cada una"
+      },
+      {
+        "img": "liste-2",
+        "legende": "Las aventuras 51 a 100",
+        "alt": "La lista de las aventuras 51 a 100, con una casilla para marcar, el precio y la página de cada una"
+      },
+      {
+        "img": "nous-deux-debut",
+        "legende": "«Así somos al empezar el libro»",
+        "double": "«Así somos al empezar» y la primera aventura, rellenada por Lucía y Pablo",
+        "alt": "La página Así somos al empezar el libro, con sitio para una foto, la fecha y vuestras respuestas"
+      },
+      {
+        "img": "pique-nique-remplie",
+        "legende": "La aventura 01, rellenada por Lucía y Pablo",
+        "alt": "La página de la aventura 01, Un pícnic de verdad en el parque, rellenada a mano por Lucía y Pablo con su foto y sus notas"
+      },
+      {
+        "img": "raclette",
+        "legende": "La aventura 02, una raclette para dos",
+        "double": "Una página por aventura, con su foto y vuestras notas",
+        "alt": "La página de la aventura 02, Una raclette para dos, con su marco para la foto, sus preguntas y vuestras notas"
+      },
+      {
+        "img": "bowling",
+        "legende": "La aventura 03, una partida de bolos",
+        "alt": "La página de la aventura 03, Una partida de bolos, con los puntos de cada uno y el marco para la foto"
+      },
+      {
+        "img": "aventure-100",
+        "legende": "La aventura 100, diez cosas que me encantan de ti",
+        "double": "La última aventura, y después las páginas para vuestras ideas",
+        "alt": "La página de la aventura 100, Diez cosas que me encantan de ti, con su marco para la foto y vuestras notas"
+      },
+      {
+        "img": "aventure-libre",
+        "legende": "Una aventura vuestra",
+        "alt": "Una página para una aventura vuestra, con su familia, su precio y su duración para marcar"
+      },
+      {
+        "img": "voyage",
+        "legende": "El viaje 01",
+        "double": "Las páginas de vuestros viajes",
+        "alt": "Una página de viaje con el destino, las fechas, cómo fuisteis y el billete para pegar"
+      },
+      {
+        "img": "voyage-2",
+        "legende": "El viaje 02",
+        "alt": "La página del viaje 02, con el destino, la mejor comida, el momento más bonito y la foto"
+      },
+      {
+        "img": "tests-quiz-couple",
+        "legende": "Vuestro historial de tests de Quiz Couple",
+        "double": "Vuestros tests de Quiz Couple, y el resultado un año después",
+        "alt": "La página del historial de tests de Quiz Couple, para apuntar un resultado y el de un año después"
+      },
+      {
+        "img": "tests-quiz-couple-2",
+        "legende": "Vuestros tests de Quiz Couple, continuación",
+        "alt": "La continuación del historial de tests de Quiz Couple: un resultado en palabras, un juego en el que alguien gana, varios resultados"
+      },
+      {
+        "img": "palmares",
+        "legende": "El palmarés",
+        "double": "Vuestro palmarés y los trofeos de vuestras aventuras",
+        "alt": "La página del palmarés: vuestro top 5, el contador y lo que os lleváis de todas estas aventuras"
+      },
+      {
+        "img": "trophees",
+        "legende": "Los trofeos",
+        "alt": "La página de los trofeos: la más divertida, la más romántica, la más desastrosa, la mejor sorpresa..."
+      },
+      {
+        "img": "nous-deux-fin",
+        "legende": "«Así somos al terminar el libro»",
+        "double": "«Así somos al terminar» y «Cien aventuras después...»",
+        "alt": "La página Así somos al terminar el libro, para compararla con la del principio"
+      },
+      {
+        "img": "cent-plus-tard",
+        "legende": "«Cien aventuras después...»",
+        "alt": "La última página del libro, «Cien aventuras después...», con sitio para unas palabras de Rosa y unas palabras de Lila"
+      },
+      {
+        "img": "photos-en-plus",
+        "legende": "Las fotos de más",
+        "alt": "La página de las fotos de más, con cuatro marcos para fotos"
+      },
+      {
+        "blanc": true
+      },
+      {
+        "img": "dos",
+        "dossier": "livre",
+        "legende": "La contraportada",
+        "alt": "La contraportada del libro, amarilla, con la página del pícnic rellenada y la lista de aventuras para marcar"
+      }
+    ]
+  },
+  "budget": {
+    "titre": "De los pequeños momentos a los grandes viajes",
+    "texte": "Tres de cada cuatro aventuras son gratis o cuestan menos de 20 € para dos. Cada página indica el precio, la duración y la mejor época.",
+    "aventures": "aventuras",
+    "niveaux": [
+      {
+        "nom": "Gratis",
+        "aide": "0 € para dos",
+        "nb": 38,
+        "exemples": [
+          "Ver salir el sol",
+          "Un baile lento en la cocina",
+          "Una cabaña de mantas",
+          "Una noche sin móvil"
+        ]
+      },
+      {
+        "nom": "Barato",
+        "aide": "menos de 20 € para dos",
+        "nb": 36,
+        "exemples": [
+          "Un pícnic de verdad en el parque",
+          "Una partida de bolos",
+          "Un mercadillo navideño",
+          "El desayuno en la cama"
+        ]
+      },
+      {
+        "nom": "Precio medio",
+        "aide": "de 20 a 60 € para dos",
+        "nb": 20,
+        "exemples": [
+          "Un escape room",
+          "Una carrera de karts",
+          "Un paseo a caballo",
+          "Repetir nuestra primera cita"
+        ]
+      },
+      {
+        "nom": "Un capricho",
+        "aide": "más de 60 € para dos",
+        "nb": 6,
+        "exemples": [
+          "Un viaje solo para dos",
+          "Un concierto",
+          "Un día en un parque de atracciones",
+          "Un día en la nieve"
+        ]
+      }
+    ],
+    "liste": "Ver las 100 aventuras"
+  },
+  "cadeau": {
+    "titreNoel": "El regalo de Navidad que se guarda durante años",
+    "titre": "Un regalo que se guarda durante años",
+    "points": [
+      {
+        "titre": "Una dedicatoria en la primera página",
+        "texte": "La página «Este libro es nuestro» tiene una línea «Un regalo de» y sitio para tu dedicatoria. Escríbela antes de envolver el libro."
+      },
+      {
+        "titreNoel": "La primera aventura, bajo el árbol",
+        "titre": "La primera aventura, esa misma noche",
+        "texteNoel": "Elegidla en pareja al abrir el regalo. ¡Hay hasta un mercadillo navideño, una raclette y una tarde en la pista de hielo!",
+        "texte": "Elegidla en pareja al abrir el regalo: hay ideas para todas las épocas del año."
+      },
+      {
+        "titre": "19,99 €, una sola vez",
+        "texte": "Menos que una cena para dos, y lo iréis rellenando durante años."
+      }
+    ],
+    "alt": "La página «Este libro es nuestro» rellenada a mano: Lucía y Pablo, un regalo de Lucía el 25/12/2026, con una dedicatoria de Navidad"
+  },
+  "faq": {
+    "titre": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "¿Qué fotos van en el libro?",
+        "r": "Cada página tiene un marco del tamaño de una foto instantánea de formato mini. Una foto impresa y recortada también sirve. Una barra de pegamento o cinta adhesiva de doble cara aguantan mejor que el pegamento líquido, que ondula el papel."
+      },
+      {
+        "q": "¿Hay que hacer las aventuras en orden?",
+        "r": "No. Abrid una página al azar o elegid una en la lista, según vuestro presupuesto, vuestro tiempo y la época del año."
+      },
+      {
+        "q": "¿Cuánto se tarda en rellenarlo?",
+        "r": "No hay fecha límite. Algunas parejas lo rellenarán en un año, otras en diez. El libro se queda con vosotros."
+      },
+      {
+        "q": "¿Por qué «Rosa» y «Lila»?",
+        "r": "Son los dos personajes de Quiz Couple. Al empezar el libro, cada uno elige el suyo y se queda con su color hasta la última página. Nada de «él» y «ella»: sirve para todas las parejas."
+      },
+      {
+        "q": "¿Llegará antes de Navidad?",
+        "r": "Lo imprime y lo envía Amazon. La fecha de entrega aparece en su página antes de hacer el pedido.",
+        "seulementNoel": true
+      },
+      {
+        "q": "¿Cómo lo pido?",
+        "r": "Lo imprime y lo envía Amazon: el botón «Ver en Amazon» te lleva a su página. La fecha de entrega aparece antes de hacer el pedido.",
+        "horsNoel": true
+      },
+      {
+        "q": "¿Puedo pedirlo fuera de España?",
+        "r": "El botón abre Amazon.es. Si vives en otro país, puede que la tienda Amazon de tu país también lo tenga: búscalo como «100 aventuras en pareja»."
+      }
+    ]
+  },
+  "fin": {
+    "titre": "Vuestra primera aventura empieza aquí",
+    "affiliation": "En calidad de Afiliado de Amazon, Quiz Couple obtiene ingresos por las compras adscritas que cumplen los requisitos aplicables."
+  },
+  "visionneuse": {
+    "fermer": "Cerrar",
+    "precedent": "Página anterior",
+    "suivant": "Página siguiente",
+    "sur": "de"
+  }
+}
