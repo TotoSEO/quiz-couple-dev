@@ -35,6 +35,13 @@ name: Trafic · pages par visite
 # et après, à côté du site entier et de chaque langue pour témoins. C'est
 # le relevé des clics quand la Search Console n'est pas lisible (Windsor
 # avait suspendu les lectures ce jour-là) ; il ne dit rien des positions.
+# 2 décembre 2026 (le bilan à trois semaines des onze quiz fun) : l'entrée
+# « cles » (des clés de page séparées par |, la route_key de page_views,
+# qui est aussi le quiz_slug des parties) lit ces pages une par une, toutes
+# langues réunies puis par langue : vues de la page, visites, entrées et
+# celles venues de Google, parties lancées et finies, écrans de résultat,
+# les vues jour par jour, d'où viennent leurs vues (la page vue juste avant)
+# et ce qui suit leur écran de résultat.
 
 on:
   workflow_dispatch:
@@ -55,6 +62,10 @@ on:
         description: 'Facultatif : oui pour lire la journée en cours jusqu à maintenant, comparée à la même heure hier et les mêmes jours des deux semaines d avant (rien d autre)'
         required: false
         default: ''
+      cles:
+        description: 'Facultatif : des clés de page séparées par | (ex. quizChienNous|jeuDixMais), pour lire ces pages une par une, toutes langues réunies puis par langue'
+        required: false
+        default: ''
 
 concurrency:
   group: trafic-chiffres
@@ -71,6 +82,7 @@ jobs:
       COUPURE: ${{ inputs.coupure }}
       PAGES: ${{ inputs.pages }}
       AUJOURDHUI: ${{ inputs.aujourdhui }}
+      CLES: ${{ inputs.cles }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -346,6 +358,141 @@ jobs:
                 string_agg(case when jj.jour = $JOUR_COUPE then '[' || coalesce(p.n, 0) || ']' else coalesce(p.n, 0)::text end, ' ' order by jj.jour) as jour_par_jour
               from groupes gr cross join jours jj left join parjour p on p.groupe = gr.groupe and p.jour = jj.jour
               group by gr.groupe, gr.total order by gr.total desc limit 60"
+          fi
+
+          # Des pages suivies une par une, par leur clé (la colonne route_key
+          # de page_views, la même que quiz_slug des parties lancées et
+          # finies), toutes langues réunies puis par langue : vues de la
+          # page, visites, entrées et celles venues de Google, parties
+          # lancées et finies, écrans de résultat, les vues jour par jour,
+          # d'où viennent les vues (la page vue juste avant, dans la même
+          # visite) et ce qui suit l'écran de résultat. Des lettres et des
+          # chiffres seulement, écrits tels quels dans le SQL.
+          LISTE=$(printf '%s' "${CLES:-}" | tr -cd 'A-Za-z0-9|' | tr '|' '\n' | grep . | sed "s/.*/'&'/" | paste -sd, - || true)
+          if [ -n "$LISTE" ]; then
+            echo "Pages suivies par leur clé : $LISTE"
+            # Les deux hubs (quiz fun et jeux), dans toutes les langues, d'après config.js.
+            HUBS=$(node -e 'const c = require("./static-site/build/config.js"); const s = []; for (const k of ["speciauxCouple", "jeuxCouple"]) for (const v of Object.values((c.ROUTE_SLUGS || {})[k] || {})) if (/^[a-z0-9-]+$/.test(v)) s.push(v); console.log(s.join("|"))' 2>/dev/null || true)
+            HUBS=${HUBS:-hub-introuvable}
+            SUIVIES="k as (select unnest(array[$LISTE]) as route_key)"
+            PARTIES="la as (
+                select s.quiz_slug as route_key, s.lang, count(*) as lancees
+                from public.quiz_starts s, borne where s.created_at >= borne.b and s.created_at < borne.e
+                  and s.quiz_slug in (select route_key from k) group by 1, 2
+              ), fi as (
+                select c.quiz_slug as route_key, c.lang, count(*) as finies
+                from public.quiz_completions c, borne where c.created_at >= borne.b and c.created_at < borne.e
+                  and c.quiz_slug in (select route_key from k) group by 1, 2
+              )"
+
+            sql "Les pages suivies, toutes langues réunies (vues : la page sans son écran de résultat ; entrées : visites arrivées sur la page)" "$BASE, $SUIVIES, $PARTIES, vu as (
+                select route_key,
+                  count(*) filter (where not res) as vues,
+                  count(distinct visite_id) filter (where not res) as visites,
+                  count(*) filter (where res) as resultats
+                from pv where route_key in (select route_key from k) group by 1
+              ), en as (
+                select entree_cle as route_key, count(*) as entrees,
+                  count(*) filter (where entree_source ~ 'google') as google
+                from v where entree_cle in (select route_key from k) and entree !~ '/resultat/\$' group by 1
+              ), l as (select route_key, sum(lancees) as lancees from la group by 1
+              ), f as (select route_key, sum(finies) as finies from fi group by 1)
+              select k.route_key as page, coalesce(vu.vues, 0) as vues, coalesce(vu.visites, 0) as visites,
+                coalesce(en.entrees, 0) as entrees, coalesce(en.google, 0) as dont_google,
+                coalesce(l.lancees, 0) as lancees, coalesce(f.finies, 0) as finies,
+                round(100.0 * coalesce(f.finies, 0) / nullif(l.lancees, 0), 0) as pct_finies,
+                coalesce(vu.resultats, 0) as ecrans_resultat
+              from k left join vu using (route_key) left join en using (route_key)
+                left join l using (route_key) left join f using (route_key)
+              order by 2 desc, 1"
+
+            sql "Les pages suivies, par langue" "$BASE, $SUIVIES, $PARTIES, vu as (
+                select route_key, lang,
+                  count(*) filter (where not res) as vues,
+                  count(*) filter (where res) as resultats
+                from pv where route_key in (select route_key from k) group by 1, 2
+              ), en as (
+                select entree_cle as route_key, entree_lang as lang, count(*) as entrees,
+                  count(*) filter (where entree_source ~ 'google') as google
+                from v where entree_cle in (select route_key from k) and entree !~ '/resultat/\$' group by 1, 2
+              ), cl as (
+                select route_key, lang from vu union select route_key, lang from la union select route_key, lang from fi
+              )
+              select cl.route_key as page, coalesce(cl.lang, '?') as langue, coalesce(vu.vues, 0) as vues,
+                coalesce(en.entrees, 0) as entrees, coalesce(en.google, 0) as dont_google,
+                coalesce(la.lancees, 0) as lancees, coalesce(fi.finies, 0) as finies,
+                coalesce(vu.resultats, 0) as ecrans_resultat
+              from cl left join vu on vu.route_key = cl.route_key and vu.lang is not distinct from cl.lang
+                left join en on en.route_key = cl.route_key and en.lang is not distinct from cl.lang
+                left join la on la.route_key = cl.route_key and la.lang is not distinct from cl.lang
+                left join fi on fi.route_key = cl.route_key and fi.lang is not distinct from cl.lang
+              order by 1, 3 desc"
+
+            sql "Les pages suivies, jour par jour, du plus ancien au plus récent : vues de la page, puis visites venues de Google" "$BASE, $SUIVIES, jours as (
+                select d::date as jour from borne, generate_series((borne.b at time zone 'Europe/Paris')::date, (borne.e at time zone 'Europe/Paris')::date - 1, interval '1 day') d
+              ), pj as (
+                select route_key, (created_at at time zone 'Europe/Paris')::date as jour, count(*) as n
+                from pv where not res and route_key in (select route_key from k) group by 1, 2
+              ), gj as (
+                select v.entree_cle as route_key, (j.t0 at time zone 'Europe/Paris')::date as jour, count(*) as n
+                from v join (select visite_id, min(created_at) as t0 from pv group by visite_id) j using (visite_id)
+                where v.entree_cle in (select route_key from k) and v.entree !~ '/resultat/\$' and v.entree_source ~ 'google'
+                group by 1, 2
+              )
+              select k.route_key as page,
+                string_agg(coalesce(pj.n, 0)::text, ' ' order by jj.jour) as vues_par_jour,
+                string_agg(coalesce(gj.n, 0)::text, ' ' order by jj.jour) as google_par_jour
+              from k cross join jours jj
+                left join pj on pj.route_key = k.route_key and pj.jour = jj.jour
+                left join gj on gj.route_key = k.route_key and gj.jour = jj.jour
+              group by k.route_key order by 1"
+
+            sql "Les pages suivies : d'où viennent leurs vues, en % (la page vue juste avant, dans la même visite ; sans les rechargements ni le retour depuis leur propre résultat)" "$BASE, $SUIVIES, s as (
+                select x.route_key, x.path, x.res, x.source,
+                  lag(x.path) over w as p0, lag(x.route_key) over w as k0
+                from pv x window w as (partition by x.visite_id order by x.created_at)
+              ), t as (
+                select route_key, case
+                  when p0 is null and source ~ 'google' then 'google'
+                  when p0 is null then 'autre_entree'
+                  when p0 ~ '^/((en|es|de|it|nl)/)?($HUBS)/\$' then 'hub'
+                  when p0 ~ '/resultat/\$' then 'apres_resultat'
+                  else $(type_de p0 k0) end as venue
+                from s
+                where not res and route_key in (select route_key from k)
+                  and (p0 is null or (p0 <> path and p0 <> path || 'resultat/'))
+              )
+              select route_key as page, count(*) as vues,
+                round(100.0 * avg((venue = 'google')::int), 0) as google,
+                round(100.0 * avg((venue = 'autre_entree')::int), 0) as autre_entree,
+                round(100.0 * avg((venue = 'hub')::int), 0) as hub,
+                round(100.0 * avg((venue = 'apres_resultat')::int), 0) as apres_un_resultat,
+                round(100.0 * avg((venue = 'accueil')::int), 0) as accueil,
+                round(100.0 * avg((venue = 'article')::int), 0) as article,
+                round(100.0 * avg((venue = 'jouable')::int), 0) as page_d_un_test,
+                round(100.0 * avg((venue not in ('google', 'autre_entree', 'hub', 'apres_resultat', 'accueil', 'article', 'jouable'))::int), 0) as ailleurs
+              from t group by 1 order by 2 desc"
+
+            sql "Les pages suivies : après leur écran de résultat, en % (autre test : ni le retour sur sa page ni la revanche ; refait : le retour sur sa page ou la revanche)" "$BASE, $SUIVIES, s as (
+                select x.route_key, x.path, x.res, lead(x.path) over w as p2, lead(x.route_key) over w as k2
+                from pv x window w as (partition by x.visite_id order by x.created_at)
+              ), t as (
+                select route_key, case
+                  when p2 is null then 'sortie'
+                  when p2 = path or p2 = regexp_replace(path, 'resultat/\$', '') then 'refait'
+                  when p2 ~ '/(livre-quiz-couple|couples-bucket-list-book)/\$' then 'livre'
+                  when p2 ~ '/resultat/\$' then 'jouable'
+                  else $(type_de p2 k2) end as suite
+                from s where res and route_key in (select route_key from k)
+              )
+              select route_key as page, count(*) as resultats,
+                round(100.0 * avg((suite = 'sortie')::int), 0) as sortie,
+                round(100.0 * avg((suite = 'jouable')::int), 0) as autre_test,
+                round(100.0 * avg((suite = 'refait')::int), 0) as refait,
+                round(100.0 * avg((suite = 'livre')::int), 0) as livre,
+                round(100.0 * avg((suite = 'article')::int), 0) as article,
+                round(100.0 * avg((suite not in ('sortie', 'jouable', 'refait', 'livre', 'article'))::int), 0) as ailleurs
+              from t group by 1 order by 2 desc"
           fi
 
           if [ -n "$COUPURE" ]; then
