@@ -1548,8 +1548,9 @@
     <loc>https://quiz-couple.com/livre-quiz-couple/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://quiz-couple.com/livre-quiz-couple/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://quiz-couple.com/en/couples-bucket-list-book/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiz-couple.com/es/libro-para-parejas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/livre-quiz-couple/"/>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
