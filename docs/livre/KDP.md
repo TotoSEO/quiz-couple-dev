@@ -8,7 +8,8 @@ règles de KDP et le droit français ci-dessous ont été relus sur les pages
 officielles le 7 novembre 2026 (sources en bas de page).
 
 **En vente depuis le 14 novembre 2026** : l'édition française est sur
-amazon.fr (ASIN B0HRPDXPRJ, ISBN 9798141209154, 19,99 €). Sa page sur le
+amazon.fr (ASIN B0HRPDXPRJ, ISBN 9798141209154 ; 22,74 € affichés le 2 décembre
+2026, voir « Les prix à saisir dans KDP »). Sa page sur le
 site est `/livre-quiz-couple/`, avec le lien de Partenaire Amazon de Thomas
 (`LIVRE` dans `static-site/build/config.js`, voir « La page du livre » dans
 CLAUDE.md). L'édition anglaise, « 100 Adventures for Two » (ISBN attribué par
@@ -21,9 +22,9 @@ même jour, menait à la fiche sans identifiant). L'édition espagnole,
 « 100 aventuras en pareja », a reçu son ISBN le 29 novembre 2026 et est sur
 amazon.es depuis le 2 décembre 2026 (ASIN B0HTJQXTDS), page
 `/es/libro-para-parejas/` du site, avec le lien d'Afiliado d'amazon.es de
-Thomas (un compte à part, lui aussi). La page affiche 19,99 €, le prix de ce
-fichier : la fiche d'amazon.es ne se lit pas depuis une session de travail, un
-autre prix affiché par la boutique se reporte dans `LIVRE.es` (config.js).
+Thomas (un compte à part, lui aussi). La boutique affiche 19,97 € (relevé par
+Thomas le 2 décembre 2026), et la page aussi : un autre prix affiché par la
+boutique se reporte dans `LIVRE` (config.js).
 
 ## Les fichiers à envoyer
 
@@ -125,6 +126,16 @@ d'activités. Si le prix affiché une fois le livre en ligne est plus bas que
 19,99 €, c'est qu'Amazon applique le taux réduit : on passe à l'autre colonne.
 Les droits sont alors d'environ 4,50 € au taux normal et 5,86 € au taux réduit
 (sur Amazon.fr).
+
+**Ce qu'affichent les boutiques le 2 décembre 2026** (relevé par Thomas) :
+22,74 € sur Amazon.fr, 19,97 € sur Amazon.es, 19,99 $ sur Amazon.com. 22,74 €,
+c'est 18,95 € hors TVA, le prix de la colonne du taux réduit, avec la TVA à
+20 % : Amazon.fr applique le taux normal au livre, celui d'un cahier à remplir.
+À ce prix, les droits sont de 5,86 € par livre (60 % de 18,95 €, moins 5,51 €
+d'impression). Pour afficher 19,99 €, on saisit 16,66 €, et les droits passent
+à 4,48 €. Les pages du site disent le prix de la boutique (`LIVRE` dans
+`static-site/build/config.js`, et le point « ..., une seule fois » de la
+partie cadeau de `{langue}/livre.json`).
 
 Ailleurs, à vérifier dans le calculateur de KDP au moment de fixer les prix :
 

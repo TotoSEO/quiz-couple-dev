@@ -241,7 +241,7 @@
           <li><span class="lv-point-ic" aria-hidden="true"><%- [ic.stylo, noel ? ic.sapin : ic.cadeau, livre.devise === 'USD' ? ic.dollar : ic.euro][i] || ic.coche %></span><div><h3><%= nb(noel && p.titreNoel ? p.titreNoel : p.titre) %></h3><p><%= nb(noel && p.texteNoel ? p.texteNoel : p.texte) %></p></div></li>
           <% }) %>
         </ul>
-        <%# Le prix est dit juste au-dessus (« 19,99 €, une seule fois », « $19.99, just once ») : ici, le bouton seul. %>
+        <%# Le prix est dit juste au-dessus (« 22,74 €, une seule fois », « $19.99, just once ») : ici, le bouton seul. %>
         <p class="lv-cadeau-cta"><%- amazon('cadeau') %></p>
       </div>
     </div>
