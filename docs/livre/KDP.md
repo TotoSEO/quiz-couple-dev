@@ -18,8 +18,12 @@ KDP le 15 novembre 2026), est sur amazon.com depuis le 16 novembre 2026
 amazon.com de Thomas (le programme d'amazon.com est un compte à part de celui
 d'amazon.fr ; la première version de la page, en ligne une heure plus tôt le
 même jour, menait à la fiche sans identifiant). L'édition espagnole,
-« 100 aventuras en pareja », a reçu son ISBN le 29 novembre 2026 ; sa page
-sur le site viendra quand Thomas enverra son lien.
+« 100 aventuras en pareja », a reçu son ISBN le 29 novembre 2026 et est sur
+amazon.es depuis le 2 décembre 2026 (ASIN B0HTJQXTDS), page
+`/es/libro-para-parejas/` du site, avec le lien d'Afiliado d'amazon.es de
+Thomas (un compte à part, lui aussi). La page affiche 19,99 €, le prix de ce
+fichier : la fiche d'amazon.es ne se lit pas depuis une session de travail, un
+autre prix affiché par la boutique se reporte dans `LIVRE.es` (config.js).
 
 ## Les fichiers à envoyer
 

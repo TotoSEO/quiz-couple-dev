@@ -313,9 +313,9 @@ test('la version sobre : sans image ni ticket, un seul lien vers l\'évaluation,
   assert.ok(e2.html.includes('«\u00a0Tout en commun\u00a0» et l\'autre «\u00a0Chacun son argent\u00a0»'));
 });
 
-test('le livre en PS de l\'e1 sobre (22 novembre 2026) : en français et en anglais, vers la page du livre, jamais Amazon', () => {
+test('le livre en PS de l\'e1 sobre (22 novembre 2026) : en français, en anglais et en espagnol (2 décembre 2026), vers la page du livre, jamais Amazon', () => {
   const lire = (chemin) => JSON.parse(readFileSync(new URL(chemin, import.meta.url), 'utf8'));
-  assert.deepEqual(LANGUES_LIVRE, ['fr', 'en']);
+  assert.deepEqual(LANGUES_LIVRE, ['fr', 'en', 'es']);
   const esc = (x) => x.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const NOV = new Date('2026-11-22T17:55:00Z');
   const VEILLE = new Date('2026-12-23T17:55:00Z');
@@ -330,7 +330,7 @@ test('le livre en PS de l\'e1 sobre (22 novembre 2026) : en français et en angl
       assert.equal(e1.livre, false, lang);
       assert.equal(psLivre(lang, NOV), null, lang);
       assert.ok(e1.html.includes(esc(typo(accroche, lang))), `${lang} : PS de la page de vente`);
-      assert.ok(!/livre-quiz-couple|bucket-list-book/.test(e1.html), `${lang} : lien du livre`);
+      assert.ok(!/livre-quiz-couple|bucket-list-book|libro-para-parejas/.test(e1.html), `${lang} : lien du livre`);
       continue;
     }
     const titre = lire(`../../${lang}/livre.json`).livre.titre;
@@ -338,7 +338,7 @@ test('le livre en PS de l\'e1 sobre (22 novembre 2026) : en français et en angl
     assert.ok(e1.html.includes(esc(typo(titre, lang))), `${lang} : titre de l'édition`);
     assert.ok(!e1.html.includes(esc(typo(accroche, lang))), `${lang} : un seul PS`);
     assert.ok(e1.html.includes(`href="${esc(lienLivre(lang))}"`), `${lang} : lien`);
-    assert.match(lienLivre(lang), /^https:\/\/quiz-couple\.com\/(en\/)?[a-z-]+\/\?src=email-e1$/);
+    assert.match(lienLivre(lang), /^https:\/\/quiz-couple\.com\/([a-z]{2}\/)?[a-z-]+\/\?src=email-e1$/);
     // Jamais un lien vers Amazon ni le nom d'Amazon dans l'e-mail (règlement des Partenaires).
     assert.ok(!/amazon|amzn|link\.amazon/i.test(e1.html), `${lang} : Amazon`);
     // Noël tant que la page du livre en parle le lendemain, un cadeau tout court ensuite.
@@ -347,10 +347,10 @@ test('le livre en PS de l\'e1 sobre (22 novembre 2026) : en français et en angl
     const fin = (x) => esc(typo(x.split('. ').pop().split('[')[0], lang));
     const noel = fin(t.sobre.livre.noel);
     const cadeau = fin(t.sobre.livre.cadeau);
-    assert.ok(phrase(NOV).includes(noel) && /No[eë]l|Christmas/.test(phrase(NOV)), `${lang} : Noël en novembre`);
-    assert.ok(/No[eë]l|Christmas/.test(phrase(VEILLE)), `${lang} : Noël le 23 au soir`);
-    assert.ok(!/No[eë]l|Christmas/.test(phrase(NOEL)), `${lang} : plus Noël le 24 au soir`);
-    assert.ok(!/No[eë]l|Christmas/.test(phrase(FEV)), `${lang} : pas Noël en février`);
+    assert.ok(phrase(NOV).includes(noel) && /No[eë]l|Christmas|Navidad/.test(phrase(NOV)), `${lang} : Noël en novembre`);
+    assert.ok(/No[eë]l|Christmas|Navidad/.test(phrase(VEILLE)), `${lang} : Noël le 23 au soir`);
+    assert.ok(!/No[eë]l|Christmas|Navidad/.test(phrase(NOEL)), `${lang} : plus Noël le 24 au soir`);
+    assert.ok(!/No[eë]l|Christmas|Navidad/.test(phrase(FEV)), `${lang} : pas Noël en février`);
     assert.ok(phrase(FEV).includes(cadeau), `${lang} : la phrase du cadeau`);
     assert.ok(verifier(e1.html));
     // Ni dans l'e2, ni dans la maquette.

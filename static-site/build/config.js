@@ -218,8 +218,11 @@ export const ROUTE_SLUGS = {
   // langues dont l'édition est en vente (voir LIVRE) : le français, puis
   // l'anglais le 16 novembre 2026 (« 100 Adventures for Two », amazon.com),
   // sur les mots que l'édition anglaise vise chez Amazon (« couples bucket
-  // list book »).
-  livreQuizCouple: { fr: 'livre-quiz-couple', en: 'couples-bucket-list-book' },
+  // list book »), puis l'espagnol le 2 décembre 2026 (« 100 aventuras en
+  // pareja », amazon.es), sur « libro para parejas », le mot de tête de la
+  // saisie semi-automatique de Google en Espagne et au Mexique, comme « livre
+  // pour couple » en français.
+  livreQuizCouple: { fr: 'livre-quiz-couple', en: 'couples-bucket-list-book', es: 'libro-para-parejas' },
   // Le thème astral de couple (23 novembre 2026) : la page de vente et le
   // rapport payant, en noindex et hors du plan du site. On y arrive par la
   // carte sous le résultat du test des signes astrologiques, de la date de
@@ -814,6 +817,34 @@ export const LIVRE = {
     // aventures:en), aux mêmes noms que celles de la page française.
     images: '/livre/en/',
     og: '/og/livre-100-adventures-en.jpg',
+  },
+  // L'édition espagnole (2 décembre 2026, Thomas : « le livre est maintenant
+  // dispo en espagnol »), « 100 aventuras en pareja » sur amazon.es.
+  es: {
+    // Le lien de Partenaire amazon.es de Thomas : link.amazon puis
+    // amzlinks.in mènent à la fiche B0HTJQXTDS avec son identifiant
+    // (tag=…es-21), vérifié le 2 décembre 2026.
+    lien: 'https://link.amazon/B02kTeFQ8',
+    fiche: 'https://www.amazon.es/dp/B0HTJQXTDS',
+    asin: 'B0HTJQXTDS',
+    // Attribué par KDP le 29 novembre 2026 (livre/formats/aventures/es.mjs).
+    isbn: '9798147180594',
+    // 19,99 € comme les autres éditions (docs/livre/KDP.md : 16,52 € hors
+    // TVA saisis pour Amazon.es). L'espace avant € est insécable : le gabarit
+    // ne pose les insécables qu'en français.
+    prix: '19,99 €',
+    prixNombre: '19.99',
+    devise: 'EUR',
+    // rel="sponsored" et la mention du programme des Afiliados en bas de la
+    // page (fin.affiliation de es/livre.json : « En calidad de Afiliado de
+    // Amazon, Quiz Couple obtiene ingresos por las compras adscritas que
+    // cumplen los requisitos aplicables. », la formule du programme au nom
+    // du site, comme en français et en anglais).
+    affilie: true,
+    // Les images tirées de l'édition espagnole (node livre/fabrique.mjs
+    // aventures:es), aux mêmes noms que celles des pages française et anglaise.
+    images: '/livre/es/',
+    og: '/og/livre-100-aventuras-es.jpg',
   },
 };
 // Pendant les fêtes, la page et le bouton du menu parlent du cadeau de Noël ;
