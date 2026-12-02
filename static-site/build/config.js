@@ -782,8 +782,12 @@ export const LIVRE = {
     fiche: 'https://www.amazon.fr/dp/B0HRPDXPRJ',
     asin: 'B0HRPDXPRJ',
     isbn: '9798141209154',
-    prix: '19,99 €',
-    prixNombre: '19.99',
+    // Le prix qu'affiche amazon.fr, relevé par Thomas le 2 décembre 2026 :
+    // 22,74 €, soit 18,95 € hors TVA avec la TVA à 20 % (docs/livre/KDP.md,
+    // « Les prix à saisir dans KDP »). La page dit toujours le prix de la
+    // boutique : un nouveau prix se reporte ici.
+    prix: '22,74 €',
+    prixNombre: '22.74',
     devise: 'EUR',
     // Un lien de Partenaire : rel="sponsored" et la mention du programme en
     // bas de la page (fin.affiliation de livre.json).
@@ -829,11 +833,11 @@ export const LIVRE = {
     asin: 'B0HTJQXTDS',
     // Attribué par KDP le 29 novembre 2026 (livre/formats/aventures/es.mjs).
     isbn: '9798147180594',
-    // 19,99 € comme les autres éditions (docs/livre/KDP.md : 16,52 € hors
-    // TVA saisis pour Amazon.es). L'espace avant € est insécable : le gabarit
-    // ne pose les insécables qu'en français.
-    prix: '19,99 €',
-    prixNombre: '19.99',
+    // Le prix qu'affiche amazon.es, relevé par Thomas le 2 décembre 2026.
+    // L'espace avant € est insécable : le gabarit ne pose les insécables
+    // qu'en français.
+    prix: '19,97 €',
+    prixNombre: '19.97',
     devise: 'EUR',
     // rel="sponsored" et la mention du programme des Afiliados en bas de la
     // page (fin.affiliation de es/livre.json : « En calidad de Afiliado de
