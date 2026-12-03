@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Les articles de Quiz Couple sur la vie de couple, la psychologie et les histoires d&#39;amour.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Le blog</title>
       <link>https://quiz-couple.com/blog/</link>
     </image>
+    <item>
+      <title>Quand faire une thérapie de couple ? Les 8 signes qu&#39;il est temps</title>
+      <link>https://quiz-couple.com/blog/quand-faire-une-therapie-de-couple/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/blog/quand-faire-une-therapie-de-couple/</guid>
+      <pubDate>Thu, 03 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Vie de couple</category>
+      <description>Quand faire une thérapie de couple : les 8 signes qu&#39;il est temps de consulter, le moment où c&#39;est le plus utile, et les cas où il vaut mieux ne pas attendre.</description>
+      <media:content url="https://quiz-couple.com/blog/quand-faire-une-therapie-de-couple.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Thérapie de couple : le prix d&#39;une séance, ce qui est remboursé, et comment payer moins</title>
       <link>https://quiz-couple.com/blog/therapie-de-couple-prix/</link>
@@ -272,15 +281,6 @@
       <category>Histoires d&#39;amour</category>
       <description>Des passages des lettres entre Marie-Antoinette et Axel de Fersen étaient recouverts d&#39;encre. Des chercheurs les ont lus aux rayons X : voici ce qu&#39;ils cachaient, et qui les avait raturés.</description>
       <media:content url="https://quiz-couple.com/blog/marie-antoinette-fersen-lettres.webp" medium="image" type="image/webp" width="1600" height="900"/>
-    </item>
-    <item>
-      <title>60 questions parfaites à se poser en début de relation</title>
-      <link>https://quiz-couple.com/blog/questions-debut-de-relation/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/blog/questions-debut-de-relation/</guid>
-      <pubDate>Tue, 20 Oct 2026 09:16:00 GMT</pubDate>
-      <category>Vie de couple</category>
-      <description>Les premières semaines, on n&#39;ose rien demander de peur de tout casser. Erreur : voici les 60 questions de début de relation, dosées pour ne griller aucune étape.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-debut-de-relation.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

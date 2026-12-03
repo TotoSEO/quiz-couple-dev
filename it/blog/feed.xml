@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/it/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Gli articoli di Quiz Couple sulla vita di coppia, la psicologia e le storie d&#39;amore.</description>
     <language>it</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/it/blog/</link>
     </image>
+    <item>
+      <title>Quando fare una terapia di coppia? Gli 8 segnali che è il momento</title>
+      <link>https://quiz-couple.com/it/blog/quando-fare-terapia-di-coppia/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/it/blog/quando-fare-terapia-di-coppia/</guid>
+      <pubDate>Thu, 03 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Vita di coppia</category>
+      <description>Quando fare una terapia di coppia: gli 8 segnali che è ora di chiedere aiuto, il momento in cui serve di più e i casi in cui non bisogna aspettare.</description>
+      <media:content url="https://quiz-couple.com/blog/quand-faire-une-therapie-de-couple.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Terapia di coppia: quanto costa una seduta, chi paga e come spendere meno</title>
       <link>https://quiz-couple.com/it/blog/terapia-di-coppia-costo/</link>
@@ -272,15 +281,6 @@
       <category>Vita di coppia</category>
       <description>Credi di conoscerla a memoria? Scommessa: tra queste 75 domande da fare alla tua ragazza ce ne sono almeno dieci di cui non conosci la risposta.</description>
       <media:content url="https://quiz-couple.com/blog/questions-a-poser-a-sa-copine.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>La donna narcisista: 10 segnali che gli uomini non osano nominare</title>
-      <link>https://quiz-couple.com/it/blog/donna-narcisista-segnali/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/it/blog/donna-narcisista-segnali/</guid>
-      <pubDate>Sat, 26 Sep 2026 07:25:00 GMT</pubDate>
-      <category>Psicologia</category>
-      <description>Adorabile in pubblico, demolitrice in privato. I 10 segnali della donna narcisista, le sue maschere e perché gli uomini che la subiscono non ne parlano mai.</description>
-      <media:content url="https://quiz-couple.com/blog/femme-perverse-narcissique-signes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>
