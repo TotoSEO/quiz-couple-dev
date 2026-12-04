@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Les articles de Quiz Couple sur la vie de couple, la psychologie et les histoires d&#39;amour.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Le blog</title>
       <link>https://quiz-couple.com/blog/</link>
     </image>
+    <item>
+      <title>Se coucher fâchés : 83 % des votants préfèrent régler la dispute avant de dormir</title>
+      <link>https://quiz-couple.com/blog/se-coucher-faches/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/blog/se-coucher-faches/</guid>
+      <pubDate>Fri, 04 Dec 2026 07:30:00 GMT</pubDate>
+      <category>En chiffres</category>
+      <description>Faut-il régler une dispute avant de dormir ? Sur Quiz Couple, 534 votes : 83 % refusent de se coucher fâchés. Et 80 % se disent bonne nuit quand même.</description>
+      <media:content url="https://quiz-couple.com/blog/se-coucher-faches.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Quand faire une thérapie de couple ? Les 8 signes qu&#39;il est temps</title>
       <link>https://quiz-couple.com/blog/quand-faire-une-therapie-de-couple/</link>
@@ -272,15 +281,6 @@
       <category>Histoires d&#39;amour</category>
       <description>Une rencontre en 1894, un mariage sans robe blanche, deux vélos pour le voyage de noces, le radium, puis l&#39;accident de 1906. L&#39;histoire d&#39;amour de Pierre et Marie Curie.</description>
       <media:content url="https://quiz-couple.com/blog/pierre-marie-curie-histoire-amour.webp" medium="image" type="image/webp" width="1600" height="900"/>
-    </item>
-    <item>
-      <title>Marie-Antoinette et Fersen : ce que les rayons X ont révélé sous les ratures de leurs lettres</title>
-      <link>https://quiz-couple.com/blog/marie-antoinette-fersen-lettres/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/blog/marie-antoinette-fersen-lettres/</guid>
-      <pubDate>Thu, 22 Oct 2026 14:30:00 GMT</pubDate>
-      <category>Histoires d&#39;amour</category>
-      <description>Des passages des lettres entre Marie-Antoinette et Axel de Fersen étaient recouverts d&#39;encre. Des chercheurs les ont lus aux rayons X : voici ce qu&#39;ils cachaient, et qui les avait raturés.</description>
-      <media:content url="https://quiz-couple.com/blog/marie-antoinette-fersen-lettres.webp" medium="image" type="image/webp" width="1600" height="900"/>
     </item>
   </channel>
 </rss>
