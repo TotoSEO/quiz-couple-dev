@@ -1,25 +1,25 @@
 {
   "hero": {
+    "description": "Two 20-question tests: the first measures your jealousy, the second your partner's. Each answer counts according to how serious it is, and the result comes as a percentage.",
     "title": "Couple jealousy test: are you jealous?",
-    "description": "Two tests to measure jealousy in your relationship: your own and your partner's. Nuanced results.",
     "titleHighlight": "jealous",
     "badge": "Jealousy Test • Free • 5 min"
   },
   "section1": {
-    "title": "Why do we feel jealousy in a relationship?",
-    "p1": "Jealousy doesn't come out of nowhere. It shows up where there's something to lose, and in many cases it mostly says that you care about the other person. But that's not the only explanation.",
-    "p2": "Most of the time, jealousy in a couple comes from two things. The first is fear of being abandoned, often linked to something in your past: a relationship that ended badly, a betrayal, sometimes something much older than your current relationship. The second is a lack of confidence in yourself, not in the other person. \"Why would they stay with me if someone better came along?\" That question, which you don't always ask yourself consciously, explains a lot of reactions we wrongly blame on the other person.",
-    "p3": "There's also a third factor people talk about less: <a href=\"/en/attachment-style-test/\">attachment style</a>. People with what's called anxious attachment are more sensitive to signs of distance, and they more easily read a neutral situation as a threat. It's a way of functioning that formed early on, and it can change.",
     "plus": [
       {
         "titre": "Multidimensional jealousy: the three forms of jealousy",
-        "texte": "<p>Researchers who study jealousy often split it into three. The best-known scale, published by Pfeiffer and Wong in 1989, is in fact called the Multidimensional Jealousy Scale. It separates jealousy in your head (suspicions, the scenarios you imagine), the jealousy you feel (the pang when your partner talks about someone) and jealousy that turns into action (going through their phone, checking where they are).</p><p>Our two tests don't use that scale as such, but their questions touch on all three. If your score goes up, look at how many of your answers are about things you do, not just what you feel.</p>"
+        "texte": "<p>Researchers who study jealousy often split it into three. The best-known scale, the Multidimensional Jealousy Scale, was published by Pfeiffer and Wong in 1989. It has 24 statements, eight for each form of jealousy, rated from 1 to 7:</p><ul><li><strong>Cognitive jealousy:</strong> how often you suspect your partner of being interested in someone else, or someone else of being interested in them, and worry about it.</li><li><strong>Emotional jealousy:</strong> how upset you get when a situation makes you jealous, like a stranger flirting with your partner.</li><li><strong>Behavioral jealousy:</strong> how often you act on it, by asking questions, going through their phone or checking where they are.</li></ul><p>Our two tests don't use that scale as such, but their questions touch on all three. If your score goes up, look at how many of your answers are about things you do, not just what you feel.</p>"
       },
       {
         "titre": "What about jealousy between friends?",
         "texte": "<p>These tests are written for a couple, but jealousy between friends exists too, and it shows in much the same signs: resenting a friend when they spend time with someone else, feeling replaced by a newcomer in the group, checking who they've seen. And when that friendship takes up a place that worries you, it may be <a href=\"/en/blog/emotional-dependency-in-friendship/\">a friendship where you depend too much</a> on the other person.</p>"
       }
-    ]
+    ],
+    "title": "Why do we feel jealousy in a relationship?",
+    "p1": "Jealousy doesn't come out of nowhere. It shows up where there's something to lose, and in many cases it mostly says that you care about the other person. But that's not the only explanation.",
+    "p2": "Most of the time, jealousy in a couple comes from two things. The first is fear of being abandoned, often linked to something in your past: a relationship that ended badly, a betrayal, sometimes something much older than your current relationship. The second is a lack of confidence in yourself, not in the other person. \"Why would they stay with me if someone better came along?\" That question, which you don't always ask yourself consciously, explains a lot of reactions we wrongly blame on the other person.",
+    "p3": "There's also a third factor people talk about less: <a href=\"/en/attachment-style-test/\">attachment style</a>. People with what's called anxious attachment are more sensitive to signs of distance, and they more easily read a neutral situation as a threat. It's a way of functioning that formed early on, and it can change."
   },
   "section2": {
     "title": "Is jealousy in a relationship a problem?",
@@ -30,7 +30,7 @@
     "quote": "You then go from a normal emotion to control, which damages <a href=\"/en/trust-test-couple/\">trust</a> and each person's space. In the end, the jealous person suffers just as much as the one who feels watched."
   },
   "section3": {
-    "title": "How to interpret your score?",
+    "title": "How jealous are you? How to read your score",
     "intro": "Each question carries a weight matching how serious it is, and each answer a value matching its rank. The two tests do not share the same total, so the grid below is in percent, like the score shown at the end.",
     "headerScore": "Score",
     "headerLevel": "Jealousy level",
@@ -86,10 +86,10 @@
     "do3Text": "Strengthen self-esteem, develop personal activities, maintain a social circle outside the couple. Inner security is the best antidote to jealousy, and it is also what separates attachment from <a href=\"/en/emotional-dependency-test/\">emotional dependency</a>."
   },
   "section7": {
+    "p3": "If jealousy, yours or your partner's, is taking up too much room, talk about it together first, at a calm moment. If it keeps coming back despite your efforts, a therapist or a couples counselor can help you understand where it comes from.",
     "title": "Key takeaways",
     "p1": "Jealousy in a relationship is rarely black and white. There's the kind that reassures, because it shows you care about the other person, and the kind that pushes you to keep tabs on them and ends up damaging the relationship.",
-    "p2": "These two tests are a starting point for reflection, alone or together. The results aren't diagnoses.",
-    "p3": "If you feel that jealousy, yours or your partner's, is taking up too much space, that's valuable information. Don't hesitate to talk about it."
+    "p2": "These two tests are a starting point for reflection, alone or together. The results aren't diagnoses."
   },
   "jsonLd": {
     "faq1Q": "How do I know if I'm jealous in my relationship?",
@@ -99,5 +99,21 @@
     "faq3Q": "What should I do if my partner is too jealous?",
     "faq3A": "Talk about it directly outside of a conflict context, express the real impact on you, and set clear boundaries. If behaviours persist or intensify, consulting a professional may be necessary.",
     "about": "couple jealousy"
-  }
+  },
+  "questions": [
+    {
+      "titre": "The questions in the jealousy test",
+      "texte": "<p>The first test puts you in twenty everyday situations, and you say how you feel. The second asks twenty questions about how your partner reacts. Here are some from both, as they appear in the tests.</p>",
+      "sous": [
+        {
+          "titre": "Would you be jealous if...? The situations in the first test",
+          "texte": "<ul><li>Your partner comes home later than expected without warning you.</li><li>Your partner bursts out laughing on the phone in another room.</li><li>Your partner spends an evening with their friends without you.</li><li>You see a photo of your partner with an ex on their social media, posted before you.</li><li>Your partner takes a while to reply to your messages.</li><li>You walk past your partner's unlocked phone.</li><li>You imagine your partner meeting someone attractive on a work trip.</li><li>Your partner tells you they've kept in touch with an ex.</li><li>A stranger openly flirts with your partner in front of you.</li></ul>"
+        },
+        {
+          "titre": "The questions about your partner",
+          "texte": "<ul><li>Has your partner ever followed you or checked your location?</li><li>Does your partner comment on how you dress or present yourself?</li><li>Does your partner often speak about their exes with suspicion or possessiveness?</li><li>Has your partner ever asked you to stop seeing certain people?</li><li>Does your partner trust you when you tell them where you've been?</li></ul><p>A single yes doesn't say much. Several yeses about control, like a checked location or friends you're asked to stop seeing, say a lot more.</p>"
+        }
+      ]
+    }
+  ]
 }

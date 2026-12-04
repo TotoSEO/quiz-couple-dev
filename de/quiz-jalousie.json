@@ -1,25 +1,25 @@
 {
   "hero": {
+    "description": "Zwei Tests mit je 20 Fragen: Der erste misst deine Eifersucht, der zweite die deines Partners. Jede Antwort zählt nach ihrem Gewicht, und das Ergebnis erscheint in Prozent.",
     "title": "Eifersucht-Test für Paare: Bin ich eifersüchtig?",
-    "description": "Zwei Tests zur Eifersucht in der Beziehung: deine eigene und die deines Partners. Differenzierte Ergebnisse.",
     "titleHighlight": "eifersüchtig",
     "badge": "Eifersucht-Test • Kostenlos • 5 Min"
   },
   "section1": {
-    "title": "Warum empfinden wir Eifersucht in einer Beziehung?",
-    "p1": "Eifersucht kommt nicht aus dem Nichts. Sie entsteht dort, wo es etwas zu verlieren gibt, und in vielen Fällen zeigt sie zuerst, dass dir der andere wichtig ist. Aber das ist nicht die einzige Erklärung.",
-    "p2": "Meistens hat Eifersucht in einer Beziehung zwei Ursachen. Die erste ist die Angst, verlassen zu werden, oft verbunden mit etwas aus der Vergangenheit: eine Beziehung, die schlecht geendet hat, ein Vertrauensbruch, manchmal etwas, das viel weiter zurückliegt als die jetzige Beziehung. Die zweite ist mangelndes Vertrauen in dich selbst, nicht in den anderen. „Warum sollte er oder sie bei mir bleiben, wenn jemand Besseres kommt?“ Diese Frage, die man sich nicht immer bewusst stellt, erklärt viele Reaktionen, die wir fälschlicherweise dem anderen anlasten.",
-    "p3": "Es gibt auch einen dritten Faktor, über den weniger gesprochen wird: <a href=\"/de/bindungsstil-test/\">der Bindungsstil</a>. Menschen mit einer sogenannten ängstlichen Bindung reagieren stärker auf Zeichen von Distanz und halten eine neutrale Situation leichter für eine Bedrohung. Diese Art zu reagieren hat sich früh entwickelt, und man kann sie verändern.",
     "plus": [
       {
         "titre": "Mehrdimensionale Eifersucht: die drei Formen der Eifersucht",
-        "texte": "<p>Wer Eifersucht erforscht, teilt sie oft in drei Teile. Die bekannteste Skala, 1989 von Pfeiffer und Wong veröffentlicht, heißt sogar Multidimensionale Eifersuchtsskala. Sie trennt die Eifersucht im Kopf (Verdächtigungen, die Szenarien, die man sich ausmalt), die Eifersucht, die man fühlt (der Stich, wenn der andere von jemandem erzählt), und die Eifersucht, die zur Tat wird (das Handy durchsuchen, kontrollieren, wo er oder sie ist).</p><p>Unsere beiden Tests übernehmen diese Skala nicht eins zu eins, aber ihre Fragen berühren alle drei. Wenn dein Ergebnis steigt, schau, wie viele deiner Antworten von Dingen handeln, die du tust, und nicht nur von dem, was du fühlst.</p>"
+        "texte": "<p>Wer Eifersucht erforscht, teilt sie oft in drei Teile. Die bekannteste Skala, die Multidimensionale Eifersuchtsskala, haben Pfeiffer und Wong 1989 veröffentlicht. Sie besteht aus 24 Aussagen, je acht pro Form der Eifersucht. Man bewertet jede von 1 bis 7:</p><ul><li><strong>Kognitive Eifersucht:</strong> wie oft du deinen Partner verdächtigst, sich für jemand anderen zu interessieren, und dir deshalb Sorgen machst.</li><li><strong>Emotionale Eifersucht:</strong> wie sehr dich eine Situation aufregt, die eifersüchtig macht, etwa wenn jemand vor deinen Augen mit deinem Partner flirtet.</li><li><strong>Verhaltensbezogene Eifersucht:</strong> wie oft du nachfragst, das Handy durchsuchst oder kontrollierst, wo er oder sie ist.</li></ul><p>Unsere beiden Tests übernehmen diese Skala nicht eins zu eins, aber ihre Fragen berühren alle drei. Steigt dein Ergebnis, dann sieh nach, wie viele deiner Antworten von Taten handeln und nicht nur von Gefühlen.</p>"
       },
       {
         "titre": "Und Eifersucht unter Freunden?",
         "texte": "<p>Diese Tests sind für ein Paar geschrieben, aber Eifersucht unter Freunden gibt es auch, und sie zeigt sich an ziemlich ähnlichen Zeichen: einem Freund übelnehmen, dass er Zeit mit jemand anderem verbringt, sich von einem Neuen in der Clique ersetzt fühlen, kontrollieren, wen er gesehen hat. Und wenn diese Freundschaft einen Platz einnimmt, der dir Sorgen macht, ist es vielleicht eine Freundschaft, in der man <a href=\"/de/blog/emotionale-abhaengigkeit-in-freundschaften/\">zu sehr vom anderen abhängt</a>.</p>"
       }
-    ]
+    ],
+    "title": "Warum empfinden wir Eifersucht in einer Beziehung?",
+    "p1": "Eifersucht kommt nicht aus dem Nichts. Sie entsteht dort, wo es etwas zu verlieren gibt, und in vielen Fällen zeigt sie zuerst, dass dir der andere wichtig ist. Aber das ist nicht die einzige Erklärung.",
+    "p2": "Meistens hat Eifersucht in einer Beziehung zwei Ursachen. Die erste ist die Angst, verlassen zu werden, oft verbunden mit etwas aus der Vergangenheit: eine Beziehung, die schlecht geendet hat, ein Vertrauensbruch, manchmal etwas, das viel weiter zurückliegt als die jetzige Beziehung. Die zweite ist mangelndes Vertrauen in dich selbst, nicht in den anderen. „Warum sollte er oder sie bei mir bleiben, wenn jemand Besseres kommt?“ Diese Frage, die man sich nicht immer bewusst stellt, erklärt viele Reaktionen, die wir fälschlicherweise dem anderen anlasten.",
+    "p3": "Es gibt auch einen dritten Faktor, über den weniger gesprochen wird: <a href=\"/de/bindungsstil-test/\">der Bindungsstil</a>. Menschen mit einer sogenannten ängstlichen Bindung reagieren stärker auf Zeichen von Distanz und halten eine neutrale Situation leichter für eine Bedrohung. Diese Art zu reagieren hat sich früh entwickelt, und man kann sie verändern."
   },
   "section2": {
     "title": "Ist Eifersucht in einer Beziehung schlimm?",
@@ -30,7 +30,7 @@
     "quote": "Dann wird aus einem normalen Gefühl Kontrolle, und die schadet dem <a href=\"/de/vertrauenstest-paar/\">Vertrauen</a> und dem Freiraum von beiden. Am Ende leidet die eifersüchtige Person genauso wie die, die sich überwacht fühlt."
   },
   "section3": {
-    "title": "Wie interpretierst du dein Ergebnis?",
+    "title": "Wie eifersüchtig bist du? So liest du dein Ergebnis",
     "intro": "Jede Frage trägt ein Gewicht entsprechend ihrer Schwere, und jede Antwort einen Wert entsprechend ihrem Rang. Die beiden Tests haben nicht dieselbe Gesamtsumme, daher steht die Tabelle unten in Prozent, wie das Ergebnis am Ende.",
     "headerScore": "Punktzahl",
     "headerLevel": "Eifersuchts-Stufe",
@@ -86,10 +86,10 @@
     "do3Text": "Selbstwertgefühl stärken, persönliche Aktivitäten entwickeln, soziales Umfeld außerhalb der Beziehung pflegen. Innere Sicherheit ist das beste Gegenmittel gegen Eifersucht, und sie ist auch das, was Bindung von <a href=\"/de/emotionale-abhaengigkeit-test/\">emotionaler Abhängigkeit</a> trennt."
   },
   "section7": {
+    "p3": "Wenn deine Eifersucht oder die deines Partners zu viel Raum einnimmt, sprecht zuerst in einem ruhigen Moment darüber. Kommt sie trotz eurer Mühe immer wieder, hilft eine Psychologin oder ein Paartherapeut zu verstehen, woher sie kommt.",
     "title": "Was du dir merken solltest",
     "p1": "Eifersucht in einer Beziehung ist selten schwarz oder weiß. Es gibt die, die beruhigt, weil sie zeigt, dass dir der andere wichtig ist, und die, die zum Kontrollieren treibt und am Ende der Beziehung schadet.",
-    "p2": "Diese zwei Tests sind ein Ausgangspunkt zum Nachdenken, allein oder zu zweit. Die Ergebnisse sind keine Diagnosen.",
-    "p3": "Wenn du spürst, dass Eifersucht, deine oder die deines Partners, zu viel Raum einnimmt, ist das eine wertvolle Information. Zögere nicht, darüber zu sprechen."
+    "p2": "Diese zwei Tests sind ein Ausgangspunkt zum Nachdenken, allein oder zu zweit. Die Ergebnisse sind keine Diagnosen."
   },
   "jsonLd": {
     "faq1Q": "Wie erkenne ich, ob ich in meiner Beziehung eifersüchtig bin?",
@@ -99,5 +99,21 @@
     "faq3Q": "Was soll ich tun, wenn mein Partner zu eifersüchtig ist?",
     "faq3A": "Direkt darüber sprechen, außerhalb eines Konfliktkontexts, die tatsächliche Auswirkung auf dich ausdrücken und klare Grenzen setzen. Wenn Verhaltensweisen anhalten oder sich verstärken, kann eine professionelle Beratung notwendig sein.",
     "about": "Eifersucht in der Beziehung"
-  }
+  },
+  "questions": [
+    {
+      "titre": "Die Fragen des Eifersuchtstests",
+      "texte": "<p>Im ersten Test sagst du zu zwanzig Alltagssituationen, was du dabei fühlst. Der zweite stellt zwanzig Fragen dazu, wie dein Partner reagiert. Hier ist ein Teil beider Reihen im Wortlaut der Tests.</p>",
+      "sous": [
+        {
+          "titre": "Wärst du eifersüchtig, wenn ...? Die Situationen des ersten Tests",
+          "texte": "<ul><li>Dein Partner kommt später als erwartet nach Hause, ohne dich vorgewarnt zu haben.</li><li>Dein Partner lacht laut am Telefon in einem anderen Raum.</li><li>Dein Partner verbringt einen Abend mit seinen Freunden ohne dich.</li><li>Du siehst ein Foto deines Partners mit einem/einer Ex in seinen/ihren sozialen Netzwerken, das vor eurer Beziehung gepostet wurde.</li><li>Dein Partner braucht lange, um auf deine Nachrichten zu antworten.</li><li>Du gehst am entsperrten Handy deines Partners vorbei.</li><li>Du stellst dir vor, dass dein Partner auf einer Geschäftsreise jemanden Attraktives trifft.</li><li>Dein Partner erzählt dir, dass er/sie noch Kontakt zu einem/einer Ex hat.</li><li>Ein Fremder/eine Fremde flirtet offen mit deinem Partner vor deinen Augen.</li></ul>"
+        },
+        {
+          "titre": "Die Fragen zu deinem Partner",
+          "texte": "<ul><li>Hat dein Partner dich jemals verfolgt oder deinen Standort überprüft?</li><li>Macht dein Partner Bemerkungen über deine Art, dich zu kleiden oder zu schminken?</li><li>Spricht dein Partner oft über seine/ihre Expartner mit Misstrauen oder Besitzanspruch?</li><li>Hat dein Partner dich jemals gebeten, bestimmte Personen nicht mehr zu sehen?</li><li>Vertraut dir dein Partner, wenn du ihm/ihr sagst, wo du gewesen bist?</li></ul><p>Ein einzelnes Ja sagt nicht viel. Mehrere Ja zur Kontrolle sagen viel mehr, etwa zum überprüften Standort oder zu Freunden, die du nicht mehr sehen sollst.</p>"
+        }
+      ]
+    }
+  ]
 }
