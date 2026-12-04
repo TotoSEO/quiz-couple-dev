@@ -390,6 +390,46 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   } catch (e) {
     console.log(`\nL'offre personnelle : ${e.message}`);
   }
+  // Le thème astral (4 décembre 2026, Thomas : « pas de ventes depuis 48h ») :
+  // son entonnoir jour par jour, lu dans astro_compteurs (des comptes, jamais
+  // un montant), puis les commandes créées et payées chaque jour, lues dans
+  // leurs seules dates, leur entrée et leur langue (jamais un prénom ni une
+  // adresse). Pour voir où les visiteurs s'arrêtent : la carte vue puis
+  // touchée sous un test, la page, le ciel dessiné, le clic sur « Payer ».
+  try {
+    const depuis = new Date(Date.now() - (Math.min(jours, 60) - 1) * 864e5).toISOString().slice(0, 10);
+    const compteurs = await base.select('astro_compteurs', `select=jour,etape,n&jour=gte.${depuis}&order=jour.asc`);
+    const parJour = new Map();
+    for (const l of compteurs || []) {
+      if (/^paye_|^rembourse/.test(l.etape)) continue;
+      if (!parJour.has(l.jour)) parJour.set(l.jour, {});
+      parJour.get(l.jour)[l.etape] = (parJour.get(l.jour)[l.etape] || 0) + l.n;
+    }
+    const commandes = await base.select('astro_rapports', `select=cree_le,paye_le,source,lang&cree_le=gte.${depuis}T00:00:00Z&order=cree_le.asc`);
+    const jourParis = (iso) => new Date(iso).toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' });
+    const crees = new Map();
+    for (const c of commandes || []) {
+      const j = jourParis(c.cree_le);
+      if (!crees.has(j)) crees.set(j, []);
+      crees.get(j).push(`${c.source || '?'}/${c.lang || '?'}${c.paye_le ? ' payée' : ''}`);
+    }
+    console.log(`\nLe thème astral, jour par jour depuis le ${depuis} (astro_compteurs, sans montant ; cartes : vues/touchées par entrée) :`);
+    const v = (j, n) => j[n] || 0;
+    const jours2 = [...new Set([...parJour.keys(), ...crees.keys()])].sort();
+    for (const jour of jours2) {
+      const j = parJour.get(jour) || {};
+      const pages = Object.entries(j).filter(([k]) => k.startsWith('page_vue')).map(([k, n]) => `${k === 'page_vue' ? 'sans entrée' : k.slice(9)} ${n}`).join(', ');
+      const cartes = ['test', 'date', 'chinois', 'article'].map((s) => {
+        const vu = s === 'test' ? v(j, 'carte_vue') : v(j, 'carte_vue_' + s);
+        const clic = s === 'test' ? v(j, 'carte_clic') : v(j, 'carte_clic_' + s);
+        return `${s} ${vu}/${clic}`;
+      }).join(' · ');
+      const cmd = crees.get(jour) || [];
+      console.log(`  ${jour} · cartes ${cartes} | page ${pages || '0'} | ciel ${v(j, 'ciel_vu')} · clic payer ${v(j, 'paiement_clic')} · rapport vu ${v(j, 'rapport_vu')} | ventes ${v(j, 'paye')} | commandes ${cmd.length}${cmd.length ? ' (' + cmd.join(', ') + ')' : ''}`);
+    }
+  } catch (e) {
+    console.log(`\nLe thème astral : ${e.message}`);
+  }
   try {
     const emails = await base.rpc('get_emails_tableau', { p_jours: jours });
     console.log(`\nParcours e-mail, ${jours} derniers jours (get_emails_tableau) :`);
