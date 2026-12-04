@@ -1,123 +1,126 @@
 {
   "hero": {
-    "badge": "Quiz interattivo per due",
-    "title1": "Chi conosce meglio l'altro?",
-    "title2": "Quiz di coppia",
-    "description": "Metti alla prova la vostra conoscenza reciproca con questo quiz divertente! Indovina le preferenze del tuo partner e scopri chi conosce veramente meglio l'altro.",
-    "titleHighlight": "meglio"
+    "badge": "Quiz in due • 20 domande",
+    "title1": "Quanto vi conoscete?",
+    "title2": "Il quiz di coppia per sapere chi conosce meglio l'altro",
+    "titleHighlight": "meglio",
+    "description": "Un gioco in due su un solo telefono: a turno indovinate i gusti, le abitudini e i sogni dell'altro, che dice se è giusto. Dopo 20 domande, il punteggio mostra chi conosce meglio chi."
   },
   "howItWorks": {
-    "title": "Come funziona il quiz \"Chi conosce meglio\"?",
+    "title": "Come si gioca: uno indovina, l'altro dice se è giusto",
     "steps": [
       {
-        "title": "1. Inserite i vostri nomi",
-        "desc": "Identificatevi per personalizzare le domande del quiz"
+        "title": "1. I vostri due nomi",
+        "desc": "Il quiz li mette in ogni domanda, per esempio «Qual è il piatto preferito di Luca?»."
       },
       {
-        "title": "2. Indovinate a turno",
-        "desc": "Rispondete alle domande sulle preferenze del vostro partner"
+        "title": "2. Una domanda a testa, a turno",
+        "desc": "Giulia risponde ad alta voce su Luca, poi alla domanda dopo vi scambiate i ruoli. Su 20 domande, ognuno indovina dieci volte."
       },
       {
-        "title": "3. Validate le risposte",
-        "desc": "Il partner conferma se avete indovinato la risposta corretta"
+        "title": "3. Giusto o sbagliato",
+        "desc": "La persona di cui parla la domanda tocca ✓ o ✗. È lei a sapere la risposta, quindi non c'è niente da discutere!"
       },
       {
-        "title": "4. Scoprite il risultato",
-        "desc": "Chi conosce meglio l'altro nella vostra coppia?"
+        "title": "4. Il punteggio",
+        "desc": "Alla fine il quiz conta le risposte giuste di ognuno su dieci e dice chi conosce meglio l'altro, o se siete pari."
       }
     ]
   },
   "whatIs": {
-    "title": "Cos'è il quiz \"Chi conosce meglio il proprio partner\"?",
-    "p1": "Il quiz \"Chi conosce meglio\" è un gioco interattivo progettato appositamente per le coppie che vogliono mettere alla prova la loro conoscenza reciproca in modo divertente e coinvolgente. Ispirato ai popolari giochi televisivi, questo quiz sfida i partner a indovinare le preferenze, le abitudini e i sogni dell'altro. Dove altri valutano <a href=\"/it/test-compatibilita-coppia/\">la solidità della relazione</a>, questo misura una cosa sola: quanto vi conoscete davvero.",
-    "p2": "A differenza dei quiz classici in cui si risponde da soli, questo formato prevede una vera interazione tra i due partner. Uno indovina, l'altro valida, poi si invertono i ruoli. È questa dinamica che rende l'esperienza così arricchente e rivelatrice.",
+    "title": "Un quiz sull'altro, come nei giochi della tv",
+    "p1": "«Quanto vi conoscete?» funziona come quei giochi televisivi in cui una coppia risponde a domande sull'altro, solo che qui non vi guarda nessuno. Il quiz fa una domanda su uno dei due, come «Che lavoro sognava Giulia da bambina?», e risponde l'altro. Poi Giulia dice se è giusto.",
+    "p2": "Il punteggio misura una cosa sola: quanta attenzione fate ai dettagli della vita dell'altro. Un punteggio basso non dice niente del vostro amore. Dice soprattutto che Luca non sapeva che Giulia odia i cavoletti di Bruxelles.",
     "features": [
       {
-        "title": "100 domande varie",
-        "desc": "Domande su tutti gli aspetti della vita: gusti, abitudini, sogni, paure, progetti di vita, preferenze quotidiane..."
+        "title": "20 domande su 100",
+        "desc": "Il quiz ne sceglie 20 a caso a ogni partita. Se rigiocate, ve ne capitano altre."
       },
       {
-        "title": "20 domande per round",
-        "desc": "Ogni round seleziona casualmente 20 domande tra le 100 disponibili. Rigiocate quante volte volete!"
+        "title": "Domande facili e altre molto meno",
+        "desc": "Il suo colore preferito lo sai di sicuro. Il suo rimpianto più grande o il lavoro dei suoi sogni d'infanzia, già meno."
       },
       {
-        "title": "100% gratuito",
-        "desc": "Nessuna registrazione, nessun pagamento, nessuna pubblicità invasiva. Giocate subito e quante volte desiderate."
+        "title": "Gratis e senza registrazione",
+        "desc": "Basta un telefono. I nomi servono solo a scrivere le domande e non escono dal dispositivo."
       }
     ]
   },
   "why": {
-    "title": "Perché giocare al quiz \"Chi conosce meglio\" in coppia?",
-    "subtitle": "Questo quiz non è solo un gioco: è un vero strumento per rafforzare la vostra relazione e capire meglio il vostro partner.",
+    "title": "Venti domande per vedere chi presta più attenzione all'altro",
     "benefits": [
       {
-        "title": "Rafforzate la vostra complicità",
-        "desc": "Ogni risposta corretta dimostra che conoscete veramente il vostro partner. È gratificante per chi indovina e commovente per chi viene indovinato."
+        "title": "Le risposte sbagliate fanno parlare",
+        "desc": "«Come, pensavi che preferissi la montagna?» Una risposta sbagliata apre spesso la conversazione più bella della serata."
       },
       {
-        "title": "Aprite il dialogo",
-        "desc": "Le domande affrontano argomenti vari che forse non avete mai discusso insieme. Un'eccellente base per conversazioni arricchenti."
+        "title": "Argomenti che a cena non escono mai",
+        "desc": "Il lavoro dei sogni d'infanzia del tuo partner o la sua insicurezza più grande in amore non escono un martedì sera. Il quiz chiede al posto vostro."
       },
       {
-        "title": "Passate un bel momento",
-        "desc": "Oltre al punteggio, questo quiz è l'occasione per ridere insieme, sorprendervi a vicenda e condividere un momento di complicità unico."
+        "title": "I sogni cambiano più in fretta dei gusti",
+        "desc": "Dopo anni insieme, sapete a memoria come prende il caffè l'altro. I suoi progetti per i prossimi cinque anni sono spesso meno chiari, ed è lì che la partita si fa interessante."
       },
       {
-        "title": "Scoprite nuove sfaccettature",
-        "desc": "Anche dopo anni di vita insieme, ci sono sempre cose da scoprire. Questo quiz può rivelare sorprese inaspettate."
-      },
-      {
-        "title": "Ideale per una serata in coppia",
-        "desc": "Perfetto per una serata romantica, un weekend in coppia o semplicemente per rompere la routine quotidiana."
-      },
-      {
-        "title": "Create ricordi",
-        "desc": "I momenti condivisi intorno a questo quiz diventeranno ricordi preziosi che amerete rivivere più tardi."
+        "title": "Anche all'inizio di una storia",
+        "desc": "Dopo tre o quattro appuntamenti, è un modo per fare <a href=\"/it/blog/domande-inizio-relazione/\">le domande dell'inizio di una storia</a> senza che sembri un colloquio di lavoro. Gli errori sono perdonati in anticipo!"
       }
     ]
   },
   "examples": {
-    "title": "Domande per capire se vi conoscete bene",
-    "subtitle": "Ecco un'anteprima dei tipi di domande che troverete in questo quiz. Gli argomenti sono vari per esplorare tutti gli aspetti della vostra relazione.",
+    "title": "Le domande del quiz «quanto mi conosci»",
+    "subtitle": "Eccone 28 delle 100, divise per tema. Nel gioco, ogni domanda porta il nome della persona di cui si parla.",
     "categories": [
       {
         "emoji": "🎯",
-        "title": "Gusti e preferenze",
+        "title": "Gusti e abitudini",
         "questions": [
-          "Qual è il colore preferito del tuo partner?",
-          "Preferisce il mare o la montagna?",
           "Qual è il suo piatto preferito?",
-          "È più da caffè o da tè?"
+          "Caffè o tè?",
+          "Qual è la prima cosa che fa al risveglio?",
+          "Quale film potrebbe rivedere all'infinito?",
+          "Quale social usa di più?",
+          "Quale piatto odia di più?",
+          "Mare o montagna?"
         ]
       },
       {
         "emoji": "💭",
-        "title": "Personalità e abitudini",
+        "title": "Carattere e piccole manie",
         "questions": [
-          "È più mattiniero/a o nottambulo/a?",
-          "Preferisce pianificare o improvvisare?",
-          "È più introverso/a o estroverso/a?",
-          "Qual è la sua più grande qualità?"
+          "Persona del mattino o della sera?",
+          "Qual è la sua abitudine più strana?",
+          "Mette tutto a posto o lascia in giro?",
+          "Puntuale o sempre in ritardo?",
+          "Che cosa rovina il suo umore in un attimo?",
+          "Meglio la solitudine o la compagnia della gente?",
+          "Pianifica tutto o improvvisa?"
         ]
       },
       {
         "emoji": "❤️",
-        "title": "Amore e relazione",
+        "title": "Amore e coppia",
         "questions": [
-          "Cosa lo/la fa sentire amato/a?",
-          "Preferisce le parole o i fatti?",
-          "Qual è la sua più grande paura in amore?",
-          "Crede nell'amore per la vita?"
+          "Che cosa conta di più per il tuo partner in una relazione?",
+          "Parole o gesti: come preferisce dimostrare l'amore?",
+          "Qual è la sua insicurezza più grande in amore?",
+          "Le dimostrazioni d'affetto in pubblico: sì o no?",
+          "Crede nell'amore per tutta la vita?",
+          "Che cosa non potrebbe mai tollerare in una relazione?",
+          "Quanti figli vorrebbe avere?"
         ]
       },
       {
         "emoji": "🌟",
         "title": "Sogni e progetti",
         "questions": [
+          "Qual era il lavoro dei suoi sogni d'infanzia?",
           "Quale paese sogna di visitare?",
-          "Che lavoro avrebbe voluto fare da bambino/a?",
-          "Cosa farebbe se vincesse alla lotteria?",
-          "Qual è il suo più grande sogno?"
+          "Che cosa farebbe subito se vincesse alla lotteria?",
+          "Che cosa vorrebbe imparare a fare?",
+          "Che cosa vuole realizzare nei prossimi cinque anni?",
+          "Qual è il suo rimpianto più grande?",
+          "Qual è il suo più grande motivo di orgoglio?"
         ]
       }
     ],
@@ -129,92 +132,82 @@
     ]
   },
   "when": {
-    "title": "Quando giocare al quiz \"Chi conosce meglio\"?",
+    "title": "Quando giocare: in macchina, al ristorante o al vostro anniversario",
     "occasions": [
       {
-        "emoji": "🏠",
-        "title": "Serata accogliente a casa",
-        "desc": "Perfetto per sostituire Netflix con un momento di vera connessione. Una coperta, una bevanda calda e via!"
-      },
-      {
         "emoji": "🚗",
-        "title": "Lungo viaggio in auto",
-        "desc": "Trasformate un viaggio noioso in un momento di complicità. Il tempo passerà molto più veloce!"
+        "title": "In macchina",
+        "desc": "Chi siede accanto legge le domande ad alta voce e chi guida risponde senza staccare gli occhi dalla strada. Il viaggio vola!"
       },
       {
-        "emoji": "🌴",
-        "title": "Vacanza in coppia",
-        "desc": "In spiaggia, al ristorante o in hotel, questo quiz è il compagno ideale per le vostre fughe romantiche."
+        "emoji": "🍽️",
+        "title": "Al ristorante",
+        "desc": "Mentre aspettate i piatti, con il telefono sul tavolo. Dopo due o tre domande, la conversazione va da sola."
       },
       {
-        "emoji": "💑",
-        "title": "Inizio di una relazione",
-        "desc": "Conoscete il vostro nuovo partner in modo divertente. Un modo originale per rompere il ghiaccio!"
+        "emoji": "🎂",
+        "title": "Al vostro anniversario",
+        "desc": "Fate una partita al primo anniversario e un'altra l'anno dopo. Confrontare i due punteggi fa sempre ridere."
       },
       {
-        "emoji": "💍",
-        "title": "Coppia di lunga data",
-        "desc": "Anche dopo anni, questo quiz può rivelare sorprese! Riscoprite il vostro partner sotto una nuova luce."
-      },
-      {
-        "emoji": "🎉",
-        "title": "Anniversario di coppia",
-        "desc": "Un'attività originale per celebrare il vostro amore e misurare quanto vi conoscete dopo tutto questo tempo."
+        "emoji": "🏠",
+        "title": "Una sera senza schermi",
+        "desc": "Per una volta il telefono serve solo a leggere la domanda, e passate la serata a <a href=\"/it/blog/domande-per-conoscersi-meglio/\">conoscervi meglio</a>."
       }
     ]
   },
   "tips": {
-    "title": "Consigli per goderti al massimo il quiz",
+    "title": "Per una bella partita: ad alta voce e senza barare",
     "items": [
       {
-        "title": "Giocate senza schermi tra di voi",
-        "desc": "Mettete il telefono tra di voi o su un tavolo. L'obiettivo è guardarsi negli occhi quando rispondete, non fissare uno schermo."
+        "title": "Leggete la domanda ad alta voce",
+        "desc": "Chi indovina legge la domanda e risponde. L'altro aspetta la fine della risposta prima di toccare ✓ o ✗."
       },
       {
-        "title": "Approfondite le risposte",
-        "desc": "Non accontentatevi di un semplice \"sì\" o \"no\". Spiegate perché pensate sia la risposta giusta. È lì che iniziano le vere conversazioni."
+        "title": "Dite perché rispondete così",
+        "desc": "«Direi il mare, perché parli ancora di quell'estate in Puglia.» Una frase così vale più di un punto."
       },
       {
-        "title": "Non prendete il punteggio troppo sul serio",
-        "desc": "L'obiettivo non è vincere, ma passare un bel momento insieme. Le risposte sbagliate sono spesso le più divertenti e rivelatrici!"
+        "title": "Nessun ✓ regalato",
+        "desc": "Mezza risposta giusta? Decide la persona di cui si parla, e il punteggio ha senso solo se nessuno bara."
       },
       {
-        "title": "Giocate regolarmente",
-        "desc": "Con 100 domande e selezione casuale, ogni partita è diversa. Fatene un rituale mensile per rafforzare la vostra connessione."
+        "title": "Rigiocate tra sei mesi",
+        "desc": "Le domande cambiano a ogni partita, e a volte anche le vostre risposte."
       }
     ]
   },
   "cta": {
     "title": "Pronti a scoprire chi conosce meglio l'altro?",
-    "desc": "Iniziate il quiz ora e scoprite chi è il campione della conoscenza nella vostra coppia! È gratuito e senza registrazione.",
+    "desc": "Due nomi e si parte. È gratis e senza registrazione.",
     "button": "Inizia il quiz"
   },
   "faq": {
-    "title": "Domande frequenti sul quiz \"Chi conosce meglio\"",
+    "title": "Domande frequenti sul quiz «quanto vi conoscete»",
     "items": [
       {
-        "q": "Come funziona il quiz \"Chi conosce meglio l'altro\"?",
-        "a": "Ogni giocatore deve indovinare a turno le preferenze del proprio partner. Il partner poi conferma se la risposta è corretta. Dopo le 20 domande, si confrontano i punteggi per vedere chi conosce meglio l'altro."
+        "q": "Come si gioca a «quanto vi conoscete»?",
+        "a": "In due, con un solo telefono. A ogni domanda uno risponde ad alta voce sull'altro, che dice se è giusto, poi vi scambiate i ruoli. Dopo 20 domande, il quiz confronta le risposte giuste di ognuno."
       },
       {
-        "q": "Quante domande ha questo quiz di coppia?",
-        "a": "Ogni round include 20 domande selezionate casualmente da un pool di 100. Potete rigiocare quante volte volete con domande diverse ogni volta."
+        "q": "Quante domande ci sono?",
+        "a": "20 a partita, scelte a caso tra 100. Una nuova partita è una nuova estrazione, quindi escono altre domande."
       },
       {
-        "q": "Questo quiz è davvero gratuito?",
-        "a": "Sì, questo quiz è 100% gratuito e senza registrazione. Potete giocare quante volte desiderate direttamente sul sito, senza creare un account né fornire informazioni personali."
+        "q": "Si può giocare a distanza?",
+        "a": "Bisogna sentire la risposta dell'altro per dire se è giusta. A distanza, uno può leggere le domande durante una videochiamata, e funziona benissimo."
       },
       {
-        "q": "A cosa serve il quiz sulla conoscenza del partner?",
-        "a": "Questo quiz vi permette di mettere alla prova la vostra conoscenza reciproca in modo divertente, rafforzare la vostra complicità e aprire il dialogo su argomenti vari: preferenze, sogni, paure, abitudini quotidiane, progetti di vita..."
+        "q": "Bisogna conoscersi bene per giocare?",
+        "a": "No. All'inizio di una storia il quiz serve soprattutto a fare domande che non avreste il coraggio di fare tutte insieme, e gli errori fanno parte del gioco."
       },
       {
-        "q": "Si può rigiocare con le stesse domande?",
-        "a": "No, ad ogni nuova partita vengono sorteggiare 20 domande tra le 100 disponibili. Questo garantisce un'esperienza rinnovata ogni volta e vi permette di scoprire nuove sfaccettature del vostro partner."
+        "q": "Che cosa vuol dire il punteggio?",
+        "a": "Conta le risposte giuste di ognuno su dieci. Cinque punti di differenza o più vogliono dire che uno conosce molto meglio l'altro; uno o due punti sono quasi un pareggio."
       },
       {
-        "q": "Bisogna giocare contemporaneamente al partner?",
-        "a": "Sì, questo quiz è progettato per essere giocato in due, contemporaneamente. Dovete essere insieme perché uno indovina e l'altro valida la risposta. Questa interazione in tempo reale è ciò che rende il gioco così divertente e arricchente."
+        "q": "Il quiz è gratis?",
+        "a": "Sì, gratis e senza registrazione. I nomi servono solo a scrivere le domande e non escono dal tuo telefono."
       }
     ]
   },

@@ -1,103 +1,103 @@
 {
   "hero": {
-    "title": "Quiz - ¿Quién es el más... ?",
-    "description": "¡El juego ideal para descubrir lo que tus amigos realmente piensan de ti!",
-    "descriptionBold": "240+ preguntas",
-    "descriptionEnd": "para horas de diversión entre amigos o en pareja.",
-    "titleHighlight": "Quién es el más",
-    "badge": "Quiz en Grupo • 2-8 jugadores"
+    "badge": "Juego de grupo • de 2 a 8 jugadores",
+    "title": "¿Quién es más...? El juego de preguntas para votar en pareja o con amigos",
+    "titleHighlight": "Quién es más",
+    "description": "Sale una pregunta, el grupo elige a un jugador y el juego cuenta los votos: ¿quién es el más hablador, quién es el más terco, quién es el más friolero? Cada partida tiene",
+    "descriptionBold": "20 preguntas sacadas al azar de 244",
+    "descriptionEnd": "para jugar de 2 a 8, con un solo móvil."
   },
   "howToPlay": {
-    "title": "¿Cómo jugar al quiz \"Quién es el más\"?",
-    "step1Title": "1. Añade jugadores",
-    "step1Text": "Introduce los nombres de 2 a 8 participantes. ¡Cuantos más seáis, más divertido!",
-    "step2Title": "2. Votad juntos",
-    "step2Text": "Para cada pregunta, debatid y elegid quién encaja mejor con la descripción.",
-    "step3Title": "3. Descubrid el resultado",
-    "step3Text": "¡Al final, descubrid quién fue elegido más veces y compartid vuestros resultados!"
+    "title": "Cómo se juega: los nombres, un voto por pregunta y una clasificación",
+    "step1Title": "1. Los nombres",
+    "step1Text": "Escribid los nombres de 2 a 8 jugadores. El juego los convierte en botones debajo de cada pregunta.",
+    "step2Title": "2. Un voto por pregunta",
+    "step2Text": "Sale una pregunta, por ejemplo «¿A quién le cuesta más decidirse en un restaurante?». Lo comentáis y tocáis el nombre que elige el grupo. Si la pregunta no encaja con nadie, está el botón «Nadie».",
+    "step3Title": "3. La clasificación",
+    "step3Text": "Después de 20 preguntas, el juego ordena a los jugadores según las veces que los habéis elegido. Los tres primeros suben al podio."
   },
   "whyPopular": {
-    "title": "¿Por qué el quiz \"Quién es el más\" es tan popular?",
-    "item1Title": "Un juego perfecto para animar una velada",
-    "item1Text": "El quiz \"¿Quién es el más?\" se ha convertido en imprescindible en las fiestas con amigos. Fácil de entender, divertido y a veces sorprendente, crea momentos de complicidad inolvidables.",
-    "item2Title": "Ideal para conocerse mejor entre amigos o en pareja",
-    "item2Text": "Ya seáis pareja, amigos de toda la vida o nuevos conocidos, este quiz revela cómo os perciben los demás. Es una forma lúdica de fortalecer los vínculos.",
-    "item3Title": "Preguntas para todos los gustos",
-    "item3Text": "Nuestra base de <strong>más de 240 preguntas \"Quién es el más\"</strong> cubre todos los temas: desde preguntas clásicas y familiares hasta <a href=\"/es/quiz-pareja-picante/\">las más picantes para adultos</a>. ¡Cada partida es única gracias al sorteo aleatorio de 20 preguntas!"
+    "title": "Un voto que muestra cómo te ven los demás",
+    "item1Title": "Descubres cómo te ven tus amigos",
+    "item1Text": "¿Creías que eras el más organizado del grupo? Si tres amigos votan por tu compañero de piso, seguro que hay una historia detrás. La clasificación final le devuelve a cada uno, entre risas, la imagen que da.",
+    "item2Title": "Los desacuerdos son lo mejor",
+    "item2Text": "«¿Quién es el más terco?» casi nunca sale por unanimidad. Cada uno defiende a su candidato con pruebas, salen las anécdotas y una pregunta de diez segundos se convierte en cinco minutos de debate.",
+    "item3Title": "Preguntas del día a día, y algunas más picantes",
+    "item3Text": "La mayoría hablan de comida, del móvil, de fiestas o de pequeñas manías. Más o menos una de cada siete es más atrevida (ligar, apps de citas, el ex), así que el juego va mejor entre adultos o entre amigos que se conocen bien."
   },
   "examples": {
-    "title": "240+ preguntas \"Quién es el más\" para horas de diversión",
-    "subtitle": "¡Descubre una muestra de las preguntas que te esperan en nuestro quiz interactivo gratuito!",
-    "classicTitle": "Preguntas clásicas",
+    "title": "Preguntas de «¿Quién es el más...?» y «¿Quién es más probable que...?»",
+    "subtitle": "Aquí tenéis 25 de las 244 preguntas, tal como salen en el juego. Dieciséis empiezan por «¿Quién es más probable que...?», como «¿Quién es más probable que llore viendo una serie?».",
+    "classicTitle": "El carácter",
     "classicQuestions": [
       "¿Quién es el más hablador?",
-      "¿Quién es el más gracioso?",
-      "¿Quién es el más inteligente?",
-      "¿Quién es el más goloso?",
-      "¿Quién es el más perezoso?"
+      "¿Quién es el más terco?",
+      "¿Quién es el más rencoroso?",
+      "¿Quién es el mayor perfeccionista?",
+      "¿Quién es el más misterioso?"
     ],
-    "funTitle": "Preguntas divertidas y originales",
+    "funTitle": "Manías, comida y móvil",
     "funQuestions": [
-      "¿Quién es el más adicto a Netflix?",
-      "¿Quién es más probable que hable de su ex?",
-      "¿Quién es el más torpe ligando?",
-      "¿Quién es el más adicto a las notificaciones?",
-      "¿Quién miente más?"
+      "¿A quién le cuesta más decidirse en un restaurante?",
+      "¿Quién conserva más tiempo una prenda gastada?",
+      "¿Quién es el mayor picoteador nocturno?",
+      "¿Quién es el más adicto al móvil?",
+      "¿Quién envía los mensajes más vergonzosos?"
     ],
-    "intimateTitle": "Preguntas más íntimas",
+    "intimateTitle": "¿Quién es más probable que...?",
     "intimateQuestions": [
-      "¿Quién es secretamente el más romántico?",
-      "¿Quién es el más celoso?",
-      "¿Quién guarda más secretos?",
-      "¿Quién es el más sensible a los cumplidos?",
-      "¿Quién es el más fiel a sus hábitos?"
+      "¿Quién es más probable que llore viendo una serie?",
+      "¿Quién es más probable que hable de su ex?",
+      "¿Quién es más probable que lo dramatice todo?",
+      "¿Quién es más probable que monte una escena en público?",
+      "¿Quién es más probable que le dé like a una foto del ex?"
     ],
-    "amisTitle": "Preguntas de \"quién es el más\" entre amigos",
+    "amisTitle": "Con amigos",
     "amisQuestions": [
-      "¿Quién llega siempre el último a las quedadas?",
-      "¿Quién sería el primero en cancelar un plan hecho hace un mes?",
-      "¿Quién es más capaz de perderse en vacaciones?",
-      "¿Quién manda más audios de tres minutos?",
-      "¿Quién cuenta siempre la misma anécdota en las fiestas?"
+      "¿Quién es el más gracioso en las fiestas?",
+      "¿Quién es el más hablador en reuniones de amigos?",
+      "¿Quién es el mayor temerario?",
+      "¿Quién diría que sí a una aventura improvisada?",
+      "¿Quién es el más gracioso en situaciones incómodas?"
     ],
-    "coupleTitle": "Preguntas de \"quién es el más\" en pareja",
+    "coupleTitle": "En pareja",
     "coupleQuestions": [
-      "¿Quién es más mimoso por la mañana?",
-      "¿Quién cede primero cuando estamos enfadados?",
-      "¿Quién se queda con más manta?",
-      "¿Quién olvida más las fechas importantes?",
-      "¿Quién elige la película por la noche?"
+      "¿Quién es el más romántico?",
+      "¿Quién es el más cariñoso?",
+      "¿Quién es el más atento con los cumpleaños?",
+      "¿Quién es el más romántico en los mensajes?",
+      "¿Quién nota antes un cambio de peinado?"
     ],
     "coupleNote": "¿Solo sois dos, sin amigos alrededor? Entonces cada uno <a href=\"/es/quien-de-los-dos-pareja/\">señala en secreto a uno de los dos</a>, o decís <a href=\"/es/quien-podria-juego-pareja/\">quién sería capaz de qué</a>."
   },
   "tips": {
-    "title": "Nuestros consejos para un quiz \"Quién es el más\" exitoso",
-    "tip1Title": "Jugad con honestidad",
-    "tip1Text": "¡Lo más divertido es responder con sinceridad! Las respuestas honestas crean los mejores momentos de risa y complicidad.",
-    "tip2Title": "Debatid juntos antes de votar",
-    "tip2Text": "Tomaos el tiempo de discutir antes de cada respuesta. ¡Los debates suelen ser más divertidos que el resultado final!",
-    "tip3Title": "Aceptad los resultados con humor",
-    "tip3Text": "¡Sin susceptibilidades! El quiz está hecho para divertirse. Si os nombran \"el más testarudo\", ¡tomadlo con una sonrisa!"
+    "title": "Tres reglas para una buena partida",
+    "tip1Title": "Votad primero, explicad después",
+    "tip1Text": "El primer nombre que se os ocurre suele ser el bueno. Tocadlo y luego explicad por qué: ahí salen las mejores historias.",
+    "tip2Title": "Guardad «Nadie» para los casos de verdad",
+    "tip2Text": "El botón sirve cuando la pregunta no encaja con ningún jugador. Si lo usáis cada vez que dudáis, la clasificación final deja de significar algo.",
+    "tip3Title": "Tomaos el título con humor",
+    "tip3Text": "Que te elijan como el más terco cinco veces seguidas puede pasar. El podio se olvida antes de que acabe la noche... ¡salvo el que ha ganado!"
   },
   "faq": {
-    "title": "FAQ - Preguntas frecuentes",
-    "q1": "¿Cómo jugar al quiz \"Quién es el más\"?",
-    "a1": "¡Es muy sencillo! Introducid los nombres de 2 a 8 jugadores, responded juntos a 20 preguntas seleccionadas al azar entre más de 240. Para cada pregunta, votad a la persona que mejor encaje. ¡Al final, descubrid quién fue elegido más veces!",
-    "q2": "¿Cuántas preguntas tiene el quiz \"Quién es el más\"?",
-    "a2": "Nuestro quiz contiene más de 240 preguntas variadas. Cada partida selecciona 20 al azar, ¡lo que permite rejugar muchas veces sin repetir preguntas!",
-    "q3": "¿El quiz \"Quién es el más\" es gratis?",
-    "a3": "Sí, el quiz es 100% gratis y sin registro. Podéis jugar tantas veces como queráis, con preguntas diferentes en cada partida.",
-    "q4": "¿Se puede jugar con más de 2 personas?",
-    "a4": "¡Por supuesto! El quiz está diseñado para 2 a 8 jugadores. ¡Cuantos más seáis, más divertido! Perfecto para fiestas con amigos o en familia.",
-    "q5": "¿Las preguntas son adecuadas para todas las edades?",
-    "a5": "Nuestras preguntas van de las clásicas a las más picantes. La mayoría son aptas para todos, pero algunas más atrevidas están destinadas a un público adulto.",
-    "q6": "¿Cómo reiniciar con nuevas preguntas?",
-    "a6": "Al final de cada partida tenéis dos opciones: \"Reiniciar con otras preguntas\" para mantener los mismos jugadores con 20 nuevas preguntas aleatorias, o \"Cambiar de jugadores\" para empezar de cero."
+    "title": "Preguntas frecuentes",
+    "q1": "¿Cómo se juega a «Quién es más»?",
+    "a1": "Escribid los nombres de 2 a 8 jugadores y responded juntos a 20 preguntas sacadas al azar de 244. En cada pregunta, el grupo elige a un jugador, o «Nadie». Al final, el juego ordena a los jugadores según las veces que los habéis elegido.",
+    "q2": "¿Cuántas preguntas hay?",
+    "a2": "244. Cada partida saca 20 al azar, así que una partida nueva casi nunca repite las mismas.",
+    "q3": "¿Es gratis? ¿Hay que registrarse?",
+    "a3": "Es gratis y no hace falta registrarse. Basta con un móvil: lo dejáis en medio de la mesa o os lo vais pasando.",
+    "q4": "¿Se puede jugar entre dos?",
+    "a4": "Sí. Entre dos, en cada pregunta elegís a uno o a otro, y la clasificación dice a quién habéis elegido más veces. Con seis u ocho, los votos se reparten más y los debates duran más.",
+    "q5": "¿Las preguntas son aptas para niños?",
+    "a5": "La mayoría sí: hablan de comida, del móvil, de fiestas y de manías. Más o menos una de cada siete es más atrevida (ligar, apps de citas, fotos del ex), así que con niños o adolescentes pequeños es mejor elegir otro juego.",
+    "q6": "¿Cómo se juega otra vez con preguntas nuevas?",
+    "a6": "Al final, «Reiniciar desde el principio» empieza una partida con 20 preguntas nuevas sacadas al azar. «Cambiar jugadores» os lleva a la pantalla de los nombres para añadir o quitar a alguien."
   },
   "cta": {
-    "title": "¿Listos para descubrir quién es el más... ?",
-    "text": "¡Volved arriba para empezar vuestro quiz gratis con vuestros amigos!",
-    "button": "Empezar el quiz ahora"
+    "title": "¿Listos para votar?",
+    "text": "El juego está arriba del todo: escribid los nombres y sale la primera pregunta.",
+    "button": "Empezar una partida"
   },
   "jsonLd": {
     "about": "juego quién es el más"
