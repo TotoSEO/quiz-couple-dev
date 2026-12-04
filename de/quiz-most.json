@@ -1,103 +1,103 @@
 {
   "hero": {
-    "title": "Wer von euch ist …? Das Abstimmungsquiz",
-    "description": "Das ideale Spiel, um herauszufinden, was eure Freunde wirklich über euch denken!",
-    "descriptionBold": "240+ Fragen",
-    "descriptionEnd": "für stundenlangen Spaß unter Freunden oder als Paar.",
+    "badge": "Gruppenspiel • 2 bis 8 Spieler",
+    "title": "Wer von euch ist …? Das Abstimmungsspiel für Freunde und Paare",
     "titleHighlight": "Wer von euch ist",
-    "badge": "Gruppen-Quiz • 2-8 Spieler"
+    "description": "Eine Frage erscheint, die Gruppe zeigt auf einen Mitspieler, und das Spiel zählt die Stimmen: Wer ist der Gesprächigste, wer der Sturste, wer friert am schnellsten? Pro Runde gibt es",
+    "descriptionBold": "20 Fragen aus insgesamt 244",
+    "descriptionEnd": "für 2 bis 8 Spieler auf einem einzigen Handy."
   },
   "howToPlay": {
-    "title": "Wie spielt man „Wer von euch ist …?“",
-    "step1Title": "1. Spieler hinzufügen",
-    "step1Text": "Gebt die Vornamen von 2 bis 8 Teilnehmern ein. Je mehr ihr seid, desto lustiger wird es!",
-    "step2Title": "2. Gemeinsam abstimmen",
-    "step2Text": "Diskutiert bei jeder Frage und wählt, wer am besten zur Beschreibung passt.",
-    "step3Title": "3. Das Ergebnis entdecken",
-    "step3Text": "Am Ende erfahrt ihr, wer am häufigsten gewählt wurde, und teilt eure Ergebnisse!"
+    "title": "So wird gespielt: Namen, eine Abstimmung pro Frage, eine Rangliste",
+    "step1Title": "1. Die Namen",
+    "step1Text": "Gebt die Namen von 2 bis 8 Spielern ein. Das Spiel zeigt sie danach als Knöpfe unter jeder Frage.",
+    "step2Title": "2. Eine Abstimmung pro Frage",
+    "step2Text": "Eine Frage erscheint, zum Beispiel „Wer braucht im Restaurant am längsten für die Wahl?“. Ihr redet kurz darüber und tippt dann auf den Namen, auf den sich die Gruppe einigt. Passt die Frage zu niemandem, gibt es den Knopf „Niemand“.",
+    "step3Title": "3. Die Rangliste",
+    "step3Text": "Nach 20 Fragen ordnet das Spiel alle danach, wie oft sie gewählt wurden. Die ersten drei stehen auf dem Podest."
   },
   "whyPopular": {
-    "title": "Warum ist „Wer von euch ist …?“ so beliebt?",
-    "item1Title": "Das perfekte Spiel für einen lustigen Abend",
-    "item1Text": "Das Quiz „Wer von euch ist …?“ ist ein Muss für Partys mit Freunden. Einfach zu verstehen, lustig und manchmal überraschend, schafft es unvergessliche Momente der Komplizenschaft.",
-    "item2Title": "Ideal, um sich unter Freunden oder als Paar besser kennenzulernen",
-    "item2Text": "Ob als Paar, langjährige Freunde oder neue Bekanntschaften, dieses Quiz zeigt, wie andere euch wahrnehmen. Eine spielerische Art, Bindungen zu stärken.",
-    "item3Title": "Fragen für jeden Geschmack",
-    "item3Text": "Unsere Datenbank mit <strong>über 240 Fragen wie „Wer ist am lustigsten?“</strong> deckt alle Themen ab: von klassischen und familienfreundlichen bis hin zu <a href=\"/de/pikantes-paar-quiz/\">pikanten Fragen für Erwachsene</a>. Jede Runde ist einzigartig, weil 20 Fragen zufällig gezogen werden!"
+    "title": "Eine Abstimmung, die zeigt, wie die anderen euch sehen",
+    "item1Title": "Man erfährt, wie die Freunde einen sehen",
+    "item1Text": "Du hieltest dich für den Ordentlichsten der Runde? Wenn drei Freunde für deinen Mitbewohner stimmen, steckt bestimmt eine Geschichte dahinter. Die Rangliste am Ende zeigt jedem mit einem Augenzwinkern, welches Bild er abgibt.",
+    "item2Title": "Die Diskussionen sind das Beste",
+    "item2Text": "„Wer ist der Sturste?“ wird selten einstimmig entschieden. Jeder verteidigt seinen Kandidaten mit Beweisen, die Anekdoten kommen auf den Tisch, und aus zehn Sekunden werden fünf Minuten.",
+    "item3Title": "Fragen aus dem Alltag, dazu ein paar pikantere",
+    "item3Text": "Die meisten drehen sich um Essen, Handy, Partys oder kleine Macken. Ungefähr jede siebte ist gewagter (Flirten, Dating-Apps, der Ex), deshalb passt das Spiel am besten zu Erwachsenen oder zu Freunden, die sich gut kennen."
   },
   "examples": {
-    "title": "240+ Fragen „Wer von euch ist …?“ für stundenlangen Spaß",
-    "subtitle": "Entdeckt einen Vorgeschmack auf die Fragen, die euch in unserem kostenlosen interaktiven Quiz erwarten!",
-    "classicTitle": "Klassische Fragen",
+    "title": "Fragen für „Wer von euch ist …?“, nach Themen",
+    "subtitle": "Hier sind 25 der 244 Fragen, genau so, wie sie im Spiel erscheinen.",
+    "classicTitle": "Charakter",
     "classicQuestions": [
-      "Wer ist am gesprächigsten?",
-      "Wer ist am lustigsten?",
-      "Wer ist am intelligentesten?",
-      "Wer ist am verfressensten?",
-      "Wer ist am faulsten?"
+      "Wer ist der Gesprächigste?",
+      "Wer ist der Sturste?",
+      "Wer ist der Nachtragendste?",
+      "Wer ist der größte Perfektionist?",
+      "Wer ist der Geheimnisvollste?"
     ],
-    "funTitle": "Lustige und ausgefallene Fragen",
+    "funTitle": "Gewohnheiten, Essen und Handy",
     "funQuestions": [
-      "Wer ist am süchtigsten nach Netflix und Snacks?",
-      "Wer spricht am ehesten über den Ex?",
-      "Wer ist am tollpatschigsten beim Flirten?",
-      "Wer ist am süchtigsten nach Benachrichtigungen?",
-      "Wer lügt am meisten?"
+      "Wer braucht im Restaurant am längsten für die Wahl?",
+      "Wer behält ein abgetragenes Kleidungsstück am längsten?",
+      "Wer ist der größte Abendsnacker?",
+      "Wer ist am süchtigsten nach dem Handy?",
+      "Wer verschickt die peinlichsten Nachrichten?"
     ],
-    "intimateTitle": "Intimere Fragen",
+    "intimateTitle": "Gewagter, für Erwachsene",
     "intimateQuestions": [
-      "Wer ist heimlich am romantischsten?",
-      "Wer ist am eifersüchtigsten?",
-      "Wer bewahrt die meisten Geheimnisse?",
-      "Wer ist am empfindlichsten für Komplimente?",
-      "Wer ist seinen Gewohnheiten am treusten?"
+      "Wer ist der Tollpatschigste beim Flirten?",
+      "Wer hat die meisten geheimen Schwärmereien?",
+      "Wer ist am süchtigsten nach Dating-Apps?",
+      "Wer ist am eifersüchtigsten auf die Freunde des anderen?",
+      "Wer redet am ehesten über seinen Ex?"
     ],
-    "amisTitle": "„Wer von euch ist …?“-Fragen für Freunde",
+    "amisTitle": "Unter Freunden",
     "amisQuestions": [
-      "Wer kommt immer am spätesten zu Verabredungen?",
-      "Wer würde als Erster einen Abend absagen, der seit einem Monat geplant ist?",
-      "Wer würde sich am ehesten im Urlaub verlaufen?",
-      "Wer schickt die meisten dreiminütigen Sprachnachrichten?",
-      "Wer erzählt auf Partys immer dieselbe Geschichte?"
+      "Wer ist der Lustigste auf Partys?",
+      "Wer ist der Gesprächigste bei Freundestreffen?",
+      "Wer ist der größte Draufgänger?",
+      "Wer würde zu einem spontanen Abenteuer Ja sagen?",
+      "Wer ist der Lustigste in peinlichen Situationen?"
     ],
-    "coupleTitle": "„Wer von euch ist …?“-Fragen für Paare",
+    "coupleTitle": "Als Paar",
     "coupleQuestions": [
-      "Wer ist morgens am verschmustesten?",
-      "Wer gibt als Erster nach, wenn ihr schmollt?",
-      "Wer klaut am meisten die Bettdecke?",
-      "Wer vergisst am häufigsten wichtige Termine?",
-      "Wer sucht abends den Film aus?"
+      "Wer ist der Romantischste?",
+      "Wer ist der Liebevollste?",
+      "Wer ist der Aufmerksamste bei Geburtstagen?",
+      "Wer ist der Romantischste in Nachrichten?",
+      "Wer bemerkt eine neue Frisur am schnellsten?"
     ],
     "coupleNote": "Ihr seid nur zu zweit, ohne Freunde drumherum? Dann <a href=\"/de/wer-von-uns-beiden-paarspiel/\">zeigt jeder heimlich auf einen von euch beiden</a>, oder ihr sagt, <a href=\"/de/wer-koennte-paar-spiel/\">wer von euch was eher tun würde</a>."
   },
   "tips": {
-    "title": "Unsere Tipps für eine gelungene Runde",
-    "tip1Title": "Spielt ehrlich",
-    "tip1Text": "Am lustigsten ist es, ehrlich zu antworten! Ehrliche Antworten schaffen die besten Momente voller Lachen und Komplizenschaft.",
-    "tip2Title": "Diskutiert zusammen vor dem Abstimmen",
-    "tip2Text": "Nehmt euch Zeit zum Diskutieren vor jeder Antwort. Die Debatten sind oft lustiger als das Endergebnis!",
-    "tip3Title": "Akzeptiert die Ergebnisse mit Humor",
-    "tip3Text": "Keine Empfindlichkeiten! Das Quiz ist zum Spaß haben gemacht. Wenn ihr als \"der Sturste\" gewählt werdet, nehmt es mit einem Lächeln!"
+    "title": "Drei Regeln für eine gute Runde",
+    "tip1Title": "Erst abstimmen, dann erklären",
+    "tip1Text": "Der erste Name, der euch einfällt, ist meistens der richtige. Tippt ihn an und erklärt danach eure Wahl: Dann kommen die besten Geschichten.",
+    "tip2Title": "„Niemand“ nur für echte Fälle",
+    "tip2Text": "Der Knopf ist für Fragen gedacht, die zu keinem Spieler passen. Wer ihn bei jedem Zögern drückt, macht die Rangliste am Ende bedeutungslos.",
+    "tip3Title": "Nehmt euren Titel mit Humor",
+    "tip3Text": "Fünfmal hintereinander als der Sturste gewählt zu werden, kann passieren. Das Podest ist vor dem Ende des Abends vergessen ... außer vom Gewinner!"
   },
   "faq": {
-    "title": "FAQ - Häufig gestellte Fragen",
-    "q1": "Wie spielt man „Wer von euch ist …?“",
-    "a1": "Ganz einfach! Gebt die Vornamen von 2 bis 8 Spielern ein, beantwortet gemeinsam 20 zufällig ausgewählte Fragen aus über 240. Bei jeder Frage stimmt für die Person ab, die am besten passt. Am Ende erfahrt ihr, wer am häufigsten gewählt wurde!",
-    "q2": "Wie viele Fragen enthält das Quiz?",
-    "a2": "Unser Quiz enthält über 240 verschiedene Fragen. Jede Runde wählt 20 zufällig aus, sodass ihr viele Male spielen könnt, ohne dieselben Fragen zu bekommen!",
-    "q3": "Ist das Quiz kostenlos?",
-    "a3": "Ja, das Quiz ist 100% kostenlos und ohne Anmeldung. Ihr könnt so oft spielen wie ihr wollt, mit verschiedenen Fragen in jeder Runde.",
-    "q4": "Kann man mit mehr als 2 Personen spielen?",
-    "a4": "Absolut! Das Quiz ist für 2 bis 8 Spieler konzipiert. Je mehr ihr seid, desto lustiger! Perfekt für Partys mit Freunden oder der Familie.",
-    "q5": "Sind die Fragen für alle Altersgruppen geeignet?",
-    "a5": "Unsere Fragen reichen von klassisch bis pikant. Die meisten sind für alle geeignet, aber einige freche Fragen sind für ein erwachsenes Publikum bestimmt.",
-    "q6": "Wie startet man mit neuen Fragen neu?",
-    "a6": "Am Ende jeder Runde habt ihr zwei Optionen: \"Mit anderen Fragen neu starten\" um dieselben Spieler zu behalten aber 20 neue zufällige Fragen zu bekommen, oder \"Spieler wechseln\" um von vorne zu beginnen."
+    "title": "Häufige Fragen",
+    "q1": "Wie spielt man „Wer von euch ist …?“?",
+    "a1": "Gebt die Namen von 2 bis 8 Spielern ein und beantwortet gemeinsam 20 Fragen, die zufällig aus 244 gezogen werden. Bei jeder Frage wählt die Gruppe einen Spieler oder „Niemand“. Am Ende ordnet das Spiel alle danach, wie oft sie gewählt wurden.",
+    "q2": "Wie viele Fragen gibt es?",
+    "a2": "244. Jede Runde zieht 20 davon zufällig, deshalb wiederholt eine neue Runde fast nie dieselben.",
+    "q3": "Ist das Spiel kostenlos? Muss man sich anmelden?",
+    "a3": "Es ist kostenlos und ohne Anmeldung. Ein Handy reicht: Legt es in die Mitte des Tisches oder reicht es herum.",
+    "q4": "Kann man auch zu zweit spielen?",
+    "a4": "Ja. Zu zweit wählt ihr bei jeder Frage einen von euch, und die Rangliste zeigt, wer öfter genannt wurde. Zu sechst oder zu acht verteilen sich die Stimmen stärker, und die Diskussionen dauern länger.",
+    "q5": "Sind die Fragen für Kinder geeignet?",
+    "a5": "Die meisten schon: Es geht um Essen, Handy, Partys und Gewohnheiten. Ungefähr jede siebte ist gewagter (Flirten, Dating-Apps, Fotos vom Ex), deshalb wählt ihr mit Kindern oder jüngeren Teenagern besser ein anderes Spiel.",
+    "q6": "Wie spielt man noch einmal mit neuen Fragen?",
+    "a6": "Am Ende startet „Von vorne beginnen“ eine neue Runde mit 20 neuen, zufällig gezogenen Fragen. „Spieler wechseln“ bringt euch zurück zu den Namen, um jemanden hinzuzufügen oder zu entfernen."
   },
   "cta": {
-    "title": "Bereit für die erste Runde?",
-    "text": "Scrollt zurück nach oben, um euer kostenloses Quiz mit euren Freunden zu starten!",
-    "button": "Quiz jetzt starten"
+    "title": "Bereit zum Abstimmen?",
+    "text": "Das Spiel steht oben auf der Seite: Namen eingeben, und die erste Frage erscheint.",
+    "button": "Runde starten"
   },
   "jsonLd": {
     "about": "Abstimmungsspiel „Wer von euch ist …?“"

@@ -107,7 +107,7 @@
         <% for (const step of howSteps) { %>
         <div class="bg-card border border-border rounded-lg p-5">
           <h3 class="text-lg font-semibold mb-2 text-primary"><%= step.title %></h3>
-          <p class="text-muted-foreground"><%= step.desc %></p>
+          <p class="text-muted-foreground"><%- step.desc %></p>
         </div>
         <% } %>
       </div>
@@ -127,7 +127,7 @@
         <% for (const feat of features) { %>
         <div class="bg-card border border-border rounded-lg p-5">
           <h3 class="text-lg font-semibold mb-2 text-primary"><%= feat.title %></h3>
-          <p class="text-muted-foreground"><%= feat.desc %></p>
+          <p class="text-muted-foreground"><%- feat.desc %></p>
         </div>
         <% } %>
       </div>
@@ -145,7 +145,7 @@
         <% for (const b of benefits) { %>
         <div class="bg-card border border-border rounded-lg p-5">
           <h3 class="text-lg font-semibold mb-2 text-primary"><%= b.title %></h3>
-          <p class="text-muted-foreground"><%= b.desc %></p>
+          <p class="text-muted-foreground"><%- b.desc %></p>
         </div>
         <% } %>
       </div>
@@ -182,7 +182,7 @@
         <% for (const occ of occasions) { %>
         <div class="bg-card border border-border rounded-lg p-5">
           <h3 class="text-lg font-semibold mb-2"><%= occ.emoji %> <%= occ.title %></h3>
-          <p class="text-muted-foreground"><%= occ.desc %></p>
+          <p class="text-muted-foreground"><%- occ.desc %></p>
         </div>
         <% } %>
       </div>
@@ -196,7 +196,7 @@
         <% for (const tip of tips) { %>
         <div class="bg-card border border-border rounded-lg p-5">
           <h3 class="text-lg font-semibold mb-2 text-primary"><%= tip.title %></h3>
-          <p class="text-muted-foreground"><%= tip.desc %></p>
+          <p class="text-muted-foreground"><%- tip.desc %></p>
         </div>
         <% } %>
       </div>

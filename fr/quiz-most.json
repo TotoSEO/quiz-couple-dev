@@ -1,103 +1,103 @@
 {
   "hero": {
-    "title": "Quiz - Qui est le plus... ?",
-    "description": "Le jeu idéal pour découvrir ce que vos amis pensent vraiment de vous !",
-    "descriptionBold": "240+ questions",
-    "descriptionEnd": "pour des heures de fun entre amis ou en couple.",
+    "badge": "Jeu de groupe • 2 à 8 joueurs",
+    "title": "Qui est le plus... ? Le jeu de questions à voter entre amis ou en couple",
     "titleHighlight": "Qui est le plus",
-    "badge": "Quiz de Groupe • 2-8 joueurs"
+    "description": "Une question s'affiche, le groupe désigne un joueur et le quiz compte les voix : qui est le plus bavard, qui chante le plus faux, qui vole la couette la nuit ? Une partie, c'est",
+    "descriptionBold": "20 questions tirées parmi plus de 240",
+    "descriptionEnd": "pour 2 à 8 joueurs, sur un seul téléphone."
   },
   "howToPlay": {
-    "title": "Comment jouer au quiz \"Qui est le plus\" ?",
-    "step1Title": "1. Ajoutez les joueurs",
-    "step1Text": "Entrez les prénoms de 2 à 8 participants. Plus vous êtes nombreux, plus c'est amusant !",
-    "step2Title": "2. Votez ensemble",
-    "step2Text": "Pour chaque question, débattez et choisissez qui correspond le mieux à la description.",
-    "step3Title": "3. Découvrez le résultat",
-    "step3Text": "À la fin, découvrez qui a été le plus souvent désigné et partagez vos résultats !"
+    "title": "Comment on joue : des prénoms, un vote par question, un classement",
+    "step1Title": "1. Les prénoms des joueurs",
+    "step1Text": "Écrivez les prénoms de 2 à 8 personnes. Le quiz les affiche ensuite en boutons sous chaque question.",
+    "step2Title": "2. Un vote par question",
+    "step2Text": "Une question s'affiche, par exemple « Qui perd le plus souvent ses clés ? ». Vous en parlez, puis vous touchez le prénom que le groupe désigne. Le bouton « Personne » sert quand la question ne colle à aucun joueur.",
+    "step3Title": "3. Le classement",
+    "step3Text": "Au bout de 20 questions, le quiz classe les joueurs selon le nombre de fois où ils ont été désignés. Les trois premiers montent sur le podium."
   },
   "whyPopular": {
-    "title": "Pourquoi le quiz \"Qui est le plus\" est si populaire ?",
-    "item1Title": "Un jeu parfait pour animer une soirée",
-    "item1Text": "Le quiz \"Qui est le plus ?\" est devenu un incontournable des soirées entre amis. Facile à comprendre, drôle et parfois surprenant, il crée des moments de complicité inoubliables. Les débats autour des réponses sont souvent les meilleurs moments du jeu !",
-    "item2Title": "Idéal pour mieux se connaître entre amis ou en couple",
-    "item2Text": "Que vous soyez en couple, entre amis de longue date ou avec de nouvelles connaissances, ce quiz révèle comment les autres vous perçoivent. C'est une façon ludique de renforcer les liens et d'en apprendre plus sur la dynamique de votre groupe.",
-    "item3Title": "Des questions pour tous les goûts",
-    "item3Text": "Notre base de <strong>plus de 240 questions \"Qui est le plus\"</strong> couvre tous les thèmes : des questions classiques et familiales aux <a href=\"/quiz-couple-coquin/\">questions plus épicées pour les adultes</a>. Chaque partie est unique grâce au tirage aléatoire de 20 questions !"
+    "title": "Un vote qui montre comment les autres vous voient",
+    "item1Title": "On apprend comment les autres nous voient",
+    "item1Text": "Vous pensiez être le plus organisé du groupe ? Si trois amis votent pour votre colocataire, il y a sûrement une histoire derrière. Le classement de la fin renvoie à chacun, en riant, l'image qu'il donne.",
+    "item2Title": "Les désaccords font les meilleurs moments",
+    "item2Text": "« Qui annule le plus souvent au dernier moment ? » fait rarement l'unanimité. Chacun défend son candidat avec une preuve, les anecdotes sortent, et une question qui devait durer dix secondes en prend cinq.",
+    "item3Title": "Des questions de tous les jours, sans piège",
+    "item3Text": "Les questions parlent de cuisine, de sommeil, de vacances, de téléphone ou d'argent. Personne n'est mis mal à l'aise, si bien que le jeu passe aussi bien entre amis qu'en famille. Une partie d'entre elles parle de vie à deux, comme « Qui s'excuse en premier ? » ou « Qui a le plus besoin de rassurance ? ». En couple, ce sont souvent celles qui font le plus parler."
   },
   "examples": {
-    "title": "240+ questions \"Qui est le plus\" pour des heures de fun",
-    "subtitle": "Découvrez un aperçu des questions qui vous attendent dans notre quiz interactif gratuit !",
-    "classicTitle": "Questions classiques",
+    "title": "Les questions du jeu « Qui est le plus », par thème",
+    "subtitle": "Voici 25 des 244 questions, écrites comme elles s'affichent pendant la partie. Une trentaine d'entre elles commencent par « Qui est le plus susceptible de... », par exemple « Qui est le plus susceptible d'oublier un anniversaire ? »",
+    "classicTitle": "Le caractère",
     "classicQuestions": [
-      "Qui est le plus bavard ?",
-      "Qui est le plus drôle ?",
-      "Qui est le plus intelligent ?",
-      "Qui est le plus gourmand ?",
-      "Qui est le plus paresseux ?"
+      "Qui est le plus bavard ?",
+      "Qui est le plus têtu ?",
+      "Qui est le plus rancunier ?",
+      "Qui est le plus perfectionniste ?",
+      "Qui est le plus rêveur ?"
     ],
-    "funTitle": "Questions fun et décalées",
+    "funTitle": "La maison et les petites manies",
     "funQuestions": [
-      "Qui est le plus accro à Netflix et snacks ?",
-      "Qui est le plus susceptible de parler de son ex ?",
-      "Qui est le plus maladroit en flirt ?",
-      "Qui est le plus addict aux notifications ?",
-      "Qui ment le plus ?"
+      "Qui laisse traîner une tasse sur la table ?",
+      "Qui perd le plus souvent ses clés ?",
+      "Qui met le plus de temps sous la douche ?",
+      "Qui parle tout seul ?",
+      "Qui a le plus de mal à se décider au restaurant ?"
     ],
-    "intimateTitle": "Questions plus intimes",
+    "intimateTitle": "À table, au téléphone et en vacances",
     "intimateQuestions": [
-      "Qui est le plus romantique en secret ?",
-      "Qui est le plus jaloux ?",
-      "Qui garde le plus de secrets ?",
-      "Qui est le plus sensible aux compliments ?",
-      "Qui est le plus fidèle à ses habitudes ?"
+      "Qui craque le plus vite devant un dessert ?",
+      "Qui commande toujours la même chose au restaurant ?",
+      "Qui a la batterie toujours à 3 % ?",
+      "Qui prépare la valise en dernière minute ?",
+      "Qui veut toujours s'arrêter pour prendre une photo ?"
     ],
-    "amisTitle": "Questions « qui est le plus » entre amis",
+    "amisTitle": "En soirée, entre amis",
     "amisQuestions": [
-      "Qui est le plus en retard aux rendez-vous ?",
-      "Qui serait le premier à annuler une soirée prévue depuis un mois ?",
-      "Qui est le plus capable de se perdre en vacances ?",
-      "Qui envoie le plus de vocaux de trois minutes ?",
-      "Qui raconte toujours la même anecdote en soirée ?"
+      "Qui part le premier d'une fête ?",
+      "Qui annule le plus souvent au dernier moment ?",
+      "Qui prend le micro au karaoké ?",
+      "Qui raconte le mieux une histoire ?",
+      "Qui rit le plus fort ?"
     ],
-    "coupleTitle": "Questions « qui est le plus » en couple",
+    "coupleTitle": "En couple",
     "coupleQuestions": [
-      "Qui est le plus câlin le matin ?",
-      "Qui craque le premier quand on se boude ?",
-      "Qui pique le plus la couette ?",
-      "Qui oublie le plus les dates importantes ?",
-      "Qui choisit le film du soir ?"
+      "Qui vole la couette la nuit ?",
+      "Qui s'excuse en premier ?",
+      "Qui a craqué en premier ?",
+      "Qui parle le plus de notre avenir ?",
+      "Qui remarque le plus vite un changement de coiffure ?"
     ],
     "coupleNote": "Vous êtes seulement deux, sans les amis autour ? Alors <a href=\"/qui-de-nous-deux/\">chacun désigne en secret l'un de vous deux</a>, ou vous dites <a href=\"/qui-pourrait-couple/\">qui serait capable de quoi</a>."
   },
   "tips": {
-    "title": "Nos conseils pour un quiz \"Qui est le plus\" réussi",
-    "tip1Title": "Jouez le jeu avec honnêteté",
-    "tip1Text": "Le plus amusant est de répondre sincèrement ! Les réponses honnêtes créent les meilleurs moments de rire et de complicité.",
-    "tip2Title": "Débattez ensemble avant de voter",
-    "tip2Text": "Prenez le temps de discuter avant chaque réponse. Les débats sont souvent plus drôles que le résultat final !",
-    "tip3Title": "Acceptez les résultats avec humour",
-    "tip3Text": "Pas de susceptibilité ! Le quiz est fait pour s'amuser. Si vous êtes désigné \"le plus têtu\", prenez-le avec le sourire !"
+    "title": "Trois règles pour une bonne partie",
+    "tip1Title": "Votez d'abord, racontez ensuite",
+    "tip1Text": "Le premier prénom qui vient à l'esprit est souvent le bon. Touchez-le, puis expliquez votre choix : c'est là que sortent les meilleures histoires.",
+    "tip2Title": "Gardez « Personne » pour les vrais cas",
+    "tip2Text": "Le bouton sert quand la question ne colle à aucun joueur. S'il sert chaque fois qu'on hésite, le classement de la fin ne veut plus rien dire.",
+    "tip3Title": "Prenez votre titre avec le sourire",
+    "tip3Text": "Être désigné le plus têtu cinq fois de suite, ça arrive. Le podium est oublié avant la fin de la soirée... sauf par celui qui a gagné !"
   },
   "faq": {
-    "title": "FAQ - Questions fréquentes",
-    "q1": "Comment jouer au quiz \"Qui est le plus\" ?",
-    "a1": "C'est très simple ! Entrez les prénoms de 2 à 8 joueurs, puis répondez ensemble à 20 questions tirées au hasard parmi plus de 240. Pour chaque question, votez pour la personne qui correspond le mieux. À la fin, découvrez qui a été le plus souvent désigné !",
-    "q2": "Combien de questions contient le quiz \"Qui est le plus\" ?",
-    "a2": "Notre quiz contient plus de 240 questions \"Qui est le plus\" variées. Chaque partie tire 20 questions au hasard, ce qui vous permet de rejouer de nombreuses fois sans jamais avoir les mêmes questions !",
-    "q3": "Le quiz \"Qui est le plus\" est-il gratuit ?",
-    "a3": "Oui, le quiz est 100% gratuit et sans inscription. Vous pouvez jouer autant de fois que vous le souhaitez, avec des questions différentes à chaque partie.",
-    "q4": "Peut-on jouer à plus de 2 personnes ?",
-    "a4": "Absolument ! Le quiz \"Qui est le plus\" est conçu pour 2 à 8 joueurs. Plus vous êtes nombreux, plus c'est amusant ! C'est parfait pour les soirées entre amis ou en famille.",
-    "q5": "Les questions \"Qui est le plus\" sont-elles adaptées à tous les âges ?",
-    "a5": "Nos questions vont du classique au plus épicé. La majorité sont adaptées à tous, mais certaines questions plus coquines sont destinées à un public adulte. Jouez en famille ou entre amis selon l'ambiance souhaitée !",
-    "q6": "Comment recommencer avec de nouvelles questions ?",
-    "a6": "À la fin de chaque partie, vous avez deux options : \"Recommencer avec d'autres questions\" pour garder les mêmes joueurs mais avec 20 nouvelles questions aléatoires, ou \"Changer de joueurs\" pour repartir de zéro avec de nouveaux participants."
+    "title": "Questions fréquentes",
+    "q1": "Comment jouer à « Qui est le plus » ?",
+    "a1": "Écrivez les prénoms de 2 à 8 joueurs, puis répondez ensemble à 20 questions tirées au hasard parmi 244. À chaque question, le groupe désigne un joueur, ou « Personne ». À la fin, le quiz classe les joueurs selon le nombre de fois où ils ont été désignés.",
+    "q2": "Combien y a-t-il de questions ?",
+    "a2": "244. Chaque partie en tire 20 au hasard, si bien qu'une nouvelle partie ne pose presque jamais les mêmes.",
+    "q3": "Faut-il payer ou s'inscrire ?",
+    "a3": "Non. Le jeu est gratuit et se joue sans inscription, sur un seul téléphone qu'on pose au milieu de la table ou qu'on se passe.",
+    "q4": "Peut-on jouer à deux ?",
+    "a4": "Oui. À deux, chaque question revient à désigner l'un ou l'autre, et le classement dit qui a été cité le plus souvent. À six ou huit, les votes se dispersent davantage et les débats durent plus longtemps.",
+    "q5": "Les questions conviennent-elles aux enfants ?",
+    "a5": "Oui, elles parlent de la vie de tous les jours et rien n'y est osé. Quelques-unes parlent de vie à deux, comme « Qui a craqué en premier ? », et font plutôt sourire en famille.",
+    "q6": "Comment rejouer avec d'autres questions ?",
+    "a6": "À la fin, « Recommencer depuis le début » relance une partie avec 20 nouvelles questions tirées au hasard. « Changer de joueurs » vous ramène à l'écran des prénoms, pour ajouter ou retirer quelqu'un."
   },
   "cta": {
-    "title": "Prêts à découvrir qui est le plus... ?",
-    "text": "Remontez en haut de la page pour commencer votre quiz gratuit avec vos amis !",
-    "button": "Commencer le quiz maintenant"
+    "title": "Prêts à voter ?",
+    "text": "Le jeu est en haut de la page : écrivez les prénoms, et la première question s'affiche.",
+    "button": "Lancer une partie"
   },
   "jsonLd": {
     "about": "jeu qui est le plus"

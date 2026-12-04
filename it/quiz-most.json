@@ -1,103 +1,103 @@
 {
   "hero": {
-    "title": "Quiz - Chi è il più... ?",
-    "description": "Il gioco ideale per scoprire cosa pensano davvero i tuoi amici di te!",
-    "descriptionBold": "240+ domande",
-    "descriptionEnd": "per ore di divertimento tra amici o in coppia.",
+    "badge": "Gioco di gruppo • da 2 a 8 giocatori",
+    "title": "Chi è il più...? Il gioco di domande da votare in coppia o tra amici",
     "titleHighlight": "Chi è il più",
-    "badge": "Quiz di Gruppo • 2-8 giocatori"
+    "description": "Compare una domanda, il gruppo sceglie un giocatore e il gioco conta i voti: chi è il più chiacchierone, chi è il più testardo, chi è il più freddoloso? Ogni partita è fatta di",
+    "descriptionBold": "20 domande estratte a caso tra 244",
+    "descriptionEnd": "per giocare da 2 a 8, con un solo telefono."
   },
   "howToPlay": {
-    "title": "Come si gioca al quiz \"Chi è il più\"?",
-    "step1Title": "1. Aggiungete i giocatori",
-    "step1Text": "Inserite i nomi di 2-8 partecipanti. Più siete, più è divertente!",
-    "step2Title": "2. Votate insieme",
-    "step2Text": "Per ogni domanda, discutete e scegliete chi corrisponde meglio alla descrizione.",
-    "step3Title": "3. Scoprite il risultato",
-    "step3Text": "Alla fine, scoprite chi è stato scelto più spesso e condividete i risultati!"
+    "title": "Come si gioca: i nomi, un voto per domanda, una classifica",
+    "step1Title": "1. I nomi",
+    "step1Text": "Scrivete i nomi dei giocatori, da 2 a 8. Il gioco li trasforma in pulsanti sotto ogni domanda.",
+    "step2Title": "2. Un voto per domanda",
+    "step2Text": "Compare una domanda, per esempio «Chi fa più fatica a decidersi al ristorante?». Ne parlate, poi toccate il nome scelto dal gruppo. Se la domanda non va bene per nessuno, c'è il pulsante «Nessuno».",
+    "step3Title": "3. La classifica",
+    "step3Text": "Dopo 20 domande, il gioco mette in fila i giocatori in base a quante volte sono stati scelti. I primi tre salgono sul podio."
   },
   "whyPopular": {
-    "title": "Perché il quiz \"Chi è il più\" è così popolare?",
-    "item1Title": "Un gioco perfetto per animare una serata",
-    "item1Text": "Il quiz \"Chi è il più?\" è diventato un must per le serate tra amici. Facile da capire, divertente e a volte sorprendente, crea momenti di complicità indimenticabili.",
-    "item2Title": "Ideale per conoscersi meglio tra amici o in coppia",
-    "item2Text": "Che siate in coppia, amici di lunga data o nuove conoscenze, questo quiz rivela come gli altri vi percepiscono. Un modo ludico per rafforzare i legami.",
-    "item3Title": "Domande per tutti i gusti",
-    "item3Text": "Il nostro database di <strong>oltre 240 domande \"Chi è il più\"</strong> copre tutti i temi: dalle domande classiche e familiari a <a href=\"/it/quiz-coppia-piccante/\">quelle più piccanti per adulti</a>. Ogni partita è unica grazie all'estrazione casuale di 20 domande!"
+    "title": "Un voto che mostra come ti vedono gli altri",
+    "item1Title": "Scopri come ti vedono gli amici",
+    "item1Text": "Pensavi di essere il più organizzato del gruppo? Se tre amici votano per il tuo coinquilino, dietro c'è di sicuro una storia. La classifica finale restituisce a ognuno, ridendo, l'immagine che dà.",
+    "item2Title": "I disaccordi sono il momento migliore",
+    "item2Text": "«Chi è il più testardo?» non mette quasi mai tutti d'accordo. Ognuno difende il suo candidato con le prove, escono gli aneddoti e una domanda da dieci secondi diventa una discussione di cinque minuti.",
+    "item3Title": "Domande di tutti i giorni, e qualcuna più piccante",
+    "item3Text": "Quasi tutte parlano di cibo, telefono, feste o piccole manie. Più o meno una su sette è più audace (flirt, app di incontri, l'ex), quindi il gioco va meglio tra adulti o tra amici che si conoscono bene."
   },
   "examples": {
-    "title": "240+ domande \"Chi è il più\" per ore di divertimento",
-    "subtitle": "Scoprite un'anteprima delle domande che vi aspettano nel nostro quiz interattivo gratuito!",
-    "classicTitle": "Domande classiche",
+    "title": "Le domande di «Chi è il più...?», per tema",
+    "subtitle": "Eccone 25 delle 244, scritte come compaiono nel gioco.",
+    "classicTitle": "Il carattere",
     "classicQuestions": [
       "Chi è il più chiacchierone?",
-      "Chi è il più divertente?",
-      "Chi è il più intelligente?",
-      "Chi è il più goloso?",
-      "Chi è il più pigro?"
+      "Chi è il più testardo?",
+      "Chi è il più rancoroso?",
+      "Chi è il più perfezionista?",
+      "Chi è il più misterioso?"
     ],
-    "funTitle": "Domande divertenti e originali",
+    "funTitle": "Abitudini, cibo e telefono",
     "funQuestions": [
-      "Chi è il più dipendente da Netflix e snack?",
-      "Chi è più probabile che parli del suo ex?",
-      "Chi è il più maldestro nel flirtare?",
-      "Chi è il più dipendente dalle notifiche?",
-      "Chi mente di più?"
+      "Chi fa più fatica a decidersi al ristorante?",
+      "Chi tiene più a lungo un capo consumato?",
+      "Chi è il più grande sgranocchiatore serale?",
+      "Chi è il più dipendente dal telefono?",
+      "Chi invia i messaggi più imbarazzanti?"
     ],
-    "intimateTitle": "Domande più intime",
+    "intimateTitle": "Più audaci, per adulti",
     "intimateQuestions": [
-      "Chi è segretamente il più romantico?",
-      "Chi è il più geloso?",
-      "Chi custodisce più segreti?",
-      "Chi è il più sensibile ai complimenti?",
-      "Chi è il più fedele alle sue abitudini?"
+      "Chi è il più maldestro nel flirtare?",
+      "Chi ha più cotte segrete?",
+      "Chi è il più dipendente dalle app di incontri?",
+      "Chi è il più geloso degli amici dell'altro?",
+      "Chi è più propenso a parlare del suo ex?"
     ],
-    "amisTitle": "Domande \"chi è il più\" tra amici",
+    "amisTitle": "Tra amici",
     "amisQuestions": [
-      "Chi è sempre il più in ritardo agli appuntamenti?",
-      "Chi sarebbe il primo ad annullare una serata organizzata da un mese?",
-      "Chi è più capace di perdersi in vacanza?",
-      "Chi manda più vocali da tre minuti?",
-      "Chi racconta sempre lo stesso aneddoto alle feste?"
+      "Chi è il più divertente alle feste?",
+      "Chi è il più chiacchierone alle uscite con amici?",
+      "Chi è il più temerario?",
+      "Chi direbbe sì a un'avventura improvvisata?",
+      "Chi è il più divertente nelle situazioni imbarazzanti?"
     ],
-    "coupleTitle": "Domande \"chi è il più\" in coppia",
+    "coupleTitle": "In coppia",
     "coupleQuestions": [
-      "Chi è il più coccolone la mattina?",
-      "Chi cede per primo quando teniamo il broncio?",
-      "Chi ruba di più la coperta?",
-      "Chi dimentica più spesso le date importanti?",
-      "Chi sceglie il film la sera?"
+      "Chi è il più romantico?",
+      "Chi è il più affettuoso?",
+      "Chi è il più attento ai compleanni?",
+      "Chi è il più romantico nei messaggi?",
+      "Chi nota prima un cambio di taglio?"
     ],
     "coupleNote": "Siete solo in due, senza amici intorno? Allora <a href=\"/it/chi-di-noi-due-coppia/\">ognuno indica in segreto uno di voi due</a>, oppure dite <a href=\"/it/chi-potrebbe-gioco-coppia/\">chi sarebbe capace di cosa</a>."
   },
   "tips": {
-    "title": "I nostri consigli per un quiz \"Chi è il più\" di successo",
-    "tip1Title": "Giocate con onestà",
-    "tip1Text": "Il più divertente è rispondere con sincerità! Le risposte oneste creano i migliori momenti di risate e complicità.",
-    "tip2Title": "Discutete insieme prima di votare",
-    "tip2Text": "Prendetevi il tempo di discutere prima di ogni risposta. I dibattiti sono spesso più divertenti del risultato finale!",
-    "tip3Title": "Accettate i risultati con umorismo",
-    "tip3Text": "Niente suscettibilità! Il quiz è fatto per divertirsi. Se venite nominati \"il più testardo\", prendetela con un sorriso!"
+    "title": "Tre regole per una bella partita",
+    "tip1Title": "Prima votate, poi spiegate",
+    "tip1Text": "Il primo nome che vi viene in mente di solito è quello giusto. Toccatelo, poi spiegate perché: è lì che escono le storie migliori.",
+    "tip2Title": "Tenete «Nessuno» per i casi veri",
+    "tip2Text": "Il pulsante serve quando la domanda non va bene per nessun giocatore. Se lo usate ogni volta che avete un dubbio, la classifica finale non vuol dire più niente.",
+    "tip3Title": "Prendete il vostro titolo con il sorriso",
+    "tip3Text": "Essere scelti come il più testardo cinque volte di fila può capitare. Il podio si dimentica prima della fine della serata... tranne chi ha vinto!"
   },
   "faq": {
-    "title": "FAQ - Domande frequenti",
-    "q1": "Come si gioca al quiz \"Chi è il più\"?",
-    "a1": "È semplicissimo! Inserite i nomi di 2-8 giocatori, rispondete insieme a 20 domande selezionate a caso tra più di 240. Per ogni domanda, votate la persona che corrisponde meglio. Alla fine, scoprite chi è stato scelto più spesso!",
-    "q2": "Quante domande contiene il quiz \"Chi è il più\"?",
-    "a2": "Il nostro quiz contiene più di 240 domande varie. Ogni partita ne seleziona 20 a caso, permettendovi di rigiocare molte volte senza ripetere le stesse domande!",
-    "q3": "Il quiz \"Chi è il più\" è gratuito?",
-    "a3": "Sì, il quiz è 100% gratuito e senza registrazione. Potete giocare quante volte volete, con domande diverse ogni partita.",
-    "q4": "Si può giocare con più di 2 persone?",
-    "a4": "Assolutamente! Il quiz è progettato per 2-8 giocatori. Più siete, più è divertente! Perfetto per serate tra amici o in famiglia.",
-    "q5": "Le domande sono adatte a tutte le età?",
-    "a5": "Le nostre domande vanno dalle classiche alle più piccanti. La maggior parte è adatta a tutti, ma alcune domande più audaci sono destinate a un pubblico adulto.",
-    "q6": "Come ricominciare con nuove domande?",
-    "a6": "Alla fine di ogni partita avete due opzioni: \"Ricomincia con altre domande\" per mantenere gli stessi giocatori con 20 nuove domande casuali, o \"Cambia giocatori\" per ricominciare da zero."
+    "title": "Domande frequenti",
+    "q1": "Come si gioca a «Chi è il più»?",
+    "a1": "Scrivete i nomi di 2-8 giocatori e rispondete insieme a 20 domande estratte a caso tra 244. A ogni domanda il gruppo sceglie un giocatore, oppure «Nessuno». Alla fine il gioco mette in fila i giocatori in base a quante volte sono stati scelti.",
+    "q2": "Quante domande ci sono?",
+    "a2": "244. Ogni partita ne estrae 20 a caso, quindi una partita nuova non ripete quasi mai le stesse.",
+    "q3": "È gratis? Bisogna registrarsi?",
+    "a3": "È gratis e senza registrazione. Basta un telefono: lo mettete in mezzo al tavolo o ve lo passate.",
+    "q4": "Si può giocare in due?",
+    "a4": "Sì, e in due diventa un quiz di coppia divertente: a ogni domanda scegliete l'uno o l'altro, e la classifica dice chi è stato scelto più spesso. In sei o in otto i voti si sparpagliano di più e le discussioni durano di più.",
+    "q5": "Le domande vanno bene per i bambini?",
+    "a5": "Quasi tutte sì: parlano di cibo, telefono, feste e abitudini. Più o meno una su sette è più audace (flirt, app di incontri, foto dell'ex), quindi con bambini o ragazzi più piccoli conviene scegliere un altro gioco.",
+    "q6": "Come si rigioca con domande nuove?",
+    "a6": "Alla fine, «Ricomincia dall'inizio» avvia una partita con 20 domande nuove estratte a caso. «Cambia giocatori» vi riporta alla schermata dei nomi per aggiungere o togliere qualcuno."
   },
   "cta": {
-    "title": "Pronti a scoprire chi è il più... ?",
-    "text": "Tornate in cima alla pagina per iniziare il vostro quiz gratuito con i vostri amici!",
-    "button": "Inizia il quiz ora"
+    "title": "Pronti a votare?",
+    "text": "Il gioco è in cima alla pagina: scrivete i nomi e compare la prima domanda.",
+    "button": "Inizia una partita"
   },
   "jsonLd": {
     "about": "gioco chi è il più"

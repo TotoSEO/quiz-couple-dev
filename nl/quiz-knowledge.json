@@ -1,123 +1,126 @@
 {
   "hero": {
-    "badge": "Interactieve quiz voor twee",
+    "badge": "Quiz voor twee • 20 vragen",
     "title1": "Wie kent de ander het best?",
-    "title2": "Quiz voor koppels",
-    "description": "Test hoe goed jullie elkaar kennen met deze leuke quiz! Raad de voorkeuren van je partner en ontdek wie de ander het best kent.",
-    "titleHighlight": "het best"
+    "title2": "De quiz voor koppels in 20 vragen",
+    "titleHighlight": "het best",
+    "description": "Een spel voor twee op één telefoon: om de beurt raden jullie wat de ander lekker vindt, hoe die leeft en waarvan die droomt, en de ander zegt of het klopt. Na 20 vragen laat de score zien wie de ander het best kent."
   },
   "howItWorks": {
-    "title": "Hoe werkt de quiz ‘Wie kent de ander het best’?",
+    "title": "Zo speel je: de een raadt, de ander zegt of het klopt",
     "steps": [
       {
-        "title": "1. Vul jullie namen in",
-        "desc": "Zo worden de vragen van de quiz persoonlijk"
+        "title": "1. Jullie twee voornamen",
+        "desc": "De quiz zet ze in elke vraag, bijvoorbeeld ‘Wat is het lievelingseten van Daan?’."
       },
       {
-        "title": "2. Raad om de beurt",
-        "desc": "Beantwoord de vragen over de voorkeuren van je partner"
+        "title": "2. Om de beurt een vraag",
+        "desc": "Sanne antwoordt hardop over Daan, bij de volgende vraag ruilen jullie van rol. Op 20 vragen raadt ieder dus tien keer."
       },
       {
-        "title": "3. Keur de antwoorden goed",
-        "desc": "Je partner bevestigt of je het goede antwoord hebt gegeven"
+        "title": "3. Goed of fout",
+        "desc": "Degene over wie de vraag gaat, tikt op ✓ of ✗. Die kent het antwoord, dus valt er niets te discussiëren!"
       },
       {
-        "title": "4. Bekijk de uitslag",
-        "desc": "Wie kent de ander het best in jullie relatie?"
+        "title": "4. De score",
+        "desc": "Aan het eind telt de quiz de goede antwoorden van ieder, op tien, en zegt wie de ander het best kent, of dat het gelijkspel is."
       }
     ]
   },
   "whatIs": {
-    "title": "Wat is de quiz ‘Hoe goed ken je je partner’?",
-    "p1": "De quiz ‘Wie kent de ander het best’ is een interactief spel, speciaal gemaakt voor koppels die op een speelse manier willen testen hoe goed ze elkaar kennen. Geïnspireerd op bekende tv-spelletjes daagt deze quiz jullie uit om de voorkeuren, gewoontes en dromen van de ander te raden. Waar andere tests beoordelen <a href=\"/nl/relatietest/\">hoe stevig jullie relatie is</a>, meet deze maar één ding: hoe goed jullie elkaar kennen.",
-    "p2": "Anders dan bij gewone quizzen, waar je in je eentje vragen beantwoordt, draait dit spel om wisselwerking tussen jullie tweeën. De een raadt, de ander keurt goed, en dan draaien jullie de rollen om. Juist dat maakt het zo leuk en zo onthullend.",
+    "title": "Een quiz over de ander, zoals in de tv-spelletjes",
+    "p1": "‘Wie kent de ander het best?’ werkt zoals de tv-spelletjes waarin een koppel vragen over elkaar beantwoordt, alleen kijkt hier niemand mee. De quiz stelt een vraag over een van jullie, zoals ‘Wat was de kinderdroom van Sanne?’, en de ander antwoordt. Sanne zegt daarna of het klopt.",
+    "p2": "De score meet maar één ding: hoeveel aandacht jullie hebben voor de details uit het leven van de ander. Een lage score zegt niets over jullie liefde. Hij zegt vooral dat Daan niet wist dat Sanne spruitjes haat.",
     "features": [
       {
-        "title": "100 gevarieerde vragen",
-        "desc": "Vragen over alle kanten van het leven: smaak, gewoontes, dromen, angsten, levensplannen, dagelijkse voorkeuren..."
+        "title": "20 vragen uit 100",
+        "desc": "De quiz kiest er voor elk potje 20 willekeurig uit. Spelen jullie nog een keer, dan krijg je andere vragen."
       },
       {
-        "title": "20 vragen per spel",
-        "desc": "Elk spel trekt willekeurig 20 vragen uit de 100. Speel zo vaak als je wilt!"
+        "title": "Makkelijke vragen, en veel moeilijkere",
+        "desc": "De lievelingskleur van je partner weet je vast. De grootste spijt of de kinderdroom, dat is al minder zeker."
       },
       {
-        "title": "100% gratis",
-        "desc": "Geen account nodig, niets te betalen, geen opdringerige reclame. Je speelt meteen, zo vaak als je wilt."
+        "title": "Gratis, zonder account",
+        "desc": "Eén telefoon is genoeg. De voornamen zijn alleen nodig voor de vragen en blijven op het toestel."
       }
     ]
   },
   "why": {
-    "title": "Waarom speel je deze quiz als koppel?",
-    "subtitle": "Deze quiz is meer dan een spelletje: hij helpt jullie relatie te versterken en je partner beter te begrijpen.",
+    "title": "Twintig vragen om te zien wie het meest op de ander let",
     "benefits": [
       {
-        "title": "Versterk jullie band",
-        "desc": "Elk goed antwoord bewijst dat je je partner goed kent. Leuk voor wie raadt, en ontroerend voor wie geraden wordt."
+        "title": "Foute antwoorden zetten het gesprek op gang",
+        "desc": "‘Hoe bedoel je, je dacht dat ik liever naar de bergen ging?’ Een fout antwoord begint vaak het leukste gesprek van de avond."
       },
       {
-        "title": "Begin het gesprek",
-        "desc": "De vragen gaan over allerlei onderwerpen waar jullie het misschien nog nooit over hadden. Een prima begin voor mooie gesprekken."
+        "title": "Onderwerpen die aan tafel nooit ter sprake komen",
+        "desc": "De kinderdroom van je partner of de grootste onzekerheid in de liefde komt op een dinsdagavond niet ter sprake. De quiz vraagt het voor jullie."
       },
       {
-        "title": "Een leuke tijd samen",
-        "desc": "Los van de score is deze quiz een kans om samen te lachen, elkaar te verrassen en een bijzonder moment te delen."
+        "title": "Dromen veranderen sneller dan smaak",
+        "desc": "Na jaren samen weten jullie precies hoe de ander de koffie drinkt. De plannen voor de komende vijf jaar zijn vaak minder duidelijk, en daar wordt het spannend."
       },
       {
-        "title": "Ontdek nieuwe kanten",
-        "desc": "Zelfs na jaren samen valt er altijd nog iets te ontdekken. Deze quiz kan onverwachte verrassingen opleveren."
-      },
-      {
-        "title": "Ideaal voor een avondje met z'n tweeën",
-        "desc": "Perfect voor een romantische avond, een weekendje weg of gewoon om de dagelijkse sleur te doorbreken."
-      },
-      {
-        "title": "Maak herinneringen",
-        "desc": "De momenten rond deze quiz worden mooie herinneringen waar jullie later graag aan terugdenken."
+        "title": "Ook aan het begin van een relatie",
+        "desc": "Na drie of vier dates is het een manier om <a href=\"/nl/blog/vragen-begin-relatie/\">de vragen van het begin van een relatie</a> te stellen zonder dat het op een sollicitatiegesprek lijkt. Fouten zijn bij voorbaat vergeven!"
       }
     ]
   },
   "examples": {
     "title": "Vragen om te zien hoe goed jullie elkaar kennen",
-    "subtitle": "Hier zie je wat voor vragen je in deze quiz tegenkomt. De onderwerpen lopen uiteen, zodat jullie alle kanten van je relatie verkennen.",
+    "subtitle": "Hier zijn 28 van de 100 vragen, per thema. In het spel staat in elke vraag de voornaam van degene over wie het gaat.",
     "categories": [
       {
         "emoji": "🎯",
-        "title": "Smaak en voorkeuren",
+        "title": "Smaak en gewoontes",
         "questions": [
-          "Wat is de lievelingskleur van je partner?",
-          "Houdt hij of zij meer van de zee of van de bergen?",
-          "Wat is zijn of haar lievelingseten?",
-          "Is hij of zij meer van koffie of van thee?"
+          "Wat is het lievelingseten van je partner?",
+          "Koffie of thee?",
+          "Wat doet je partner ’s ochtends als allereerste?",
+          "Welk liedje draait je partner op dit moment grijs?",
+          "Welke emoji gebruikt je partner het meest?",
+          "Welk gerecht vindt je partner het smerigst?",
+          "De zee of de bergen?"
         ]
       },
       {
         "emoji": "💭",
-        "title": "Persoonlijkheid en gewoontes",
+        "title": "Karakter en eigenaardigheden",
         "questions": [
-          "Is hij of zij een ochtend- of een avondmens?",
-          "Plannen of improviseren: wat doet hij of zij liever?",
-          "Is hij of zij meer introvert of extravert?",
-          "Wat is zijn of haar beste eigenschap?"
+          "Ochtendmens of avondmens?",
+          "Wat is de vreemdste gewoonte van je partner?",
+          "Meteen opruimen of alles laten slingeren?",
+          "Op tijd, of vaak te laat?",
+          "Waardoor krijgt je partner in één seconde een slecht humeur?",
+          "Grote feesten: laden ze op of putten ze uit?",
+          "Alles plannen of improviseren?"
         ]
       },
       {
         "emoji": "❤️",
         "title": "Liefde en relatie",
         "questions": [
-          "Waardoor voelt hij of zij zich geliefd?",
-          "Gaat hij of zij meer voor woorden of voor daden?",
-          "Wat is zijn of haar grootste angst in de liefde?",
-          "Gelooft hij of zij in liefde voor het leven?"
+          "Wat vindt je partner het belangrijkst in een relatie?",
+          "Toont je partner liefde met woorden of met gebaren?",
+          "Waar is je partner in de liefde het onzekerst over?",
+          "Liefdesbetuigingen in het openbaar: ja of nee?",
+          "Gelooft je partner in liefde voor het leven?",
+          "Wat zou je partner in een relatie nooit pikken?",
+          "Hoeveel kinderen zou je partner idealiter willen?"
         ]
       },
       {
         "emoji": "🌟",
         "title": "Dromen en plannen",
         "questions": [
-          "Welk land wil hij of zij graag bezoeken?",
-          "Wat wilde hij of zij als kind later worden?",
-          "Wat zou hij of zij doen met de hoofdprijs in de loterij?",
-          "Wat is zijn of haar grootste droom?"
+          "Wat was de kinderdroom van je partner?",
+          "Welk land wil je partner graag bezoeken?",
+          "Wat zou je partner doen met een miljoen euro?",
+          "Wat zou je partner graag willen leren?",
+          "Wat wil je partner de komende vijf jaar bereiken?",
+          "Waar heeft je partner het meeste spijt van?",
+          "Waar is je partner het meest trots op?"
         ]
       }
     ],
@@ -129,92 +132,82 @@
     ]
   },
   "when": {
-    "title": "Wanneer speel je deze quiz?",
+    "title": "Wanneer speel je: in de auto, in een restaurant of als jullie een jaar samen zijn",
     "occasions": [
       {
-        "emoji": "🏠",
-        "title": "Gezellige avond thuis",
-        "desc": "Perfect om Netflix eens te vervangen door een moment van echte verbinding. Een plaid, iets warms te drinken en gaan!"
-      },
-      {
         "emoji": "🚗",
-        "title": "Lange autorit",
-        "desc": "Maak van een saaie rit een moment samen. De tijd vliegt voorbij!"
+        "title": "In de auto",
+        "desc": "De passagier leest de vragen hardop voor, wie rijdt antwoordt met de ogen op de weg. De rit vliegt voorbij!"
       },
       {
-        "emoji": "🌴",
-        "title": "Vakantie met z'n tweeën",
-        "desc": "Op het strand, in een restaurant of in je hotel: deze quiz is de ideale metgezel voor jullie romantische uitjes."
+        "emoji": "🍽️",
+        "title": "In een restaurant",
+        "desc": "Terwijl jullie op het eten wachten, met de telefoon op tafel. Na twee of drie vragen loopt het gesprek vanzelf."
       },
       {
-        "emoji": "💑",
-        "title": "Begin van een relatie",
-        "desc": "Leer je nieuwe partner op een speelse manier kennen. Een originele manier om het ijs te breken!"
+        "emoji": "🎂",
+        "title": "Als jullie een jaar samen zijn",
+        "desc": "Speel een potje als jullie een jaar samen zijn, en nog een een jaar later. De twee scores vergelijken is altijd leuk."
       },
       {
-        "emoji": "💍",
-        "title": "Al lang samen",
-        "desc": "Zelfs na jaren kan deze quiz verrassingen opleveren! Bekijk je partner eens vanuit een nieuwe hoek."
-      },
-      {
-        "emoji": "🎉",
-        "title": "Jullie jubileum",
-        "desc": "Een originele activiteit om jullie liefde te vieren en te meten hoe goed jullie elkaar na al die tijd kennen."
+        "emoji": "🏠",
+        "title": "Een avond zonder schermen",
+        "desc": "Voor één keer dient de telefoon alleen om de vraag te lezen, en leren jullie <a href=\"/nl/blog/vragen-om-elkaar-beter-te-leren-kennen/\">elkaar beter kennen</a>."
       }
     ]
   },
   "tips": {
-    "title": "Tips om het meeste uit de quiz te halen",
+    "title": "Voor een goed potje: hardop, en niet valsspelen",
     "items": [
       {
-        "title": "Geen scherm tussen jullie in",
-        "desc": "Leg de telefoon tussen jullie in of op tafel. Het idee is dat je elkaar aankijkt als je antwoordt, niet dat je naar een scherm staart."
+        "title": "Lees de vraag hardop voor",
+        "desc": "Wie raadt, leest de vraag en antwoordt. De ander wacht tot het antwoord af is en tikt dan op ✓ of ✗."
       },
       {
-        "title": "Licht je antwoorden toe",
-        "desc": "Hou het niet bij een simpel ‘ja’ of ‘nee’. Leg uit waarom je denkt dat het het goede antwoord is. Daar beginnen de leukste gesprekken."
+        "title": "Zeg waarom je dat antwoordt",
+        "desc": "‘Ik zeg het strand, want je hebt het nog steeds over die zomer in Zeeland.’ Zo’n zin is meer waard dan een punt."
       },
       {
-        "title": "Neem de score niet te serieus",
-        "desc": "Het doel is niet winnen, maar samen een leuke tijd hebben. De foute antwoorden zijn vaak het grappigst en zeggen het meest!"
+        "title": "Geen gratis ✓",
+        "desc": "Half goed? Degene over wie het gaat, beslist, en de score betekent alleen iets als niemand valsspeelt."
       },
       {
-        "title": "Speel het regelmatig",
-        "desc": "Met 100 vragen en een willekeurige trekking is elk spel anders. Maak er een maandelijks ritueel van om jullie band te versterken."
+        "title": "Speel over zes maanden opnieuw",
+        "desc": "De vragen veranderen bij elk potje, en jullie antwoorden soms ook."
       }
     ]
   },
   "cta": {
     "title": "Klaar om te ontdekken wie de ander het best kent?",
-    "desc": "Start de quiz nu en ontdek wie de kampioen is in jullie relatie! Gratis en zonder account.",
+    "desc": "Twee voornamen en jullie kunnen beginnen. Gratis en zonder account.",
     "button": "Start de quiz"
   },
   "faq": {
     "title": "Veelgestelde vragen over de quiz ‘Wie kent de ander het best’",
     "items": [
       {
-        "q": "Hoe werkt de quiz ‘Wie kent de ander het best’?",
-        "a": "Om de beurt raad je de voorkeuren van je partner. Je partner zegt daarna of je antwoord klopt. Na de 20 vragen vergelijk je de scores om te zien wie de ander het best kent."
+        "q": "Hoe speel je ‘Wie kent de ander het best’?",
+        "a": "Samen, op één telefoon. Bij elke vraag antwoordt de een hardop over de ander, die zegt of het klopt, en dan ruilen jullie. Na 20 vragen vergelijkt de quiz hoeveel goede antwoorden ieder had."
       },
       {
-        "q": "Hoeveel vragen heeft deze quiz?",
-        "a": "Elk spel heeft 20 vragen, willekeurig getrokken uit een verzameling van 100. Je kunt zo vaak spelen als je wilt, telkens met andere vragen."
+        "q": "Hoeveel vragen zijn er?",
+        "a": "20 per potje, willekeurig gekozen uit 100. Een nieuw potje is een nieuwe trekking, dus komen er andere vragen."
       },
       {
-        "q": "Is deze quiz gratis?",
-        "a": "Ja, deze quiz is 100% gratis en zonder account. Je speelt zo vaak als je wilt op de site, zonder account aan te maken of persoonlijke gegevens te geven."
+        "q": "Kun je op afstand spelen?",
+        "a": "Je moet het antwoord van de ander horen om te zeggen of het klopt. Op afstand kan een van jullie de vragen voorlezen tijdens een videogesprek, en dat werkt heel goed."
       },
       {
-        "q": "Waarvoor dient de quiz ‘Hoe goed ken je je partner’?",
-        "a": "Met deze quiz test je op een speelse manier hoe goed jullie elkaar kennen, versterk je jullie band en open je het gesprek over allerlei onderwerpen: voorkeuren, dromen, angsten, dagelijkse gewoontes, levensplannen..."
+        "q": "Moet je elkaar goed kennen om te spelen?",
+        "a": "Nee. Aan het begin van een relatie is de quiz vooral een manier om vragen te stellen die je niet in één keer zou durven stellen, en fouten horen erbij."
       },
       {
-        "q": "Kun je opnieuw spelen met dezelfde vragen?",
-        "a": "Nee, bij elk nieuw spel worden 20 vragen getrokken uit de 100. Zo is het elke keer anders en ontdek je steeds nieuwe kanten van je partner."
+        "q": "Wat betekent de score?",
+        "a": "Hij telt de goede antwoorden van ieder, op tien. Vijf punten verschil of meer betekent dat de een de ander veel beter kent; een of twee punten is bijna gelijkspel."
       },
       {
-        "q": "Moet je tegelijk met je partner spelen?",
-        "a": "Ja, deze quiz is bedoeld om met z'n tweeën tegelijk te spelen. Jullie moeten samen zijn, want de een raadt en de ander keurt het antwoord goed. Juist die wisselwerking maakt het spel zo leuk."
+        "q": "Is de quiz gratis?",
+        "a": "Ja, gratis en zonder account. De voornamen zijn alleen nodig voor de vragen en verlaten je telefoon niet."
       }
     ]
   },

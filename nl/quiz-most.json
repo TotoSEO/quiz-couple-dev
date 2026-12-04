@@ -1,103 +1,103 @@
 {
   "hero": {
-    "title": "Wie is het meest...? Het spel voor koppels en vrienden",
-    "description": "Het ideale spel om te ontdekken wat je vrienden nou van je denken!",
-    "descriptionBold": "240+ vragen",
-    "descriptionEnd": "voor urenlang plezier met vrienden of als koppel.",
+    "badge": "Groepsspel • 2 tot 8 spelers",
+    "title": "Wie is het meest...? Het stemspel voor vrienden en koppels",
     "titleHighlight": "Wie is het meest",
-    "badge": "Groepsquiz • 2-8 spelers"
+    "description": "Er verschijnt een vraag, de groep wijst een speler aan en het spel telt de stemmen: wie is het meest spraakzaam, wie praat in zichzelf, wie pikt 's nachts het dekbed in? Een potje bestaat uit",
+    "descriptionBold": "20 willekeurige vragen uit 244",
+    "descriptionEnd": "voor 2 tot 8 spelers, op één telefoon."
   },
   "howToPlay": {
-    "title": "Hoe speel je ‘Wie is het meest’?",
-    "step1Title": "1. Voeg de spelers toe",
-    "step1Text": "Vul de namen van 2 tot 8 spelers in. Hoe meer spelers, hoe leuker!",
-    "step2Title": "2. Stem samen",
-    "step2Text": "Overleg bij elke vraag en kies wie het best bij de omschrijving past.",
-    "step3Title": "3. Bekijk de uitslag",
-    "step3Text": "Aan het eind zie je wie het vaakst is gekozen, en kun je jullie uitslag delen!"
+    "title": "Zo speel je: namen, één stem per vraag, een ranglijst",
+    "step1Title": "1. De namen",
+    "step1Text": "Typ de namen van 2 tot 8 spelers. Het spel zet ze daarna als knoppen onder elke vraag.",
+    "step2Title": "2. Eén stem per vraag",
+    "step2Text": "Er verschijnt een vraag, bijvoorbeeld ‘Wie raakt het vaakst zijn of haar sleutels kwijt?’. Jullie praten er even over en tikken dan op de naam die de groep kiest. Past de vraag bij niemand, dan is er de knop ‘Niemand’.",
+    "step3Title": "3. De ranglijst",
+    "step3Text": "Na 20 vragen zet het spel alle spelers op volgorde van hoe vaak ze gekozen zijn. De eerste drie staan op het podium."
   },
   "whyPopular": {
-    "title": "Waarom is ‘Wie is het meest’ zo populair?",
-    "item1Title": "Het perfecte spel voor een avond met vrienden",
-    "item1Text": "‘Wie is het meest?’ is een vaste waarde geworden op avondjes met vrienden. Makkelijk te snappen, grappig en soms verrassend: het zorgt voor momenten die je niet vergeet. De discussies over de antwoorden zijn vaak het leukste deel van het spel!",
-    "item2Title": "Ideaal om elkaar beter te leren kennen, met vrienden of als koppel",
-    "item2Text": "Als koppel, met oude vrienden of met mensen die je net kent: deze quiz laat zien hoe anderen je zien. Een speelse manier om de band te versterken en meer te leren over hoe jullie groep in elkaar zit.",
-    "item3Title": "Vragen voor elke smaak",
-    "item3Text": "Onze verzameling van <strong>meer dan 240 ‘Wie is het meest’-vragen</strong> heeft alle thema's: van klassieke vragen voor het hele gezin tot <a href=\"/nl/ondeugende-quiz/\">pittigere vragen voor volwassenen</a>. Elk spel is anders dankzij de willekeurige trekking van 20 vragen!"
+    "title": "Een stemming die laat zien hoe anderen je zien",
+    "item1Title": "Je ontdekt hoe je vrienden je zien",
+    "item1Text": "Dacht je dat jij de best georganiseerde van de groep was? Als drie vrienden op je huisgenoot stemmen, zit daar vast een verhaal achter. De ranglijst aan het eind laat iedereen met een knipoog zien welk beeld hij of zij geeft.",
+    "item2Title": "De discussies zijn het leukst",
+    "item2Text": "‘Wie zegt het vaakst op het laatste moment af?’ is zelden unaniem. Iedereen verdedigt zijn kandidaat met bewijs, de verhalen komen los en een vraag van tien seconden duurt vijf minuten.",
+    "item3Title": "Vragen over het dagelijks leven, zonder valstrik",
+    "item3Text": "De vragen gaan over eten, slapen, vakanties, je telefoon of geld. Niemand komt in verlegenheid, dus het spel werkt net zo goed met vrienden als met familie. Een deel gaat over het leven met z'n tweeën, zoals ‘Wie biedt het eerst excuses aan?’ en ‘Wie heeft het meest geruststelling nodig?’. Als koppel zorgen juist die vaak voor de meeste discussie."
   },
   "examples": {
-    "title": "240+ vragen ‘Wie is het meest’ voor urenlang plezier",
-    "subtitle": "Een voorproefje van de vragen die je in onze gratis interactieve quiz tegenkomt!",
-    "classicTitle": "Klassieke vragen",
+    "title": "De vragen van ‘Wie is het meest’, per thema",
+    "subtitle": "Hier zijn 25 van de 244 vragen, precies zoals ze in het spel verschijnen.",
+    "classicTitle": "Karakter",
     "classicQuestions": [
       "Wie is het meest spraakzaam?",
-      "Wie is het grappigst?",
-      "Wie is het slimst?",
-      "Wie is de grootste lekkerbek?",
-      "Wie is het luiest?"
+      "Wie is het meest koppig?",
+      "Wie is het meest haatdragend?",
+      "Wie is het meest perfectionistisch?",
+      "Wie is de grootste dromer?"
     ],
-    "funTitle": "Grappige en gekke vragen",
+    "funTitle": "Thuis en kleine gewoontes",
     "funQuestions": [
-      "Wie is het meest verslaafd aan Netflix en snacks?",
-      "Wie begint het vaakst over zijn of haar ex?",
-      "Wie is het onhandigst met flirten?",
-      "Wie is het meest verslaafd aan meldingen?",
-      "Wie liegt het meest?"
+      "Wie laat een mok op tafel staan?",
+      "Wie raakt het vaakst zijn of haar sleutels kwijt?",
+      "Wie doet het langst onder de douche?",
+      "Wie praat in zichzelf?",
+      "Wie kan in een restaurant het slechtst kiezen?"
     ],
-    "intimateTitle": "Persoonlijkere vragen",
+    "intimateTitle": "Aan tafel, aan de telefoon en op vakantie",
     "intimateQuestions": [
-      "Wie is stiekem het meest romantisch?",
-      "Wie is het meest jaloers?",
-      "Wie heeft de meeste geheimen?",
-      "Wie is het gevoeligst voor complimenten?",
-      "Wie houdt het meest vast aan zijn of haar gewoontes?"
+      "Wie bezwijkt het snelst voor een toetje?",
+      "Wie bestelt in een restaurant altijd hetzelfde?",
+      "Wie heeft zijn of haar batterij altijd op 3%?",
+      "Wie pakt de koffer op het laatste moment in?",
+      "Wie wil altijd stoppen voor een foto?"
     ],
-    "amisTitle": "‘Wie is het meest’-vragen voor vrienden",
+    "amisTitle": "Op een feestje, met vrienden",
     "amisQuestions": [
-      "Wie komt altijd het laatst op een afspraak?",
-      "Wie zou als eerste een avond afzeggen die al een maand gepland staat?",
-      "Wie raakt op vakantie het makkelijkst de weg kwijt?",
-      "Wie stuurt de meeste spraakberichten van drie minuten?",
-      "Wie vertelt op feestjes altijd hetzelfde verhaal?"
+      "Wie gaat het eerst weg van een feest?",
+      "Wie zegt het vaakst op het laatste moment af?",
+      "Wie pakt de microfoon bij karaoke?",
+      "Wie vertelt het best een verhaal?",
+      "Wie lacht het hardst?"
     ],
-    "coupleTitle": "‘Wie is het meest’-vragen voor stellen",
+    "coupleTitle": "Als koppel",
     "coupleQuestions": [
-      "Wie is 's ochtends het knuffeligst?",
-      "Wie geeft als eerste toe als jullie boos op elkaar zijn?",
-      "Wie pikt het vaakst het dekbed in?",
-      "Wie vergeet het vaakst belangrijke data?",
-      "Wie kiest 's avonds de film?"
+      "Wie pikt 's nachts het dekbed in?",
+      "Wie biedt het eerst excuses aan?",
+      "Wie viel het eerst voor de ander?",
+      "Wie praat het meest over onze toekomst?",
+      "Wie merkt het snelst een nieuw kapsel op?"
     ],
     "coupleNote": "Zijn jullie maar met z'n tweeën, zonder vrienden erbij? Dan <a href=\"/nl/wie-van-ons-twee/\">wijst ieder stiekem een van jullie tweeën aan</a>, of zeggen jullie <a href=\"/nl/wie-zou-eerder-vragen/\">wie wat eerder zou doen</a>."
   },
   "tips": {
-    "title": "Onze tips voor een geslaagd spel ‘Wie is het meest’",
-    "tip1Title": "Speel het eerlijk",
-    "tip1Text": "Het leukst is om eerlijk te antwoorden! Eerlijke antwoorden zorgen voor de beste lachbuien en momenten samen.",
-    "tip2Title": "Overleg voordat je stemt",
-    "tip2Text": "Neem de tijd om te praten voor elke stem. De discussies zijn vaak grappiger dan de uitslag!",
-    "tip3Title": "Neem de uitslag met humor",
-    "tip3Text": "Niet meteen op je teentjes getrapt zijn! De quiz is om lol te hebben. Word je verkozen tot ‘de koppigste’? Neem het met een glimlach!"
+    "title": "Drie regels voor een goed potje",
+    "tip1Title": "Eerst stemmen, dan uitleggen",
+    "tip1Text": "De eerste naam die in je opkomt, is meestal de goede. Tik erop en leg daarna uit waarom: dan komen de beste verhalen.",
+    "tip2Title": "Bewaar ‘Niemand’ voor de echte gevallen",
+    "tip2Text": "De knop is er voor een vraag die bij geen enkele speler past. Gebruik je hem elke keer dat je twijfelt, dan zegt de ranglijst aan het eind niets meer.",
+    "tip3Title": "Neem je titel met een glimlach",
+    "tip3Text": "Vijf keer achter elkaar gekozen worden als de koppigste, het kan gebeuren. Het podium is vergeten voor de avond voorbij is... behalve door de winnaar!"
   },
   "faq": {
     "title": "Veelgestelde vragen",
     "q1": "Hoe speel je ‘Wie is het meest’?",
-    "a1": "Heel simpel! Vul de namen van 2 tot 8 spelers in en beantwoord samen 20 vragen, willekeurig gekozen uit meer dan 240. Stem bij elke vraag op de persoon die het best past. Aan het eind zie je wie het vaakst is gekozen!",
-    "q2": "Hoeveel vragen heeft het spel?",
-    "a2": "Onze quiz heeft meer dan 240 verschillende ‘Wie is het meest’-vragen. Elk spel trekt er willekeurig 20 uit, zodat je vaak opnieuw kunt spelen zonder steeds dezelfde vragen te krijgen!",
-    "q3": "Is ‘Wie is het meest’ gratis?",
-    "a3": "Ja, de quiz is 100% gratis en zonder account. Je speelt zo vaak als je wilt, met elke keer andere vragen.",
-    "q4": "Kun je met meer dan 2 mensen spelen?",
-    "a4": "Zeker! ‘Wie is het meest’ is gemaakt voor 2 tot 8 spelers. Hoe meer spelers, hoe leuker! Perfect voor een avond met vrienden of met familie.",
-    "q5": "Zijn de vragen geschikt voor alle leeftijden?",
-    "a5": "Onze vragen gaan van klassiek tot pittig. De meeste zijn voor iedereen geschikt, maar een paar ondeugendere vragen zijn bedoeld voor volwassenen. Speel met familie of met vrienden, afhankelijk van de sfeer die je wilt!",
-    "q6": "Hoe begin je opnieuw met nieuwe vragen?",
-    "a6": "Aan het eind van elk spel heb je twee opties: ‘Opnieuw beginnen’ om met dezelfde spelers 20 nieuwe willekeurige vragen te spelen, of ‘Andere spelers’ om helemaal opnieuw te beginnen met nieuwe deelnemers."
+    "a1": "Typ de namen van 2 tot 8 spelers en beantwoord samen 20 vragen die willekeurig uit 244 gekozen worden. Bij elke vraag kiest de groep een speler, of ‘Niemand’. Aan het eind zet het spel iedereen op volgorde van hoe vaak ze gekozen zijn.",
+    "q2": "Hoeveel vragen zijn er?",
+    "a2": "244. Elk potje kiest er willekeurig 20, dus een nieuw potje stelt bijna nooit dezelfde.",
+    "q3": "Is het gratis? Moet je je aanmelden?",
+    "a3": "Het is gratis en zonder aanmelding. Eén telefoon is genoeg: leg hem midden op tafel of geef hem door.",
+    "q4": "Kun je met z'n tweeën spelen?",
+    "a4": "Ja. Met z'n tweeën kies je bij elke vraag een van jullie, en de ranglijst laat zien wie het vaakst gekozen is. Met zes of acht spelers lopen de stemmen meer uiteen en duren de discussies langer.",
+    "q5": "Zijn de vragen geschikt voor kinderen?",
+    "a5": "Ja, ze gaan over het dagelijks leven en er staat niets gewaagds in. Een paar gaan over het leven met z'n tweeën, zoals ‘Wie viel het eerst voor de ander?’, en zorgen in de familie eerder voor een glimlach.",
+    "q6": "Hoe speel je opnieuw met andere vragen?",
+    "a6": "Aan het eind start ‘Opnieuw beginnen’ een nieuw potje met 20 nieuwe, willekeurig gekozen vragen. ‘Andere spelers’ brengt je terug naar het scherm met de namen, om iemand toe te voegen of weg te halen."
   },
   "cta": {
-    "title": "Klaar om te ontdekken wie het meest...?",
-    "text": "Scroll terug naar boven om je gratis quiz met je vrienden te beginnen!",
-    "button": "Start de quiz nu"
+    "title": "Klaar om te stemmen?",
+    "text": "Het spel staat bovenaan de pagina: typ de namen en de eerste vraag verschijnt.",
+    "button": "Start een potje"
   },
   "jsonLd": {
     "about": "het spel wie is het meest"
