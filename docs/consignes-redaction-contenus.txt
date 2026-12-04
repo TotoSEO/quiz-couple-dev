@@ -2,13 +2,17 @@ CONSIGNES DE RÉDACTION DES CONTENUS DE QUIZ-COUPLE.COM
 =======================================================
 
 Compilation faite le 16 octobre 2026 à partir de ce qui est écrit dans le
-dépôt GitHub : le fichier CLAUDE.md (sections « Tonalité de rédaction »,
-« Maillage interne », « Typographie des listes à puces » et les règles
-dispersées dans la description des pages), le guide interne de publication
-des articles (.internal/PUBLISHING-GUIDE.md) et la structure réelle des
-fichiers de contenu (fr/quiz-*.json, data/blog/fr/*.ts). Ces règles valent
-pour tout nouveau contenu et pour toute réécriture, dans les cinq langues du
-site (français d'abord, puis anglais, espagnol, allemand, italien).
+dépôt GitHub, mise à jour le 4 décembre 2026 avec les règles que Thomas a
+écrites pour son autre site, Le Guide Masculin, et l'étude de style
+journalistique faite pour lui (sections 5 et 13 à 23). Les sources : le
+fichier CLAUDE.md (sections « Tonalité de rédaction », « Maillage interne »,
+« Typographie des listes à puces » et les règles dispersées dans la
+description des pages), le guide interne de publication des articles
+(.internal/PUBLISHING-GUIDE.md) et la structure réelle des fichiers de
+contenu (fr/quiz-*.json, data/blog/fr/*.ts). Ces règles valent pour tout
+nouveau contenu et pour toute réécriture, dans les six langues du site
+(français d'abord, puis anglais, espagnol, allemand, italien et
+néerlandais).
 
 La ligne éditoriale des comptes Instagram (Quiz Couple en anglais, Les
 mipaps en français) est à part, dans reseaux/atelier/LIGNE-EDITORIALE.md et
@@ -18,30 +22,42 @@ résumées en annexe à la fin de ce fichier.
 
 SOMMAIRE
 --------
- 1. Les cinq langues
+ 1. Les six langues
  2. L'anatomie d'une page de test ou de jeu
  3. L'anatomie d'un article de blog
  4. Title, meta description, H1 et titres de sections
- 5. Le ton : écrire comme un humain (l'exemple de référence)
- 6. Ce qu'une introduction ne fait jamais
- 7. La fausse modestie et la vertu affichée
- 8. Les phrases elliptiques qui ne veulent rien dire
- 9. Les marqueurs IA interdits
-10. Varier les tournures : la réserve de formulations
-11. Varier aussi la construction
-12. Le maillage interne : les règles
-13. La typographie des listes à puces
-14. Chiffres, ponctuation et détails de forme
-15. Avant de dire que c'est fait
+ 5. Avant tout : les règles de Thomas
+ 6. Le ton : écrire comme un humain (l'exemple de référence)
+ 7. Ce qu'une introduction ne fait jamais
+ 8. La fausse modestie et la vertu affichée
+ 9. Les phrases elliptiques qui ne veulent rien dire
+10. Les marqueurs IA interdits
+11. Varier les tournures : la réserve de formulations
+12. Varier aussi la construction
+13. La phrase : un sujet qui agit, un verbe précis
+14. Relier les idées dans la phrase
+15. Le nom de la page, sans le répéter
+16. Les mots : du concret, jamais de la publicité
+17. Un avis et un sourire
+18. L'attaque d'un article et l'introduction d'une page
+19. Les intertitres qui informent
+20. La fin
+21. Les longueurs
+22. Citer une étude, dire un chiffre
+23. Les blocs, le gras, les listes et la FAQ
+24. Le maillage interne : les règles
+25. La typographie des listes à puces
+26. Chiffres, ponctuation et détails de forme
+27. Avant de dire que c'est fait
 Annexe. Les textes des comptes Instagram
 
 
-1. LES CINQ LANGUES
--------------------
+1. LES SIX LANGUES
+------------------
 
 - Le français est la langue de référence. On écrit la page en français,
-  puis on la décline en anglais (en), espagnol (es), allemand (de) et
-  italien (it).
+  puis on la décline en anglais (en), espagnol (es), allemand (de),
+  italien (it) et néerlandais (nl, depuis le 31 octobre 2026).
 - On transpose le ton, on ne traduit pas mot à mot. Les règles de style de
   ce fichier (ton humain, marqueurs interdits, mots interdits dans les
   titres, maillage, ponctuation des listes) s'appliquent dans chaque langue
@@ -49,17 +65,23 @@ Annexe. Les textes des comptes Instagram
   français, « ¡...! » en espagnol, pas d'espace avant « : » hors du
   français.
 - Les URL des liens internes portent le préfixe de la langue hors français
-  (/en/..., /es/..., /de/..., /it/...), jamais le chemin français dans une
+  (/en/..., /es/..., /de/..., /it/..., /nl/...), jamais le chemin français dans une
   page traduite.
 - Certaines pages n'existent qu'en français (marquées frOnly dans la
-  configuration : par exemple le test vacances, les Z'amours). Elles ne
+  configuration : par exemple les Z'amours et la série « En chiffres » du
+  blog). Elles ne
   doivent apparaître dans aucune navigation ni aucun lien d'une page
   traduite.
 - Dans les articles de blog traduits, on adapte les références
   géographiques : « en France » devient « in the US/UK », « en España »,
-  « in Deutschland », « in Italia » ; « Paris » devient « major cities »,
-  « Madrid/Barcelona », « Berlin/München », « Milano/Roma ». Les prix
-  restent en euros.
+  « in Deutschland », « in Italia », « in Nederland en België » ;
+  « Paris » devient « major cities », « Madrid/Barcelona »,
+  « Berlin/München », « Milano/Roma », « Amsterdam/Antwerpen ». Un prix,
+  une loi ou un chiffre est celui du pays de la langue quand il existe
+  (dollars ou livres en anglais, euros ailleurs), sinon on le dit.
+- En néerlandais, le couple est « jullie » et le lecteur « je », comme
+  sur tout le site néerlandais ; les pages légales disent « u ». Le guide
+  de style est docs/langues/nl/STIJLGIDS.md.
 - Dans une traduction, la structure est identique au français (mêmes
   champs, même ordre, même image, même auteur, même date), et un mot en
   gras en français est en gras dans la traduction.
@@ -113,7 +135,7 @@ Deux règles de cohérence :
   célibataires, Quiz, Jeux) n'ont jamais le même libellé de menu.
 
 Une nouvelle page reçoit aussi : une image de tête (1200 x 630, WebP, avec
-ses variantes 480/720/880), un texte alternatif descriptif dans les cinq
+ses variantes 480/720/880), un texte alternatif descriptif dans les six
 langues, et des liens entrants depuis d'autres pages (voir le maillage).
 
 
@@ -130,15 +152,15 @@ langue et sa date de publication. Ses champs :
 - metaDescription : la description SEO, moins de 160 caractères.
 - featuredImage (/blog/<nom>.webp, 1200 x 630, environ 200 Ko au plus) et
   featuredImageAlt (une vraie description de l'image).
-- publishedAt : la date, la même dans les cinq langues ; une date future
+- publishedAt : la date, la même dans les six langues ; une date future
   programme l'article, et les liens qui pointent vers lui depuis d'autres
   pages restent masqués jusqu'à sa parution (stripFutureLinks s'en charge au
   build : on peut écrire le lien d'avance).
-- author : le même auteur dans les cinq langues.
+- author : le même auteur dans les six langues.
 - excerpt : le chapeau, une à deux phrases, affiché sur les cartes (il est
   tronqué à trois lignes sur les cartes : l'essentiel au début).
-- introduction : des paragraphes HTML (voir la section 6 pour ce qu'une
-  introduction ne fait jamais).
+- introduction : des paragraphes HTML (voir la section 7 pour ce qu'une
+  introduction ne fait jamais, et la section 18 pour l'attaque).
 - quickSummary : quatre à six points clés, une phrase chacun, des faits et
   pas des promesses.
 - sections : chacune avec un id en kebab-case, un titre (H2), un contenu
@@ -157,7 +179,7 @@ et la place dans la liste du blog et sur l'accueil sont générés.
 
 Procédure : fichier FR, image, enregistrement dans BLOG_ARTICLES, quatre
 traductions, build (cd static-site && npm run build), vérification de la
-page dans les cinq langues, commit.
+page dans les six langues, commit.
 
 
 4. TITLE, META DESCRIPTION, H1 ET TITRES DE SECTIONS
@@ -183,16 +205,68 @@ page dans les cinq langues, commit.
   phrase ou on met deux points.
 - Le nom d'une page ne change jamais sans changer en même temps son title,
   sa meta, son H1, son JSON-LD, son fil d'Ariane et ses libellés de menu
-  dans les cinq langues (les adresses, elles, ne bougent pas).
+  dans les six langues (les adresses, elles, ne bougent pas).
 
 
-5. LE TON : ÉCRIRE COMME UN HUMAIN
+5. AVANT TOUT : LES RÈGLES DE THOMAS
+------------------------------------
+
+Thomas a écrit ces règles en décembre 2026 pour son autre site, Le Guide
+Masculin, après une première réécriture trop longue, hachée et pleine de
+renvois, puis il les a fait compléter par une étude de 54 articles de presse
+(Masculin.com, GQ, Vogue, Numéro, FashionNetwork, Esquire, Highsnobiety) :
+ce que fait un journaliste qui écrit bien, phrase par phrase. Elles valent
+ici aussi et passent avant toutes les autres, dans les six langues.
+
+La règle d'or est la même sur les deux sites : chaque texte doit se lire
+comme s'il avait été écrit par une personne qui connaît le sujet et qui a
+envie d'en parler. Un texte qui coche toutes les règles de ce fichier sans
+avoir de voix est raté : le lecteur doit sentir quelqu'un derrière.
+
+- Court. Chaque idée est dite une fois, sans paraphrase ni remplissage. On
+  coupe tout paragraphe qui répète le titre, l'introduction ou la section
+  d'avant.
+- Des paragraphes de deux à quatre phrases, de longueurs différentes
+  (section 21).
+- Pas de phrase d'annonce en tête de paragraphe, courte et suivie d'un
+  point : « Deux règles comptent dans ce jeu. », « Le plus simple se fait le
+  soir. ». On donne l'information tout de suite. (« Voici comment se passe
+  une partie : » suivi de la liste reste permis : c'est l'entrée d'une
+  liste, pas une annonce.)
+- Les idées se relient dans la phrase, par « qui », « pour », « sans »,
+  « quand », « si... alors » ou « mais », plutôt qu'à coups de points et de
+  virgules (section 14).
+- Des mots simples, des tournures qu'on dirait à voix haute.
+- Une introduction de deux ou trois phrases qui ne répète pas le titre. Dans
+  un article, son premier paragraphe sert de chapô : 50 mots au plus, sans
+  gras.
+- Un sujet qui agit et un verbe précis (section 13), du concret dans chaque
+  paragraphe (section 16), un avis et un sourire (section 17).
+
+Un exemple, sur une phrase de nos anciennes pages :
+
+    AVANT : Le bon critère n'est donc pas le nombre de bonnes réponses.
+            C'est la façon dont vous réagissez quand l'autre se trompe, et
+            la discussion qui suit. Si vous en riez ensemble, le quiz a
+            rempli son rôle.
+    APRÈS : Le bon critère n'est donc pas le nombre de bonnes réponses, mais
+            la façon dont vous réagissez quand l'autre se trompe. Si vous en
+            riez ensemble, alors le quiz a fait son travail !
+
+Ce qui ne vient pas du Guide Masculin et reste propre à Quiz Couple : un ou
+deux « ! » par page (le journal n'en met aucun, nos jeux en ont besoin), le
+tutoiement des articles et le vouvoiement des pages (section 6), et le début
+des pages de jeu qui dit platement ce qu'est le jeu (section 6), quand un
+article, lui, attaque (section 18).
+
+
+6. LE TON : ÉCRIRE COMME UN HUMAIN
 ----------------------------------
 
 Le contenu éditorial doit sonner comme une personne qui explique le jeu à
 un ami, pas comme un rédacteur qui cisèle ses phrases. Le style « bien
 écrit » (formules, rythme, chutes) est précisément ce que Google repère
-comme un marqueur IA. Le naturel bat le brillant, dans les cinq langues.
+comme un marqueur IA. Le naturel bat le brillant, dans les six langues.
 
 L'exemple de référence, validé par Thomas.
 
@@ -240,7 +314,7 @@ Ce qui fait la différence :
   de phrase par page, là où l'enthousiasme est sincère, et quelques « ... »
   quand une phrase reste en suspens (« Toi, parce que la dernière fois au
   restaurant... »). Ça rend la lecture vivante. À petite dose : une page qui
-  en est tapissée redevient un tic. La règle vaut dans les cinq langues,
+  en est tapissée redevient un tic. La règle vaut dans les six langues,
   avec la typographie de chacune.
 - Le tutoiement ou le vouvoiement suit la page : les tests et les jeux
   vouvoient le couple (« vous répondez »), les articles de blog tutoient le
@@ -248,7 +322,7 @@ Ce qui fait la différence :
   page.
 
 
-6. CE QU'UNE INTRODUCTION NE FAIT JAMAIS
+7. CE QU'UNE INTRODUCTION NE FAIT JAMAIS
 ----------------------------------------
 
 Une introduction entre dans le sujet. Elle ne fait ni l'un ni l'autre de
@@ -270,7 +344,7 @@ citations sur l'âme sœur, celles qu'on a trouvées et celles qu'on a
 écrites. » Et on attaque.
 
 
-7. LA FAUSSE MODESTIE ET LA VERTU AFFICHÉE
+8. LA FAUSSE MODESTIE ET LA VERTU AFFICHÉE
 ------------------------------------------
 
 Se mettre en scène en train de bien faire est un marqueur IA aussi net que
@@ -287,7 +361,7 @@ mérite d'être donnée (une source, une nuance), on la donne platement, sans
 souligner le mérite qu'on a eu à la chercher.
 
 
-8. LES PHRASES ELLIPTIQUES QUI NE VEULENT RIEN DIRE
+9. LES PHRASES ELLIPTIQUES QUI NE VEULENT RIEN DIRE
 ---------------------------------------------------
 
 Une phrase courte et rythmée n'est pas une phrase claire. Interdit :
@@ -300,8 +374,8 @@ comprise du premier coup. Le verbe a un complément, le pronom a un
 référent, et l'incise de style (« elle, », « lui, ») disparaît.
 
 
-9. LES MARQUEURS IA INTERDITS
------------------------------
+10. LES MARQUEURS IA INTERDITS
+------------------------------
 
 - « tient en une phrase », « tient en un mot », « tiennent en quelques
   lignes » et toute la famille, dans toutes les langues.
@@ -315,9 +389,11 @@ référent, et l'incise de style (« elle, », « lui, ») disparaît.
   travaillées.
 - Les chevilles dans les titres (section 4) et les maximes sur l'amour à la
   place d'une phrase qu'une personne écrirait.
+- Les connecteurs robots, l'emphase vide, les mots de publicité et les
+  participes collés en fin de phrase : section 16.
 
 La règle vaut pour tout nouveau contenu et pour toute réécriture, dans les
-cinq langues : on transpose le ton, pas seulement les mots.
+six langues : on transpose le ton, pas seulement les mots.
 
 Des phrases simples, sans virgules à la chaîne (11 novembre 2026)
 
@@ -379,7 +455,7 @@ langues, et on n'y traduit pas le français mot à mot : chaque langue garde
 ses exemples et ses mots de tous les jours.
 
 
-10. VARIER LES TOURNURES : LA RÉSERVE DE FORMULATIONS
+11. VARIER LES TOURNURES : LA RÉSERVE DE FORMULATIONS
 -----------------------------------------------------
 
 Un texte se repère comme écrit par une machine autant à ses tics qu'à ses
@@ -407,9 +483,11 @@ que » revient dans trois articles, on change, et la liste dit par quoi.
 - entre autres, de loin, de près, à ce niveau-là, sur ce point-là, de ce
   point de vue, dans ce cas précis, dans le cas présent, à ce stade, pour
   le coup, dans la réalité, à l'inverse, à l'opposé, tant qu'à faire
-- autant dire que, il faut dire que, il faut bien reconnaître que, on peut
-  difficilement nier que, force est de constater que, encore faut-il que,
-  reste à savoir si
+- autant dire que, il faut dire que, il faut bien reconnaître que, encore
+  faut-il que, reste à savoir si, il faut savoir que, imaginez, bref
+  (« force est de constater » et « on peut difficilement nier » sont
+  sortis de la liste le 4 décembre 2026 : ce sont des connecteurs
+  robots, section 16)
 - tout dépend de, ça dépend surtout de, selon les cas, selon les
   situations, suivant les cas, dans bien des cas, la plupart du temps
 - une bonne partie de, une petite partie de, pas mal de, un certain nombre
@@ -436,7 +514,7 @@ académique quand une tournure simple, voire un peu familière, colle mieux
 au ton de la page.
 
 
-11. VARIER AUSSI LA CONSTRUCTION
+12. VARIER AUSSI LA CONSTRUCTION
 --------------------------------
 
 Le vocabulaire ne suffit pas. Ce qui trahit une machine, c'est le moule. À
@@ -454,11 +532,346 @@ le droit d'être directe. Un paragraphe a le droit de commencer sans
 connecteur.
 
 Ces règles valent pour tous les contenus à venir, pas seulement pour ceux
-du jour, et dans les cinq langues : on transpose l'intention, on ne traduit
+du jour, et dans les six langues : on transpose l'intention, on ne traduit
 pas la liste mot à mot.
 
 
-12. LE MAILLAGE INTERNE : LES RÈGLES
+13. LA PHRASE : UN SUJET QUI AGIT, UN VERBE PRÉCIS
+--------------------------------------------------
+
+Le sujet de la phrase est une personne (vous, votre partenaire, Léa), un
+objet ou le jeu, et il fait quelque chose. « L'objectif de ce quiz »,
+« cette approche », « ce format » ou « l'expérience » ne sont sujets qu'une
+fois par page, au plus. Nos anciennes pages faisaient parler des
+abstractions (« Ce quiz permet de tester votre connaissance mutuelle ») ;
+une personne dit ce qui se passe (« Le quiz vous demande de deviner ses
+réponses »).
+
+Le verbe est précis. Quand on écrit « faire », « permettre de », « mettre en
+avant » ou « être » suivi d'un nom, on cherche le verbe qui dit l'action :
+
+    PLAT                                       PRÉCIS
+    ce quiz permet de tester votre             le quiz vous demande de
+      connaissance du partenaire                 deviner ses réponses
+    les réponses sont validées par le          votre partenaire dit si
+      partenaire                                 c'est juste
+    il y a 100 questions dans le jeu           le jeu tire 20 questions
+                                                 parmi 100
+    le test met en avant vos points forts      le test montre ce qui va
+                                                 bien chez vous
+    ce jeu est conçu pour les couples          ce jeu se joue à deux
+    la question fait réfléchir                 la question vous oblige à
+                                                 choisir
+
+- L'actif presque toujours. Le passif ne sert que quand celui qui agit est
+  inconnu ou sans intérêt.
+- « Être » et « avoir » ne s'évitent pas : « est » et « a » sont les verbes
+  les plus humains. On n'écrit pas « constitue », « représente » ou « sert
+  de » à leur place.
+- Chaque temps a son rôle. Le présent pour le jeu et ce qu'il montre ; le
+  passé composé pour ce qui s'est passé à une date (« des chercheurs ont
+  suivi 300 couples ») ; l'imparfait pour une histoire ou une scène
+  d'avant ; le futur pour ce qui est programmé ; le conditionnel pour ce
+  qu'une seule étude avance, avec son nom.
+- Une ou deux images par texte, portées par le verbe (« le Bélier fonce, le
+  Taureau prend son temps »), jamais par une métaphore ajoutée.
+
+
+14. RELIER LES IDÉES DANS LA PHRASE
+-----------------------------------
+
+Les idées s'enchaînent dans la phrase : par un relatif (qui, que, dont, où),
+un infinitif (pour, sans, avant de, après avoir), un gérondif (en répondant,
+en comparant) ou une apposition. La presse étudiée par le Guide Masculin
+compte 7,9 « qui » pour mille mots, contre 2,2 dans le premier article du
+journal, et moins d'un « car » ou d'un « donc » pour mille mots.
+
+    AVANT : L'un devine. L'autre valide. Puis on inverse les rôles. C'est
+            cette dynamique qui rend le jeu amusant.
+    APRÈS : L'un devine la réponse de l'autre, qui dit si c'est juste avant
+            de deviner à son tour.
+
+- « Car », « donc » et « parce que » servent une ou deux fois par page
+  chacun, pas à chaque phrase. « Parce que » se dit, « car » s'écrit : on
+  préfère le premier. Les connecteurs se glissent dans la phrase plutôt
+  qu'en tête (« elle répondait pourtant à une vraie question »), et ceux
+  qu'on dit à voix haute passent avant les autres : mais, pourtant,
+  d'ailleurs, sauf que, du coup, reste que, à condition que.
+- Une phrase sur trois ou quatre commence par autre chose que son sujet : un
+  complément (« Après vingt questions, ... », « Pour une première partie,
+  ... »), une apposition (« Créé en 1997 par Arthur Aron, le questionnaire
+  ... ») ou une subordonnée (« Quand... », « Si... »). Dans la presse, une
+  phrase sur cinq commence par un complément ou une apposition ; dans le
+  premier article du Guide Masculin, plus d'une sur deux commençait par
+  « Le » ou « La ».
+- Jamais trois phrases de suite qui commencent par le même mot.
+- Au-delà de trois virgules, on coupe la phrase ou on la relie autrement
+  (section 10, « Des phrases simples »).
+- Une question au lecteur par page au plus, hors de la FAQ : dans
+  l'introduction, un intertitre ou la fin.
+
+
+15. LE NOM DE LA PAGE, SANS LE RÉPÉTER
+--------------------------------------
+
+Le nom du test ou du jeu revient dans le H1, dans les cent premiers mots,
+dans deux ou trois H2 et dans la FAQ : c'est ce que demande le
+référencement. Ailleurs, il est repris par un pronom (« il », « ce jeu ») ou
+par ce qu'il fait (« les vingt questions », « la partie »), et jamais deux
+fois dans le même paragraphe. Nos pages de février répétaient « le quiz "Qui
+connaît le mieux" » dans chaque titre et presque chaque paragraphe : ça se
+lit comme du bourrage de mots-clés, et Google le lit pareil.
+
+Dans un article, un nom propre (un signe, un chercheur, un couple célèbre)
+ne revient pas plus de deux fois dans un paragraphe. On le reprend par un
+pronom ou par une périphrase vraie, exacte et vérifiable : « le signe
+d'air », « le onzième signe », « le psychologue américain ». Une périphrase
+par paragraphe au plus, jamais deux fois la même dans un article, et jamais
+une formule creuse (« ce signe mystérieux », « le célèbre chercheur »).
+
+
+16. LES MOTS : DU CONCRET, JAMAIS DE LA PUBLICITÉ
+-------------------------------------------------
+
+Chaque paragraphe porte au moins une chose concrète : une question du jeu
+citée entre guillemets, un chiffre (le nombre de questions, de minutes, de
+couples suivis), un exemple de réponse, un prénom (Léa et Tom), une
+situation qu'on reconnaît (« le soir, sur le canapé, quand aucun des deux ne
+veut choisir le film »). Un exemple qu'on peut vérifier en jouant vaut mieux
+qu'un adjectif.
+
+Les mots de la publicité ne passent pas. Le Guide Masculin les appelle « les
+mots du communiqué » : chez nous, ce sont ceux de nos pages de février. On
+les traduit en faits :
+
+    CE QU'ON LISAIT                       CE QU'ON ÉCRIT
+    renforcer votre complicité            ce qui se passe : vous riez d'une
+                                            réponse, vous apprenez un détail
+    une expérience ludique et             ce qu'on fait : chacun répond,
+      enrichissante                         puis vous comparez
+    des sujets variés                     deux questions du jeu, citées
+    idéal pour une soirée en amoureux     quand on y joue : en voiture, en
+                                            attendant les plats
+    créez des souvenirs inoubliables      rien, ou un fait
+    100 % gratuit, aucune publicité       gratuit et sans inscription (le
+      intrusive                             site a de la publicité : on ne
+                                            promet jamais le contraire)
+    un véritable outil pour votre         ce que le test mesure, et ce
+      relation                              qu'il ne mesure pas
+    découvrez enfin la vérité             ce que le résultat dit
+
+Ce qu'on n'écrit jamais, en plus des marqueurs de la section 10 (le contrôle
+de la section 27 les cherche dans les six langues) :
+
+- Les connecteurs robots : « en outre », « par ailleurs », « de surcroît »,
+  « de plus » en tête de phrase, « il convient de noter », « il est
+  important de noter », « force est de constater », « dans cette optique »,
+  « à cet égard », « en définitive », « il va sans dire », « cela étant
+  dit ». On enchaîne sans connecteur, ou avec « et », « mais », « sauf
+  que », « du coup ».
+- L'emphase vide : « un élément clé », « un rôle crucial », « s'inscrit
+  dans », « témoigne de », « au cœur de ». Si la phrase marche pour
+  n'importe quel sujet, elle ne dit rien.
+- L'analyse collée en participe présent : « ..., permettant de mieux se
+  connaître », « ..., offrant un moment de partage », « ..., soulignant
+  l'importance du dialogue ». On coupe la queue, ou on en fait une phrase
+  avec un vrai sujet.
+- Les introductions génériques : « Dans un monde où... », « À l'heure
+  où... », « De nos jours... », « Dans la vie d'un couple, il est essentiel
+  de... ».
+- Les fausses plages : « des jeunes couples aux couples de longue date »,
+  « du premier rendez-vous aux noces d'or ».
+- Les mots : « n'hésitez pas à », « plongez dans », « optimiser »,
+  « sublimer », « incontournable », « indispensable », « paysage »,
+  « écosystème », « véritable », « unique en son genre ». « Découvrez » ne
+  vend pas une page (« Découvrez notre quiz ! ») ; il reste là où il dit une
+  action vraie (le H1 du test red flag, voulu par Thomas).
+- Les adjectifs : un par nom au plus, descriptif plutôt que flatteur. Un
+  adjectif de jugement (incroyable, génial, parfait, idéal, inoubliable,
+  exceptionnel) sert une fois par page au plus, et seulement si la phrase
+  dit pourquoi.
+- Une ou deux expressions de la langue courante par texte, jamais deux dans
+  la même phrase (« mettre les pieds dans le plat », « avoir sa petite
+  idée », « mieux vaut », « prendre tout son sens »). On écarte celles qui
+  sont usées : « coup de tonnerre », « petite révolution », « vent de
+  fraîcheur ».
+
+
+17. UN AVIS ET UN SOURIRE
+-------------------------
+
+Chaque page et chaque article a au moins un avis, présenté comme tel et
+jamais comme un fait : « C'est la question qui fait le plus rire. », « Pour
+une première partie, mieux vaut la version courte. ». L'avis passe aussi par
+les mots qui nuancent (sans doute, souvent, mieux vaut, on l'imagine) et par
+le verdict en deux temps (« Vingt questions, c'est long pour un premier
+rendez-vous. Mais pour un couple qui croit tout savoir de l'autre, c'est le
+bon format. »).
+
+Un sourire par page : une comparaison inattendue, une litote ou un aparté
+entre parenthèses (« même si votre seule aventure de la semaine a été de
+choisir une pizza »). Jamais aux dépens d'une personne, jamais dans un titre
+s'il cache le sujet, et jamais sur une page qui parle de violence,
+d'emprise, de deuil ou de rupture douloureuse.
+
+- « Vous » sur les pages, « tu » dans les articles, pour le conseil
+  pratique ; « on » pour le goût et l'avis général (« On l'imagine très bien
+  en voiture. ») ; jamais « je ».
+- Jamais « nous » pour une action que personne n'a faite : pas de « nous
+  avons testé », « nos experts », « notre équipe de psychologues », « selon
+  nos informations », « exclusif ». Le site n'a ni psychologue, ni
+  journaliste, ni laboratoire.
+
+
+18. L'ATTAQUE D'UN ARTICLE ET L'INTRODUCTION D'UNE PAGE
+-------------------------------------------------------
+
+Sur une page de test ou de jeu, la section qui explique le jeu commence par
+dire ce que c'est, platement (section 6) : c'est ce que le lecteur vient
+chercher. Un article, lui, attaque : le sujet arrive dans la première ou la
+deuxième phrase, par l'une de ces sept entrées. Dans une série d'articles
+écrits le même jour, on change d'entrée d'un article à l'autre.
+
+    1. La situation du lecteur, puis le sujet
+       « Trouver une question qui fasse parler ton copain plus de trois
+       mots, après deux ans de couple, ce n'est pas si simple. »
+    2. L'image concrète, puis deux points
+       « Un "vu" à 22 h 14 et toujours rien à minuit : il n'en faut pas
+       plus pour relire toute la conversation. »
+    3. Le fait sec, avec une image
+       « Le Verseau tombe amoureux d'une conversation avant de tomber
+       amoureux d'une personne. »
+    4. La vérité générale, puis le cas
+       « Tout le monde annule un rendez-vous un jour. Trois annulations en
+       deux semaines, c'est autre chose. »
+    5. La question au lecteur
+       « Ton signe te semble mal assorti avec le sien ? »
+    6. La scène d'avant, à l'imparfait
+       « En 1997, le psychologue Arthur Aron faisait asseoir deux inconnus
+       face à face avec trente-six questions. »
+    7. La mise en relief
+       « C'est souvent dans la voiture, sur le chemin du retour, qu'un
+       couple se pose les vraies questions. »
+
+Les trois premières phrases ont chacune un rôle : la première accroche, la
+deuxième donne les faits (qui, quoi, combien), la troisième donne l'angle ou
+un avis, parfois en une phrase courte qui relance.
+
+On n'attaque jamais par une date, par « Dans un monde où », « À l'heure où »
+ou « De nos jours », par une définition de dictionnaire (« L'amour est un
+sentiment... ») ni par une phrase qui pourrait ouvrir n'importe quel
+article.
+
+
+19. LES INTERTITRES QUI INFORMENT
+---------------------------------
+
+Un H2 se lit seul dans le sommaire et dit quelque chose : un sujet, un verbe
+et un détail, ou une vraie question pratique, de préférence celle que les
+gens tapent (« Avec quel signe le Poissons est-il compatible ? »). Jamais
+une étiquette.
+
+    ÉTIQUETTE                          INTERTITRE QUI INFORME
+    Pourquoi jouer à ce quiz ?         Vingt questions pour voir qui fait
+                                         le plus attention à l'autre
+    Comment ça marche                  L'un devine, l'autre dit si c'est
+                                         juste
+    Nos conseils                       Posez le téléphone entre vous et
+                                         lisez à voix haute
+    Le Verseau en amour                Le Verseau a besoin d'air, même
+                                         amoureux
+    Ce que dit la science              Une étude a suivi 300 couples
+                                         pendant trois ans
+
+Le nom de la page entre dans deux ou trois H2 (section 15) sans en faire une
+étiquette : « Les règles du jeu qui de nous deux » informe, « Pourquoi jouer
+au quiz qui de nous deux ? » n'apprend rien. Le dernier H2 est souvent
+pratique : comment jouer, combien de temps, à quoi servent les résultats.
+
+
+20. LA FIN
+----------
+
+Un article ou une page finit sur l'une de ces six fins :
+
+- l'information pratique : combien de questions, combien de temps, à quel
+  moment jouer ;
+- le chiffre ou le fait qui élargit : une étude, un ordre de grandeur ;
+- le verdict nuancé, en deux temps ;
+- la réponse au titre (« Alors, Poissons et Scorpion ? Oui, et c'est même
+  l'un des duos les plus solides du zodiaque. ») ;
+- le retour à l'image de l'attaque, s'il apporte un fait ;
+- le conseil concret pour le lecteur.
+
+On ne finit jamais par un résumé ni une morale (« L'amour, c'est avant
+tout... »), par « Affaire à suivre », par une question vague ou par une
+formule sentencieuse.
+
+
+21. LES LONGUEURS
+-----------------
+
+Elles comptent moins que la langue, mais elles se voient. Dans la presse
+étudiée, le paragraphe médian fait 56 mots et la phrase moyenne 19 ; 27
+articles sur 36 ont au moins une phrase de six mots ou moins, et 23 ont un
+paragraphe de plus de 80 mots. Chez nous :
+
+- des paragraphes de longueurs différentes, dont un plus développé (80 à 140
+  mots) dans un article, et un paragraphe d'une seule phrase ;
+- jamais quatre paragraphes de suite de longueur voisine ;
+- au moins une phrase courte, de six mots ou moins, qui pose un avis ou un
+  tournant (« Sauf qu'il ne répond plus. ») ;
+- une ou deux phrases longues et claires, reliées dans la phrase (section
+  14) ;
+- une virgule pour 18 mots au moins (11 en allemand), section 10 ;
+- la plupart des articles entre 600 et 1 200 mots ; une liste de questions
+  ou de signes est un contenu, elle peut être plus longue.
+
+
+22. CITER UNE ÉTUDE, DIRE UN CHIFFRE
+------------------------------------
+
+- Un fait se vérifie à sa source : l'étude elle-même, ou l'organisme qui la
+  publie (Insee, Ined, Pew Research Center, Destatis, CBS...). Le chiffre
+  garde sa date (« en 2024 »). Un fait qu'on ne peut pas vérifier ne s'écrit
+  pas : dans le doute, on ne l'écrit pas.
+- On attribue en incise courte, en tête ou en fin de phrase : « selon une
+  étude de l'université du Kansas (2017) », « d'après l'Insee ». Les verbes
+  d'attribution changent d'une citation à l'autre : explique, précise,
+  rappelle, note, souligne, ajoute, raconte. Jamais deux fois le même dans
+  un article.
+- La citation se fond dans la phrase : quelques mots entre guillemets, pris
+  dans la nôtre (John Gottman parle de « tentatives de réparation »). Une
+  phrase entière se cite rarement, courte, avec son auteur.
+- Ce que la source ne dit pas s'écrit simplement : « L'étude ne dit pas
+  si... », « Le chiffre n'a pas été mesuré en France. ». Jamais « nos
+  sources », « les articles parus », « selon nos informations ».
+- Un test ne prédit rien et n'est jamais « validé scientifiquement » (la
+  règle de l'évaluation vaut pour toutes les pages).
+
+
+23. LES BLOCS, LE GRAS, LES LISTES ET LA FAQ
+--------------------------------------------
+
+- Les blocs d'un article : le résumé « À retenir » (quickSummary, quatre à
+  six faits qui complètent l'introduction au lieu de la répéter), l'encart
+  de chiffres (.blog-chiffres), le « Bon à savoir » (champ tip ou
+  aside.blog-tip-box), la citation (blockquote), le tableau de comparaison
+  (trois à six lignes) et le bloc des votes (.blog-sondage). Un ou deux par
+  article en plus du résumé, jamais le même deux fois de suite.
+- Le gras : les deux ou trois informations qu'on doit retenir dans une
+  section (un chiffre, une règle, un nom). Pas de gras décoratif, ni sur une
+  phrase entière.
+- Les listes : quatre ou cinq éléments au plus, de longueurs différentes,
+  avec des phrases complètes. Une liste de questions ou de signes est un
+  contenu, pas une liste de style : elle peut être longue. Un intitulé en
+  gras finit par deux points (section 25).
+- La FAQ : trois à six questions, celles que les gens tapent. La réponse
+  vient dès la première phrase (« Oui. », « 20 questions. », le chiffre ou
+  le nom), puis deux ou trois phrases qui se suffisent.
+
+
+24. LE MAILLAGE INTERNE : LES RÈGLES
 ------------------------------------
 
 Les ancres contextuelles et descriptives sont les liens les plus puissants
@@ -497,7 +910,8 @@ remarque de Thomas sur le sujet) :
     JUSTE    : ...et c'est difficile sans [quelqu'un pour vous aider à vous
                écouter].  (déjà écrit dans le paragraphe d'avant)
 
-Sont interdits, dans les six langues : « un autre test », « il existe un
+Sont interdits, dans les six langues : « comme le montre le [X] »,
+« voir [X] », « [X] le détaille », « un autre test », « il existe un
 test qui... », « il existe des [X] », « il y a aussi [X] », « on a un test
 pour ça », « le site propose... », « l'article sur [X]... », « pour aller
 plus loin », « c'est un bon point de départ », « tous nos quiz sont réunis
@@ -548,7 +962,7 @@ Exemples réels, tous validés :
 
 - Chaque nouvelle page a au moins 2 sortants en plein texte ET au moins
   1 entrant éditorial venu d'une autre page.
-- Le maillage est répercuté à l'identique dans les cinq langues, avec une
+- Le maillage est répercuté à l'identique dans les six langues, avec une
   ancre écrite dans la langue de la page, jamais traduite mot à mot du
   français.
 - Les liens sont écrits en dur dans les fichiers {lang}/quiz-*.json (ou
@@ -561,7 +975,7 @@ Exemples réels, tous validés :
   traduite.
 
 
-13. LA TYPOGRAPHIE DES LISTES À PUCES
+25. LA TYPOGRAPHIE DES LISTES À PUCES
 -------------------------------------
 
 Une puce qui commence par un intitulé en gras se termine par DEUX POINTS,
@@ -585,7 +999,7 @@ Elle ne vaut pas pour une phrase entière mise en gras au milieu d'un texte,
 qui garde sa ponctuation normale.
 
 
-14. CHIFFRES, PONCTUATION ET DÉTAILS DE FORME
+26. CHIFFRES, PONCTUATION ET DÉTAILS DE FORME
 ---------------------------------------------
 
 - Les notes s'écrivent sur cinq avec le séparateur décimal de la langue :
@@ -593,35 +1007,68 @@ qui garde sa ponctuation normale.
   suivent la même règle.
 - Le nombre de questions, de minutes, de cartes écrit dans une page est
   celui que le moteur utilise réellement ; quand le moteur change, le texte
-  change dans les cinq langues.
+  change dans les six langues.
 - Les guillemets sont ceux de la langue : « ... » en français, "..." en
   anglais, etc.
 - Les points de suspension et les points d'exclamation : à petite dose
-  (section 5).
+  (section 6).
 - Pas de tiret cadratin : deux points, une virgule ou une phrase de plus.
-- Un intitulé en gras dans une liste finit par deux points (section 13).
+- Un intitulé en gras dans une liste finit par deux points (section 25).
 - Les textes de l'interface des moteurs (boutons, écrans de départ,
   verdicts) vivent dans gd.json, quizzes.json et quizGames.json : mêmes
   règles de ton, phrases courtes mais complètes, et les mêmes mots que dans
   la page (le nom du mode à l'écran de départ est celui de la page).
 
 
-15. AVANT DE DIRE QUE C'EST FAIT
+27. AVANT DE DIRE QUE C'EST FAIT
 --------------------------------
 
 - Relire à voix haute : chaque phrase se comprend du premier coup par
   quelqu'un qui ne connaît pas le sujet.
-- Chasser les marqueurs des sections 6 à 11 et les mots interdits dans les
+- Chasser les marqueurs des sections 7 à 23 et les mots interdits dans les
   titres (section 4).
-- Vérifier le maillage (section 12) dans les cinq langues, et passer le
+- Vérifier le maillage (section 24) dans les six langues, et passer le
   contrôle des liens morts sur dist/.
 - Construire le site (cd static-site && npm run build) et ouvrir la page
-  dans un navigateur, dans les cinq langues ; pour un test ou un jeu, jouer
+  dans un navigateur, dans les six langues ; pour un test ou un jeu, jouer
   une partie entière dans chaque mode (écran de départ, prénoms, questions,
   résultat), console vide, aucun libellé vide.
 - Pour un article : la page est dans la liste du blog, accessible par son
-  slug dans les cinq langues, avec son image, son sommaire, ses blocs
+  slug dans les six langues, avec son image, son sommaire, ses blocs
   astuce et ses données structurées.
+
+La relecture, en douze questions, avant de publier (elle vient du Guide
+Masculin, adaptée à nos pages) :
+
+    1. Le sujet est-il dans les deux premières phrases, et l'attaque
+       change-t-elle de celle de l'article d'à côté ?
+    2. Les sujets des phrases sont-ils des personnes, des objets ou le
+       jeu, qui agissent ?
+    3. Reste-t-il des verbes plats (faire, permettre de, être suivi d'un
+       nom) ou un passif qu'on peut éviter ?
+    4. Le nom de la page revient-il plus d'une fois dans un paragraphe ?
+    5. Une phrase sur trois ou quatre commence-t-elle par un complément,
+       une apposition ou une subordonnée ?
+    6. Chaque paragraphe a-t-il quelque chose de concret ?
+    7. Reste-t-il un mot de publicité (complicité renforcée, expérience
+       ludique, idéal pour...) ?
+    8. Chaque intertitre informe-t-il à lui seul ?
+    9. Y a-t-il un avis, présenté comme tel, et un sourire ?
+   10. La fin est-elle l'une des six de la section 20 ?
+   11. Une phrase a-t-elle plus de trois virgules ?
+   12. À voix haute, est-ce que ça sonne comme quelqu'un qui raconte, ou
+       comme une brochure ?
+
+Le contrôle, depuis static-site : « node build/tics-redaction.mjs
+<fichiers> », sur une page (../fr/quiz-<page>.json), les textes d'un moteur
+(../fr/gd.json:<préfixe>) ou un article (../data/blog/fr/<slug>.ts). Il
+compte les virgules, les « tous les deux » et les « ! » (section 10), puis
+cherche dans les six langues les connecteurs robots, l'emphase vide et les
+mots de publicité, les participes collés et les tirets longs (signaux durs :
+le fichier passe « À REVOIR »), et signale à relire les phrases d'annonce,
+trois phrases de suite qui commencent par le même mot, quatre paragraphes de
+longueur voisine, les adjectifs de jugement, les « car » et l'absence de
+phrase courte. Avec « --detail », il montre chaque phrase.
 
 
 ANNEXE. LES TEXTES DES COMPTES INSTAGRAM
