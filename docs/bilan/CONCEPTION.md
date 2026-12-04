@@ -3209,3 +3209,84 @@ session (la migration sur un Postgres en mémoire, rejouée deux fois) et
 (le site construit et la fonction en mémoire, avec une horloge qu'on avance :
 la case, l'e-mail six heures après, l'écran de l'offre, le paiement à son
 prix, la fin au bout de 48 heures sur la page).
+
+## 4 décembre 2026 : l'offre au retour, à 25 %
+
+Thomas, le 4 décembre 2026, après deux jours sans vente : « pas de ventes
+depuis 48h, tu as modifié un truc ? », puis, sur la proposition de retirer la
+case des offres : « si tu penses que c'est le mieux qu'il y a a faire vasy
+mais du coup pour l'envoi de la réduction faut trouver un autre moyen et
+d'ailleurs passe à -25% ».
+
+Ce qu'on savait ce jour-là : le paiement marchait (la sonde de
+bilan-sante.yml jusqu'à Stripe, et aucun paiement refusé chez Stripe) ; un
+trou du même ordre, 57 heures sans vente, avait déjà eu lieu du 22 au
+25 novembre ; les e-mails de l'offre n'avaient amené ni visite de la page ni
+vente. Et depuis le 30 novembre, la fin des questions montrait une case
+« J'accepte de recevoir par e-mail les offres de Quiz Couple sur ce
+rapport » juste avant l'écran « rapport prêt » : une case qui parle d'offres,
+au moment de payer, peut faire attendre une réduction plutôt que payer. Rien
+ne le prouve, mais elle n'apportait rien de mesurable.
+
+### Ce qui change
+
+- **Plus de case.** La fin de ses propres questions et l'écran des deux
+  adresses d'un seul téléphone ne parlent plus d'offre. La page n'envoie plus
+  `offres` avec l'adresse, si bien que le serveur garde un accord déjà donné.
+- **L'offre s'ouvre sur la page, au retour.** Quand quelqu'un revient sur
+  l'écran du rapport (action `resultat`) au moins six heures après que le
+  rapport est prêt, s'il n'est pas payé, `ouvrirOffre` (serveur.mjs) ouvre
+  l'offre pour 48 heures, une seule fois par évaluation, pour les deux. Elle
+  est réservée en base comme l'e-mail la réservait (`reserverOffre`,
+  `offre_le` posé seulement s'il est vide) : deux téléphones qui reviennent en
+  même temps n'en ouvrent qu'une. Pas de borne haute : un couple qui revient
+  dix jours plus tard la reçoit aussi. Elle ne s'ouvre jamais pour un point
+  dont une réponse de sécurité donne un signal, ou que la personne a préféré
+  taire (`pointSansSignal`), ni pendant une réduction pour tous et les
+  trente jours qui suivent. « Ne plus recevoir » ne la retient pas : ce
+  n'est pas un e-mail.
+- **25 %**, arrondi au centime inférieur pour ne jamais faire moins que la
+  réduction annoncée : 5,92 € au lieu de 7,90 € à deux (2,96 € chacun),
+  3,67 € au lieu de 4,90 € pour le point, 2,98 € (1,49 € chacun) et 1,49 € en
+  Amérique latine. La page de paiement est créée à ce montant, sans coupon.
+- **Sur l'écran « prêt »**, sous le titre : « Vous revenez sur votre rapport :
+  voici une offre rien que pour vous. » (`paywall.offre.retour`, six
+  langues), puis la pastille « -25 % · il reste 47 h 59 min », le prix
+  habituel barré, le prix de l'offre et l'heure de sa fin. Un onglet resté
+  ouvert sur cet écran, où l'on revient une demi-heure plus tard ou plus,
+  redemande l'écran au serveur et ne se redessine que si l'offre s'est
+  ouverte ou que l'autre a payé entre-temps (`surveillerRetour` de bilan.js).
+- **Les accords déjà donnés** (du 30 novembre au 4 décembre) reçoivent
+  encore l'e-mail, à 25 % désormais, six heures après le rapport prêt : c'est
+  la même offre, ouverte par l'e-mail au lieu du retour.
+  `bilan_relances_dues()` ne compte que les offres dues à une case cochée, et
+  retombe à zéro d'elle-même en quelques jours.
+
+### Le droit
+
+- **Pas de prospection** : rien n'est envoyé, la page montre un prix à
+  quelqu'un qui revient sur son rapport. Pas de consentement à demander.
+- **Un prix personnalisé** : la page le propose automatiquement, selon le
+  temps passé depuis que le rapport est prêt sans être payé. Les CGV
+  (section 2) le disent, avec la règle, dans les six langues, et la page dit
+  « une offre rien que pour vous ».
+- **Le prix de référence** (L112-1-1) ne change pas : une réduction proposée
+  à une personne, et pas annoncée à tous, n'en fait pas le prix le plus bas
+  des trente jours. La pause pendant une réduction pour tous et les trente
+  jours qui suivent reste, pour que le prix barré de l'offre soit toujours
+  le prix habituel.
+- La confidentialité (`privacy.bilanItems`), le registre et l'analyse
+  d'impact disent l'offre au retour et ce qu'on garde des accords d'avant.
+
+### La mesure
+
+- `offre_ouverte` (clé : duo, solo, point) : les offres ouvertes au retour,
+  dans `get_bilan_offres` (migration `20261130120000_bilan_offre.sql`, reprise
+  sur place), le panneau « L'offre −25 % » de l'onglet Évaluation (au retour,
+  par e-mail) et `bilan-chiffres.yml`.
+- `offre_perso_vue` : l'écran « prêt » vu pendant l'offre, une fois par
+  visite ; `offre_payee` : les ventes au prix de l'offre, comptées par la base
+  avec leur montant.
+- À lire dans une semaine, puis dans trois : combien d'offres s'ouvrent (donc
+  combien de gens reviennent), combien sont payées, et si les ventes au prix
+  habituel dans les six premières heures tiennent.

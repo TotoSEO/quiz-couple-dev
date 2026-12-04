@@ -377,9 +377,11 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     console.log(`\nLe point sur ma relation : ${e.message}`);
   }
   // L'offre personnelle (30 novembre 2026, migration 20261130120000) : les
-  // cases cochées, les offres et les e-mails partis, l'écran « prêt » vu
-  // pendant l'offre et les ventes faites avec elle, par formule (duo, solo,
-  // point), sur la période et depuis le début. Que des nombres, sans montant.
+  // cases cochées, les offres et les e-mails partis, les offres ouvertes sur
+  // la page au retour (offre_ouverte, depuis le 4 décembre 2026), l'écran
+  // « prêt » vu pendant l'offre et les ventes faites avec elle, par formule
+  // (duo, solo, point), sur la période et depuis le début. Que des nombres,
+  // sans montant.
   try {
     const offres = await base.rpc('get_bilan_offres', { p_jours: jours });
     console.log(`\nL'offre personnelle, ${jours} derniers jours (get_bilan_offres), événement · formule : période (depuis le début) :`);

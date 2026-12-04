@@ -24,6 +24,16 @@
 -- une nouvelle migration un bilan_relances_dues() qui ne compte plus les
 -- offres (sinon pg_cron lancerait le workflow pour rien).
 --
+-- Le 4 décembre 2026 (Thomas : « si tu penses que c'est le mieux qu'il y a a
+-- faire vasy mais du coup pour l'envoi de la réduction faut trouver un autre
+-- moyen et d'ailleurs passe à -25% »), la case n'est plus proposée et
+-- l'offre, à 25 %, s'ouvre sur la page au premier retour à partir de six
+-- heures après le rapport prêt (serveur.mjs, ouvrirOffre ; offre_le et
+-- offre_fin posés de la même façon, sans e-mail) : get_bilan_offres() rend
+-- aussi `offre_ouverte`. Les accords déjà donnés reçoivent encore l'e-mail,
+-- d'où bilan_relances_dues() inchangée : elle ne compte que les offres dues à
+-- une case cochée, et retombe à zéro d'elle-même.
+--
 -- Fermée à la clé publique. Idempotente ; appliquée par bilan-base.yml en
 -- dernier, après 20261122130000_bilan_sans_rappel.sql, dont elle remplace le
 -- corps de bilan_relances_dues().
@@ -93,7 +103,10 @@ CREATE TRIGGER bilans_compte_offre
 -- bilan/chiffres.mjs : par événement et par clé (la formule), sur la période
 -- et depuis le début, et le premier jour compté. Les événements :
 --   offre_accord      la case cochée avec l'adresse (clé : duo, solo, point)
---   offre_envoyee     une évaluation qui a reçu l'offre (même clé)
+--   offre_envoyee     une évaluation qui a reçu l'offre par e-mail (même
+--                     clé)
+--   offre_ouverte     une évaluation dont l'offre s'est ouverte sur la page,
+--                     au retour (même clé), depuis le 4 décembre 2026
 --   offre_mail        un e-mail de l'offre parti (une évaluation à deux peut
 --                     en avoir deux)
 --   offre_perso_vue   l'écran « rapport prêt » vu pendant l'offre, une fois
@@ -113,7 +126,7 @@ AS $$
   ),
   c AS (
     SELECT bc.* FROM public.bilan_compteurs bc
-     WHERE bc.evenement IN ('offre_accord', 'offre_envoyee', 'offre_mail', 'offre_perso_vue',
+     WHERE bc.evenement IN ('offre_accord', 'offre_envoyee', 'offre_ouverte', 'offre_mail', 'offre_perso_vue',
                             'offre_perso_vue_solo', 'offre_perso_vue_point', 'offre_payee')
   ),
   lignes AS (

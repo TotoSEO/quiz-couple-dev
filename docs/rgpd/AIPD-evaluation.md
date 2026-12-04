@@ -47,7 +47,7 @@ personnel vers lui, jamais le fichier.
 | En seul(e) : ce que la personne imagine des réponses de l'autre (ancienne formule) | le partenaire, absent | oui, pour une partie |
 | « Le point sur ma relation » (le seul(e) depuis le 4 novembre 2026) : cinquante réponses sur sa propre relation, dont la sécurité (peur, contrôle, humiliation, isolement, violences ou menaces, relations sexuelles forcées, avec « je préfère ne pas répondre ») | la personne seule | oui ; la partie sécurité décrit aussi ce que la personne vit de la part de son ou sa partenaire |
 | Adresse e-mail | chacun | non |
-| Date de l'accord pour les offres sur ce rapport (case à part, depuis le 30 novembre 2026) et l'offre envoyée | chacun | non |
+| Date de l'accord pour les offres sur ce rapport (case à part, du 30 novembre au 4 décembre 2026) et l'offre ouverte (par e-mail, ou sur la page au retour depuis le 4 décembre 2026) | chacun | non |
 | Empreinte salée de l'adresse IP | le créateur | non |
 | Session de paiement, montant, e-mail du reçu | le payeur | non |
 | Le rapport PDF | les deux | oui |
@@ -159,7 +159,7 @@ reste.
 | Une sauvegarde de la base (plan payant de Supabase, ou export régulier chiffré) | risque 5 | Thomas | quand les ventes commencent |
 | Relire cette analyse à chaque changement de l'évaluation, et une fois par an | suivi | Thomas | octobre 2027 au plus tard |
 | Le point sur ma relation : numéros d'aide gratuits en tête en cas d'alerte, plus d'e-mail non demandé dès un signal de sécurité | risques 2 et 4 | mis en place | fait le 4 novembre 2026 (relue ce jour-là) |
-| L'offre personnelle : une case à part, facultative, jamais cochée d'avance ; un seul e-mail, sans rien des réponses ; jamais au point après un signal de sécurité, la case n'y est même pas montrée | risques 2 et 3 | mis en place | fait le 30 novembre 2026 (relue ce jour-là) |
+| L'offre personnelle : une case à part, facultative, jamais cochée d'avance ; un seul e-mail, sans rien des réponses ; jamais au point après un signal de sécurité, la case n'y est même pas montrée. Depuis le 4 décembre 2026, plus de case : l'offre s'ouvre sur la page au retour, sans e-mail, et jamais au point après un signal de sécurité | risques 2 et 3 | mis en place | fait le 30 novembre 2026, revu le 4 décembre 2026 |
 
 ## 5. Validation
 

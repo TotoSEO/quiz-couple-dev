@@ -399,29 +399,6 @@
   function champEmailFin(valeur, autre, aide) {
     return champEmailMoi(valeur, aide || x('creation.emailAide', { autre: autre || tr('creation.autreDefaut', '') }));
   }
-  // La case de l'offre (30 novembre 2026), sous l'adresse à la fin de ses
-  // propres questions : jamais cochée d'avance, elle ne promet aucune
-  // réduction (on ne doit pas attendre une offre pour payer), et l'accord
-  // vaut pour les seules offres de Quiz Couple sur ce rapport. `texte` déjà
-  // échappé. Cochée, un e-mail peut proposer une réduction quelques heures
-  // après que le rapport est prêt, s'il n'est pas payé (serveur.mjs, offrir).
-  function caseOffres(id, coche, texte) {
-    return '<label class="bilan-case bilan-case--offres"><input type="checkbox" id="' + id + '"' + (coche ? ' checked' : '') + '> <span>' + texte + '</span></label>';
-  }
-  // Pas de case quand aucune offre ne pourrait partir : rapport déjà payé
-  // (l'autre a réglé pendant qu'on répondait), ou point dont les réponses de
-  // sécurité parlent de peur ou de violence, ou que la personne a préféré
-  // taire (le serveur pose alors rappels_off et n'envoie plus rien de non
-  // demandé ; même règle que lui, C.analyserPoint). Dans le doute, pas de
-  // case.
-  function offresPossibles(session) {
-    if (!session || session.paye) return false;
-    if (session.formule !== 'point') return true;
-    try {
-      var sec = C.analyserPoint(session.reponses || {}).securite;
-      return !!sec && sec.niveau === 'aucune' && !(sec.refus > 0);
-    } catch (e) { return false; }
-  }
   // Un domaine mal tapé (gmial.com) : la page propose le bon, comme la porte
   // des résultats (capture.js). L'adresse sert au lien du rapport et aux
   // e-mails qui suivent : une faute la perdrait.
@@ -1957,9 +1934,7 @@
       '<h2 class="bilan-titre">' + x('fin.paireTitre') + '</h2>' +
       '<p class="bilan-texte bilan-centre">' + x('fin.paireTexte') + '</p>' +
       champ('bilan-email', x('fin.paireEmail', { nom: a.moi.prenom }), ea, true) +
-      (offresPossibles(a) ? caseOffres('bilan-offres', !!a.moi.offres, x('fin.paireOffres', { nom: a.moi.prenom })) : '') +
       champ('bilan-email-b', x('fin.paireEmailFacultatif', { nom: b.moi.prenom }), eb, false) +
-      (offresPossibles(b) ? caseOffres('bilan-offres-b', !!(eb && b.moi.offres), x('fin.paireOffres', { nom: b.moi.prenom })) : '') +
       '<p class="bilan-note">' + x('fin.paireAide') + ' ' + x('fin.paireAideAutre', v) + '</p>' +
       '<p class="bilan-alerte" id="bilan-erreur" hidden></p>' +
       '<div class="bilan-actions">' + bouton('valider', x('fin.bouton')) + '</div>' +
@@ -1988,23 +1963,16 @@
         // Sans adresse pour l'autre, le rapport part à la même : sans le
         // rappel, qui partirait deux fois à la même boîte.
         var meme = !vb || vb.toLowerCase() === va.toLowerCase();
-        // La case de chacun vaut pour son adresse : sans adresse à lui, celle
-        // de l'autre ne lui sert que pour le lien du rapport.
-        var caseA = document.getElementById('bilan-offres'), caseB = document.getElementById('bilan-offres-b');
-        var offresA = !!(caseA && caseA.checked);
-        var offresB = !meme && !!(caseB && caseB.checked);
         btn.disabled = true;
-        appel('email', { id: paire.id, jeton: a.jeton, email: va, rappel: true, reprise: false, offres: offresA }).then(function (r1) {
+        appel('email', { id: paire.id, jeton: a.jeton, email: va, rappel: true, reprise: false }).then(function (r1) {
           if (r1.statut !== 200) { btn.disabled = false; return erreur(r1.json.erreur === 'email' ? 'creation.emailFaux' : 'erreurs.serveur'); }
           a.moi.email = r1.json.email || va;
           a.moi.rappel = true;
-          a.moi.offres = offresA;
-          return appel('email', { id: paire.id, jeton: b.jeton, email: meme ? va : vb, rappel: !meme, reprise: false, offres: offresB }).then(function (r2) {
+          return appel('email', { id: paire.id, jeton: b.jeton, email: meme ? va : vb, rappel: !meme, reprise: false }).then(function (r2) {
             btn.disabled = false;
             if (r2.statut !== 200) return erreur(r2.json.erreur === 'email' ? 'creation.emailFaux' : 'erreurs.serveur', champB);
             b.moi.email = r2.json.email || (meme ? va : vb);
             b.moi.rappel = !meme;
-            b.moi.offres = offresB;
             if (P === paire) finPaire();
           });
         }).catch(function () { btn.disabled = false; erreur('erreurs.reseau'); });
@@ -2786,7 +2754,6 @@
       '<h2 class="bilan-titre">' + x('fin.titre') + '</h2>' +
       '<p class="bilan-texte">' + x('fin.texte', { autre: session.autre.prenom }) + '</p>' +
       champEmailFin(session.moi.email || '', session.autre.prenom, unTel ? x('fin.aideTel') : '') +
-      (offresPossibles(session) ? caseOffres('bilan-offres', !!session.moi.offres, x('fin.offres')) : '') +
       '<p class="bilan-alerte" id="bilan-erreur" hidden></p>' +
       '<div class="bilan-actions">' + bouton('valider', x('fin.bouton')) + '</div>' +
       '<div class="bilan-q-bas">' + bouton('precedente', '← ' + x('fin.revenir'), 'btn-link') + '</div>', 'bilan-fin-email'));
@@ -2808,17 +2775,16 @@
         if (!email) return erreur('creation.emailManque');
         if (!emailValide(email)) return erreur('creation.emailFaux');
         b.disabled = true;
-        var caseO = document.getElementById('bilan-offres');
-        var offres = !!(caseO && caseO.checked);
         // La phrase sous le champ annonce le « prêt », le rappel et, à deux,
-        // un mot si l'autre tarde à finir (`reprise`, 24 octobre 2026) ; la
-        // case de l'offre part telle quelle (30 novembre 2026).
-        appel('email', { id: session.id, jeton: session.jeton, email: email, rappel: true, reprise: session.mode !== 'solo' && !unTel, offres: offres }).then(function (r) {
+        // un mot si l'autre tarde à finir (`reprise`, 24 octobre 2026). La
+        // case des offres par e-mail (du 30 novembre au 4 décembre 2026)
+        // n'est plus proposée : sans `offres`, le serveur garde un accord
+        // déjà donné.
+        appel('email', { id: session.id, jeton: session.jeton, email: email, rappel: true, reprise: session.mode !== 'solo' && !unTel }).then(function (r) {
           b.disabled = false;
           if (r.statut !== 200) return erreur(r.json.erreur === 'email' ? 'creation.emailFaux' : 'erreurs.serveur');
           session.moi.email = r.json.email || email;
           session.moi.rappel = true;
-          session.moi.offres = offres;
           terminer();
         }).catch(function () { b.disabled = false; erreur('erreurs.reseau'); });
       },
@@ -3138,9 +3104,12 @@
     if (r && r.offre) {
       finOffre = Date.now() + r.restant * 1000;
       // L'offre se voit dès l'arrivée, sous le titre de l'écran « prêt » :
-      // l'e-mail l'a promise.
+      // depuis le 4 décembre 2026, aucun e-mail ne l'annonce, elle s'ouvre
+      // quand on revient sur le rapport (serveur.mjs, ouvrirOffre) ; la
+      // phrase dit pourquoi elle est là.
       if (pret) {
-        var haut = '<p class="bilan-offre-haut">' + pastilleOffre(r) + '</p>';
+        var haut = '<p class="bilan-offre-retour">' + x('paywall.offre.retour') + '</p>' +
+          '<p class="bilan-offre-haut">' + pastilleOffre(r) + '</p>';
         var finTitre = tete.indexOf('</h2>');
         tete = finTitre >= 0 ? tete.slice(0, finTitre + 5) + haut + tete.slice(finTitre + 5) : haut + tete;
       }
@@ -3372,9 +3341,9 @@
   // (offre_perso_vue) et tient la pastille à l'heure ; à la fin de l'offre,
   // il se redessine avec le prix habituel (le serveur ne donne plus l'offre).
   // Jamais sous les doigts de quelqu'un qui écrit : on attend le passage
-  // suivant.
+  // suivant. Sans offre à l'écran, voir surveillerRetour.
   function suivreOffre(entree) {
-    if (!regionOffre || !regionOffre.offre) return;
+    if (!regionOffre || !regionOffre.offre) return surveillerRetour(entree);
     compterVue('offre_perso_vue', { mode: MODE, id: entree.id, formule: FORMULE });
     var maj = function () {
       if (!racine.querySelector('[data-offre-reste]')) return;
@@ -3390,6 +3359,29 @@
     };
     minuteur = setInterval(maj, 20000);
     verifAttente = maj;
+  }
+
+  // Sans offre à l'écran (4 décembre 2026) : un onglet resté ouvert sur
+  // l'écran « prêt », où l'on revient une demi-heure plus tard ou plus, est
+  // un retour. La page redemande l'écran au serveur, qui ouvre l'offre si le
+  // rapport est prêt depuis six heures (serveur.mjs, ouvrirOffre), et ne le
+  // redessine que si l'offre s'est ouverte, ou si le rapport a été payé
+  // entre-temps (par l'autre, à deux). Au plus une demande par demi-heure ;
+  // jamais sous les doigts de quelqu'un qui écrit.
+  var RETOUR_ONGLET_MS = 30 * 60e3;
+  function surveillerRetour(entree) {
+    var vu = Date.now();
+    verifAttente = function () {
+      if (Date.now() - vu < RETOUR_ONGLET_MS) return;
+      vu = Date.now();
+      appel('resultat', { id: entree.id, jeton: entree.jeton }).then(function (r) {
+        if (!racine.querySelector('#bilan-achat')) return;
+        var actif = document.activeElement;
+        if (actif && racine.contains(actif) && /INPUT|TEXTAREA/.test(actif.tagName) && actif.type !== 'checkbox') return;
+        if (r.statut === 200) return ouvrirResultat(entree);
+        if (r.statut === 402 && r.json.deuxFinis && r.json.offre && !r.json.paye) aDebloquer(entree, r.json);
+      }).catch(function () {});
+    };
   }
 
   // ── Le point : l'écran « votre point est prêt » ─────────────────────────

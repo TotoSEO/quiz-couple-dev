@@ -184,9 +184,7 @@
       "paireEmail": "L'e-mail di {{nom}}",
       "paireEmailFacultatif": "L'e-mail di {{nom}} (facoltativa)",
       "paireAide": "Il link al report in PDF sarà inviato a questi indirizzi. Servono anche a ritrovare la valutazione se chiudete la pagina.",
-      "paireAideAutre": "Senza indirizzo per {{autre}}, il link arriva solo a quello di {{moi}}.",
-      "offres": "Accetto di ricevere via e-mail offerte di Quiz Couple su questo report.",
-      "paireOffres": "{{nom}} accetta di ricevere via e-mail offerte di Quiz Couple su questo report."
+      "paireAideAutre": "Senza indirizzo per {{autre}}, il link arriva solo a quello di {{moi}}."
     },
     "pause": {
       "titre": "È salvato",
@@ -298,6 +296,7 @@
       },
       "offre": {
         "badge": "-{{pourcent}}% · ancora {{temps}}",
+        "retour": "Che bello rivederti! Ecco un'offerta solo per te.",
         "temps": "{{h}} h {{m}} min",
         "tempsH": "{{h}} h",
         "tempsMin": "{{m}} min",
