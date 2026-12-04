@@ -204,6 +204,13 @@
       '<p class="dn-verdict-texte">' + echapper(remplir(tr('paliers.' + p + '.texte', ''), vars)) + '</p>' +
       '</div>';
 
+    // La carte du thème astral de couple (js/astro-carte.js), juste sous le
+    // verdict et avant l'avis et les cartes « À faire ensuite » (4 décembre
+    // 2026), comme sur la date de naissance : seulement si les deux personnes
+    // ont 18 ans ou plus. Elle montre les signes du zodiaque que donnent les
+    // deux dates, qui passent toutes remplies à la page du thème astral.
+    if (window.QCAstroCarte) html += window.QCAstroCarte.html({ source: 'chinois', a: { d: x.d1 }, b: { d: x.d2 } });
+
     // Les deux cartes : date, animal, élément, polarité.
     html += '<div class="dn-fiches">';
     [['1', x.d1, x.c1], ['2', x.d2, x.c2]].forEach(function (f) {
@@ -217,13 +224,6 @@
         '</dl></div>';
     });
     html += '</div>';
-
-    // La carte du thème astral de couple (en français seulement,
-    // js/astro-carte.js), juste sous les deux fiches : seulement si les deux
-    // personnes ont 18 ans ou plus. Elle montre les signes du zodiaque que
-    // donnent les deux dates, qui passent toutes remplies à la page du thème
-    // astral.
-    if (window.QCAstroCarte) html += window.QCAstroCarte.html({ source: 'chinois', a: { d: x.d1 }, b: { d: x.d2 } });
 
     // Ce que dit la roue : la relation traditionnelle, puis la paire elle-même.
     html += '<section class="dn-bloc">' +
@@ -262,8 +262,8 @@
     // posés après tout le résultat ce jour-là, ils arrivaient plusieurs écrans
     // plus bas sur un téléphone, et sur la page anglaise la part des résultats
     // suivis d'une sortie était passée de 11 % à 24 %. La carte du thème
-    // astral reste sous les deux fiches.
-    var verdictPose = sortie.querySelector('.dn-verdict');
+    // astral, quand elle s'affiche, passe avant eux (4 décembre 2026).
+    var verdictPose = sortie.querySelector('.at-carte') || sortie.querySelector('.dn-verdict');
     if (finDuResultat && verdictPose) verdictPose.parentNode.insertBefore(finDuResultat, verdictPose.nextSibling);
     if (window.QCAstroCarte) window.QCAstroCarte.suivi();
     sortie.classList.remove('hidden');

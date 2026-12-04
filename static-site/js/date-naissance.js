@@ -310,6 +310,18 @@
       '<p class="dn-verdict-texte">' + echapper(tr('paliers.' + p + '.texte', '')) + '</p>' +
       '</div>';
 
+    // La carte du thème astral de couple (js/astro-carte.js), juste sous le
+    // verdict et avant l'avis et les cartes « À faire ensuite » (4 décembre
+    // 2026) : seulement si les deux personnes ont 18 ans ou plus. Ses deux
+    // dates passent toutes remplies à la page du thème astral. Du 29 novembre
+    // au 4 décembre, elle venait sous l'avis, les cartes, les deux fiches et
+    // les trois notes, et ne recevait plus qu'une trentaine de clics par jour,
+    // contre une centaine du 26 au 29 novembre, où elle suivait les notes
+    // (relevé « Évaluation de couple · chiffres de l'admin », le thème astral
+    // jour par jour) : c'est elle qui amène la plupart des thèmes astraux
+    // vendus.
+    if (window.QCAstroCarte) html += window.QCAstroCarte.html({ source: 'date', a: { signe: r.s1, d: r.d1 }, b: { signe: r.s2, d: r.d2 } });
+
     // Les deux cartes d'identité
     html += '<div class="dn-fiches">';
     [['1', r.s1, r.v1, r.c1, r.d1], ['2', r.s2, r.v2, r.c2, r.d2]].forEach(function (x) {
@@ -336,12 +348,6 @@
     html += barre(r.noteAstro, tr('resultat.axeAstro', ''), remplir(tr('resultat.axeAstroValeur', ''), vars));
     html += barre(r.chinois.note, tr('resultat.axeChinois', ''), remplir(tr('resultat.axeChinoisValeur', ''), vars));
     html += '</div>';
-
-    // La carte du thème astral de couple (en français seulement,
-    // js/astro-carte.js), juste sous les trois notes : seulement si les deux
-    // personnes ont 18 ans ou plus. Ses deux dates passent toutes remplies à
-    // la page du thème astral.
-    if (window.QCAstroCarte) html += window.QCAstroCarte.html({ source: 'date', a: { signe: r.s1, d: r.d1 }, b: { signe: r.s2, d: r.d2 } });
 
     // Chemin de vie
     html += '<section class="dn-bloc">' +
@@ -384,8 +390,8 @@
     // d'un autre test était passée de 32 % à 16 % en français, de 24 % à
     // 12 % en italien, de 29 % à 8 % en allemand, et 10 % en français les
     // 27 et 28 novembre (relevé « Trafic · pages par visite »). La carte du
-    // thème astral reste sous les trois notes.
-    var verdictPose = sortie.querySelector('.dn-verdict');
+    // thème astral, quand elle s'affiche, passe avant eux (4 décembre 2026).
+    var verdictPose = sortie.querySelector('.at-carte') || sortie.querySelector('.dn-verdict');
     if (finDuResultat && verdictPose) verdictPose.parentNode.insertBefore(finDuResultat, verdictPose.nextSibling);
     if (window.QCAstroCarte) window.QCAstroCarte.suivi();
     sortie.classList.remove('hidden');
