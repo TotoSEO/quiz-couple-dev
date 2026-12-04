@@ -1,25 +1,25 @@
 {
   "hero": {
+    "description": "Deux tests de 20 questions : le premier mesure votre jalousie, le second celle de votre partenaire. Chaque réponse compte selon sa gravité, et le résultat s'affiche en pourcentage.",
     "title": "Test de jalousie dans le couple : suis-je jaloux(se) ?",
-    "description": "Deux tests pour mesurer la jalousie : la vôtre et celle de votre partenaire. Résultats nuancés.",
     "titleHighlight": "jaloux(se)",
     "badge": "Test Jalousie • Gratuit • 5 min"
   },
   "section1": {
-    "title": "Pourquoi ressent-on de la jalousie dans un couple ?",
-    "p1": "La jalousie n'apparaît pas par hasard. Elle s'installe là où on a quelque chose à perdre, et dans beaucoup de cas, elle dit d'abord qu'on tient à l'autre. Mais ce n'est pas la seule explication.",
-    "p2": "La plupart du temps, la jalousie dans un couple vient de deux choses. La première, c'est la peur d'être abandonné, souvent liée à une histoire passée : une relation qui s'est mal terminée, une trahison, parfois quelque chose de bien plus ancien que la relation actuelle. La deuxième, c'est le manque de confiance en soi, et pas en l'autre. « Pourquoi il ou elle resterait avec moi si quelqu'un de mieux se présente ? » Cette question, qu'on ne se pose pas toujours consciemment, explique beaucoup de réactions qu'on met à tort sur le dos de l'autre.",
-    "p3": "Il y a aussi un troisième facteur dont on parle moins : <a href=\"/test-style-attachement-couple/\">le style d'attachement</a>. Les personnes qui ont un attachement dit anxieux sont plus sensibles aux signes de distance, et elles prennent plus facilement une situation neutre pour une menace. C'est une façon de fonctionner qui s'est mise en place tôt, et on peut la faire évoluer.",
     "plus": [
       {
         "titre": "Jalousie multidimensionnelle : les trois formes de la jalousie",
-        "texte": "<p>Les chercheurs qui étudient la jalousie la découpent souvent en trois. L'échelle la plus connue, publiée par Pfeiffer et Wong en 1989, s'appelle d'ailleurs l'échelle de jalousie multidimensionnelle. Elle sépare la jalousie dans la tête (les soupçons, les scénarios qu'on se fait), la jalousie qu'on ressent (le pincement quand l'autre parle de quelqu'un) et la jalousie qui passe aux actes (<a href=\"/blog/lire-les-messages-de-son-partenaire/\">fouiller le téléphone</a>, vérifier où il ou elle est).</p><p>Nos deux tests ne reprennent pas cette échelle telle quelle, mais leurs questions touchent aux trois. Si votre score monte, regardez combien de vos réponses parlent de choses que vous faites, et pas seulement de ce que vous ressentez.</p>"
+        "texte": "<p>Les chercheurs qui étudient la jalousie la découpent souvent en trois. L'échelle la plus connue, l'échelle de jalousie multidimensionnelle, a été publiée par Pfeiffer et Wong en 1989. Elle compte 24 affirmations, huit par forme de jalousie, que l'on note de 1 à 7 :</p><ul><li><strong>La jalousie cognitive :</strong> la fréquence à laquelle on soupçonne l'autre de s'intéresser à quelqu'un, ou quelqu'un de s'intéresser à lui, et à laquelle on s'en inquiète.</li><li><strong>La jalousie émotionnelle :</strong> à quel point on est contrarié quand une situation rend jaloux, par exemple quand un inconnu drague son partenaire.</li><li><strong>La jalousie comportementale :</strong> la fréquence à laquelle on passe aux actes, en posant des questions, en <a href=\"/blog/lire-les-messages-de-son-partenaire/\">fouillant le téléphone</a> ou en vérifiant où il ou elle est.</li></ul><p>Nos deux tests ne reprennent pas cette échelle telle quelle, mais leurs questions touchent aux trois. Si votre score monte, regardez combien de vos réponses parlent de choses que vous faites, et pas seulement de ce que vous ressentez.</p>"
       },
       {
         "titre": "Et la jalousie en amitié ?",
         "texte": "<p>Ces tests sont écrits pour un couple, mais la jalousie entre amis existe aussi, et elle se reconnaît à peu près aux mêmes signes : en vouloir à un ami quand il passe du temps avec quelqu'un d'autre, se sentir remplacé par un nouveau venu dans la bande, vérifier qui il a vu. Et quand cette amitié prend une place qui vous inquiète, c'est peut-être <a href=\"/blog/dependance-affective-amitie/\">une amitié où l'on dépend trop de l'autre</a>.</p>"
       }
-    ]
+    ],
+    "title": "Pourquoi ressent-on de la jalousie dans un couple ?",
+    "p1": "La jalousie n'apparaît pas par hasard. Elle s'installe là où on a quelque chose à perdre, et dans beaucoup de cas, elle dit d'abord qu'on tient à l'autre. Mais ce n'est pas la seule explication.",
+    "p2": "La plupart du temps, la jalousie dans un couple vient de deux choses. La première, c'est la peur d'être abandonné, souvent liée à une histoire passée : une relation qui s'est mal terminée, une trahison, parfois quelque chose de bien plus ancien que la relation actuelle. La deuxième, c'est le manque de confiance en soi, et pas en l'autre. « Pourquoi il ou elle resterait avec moi si quelqu'un de mieux se présente ? » Cette question, qu'on ne se pose pas toujours consciemment, explique beaucoup de réactions qu'on met à tort sur le dos de l'autre.",
+    "p3": "Il y a aussi un troisième facteur dont on parle moins : <a href=\"/test-style-attachement-couple/\">le style d'attachement</a>. Les personnes qui ont un attachement dit anxieux sont plus sensibles aux signes de distance, et elles prennent plus facilement une situation neutre pour une menace. C'est une façon de fonctionner qui s'est mise en place tôt, et on peut la faire évoluer."
   },
   "section2": {
     "title": "La jalousie dans un couple, est-ce grave ?",
@@ -86,10 +86,10 @@
     "do3Text": "Renforcer l'estime de soi, développer des activités personnelles, maintenir un cercle social en dehors du couple. La sécurité intérieure est le meilleur antidote à la jalousie, et c'est aussi ce qui sépare l'attachement de la <a href=\"/test-dependance-affective/\">dépendance affective</a>."
   },
   "section7": {
+    "p3": "Si la jalousie, la vôtre ou celle de votre partenaire, prend trop de place, parlez-en d'abord à deux, à un moment calme. Si elle revient malgré vos efforts, un psychologue ou un thérapeute de couple aide à comprendre d'où elle vient.",
     "title": "Ce qu'il faut retenir",
     "p1": "La jalousie dans une relation, c'est rarement tout noir ou tout blanc. Il y a celle qui rassure, parce qu'elle montre qu'on tient à l'autre, et celle qui pousse à surveiller et qui finit par abîmer le couple.",
-    "p2": "Ces deux tests sont un point de départ pour réfléchir, seul ou à deux. Les résultats ne sont pas des diagnostics.",
-    "p3": "Si vous sentez que la jalousie, la vôtre ou celle de votre partenaire, prend trop de place, c'est une information précieuse. N'hésitez pas à en parler."
+    "p2": "Ces deux tests sont un point de départ pour réfléchir, seul ou à deux. Les résultats ne sont pas des diagnostics."
   },
   "jsonLd": {
     "faq1Q": "Comment savoir si je suis jaloux(se) dans mon couple ?",
@@ -99,5 +99,21 @@
     "faq3Q": "Que faire si mon/ma partenaire est trop jaloux(se) ?",
     "faq3A": "En parler directement en dehors d'un contexte de conflit, exprimer l'impact réel sur vous, et poser des limites claires. Si les comportements persistent ou s'intensifient, consulter un professionnel peut être nécessaire.",
     "about": "jalousie dans le couple"
-  }
+  },
+  "questions": [
+    {
+      "titre": "Les questions du test de jalousie",
+      "texte": "<p>Le premier test vous met dans vingt situations de tous les jours, et vous dites ce que vous ressentez. Le second pose vingt questions sur la façon dont votre partenaire réagit. Voici une partie des deux séries, telles qu'elles s'affichent dans les tests.</p>",
+      "sous": [
+        {
+          "titre": "Seriez-vous jaloux(se) si... ? Les situations du premier test",
+          "texte": "<ul><li>Votre partenaire rentre plus tard que prévu sans vous avoir prévenu(e).</li><li>Votre partenaire rit aux éclats au téléphone dans une autre pièce.</li><li>Votre partenaire passe une soirée avec ses ami(e)s sans vous.</li><li>Vous voyez une photo de votre partenaire avec un(e) ex sur ses réseaux, postée avant vous.</li><li>Votre partenaire prend du temps à répondre à vos messages.</li><li>Vous passez devant le téléphone déverrouillé de votre partenaire.</li><li>Vous imaginez votre partenaire rencontrer quelqu'un d'attirant lors d'un voyage professionnel.</li><li>Votre partenaire vous dit qu'il/elle a gardé contact avec un(e) ex.</li><li>Un(e) inconnu(e) drague ouvertement votre partenaire devant vous.</li></ul>"
+        },
+        {
+          "titre": "Les questions du test sur votre partenaire",
+          "texte": "<ul><li>Votre partenaire vous a-t-il/elle déjà suivi(e) ou vérifié votre localisation ?</li><li>Votre partenaire fait-il/elle des remarques sur votre façon de vous habiller ou de vous maquiller ?</li><li>Votre partenaire parle-t-il/elle souvent de ses ex avec méfiance ou possessivité ?</li><li>Votre partenaire vous a-t-il/elle déjà demandé de ne plus voir certaines personnes ?</li><li>Votre partenaire vous fait-il/elle confiance lorsque vous lui dites où vous avez été ?</li></ul><p>Un seul « oui » ne dit pas grand-chose. Plusieurs « oui » qui parlent de contrôle, comme la localisation vérifiée ou des amis qu'il faudrait ne plus voir, en disent beaucoup plus.</p>"
+        }
+      ]
+    }
+  ]
 }

@@ -1,36 +1,36 @@
 {
   "hero": {
+    "description": "Twee tests van 20 vragen: de eerste meet je eigen jaloezie, de tweede die van je partner. Elk antwoord telt mee naar hoe ernstig het is, en de uitslag krijg je als percentage.",
     "title": "Ben ik te jaloers? De jaloezie test voor jou en je partner",
-    "description": "Twee tests om jaloezie te meten: die van jezelf en die van je partner. Met een genuanceerde uitslag.",
     "titleHighlight": "te jaloers",
     "badge": "Jaloezie test • Gratis • 5 min"
   },
   "section1": {
-    "title": "Waar komt jaloezie in een relatie vandaan?",
-    "p1": "Jaloezie komt niet uit het niets. Ze steekt de kop op waar je iets te verliezen hebt, en vaak zegt ze vooral dat je om de ander geeft. Maar dat is niet de enige verklaring.",
-    "p2": "Meestal komt jaloezie in een relatie door twee dingen. Het eerste is de angst om verlaten te worden, vaak door iets uit je verleden: een relatie die slecht afliep, verraad, soms iets wat veel ouder is dan je huidige relatie. Het tweede is een gebrek aan zelfvertrouwen, en dus niet aan vertrouwen in de ander. “Waarom zou hij of zij bij mij blijven als er iemand beters langskomt?” Die vraag, die je jezelf niet altijd bewust stelt, verklaart veel reacties die we ten onrechte de ander kwalijk nemen.",
-    "p3": "Er is ook een derde factor waar minder over gepraat wordt: <a href=\"/nl/hechtingsstijl-test/\">je hechtingsstijl</a>. Mensen met een zogenoemde angstige hechting zijn gevoeliger voor tekenen van afstand, en zien een neutrale situatie sneller als een bedreiging. Die manier van reageren is al vroeg ontstaan, en je kunt haar veranderen.",
     "plus": [
       {
         "titre": "Multidimensionale jaloezie: de drie vormen van jaloezie",
-        "texte": "<p>Onderzoekers die jaloezie bestuderen, verdelen die vaak in drie soorten. De bekendste schaal, in 1989 gepubliceerd door Pfeiffer en Wong, heet zelfs de Multidimensionale Jaloezieschaal. Die scheidt jaloezie in je hoofd (vermoedens, de scenario's die je bedenkt), de jaloezie die je voelt (de steek als de ander over iemand vertelt) en jaloezie die in daden overgaat (de telefoon doorzoeken, nagaan waar hij of zij is).</p><p>Onze twee tests nemen die schaal niet letterlijk over, maar hun vragen raken alle drie. Stijgt je score, kijk dan hoeveel van je antwoorden gaan over dingen die je doet, en niet alleen over wat je voelt.</p>"
+        "texte": "<p>Onderzoekers die jaloezie bestuderen, verdelen die vaak in drie soorten. De bekendste schaal, de Multidimensionale Jaloezieschaal, is in 1989 gepubliceerd door Pfeiffer en Wong. Die bestaat uit 24 uitspraken, acht per vorm van jaloezie, die je een cijfer van 1 tot 7 geeft:</p><ul><li><strong>Cognitieve jaloezie:</strong> hoe vaak je vermoedt dat je partner interesse heeft in iemand anders, of iemand anders in je partner, en je daar zorgen over maakt.</li><li><strong>Emotionele jaloezie:</strong> hoe erg je je ergert aan een situatie die jaloers maakt, zoals iemand die waar jij bij bent met je partner flirt.</li><li><strong>Gedragsmatige jaloezie:</strong> hoe vaak je in actie komt, door vragen te stellen, de telefoon te doorzoeken of na te gaan waar hij of zij is.</li></ul><p>Onze twee tests nemen die schaal niet letterlijk over, maar hun vragen raken alle drie. Stijgt je score, kijk dan hoeveel van je antwoorden gaan over dingen die je doet, en niet alleen over wat je voelt.</p>"
       },
       {
         "titre": "En jaloezie in een vriendschap?",
         "texte": "<p>Deze tests zijn geschreven voor een stel, maar jaloezie tussen vrienden bestaat ook, en die herken je aan ongeveer dezelfde signalen: een vriend iets kwalijk nemen als hij tijd doorbrengt met iemand anders, je vervangen voelen door een nieuwkomer in de groep, nagaan wie hij gezien heeft. En als die vriendschap een plek inneemt die je zorgen baart, is het misschien een vriendschap waarin je <a href=\"/nl/blog/emotionele-afhankelijkheid-in-vriendschap/\">te veel van de ander afhangt</a>.</p>"
       }
-    ]
+    ],
+    "title": "Waar komt jaloezie in een relatie vandaan?",
+    "p1": "Jaloezie komt niet uit het niets. Ze steekt de kop op waar je iets te verliezen hebt, en vaak zegt ze vooral dat je om de ander geeft. Maar dat is niet de enige verklaring.",
+    "p2": "Meestal komt jaloezie in een relatie door twee dingen. Het eerste is de angst om verlaten te worden, vaak door iets uit je verleden: een relatie die slecht afliep, verraad, soms iets wat veel ouder is dan je huidige relatie. Het tweede is een gebrek aan zelfvertrouwen, en dus niet aan vertrouwen in de ander. “Waarom zou hij of zij bij mij blijven als er iemand beters langskomt?” Die vraag, die je jezelf niet altijd bewust stelt, verklaart veel reacties die we ten onrechte de ander kwalijk nemen.",
+    "p3": "Er is ook een derde factor waar minder over gepraat wordt: <a href=\"/nl/hechtingsstijl-test/\">je hechtingsstijl</a>. Mensen met een zogenoemde angstige hechting zijn gevoeliger voor tekenen van afstand, en zien een neutrale situatie sneller als een bedreiging. Die manier van reageren is al vroeg ontstaan, en je kunt haar veranderen."
   },
   "section2": {
+    "quote": "Dan ga je van een normale emotie naar controle, en die tast <a href=\"/nl/vertrouwen-relatie-test/\">het vertrouwen</a> aan, en de ruimte die ieder van jullie nodig heeft. Uiteindelijk lijdt degene die jaloers is net zo veel als degene die zich bekeken voelt.",
     "title": "Is jaloezie in een relatie een probleem?",
     "p1": "Het korte antwoord: dat hangt af van hoe sterk ze is en van het gedrag dat eruit voortkomt.",
     "p2": "Een lichte jaloezie, zoals een steekje als iemand met je partner flirt of als hij of zij <a href=\"/nl/is-hij-over-zijn-ex-heen/\">over zijn of haar ex praat</a>, of een beetje ongerustheid als je partner laat thuiskomt zonder iets te laten weten, is op zich geen probleem. Ze blijft binnen de grenzen van wat menselijk is, en houdt tot op zekere hoogte zelfs de aandacht voor elkaar levend.",
     "healthy": "<strong class=\"text-foreground\">Jaloezie blijft gezond</strong> zolang ze niet leidt tot controleren of in de gaten houden. Het is een emotie die zegt dat je om je partner geeft.",
-    "toxic": "<strong class=\"text-foreground\">Jaloezie wordt een probleem</strong> als ze je gedrag gaat bepalen: de telefoon nakijken, bijhouden waar de ander is, hem of haar steeds uithoren, het sociale leven van de ander inperken.",
-    "quote": "Dan ga je van een normale emotie naar controle, en die tast <a href=\"/nl/vertrouwen-relatie-test/\">het vertrouwen</a> en de ruimte van jullie allebei aan. Uiteindelijk lijdt degene die jaloers is net zo veel als degene die zich bekeken voelt."
+    "toxic": "<strong class=\"text-foreground\">Jaloezie wordt een probleem</strong> als ze je gedrag gaat bepalen: de telefoon nakijken, bijhouden waar de ander is, hem of haar steeds uithoren, het sociale leven van de ander inperken."
   },
   "section3": {
-    "title": "Hoe lees je je score?",
+    "title": "Hoe jaloers ben je? Zo lees je je score",
     "intro": "Elke vraag weegt mee naar hoe ernstig ze is, en elk antwoord krijgt punten naar zijn plaats in de rij. De twee tests hebben niet hetzelfde totaal, dus de tabel hieronder staat in procenten, net als de score die je aan het eind ziet.",
     "headerScore": "Score",
     "headerLevel": "Mate van jaloezie",
@@ -86,10 +86,10 @@
     "do3Text": "Je eigenwaarde versterken, dingen voor jezelf doen, een vriendenkring buiten de relatie houden. Innerlijke rust is het beste tegengif tegen jaloezie, en het is ook wat gehechtheid scheidt van <a href=\"/nl/emotionele-afhankelijkheid-test/\">emotionele afhankelijkheid</a>."
   },
   "section7": {
+    "p3": "Neemt jaloezie, die van jou of die van je partner, te veel ruimte in, praat er dan eerst samen over, op een rustig moment. Komt ze ondanks jullie moeite steeds terug, dan helpt een psycholoog of relatietherapeut om te begrijpen waar ze vandaan komt.",
     "title": "Om te onthouden",
     "p1": "Jaloezie in een relatie is zelden helemaal zwart of helemaal wit. Je hebt de jaloezie die geruststelt, omdat ze laat zien dat je om de ander geeft, en de jaloezie die je de ander laat controleren en die de relatie uiteindelijk beschadigt.",
-    "p2": "Deze twee tests zijn een beginpunt om over na te denken, alleen of samen. De uitslagen zijn geen diagnoses.",
-    "p3": "Merk je dat jaloezie, die van jou of die van je partner, te veel ruimte inneemt, dan is dat waardevolle informatie. Praat erover."
+    "p2": "Deze twee tests zijn een beginpunt om over na te denken, alleen of samen. De uitslagen zijn geen diagnoses."
   },
   "jsonLd": {
     "faq1Q": "Hoe weet ik of ik jaloers ben in mijn relatie?",
@@ -99,5 +99,21 @@
     "faq3Q": "Wat doe ik als mijn partner te jaloers is?",
     "faq3A": "Praat er rechtstreeks over, buiten een ruzie om, vertel wat het met je doet en trek duidelijke grenzen. Blijft het gedrag of wordt het erger, dan kan hulp van een professional nodig zijn.",
     "about": "jaloezie in een relatie"
-  }
+  },
+  "questions": [
+    {
+      "titre": "De vragen van de jaloezie test",
+      "texte": "<p>De eerste test zet je in twintig alledaagse situaties, en jij zegt wat je voelt. De tweede stelt twintig vragen over hoe je partner reageert. Hier is een deel van beide reeksen, zoals ze in de tests staan.</p>",
+      "sous": [
+        {
+          "titre": "Zou je jaloers zijn als...? De situaties van de eerste test",
+          "texte": "<ul><li>Je partner komt later thuis dan gepland, zonder iets te laten weten.</li><li>Je partner ligt in een andere kamer dubbel van het lachen aan de telefoon.</li><li>Je partner gaat een avond uit met vrienden, zonder jou.</li><li>Je ziet op de sociale media van je partner een foto met een ex, gepost voordat jullie samen waren.</li><li>Je partner doet er lang over om op je berichten te reageren.</li><li>Je loopt langs de ontgrendelde telefoon van je partner.</li><li>Je stelt je voor dat je partner op een zakenreis iemand aantrekkelijks ontmoet.</li><li>Je partner vertelt dat hij of zij contact heeft gehouden met een ex.</li><li>Iemand die je niet kent, flirt openlijk met je partner waar jij bij bent.</li></ul>"
+        },
+        {
+          "titre": "De vragen over je partner",
+          "texte": "<ul><li>Is je partner je weleens gevolgd, of heeft hij of zij je locatie gecheckt?</li><li>Maakt je partner opmerkingen over hoe je je kleedt of opmaakt?</li><li>Praat je partner vaak wantrouwig of bezitterig over zijn of haar exen?</li><li>Heeft je partner je weleens gevraagd bepaalde mensen niet meer te zien?</li><li>Vertrouwt je partner je als je vertelt waar je bent geweest?</li></ul><p>Eén keer ‘ja’ zegt niet zoveel. Meerdere keren ‘ja’ over controle, zoals een gecheckte locatie of vrienden die je niet meer zou mogen zien, zegt veel meer.</p>"
+        }
+      ]
+    }
+  ]
 }

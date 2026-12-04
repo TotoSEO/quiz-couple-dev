@@ -159,6 +159,8 @@
       </div>
       <%- include('../partials/blocs-plus', { t, ns, cles: 'section1.plus' }) %>
     </section>
+    <%# Les vraies situations et questions des deux tests (4 décembre 2026) : les recherches « preguntas de celos », « domande sulla gelosia », « would you be jealous if » arrivent déjà sur cette page. %>
+    <%- include('../partials/blocs-plus', { t, ns, cles: 'questions', niveau: 2 }) %>
     <% if (typeof pagePublicitaire !== 'undefined' && pagePublicitaire) { %><%- include('../partials/pub', { format: 2 }) %><% } %>
 
     <%- include('../partials/seo-figure', { contentImage: typeof contentImage !== 'undefined' ? contentImage : null, contentImageAlt: (typeof quizTitle !== 'undefined' ? quizTitle : (typeof rawTitle !== 'undefined' ? rawTitle : '')) }) %>

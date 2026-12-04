@@ -1,25 +1,25 @@
 {
   "hero": {
+    "description": "Dos tests de 20 preguntas: el primero mide tus celos y el segundo los de tu pareja. Cada respuesta cuenta según su gravedad, y el resultado sale en porcentaje.",
     "title": "Test de celos en pareja: ¿eres celoso/a?",
-    "description": "Dos tests para medir los celos en pareja: los tuyos y los de tu pareja. Resultados matizados.",
     "titleHighlight": "celoso/a",
     "badge": "Test Celos • Gratis • 5 min"
   },
   "section1": {
-    "title": "¿Por qué sentimos celos en pareja?",
-    "p1": "Los celos no aparecen por casualidad. Surgen donde hay algo que perder, y en muchos casos lo primero que dicen es que te importa la otra persona. Pero esa no es la única explicación.",
-    "p2": "La mayoría de las veces, los celos en la pareja vienen de dos cosas. La primera es el miedo al abandono, a menudo ligado a algo del pasado: una relación que terminó mal, una traición, a veces algo mucho más antiguo que la relación actual. La segunda es la falta de confianza en uno mismo, no en el otro. «¿Por qué se iba a quedar conmigo si aparece alguien mejor?» Esa pregunta, que no siempre nos hacemos de forma consciente, explica muchas reacciones que le achacamos por error a la otra persona.",
-    "p3": "También hay un tercer factor del que se habla menos: <a href=\"/es/test-estilo-apego/\">el estilo de apego</a>. Las personas con un apego llamado ansioso son más sensibles a las señales de distancia, y toman más fácilmente una situación neutra por una amenaza. Es una forma de funcionar que se formó pronto, y se puede cambiar.",
     "plus": [
       {
         "titre": "Celos multidimensionales: las tres formas de los celos",
-        "texte": "<p>Quienes investigan los celos suelen dividirlos en tres. La escala más conocida, publicada por Pfeiffer y Wong en 1989, se llama precisamente escala de celos multidimensional. Separa los celos en la cabeza (las sospechas, las películas que te montas), los celos que se sienten (la punzada cuando tu pareja habla de alguien) y los celos que pasan a los actos (mirarle el móvil, comprobar dónde está).</p><p>Nuestros dos tests no usan esa escala tal cual, pero sus preguntas tocan las tres. Si tu puntuación sube, fíjate en cuántas de tus respuestas hablan de cosas que haces, no solo de lo que sientes.</p>"
+        "texte": "<p>Quienes investigan los celos suelen dividirlos en tres. La escala más conocida, la escala de celos multidimensional, la publicaron Pfeiffer y Wong en 1989. Tiene 24 afirmaciones, ocho por cada forma de celos, que se puntúan del 1 al 7:</p><ul><li><strong>Los celos cognitivos:</strong> con qué frecuencia sospechas que tu pareja se interesa por otra persona, o que otra persona se interesa por ella, y te preocupas por ello.</li><li><strong>Los celos emocionales:</strong> cuánto te molesta una situación que da celos, como que alguien flirtee con tu pareja delante de ti.</li><li><strong>Los celos conductuales:</strong> con qué frecuencia pasas a los actos, haciendo preguntas, mirándole el móvil o comprobando dónde está.</li></ul><p>Nuestros dos tests no usan esa escala tal cual, pero sus preguntas tocan las tres. Si tu puntuación sube, fíjate en cuántas de tus respuestas hablan de cosas que haces, no solo de lo que sientes.</p>"
       },
       {
         "titre": "¿Y los celos en la amistad?",
         "texte": "<p>Estos tests están escritos para una pareja, pero los celos entre amigos también existen, y se reconocen más o menos por las mismas señales: enfadarte con un amigo cuando pasa tiempo con otra persona, sentir que te ha sustituido alguien nuevo del grupo, comprobar a quién ha visto. Y si esa amistad ocupa un lugar que te preocupa, quizá sea <a href=\"/es/blog/dependencia-emocional-en-la-amistad/\">una amistad en la que dependes demasiado</a> del otro.</p>"
       }
-    ]
+    ],
+    "title": "¿Por qué sentimos celos en pareja?",
+    "p1": "Los celos no aparecen por casualidad. Surgen donde hay algo que perder, y en muchos casos lo primero que dicen es que te importa la otra persona. Pero esa no es la única explicación.",
+    "p2": "La mayoría de las veces, los celos en la pareja vienen de dos cosas. La primera es el miedo al abandono, a menudo ligado a algo del pasado: una relación que terminó mal, una traición, a veces algo mucho más antiguo que la relación actual. La segunda es la falta de confianza en uno mismo, no en el otro. «¿Por qué se iba a quedar conmigo si aparece alguien mejor?» Esa pregunta, que no siempre nos hacemos de forma consciente, explica muchas reacciones que le achacamos por error a la otra persona.",
+    "p3": "También hay un tercer factor del que se habla menos: <a href=\"/es/test-estilo-apego/\">el estilo de apego</a>. Las personas con un apego llamado ansioso son más sensibles a las señales de distancia, y toman más fácilmente una situación neutra por una amenaza. Es una forma de funcionar que se formó pronto, y se puede cambiar."
   },
   "section2": {
     "title": "¿Son los celos en pareja un problema?",
@@ -30,8 +30,8 @@
     "quote": "Se pasa entonces de una emoción normal al control, que daña <a href=\"/es/test-confianza-pareja/\">la confianza</a> y el espacio de cada uno. Al final, la persona celosa sufre tanto como la que se siente vigilada."
   },
   "section3": {
-    "title": "¿Cómo interpretar tu puntuación?",
-    "intro": "Cada pregunta lleva un peso según su gravedad, y cada respuesta un valor según su rango. Los dos tests no tienen el mismo total, así que la tabla siguiente va en porcentaje, como la puntuación final.",
+    "title": "¿Qué tan celoso o celosa eres? Cómo leer tu puntuación",
+    "intro": "Cada pregunta lleva un peso según su gravedad, y cada respuesta un valor según su rango. Como cada test tiene su propio total, la tabla siguiente va en porcentaje, como la puntuación final.",
     "headerScore": "Puntuación",
     "headerLevel": "Nivel de celos",
     "headerAnalysis": "Interpretación",
@@ -86,10 +86,10 @@
     "do3Text": "Reforzar la autoestima, desarrollar actividades personales, mantener un círculo social fuera de la pareja. La seguridad interior es el mejor antídoto contra los celos, y es también lo que separa el apego de la <a href=\"/es/test-dependencia-emocional/\">dependencia emocional</a>."
   },
   "section7": {
+    "p3": "Si los celos, los tuyos o los de tu pareja, ocupan demasiado espacio, habladlo primero entre vosotros, en un momento tranquilo. Si vuelven a pesar de vuestros esfuerzos, un psicólogo o un terapeuta de pareja ayuda a entender de dónde vienen.",
     "title": "Lo que hay que recordar",
     "p1": "Los celos en una relación rara vez son blanco o negro. Están los que tranquilizan, porque muestran que te importa el otro, y los que empujan a vigilar y acaban dañando la pareja.",
-    "p2": "Estos dos tests son un punto de partida para reflexionar, solo o en pareja. Los resultados no son diagnósticos.",
-    "p3": "Si sientes que los celos, los tuyos o los de tu pareja, ocupan demasiado espacio, es una información valiosa. No dudes en hablarlo."
+    "p2": "Estos dos tests son un punto de partida para reflexionar, solo o en pareja. Los resultados no son diagnósticos."
   },
   "jsonLd": {
     "faq1Q": "¿Cómo saber si soy celoso/a en mi relación?",
@@ -99,5 +99,21 @@
     "faq3Q": "¿Qué hacer si mi pareja es demasiado celosa?",
     "faq3A": "Hablarlo directamente fuera de un contexto de conflicto, expresar el impacto real sobre ti y establecer límites claros. Si los comportamientos persisten, consultar a un profesional puede ser necesario.",
     "about": "celos en la pareja"
-  }
+  },
+  "questions": [
+    {
+      "titre": "Las preguntas del test de celos",
+      "texte": "<p>El primer test te pone en veinte situaciones del día a día, y dices lo que sientes. El segundo hace veinte preguntas sobre cómo reacciona tu pareja. Aquí tienes una parte de cada serie, tal como sale en los tests.</p>",
+      "sous": [
+        {
+          "titre": "¿Te pondrías celoso o celosa si...? Las situaciones del primer test",
+          "texte": "<ul><li>Tu pareja llega más tarde de lo previsto sin avisarte.</li><li>Tu pareja se ríe a carcajadas por teléfono en otra habitación.</li><li>Tu pareja pasa una tarde con sus amigos/as sin ti.</li><li>Ves una foto de tu pareja con un/a ex en sus redes, publicada antes de conocerte.</li><li>Tu pareja tarda en contestar tus mensajes.</li><li>Pasas al lado del teléfono desbloqueado de tu pareja.</li><li>Te imaginas a tu pareja conociendo a alguien atractivo/a en un viaje de trabajo.</li><li>Tu pareja te dice que sigue en contacto con un/a ex.</li><li>Un/a desconocido/a flirtea abiertamente con tu pareja delante de ti.</li></ul>"
+        },
+        {
+          "titre": "Las preguntas sobre tu pareja",
+          "texte": "<ul><li>¿Tu pareja te ha seguido alguna vez o ha comprobado tu ubicación?</li><li>¿Tu pareja hace comentarios sobre cómo te vistes o te arreglas?</li><li>¿Tu pareja habla a menudo de sus ex con desconfianza o posesividad?</li><li>¿Tu pareja te ha pedido alguna vez que dejes de ver a ciertas personas?</li><li>¿Tu pareja confía en ti cuando le dices dónde has estado?</li></ul><p>Un solo «sí» no dice gran cosa. Varios «sí» que hablan de control, como la ubicación comprobada o los amigos que tendrías que dejar de ver, dicen mucho más.</p>"
+        }
+      ]
+    }
+  ]
 }
