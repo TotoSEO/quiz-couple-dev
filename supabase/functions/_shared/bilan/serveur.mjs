@@ -179,18 +179,26 @@ export const ENVOIS_AVANT_RESERVE = 60;
 export const RELANCES_ACTIVES = false;
 export const REPRISES_ACTIVES = false;
 // L'offre personnelle (30 novembre 2026, coeur.mjs : OFFRE_POURCENT,
-// OFFRE_HEURES, OFFRE_APRES_H) : une seule par évaluation, envoyée par
-// l'action interne `relancer` (bilan/relance.mjs, workflow bilan-relance.yml,
-// lancé par la base quand une offre est due : bilan_relances_dues() de
-// 20261130120000_bilan_offre.sql), seulement aux adresses données avec la
-// case qui le permet (a_offres, b_offres), jamais après un paiement ni après
-// « ne plus recevoir » (rappels_off, posé aussi pour le point quand les
-// réponses parlent de peur ou de violence), ni pendant une réduction pour
-// tous et les trente jours qui suivent (coeur.mjs, offresEnPause). Son
-// plafond quotidien à elle, et la réserve du jour comme la reprise : le lien
-// d'un rapport payé passe d'abord. creerServeur la prend aussi en option
-// (`offres`), pour les tests.
+// OFFRE_HEURES, OFFRE_APRES_H), une seule par évaluation. Depuis le
+// 4 décembre 2026, elle s'ouvre sur la page (OFFRE_AU_RETOUR, ouvrirOffre) :
+// au premier retour sur l'écran du rapport à partir de OFFRE_APRES_H heures
+// après le rapport prêt, s'il n'est pas payé, sauf pour un point dont les
+// réponses parlent de peur ou de violence, ou que la personne a préféré
+// taire, et jamais pendant une réduction pour tous ni les trente jours qui
+// suivent (coeur.mjs, offresEnPause). Aucun e-mail ne l'annonce : la case
+// qui l'acceptait par e-mail n'est plus proposée. Les accords déjà donnés
+// par cette case (a_offres, b_offres, du 30 novembre au 4 décembre 2026)
+// reçoivent encore l'e-mail (OFFRES_ACTIVES), envoyé par l'action interne
+// `relancer` (bilan/relance.mjs, workflow bilan-relance.yml, lancé par la base
+// quand une offre est due : bilan_relances_dues() de
+// 20261130120000_bilan_offre.sql), jamais après un paiement ni après « ne
+// plus recevoir » (rappels_off, posé aussi pour le point quand les réponses
+// parlent de peur ou de violence) ; son plafond quotidien à elle, et la
+// réserve du jour comme la reprise : le lien d'un rapport payé passe
+// d'abord. creerServeur prend les deux en option (`offres`, `retour`), pour
+// les tests.
 export const OFFRES_ACTIVES = true;
+export const OFFRE_AU_RETOUR = true;
 export const OFFRES_PAR_JOUR = 30;
 // Ce que l'évaluation envoie par Resend, compté jour par jour dans
 // bilan_compteurs.
@@ -391,7 +399,7 @@ function sansCle(message) {
 }
 const PROMO_COEUR = { code: C.PROMO_CODE, stripe: C.PROMO_STRIPE, pourcent: C.PROMO_POURCENT, fin: C.PROMO_FIN };
 
-export function creerServeur({ stockage, stripe = null, stripeTest = false, courriel = null, sel = '', maintenant = () => new Date(), promo: P = PROMO_COEUR, relances: RELANCES = RELANCES_ACTIVES, reprises: REPRISES = REPRISES_ACTIVES, offres: OFFRES = OFFRES_ACTIVES }) {
+export function creerServeur({ stockage, stripe = null, stripeTest = false, courriel = null, sel = '', maintenant = () => new Date(), promo: P = PROMO_COEUR, relances: RELANCES = RELANCES_ACTIVES, reprises: REPRISES = REPRISES_ACTIVES, offres: OFFRES = OFFRES_ACTIVES, retour: RETOUR = OFFRE_AU_RETOUR }) {
 
   // Un compteur qui rate ne doit jamais faire échouer une réponse.
   async function compter(evenement, cle, montant) {
@@ -447,6 +455,52 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     const t = maintenant().getTime();
     if (!Number.isFinite(fin) || !(t < fin)) return null;
     return { fin: new Date(fin).toISOString(), restant: Math.max(1, Math.floor((fin - t) / 1000)) };
+  }
+
+  // Un point dont les réponses de sécurité ne donnent aucun signal (ni peur,
+  // ni contrôle, ni violence, ni refus de répondre) : la même règle que
+  // repondrePoint, qui coupe alors les e-mails non demandés. Dans le doute,
+  // non.
+  function pointSansSignal(ligne) {
+    try {
+      const sec = C.analyserPoint(ligne.a_reponses || {}).securite;
+      return !!sec && sec.niveau === 'aucune' && !(sec.refus > 0);
+    } catch (e) {
+      return false;
+    }
+  }
+
+  // L'offre personnelle au retour (4 décembre 2026) : quand quelqu'un revient
+  // sur l'écran du rapport (action `resultat`) au moins OFFRE_APRES_H heures
+  // après que le rapport est prêt, sans qu'il soit payé ni qu'une offre ait
+  // déjà été ouverte, l'offre s'ouvre pour OFFRE_HEURES heures, pour les deux.
+  // Réservée en base comme l'e-mail (offre_le posé seulement s'il est vide) :
+  // deux téléphones qui reviennent en même temps n'en ouvrent qu'une, et la
+  // seconde lecture rend celle de l'autre. maj_le ne bouge pas. La ligne,
+  // avec l'offre quand elle s'est ouverte ; une erreur ne bloque jamais
+  // l'écran, qui garde alors le prix habituel.
+  async function ouvrirOffre(ligne) {
+    if (!RETOUR || !stockage.reserverOffre) return ligne;
+    if (!ligne || ligne.paye_le || ligne.offre_le || !estVerrouille(ligne)) return ligne;
+    const t = maintenant().getTime();
+    const pret = Date.parse(finiLe(ligne));
+    if (!Number.isFinite(pret) || t - pret < C.OFFRE_APRES_H * 3600e3) return ligne;
+    if (offresEnPause()) return ligne;
+    if (estPoint(ligne) && !pointSansSignal(ligne)) return ligne;
+    try {
+      const reservee = await stockage.reserverOffre(ligne.id, {
+        offre_le: new Date(t).toISOString(),
+        offre_fin: new Date(t + C.OFFRE_HEURES * 3600e3).toISOString(),
+      });
+      if (reservee) {
+        await compter('offre_ouverte', formuleCle(reservee));
+        return reservee;
+      }
+      return (await stockage.lire(ligne.id)) || ligne;
+    } catch (e) {
+      console.error('[bilan] offre au retour', String(e && e.message || e).slice(0, 200));
+      return ligne;
+    }
   }
 
   // Ce que la page sait du paiement et du rapport. `zone` : celle que la page
@@ -829,8 +883,10 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
   async function resultat(corps) {
     const c = await charger(corps);
     if (c.erreur) return c.erreur;
-    const { ligne, role } = c;
-    if (!ligne[role + '_consent']) return non(403, 'consentement');
+    const { role } = c;
+    if (!c.ligne[role + '_consent']) return non(403, 'consentement');
+    // Pas encore payé, prêt depuis six heures : l'offre personnelle s'ouvre.
+    const ligne = await ouvrirOffre(c.ligne);
     const solo = estSolo(ligne);
     const point = estPoint(ligne);
     const base = {
@@ -1309,7 +1365,7 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
   }
 
   // Le prix que disent les e-mails (« prêt », rappel, reprise) : jamais celui
-  // de l'offre personnelle, que seul son e-mail annonce.
+  // de l'offre personnelle, que seuls la page et son e-mail annoncent.
   function prixPour(ligne) {
     const p = paiementPour(ligne, 'a');
     return { prix: p.offre ? p.offre.avant : p.prix, prixBase: p.prixBase, promo: p.promo ? { pourcent: p.promo.pourcent } : null };

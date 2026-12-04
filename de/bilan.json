@@ -184,9 +184,7 @@
       "paireEmail": "E-Mail von {{nom}}",
       "paireEmailFacultatif": "E-Mail von {{nom}} (freiwillig)",
       "paireAide": "Der Link zum Bericht als PDF geht an diese Adressen. Mit ihnen findet ihr die Analyse auch wieder, wenn ihr die Seite schließt.",
-      "paireAideAutre": "Ohne Adresse für {{autre}} geht der Link nur an die Adresse von {{moi}}.",
-      "offres": "Ich bin einverstanden, per E-Mail Angebote von Quiz Couple zu diesem Bericht zu erhalten.",
-      "paireOffres": "{{nom}} ist einverstanden, per E-Mail Angebote von Quiz Couple zu diesem Bericht zu erhalten."
+      "paireAideAutre": "Ohne Adresse für {{autre}} geht der Link nur an die Adresse von {{moi}}."
     },
     "pause": {
       "titre": "Ist gespeichert",
@@ -298,6 +296,7 @@
       },
       "offre": {
         "badge": "-{{pourcent}} % · noch {{temps}}",
+        "retour": "Schön, dass du wieder da bist! Hier ist ein Angebot nur für dich.",
         "temps": "{{h}} Std. {{m}} Min.",
         "tempsH": "{{h}} Std.",
         "tempsMin": "{{m}} Min.",

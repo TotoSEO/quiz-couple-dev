@@ -184,9 +184,7 @@
       "paireEmail": "E-mailadres van {{nom}}",
       "paireEmailFacultatif": "E-mailadres van {{nom}} (optioneel)",
       "paireAide": "De link naar het rapport als pdf wordt naar deze adressen gestuurd. Jullie kunnen er ook de relatiecheck mee terugvinden als je de pagina sluit.",
-      "paireAideAutre": "Zonder adres voor {{autre}} gaat de link alleen naar het adres van {{moi}}.",
-      "offres": "Ik ga akkoord met e-mails van Quiz Couple met aanbiedingen voor dit rapport.",
-      "paireOffres": "{{nom}} gaat akkoord met e-mails van Quiz Couple met aanbiedingen voor dit rapport."
+      "paireAideAutre": "Zonder adres voor {{autre}} gaat de link alleen naar het adres van {{moi}}."
     },
     "pause": {
       "titre": "Het is opgeslagen",
@@ -298,6 +296,7 @@
       },
       "offre": {
         "badge": "-{{pourcent}}% · nog {{temps}}",
+        "retour": "Fijn dat je terug bent! Hier is een aanbieding alleen voor jou.",
         "temps": "{{h}} u {{m}} min",
         "tempsH": "{{h}} u",
         "tempsMin": "{{m}} min",

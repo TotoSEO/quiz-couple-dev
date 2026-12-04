@@ -3,12 +3,13 @@
 // lettres : la case de l'accord, l'envoi six heures après le rapport prêt,
 // une seule fois, le prix de l'offre sur la page et sur la page de paiement,
 // le paiement noté, la fin au bout de 48 heures, et chaque cas où rien ne
-// doit partir.
+// doit partir. Depuis le 4 décembre 2026, l'offre à 25 % s'ouvre aussi sur
+// la page au retour, sans e-mail (ouvrirOffre) : ses cas sont à la fin.
 // Lancer : node --test supabase/functions/_shared/bilan/test/*.test.mjs
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import * as C from '../coeur.mjs';
-import { creerServeur, OFFRES_ACTIVES, OFFRES_PAR_JOUR, JETONS_MAIL_MAX, ENVOIS_MAX } from '../serveur.mjs';
+import { creerServeur, OFFRES_ACTIVES, OFFRE_AU_RETOUR, OFFRES_PAR_JOUR, JETONS_MAIL_MAX, ENVOIS_MAX } from '../serveur.mjs';
 import { creerStockageMemoire } from '../stockage-rest.mjs';
 import { messageOffre } from '../courriel.mjs';
 
@@ -53,7 +54,7 @@ function monter(options = {}) {
   const stripe = fauxStripe(options.promo || null);
   const courriel = fausseBoite();
   const horloge = { t: new Date() };
-  const serveur = creerServeur({ stockage, stripe, courriel, sel: 'sel', maintenant: () => horloge.t, ...(options.promo ? { promo: options.promo } : {}), ...(options.offres !== undefined ? { offres: options.offres } : {}) });
+  const serveur = creerServeur({ stockage, stripe, courriel, sel: 'sel', maintenant: () => horloge.t, ...(options.promo ? { promo: options.promo } : {}), ...(options.offres !== undefined ? { offres: options.offres } : {}), ...(options.retour !== undefined ? { retour: options.retour } : {}) });
   const appel = (corps, ip = '1.2.3.4', ctx = {}) => serveur.traiter(corps, { ip, ...ctx });
   const relancer = async () => (await appel({ action: 'relancer' }, '1.2.3.4', { interne: true })).json;
   return { stockage, stripe, courriel, appel, serveur, relancer, horloge, avancer: (h) => { horloge.t = new Date(horloge.t.getTime() + h * H); } };
@@ -100,16 +101,23 @@ function cinquante() {
 
 test('les règles de l\'offre et ses prix', () => {
   assert.equal(OFFRES_ACTIVES, true);
-  assert.equal(C.OFFRE_POURCENT, 15);
+  assert.equal(OFFRE_AU_RETOUR, true);
+  assert.equal(C.OFFRE_POURCENT, 25);
   assert.equal(C.OFFRE_HEURES, 48);
   assert.equal(C.OFFRE_APRES_H, 6);
   assert.ok(C.OFFRE_JUSQUA_H > C.OFFRE_APRES_H);
-  // Les prix annoncés à Thomas : 6,72 € (3,36 € chacun), 4,17 €, 3,38 €, 1,69 €.
-  assert.equal(C.prixOffre(C.PRIX_CENTIMES), 672);
-  assert.equal(C.prixOffre(C.PRIX_POINT_CENTIMES), 417);
-  assert.equal(C.prixOffre(C.PRIX_REGIONS.latam), 338);
-  assert.equal(C.prixOffre(C.prixPoint('latam')), 169);
+  // Les prix annoncés à Thomas le 4 décembre 2026, arrondis au centime
+  // inférieur : 5,92 € (2,96 € chacun), 3,67 €, 2,98 € (1,49 € chacun), 1,49 €.
+  assert.equal(C.prixOffre(C.PRIX_CENTIMES), 592);
+  assert.equal(C.prixOffre(C.PRIX_POINT_CENTIMES), 367);
+  assert.equal(C.prixOffre(C.PRIX_REGIONS.latam), 298);
+  assert.equal(C.prixOffre(C.prixPoint('latam')), 149);
   assert.equal(C.prixOffre(C.PRIX_CENTIMES) % 2, 0, 'pair : les deux moitiés font le total');
+  assert.equal(C.prixOffre(C.PRIX_REGIONS.latam) % 2, 0, 'pair aussi en Amérique latine');
+  // Jamais moins que la réduction annoncée.
+  for (const c of [C.PRIX_CENTIMES, C.PRIX_POINT_CENTIMES, C.PRIX_REGIONS.latam, C.prixPoint('latam')]) {
+    assert.ok(C.prixOffre(c) <= c * (100 - C.OFFRE_POURCENT) / 100, c + ' : au moins -' + C.OFFRE_POURCENT + ' %');
+  }
   // La place des liens des e-mails : rapport, prêt, rappel, reprise et offre.
   assert.equal(JETONS_MAIL_MAX, ENVOIS_MAX + 7);
 });
@@ -162,7 +170,7 @@ test('l\'offre : six heures après le rapport prêt, à qui a coché, une seule 
   assert.equal(courriel.envoyes.length, 1);
   const mail = courriel.envoyes[0];
   assert.equal(mail.a, 'lea@exemple.fr', 'seulement à qui a coché');
-  assert.equal(mail.sujet, '−15 % sur votre rapport, pendant 48 heures');
+  assert.equal(mail.sujet, '−25 % sur votre rapport, pendant 48 heures');
   assert.ok(mail.texte.includes('Bonjour Léa'));
   assert.ok(mail.texte.includes('celles de Tom'));
   assert.ok(mail.texte.includes('Après 48 heures, le prix habituel revient'));
@@ -187,39 +195,39 @@ test('l\'offre : six heures après le rapport prêt, à qui a coché, une seule 
   for (const qui of [E, c.B]) {
     const r = await appel({ action: 'resultat', ...qui });
     assert.equal(r.statut, 402);
-    assert.equal(r.json.prix, 672);
-    assert.equal(r.json.offre.pourcent, 15);
+    assert.equal(r.json.prix, 592);
+    assert.equal(r.json.offre.pourcent, 25);
     assert.equal(r.json.offre.avant, 790);
     assert.equal(r.json.promo, null);
     assert.ok(r.json.offre.restant > 47 * 3600 && r.json.offre.restant <= 48 * 3600);
     assert.equal(r.json.offre.fin, new Date(Date.parse(l.offre_fin)).toISOString());
   }
-  // En Amérique latine : -15 % sur le prix de la région.
+  // En Amérique latine : -25 % sur le prix de la région.
   const rl = await appel({ action: 'etat', ...c.B, zone: 'latam' });
-  assert.equal(rl.json.prix, 338);
+  assert.equal(rl.json.prix, 298);
   assert.equal(rl.json.offre.avant, 398);
   assert.equal(rl.json.region, 'latam');
   // La page de paiement : au prix de l'offre, sans réduction ni champ des codes.
   const p = await appel({ action: 'payer', ...E, renonciation: true });
   assert.equal(p.statut, 200);
   assert.equal(p.json.offre, true);
-  assert.equal(p.json.total, 672);
+  assert.equal(p.json.total, 592);
   const sid = new URL(p.json.url).pathname.split('/').pop();
   const s = stripe.sessions.get(sid);
-  assert.equal(s.params.line_items[0].price_data.unit_amount, 672);
+  assert.equal(s.params.line_items[0].price_data.unit_amount, 592);
   assert.equal(s.params.discounts, undefined);
   assert.equal(s.params.allow_promotion_codes, undefined);
-  assert.equal(s.params.metadata.offre, '15');
-  assert.equal(s.params.payment_intent_data.metadata.offre, '15');
+  assert.equal(s.params.metadata.offre, '25');
+  assert.equal(s.params.payment_intent_data.metadata.offre, '25');
   // Au prix de la région, l'offre aussi.
   const pl = await appel({ action: 'payer', ...c.B, renonciation: true, zone: 'latam' });
-  assert.equal(stripe.sessions.get(new URL(pl.json.url).pathname.split('/').pop()).params.line_items[0].price_data.unit_amount, 338);
+  assert.equal(stripe.sessions.get(new URL(pl.json.url).pathname.split('/').pop()).params.line_items[0].price_data.unit_amount, 298);
   // Payé : noté avec l'offre, et plus d'offre ensuite.
   stripe.payer(sid);
   assert.equal((await appel({ action: 'verifier', ...E, session: sid })).json.paye, true);
   const lp = stockage.lignes.get(c.id);
   assert.equal(lp.paiement_offre, true);
-  assert.equal(lp.paiement_montant, 672);
+  assert.equal(lp.paiement_montant, 592);
   const ep = (await appel({ action: 'etat', ...E })).json;
   assert.equal(ep.paye, true);
   assert.equal(ep.offre, null);
@@ -234,7 +242,7 @@ test('l\'offre finit au bout de 48 heures : le prix habituel revient, sur la pag
   assert.equal(r.offres, 1);
   assert.equal(r.offresMails, 2, 'chacun a coché : un e-mail chacun');
   avancer(47.9);
-  assert.equal((await appel({ action: 'etat', ...c.A })).json.prix, 672);
+  assert.equal((await appel({ action: 'etat', ...c.A })).json.prix, 592);
   avancer(0.2);
   const e = (await appel({ action: 'etat', ...c.A })).json;
   assert.equal(e.offre, null);
@@ -332,7 +340,7 @@ test('l\'offre : une adresse refusée ferme l\'offre, une panne la laisse repart
   assert.equal(stockage.lignes.get(plein.id).offre_le, null, 'retenue, pas fermée');
 });
 
-test('l\'offre du point : 4,17 € au lieu de 4,90 €, 1,69 € en Amérique latine, et jamais quand les réponses parlent de peur', async () => {
+test('l\'offre du point : 3,67 € au lieu de 4,90 €, 1,49 € en Amérique latine, et jamais quand les réponses parlent de peur', async () => {
   const m = monter();
   const { appel, stockage, courriel, stripe, relancer, avancer } = m;
   const creer = async (prenom) => (await appel({ action: 'creer', lang: 'en', mode: 'solo', formule: 'point', moi: { prenom, genre: 'f' }, autre: { prenom: 'Sam', genre: 'h' }, consentement: true, majeur: true })).json;
@@ -355,18 +363,23 @@ test('l\'offre du point : 4,17 € au lieu de 4,90 €, 1,69 € en Amérique la
   assert.equal(r.offres, 1);
   assert.deepEqual(courriel.envoyes.map((x) => x.a), ['kim@example.com']);
   const mail = courriel.envoyes[0];
-  assert.equal(mail.sujet, '15% off your report, for 48 hours');
+  assert.equal(mail.sujet, '25% off your report, for 48 hours');
   assert.ok(mail.texte.includes('you answered the 50 questions'));
   assert.ok(mail.texte.includes('Stop emails about this check-up'));
   const e = (await appel({ action: 'resultat', ...P })).json;
-  assert.equal(e.prix, 417);
+  assert.equal(e.prix, 367);
   assert.equal(e.offre.avant, 490);
-  assert.equal((await appel({ action: 'etat', ...P, zone: 'latam' })).json.prix, 169);
+  assert.equal((await appel({ action: 'etat', ...P, zone: 'latam' })).json.prix, 149);
+  // Le point qui parle de peur : pas d'offre non plus en revenant sur la page.
+  const eq = (await appel({ action: 'resultat', ...Q })).json;
+  assert.equal(eq.offre, null);
+  assert.equal(eq.prix, 490);
+  assert.equal(stockage.lignes.get(q.id).offre_le, null);
   const pay = await appel({ action: 'payer', ...P, renonciation: true });
   const s = stripe.sessions.get(new URL(pay.json.url).pathname.split('/').pop());
-  assert.equal(s.params.line_items[0].price_data.unit_amount, 417);
+  assert.equal(s.params.line_items[0].price_data.unit_amount, 367);
   assert.equal(s.params.metadata.formule, 'point');
-  assert.equal(s.params.metadata.offre, '15');
+  assert.equal(s.params.metadata.offre, '25');
 });
 
 test('pendant une réduction pour tous : aucune offre ne part, et celles qui seraient dues sont fermées', async () => {
@@ -391,8 +404,9 @@ test('pendant une réduction pour tous : aucune offre ne part, et celles qui ser
 
 test('une offre déjà partie quand une réduction pour tous commence : la moins chère des deux, jamais les deux', async () => {
   // Une réduction moins forte que l'offre : l'offre reste, sans la réduction
-  // par-dessus.
-  for (const [pourcent, gagne] of [[10, 'offre'], [20, 'promo'], [15, 'promo']]) {
+  // par-dessus ; à prix égal (25 %, 5,92 € des deux côtés), la réduction pour
+  // tous.
+  for (const [pourcent, gagne] of [[10, 'offre'], [20, 'offre'], [25, 'promo'], [30, 'promo']]) {
     const PROMO = { code: 'ESSAI', stripe: 'promo_essai', pourcent, fin: '' };
     const m = monter();
     const { stockage, relancer, avancer, courriel } = m;
@@ -408,7 +422,7 @@ test('une offre déjà partie quand une réduction pour tous commence : la moins
     const appel2 = (corps) => s2.traiter(corps, { ip: '1.2.3.4' });
     const e = (await appel2({ action: 'resultat', ...c.A })).json;
     if (gagne === 'offre') {
-      assert.equal(e.prix, 672);
+      assert.equal(e.prix, 592);
       assert.ok(e.offre);
       assert.equal(e.promo, null);
     } else {
@@ -419,10 +433,10 @@ test('une offre déjà partie quand une réduction pour tous commence : la moins
     const pay = (await appel2({ action: 'payer', ...c.A, renonciation: true })).json;
     const sess = stripe.sessions.get(new URL(pay.url).pathname.split('/').pop());
     if (gagne === 'offre') {
-      assert.equal(sess.params.line_items[0].price_data.unit_amount, 672);
+      assert.equal(sess.params.line_items[0].price_data.unit_amount, 592);
       assert.equal(sess.params.discounts, undefined);
-      assert.equal(sess.params.metadata.offre, '15');
-      assert.equal(pay.total, 672);
+      assert.equal(sess.params.metadata.offre, '25');
+      assert.equal(pay.total, 592);
     } else {
       assert.equal(sess.params.line_items[0].price_data.unit_amount, C.PRIX_CENTIMES);
       assert.equal(sess.params.discounts[0].promotion_code, 'promo_essai');
@@ -479,7 +493,7 @@ test('les e-mails autres que celui de l\'offre ne disent jamais le prix de l\'of
   const r = await appel({ action: 'lien', ...c.A, email: 'lea@exemple.fr' });
   assert.equal(r.statut, 200);
   const dernier = courriel.envoyes[courriel.envoyes.length - 1];
-  assert.ok(!/6,72/.test(dernier.texte) && !/6,72/.test(dernier.html));
+  assert.ok(!/5,92/.test(dernier.texte) && !/5,92/.test(dernier.html));
 });
 
 test('l\'offre arrêtée (OFFRES_ACTIVES faux) : rien ne part', async () => {
@@ -512,7 +526,7 @@ test('une base sans les colonnes de l\'offre : l\'adresse et le paiement passent
   // Un paiement marqué avec l'offre, sans la colonne : payé quand même.
   await appel({ action: 'repondre', ...c.A, reponses: RA, nn: [], fini: true });
   await appel({ action: 'repondre', ...c.B, reponses: RB, nn: [], fini: true });
-  const ok = await m.serveur.marquerPaye({ id: 'cs_test_x', payment_status: 'paid', amount_total: 672, metadata: { bilan: c.id, role: 'a', offre: '15' } });
+  const ok = await m.serveur.marquerPaye({ id: 'cs_test_x', payment_status: 'paid', amount_total: 592, metadata: { bilan: c.id, role: 'a', offre: '25' } });
   assert.equal(ok, true);
   assert.ok(stockage.lignes.get(c.id).paye_le, 'payé');
   void stripe;
@@ -521,14 +535,188 @@ test('une base sans les colonnes de l\'offre : l\'adresse et le paiement passent
 test('l\'e-mail de l\'offre : six langues, trois formules, sujet qui dit l\'offre, aucun reste de variable ni montant', () => {
   for (const lang of ['fr', 'en', 'es', 'de', 'it', 'nl']) {
     for (const [mode, formule] of [['duo', null], ['solo', null], ['solo', 'point']]) {
-      const msg = messageOffre({ lang, mode, formule, moi: 'Léa', autre: 'Tom', url: 'https://quiz-couple.com/x#b=1&t=2', arret: 'https://quiz-couple.com/x#b=1&t=2&arret=1', pourcent: 15, heures: 48 });
+      const msg = messageOffre({ lang, mode, formule, moi: 'Léa', autre: 'Tom', url: 'https://quiz-couple.com/x#b=1&t=2', arret: 'https://quiz-couple.com/x#b=1&t=2&arret=1', pourcent: C.OFFRE_POURCENT, heures: 48 });
       const tout = msg.sujet + '\n' + msg.texte;
       assert.ok(!/\{[a-zA-Z]+\}|undefined|NaN|\bnull\b/.test(tout), lang + ' ' + mode + ' ' + formule + ' : ' + tout.slice(0, 200));
-      assert.ok(/15/.test(msg.sujet) && /48/.test(msg.sujet), 'le sujet dit la réduction et sa durée : ' + msg.sujet);
+      assert.ok(/25/.test(msg.sujet) && /48/.test(msg.sujet), 'le sujet dit la réduction et sa durée : ' + msg.sujet);
       assert.ok(!/€/.test(tout), 'aucun montant');
       assert.ok(msg.html.includes('arret=1'));
-      assert.ok(/48/.test(msg.texte.split('\n').filter((x) => /15/.test(x) || /48/.test(x)).join(' ')));
+      assert.ok(/48/.test(msg.texte.split('\n').filter((x) => /25/.test(x) || /48/.test(x)).join(' ')));
       if (mode === 'duo') assert.ok(tout.includes('Tom'), 'à deux, le prénom de l\'autre');
     }
   }
+});
+
+// ── L'offre au retour (4 décembre 2026) ─────────────────────────────────
+// Plus de case : l'offre s'ouvre quand on revient sur l'écran du rapport
+// (action `resultat`), six heures au moins après qu'il est prêt, sans e-mail.
+
+test('l\'offre au retour : rien avant six heures, puis -25 % pendant 48 heures, une seule fois, pour les deux, sans e-mail', async () => {
+  const m = monter();
+  const { appel, stockage, courriel, stripe, relancer, avancer } = m;
+  const c = await couple(m, { oa: null, ob: null });
+  const l = () => stockage.lignes.get(c.id);
+  const ouvertes = () => stockage.compteurs.filter((x) => x.evenement === 'offre_ouverte');
+  // Tout de suite, puis juste avant six heures : le prix habituel.
+  for (const h of [0, 5.9]) {
+    avancer(h);
+    const r = await appel({ action: 'resultat', ...c.A });
+    assert.equal(r.statut, 402);
+    assert.equal(r.json.offre, null);
+    assert.equal(r.json.prix, 790);
+  }
+  assert.equal(l().offre_le, null);
+  // Six heures passées : Léa revient, l'offre s'ouvre pour 48 heures.
+  avancer(0.2);
+  const majAvant = l().maj_le;
+  const r = await appel({ action: 'resultat', ...c.A });
+  assert.equal(r.statut, 402);
+  assert.equal(r.json.deuxFinis, true);
+  assert.equal(r.json.prix, 592);
+  assert.deepEqual({ pourcent: r.json.offre.pourcent, avant: r.json.offre.avant }, { pourcent: 25, avant: 790 });
+  assert.ok(r.json.offre.restant > 47.9 * 3600 && r.json.offre.restant <= 48 * 3600);
+  assert.ok(r.json.apercu, 'l\'aperçu chiffré reste là');
+  assert.equal(Date.parse(l().offre_fin) - Date.parse(l().offre_le), 48 * H);
+  assert.equal(l().maj_le, majAvant, 'ouvrir l\'offre n\'est pas une réponse');
+  assert.deepEqual(ouvertes().map((x) => x.cle), ['duo']);
+  assert.equal(courriel.envoyes.length, 0, 'aucun e-mail');
+  assert.equal((await relancer()).offres, 0, 'et rien par e-mail ensuite, faute d\'accord');
+  // Tom voit la même offre, sans en ouvrir une seconde.
+  avancer(1);
+  const rb = await appel({ action: 'resultat', ...c.B });
+  assert.equal(rb.json.prix, 592);
+  assert.equal(rb.json.offre.fin, r.json.offre.fin);
+  assert.equal((await appel({ action: 'etat', ...c.B })).json.offre.fin, r.json.offre.fin);
+  assert.equal(ouvertes().length, 1);
+  // En Amérique latine, sur le prix de la région.
+  assert.equal((await appel({ action: 'resultat', ...c.B, zone: 'latam' })).json.prix, 298);
+  // La page de paiement : au prix de l'offre, marquée.
+  const p = await appel({ action: 'payer', ...c.B, renonciation: true });
+  assert.equal(p.json.offre, true);
+  assert.equal(p.json.total, 592);
+  const s = stripe.sessions.get(new URL(p.json.url).pathname.split('/').pop());
+  assert.equal(s.params.line_items[0].price_data.unit_amount, 592);
+  assert.equal(s.params.metadata.offre, '25');
+  // Après 48 heures : le prix habituel, et aucune seconde offre au retour.
+  avancer(47.5);
+  const fin = await appel({ action: 'resultat', ...c.A });
+  assert.equal(fin.json.offre, null);
+  assert.equal(fin.json.prix, 790);
+  avancer(30);
+  assert.equal((await appel({ action: 'resultat', ...c.A })).json.offre, null);
+  assert.equal(ouvertes().length, 1);
+  // Payé au prix de l'offre pendant l'offre : noté comme tel.
+  const m2 = monter();
+  const c2 = await couple(m2, { oa: null, ob: null });
+  m2.avancer(7);
+  await m2.appel({ action: 'resultat', ...c2.A });
+  const p2 = await m2.appel({ action: 'payer', ...c2.A, renonciation: true });
+  const sid = new URL(p2.json.url).pathname.split('/').pop();
+  m2.stripe.payer(sid);
+  assert.equal((await m2.appel({ action: 'verifier', ...c2.A, session: sid })).json.paye, true);
+  assert.equal(m2.stockage.lignes.get(c2.id).paiement_offre, true);
+  assert.equal(m2.stockage.lignes.get(c2.id).paiement_montant, 592);
+  const apres = await m2.appel({ action: 'resultat', ...c2.A });
+  assert.equal(apres.statut, 200);
+  assert.equal(apres.json.offre, null);
+});
+
+test('l\'offre au retour : un rapport prêt depuis longtemps l\'ouvre aussi, et « ne plus recevoir » n\'y change rien', async () => {
+  const m = monter();
+  const { appel, stockage, avancer } = m;
+  const c = await couple(m, { oa: null, ob: null });
+  assert.equal((await appel({ action: 'rappels', ...c.A, off: true })).json.arret, true);
+  avancer(24 * 9);
+  const r = await appel({ action: 'resultat', ...c.B });
+  assert.equal(r.json.prix, 592, 'ce n\'est pas un e-mail : le lien d\'arrêt ne la retient pas');
+  assert.ok(stockage.lignes.get(c.id).offre_le);
+});
+
+test('l\'offre au retour : jamais avant que les deux aient fini, une fois payé, pendant une réduction pour tous, ni arrêtée', async () => {
+  // L'autre n'a pas fini : pas de rapport prêt, pas d'offre.
+  const m = monter();
+  const pasFini = await couple(m, { oa: null, ob: null, finir: false });
+  await m.appel({ action: 'repondre', ...pasFini.A, reponses: RA, nn: [], fini: true });
+  m.avancer(10);
+  const r = await m.appel({ action: 'resultat', ...pasFini.A });
+  assert.equal(r.statut, 402);
+  assert.equal(r.json.deuxFinis, false);
+  assert.equal(r.json.offre, null);
+  assert.equal(m.stockage.lignes.get(pasFini.id).offre_le, null);
+  // Payé avant six heures : plus jamais d'offre.
+  const payee = await couple(m, { ea: 'p@exemple.fr', eb: 'q@exemple.fr', oa: null, ob: null });
+  const pp = await m.appel({ action: 'payer', ...payee.A, renonciation: true });
+  const sid = new URL(pp.json.url).pathname.split('/').pop();
+  m.stripe.payer(sid);
+  await m.appel({ action: 'verifier', ...payee.A, session: sid });
+  m.avancer(7);
+  assert.equal((await m.appel({ action: 'resultat', ...payee.A })).statut, 200);
+  assert.equal(m.stockage.lignes.get(payee.id).offre_le, null);
+  // Une réduction pour tous en cours, ou finie depuis moins de trente jours.
+  const jour = (j) => C.jourParis(new Date(Date.now() + j * 24 * H));
+  for (const promo of [{ code: 'ESSAI', stripe: 'promo_essai', pourcent: 20, fin: '' }, { code: 'ESSAI', stripe: 'promo_essai', pourcent: 20, fin: jour(-10) }]) {
+    const mp = monter({ promo });
+    const c = await couple(mp, { oa: null, ob: null });
+    mp.avancer(7);
+    const e = (await mp.appel({ action: 'resultat', ...c.A })).json;
+    assert.equal(e.offre, null);
+    assert.equal(mp.stockage.lignes.get(c.id).offre_le, null);
+  }
+  // L'offre au retour arrêtée (option du serveur) : rien.
+  const ma = monter({ retour: false });
+  const ca = await couple(ma, { oa: null, ob: null });
+  ma.avancer(7);
+  assert.equal((await ma.appel({ action: 'resultat', ...ca.A })).json.offre, null);
+  assert.equal(ma.stockage.lignes.get(ca.id).offre_le, null);
+});
+
+test('l\'offre au retour : deux téléphones en même temps n\'en ouvrent qu\'une, et une erreur de la base laisse le prix habituel', async () => {
+  const m = monter();
+  const { appel, stockage, avancer } = m;
+  const c = await couple(m, { oa: null, ob: null });
+  avancer(6.5);
+  const [ra, rb] = await Promise.all([appel({ action: 'resultat', ...c.A }), appel({ action: 'resultat', ...c.B })]);
+  assert.equal(ra.json.prix, 592);
+  assert.equal(rb.json.prix, 592);
+  assert.equal(ra.json.offre.fin, rb.json.offre.fin);
+  assert.equal(stockage.compteurs.filter((x) => x.evenement === 'offre_ouverte').length, 1);
+  // La base refuse la réservation : l'écran s'affiche au prix habituel.
+  const m2 = monter();
+  const c2 = await couple(m2, { oa: null, ob: null });
+  m2.stockage.reserverOffre = async () => { throw new Error('base 503 indisponible'); };
+  m2.avancer(6.5);
+  const r2 = await m2.appel({ action: 'resultat', ...c2.A });
+  assert.equal(r2.statut, 402);
+  assert.equal(r2.json.offre, null);
+  assert.equal(r2.json.prix, 790);
+  assert.equal(m2.stockage.compteurs.filter((x) => x.evenement === 'offre_ouverte').length, 0);
+});
+
+test('l\'offre au retour du point : 3,67 €, comptée « point », jamais quand les réponses parlent de peur ou que la personne a préféré ne pas répondre', async () => {
+  const m = monter();
+  const { appel, stockage, courriel, avancer } = m;
+  const creer = async (prenom) => {
+    const p = (await appel({ action: 'creer', lang: 'fr', mode: 'solo', formule: 'point', moi: { prenom, genre: 'f' }, autre: { prenom: 'Sam', genre: 'h' }, consentement: true, majeur: true })).json;
+    const P = { id: p.id, jeton: p.jeton };
+    assert.equal((await appel({ action: 'email', ...P, email: prenom.toLowerCase() + '@exemple.fr', rappel: true })).statut, 200);
+    return P;
+  };
+  const sain = await creer('Kim');
+  await appel({ action: 'repondre', ...sain, reponses: cinquante(), fini: true });
+  const peur = await creer('Ana');
+  const rp = cinquante();
+  const idPeur = C.POINT_ORDRE.find((id) => C.POINT_INDEX[id].partie === 'securite' && C.POINT_INDEX[id].q.type !== 'plusieurs');
+  rp[idPeur] = 3;
+  await appel({ action: 'repondre', ...peur, reponses: rp, fini: true });
+  avancer(6.2);
+  const e = (await appel({ action: 'resultat', ...sain })).json;
+  assert.equal(e.prix, 367);
+  assert.equal(e.offre.avant, 490);
+  assert.equal((await appel({ action: 'resultat', ...sain, zone: 'latam' })).json.prix, 149);
+  assert.deepEqual(stockage.compteurs.filter((x) => x.evenement === 'offre_ouverte').map((x) => x.cle), ['point']);
+  const ep = (await appel({ action: 'resultat', ...peur })).json;
+  assert.equal(ep.offre, null);
+  assert.equal(ep.prix, 490);
+  assert.equal(stockage.lignes.get(peur.id).offre_le, null);
+  assert.equal(courriel.envoyes.filter((x) => /25/.test(x.sujet)).length, 0, 'aucun e-mail d\'offre');
 });

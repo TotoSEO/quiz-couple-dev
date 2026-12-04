@@ -691,12 +691,13 @@ body.bilan-focus .related-tests-section, body.bilan-focus .pqx-section { display
 .bilan-scene .bilan-prix-montant .prix-promo-apres { color: hsl(var(--primary-texte)); }
 .bilan-scene .bilan-prix .bilan-prix-code { font-weight: 600; color: hsl(var(--foreground)); }
 .bilan-scene .bilan-prix-rappel .prix-promo-avant { color: hsl(var(--muted-foreground)); }
-/* L'offre personnelle (30 novembre 2026) : la case d'accord sous l'adresse,
-   à la fin de ses propres questions (jamais cochée d'avance), et l'heure de
-   la fin de l'offre sous le prix de l'écran « rapport prêt ». */
-.bilan-scene .bilan-case--offres { margin: .8rem 0 1rem; font-size: .9rem; line-height: 1.45; color: hsl(var(--foreground)); }
-.bilan-scene .bilan-case--offres input { width: 1.2rem; height: 1.2rem; margin-top: .1rem; }
+/* L'offre personnelle (30 novembre 2026 ; depuis le 4 décembre 2026, elle
+   s'ouvre quand on revient sur le rapport, sans case ni e-mail) : sous le
+   titre de l'écran « rapport prêt », la phrase qui dit pourquoi elle est là
+   et la pastille du temps qui reste, puis l'heure de sa fin sous le prix. */
 .bilan-scene .bilan-prix .bilan-offre-fin { font-weight: 600; color: hsl(var(--foreground)); }
+.bilan-scene .bilan-offre-retour { margin: .5rem auto 0; max-width: 30rem; text-align: center; font-size: .95rem; line-height: 1.45; font-weight: 600; color: hsl(var(--foreground)); text-wrap: balance; }
+.bilan-scene .bilan-offre-retour + .bilan-offre-haut { margin-top: .4rem; }
 .bilan-scene .bilan-offre-haut { margin: .45rem 0 .7rem; text-align: center; }
 .bilan-scene .bilan-offre-haut .promo-pastille { font-size: .86rem; padding: .3rem .8rem; }
 

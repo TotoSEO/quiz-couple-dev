@@ -66,33 +66,41 @@ export const PROMO_FIN = '';
 // L'offre personnelle (30 novembre 2026, Thomas : « un couple fait le test
 // jusqu'à 100 questions, au paiement ils vont pas jusqu'au bout, 6h plus tard
 // ils reçoivent un mail 15% de réduction à utiliser dans les 48 prochaines
-// heures sur le test », puis « Oui attention aucun bug ») : OFFRE_APRES_H
-// heures après que le rapport est prêt (les deux ont fini, ou la personne
-// seule), s'il n'est toujours pas payé, un seul e-mail propose
-// OFFRE_POURCENT % de réduction pendant OFFRE_HEURES heures, à qui a coché la
-// case qui le permet en donnant son adresse (a_offres, b_offres). Pendant ces
-// heures, la page montre le prix habituel barré et le prix réduit, et la page
-// de paiement est créée à ce prix (serveur.mjs, paiementPour) ; ensuite, le
-// prix habituel revient. Une seule offre par évaluation. Après
-// OFFRE_JUSQUA_H heures, plus aucune offre ne part (un passage manqué ne
-// l'envoie pas des jours plus tard). Pendant une réduction pour tous
-// (PROMO_*) et les OFFRE_PAUSE_APRES_PROMO_J jours qui suivent sa fin
-// (offresEnPause), aucune offre ne part ni ne s'applique : le prix barré doit
-// être le plus bas des trente jours d'avant (L112-1-1), 7,90 € depuis le
-// 10 novembre 2026, ce qu'une réduction pour tous change pendant trente
-// jours. D'où : après une réduction, ne pas vider PROMO_* avant trente jours
-// passés après PROMO_FIN (l'offre les lit). Le prix d'une région prend la
-// même réduction, depuis son prix.
-export const OFFRE_POURCENT = 15;
+// heures sur le test », puis « Oui attention aucun bug »). Depuis le
+// 4 décembre 2026 (Thomas : « si tu penses que c'est le mieux qu'il y a a
+// faire vasy mais du coup pour l'envoi de la réduction faut trouver un autre
+// moyen et d'ailleurs passe à -25% »), la case qui l'acceptait par e-mail
+// n'est plus proposée, et l'offre s'ouvre sur la page : au premier retour sur
+// l'écran du rapport à partir de OFFRE_APRES_H heures après que le rapport
+// est prêt (les deux ont fini, ou la personne seule), s'il n'est toujours pas
+// payé, OFFRE_POURCENT % de réduction pendant OFFRE_HEURES heures
+// (serveur.mjs, ouvrirOffre). Pendant ces heures, la page montre le prix
+// habituel barré et le prix réduit, et la page de paiement est créée à ce
+// prix (serveur.mjs, paiementPour) ; ensuite, le prix habituel revient. Une
+// seule offre par évaluation. Les accords déjà donnés par la case (a_offres,
+// b_offres, du 30 novembre au 4 décembre 2026) reçoivent encore l'e-mail,
+// entre OFFRE_APRES_H et OFFRE_JUSQUA_H heures après le rapport prêt (un
+// passage manqué ne l'envoie pas des jours plus tard) ; il ouvre la même
+// offre. Pendant une réduction pour tous (PROMO_*) et les
+// OFFRE_PAUSE_APRES_PROMO_J jours qui suivent sa fin (offresEnPause), aucune
+// offre ne s'ouvre ni ne part : le prix barré doit être le plus bas des
+// trente jours d'avant (L112-1-1), 7,90 € depuis le 10 novembre 2026, ce
+// qu'une réduction pour tous change pendant trente jours. D'où : après une
+// réduction, ne pas vider PROMO_* avant trente jours passés après PROMO_FIN
+// (l'offre les lit). Le prix d'une région prend la même réduction, depuis
+// son prix.
+export const OFFRE_POURCENT = 25;
 export const OFFRE_HEURES = 48;
 export const OFFRE_APRES_H = 6;
 export const OFFRE_JUSQUA_H = 72;
 export const OFFRE_PAUSE_APRES_PROMO_J = 30;
-// Le prix de l'offre, en centimes, arrondi au centime le plus proche, depuis
-// le prix qu'on paierait sans elle : 7,90 € → 6,72 € (3,36 € chacun), 4,90 €
-// → 4,17 €, 3,98 € → 3,38 €, 1,99 € → 1,69 €.
+// Le prix de l'offre, en centimes, arrondi au centime inférieur (jamais moins
+// que la réduction annoncée), depuis le prix qu'on paierait sans elle :
+// 7,90 € → 5,92 € (2,96 € chacun), 4,90 € → 3,67 €, 3,98 € → 2,98 € (1,49 €
+// chacun), 1,99 € → 1,49 €. La page de paiement est créée à ce montant
+// (unit_amount), sans coupon : Stripe n'arrondit rien.
 export function prixOffre(centimes, pourcent = OFFRE_POURCENT) {
-  return Math.round(centimes * (100 - pourcent) / 100);
+  return Math.floor(centimes * (100 - pourcent) / 100);
 }
 
 // Durées de conservation, en jours (reprises par la migration et la page).

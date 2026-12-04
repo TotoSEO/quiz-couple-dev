@@ -184,9 +184,7 @@
       "paireEmail": "{{nom}}'s email",
       "paireEmailFacultatif": "{{nom}}'s email (optional)",
       "paireAide": "The link to the PDF report will be sent to these addresses. They also let you find the assessment again if you close the page.",
-      "paireAideAutre": "Without an address for {{autre}}, the link only goes to {{moi}}'s.",
-      "offres": "I agree to receive emails from Quiz Couple with offers on this report.",
-      "paireOffres": "{{nom}} agrees to receive emails from Quiz Couple with offers on this report."
+      "paireAideAutre": "Without an address for {{autre}}, the link only goes to {{moi}}'s."
     },
     "pause": {
       "titre": "It's saved",
@@ -298,6 +296,7 @@
       },
       "offre": {
         "badge": "{{pourcent}}% off · {{temps}} left",
+        "retour": "Welcome back! Here's an offer just for you.",
         "temps": "{{h}} hr {{m}} min",
         "tempsH": "{{h}} hr",
         "tempsMin": "{{m}} min",
