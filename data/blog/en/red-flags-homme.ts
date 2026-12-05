@@ -4,7 +4,7 @@ import { AUTHORS } from '@/data/blog/authors';
 const article: BlogArticleData = {
   slug: 'red-flags-in-a-man',
   title: "Red flags in a man: the list of 13 signs to take seriously",
-  metaTitle: "Red Flags in a Man: The List of 13 Signs",
+  metaTitle: `Red Flags in a Guy: 13 Signs to Take Seriously`,
   metaDescription: "The list of 13 red flags in a man, from the quietest to the most serious, with an everyday example for each one and what it means for what comes next.",
   featuredImage: '/blog/red-flags-homme.webp',
   featuredImageAlt: "A red no-swimming flag stretched by the wind, seen from below against a clear sky",

@@ -4,14 +4,15 @@ import { AUTHORS } from '@/data/blog/authors';
 const article: BlogArticleData = {
   slug: 'pierre-marie-curie-liebesgeschichte',
   title: "Nach Pierres Tod schrieb Marie Curie ihm weiter: die Liebesgeschichte der Curies",
-  metaTitle: "Pierre und Marie Curie: ihre Liebesgeschichte, von 1894 bis ins Panthéon",
-  metaDescription: "Ein Kennenlernen 1894, eine Hochzeit ohne weißes Kleid, zwei Fahrräder für die Flitterwochen, das Radium und der Unfall von 1906. Die Liebesgeschichte von Pierre und Marie Curie.",
+  metaTitle: `Pierre Curie und seine Frau Marie: ihre Liebesgeschichte`,
+  metaDescription: `Kennenlernen 1894, Hochzeit ohne weißes Kleid, Flitterwochen auf zwei Fahrrädern, Radium und der Unfall von 1906: die Liebesgeschichte von Pierre und Marie Curie.`,
   featuredImage: '/blog/pierre-marie-curie-histoire-amour.webp',
   featuredImageAlt: "Pierre und Marie Curie in ihrem Labor, stehend und sitzend an ihren Instrumenten, links ein Kollege",
   publishedAt: '2026-10-23T08:10:00+02:00',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: "Nach Pierres Unfall 1906 führte Marie Curie ein Tagebuch, das sie direkt an ihn richtete. Hier ist ihre Geschichte, vom Kennenlernen 1894 bis ins Panthéon.",
-  introduction: `<p>Marie Curie kennt man vor allem wegen ihrer zwei Nobelpreise. Weniger bekannt ist, dass sie mit Pierre Curie <strong>eine echte Liebesgeschichte</strong> erlebt hat. Sie dauerte etwas mehr als zehn Jahre und endete ganz plötzlich, 1906, auf einer Straße in Paris.</p>
+  introduction: `<p>Pierre Curie war der Ehemann von Marie Curie. Der französische Physiker lernte die junge Polin Maria Skłodowska 1894 in Paris kennen, im Juli 1895 heirateten sie. Marie Curie kennt man vor allem wegen ihrer zwei Nobelpreise. Weniger bekannt ist, dass die beiden <strong>eine echte Liebesgeschichte</strong> erlebt haben. Sie dauerte etwas mehr als zehn Jahre und endete ganz plötzlich, 1906, auf einer Straße in Paris.</p>
 <p>Sie haben alles zusammen gemacht, die Arbeit eingeschlossen. Und als Pierre starb, hat Marie weiter mit ihm geredet... in einem Tagebuch, das sie an ihn schrieb.</p>`,
   quickSummary: [
     "Maria Skłodowska und Pierre Curie lernen sich 1894 in Paris kennen und heiraten im Juli 1895.",

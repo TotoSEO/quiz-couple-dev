@@ -4,7 +4,7 @@ import { AUTHORS } from '@/data/blog/authors';
 const article: BlogArticleData = {
   slug: 'breakup-stages-for-men',
   title: "The stages of a breakup for men: the 6 phases, and the cycle of the man who leaves",
-  metaTitle: "Stages of a Breakup for Men: 6 Phases and the Cycle",
+  metaTitle: `Stages of a Breakup for a Man: the 6 Phases and the Cycle`,
   metaDescription: "The 6 stages of a breakup for men, from denial to rebuilding, and the male psychology breakup cycle of the man who leaves, in the order it usually happens.",
   featuredImage: '/blog/phases-rupture-homme.webp',
   featuredImageAlt: 'Man going through the stages of a romantic breakup',

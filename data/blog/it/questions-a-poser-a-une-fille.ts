@@ -4,16 +4,17 @@ import { AUTHORS } from '@/data/blog/authors';
 const article: BlogArticleData = {
   slug: 'domande-da-fare-a-una-ragazza',
   title: "Le 90 migliori domande da fare a una ragazza per conoscerla",
-  metaTitle: "90 domande per una ragazza (senza sembrare un interrogatorio)",
+  metaTitle: `Domande da fare a una ragazza: 90 idee per conoscerla`,
   metaDescription: "Stanco del «ciao, come va?» che non porta da nessuna parte? 90 domande da fare a una ragazza, dal primo messaggio all'incontro, senza interrogatori.",
   featuredImage: '/blog/questions-a-poser-a-une-fille.webp',
   featuredImageAlt: "Due persone che parlano a un tavolo, una ascolta l'altra con attenzione",
   publishedAt: '2026-09-08T13:26:00+02:00',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: "Una conversazione che si spegne o una ragazza che ha voglia di rivederti: tutto si gioca sulla qualità delle tue domande, e su quello che fai delle risposte.",
-  introduction: `<p>Siamo onesti due minuti. Il problema non è quasi mai trovare UNA domanda da fare. Il problema è che «come va?», «che lavoro fai?» e «bel weekend?» sono il modo in cui iniziano tutte le altre conversazioni che lei sta avendo in questo momento.</p>
-<p><strong>Una buona domanda cambia le cose perché mostra un fatto raro: che ti interessi a lei, non solo al fatto di parlare.</strong> E quello, credimi, si sente subito.</p>
-<p>Ecco 90 domande, ordinate per situazione, dal primo messaggio al faccia a faccia dove si decide tutto. Con un consiglio che vale per tutte e 90: è il tuo modo di ascoltare la risposta a fare la differenza, molto più della domanda in sé.</p>`,
+  introduction: `<p>Una buona domanda da fare a una ragazza è quella che le fa venire voglia di raccontarti qualcosa. Per esempio: «Cosa ti appassiona al punto da farti dimenticare l'ora?», «Qual è l'ultima cosa che ti ha davvero meravigliata?» o «Quale animale sarebbe il tuo avvocato se finissi in tribunale?». Non si risponde con un sì o con un no, e la sua risposta ti dà qualcosa da cui ripartire.</p>
+<p>Invece «come va?», «che lavoro fai?» e «bel weekend?» aprono già tutte le altre conversazioni che sta avendo in questo momento. <strong>Una domanda un po' più personale le dimostra che ti interessi a lei, non solo al fatto di parlare.</strong></p>
+<p>Ecco 90 domande ordinate per situazione, dal primo messaggio all'incontro faccia a faccia. Funzionano a una condizione: ascoltare la risposta e rilanciare, invece di passare subito alla prossima.</p>`,
   quickSummary: [
     "90 domande ordinate per situazione, dal primo messaggio al capire se le piaci.",
     "Una domanda poi silenzio: quello che conquista è l'ascolto, non la scorta di domande.",

@@ -4,16 +4,17 @@ import { AUTHORS } from '@/data/blog/authors';
 const article: BlogArticleData = {
   slug: 'frasi-dei-manipolatori',
   title: "Le 35 frasi preferite dei manipolatori",
-  metaTitle: "35 frasi da manipolatore decifrate (e come rispondere)",
+  metaTitle: `Frasi dei manipolatori: le 35 più usate e come rispondere`,
   metaDescription: "«Sei troppo sensibile», «è colpa tua», «te lo dico per il tuo bene»... 35 frasi da manipolatore decifrate, con la traduzione reale e come replicare.",
   featuredImage: '/blog/phrases-preferees-des-manipulateurs.webp',
   featuredImageAlt: "Fumetti sovrapposti, uno dei quali schiaccia lentamente un altro più piccolo",
   publishedAt: '2026-09-05T09:15:00+02:00',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: "Un manipolatore non mente a caso. Pesca da un repertorio, sempre lo stesso. E una volta che conosci il repertorio, qualcosa si rompe nel gioco di prestigio.",
   introduction: `<p>«Sei troppo sensibile.» Quante volte l'hai sentita? E quante volte te ne sei andata chiedendoti se, effettivamente, non stessi esagerando un po'?</p>
-<p>Ecco perché esiste questo articolo. <strong>I manipolatori non inventano nulla: pescano da un repertorio, ed è più o meno sempre lo stesso.</strong> Frasi brevi, che sembrano innocue, a volte perfino gentili, e che fanno un lavoro molto preciso nella tua testa: ribaltare la colpa, farti dubitare, farti tacere.</p>
-<p>Facciamo quindi l'unica cosa che le neutralizza davvero: tirarle fuori dal contesto e guardarle una per una. La loro traduzione reale, quello che cercano di produrre in te e cosa puoi rispondere. Ci sono buone probabilità che ne riconosca parecchie lungo la strada... ed è un po' lo scopo.</p>`,
+<p><strong>I manipolatori non inventano nulla: pescano da un repertorio, ed è più o meno sempre lo stesso.</strong> Frasi brevi, che sembrano innocue, a volte perfino gentili, e che fanno un lavoro molto preciso nella tua testa: ribaltare la colpa, farti dubitare, farti tacere.</p>
+<p>Ecco le 35 frasi che si sentono più spesso, una per una, con quello che vogliono dire davvero, l'effetto che cercano di produrre in te e cosa puoi rispondere.</p>`,
   quickSummary: [
     "Queste frasi non discutono mai quello che hai detto, contestano il tuo diritto di dirlo.",
     "Arrivano in sei famiglie: ribaltare la colpa, farti dubitare, fare la vittima, sminuirti, zittirti, isolarti.",

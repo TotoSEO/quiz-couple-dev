@@ -4,7 +4,7 @@ import { AUTHORS } from '@/data/blog/authors';
 const article: BlogArticleData = {
   slug: 'fases-van-een-breuk-bij-een-man',
   title: "De fases van een breuk bij een man: de 6 stappen, en de cyclus van wie zelf weggaat",
-  metaTitle: "Fases van een breuk bij een man: 6 stappen en de cyclus",
+  metaTitle: `Liefdesverdriet bij mannen: de 6 fases van een breuk`,
   metaDescription: "De 6 fases van een breuk bij een man, van ontkenning tot wederopbouw, en de cyclus van de man die zelf weggaat, in de volgorde waarin het meestal gebeurt.",
   featuredImage: '/blog/phases-rupture-homme.webp',
   featuredImageAlt: "Een man die door de fases van een liefdesbreuk gaat",

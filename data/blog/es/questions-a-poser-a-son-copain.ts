@@ -4,23 +4,23 @@ import { AUTHORS } from '@/data/blog/authors';
 const article: BlogArticleData = {
   slug: 'preguntas-para-tu-novio',
   title: "100 preguntas para hacerle a tu novio, de las ligeras a las grandes conversaciones",
-  metaTitle: `100 preguntas para tu novio, por tema (+ 5 trampa)`,
-  metaDescription: `100 preguntas para tu novio, por tema y por momento: para conocerlo, sobre vosotros, sentimientos, futuro, a distancia, y 5 preguntas trampa con respuesta.`,
+  metaTitle: `Preguntas trampa para tu novio con respuesta + 100 preguntas`,
+  metaDescription: `20 preguntas trampa para tu novio, con lo que dice cada respuesta, y 100 preguntas por tema: para conocerlo, sobre vosotros, sentimientos, futuro y a distancia.`,
   featuredImage: '/blog/questions-a-poser-a-son-copain.webp',
   featuredImageAlt: "Pareja joven sentada frente a frente conversando, ella hace una pregunta y sonríe",
   publishedAt: '2026-08-25T13:18:00+02:00',
-  modifiedAt: '2026-10-26',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: "Conoces su plato favorito y su humor del domingo por la noche. ¿Pero sabes qué le da miedo de verdad, o qué nunca se ha atrevido a pedirte?",
   introduction: `<p>Podéis pasar una noche entera juntos e intercambiar tres frases útiles: «¿qué cenamos?», «¿has cogido las llaves?», «¿qué tal tú?». Tranquila, no es señal de que vuestra relación vaya mal. Es lo que le pasa a todas las parejas, sencillamente. Con el tiempo, la logística acaba comiéndose la conversación.</p>
 <p><strong>Las buenas preguntas son un atajo hacia las conversaciones que ya no os salen solas.</strong> No para jugar a periodista, ojo. Solo para recuperar aquel momento del principio en el que podíais hablar horas sin ver pasar el tiempo...</p>
-<p>Aquí van 100 preguntas para hacerle a tu novio, ordenadas de la más ligera a la más profunda. Elige según el momento: algunas se hacen entre dos paradas de metro, otras merecen un sofá, una noche entera y ningún móvil a mano. Y hay bastantes posibilidades de que dos o tres respuestas te sorprendan, incluso después de años.</p>`,
+<p>Aquí van 100 preguntas para hacerle a tu novio, ordenadas de la más ligera a la más profunda, y después 20 preguntas trampa con lo que dice cada respuesta. Elige según el momento: algunas se hacen entre dos paradas de metro, otras merecen un sofá, una noche entera y ningún móvil a mano. Y hay bastantes posibilidades de que dos o tres respuestas te sorprendan, incluso después de años.</p>`,
   quickSummary: [
     "100 preguntas repartidas en 7 temas, de las más fáciles a las más profundas.",
     "El buen uso: dos o tres por momento, no un interrogatorio.",
     "Responde también tú a cada pregunta que le haces, es un intercambio, no un examen.",
     "Las preguntas sobre el futuro y sobre los miedos piden un momento tranquilo, a solas.",
-    "¿Prefieres un formato más juguetón? Estas preguntas también existen en versión quiz para hacer en pareja.",
+    "Las 20 preguntas trampa no sirven para pillarlo: su respuesta muestra lo que guarda de ti.",
   ],
   sections: [
     {
@@ -29,7 +29,7 @@ const article: BlogArticleData = {
       content: `<p><strong>Un puñado cada vez:</strong> Dos o tres preguntas en una noche es una conversación. Treinta seguidas es un interrogatorio. La lista es larga a propósito: se consume a lo largo de semanas, no de una sentada.</p>
 <p><strong>Responde tú también:</strong> La regla del juego es el intercambio. Si le preguntas cuál es su mayor miedo, prepárate para contar el tuyo... Ahí es, muchas veces, donde la conversación despega de verdad.</p>
 <p><strong>Y acoge la respuesta, sea cual sea:</strong> Si una respuesta te sorprende o te escuece un poco, tienes derecho a indagar. No a alegar. Una pregunta hecha para pillar a alguien nunca enseña nada verdadero, y eso ya lo sabes.</p>
-<p>Un último detalle: con las respuestas surgirá inevitablemente una pregunta, ¿cuál de los dos <a href="/es/quiz-quien-conoce-mejor-pareja/">conoce mejor al otro</a>? Guárdala para el final, se resuelve mejor con puntos en la mano.</p>`,
+<p>Un último detalle: con las respuestas surgirá inevitablemente una pregunta: ¿quién <a href="/es/quiz-quien-conoce-mejor-pareja/">conoce mejor al otro</a>? Guárdala para el final, se resuelve mejor con puntos en la mano.</p>`,
     },
     {
       id: 'para-conocerlo-mejor',
@@ -55,12 +55,12 @@ const article: BlogArticleData = {
     },
     {
       id: 'sobre-vosotros-dos',
-      title: "Sobre vosotros dos y vuestra historia (16-30)",
+      title: "Sobre vuestra pareja y vuestra historia (16-30)",
       content: `<p>Las que hacen aflorar los recuerdos y hablar del «nosotros» sin convertirlo en un balance de pareja...</p>
 <ol start="16">
 <li>¿En qué momento exacto pensaste que esto iba a ir en serio?</li>
 <li>¿Qué pensaste de mí la primerísima vez?</li>
-<li>¿Cuál es tu recuerdo favorito de los dos?</li>
+<li>¿Cuál es tu recuerdo favorito de nuestra historia?</li>
 <li>¿Qué hago yo que te tranquiliza sin que yo lo sepa?</li>
 <li>¿Cuál es la cosa más bonita que he hecho por ti?</li>
 <li>Si tuvieras que resumir nuestra relación en tres palabras, ¿cuáles?</li>
@@ -148,7 +148,7 @@ const article: BlogArticleData = {
 <li>¿Qué haces cuando te sientes perdido?</li>
 <li>¿Qué conversación llevas años evitando, y con quién?</li>
 <li>¿Qué te gustaría que dijeran de ti a los 80?</li>
-<li>¿Crees en el destino, en el azar o en una mezcla de los dos?</li>
+<li>¿Crees en el destino, en el azar o en una mezcla de ambas cosas?</li>
 <li>¿Qué época de tu vida volverías a vivir y cuál jamás?</li>
 <li>¿Qué te da la sensación de que tu vida tiene sentido?</li>
 <li>¿Qué consejo le darías al tú de hace diez años?</li>
@@ -197,15 +197,30 @@ const article: BlogArticleData = {
 <p>A distancia, el riesgo real no es quedarse sin temas, es que todos los intercambios acaben pareciéndose; haceros <a href="/es/quiz-pareja-distancia/">preguntas pensadas para la distancia</a>, cada uno en su pantalla, rompe esa rutina mejor que una tercera videollamada seguida.</p>`,
     },
     {
-      id: 'cinco-preguntas-trampa',
-      title: `Cinco preguntas trampa para tu novio (de las buenas), con lo que dice cada respuesta`,
-      content: `<p>«Pregunta trampa», aquí, no significa pillarlo. Significa una pregunta cuya respuesta dice más que las palabras, porque muestra lo que guarda de ti. Cinco ejemplos, con lo que cuenta cada respuesta.</p>
+      id: 'preguntas-trampa',
+      title: `20 preguntas trampa para tu novio, con lo que dice cada respuesta`,
+      content: `<p>«Pregunta trampa», aquí, no significa pillarlo. Significa una pregunta cuya respuesta dice más que las palabras, porque muestra lo que guarda de ti. Veinte ejemplos, con lo que cuenta cada respuesta.</p>
 <ol>
 <li><strong>«¿Te acuerdas de lo que comimos en nuestra primera cita?»:</strong> Si se acuerda, guarda los comienzos con cariño. Si no, pregúntale qué se quedó de esa noche: ese es el recuerdo de verdad.</li>
 <li><strong>«¿Cuál es mi película favorita?»:</strong> No pone a prueba su memoria, pone a prueba su atención. Una respuesta equivocada no es grave; una acertada te alegra el día.</li>
 <li><strong>«¿Qué echarías de menos primero si me fuera un mes?»:</strong> La respuesta espontánea vale oro. «A ti» se queda corto: la segunda frase es la que cuenta.</li>
 <li><strong>«¿Qué te pedí la semana pasada que todavía no has hecho?»:</strong> Se pregunta sonriendo. Si lo encuentra él solo, escucha más de lo que parece.</li>
 <li><strong>«¿Qué digo yo que nunca te has atrevido a contradecir?»:</strong> La única que lo hace hablar de él: la respuesta te dice dónde se contiene, y ahí es donde suele empezar una conversación útil.</li>
+<li><strong>«¿Qué fue lo primero que te llamó la atención de mí?»:</strong> Si nombra un detalle concreto, tu risa o algo que dijiste, se acuerda de verdad. Si dice «todo», insístele con cariño: siempre hay una primera cosa.</li>
+<li><strong>«Si pudiéramos repetir nuestra primera cita, ¿qué cambiarías?»:</strong> No hay respuesta mala. Si no cambiaría nada, la recuerda con cariño. Si cambia un detalle, te está contando cómo la vivió.</li>
+<li><strong>«¿Cómo se llama mi mejor amiga?»:</strong> Parece una pregunta tonta. No tiene por qué conocer a todas tus amigas, pero si conoce a la que importa, es que te escucha cuando hablas de ella.</li>
+<li><strong>«Si pudieras salir con un famoso o una famosa, ¿quién sería?»:</strong> La pregunta trampa de siempre. La buena respuesta te hace reír: un nombre para jugar y luego «pero me quedo contigo». Si se la toma demasiado en serio, no pasa nada, es un juego.</li>
+<li><strong>«¿Qué pido siempre en un restaurante?»:</strong> Si lo acierta, se fija en los detalles. Si duda entre dos platos, ya está bien.</li>
+<li><strong>«¿Qué hago yo que te molesta un poco?»:</strong> Esta pide valor, tanto a ti como a él. Si se atreve a responder, y con cariño, es que tiene la confianza suficiente para ser sincero.</li>
+<li><strong>«¿Cuál es el mejor momento que hemos pasado juntos?»:</strong> Compárala con tu propia respuesta. Cuando no es el mismo recuerdo, descubres lo que le importa a él.</li>
+<li><strong>«¿Qué es lo que más miedo me da?»:</strong> Quizá no lo acierte a la primera. Si lo acierta, se quedó con algo que le contaste. Si no, es una ocasión para hablarlo.</li>
+<li><strong>«Si te dijera que quiero irme a vivir al extranjero, ¿cómo reaccionarías?»:</strong> Su respuesta te dice si se imagina un futuro contigo. «Me voy contigo», «lo hablamos» y «ni hablar» no cuentan lo mismo.</li>
+<li><strong>«¿Cuánto tiempo llevamos juntos, al día?»:</strong> Nadie se lo sabe de memoria... pero si sabe la fecha en que os conocisteis, recuerda el día en que empezó todo.</li>
+<li><strong>«¿Qué es lo que más te gusta de mí?»:</strong> Lo más probable es que responda rápido y algo vago. La segunda respuesta, la que llega después de «¿y aparte de eso?», suele ser la más sincera.</li>
+<li><strong>«¿Qué regalo sueño con recibir?»:</strong> Si lo sabe, se quedó con algo que dijiste de pasada. Si no, acabas de darle una pista para tu cumpleaños.</li>
+<li><strong>«¿Te acuerdas de nuestra primera discusión?»:</strong> No es para reabrirla. Su manera de hablar de ella, riéndose o poniéndose tenso, te dice si para él es un tema cerrado.</li>
+<li><strong>«Si tuvieras que describirme en tres palabras a alguien que no me conoce, ¿cuáles serían?»:</strong> Las tres palabras te dicen cómo te ve, y a menudo lo que dice de ti cuando no estás.</li>
+<li><strong>«¿Qué harías si me olvidara de tu cumpleaños?»:</strong> Es una pregunta para reírse. Aun así, su respuesta muestra si es rencoroso o si pasa página rápido.</li>
 </ol>`,
     },
     {

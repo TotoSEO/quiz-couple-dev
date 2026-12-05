@@ -9,11 +9,12 @@ const article: BlogArticleData = {
   featuredImage: '/blog/phrases-preferees-des-manipulateurs.webp',
   featuredImageAlt: "Tekstballonnen waarvan sommige een vishaak verbergen",
   publishedAt: '2026-09-05T09:15:00+02:00',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: "Een manipulator liegt niet zomaar wat. Hij put uit een vast repertoire, altijd hetzelfde. En zodra je dat repertoire kent, is de goocheltruc kapot.",
   introduction: `<p>“Je bent te gevoelig.” Hoe vaak heb je die al gehoord? En hoe vaak ben je weggelopen met de vraag of je inderdaad niet een beetje overdreef?</p>
 <p><strong>Manipulators verzinnen niets: ze putten uit een repertoire, en dat is altijd ongeveer hetzelfde.</strong> Korte zinnen die onschuldig lijken, soms zelfs lief, en die in je hoofd een heel precieze klus klaren: de schuld omdraaien, je laten twijfelen, je de mond snoeren.</p>
-<p>Hieronder staan ze een voor een, met wat ze werkelijk betekenen, wat ze bij je moeten bereiken en wat je terug kunt zeggen. De kans is groot dat je er onderweg een paar herkent... en dat is ook een beetje de bedoeling.</p>`,
+<p>Hieronder staan de 35 zinnen die je het vaakst hoort, een voor een, met wat ze werkelijk betekenen, wat ze bij je moeten bereiken en wat je terug kunt zeggen.</p>`,
   quickSummary: [
     "Zinnen van een manipulator zijn in te delen naar wat ze doen: de schuld omdraaien, je laten twijfelen, je de mond snoeren, je isoleren.",
     "Wat ze gemeen hebben: ze gaan nooit in op de inhoud, ze vallen je recht aan om iets te zeggen.",

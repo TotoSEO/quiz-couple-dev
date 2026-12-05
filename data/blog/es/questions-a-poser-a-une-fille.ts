@@ -4,16 +4,17 @@ import { AUTHORS } from '@/data/blog/authors';
 const article: BlogArticleData = {
   slug: 'preguntas-para-una-chica',
   title: "Las 90 mejores preguntas para hacerle a una chica para conocerla",
-  metaTitle: "90 preguntas para una chica (sin parecer un interrogatorio)",
+  metaTitle: `Preguntas para hacerle a una chica: 90 ideas para conocerla`,
   metaDescription: "¿Harto del «hola, ¿qué tal?» que no lleva a ninguna parte? 90 preguntas para hacerle a una chica, del primer mensaje al cara a cara, sin interrogatorios.",
   featuredImage: '/blog/questions-a-poser-a-une-fille.webp',
   featuredImageAlt: "Dos personas hablando en una mesa, una escucha atentamente a la otra",
   publishedAt: '2026-09-08T13:26:00+02:00',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: "Una conversación que se apaga o una chica con ganas de volver a verte: todo se juega en la calidad de tus preguntas, y en lo que haces con las respuestas.",
-  introduction: `<p>Seamos honestos dos minutos. El problema casi nunca es encontrar UNA pregunta que hacer. El problema es que «¿qué tal?», «¿a qué te dedicas?» y «¿buen finde?» son la manera en que empiezan todas las demás conversaciones que ella tiene ahora mismo.</p>
-<p><strong>Una buena pregunta cambia las cosas porque demuestra algo poco común: que te interesas por ella, no solo por dar conversación.</strong> Y eso, créeme, se nota al instante.</p>
-<p>Aquí van 90 preguntas, ordenadas por situación, del primer mensaje al cara a cara donde todo se decide. Con un consejo que vale para las 90: es tu manera de escuchar la respuesta lo que marca la diferencia, mucho más que la pregunta en sí.</p>`,
+  introduction: `<p>Una buena pregunta para hacerle a una chica es la que le da ganas de contarte algo. Por ejemplo: «¿Qué te apasiona hasta el punto de olvidar la hora?», «¿Qué es lo último que te ha maravillado de verdad?» o «¿Qué animal sería tu abogado si te llevaran a juicio?». No se responden con un sí o un no, y su respuesta te da de qué tirar.</p>
+<p>En cambio, «¿qué tal?», «¿a qué te dedicas?» y «¿buen finde?» abren ya todas las demás conversaciones que tiene ahora mismo. <strong>Una pregunta un poco más personal le demuestra que te interesas por ella, no solo por dar conversación.</strong></p>
+<p>Aquí tienes 90 preguntas ordenadas por situación, del primer mensaje al cara a cara. Funcionan con una condición: escuchar la respuesta y seguir el hilo, en vez de pasar enseguida a la siguiente.</p>`,
   quickSummary: [
     "90 preguntas ordenadas por situación, del primer mensaje a saber si le gustas.",
     "Una pregunta y luego silencio: lo que seduce es escuchar, no el stock de preguntas.",

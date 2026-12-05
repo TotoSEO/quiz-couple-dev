@@ -4,8 +4,8 @@ import { AUTHORS } from '@/data/blog/authors';
 const article: BlogArticleData = {
   slug: 'juliette-drouet-victor-hugo-cartas',
   title: "Juliette Drouet escribió 22.000 cartas de amor a Victor Hugo: su historia",
-  metaTitle: "Juliette Drouet y Victor Hugo: 50 años de amor y 22.000 cartas",
-  metaDescription: "Durante cincuenta años, Juliette Drouet le escribió a Victor Hugo casi todos los días. Vivió casi encerrada por él y luego lo siguió al exilio, después de salvarle la vida. Esta es su historia.",
+  metaTitle: `Juliette Drouet, la amante de Victor Hugo: 22.000 cartas`,
+  metaDescription: `Juliette Drouet escribió a Victor Hugo casi cada día durante cincuenta años. Vivió casi encerrada por él y le salvó la vida en 1851. Esta es su historia.`,
   featuredImage: '/blog/juliette-drouet-victor-hugo-lettres.webp',
   featuredImageAlt: "Juliette Drouet ya mayor, pintada por Jules Bastien-Lepage en 1883, junto a Victor Hugo fotografiado por Étienne Carjat",
   publishedAt: '2026-10-24T08:20:00+02:00',
