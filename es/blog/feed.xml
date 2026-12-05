@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Los artículos de Quiz Couple sobre la vida en pareja, la psicología y las historias de amor.</description>
     <language>es</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/es/blog/</link>
     </image>
+    <item>
+      <title>Pasar la Navidad en pareja, sin la familia: el 66 % de la gente está a favor</title>
+      <link>https://quiz-couple.com/es/blog/pasar-la-navidad-en-pareja/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/es/blog/pasar-la-navidad-en-pareja/</guid>
+      <pubDate>Sat, 05 Dec 2026 10:30:00 GMT</pubDate>
+      <category>En cifras</category>
+      <description>¿Pasar la Navidad en pareja, sin la familia? El 66 % de la gente está a favor. Y el 78 % no quiere pasarlas todas con la misma familia política.</description>
+      <media:content url="https://quiz-couple.com/blog/noel-a-deux-ou-en-famille.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>¿Cuándo ir a terapia de pareja? Las 8 señales de que ha llegado el momento</title>
       <link>https://quiz-couple.com/es/blog/cuando-ir-a-terapia-de-pareja/</link>
@@ -272,15 +281,6 @@
       <category>Psicología</category>
       <description>Una relación no es tóxica por sus discusiones, sino por aquello en lo que te convierte. Las 7 señales fiables, la diferencia con un mal momento y lo que sí se arregla.</description>
       <media:content url="https://quiz-couple.com/blog/relation-toxique-signes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>75 preguntas para hacerle a tu novia, para (re)descubrirla</title>
-      <link>https://quiz-couple.com/es/blog/preguntas-para-tu-novia/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/es/blog/preguntas-para-tu-novia/</guid>
-      <pubDate>Tue, 29 Sep 2026 15:24:00 GMT</pubDate>
-      <category>Vida en pareja</category>
-      <description>¿Crees que la conoces de memoria? Apuesta: de estas 75 preguntas para hacerle a tu novia, hay al menos diez cuya respuesta no sabes.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-a-poser-a-sa-copine.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>
