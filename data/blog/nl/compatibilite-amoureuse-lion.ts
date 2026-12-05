@@ -5,28 +5,42 @@ const article: BlogArticleData = {
   slug: 'welk-sterrenbeeld-past-bij-leeuw',
   title: `De Leeuw in de liefde: met welke tekens klikt het?`,
   metaTitle: `Welk sterrenbeeld past bij Leeuw? Alle 12 tekens`,
-  metaDescription: `Welk sterrenbeeld past bij Leeuw? Per teken een cijfer van 1 tot 10, wat goed gaat en wat schuurt, en hoe het zit met twee Leeuwen samen.`,
+  metaDescription: `Volgens de astrologie past een Leeuw het best bij de Ram en de Boogschutter (9/10). Alle 12 sterrenbeelden op een rij, koppel per koppel.`,
   featuredImage: '/blog/compatibilite-amoureuse-lion.svg',
   featuredImageAlt: `Astrologisch symbool van de Leeuw`,
   publishedAt: '2026-03-03',
-  modifiedAt: '2026-10-26',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: `De Leeuw met elk van de 12 sterrenbeelden: een cijfer van 1 tot 10 en wat goed gaat of schuurt in elk koppel.`,
   introduction: `<p>Er wordt vaak gezegd dat een Leeuw alleen aan zichzelf denkt. Het is simpeler: hij moet zien dat zijn aanwezigheid ertoe doet, dat de ander naar hem kijkt, dat wat hij geeft gezien wordt. Dat is geen ijdelheid, <a href="/nl/blog/sterrenbeelden-in-de-liefde/">zo houdt hij nu eenmaal van iemand</a>. Iemand die zich voor hem wegcijfert, verveelt hem, iemand die zijn plek wil innemen, put hem uit.</p>
 <p>Ideaal is iemand met een eigen licht, die het zijne op zijn beurt bewondert. Hieronder lees je hoe dat uitpakt met elk van de 12 sterrenbeelden, met telkens een cijfer van 1 tot 10.</p>`,
   quickSummary: [
-    `Boogschutter en Ram delen zijn vuur: hun relaties zijn zelden lauw.`,
-    `De Weegschaal geeft hem wat hij niet heeft: zachtheid en afstand.`,
-    `Leeuw met Kreeft of Leeuw met Steenbok: twee combinaties die offers vragen die geen van beiden makkelijk brengt.`,
-    `Een Leeuw wil bewonderd worden, maar als er goed van hem gehouden wordt, geeft hij net zoveel terug.`,
+    `Passen het best: Ram en Boogschutter (9/10).`,
+    `Ook heel goed: Tweelingen, Weegschaal en Waterman (8/10).`,
+    `Het lastigst: Kreeft en Steenbok (3/10).`,
     `Zijn valkuil: iemand die hem vleit verwarren met iemand die echt van hem houdt.`,
   ],
   sections: [
     {
+      id: 'ranglijst-sterrenbeelden',
+      title: `Welk sterrenbeeld past het best bij een Leeuw?`,
+      content: `<p>Dit zijn volgens de astrologie de 12 sterrenbeelden van de beste tot de lastigste match:</p>
+<table>
+<thead><tr><th>Cijfer</th><th>Sterrenbeelden</th></tr></thead>
+<tbody>
+<tr><td>9/10</td><td><a href="#met-ram">Ram</a> · <a href="#met-boogschutter">Boogschutter</a></td></tr>
+<tr><td>8/10</td><td><a href="#met-tweelingen">Tweelingen</a> · <a href="#met-weegschaal">Weegschaal</a> · <a href="#met-waterman">Waterman</a></td></tr>
+<tr><td>7/10</td><td><a href="#met-leeuw">Leeuw</a></td></tr>
+<tr><td>4/10</td><td><a href="#met-stier">Stier</a> · <a href="#met-maagd">Maagd</a> · <a href="#met-schorpioen">Schorpioen</a> · <a href="#met-vissen">Vissen</a></td></tr>
+<tr><td>3/10</td><td><a href="#met-kreeft">Kreeft</a> · <a href="#met-steenbok">Steenbok</a></td></tr>
+</tbody>
+</table>`,
+    },
+    {
       id: 'per-sterrenbeeld',
       title: `De Leeuw met elk van de 12 sterrenbeelden`,
       content: `
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="met-ram" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -36,7 +50,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Ze bewonderen elkaar en zeggen het ook, en dat is zeldzamer dan je denkt. De Ram gaat ervoor, de Leeuw straalt, en het koppel is warm en valt op. Het echte probleem is niet het ego maar het einde van een ruzie: geen van beiden zegt als eerste sorry, en een onenigheid duurt drie dagen te lang.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="met-stier" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -46,7 +60,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">De Leeuw wil uit, de Stier wil thuisblijven. Elke vrijdagavond begint dezelfde onderhandeling opnieuw. Ze delen een echte liefde voor mooie en comfortabele dingen, maar daar vul je geen week mee. Twee koppige types die niet dezelfde avond willen: dat eindigt met boos naar bed gaan.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="met-tweelingen" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -56,7 +70,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">De Tweelingen speelt erop in, de Leeuw vertelt, en de avond is geslaagd. In gezelschap zijn ze geweldig samen, soms beter dan met z'n tweeën. Het wrijvingspunt is simpel: de Leeuw wil de favoriet zijn, en de Tweelingen verdeelt zijn aandacht over iedereen zonder er kwaad in te zien.</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="met-kreeft" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">3<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -66,7 +80,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">De Kreeft wil thuis aandacht, de Leeuw wil die buiten. Ze vinden elkaar allebei egoïstisch. De Leeuw snapt niet dat het hem verweten wordt dat iedereen hem graag mag, de Kreeft snapt niet dat je een etentje met twaalf mensen verkiest boven een avond met z'n tweeën. Ze hebben weinig gemeenschappelijke grond.</p>
 </div>
-<div style="border:1px solid #fcd34d;border-radius:12px;padding:1.25rem 1.5rem;background:#fffbeb;margin-bottom:1rem;">
+<div id="met-leeuw" style="scroll-margin-top:6rem;border:1px solid #fcd34d;border-radius:12px;padding:1.25rem 1.5rem;background:#fffbeb;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fcd34d;font-size:1.15rem;font-weight:800;color:#d97706;">7<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -76,7 +90,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Twee Leeuwen, dat is een warm, gul huis waar veel mensen over de vloer komen. Het zijn ook twee mensen die dezelfde plek willen. Zolang ze op verschillende gebieden schitteren, gaat alles goed. De dag dat ze hetzelfde willen, wordt de gulheid een wedstrijd.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="met-maagd" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -86,7 +100,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">De Maagd ziet wat er niet klopt en zegt het, de Leeuw hoort dat hij gekleineerd wordt. Zij wil niet kwetsen, zij wil verbeteren, maar de Leeuw ziet het verschil niet. Hij heeft bewondering nodig, zij kan moeilijk zonder voorbehoud bewonderen. Het is een misverstand dat nooit ophoudt.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="met-weegschaal" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -96,7 +110,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">De Weegschaal kan oprecht bewonderen, en dat heeft de Leeuw nodig. Hij neemt de beslissingen die zij moeilijk vindt. Zij brengt smaak, hij brengt vaart. Het gaat mis als zij zich begint weg te cijferen om hem niet in de schaduw te zetten: dan wordt het koppel een toneel met één acteur.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="met-schorpioen" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -106,7 +120,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Twee trotse types die niet buigen. De Leeuw speelt met open kaarten, de Schorpioen houdt ze tegen de borst, en dat geheimzinnige kan de Leeuw niet uitstaan. Hij wil meteen gerustgesteld worden, de ander test op de lange termijn. Als het werkt, is het krachtig, maar het vraagt van allebei een geduld dat ze van nature niet hebben.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="met-boogschutter" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -116,7 +130,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">De Boogschutter laat de Leeuw lachen en vleit hem nooit, en dat is meer waard dan alle complimenten. Ze gaan uit, ze reizen, ze kunnen samen een hele tafel vermaken. Het enige risico is een sociaal leven dat zo vol zit dat ze nooit echt met z'n tweeën zijn.</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="met-steenbok" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">3<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -126,7 +140,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">De Steenbok werkt op de achtergrond en wantrouwt alles wat glimt. De Leeuw ziet die terughoudendheid als een oordeel, en helemaal ongelijk heeft hij niet. De een wil meteen erkenning, de ander het resultaat over tien jaar. Van een afstand waarderen ze elkaar, van dichtbij kunnen ze elkaar slecht verdragen.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="met-waterman" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -136,7 +150,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">De Waterman buigt voor niemand, en dat vindt de Leeuw prikkelend. Ze geven elkaar ideeën, projecten, vrienden. Het verschil zit ergens anders: de Leeuw wil warmte die je ziet, de Waterman vindt dat overbodig. De een voelt zich lauw behandeld, de ander voelt zich onder druk gezet.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="met-vissen" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -153,14 +167,9 @@ const article: BlogArticleData = {
       content: ``,
       subsections: [
         {
-          id: 'welk-teken-past-het-best',
-          title: `Welk sterrenbeeld past het best bij een Leeuw?`,
-          content: `<p>De tekens die het best bij de Leeuw passen, zijn de Ram en de Boogschutter (9/10), en daarna de Tweelingen, de Weegschaal en de Waterman (8/10). De lastigste koppels zijn die met de Kreeft en de Steenbok (3/10). Hoe het met elk teken afzonderlijk gaat, lees je hierboven.</p>`,
-        },
-        {
           id: 'twee-samen',
           title: `Twee Leeuwen samen, hoe gaat dat?`,
-          content: `<p>7/10. Twee Leeuwen, dat is een warm, gul huis waar veel mensen over de vloer komen. Het zijn ook twee mensen die dezelfde plek willen. Zolang ze op verschillende gebieden schitteren, gaat alles goed. De dag dat ze hetzelfde willen, wordt de gulheid een wedstrijd.</p>`,
+          content: `<p>Redelijk goed: 7/10. Twee Leeuwen vormen een warm en gul koppel dat graag mensen ontvangt. Het houdt stand zolang ieder op zijn eigen terrein schittert en ze niet naar dezelfde plek streven.</p>`,
         },
         {
           id: 'als-jullie-tekens-niet-passen',

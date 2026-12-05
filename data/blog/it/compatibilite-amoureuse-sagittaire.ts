@@ -3,30 +3,43 @@ import { AUTHORS } from '@/data/blog/authors';
 
 const article: BlogArticleData = {
   slug: 'compatibilita-amorosa-sagittario',
-  title: `Compatibilità amorosa del Sagittario: con quali segni funziona?`,
-  metaTitle: `Sagittario: compatibilità amorosa con i 12 segni`,
-  metaDescription: `Il Sagittario con ciascuno dei 12 segni: un voto su 10, cosa funziona e cosa stride in ogni coppia, e come vanno due Sagittario insieme.`,
+  title: `Compatibilità amorosa del Sagittario: con chi va d'accordo?`,
+  metaTitle: `Sagittario segno zodiacale: con chi va d'accordo in amore?`,
+  metaDescription: `Secondo l'astrologia, il Sagittario va più d'accordo con l'Ariete, i Gemelli e il Leone (9/10). La classifica dei 12 segni, coppia per coppia.`,
   featuredImage: '/blog/compatibilite-amoureuse-sagittaire.svg',
   featuredImageAlt: `Simbolo astrologico del Sagittario, compatibilità amorosa`,
   publishedAt: '2026-03-03',
-  modifiedAt: '2026-10-26',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: `Il Sagittario con ciascuno dei 12 segni, un voto su 10 e cosa funziona o stride in ogni coppia.`,
   introduction: `<p>Il Sagittario non sta fermo, non per instabilità, ma perché ha sete di vivere. <a href="/it/blog/segni-zodiacali-in-amore/">Non scappa dall'impegno, scappa dalla noia</a>, e per lui la noia comincia quando la routine si installa senza che nessuno la metta in discussione. Dice quello che pensa, senza filtri: con lui sai sempre a che punto sei.</p>
-<p>Quello che vuole è un compagno di viaggio, in senso letterale e figurato. Ecco cosa dà con ciascuno dei 12 segni, con un voto su 10.</p>`,
+<p>Quello che vuole è un compagno di viaggio, in senso letterale e figurato. Ecco come va con ciascuno dei 12 segni, con un voto su 10 per ogni coppia.</p>`,
   quickSummary: [
-    `Ariete e Leone sono i compagni d'avventura ideali, Fuoco con Fuoco, nessuno frena l'altro.`,
-    `L'Acquario lo capisce a livello profondo: entrambi amano la libertà più di ogni altra cosa.`,
-    `Vergine e Pesci: troppa sensibilità, troppa richiesta di struttura per il Sagittario.`,
-    `Con i Gemelli, suo opposto zodiacale, nasce un'attrazione fatta di curiosità e scintille intellettuali.`,
-    `Il suo tallone d'Achille in amore: promettere più di quello che può mantenere, non per malafede ma per eccesso di ottimismo.`,
+    `I più compatibili: l'Ariete, i Gemelli e il Leone (9/10).`,
+    `I più difficili: il Toro, il Capricorno e i Pesci (3/10).`,
+    `Quello di cui ha bisogno: aria, progetti da condividere e qualcuno che non cerchi di trattenerlo.`,
   ],
   sections: [
+    {
+      id: 'classifica-dei-segni',
+      title: `Segni compatibili con il Sagittario: la classifica`,
+      content: `<p>Secondo l'astrologia, ecco i 12 segni, dal più al meno compatibile con il Sagittario:</p>
+<table>
+<thead><tr><th>Voto</th><th>Segni</th></tr></thead>
+<tbody>
+<tr><td>9/10</td><td><a href="#con-ariete">Ariete</a> · <a href="#con-gemelli">Gemelli</a> · <a href="#con-leone">Leone</a></td></tr>
+<tr><td>8/10</td><td><a href="#con-acquario">Acquario</a> · <a href="#con-sagittario">Sagittario</a></td></tr>
+<tr><td>7/10</td><td><a href="#con-bilancia">Bilancia</a></td></tr>
+<tr><td>4/10</td><td><a href="#con-cancro">Cancro</a> · <a href="#con-vergine">Vergine</a> · <a href="#con-scorpione">Scorpione</a></td></tr>
+<tr><td>3/10</td><td><a href="#con-toro">Toro</a> · <a href="#con-capricorno">Capricorno</a> · <a href="#con-pesci">Pesci</a></td></tr>
+</tbody>
+</table>`,
+    },
     {
       id: 'compatibilite-signe-par-signe',
       title: `Il Sagittario con ciascuno dei 12 segni`,
       content: `
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="con-ariete" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -34,9 +47,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Condividono passione, energia e sete di avventura. Coppia dinamica e combattiva (nel senso buono).</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Decidono una partenza il giovedì sera e partono il venerdì. Nessuno chiede conti, ed è proprio questo che li tiene insieme. L'Ariete porta lo slancio e il Sagittario la direzione. La domanda che rimandano è sempre la stessa: dopo tre anni, che cosa stiamo costruendo?</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="con-toro" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">3<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -44,9 +57,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#dc2626" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#dc2626" clip-path="url(#half)"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Poca compatibilità. La routine del Toro soffoca il Sagittario e la libertà di quest'ultimo destabilizza il Toro.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Il Toro vuole rifare la cucina e il Sagittario vuole partire per sei mesi. Non è un problema di comunicazione, è un disaccordo su cosa sia una vita riuscita. Uno trova l'altro troppo radicato e l'altro lo trova sfuggente. Possono amarsi e non abitare mai nello stesso posto.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="con-gemelli" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -54,9 +67,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Eccellente duo di opposti. Curiosità, amore per i viaggi e comunicazione fluida.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Due curiosi che non finiscono mai di scoprire qualcosa. I Gemelli portano le idee e il Sagittario lo slancio per portarle da qualche parte. Nessuno si annoia e nessuno controlla nessuno. Il punto cieco è comune: a nessuno dei due piacciono le conversazioni pesanti.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="con-cancro" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -64,9 +77,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Priorità opposte. Il Cancro vuole radicarsi in casa; il Sagittario vuole girare il mondo.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Il Cancro si preoccupa, e il Sagittario risponde con una battuta e propone un weekend fuori. Il Cancro capisce che non viene preso sul serio. Per uno la casa è un rifugio. Per l'altro è una base di partenza. Può esserci molto affetto e pochissima rassicurazione.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="con-leone" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -74,9 +87,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Entusiasmo straripante. Condividono l'ottimismo e la gioia di vivere, supportandosi a vicenda.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Il Sagittario fa ridere il Leone senza mai adularlo, e questo vale più di qualsiasi complimento. Animano da soli una tavolata, viaggiano bene insieme e si spronano a vicenda. L'unico rischio è una vita sociale così piena che non restano mai soli.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="con-vergine" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -84,9 +97,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Approcci contraddittori. L'analisi della Vergine si scontra con la spontaneità rischiosa del Sagittario.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Il Sagittario promette in grande e mantiene più o meno, che per la Vergine equivale a non mantenere. Lei vuole cifre e lui dà ordini di grandezza. Lui la trova pignola e lei lo trova superficiale. In viaggio funziona. Su un budget comune molto meno.</p>
 </div>
-<div style="border:1px solid #fcd34d;border-radius:12px;padding:1.25rem 1.5rem;background:#fffbeb;margin-bottom:1rem;">
+<div id="con-bilancia" style="scroll-margin-top:6rem;border:1px solid #fcd34d;border-radius:12px;padding:1.25rem 1.5rem;background:#fffbeb;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fcd34d;font-size:1.15rem;font-weight:800;color:#d97706;">7<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -94,9 +107,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#d97706" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d97706" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d97706" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#d97706" clip-path="url(#half)"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Relazione equilibrata e ottimista. Godono di lunghe conversazioni filosofiche.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Con il Sagittario la Bilancia scopre che si possono dire le cose con franchezza senza che crolli tutto. Lui la porta in giro e lei lo addolcisce. Un dettaglio però li logora: lui detesta dover scegliere, e lei propone sempre una terza opzione.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="con-scorpione" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -104,9 +117,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Il Sagittario è estroverso e libero; lo Scorpione è geloso e introverso. Gravi difficoltà di comprensione.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Lo Scorpione pesa ogni parola e il Sagittario le lascia cadere senza pensarci. Una frase detta tanto per dire occupa lo Scorpione per tre giorni. Si attraggono perché sono opposti. Poi lo Scorpione si sente solo in una relazione che resta in superficie.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="con-sagittario" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -114,9 +127,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Fuoco e Fuoco. Coppia energica e ottimista. Vivono l'avventura insieme e condividono un grande entusiasmo.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Due persone che rifiutano che gli si dica cosa fare, anche tra di loro. La libertà è totale e sincera. Quello che manca è un po' di impegno: senza un impegno scelto consapevolmente, questa relazione può durare dieci anni senza mai diventare qualcosa.</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="con-capricorno" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">3<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -124,9 +137,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#dc2626" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#dc2626" clip-path="url(#half)"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Poca sintonia. Il rigore del Capricorno frustra la spontaneità del Sagittario.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Il Capricorno pianifica a dieci anni e il Sagittario si rifiuta di prenotare con più di tre settimane di anticipo. Uno vede imprudenza e l'altro vede una prigione. A volte si rispettano da lontano, ma il loro rapporto con il tempo è troppo diverso per condividere il quotidiano.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="con-acquario" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -134,9 +147,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Coppia di spiriti liberi. Incoraggiano reciprocamente l'innovazione, l'indipendenza e la crescita.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">L'Acquario e il Sagittario si concedono una libertà che poche coppie sopportano. Ognuno ha i suoi amici, i suoi progetti e le sue assenze, e nessuno ne fa un dramma. Il limite arriva con le emozioni: quando uno ha bisogno di calore, l'altro propone un'idea.</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="con-pesci" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">3<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -144,7 +157,7 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#dc2626" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#dc2626" clip-path="url(#half)"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Mancanza di connessione naturale. L'onestà brutale del Sagittario ferisce l'ipersensibile Pesci.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Il Sagittario non misura la portata di quello che dice, e i Pesci incassano senza battere ciglio. Lui riparte leggero, convinto che l'incidente sia chiuso. Quello che lo aspetta è un allontanamento graduale che non vedrà arrivare e di cui non capirà la causa.</p>
 </div>`,
     },
     {
@@ -153,14 +166,9 @@ const article: BlogArticleData = {
       content: ``,
       subsections: [
         {
-          id: 'segno-piu-compatibile',
-          title: `Qual è il segno più compatibile con il Sagittario?`,
-          content: `<p>I segni che vanno più d'accordo con il Sagittario sono l'Ariete, i Gemelli e il Leone (9/10). Al contrario, le coppie più difficili sono con il Toro, il Capricorno e i Pesci (3/10). Il dettaglio di ogni coppia è nelle schede qui sopra.</p>`,
-        },
-        {
           id: 'due-insieme',
           title: `Due Sagittario insieme: funziona?`,
-          content: `<p>8/10. Fuoco e Fuoco. Coppia energica e ottimista. Vivono l'avventura insieme e condividono un grande entusiasmo.</p>`,
+          content: `<p>Sì, piuttosto bene: 8/10. Due Sagittario si lasciano una libertà totale e non si annoiano mai. Devono solo decidere un giorno di costruire qualcosa insieme, altrimenti la coppia resta una bella avventura.</p>`,
         },
         {
           id: 'se-i-nostri-segni-non-sono-compatibili',
