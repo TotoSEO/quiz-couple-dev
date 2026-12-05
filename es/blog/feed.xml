@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Los artículos de Quiz Couple sobre la vida en pareja, la psicología y las historias de amor.</description>
     <language>es</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:21:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/es/blog/</link>
     </image>
+    <item>
+      <title>El apego evitativo en el amor: querer de lejos, huir de cerca</title>
+      <link>https://quiz-couple.com/es/blog/apego-evitativo-en-el-amor/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/es/blog/apego-evitativo-en-el-amor/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:21:00 GMT</pubDate>
+      <category>Psicología</category>
+      <description>¿Se enfría justo cuando la cosa se pone seria? El apego evitativo explicado por los dos lados: lo que vive por dentro, lo que hace vivir... y lo que ayuda de verdad.</description>
+      <media:content url="https://quiz-couple.com/blog/attachement-evitant.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Pasar la Navidad en pareja, sin la familia: el 66 % de la gente está a favor</title>
       <link>https://quiz-couple.com/es/blog/pasar-la-navidad-en-pareja/</link>
@@ -272,15 +281,6 @@
       <category>Psicología</category>
       <description>Es fácil confundir querer con intensidad y tener miedo a perder. Las 7 diferencias entre amor y dependencia emocional, y el test mental que las separa.</description>
       <media:content url="https://quiz-couple.com/blog/amour-ou-dependance-affective.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Relación tóxica: qué es y cómo reconocer las señales</title>
-      <link>https://quiz-couple.com/es/blog/senales-relacion-toxica/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/es/blog/senales-relacion-toxica/</guid>
-      <pubDate>Sat, 03 Oct 2026 09:34:00 GMT</pubDate>
-      <category>Psicología</category>
-      <description>Una relación no es tóxica por sus discusiones, sino por aquello en lo que te convierte. Las 7 señales fiables, la diferencia con un mal momento y lo que sí se arregla.</description>
-      <media:content url="https://quiz-couple.com/blog/relation-toxique-signes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

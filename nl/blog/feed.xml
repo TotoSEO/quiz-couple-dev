@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/nl/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>De artikelen van Quiz Couple over relaties, psychologie en liefdesverhalen.</description>
     <language>nl</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:21:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/nl/blog/</link>
     </image>
+    <item>
+      <title>Vermijdende hechting in de liefde: van ver liefhebben, van dichtbij vluchten</title>
+      <link>https://quiz-couple.com/nl/blog/vermijdende-hechting-in-een-relatie/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/vermijdende-hechting-in-een-relatie/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:21:00 GMT</pubDate>
+      <category>Psychologie</category>
+      <description>Koelt hij af als het serieus wordt? Vermijdende hechting in een relatie, van twee kanten: wat hij vanbinnen beleeft, wat het met jou doet, wat helpt.</description>
+      <media:content url="https://quiz-couple.com/blog/attachement-evitant.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Wanneer is relatietherapie nodig? De 8 signalen dat het tijd is</title>
       <link>https://quiz-couple.com/nl/blog/wanneer-relatietherapie/</link>
@@ -272,15 +281,6 @@
       <category>Psychologie</category>
       <description>Een relatie is niet toxisch door de ruzies, maar door wat ze van je maakt. De 7 kenmerken van een toxische relatie, en wat er nog te herstellen valt.</description>
       <media:content url="https://quiz-couple.com/blog/relation-toxique-signes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>75 vragen om aan je vriendin te stellen, om haar (opnieuw) te ontdekken</title>
-      <link>https://quiz-couple.com/nl/blog/vragen-om-aan-je-vriendin-te-stellen/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/vragen-om-aan-je-vriendin-te-stellen/</guid>
-      <pubDate>Tue, 29 Sep 2026 15:24:00 GMT</pubDate>
-      <category>Relatie</category>
-      <description>Denk je dat je haar door en door kent? Wedden dat je van deze 75 vragen om aan je vriendin te stellen er minstens tien niet kunt beantwoorden?</description>
-      <media:content url="https://quiz-couple.com/blog/questions-a-poser-a-sa-copine.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

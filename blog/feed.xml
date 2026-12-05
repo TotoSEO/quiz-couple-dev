@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Les articles de Quiz Couple sur la vie de couple, la psychologie et les histoires d&#39;amour.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:21:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Le blog</title>
       <link>https://quiz-couple.com/blog/</link>
     </image>
+    <item>
+      <title>L&#39;attachement évitant en amour : aimer de loin, fuir de près</title>
+      <link>https://quiz-couple.com/blog/attachement-evitant/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/blog/attachement-evitant/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:21:00 GMT</pubDate>
+      <category>Psychologie</category>
+      <description>Il se refroidit pile quand ça devient sérieux ? L&#39;attachement évitant expliqué des deux côtés : ce qu&#39;il vit de l&#39;intérieur, ce qu&#39;il fait vivre... et ce qui aide vraiment.</description>
+      <media:content url="https://quiz-couple.com/blog/attachement-evitant.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Se coucher fâchés : 81 % des gens préfèrent régler la dispute avant de dormir</title>
       <link>https://quiz-couple.com/blog/se-coucher-faches/</link>
@@ -272,15 +281,6 @@
       <category>Histoires d&#39;amour</category>
       <description>Pendant cinquante ans, Juliette Drouet a écrit à Victor Hugo presque tous les jours. Elle a vécu presque enfermée pour lui, puis l&#39;a suivi en exil après lui avoir sauvé la vie. Voici leur histoire.</description>
       <media:content url="https://quiz-couple.com/blog/juliette-drouet-victor-hugo-lettres.webp" medium="image" type="image/webp" width="1600" height="900"/>
-    </item>
-    <item>
-      <title>Après la mort de Pierre, Marie Curie a continué de lui écrire : l&#39;histoire d&#39;amour des Curie</title>
-      <link>https://quiz-couple.com/blog/pierre-marie-curie-histoire-amour/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/blog/pierre-marie-curie-histoire-amour/</guid>
-      <pubDate>Fri, 23 Oct 2026 06:10:00 GMT</pubDate>
-      <category>Histoires d&#39;amour</category>
-      <description>Une rencontre en 1894, un mariage sans robe blanche, deux vélos pour le voyage de noces, le radium, puis l&#39;accident de 1906. L&#39;histoire d&#39;amour de Pierre et Marie Curie.</description>
-      <media:content url="https://quiz-couple.com/blog/pierre-marie-curie-histoire-amour.webp" medium="image" type="image/webp" width="1600" height="900"/>
     </item>
   </channel>
 </rss>

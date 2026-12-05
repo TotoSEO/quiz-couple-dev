@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/it/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Gli articoli di Quiz Couple sulla vita di coppia, la psicologia e le storie d&#39;amore.</description>
     <language>it</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:21:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/it/blog/</link>
     </image>
+    <item>
+      <title>L&#39;attaccamento evitante in amore: amare da lontano, fuggire da vicino</title>
+      <link>https://quiz-couple.com/it/blog/attaccamento-evitante-in-amore/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/it/blog/attaccamento-evitante-in-amore/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:21:00 GMT</pubDate>
+      <category>Psicologia</category>
+      <description>Si raffredda proprio quando le cose si fanno serie? L&#39;attaccamento evitante spiegato dai due lati: cosa vive dentro, cosa fa vivere e cosa aiuta davvero.</description>
+      <media:content url="https://quiz-couple.com/blog/attachement-evitant.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Quando fare una terapia di coppia? Gli 8 segnali che è il momento</title>
       <link>https://quiz-couple.com/it/blog/quando-fare-terapia-di-coppia/</link>
@@ -272,15 +281,6 @@
       <category>Psicologia</category>
       <description>Una relazione non è tossica per i suoi litigi, ma per quello che ti fa diventare. I 7 segnali affidabili, la differenza con un periodo difficile, e cosa si può riparare.</description>
       <media:content url="https://quiz-couple.com/blog/relation-toxique-signes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>75 domande da fare alla tua ragazza, per (ri)scoprirla</title>
-      <link>https://quiz-couple.com/it/blog/domande-da-fare-alla-tua-ragazza/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/it/blog/domande-da-fare-alla-tua-ragazza/</guid>
-      <pubDate>Tue, 29 Sep 2026 15:24:00 GMT</pubDate>
-      <category>Vita di coppia</category>
-      <description>Credi di conoscerla a memoria? Scommessa: tra queste 75 domande da fare alla tua ragazza ce ne sono almeno dieci di cui non conosci la risposta.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-a-poser-a-sa-copine.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

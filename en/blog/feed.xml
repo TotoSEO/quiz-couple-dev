@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Quiz Couple articles on relationships, psychology and love stories.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:21:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/en/blog/</link>
     </image>
+    <item>
+      <title>Avoidant attachment in love: loving from afar, fleeing up close</title>
+      <link>https://quiz-couple.com/en/blog/avoidant-attachment-in-love/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/en/blog/avoidant-attachment-in-love/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:21:00 GMT</pubDate>
+      <category>Psychology</category>
+      <description>Does he cool off exactly when things get serious? Avoidant attachment explained from both sides: what it feels like inside, what it puts you through, and what actually helps.</description>
+      <media:content url="https://quiz-couple.com/blog/attachement-evitant.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>When to go to couples therapy: the 8 signs it&#39;s time</title>
       <link>https://quiz-couple.com/en/blog/when-to-go-to-couples-therapy/</link>
@@ -272,15 +281,6 @@
       <category>Psychology</category>
       <description>A relationship isn&#39;t toxic because of its arguments, but because of what it turns you into. The 7 reliable signs, the difference with a rough patch, and what can be fixed.</description>
       <media:content url="https://quiz-couple.com/blog/relation-toxique-signes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>75 questions to ask your girlfriend, to (re)discover her</title>
-      <link>https://quiz-couple.com/en/blog/questions-to-ask-your-girlfriend/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/en/blog/questions-to-ask-your-girlfriend/</guid>
-      <pubDate>Tue, 29 Sep 2026 15:24:00 GMT</pubDate>
-      <category>Relationship</category>
-      <description>Think you know her by heart? Bet: out of these 75 questions to ask your girlfriend, there are at least ten whose answer you don&#39;t know.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-a-poser-a-sa-copine.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

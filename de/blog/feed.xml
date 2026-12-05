@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Die Artikel von Quiz Couple über Beziehungen, Psychologie und Liebesgeschichten.</description>
     <language>de</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:21:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/de/blog/</link>
     </image>
+    <item>
+      <title>Vermeidende Bindung in der Liebe: von weitem lieben, aus der Nähe fliehen</title>
+      <link>https://quiz-couple.com/de/blog/vermeidende-bindung-in-der-liebe/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/de/blog/vermeidende-bindung-in-der-liebe/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:21:00 GMT</pubDate>
+      <category>Psychologie</category>
+      <description>Er wird kühl, genau wenn es ernst wird? Die vermeidende Bindung von beiden Seiten erklärt: was sie innerlich erlebt, was sie auslöst und was wirklich hilft.</description>
+      <media:content url="https://quiz-couple.com/blog/attachement-evitant.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Wann ist eine Paartherapie sinnvoll? Die 8 Anzeichen, dass es Zeit ist</title>
       <link>https://quiz-couple.com/de/blog/wann-paartherapie/</link>
@@ -272,15 +281,6 @@
       <category>Psychologie</category>
       <description>Eine Beziehung ist nicht wegen ihrer Streits toxisch, sondern wegen dem, wozu sie dich macht. Die 7 verlässlichen Anzeichen, der Unterschied zur schweren Phase, und was sich reparieren lässt.</description>
       <media:content url="https://quiz-couple.com/blog/relation-toxique-signes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>75 Fragen an deine Freundin, um sie (neu) zu entdecken</title>
-      <link>https://quiz-couple.com/de/blog/fragen-an-deine-freundin/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/de/blog/fragen-an-deine-freundin/</guid>
-      <pubDate>Tue, 29 Sep 2026 15:24:00 GMT</pubDate>
-      <category>Beziehung</category>
-      <description>Du glaubst, du kennst sie auswendig? Wetten: Von diesen 75 Fragen an deine Freundin gibt es mindestens zehn, deren Antwort du nicht kennst.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-a-poser-a-sa-copine.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>
