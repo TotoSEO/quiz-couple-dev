@@ -3,30 +3,43 @@ import { AUTHORS } from '@/data/blog/authors';
 
 const article: BlogArticleData = {
   slug: 'liebeskompatibilitaet-stier',
-  title: `Liebeskompatibilität des Stiers: Mit welchen Zeichen passt es?`,
-  metaTitle: `Stier: Liebeskompatibilität mit allen 12 Sternzeichen`,
-  metaDescription: `Der Stier mit jedem der 12 Sternzeichen: eine Note von 10, was passt und was hakt in jedem Paar, und wie es mit Stier und Stier zusammen aussieht.`,
+  title: `Stier in der Liebe: Welches Sternzeichen passt am besten?`,
+  metaTitle: `Sternzeichen Stier: Welches Sternzeichen passt zu ihm?`,
+  metaDescription: `Laut Astrologie passen Krebs, Jungfrau, Steinbock und ein anderer Stier am besten zum Stier (9/10). Alle 12 Sternzeichen im Ranking, Paar für Paar.`,
   featuredImage: '/blog/compatibilite-amoureuse-taureau.svg',
   featuredImageAlt: `Astrologisches Symbol des Stiers, Liebeskompatibilität`,
   publishedAt: '2026-03-03',
-  modifiedAt: '2026-10-26',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: `Der Stier mit jedem der 12 Sternzeichen, eine Note von 10 und was in jedem Paar passt oder hakt.`,
   introduction: `<p>Frag einen Stier, <a href="/de/blog/sternzeichen-in-der-liebe/">was er in der Liebe sucht</a>, und er antwortet so etwas wie „jemanden, der bleibt“. Keine Routine, keine Langeweile: die Gewissheit, dass der andere morgen noch da ist. Für ihn ist Liebe ein gutes Essen zu zweit, ein bequemes Sofa und die Wärme von jemandem, den man in- und auswendig kennt.</p>
-<p>Diese Beständigkeit hält nicht jedes Zeichen aus: Manche brauchen Bewegung, und der Stier braucht Halt. Hier ist, was das mit jedem der 12 Sternzeichen ergibt, jedes Mal mit einer Note von 10.</p>`,
+<p>Diese Beständigkeit hält nicht jedes Zeichen aus: Manche brauchen Bewegung, und der Stier braucht Halt. Hier siehst du, wie es mit jedem der 12 Sternzeichen läuft, jeweils mit einer Bewertung von 1 bis 10.</p>`,
   quickSummary: [
-    `Stier x Stier, Jungfrau oder Steinbock: die dauerhaftesten Verbindungen im Tierkreis. Manchmal etwas zu brav.`,
-    `Mit dem Krebs ist es wie Samt, zwei Zeichen, die genau dasselbe wollen.`,
-    `Zwillinge, Wassermann, Schütze: drei Verbindungen, die oft auf einem Missverständnis basieren.`,
-    `Der Stier verzeiht Verrat nicht leicht. Ist das Vertrauen einmal gebrochen, lässt es sich selten reparieren.`,
-    `Sein wahres Risiko in der Liebe: Stabilität mit Stillstand zu verwechseln.`,
+    `Passen am besten: Krebs, Jungfrau, Steinbock und ein anderer Stier (9/10).`,
+    `Am schwierigsten: Zwillinge, Schütze und Wassermann (3/10).`,
+    `Sein eigentliches Risiko in der Liebe: Stabilität mit Stillstand zu verwechseln.`,
   ],
   sections: [
+    {
+      id: 'ranking-der-sternzeichen',
+      title: `Welche Sternzeichen passen zum Stier?`,
+      content: `<p>Laut Astrologie sind das die 12 Sternzeichen, von der besten bis zur schwierigsten Verbindung:</p>
+<table>
+<thead><tr><th>Note</th><th>Sternzeichen</th></tr></thead>
+<tbody>
+<tr><td>9/10</td><td><a href="#mit-krebs">Krebs</a> · <a href="#mit-jungfrau">Jungfrau</a> · <a href="#mit-steinbock">Steinbock</a> · <a href="#mit-stier">Stier</a></td></tr>
+<tr><td>8/10</td><td><a href="#mit-skorpion">Skorpion</a> · <a href="#mit-fische">Fische</a></td></tr>
+<tr><td>5/10</td><td><a href="#mit-widder">Widder</a> · <a href="#mit-waage">Waage</a></td></tr>
+<tr><td>4/10</td><td><a href="#mit-loewe">Löwe</a></td></tr>
+<tr><td>3/10</td><td><a href="#mit-zwillinge">Zwillinge</a> · <a href="#mit-schuetze">Schütze</a> · <a href="#mit-wassermann">Wassermann</a></td></tr>
+</tbody>
+</table>`,
+    },
     {
       id: 'compatibilite-signe-par-signe',
       title: `Der Stier mit jedem der 12 Sternzeichen`,
       content: `
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="mit-widder" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">5<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -34,9 +47,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#ea580c" clip-path="url(#half)"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Stier (Erde, Venus) und Widder (Feuer, Mars) haben sehr gegensätzliche Temperamente. Der Stier liebt Stabilität und einfache Freuden; der Widder sucht sofortige Action. Dieser elementare Gegensatz führt zu täglichen Reibereien: Der Stier fühlt sich von der Impulsivität des Widders gedrängt, und der Widder fühlt sich vom gemächlichen Tempo des Stiers erstickt. Dennoch können sie ein Gleichgewicht finden: Der Widder lässt sich von der Beständigkeit des Stiers verführen, und der Stier vom Feuer des Widders. Ihre Beziehung beruht stark auf Kompromissen und gegenseitigem Respekt.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Widder will sofort los, der Stier will wissen, wo man schläft. Das ist kein Detail, das ist ihre ganze Beziehung. Der Stier gibt unter Druck nicht nach. Er macht zu, und der Widder hält dieses Schweigen für Gleichgültigkeit. Im Bett verstehen sie sich, bei den Wochenendplänen nicht.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-stier" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -44,9 +57,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Zwei Stiere zusammen (feste Erde, beherrscht von Venus) teilen eine sehr große Affinität. Beide lieben materiellen Komfort, Sanftmut und Loyalität. Das Stier-Stier-Paar baut ein solides Zuhause auf: Jeder versteht die Bedürfnisse des anderen (finanzielle Sicherheit, körperliche Zärtlichkeit, Stabilität). Ihre gegenseitige Sturheit kann zu Konflikten führen, aber ihre Geduld gleicht diese Nachgiebigkeit oft aus. Letztendlich finden sie Trost beieinander und bilden eine sehr stabile und dauerhafte Bindung.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Zwei Menschen, die ihr Sofa, ihr Stammrestaurant und ihre Gewohnheiten lieben. Keiner drängt den anderen. Das ist erholsam und hält lange, steht aber manchmal still. Ohne einen Anstoß von außen kann dieses Paar fünf Jahre lang nichts ändern. Schwierig wird es erst, wenn sich beide beim selben Thema festbeißen.</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="mit-zwillinge" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">3<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -54,9 +67,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#dc2626" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#dc2626" clip-path="url(#half)"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Stier (Erde) und Zwillinge (Luft) haben gegensätzliche Bedürfnisse. Der Stier ist auf Sicherheit und Routine fixiert; der Zwilling sucht Vielfalt und Bewegung. Ihre Kompatibilität ist gering: Ihre Kommunikationsstile (pragmatischer Stier vs. gesprächiger Zwilling) unterscheiden sich radikal. Der Stier schätzt tiefgründigen, verlässlichen Austausch, während der Zwilling zwischen Themen hin und her springt, was den Stier irritieren kann. Sie müssen bereit sein, sich trotz dieser starken Unterschiede zu verstehen.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Die Zwillinge ändern am selben Abend dreimal ihre Meinung, und der Stier hält das für fehlenden Ernst. Sie wollen über alles reden, er will eine Sache entscheiden und dabei bleiben. Sie gehen sich schnell auf die Nerven. Es ist eine der wenigen Verbindungen, in denen die Anziehung vom Anfang drei Monate Alltag nicht übersteht.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-krebs" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -64,9 +77,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Stier (Erde) und Krebs (Wasser) bilden ein harmonisches und solides Paar. Ihre Harmonie basiert auf dem gemeinsamen Ziel von Sicherheit und Komfort. Der pragmatische Stier beruhigt den treuen Krebs, während sich der sehr anhängliche Krebs vom Stier gut unterstützt fühlt. Sie bauen zusammen ein warmes Zuhause auf. Nur ihre unterschiedliche Art, Emotionen auszudrücken (der Krebs braucht beruhigende Worte, der Stier bevorzugt konkrete Taten), erfordert möglicherweise gegenseitige Anpassungen.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Krebs will ein Zuhause, der Stier will es bauen. Bei fast allem, was zählt, sind sie sich einig: beim Tempo, beim Geld, beim Sonntag zu Hause. Das Risiko liegt nicht zwischen ihnen, sondern drumherum. Dieses Paar kapselt sich leicht ab und merkt nicht, wie die Freunde wegbleiben.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="mit-loewe" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -74,9 +87,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Stier (Erde) und Löwe (Feuer) haben oft gegensätzliche Werte. Der geerdete Stier liebt Ruhe und Sicherheit; der extravagante Löwe sucht Bewunderung und Luxus. Anfangs kann eine starke Anziehungskraft bestehen (der Stier bewundert die Präsenz des Löwen und umgekehrt), aber ihre Unterschiede treten schnell zutage. Der Stier kann sich von der Ausgelassenheit des Löwen überrumpelt fühlen, und der Löwe könnte den Stier für zu bescheiden halten. Ihre Beziehung erfordert große Anstrengungen, um die Stabilität des Stiers mit der Leidenschaft des Löwen in Einklang zu bringen.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Löwe will ausgehen, glänzen und gesehen werden. Den Stier ermüdet das, und er versteckt es nicht. Zwei Dickköpfe, die nicht denselben Abend wollen: Das gibt jede Woche ein Armdrücken. Sie teilen die Freude an Komfort und schönen Dingen, aber das füllt keine Woche.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-jungfrau" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -84,9 +97,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Stier (Erde) und Jungfrau (Erde) sind beide sehr pragmatisch. Ihre elementare Affinität sorgt dafür, dass sie sich perfekt verstehen. Sie teilen die gleichen Werte: Sinn für das Konkrete, Loyalität und Verantwortungsbewusstsein. Der Stier bringt Komfort und Beständigkeit für die Jungfrau, während die Jungfrau dem Stier Strenge und Liebe zum Detail bringt. Zusammen bilden sie ein sehr harmonisches Paar, das in Stabilität und Weitsicht lebt.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Die Jungfrau plant, der Stier setzt ohne Murren um, und umgekehrt klappt es auch. Sie streiten fast nie, weil sie sich im Grundsätzlichen einig sind: Man hält sein Wort und gibt kein Geld aus, das man nicht hat. Der einzige mögliche Vorwurf ist Langeweile, und keiner spricht ihn aus.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="mit-waage" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">5<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -94,9 +107,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#ea580c" clip-path="url(#half)"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Stier (Erde) und Waage (Luft) werden beide von der Venus beherrscht, unterscheiden sich aber grundlegend. Der Stier sucht materielle und emotionale Sicherheit; die Waage sucht Beziehungsbalance und ästhetische Freuden. Sie können sich über einen gemeinsamen Sinn für Eleganz und stabile Beziehungen verbinden, aber der Stier findet die Waage oft unentschlossen, und die Waage hält den Stier für zu materialistisch. Diese Kombination erfordert Geduld: Die Waage bringt Sanftmut, der Stier Loyalität, aber sie müssen hart arbeiten, um Erde und Luft in Einklang zu bringen.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Derselbe Planet, zwei Charaktere. Die Waage will Leute und Gespräche, der Stier will Ruhe. Er findet sie oberflächlich, sie findet ihn verschlossen, und beide haben ein bisschen recht. Sie teilen einen echten Sinn für Schönes und Bequemes. Den Unterschied im Temperament gleicht das nicht aus.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-skorpion" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -104,9 +117,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Stier (Erde) und Skorpion (Wasser) stehen sich im Tierkreis gegenüber, was eine starke magnetische Anziehungskraft erzeugt. Der stabile Stier lässt sich von der emotionalen Tiefe des Skorpions verführen, und der Skorpion wird von der Zuverlässigkeit des Stiers angezogen. Zusammen bilden sie ein starkes Gleichgewicht: emotionale Sicherheit für den Skorpion, geteilte Leidenschaft für den Stier. Ihre Beziehung ist geprägt von gegenseitiger Loyalität und Hingabe. Die Intimität ist intensiv (ein gemeinsamer Sinn für Sinnlichkeit), aber ihre jeweilige Sturheit erfordert gutes Zuhören, um die Harmonie zu wahren.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Skorpion sucht Intensität, der Stier Stabilität, und erstaunlicherweise hält das. Jeder ist zu völliger Treue fähig und keiner lässt leicht los. Der Bruchpunkt ist die Eifersucht. Zwei Besitzergreifende ergeben eine sehr geschlossene Beziehung, in der jeder kleine Zweifel riesig wird.</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="mit-schuetze" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">3<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -114,9 +127,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#dc2626" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#dc2626" clip-path="url(#half)"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Stier (Erde) und Schütze (Feuer) haben sehr wenig gemeinsam. Der rigorose Stier liebt Gewohnheiten, während der abenteuerlustige Schütze ständig nach neuen Erfahrungen sucht. Ihre Elemente kollidieren (Erde vs. Feuer), was eine Komplizenschaft erschwert. Der Stier könnte dem Schützen seine Unberechenbarkeit vorwerfen, und der Schütze findet den Stier zu konservativ. Ihre Beziehung erfordert große Zugeständnisse oder droht schnell zu versanden.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Schütze hasst, was der Stier liebt: Routine, Vertrautes, Vorhersehbares. Der eine will für sechs Monate weg, der andere will die Küche neu machen. Sie verstehen sich schlecht, weil sie nicht dasselbe Leben wollen. Mit Kommunikation hat das nichts zu tun.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-steinbock" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -124,9 +137,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Stier (Erde) und Steinbock (Erde) teilen eine starke elementare Kompatibilität. Beide sind fleißig, loyal und pragmatisch. Der Stier schätzt die finanzielle Stabilität, die der Steinbock anstrebt, und der Steinbock bewundert die Beständigkeit des Stiers. Zusammen bauen sie ein solides Leben auf: Sie planen die Zukunft (Haus, Karriere) gemeinsam. Ihre Beziehung ist dank dieses gemeinsamen Ziels der materiellen Sicherheit sehr zuverlässig.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Stier und Steinbock nehmen Geld, Arbeit und ihr Wort ernst. Sie kommen langsam voran und weit. Aufpassen müssen sie nicht auf die Stabilität, sondern auf die Zärtlichkeit. Weil sie zusammen so gut funktionieren, reden sie manchmal wochenlang nur über Praktisches.</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="mit-wassermann" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">3<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -134,9 +147,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#dc2626" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#dc2626" clip-path="url(#half)"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Stier (Erde) und Wassermann (Luft) haben stark abweichende Bedürfnisse. Der Stier sucht Routine und Sicherheit; der Wassermann liebt das Unkonventionelle und die Unabhängigkeit. Diese grundlegenden Unterschiede erschweren ihre Harmonie: Der Stier findet den Wassermann vielleicht distanziert, und der Wassermann empfindet den Stier als besitzergreifend. Ihre Beziehung erfordert erhebliche Kompromisse, um zu funktionieren.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Wassermann braucht Freiraum, Neues und die Freiheit, alles infrage zu stellen. Der Stier hört darin jedes Mal eine Bedrohung. Je mehr er sich festhält, desto weiter entfernt sich der andere. An Liebe fehlt es nicht. Sie sind sich im Kern uneinig, wie ein gelungenes Leben aussieht.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-fische" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -144,7 +157,7 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Stier (Erde) und Fische (Wasser) ergänzen sich gut. Der solide Stier beruhigt den sensiblen Fisch, der im Gegenzug Poesie und Zärtlichkeit zum Stier bringt. Sie teilen eine tiefe Liebe für Komfort und Sanftmut: Die Beziehung ist oft sehr liebevoll. Der Stier stabilisiert die Träume des Fisches, und der Fisch erweitert die Vorstellungskraft des Stiers. Zusammen können sie einen sehr harmonischen emotionalen Kokon aufbauen.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Die Fische bringen eine Sanftheit und eine Fantasie mit, die dem Stier fehlen, und er gibt ihnen festen Boden unter den Füßen. Es ist eine der seltenen Verbindungen, in denen jeder eine echte Lücke beim anderen füllt. Worauf sie achten sollten: Der Stier regelt am Ende manchmal alles allein, und das Ungleichgewicht schleicht sich ein, ohne dass jemand darüber spricht.</p>
 </div>`,
     },
     {
@@ -153,14 +166,9 @@ const article: BlogArticleData = {
       content: ``,
       subsections: [
         {
-          id: 'bestes-sternzeichen',
-          title: `Welches Sternzeichen passt am besten zum Stier?`,
-          content: `<p>Am besten verstehen sich mit dem Stier der Stier, der Krebs, die Jungfrau und der Steinbock (9/10). Am schwierigsten sind dagegen die Paare mit den Zwillingen, dem Schützen und dem Wassermann (3/10). Die Details zu jedem Paar stehen in den Karten oben.</p>`,
-        },
-        {
           id: 'zwei-zusammen',
           title: `Stier und Stier: passt das zusammen?`,
-          content: `<p>9/10. Zwei Stiere zusammen (feste Erde, beherrscht von Venus) teilen eine sehr große Affinität. Beide lieben materiellen Komfort, Sanftmut und Loyalität. Das Stier-Stier-Paar baut ein solides Zuhause auf: Jeder versteht die Bedürfnisse des anderen (finanzielle Sicherheit, körperliche Zärtlichkeit, Stabilität). Ihre gegenseitige Sturheit kann zu Konflikten führen, aber ihre Geduld gleicht diese Nachgiebigkeit oft aus. Letztendlich finden sie Trost beieinander und bilden eine sehr stabile und dauerhafte Bindung.</p>`,
+          content: `<p>Sehr gut: 9/10. Zwei Stiere wollen dasselbe ruhige und solide Leben und bauen es ohne Eile auf. Sie brauchen nur ein oder zwei neue Pläne im Jahr, damit sie nicht einschlafen.</p>`,
         },
         {
           id: 'wenn-unsere-sternzeichen-nicht-zusammenpassen',

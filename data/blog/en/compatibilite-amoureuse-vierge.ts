@@ -3,30 +3,42 @@ import { AUTHORS } from '@/data/blog/authors';
 
 const article: BlogArticleData = {
   slug: 'virgo-love-compatibility',
-  title: `Virgo love compatibility: which signs does it work with?`,
-  metaTitle: `Virgo Love Compatibility With Each of the 12 Signs`,
-  metaDescription: `Virgo with each of the 12 zodiac signs: a score out of 10, what works and what grates in each couple, and what two Virgo partners together look like.`,
+  title: `Virgo love compatibility: which signs are the best match?`,
+  metaTitle: `Virgo Love Compatibility: Best and Worst Matches`,
+  metaDescription: `According to astrology, Virgo is most compatible with Taurus, Scorpio and Capricorn (9/10). All 12 signs ranked, couple by couple.`,
   featuredImage: '/blog/compatibilite-amoureuse-vierge.svg',
   featuredImageAlt: `Virgo astrological symbol, love compatibility`,
   publishedAt: '2026-03-03',
-  modifiedAt: '2026-10-26',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: `Virgo with each of the 12 signs, a score out of 10 and what works or grates in each couple.`,
   introduction: `<p>Virgo doesn't make grand declarations. They remember how you take your coffee, they prepare what's needed on the day you're not doing well, they sort things out behind the scenes so your life is a little simpler. <a href="/en/blog/zodiac-signs-in-love/">Their love shows in the details</a>, and you have to know where to look.</p>
-<p>The signs that understand this naturally are the ones they open up to. The others find them distant, without ever knowing what they missed. Here's what it gives with each of the 12 signs, a score out of 10 each time.</p>`,
+<p>The signs that understand this naturally are the ones they open up to. The others find them distant, without ever knowing what they missed. Here's how it goes with each of the 12 signs, with a score out of 10 for each pair.</p>`,
   quickSummary: [
-    `Taurus, Capricorn, Scorpio: their strongest unions, each for different reasons.`,
-    `With Pisces, their opposite, there's a mutual fascination that can become something beautiful.`,
-    `Aquarius and Gemini: two pairings that often lack shared depth.`,
-    `Virgo isn't cold, they show love differently. The right partner knows that.`,
-    `Their biggest risk: waiting for perfection and missing something real.`,
+    `Best matches: Taurus, Scorpio and Capricorn (9/10).`,
+    `Hardest match: Aquarius (2/10).`,
+    `Their main risk: waiting for perfection and missing out on something real.`,
   ],
   sections: [
+    {
+      id: 'ranking-of-signs',
+      title: `Who is Virgo most compatible with?`,
+      content: `<p>According to astrology, here are the 12 signs, from most to least compatible with Virgo:</p>
+<table>
+<thead><tr><th>Score</th><th>Signs</th></tr></thead>
+<tbody>
+<tr><td>9/10</td><td><a href="#with-taurus">Taurus</a> · <a href="#with-scorpio">Scorpio</a> · <a href="#with-capricorn">Capricorn</a></td></tr>
+<tr><td>8/10</td><td><a href="#with-cancer">Cancer</a> · <a href="#with-pisces">Pisces</a> · <a href="#with-virgo">Virgo</a></td></tr>
+<tr><td>4/10</td><td><a href="#with-aries">Aries</a> · <a href="#with-gemini">Gemini</a> · <a href="#with-leo">Leo</a> · <a href="#with-libra">Libra</a> · <a href="#with-sagittarius">Sagittarius</a></td></tr>
+<tr><td>2/10</td><td><a href="#with-aquarius">Aquarius</a></td></tr>
+</tbody>
+</table>`,
+    },
     {
       id: 'compatibilite-signe-par-signe',
       title: `Virgo with each of the 12 signs`,
       content: `
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="with-aries" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -34,9 +46,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Virgo (Earth) and Aries (Fire) do not share the same element. The methodical, cautious Virgo finds Aries too blunt, and Aries judges Virgo as too critical. They have opposing ways of making decisions, demanding tolerance. Their relationship can work if each learns to benefit from the other's qualities: Virgo tempers Aries' impulsiveness, and Aries helps Virgo to be more daring.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Aries acts in order to understand, and Virgo understands before acting. Virgo points out the mistake and Aries hears an accusation. The worst part is that Virgo is often right about the substance and Aries about the timing. They'd do well to split decisions by area, which they never do.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="with-taurus" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -44,9 +56,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Virgo (Earth) and Taurus (Earth) have extremely high compatibility. Their grounded, realistic nature unites them. Both seek security and comfort. The diligent Virgo brings rigor to Taurus' life, and Taurus supports Virgo with loyalty and gentleness. They share common practical values, making them highly harmonious.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Taurus keeps promises and Virgo keeps the accounts, and they agree on the essentials: you don't promise what you can't deliver. Few fights, lots of solidity. The only possible complaint would be boredom, and neither will ever say it out loud.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="with-gemini" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -54,9 +66,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Virgo (Earth) and Gemini (Air) are opposed on the mutable axis. Virgo seeks order and precision, while Gemini loves change and diversity. Their relationship lacks common elements: Gemini may find Virgo too nitpicky, and Virgo finds Gemini too scattered. They must work hard to find common ground or risk remaining distant.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">They share Mercury as their planet and don't do the same thing with it. Gemini wants novelty and Virgo wants precision. Virgo corrects Gemini's rough edges and Gemini finds them unimportant. Real respect for each other's minds, and just as real irritation day to day.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="with-cancer" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -64,9 +76,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Virgo (Earth) and Cancer (Water) form a highly complementary duo. The empathetic Cancer finds a reliable, attentive ear in Virgo, and Virgo feels supported by Cancer's maternal side. They share a need to care for others: Virgo organizes practical details, Cancer brings emotional warmth. Together, they build a stable home and love planning life together, making it a solid pairing.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Cancer brings warmth and Virgo organizes, and the home runs smoothly. Virgo creates security with lists and Cancer with presence. Watch one detail that isn't really a detail: a technical remark from Virgo about a failed dish can cost the whole evening.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="with-leo" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -74,9 +86,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Virgo (Earth) and Leo (Fire) are very different. The discreet Virgo can be baffled by Leo's need to openly express emotions, and Leo may judge Virgo as too rational. Their relationship demands concessions: Leo must temper their exuberance to avoid frightening Virgo, and Virgo must react with more spontaneity toward Leo.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Virgo sees what's wrong and says so, and Leo hears a personal attack. Virgo isn't trying to belittle, only to correct. Leo wants admiration with no strings attached, which Virgo simply can't give. The misunderstanding is built in.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="with-virgo" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -84,9 +96,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Two Virgos naturally understand each other. They share a sense of organization and a critical mind (which they try to use positively). Their couple is highly structured and reliable. They love planning their shared future and work hard to build it. The only risk: their mutual tendency to analyze can push them to criticize one another. However, their mutual aid and devotion make their relationship very stable.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Two people who notice everything, including what the other didn't do. The home is spotless and the mood can get stifling. They understand each other perfectly on method and wear each other out on standards: together, anxiety doesn't calm down, it gets confirmed.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="with-libra" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -94,9 +106,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Virgo (Earth) and Libra (Air) don't operate the same way. Libra seeks harmony and aesthetics, while Virgo seeks precision and efficiency. Their areas of interest rarely overlap. Libra may find Virgo too fussy, and Virgo finds Libra too superficial. They will have to make an effort to complement each other: Virgo can help Libra actualize ideals, and Libra can soften Virgo's rigor.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Libra takes criticism without answering, and Virgo doesn't see the problem. The tension never comes out, it builds up. Each is right in their own way: Libra wants peace and Virgo wants things done properly. One day Libra leaves without warning.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="with-scorpio" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -104,9 +116,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Virgo (Earth) and Scorpio (Water) get along very well. The passionate Scorpio finds a reliable partner in Virgo, and Virgo appreciates Scorpio's depth. Their relationship is based on commitment: neither enters the game casually. Scorpio brings emotional intensity to Virgo, and Virgo brings pragmatism and method to Scorpio. Together, they form a loyal, persevering couple.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Scorpio looks for the truth and Virgo for accuracy, and they often agree. Neither can stand a lie, even a small one. Their loyalty is real and their intimacy runs deep. The thing to watch is control. Two people who check everything can end up keeping tabs on each other.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="with-sagittarius" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -114,9 +126,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Virgo (Earth) and Sagittarius (Fire) have little in common. The adventurous, optimistic Sagittarius can frustrate the cautious, pragmatic Virgo, and vice versa. Their relationship is generally difficult because Sagittarius wants to take risks, whereas Virgo prefers security. To work, they must make huge compromises: Sagittarius can learn to measure impulses, and Virgo to show more enthusiasm.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Sagittarius promises big and delivers roughly, which for Virgo amounts to not delivering. Sagittarius finds Virgo fussy and Virgo finds Sagittarius careless. They can get along on a trip, where everything is improvised anyway. A budget is another matter.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="with-capricorn" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -124,9 +136,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Virgo (Earth) and Capricorn (Earth) have very strong compatibility. They share ambition and a sense of duty. Virgo supports Capricorn in achieving their projects by managing details, and Capricorn values Virgo for their reliability. Their relationship is serious and pragmatic: together, they patiently build their future, ensuring beautiful harmony.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Virgo and Capricorn move step by step and leave nothing to chance. They build fast and well without having to justify themselves to each other. The question they keep putting off is always the same: when are we allowed to do nothing? Without an answer, the relationship turns into joint management.</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="with-aquarius" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">2<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -134,9 +146,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#dc2626" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Virgo (Earth) and Aquarius (Air) are hard to match. The original, independent Aquarius can clash with Virgo's structured, traditional nature. They have few common interests. Their elements don't mix, making compatibility very low without fundamental change.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Aquarius questions what Virgo has just put in order. Virgo needs a framework and Aquarius needs to move it. Virgo finds Aquarius messy and Aquarius finds Virgo narrow-minded, and neither wants to budge. There's little common ground day to day.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="with-pisces" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -144,7 +156,7 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Virgo (Earth) and Pisces (Water) are opposites, but this polarity creates beautiful complementarity. The dreamy, sensitive Pisces softens Virgo's daily life, who in return offers Pisces solid, concrete support. They share immense mutual respect. Pisces brings imagination to Virgo's plans, and Virgo helps Pisces organize their dreams. Their union can be highly harmonious if each values the other.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Pisces brings what Virgo can't produce: flexibility and a way of letting go. Virgo gives Pisces the structure Pisces lacks. It's an opposition that often works, as long as Virgo gives up correcting Pisces and Pisces gives up expecting everything from Virgo.</p>
 </div>`,
     },
     {
@@ -153,14 +165,9 @@ const article: BlogArticleData = {
       content: ``,
       subsections: [
         {
-          id: 'most-compatible-sign',
-          title: `Which sign is the most compatible with Virgo?`,
-          content: `<p>The signs that get along best with Virgo are Taurus, Scorpio and Capricorn (9/10). On the other hand, the hardest matches are with Aquarius (2/10), then Aries, Gemini, Leo, Libra and Sagittarius (4/10). The details of each couple are in the cards above.</p>`,
-        },
-        {
           id: 'two-together',
           title: `Two Virgo together: does it work?`,
-          content: `<p>8/10. Two Virgos naturally understand each other. They share a sense of organization and a critical mind (which they try to use positively). Their couple is highly structured and reliable. They love planning their shared future and work hard to build it. The only risk: their mutual tendency to analyze can push them to criticize one another. However, their mutual aid and devotion make their relationship very stable.</p>`,
+          content: `<p>Yes, pretty well: 8/10. Two Virgos agree on how things should be done and keep a spotless home. Their challenge is forgiving each other's small slip-ups instead of pointing them out.</p>`,
         },
         {
           id: 'if-our-signs-are-not-compatible',

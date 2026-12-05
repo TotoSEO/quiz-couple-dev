@@ -3,30 +3,46 @@ import { AUTHORS } from '@/data/blog/authors';
 
 const article: BlogArticleData = {
   slug: 'liebeskompatibilitaet-fische',
-  title: `Liebeskompatibilität der Fische: Mit welchen Zeichen passt es?`,
-  metaTitle: `Fische: Liebeskompatibilität mit allen 12 Sternzeichen`,
-  metaDescription: `Die Fische mit jedem der 12 Sternzeichen: eine Note von 10, was passt und was hakt in jedem Paar, und wie es mit Fische und Fische zusammen aussieht.`,
+  title: `Fische in der Liebe: Welches Sternzeichen passt am besten?`,
+  metaTitle: `Sternzeichen Fische: Welches Sternzeichen passt zu ihnen?`,
+  metaDescription: `Laut Astrologie passt der Krebs am besten zu den Fischen (9/10). Alle 12 Sternzeichen im Ranking, Paar für Paar.`,
   featuredImage: '/blog/compatibilite-amoureuse-poissons.svg',
   featuredImageAlt: `Astrologisches Symbol der Fische, Liebeskompatibilität`,
   publishedAt: '2026-03-03',
-  modifiedAt: '2026-10-26',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: `Die Fische mit jedem der 12 Sternzeichen, eine Note von 10 und was in jedem Paar passt oder hakt.`,
   introduction: `<p>Die Fische sind das letzte Zeichen des Tierkreises, und sie tragen ein bisschen von allen anderen in sich. Ihre Sensibilität ist ein Radar: Sie spüren, was andere verbergen, und <a href="/de/blog/sternzeichen-in-der-liebe/">sie lieben mit einer Intensität</a>, die so schön wie verstörend sein kann. Sie unterscheiden nicht gut zwischen jemanden lieben und in jemandem aufgehen.</p>
-<p>Was sie suchen, ist jemand, der sie versteht, ohne dass sie alles erklären müssen, und der nicht „du übertreibst“ sagt, wenn sie weinen. Hier ist, was das mit jedem der 12 Sternzeichen ergibt, jedes Mal mit einer Note von 10.</p>`,
+<p>Was sie suchen, ist jemand, der sie versteht, ohne dass sie alles erklären müssen, und der nicht „du übertreibst“ sagt, wenn sie weinen. Hier siehst du, wie es mit jedem der 12 Sternzeichen läuft, jeweils mit einer Bewertung von 1 bis 10.</p>`,
   quickSummary: [
-    `Krebs und Skorpion verstehen ihre emotionale Sprache, Wasser spricht zu Wasser.`,
-    `Der Stier bietet die Erdung, die die Fische dringend brauchen, ohne ihre Fantasie zu ersticken.`,
-    `Zwillinge und Schütze: zu unruhig, zu direkt für die empfindsame Fische-Seele.`,
-    `Zwei Fische zusammen erschaffen eine eigene Welt, aber vergessen manchmal, in der echten zu leben.`,
-    `Ihre größte Lektion: Grenzen setzen ist kein Verrat an der Liebe, sondern ihr Schutz.`,
+    `Passt am besten: Krebs (9/10).`,
+    `Knapp dahinter: Stier, Jungfrau, Skorpion und Steinbock (8/10).`,
+    `Am schwierigsten: Wassermann (2/10).`,
+    `Was sie brauchen: Sanftheit und einen Partner, der in Worte fasst, was sie fühlen.`,
   ],
   sections: [
+    {
+      id: 'ranking-der-sternzeichen',
+      title: `Welche Sternzeichen passen zu den Fischen?`,
+      content: `<p>Laut Astrologie sind das die 12 Sternzeichen, von der besten bis zur schwierigsten Verbindung:</p>
+<table>
+<thead><tr><th>Note</th><th>Sternzeichen</th></tr></thead>
+<tbody>
+<tr><td>9/10</td><td><a href="#mit-krebs">Krebs</a></td></tr>
+<tr><td>8/10</td><td><a href="#mit-stier">Stier</a> · <a href="#mit-jungfrau">Jungfrau</a> · <a href="#mit-skorpion">Skorpion</a> · <a href="#mit-steinbock">Steinbock</a></td></tr>
+<tr><td>7/10</td><td><a href="#mit-fische">Fische</a></td></tr>
+<tr><td>5/10</td><td><a href="#mit-widder">Widder</a></td></tr>
+<tr><td>4/10</td><td><a href="#mit-zwillinge">Zwillinge</a> · <a href="#mit-loewe">Löwe</a> · <a href="#mit-waage">Waage</a></td></tr>
+<tr><td>3/10</td><td><a href="#mit-schuetze">Schütze</a></td></tr>
+<tr><td>2/10</td><td><a href="#mit-wassermann">Wassermann</a></td></tr>
+</tbody>
+</table>`,
+    },
     {
       id: 'compatibilite-signe-par-signe',
       title: `Die Fische mit jedem der 12 Sternzeichen`,
       content: `
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="mit-widder" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">5<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -34,9 +50,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#ea580c" clip-path="url(#half)"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Fische (Wasser) und Widder (Feuer) erschaffen eine überraschende, intime Dynamik, die viel Verständnis erfordert.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Widder prescht vor und sagt Dinge, ohne nachzudenken. Die Fische stecken es ein und antworten nicht. Für ihn ist das bequem, für sie teuer. Er glaubt, alles sei gut, weil ihm niemand etwas vorwirft. An dem Tag, an dem es endlich herauskommt, fällt er aus allen Wolken.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-stier" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -44,9 +60,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Fische (Wasser) und Stier (Erde) ergänzen sich wunderbar. Träumerei findet Halt und Geborgenheit.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Stier gibt festen Boden unter den Füßen, die Fische bringen Sanftheit und Fantasie. Hier gleicht jeder einen echten Mangel des anderen aus, und das ist selten. Achten sollten sie auf die Arbeitsteilung. Manchmal regelt am Ende der Stier alles. Das Ungleichgewicht schleicht sich ein, ohne dass jemand darüber spricht.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="mit-zwillinge" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -54,9 +70,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Fische (Wasser) und Zwillinge (Luft) haben nicht denselben Rhythmus. Kommunikation trifft auf tiefe, wortlose Gefühle.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Zwilling benennt alles, auch das, was die Fische lieber vage gelassen hätten. Sie fühlen sich seziert, er fühlt sich missverstanden. Er will Klarheit, sie wollen erraten werden. Kein Gespräch bringt diese beiden Arten wirklich näher zusammen.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-krebs" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -64,9 +80,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Fische (Wasser) und Krebs (Wasser) bilden eine hochgradig sanfte, empathische und beschützende Verbindung.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Krebs und Fische verstehen sich ohne Erklärungen. Das ist Glück und Falle zugleich. Jeder wartet, dass der andere es errät, und keiner spricht es aus. So stapelt sich das Ungesagte in einer sehr sanften Stimmung. Wenn einer bereit ist, die Dinge beim Namen zu nennen, hält dieses Paar sehr lange.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="mit-loewe" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -74,9 +90,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Fische (Wasser) und Löwe (Feuer) haben divergierende Ansätze. Die Extravaganz des Löwen kann den Fisch einschüchtern.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Löwe nimmt viel Raum ein, und die Fische lassen ihm den gern. Ihn glücklich zu sehen, reicht ihnen eine Weile. Dann kommt der Moment, in dem sie selbst gesehen werden wollen. Nur wissen sie nicht, wie sie darum bitten sollen. Der Löwe merkt nichts, weil ihm nie etwas gesagt wurde.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-jungfrau" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -84,9 +100,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Fische (Wasser) und Jungfrau (Erde) sind Gegensätze, die sich wunderschön ausbalancieren (Inspiration trifft auf Struktur).</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Die Jungfrau gibt den Fischen den Rahmen, der ihnen fehlt. Die Fische geben ihr eine Beweglichkeit, die sie selbst nicht hat. Dieser Gegensatz funktioniert oft, unter zwei Bedingungen. Sie hört auf, die Fische zu korrigieren. Und die Fische hören auf, alles von ihr zu erwarten.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="mit-waage" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -94,9 +110,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Fische (Wasser) und Waage (Luft) haben unterschiedliche Erwartungen. Romantik kollidiert mit Rationalität.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Die Fische spüren sofort, wenn die Waage anderer Meinung ist, und sie wird es nie sagen. Die Fische trauen sich nicht, sie festzunageln, und sie traut sich nicht zu entscheiden. Das Ergebnis ist eine scheinbar perfekte Harmonie, in der nichts entschieden wird. Und jeder wirft dem anderen still vor, nicht zuerst gesprochen zu haben.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-skorpion" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -104,9 +120,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Fische (Wasser) und Skorpion (Wasser) ergänzen sich unglaublich gut und teilen ein tiefes emotionales Verständnis.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Skorpion bietet echten Schutz, und die Fische nehmen seine Intensität an, ohne Angst davor zu haben. Das ist selten. Bei ihnen findet er einen Ort für diese Intensität. Das Risiko ist einfach: Er trifft alle Entscheidungen, sie lassen ihn machen, und jahrelang sagt keiner etwas.</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="mit-schuetze" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">3<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -114,9 +130,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#dc2626" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#dc2626" clip-path="url(#half)"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Fische (Wasser) und Schütze (Feuer) sind sehr verschieden. Der Schütze mag dem Fisch oft als zu unsensibel erscheinen.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Schütze sagt laut, was die Fische leise fühlen, und verletzt sie mehr, als er ahnt. Sie protestieren nicht, sie ziehen sich zurück. Er glaubt, es sei vorbei. Die Fische müssten nur einmal sagen, dass es wehgetan hat. Genau das können sie nicht.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-steinbock" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -124,9 +140,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Fische (Wasser) und Steinbock (Erde) passen hervorragend zusammen. Der Steinbock bietet das solide Fundament, das sich der Fisch wünscht.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Steinbock gibt den Fischen Struktur und Verlässlichkeit, die sie wirklich beruhigen. Die Fische geben ihm Luft zum Atmen. Jeder füllt beim anderen eine echte Lücke. Vorsicht: Am Ende trägt oft der Steinbock alles, und keiner spricht es aus.</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="mit-wassermann" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">2<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -134,17 +150,17 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#dc2626" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Fische (Wasser) und Wassermann (Luft) haben Mühe, einander zu verstehen. Distanzierte Vernunft trifft auf pure Intuition.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Wassermann macht aus dem, was die Fische fühlen, ein Konzept. Sie warten, dass er es errät. Er wartet, dass man es ausspricht. Jeder findet, der andere liegt daneben, und keiner hat recht. Es ist die schwierigste Verbindung der Liste.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-fische" style="scroll-margin-top:6rem;border:1px solid #fcd34d;border-radius:12px;padding:1.25rem 1.5rem;background:#fffbeb;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
-<span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
-<h3 style="font-size:1.1rem;color:#065f46;margin:0;">Fische + Fische</h3>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fcd34d;font-size:1.15rem;font-weight:800;color:#d97706;">7<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
+<h3 style="font-size:1.1rem;color:#78350f;margin:0;">Fische + Fische</h3>
 </div>
-<div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+<div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#d97706" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d97706" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d97706" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#d97706" clip-path="url(#half)"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Eine enorme emotionale Komplizenschaft und geteilte Phantasie. Zwei Fische verschmelzen leicht in der Welt der Träume und der Kreativität, laufen aber Gefahr, den Kontakt zur praktischen Realität zu verlieren.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Zwei Fische, das ist eine seltene, empfindsame Blase, in der man sich ohne Worte versteht. Es ist aber auch ein Paar ohne jemanden am Steuer. Rechnungen bleiben liegen, Entscheidungen ziehen sich hin, und Probleme werden umschifft statt gelöst. Sie brauchen Halt von außen, etwa eine Arbeit, eine Familie oder etwas anderes Festes.</p>
 </div>`,
     },
     {
@@ -153,14 +169,9 @@ const article: BlogArticleData = {
       content: ``,
       subsections: [
         {
-          id: 'bestes-sternzeichen',
-          title: `Welches Sternzeichen passt am besten zu den Fischen?`,
-          content: `<p>Am besten verstehen sich mit den Fischen der Krebs (9/10), dann der Stier, die Jungfrau, der Skorpion, der Steinbock und die Fische (8/10). Am schwierigsten sind dagegen die Paare mit dem Wassermann (2/10), dann dem Schützen (3/10), dann den Zwillingen, dem Löwen und der Waage (4/10). Die Details zu jedem Paar stehen in den Karten oben.</p>`,
-        },
-        {
           id: 'zwei-zusammen',
           title: `Fische und Fische: passt das zusammen?`,
-          content: `<p>8/10. Eine enorme emotionale Komplizenschaft und geteilte Phantasie. Zwei Fische verschmelzen leicht in der Welt der Träume und der Kreativität, laufen aber Gefahr, den Kontakt zur praktischen Realität zu verlieren.</p>`,
+          content: `<p>Recht gut: 7/10. Zwei Fische verstehen sich ohne Worte und leben in einer sehr sanften Blase. Aber niemand steht am Steuer. Rechnungen bleiben liegen, Entscheidungen ziehen sich hin. Eine Arbeit, eine Familie oder verlässliche Freunde helfen ihnen, auf dem Boden zu bleiben.</p>`,
         },
         {
           id: 'wenn-unsere-sternzeichen-nicht-zusammenpassen',

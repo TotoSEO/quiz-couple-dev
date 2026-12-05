@@ -5,28 +5,42 @@ const article: BlogArticleData = {
   slug: 'welk-sterrenbeeld-past-bij-steenbok',
   title: `De Steenbok in de liefde: met welke tekens klikt het?`,
   metaTitle: `Welk sterrenbeeld past bij Steenbok? Alle 12 tekens`,
-  metaDescription: `Welk sterrenbeeld past bij Steenbok? Per teken een cijfer van 1 tot 10, wat goed gaat en wat schuurt, en hoe het zit met twee Steenbokken samen.`,
+  metaDescription: `Volgens de astrologie past een Steenbok het best bij de Stier, de Kreeft en de Maagd (9/10). Alle 12 sterrenbeelden op een rij, koppel per koppel.`,
   featuredImage: '/blog/compatibilite-amoureuse-capricorne.svg',
   featuredImageAlt: `Astrologisch symbool van de Steenbok`,
   publishedAt: '2026-03-03',
-  modifiedAt: '2026-10-26',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: `De Steenbok met elk van de 12 sterrenbeelden: een cijfer van 1 tot 10 en wat goed gaat of schuurt in elk koppel.`,
-  introduction: `<p>Een Steenbok <a href="/nl/blog/sterrenbeelden-in-de-liefde/">staat bekend als koel in de liefde</a>. Hij is niet koel, hij is serieus, en in een wereld waarin liefde vaak als vermaak wordt behandeld, lijkt dat afstandelijk. Hij wordt niet snel verliefd, maar als hij iemand kiest, komt hij daar niet op terug.</p>
+  introduction: `<p>Een Steenbok <a href="/nl/blog/sterrenbeelden-in-de-liefde/">staat bekend als koel in de liefde</a>. Eigenlijk is hij vooral serieus, en die ernst komt vaak afstandelijk over. Hij wordt niet snel verliefd, maar als hij iemand kiest, komt hij daar niet op terug.</p>
 <p>Hij verwacht geen blinde passie, maar iemand op wie hij kan rekenen, die zijn beloftes nakomt en die niet verdwijnt als het ingewikkeld wordt. Hieronder zie je hoe dat gaat met elk van de 12 sterrenbeelden, elke keer met een cijfer van 1 tot 10.</p>`,
   quickSummary: [
-    `Stier, Maagd, Schorpioen: zijn drie sterkste en duurzaamste combinaties.`,
-    `Met de Kreeft, zijn tegenpool, vormt hij een koppel dat elkaar aanvult: stabiliteit tegenover gevoel.`,
-    `Ram en Boogschutter: twee tekens die te impulsief zijn voor zijn bedachtzame tempo.`,
-    `Een Steenbok is niet afstandelijk, hij is kieskeurig. Hij beschermt zijn hart voordat hij het geeft.`,
-    `Wat hij zoekt: een betrouwbare partner die begrijpt dat liefde een marathon is en geen sprint.`,
+    `Passen het best: Stier, Kreeft en Maagd (9/10).`,
+    `Het lastigst: Waterman (2/10).`,
+    `Wat hij zoekt: een betrouwbare partner om samen iets duurzaams mee op te bouwen.`,
   ],
   sections: [
+    {
+      id: 'ranglijst-sterrenbeelden',
+      title: `Welk sterrenbeeld past het best bij een Steenbok?`,
+      content: `<p>Dit zijn volgens de astrologie de 12 sterrenbeelden van de beste tot de lastigste match:</p>
+<table>
+<thead><tr><th>Cijfer</th><th>Sterrenbeelden</th></tr></thead>
+<tbody>
+<tr><td>9/10</td><td><a href="#met-stier">Stier</a> · <a href="#met-kreeft">Kreeft</a> · <a href="#met-maagd">Maagd</a></td></tr>
+<tr><td>8/10</td><td><a href="#met-schorpioen">Schorpioen</a> · <a href="#met-vissen">Vissen</a> · <a href="#met-steenbok">Steenbok</a></td></tr>
+<tr><td>5/10</td><td><a href="#met-ram">Ram</a></td></tr>
+<tr><td>4/10</td><td><a href="#met-tweelingen">Tweelingen</a></td></tr>
+<tr><td>3/10</td><td><a href="#met-leeuw">Leeuw</a> · <a href="#met-weegschaal">Weegschaal</a> · <a href="#met-boogschutter">Boogschutter</a></td></tr>
+<tr><td>2/10</td><td><a href="#met-waterman">Waterman</a></td></tr>
+</tbody>
+</table>`,
+    },
     {
       id: 'per-sterrenbeeld',
       title: `De Steenbok met elk van de 12 sterrenbeelden`,
       content: `
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="met-ram" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">5<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -36,7 +50,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Dezelfde ambitie, twee klokken. De Ram denkt tien dagen vooruit, de Steenbok tien jaar. Het respect is echt, de ergernis ook: de een vindt de ander traag, de ander vindt de een roekeloos. Als werkrelatie werkt het beter dan als koppel.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="met-stier" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -46,7 +60,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">De Stier en de Steenbok hebben hetzelfde idee van serieus zijn: je belooft niet wat je niet kunt waarmaken, je geeft niet uit wat je niet hebt. Ze gaan langzaam en komen ver. Waar ze op moeten letten, is niet de stevigheid maar de tederheid, want geen van beiden denkt eraan om die uit te spreken.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="met-tweelingen" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -56,7 +70,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">De Steenbok bouwt, de Tweelingen dwaalt af, en ze vinden elkaar allebei onbegrijpelijk. De een vindt de ander chaotisch, de ander vindt de een star. Aan een project met een begin en een einde kunnen ze prima samenwerken. Aan een gedeeld leven veel minder.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="met-kreeft" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -66,7 +80,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">De Steenbok praat niet, hij doet. De Kreeft, die op signalen let, heeft tijd nodig om te begrijpen dat een getekende hypotheek meer zegt dan duizend liefdesverklaringen. Als die code eenmaal gekraakt is, bouwen ze iets stevigs op. De Kreeft moet alleen leren om te vragen in plaats van te wachten.</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="met-leeuw" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">3<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -76,7 +90,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">De Leeuw wil nu erkenning, de Steenbok wil het resultaat over tien jaar. Die terughoudendheid wordt opgevat als een oordeel, en helemaal onterecht is dat niet. Van een afstand kunnen ze elkaar waarderen, in het dagelijks leven verdragen ze elkaar slecht.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="met-maagd" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -86,7 +100,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">De Maagd en de Steenbok hebben hetzelfde idee van goed werk en van je woord houden. Verrassingen zijn er weinig, betrouwbaarheid des te meer. Zij brengt precisie, hij brengt de koers. Het enige verwijt zou een te strak geregeld leven zijn, en daar zal geen van beiden ooit over klagen.</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="met-weegschaal" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">3<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -96,7 +110,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">De Steenbok wacht op een beslissing, de Weegschaal komt met drie opties en een bedenktijd. Uiteindelijk beslist hij alleen, zij neemt het hem kwalijk zonder het te zeggen, en de afstand groeit. Ze maken geen ruzie: ze overleggen gewoon steeds minder met elkaar.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="met-schorpioen" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -106,7 +120,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Twee zwijgers die elkaar begrijpen. De Steenbok bewijst het met daden, en dat stelt het wantrouwen van de Schorpioen beter gerust dan welke belofte ook. Ze komen hun afspraken na en kunnen wachten. Het zwakke punt is bij allebei hetzelfde: ze zijn heel betrouwbaar en zelden teder.</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="met-boogschutter" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">3<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -116,7 +130,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">De Boogschutter weigert verder dan drie weken vooruit te boeken, de Steenbok plant zijn hele decennium. De een ziet een gevangenis, de ander lichtzinnigheid. Van een afstand kunnen ze elkaar waarderen, maar door hoe ze met tijd omgaan, wordt het dagelijks leven lastig.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="met-steenbok" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -126,7 +140,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Twee Steenbokken bouwen iets indrukwekkends op en vertellen het aan niemand. Ze begrijpen elkaar zonder uitleg, komen hun afspraken na en hebben geen geruststelling nodig. Het gevaar is dat ze het genieten eindeloos uitstellen: met z'n tweeën kan deze relatie een eeuwig project worden waarin het plezier altijd voor later is.</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="met-waterman" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">2<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -136,7 +150,7 @@ const article: BlogArticleData = {
 </div>
 <p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">De Waterman trekt uit principe in twijfel wat de Steenbok net heeft vastgelegd. De een heeft een kader nodig, de ander moet het kunnen verschuiven. Het is geen conflict tussen twee personen, het is een fundamenteel meningsverschil over het nut van regels. In het dagelijks leven is er weinig gemeenschappelijke grond.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="met-vissen" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -153,14 +167,9 @@ const article: BlogArticleData = {
       content: ``,
       subsections: [
         {
-          id: 'welk-teken-past-het-best',
-          title: `Welk sterrenbeeld past het best bij een Steenbok?`,
-          content: `<p>De tekens die het best bij de Steenbok passen, zijn de Stier, de Kreeft en de Maagd (9/10), en daarna de Schorpioen, een andere Steenbok en de Vissen (8/10). De lastigste koppels zijn die met de Waterman (2/10). Hoe het met elk teken afzonderlijk gaat, lees je hierboven.</p>`,
-        },
-        {
           id: 'twee-samen',
           title: `Twee Steenbokken samen, hoe gaat dat?`,
-          content: `<p>8/10. Twee Steenbokken bouwen iets indrukwekkends op en vertellen het aan niemand. Ze begrijpen elkaar zonder uitleg, komen hun afspraken na en hebben geen geruststelling nodig. Het gevaar is dat ze het genieten eindeloos uitstellen: met z'n tweeën kan deze relatie een eeuwig project worden waarin het plezier altijd voor later is.</p>`,
+          content: `<p>Ja, best goed: 8/10. Twee Steenbokken begrijpen elkaar zonder veel uitleg en komen hun afspraken na. Het risico is dat ze het genieten steeds uitstellen. Ze moeten nu plezier maken, niet pas over tien jaar.</p>`,
         },
         {
           id: 'als-jullie-tekens-niet-passen',

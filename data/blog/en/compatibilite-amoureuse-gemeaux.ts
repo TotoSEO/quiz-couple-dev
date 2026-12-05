@@ -3,30 +3,42 @@ import { AUTHORS } from '@/data/blog/authors';
 
 const article: BlogArticleData = {
   slug: 'gemini-love-compatibility',
-  title: `Gemini love compatibility: which signs does it work with?`,
-  metaTitle: `Gemini Love Compatibility With Each of the 12 Signs`,
-  metaDescription: `Gemini with each of the 12 zodiac signs: a score out of 10, what works and what grates in each couple, and what two Gemini partners together look like.`,
+  title: `Gemini love compatibility: which signs are the best match?`,
+  metaTitle: `Gemini Love Compatibility: Best and Worst Matches`,
+  metaDescription: `According to astrology, Gemini is most compatible with Libra, Sagittarius and Aquarius (9/10). All 12 signs ranked, couple by couple.`,
   featuredImage: '/blog/compatibilite-amoureuse-gemeaux.svg',
   featuredImageAlt: `Gemini astrological symbol, love compatibility`,
   publishedAt: '2026-03-03',
-  modifiedAt: '2026-10-26',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: `Gemini with each of the 12 signs, a score out of 10 and what works or grates in each couple.`,
   introduction: `<p>If there's one thing Gemini hates, it's feeling boxed in: in a category, in a routine, in an idea of themselves that someone else decided for them. People call them unstable; they're more like several people at once. <a href="/en/blog/zodiac-signs-in-love/">They fall in love with a mind</a> before they fall in love with a body, and the day the conversation stops, something switches off.</p>
-<p>So the signs that suit them are the ones that don't try to pin them down. Here's what it gives with each of the 12 signs, with a score out of 10.</p>`,
+<p>So the signs that suit them are the ones that don't try to pin them down. Here's how it goes with each of the 12 signs, with a score out of 10 for each pair.</p>`,
   quickSummary: [
-    `Libra and Aquarius: their two great Air matches, the conversation never ends with them.`,
-    `Sagittarius, their opposite, fascinates them just as much as it frustrates them. Often simultaneously.`,
-    `Taurus and Capricorn feel like a cage to Gemini, even a gilded one.`,
-    `Gemini needs a partner who doesn't try to pin them down at every turn.`,
-    `Their real challenge: turning the intensity of the beginning into something that lasts.`,
+    `Best matches: Libra, Sagittarius and Aquarius (9/10).`,
+    `Hardest match: Taurus (3/10).`,
+    `Their real challenge: turning the rush of the beginning into something that lasts.`,
   ],
   sections: [
+    {
+      id: 'ranking-of-signs',
+      title: `Who is Gemini most compatible with?`,
+      content: `<p>According to astrology, here are the 12 signs, from most to least compatible with Gemini:</p>
+<table>
+<thead><tr><th>Score</th><th>Signs</th></tr></thead>
+<tbody>
+<tr><td>9/10</td><td><a href="#with-libra">Libra</a> · <a href="#with-sagittarius">Sagittarius</a> · <a href="#with-aquarius">Aquarius</a></td></tr>
+<tr><td>8/10</td><td><a href="#with-aries">Aries</a> · <a href="#with-leo">Leo</a> · <a href="#with-gemini">Gemini</a></td></tr>
+<tr><td>4/10</td><td><a href="#with-cancer">Cancer</a> · <a href="#with-virgo">Virgo</a> · <a href="#with-scorpio">Scorpio</a> · <a href="#with-capricorn">Capricorn</a> · <a href="#with-pisces">Pisces</a></td></tr>
+<tr><td>3/10</td><td><a href="#with-taurus">Taurus</a></td></tr>
+</tbody>
+</table>`,
+    },
     {
       id: 'compatibilite-signe-par-signe',
       title: `Gemini with each of the 12 signs`,
       content: `
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="with-aries" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -34,9 +46,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Gemini (Air) and Aries (Fire) form a highly dynamic tandem. Gemini is quick and adaptable; Aries is impulsive and courageous. Together, they turn daily life into an adventure: Aries pushes Gemini to take action, and Gemini stimulates Aries with new ideas. They share enthusiasm and avoid boredom. Their relationship is lively and passionate, though Aries must sometimes tone down their bluntness so as not to hurt Gemini.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Two fast movers. Aries decides and Gemini comes up with ten ways to do it, so nothing ever drags. What's missing is boring and decisive: nobody handles the logistics. The paperwork piles up and appointments get missed. They end up blaming each other for a mess they made together.</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="with-taurus" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">3<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -44,9 +56,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#dc2626" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#dc2626" clip-path="url(#half)"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Gemini (Air) and Taurus (Earth) have opposing needs. Gemini loves change and communication; Taurus seeks stability and tangible pleasures. Their compatibility is low: Taurus may find Gemini superficial, and Gemini judges Taurus as too routine-bound. Without major efforts to respect their differences, their relationship lacks depth and complicity.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Taurus wants an answer and Gemini gives three. Taurus sees Gemini as flaky and Gemini sees Taurus as a wall. It's the starkest mismatch in the zodiac, because they don't measure seriousness by the same thing. The early attraction doesn't survive everyday life.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="with-gemini" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -54,9 +66,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Two Geminis together share many common traits. As Mutable Air signs, they love to discuss, exchange ideas, and live new experiences. Their compatibility is high because they understand each other's thirst for freedom and novelty. They energize their couple with humor and creativity. Warning: they must make sure to ground themselves occasionally to prevent the relationship from becoming too superficial.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">They talk all the time and never get bored. Each one lets the other change their mind, which is a relief when everyone else forbids it. They know their weak spot well: when a subject gets serious, they make a joke and move on.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="with-cancer" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -64,9 +76,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Gemini (Air) and Cancer (Water) struggle to understand each other. Cancer dreams of emotional security, while Gemini seeks intellectual diversity. Gemini may seem too detached to Cancer, who may in turn find Gemini unreliable. Their relationship relies on effort: Gemini must be patient with Cancer's sensitivity, and Cancer must accept Gemini's need for independence.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Cancer needs reassurance and Gemini needs to be asked for nothing. Cancer reads abandonment into every late reply, and Gemini doesn't understand what the problem is. The explanations go around in circles because they're not talking about the same thing.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="with-leo" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -74,9 +86,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Gemini (Air) and Leo (Fire) form a fun and stimulating couple. The charismatic Leo appreciates Gemini's intellectual quickness, and Gemini enjoys Leo's warmth and generosity. Both love social life, sharing optimism and a drive to act. Their relationship is full of good humor and shared adventures, even if Leo must sometimes accept Gemini's inconsistent nature.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Leo tells the story and Gemini keeps it going, and the evening is a success. They're great together in public, often better there than one on one. Leo wants to be chosen, admired and preferred, while Gemini spreads attention everywhere. That's where it snags, and nowhere else.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="with-virgo" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -84,9 +96,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Gemini (Air) and Virgo (Earth) are opposed on the mutable axis. Although they share the planet Mercury, their approaches differ. Gemini loves versatility and lightness; Virgo loves order and meticulousness. Their compatibility is low: Gemini may judge Virgo as too strict, and Virgo finds Gemini too scattered. The relationship requires each to respect the other's analytical rhythm.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Virgo and Gemini share Mercury as their planet and do nothing together with it. Virgo wants precision and Gemini wants novelty. Virgo points out the sloppy details and Gemini finds them unimportant. They respect each other's minds and get on each other's nerves day to day.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="with-libra" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -94,9 +106,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Gemini (Air) and Libra (Air) share the same element. Both love to talk, exchange ideas, and be surrounded by people. The diplomatic Libra brings balance to Gemini's thoughts, who in turn enriches Libra with their imagination. Their relationship is very harmonious: they understand each other almost instinctively, and their intellectual complicity is strong.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Two people who love to talk without needing to be right. Libra gives Gemini a direction and Gemini lightens Libra up. Conversations run until two in the morning without anyone noticing. Their blind spot is shared: neither likes heavy subjects.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="with-scorpio" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -104,9 +116,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Gemini (Air) and Scorpio (Water) have little natural affinity. The intense and secretive Scorpio can baffle the sociable, open Gemini. Gemini's curiosity might not be enough to pierce Scorpio's mysteries. Their relationship requires significant communication efforts: Gemini must accept Scorpio's emotional depth, and Scorpio must accept Gemini's shifting lightness.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Scorpio wants to know what Gemini really thinks, and Gemini doesn't know either. That vagueness looks like hiding something. Scorpio asks questions and Gemini jokes. Scorpio pushes and Gemini slips away. Scorpio ends up imagining something far worse than the truth.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="with-sagittarius" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -114,9 +126,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Gemini (Air) and Sagittarius (Fire) are opposing mutable signs, creating a natural attraction. Both share an enthusiasm for adventure and freedom. The intrepid Sagittarius excites Gemini's curious mind, and Gemini brings their versatility to Sagittarius. They experience their relationship as one grand intellectual and personal exploration.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">They take off on a whim and never ask each other for explanations. Sagittarius brings the energy and Gemini brings the ideas, so nobody gets bored. One question remains that neither likes to ask: after three years, what are we building?</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="with-capricorn" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -124,9 +136,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Gemini (Air) and Capricorn (Earth) have very different priorities. The serious, organized Capricorn may find Gemini too unpredictable, and Gemini may find Capricorn rigid. Their relationship lacks natural fluidity: they have few commonalities without compromise, and their compatibility is limited.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Capricorn works while Gemini drifts, and each finds the other baffling. Capricorn calls Gemini scattered and Gemini calls Capricorn rigid. They can work very well on a specific project with a start and an end. A life together is another story.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="with-aquarius" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -134,9 +146,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Gemini (Air) and Aquarius (Air) share strong elemental affinity. Both love communication, innovative ideas, and freedom. They stimulate each other intellectually and love discussing projects and concepts. Their relationship is very friendly and inventive: they form a dynamic tandem, eager for shared cultural or humanitarian projects.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Aquarius brings ideas nobody else has had, and Gemini turns them over in every direction. They don't smother each other or keep tabs, and they give each other room to breathe. They lack the same thing: when one of them is struggling, neither really knows what to do with the emotion.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="with-pisces" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -144,7 +156,7 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Gemini (Air) and Pisces (Water) have a hard time meshing. The dreamy, introverted Pisces can feel overwhelmed by Gemini's energy, and Gemini may find Pisces too emotional. Their relationship requires a great effort of empathy: Gemini must listen to Pisces with more depth, and Pisces must accept Gemini's need for variety.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Pisces feels what Gemini analyzes. Gemini explains, Pisces cries, and Gemini doesn't see the connection. Pisces waits for Gemini to guess and Gemini waits to be told. Nobody is acting in bad faith, but they don't speak the same language.</p>
 </div>`,
     },
     {
@@ -153,14 +165,9 @@ const article: BlogArticleData = {
       content: ``,
       subsections: [
         {
-          id: 'most-compatible-sign',
-          title: `Which sign is the most compatible with Gemini?`,
-          content: `<p>The signs that get along best with Gemini are Libra, Sagittarius and Aquarius (9/10). On the other hand, the hardest matches are with Taurus (3/10), then Cancer, Virgo, Scorpio, Capricorn and Pisces (4/10). The details of each couple are in the cards above.</p>`,
-        },
-        {
           id: 'two-together',
           title: `Two Gemini together: does it work?`,
-          content: `<p>8/10. Two Geminis together share many common traits. As Mutable Air signs, they love to discuss, exchange ideas, and live new experiences. Their compatibility is high because they understand each other's thirst for freedom and novelty. They energize their couple with humor and creativity. Warning: they must make sure to ground themselves occasionally to prevent the relationship from becoming too superficial.</p>`,
+          content: `<p>Yes, pretty well: 8/10. Two Geminis never get bored and let each other change their minds without making a fuss. What they lack is someone who stays serious when it counts.</p>`,
         },
         {
           id: 'if-our-signs-are-not-compatible',

@@ -3,30 +3,43 @@ import { AUTHORS } from '@/data/blog/authors';
 
 const article: BlogArticleData = {
   slug: 'liebeskompatibilitaet-widder',
-  title: `Liebeskompatibilität des Widders: Mit welchen Zeichen passt es?`,
-  metaTitle: `Widder: Liebeskompatibilität mit allen 12 Sternzeichen`,
-  metaDescription: `Der Widder mit jedem der 12 Sternzeichen: eine Note von 10, was passt und was hakt in jedem Paar, und wie es mit Widder und Widder zusammen aussieht.`,
+  title: `Widder in der Liebe: Welches Sternzeichen passt am besten?`,
+  metaTitle: `Sternzeichen Widder: Welches Sternzeichen passt zu ihm?`,
+  metaDescription: `Laut Astrologie passen Löwe, Waage und Schütze am besten zum Widder (9/10). Alle 12 Sternzeichen im Ranking, Paar für Paar.`,
   featuredImage: '/blog/compatibilite-amoureuse-belier.svg',
   featuredImageAlt: `Astrologisches Symbol des Widders, Liebeskompatibilität`,
   publishedAt: '2026-03-03',
-  modifiedAt: '2026-10-26',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: `Der Widder mit jedem der 12 Sternzeichen, eine Note von 10 und was in jedem Paar passt oder hakt.`,
   introduction: `<p>Der Widder wartet nicht. Er will, er legt los, er liebt, und wenn der andere nicht mitkommt, zieht er weiter. Nicht, dass es ihm egal wäre: Er lebt schnell, und nicht jeder hält dieses Tempo aus. <a href="/de/blog/sternzeichen-in-der-liebe/">In der Liebe heißt das Anfänge wie ein Feuerwerk</a>, und manchmal Geschichten, die erlöschen, bevor sie Zeit hatten, sich zu setzen.</p>
-<p>Was er sucht, ist jemand, der ihm Paroli bietet, der bei der ersten Spannung nicht einknickt und auch nicht verschwindet. Hier ist, was das mit jedem der 12 Sternzeichen ergibt, mit einer Note von 10.</p>`,
+<p>Was er sucht, ist jemand, der ihm Paroli bietet, der bei der ersten Spannung nicht einknickt und auch nicht verschwindet. Hier siehst du, wie es mit jedem der 12 Sternzeichen läuft, jeweils mit einer Bewertung von 1 bis 10.</p>`,
   quickSummary: [
-    `Löwe und Waage sind seine besten Partner, aus völlig gegensätzlichen Gründen.`,
-    `Mit einem anderen Widder wird es feurig. Im wahrsten Sinne des Wortes.`,
-    `Krebs und Jungfrau: zwei Kombinationen, die viel Anstrengung erfordern, für wenig Natürlichkeit.`,
-    `Der Schütze ähnelt ihm genug, um ihn zu verstehen, aber unterscheidet sich ausreichend, um ihn nicht zu langweilen.`,
-    `Seine größte Herausforderung in der Liebe: zu akzeptieren, dass jemand langsamer ist als er, ohne ihn abzuhängen.`,
+    `Passen am besten: Löwe, Waage und Schütze (9/10).`,
+    `Am schwierigsten: Krebs und Jungfrau (4/10).`,
+    `Seine größte Herausforderung in der Liebe: zu akzeptieren, dass jemand langsamer ist als er, ohne ihn deshalb fallen zu lassen.`,
   ],
   sections: [
+    {
+      id: 'ranking-der-sternzeichen',
+      title: `Welche Sternzeichen passen zum Widder?`,
+      content: `<p>Laut Astrologie sind das die 12 Sternzeichen, von der besten bis zur schwierigsten Verbindung:</p>
+<table>
+<thead><tr><th>Note</th><th>Sternzeichen</th></tr></thead>
+<tbody>
+<tr><td>9/10</td><td><a href="#mit-loewe">Löwe</a> · <a href="#mit-waage">Waage</a> · <a href="#mit-schuetze">Schütze</a></td></tr>
+<tr><td>8/10</td><td><a href="#mit-zwillinge">Zwillinge</a> · <a href="#mit-wassermann">Wassermann</a> · <a href="#mit-widder">Widder</a></td></tr>
+<tr><td>6/10</td><td><a href="#mit-skorpion">Skorpion</a></td></tr>
+<tr><td>5/10</td><td><a href="#mit-stier">Stier</a> · <a href="#mit-steinbock">Steinbock</a> · <a href="#mit-fische">Fische</a></td></tr>
+<tr><td>4/10</td><td><a href="#mit-krebs">Krebs</a> · <a href="#mit-jungfrau">Jungfrau</a></td></tr>
+</tbody>
+</table>`,
+    },
     {
       id: 'compatibilite-signe-par-signe',
       title: `Der Widder mit jedem der 12 Sternzeichen`,
       content: `
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-widder" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -34,9 +47,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Zwei Widder (zwei vom Mars beherrschte Feuerzeichen) bilden ein extrem leidenschaftliches Duo. Ihre Beziehung ist sehr „leidenschaftlich und explosiv“, voller Energie und Spontanität. Sie leben ihre Liebe intensiv, aber ihre Impulsivität und ihr ähnliches Ego führen häufig zu Konflikten. Ihre Verbindung ist aufregend, aber sie müssen lernen, ihr Temperament zu zügeln, damit die Beziehung von Dauer ist.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Zwei Menschen, die schnell entscheiden und beide führen wollen. Der Anfang ist elektrisch und die Wochenenden sind voll. Der erste echte Streit kommt nach drei Wochen. Es hält, wenn jeder sein eigenes Feld hat, einen Sport oder ein Projekt, in dem er gewinnt, ohne den anderen zu schlagen.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="mit-stier" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">5<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -44,9 +57,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#ea580c" clip-path="url(#half)"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Widder (kardinales Feuer) und Stier (festes Erdzeichen) haben gegensätzliche Temperamente. Der Widder ist impulsiv und eilig (beherrscht vom Mars), während der Stier stabil und geduldig ist (beherrscht von der Venus). Dieser elementare Unterschied (Feuer vs. Erde) führt zu täglichen Reibereien: Der Stier empfindet den Widder als leichtsinnig, und der Widder hält den Stier für zu langsam. Ihre Anziehungskraft entsteht aus dieser Komplementarität (Energie vs. Stabilität), aber ihre Harmonie erfordert große Kompromisse und gegenseitiges Verständnis.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Widder hat schon gebucht, während der Stier noch nachdenkt. Das ist zwei Monate lang lustig und danach anstrengend. Der Stier lässt sich nicht drängen. Je mehr der Widder drückt, desto fester bleibt er stehen. Nur im Bett verstehen sich die beiden auf Anhieb, und zwar sehr gut.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-zwillinge" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -54,9 +67,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Widder (Feuer) und Zwillinge (Luft) bilden ein sehr lebendiges und dynamisches Paar. Beide teilen den Durst nach Freiheit und Abenteuer. Der Widder handelt mit Leidenschaft, und der neugierige, anpassungsfähige Zwilling stimuliert den Widder ständig mit seiner geistigen Lebendigkeit. Ihre Beziehung ist voller gemeinsamer Projekte: Der Widder bringt die Tatkraft, der Zwilling neue Ideen. Sie vermeiden Routine und verstehen sich gut, müssen aber darauf achten, die Impulsivität des Widders angesichts der gelegentlichen Unentschlossenheit des Zwillings zu zügeln.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Die Zwillinge halten das Tempo ohne Mühe, und das erlebt ein Widder selten. Sonst wartet er auf alle. Die zwei ändern Meinung, Plan und Thema am selben Tag und werfen es sich nicht vor. Was fehlt, ist jemand, der hinterher aufräumt. Niemand behält das Geld im Blick und niemand denkt an den Zahnarzttermin.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="mit-krebs" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -64,9 +77,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Widder (Feuer) und Krebs (Wasser) haben Schwierigkeiten, sich aufeinander abzustimmen. Ihre Kompatibilität ist gering, da sie nicht dasselbe Element teilen. Der Krebs blickt in die Zukunft und sucht emotionale Sicherheit, während der Widder im Moment lebt. Der Krebs fühlt sich vom ungestümen Widder oft ignoriert, und der Widder ist genervt von der Sensibilität des Krebses. Ihre Beziehung kann tiefgründig sein, wenn wahre Liebe sie verbindet, aber sie müssen große Kompromisse eingehen: Der Krebs lehrt den Widder, Rücksicht auf Gefühle zu nehmen, und der Widder lehrt den Krebs, dem Impuls des Augenblicks zu vertrauen.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Widder sagt die Dinge, wie sie sind, und der Krebs nimmt sie wie Schläge. Ein Satz, der ohne Nachdenken fällt, beschäftigt den Krebs zwei Tage lang. Der Widder versteht das nicht, entschuldigt sich schlecht und macht es wieder. Böse Absicht steckt nicht dahinter, nur zwei Nervensysteme, die nicht zusammenpassen.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-loewe" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -74,9 +87,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Widder (Feuer) und Löwe (Feuer) teilen eine starke elementare Affinität. Ihre Verbindung ist sehr intensiv und leidenschaftlich. Beide sind stolz und energiegeladen: Widder und Löwe erschaffen eine Beziehung voller Kraft und Feuer. Sie stimulieren sich gegenseitig und es wird nie langweilig, können aber in Konkurrenz zueinander geraten (beide wollen glänzen). Wenn jeder den Stolz des anderen respektiert, ist ihre Partnerschaft sehr stark und körperlich.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Sie bewundern sich und sagen es auch. Der Löwe mag die Offenheit des Widders, der Widder mag die Großzügigkeit des Löwen. Das Paar ist herzlich und fällt auf. Die Reibung kommt nicht vom Ego, sondern am Ende eines Streits: Keiner entschuldigt sich zuerst, also dauert die Funkstille länger als nötig.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="mit-jungfrau" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -84,9 +97,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Widder (Feuer) und Jungfrau (Erde) haben nicht denselben Lebensrhythmus. Die Jungfrau denkt lange nach, bevor sie handelt, während der Widder mit dem Kopf durch die Wand will. Der Widder mag die Regeln und die Strenge nicht, die die Jungfrau auferlegt, was zu Konflikten führt. Umgekehrt bewundert die Jungfrau den Mut des Widders, ist aber von seinem Leichtsinn irritiert. Ihre Beziehung ist daher angespannt: Die fehlende elementare Affinität (Feuer vs. Erde) erschwert die Kompatibilität. Damit es funktioniert, müssen sie sich stark aneinander anpassen.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Die Jungfrau will verstehen, bevor sie handelt. Der Widder handelt, um zu verstehen. Sie zeigt auf Fehler, er hört einen Angriff. Das Schlimmste daran: In der Sache hat oft sie recht und beim Tempo oft er. Sie müssten die Entscheidungen nach Bereichen aufteilen, aber das tun sie nie.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-waage" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -94,9 +107,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Widder (Feuer) und Waage (Luft) stehen sich im Tierkreis gegenüber, was eine sehr starke Ergänzung schafft. Die ruhige, diplomatische Waage dämpft die Impulsivität des Widders, und der leidenschaftliche Widder erwärmt das Herz der Waage. Es ist eine „perfekte“ Kombination in der Liebe: Die Waage bringt Harmonie und Beherrschung für den Widder, der ihr im Gegenzug Energie und Offenheit verleiht. Gemeinsam vereinen sie ihre Unterschiede zu einem soliden Gleichgewicht.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Die Waage zeigt dem Widder, wofür er sich nie Zeit nimmt: die Folgen, die anderen, die Zwischentöne. Er gibt ihr, was sie sich nicht traut, nämlich zu entscheiden. Das ist eine der stabilsten Verbindungen im Tierkreis, mit einer Bedingung. Er darf sich nicht angewöhnen, für zwei zu entscheiden.</p>
 </div>
-<div style="border:1px solid #fcd34d;border-radius:12px;padding:1.25rem 1.5rem;background:#fffbeb;margin-bottom:1rem;">
+<div id="mit-skorpion" style="scroll-margin-top:6rem;border:1px solid #fcd34d;border-radius:12px;padding:1.25rem 1.5rem;background:#fffbeb;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fcd34d;font-size:1.15rem;font-weight:800;color:#d97706;">6<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -104,9 +117,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#d97706" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d97706" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d97706" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Widder (Feuer) und Skorpion (Wasser) führen eine sehr intensive und komplexe Beziehung. Der Skorpion (fest, beherrscht von Mars/Pluto) ist rätselhaft und leidenschaftlich, während der Widder (kardinales Feuer) direkt und energisch ist. Ihr Paar kann eine ungezügelte Leidenschaft erleben: Der Skorpion nährt die Kraft des Widders, und der Widder energetisiert den Skorpion. Aber sie haben widersprüchliche Impulse (der Skorpion testet gerne, der Widder stürmt voran), die zu gefährlichen Konflikten führen können. Sie können die „ultimative Liebe ihres Lebens“ erleben oder heftige Streitigkeiten erleiden, wenn keiner seine Intensität kanalisiert.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Zwei Arten von Intensität, die sich nicht ähneln. Der Widder explodiert und vergisst. Der Skorpion steckt ein und merkt es sich. Der Widder hält den Streit für beendet, doch er geht wochenlang im Stillen weiter. Wenn es klappt, entsteht eine Treue, wie man sie selten findet. Wenn es kippt, wird es lang und bitter.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-schuetze" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -114,9 +127,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Widder (Feuer) und Schütze (Feuer) teilen eine große Affinität. Der optimistische und ruhige Schütze ermutigt den Widder, vor dem Handeln nachzudenken. Zusammen erschaffen sie eine süße und dynamische Beziehung. Beide sind abenteuerlustig: Je geduldiger der Schütze ist, desto mehr öffnet sich der Widder für seine Ratschläge, und ihr gemeinsames Leben ist erfüllt von Reisen und Entdeckungen. Sie lehren sich gegenseitig die Freude am Kampf und am Abenteuer, was ihr Paar sehr eng zusammenschweißt.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Schütze und Widder beschließen am Donnerstagabend eine Reise und fahren am Freitag los. Keiner fragt den anderen, wohin er geht oder wann er zurückkommt, und genau das hält sie zusammen. Das Risiko kommt später. Zwei Menschen, die so wenig an Gewohnheiten hängen, können jahrelang zusammenleben, ohne etwas Gemeinsames aufzubauen.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="mit-steinbock" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">5<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -124,9 +137,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#ea580c" clip-path="url(#half)"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Widder (Feuer) und Steinbock (Erde) sind zwei gegensätzliche kardinale Zeichen. Der kalte, gefasste Steinbock wirkt wie eine „Eiswand“ gegen die Leidenschaft des Widders. Der Widder bringt Enthusiasmus; der Steinbock bringt Stabilität. Sie können eine ausgewogene langfristige Beziehung aufbauen (sie teilen Ehrgeiz und Willenskraft), aber ihre Verbindung erfordert Anstrengung: Der Widder lehrt den Steinbock Geduld und einen Sinn für die Zukunft, während der Steinbock den Widder lehrt, vor dem Stürmen nachzudenken. Ihre Verbindung ist solide, gelegentlich unterbrochen von intensiven Leidenschaften.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Gleicher Ehrgeiz, zwei Tempi. Der Steinbock plant für zehn Jahre, der Widder für zehn Tage. Sie respektieren sich, und das ist nicht wenig. Aber dem Widder ist der Steinbock zu langsam und dem Steinbock ist der Widder zu leichtsinnig. Als Geschäftspartner funktionieren sie besser denn als Paar.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-wassermann" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -134,17 +147,17 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Widder (Feuer) und Wassermann (Luft) verstehen sich sehr gut dank ihres gemeinsamen Bedürfnisses nach Freiheit. Beide respektieren die Unabhängigkeit des anderen und kommunizieren harmonisch. Ihre Beziehung ist nicht mit übermäßigen Forderungen belastet: Sie verstehen die Träume und Visionen des anderen. Der distanziertere Wassermann gleicht den leidenschaftlicheren Widder aus. Es ist eines der glücklichsten Paare im Tierkreis, auch wenn sie darauf achten müssen, sich nicht gegenseitig zu verletzen (z.B. durch Unterschiede in der Intimität).</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Wassermann verlangt keine Rechenschaft und will auch keine ablegen. Der Widder fühlt sich sofort frei. Im Wichtigsten sind sie sich einig, jeder hat sein eigenes Leben, und über Ideen reden sie stundenlang. Die Grenze ist emotional: Wenn der Widder Wärme braucht, antwortet der Wassermann mit einer Analyse.</p>
 </div>
-<div style="border:1px solid #fcd34d;border-radius:12px;padding:1.25rem 1.5rem;background:#fffbeb;margin-bottom:1rem;">
+<div id="mit-fische" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
-<span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fcd34d;font-size:1.15rem;font-weight:800;color:#d97706;">6<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
-<h3 style="font-size:1.1rem;color:#78350f;margin:0;">Widder + Fische</h3>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">5<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
+<h3 style="font-size:1.1rem;color:#7c2d12;margin:0;">Widder + Fische</h3>
 </div>
-<div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#d97706" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d97706" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#d97706" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+<div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#ea580c" clip-path="url(#half)"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Widder (Feuer) und Fische (Wasser) bilden eine zutiefst emotionale Kombination. Zusammen können sie große Leidenschaft und gegenseitige Hingabe erleben. Der sonst so aggressive Widder lässt sich von der Hingabe des Fisches erweichen, der sich völlig investiert. Sie können eine intensive Chemie erzeugen: Der Fisch tröstet den Widder, der im Gegenzug Lebendigkeit bringt. Da ihre Elemente jedoch gegensätzlich sind (Feuer vs. Wasser), erfordert die Beziehung viel Verständnis: Ohne wahre Liebe können ihre Unterschiede (die Eile des Widders vs. die Träumerei des Fisches) zu Spannungen führen.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Die Fische nehmen alles auf, auch die Schroffheit des Widders, und sagen nichts. Für ihn ist das bequem, für sie zerstörerisch. Irgendwann glaubt er, alles sei gut, weil ihm niemand etwas vorwirft. An dem Tag, an dem alles herauskommt, fällt er aus allen Wolken.</p>
 </div>`,
     },
     {
@@ -153,14 +166,9 @@ const article: BlogArticleData = {
       content: ``,
       subsections: [
         {
-          id: 'bestes-sternzeichen',
-          title: `Welches Sternzeichen passt am besten zum Widder?`,
-          content: `<p>Am besten verstehen sich mit dem Widder der Löwe, die Waage und der Schütze (9/10). Am schwierigsten sind dagegen die Paare mit dem Krebs und der Jungfrau (4/10), dann dem Stier und dem Steinbock (5/10). Die Details zu jedem Paar stehen in den Karten oben.</p>`,
-        },
-        {
           id: 'zwei-zusammen',
           title: `Widder und Widder: passt das zusammen?`,
-          content: `<p>8/10. Zwei Widder (zwei vom Mars beherrschte Feuerzeichen) bilden ein extrem leidenschaftliches Duo. Ihre Beziehung ist sehr „leidenschaftlich und explosiv“, voller Energie und Spontanität. Sie leben ihre Liebe intensiv, aber ihre Impulsivität und ihr ähnliches Ego führen häufig zu Konflikten. Ihre Verbindung ist aufregend, aber sie müssen lernen, ihr Temperament zu zügeln, damit die Beziehung von Dauer ist.</p>`,
+          content: `<p>Ja, ziemlich gut: 8/10. Zwei Widder verstehen sich sofort, weil sie im gleichen Tempo leben. Was sie lernen müssen: ab und zu einen Streit zu verlieren.</p>`,
         },
         {
           id: 'wenn-unsere-sternzeichen-nicht-zusammenpassen',

@@ -3,30 +3,43 @@ import { AUTHORS } from '@/data/blog/authors';
 
 const article: BlogArticleData = {
   slug: 'liebeskompatibilitaet-krebs',
-  title: `Liebeskompatibilität des Krebses: Mit welchen Zeichen passt es?`,
-  metaTitle: `Krebs: Liebeskompatibilität mit allen 12 Sternzeichen`,
-  metaDescription: `Der Krebs mit jedem der 12 Sternzeichen: eine Note von 10, was passt und was hakt in jedem Paar, und wie es mit Krebs und Krebs zusammen aussieht.`,
+  title: `Krebs in der Liebe: Welches Sternzeichen passt am besten?`,
+  metaTitle: `Sternzeichen Krebs: Welches Sternzeichen passt zu ihm?`,
+  metaDescription: `Laut Astrologie passen Stier, Skorpion, Steinbock und Fische am besten zum Krebs (9/10). Alle 12 Sternzeichen im Ranking, Paar für Paar.`,
   featuredImage: '/blog/compatibilite-amoureuse-cancer.svg',
   featuredImageAlt: `Astrologisches Symbol des Krebses, Liebeskompatibilität`,
   publishedAt: '2026-03-03',
-  modifiedAt: '2026-10-26',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: `Der Krebs mit jedem der 12 Sternzeichen, eine Note von 10 und was in jedem Paar passt oder hakt.`,
   introduction: `<p>Hinter dem Panzer, denn einen gibt es immer, ist der Krebs eines der Zeichen, <a href="/de/blog/sternzeichen-in-der-liebe/">die in der Liebe am meisten geben</a>. Wenn er sich sicher fühlt, ist er ganz da: Er erinnert sich an alles, er spürt, was du brauchst, bevor du es gesagt hast. Und es gibt Tage, an denen er sich ohne Vorwarnung in sich zurückzieht, was der andere oft für Ablehnung hält.</p>
-<p>Was er sucht, ist kein Abenteuer, sondern ein Ort, an dem er er selbst sein kann, ohne sich verteidigen zu müssen. Hier ist, was das mit jedem der 12 Sternzeichen ergibt, jedes Mal mit einer Note von 10.</p>`,
+<p>Was er sucht, ist kein Abenteuer, sondern ein Ort, an dem er er selbst sein kann, ohne sich verteidigen zu müssen. Hier siehst du, wie es mit jedem der 12 Sternzeichen läuft, jeweils mit einer Bewertung von 1 bis 10.</p>`,
   quickSummary: [
-    `Stier und Fische schaffen die emotionale Sicherheit, die der Krebs über alles braucht.`,
-    `Der Skorpion versteht seine Intensität, weil er selbst genauso tief empfindet.`,
-    `Widder und Schütze: zu schnell, zu ungebunden für das Sicherheitsbedürfnis des Krebses.`,
-    `Zwei Krebse zusammen schaffen ein warmes Nest, aber jemand muss ab und zu die Tür zur Außenwelt öffnen.`,
-    `Sein größtes Risiko: sich so sehr in den anderen hineinzugeben, dass er sich selbst verliert.`,
+    `Passen am besten: Stier, Skorpion, Steinbock und Fische (9/10).`,
+    `Am schwierigsten: Wassermann (2/10).`,
+    `Der Krebs muss sich sicher fühlen, bevor er sich öffnet, und das lässt sich nicht erzwingen.`,
   ],
   sections: [
+    {
+      id: 'ranking-der-sternzeichen',
+      title: `Welche Sternzeichen passen zum Krebs?`,
+      content: `<p>Laut Astrologie sind das die 12 Sternzeichen, von der besten bis zur schwierigsten Verbindung:</p>
+<table>
+<thead><tr><th>Note</th><th>Sternzeichen</th></tr></thead>
+<tbody>
+<tr><td>9/10</td><td><a href="#mit-stier">Stier</a> · <a href="#mit-skorpion">Skorpion</a> · <a href="#mit-steinbock">Steinbock</a> · <a href="#mit-fische">Fische</a></td></tr>
+<tr><td>8/10</td><td><a href="#mit-jungfrau">Jungfrau</a> · <a href="#mit-krebs">Krebs</a></td></tr>
+<tr><td>4/10</td><td><a href="#mit-widder">Widder</a> · <a href="#mit-zwillinge">Zwillinge</a> · <a href="#mit-waage">Waage</a> · <a href="#mit-schuetze">Schütze</a></td></tr>
+<tr><td>3/10</td><td><a href="#mit-loewe">Löwe</a></td></tr>
+<tr><td>2/10</td><td><a href="#mit-wassermann">Wassermann</a></td></tr>
+</tbody>
+</table>`,
+    },
     {
       id: 'compatibilite-signe-par-signe',
       title: `Der Krebs mit jedem der 12 Sternzeichen`,
       content: `
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="mit-widder" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -34,9 +47,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Krebs (Wasser, kardinal) und Widder (Feuer, kardinal) wollen beide Dinge initiieren, aber auf unterschiedliche Weise. Der sensible Krebs erwartet emotionale Sicherheit, während der Widder ohne zu schauen vorprescht. Ihre Kompatibilität ist gering, weil sich ihre Elemente stark unterscheiden. Der Krebs kann sich durch die Impulsivität des Widders verletzt fühlen, und der Widder wird der Sensibilität des Krebses überdrüssig. Ihr Paar erfordert Geduld: Der Krebs muss nachsichtiger mit der Ungeduld des Widders sein, und der Widder muss lernen, vorsichtig mit dem Herzen des Krebses umzugehen.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Ein Satz, den der Widder ohne Nachdenken fallen lässt, beschäftigt den Krebs zwei Tage lang. Der Widder hat ihn längst vergessen, der Krebs grübelt weiter. Der Krebs sagt nicht, was ihn verletzt hat, er zieht sich zurück. Der Widder versteht nicht, was los ist. Das ist keine Bosheit. Sie haben einfach nicht dieselbe Haut.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-stier" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -44,9 +57,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Wie bereits erwähnt, bilden Stier (Erde) und Krebs (Wasser) eine sehr harmonische Allianz. Der emotionale Krebs und der pragmatische Stier haben die gleichen Ziele: ein stabiles, liebevolles Zuhause zu schaffen. Der beschützende Krebs findet im Stier einen verlässlichen Partner, und der treue Stier beruhigt den Krebs durch seine Beständigkeit. Ihre Beziehung ist geprägt von Zärtlichkeit und emotionaler Stabilität. Nur ihre unterschiedliche Art, Emotionen auszudrücken, erfordert möglicherweise Anpassungen.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Stier baut genau das Leben, das der Krebs braucht: einen Ort, Gewohnheiten, jemanden, der bleibt. Sie verstehen sich ohne viele Worte. Die Gefahr kommt nicht von ihnen, sondern von außen. Dieses Paar kapselt sich schnell ab und lässt Freundschaften einschlafen, ohne es zu wollen.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="mit-zwillinge" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -54,9 +67,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Krebs (Wasser) und Zwillinge (Luft) haben wenig spontane Affinität. Der Krebs sucht emotionale Sicherheit, während der Zwilling Leichtigkeit und Vielfalt sucht. Der Krebs findet den Zwilling vielleicht zu instabil; der Zwilling findet den Krebs zu bedürftig. Ihre Beziehung basiert auf Anstrengung: Der Krebs muss das Bedürfnis des Zwillings nach Freiraum verstehen, und der Zwilling das Bindungsbedürfnis des Krebses.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Krebs sucht Bestätigung, die Zwillinge wollen nicht festgehalten werden. Bleibt eine Nachricht unbeantwortet, stellt sich der Krebs das Schlimmste vor, während die Zwillinge einfach an etwas anderes dachten. Erklärungen helfen nicht, weil sie nicht über dasselbe Problem reden.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-krebs" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -64,9 +77,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Zwei Krebse teilen eine sehr tiefe emotionale Beziehung. Beide sind empathisch und sehnen sich nach Sicherheit, was eine große Harmonie schafft. Sie bauen zusammen ein warmes und beschützendes Zuhause auf. Sie sollten jedoch darauf achten, sich nicht zu sehr in ihrer emotionalen Welt einzuschließen.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Zwei Menschen, die die Laune des anderen daran erkennen, wie er den Schlüssel hinlegt. Das ist eine seltene Nähe und ein gefährlicher Resonanzraum: Geht es dem einen schlecht, geht es dem anderen auch schlecht, und niemand hält das Steuer. Sie brauchen Freunde oder Familie um sich, damit sie nicht in einer Blase leben.</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="mit-loewe" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">3<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -74,9 +87,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#dc2626" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#dc2626" clip-path="url(#half)"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Krebs (Wasser) und Löwe (Feuer) haben sehr unterschiedliche Temperamente. Der introvertierte, beschützende Krebs kann von der Ausgelassenheit des Löwen überwältigt werden. Der Löwe, der im Mittelpunkt stehen will, kann die emotionale Sicherheit gefährden, die der Krebs sucht. Ihre Beziehung erfordert ein Gleichgewicht: Der Löwe muss seine dominante Natur zügeln, und der Krebs muss sich mehr für die Geselligkeit des Löwen öffnen.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Löwe will in der Öffentlichkeit bewundert werden, der Krebs will im Privaten umsorgt werden. Jeder hält den anderen für egoistisch, und jeder liegt falsch. Der Krebs fühlt sich vernachlässigt, sobald Leute da sind. Der Löwe fühlt sich erdrückt, sobald sie weg sind. Es ist eine der schwierigsten Verbindungen der Liste.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-jungfrau" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -84,9 +97,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Krebs (Wasser) und Jungfrau (Erde) bilden ein warmes, verlässliches Paar. Der empathische Krebs findet bei der Jungfrau ein offenes, verlässliches Ohr, und die Jungfrau fühlt sich durch die mütterliche Seite des Krebses unterstützt. Sie teilen die Liebe zum Detail und Sensibilität: Der Krebs beruhigt die Jungfrau mit Zuneigung, und die Jungfrau entlastet den Krebs mit praktischer Hilfe.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Die Jungfrau kümmert sich um die Dinge, der Krebs um die Menschen, und zusammen läuft es. Sie gibt Sicherheit durch Ordnung, er gibt Wärme durch Aufmerksamkeit. Die einzige Klippe ist die Kritik. Eine sachliche Bemerkung der Jungfrau über ein misslungenes Essen kann einen ganzen Abend kosten.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="mit-waage" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -94,9 +107,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Krebs (Wasser) und Waage (Luft) haben oft Schwierigkeiten, zueinander zu finden. Die Waage sucht soziale Harmonie und mag dem Krebs, der sich nach emotionaler Tiefe sehnt, sorglos erscheinen. Umgekehrt kann der leidenschaftliche Krebs zu intensiv für die gleichgewichtsliebende Waage sein. Sie müssen große Anstrengungen unternehmen, um ihre Sensibilität und Leichtigkeit in Einklang zu bringen.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Die Waage tröstet, entscheidet aber nie. Der Krebs hält diese Sanftheit für ein Versprechen und wartet auf eine Bindung, die nicht kommt. Er traut sich nicht zu fragen, sie traut sich nicht, Nein zu sagen. So können sie zwei Jahre im Nebel bleiben, bevor jemand die Frage stellt.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-skorpion" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -104,9 +117,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Krebs (Wasser) und Skorpion (Wasser) teilen eine sehr starke elementare Affinität. Beide sind zutiefst sensibel und loyal und verstehen einander intuitiv. Der beschützende Krebs beruhigt den intensiven Skorpion, und der leidenschaftliche Skorpion unterstützt den Krebs. Sie bauen gemeinsam eine tiefe Intimität auf, die von Vertrauen und gegenseitigem Verständnis geprägt ist.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Zwei Menschen, die alles sehr stark fühlen und sich nicht erklären. Wo andere sich verlieren würden, erkennen sie sich. Der Skorpion bringt das Rückgrat mit, das dem Krebs fehlt, der Krebs die Sanftheit, die dem Skorpion fehlt. Das Risiko ist die Verschmelzung: In diesem Paar weiß man irgendwann nicht mehr, wer was braucht.</p>
 </div>
-<div style="border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
+<div id="mit-schuetze" style="scroll-margin-top:6rem;border:1px solid #fdba74;border-radius:12px;padding:1.25rem 1.5rem;background:#fff7ed;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fdba74;font-size:1.15rem;font-weight:800;color:#ea580c;">4<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -114,9 +127,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#ea580c" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ea580c" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Krebs (Wasser) und Schütze (Feuer) haben gegensätzliche Erwartungen. Der Krebs möchte sich niederlassen, während der Schütze ständig die Welt erkunden will. Ihre Beziehung ist schwierig: Der Krebs fühlt sich oft vernachlässigt, und der Schütze erstickt. Sie können voneinander lernen, aber die Grundkompatibilität bleibt gering.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Schütze antwortet auf eine Sorge mit einem Witz und fährt übers Wochenende weg. Der Krebs versteht: Ich werde nicht ernst genommen. Für den einen ist das Zuhause ein Anker, für den anderen eine Basis zum Aufbrechen. Manchmal lieben sie sich sehr und schaffen es trotzdem nie, sich zu beruhigen.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-steinbock" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -124,9 +137,9 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Krebs (Wasser) und Steinbock (Erde) sind Gegensätze, was ein sehr starkes Band knüpft. Der emotional gebende Krebs findet materielle Sicherheit beim Steinbock, und der ehrgeizige Steinbock findet ein beschützendes Zuhause beim Krebs. Sie teilen langfristige Werte (Familie, Stabilität) und balancieren Emotion und Organisation perfekt aus.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Steinbock sagt die Dinge nicht, er macht sie. Für den Krebs, der nach Zeichen sucht, ist das erst verwirrend und dann beruhigend: Ein unterschriebener Kreditvertrag ist mehr wert als tausend Liebeserklärungen. Sie bauen etwas Solides auf, wenn der Krebs lernt, zu fragen, statt zu warten.</p>
 </div>
-<div style="border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
+<div id="mit-wassermann" style="scroll-margin-top:6rem;border:1px solid #fca5a5;border-radius:12px;padding:1.25rem 1.5rem;background:#fef2f2;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
 <span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #fca5a5;font-size:1.15rem;font-weight:800;color:#dc2626;">2<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
@@ -134,17 +147,17 @@ const article: BlogArticleData = {
 </div>
 <div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#dc2626" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Krebs (Wasser) und Wassermann (Luft) haben sehr unterschiedliche Sichtweisen auf die Welt. Der innovative, distanzierte Wassermann kann dem emotionalen Krebs kalt erscheinen. Der Krebs will sich binden; der Wassermann priorisiert Freiheit. Ohne kolossale Anstrengungen laufen sie Gefahr, keine emotionale Verbindung herzustellen.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Der Wassermann analysiert ein Gefühl, statt es aufzunehmen. Der Krebs braucht einfach eine Umarmung und fühlt sich untersucht. Je näher er kommt, desto mehr Luft braucht der andere. Von allen Zeichen passt dieses am wenigsten zum Krebs.</p>
 </div>
-<div style="border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
+<div id="mit-fische" style="scroll-margin-top:6rem;border:1px solid #6ee7b7;border-radius:12px;padding:1.25rem 1.5rem;background:#ecfdf5;margin-bottom:1rem;">
 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
 <div style="display:flex;align-items:center;gap:0.75rem;">
-<span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">8<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
+<span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:white;border:2px solid #6ee7b7;font-size:1.15rem;font-weight:800;color:#059669;">9<span style="font-size:0.7rem;font-weight:600;">/10</span></span>
 <h3 style="font-size:1.1rem;color:#065f46;margin:0;">Krebs + Fische</h3>
 </div>
-<div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+<div style="display:flex;align-items:center;gap:2px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#059669" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/><clipPath id="half"><rect x="0" y="0" width="12" height="24"/></clipPath><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#059669" clip-path="url(#half)"/></svg></div>
 </div>
-<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Krebs (Wasser) und Fische (Wasser) verstehen sich sehr gut. Beide Wasserzeichen teilen tiefe Empathie und Sanftmut. Der mütterliche Krebs bringt dem Fisch Halt und Trost, und der einfallsreiche, altruistische Fisch bringt Romantik und Hingabe. Sie bilden ein eng verbundenes, beschützendes Paar.</p>
+<p style="margin:0;color:#4b5563;font-size:0.95rem;line-height:1.65;">Krebs und Fische verstehen sich, bevor sie reden, und das ist Glück und Falle zugleich. Keiner spricht aus, was er braucht, jeder wartet darauf, dass der andere es errät. Das Unausgesprochene sammelt sich in einer sehr sanften Stimmung. Dieses Paar hält sehr gut, solange einer bereit ist, die Dinge beim Namen zu nennen.</p>
 </div>`,
     },
     {
@@ -153,14 +166,9 @@ const article: BlogArticleData = {
       content: ``,
       subsections: [
         {
-          id: 'bestes-sternzeichen',
-          title: `Welches Sternzeichen passt am besten zum Krebs?`,
-          content: `<p>Am besten verstehen sich mit dem Krebs der Stier, der Skorpion und der Steinbock (9/10). Am schwierigsten sind dagegen die Paare mit dem Wassermann (2/10), dann dem Löwen (3/10), dann dem Widder, den Zwillingen, der Waage und dem Schützen (4/10). Die Details zu jedem Paar stehen in den Karten oben.</p>`,
-        },
-        {
           id: 'zwei-zusammen',
           title: `Krebs und Krebs: passt das zusammen?`,
-          content: `<p>8/10. Zwei Krebse teilen eine sehr tiefe emotionale Beziehung. Beide sind empathisch und sehnen sich nach Sicherheit, was eine große Harmonie schafft. Sie bauen zusammen ein warmes und beschützendes Zuhause auf. Sie sollten jedoch darauf achten, sich nicht zu sehr in ihrer emotionalen Welt einzuschließen.</p>`,
+          content: `<p>Ja, ziemlich gut: 8/10. Zwei Krebse fühlen sich verstanden wie mit niemandem sonst. Sie müssen nur Freunde um sich behalten, damit sie sich nicht in ihren Kokon zurückziehen.</p>`,
         },
         {
           id: 'wenn-unsere-sternzeichen-nicht-zusammenpassen',
