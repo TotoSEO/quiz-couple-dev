@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-05T03:21:17.795Z",
+  "genere_le": "2026-12-05T11:57:35.607Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
@@ -849,7 +849,7 @@
       "creneau": "matin",
       "gabarit": "choisirait",
       "categorie": "choisirait",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": "What would he choose?",
       "erreur": null
     },
@@ -858,7 +858,7 @@
       "creneau": "midi",
       "gabarit": "tu-preferes",
       "categorie": "tu-preferes",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": "Would you rather: couple edition",
       "erreur": null
     },
@@ -903,7 +903,7 @@
       "creneau": "matin",
       "gabarit": "choisirait",
       "categorie": "choisirait",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": "What would she choose?",
       "erreur": null
     },
@@ -912,7 +912,7 @@
       "creneau": "midi",
       "gabarit": "choisirait",
       "categorie": "choisirait",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": "What would he choose?",
       "erreur": null
     },
@@ -4308,8 +4308,8 @@
       "creneau": "soir"
     },
     "tu-preferes": {
-      "jour": "2026-12-05",
-      "creneau": "midi"
+      "jour": "2026-12-06",
+      "creneau": "soir"
     },
     "phrase": null,
     "carrousel": null,
@@ -6192,18 +6192,54 @@
       "jour": "2026-11-27",
       "creneau": "midi",
       "theme": null
+    },
+    {
+      "variante_id": "669d02c2-f7ee-4886-85b6-118342ace356",
+      "releve": "j7",
+      "vues": 228,
+      "portee": 193,
+      "likes": 3,
+      "commentaires": 0,
+      "partages": 6,
+      "enregistrements": 0,
+      "releve_le": "2026-12-05T11:57:31.650566+00:00",
+      "publie_le": "2026-11-28T06:30:12.572+00:00",
+      "categorie": "choisirait",
+      "format": "reel",
+      "gabarit": "choisirait",
+      "jour": "2026-11-28",
+      "creneau": "matin",
+      "theme": null
+    },
+    {
+      "variante_id": "8a09bc9f-cd7a-47f1-84f9-aec0740dcd66",
+      "releve": "j7",
+      "vues": 303,
+      "portee": 241,
+      "likes": 6,
+      "commentaires": 0,
+      "partages": 5,
+      "enregistrements": 7,
+      "releve_le": "2026-12-05T11:57:32.734408+00:00",
+      "publie_le": "2026-11-28T11:20:10.261+00:00",
+      "categorie": "tu-preferes",
+      "format": "reel",
+      "gabarit": "tu-preferes",
+      "jour": "2026-11-28",
+      "creneau": "midi",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
     {
       "categorie": "tu-preferes",
-      "posts": 34,
+      "posts": 35,
       "vues_mediane": 2075,
-      "vues_moyenne": 9685,
+      "vues_moyenne": 9416,
       "vues_max": 107713,
-      "partages": 11098,
-      "enregistrements": 4191,
-      "likes": 4296,
+      "partages": 11103,
+      "enregistrements": 4198,
+      "likes": 4302,
       "commentaires": 8
     },
     {
@@ -6274,13 +6310,13 @@
     },
     {
       "categorie": "choisirait",
-      "posts": 10,
-      "vues_mediane": 201,
-      "vues_moyenne": 439,
+      "posts": 11,
+      "vues_mediane": 202,
+      "vues_moyenne": 420,
       "vues_max": 2580,
-      "partages": 117,
+      "partages": 123,
       "enregistrements": 25,
-      "likes": 41,
+      "likes": 44,
       "commentaires": 0
     },
     {
