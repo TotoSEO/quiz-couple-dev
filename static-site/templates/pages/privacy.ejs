@@ -63,6 +63,9 @@
         <li><strong><%= t('legal:privacy.s2_4Item1Label', '') %></strong> <%= t('legal:privacy.s2_4Item1Text', '') %></li>
         <li><strong><%= t('legal:privacy.s2_4Item2Label', '') %></strong> <%= t('legal:privacy.s2_4Item2Text', '') %></li>
         <li><strong><%= t('legal:privacy.s2_4Item3Label', '') %></strong> <%= t('legal:privacy.s2_4Item3Text', '') %></li>
+        <% if (t('legal:privacy.s2_4Item4Label', '')) { %>
+        <li><strong><%= t('legal:privacy.s2_4Item4Label', '') %></strong> <%= t('legal:privacy.s2_4Item4Text', '') %></li>
+        <% } %>
       </ul>
       <div class="bg-accent/30 rounded-lg p-4 border border-border">
         <p class="text-foreground text-sm"><strong><%= t('legal:privacy.s2_4Important', '') %></strong> <%= t('legal:privacy.s2_4ImportantText', '') %></p>

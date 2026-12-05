@@ -66,6 +66,10 @@ on:
         description: 'Facultatif : des clés de page séparées par | (ex. quizChienNous|jeuDixMais), pour lire ces pages une par une, toutes langues réunies puis par langue'
         required: false
         default: ''
+      regie:
+        description: 'Facultatif : le premier jour AAAA-MM-JJ de l essai AdSense / The Moneytizer, pour comparer les deux groupes depuis ce jour (rien d autre)'
+        required: false
+        default: ''
 
 concurrency:
   group: trafic-chiffres
@@ -83,6 +87,7 @@ jobs:
       PAGES: ${{ inputs.pages }}
       AUJOURDHUI: ${{ inputs.aujourdhui }}
       CLES: ${{ inputs.cles }}
+      REGIE: ${{ inputs.regie }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -240,6 +245,60 @@ jobs:
                 round(100.0 * count(*) filter (where decal = 7) / nullif(sum(count(*) filter (where decal = 7)) over (), 0), 1) as pct_j7,
                 round(100.0 * count(*) filter (where decal = 14) / nullif(sum(count(*) filter (where decal = 14)) over (), 0), 1) as pct_j14
               from t group by 1 order by 2 desc nulls last"
+            exit 0
+          fi
+
+          # L'essai publicitaire (5 décembre 2026, Thomas : « Quiz Couple a
+          # officiellement été accepté pour le programme Adsense »). Chaque
+          # appareil est tiré au sort pour AdSense ou pour The Moneytizer, et
+          # chaque page vue porte son groupe (page_views.regie, audience.js).
+          # « regie » donne, depuis le premier jour de l'essai jusqu'à hier soir
+          # (heure de Paris), les visites de chaque groupe : vues par visite,
+          # part des visites d'une seule vue, ce qui suit un résultat, et la
+          # part des visites qui passent par l'évaluation ou par la page du
+          # livre. Le groupe d'une visite est le premier qu'elle porte ; une
+          # visite qui n'en porte aucun (« sans groupe ») n'a vu aucune page à
+          # publicité d'un appareil tiré au sort. Le revenu de chaque régie se
+          # lit dans son tableau de bord, et se divise par les vues de son
+          # groupe (colonne vues) pour le revenu pour mille pages vues. Les
+          # lignes brutes ne vivent que 35 jours : au-delà, la lecture est
+          # tronquée. Rien d'autre n'est lu ensuite.
+          DEBUT_REGIE=$(printf '%s' "${REGIE:-}" | grep -E '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' || true)
+          if [ -n "$DEBUT_REGIE" ]; then
+            EVAL='(evaluation-de-couple|relationship-assessment|evaluacion-de-pareja|beziehungsanalyse|valutazione-di-coppia|relatiecheck)/'
+            LIVRE='(livre-quiz-couple|couples-bucket-list-book|libro-para-parejas)/'
+            RG="with borne as (
+                select ('$DEBUT_REGIE'::date)::timestamp at time zone 'Europe/Paris' as b,
+                       date_trunc('day', now() at time zone 'Europe/Paris') at time zone 'Europe/Paris' as e
+              ), pv as (
+                select p.visite_id, p.path, p.route_key, p.lang, p.source, p.created_at, p.regie,
+                       (p.path like '%/resultat/') as res
+                from public.page_views p, borne
+                where p.created_at >= borne.b and p.created_at < borne.e
+              ), pv2 as (
+                select pv.*, min(created_at) filter (where res) over (partition by visite_id) as t_res from pv
+              ), v as (
+                select visite_id,
+                  coalesce((array_agg(regie order by created_at) filter (where regie is not null))[1], 'sans groupe') as groupe,
+                  count(*) as vues,
+                  count(*) filter (where not res) as pages,
+                  count(*) filter (where res) as resultats,
+                  count(*) filter (where not res and t_res is not null and created_at > t_res) as pages_apres,
+                  bool_or(path ~ '$EVAL') as evaluation,
+                  bool_or(path ~ '$LIVRE') as livre,
+                  (array_agg(path order by created_at))[1] as entree,
+                  (array_agg(route_key order by created_at))[1] as entree_cle,
+                  (array_agg(lang order by created_at))[1] as entree_lang,
+                  (min(created_at) at time zone 'Europe/Paris')::date as jour
+                from pv2 group by visite_id
+              )"
+            EN_PLUS="round(100.0 * avg(evaluation::int), 2) as pct_evaluation,
+              round(100.0 * avg(livre::int), 2) as pct_livre"
+            echo "Essai publicitaire : du $DEBUT_REGIE à hier soir, heure de Paris."
+            sql "Par groupe (vues : le dénominateur du revenu pour mille pages vues)" "$RG select groupe, $MESURES, $EN_PLUS, sum(vues) as vues from v group by 1 order by 1"
+            sql "Par groupe, jour par jour" "$RG select jour, groupe, $MESURES, sum(vues) as vues from v group by 1, 2 order by 1, 2"
+            sql "Par groupe et langue d'entrée" "$RG select coalesce(entree_lang, '?') as langue, groupe, $MESURES from v where groupe <> 'sans groupe' group by 1, 2 order by 1, 2"
+            sql "Par groupe et type de page d'entrée" "$RG select $(type_de entree entree_cle) as entree_type, groupe, $MESURES from v where groupe <> 'sans groupe' group by 1, 2 order by 1, 2"
             exit 0
           fi
 

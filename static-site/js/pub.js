@@ -163,9 +163,15 @@
   // mêmes pages : une part des appareils (ADSENSE.part dans config.js, posée
   // sur la balise de ce fichier par data-adsense) reçoit AdSense, les autres
   // gardent The Moneytizer. Le groupe est tiré une fois et gardé sept jours
-  // dans localStorage (CLE_REGIE) : une visite ne mélange jamais les deux, et
+  // dans localStorage (qc-regie) : une visite ne mélange jamais les deux, et
   // la même personne garde le même groupe d'une visite à l'autre. Il est
   // retiré si la part change. Sans stockage, il est tiré à chaque page.
+  //
+  // Le tirage se fait dans la page même, pendant l'analyse du document
+  // (base.ejs, juste avant la balise de ce fichier), et ce fichier ne fait que
+  // lire data-regie sur <html> : audience.js, qui s'exécute avant pub.js,
+  // enregistre ainsi la toute première page vue d'un appareil avec son groupe
+  // (colonne regie de page_views), visites d'une seule page comprises.
   //
   // Dans le groupe AdSense, aucun script de la régie ne part : pas
   // d'emplacement, pas de footer, pas d'interstitiel (resultat-url.js lit
@@ -182,8 +188,6 @@
   // clic frauduleux.
   //
   // Une page de ROUTES_SANS_ADSENSE (x à 1) garde la régie dans tous les cas.
-  var CLE_REGIE = 'qc-regie';
-  var DUREE_GROUPE = 7 * 24 * 60 * 60 * 1000;
   var ADSENSE_SRC = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=';
 
   function lireAdsense() {
@@ -198,28 +202,11 @@
   }
   var ADS = lireAdsense();
 
+  // Le groupe tiré par la page (base.ejs). Sans configuration valable, ou sur
+  // une page exclue, la régie, quoi que dise l'attribut.
   function choisirRegie() {
     if (!ADS || ADS.x) return 'regie';
-    var part = Number(ADS.p);
-    if (!(part > 0)) part = 0;
-    if (part > 1) part = 1;
-    var maintenant = Date.now();
-    var force = /[?&]qc-regie=(adsense|regie)(?:&|$)/.exec(window.location.search || '');
-    if (force) {
-      try { window.localStorage.setItem(CLE_REGIE, JSON.stringify({ g: force[1], p: part, t: maintenant, f: 1 })); } catch (e) {}
-      return force[1];
-    }
-    var garde = null;
-    try { garde = JSON.parse(window.localStorage.getItem(CLE_REGIE) || 'null'); } catch (e) {}
-    if (garde && (garde.g === 'adsense' || garde.g === 'regie') && typeof garde.t === 'number' &&
-        maintenant - garde.t < DUREE_GROUPE && maintenant >= garde.t && (garde.f || garde.p === part)) {
-      return garde.g;
-    }
-    // Part nulle et rien de force : la régie, sans rien écrire.
-    if (!part) return 'regie';
-    var g = Math.random() < part ? 'adsense' : 'regie';
-    try { window.localStorage.setItem(CLE_REGIE, JSON.stringify({ g: g, p: part, t: maintenant })); } catch (e) {}
-    return g;
+    return document.documentElement.getAttribute('data-regie') === 'adsense' ? 'adsense' : 'regie';
   }
   var REGIE = choisirRegie();
   try { document.documentElement.setAttribute('data-regie', REGIE); } catch (e) {}
@@ -405,6 +392,13 @@
     hote.setAttribute('data-pub-posee', '1');
     if (!slot) { quandHorsEcran(hote, function () { hote.classList.add('pub--vide'); }); return; }
     var cible = hote.firstElementChild || hote;
+    // Un cadre de hauteur fixe qui coupe ce qui dépasse : l'optimisation de
+    // la taille des annonces pour mobile d'AdSense (« changeront de taille en
+    // fonction du contexte », aide 9139818) ne touche pas un bloc dont le
+    // parent a une hauteur fixe et overflow: hidden. Rien ne peut donc
+    // grandir sous le texte ou sous le jeu, même si le réglage est activé.
+    cible.style.height = '250px';
+    cible.style.overflow = 'hidden';
     var ins = blocDans(cible, slot, 'display:block;width:100%;height:250px');
     surveilleAdsense(hote, ins);
   }
@@ -825,7 +819,10 @@
         return;
       }
       debut = Date.now();
-      if (slot) blocDans(cible, slot, 'display:block;width:100%;height:100%');
+      // Hauteur fixe par la feuille de style (--bandeau-h) et rien qui
+      // dépasse : l'annonce ne peut jamais descendre sur la question (voir
+      // poseAdsense).
+      if (slot) { cible.style.overflow = 'hidden'; blocDans(cible, slot, 'display:block;width:100%;height:100%'); }
       else injecte(cible, FORMAT_BANDEAU, SITE_REGIE);
     }
 

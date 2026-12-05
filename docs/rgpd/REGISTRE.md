@@ -27,6 +27,7 @@ du site. Pas de délégué à la protection des données (non obligatoire).
 | GitHub (Pages) | hébergement des pages du site | États-Unis | conditions de GitHub |
 | Google (Analytics 4) | mesure d'audience, seulement avec le consentement | États-Unis | consentement via la plateforme TCF |
 | The Moneytizer et ses partenaires | publicité, personnalisée seulement avec le consentement | UE et ailleurs (`ads.txt`) | consentement via la plateforme TCF |
+| Google (AdSense) | publicité, personnalisée seulement avec le consentement ; en essai à côté de The Moneytizer depuis le 5 décembre 2026, sur les appareils tirés au sort | États-Unis | consentement via la plateforme TCF |
 
 ## Les traitements
 
@@ -141,7 +142,8 @@ du site. Pas de délégué à la protection des données (non obligatoire).
 - **Données** :
   - l'adresse de la page ;
   - un numéro de visite tiré au hasard, renouvelé après trente minutes sans page ;
-  - le domaine d'origine.
+  - le domaine d'origine ;
+  - pendant un essai entre deux régies publicitaires (depuis le 5 décembre 2026), le groupe de l'appareil, « adsense » ou « regie », tiré au sort et gardé sept jours dans le navigateur (`qc-regie`), pour comparer les pages par visite et le revenu des deux groupes.
   - Aucune adresse IP, aucun identifiant durable.
 - **Base légale** : l'intérêt légitime. Mesure exemptée de consentement : premier parti, statistiques d'ensemble, rien de croisé.
 - **Durée** : lignes brutes 35 jours, agrégats treize mois.
@@ -150,7 +152,7 @@ du site. Pas de délégué à la protection des données (non obligatoire).
 ### 10. Google Analytics et publicité
 
 - **Finalité** : mesure d'audience de Google, et publicité, personnalisée ou non.
-- **Base légale** : le consentement, recueilli par la plateforme certifiée IAB TCF v2.2. Les signaux de Google partent refusés tant qu'il n'y a pas de réponse.
+- **Base légale** : le consentement, recueilli par la plateforme InMobi Choice (TCF v2.3 de l'IAB Europe), qui le transmet à chaque partenaire, Google compris (AdSense depuis le 5 décembre 2026). Les signaux de Google partent refusés tant qu'il n'y a pas de réponse.
 - **Durée** : celle des partenaires, réglable depuis « Gérer mes cookies ».
 
 ### 11. La sécurité du site

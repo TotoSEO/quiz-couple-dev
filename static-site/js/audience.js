@@ -243,6 +243,25 @@
     } catch (e) { return Promise.reject(e); }
   }
 
+  // ── Le groupe du test publicitaire ──────────────────────────────────────
+  // Pendant l'essai entre The Moneytizer et Google AdSense (5 décembre
+  // 2026), chaque page vue porte le groupe de l'appareil, « adsense » ou
+  // « regie », tiré au sort par les pages à publicité (base.ejs) et gardé
+  // sept jours dans qc-regie : c'est ce qui permet de comparer les pages par
+  // visite et le revenu pour mille pages vues des deux groupes. Rien tant
+  // que l'appareil n'a pas été tiré au sort (pas d'essai en cours), et rien
+  // pour un appareil forcé par ?qc-regie= (un essai à la main, pas le
+  // hasard). Colonne regie de page_views (migration 20261205120000).
+  function groupeRegie() {
+    try {
+      var s = JSON.parse(window.localStorage.getItem('qc-regie') || 'null');
+      var n = Date.now();
+      if (s && (s.g === 'adsense' || s.g === 'regie') && !s.f && typeof s.t === 'number' &&
+          n >= s.t && n - s.t < 7 * 24 * 60 * 60 * 1000) return s.g;
+    } catch (e) {}
+    return null;
+  }
+
   function envoie(cheminVoulu) {
     if (ignorer()) return;
     var pq = document.getElementById('pq-reviews');
@@ -251,7 +270,8 @@
       path: cheminVoulu ? normalise(cheminVoulu) : chemin(),
       route_key: (pq && pq.dataset.quizSlug) || null,
       lang: document.documentElement.lang || 'fr',
-      source: source()
+      source: source(),
+      regie: groupeRegie()
     };
     envoiSimple('page_views', corps).catch(function () {});
   }
