@@ -936,10 +936,17 @@ export const ADSENSE = {
   blocs: { 31: '', 2: '', 1: '' },
 };
 
-// Pages qui gardent la régie quel que soit le groupe : leur contenu sexuel
-// relève des règles de Google sur le contenu à caractère sexuel, et on ne
-// les montre pas à AdSense avant de les avoir relues.
-const ROUTES_SANS_ADSENSE = ['quizCoquin', 'jeuActionVeriteHot', 'testCompatSexuelle', 'testPurete'];
+// Pages qui gardent la régie quel que soit le groupe. Vide depuis la
+// relecture du 5 décembre 2026 : le quiz coquin, l'action ou vérité coquine,
+// la compatibilité sexuelle et le test de pureté sont suggestifs (strip-tease,
+// lingerie, fantasmes, bandeau, menottes et jouets évoqués) sans rien décrire
+// de cru. Google interdit le contenu « sexuellement explicite » (actes sexuels
+// décrits, nudité) et range le suggestif dans « contenu à caractère sexuel »,
+// une restriction : moins d'annonceurs sur la page, mais la monétisation est
+// permise et le compte n'est pas en jeu (Google Publisher Policies et
+// Restrictions). Ces pages sont donc dans le test comme les autres. Une page
+// que le centre de règles d'AdSense signalerait se poserait ici.
+const ROUTES_SANS_ADSENSE = [];
 
 // Ce que js/pub.js lit sur sa balise (data-adsense) : le compte, la part, les
 // blocs et, pour une page exclue, x à 1.
