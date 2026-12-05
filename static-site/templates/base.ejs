@@ -528,7 +528,54 @@
       à la place de la régie, les numéros des blocs et l'exclusion de la page
       (ADSENSE et adsensePour dans config.js). %>
   <% if (typeof pagePublicitaire !== 'undefined' && pagePublicitaire) { %>
+  <%# Le groupe du test publicitaire (AdSense ou la régie), tiré ici pendant
+      l'analyse du document et posé sur <html data-regie>, puis lu par pub.js
+      et resultat-url.js. Il est tiré avant les scripts différés pour
+      qu'audience.js, qui passe avant pub.js, enregistre la toute première
+      page vue d'un appareil avec son groupe (page_views.regie). Gardé sept
+      jours dans qc-regie, retiré si la part change ; à part nulle, rien
+      n'est écrit ; ?qc-regie=adsense ou =regie force l'appareil (f: 1, que
+      la mesure ignore). Une page exclue (x) garde la régie sans toucher au
+      tirage de l'appareil. Il vient juste après la balise de pub.js, dont il
+      lit la configuration (data-adsense) : un script en ligne s'exécute dès
+      qu'il est lu, la balise différée est alors déjà là, son fichier pas
+      encore exécuté. %>
   <script src="/js/pub.js" defer<% if (typeof adsenseJson !== 'undefined' && adsenseJson) { %> data-adsense="<%= adsenseJson %>"<% } %>></script>
+  <% if (typeof adsenseJson !== 'undefined' && adsenseJson) { %>
+  <script>
+  (function () {
+    var g = 'regie';
+    try {
+      var c = JSON.parse(document.querySelector('script[data-adsense]').getAttribute('data-adsense'));
+      var p = Number(c.p);
+      if (!(p > 0)) p = 0;
+      if (p > 1) p = 1;
+      if (!c.x) {
+        var k = 'qc-regie', n = Date.now(), s = null;
+        var f = /[?&]qc-regie=(adsense|regie)(?:&|$)/.exec(location.search || '');
+        if (f) {
+          g = f[1];
+          try { localStorage.setItem(k, JSON.stringify({ g: g, p: p, t: n, f: 1 })); } catch (e) {}
+        } else {
+          try { s = JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) {}
+          if (s && (s.g === 'adsense' || s.g === 'regie') && typeof s.t === 'number' &&
+              n >= s.t && n - s.t < 7 * 24 * 60 * 60 * 1000 && (s.f || s.p === p)) {
+            g = s.g;
+          } else if (p) {
+            g = Math.random() < p ? 'adsense' : 'regie';
+            try { localStorage.setItem(k, JSON.stringify({ g: g, p: p, t: n })); } catch (e) {}
+          } else if (s) {
+            // Plus d'essai (part nulle) : l'ancien tirage ne vaut plus, et
+            // la mesure ne doit plus le lire.
+            try { localStorage.removeItem(k); } catch (e) {}
+          }
+        }
+      }
+    } catch (e) {}
+    document.documentElement.setAttribute('data-regie', g);
+  })();
+  </script>
+  <% } %>
   <% } %>
   <%# Le compteur de lectures a besoin de window.QCAudience, donc il doit
       partir APRES audience.js. Les scripts differes s'executent dans l'ordre
