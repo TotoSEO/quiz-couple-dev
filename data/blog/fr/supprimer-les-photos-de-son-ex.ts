@@ -2,70 +2,43 @@ import type { BlogArticleData } from '@/types/blog';
 import { AUTHORS } from '@/data/blog/authors';
 
 const article: BlogArticleData = {
-  slug: 'supprimer-les-photos-de-son-ex',
-  title: "Supprimer les photos de son ex : 75 % des votants disent oui",
-  metaTitle: "Supprimer les photos de son ex : 75 % disent oui",
-  metaDescription: "Sur Quiz Couple, 565 votes : 75 % trouvent normal de supprimer les photos de ses ex. Et 73 % sont contre garder un ex dans ses contacts.",
-  featuredImage: '/blog/supprimer-les-photos-de-son-ex.webp',
+  slug: "supprimer-les-photos-de-son-ex",
+  title: "Supprimer les photos de son ex : 75 % des gens disent oui",
+  metaTitle: "Supprimer les photos de son ex : 75 % des gens disent oui",
+  metaDescription: "75 % des gens disent oui à l'idée de supprimer les photos de leurs ex. 72 % sont contre garder un ex dans ses contacts, et 79 % refusent de rester amis.",
+  featuredImage: "/blog/supprimer-les-photos-de-son-ex.webp",
   featuredImageAlt: "Des photos instantanées retournées sur un bureau, l'une déchirée, à côté d'un téléphone éteint",
-  publishedAt: '2026-11-16T08:30:00+01:00',
+  publishedAt: "2026-11-16T08:30:00+01:00",
+  modifiedAt: "2026-12-05",
   author: AUTHORS['thomas'],
-  excerpt: "Faut-il effacer les photos de son ex quand on se remet en couple ? Sur notre jeu, 565 votes sont arrivés et 75 % répondent oui.",
-  introduction: `<p>Quand on se remet en couple, est-ce qu'il faut supprimer les photos de son ex ? Dans l'un de nos jeux, 565 votes sont arrivés sur cette question. Le résultat est net : <strong>75 % répondent oui</strong>.</p>
-<p>Nos votants sont encore plus sévères sur le reste. Garder un ex dans ses contacts ou rester ami avec lui, c'est non pour la grande majorité.</p>`,
+  excerpt: "Faut-il supprimer les photos de son ex ? 75 % des gens disent oui, et la plupart refusent même de garder son numéro.",
+  introduction: "<p>Les photos d'une histoire terminée finissent souvent au fond du téléphone, entre deux captures d'écran et la photo d'un ticket de caisse. 75 % des gens pensent qu'elles n'ont rien à y faire et disent oui à l'idée de supprimer les photos de leurs ex.</p>\n<p>Garder un ex dans ses contacts passe encore moins bien, et rester ami avec lui encore moins. Croiser un ex de l'autre à un mariage, en revanche, ne dérange pas grand monde.</p>",
   quickSummary: [
-    "75 % des votants répondent oui à « Supprimer les photos de ses ex » (565 votes).",
-    "73 % sont contre garder un ex dans ses contacts (749 votes).",
-    "81 % répondent non à « Rester ami avec son ex » (545 votes).",
-    "Mais 59 % iraient à un mariage où un ex de l'autre est invité.",
+    "75 % des gens disent oui à l'idée de supprimer les photos de leurs ex.",
+    "72 % sont contre garder un ex dans ses contacts.",
+    "79 % disent non à l'idée de rester ami avec son ex.",
+    "60 % iraient à un mariage où un ex de l'autre est invité.",
   ],
   sections: [
     {
-      id: 'les-photos-de-l-ex',
-      title: "Les photos de l'ex : 75 % de oui, 25 % de non",
-      content: `<p>Le jeu propose la situation « Supprimer les photos de ses ex », et chacun répond par oui ou par non. C'est l'une des <a href="/jeu-oui-non-couple/">120 situations de couple</a> du jeu.</p>
-<div class="blog-sondage">
-<p class="blog-sondage-titre">Oui ou non</p>
-<div class="blog-sondage-item">
-<p class="blog-sondage-question">Supprimer les photos de ses ex</p>
-<div class="blog-sondage-barre" role="img" aria-label="75 % oui, 25 % non"><span style="width:75%"></span><span style="width:25%"></span></div>
-<p class="blog-sondage-camps"><span><strong>75 %</strong> oui</span><span><strong>25 %</strong> non</span></p>
-<p class="blog-sondage-votes">565 votes</p>
-</div>
-</div>
-<p>Sur 565 votes, <strong>426 disent oui et 139 disent non</strong>. Trois votants sur quatre trouvent donc normal de faire le ménage dans leur téléphone.</p>
-<p>La réponse change selon la langue de la page. En espagnol, le oui monte à 87 % (150 votes). En italien, il descend à 61 % (152 votes). En français, il est à 73 % (187 votes).</p>`,
+      id: "les-photos-de-l-ex",
+      title: "Supprimer les photos de son ex : 75 % de oui",
+      content: "<p>À l'idée de supprimer les photos de ses ex, <strong>75 % des gens répondent oui</strong>. Trois personnes sur quatre trouvent donc normal de faire le ménage dans leur téléphone, que ce soit juste après la rupture ou au début d'une nouvelle histoire.</p>\n<p>La réponse change beaucoup selon la langue : en espagnol, le oui monte à 87 %, contre 72 % en français. Les réponses en italien sont les plus partagées, avec 59 % de oui.</p>",
     },
     {
-      id: 'garder-son-ex-dans-ses-contacts',
-      title: "Garder son ex dans ses contacts : 73 % sont contre",
-      content: `<p>« Garder son ex dans ses contacts » fait partie des <a href="/quiz-pour-contre-couple/">60 propositions de la vie à deux</a> sur lesquelles les couples votent, et <strong>73 % sont contre</strong> (749 votes).</p>
-<div class="blog-chiffres">
-<p class="blog-chiffres-titre">Les ex, en chiffres</p>
-<ul class="blog-chiffres-grille">
-<li><span class="blog-chiffres-nombre">75 %</span>suppriment les photos de leurs ex (565 votes)</li>
-<li><span class="blog-chiffres-nombre">73 %</span>sont contre garder un ex dans ses contacts (749 votes)</li>
-<li><span class="blog-chiffres-nombre">81 %</span>ne restent pas amis avec leur ex (545 votes)</li>
-<li><span class="blog-chiffres-nombre">59 %</span>iraient à un mariage où un ex de l'autre est invité (584 votes)</li>
-</ul>
-</div>
-<p>Rester ami avec son ex passe encore moins bien : 81 % répondent non. Ça ne veut pas dire que c'est impossible. Mais <a href="/blog/rester-ami-avec-son-ex/">garder une amitié après une rupture</a> demande que les deux aient tourné la page, et ce n'est pas toujours le cas.</p>
-<p>Il y a quand même une limite à cette méfiance. À la situation « Aller à un mariage où un ex de l'autre est invité », 59 % répondent oui. Croiser un ex le temps d'une soirée passe donc beaucoup mieux que le garder dans sa vie.</p>`,
+      id: "contacts-et-amitie",
+      title: "Garder son ex dans ses contacts : 72 % des gens sont contre",
+      content: "<p>Le numéro de téléphone passe encore moins bien que les photos : <strong>72 % des gens sont contre garder un ex dans ses contacts</strong>. Et à l'idée de rester ami avec son ex, 79 % répondent non, jusqu'à 86 % en espagnol.</p>\n<p><a href=\"/blog/rester-ami-avec-son-ex/\">Garder une amitié après une rupture</a> reste possible, à condition que les deux aient vraiment tourné la page. C'est rarement si simple. Quand l'un espère encore, l'amitié sert souvent à rester dans la vie de l'autre.</p>",
     },
     {
-      id: 'faut-il-tout-effacer',
-      title: "Faut-il tout effacer ?",
-      content: `<p>Ça dépend surtout de ce qu'on fait de ces photos. Des images oubliées au fond d'un téléphone ne disent pas grand-chose. Des photos qu'on regarde souvent, ou qu'on refuse de ranger alors que l'autre le demande, c'est différent.</p>
-<p>Si votre partenaire garde tout et parle encore beaucoup de son ex, les photos ne sont qu'un détail. Il vaut mieux regarder s'il ou elle <a href="/test-a-t-il-oublie-son-ex/">a tourné la page</a>.</p>
-<p>Dans tous les cas, le plus simple reste d'en parler. Vous pouvez dire ce qui vous gêne sans exiger que l'autre efface tout.</p>`,
+      id: "un-ex-au-mariage",
+      title: "Un ex de l'autre invité à un mariage : 60 % des gens y vont quand même",
+      content: "<p>Cette méfiance a quand même une limite : à l'idée d'aller à un mariage où un ex de l'autre est invité, <strong>60 % des gens disent oui</strong>. Croiser un ex le temps d'une soirée, ça passe encore. Le garder dans sa vie passe beaucoup moins bien. En italien, le oui grimpe même à 79 %, alors qu'en espagnol il tombe à 48 %.</p>",
     },
     {
-      id: 'd-ou-viennent-ces-chiffres',
-      title: "D'où viennent ces chiffres ?",
-      content: `<p>Les chiffres de cet article viennent des votes enregistrés sur Quiz Couple entre le 13 août et le 13 novembre 2026, dans nos deux jeux de vote. Selon la question, il y a entre 545 et 749 votes, toutes langues réunies. Un appareil ne vote qu'une fois par question.</p>
-<p>Nos votants ne représentent pas toute la population : ce sont des personnes qui jouent sur un site de quiz pour couples. Il faut donc lire ces pourcentages comme l'avis de nos joueurs. Ils peuvent encore bouger de quelques points, parce que les votes continuent.</p>
-<p class="blog-sources"><strong>Sources :</strong> votes enregistrés sur Quiz Couple du 13 août au 13 novembre 2026 (jeux « Pour ou contre » et « Oui ou non »), relevés le 13 novembre 2026.</p>
-<p class="blog-sources"><strong>Image :</strong> photo générée pour cet article.</p>`,
+      id: "faut-il-tout-effacer",
+      title: "Faut-il tout effacer quand on se remet en couple ?",
+      content: "<p>Tout dépend de ce que deviennent ces photos. Des images oubliées au fond d'un téléphone ne disent pas grand-chose. Un album qu'on regarde souvent, si. Et quand ton partenaire garde tout et parle encore beaucoup de son ex, c'est peut-être qu'il ou elle n'a <a href=\"/test-a-t-il-oublie-son-ex/\">pas tout à fait tourné la page</a>.</p>\n<p>Le plus simple reste d'en parler et de dire ce qui te gêne, sans exiger que l'autre efface tout : trois personnes sur quatre font de toute façon le ménage d'elles-mêmes.</p>\n<p class=\"blog-sources\"><strong>Sources :</strong> réponses aux jeux <a href=\"/jeu-oui-non-couple/\">Oui ou non</a> (de 732 à 766 réponses par question) et <a href=\"/quiz-pour-contre-couple/\">Pour ou contre</a> (940 réponses) de Quiz Couple relevées le 5 décembre 2026 (toutes langues réunies sauf mention de la langue).</p>\n<p class=\"blog-sources\"><strong>Image :</strong> photo générée pour cet article.</p>",
     },
   ],
 };

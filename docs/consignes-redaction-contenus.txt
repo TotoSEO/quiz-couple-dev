@@ -858,7 +858,12 @@ paragraphe de plus de 80 mots. Chez nous :
   de chiffres (.blog-chiffres), le « Bon à savoir » (champ tip ou
   aside.blog-tip-box), la citation (blockquote), le tableau de comparaison
   (trois à six lignes) et le bloc des votes (.blog-sondage). Un ou deux par
-  article en plus du résumé, jamais le même deux fois de suite.
+  article en plus du résumé, jamais le même deux fois de suite. Sauf dans la
+  série « En chiffres » : depuis le 5 décembre 2026 (Thomas : « pas de blocs
+  trop customisés »), ses articles se lisent comme un article de journal, du
+  texte, des intertitres et le résumé, sans aucun de ces blocs. Les chiffres
+  s'y écrivent « X % des gens », et leur provenance tient dans la ligne de
+  sources en fin d'article, avec les liens vers les jeux d'où ils viennent.
 - Le gras : les deux ou trois informations qu'on doit retenir dans une
   section (un chiffre, une règle, un nom). Pas de gras décoratif, ni sur une
   phrase entière.

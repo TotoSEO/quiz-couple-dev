@@ -2232,6 +2232,10 @@ article a:not(.no-underline):hover, .seo-content a:hover { text-decoration-color
 .blog-article h2 { font-size: 1.5rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem; }
 .blog-article h3 { font-size: 1.25rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.75rem; }
 .blog-article p { margin-bottom: 1rem; line-height: 1.625; color: hsl(var(--foreground) / 0.9); }
+/* Les sources en fin d'article (séries « En chiffres » et « Histoires d'amour ») :
+   en petit, sous un filet, comme dans un journal. */
+.blog-article p.blog-sources { font-size: 0.875rem; line-height: 1.55; color: hsl(var(--muted-foreground)); margin-bottom: 0.5rem; }
+.blog-article p:not(.blog-sources) + p.blog-sources { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid hsl(var(--border)); }
 .blog-article ul { list-style: disc; list-style-position: inside; margin-bottom: 1rem; }
 /* Les listes numerotees du corps d'article n'avaient aucune regle : la remise
    a zero leur retirait tout retrait, et les numeros, dessines en dehors de la

@@ -2,76 +2,38 @@ import type { BlogArticleData } from '@/types/blog';
 import { AUTHORS } from '@/data/blog/authors';
 
 const article: BlogArticleData = {
-  slug: 'noel-a-deux-ou-en-famille',
-  title: "Noël rien qu'à deux : 56 % des votants sont pour",
-  metaTitle: "Noël rien qu'à deux : 56 % des votants sont pour",
-  metaDescription: "Passer Noël uniquement à deux ? Sur Quiz Couple, 751 votes : 56 % sont pour. Et 79 % refusent de passer tous les Noëls dans la même belle-famille.",
-  featuredImage: '/blog/noel-a-deux-ou-en-famille.webp',
+  slug: "noel-a-deux-ou-en-famille",
+  title: "Noël à deux, sans la famille : 56 % des gens sont pour",
+  metaTitle: "Noël à deux, sans la famille : 56 % des gens sont pour",
+  metaDescription: "Passer Noël rien qu'à deux ? 56 % des gens sont pour, mais seulement 48 % en français. Et 80 % refusent de passer tous les Noëls dans la même belle-famille.",
+  featuredImage: "/blog/noel-a-deux-ou-en-famille.webp",
   featuredImageAlt: "Une petite table dressée pour deux devant un sapin de Noël illuminé",
-  publishedAt: '2026-12-01T08:30:00+01:00',
+  publishedAt: "2026-12-01T08:30:00+01:00",
+  modifiedAt: "2026-12-05",
   author: AUTHORS['thomas'],
-  excerpt: "Passer Noël à deux, sans la famille : sur notre jeu, 751 votes sont arrivés et 56 % sont pour. En français, c'est presque moitié-moitié.",
-  introduction: `<p>Passer Noël rien qu'à deux, sans la famille : pour ou contre ? Sur Quiz Couple, 751 votes sont arrivés sur cette proposition. <strong>56 % sont pour</strong>.</p>
-<p>Sur les pages en français, c'est presque moitié-moitié. Et presque tout le monde est d'accord sur un point : il n'est pas question de passer tous les Noëls dans la même belle-famille.</p>`,
+  excerpt: "Passer Noël rien qu'à deux, sans la famille ? 56 % des gens sont pour. En français, c'est un peu moins de la moitié.",
+  introduction: "<p>À l'approche du réveillon, la même question revient dans beaucoup de couples : chez qui passe-t-on Noël cette année ? 56 % des gens aimeraient répondre « nulle part » et sont pour passer Noël uniquement à deux.</p>\n<p>En français, le pour tombe à 48 %. Mais presque tout le monde est d'accord sur un point : passer tous les Noëls dans la même belle-famille, c'est non.</p>",
   quickSummary: [
-    "56 % des votes sont pour passer Noël uniquement à deux et 44 % sont contre (751 votes).",
-    "Sur les pages en français, c'est 49 % de pour (355 votes).",
-    "79 % refusent de passer tous les Noëls dans la même belle-famille (533 votes).",
-    "69 % sont d'accord pour faire un cadeau commun plutôt que deux cadeaux.",
+    "56 % des gens sont pour passer Noël uniquement à deux, 44 % sont contre.",
+    "En français, le pour tombe à 48 %, alors qu'il monte à 66 % en espagnol.",
+    "80 % refusent de passer tous les Noëls dans la même belle-famille.",
+    "69 % préfèrent faire un cadeau commun plutôt que deux cadeaux.",
   ],
   sections: [
     {
-      id: 'noel-a-deux',
+      id: "noel-a-deux",
       title: "Noël à deux : 56 % pour, 44 % contre",
-      content: `<p>La proposition du jeu est « Passer Noël uniquement tous les deux ». Le couple en discute puis il vote. C'est l'une des <a href="/quiz-pour-contre-couple/">60 propositions à trancher à deux</a>. 423 votes sur 751 sont pour.</p>
-<div class="blog-sondage">
-<p class="blog-sondage-titre">Pour ou contre</p>
-<div class="blog-sondage-item">
-<p class="blog-sondage-question">Passer Noël uniquement tous les deux</p>
-<div class="blog-sondage-barre" role="img" aria-label="56 % pour, 44 % contre"><span style="width:56%"></span><span style="width:44%"></span></div>
-<p class="blog-sondage-camps"><span><strong>56 %</strong> pour</span><span><strong>44 %</strong> contre</span></p>
-<p class="blog-sondage-votes">751 votes</p>
-</div>
-</div>
-<p>Le résultat change beaucoup selon la langue. Sur les pages en français, le pour est à 49 % (355 votes). En espagnol, il monte à 67 % (222 votes).</p>`,
+      content: "<p>Passer Noël uniquement à deux séduit <strong>56 % des gens</strong>, et 44 % sont contre. L'écart entre les langues est grand, avec 48 % de pour en français, 52 % en italien et 66 % en espagnol.</p>\n<p>En français, Noël reste donc une fête de famille pour une petite majorité. On l'imagine assez bien : le repas qui dure jusqu'au milieu de la nuit, et les neveux qui veulent ouvrir leurs cadeaux bien avant minuit.</p>",
     },
     {
-      id: 'la-belle-famille',
-      title: "Tous les Noëls dans la même belle-famille : 79 % disent non",
-      content: `<p>« Passer tous les Noëls dans la même belle-famille » fait partie des <a href="/jeu-oui-non-couple/">120 situations de couple</a> auxquelles on répond par oui ou par non, et <strong>79 % répondent non</strong> sur 533 votes.</p>
-<div class="blog-sondage">
-<p class="blog-sondage-titre">Oui ou non</p>
-<div class="blog-sondage-item">
-<p class="blog-sondage-question">Passer tous les Noëls dans la même belle-famille</p>
-<div class="blog-sondage-barre" role="img" aria-label="21 % oui, 79 % non"><span style="width:21%"></span><span style="width:79%"></span></div>
-<p class="blog-sondage-camps"><span><strong>21 %</strong> oui</span><span><strong>79 %</strong> non</span></p>
-<p class="blog-sondage-votes">533 votes</p>
-</div>
-</div>
-<p>La famille n'est pas rejetée pour autant. 68 % sont d'accord pour « inviter les deux familles au complet pour les fêtes ». Ce que les votants refusent, c'est que ce soit toujours chez les mêmes.</p>`,
+      id: "la-belle-famille",
+      title: "Tous les Noëls dans la même belle-famille : 80 % disent non",
+      content: "<p>Le vrai point de friction est ailleurs : à l'idée de passer tous les Noëls dans la même belle-famille, <strong>80 % des gens répondent non</strong>. La famille n'est pas rejetée pour autant, puisque 67 % sont d'accord pour inviter les deux familles au complet pendant les fêtes. Ce qui passe mal, c'est que ce soit toujours chez les mêmes.</p>\n<p>Pour ne fâcher personne, on peut alterner d'une année sur l'autre, ou faire le 24 d'un côté et le 25 de l'autre. Ça demande un peu d'organisation, et un bon GPS quand les deux familles habitent à 500 kilomètres l'une de l'autre.</p>",
     },
     {
-      id: 'cadeaux-et-pere-noel',
-      title: "Cadeaux et Père Noël : les autres votes",
-      content: `<div class="blog-chiffres">
-<p class="blog-chiffres-titre">Noël en couple, en chiffres</p>
-<ul class="blog-chiffres-grille">
-<li><span class="blog-chiffres-nombre">69 %</span>font un cadeau commun plutôt que deux (544 votes)</li>
-<li><span class="blog-chiffres-nombre">68 %</span>invitent les deux familles au complet (530 votes)</li>
-<li><span class="blog-chiffres-nombre">21 %</span>acceptent tous les Noëls dans la même belle-famille (533 votes)</li>
-<li><span class="blog-chiffres-nombre">20 %</span>disent aux enfants que le Père Noël n'existe pas (555 votes)</li>
-</ul>
-</div>
-<p>Deux autres votes parlent de Noël. 69 % sont d'accord pour faire un cadeau commun plutôt que deux cadeaux. Et 20 % seulement diraient aux enfants dès le début que le Père Noël n'existe pas.</p>
-<p>Si vous n'êtes pas d'accord pour cette année, vous pouvez alterner d'une année sur l'autre.</p>`,
-    },
-    {
-      id: 'd-ou-viennent-ces-chiffres',
-      title: "D'où viennent ces chiffres ?",
-      content: `<p>Ce sont les votes des visiteurs de Quiz Couple sur nos deux jeux de vote, entre le 13 août et le 13 novembre 2026. Chaque question a reçu entre 530 et 751 votes, toutes langues réunies, et un même appareil ne peut voter qu'une fois par question.</p>
-<p>Ce n'est pas un sondage sur toute la population. Ces chiffres montrent ce que répondent les personnes qui jouent sur notre site, seules ou en couple. Les votes continuent d'arriver, alors les pourcentages peuvent encore bouger de quelques points.</p>
-<p class="blog-sources"><strong>Sources :</strong> votes enregistrés sur Quiz Couple du 13 août au 13 novembre 2026 (jeux « Pour ou contre » et « Oui ou non »), relevés le 13 novembre 2026.</p>
-<p class="blog-sources"><strong>Image :</strong> photo générée pour cet article.</p>`,
+      id: "cadeaux",
+      title: "Un cadeau commun plutôt que deux : 69 % de oui",
+      content: "<p>Côté cadeaux, <strong>69 % des gens préfèrent faire un cadeau commun</strong> plutôt que deux cadeaux séparés. Et le Père Noël a encore de beaux jours devant lui, puisque 80 % refusent de dire aux enfants dès le début qu'il n'existe pas.</p>\n<p>Il y a souvent dans un couple <a href=\"/quiz-quels-personnages-de-noel-etes-vous/\">un lutin qui sort la déco dès le 1er décembre</a>, et quelqu'un qui soupire en démêlant la guirlande. Si ton partenaire et toi ne tombez pas d'accord pour cette année, le plus simple est d'en parler tôt, avant que les invitations n'arrivent : un Noël à deux se prépare autant qu'un Noël en famille.</p>\n<p class=\"blog-sources\"><strong>Sources :</strong> réponses aux jeux <a href=\"/quiz-pour-contre-couple/\">Pour ou contre</a> (929 réponses) et <a href=\"/jeu-oui-non-couple/\">Oui ou non</a> (de 700 à 739 réponses par question) de Quiz Couple relevées le 5 décembre 2026 (toutes langues réunies sauf mention de la langue).</p>\n<p class=\"blog-sources\"><strong>Image :</strong> photo générée pour cet article.</p>",
     },
   ],
 };
