@@ -157,6 +157,193 @@
   }
   try { gardeRedirections(); } catch (e) {}
 
+  // ── Google AdSense, en test à côté de la régie ──────────────────────────
+  // Le site est accepté dans AdSense le 5 décembre 2026. Pour savoir qui paie
+  // le mieux, les deux tournent en même temps, les mêmes jours et sur les
+  // mêmes pages : une part des appareils (ADSENSE.part dans config.js, posée
+  // sur la balise de ce fichier par data-adsense) reçoit AdSense, les autres
+  // gardent The Moneytizer. Le groupe est tiré une fois et gardé sept jours
+  // dans localStorage (CLE_REGIE) : une visite ne mélange jamais les deux, et
+  // la même personne garde le même groupe d'une visite à l'autre. Il est
+  // retiré si la part change. Sans stockage, il est tiré à chaque page.
+  //
+  // Dans le groupe AdSense, aucun script de la régie ne part : pas
+  // d'emplacement, pas de footer, pas d'interstitiel (resultat-url.js lit
+  // data-regie sur <html>). Les emplacements dans le flux reçoivent un bloc
+  // d'annonces AdSense (ADSENSE.blocs, par format) ; le bandeau collé en bas et
+  // la pleine page entre deux pages viennent des annonces automatiques,
+  // réglées dans AdSense. Le script d'AdSense ne part qu'au premier défilement
+  // ou au premier geste dans le moteur : son bandeau collé en bas arrive avec
+  // lui, et rien ne doit être à l'écran avant que la personne ait bougé.
+  //
+  // ?qc-regie=adsense ou ?qc-regie=regie dans l'adresse force le groupe de
+  // l'appareil pour sept jours, pour regarder une page avec l'une ou l'autre.
+  // On ne clique jamais sur ses propres annonces : Google le compte comme un
+  // clic frauduleux.
+  //
+  // Une page de ROUTES_SANS_ADSENSE (x à 1) garde la régie dans tous les cas.
+  var CLE_REGIE = 'qc-regie';
+  var DUREE_GROUPE = 7 * 24 * 60 * 60 * 1000;
+  var ADSENSE_SRC = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=';
+
+  function lireAdsense() {
+    try {
+      var balise = document.currentScript;
+      var brut = balise && balise.getAttribute('data-adsense');
+      if (!brut) return null;
+      var c = JSON.parse(brut);
+      if (!c || typeof c.c !== 'string' || !/^ca-pub-\d{10,20}$/.test(c.c)) return null;
+      return c;
+    } catch (e) { return null; }
+  }
+  var ADS = lireAdsense();
+
+  function choisirRegie() {
+    if (!ADS || ADS.x) return 'regie';
+    var part = Number(ADS.p);
+    if (!(part > 0)) part = 0;
+    if (part > 1) part = 1;
+    var maintenant = Date.now();
+    var force = /[?&]qc-regie=(adsense|regie)(?:&|$)/.exec(window.location.search || '');
+    if (force) {
+      try { window.localStorage.setItem(CLE_REGIE, JSON.stringify({ g: force[1], p: part, t: maintenant, f: 1 })); } catch (e) {}
+      return force[1];
+    }
+    var garde = null;
+    try { garde = JSON.parse(window.localStorage.getItem(CLE_REGIE) || 'null'); } catch (e) {}
+    if (garde && (garde.g === 'adsense' || garde.g === 'regie') && typeof garde.t === 'number' &&
+        maintenant - garde.t < DUREE_GROUPE && maintenant >= garde.t && (garde.f || garde.p === part)) {
+      return garde.g;
+    }
+    // Part nulle et rien de force : la régie, sans rien écrire.
+    if (!part) return 'regie';
+    var g = Math.random() < part ? 'adsense' : 'regie';
+    try { window.localStorage.setItem(CLE_REGIE, JSON.stringify({ g: g, p: part, t: maintenant })); } catch (e) {}
+    return g;
+  }
+  var REGIE = choisirRegie();
+  try { document.documentElement.setAttribute('data-regie', REGIE); } catch (e) {}
+
+  function blocAdsense(format) {
+    var b = ADS && ADS.b && ADS.b[format];
+    return typeof b === 'string' && /^\d{6,14}$/.test(b) ? b : '';
+  }
+
+  var adsenseCharge = false;
+  function chargeAdsense() {
+    if (adsenseCharge) return;
+    adsenseCharge = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.crossOrigin = 'anonymous';
+    s.src = ADSENSE_SRC + encodeURIComponent(ADS.c);
+    document.head.appendChild(s);
+  }
+
+  // Un bloc d'annonces AdSense dans cible, a la taille donnee par style. La
+  // taille est fixee par le style (pas de data-ad-format) : AdSense choisit
+  // alors une annonce qui tient dans la place reservee, et rien ne pousse le
+  // contenu (aide AdSense, « tailles exactes pour les blocs responsives »).
+  function blocDans(cible, slot, style) {
+    var ins = document.createElement('ins');
+    ins.className = 'adsbygoogle';
+    ins.style.cssText = style;
+    ins.setAttribute('data-ad-client', ADS.c);
+    ins.setAttribute('data-ad-slot', slot);
+    cible.appendChild(ins);
+    chargeAdsense();
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+    return ins;
+  }
+
+  // AdSense dit lui-meme si le bloc est rempli : data-ad-status vaut
+  // « filled » ou « unfilled ». Rien au bout de DELAI_VIDE vaut vide.
+  function surveilleAdsense(hote, ins) {
+    var debut = Date.now();
+    var fini = false;
+    function etat() { return ins.getAttribute('data-ad-status') || ''; }
+    function verifie() {
+      if (fini) return;
+      var st = etat();
+      if (st === 'filled') {
+        hote.setAttribute('data-pub-remplie', '1');
+        if (hote.classList.contains('pub--vide')) {
+          quandHorsEcran(hote, function () { hote.classList.remove('pub--vide'); });
+        }
+        return;
+      }
+      if (st === 'unfilled' || Date.now() - debut >= DELAI_VIDE) {
+        quandHorsEcran(hote, function () {
+          if (etat() !== 'filled') hote.classList.add('pub--vide');
+        });
+        if (st === 'unfilled') fini = true;
+        return;
+      }
+      setTimeout(verifie, PAS_SURVEILLANCE);
+    }
+    if ('MutationObserver' in window) {
+      new MutationObserver(verifie).observe(ins, { attributes: true, attributeFilter: ['data-ad-status'] });
+    }
+    setTimeout(verifie, PAS_SURVEILLANCE);
+  }
+
+  // Le bandeau colle en bas (« ancre » des annonces automatiques) recouvre le
+  // bas de la fenetre comme le footer de la regie : tant qu'il est affiche,
+  // sa hauteur va dans --pub-footer, que styles.css ajoute en bas du body.
+  // Les annonces automatiques ajoutent leurs formats hors flux (l'ancre, la
+  // vignette) dans des balises ins.adsbygoogle-noablate ; l'ancre porte en
+  // plus data-anchor-status. La vignette couvre tout l'ecran et n'est jamais
+  // retenue ici : seul compte ce qui est colle en bas, dans la moitie basse.
+  // Pas d'observation de tout le document : chaque balise trouvee est suivie
+  // a part, pour ne pas reagir a chaque style change par le moteur.
+  function surveilleAncre() {
+    if (!('MutationObserver' in window)) return;
+    var racine = document.documentElement;
+    var prevu = false;
+    var suivies = [];
+    function candidates() {
+      return document.querySelectorAll('ins.adsbygoogle-noablate, ins.adsbygoogle[data-anchor-status]');
+    }
+    function suit(liste) {
+      for (var i = 0; i < liste.length; i++) {
+        var e = liste[i];
+        if (suivies.indexOf(e) >= 0) continue;
+        suivies.push(e);
+        new MutationObserver(planifie).observe(e, { attributes: true, attributeFilter: ['data-anchor-status', 'style', 'class'] });
+        if ('ResizeObserver' in window) new ResizeObserver(planifie).observe(e);
+      }
+    }
+    function mesure() {
+      prevu = false;
+      var liste = candidates();
+      suit(liste);
+      var h = window.innerHeight;
+      var couvert = 0;
+      // Toutes les lectures d'abord, l'ecriture a la fin.
+      for (var i = 0; i < liste.length; i++) {
+        var e = liste[i];
+        if (e.getAttribute('data-anchor-status') === 'dismissed') continue;
+        var r = e.getBoundingClientRect();
+        if (!(r.height > 0)) continue;
+        if (r.height > 0.3 * h) continue;
+        if (r.bottom >= h - 2 && r.top > h / 2) couvert = Math.max(couvert, h - r.top);
+      }
+      var voulu = couvert > 0 ? Math.ceil(couvert) + 'px' : '';
+      if (racine.style.getPropertyValue('--pub-footer') !== voulu) {
+        if (voulu) racine.style.setProperty('--pub-footer', voulu);
+        else racine.style.removeProperty('--pub-footer');
+      }
+    }
+    function planifie() {
+      if (prevu) return;
+      prevu = true;
+      window.requestAnimationFrame(mesure);
+    }
+    new MutationObserver(planifie).observe(document.body, { childList: true });
+    window.addEventListener('resize', planifie, { passive: true });
+    window.addEventListener('scroll', planifie, { passive: true });
+  }
+
   // Les formats qui se placent tout seuls, hors du flux (le footer, colle en
   // bas de la fenetre) : la position de leur div dans le document ne dit rien
   // de leur visibilite, on les demande au premier defilement, sans attendre
@@ -198,6 +385,7 @@
 
   function pose(hote) {
     if (hote.getAttribute('data-pub-posee')) return;
+    if (REGIE === 'adsense') { poseAdsense(hote); return; }
     var format = hote.getAttribute('data-pub-differee');
     var site = hote.getAttribute('data-pub-site');
     if (!format || !site) return;
@@ -206,6 +394,19 @@
     injecte(cible, format, site);
     if (!HORS_FLUX[format]) surveilleRemplissage(hote, cible);
     else if (format === FORMAT_FOOTER) surveilleFooter(hote);
+  }
+
+  // Le meme emplacement, dans le groupe AdSense : le bloc prend toute la
+  // largeur et la hauteur reservee par styles.css (250 px pour le billboard
+  // et le pave).
+  function poseAdsense(hote) {
+    var format = hote.getAttribute('data-pub-differee');
+    var slot = blocAdsense(format);
+    hote.setAttribute('data-pub-posee', '1');
+    if (!slot) { quandHorsEcran(hote, function () { hote.classList.add('pub--vide'); }); return; }
+    var cible = hote.firstElementChild || hote;
+    var ins = blocDans(cible, slot, 'display:block;width:100%;height:250px');
+    surveilleAdsense(hote, ins);
   }
 
   // ── Rempli ou vide ? ─────────────────────────────────────────────────
@@ -569,6 +770,7 @@
   // l'evenement load : sur une connexion lente, on peut commencer un test
   // avant que la page ait fini de charger.
   var gesteDansLeMoteur = false;
+  var apresGeste = [];
   function noteGeste(e) {
     if (gesteDansLeMoteur) return;
     var dans = e.target && e.target.closest && e.target.closest('#quiz-engine');
@@ -576,6 +778,13 @@
     gesteDansLeMoteur = true;
     document.removeEventListener('pointerdown', noteGeste, true);
     document.removeEventListener('keydown', noteGeste, true);
+    var liste = apresGeste;
+    apresGeste = [];
+    for (var i = 0; i < liste.length; i++) { try { liste[i](); } catch (x) {} }
+  }
+  function surGesteMoteur(fn) {
+    if (gesteDansLeMoteur) { fn(); return; }
+    apresGeste.push(fn);
   }
   if (FORMAT_BANDEAU) {
     document.addEventListener('pointerdown', noteGeste, true);
@@ -590,13 +799,20 @@
 
     function pose() {
       var lang = (document.documentElement.getAttribute('lang') || 'fr').slice(0, 2);
+      // Dans le groupe AdSense, le bandeau prend le bloc « au-dessus de la
+      // question » ; sans numero de bloc, il n'y a pas de bandeau.
+      var slot = '';
+      if (REGIE === 'adsense') {
+        slot = blocAdsense(FORMAT_BANDEAU);
+        if (!slot) { fini = true; obs.disconnect(); return; }
+      }
       hote = document.createElement('div');
       hote.className = 'pub pub--bandeau';
       hote.setAttribute('data-pub-site', SITE_REGIE);
       hote.setAttribute('data-pub-posee', '1');
       hote.setAttribute('data-etiquette', ETIQUETTES[lang] || ETIQUETTES.fr);
       cible = document.createElement('div');
-      cible.id = SITE_REGIE + '-' + FORMAT_BANDEAU;
+      if (!slot) cible.id = SITE_REGIE + '-' + FORMAT_BANDEAU;
       hote.appendChild(cible);
       racine.parentNode.insertBefore(hote, racine);
       // Mesure et retrait dans la meme tache : s'il ne tient pas, il n'est
@@ -609,7 +825,8 @@
         return;
       }
       debut = Date.now();
-      injecte(cible, FORMAT_BANDEAU, SITE_REGIE);
+      if (slot) blocDans(cible, slot, 'display:block;width:100%;height:100%');
+      else injecte(cible, FORMAT_BANDEAU, SITE_REGIE);
     }
 
     // Le bandeau, sa marge et la carte de la question doivent tenir entre le
@@ -626,6 +843,9 @@
 
     // La plus haute boite visible posee par la regie dans l'emplacement.
     function hauteurAnnonce() {
+      // Un bloc AdSense dit lui-meme s'il est rempli.
+      var ins = cible.querySelector('ins.adsbygoogle');
+      if (ins) return ins.getAttribute('data-ad-status') === 'filled' ? ins.offsetHeight : 0;
       var h = 0;
       var enfants = cible.querySelectorAll('*');
       for (var i = 0; i < enfants.length; i++) {
@@ -676,7 +896,43 @@
     verifie();
   }
 
+  // Le groupe AdSense : pas d'interstitiel ni de footer de la regie ; les
+  // emplacements dans le flux qui ont un bloc AdSense partent a l'approche,
+  // comme ceux de la regie, mais seulement apres le premier defilement ou le
+  // premier geste dans le moteur, avec le script d'AdSense (voir en tete du
+  // bloc AdSense). Un emplacement sans bloc se replie hors de l'ecran.
+  function demarreAdsense() {
+    try { surveilleAncre(); } catch (e) {}
+    try { bandeauDuTest(); } catch (e) {}
+    var tous = document.querySelectorAll('[data-pub-differee]:not([data-pub-posee])');
+    var aPoser = [];
+    for (var i = 0; i < tous.length; i++) {
+      var h = tous[i];
+      var f = h.getAttribute('data-pub-differee');
+      if (HORS_FLUX[f] || !blocAdsense(f)) {
+        h.setAttribute('data-pub-posee', '1');
+        if (!HORS_FLUX[f]) replie(h);
+        continue;
+      }
+      aPoser.push(h);
+    }
+    var parti = false;
+    function part() {
+      if (parti) return;
+      parti = true;
+      try { chargeAdsense(); } catch (e) {}
+      lance(aPoser);
+    }
+    auPremierDefilement(part);
+    surGesteMoteur(part);
+  }
+
+  function replie(hote) {
+    quandHorsEcran(hote, function () { hote.classList.add('pub--vide'); });
+  }
+
   function demarre() {
+    if (REGIE === 'adsense') { demarreAdsense(); return; }
     coupeRafraichissementInvisible();
     try { interstitielDeNavigation(); } catch (e) {}
     try { bandeauDuTest(); } catch (e) {}

@@ -915,6 +915,43 @@ export const LIVRE_APRES_RESULTAT = {
 // et themoneytizer.com comme gestionnaire. Il n'y a plus d'identifiant
 // publicitaire à poser dans les pages : leurs tags viennent de leur régie.
 
+// ── Google AdSense, en test à côté de la régie ──────────────────────────
+// Le site est accepté dans AdSense le 5 décembre 2026 (compte
+// pub-3699606544344200 ; sa ligne DIRECT est dans public/ads-extra.txt, que
+// rafraichir-ads-txt.mjs ajoute à l'ads.txt de la régie). Une part des
+// appareils, tirée au hasard et gardée sept jours par js/pub.js, reçoit
+// AdSense à la place de The Moneytizer ; les autres gardent la régie. À 0,
+// rien ne change. La régie demande un préavis de 30 jours, et une baisse de
+// 80 % ou plus de ses demandes d'annonces vaut résiliation sans préavis : la
+// part reste donc loin de 0,8 tant que la régie est sur le site.
+export const ADSENSE = {
+  client: 'ca-pub-3699606544344200',
+  part: 0,
+  // Les numéros des blocs d'annonces créés dans AdSense (data-ad-slot), par
+  // emplacement : 31 sous le moteur, 2 dans le texte, 1 au-dessus de la
+  // question. Un emplacement sans numéro reste vide dans le groupe AdSense.
+  // Le bandeau collé en bas et la pleine page entre deux pages viennent des
+  // annonces automatiques, réglées dans AdSense (formats « ancre » et
+  // « vignette », formats dans la page désactivés).
+  blocs: { 31: '', 2: '', 1: '' },
+};
+
+// Pages qui gardent la régie quel que soit le groupe : leur contenu sexuel
+// relève des règles de Google sur le contenu à caractère sexuel, et on ne
+// les montre pas à AdSense avant de les avoir relues.
+const ROUTES_SANS_ADSENSE = ['quizCoquin', 'jeuActionVeriteHot', 'testCompatSexuelle', 'testPurete'];
+
+// Ce que js/pub.js lit sur sa balise (data-adsense) : le compte, la part, les
+// blocs et, pour une page exclue, x à 1.
+export function adsensePour(routeKey) {
+  return JSON.stringify({
+    c: ADSENSE.client,
+    p: ADSENSE.part,
+    b: ADSENSE.blocs,
+    x: ROUTES_SANS_ADSENSE.includes(routeKey) ? 1 : 0,
+  });
+}
+
 // Pages jouables. Elles portent le bloc d'avis, le compteur de parties et,
 // des qu'elles ont de vrais avis, la note structuree. Les tests et les quiz
 // se reconnaissent a leur cle ; les jeux, non, il faut donc les nommer.
