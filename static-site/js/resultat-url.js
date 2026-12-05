@@ -178,6 +178,10 @@
 
   function poseInterstitiel() {
     if (interstitielPose) return;
+    // Le groupe AdSense du test (pub.js pose data-regie sur <html>) ne charge
+    // aucun script de la regie : sa pleine page vient des annonces
+    // automatiques d'AdSense, entre deux pages.
+    if (document.documentElement.getAttribute('data-regie') === 'adsense') { interstitielPose = true; return; }
     var hote = document.querySelector('[data-pub-au-resultat]');
     if (!hote) return;
     // pub.js l'a pose des l'arrivee quand la personne venait d'une autre page

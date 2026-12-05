@@ -18,7 +18,7 @@ import {
   SUPABASE_URL, SUPABASE_ANON_KEY, BLOG_ARTICLES, BLOG_CATEGORIES, AUTHORS,
   QUIZ_RELATED_ARTICLES, ARTICLES_QUESTIONS, QUIZ_FEATURED, IMAGE_PARTAGE, FAMILLES_NAV, SECTIONS_NAV, SAISON_DES_QUIZ, getLocalizedPath, getLocalizedUrl, getRouteAlternates, escapeHtml,
   getArticlePath, getArticleUrl, getArticleAlternates,
-  estPageJouable, genrePageJouable, pagePublicitaire, BILAN_OUVERT, bilanOuvertPour, BILAN_ENTREES, CAPTURE_PAGES, PREUVES_MIN, VENDEUR, MOYENS_PAIEMENT, ROUTES_JEUX,
+  estPageJouable, genrePageJouable, pagePublicitaire, adsensePour, BILAN_OUVERT, bilanOuvertPour, BILAN_ENTREES, CAPTURE_PAGES, PREUVES_MIN, VENDEUR, MOYENS_PAIEMENT, ROUTES_JEUX,
 } from './config.js';
 import { saisonActive, saisonQuizActive, LIVRE, livreNoelActif, LIVRE_APRES_RESULTAT } from './config.js';
 import { createT, createTgd, loadTranslations } from './i18n.js';
@@ -2015,6 +2015,7 @@ async function generatePage(routeKey, lang) {
     routeKey,
     pageJouable: estPageJouable(routeKey),
     pagePublicitaire: pagePublicitaire(routeKey),
+    adsenseJson: adsensePour(routeKey),
     cssCritique: cssCritiquePour(routeKey),
     cssPage: cssPagePour(routeKey),
     genrePage: genrePageJouable(routeKey),
@@ -3251,6 +3252,7 @@ async function generateBlogArticle(articleMeta, lang) {
     articleAuthor: authorData.name || 'Quiz Couple',
     routeKey: 'blog',
     pagePublicitaire: true,
+    adsenseJson: adsensePour('blog'),
     cssCritique: cssCritiquePour('blog-article'),
     pagePath,
     routeSlugs: ROUTE_SLUGS_PUBLIES,

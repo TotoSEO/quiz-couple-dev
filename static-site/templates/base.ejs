@@ -524,8 +524,11 @@
   <%# Les emplacements de la regie sont poses en dernier, et leurs scripts ne
       partent qu'une fois le document analyse : la page et le moteur de quiz
       ne doivent alors plus rien a un domaine tiers. %>
+  <%# data-adsense : le compte AdSense, la part des appareils qui le reçoivent
+      à la place de la régie, les numéros des blocs et l'exclusion de la page
+      (ADSENSE et adsensePour dans config.js). %>
   <% if (typeof pagePublicitaire !== 'undefined' && pagePublicitaire) { %>
-  <script src="/js/pub.js" defer></script>
+  <script src="/js/pub.js" defer<% if (typeof adsenseJson !== 'undefined' && adsenseJson) { %> data-adsense="<%= adsenseJson %>"<% } %>></script>
   <% } %>
   <%# Le compteur de lectures a besoin de window.QCAudience, donc il doit
       partir APRES audience.js. Les scripts differes s'executent dans l'ordre
