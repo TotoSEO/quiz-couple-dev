@@ -69,11 +69,13 @@ jobs:
           KEY_SB=$(grep -oE "KEY_SB = '[^']+'" static-site/js/audience.js | head -1 | cut -d"'" -f2)
           if [ -z "$URL_SB" ] || [ -z "$KEY_SB" ]; then echo "Adresse ou clé publique introuvable dans audience.js"; exit 1; fi
           for essai in 1 2 3 4 5 6; do
+            # Une panne passagère (le nom de domaine non résolu, le 5 décembre
+            # 2026 au premier passage) ne doit pas arrêter l'étape : on réessaie.
             code=$(curl -sS -o reponse.json -w '%{http_code}' \
-              "$URL_SB/rest/v1/page_views?select=regie&limit=0&apikey=$KEY_SB")
+              "$URL_SB/rest/v1/page_views?select=regie&limit=0&apikey=$KEY_SB") || code=000
             echo "Essai $essai : réponse $code"
             if [ "$code" = "200" ]; then echo "L'API publique voit la colonne regie."; exit 0; fi
-            head -c 300 reponse.json; echo
+            head -c 300 reponse.json 2>/dev/null; echo
             # PostgREST peut mettre quelques secondes à relire le schéma.
             sleep 10
           done
