@@ -979,3 +979,4 @@ yieldmo.com, 4159765376676077684, RESELLER
 omni-dex.io, 100108, RESELLER
 insticator.com,4022291c-df72-416d-98ba-ab42fb0696d3,RESELLER,b3511ffcafb23a32
 smartadserver.com, 4343, RESELLER
+google.com, pub-3699606544344200, DIRECT, f08c47fec0942fa0
