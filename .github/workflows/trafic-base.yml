@@ -7,9 +7,10 @@ name: Trafic · groupe du test publicitaire
 # et Google AdSense (« adsense » ou « regie », le groupe tiré au sort pour
 # l'appareil). Idempotente : la relancer (« Run workflow ») est sans risque.
 #
-# La dernière étape lit la colonne par l'API publique du site, comme le fait
-# audience.js : si PostgREST ne la voyait pas encore, les pages vues qui
-# portent le groupe seraient refusées. Elle ne lit aucune ligne (limit=0).
+# La dernière étape lit la colonne par l'API publique du site, avec la clé
+# publique, comme le fait audience.js : si PostgREST ne la voyait pas encore,
+# les pages vues qui portent le groupe seraient refusées. Elle ne lit aucune
+# ligne (limit=0).
 
 on:
   push:
@@ -33,9 +34,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: |
-            supabase/migrations/20261205120000_page_views_regie.sql
-            static-site/js/audience.js
+          sparse-checkout: supabase/migrations/20261205120000_page_views_regie.sql
           sparse-checkout-cone-mode: false
       - name: Appliquer la migration
         run: |
@@ -62,17 +61,20 @@ jobs:
             --data @requete.json | tee reponse.json; echo
           jq -e '.[0].colonne == true and .[0].contrainte == true and .[0].anon_ecrit == true' reponse.json > /dev/null
       - name: Vérifier que l'API publique voit la colonne
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
         run: |
-          # L'adresse et la clé publique du site, celles qu'audience.js
-          # écrit dans chaque page (la clé publique n'est pas un secret).
-          URL_SB=$(grep -oE "URL_SB = '[^']+'" static-site/js/audience.js | head -1 | cut -d"'" -f2)
-          KEY_SB=$(grep -oE "KEY_SB = '[^']+'" static-site/js/audience.js | head -1 | cut -d"'" -f2)
-          if [ -z "$URL_SB" ] || [ -z "$KEY_SB" ]; then echo "Adresse ou clé publique introuvable dans audience.js"; exit 1; fi
+          # L'adresse et la clé publique du projet, celles que la construction
+          # écrit dans audience.js (deploy-pages.yml). Le fichier source, lui,
+          # garde l'adresse d'un ancien projet, qui ne répond plus : lue là, la
+          # vérification échouait, le 5 décembre 2026, sur « Could not resolve
+          # host ».
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_ANON_KEY" ]; then echo "Secrets SUPABASE_URL ou SUPABASE_ANON_KEY absents"; exit 1; fi
           for essai in 1 2 3 4 5 6; do
-            # Une panne passagère (le nom de domaine non résolu, le 5 décembre
-            # 2026 au premier passage) ne doit pas arrêter l'étape : on réessaie.
             code=$(curl -sS -o reponse.json -w '%{http_code}' \
-              "$URL_SB/rest/v1/page_views?select=regie&limit=0&apikey=$KEY_SB") || code=000
+              "$SUPABASE_URL/rest/v1/page_views?select=regie&limit=0" \
+              -H "apikey: $SUPABASE_ANON_KEY") || code=000
             echo "Essai $essai : réponse $code"
             if [ "$code" = "200" ]; then echo "L'API publique voit la colonne regie."; exit 0; fi
             head -c 300 reponse.json 2>/dev/null; echo
