@@ -1893,10 +1893,12 @@ export const BLOG_ARTICLES = [
     publishedAt: '2026-10-24T08:20:00+02:00',
   },
   // Série « En chiffres » : les votes du site, un sujet par article (relevé du
-  // 13 novembre 2026). Thomas, le 13 novembre : « ne publie pas tous les
-  // articles d'un coup » : le premier le jour même, puis un tous les trois
-  // jours à 8 h 30. Français d'abord ; les autres langues prendront leurs
-  // propres votes quand elles en ont assez.
+  // 13 novembre 2026, réécrits le 5 décembre avec le relevé de ce jour-là).
+  // Thomas, le 13 novembre : « ne publie pas tous les articles d'un coup » :
+  // le premier le jour même, puis un tous les trois jours à 8 h 30. Français
+  // d'abord ; une autre langue a ses propres articles, écrits avec les votes
+  // de ses pages et publiés dans elle seule (`langue`), comme l'essai en
+  // espagnol du 5 décembre 2026, plus bas.
   {
     internalSlug: 'lire-les-messages-de-son-partenaire',
     category: 'chiffres',
@@ -1976,6 +1978,40 @@ export const BLOG_ARTICLES = [
       fr: 'se-coucher-faches',
     },
     publishedAt: '2026-12-04T08:30:00+01:00',
+  },
+  // L'essai en espagnol (5 décembre 2026, Thomas d'accord : « Oui je suis
+  // d'accord ») : trois articles écrits avec les réponses des pages en
+  // espagnol, dans cette langue seulement (`langue: 'es'`), un tous les trois
+  // jours. Les photos sont celles des articles français sur le même sujet.
+  {
+    internalSlug: 'pasar-la-navidad-en-pareja',
+    category: 'chiffres',
+    langue: 'es',
+    featuredImage: '/blog/noel-a-deux-ou-en-famille.webp',
+    slugs: {
+      es: 'pasar-la-navidad-en-pareja',
+    },
+    publishedAt: '2026-12-05T11:30:00+01:00',
+  },
+  {
+    internalSlug: 'borrar-las-fotos-de-tu-ex',
+    category: 'chiffres',
+    langue: 'es',
+    featuredImage: '/blog/supprimer-les-photos-de-son-ex.webp',
+    slugs: {
+      es: 'borrar-las-fotos-de-tu-ex',
+    },
+    publishedAt: '2026-12-08T08:30:00+01:00',
+  },
+  {
+    internalSlug: 'leer-los-mensajes-de-tu-pareja',
+    category: 'chiffres',
+    langue: 'es',
+    featuredImage: '/blog/lire-les-messages-de-son-partenaire.webp',
+    slugs: {
+      es: 'leer-los-mensajes-de-tu-pareja',
+    },
+    publishedAt: '2026-12-11T08:30:00+01:00',
   },
   {
     internalSlug: 'homme-toxique-en-amour',
@@ -2816,6 +2852,16 @@ QUIZ_RELATED_ARTICLES.quizCoquin.push('signe-astrologique-le-plus-passionne');
 const enTete = (cle, ...articles) => { (QUIZ_RELATED_ARTICLES[cle] = QUIZ_RELATED_ARTICLES[cle] || []).unshift(...articles); };
 enTete('jeuOuiNon', 'lire-les-messages-de-son-partenaire', 'supprimer-les-photos-de-son-ex', 'chien-dans-le-lit-couple', 'se-coucher-faches');
 enTete('pourContre', 'lire-les-messages-de-son-partenaire', 'meilleur-ami-du-sexe-oppose-en-couple', 'faire-chambre-a-part-en-couple', 'compte-commun-couple-votes', 'noel-a-deux-ou-en-famille');
+// Les articles espagnols (5 décembre 2026) : une carte n'existe que dans la langue de l'article
+// (carteArticle), ils passent donc en tête des cartes espagnoles sans rien changer aux autres langues.
+enTete('jeuOuiNon', 'pasar-la-navidad-en-pareja', 'borrar-las-fotos-de-tu-ex', 'leer-los-mensajes-de-tu-pareja');
+enTete('pourContre', 'pasar-la-navidad-en-pareja', 'leer-los-mensajes-de-tu-pareja', 'borrar-las-fotos-de-tu-ex');
+enTete('testJalousie', 'leer-los-mensajes-de-tu-pareja');
+enTete('testConfiance', 'leer-los-mensajes-de-tu-pareja');
+enTete('testOublieSonEx', 'borrar-las-fotos-de-tu-ex');
+enTete('quizDuoNoel', 'pasar-la-navidad-en-pareja');
+enTete('quizListeNoel', 'pasar-la-navidad-en-pareja');
+enTete('jeuNouvelAn', 'pasar-la-navidad-en-pareja');
 enTete('jeuDilemmes', 'chien-dans-le-lit-couple');
 enTete('testJalousie', 'lire-les-messages-de-son-partenaire', 'meilleur-ami-du-sexe-oppose-en-couple');
 enTete('testConfiance', 'lire-les-messages-de-son-partenaire', 'meilleur-ami-du-sexe-oppose-en-couple');

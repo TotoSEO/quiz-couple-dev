@@ -776,8 +776,8 @@ async function fetchCompteursParties() {
 async function fetchLecturesArticles() {
   const chemins = [];
   for (const a of BLOG_ARTICLES) {
-    for (const l of (a.frOnly ? ['fr'] : LANGUAGES)) {
-      if (a.slugs && a.slugs[l] && articleTraduit(a, l)) chemins.push(getArticlePath(a.slugs[l], l));
+    for (const l of LANGUAGES) {
+      if (a.slugs && a.slugs[l] && articleDansLaLangue(a, l)) chemins.push(getArticlePath(a.slugs[l], l));
     }
   }
   if (!chemins.length) return;
@@ -1914,9 +1914,8 @@ async function generatePage(routeKey, lang) {
   let blogArticlesList = [];
   if (routeKey === 'blog' || routeKey === 'home' || routeKey === 'sitemap') {
     for (const articleMeta of BLOG_ARTICLES) {
-      // Skip frOnly articles for non-FR languages
-      if (articleMeta.frOnly && lang !== 'fr') continue;
-      if (!articleTraduit(articleMeta, lang)) continue;
+      // Un article d'une seule langue (frOnly, ou `langue`) n'est listé que là.
+      if (!articleDansLaLangue(articleMeta, lang)) continue;
       const localizedSlug = articleMeta.slugs[lang] || articleMeta.internalSlug;
       const tsPath = path.resolve(__dirname, '../../data/blog', lang, `${articleMeta.internalSlug}.ts`);
       const frPath = path.resolve(__dirname, '../../data/blog/fr', `${articleMeta.internalSlug}.ts`);
@@ -2264,16 +2263,22 @@ function generateSitemaps() {
 
   // Blog articles
   for (const article of BLOG_ARTICLES) {
-    if (article.frOnly) {
-      // frOnly articles: only appear in FR sitemap, no hreflang alternates
-      entries.push({ urlsByLang: { fr: blogUrl('fr', article.slugs.fr) }, lastmod: article.publishedAt, frOnly: true, priority: '0.6', changefreq: 'monthly' });
+    const seule = langueUnique(article);
+    if (seule) {
+      // Un article d'une seule langue : dans le sitemap de cette langue, sans
+      // autre hreflang que lui-même.
+      if (!LANGUES_PUBLIQUES.includes(seule) || !article.slugs[seule]) continue;
+      entries.push({ urlsByLang: { [seule]: blogUrl(seule, article.slugs[seule]) }, lastmod: dateArticle(article, seule), seule, priority: '0.6', changefreq: 'monthly' });
     } else {
+      // Une date par langue : celle de la dernière modification de son texte.
       const urlsByLang = {};
+      const lastmodParLangue = {};
       for (const lang of LANGUES_PUBLIQUES) {
         if (!article.slugs[lang] || !articleTraduit(article, lang)) continue;
         urlsByLang[lang] = blogUrl(lang, article.slugs[lang]);
+        lastmodParLangue[lang] = dateArticle(article, lang);
       }
-      entries.push({ urlsByLang, lastmod: article.publishedAt, priority: '0.6', changefreq: 'monthly' });
+      entries.push({ urlsByLang, lastmod: article.publishedAt, lastmodParLangue, priority: '0.6', changefreq: 'monthly' });
     }
   }
 
@@ -2294,23 +2299,26 @@ function generateSitemaps() {
     xml += `        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n`;
 
     for (const entry of entries) {
-      // Skip frOnly entries for non-FR sitemaps
+      // Skip frOnly entries for non-FR sitemaps (et un article d'une seule langue ailleurs)
       if (entry.frOnly && lang !== 'fr') continue;
+      if (entry.seule && lang !== entry.seule) continue;
       // Skip entries that don't have a URL for this language
       if (!entry.urlsByLang[lang]) continue;
       nbParLangue.set(lang, (nbParLangue.get(lang) || 0) + 1);
       xml += `  <url>\n`;
       xml += `    <loc>${entry.urlsByLang[lang]}</loc>\n`;
-      if (!entry.frOnly) {
+      const seule = entry.seule || (entry.frOnly ? 'fr' : null);
+      if (!seule) {
         xml += hreflangs(entry.urlsByLang);
       } else {
-        xml += `    <xhtml:link rel="alternate" hreflang="fr" href="${entry.urlsByLang.fr}"/>\n`;
-        xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${entry.urlsByLang.fr}"/>\n`;
+        xml += `    <xhtml:link rel="alternate" hreflang="${seule}" href="${entry.urlsByLang[seule]}"/>\n`;
+        xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${entry.urlsByLang[seule]}"/>\n`;
       }
-      if (entry.lastmod) {
-        xml += `    <lastmod>${entry.lastmod}</lastmod>\n`;
+      const lastmod = (entry.lastmodParLangue && entry.lastmodParLangue[lang]) || entry.lastmod;
+      if (lastmod) {
+        xml += `    <lastmod>${lastmod}</lastmod>\n`;
         const courant = maxLastmodParLangue.get(lang);
-        if (!courant || entry.lastmod > courant) maxLastmodParLangue.set(lang, entry.lastmod);
+        if (!courant || lastmod > courant) maxLastmodParLangue.set(lang, lastmod);
       }
       if (entry.changefreq) {
         xml += `    <changefreq>${entry.changefreq}</changefreq>\n`;
@@ -2380,8 +2388,7 @@ function generateFlux() {
   for (const lang of langues) {
     const items = [];
     for (const meta of BLOG_ARTICLES) {
-      if (meta.frOnly && lang !== 'fr') continue;
-      if (!articleTraduit(meta, lang)) continue;
+      if (!articleDansLaLangue(meta, lang)) continue;
       const article = parseArticleTs(path.resolve(__dirname, '../../data/blog', lang, `${meta.internalSlug}.ts`))
         || parseArticleTs(path.resolve(__dirname, '../../data/blog/fr', `${meta.internalSlug}.ts`));
       if (!article) continue;
@@ -2903,6 +2910,28 @@ function articleTraduit(meta, lang) {
     && fs.existsSync(path.resolve(__dirname, '../../data/blog', lang, `${meta.internalSlug}.ts`));
 }
 
+// Un article écrit pour une seule langue : `langue` dans BLOG_ARTICLES (la
+// série « En chiffres » en espagnol, écrite avec les votes des pages en
+// espagnol), ou le français pour un article `frOnly`. Il n'existe que dans
+// cette langue : ni traduction, ni hreflang vers une autre. null pour un
+// article de toutes les langues.
+function langueUnique(meta) {
+  if (meta.langue) return meta.langue;
+  return meta.frOnly ? 'fr' : null;
+}
+function articleDansLaLangue(meta, lang) {
+  const seule = langueUnique(meta);
+  return seule ? seule === lang : articleTraduit(meta, lang);
+}
+
+// La date d'un article pour le plan du site : sa dernière modification
+// (`modifiedAt` de son fichier dans la langue), sinon sa publication. Un
+// article remis à jour change donc de date, et IndexNow l'annonce.
+function dateArticle(meta, lang) {
+  const a = parseArticleTs(path.resolve(__dirname, '../../data/blog', lang, `${meta.internalSlug}.ts`));
+  return (a && (a.modifiedAt || a.publishedAt)) || meta.publishedAt;
+}
+
 // Une carte du bloc « Pour aller plus loin » des pages de test : le titre de
 // l'article (celui de la base s'il y a été corrigé, comme la liste du blog),
 // son image à la une et ses variantes, son temps de lecture et ses lectures
@@ -3116,7 +3145,7 @@ async function generateBlogArticle(articleMeta, lang) {
   const localizedSlug = articleMeta.slugs[lang] || articleMeta.internalSlug;
   const t = createT(lang);
   const translations = loadTranslations(lang);
-  const articleAlternates = (articleMeta.frOnly || langueCachee(lang)) ? []
+  const articleAlternates = (langueUnique(articleMeta) || langueCachee(lang)) ? []
     : getArticleAlternates(articleMeta).filter((a) => a.hreflang === 'x-default' || articleTraduit(articleMeta, a.hreflang));
   const canonical = getArticleUrl(localizedSlug, lang);
   const pagePath = getArticlePath(localizedSlug, lang);
@@ -3150,7 +3179,7 @@ async function generateBlogArticle(articleMeta, lang) {
       ],
     },
     (() => {
-      const schemaType = articleMeta.frOnly ? 'NewsArticle' : 'Article';
+      const schemaType = langueUnique(articleMeta) ? 'NewsArticle' : 'Article';
       const imageUrl = article.featuredImage
         ? (article.featuredImage.startsWith('http') ? article.featuredImage : `${BASE_URL}${article.featuredImage}`)
         : imagePartage(lang).url;
@@ -3460,7 +3489,7 @@ async function main() {
   // Generate blog articles
   console.log(`\n[blog] Generating ${BLOG_ARTICLES.length} articles × ${LANGUAGES.length} languages...\n`);
   for (const articleMeta of BLOG_ARTICLES) {
-    const articleLangs = articleMeta.frOnly ? ['fr'] : LANGUAGES.filter((l) => articleTraduit(articleMeta, l));
+    const articleLangs = LANGUAGES.filter((l) => articleDansLaLangue(articleMeta, l));
     for (const lang of articleLangs) {
       const result = await generateBlogArticle(articleMeta, lang);
       if (result) {

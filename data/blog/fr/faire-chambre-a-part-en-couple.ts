@@ -2,76 +2,43 @@ import type { BlogArticleData } from '@/types/blog';
 import { AUTHORS } from '@/data/blog/authors';
 
 const article: BlogArticleData = {
-  slug: 'faire-chambre-a-part-en-couple',
-  title: "Faire chambre à part : sur Quiz Couple, 60 % sont contre",
-  metaTitle: "Faire chambre à part : 60 % des votants sont contre",
-  metaDescription: "Dormir dans des chambres séparées quand on en a besoin ? Sur Quiz Couple, 769 votes : 60 % sont contre. Et 69 % refusent même quand l'autre ronfle.",
-  featuredImage: '/blog/faire-chambre-a-part-en-couple.webp',
+  slug: "faire-chambre-a-part-en-couple",
+  title: "Faire chambre à part : 59 % des gens sont contre",
+  metaTitle: "Faire chambre à part : 59 % des gens sont contre",
+  metaDescription: "Dormir dans des chambres séparées quand on en a besoin ? 59 % des gens sont contre, et 68 % refusent même quand l'autre ronfle. Aux États-Unis, c'est l'inverse.",
+  featuredImage: "/blog/faire-chambre-a-part-en-couple.webp",
   featuredImageAlt: "Un lit double dont une moitié est défaite et l'autre intacte",
-  publishedAt: '2026-11-22T08:30:00+01:00',
+  publishedAt: "2026-11-22T08:30:00+01:00",
+  modifiedAt: "2026-12-05",
   author: AUTHORS['thomas'],
-  excerpt: "Dormir à part quand on dort mal : sur notre jeu, 769 votes sont arrivés et 60 % sont contre. Même le ronflement ne fait pas changer d'avis.",
-  introduction: `<p>Faire chambre à part quand on dort mal, est-ce une bonne idée ? Dans notre jeu « Pour ou contre », la proposition « Dormir dans des chambres séparées quand on en a besoin » a reçu 769 votes. <strong>60 % sont contre</strong>.</p>
-<p>Même le ronflement ne change pas grand-chose. Quand l'un des deux ronfle, 69 % refusent encore de dormir à part.</p>`,
+  excerpt: "Faire chambre à part quand on dort mal ? 59 % des gens sont contre, et même un ronflement ne les fait pas changer d'avis.",
+  introduction: "<p>C'est souvent un ronflement qui met le sujet sur la table, vers deux heures du matin. 59 % des gens sont contre l'idée de dormir dans des chambres séparées quand on en a besoin, et la plupart tiennent bon même quand l'autre ronfle.</p>\n<p>Aux États-Unis, la chambre à part a pourtant tellement de succès qu'on lui a donné un nom : le « sleep divorce ».</p>",
   quickSummary: [
-    "60 % des votes sont contre « Dormir dans des chambres séparées quand on en a besoin » (769 votes).",
-    "Quand l'un des deux ronfle, 69 % refusent encore la chambre à part (557 votes).",
-    "33 % seulement veulent chacun leur couette dans le même lit.",
+    "59 % des gens sont contre l'idée de faire chambre à part, même quand on en a besoin.",
+    "Quand l'un des deux ronfle, 68 % refusent encore la chambre à part.",
     "71 % ont leur côté du lit, et il n'est pas négociable.",
+    "Aux États-Unis, plus d'un tiers des adultes dorment parfois ou toujours dans une autre pièce pour ne pas gêner l'autre.",
   ],
   sections: [
     {
-      id: 'chambres-separees',
-      title: "Chambres séparées : 40 % pour, 60 % contre",
-      content: `<p>La proposition dit bien « quand on en a besoin ». Il ne s'agit donc pas de dormir à part toutes les nuits. Malgré ça, <strong>458 votes sur 769 sont contre</strong>. C'est l'un des <a href="/quiz-pour-contre-couple/">60 sujets sur lesquels les couples tranchent</a> dans ce jeu.</p>
-<div class="blog-sondage">
-<p class="blog-sondage-titre">Pour ou contre</p>
-<div class="blog-sondage-item">
-<p class="blog-sondage-question">Dormir dans des chambres séparées quand on en a besoin</p>
-<div class="blog-sondage-barre" role="img" aria-label="40 % pour, 60 % contre"><span style="width:40%"></span><span style="width:60%"></span></div>
-<p class="blog-sondage-camps"><span><strong>40 %</strong> pour</span><span><strong>60 %</strong> contre</span></p>
-<p class="blog-sondage-votes">769 votes</p>
-</div>
-</div>
-<p>Les pages en français sont un peu plus ouvertes à l'idée, avec 44 % de pour (358 votes). En espagnol, c'est 35 % (229 votes).</p>`,
+      id: "chambres-separees",
+      title: "Chambres séparées : 41 % pour, 59 % contre",
+      content: "<p>La question parle bien de dormir à part « quand on en a besoin », pas toutes les nuits. <strong>59 % des gens sont contre quand même</strong>, et 41 % sont pour. L'idée passe un peu mieux en français avec 45 % de pour, alors qu'elle tombe à 36 % en espagnol et en italien.</p>\n<p>Même quand l'un des deux ronfle, <strong>68 % des gens refusent encore de dormir dans des chambres séparées</strong>. Le refus monte même à 78 % en espagnol. On imagine les nuits.</p>",
     },
     {
-      id: 'quand-l-autre-ronfle',
-      title: "Même quand l'autre ronfle, 69 % disent non",
-      content: `<p>« Dormir dans des chambres séparées quand l'un des deux ronfle » fait partie des <a href="/jeu-oui-non-couple/">120 situations de couple</a> auxquelles on répond par oui ou par non. Sur 557 votes, <strong>31 % seulement répondent oui</strong>.</p>
-<div class="blog-sondage">
-<p class="blog-sondage-titre">Oui ou non</p>
-<div class="blog-sondage-item">
-<p class="blog-sondage-question">Dormir dans des chambres séparées quand l'un des deux ronfle</p>
-<div class="blog-sondage-barre" role="img" aria-label="31 % oui, 69 % non"><span style="width:31%"></span><span style="width:69%"></span></div>
-<p class="blog-sondage-camps"><span><strong>31 %</strong> oui</span><span><strong>69 %</strong> non</span></p>
-<p class="blog-sondage-votes">557 votes</p>
-</div>
-</div>
-<p>Les deux couettes ne convainquent pas davantage. « Avoir chacun sa couette dans le même lit » reçoit 33 % de oui sur 543 votes.</p>`,
+      id: "le-lit-commun",
+      title: "Dans le même lit, chacun garde son côté",
+      content: "<p>Partager le lit ne veut pas dire tout partager : <strong>71 % des gens ont leur côté du lit</strong>, et il n'est pas négociable. Les deux tiers des gens gardent une seule couette pour deux, quitte à se la disputer vers trois heures du matin : 33 % seulement veulent chacun la sienne.</p>\n<p>Se coucher à la même heure tous les soirs ne séduit qu'un tiers des gens, et 28 % en français.</p>",
     },
     {
-      id: 'le-lit-commun-a-ses-regles',
-      title: "Le lit commun a quand même ses règles",
-      content: `<div class="blog-chiffres">
-<p class="blog-chiffres-titre">Le sommeil à deux, en chiffres</p>
-<ul class="blog-chiffres-grille">
-<li><span class="blog-chiffres-nombre">71 %</span>ont leur côté du lit, non négociable (553 votes)</li>
-<li><span class="blog-chiffres-nombre">34 %</span>se couchent à la même heure tous les soirs (563 votes)</li>
-<li><span class="blog-chiffres-nombre">33 %</span>veulent chacun leur couette (543 votes)</li>
-<li><span class="blog-chiffres-nombre">31 %</span>dorment à part quand l'autre ronfle (557 votes)</li>
-</ul>
-</div>
-<p>Dormir ensemble ne veut pas dire tout faire pareil. 71 % des votants ont leur côté du lit, et il n'est pas négociable. Et seulement 34 % tiennent à se coucher à la même heure tous les soirs.</p>
-<p>Chaque couple a <a href="/quel-type-de-couple-etes-vous/">sa façon de vivre à deux</a>, et le sommeil en fait partie. Si l'un des deux dort mal depuis des mois, le mieux est d'en parler comme d'un problème de sommeil. Dormir à part quelques nuits ne veut pas dire qu'on s'aime moins.</p>`,
+      id: "sleep-divorce",
+      title: "Aux États-Unis, plus d'un tiers des adultes dorment parfois à part",
+      content: "<p>Selon une enquête menée en 2023 auprès de 2 005 adultes par l'American Academy of Sleep Medicine, <strong>plus d'un tiers des Américains dorment de temps en temps ou tout le temps dans une autre pièce</strong> pour ne pas gêner l'autre. Les hommes le font bien plus souvent que les femmes (45 % contre 25 %), et les milléniaux plus que toutes les autres générations avec 43 %.</p>\n<p>Une chambre à part quelques nuits pour récupérer ne dit rien de l'amour qu'on se porte, et ça peut même éviter les disputes de fatigue.</p>",
     },
     {
-      id: 'd-ou-viennent-ces-chiffres',
-      title: "D'où viennent ces chiffres ?",
-      content: `<p>Ce sont les votes des visiteurs de Quiz Couple sur nos deux jeux de vote, entre le 13 août et le 13 novembre 2026. Chaque question a reçu entre 543 et 769 votes, toutes langues réunies, et un même appareil ne peut voter qu'une fois par question.</p>
-<p>Ce n'est pas un sondage sur toute la population. Ces chiffres montrent ce que répondent les personnes qui jouent sur notre site, seules ou en couple. Les votes continuent d'arriver, alors les pourcentages peuvent encore bouger de quelques points.</p>
-<p class="blog-sources"><strong>Sources :</strong> votes enregistrés sur Quiz Couple du 13 août au 13 novembre 2026 (jeux « Pour ou contre » et « Oui ou non »), relevés le 13 novembre 2026.</p>
-<p class="blog-sources"><strong>Image :</strong> photo générée pour cet article.</p>`,
+      id: "quand-l-un-dort-mal",
+      title: "Quand l'un des deux dort mal, mieux vaut en parler comme d'un problème de sommeil",
+      content: "<p>Chaque couple a <a href=\"/quel-type-de-couple-etes-vous/\">sa façon de vivre à deux</a>, et le sommeil en fait partie. Si l'un des deux dort mal depuis des semaines, le plus simple est d'en parler comme d'un problème de sommeil, pas comme d'un problème de couple. Une chambre à part les nuits où l'un se lève très tôt ou ronfle plus fort que d'habitude peut très bien suffire.</p>\n<p class=\"blog-sources\"><strong>Sources :</strong> réponses aux jeux <a href=\"/quiz-pour-contre-couple/\">Pour ou contre</a> (959 réponses) et <a href=\"/jeu-oui-non-couple/\">Oui ou non</a> (de 718 à 768 réponses par question) de Quiz Couple relevées le 5 décembre 2026 (toutes langues réunies sauf mention de la langue) ; communiqué de l'American Academy of Sleep Medicine du 10 juillet 2023 « Over a third of Americans opt for a “sleep divorce” » (<a href=\"https://aasm.org/over-a-third-americans-opt-sleep-divorce/\" rel=\"noopener\" target=\"_blank\">en anglais</a>).</p>\n<p class=\"blog-sources\"><strong>Image :</strong> photo générée pour cet article.</p>",
     },
   ],
 };
