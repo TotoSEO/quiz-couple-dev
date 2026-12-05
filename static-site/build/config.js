@@ -926,14 +926,23 @@ export const LIVRE_APRES_RESULTAT = {
 // part reste donc loin de 0,8 tant que la régie est sur le site.
 export const ADSENSE = {
   client: 'ca-pub-3699606544344200',
-  part: 0,
+  // Le test commence le 5 décembre 2026 au soir, pour 10 jours (Thomas :
+  // « pas 14 jours de test, ok pour 10 ») : il se lit du 6 au 15 décembre
+  // inclus, les jours entiers (trafic-chiffres.yml, entrée regie =
+  // 2026-12-06), avec le revenu de chaque régie relevé par Thomas.
+  part: 0.3,
   // Les numéros des blocs d'annonces créés dans AdSense (data-ad-slot), par
   // emplacement : 31 sous le moteur, 2 dans le texte, 1 au-dessus de la
   // question. Un emplacement sans numéro reste vide dans le groupe AdSense.
   // Le bandeau collé en bas et la pleine page entre deux pages viennent des
   // annonces automatiques, réglées dans AdSense (formats « ancre » et
   // « vignette », formats dans la page désactivés).
-  blocs: { 31: '', 2: '', 1: '' },
+  // Créés par Thomas le 5 décembre 2026, en « Responsive » : « QC sous le
+  // jeu » et « QC dans le texte » au format carré, « QC au-dessus de la
+  // question » au format horizontal. Le code d'AdSense les déclare en
+  // data-ad-format="auto" et pleine largeur ; pub.js n'en garde que le
+  // numéro et fixe la taille par le style.
+  blocs: { 31: '4006069782', 2: '8108966327', 1: '5482802989' },
 };
 
 // Pages qui gardent la régie quel que soit le groupe. Vide depuis la
