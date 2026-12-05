@@ -4,7 +4,7 @@ import { AUTHORS } from '@/data/blog/authors';
 const article: BlogArticleData = {
   slug: 'red-flags-bei-einem-mann',
   title: "Red Flags bei einem Mann: die Liste der 13 Warnsignale, die du ernst nehmen solltest",
-  metaTitle: "Red Flags bei einem Mann: die 13 Warnsignale",
+  metaTitle: `Red Flags bei Männern: die 13 Warnsignale`,
   metaDescription: "Die Liste der 13 Red Flags bei einem Mann, vom leisesten bis zum schwersten Signal, mit einem Beispiel aus dem Alltag und dem, was es für die Beziehung bedeutet.",
   featuredImage: '/blog/red-flags-homme.webp',
   featuredImageAlt: "Rote Badeverbotsflagge, die im Wind flattert, von unten gegen einen klaren Himmel fotografiert",

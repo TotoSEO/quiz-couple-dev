@@ -4,37 +4,37 @@ import { AUTHORS } from '@/data/blog/authors';
 const article: BlogArticleData = {
   slug: 'questions-a-poser-a-son-copain',
   title: "100 questions à poser à son copain, des plus légères aux grandes conversations",
-  metaTitle: `100 questions à poser à son copain, par thème (+ 5 pièges)`,
-  metaDescription: `100 questions à poser à ton copain, par thème et par moment : pour le connaître, sur vous deux, drôles, sentiments, avenir, à distance, et 5 questions pièges.`,
+  metaTitle: `100 questions à poser à son copain, par thème (+ 20 pièges)`,
+  metaDescription: `100 questions à poser à ton copain, par thème et par moment : pour le connaître, sur votre couple, l'amour, l'avenir, à distance, et 20 questions pièges.`,
   featuredImage: '/blog/questions-a-poser-a-son-copain.webp',
   featuredImageAlt: "Jeune couple assis face à face en pleine conversation, elle pose une question en souriant",
   publishedAt: '2026-08-25T13:18:00+02:00',
-  modifiedAt: '2026-10-26',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: "Tu connais son plat préféré et son humeur du dimanche soir. Mais est-ce que tu sais ce qui lui fait vraiment peur, ou ce qu'il n'a jamais osé te demander ?",
   introduction: `<p>Vous pouvez passer une soirée entière ensemble et n'échanger que trois phrases utiles : « on mange quoi », « tu as pris les clés », « ça va, toi ? ». Rassure-toi, ce n'est pas un signe que votre couple va mal ! C'est juste ce qui arrive à tous les couples, en fait. Au bout d'un moment, la logistique finit par manger la conversation.</p>
 <p><strong>Les bonnes questions, c'est un raccourci vers les discussions que vous n'avez plus le réflexe d'avoir.</strong> Pas pour jouer les journalistes, hein. Juste pour retrouver ce moment du début où vous pouviez parler des heures sans voir le temps passer...</p>
-<p>Voici donc 100 questions à poser à ton copain, classées de la plus légère à la plus profonde. Pioche selon le moment : certaines se posent entre deux stations de métro, d'autres méritent un canapé, une vraie soirée et zéro téléphone à portée de main. Et il y a des chances que deux ou trois réponses te surprennent, même après des années.</p>`,
+<p>Voici donc 100 questions à poser à ton copain, classées de la plus légère à la plus profonde, puis 20 questions pièges avec ce que dit sa réponse. Pioche selon le moment : certaines se posent entre deux stations de métro, d'autres méritent un canapé, une vraie soirée et zéro téléphone à portée de main. Et il y a des chances que deux ou trois réponses te surprennent, même après des années.</p>`,
   quickSummary: [
     "100 questions classées en 7 thèmes, des plus faciles aux plus profondes.",
     "Le bon usage : deux ou trois questions par moment, pas un interrogatoire.",
     "Réponds aussi à chaque question que tu lui poses, c'est un échange, pas un quiz.",
     "Les questions sur l'avenir et les peurs se gardent pour un moment calme, en tête-à-tête.",
-    "Envie d'un format plus joueur ? Ces questions existent aussi en version quiz à faire à deux.",
+    "Les 20 questions pièges ne servent pas à le coincer : sa réponse montre ce qu'il retient de toi.",
   ],
   sections: [
     {
       id: 'comment-les-utiliser',
       title: "Avant de commencer : trois règles pour que ça marche",
-      content: `<p><strong>Une poignée à la fois :</strong> Deux ou trois questions dans une soirée, c'est une conversation. Trente d'affilée, c'est une garde à vue ! La liste est longue exprès : elle se consomme sur des semaines, pas en une fois.</p>
+      content: `<p><strong>Une poignée à la fois :</strong> Deux ou trois questions dans une soirée, c'est une conversation. Trente d'affilée, c'est une garde à vue. La liste est longue exprès : elle se consomme sur des semaines, pas en une fois.</p>
 <p><strong>Réponds aussi :</strong> La règle du jeu, c'est l'échange. Si tu lui demandes sa plus grande peur, par exemple, prépare-toi à raconter la tienne... C'est d'ailleurs souvent là que la conversation décolle vraiment.</p>
 <p><strong>Et accueille la réponse, quelle qu'elle soit :</strong> Si une réponse te surprend ou te pique un peu, tu as le droit de creuser. Pas de plaider. Une question posée pour piéger n'apprend jamais rien de vrai, tu le sais déjà.</p>
-<p>Dernier détail : au fil des réponses, une question finira forcément par surgir, lequel de vous deux <a href="/quiz-qui-connait-mieux-partenaire/">connaît le mieux l'autre</a> ? Gardez-la pour la fin, elle se tranche mieux points en main.</p>`,
+<p>Dernier détail : au fil des réponses, une question finira forcément par surgir : qui <a href="/quiz-qui-connait-mieux-partenaire/">connaît le mieux l'autre</a> ? Gardez-la pour la fin, elle se tranche mieux points en main.</p>`,
     },
     {
       id: 'pour-mieux-le-connaitre',
       title: "Pour mieux le connaître (1-15)",
-      content: `<p>Les fondations ! Même après des années ensemble, tu vas voir, certaines réponses vont te surprendre.</p>
+      content: `<p>Les fondations. Même après des années ensemble, tu vas voir, certaines réponses vont te surprendre.</p>
 <ol>
 <li>Qu'est-ce que tu aimerais qu'on te demande plus souvent ?</li>
 <li>De quoi es-tu le plus fier, sans jamais oser le dire ?</li>
@@ -55,7 +55,7 @@ const article: BlogArticleData = {
     },
     {
       id: 'sur-vous-deux',
-      title: "Sur vous deux et votre histoire (16-30)",
+      title: "Sur votre couple et votre histoire (16-30)",
       content: `<p>Celles qui font remonter les souvenirs, et parler du « nous » sans en faire un bilan de couple...</p>
 <ol start="16">
 <li>À quel moment exact tu t'es dit que ça allait devenir sérieux entre nous ?</li>
@@ -197,22 +197,37 @@ const article: BlogArticleData = {
 <p>À distance, le vrai risque n'est pas de manquer de sujets, c'est que tous les échanges finissent par se ressembler ; se poser <a href="/quiz-couple-distance/">des questions faites pour la distance</a>, chacun sur son écran, casse cette routine mieux qu'un troisième appel vidéo de suite.</p>`,
     },
     {
-      id: 'cinq-questions-pieges',
-      title: `Cinq questions pièges à poser à son copain (gentilles)`,
-      content: `<p>« Question piège », ici, ça ne veut pas dire le coincer. Ça veut dire une question dont la réponse en dit plus que les mots, parce qu'elle montre ce qu'il retient de toi. Cinq exemples, avec ce que la réponse raconte.</p>
+      id: 'questions-pieges',
+      title: `20 questions pièges à poser à son copain, avec ce que dit sa réponse`,
+      content: `<p>« Question piège », ici, ça ne veut pas dire le coincer. Ça veut dire une question dont la réponse en dit plus que les mots, parce qu'elle montre ce qu'il retient de toi. Vingt exemples, avec ce que la réponse raconte.</p>
 <ol>
 <li><strong>« Tu te souviens de ce qu'on a mangé à notre premier rendez-vous ? » :</strong> S'il s'en souvient, il garde les débuts précieusement. Sinon, demande-lui ce qu'il a retenu de la soirée à la place : c'est ça, le vrai souvenir.</li>
 <li><strong>« C'est quoi, mon film préféré ? » :</strong> Ça ne teste pas sa mémoire, ça teste son attention. Une réponse à côté n'est pas grave ; une réponse qui tombe juste fait plaisir pour la journée.</li>
 <li><strong>« Qu'est-ce qui te manquerait en premier si je partais un mois ? » :</strong> La réponse spontanée vaut de l'or. « Toi » est trop court : c'est la deuxième phrase qui compte.</li>
 <li><strong>« Qu'est-ce que je t'ai demandé la semaine dernière que tu n'as pas encore fait ? » :</strong> À poser en souriant. S'il trouve tout seul, il écoute plus qu'il n'en a l'air.</li>
 <li><strong>« Qu'est-ce que je dis que tu n'as jamais osé contredire ? » :</strong> La seule qui le fait parler de lui : la réponse te dit où il se retient, et c'est souvent là qu'une conversation utile commence.</li>
+<li><strong>« Qu'est-ce que tu as remarqué en premier chez moi ? » :</strong> S'il répond un détail précis, ton rire ou une phrase que tu as dite, il s'en souvient vraiment. S'il répond « tout », relance-le gentiment : il y a toujours une première chose.</li>
+<li><strong>« Si on devait refaire notre premier rendez-vous, tu changerais quoi ? » :</strong> Il n'y a pas de mauvaise réponse. S'il ne changerait rien, il en garde un bon souvenir. S'il change un détail, il te raconte au passage comment il l'a vécu.</li>
+<li><strong>« C'est quoi, le prénom de ma meilleure amie ? » :</strong> Une question bête en apparence. Il n'a pas à connaître toutes tes amies, mais s'il connaît celle qui compte, c'est qu'il écoute quand tu parles d'elle.</li>
+<li><strong>« Si tu pouvais sortir avec une célébrité, ce serait qui ? » :</strong> La question piège classique. La bonne réponse fait rire : un nom pour jouer, puis « mais je reste avec toi ». S'il la prend trop au sérieux, ce n'est pas grave, c'est un jeu.</li>
+<li><strong>« Qu'est-ce que je commande toujours au restaurant ? » :</strong> S'il trouve, il fait attention aux petites choses. S'il hésite entre deux plats, c'est déjà bien.</li>
+<li><strong>« Quelle est la chose que je fais et qui t'énerve un peu ? » :</strong> Celle-là demande du courage des deux côtés. S'il ose répondre, et gentiment, c'est qu'il se sent assez en confiance pour être honnête.</li>
+<li><strong>« C'est quoi, le meilleur moment qu'on a passé ensemble ? » :</strong> Compare avec ta propre réponse. Quand ce n'est pas le même souvenir, tu découvres ce qui compte pour lui.</li>
+<li><strong>« Qu'est-ce qui me fait le plus peur ? » :</strong> Il ne trouvera peut-être pas du premier coup. S'il tombe juste, il a retenu une confidence. Sinon, c'est l'occasion de lui en parler.</li>
+<li><strong>« Si je te disais que je veux partir vivre à l'étranger, tu réagirais comment ? » :</strong> Sa réponse dit s'il s'imagine un avenir avec toi. « Je viens avec toi », « on en parle » et « pas question » ne racontent pas du tout la même chose.</li>
+<li><strong>« On est ensemble depuis combien de temps, au jour près ? » :</strong> Personne ne connaît la réponse par cœur... mais s'il connaît la date de votre rencontre, il a retenu le jour où tout a commencé.</li>
+<li><strong>« Qu'est-ce que tu aimes le plus chez moi ? » :</strong> Il y a des chances qu'il réponde vite et un peu vaguement. La deuxième réponse, celle qui vient après « et à part ça ? », est souvent la plus sincère.</li>
+<li><strong>« Quel cadeau je rêve de recevoir ? » :</strong> S'il le sait, il a retenu une phrase dite en passant. S'il ne sait pas, tu viens de lui donner un indice pour ton anniversaire.</li>
+<li><strong>« Tu te souviens de notre première dispute ? » :</strong> Ce n'est pas pour la rouvrir. Sa façon d'en parler, en riant ou en se crispant, te dit si c'est une histoire réglée pour lui.</li>
+<li><strong>« Si tu devais me décrire en trois mots à quelqu'un qui ne me connaît pas ? » :</strong> Les trois mots te disent comment il te voit, et souvent ce qu'il dit de toi quand tu n'es pas là.</li>
+<li><strong>« Tu ferais quoi si j'oubliais ton anniversaire ? » :</strong> C'est une question pour rire. Sa réponse montre quand même s'il garde rancune ou s'il passe vite à autre chose.</li>
 </ol>`,
     },
     {
       id: 'et-apres',
       title: "Et après la question 100 ?",
       content: `<p>Si tu es arrivée jusqu'ici, tu as compris le principe : ce ne sont pas les questions qui comptent, c'est l'habitude de se les poser. Les couples qui durent ne sont pas ceux qui savent tout l'un de l'autre... ce sont ceux qui continuent de se découvrir.</p>
-<p>Alors garde cette liste quelque part, et ressors-la dans un mois. Compare les réponses dans un an, aussi : certaines auront changé, et ces changements-là, ce sont exactement les conversations qu'il ne faut pas rater. Tu verras autre chose, d'ailleurs. Lui poser des questions donne envie qu'il t'en pose ! Et c'est souvent comme ça que l'équilibre revient.</p>
+<p>Alors garde cette liste quelque part, et ressors-la dans un mois. Compare les réponses dans un an, aussi : certaines auront changé, et ces changements-là, ce sont exactement les conversations qu'il ne faut pas rater. Tu verras autre chose, d'ailleurs. Lui poser des questions donne envie qu'il t'en pose. Et c'est souvent comme ça que l'équilibre revient.</p>
 <p>Et le jour où tu veux vérifier tout ce que vous venez d'apprendre l'un sur l'autre... vous savez où le prouver.</p>
 <a href="/questions-couple/" class="blog-read-also"><span class="blog-read-also-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="blog-read-also-content"><span class="blog-read-also-label">Lire aussi</span><span class="blog-read-also-title">120 questions pour couple à se poser, classées par thème</span></span><svg class="blog-read-also-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg></a>
 <div><table><thead><tr><th>La série</th><th>Le bon moment pour la sortir</th></tr></thead><tbody>

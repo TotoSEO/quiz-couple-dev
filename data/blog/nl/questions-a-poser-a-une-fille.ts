@@ -9,11 +9,12 @@ const article: BlogArticleData = {
   featuredImage: '/blog/questions-a-poser-a-une-fille.webp',
   featuredImageAlt: "Een man en een vrouw op een terras, in een levendig gesprek bij een kop koffie",
   publishedAt: '2026-09-08T13:26:00+02:00',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: "Een gesprek dat vastloopt of een meisje dat je terug wil zien: dat hangt af van hoe goed je vragen zijn... en van wat je met de antwoorden doet.",
-  introduction: `<p>Laten we twee minuten eerlijk zijn. Het probleem is bijna nooit om ÉÉN vraag te vinden. Het probleem is dat alle andere gesprekken die ze op dit moment voert, op dezelfde manier beginnen: “hoe gaat het?”, “wat doe je in het dagelijks leven?”, “fijn weekend gehad?”</p>
-<p><strong>Een goede vraag maakt het verschil omdat ze iets zeldzaams laat zien: dat je in háár geïnteresseerd bent, niet alleen in een praatje maken.</strong> En dat, geloof me, merkt ze meteen.</p>
-<p>Hier zijn dus 90 vragen, per situatie, van het eerste berichtje tot het gesprek onder vier ogen waar het allemaal om draait. Met één tip die voor alle 90 geldt: hoe je naar het antwoord luistert, maakt het verschil, veel meer dan de vraag zelf.</p>`,
+  introduction: `<p>Een goede vraag voor een meisje is een vraag waardoor ze zin krijgt om je iets te vertellen. Bijvoorbeeld: “Waar ga je zo in op dat je vergeet hoe laat het is?”, “Wat heeft je de laatste tijd verwonderd, maar dan echt?” of “Welk dier zou je advocaat zijn als je voor de rechter moest komen?”. Daar kan ze niet met ja of nee op antwoorden, en haar antwoord geeft je iets om op door te gaan.</p>
+<p>“Hoe gaat het?”, “wat doe je in het dagelijks leven?” en “fijn weekend gehad?” hoort ze daarentegen in elk ander gesprek dat ze nu voert. <strong>Een iets persoonlijkere vraag laat zien dat je in háár geïnteresseerd bent, niet alleen in een praatje.</strong></p>
+<p>Hier zijn 90 vragen per situatie, van het eerste berichtje tot het gesprek onder vier ogen. Ze werken op één voorwaarde: luister naar het antwoord en vraag door, in plaats van meteen de volgende vraag te stellen.</p>`,
   quickSummary: [
     "90 vragen per situatie, van het eerste berichtje tot het gesprek onder vier ogen.",
     "Regel nummer één: één vraag, en dan luisteren. Echt. Doorvragen is meer waard dan de volgende vraag.",

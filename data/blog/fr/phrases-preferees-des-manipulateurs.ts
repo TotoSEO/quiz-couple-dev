@@ -4,16 +4,17 @@ import { AUTHORS } from '@/data/blog/authors';
 const article: BlogArticleData = {
   slug: 'phrases-preferees-des-manipulateurs',
   title: "Les 35 phrases préférées des manipulateurs",
-  metaTitle: "Les 35 phrases préférées des manipulateurs (et quoi répondre)",
+  metaTitle: `Les 35 phrases préférées des manipulateurs, et quoi répondre`,
   metaDescription: "« Tu es trop sensible », « c'est de ta faute », « je dis ça pour ton bien »... 35 phrases de manipulateur décodées, avec leur vraie traduction et comment riposter.",
   featuredImage: '/blog/phrases-preferees-des-manipulateurs.webp',
   featuredImageAlt: "Bulles de conversation dont certaines cachent des hameçons",
   publishedAt: '2026-09-05T09:15:00+02:00',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: "Un manipulateur ne ment pas au hasard. Il pioche dans un répertoire, toujours le même. Et une fois que tu connais le répertoire, quelque chose se casse dans le tour de magie.",
   introduction: `<p>« Tu es trop sensible. » Combien de fois tu l'as entendue, celle-là ? Et combien de fois tu es repartie en te demandant si, effectivement, tu n'exagérais pas un peu ?</p>
-<p>Voilà pourquoi cet article existe. <strong>Les manipulateurs n'inventent rien : ils piochent dans un répertoire, et c'est toujours à peu près le même.</strong> Des phrases courtes, qui paraissent anodines, parfois même bienveillantes, et qui font un travail très précis dans ta tête : inverser la faute, te faire douter, te faire taire.</p>
-<p>On va donc faire la seule chose qui les neutralise vraiment : les sortir du contexte et les regarder une par une, avec leur vraie traduction, ce qu'elles cherchent à produire chez toi, et ce que tu peux répondre. Il y a des chances que tu en reconnaisses plusieurs au passage... et c'est un peu le but.</p>`,
+<p><strong>Les manipulateurs n'inventent rien : ils piochent dans un répertoire, et c'est toujours à peu près le même.</strong> Des phrases courtes, qui paraissent anodines, parfois même bienveillantes, et qui font un travail très précis dans ta tête : inverser la faute, te faire douter, te faire taire.</p>
+<p>Voici les 35 phrases qu'on entend le plus, une par une, avec ce qu'elles veulent vraiment dire, l'effet qu'elles cherchent à produire chez toi et ce que tu peux répondre.</p>`,
   quickSummary: [
     "Les phrases de manipulation se classent par fonction : inverser la faute, te faire douter, te faire taire, t'isoler.",
     "Leur point commun : elles ne répondent jamais au fond, elles attaquent ta légitimité à parler.",
@@ -113,7 +114,7 @@ const article: BlogArticleData = {
       id: 'les-sms-du-manipulateur',
       title: "Les SMS du manipulateur : le répertoire version écrite",
       content: `<p>Par messages, le répertoire s'adapte, et ça vaut le coup d'en dire un mot parce que l'écrit a ses codes à lui.</p>
-<p>Il y a le <strong>silence radio</strong>, d'abord : trois jours sans réponse après un désaccord, puis un « tu me manques » à 23 h 47, comme si de rien n'était. Le <strong>pavé culpabilisant</strong>, ensuite : quinze lignes où ta soirée d'hier devient la preuve de ton égoïsme, envoyées à l'heure où tu ne peux pas répondre. Le <strong>message-vitrine</strong>, aussi : adorable par écrit, glacial en vrai, parce que l'écrit, ça se montre, et il le sait.</p>
+<p>Il y a le <strong>silence radio</strong>, d'abord : trois jours sans réponse après un désaccord, puis un « tu me manques » à 23 h 47, comme si de rien n'était. Le <strong>pavé culpabilisant</strong>, ensuite : quinze lignes où ta soirée d'hier devient la preuve de ton égoïsme, envoyées quand tu ne peux pas répondre. Le <strong>message-vitrine</strong>, aussi : adorable par écrit, glacial en vrai, parce que l'écrit, ça se montre, et il le sait.</p>
 <p>Et puis il y a le plus troublant : le message gentil qui tombe PILE quand tu commençais à aller mieux. Celui-là n'a rien d'un hasard : ta distance a été détectée, et la reconquête démarre.</p>
 <aside class="blog-tip-box">
 <p class="blog-tip-box-title">⚠️ Ne supprime pas ces messages</p>

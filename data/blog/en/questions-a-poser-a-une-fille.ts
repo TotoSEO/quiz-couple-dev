@@ -9,11 +9,12 @@ const article: BlogArticleData = {
   featuredImage: '/blog/questions-a-poser-a-une-fille.webp',
   featuredImageAlt: "Two people talking at a table, one listening attentively to the other",
   publishedAt: '2026-09-08T13:26:00+02:00',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: "A conversation that stalls or a girl who wants to see you again: it comes down to the quality of your questions, and what you do with the answers.",
-  introduction: `<p>Let's be honest for two minutes. The problem is almost never finding ONE question to ask. The problem is that «how are you?», «what do you do?» and «good weekend?» are how every other conversation she's having right now begins.</p>
-<p><strong>A good question changes things because it shows something rare: that you're interested in her, not just in making conversation.</strong> And that, believe me, gets noticed immediately.</p>
-<p>So here are 90 questions, sorted by situation, from the first message to the face-to-face where it all plays out. With one piece of advice that applies to all 90: the way you listen to the answer makes the difference, far more than the question itself.</p>`,
+  introduction: `<p>A good question to ask a girl is one that makes her want to tell you something. For example: "What are you passionate about to the point of forgetting the time?", "What's the last thing that genuinely amazed you?" or "Which animal would be your lawyer if you were on trial?". She can't answer them with a yes or a no, and her answer gives you something to build on.</p>
+<p>On the other hand, "how are you?", "what do you do?" and "good weekend?" already open every other conversation she's having right now. <strong>A slightly more personal question shows that you're interested in her, not just in making conversation.</strong></p>
+<p>Here are 90 questions sorted by situation, from the first message to the face-to-face. They work on one condition: listen to the answer and follow up, instead of jumping straight to the next one.</p>`,
   quickSummary: [
     "90 questions sorted by situation, from the first message to knowing whether she likes you.",
     "One question, then silence: it's listening that seduces, not your stock of questions.",

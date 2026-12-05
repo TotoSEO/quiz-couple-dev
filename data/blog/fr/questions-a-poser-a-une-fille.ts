@@ -4,16 +4,17 @@ import { AUTHORS } from '@/data/blog/authors';
 const article: BlogArticleData = {
   slug: 'questions-a-poser-a-une-fille',
   title: "Les 90 meilleures questions à poser à une fille pour la connaître",
-  metaTitle: "Questions à poser à une fille : 90 idées qui changent tout",
-  metaDescription: "Marre du « salut, ça va ? » qui ne mène nulle part ? 90 questions à poser à une fille, du premier message au vrai tête-à-tête, sans jamais tomber dans l'interrogatoire.",
+  metaTitle: `Questions à poser à une fille : 90 idées pour la connaître`,
+  metaDescription: `Marre du « salut, ça va ? » qui ne mène nulle part ? 90 questions à poser à une fille, du premier message au tête-à-tête, sans tomber dans l'interrogatoire.`,
   featuredImage: '/blog/questions-a-poser-a-une-fille.webp',
   featuredImageAlt: "Homme et femme en terrasse, conversation animée autour d'un café",
   publishedAt: '2026-09-08T13:26:00+02:00',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: "Une conversation qui patine ou une fille qui a envie de te revoir, ça se joue à la qualité de tes questions... et à ce que tu fais des réponses.",
-  introduction: `<p>Soyons honnêtes deux minutes. Le problème n'est presque jamais de trouver UNE question à poser. Le problème, c'est que toutes les autres conversations qu'elle a en ce moment commencent de la même façon : « ça va ? », « tu fais quoi dans la vie ? », « t'as passé un bon week-end ? »</p>
-<p><strong>Une bonne question change la donne parce qu'elle montre un truc rare : que tu t'intéresses à elle, pas juste à faire la conversation.</strong> Et ça, crois-moi, ça se remarque tout de suite.</p>
-<p>Voici donc 90 questions, classées par situation, du premier message au tête-à-tête où tout se joue. Avec un conseil qui vaut pour les 90 : c'est ta façon d'écouter la réponse qui fait la différence, bien plus que la question elle-même.</p>`,
+  introduction: `<p>Une bonne question à poser à une fille, c'est une question qui lui donne envie de raconter quelque chose. Par exemple : « Qu'est-ce qui te passionne au point d'en oublier l'heure ? », « C'est quoi la dernière chose qui t'a émerveillée, genre vraiment ? » ou « Quel animal serait ton avocat si tu passais en procès ? ». On n'y répond pas par oui ou par non, et sa réponse te donne de quoi rebondir.</p>
+<p>À l'inverse, « ça va ? », « tu fais quoi dans la vie ? » et « t'as passé un bon week-end ? » ouvrent déjà toutes les autres conversations qu'elle a en ce moment. <strong>Une question un peu plus personnelle montre que tu t'intéresses à elle, pas juste à faire la conversation.</strong></p>
+<p>Voici 90 questions classées par situation, du premier message au tête-à-tête. Elles marchent à une condition : écouter la réponse et relancer, plutôt que d'enchaîner avec la suivante.</p>`,
   quickSummary: [
     "90 questions classées par situation, du premier message au tête-à-tête.",
     "La règle numéro un : une question, puis on écoute. Vraiment. La relance vaut plus que la question suivante.",

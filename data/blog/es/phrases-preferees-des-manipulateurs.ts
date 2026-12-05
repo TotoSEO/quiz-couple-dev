@@ -4,16 +4,17 @@ import { AUTHORS } from '@/data/blog/authors';
 const article: BlogArticleData = {
   slug: 'frases-de-manipuladores',
   title: "Las 35 frases preferidas de los manipuladores",
-  metaTitle: "35 frases de manipulador descifradas (y cómo responder)",
+  metaTitle: `Frases de manipuladores: las 35 más usadas y cómo responder`,
   metaDescription: "«Eres demasiado sensible», «es culpa tuya», «te lo digo por tu bien»... 35 frases de manipulador descifradas, con su traducción real y cómo replicar.",
   featuredImage: '/blog/phrases-preferees-des-manipulateurs.webp',
   featuredImageAlt: "Bocadillos de diálogo superpuestos, uno de ellos aplastando lentamente a otro más pequeño",
   publishedAt: '2026-09-05T09:15:00+02:00',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: "Un manipulador no miente al azar. Elige de un repertorio, siempre el mismo. Y en cuanto conoces el repertorio, algo se rompe en el truco de magia.",
   introduction: `<p>«Eres demasiado sensible.» ¿Cuántas veces has oído esa? ¿Y cuántas te has ido preguntándote si, efectivamente, no estarías exagerando un poco?</p>
-<p>Por eso existe este artículo. <strong>Los manipuladores no inventan nada: tiran de un repertorio, y es más o menos siempre el mismo.</strong> Frases cortas, que parecen inofensivas, a veces incluso amables, y que hacen un trabajo muy preciso en tu cabeza: invertir la culpa, hacerte dudar, hacerte callar.</p>
-<p>Así que vamos a hacer lo único que de verdad las neutraliza: sacarlas de contexto y mirarlas una por una. Su traducción real, lo que buscan producir en ti y lo que puedes responder. Hay bastantes posibilidades de que reconozcas varias por el camino... y ese es justamente el objetivo.</p>`,
+<p><strong>Los manipuladores no inventan nada: tiran de un repertorio, y es más o menos siempre el mismo.</strong> Frases cortas, que parecen inofensivas, a veces incluso amables, y que hacen un trabajo muy preciso en tu cabeza: invertir la culpa, hacerte dudar, hacerte callar.</p>
+<p>Aquí tienes las 35 frases que más se oyen, una por una, con lo que quieren decir de verdad, el efecto que buscan en ti y lo que puedes responder.</p>`,
   quickSummary: [
     "Estas frases nunca discuten lo que has dicho, cuestionan tu derecho a decirlo.",
     "Vienen en seis familias: invertir la culpa, hacerte dudar, victimizarse, rebajarte, callarte, aislarte.",

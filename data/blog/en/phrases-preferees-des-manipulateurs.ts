@@ -9,11 +9,12 @@ const article: BlogArticleData = {
   featuredImage: '/blog/phrases-preferees-des-manipulateurs.webp',
   featuredImageAlt: "Speech bubbles overlapping, one of them slowly crushing a smaller one",
   publishedAt: '2026-09-05T09:15:00+02:00',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: "A manipulator doesn't lie at random. He picks from a repertoire, always the same one. And once you know the repertoire, something breaks in the magic trick.",
   introduction: `<p>«You're too sensitive.» How many times have you heard that one? And how many times did you walk away wondering whether, actually, you were overreacting a bit?</p>
-<p>That's why this article exists. <strong>Manipulators invent nothing: they draw from a repertoire, and it's roughly always the same one.</strong> Short phrases that sound harmless, sometimes even kind, and that do a very precise job in your head: reverse the blame, make you doubt, shut you up.</p>
-<p>So we're going to do the one thing that genuinely neutralises them: take them out of context and look at them one by one. Their real translation, what they aim to produce in you, and what you can say back. There's a fair chance you'll recognise several along the way... and that's rather the point.</p>`,
+<p><strong>Manipulators invent nothing: they draw from a repertoire, and it's roughly always the same one.</strong> Short phrases that sound harmless, sometimes even kind, and that do a very precise job in your head: reverse the blame, make you doubt, shut you up.</p>
+<p>Here are the 35 phrases you hear most, one by one, with what they really mean, the effect they're after and what you can say back.</p>`,
   quickSummary: [
     "These phrases never discuss what you said, they contest your right to say it.",
     "They come in six families: reversing blame, making you doubt, playing victim, belittling, silencing, isolating.",

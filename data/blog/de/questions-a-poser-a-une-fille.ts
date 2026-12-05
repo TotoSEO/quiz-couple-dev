@@ -9,11 +9,12 @@ const article: BlogArticleData = {
   featuredImage: '/blog/questions-a-poser-a-une-fille.webp',
   featuredImageAlt: "Zwei Menschen im Gespräch an einem Tisch, eine Person hört aufmerksam zu",
   publishedAt: '2026-09-08T13:26:00+02:00',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: "Ob ein Gespräch einschläft oder sie dich wiedersehen will, entscheidet sich an der Qualität deiner Fragen und daran, was du mit den Antworten machst.",
-  introduction: `<p>Seien wir zwei Minuten ehrlich. Das Problem ist fast nie, EINE Frage zu finden. Das Problem ist, dass «wie geht's?», «was machst du beruflich?» und «schönes Wochenende gehabt?» genauso klingen wie alle anderen Gespräche, die sie gerade führt.</p>
-<p><strong>Eine gute Frage ändert etwas, weil sie etwas Seltenes zeigt: dass du dich für sie interessierst und nicht nur fürs Reden.</strong> Und das spürt man, glaub mir, sofort.</p>
-<p>Hier sind 90 Fragen, nach Situation sortiert, von der ersten Nachricht bis zum Gespräch von Angesicht zu Angesicht, in dem sich alles entscheidet. Mit einem Tipp, der für alle 90 gilt: Deine Art zuzuhören macht den Unterschied, viel mehr als die Frage selbst.</p>`,
+  introduction: `<p>Eine gute Frage an ein Mädchen ist eine, bei der sie Lust bekommt, dir etwas zu erzählen. Zum Beispiel: „Wofür brennst du so sehr, dass du die Zeit vergisst?“, „Worüber hast du zuletzt richtig gestaunt?“ oder „Welches Tier wäre dein Anwalt, wenn du vor Gericht müsstest?“. Darauf kann sie nicht mit Ja oder Nein antworten. Und ihre Antwort gibt dir etwas, woran du anknüpfen kannst.</p>
+<p>„Wie geht's?“, „Was machst du beruflich?“ und „Schönes Wochenende gehabt?“ hört sie dagegen in jedem anderen Gespräch, das sie gerade führt. <strong>Eine etwas persönlichere Frage zeigt ihr, dass du dich für sie interessierst und nicht nur fürs Reden.</strong></p>
+<p>Hier sind 90 Fragen, nach Situation sortiert, von der ersten Nachricht bis zum Treffen. Sie funktionieren unter einer Bedingung: Hör dir die Antwort an und frag nach, statt gleich die nächste Frage zu stellen.</p>`,
   quickSummary: [
     "90 Fragen nach Situation sortiert, von der ersten Nachricht bis zur Frage, ob sie auf dich steht.",
     "Eine Frage, dann Stille: attraktiv macht das Zuhören, nicht der Fragenvorrat.",
@@ -75,7 +76,7 @@ const article: BlogArticleData = {
 <li>Was würden deine Freundinnen über dich sagen, wenn ich sie fragte?</li>
 <li>Hast du ein leicht schräges Ritual, von dem niemand weiß?</li>
 <li>Was bringt dich zuverlässig in gute Laune?</li>
-<li>Was hat dich zuletzt richtig gestaunt?</li>
+<li>Worüber hast du zuletzt richtig gestaunt?</li>
 <li>Springst du eher ins kalte Wasser oder wägst du alles vorher ab?</li>
 <li>Welche Ecke deiner Stadt würdest du jemandem zuerst zeigen?</li>
 <li>Dein Verhältnis zu Sport: Leidenschaft, Strafe oder kommt drauf an?</li>

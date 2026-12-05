@@ -4,23 +4,23 @@ import { AUTHORS } from '@/data/blog/authors';
 const article: BlogArticleData = {
   slug: 'questions-to-ask-your-boyfriend',
   title: "100 questions to ask your boyfriend, from light to the big conversations",
-  metaTitle: `100 Questions to Ask Your Boyfriend, by Theme (+5 Tricky)`,
-  metaDescription: `100 questions to ask your boyfriend, by theme and by moment: to know him better, about the two of you, funny, feelings, future, distance, and 5 trick questions.`,
+  metaTitle: `20 Trick Questions to Ask Your Boyfriend, With Answers`,
+  metaDescription: `20 trick questions to ask your boyfriend, with what each answer tells you, plus 100 questions by theme: to know him better, feelings, future and long distance.`,
   featuredImage: '/blog/questions-a-poser-a-son-copain.webp',
   featuredImageAlt: "Young couple sitting face to face deep in conversation, she asks a question and smiles",
   publishedAt: '2026-08-25T13:18:00+02:00',
-  modifiedAt: '2026-10-26',
+  modifiedAt: '2026-12-05',
   author: AUTHORS['thomas'],
   excerpt: "You know his favourite meal and his Sunday evening mood. But do you know what genuinely scares him, or what he's never dared ask you?",
   introduction: `<p>You can spend an entire evening together and exchange three useful sentences: "what are we eating", "did you take the keys", "you alright?". Relax, it isn't a sign your relationship is in trouble. It's just what happens to every couple. After a while, logistics end up eating the conversation.</p>
 <p><strong>Good questions are a shortcut back to the conversations you've lost the reflex for.</strong> Not to play journalist, mind you. Just to find again that early stage where you could talk for hours without noticing the time...</p>
-<p>So here are 100 questions to ask your boyfriend, ordered from the lightest to the deepest. Pick according to the moment: some work between two tube stops, others deserve a sofa, a real evening and no phone within reach. And there's a good chance two or three answers will surprise you, even after years.</p>`,
+<p>So here are 100 questions to ask your boyfriend, ordered from the lightest to the deepest, then 20 trick questions with what each answer says. Pick according to the moment: some work between two tube stops, others deserve a sofa, a real evening and no phone within reach. And there's a good chance two or three answers will surprise you, even after years.</p>`,
   quickSummary: [
     "100 questions sorted into 7 themes, from the easiest to the deepest.",
     "The right way to use them: two or three per moment, not an interrogation.",
     "Answer every question you ask him too, it's an exchange, not a quiz.",
     "The questions about the future and about fears deserve a calm moment, one to one.",
-    "Want something more playful? These questions also exist as a quiz to take together.",
+    "The 20 trick questions aren't about catching him out: his answer shows what he keeps of you.",
   ],
   sections: [
     {
@@ -55,7 +55,7 @@ const article: BlogArticleData = {
     },
     {
       id: 'about-the-two-of-you',
-      title: "About the two of you and your story (16-30)",
+      title: "About your relationship and your story (16-30)",
       content: `<p>The ones that bring memories back, and get you talking about "us" without turning it into a relationship review...</p>
 <ol start="16">
 <li>At exactly what moment did you think this was going to get serious?</li>
@@ -197,15 +197,30 @@ const article: BlogArticleData = {
 <p>At a distance, the real risk isn't running out of subjects, it's that every exchange starts to sound the same; asking each other <a href="/en/long-distance-relationship-quiz/">questions made for long distance</a>, each on your own screen, breaks that routine better than a third video call in a row.</p>`,
     },
     {
-      id: 'five-trick-questions',
-      title: `Five trick questions to ask your boyfriend (the kind ones)`,
-      content: `<p>"Trick question" here doesn't mean catching him out. It means a question whose answer says more than the words, because it shows what he keeps of you. Five examples, with what the answer tells you.</p>
+      id: 'trick-questions',
+      title: `20 trick questions to ask your boyfriend, with what each answer says`,
+      content: `<p>"Trick question" here doesn't mean catching him out. It means a question whose answer says more than the words, because it shows what he keeps of you. Twenty examples, with what the answer tells you.</p>
 <ol>
 <li><strong>"Do you remember what we ate on our first date?":</strong> If he remembers, he keeps the early days close. If not, ask him what he kept from that evening instead: that's the real memory.</li>
 <li><strong>"What's my favourite film?":</strong> It doesn't test his memory, it tests his attention. A wrong answer isn't a big deal; a right one makes your day.</li>
 <li><strong>"What would you miss first if I went away for a month?":</strong> The spontaneous answer is worth gold. "You" is too short: the second sentence is the one that counts.</li>
 <li><strong>"What did I ask you last week that you still haven't done?":</strong> Ask it with a smile. If he finds it on his own, he listens more than he lets on.</li>
 <li><strong>"What do I say that you've never dared to contradict?":</strong> The only one that makes him talk about himself: the answer tells you where he holds back, and that's often where a useful conversation starts.</li>
+<li><strong>"What's the first thing you noticed about me?":</strong> If he names a precise detail, your laugh or something you said, he really remembers. If he says "everything", nudge him gently: there's always a first thing.</li>
+<li><strong>"If we could redo our first date, what would you change?":</strong> There's no wrong answer. If he wouldn't change a thing, he has a good memory of it. If he changes a detail, he's telling you how he lived it.</li>
+<li><strong>"What's my best friend's name?":</strong> A silly question on the surface. He doesn't have to know all your friends, but if he knows the one who matters, he listens when you talk about her.</li>
+<li><strong>"If you could date a celebrity, who would it be?":</strong> The classic trick question. The right answer makes you laugh: a name, just for fun, then "but I'm staying with you". If he takes it too seriously, never mind, it's a game.</li>
+<li><strong>"What do I always order at a restaurant?":</strong> If he gets it, he pays attention to small things. If he hesitates between two dishes, that's already good.</li>
+<li><strong>"What's one thing I do that annoys you a little?":</strong> This one takes courage on both sides. If he dares to answer, and kindly, he trusts you enough to be honest.</li>
+<li><strong>"What's the best moment we've had together?":</strong> Compare it with your own answer. When it's not the same memory, you find out what matters to him.</li>
+<li><strong>"What am I most afraid of?":</strong> He may not get it right away. If he does, he remembered something you confided. If not, it's a chance to talk about it.</li>
+<li><strong>"If I told you I wanted to move abroad, how would you react?":</strong> His answer tells you whether he pictures a future with you. "I'm coming with you", "let's talk about it" and "no way" say very different things.</li>
+<li><strong>"How long have we been together, to the day?":</strong> Nobody knows that one by heart... but if he knows the date you met, he remembers the day it all started.</li>
+<li><strong>"What do you love most about me?":</strong> Chances are he'll answer fast and a bit vaguely. The second answer, the one after "and apart from that?", is often the most sincere.</li>
+<li><strong>"What present do I dream of getting?":</strong> If he knows, he caught something you said in passing. If not, you've just given him a hint for your birthday.</li>
+<li><strong>"Do you remember our first argument?":</strong> It's not about reopening it. The way he talks about it, laughing or tensing up, tells you whether it's settled for him.</li>
+<li><strong>"How would you describe me in three words to someone who doesn't know me?":</strong> The three words tell you how he sees you, and often what he says about you when you're not there.</li>
+<li><strong>"What would you do if I forgot your birthday?":</strong> It's a question for a laugh. Still, his answer shows whether he holds a grudge or moves on quickly.</li>
 </ol>`,
     },
     {
