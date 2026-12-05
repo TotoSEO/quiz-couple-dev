@@ -1,0 +1,4 @@
+# Lignes ajoutées à la main, reprises à la fin de l'ads.txt de la régie à
+# chaque construction par static-site/build/rafraichir-ads-txt.mjs.
+# Google AdSense, compte de Quiz Couple (site accepté le 5 décembre 2026).
+google.com, pub-3699606544344200, DIRECT, f08c47fec0942fa0
