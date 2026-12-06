@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Los artículos de Quiz Couple sobre la vida en pareja, la psicología y las historias de amor.</description>
     <language>es</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/es/blog/</link>
     </image>
+    <item>
+      <title>Mi pareja no quiere ir a terapia: por qué, y qué hacer</title>
+      <link>https://quiz-couple.com/es/blog/mi-pareja-no-quiere-ir-a-terapia/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/es/blog/mi-pareja-no-quiere-ir-a-terapia/</guid>
+      <pubDate>Sun, 06 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Vida en pareja</category>
+      <description>¿Tu pareja no quiere ir a terapia? Lo que hay detrás de ese no, cómo volver a plantearlo sin ultimátums, y lo que puedes hacer por tu cuenta mientras tanto.</description>
+      <media:content url="https://quiz-couple.com/blog/conjoint-refuse-therapie-de-couple.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>El apego evitativo en el amor: querer de lejos, huir de cerca</title>
       <link>https://quiz-couple.com/es/blog/apego-evitativo-en-el-amor/</link>
@@ -272,15 +281,6 @@
       <category>Vida en pareja</category>
       <description>Después de años juntos se cree haberlo visto todo. ¡Error! 60 preguntas para haceros en pareja y comprobarlo... y redescubriros de paso.</description>
       <media:content url="https://quiz-couple.com/blog/questions-pour-mieux-se-connaitre-en-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>¿Lo quiero o tengo miedo de perderlo?</title>
-      <link>https://quiz-couple.com/es/blog/amor-o-dependencia-emocional/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/es/blog/amor-o-dependencia-emocional/</guid>
-      <pubDate>Tue, 06 Oct 2026 07:45:00 GMT</pubDate>
-      <category>Psicología</category>
-      <description>Es fácil confundir querer con intensidad y tener miedo a perder. Las 7 diferencias entre amor y dependencia emocional, y el test mental que las separa.</description>
-      <media:content url="https://quiz-couple.com/blog/amour-ou-dependance-affective.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

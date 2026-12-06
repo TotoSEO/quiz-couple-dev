@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/nl/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>De artikelen van Quiz Couple over relaties, psychologie en liefdesverhalen.</description>
     <language>nl</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/nl/blog/</link>
     </image>
+    <item>
+      <title>Mijn partner wil geen relatietherapie: waarom, en wat je kunt doen</title>
+      <link>https://quiz-couple.com/nl/blog/partner-wil-geen-relatietherapie/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/partner-wil-geen-relatietherapie/</guid>
+      <pubDate>Sun, 06 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Relatie</category>
+      <description>Wil je partner geen relatietherapie? Wat er achter dat nee zit, hoe je het zonder ultimatum opnieuw ter sprake brengt, en wat je intussen alleen kunt doen.</description>
+      <media:content url="https://quiz-couple.com/blog/conjoint-refuse-therapie-de-couple.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Vermijdende hechting in de liefde: van ver liefhebben, van dichtbij vluchten</title>
       <link>https://quiz-couple.com/nl/blog/vermijdende-hechting-in-een-relatie/</link>
@@ -272,15 +281,6 @@
       <category>Psychologie</category>
       <description>Veel liefhebben en bang zijn om te verliezen lijken op elkaar. De 7 verschillen tussen liefde en emotionele afhankelijkheid, en de test die het uitmaakt.</description>
       <media:content url="https://quiz-couple.com/blog/amour-ou-dependance-affective.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Een toxische relatie: wat het is en hoe je de signalen herkent</title>
-      <link>https://quiz-couple.com/nl/blog/kenmerken-toxische-relatie/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/kenmerken-toxische-relatie/</guid>
-      <pubDate>Sat, 03 Oct 2026 09:34:00 GMT</pubDate>
-      <category>Psychologie</category>
-      <description>Een relatie is niet toxisch door de ruzies, maar door wat ze van je maakt. De 7 kenmerken van een toxische relatie, en wat er nog te herstellen valt.</description>
-      <media:content url="https://quiz-couple.com/blog/relation-toxique-signes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Quiz Couple articles on relationships, psychology and love stories.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/en/blog/</link>
     </image>
+    <item>
+      <title>My partner refuses couples therapy: why, and what to do</title>
+      <link>https://quiz-couple.com/en/blog/partner-refuses-couples-therapy/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/en/blog/partner-refuses-couples-therapy/</guid>
+      <pubDate>Sun, 06 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Relationship</category>
+      <description>Your partner refuses couples therapy? What&#39;s behind the no, how to bring it up again without an ultimatum, and what you can do on your own in the meantime.</description>
+      <media:content url="https://quiz-couple.com/blog/conjoint-refuse-therapie-de-couple.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Avoidant attachment in love: loving from afar, fleeing up close</title>
       <link>https://quiz-couple.com/en/blog/avoidant-attachment-in-love/</link>
@@ -272,15 +281,6 @@
       <category>Psychology</category>
       <description>Loving hard and fearing loss are easily confused. The 7 differences between love and emotional dependency, and the mental test that settles it.</description>
       <media:content url="https://quiz-couple.com/blog/amour-ou-dependance-affective.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Toxic relationship: what it is and how to recognise the signs</title>
-      <link>https://quiz-couple.com/en/blog/toxic-relationship-signs/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/en/blog/toxic-relationship-signs/</guid>
-      <pubDate>Sat, 03 Oct 2026 09:34:00 GMT</pubDate>
-      <category>Psychology</category>
-      <description>A relationship isn&#39;t toxic because of its arguments, but because of what it turns you into. The 7 reliable signs, the difference with a rough patch, and what can be fixed.</description>
-      <media:content url="https://quiz-couple.com/blog/relation-toxique-signes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/it/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Gli articoli di Quiz Couple sulla vita di coppia, la psicologia e le storie d&#39;amore.</description>
     <language>it</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/it/blog/</link>
     </image>
+    <item>
+      <title>Il mio partner rifiuta la terapia di coppia: perché, e cosa fare</title>
+      <link>https://quiz-couple.com/it/blog/partner-rifiuta-terapia-di-coppia/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/it/blog/partner-rifiuta-terapia-di-coppia/</guid>
+      <pubDate>Sun, 06 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Vita di coppia</category>
+      <description>Il tuo partner rifiuta la terapia di coppia? Cosa c&#39;è dietro il suo no, come riparlarne senza ultimatum e cosa puoi fare da solo o da sola nel frattempo.</description>
+      <media:content url="https://quiz-couple.com/blog/conjoint-refuse-therapie-de-couple.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>L&#39;attaccamento evitante in amore: amare da lontano, fuggire da vicino</title>
       <link>https://quiz-couple.com/it/blog/attaccamento-evitante-in-amore/</link>
@@ -272,15 +281,6 @@
       <category>Psicologia</category>
       <description>È facile confondere amare forte e avere paura di perdere. Le 7 differenze tra amore e dipendenza affettiva, e il test mentale che li distingue.</description>
       <media:content url="https://quiz-couple.com/blog/amour-ou-dependance-affective.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Relazione tossica: cos&#39;è e come riconoscere i segnali</title>
-      <link>https://quiz-couple.com/it/blog/segnali-relazione-tossica/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/it/blog/segnali-relazione-tossica/</guid>
-      <pubDate>Sat, 03 Oct 2026 09:34:00 GMT</pubDate>
-      <category>Psicologia</category>
-      <description>Una relazione non è tossica per i suoi litigi, ma per quello che ti fa diventare. I 7 segnali affidabili, la differenza con un periodo difficile, e cosa si può riparare.</description>
-      <media:content url="https://quiz-couple.com/blog/relation-toxique-signes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

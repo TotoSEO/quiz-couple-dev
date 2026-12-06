@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Les articles de Quiz Couple sur la vie de couple, la psychologie et les histoires d&#39;amour.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Le blog</title>
       <link>https://quiz-couple.com/blog/</link>
     </image>
+    <item>
+      <title>Mon conjoint refuse la thérapie de couple : pourquoi, et quoi faire</title>
+      <link>https://quiz-couple.com/blog/mon-conjoint-refuse-la-therapie-de-couple/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/blog/mon-conjoint-refuse-la-therapie-de-couple/</guid>
+      <pubDate>Sun, 06 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Vie de couple</category>
+      <description>Ton conjoint refuse la thérapie de couple ? Ce qui se cache derrière son non, comment en reparler sans ultimatum, et ce que tu peux faire seul(e) en attendant.</description>
+      <media:content url="https://quiz-couple.com/blog/conjoint-refuse-therapie-de-couple.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>L&#39;attachement évitant en amour : aimer de loin, fuir de près</title>
       <link>https://quiz-couple.com/blog/attachement-evitant/</link>
@@ -272,15 +281,6 @@
       <category>Psychologie</category>
       <description>Tous les hommes toxiques ne sont pas des pervers narcissiques. Les 6 profils d&#39;homme toxique en amour, ce qu&#39;ils font vivre, et lesquels peuvent changer.</description>
       <media:content url="https://quiz-couple.com/blog/homme-toxique-en-amour.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Juliette Drouet a écrit 22 000 lettres d&#39;amour à Victor Hugo : leur histoire</title>
-      <link>https://quiz-couple.com/blog/juliette-drouet-victor-hugo-lettres/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/blog/juliette-drouet-victor-hugo-lettres/</guid>
-      <pubDate>Sat, 24 Oct 2026 06:20:00 GMT</pubDate>
-      <category>Histoires d&#39;amour</category>
-      <description>Pendant cinquante ans, Juliette Drouet a écrit à Victor Hugo presque tous les jours. Elle a vécu presque enfermée pour lui, puis l&#39;a suivi en exil après lui avoir sauvé la vie. Voici leur histoire.</description>
-      <media:content url="https://quiz-couple.com/blog/juliette-drouet-victor-hugo-lettres.webp" medium="image" type="image/webp" width="1600" height="900"/>
     </item>
   </channel>
 </rss>
