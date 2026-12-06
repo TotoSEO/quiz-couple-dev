@@ -926,11 +926,20 @@ export const LIVRE_APRES_RESULTAT = {
 // part reste donc loin de 0,8 tant que la régie est sur le site.
 export const ADSENSE = {
   client: 'ca-pub-3699606544344200',
-  // Le test commence le 5 décembre 2026 au soir, pour 10 jours (Thomas :
-  // « pas 14 jours de test, ok pour 10 ») : il se lit du 6 au 15 décembre
-  // inclus, les jours entiers (trafic-chiffres.yml, entrée regie =
-  // 2026-12-06), avec le revenu de chaque régie relevé par Thomas.
-  part: 0.3,
+  // Le test a commencé le 5 décembre 2026 au soir, à 0,3. Le lendemain,
+  // AdSense rapportait près de trois fois plus pour mille impressions que
+  // The Moneytizer (Thomas : « 10 € générés aujourd'hui avec un RPM page de
+  // 2 € et un RPM impression de 1,15 contre 0,44 chez The Moneytizer »), et
+  // Thomas a lancé son préavis de fin de contrat (30 jours) : 0,7 depuis le
+  // 7 décembre 2026. Pas plus pendant le préavis : les conditions de la
+  // régie (themoneytizer.com/cgu, section 5) comptent « a drop in
+  // traffic/ad requests on the publisher's account of 80% or more » comme
+  // une rupture sans préavis, et les revenus de la dernière période
+  // pourraient alors ne pas être payés. À 0,7, la régie garde trois
+  // appareils sur dix, une baisse de 70 %, avec de la marge pour les jours
+  // de fête où le trafic baisse. Le tirage gardé dans qc-regie est refait
+  // quand la part change.
+  part: 0.7,
   // Les numéros des blocs d'annonces créés dans AdSense (data-ad-slot), par
   // emplacement : 31 sous le moteur, 2 dans le texte, 1 au-dessus de la
   // question. Un emplacement sans numéro reste vide dans le groupe AdSense.
