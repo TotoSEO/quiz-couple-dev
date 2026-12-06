@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-06T03:19:56.909Z",
+  "genere_le": "2026-12-06T11:52:15.967Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
@@ -849,7 +849,7 @@
       "creneau": "matin",
       "gabarit": "choisirait",
       "categorie": "choisirait",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": "What would she choose?",
       "erreur": null
     },
@@ -858,7 +858,7 @@
       "creneau": "midi",
       "gabarit": "choisirait",
       "categorie": "choisirait",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": "What would he choose?",
       "erreur": null
     },
@@ -903,7 +903,7 @@
       "creneau": "matin",
       "gabarit": "choisirait",
       "categorie": "choisirait",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": "What would she choose?",
       "erreur": null
     },
@@ -912,7 +912,7 @@
       "creneau": "midi",
       "gabarit": "choisirait",
       "categorie": "choisirait",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": "What would he choose?",
       "erreur": null
     },
@@ -6219,6 +6219,42 @@
       "jour": "2026-11-28",
       "creneau": "soir",
       "theme": null
+    },
+    {
+      "variante_id": "55c98a14-248d-43ae-a668-1eb900b12c91",
+      "releve": "j7",
+      "vues": 225,
+      "portee": 187,
+      "likes": 1,
+      "commentaires": 0,
+      "partages": 3,
+      "enregistrements": 1,
+      "releve_le": "2026-12-06T11:52:12.261357+00:00",
+      "publie_le": "2026-11-29T05:40:10.197+00:00",
+      "categorie": "choisirait",
+      "format": "reel",
+      "gabarit": "choisirait",
+      "jour": "2026-11-29",
+      "creneau": "matin",
+      "theme": null
+    },
+    {
+      "variante_id": "63f4bc2d-3eff-481d-a385-8867ef7bd1c4",
+      "releve": "j7",
+      "vues": 206,
+      "portee": 167,
+      "likes": 3,
+      "commentaires": 0,
+      "partages": 5,
+      "enregistrements": 0,
+      "releve_le": "2026-12-06T11:52:14.950661+00:00",
+      "publie_le": "2026-11-29T11:10:12.074+00:00",
+      "categorie": "choisirait",
+      "format": "reel",
+      "gabarit": "choisirait",
+      "jour": "2026-11-29",
+      "creneau": "midi",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
@@ -6301,13 +6337,13 @@
     },
     {
       "categorie": "choisirait",
-      "posts": 11,
-      "vues_mediane": 202,
-      "vues_moyenne": 420,
+      "posts": 13,
+      "vues_mediane": 203,
+      "vues_moyenne": 389,
       "vues_max": 2580,
-      "partages": 123,
-      "enregistrements": 25,
-      "likes": 44,
+      "partages": 131,
+      "enregistrements": 26,
+      "likes": 48,
       "commentaires": 0
     },
     {
