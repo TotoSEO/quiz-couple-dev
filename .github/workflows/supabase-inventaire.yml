@@ -18,15 +18,38 @@ name: Supabase · inventaire
 
 on:
   workflow_dispatch:
+    inputs:
+      disque_secondes:
+        description: "Le disque : secondes entre les deux relevés de ce qui se passe maintenant (0 pour ne lire que les compteurs cumulés)"
+        required: false
+        default: '300'
 
 jobs:
   inventaire:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     env:
       SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
       SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
     steps:
+      # Ce qui use le disque de la base (7 décembre 2026 : Supabase écrit que
+      # le projet épuise son budget d'entrées-sorties) : les requêtes, les
+      # tables et les processus qui lisent ou écrivent le plus, depuis la
+      # remise à zéro des statistiques puis pendant quelques minutes, avec
+      # les métriques de la machine. Voir supabase/outils/disque.mjs.
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            supabase/outils/disque.mjs
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Le disque, qui lit et qui écrit
+        timeout-minutes: 20
+        env:
+          INTERVALLE: ${{ github.event.inputs.disque_secondes || '300' }}
+        run: node supabase/outils/disque.mjs
       - name: Inventaire
         run: |
           sql() {

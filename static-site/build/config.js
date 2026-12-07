@@ -961,8 +961,14 @@ export const ADSENSE = {
   // jeux, des quiz fun et de la page des questions), « article1 » et
   // « article2 » (QC article haut et QC article milieu, dans un article du
   // blog). Tous en « Annonces display », format carré, « Responsive » ;
-  // pub.js leur réserve 280 px de haut, la place d'un 336 x 280.
-  blocs: { 31: '4006069782', 2: '8108966327', 1: '5482802989' },
+  // pub.js leur réserve 280 px de haut, la place d'un 336 x 280. Les six
+  // ont été créés par Thomas le 7 décembre 2026 ; « hub » sert aux deux
+  // places d'un hub.
+  blocs: {
+    31: '4006069782', 2: '8108966327', 1: '5482802989',
+    resultat: '9328417333', texte2: '5389172320', texte3: '4871839560',
+    hub: '2735475864', article1: '6979128153', article2: '4352964811',
+  },
 };
 
 // Pages qui gardent la régie quel que soit le groupe. Vide depuis la

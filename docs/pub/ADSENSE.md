@@ -91,7 +91,12 @@ Les pages d'aide d'AdSense et les règles de Google, lues à la source le
 Tout est dans `static-site/js/pub.js`, groupe AdSense seulement. Un
 emplacement n'existe que si son bloc a un numéro dans `ADSENSE.blocs`.
 
-| Clé | Bloc à créer | Où | Pourquoi là |
+Les six blocs ont été créés par Thomas le 7 décembre 2026 et sont en ligne
+le jour même (numéros dans `ADSENSE.blocs`) : QC résultat 9328417333, QC
+texte milieu 5389172320, QC texte bas 4871839560, QC hub 2735475864, QC
+article haut 6979128153, QC article milieu 4352964811.
+
+| Clé | Bloc | Où | Pourquoi là |
 |---|---|---|---|
 | `resultat` | QC résultat | écran de résultat du moteur commun, juste avant les actions | le moment où l'on regarde le plus ; sur téléphone, après « Et maintenant ? », jamais entre le verdict et les tests à faire ensuite ; 66 px au moins de tout lien ou bouton |
 | `texte2`, `texte3` | QC texte milieu, QC texte bas | texte d'une page de test, devant le titre d'une partie | sur téléphone, le texte d'une page de test fait plusieurs écrans, avec une seule annonce dedans |
@@ -122,6 +127,9 @@ langue passent dans `data-adsense`, clé `v`), y compris ceux qui arrivent
 après coup (écran de résultat, encarts).
 
 ### Les réglages d'AdSense (à faire par Thomas)
+
+Thomas a donné son accord pour les deux changements ci-dessous le
+7 décembre 2026 (« Ok pour vignettes et latérales »).
 
 Annonces → crayon à côté de quiz-couple.com :
 
