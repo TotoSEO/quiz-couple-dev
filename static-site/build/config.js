@@ -941,8 +941,9 @@ export const ADSENSE = {
   // quand la part change.
   part: 0.7,
   // Les numéros des blocs d'annonces créés dans AdSense (data-ad-slot), par
-  // emplacement : 31 sous le moteur, 2 dans le texte, 1 au-dessus de la
-  // question. Un emplacement sans numéro reste vide dans le groupe AdSense.
+  // emplacement : 31 sous le moteur, 2 dans le texte (1, au-dessus de la
+  // question, retiré, voir plus bas). Un emplacement sans numéro reste vide
+  // dans le groupe AdSense.
   // Le bandeau collé en bas et la pleine page entre deux pages viennent des
   // annonces automatiques, réglées dans AdSense (formats « ancre » et
   // « vignette », formats dans la page désactivés).
@@ -964,8 +965,17 @@ export const ADSENSE = {
   // pub.js leur réserve 280 px de haut, la place d'un 336 x 280. Les six
   // ont été créés par Thomas le 7 décembre 2026 ; « hub » sert aux deux
   // places d'un hub.
+  //
+  // Le bloc 1 (« QC au-dessus de la question », 5482802989) est retiré le
+  // 7 décembre 2026 au soir, le jour où AdSense a limité la diffusion du
+  // compte le temps de l'examiner : le bandeau était posé juste au-dessus de
+  // la carte du test, et le règlement sur l'emplacement des annonces
+  // (support.google.com/adsense/answer/1346295) « recommande vivement » au
+  // moins 150 pixels entre une annonce et le cadre d'un jeu, à cause des
+  // clics accidentels. Sans numéro, le groupe AdSense n'a plus de bandeau du
+  // test ; le groupe de la régie garde le sien. Ne pas le remettre.
   blocs: {
-    31: '4006069782', 2: '8108966327', 1: '5482802989',
+    31: '4006069782', 2: '8108966327',
     resultat: '9328417333', texte2: '5389172320', texte3: '4871839560',
     hub: '2735475864', article1: '6979128153', article2: '4352964811',
   },
