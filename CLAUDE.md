@@ -11,6 +11,8 @@ Static site generator (EJS + vanilla JS) deployed to GitHub Pages.
 
 Thomas, le 4 novembre 2026 : « ne me demande plus de merge les PR fait le tout seul ou construit directement sur le main. Fais tout ce que tu veux tant que tu penses que c'est bon pour le site les utilisateurs et le SEO » Une PR dont les contrôles sont verts se fusionne donc sans attendre sa réponse.
 
+Le 7 décembre 2026, Thomas a branché le connecteur officiel de Supabase (outils `mcp__Supabase__*`, projet « Quiz Couple », `nyjrtgqioamgwnyyxwxv`) : une session de travail lit la base directement (`execute_sql`), sans passer par un workflow dont le journal est public, ce qui convient aux chiffres qu'on ne publie pas (revenus, ventes). On n'y lit que des comptes, jamais une adresse, un prénom ni une réponse, et l'on n'y écrit rien : une table, une fonction ou une donnée change par une migration du dépôt et son workflow, qui restent la source de vérité. Les mentions « Supabase est injoignable depuis une session de travail » plus bas datent d'avant ; les workflows de lecture restent utiles quand le connecteur n'est pas là.
+
 ## Build
 
 ```bash
