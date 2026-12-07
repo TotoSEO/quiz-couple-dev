@@ -964,14 +964,23 @@ connexions en même temps, envoi d'un seul coup, partie sans page) et
 `rejoue-workflow.sh <dépôt>` (les étapes du workflow telles qu'elles sont
 écrites, avec une doublure de l'API de Supabase).
 
-**Ce que seul Thomas peut faire** : passer le projet de Nano à Micro dans
-Supabase (Project Settings → Compute and Disk). Dans une organisation
-payante, une Nano est facturée au prix d'une Micro (« In paid organizations,
-Nano Compute are billed at the same price as Micro Compute. It is recommended
-to upgrade your Project from Nano Compute to Micro Compute when it's
-convenient for you », documentation des compute add-ons de Supabase) : le
-changement ne coûte rien de plus, double la mémoire (1 Go) et la limite de
-base du disque, et Supabase annonce moins de deux minutes d'interruption.
+**Le passage de Nano à Micro, le 7 décembre 2026** (Thomas : « Supabase est
+de retour en micro » ; Project Settings → Compute and Disk) : dans une
+organisation payante, une Nano est facturée au prix d'une Micro (« In paid
+organizations, Nano Compute are billed at the same price as Micro Compute. It
+is recommended to upgrade your Project from Nano Compute to Micro Compute
+when it's convenient for you », documentation des compute add-ons de
+Supabase), si bien que le changement ne coûte rien de plus ; il double la
+mémoire et la limite de base du disque. Postgres a redémarré à 9 h 57 UTC.
+Relevé par le même workflow vingt minutes plus tard, sur 323 s : 904 Mo de
+mémoire, dont 536 disponibles, aucune page relue de la mémoire d'échange,
+0,6 défaut de page majeur par seconde (208 sur la Nano), le disque système
+lu à 0,01 Mo/s (de 2,7 à 5 Mo/s sur la Nano, pour une limite de base de
+5 Mo/s ; 11 Mo/s sur la Micro), le processeur libre à 98 %, et 99,5 % des
+blocs de Postgres trouvés en mémoire. Le premier relevé, quatre minutes après
+le redémarrage, lisait encore 2,2 Mo/s : la machine remplissait son cache des
+fichiers. Le budget d'IO disque se lit dans le tableau de bord (page
+Infrastructure, « Disk IO balance ») : aucune métrique de l'API ne le donne.
 
 ## UI/UX Design Guidelines
 
