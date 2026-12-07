@@ -1,8 +1,10 @@
 // Les envois dus de l'évaluation, lancé par le workflow bilan-relance.yml,
 // lui-même lancé par la base quand un envoi est dû (bilan_lancer_relance,
-// pg_cron) : depuis le 30 novembre 2026, l'offre personnelle (15 % pendant
-// 48 heures, six heures après le rapport prêt, à qui a coché la case des
-// offres) ; du 21 octobre au 22 novembre 2026, le rappel du lendemain et la
+// pg_cron) : depuis le 30 novembre 2026, l'offre personnelle par e-mail
+// (25 % pendant 48 heures depuis le 4 décembre 2026, 15 % avant, six heures
+// après le rapport prêt, à qui a coché la case des offres avant le
+// 4 décembre ; au retour sur la page, elle s'ouvre dès une heure, sans
+// e-mail) ; du 21 octobre au 22 novembre 2026, le rappel du lendemain et la
 // reprise, arrêtés depuis. Tout se passe dans la fonction `bilan` (action
 // interne `relancer`, serveur.mjs) : ce script ne fait que l'appeler avec la
 // clé de service, sans dépendance. Le journal, public, n'a que des comptes.

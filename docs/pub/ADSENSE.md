@@ -126,10 +126,14 @@ astral et le livre (`ROUTES_SANS_VIGNETTE` de config.js, les adresses de la
 langue passent dans `data-adsense`, clé `v`), y compris ceux qui arrivent
 après coup (écran de résultat, encarts).
 
-### Les réglages d'AdSense (à faire par Thomas)
+### Les réglages d'AdSense (faits par Thomas le 7 décembre 2026)
 
 Thomas a donné son accord pour les deux changements ci-dessous le
-7 décembre 2026 (« Ok pour vignettes et latérales »).
+7 décembre 2026 (« Ok pour vignettes et latérales »), puis les a appliqués
+le jour même (« c'est bon j'ai appliqué tout ce que tu as dis »), Google
+Analytics relié compris. Le point du 16 décembre lit donc les vignettes avec
+leurs déclencheurs supplémentaires et les annonces latérales depuis le
+7 décembre.
 
 Annonces → crayon à côté de quiz-couple.com :
 

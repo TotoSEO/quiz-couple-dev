@@ -77,11 +77,15 @@ export const PROMO_FIN = '';
 // (serveur.mjs, ouvrirOffre). Pendant ces heures, la page montre le prix
 // habituel barré et le prix réduit, et la page de paiement est créée à ce
 // prix (serveur.mjs, paiementPour) ; ensuite, le prix habituel revient. Une
-// seule offre par évaluation. Les accords déjà donnés par la case (a_offres,
-// b_offres, du 30 novembre au 4 décembre 2026) reçoivent encore l'e-mail,
-// entre OFFRE_APRES_H et OFFRE_JUSQUA_H heures après le rapport prêt (un
-// passage manqué ne l'envoie pas des jours plus tard) ; il ouvre la même
-// offre. Pendant une réduction pour tous (PROMO_*) et les
+// seule offre par évaluation. Six heures jusqu'au 7 décembre 2026, une
+// depuis (Thomas : « Oui vas-y, passe l'offre à une heure ») : du 4 au
+// 7 décembre, aucune offre ne s'était ouverte, personne n'étant revenu sur
+// l'écran du rapport six heures après qu'il était prêt. Les accords déjà
+// donnés par la case (a_offres, b_offres, du 30 novembre au 4 décembre 2026)
+// reçoivent encore l'e-mail, entre OFFRE_MAIL_APRES_H et OFFRE_JUSQUA_H
+// heures après le rapport prêt (un passage manqué ne l'envoie pas des jours
+// plus tard), la règle de bilan_relances_dues() dans la base ; il ouvre la
+// même offre, sauf quand un retour sur la page l'a déjà ouverte. Pendant une réduction pour tous (PROMO_*) et les
 // OFFRE_PAUSE_APRES_PROMO_J jours qui suivent sa fin (offresEnPause), aucune
 // offre ne s'ouvre ni ne part : le prix barré doit être le plus bas des
 // trente jours d'avant (L112-1-1), 7,90 € depuis le 10 novembre 2026, ce
@@ -91,7 +95,8 @@ export const PROMO_FIN = '';
 // son prix.
 export const OFFRE_POURCENT = 25;
 export const OFFRE_HEURES = 48;
-export const OFFRE_APRES_H = 6;
+export const OFFRE_APRES_H = 1;
+export const OFFRE_MAIL_APRES_H = 6;
 export const OFFRE_JUSQUA_H = 72;
 export const OFFRE_PAUSE_APRES_PROMO_J = 30;
 // Le prix de l'offre, en centimes, arrondi au centime inférieur (jamais moins
