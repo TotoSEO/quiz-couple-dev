@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Quiz Couple articles on relationships, psychology and love stories.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/en/blog/</link>
     </image>
+    <item>
+      <title>Doing couples therapy alone: what it changes, and what it won&#39;t</title>
+      <link>https://quiz-couple.com/en/blog/couples-therapy-alone/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/en/blog/couples-therapy-alone/</guid>
+      <pubDate>Mon, 07 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Relationship</category>
+      <description>You can do couples therapy alone: what you work on in sessions, what it changes in the relationship, what it can&#39;t change, and how to go about it.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple-seul.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>My partner refuses couples therapy: why, and what to do</title>
       <link>https://quiz-couple.com/en/blog/partner-refuses-couples-therapy/</link>
@@ -272,15 +281,6 @@
       <category>Relationship</category>
       <description>After years together, you think you&#39;ve covered it all. Wrong! 60 questions to ask each other to check... and rediscover yourselves along the way.</description>
       <media:content url="https://quiz-couple.com/blog/questions-pour-mieux-se-connaitre-en-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Do I love him, or am I afraid of losing him?</title>
-      <link>https://quiz-couple.com/en/blog/love-or-emotional-dependency/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/en/blog/love-or-emotional-dependency/</guid>
-      <pubDate>Tue, 06 Oct 2026 07:45:00 GMT</pubDate>
-      <category>Psychology</category>
-      <description>Loving hard and fearing loss are easily confused. The 7 differences between love and emotional dependency, and the mental test that settles it.</description>
-      <media:content url="https://quiz-couple.com/blog/amour-ou-dependance-affective.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

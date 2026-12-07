@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Les articles de Quiz Couple sur la vie de couple, la psychologie et les histoires d&#39;amour.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Le blog</title>
       <link>https://quiz-couple.com/blog/</link>
     </image>
+    <item>
+      <title>Faire une thérapie de couple seul(e) : ce que ça change, et ce que ça ne changera pas</title>
+      <link>https://quiz-couple.com/blog/therapie-de-couple-seul/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/blog/therapie-de-couple-seul/</guid>
+      <pubDate>Mon, 07 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Vie de couple</category>
+      <description>Faire une thérapie de couple seul(e), c&#39;est possible : ce qu&#39;on y travaille, ce que ça change dans le couple, ses limites, et comment s&#39;y prendre.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple-seul.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Mon conjoint refuse la thérapie de couple : pourquoi, et quoi faire</title>
       <link>https://quiz-couple.com/blog/mon-conjoint-refuse-la-therapie-de-couple/</link>
@@ -272,15 +281,6 @@
       <category>Vie de couple</category>
       <description>Emménager, se marier, un enfant... On saute rarement le pas faute d&#39;amour, mais souvent faute d&#39;en avoir parlé. Les 60 questions d&#39;avenir à se poser avant.</description>
       <media:content url="https://quiz-couple.com/blog/questions-avenir-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Homme toxique en amour : les 6 profils qui abîment (et comment les reconnaître)</title>
-      <link>https://quiz-couple.com/blog/homme-toxique-en-amour/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/blog/homme-toxique-en-amour/</guid>
-      <pubDate>Sat, 24 Oct 2026 11:37:00 GMT</pubDate>
-      <category>Psychologie</category>
-      <description>Tous les hommes toxiques ne sont pas des pervers narcissiques. Les 6 profils d&#39;homme toxique en amour, ce qu&#39;ils font vivre, et lesquels peuvent changer.</description>
-      <media:content url="https://quiz-couple.com/blog/homme-toxique-en-amour.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>
