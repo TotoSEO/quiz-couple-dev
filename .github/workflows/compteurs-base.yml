@@ -1,0 +1,187 @@
+name: Base · compteurs tenus à jour
+
+# Applique 20261207120000_compteurs_tenus.sql par l'API de gestion de
+# Supabase, avec les secrets déjà là (SUPABASE_ACCESS_TOKEN et
+# SUPABASE_PROJECT_REF) : les comptes de parties et de votes tenus par des
+# déclencheurs, que les fonctions publiques de comptage lisent au lieu de
+# relire toutes les lignes (7 décembre 2026, le budget d'IO disque épuisé).
+#
+# Le fichier part en morceaux, un appel par morceau (les lignes « -- @@ ») :
+# chaque table n'est bloquée en écriture que le temps de compter ses propres
+# lignes. Un morceau qui échoue (verrou pas obtenu en 15 secondes,
+# interblocage) est relancé jusqu'à trois fois ; chaque morceau recompte tout,
+# la migration entière se relance donc sans risque (« Run workflow »).
+#
+# Le journal est public : il ne dit que des écarts (zéro attendu), des nombres
+# de lignes et des durées, jamais un compte.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'supabase/migrations/20261207120000_compteurs_tenus.sql'
+      - '.github/workflows/compteurs-base.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: compteurs-base
+  cancel-in-progress: false
+
+jobs:
+  migration:
+    name: Compteurs de parties et de votes
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
+      MIGRATION: supabase/migrations/20261207120000_compteurs_tenus.sql
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: supabase/migrations/20261207120000_compteurs_tenus.sql
+          sparse-checkout-cone-mode: false
+
+      - name: Appliquer la migration, morceau par morceau
+        run: |
+          mkdir -p morceaux
+          awk -v dir=morceaux 'BEGIN { n = 0 } /^-- @@ / { n++ } { print > (dir "/" sprintf("%02d", n) ".sql") }' "$MIGRATION"
+          for f in morceaux/*.sql; do
+            # Le premier morceau n'est fait que de commentaires.
+            if ! grep -qvE '^[[:space:]]*(--.*)?$' "$f"; then continue; fi
+            titre=$(head -1 "$f" | sed 's/^-- @@ //')
+            jq -Rs '{query: .}' "$f" > requete.json
+            for essai in 1 2 3; do
+              debut=$(date +%s%N)
+              code=$(curl -sS -o reponse.json -w '%{http_code}' -X POST \
+                "https://api.supabase.com/v1/projects/$SUPABASE_PROJECT_REF/database/query" \
+                -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" -H 'Content-Type: application/json' \
+                --data @requete.json) || code=000
+              echo "$titre : réponse $code en $(( ($(date +%s%N) - debut) / 1000000 )) ms (essai $essai)"
+              if [ "$code" -lt 300 ] && [ "$code" != 000 ]; then break; fi
+              head -c 600 reponse.json; echo
+              if [ "$essai" = 3 ]; then exit 1; fi
+              sleep 15
+            done
+          done
+
+      - name: Vérifier que les comptes égalent les lignes
+        run: |
+          # Chaque fonction contre le comptage direct des lignes, dans le même
+          # instantané : zéro écart attendu partout. Une seule lecture complète
+          # de chaque table, comme le faisaient les anciennes fonctions à
+          # chaque appel.
+          q="with
+            parties as (
+              select (select count(*) from (
+                (select quiz_slug, total from public.get_quiz_starts_counts()
+                 except all select quiz_slug, count(*) from public.quiz_starts group by 1)
+                union all
+                (select quiz_slug, count(*) from public.quiz_starts group by 1
+                 except all select quiz_slug, total from public.get_quiz_starts_counts())) x) as lances,
+                     (select count(*) from (
+                (select quiz_slug, total from public.get_quiz_counts()
+                 except all select quiz_slug, count(*) from public.quiz_completions group by 1)
+                union all
+                (select quiz_slug, count(*) from public.quiz_completions group by 1
+                 except all select quiz_slug, total from public.get_quiz_counts())) x) as finis,
+                     abs(public.get_quiz_total() - (select count(*) from public.quiz_completions)) as total_finis,
+                     abs(public.get_quiz_starts_total() - (select count(*) from public.quiz_starts)) as total_lances
+            ),
+            votes as (
+              select (select count(*) from (
+                (select * from public.get_oui_non_counts()
+                 except all select question_id, count(*) filter (where choix = 'oui'), count(*) filter (where choix = 'non') from public.oui_non_votes group by 1)
+                union all
+                (select question_id, count(*) filter (where choix = 'oui'), count(*) filter (where choix = 'non') from public.oui_non_votes group by 1
+                 except all select * from public.get_oui_non_counts())) x) as oui_non,
+                     (select count(*) from (
+                (select * from public.get_pour_contre_counts()
+                 except all select question_id, count(*) filter (where choix = 'pour'), count(*) filter (where choix = 'contre') from public.pour_contre_votes group by 1)
+                union all
+                (select question_id, count(*) filter (where choix = 'pour'), count(*) filter (where choix = 'contre') from public.pour_contre_votes group by 1
+                 except all select * from public.get_pour_contre_counts())) x) as pour_contre,
+                     (select count(*) from (
+                (select * from public.get_dilemme_counts()
+                 except all select dilemme_id, count(*) filter (where choix = 'ok'), count(*) filter (where choix = 'pasok') from public.dilemme_votes group by 1)
+                union all
+                (select dilemme_id, count(*) filter (where choix = 'ok'), count(*) filter (where choix = 'pasok') from public.dilemme_votes group by 1
+                 except all select * from public.get_dilemme_counts())) x) as dilemmes,
+                     abs(public.get_pour_contre_total() - (select count(*) from public.pour_contre_votes)) as total_pour_contre,
+                     abs(public.get_dilemme_total() - (select count(*) from public.dilemme_votes)) as total_dilemmes
+            )
+            select row_to_json(t) as ecarts from (select * from parties, votes) t"
+          jq -n --arg q "$q" '{query: $q}' > requete.json
+          curl -sS -X POST "https://api.supabase.com/v1/projects/$SUPABASE_PROJECT_REF/database/query" \
+            -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" -H 'Content-Type: application/json' \
+            --data @requete.json > reponse.json
+          echo "Écarts entre les fonctions et les lignes (zéro attendu) :"
+          jq -c '.[0].ecarts' reponse.json
+          jq -e '.[0].ecarts | to_entries | all(.value == 0)' reponse.json > /dev/null
+
+      - name: Vérifier les déclencheurs, les droits et un ajout de la clé publique
+        run: |
+          q="select json_build_object(
+               'declencheurs', (select count(*) from pg_trigger t join pg_class c on c.oid = t.tgrelid
+                                 where not t.tgisinternal and t.tgname in ('compteurs_ajout', 'compteurs_retrait', 'compteurs_changement', 'compteurs_vidage')
+                                   and c.relname in ('quiz_starts', 'quiz_completions', 'oui_non_votes', 'pour_contre_votes', 'dilemme_votes')),
+               'anon_lit_les_comptes', has_table_privilege('anon', 'public.compteurs_parties', 'select') or has_table_privilege('anon', 'public.compteurs_votes', 'select'),
+               'anon_lance_get_quiz_counts', has_function_privilege('anon', 'public.get_quiz_counts()', 'execute'),
+               'anon_lance_get_oui_non_counts', has_function_privilege('anon', 'public.get_oui_non_counts()', 'execute'),
+               'anon_lance_get_quiz_starts_total', has_function_privilege('anon', 'public.get_quiz_starts_total()', 'execute'),
+               'fonctions_sur_les_comptes', (select count(*) from pg_proc p join pg_namespace n on n.oid = p.pronamespace
+                                              where n.nspname = 'public' and p.pronargs = 0
+                                                and p.proname in ('get_quiz_counts', 'get_quiz_total', 'get_quiz_starts_counts', 'get_quiz_starts_total', 'get_oui_non_counts', 'get_pour_contre_counts', 'get_pour_contre_total', 'get_dilemme_counts', 'get_dilemme_total')
+                                                and p.prosrc like '%compteurs_%')
+             ) as etat"
+          jq -n --arg q "$q" '{query: $q}' > requete.json
+          curl -sS -X POST "https://api.supabase.com/v1/projects/$SUPABASE_PROJECT_REF/database/query" \
+            -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" -H 'Content-Type: application/json' \
+            --data @requete.json > reponse.json
+          jq -c '.[0].etat' reponse.json
+          jq -e '.[0].etat | .declencheurs == 20 and .anon_lit_les_comptes == false and .anon_lance_get_quiz_counts == true and .anon_lance_get_oui_non_counts == true and .anon_lance_get_quiz_starts_total == false and .fonctions_sur_les_comptes == 9' reponse.json > /dev/null
+
+          # Un lancement et un vote ajoutés avec le rôle de la clé publique
+          # (quand le rôle de l'API peut le prendre), puis tout est annulé par
+          # l'exception qui rend le résultat : rien ne reste en base.
+          q="do \$\$
+          declare
+            avant_l bigint; apres_l bigint; avant_v bigint; apres_v bigint; role_pris boolean := false;
+          begin
+            select coalesce((select lances from public.compteurs_parties where quiz_slug = 'essai-compteurs'), 0) into avant_l;
+            select coalesce((select sum(n) from public.compteurs_votes where jeu = 'dilemme' and question_id = 1), 0) into avant_v;
+            begin
+              set local role anon;
+              role_pris := true;
+            exception when insufficient_privilege then
+              role_pris := false;
+            end;
+            insert into public.quiz_starts (quiz_slug, lang) values ('essai-compteurs', 'fr');
+            insert into public.dilemme_votes (dilemme_id, choix, votant) values (1, 'ok', 'essai-compteurs-' || md5(random()::text));
+            reset role;
+            select coalesce((select lances from public.compteurs_parties where quiz_slug = 'essai-compteurs'), 0) into apres_l;
+            select coalesce((select sum(n) from public.compteurs_votes where jeu = 'dilemme' and question_id = 1), 0) into apres_v;
+            raise exception 'essai-compteurs:%', json_build_object('role_anon', role_pris, 'lancement', apres_l - avant_l, 'vote', apres_v - avant_v);
+          end
+          \$\$"
+          jq -n --arg q "$q" '{query: $q}' > requete.json
+          code=$(curl -sS -o reponse.json -w '%{http_code}' -X POST "https://api.supabase.com/v1/projects/$SUPABASE_PROJECT_REF/database/query" \
+            -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" -H 'Content-Type: application/json' \
+            --data @requete.json)
+          resultat=$(grep -o 'essai-compteurs:{[^}]*}' reponse.json | head -1 | sed 's/^essai-compteurs://; s/\\"/"/g')
+          echo "Ajout d'essai (annulé) : réponse $code, $resultat"
+          echo "$resultat" | jq -e '.lancement == 1 and .vote == 1' > /dev/null
+
+      - name: Vérifier par l'API publique, avec la clé publique
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_ANON_KEY" ]; then echo "Secrets SUPABASE_URL ou SUPABASE_ANON_KEY absents"; exit 1; fi
+          for f in get_quiz_starts_counts get_quiz_counts get_quiz_total get_oui_non_counts get_pour_contre_counts get_pour_contre_total get_dilemme_counts get_dilemme_total; do
+            code=$(curl -sS -o reponse.json -w '%{http_code} %{time_total}' -X POST "$SUPABASE_URL/rest/v1/rpc/$f" \
+              -H "apikey: $SUPABASE_ANON_KEY" -H "Authorization: Bearer $SUPABASE_ANON_KEY" -H 'Content-Type: application/json' -d '{}') || code="000 0"
+            lignes=$(jq 'if type == "array" then length else 1 end' reponse.json 2>/dev/null || echo '?')
+            echo "$f : réponse ${code% *} en ${code#* } s, $lignes ligne(s)"
+            [ "${code% *}" = 200 ] || exit 1
+          done

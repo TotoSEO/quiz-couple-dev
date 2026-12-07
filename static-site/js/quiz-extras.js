@@ -55,27 +55,17 @@
   // script posait sous le dernier paragraphe du bloc du fil d'Ariane, après
   // deux appels à la base par page vue, en poussant le texte quand la
   // réponse arrivait. Le bandeau est maintenant écrit dans la page à la
-  // construction, chiffres compris (preuve-sociale.ejs, generate.js) : il ne
-  // reste ici que ce que la base n'a pas donné à la construction
-  // (data-a-lire), lu comme avant.
+  // construction, chiffres compris (preuve-sociale.ejs, generate.js).
   //
-  // Les dilemmes ne comptent pas des parties mais des votes : une partie
-  // peut en valoir trois comme cent, et c'est le total des votes qui a un
-  // sens sur cette page. Ils ont donc leur propre compteur.
-  // Idem pour le pour ou contre : une partie peut valoir trois votes comme
-  // soixante, et il faut aller jusqu'au bilan pour qu'elle soit comptée.
-  // Le oui-non n'a pas de fonction de total dédiée : on somme les deux camps
-  // de toutes les situations, la même réponse que le moteur charge déjà.
-  var COMPTEURS_DE_VOTES = {
-    jeuDilemmes: { rpc: 'get_dilemme_total' },
-    pourContre:  { rpc: 'get_pour_contre_total' },
-    jeuOuiNon:   { rpc: 'get_oui_non_counts', somme: true }
-  };
-  // Le bandeau dont le nombre de parties est lu ici plutôt qu'à la
-  // construction : la fin d'une partie le relit (watch), pour qu'un test qui
-  // vient d'ouvrir affiche sa première partie sans rechargement.
-  var bandeauVivant = null;
-
+  // Le nombre de parties n'est plus jamais demandé à la base par la page
+  // (7 décembre 2026). Quand la construction n'avait pas pu le lire, chaque
+  // page vue appelait get_quiz_starts_counts et get_quiz_counts, qui relisent
+  // toutes les parties depuis août : le 6 décembre, trois constructions sur
+  // une base déjà à bout de mémoire ont échoué, et les pages publiées ont fait
+  // 11 000 lectures complètes de chaque table en 24 heures, ce qui ralentissait
+  // encore la base. Sans chiffre à la construction, le bloc reste caché
+  // jusqu'à la suivante. Seuls la note et le nombre d'avis, lus par un index
+  // sur une petite table, sont encore redemandés (data-a-lire).
   function noteTexte(avg) {
     var n = Math.round((parseFloat(avg) || 0) * 10) / 10;
     return n.toFixed(1).replace('.', lang.indexOf('en') === 0 ? '.' : ',');
@@ -85,15 +75,6 @@
     var a = bandeau.querySelector('.preuve-parties');
     var b = bandeau.querySelector('.preuve-note');
     if (sep) sep.hidden = !(a && !a.hidden && b && !b.hidden);
-  }
-  function poseParties(bandeau, n) {
-    var bloc = bandeau.querySelector('.preuve-parties');
-    if (!bloc || !(n > 0)) return;
-    bloc.querySelector('.preuve-chiffre').textContent = fmt(n);
-    bloc.querySelector('.preuve-legende').textContent = n === 1 ? (bandeau.dataset.sing || '') : (bandeau.dataset.plur || '');
-    bloc.hidden = false;
-    bandeau.hidden = false;
-    majSeparateur(bandeau);
   }
   // La note et le nombre d'avis, quand la construction n'a pas pu lire les
   // avis (le bloc du bas les redemande alors à la base, comme avant).
@@ -110,48 +91,6 @@
     lien.hidden = false;
     bandeau.hidden = false;
     majSeparateur(bandeau);
-  }
-
-  // Les lancements ne sont mesures que depuis le 21 aout 2026 : tant qu'une
-  // page a plus de parties terminees que de lancements dans l'historique, on
-  // garde le plus grand des deux, pour que le nombre affiche ne baisse
-  // jamais (meme regle que generate.js).
-  function litCompteur(slug, bandeau) {
-    var cv = COMPTEURS_DE_VOTES[slug];
-    if (cv) {
-      fetch(URL + '/rest/v1/rpc/' + cv.rpc, { method: 'POST', headers: HJ, body: '{}' })
-        .then(function (r) { return r.json(); })
-        .then(function (n) {
-          if (cv.somme) {
-            var total = 0;
-            if (Array.isArray(n)) n.forEach(function (l) { total += (+l.oui || 0) + (+l.non || 0); });
-            n = total;
-          }
-          poseParties(bandeau, +n || 0);
-        })
-        .catch(function () {});
-      return;
-    }
-    function compte(fn) {
-      return fetch(URL + '/rest/v1/rpc/' + fn, { method: 'POST', headers: HJ, body: '{}' })
-        .then(function (r) { return r.json(); })
-        .then(function (rows) {
-          if (!Array.isArray(rows)) return 0;
-          var row = rows.filter(function (x) { return x.quiz_slug === slug; })[0];
-          return row ? (+row.total || 0) : 0;
-        })
-        .catch(function () { return 0; });
-    }
-    Promise.all([compte('get_quiz_starts_counts'), compte('get_quiz_counts')])
-      .then(function (r) { poseParties(bandeau, Math.max(r[0], r[1])); })
-      .catch(function () {});
-  }
-
-  function bandeauDuHaut(slug) {
-    var bandeau = document.getElementById('preuve');
-    if (!bandeau || !bandeau.querySelector('.preuve-parties[data-a-lire]')) return;
-    bandeauVivant = bandeau;
-    litCompteur(slug, bandeau);
   }
 
   // ── Envoi d'un evenement de partie ──────────────────────────────────
@@ -216,10 +155,6 @@
       if (sessionStorage.getItem(key) || !fini()) return;
       try { sessionStorage.setItem(key, '1'); } catch (e) {}
       envoiePartie('quiz_completions', { quiz_slug: slug, lang: lang });
-      // La ligne vient de partir : quand le nombre de parties est lu ici
-      // (pas a la construction), on le relit pour que le bandeau se mette a
-      // jour sans rechargement. Le delai laisse la base la valider.
-      if (bandeauVivant) setTimeout(function () { litCompteur(slug, bandeauVivant); }, 1200);
     }
     check();
     new MutationObserver(check).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'style', 'hidden', 'data-quiz-done'] });
@@ -690,7 +625,6 @@
     var slug = pq ? pq.dataset.quizSlug : null;
     if (!slug) return;
     var genre = pq.dataset.quizKind || 'test';
-    bandeauDuHaut(slug);
     watch(slug, genre);
     watchStart(slug);
     watchSalon(slug);

@@ -5,6 +5,7 @@ Allow: /
 Disallow: /admin/
 Disallow: /confirmation-ebook/
 Disallow: /js/admin.js
+Disallow: /donnees/
 Disallow: /*?part
 
 # AI Crawlers - allowed to index content

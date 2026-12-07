@@ -756,7 +756,7 @@ async function fetchCompteursParties() {
     partiesParPage = par;
     console.log(`[compteurs] parties lues pour ${Object.keys(par).length} pages`);
   } catch (e) {
-    console.warn(`[compteurs] parties illisibles (${e.message}) : les pages les demanderont elles-mêmes`);
+    console.warn(`[compteurs] parties illisibles (${e.message}) : reprises du site publié s'il les a`);
   }
   for (const [cle, cv] of Object.entries(COMPTEURS_DE_VOTES)) {
     try {
@@ -785,7 +785,7 @@ async function fetchLecturesArticles() {
   try {
     lues[chemins[0]] = Number(await appelRpc('get_article_lectures', { p_path: chemins[0] })) || 0;
   } catch (e) {
-    console.warn(`[lectures] illisibles (${e.message}) : les articles les demanderont eux-mêmes`);
+    console.warn(`[lectures] illisibles (${e.message}) : reprises du site publié s'il les a, sinon les articles les demanderont eux-mêmes`);
     return;
   }
   let suivant = 1;
@@ -802,6 +802,111 @@ async function fetchLecturesArticles() {
   const valeurs = Object.values(lues).sort((a, b) => a - b);
   const dessus = valeurs.filter((n) => n >= SEUIL_LECTURES).length;
   console.log(`[lectures] ${valeurs.length} articles lus (${echecs} sans réponse), médiane ${valeurs[Math.floor(valeurs.length / 2)]}, maximum ${valeurs[valeurs.length - 1]}, ${dessus} à ${SEUIL_LECTURES} lectures ou plus`);
+}
+
+// ── Les compteurs de la construction précédente (7 décembre 2026) ───────
+// La base ne répond pas toujours aux fonctions de comptage : du 4 au
+// 7 décembre 2026, 9 constructions sur 51 n'ont pas pu lire le nombre de
+// parties (HTTP 500, la base dépassait son délai), et jusqu'à la construction
+// suivante chaque page vue redemandait elle-même les deux listes de toutes
+// les parties. Chaque construction écrit donc ce qu'elle a lu dans
+// /donnees/compteurs.json, et celle qui n'a pas pu lire une partie la reprend
+// du site publié : des nombres de quelques heures, plutôt qu'un bloc caché.
+// Ces nombres sont déjà publics (les pages les affichent, les fonctions de
+// comptage répondent à la clé publique). `lu` garde, partie par partie, le
+// moment où la base les a donnés.
+// QC_COMPTEURS_URL le remplace pour un essai (un serveur local qui sert un
+// faux fichier).
+const COMPTEURS_PUBLIES = process.env.QC_COMPTEURS_URL || `${BASE_URL}/donnees/compteurs.json`;
+const compteursLusLe = { parties: null, lectures: null, quizTotal: null, votes: {} };
+
+function nombrePositif(v) {
+  const n = Number(v);
+  return Number.isFinite(n) && n >= 0 ? Math.floor(n) : null;
+}
+
+async function reprendCompteursPublies() {
+  const maintenant = new Date().toISOString();
+  if (partiesParPage) compteursLusLe.parties = maintenant;
+  if (lecturesParArticle) compteursLusLe.lectures = maintenant;
+  if (accueilCuit.quizTotal !== null) compteursLusLe.quizTotal = maintenant;
+  for (const cle of Object.keys(COMPTEURS_DE_VOTES)) if (cle in votesParPage) compteursLusLe.votes[cle] = maintenant;
+  const chemins = [];
+  for (const a of BLOG_ARTICLES) {
+    for (const l of LANGUAGES) {
+      if (a.slugs && a.slugs[l] && articleDansLaLangue(a, l)) chemins.push(getArticlePath(a.slugs[l], l));
+    }
+  }
+  const lecturesManquantes = !lecturesParArticle || chemins.some((p) => !(p in lecturesParArticle));
+  const votesManquants = Object.keys(COMPTEURS_DE_VOTES).filter((cle) => !(cle in votesParPage));
+  if (partiesParPage && !lecturesManquantes && accueilCuit.quizTotal !== null && !votesManquants.length) return;
+  let d;
+  try {
+    const res = await fetch(COMPTEURS_PUBLIES, { signal: AbortSignal.timeout(15000) });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    d = await res.json();
+    if (!d || d.version !== 1 || typeof d.lu !== 'object' || !d.lu) throw new Error('fichier inattendu');
+  } catch (e) {
+    console.warn(`[compteurs] le site publié n'a rien donné à reprendre (${e.message})`);
+    return;
+  }
+  if (!partiesParPage && d.parties && typeof d.parties === 'object') {
+    const par = {};
+    for (const [slug, p] of Object.entries(d.parties)) {
+      if (!/^[a-zA-Z0-9_-]{1,80}$/.test(slug) || !p || typeof p !== 'object') continue;
+      par[slug] = { lances: nombrePositif(p.lances) || 0, finis: nombrePositif(p.finis) || 0 };
+    }
+    if (Object.keys(par).length) {
+      partiesParPage = par;
+      compteursLusLe.parties = typeof d.lu.parties === 'string' ? d.lu.parties : null;
+      console.log(`[compteurs] parties reprises du site publié pour ${Object.keys(par).length} pages (lues le ${compteursLusLe.parties})`);
+    }
+  }
+  for (const cle of votesManquants) {
+    const n = d.votes ? nombrePositif(d.votes[cle]) : null;
+    if (n === null) continue;
+    votesParPage[cle] = n;
+    compteursLusLe.votes[cle] = d.lu.votes && typeof d.lu.votes[cle] === 'string' ? d.lu.votes[cle] : null;
+    console.log(`[compteurs] votes de ${cle} repris du site publié (lus le ${compteursLusLe.votes[cle]})`);
+  }
+  if (accueilCuit.quizTotal === null) {
+    const n = nombrePositif(d.quizTotal);
+    if (n !== null) {
+      accueilCuit.quizTotal = n;
+      compteursLusLe.quizTotal = typeof d.lu.quizTotal === 'string' ? d.lu.quizTotal : null;
+      console.log(`[accueil] total des parties repris du site publié : ${n} (lu le ${compteursLusLe.quizTotal})`);
+    }
+  }
+  if (lecturesManquantes && d.lectures && typeof d.lectures === 'object') {
+    const lues = lecturesParArticle || {};
+    let reprises = 0;
+    for (const p of chemins) {
+      if (p in lues) continue;
+      const n = nombrePositif(d.lectures[p]);
+      if (n === null) continue;
+      lues[p] = n;
+      reprises++;
+    }
+    if (reprises) {
+      if (!lecturesParArticle) compteursLusLe.lectures = typeof d.lu.lectures === 'string' ? d.lu.lectures : null;
+      lecturesParArticle = lues;
+      console.log(`[lectures] ${reprises} articles repris du site publié`);
+    }
+  }
+}
+
+// Ce que cette construction a lu, pour la suivante (voir plus haut).
+function ecritCompteurs() {
+  const d = {
+    version: 1,
+    lu: compteursLusLe,
+    parties: partiesParPage,
+    votes: votesParPage,
+    lectures: lecturesParArticle,
+    quizTotal: accueilCuit.quizTotal,
+  };
+  ensureDir(path.join(DIST_DIR, 'donnees'));
+  fs.writeFileSync(path.join(DIST_DIR, 'donnees', 'compteurs.json'), JSON.stringify(d));
 }
 
 // Sous ce nombre de lectures, un article n'affiche pas son compteur :
@@ -1359,7 +1464,7 @@ async function fetchAccueilCuit() {
     if (Number.isFinite(Number(n))) accueilCuit.quizTotal = Number(n);
     console.log(`[accueil] total des parties cuit : ${accueilCuit.quizTotal}`);
   } catch (e) {
-    console.warn(`[accueil] get_quiz_total indisponible (${e.message}) : la page le demandera`);
+    console.warn(`[accueil] get_quiz_total indisponible (${e.message}) : repris du site publié s'il l'a, sinon la page le demandera`);
   }
   try {
     const posts = await appelRpc('get_instagram_recents', { p_limit: 3 });
@@ -3452,6 +3557,7 @@ async function main() {
   await fetchCompteursParties();
   await fetchLecturesArticles();
   await fetchAccueilCuit();
+  await reprendCompteursPublies();
   await fetchPersonnesBilan();
   await fetchPreuvesAchats();
 
@@ -3463,6 +3569,7 @@ async function main() {
 
   // Copy static assets, CSS, JS, translation data
   copyStaticAssets();
+  ecritCompteurs();
   copyCss();
   await copyJs();
   copyTranslationData();

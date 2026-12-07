@@ -157,9 +157,13 @@ page. Il est posé par `pointDuBandeau` (generate.js) sous le dernier
 paragraphe du bloc du fil d'Ariane, la place de l'ancienne bulle, sur toutes
 les pages jouables qui ont un fil d'Ariane (le test de pureté n'en a pas) ;
 comme il est dans le premier écran, ses règles sont gardées dans la feuille
-critique de toutes les pages jouables (`GARDER_JOUABLES`, critique.mjs). Sans
-chiffres au build, quiz-extras.js (`data-a-lire`) et blog-lectures.js
-(`data-cuit` absent) les redemandent comme avant. Le compteur de lectures
+critique de toutes les pages jouables (`GARDER_JOUABLES`, critique.mjs). Une
+construction qui n'a pas pu lire un compteur le reprend de la précédente
+(`/donnees/compteurs.json`, voir « Le budget d'IO disque et les compteurs
+tenus par la base ») ; la page ne demande plus jamais le nombre de parties
+(le bloc reste caché sans chiffre), seuls la note et le nombre d'avis
+(quiz-extras.js, `data-a-lire`) et les lectures d'un article (blog-lectures.js,
+`data-cuit` absent, une lecture par un index) le sont encore. Le compteur de lectures
 d'un article (« Cet article a été lu N fois » dans la ligne de signature,
 « Lu N fois » sur les cartes) ne s'affiche qu'à partir de 10 lectures
 (`SEUIL_LECTURES`, une seule constante) : à 50, jusqu'au 12 octobre 2026, il
@@ -879,6 +883,95 @@ qui tenait, ce qui a cédé, ce qui reste). Ce qui a changé ce soir-là :
   e-mail « de » noreply@quiz-couple.com), et les limites Realtime dans le
   tableau de bord Supabase (deux cents connexions sur le plan gratuit, que la
   clé publique peut toutes prendre).
+
+### Le budget d'IO disque et les compteurs tenus par la base (7 décembre 2026)
+
+Supabase a écrit à Thomas : « Your project is depleting its Disk IO Budget »
+(page Infrastructure : Disk IO balance à 7 %, CPU 61 %, mémoire 68 %). Le
+diagnostic vient du workflow « Supabase · inventaire » (`supabase-inventaire.yml`,
+étape « Le disque, qui lit et qui écrit », `supabase/outils/disque.mjs` :
+réglages, pg_stat_io, pg_stat_statements au texte masqué, tables, index et
+déclencheurs, définition des fonctions de comptage, puis deux relevés des
+métriques de la machine à `disque_secondes` d'écart, 300 par défaut, 0 pour
+n'en faire qu'un ; les métriques se lisent sur
+`/customer/v1/privileged/metrics` avec la clé de service, masquée au journal).
+
+- **Le projet tourne sur une instance Nano** (408 Mo de mémoire) qui vit dans
+  sa mémoire d'échange : 545 Mo d'échange utilisés, 168 pages relues de
+  l'échange par seconde, 208 défauts de page majeurs par seconde, et le disque
+  système lit 2,7 à 5 Mo/s, la limite de base d'une Nano (5 Mo/s et 250 IOPS,
+  11 Mo/s et 500 IOPS pour une Micro). Postgres lui-même ne lit presque rien
+  du disque (99,97 % des pages trouvées en mémoire), mais ses tampons
+  partagés sont en grande partie dans l'échange.
+- **Les fonctions de comptage relisaient toutes leurs lignes à chaque appel** :
+  get_quiz_starts_counts parcourait les 640 000 lancements (environ 12 800
+  pages de 8 Ko par appel), get_quiz_counts et get_quiz_total les 310 000
+  parties finies, les trois fonctions de votes tous les votes (300 ms). Elles
+  étaient les requêtes les plus coûteuses de la base, et sur une base à bout
+  de mémoire elles dépassaient le délai de 3 secondes de la clé publique :
+  9 constructions du site sur 51, du 4 au 7 décembre 2026, n'ont pas eu le
+  nombre de parties (HTTP 500), et jusqu'à la construction suivante chaque
+  page vue appelait elle-même les deux fonctions (11 259 et 11 237 appels en
+  24 heures, quand l'API a répondu 500 à 2 206 demandes), ce qui chargeait
+  encore la base.
+
+Trois corrections ce jour-là :
+
+1. **La page ne demande plus jamais le nombre de parties** (quiz-extras.js ;
+   `pcFillCounter`, jamais appelée, est retirée de quiz-engine-core.js). Sans
+   chiffre à la construction, le bloc des parties reste caché.
+2. **La construction reprend les compteurs de la précédente** : chaque
+   construction écrit ce qu'elle a lu dans `/donnees/compteurs.json`
+   (`ecritCompteurs` de generate.js : parties, votes, lectures, total de
+   l'accueil, et dans `lu` le moment où la base a donné chaque partie), et
+   celle qui n'a pas pu en lire une la reprend du site publié
+   (`reprendCompteursPublies`, valeurs contrôlées une à une ;
+   `QC_COMPTEURS_URL=<adresse>` la remplace pour un essai). Ces nombres sont
+   déjà publics (les pages les affichent, les fonctions répondent à la clé
+   publique) ; robots.txt écarte `/donnees/`.
+3. **La base tient les comptes elle-même** (`20261207120000_compteurs_tenus.sql`,
+   appliquée par `compteurs-base.yml`, « Base · compteurs tenus à jour ») :
+   `compteurs_parties` (quiz_slug, lances, finis) et `compteurs_votes` (jeu,
+   question_id, choix, n), fermées à la clé publique, tenues par des
+   déclencheurs par instruction avec les lignes de l'instruction
+   (`compteurs_ajout`, `compteurs_retrait`, `compteurs_changement`,
+   `compteurs_vidage` sur quiz_starts, quiz_completions et les trois tables de
+   votes ; fonctions `compteurs_parties_maj` et `compteurs_votes_maj`,
+   SECURITY DEFINER). get_quiz_counts, get_quiz_total, get_quiz_starts_counts,
+   get_quiz_starts_total, get_oui_non_counts, get_pour_contre_counts,
+   get_pour_contre_total, get_dilemme_counts et get_dilemme_total les lisent :
+   mêmes signatures, mêmes nombres, environ une milliseconde. Le fichier
+   s'envoie en morceaux (lignes `-- @@`) ; chaque morceau qui compte une table
+   est un seul bloc DO qui la bloque en écriture (SHARE ROW EXCLUSIVE) le
+   temps de poser ses déclencheurs et de recompter, une centaine de
+   millisecondes, si bien qu'aucune ligne n'est comptée deux fois ni oubliée.
+   Envoyé d'un seul coup pendant que le site écrit, il tombe sur un
+   interblocage et PostgreSQL l'annule en entier (essayé) : on le relance en
+   morceaux. Idempotent, chaque passage recompte tout depuis les lignes. Le
+   workflow compare ensuite chaque fonction au comptage direct (zéro écart
+   attendu), vérifie les vingt déclencheurs et les droits, ajoute un
+   lancement et un vote avec le rôle de la clé publique dans un bloc annulé
+   par sa propre exception, et appelle les fonctions par l'API publique. Une
+   table de parties ou de votes ajoutée plus tard reçoit ses déclencheurs dans
+   une nouvelle migration, et une nouvelle fonction de comptage lit ces tables,
+   jamais les lignes.
+
+Vérification : `scratchpad/compteurs/essai.sh <dépôt>` de la session (le
+PostgreSQL 16 local, `pg_ctlcluster 16 main start` : 300 000 lancements, la
+migration appliquée pendant 14 000 ajouts simultanés, puis ajouts de masse,
+retraits, changements de page, vidage, double vote, ajout annulé, seize
+connexions en même temps, envoi d'un seul coup, partie sans page) et
+`rejoue-workflow.sh <dépôt>` (les étapes du workflow telles qu'elles sont
+écrites, avec une doublure de l'API de Supabase).
+
+**Ce que seul Thomas peut faire** : passer le projet de Nano à Micro dans
+Supabase (Project Settings → Compute and Disk). Dans une organisation
+payante, une Nano est facturée au prix d'une Micro (« In paid organizations,
+Nano Compute are billed at the same price as Micro Compute. It is recommended
+to upgrade your Project from Nano Compute to Micro Compute when it's
+convenient for you », documentation des compute add-ons de Supabase) : le
+changement ne coûte rien de plus, double la mémoire (1 Go) et la limite de
+base du disque, et Supabase annonce moins de deux minutes d'interruption.
 
 ## UI/UX Design Guidelines
 
