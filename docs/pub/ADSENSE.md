@@ -25,6 +25,53 @@ et pourquoi, ce qui est posé dans le code, et ce que Thomas règle dans AdSense
   `bilan-chiffres.yml`), 23 000 par jour. À 2 € pour mille pages, cent pour
   cent d'AdSense ferait environ 45 € par jour en décembre.
 
+## La diffusion limitée du 7 décembre 2026
+
+- **Le message du compte** : « Compte en cours d'évaluation : la diffusion
+  d'annonces sur votre média est temporairement limitée, car votre compte est
+  en cours d'évaluation. » La page « Limites de diffusion d'annonces »
+  (https://support.google.com/adsense/answer/9437976?hl=fr) distingue deux
+  cas : « une limite temporaire pendant que nous examinons votre compte et
+  que nous évaluons la qualité de votre trafic », le nôtre, et une limite
+  « suite à l'identification de problèmes de trafic non valide ». La limite
+  est revue et mise à jour automatiquement, « généralement appliquée pour une
+  période inférieure à 30 jours », parfois plus ; il n'y a pas de recours, et
+  le compte reste accessible.
+- **Ce qui a changé ce jour-là** : la part de 0,3 à 0,7, les six blocs, la
+  vignette à déclencheurs supplémentaires et les annonces latérales. Pages du
+  groupe AdSense (`page_views`, colonne `regie`, sans les écrans de
+  résultat) : 2 441 le 5 décembre au soir, 6 243 le 6, 14 104 le 7. La page
+  d'aide ne nomme pas de déclencheur ; un tel saut, sur un compte de deux
+  jours, est la cause la plus probable.
+- **Ce qui a été vérifié** : aucun essai n'a chargé le vrai AdSense ni la
+  vraie régie (copie locale du site et doublure ; les deux scripts qui ont
+  ouvert le site publié dans un navigateur bloquaient tout ce qui ne venait
+  pas de quiz-couple.com) ; 77 % des visites viennent de Google, aucune
+  n'est achetée.
+- **Corrigé le soir même** :
+  - le bloc au-dessus de la question est retiré du groupe AdSense : la
+    carte du test commençait juste sous lui, et le règlement sur
+    l'emplacement des annonces « recommande vivement » au moins 150 pixels
+    entre une annonce et le cadre d'un jeu
+    (https://support.google.com/adsense/answer/1346295?hl=fr ; la page des
+    jeux, answer 2768340, dit aussi « or removed entirely from game play
+    pages »). Le groupe de la régie garde son bandeau ;
+  - les libellés au-dessus des annonces sont ceux du règlement, mot pour
+    mot, relus dans chaque langue le 7 décembre 2026 : « Publicités » ou
+    « Liens commerciaux » ; Advertisements ou Sponsored Links ; Anuncios ou
+    Enlaces patrocinados ; Werbung ou Anzeigen ; Pubblicità ou Link
+    sponsorizzati ; Advertenties ou Gesponsorde links. Le site écrit le
+    premier de chaque paire (`ETIQUETTES` de `static-site/js/pub.js`).
+- **Ce que fait Thomas pendant l'examen** : ses appareils dans le groupe de
+  la régie (`?qc-regie=regie`, une fois par navigateur, celui d'Instagram
+  compris) ; aucun clic ; pas de pages rechargées pour regarder les
+  annonces (le règlement du programme interdit « les clics ou impressions
+  manuels répétés ») ; rien demandé à des proches.
+- **La part** : si le RPM de page d'AdSense passe sous celui de The
+  Moneytizer (0,44 €) pendant la limite, elle redescend à 0,3 jusqu'à la
+  levée, puis remonte par paliers (0,5, puis 0,7 quelques jours plus tard),
+  pour ne pas refaire un saut.
+
 ## Ce qu'on a lu
 
 Les pages d'aide d'AdSense et les règles de Google, lues à la source le
@@ -35,8 +82,9 @@ Les pages d'aide d'AdSense et les règles de Google, lues à la source le
   requesting a refresh » ; pas de « pre-roll » avant un jeu ; prudence près
   des liens, boutons « Précédent » et « Suivant » et fenêtres de jeu ; 150 px
   « strongly recommended » entre une annonce et un jeu ; étiquette
-  « Advertisements » ou « Sponsored links » seulement (« Publicité » en
-  français) ; pas d'annonce dans une fenêtre qui flotte.
+  « Advertisements » ou « Sponsored Links » seulement (en français
+  « Publicités » ou « Liens commerciaux », au pluriel ; voir plus bas le
+  libellé de chaque langue) ; pas d'annonce dans une fenêtre qui flotte.
 - **Pages de jeu** (https://support.google.com/adsense/answer/2768340) : « at
   least 150 pixels away from the game, or removed entirely from game play
   pages » ; un bouton de jeu ne mène pas à une page dominée par les annonces.
@@ -107,8 +155,11 @@ Les règles de pose dans le texte (`posesDansLeTexte`) : deux annonces au
 plus, posées au chargement mais toujours un écran et demi sous ce qui est à
 l'écran (aucun décalage visible), au moins un écran et demi de texte entre
 deux annonces, jamais à moins de 120 px d'un bouton, jamais devant un titre
-pris dans un encart. Chacune porte « Publicité » et 280 px réservés, la place
+pris dans un encart. Chacune porte « Publicités » et 280 px réservés, la place
 d'un 336 x 280. L'annonce du résultat est une seule fois par page vue.
+
+Le bloc 1, « QC au-dessus de la question », est retiré du groupe AdSense le
+7 décembre 2026 au soir (voir « La diffusion limitée du 7 décembre 2026 »).
 
 Écartés : la pause des jeux sans fin (l'annonce serait dans la zone de jeu,
 à côté de « Continuer à jouer ») et une colonne collante sur ordinateur (les

@@ -409,8 +409,8 @@
   // ── Les emplacements propres à AdSense ──────────────────────────────
   // Posés par ce fichier, dans le groupe AdSense seulement, et seulement
   // quand leur bloc a un numéro (ADSENSE.blocs, config.js) : sans numéro,
-  // rien n'est ajouté à la page. Chacun porte le mot « Publicité » au-dessus
-  // de lui (data-etiquette), comme le bandeau du test, et 280 px réservés
+  // rien n'est ajouté à la page. Chacun porte le mot « Publicités » au-dessus
+  // de lui (data-etiquette, ETIQUETTES), comme le bandeau du test, et 280 px réservés
   // d'avance. Le plan et ses raisons : docs/pub/ADSENSE.md.
   var HAUT_ANNONCE = 280;
 
@@ -922,7 +922,14 @@
   // Moneytizer, tag transmis le 15 octobre 2026 ; vide, rien n'est pose.
   var FORMAT_BANDEAU = '1';
   var SITE_REGIE = '142829';
-  var ETIQUETTES = { fr: 'Publicité', en: 'Advertisement', es: 'Publicidad', de: 'Anzeige', it: 'Pubblicità', nl: 'Advertentie' };
+  // Les seuls mots que le règlement d'AdSense permet au-dessus d'une annonce
+  // de Google, recopiés de sa page dans chaque langue (« Placing ads under a
+  // misleading header », support.google.com/adsense/answer/1346295, relue le
+  // 7 décembre 2026) : « Publicités » ou « Liens commerciaux », Advertisements
+  // ou Sponsored Links, Anuncios ou Enlaces patrocinados, Werbung ou Anzeigen,
+  // Pubblicità ou Link sponsorizzati, Advertenties ou Gesponsorde links. Le
+  // singulier (Publicité, Advertisement, Anzeige, Advertentie) n'y est pas.
+  var ETIQUETTES = { fr: 'Publicités', en: 'Advertisements', es: 'Anuncios', de: 'Werbung', it: 'Pubblicità', nl: 'Advertenties' };
 
   // Le geste qui lance la partie. Ecoute des l'execution du script, avant
   // l'evenement load : sur une connexion lente, on peut commencer un test
