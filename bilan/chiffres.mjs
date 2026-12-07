@@ -24,6 +24,20 @@ export function sansAdresse(tableau) {
   return tableau;
 }
 
+// Le journal d'un workflow est public, comme le dépôt : aucun montant n'y
+// sort (7 décembre 2026 ; jusque-là, le revenu de l'évaluation jour par jour
+// et le montant de chaque vente s'y lisaient). Les ventes se comptent, les
+// montants se lisent dans l'admin. Toute clé qui dit un revenu ou un montant
+// est retirée, à tous les niveaux.
+const CLE_MONTANT = /(^|_)(revenu|revenus|montant|montants|encaisse|ca)(_|$)/;
+export function sansMontant(valeur) {
+  if (Array.isArray(valeur)) return valeur.map(sansMontant);
+  if (!valeur || typeof valeur !== 'object') return valeur;
+  const o = {};
+  for (const [k, v] of Object.entries(valeur)) if (!CLE_MONTANT.test(k)) o[k] = sansMontant(v);
+  return o;
+}
+
 // Les idées des célibataires sont du texte libre : une adresse e-mail que
 // quelqu'un y aurait tapée ne sort pas au journal.
 export function ideesSansAdresse(celib) {
@@ -120,7 +134,7 @@ export function completesDansLOrdre(lignes) {
     .sort((x, y) => (x.fin < y.fin ? -1 : x.fin > y.fin ? 1 : 0))
     .map(({ l, fin }) => `${heureParis(fin)} · ${l.lang} · ${l.mode} · source ${l.src || 'direct'}`
       + (l.renonciation_le ? ` · paiement ouvert ${heureParis(l.renonciation_le)}` : '')
-      + (l.paye_le ? ` · payée ${heureParis(l.paye_le)}${l.paiement_montant ? ` (${(l.paiement_montant / 100).toFixed(2)} €)` : ''}` : ''));
+      + (l.paye_le ? ` · payée ${heureParis(l.paye_le)}` : ''));
 }
 
 // Les dernières heures, par tranche de trois heures de la création (heure de
@@ -349,7 +363,7 @@ async function analyse(base, jours) {
 if (import.meta.url === `file://${process.argv[1]}`) {
   const jours = Math.min(400, Math.max(1, parseInt(process.argv[2] || process.env.JOURS || '30', 10) || 30));
   const base = await connexion();
-  const bilan = sansAdresse(await base.rpc('get_bilan_tableau', { p_jours: jours }));
+  const bilan = sansMontant(sansAdresse(await base.rpc('get_bilan_tableau', { p_jours: jours })));
   const { serie, ...reste } = bilan || {};
   console.log(`Évaluation, ${jours} derniers jours (get_bilan_tableau), jour par jour :`);
   for (const l of serieCompacte(serie)) console.log('  ' + l);
@@ -368,7 +382,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   // célibataires page par page et les sources (l'encart ou la page qui a
   // mené au point). Que des comptes.
   try {
-    const point = await base.rpc('get_bilan_point', { p_jours: jours });
+    const point = sansMontant(await base.rpc('get_bilan_point', { p_jours: jours }));
     const { serie: seriePoint, ...restePoint } = point || {};
     console.log(`\nLe point sur ma relation, ${jours} derniers jours (get_bilan_point), jour par jour :`);
     for (const l of serieCompacte(seriePoint)) console.log('  ' + l);

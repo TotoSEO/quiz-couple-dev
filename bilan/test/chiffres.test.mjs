@@ -1,7 +1,7 @@
 // cd bilan && npm test
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { sansAdresse, ideesSansAdresse, serieCompacte } from '../chiffres.mjs';
+import { sansAdresse, sansMontant, ideesSansAdresse, serieCompacte } from '../chiffres.mjs';
 
 test('aucune adresse des payés en attente ne sort au journal', () => {
   const t = sansAdresse({ attente: [{ id: 'abcd1234', email: 'quelqu.un@exemple.fr', lang: 'fr', etape_b: 'invitation' }], total_payes: 3 });
@@ -14,6 +14,20 @@ test('une journée par ligne, sans ses compteurs à zéro', () => {
   assert.deepEqual(serieCompacte([{ jour: '2026-10-24', vues: 120, ctas: 0, payes: 1, revenu: 792 }, { jour: '2026-10-25', vues: 0 }]),
     ['{"jour":"2026-10-24","vues":120,"payes":1,"revenu":792}', '{"jour":"2026-10-25"}']);
   assert.deepEqual(serieCompacte(undefined), []);
+});
+
+test('aucun montant ne sort au journal, les ventes se comptent toujours', () => {
+  const t = sansMontant({
+    serie: [{ jour: '2026-12-01', vues: 120, payes: 2, revenu: 1580, rembourse_montant: 0 }],
+    total_payes: 30, total_revenu: 21000, sources: [{ src: 'menu', payes: 1, revenu: 790 }],
+    modes: { duo: { payes: 2, montant: 1580 } }, cas: 3, carte_vue: 9,
+  });
+  assert.deepEqual(t, {
+    serie: [{ jour: '2026-12-01', vues: 120, payes: 2 }],
+    total_payes: 30, sources: [{ src: 'menu', payes: 1 }], modes: { duo: { payes: 2 } }, cas: 3, carte_vue: 9,
+  });
+  assert.equal(sansMontant(null), null);
+  assert.deepEqual(sansMontant([{ montant_total: 5, n: 1 }]), [{ n: 1 }]);
 });
 
 test('une adresse tapée dans une idée de célibataire ne sort pas au journal', () => {
@@ -65,7 +79,7 @@ test('completesDansLOrdre : les évaluations allées au bout, dans l\'ordre, ave
   ]);
   assert.deepEqual(l, [
     '22/10 11:30 · es · solo · source menu',
-    '24/10 18:55 · en · duo · source accueil · paiement ouvert 24/10 19:10 · payée 24/10 19:19 (7.92 €)',
+    '24/10 18:55 · en · duo · source accueil · paiement ouvert 24/10 19:10 · payée 24/10 19:19',
     '26/10 21:00 · fr · duo · source menu',
   ]);
 });
