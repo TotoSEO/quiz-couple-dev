@@ -42,6 +42,11 @@ name: Trafic · pages par visite
 # celles venues de Google, parties lancées et finies, écrans de résultat,
 # les vues jour par jour, d'où viennent leurs vues (la page vue juste avant)
 # et ce qui suit leur écran de résultat.
+# 7 décembre 2026 (un acheteur de bannières demande les chiffres du site) :
+# l'entrée « audience » (oui, ou des langues séparées par |, ex. it) donne
+# ce qu'on envoie à un annonceur : visites, pages chargées et écrans de
+# résultat, toutes langues puis par langue, les sources, le jour par jour et
+# les 30 pages les plus chargées, toutes langues et dans chaque langue donnée.
 
 on:
   workflow_dispatch:
@@ -70,6 +75,10 @@ on:
         description: 'Facultatif : le premier jour AAAA-MM-JJ de l essai AdSense / The Moneytizer, pour comparer les deux groupes depuis ce jour (rien d autre)'
         required: false
         default: ''
+      audience:
+        description: 'Facultatif : oui, ou des langues séparées par | (ex. it), pour les chiffres à donner à un annonceur : visites et pages, toutes langues puis par langue, sources, jour par jour, et les 30 pages les plus vues (rien d autre)'
+        required: false
+        default: ''
 
 concurrency:
   group: trafic-chiffres
@@ -88,6 +97,7 @@ jobs:
       AUJOURDHUI: ${{ inputs.aujourdhui }}
       CLES: ${{ inputs.cles }}
       REGIE: ${{ inputs.regie }}
+      AUDIENCE: ${{ inputs.audience }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -299,6 +309,86 @@ jobs:
             sql "Par groupe, jour par jour" "$RG select jour, groupe, $MESURES, sum(vues) as vues from v group by 1, 2 order by 1, 2"
             sql "Par groupe et langue d'entrée" "$RG select coalesce(entree_lang, '?') as langue, groupe, $MESURES from v where groupe <> 'sans groupe' group by 1, 2 order by 1, 2"
             sql "Par groupe et type de page d'entrée" "$RG select $(type_de entree entree_cle) as entree_type, groupe, $MESURES from v where groupe <> 'sans groupe' group by 1, 2 order by 1, 2"
+            exit 0
+          fi
+
+          # Les chiffres à donner à un annonceur (7 décembre 2026 : un acheteur
+          # de bannières italien demande « i dati di traffico del sito » ;
+          # Thomas : « les chiffres des 30 derniers jours sur les 15 pages les
+          # plus visitées du site [...] trafic global + italien uniquement »).
+          # Sur les N derniers jours complets, heure de Paris : visites, pages
+          # chargées et écrans de résultat (un résultat s'ouvre sur la page du
+          # test sans la recharger), toutes langues puis par langue de la page
+          # (une visite qui passe par deux langues compte dans les deux) ; les
+          # visites selon leur langue d'entrée, avec leurs pages par visite ;
+          # d'où elles viennent ; jour par jour ; puis les 30 pages les plus
+          # chargées, toutes langues, et dans chaque langue donnée (« oui » :
+          # toutes langues seulement). Rien d'autre n'est lu ensuite.
+          AUD_DEMANDE=$(printf '%s' "${AUDIENCE:-}" | tr -cd 'a-z|')
+          if [ -n "$AUD_DEMANDE" ]; then
+            AUD_LANGUES=$(printf '%s' "$AUD_DEMANDE" | tr '|' '\n' | grep -E '^[a-z]{2}$' | sort -u | tr '\n' ' ' || true)
+            echo "Chiffres pour un annonceur : les $N derniers jours complets, heure de Paris. Langues détaillées : ${AUD_LANGUES:-aucune}"
+            AUD="with borne as (
+                select (date_trunc('day', now() at time zone 'Europe/Paris') - make_interval(days => $N)) at time zone 'Europe/Paris' as b,
+                       date_trunc('day', now() at time zone 'Europe/Paris') at time zone 'Europe/Paris' as e
+              ), pv as (
+                select p.visite_id, p.path, p.route_key, coalesce(p.lang, '?') as lang, p.created_at,
+                       (p.path like '%/resultat/') as res
+                from public.page_views p, borne
+                where p.created_at >= borne.b and p.created_at < borne.e
+              )"
+            SOURCE_ENTREE="case
+                when entree_source is null or entree_source = 'direct' then 'direct'
+                when entree_source = 'interne' then 'interne'
+                when entree_source ~ 'google' then 'google'
+                when entree_source ~ 'bing|duckduckgo|yahoo|ecosia|qwant|yandex|brave' then 'autres moteurs'
+                when entree_source ~ 'chatgpt|openai|perplexity|claude|gemini|copilot' then 'assistants IA'
+                when entree_source ~ 'instagram|facebook|tiktok|pinterest|snapchat|twitter|reddit|whatsapp' or entree_source ~ '(^|\.)t\.co\$' then 'réseaux'
+                else 'autres sites' end"
+            COLS_SOURCE=""
+            COLS_JOUR=""
+            for L in $AUD_LANGUES; do
+              COLS_SOURCE="$COLS_SOURCE, count(*) filter (where langue = '$L') as visites_$L,
+                round(100.0 * count(*) filter (where langue = '$L') / nullif(sum(count(*) filter (where langue = '$L')) over (), 0), 1) as pct_$L"
+              COLS_JOUR="$COLS_JOUR, count(distinct visite_id) filter (where lang = '$L') as visites_$L,
+                count(*) filter (where not res and lang = '$L') as pages_$L"
+            done
+
+            sql "Toutes langues, puis par langue de la page (pages : chargées, sans les écrans de résultat ; vues : avec)" "$AUD select case when grouping(lang) = 1 then '(toutes)' else lang end as langue,
+                count(distinct visite_id) as visites,
+                count(*) filter (where not res) as pages,
+                count(*) filter (where res) as ecrans_resultat,
+                count(*) as vues,
+                round(count(distinct visite_id)::numeric / $N) as visites_par_jour,
+                round((count(*) filter (where not res))::numeric / $N) as pages_par_jour,
+                round(count(*)::numeric / $N) as vues_par_jour
+              from pv group by grouping sets ((), (lang)) order by grouping(lang) desc, 2 desc"
+
+            sql "Les visites, toutes langues" "$BASE select $MESURES, sum(pages) as pages, sum(vues) as vues from v"
+
+            sql "Les visites selon leur langue d'entrée" "$BASE select coalesce(entree_lang, '?') as langue, $MESURES, sum(pages) as pages, sum(vues) as vues from v group by 1 order by 2 desc"
+
+            sql "D'où viennent les visites (la source de leur première page), toutes langues puis par langue d'entrée demandée" "$BASE, s as (
+                select coalesce(entree_lang, '?') as langue, $SOURCE_ENTREE as source from v)
+              select source, count(*) as visites,
+                round(100.0 * count(*) / sum(count(*)) over (), 1) as pct$COLS_SOURCE
+              from s group by 1 order by 2 desc"
+
+            sql "Jour par jour : visites, pages chargées et vues, toutes langues puis par langue demandée" "$AUD select (created_at at time zone 'Europe/Paris')::date as jour,
+                count(distinct visite_id) as visites,
+                count(*) filter (where not res) as pages,
+                count(*) as vues$COLS_JOUR
+              from pv group by 1 order by 1"
+
+            TOP="select regexp_replace(path, 'resultat/\$', '') as page, max(route_key) as cle,
+                count(*) filter (where not res) as pages,
+                count(*) filter (where res) as resultats,
+                count(distinct visite_id) as visites
+              from pv"
+            sql "Les 30 pages les plus chargées, toutes langues (pages : la page chargée ; résultats : ses écrans de résultat ; visites : celles qui l'ont vue)" "$AUD $TOP group by 1 order by 3 desc limit 30"
+            for L in $AUD_LANGUES; do
+              sql "Les 30 pages les plus chargées en $L" "$AUD $TOP where lang = '$L' group by 1 order by 3 desc limit 30"
+            done
             exit 0
           fi
 
