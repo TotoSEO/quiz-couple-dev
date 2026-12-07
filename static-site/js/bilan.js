@@ -3364,7 +3364,8 @@
   // Sans offre à l'écran (4 décembre 2026) : un onglet resté ouvert sur
   // l'écran « prêt », où l'on revient une demi-heure plus tard ou plus, est
   // un retour. La page redemande l'écran au serveur, qui ouvre l'offre si le
-  // rapport est prêt depuis six heures (serveur.mjs, ouvrirOffre), et ne le
+  // rapport est prêt depuis une heure (six jusqu'au 7 décembre 2026 ;
+  // serveur.mjs, ouvrirOffre), et ne le
   // redessine que si l'offre s'est ouverte, ou si le rapport a été payé
   // entre-temps (par l'autre, à deux). Au plus une demande par demi-heure ;
   // jamais sous les doigts de quelqu'un qui écrit.

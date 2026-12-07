@@ -885,7 +885,7 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     if (c.erreur) return c.erreur;
     const { role } = c;
     if (!c.ligne[role + '_consent']) return non(403, 'consentement');
-    // Pas encore payé, prêt depuis six heures : l'offre personnelle s'ouvre.
+    // Pas encore payé, prêt depuis une heure : l'offre personnelle s'ouvre.
     const ligne = await ouvrirOffre(c.ligne);
     const solo = estSolo(ligne);
     const point = estPoint(ligne);
@@ -1442,10 +1442,10 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
   }
 
   // ── L'offre personnelle (30 novembre 2026) ────────────────────────────
-  // coeur.mjs : OFFRE_POURCENT, OFFRE_HEURES, OFFRE_APRES_H, OFFRE_JUSQUA_H.
+  // coeur.mjs : OFFRE_POURCENT, OFFRE_HEURES, OFFRE_MAIL_APRES_H, OFFRE_JUSQUA_H.
 
   // Une offre est due sur cette ligne : le rapport est prêt depuis
-  // OFFRE_APRES_H heures (et pas plus de OFFRE_JUSQUA_H), rien n'est payé,
+  // OFFRE_MAIL_APRES_H heures (et pas plus de OFFRE_JUSQUA_H), rien n'est payé,
   // personne n'a demandé à ne plus rien recevoir, aucune offre n'est partie.
   // La même règle que stockage.aOffrir et bilan_relances_dues(), revérifiée
   // ici ligne par ligne.
@@ -1508,7 +1508,7 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
   async function offrir() {
     if (!stockage.aOffrir || !stockage.reserverOffre) return { offres: 0 };
     const t = maintenant().getTime();
-    const avant = t - C.OFFRE_APRES_H * 3600e3;
+    const avant = t - C.OFFRE_MAIL_APRES_H * 3600e3;
     const depuis = t - C.OFFRE_JUSQUA_H * 3600e3;
     const lignes = await stockage.aOffrir(new Date(avant).toISOString(), new Date(depuis).toISOString(), 25);
     // Pendant une réduction pour tous et les trente jours qui suivent, aucune

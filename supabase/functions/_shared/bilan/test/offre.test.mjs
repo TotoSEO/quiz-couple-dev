@@ -4,7 +4,8 @@
 // une seule fois, le prix de l'offre sur la page et sur la page de paiement,
 // le paiement noté, la fin au bout de 48 heures, et chaque cas où rien ne
 // doit partir. Depuis le 4 décembre 2026, l'offre à 25 % s'ouvre aussi sur
-// la page au retour, sans e-mail (ouvrirOffre) : ses cas sont à la fin.
+// la page au retour, sans e-mail (ouvrirOffre), une heure après le rapport
+// prêt depuis le 7 décembre 2026 : ses cas sont à la fin.
 // Lancer : node --test supabase/functions/_shared/bilan/test/*.test.mjs
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -104,8 +105,11 @@ test('les règles de l\'offre et ses prix', () => {
   assert.equal(OFFRE_AU_RETOUR, true);
   assert.equal(C.OFFRE_POURCENT, 25);
   assert.equal(C.OFFRE_HEURES, 48);
-  assert.equal(C.OFFRE_APRES_H, 6);
-  assert.ok(C.OFFRE_JUSQUA_H > C.OFFRE_APRES_H);
+  // Au retour sur la page : une heure (7 décembre 2026). Par e-mail, pour les
+  // accords d'avant le 4 décembre : six heures, comme bilan_relances_dues().
+  assert.equal(C.OFFRE_APRES_H, 1);
+  assert.equal(C.OFFRE_MAIL_APRES_H, 6);
+  assert.ok(C.OFFRE_JUSQUA_H > C.OFFRE_MAIL_APRES_H);
   // Les prix annoncés à Thomas le 4 décembre 2026, arrondis au centime
   // inférieur : 5,92 € (2,96 € chacun), 3,67 €, 2,98 € (1,49 € chacun), 1,49 €.
   assert.equal(C.prixOffre(C.PRIX_CENTIMES), 592);
@@ -549,16 +553,17 @@ test('l\'e-mail de l\'offre : six langues, trois formules, sujet qui dit l\'offr
 
 // ── L'offre au retour (4 décembre 2026) ─────────────────────────────────
 // Plus de case : l'offre s'ouvre quand on revient sur l'écran du rapport
-// (action `resultat`), six heures au moins après qu'il est prêt, sans e-mail.
+// (action `resultat`), une heure au moins après qu'il est prêt (six jusqu'au
+// 7 décembre 2026), sans e-mail.
 
-test('l\'offre au retour : rien avant six heures, puis -25 % pendant 48 heures, une seule fois, pour les deux, sans e-mail', async () => {
+test('l\'offre au retour : rien avant une heure, puis -25 % pendant 48 heures, une seule fois, pour les deux, sans e-mail', async () => {
   const m = monter();
   const { appel, stockage, courriel, stripe, relancer, avancer } = m;
   const c = await couple(m, { oa: null, ob: null });
   const l = () => stockage.lignes.get(c.id);
   const ouvertes = () => stockage.compteurs.filter((x) => x.evenement === 'offre_ouverte');
-  // Tout de suite, puis juste avant six heures : le prix habituel.
-  for (const h of [0, 5.9]) {
+  // Tout de suite, puis juste avant une heure : le prix habituel.
+  for (const h of [0, 0.9]) {
     avancer(h);
     const r = await appel({ action: 'resultat', ...c.A });
     assert.equal(r.statut, 402);
@@ -566,7 +571,7 @@ test('l\'offre au retour : rien avant six heures, puis -25 % pendant 48 heures, 
     assert.equal(r.json.prix, 790);
   }
   assert.equal(l().offre_le, null);
-  // Six heures passées : Léa revient, l'offre s'ouvre pour 48 heures.
+  // Une heure passée : Léa revient, l'offre s'ouvre pour 48 heures.
   avancer(0.2);
   const majAvant = l().maj_le;
   const r = await appel({ action: 'resultat', ...c.A });
@@ -621,6 +626,27 @@ test('l\'offre au retour : rien avant six heures, puis -25 % pendant 48 heures, 
   assert.equal(apres.json.offre, null);
 });
 
+test('l\'offre au retour à une heure, avant l\'e-mail des anciens accords : une seule offre, et pas d\'e-mail ensuite', async () => {
+  const m = monter();
+  const { appel, stockage, courriel, relancer, avancer } = m;
+  // Léa a coché la case avant le 4 décembre : l'e-mail lui est dû à six heures.
+  const c = await couple(m, { oa: true, ob: false });
+  avancer(2);
+  assert.equal((await relancer()).offres, 0, 'pas d\'e-mail avant six heures');
+  // Elle revient sur la page à deux heures : l'offre s'ouvre là.
+  const r = await appel({ action: 'resultat', ...c.A });
+  assert.equal(r.json.prix, 592);
+  const ouverte = stockage.lignes.get(c.id).offre_le;
+  assert.ok(ouverte);
+  // À six heures passées, l'e-mail ne part plus : l'offre est déjà ouverte.
+  avancer(4.5);
+  assert.equal((await relancer()).offres, 0);
+  assert.equal(courriel.envoyes.length, 0);
+  assert.equal(stockage.lignes.get(c.id).offre_le, ouverte, 'la même offre, pas une seconde');
+  assert.equal(stockage.compteurs.filter((x) => x.evenement === 'offre_ouverte').length, 1);
+  assert.equal(stockage.compteurs.filter((x) => x.evenement === 'offre_mail').length, 0);
+});
+
 test('l\'offre au retour : un rapport prêt depuis longtemps l\'ouvre aussi, et « ne plus recevoir » n\'y change rien', async () => {
   const m = monter();
   const { appel, stockage, avancer } = m;
@@ -643,7 +669,7 @@ test('l\'offre au retour : jamais avant que les deux aient fini, une fois payé,
   assert.equal(r.json.deuxFinis, false);
   assert.equal(r.json.offre, null);
   assert.equal(m.stockage.lignes.get(pasFini.id).offre_le, null);
-  // Payé avant six heures : plus jamais d'offre.
+  // Payé avant une heure : plus jamais d'offre.
   const payee = await couple(m, { ea: 'p@exemple.fr', eb: 'q@exemple.fr', oa: null, ob: null });
   const pp = await m.appel({ action: 'payer', ...payee.A, renonciation: true });
   const sid = new URL(pp.json.url).pathname.split('/').pop();

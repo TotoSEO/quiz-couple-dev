@@ -3290,3 +3290,45 @@ ne le prouve, mais elle n'apportait rien de mesurable.
 - À lire dans une semaine, puis dans trois : combien d'offres s'ouvrent (donc
   combien de gens reviennent), combien sont payées, et si les ventes au prix
   habituel dans les six premières heures tiennent.
+
+## 7 décembre 2026 : l'offre au retour, une heure après le rapport prêt
+
+Thomas, le 7 décembre 2026 : « Oui vas-y, passe l'offre à une heure ».
+
+Ce qu'on savait ce jour-là : du 4 décembre au soir au 7 décembre au matin,
+`bilan-chiffres.yml` ne comptait aucune `offre_ouverte`. Personne n'était
+revenu sur l'écran du rapport six heures ou plus après qu'il était prêt sans
+l'avoir payé, alors que l'écran « prêt » avait été vu 26 fois le 5 décembre
+et 35 fois le 6 (à deux). Ceux qui voient l'écran le voient en finissant
+leurs questions ; ceux qui reviennent le font plus tôt que six heures, ou pas
+du tout.
+
+### Ce qui change
+
+- `OFFRE_APRES_H` passe de 6 à 1 (coeur.mjs) : l'offre s'ouvre au premier
+  retour sur l'écran du rapport une heure au moins après qu'il est prêt, s'il
+  n'est pas payé, avec les mêmes exceptions (le point avec un signal de
+  sécurité, une réduction pour tous et les trente jours qui suivent).
+- L'e-mail des accords donnés du 30 novembre au 4 décembre garde six heures
+  (`OFFRE_MAIL_APRES_H`), la règle que la base suit pour lancer
+  `bilan-relance.yml` (`bilan_relances_dues()`) : rien à changer dans la
+  base. Une personne qui revient sur la page entre une et six heures ouvre
+  l'offre là ; l'e-mail ne part plus pour elle (`offre_le` déjà posé), et
+  c'est la même offre (test « l'offre au retour à une heure, avant l'e-mail
+  des anciens accords »).
+- Un onglet resté ouvert sur l'écran « prêt » redemande l'écran au plus une
+  fois par demi-heure (`RETOUR_ONGLET_MS` de bilan.js) : avec une heure, il
+  voit l'offre au premier retour sur l'onglet qui suit l'heure, à une
+  demi-heure près.
+- Les CGV (section 2, six langues, mise à jour du 7 décembre 2026) disent
+  « au moins une heure » ; le registre et l'aide de l'admin aussi.
+
+### Ce que ça coûte, et la mesure
+
+Un couple qui aurait payé au prix habituel entre une et six heures paie
+désormais le prix de l'offre : passé une heure, presque tout le monde voit
+l'offre en revenant, et les ventes au prix habituel sont celles de la
+première heure. À lire le 14 décembre : les offres ouvertes par jour
+(`bilan-chiffres.yml`), les ventes au prix de l'offre (`offre_payee`) et au
+prix habituel, et le revenu de la semaine contre celui de la semaine d'avant
+(dans l'admin : les journaux, publics, ne disent aucun montant).
