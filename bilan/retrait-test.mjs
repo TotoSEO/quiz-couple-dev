@@ -173,13 +173,14 @@ const COLONNES = 'id,mode,formule,lang,src,cree_le,b_consent,a_fini,b_fini,renon
 // virgules) sans que l'adresse elle-même passe par le workflow ni le journal.
 export const empreinte = (email) => createHash('sha256').update(String(email || '').trim().toLowerCase()).digest('hex');
 
+// Sans montant : le journal du workflow est public (7 décembre 2026).
 async function lister(db, empreintes) {
-  const lignes = await db.appel(`/rest/v1/bilans?select=id,mode,formule,lang,src,cree_le,paye_le,rembourse_le,paiement_montant,rapport_statut,a_email,b_email,paiement_email&paye_le=not.is.null&order=paye_le.asc`);
+  const lignes = await db.appel(`/rest/v1/bilans?select=id,mode,formule,lang,src,cree_le,paye_le,rembourse_le,rapport_statut,a_email,b_email,paiement_email&paye_le=not.is.null&order=paye_le.asc`);
   console.log(`${lignes.length} évaluation(s) payée(s), de la plus ancienne à la plus récente :`);
   for (const l of lignes) {
     const marquee = [l.a_email, l.b_email, l.paiement_email].some((e) => e && empreintes.includes(empreinte(e)));
     console.log(`  ${l.id.slice(0, 8)} · ${l.formule === 'point' ? 'point' : l.mode} · ${l.lang} · source ${l.src || 'direct'} · créée ${heureParis(l.cree_le)} · payée ${heureParis(l.paye_le)}`
-      + ` · ${((Number(l.paiement_montant) || 0) / 100).toFixed(2)} € · PDF ${l.rapport_statut || '-'}${l.rembourse_le ? ' · remboursée' : ''}`
+      + ` · PDF ${l.rapport_statut || '-'}${l.rembourse_le ? ' · remboursée' : ''}`
       + (marquee ? ' · ★ adresse donnée' : ''));
   }
 }
@@ -207,7 +208,8 @@ async function retirer(db, prefixe, appliquer) {
     }
     const n = Math.max(0, (Number(c.n) || 0) - x.n);
     const montant = Math.max(0, (Number(c.montant) || 0) - x.montant);
-    console.log(`  ${x.jour} ${x.evenement}${x.cle ? ' [' + x.cle + ']' : ''} : ${c.n} → ${n}${x.montant ? ` · ${(c.montant / 100).toFixed(2)} € → ${(montant / 100).toFixed(2)} €` : ''}`);
+    // Le nombre seulement : le journal est public, le montant du jour n'y sort pas.
+    console.log(`  ${x.jour} ${x.evenement}${x.cle ? ' [' + x.cle + ']' : ''} : ${c.n} → ${n}${x.montant ? ' (et son montant)' : ''}`);
     if (appliquer) {
       await db.appel(`/rest/v1/bilan_compteurs?${filtre}`, {
         method: 'PATCH', headers: { 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify({ n, montant }),
