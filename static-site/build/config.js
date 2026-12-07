@@ -951,6 +951,17 @@ export const ADSENSE = {
   // question » au format horizontal. Le code d'AdSense les déclare en
   // data-ad-format="auto" et pleine largeur ; pub.js n'en garde que le
   // numéro et fixe la taille par le style.
+  //
+  // Les emplacements suivants n'existent que dans le groupe AdSense, et
+  // seulement quand leur bloc a un numéro ici (7 décembre 2026, voir
+  // docs/pub/ADSENSE.md) : « resultat » (QC résultat, l'écran de résultat du
+  // moteur commun, une fois par page vue), « texte2 » et « texte3 » (QC
+  // texte milieu et QC texte bas, posés par pub.js entre deux parties du
+  // texte d'une page de test), « hub » (QC hub, dans le texte des hubs des
+  // jeux, des quiz fun et de la page des questions), « article1 » et
+  // « article2 » (QC article haut et QC article milieu, dans un article du
+  // blog). Tous en « Annonces display », format carré, « Responsive » ;
+  // pub.js leur réserve 280 px de haut, la place d'un 336 x 280.
   blocs: { 31: '4006069782', 2: '8108966327', 1: '5482802989' },
 };
 
@@ -966,14 +977,33 @@ export const ADSENSE = {
 // que le centre de règles d'AdSense signalerait se poserait ici.
 const ROUTES_SANS_ADSENSE = [];
 
+// Les pages où l'on vend nos propres produits. Un lien vers elles ne doit
+// jamais déclencher la pleine page d'AdSense (la « vignette », qui s'affiche
+// au clic sur un lien du site) : une annonce plein écran entre « Évaluer son
+// couple » et la page de l'évaluation, c'est un acheteur qu'on perd pour
+// quelques centimes. pub.js pose data-google-vignette="false" sur ces liens
+// (aide AdSense 17016693, « Prevent a link from triggering vignette ads »).
+const ROUTES_SANS_VIGNETTE = ['bilanCouple', 'themeAstral', 'livreQuizCouple'];
+
+// Les hubs, qui reçoivent leurs annonces dans le texte comme un test, sur
+// leur propre bloc (« hub »).
+const ROUTES_HUB = ['jeuxCouple', 'speciauxCouple', 'questionsCouple'];
+
 // Ce que js/pub.js lit sur sa balise (data-adsense) : le compte, la part, les
-// blocs et, pour une page exclue, x à 1.
-export function adsensePour(routeKey) {
+// blocs, pour une page exclue x à 1, le genre de page (t : « test », « hub »
+// ou « article », qui choisit les blocs posés dans le texte) et les adresses
+// des pages de vente de la langue (v), dont les liens ne déclenchent jamais
+// de vignette.
+export function adsensePour(routeKey, lang, genre) {
+  const t = genre || (estPageJouable(routeKey) ? 'test' : ROUTES_HUB.includes(routeKey) ? 'hub' : '');
+  const v = lang ? ROUTES_SANS_VIGNETTE.map((r) => cheminDeclare(r, lang)).filter(Boolean) : [];
   return JSON.stringify({
     c: ADSENSE.client,
     p: ADSENSE.part,
     b: ADSENSE.blocs,
     x: ROUTES_SANS_ADSENSE.includes(routeKey) ? 1 : 0,
+    t,
+    v,
   });
 }
 

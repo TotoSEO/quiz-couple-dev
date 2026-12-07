@@ -1,0 +1,196 @@
+# AdSense : comment en tirer le plus sans abîmer le site
+
+Étude du 7 décembre 2026, demandée par Thomas le 6 décembre au soir : « je
+veux que tu passes du temps à comprendre comment on va faire pour maximiser le
+plus possible les revenus adsense [...] tout en gardant une expérience
+utilisateur satisfaisante ». Ce fichier dit ce qu'on a lu, ce qu'on a décidé
+et pourquoi, ce qui est posé dans le code, et ce que Thomas règle dans AdSense.
+
+## Où on en est
+
+- AdSense tourne depuis le 5 décembre 2026 au soir, à côté de The Moneytizer,
+  sur une part des appareils (`ADSENSE.part` de `static-site/build/config.js`,
+  tirage gardé sept jours, groupe enregistré avec chaque page vue).
+- Le 6 décembre, sur trois appareils sur dix, Thomas relève 10 € dans la
+  journée, un RPM de page de 2 € et un RPM d'impression de 1,15 €, contre
+  0,44 € chez The Moneytizer. Il lance son préavis de fin de contrat le soir
+  même (30 jours).
+- La part passe à 0,7 le 7 décembre (PR 914). Pas plus pendant le préavis :
+  la section 5 des conditions de la régie (https://www.themoneytizer.com/cgu)
+  compte « a drop in traffic/ad requests on the publisher's account of 80% or
+  more » comme une rupture sans préavis, sans dire par rapport à quelle
+  période, et les revenus de la dernière période pourraient alors ne pas être
+  payés. La même section dit la relation « non-exclusive ».
+- Le site fait environ 160 000 pages vues par semaine (relevé du 6 décembre,
+  `bilan-chiffres.yml`), 23 000 par jour. À 2 € pour mille pages, cent pour
+  cent d'AdSense ferait environ 45 € par jour en décembre.
+
+## Ce qu'on a lu
+
+Les pages d'aide d'AdSense et les règles de Google, lues à la source le
+6 décembre 2026 :
+
+- **Règles de placement** (https://support.google.com/adsense/answer/1346295) :
+  pas de rafraîchissement d'une page ou d'un élément « without the user
+  requesting a refresh » ; pas de « pre-roll » avant un jeu ; prudence près
+  des liens, boutons « Précédent » et « Suivant » et fenêtres de jeu ; 150 px
+  « strongly recommended » entre une annonce et un jeu ; étiquette
+  « Advertisements » ou « Sponsored links » seulement (« Publicité » en
+  français) ; pas d'annonce dans une fenêtre qui flotte.
+- **Pages de jeu** (https://support.google.com/adsense/answer/2768340) : « at
+  least 150 pixels away from the game, or removed entirely from game play
+  pages » ; un bouton de jeu ne mène pas à une page dominée par les annonces.
+- **Règlement du programme** (https://support.google.com/adsense/answer/48182) :
+  jamais inciter à cliquer, jamais d'annonce prise pour un menu ou un lien de
+  téléchargement, jamais de clic sur ses propres annonces.
+- **Standard Better Ads** (https://www.betterads.org/mobile-ad-density-higher-than-30/) :
+  sur téléphone, la hauteur des annonces ne dépasse pas 30 % du contenu
+  principal (une annonce collée compte une fois).
+- **Formats en superposition** (https://support.google.com/adsense/answer/9305577,
+  16531962, 16531757, 15484692, 16853623) :
+  - la vignette (pleine page) s'affiche au clic sur un lien du site, se ferme
+    tout de suite, et pas plus souvent que la fréquence choisie (de 1 minute à
+    1 heure, 10 minutes par défaut) ;
+  - la case « Autoriser des déclencheurs supplémentaires » commande aussi les
+    anciens déclencheurs (retour sur l'onglet, nouvel onglet, barre
+    d'adresse) ; depuis le 9 février 2026 elle ajoute la fin de l'article
+    suivie d'un retour vers le haut, et la reprise après 30 secondes sans
+    geste. Le déclencheur du bouton retour a été retiré le 15 juin 2026, le
+    jour où Google Search a commencé à sanctionner le détournement du bouton
+    retour (Search Engine Roundtable, 8 mai 2026) ;
+  - un lien qui porte `data-google-vignette="false"` ne déclenche jamais de
+    vignette (https://support.google.com/adsense/answer/17016693) ;
+  - les annonces sur les côtés (« side rails ») ne s'affichent que sur
+    ordinateur, sans changer la mise en page ; l'attribut
+    `google-side-rail-overlap="false"` les écarte d'une partie de la page ;
+  - l'ancre peut être « dynamique » : plus grande, repliable, plafonnée par
+    personne sur téléphone.
+- **Offerwall** (https://support.google.com/adsense/answer/13865318, 13866332,
+  12726063) : dans AdSense, le seul choix est de regarder une annonce
+  récompensée ; il s'affiche après un nombre de pages vues choisi, au
+  chargement d'une page, peut être refermable, et se limite à certaines
+  pages. Le message de consentement passe d'abord. Google annonce +9 % de
+  revenu en moyenne pendant ses essais et +8,15 % avec l'optimisation
+  automatique, des moyennes de réseau ; un éditeur parle de +10 %, un autre
+  d'un gain « meager » pour une page entière prise.
+- **H5 Games Ads** (https://developers.google.com/ad-placement/docs/beta) : des
+  pleines pages et des annonces récompensées aux pauses naturelles d'un jeu
+  HTML5, par l'API `adBreak()`. Sur candidature seulement, accord non garanti.
+- **Saisonnalité** (blog AdSense de Google, 2019 :
+  https://www.blog.google/products/adsense/your-google-adsense-seasonal-guide/
+  et https://blog.google/products/adsense/keep-your-audience-engaged-post-holidays/) :
+  octobre à décembre est « the biggest annual seasonal opportunity » ; en
+  janvier, une baisse des RPM et des impressions est « common », « your RPMs
+  returning to normal ». Aucune page de Google ne dit qu'un nouveau compte
+  gagne plus les premiers jours : on ne l'écrit pas.
+
+## Ce qui est décidé
+
+### Les emplacements (dans le code, depuis le 7 décembre 2026)
+
+Tout est dans `static-site/js/pub.js`, groupe AdSense seulement. Un
+emplacement n'existe que si son bloc a un numéro dans `ADSENSE.blocs`.
+
+| Clé | Bloc à créer | Où | Pourquoi là |
+|---|---|---|---|
+| `resultat` | QC résultat | écran de résultat du moteur commun, juste avant les actions | le moment où l'on regarde le plus ; sur téléphone, après « Et maintenant ? », jamais entre le verdict et les tests à faire ensuite ; 66 px au moins de tout lien ou bouton |
+| `texte2`, `texte3` | QC texte milieu, QC texte bas | texte d'une page de test, devant le titre d'une partie | sur téléphone, le texte d'une page de test fait plusieurs écrans, avec une seule annonce dedans |
+| `hub` | QC hub | texte des hubs des jeux et des quiz fun, page des questions | des pages très visitées (le hub espagnol fait 2 000 entrées par semaine) sans aucune annonce dans la page |
+| `article1`, `article2` | QC article haut, QC article milieu | articles du blog, après l'introduction et plus loin | aucune annonce dans la page jusqu'ici |
+
+Les règles de pose dans le texte (`posesDansLeTexte`) : deux annonces au
+plus, posées au chargement mais toujours un écran et demi sous ce qui est à
+l'écran (aucun décalage visible), au moins un écran et demi de texte entre
+deux annonces, jamais à moins de 120 px d'un bouton, jamais devant un titre
+pris dans un encart. Chacune porte « Publicité » et 280 px réservés, la place
+d'un 336 x 280. L'annonce du résultat est une seule fois par page vue.
+
+Écartés : la pause des jeux sans fin (l'annonce serait dans la zone de jeu,
+à côté de « Continuer à jouer ») et une colonne collante sur ordinateur (les
+annonces sur les côtés d'AdSense font la même chose, sans risque de passer
+pour une fenêtre qui flotte). Pas de Multiplex ni d'In-article : leur hauteur
+varie et pousserait le texte, et leurs cartes ressemblent à nos cartes « À
+faire ensuite ».
+
+### Jamais de vignette avant nos pages de vente
+
+Une pleine page entre « Évaluer son couple » et la page de l'évaluation,
+c'est un acheteur perdu pour quelques centimes. `pub.js` pose
+`data-google-vignette="false"` sur tous les liens vers l'évaluation, le thème
+astral et le livre (`ROUTES_SANS_VIGNETTE` de config.js, les adresses de la
+langue passent dans `data-adsense`, clé `v`), y compris ceux qui arrivent
+après coup (écran de résultat, encarts).
+
+### Les réglages d'AdSense (à faire par Thomas)
+
+Annonces → crayon à côté de quiz-couple.com :
+
+- **Formats en superposition**
+  - Annonces ancrées : en bas seulement, écrans de plus de 1 000 px compris
+    (inchangé). Ancres dynamiques : non pour l'instant.
+  - Annonces vignettes : oui, fréquence 10 minutes (inchangé).
+  - **Autoriser des déclencheurs supplémentaires pour les annonces
+    vignettes : oui.** Éteinte, la case coupe aussi le retour sur l'onglet, le
+    déclencheur le plus courant sur téléphone (on partage son résultat dans
+    une autre application, puis on revient). Le bouton retour n'en fait plus
+    partie depuis le 15 juin 2026. La fréquence de 10 minutes reste le
+    plafond.
+  - **Annonces latérales : oui, à gauche et à droite.** Ordinateur seulement,
+    dans les marges.
+- **Formats encarts** : non (nos emplacements sont posés à la main).
+- **Formats basés sur l'intention** : non (ils ajoutent des liens dans notre
+  texte).
+- **« Laissez Google optimiser la taille de vos annonces pour mobile »**
+  (Paramètres généraux) : éteint, comme le 5 décembre. Il n'aurait de toute
+  façon aucun effet sur nos cadres, qui ont une hauteur fixe et coupent ce
+  qui dépasse.
+- **Contrôle des annonces** : ne rien bloquer de plus que les réglages par
+  défaut ; chaque catégorie bloquée retire des enchères.
+- **Google Analytics** : relier AdSense à la propriété GA4 du site
+  (Administration → Associations de produits → AdSense), pour lire le revenu
+  par page et par source.
+
+### Ce qui attend
+
+- **La fin du préavis (vers le 6 janvier 2027)** : la part passe à 1, les
+  scripts de The Moneytizer sortent du site et de `ads.txt`. La plateforme de
+  consentement d'aujourd'hui (InMobi) est celle du compte de la régie : elle
+  doit être remplacée le même jour par le message « Réglementations
+  européennes » de Google (Confidentialité et messages), avec un bouton
+  « Ne pas autoriser » sur le premier écran, comme la CNIL le demande. Le
+  message se prépare quelques jours avant et ne se publie qu'au moment de la
+  bascule, sinon les visiteurs verraient deux bandeaux.
+- **L'Offerwall** : pas avant la bascule. Il bloque une page entière, ne
+  s'affiche qu'au chargement d'une page (nos résultats ne rechargent pas la
+  page), passe par le message de consentement de Google, et rapporte de
+  l'ordre de 5 à 10 % de plus selon les moyennes que Google publie. À essayer
+  ensuite sur une part du trafic, refermable, après trois pages vues, hors
+  des tests qui parlent de violence ou de peur, en suivant les pages par
+  visite.
+- **H5 Games Ads** : une candidature possible (formulaire de Google, numéro
+  d'éditeur AdSense), accord non garanti ; il faudrait d'abord savoir si
+  Google accepte un site de quiz et de jeux de cartes.
+
+## Comment on mesure
+
+- Bloc par bloc dans AdSense (Rapports, par bloc d'annonces), et par format
+  (ancre, vignette, annonces latérales).
+- Les pages par visite et ce qui suit un résultat, groupe par groupe :
+  `trafic-chiffres.yml`, entrée `regie` (le premier jour de la période).
+- Le revenu par page dans Google Analytics, une fois AdSense relié.
+- Un emplacement qui rapporte peu ou fait baisser les pages par visite se
+  retire en vidant son numéro dans `ADSENSE.blocs`.
+
+## Vérification
+
+`scratchpad/adsplan/emplacements.mjs <largeur> <hauteur> <clair|sombre>
+[captures]` de la session du 7 décembre 2026 : le site construit, AdSense
+remplacé par une doublure, des numéros de blocs factices. Il joue un test
+jusqu'au résultat et parcourt une page de test, un hub, la page des
+questions et deux articles : emplacements posés au chargement, remplis,
+280 px, étiquette dans la langue, loin des boutons, écarts, aucun décalage
+de mise en page, l'annonce du résultat après « Et maintenant ? » sur
+téléphone et dans la colonne de gauche sur ordinateur, les liens vers nos
+pages de vente marqués, rien dans le groupe de la régie ni sans numéro.
+Passé à 360 x 640, 390 x 844, 1 366 x 768 et 1 920 x 1 080, en clair et en
+sombre.

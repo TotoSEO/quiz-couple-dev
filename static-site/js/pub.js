@@ -397,10 +397,174 @@
     // fonction du contexte », aide 9139818) ne touche pas un bloc dont le
     // parent a une hauteur fixe et overflow: hidden. Rien ne peut donc
     // grandir sous le texte ou sous le jeu, même si le réglage est activé.
-    cible.style.height = '250px';
+    // Les emplacements propres à AdSense (pub--annonce) ont 280 px, la place
+    // d'un 336 x 280 ; ceux de la régie gardent leurs 250 px.
+    var h = hote.classList.contains('pub--annonce') ? HAUT_ANNONCE : 250;
+    cible.style.height = h + 'px';
     cible.style.overflow = 'hidden';
-    var ins = blocDans(cible, slot, 'display:block;width:100%;height:250px');
+    var ins = blocDans(cible, slot, 'display:block;width:100%;height:' + h + 'px');
     surveilleAdsense(hote, ins);
+  }
+
+  // ── Les emplacements propres à AdSense ──────────────────────────────
+  // Posés par ce fichier, dans le groupe AdSense seulement, et seulement
+  // quand leur bloc a un numéro (ADSENSE.blocs, config.js) : sans numéro,
+  // rien n'est ajouté à la page. Chacun porte le mot « Publicité » au-dessus
+  // de lui (data-etiquette), comme le bandeau du test, et 280 px réservés
+  // d'avance. Le plan et ses raisons : docs/pub/ADSENSE.md.
+  var HAUT_ANNONCE = 280;
+
+  function langue() {
+    return (document.documentElement.getAttribute('lang') || 'fr').slice(0, 2);
+  }
+
+  function annonce(format) {
+    var hote = document.createElement('div');
+    hote.className = 'pub pub--annonce';
+    hote.setAttribute('data-pub-differee', format);
+    hote.setAttribute('data-etiquette', ETIQUETTES[langue()] || ETIQUETTES.fr);
+    hote.appendChild(document.createElement('div'));
+    return hote;
+  }
+
+  // Dans le texte : jusqu'à deux annonces, posées devant le titre d'une
+  // partie (h2), loin l'une de l'autre et loin des emplacements déjà là.
+  // Elles sont posées au chargement, toujours au moins un écran et demi
+  // sous ce qui est à l'écran : rien de ce qu'on lit ne bouge (le décalage
+  // de mise en page ne compte que ce qui est visible), et la demande à
+  // AdSense attend, comme les autres, qu'elles approchent de l'écran.
+  // Entre deux annonces, au moins un écran et demi de texte : la densité
+  // reste loin des 30 % du standard Better Ads sur téléphone. Jamais à
+  // moins de 120 px d'un bouton, ni devant un titre pris dans un encart (la
+  // bannière de l'évaluation, la carte du thème astral, une FAQ dépliable).
+  var PLACES_TEXTE = { test: ['texte2', 'texte3'], hub: ['hub', 'hub'], article: ['article1', 'article2'] };
+  var HORS_TEXTE = 'aside, nav, details, summary, .qr-bilan, .qr-duo, .at-carte, .blog-chiffres, .blog-tip-box, .related-tests-section, .pub, form';
+
+  function conteneurDuTexte(genre) {
+    if (genre === 'article') return document.querySelector('article.blog-article');
+    return document.querySelector('[data-pub-texte]') || document.querySelector('article.seo-content');
+  }
+
+  function posesDansLeTexte() {
+    var genre = ADS && ADS.t;
+    var places = (PLACES_TEXTE[genre] || []).filter(function (f) { return blocAdsense(f); });
+    if (!places.length) return [];
+    var texte = conteneurDuTexte(genre);
+    if (!texte) return [];
+    // Toutes les lectures d'abord, les écritures à la fin.
+    var ecran = window.innerHeight || 800;
+    var ecart = Math.max(1000, Math.round(1.5 * ecran));
+    var y0 = window.scrollY || window.pageYOffset || 0;
+    var rTexte = texte.getBoundingClientRect();
+    var debutTexte = rTexte.top + y0;
+    var finTexte = rTexte.bottom + y0;
+    var occupes = [];
+    var deja = document.querySelectorAll('.pub');
+    for (var i = 0; i < deja.length; i++) {
+      if (deja[i].classList.contains('pub--15') || deja[i].classList.contains('pub--6')) continue;
+      occupes.push(deja[i].getBoundingClientRect().top + y0);
+    }
+    var boutons = [];
+    var bs = texte.querySelectorAll('button, .btn, [role="button"], input, select, textarea');
+    for (var b = 0; b < bs.length; b++) {
+      var rb = bs[b].getBoundingClientRect();
+      if (rb.height > 0) boutons.push({ haut: rb.top + y0, bas: rb.bottom + y0 });
+    }
+    var candidats = [];
+    var titres = texte.querySelectorAll('h2');
+    for (var t = 0; t < titres.length; t++) {
+      var h2 = titres[t];
+      if (h2.closest(HORS_TEXTE)) continue;
+      // Devant la partie entière quand le titre l'ouvre, sinon devant le titre.
+      var sec = h2.closest('section');
+      var cible = sec && sec !== texte && texte.contains(sec) && sec.querySelector('h2') === h2 ? sec : h2;
+      var r = cible.getBoundingClientRect();
+      if (!(r.height > 0)) continue;
+      candidats.push({ cible: cible, y: r.top + y0 });
+    }
+    var plusHaut = Math.max(debutTexte + ecran, y0 + 1.5 * ecran);
+    var choisis = [];
+    for (var c = 0; c < candidats.length && choisis.length < places.length; c++) {
+      var cand = candidats[c];
+      if (cand.y < plusHaut) continue;
+      if (finTexte - cand.y < 0.6 * ecran) continue;
+      var libre = true;
+      for (var o = 0; o < occupes.length; o++) if (Math.abs(cand.y - occupes[o]) < ecart) { libre = false; break; }
+      if (!libre) continue;
+      for (var k = 0; k < boutons.length; k++) {
+        if (boutons[k].bas > cand.y - 120 && boutons[k].haut < cand.y + 120) { libre = false; break; }
+      }
+      if (!libre) continue;
+      choisis.push(cand);
+      occupes.push(cand.y);
+    }
+    var poses = [];
+    for (var p = 0; p < choisis.length; p++) {
+      var hote = annonce(places[p]);
+      choisis[p].cible.parentNode.insertBefore(hote, choisis[p].cible);
+      poses.push(hote);
+    }
+    return poses;
+  }
+
+  // À l'écran de résultat du moteur commun (dispositionResultat) : une
+  // annonce dans la colonne du résultat, juste avant les actions. Sur
+  // ordinateur, elle suit le verdict et nos offres dans la colonne de
+  // gauche, « Et maintenant ? » restant collé à droite. Sur téléphone, la
+  // colonne s'efface (display: contents) et l'ordre des zones (styles.css)
+  // la pose après « Et maintenant ? », jamais entre le verdict et les tests
+  // à faire ensuite : c'est ce bloc qui fait les pages vues. Une seule par
+  // page vue : une nouvelle partie ne redemande rien.
+  function annonceDuResultat() {
+    if (!blocAdsense('resultat') || !('MutationObserver' in window)) return;
+    var racine = document.getElementById('quiz-engine');
+    if (!racine) return;
+    var fait = false;
+    var obs = new MutationObserver(function () {
+      if (fait) return;
+      var colonne = racine.querySelector('.qr-plan .qr-colonne');
+      if (!colonne) return;
+      fait = true;
+      obs.disconnect();
+      var hote = annonce('resultat');
+      hote.classList.add('qr-zone', 'qr-zone--pub');
+      var avant = colonne.querySelector(':scope > .qr-zone--actions') || colonne.querySelector(':scope > .qr-zone--story');
+      colonne.insertBefore(hote, avant || null);
+      lance([hote]);
+    });
+    obs.observe(racine, { childList: true, subtree: true });
+  }
+
+  // Pas de vignette vers nos pages de vente (ADS.v, voir config.js,
+  // ROUTES_SANS_VIGNETTE) : les liens du menu, des encarts et du texte qui
+  // y mènent reçoivent data-google-vignette="false", ceux qui arrivent plus
+  // tard (l'écran de résultat, ses encarts) aussi.
+  function sansVignetteVersNosOffres() {
+    var chemins = (ADS && ADS.v) || [];
+    if (!chemins.length || !document.body) return;
+    function vise(a) {
+      var p = '';
+      try { p = new URL(a.getAttribute('href'), window.location.href).pathname; } catch (e) { return false; }
+      for (var i = 0; i < chemins.length; i++) if (p === chemins[i]) return true;
+      return false;
+    }
+    function marque(noeud) {
+      if (!noeud || noeud.nodeType !== 1) return;
+      var liens = noeud.tagName === 'A' ? [noeud] : noeud.querySelectorAll('a[href]');
+      for (var i = 0; i < liens.length; i++) {
+        var a = liens[i];
+        if (!a.hasAttribute('href') || a.hasAttribute('data-google-vignette')) continue;
+        if (vise(a)) a.setAttribute('data-google-vignette', 'false');
+      }
+    }
+    marque(document.body);
+    if (!('MutationObserver' in window)) return;
+    new MutationObserver(function (liste) {
+      for (var i = 0; i < liste.length; i++) {
+        var ajouts = liste[i].addedNodes;
+        for (var j = 0; j < ajouts.length; j++) marque(ajouts[j]);
+      }
+    }).observe(document.body, { childList: true, subtree: true });
   }
 
   // ── Rempli ou vide ? ─────────────────────────────────────────────────
@@ -900,7 +1064,12 @@
   // bloc AdSense). Un emplacement sans bloc se replie hors de l'ecran.
   function demarreAdsense() {
     try { surveilleAncre(); } catch (e) {}
+    try { sansVignetteVersNosOffres(); } catch (e) {}
     try { bandeauDuTest(); } catch (e) {}
+    try { annonceDuResultat(); } catch (e) {}
+    // Les annonces dans le texte rejoignent les emplacements de la page :
+    // elles partent avec eux, à l'approche, après le premier mouvement.
+    try { posesDansLeTexte(); } catch (e) {}
     var tous = document.querySelectorAll('[data-pub-differee]:not([data-pub-posee])');
     var aPoser = [];
     for (var i = 0; i < tous.length; i++) {

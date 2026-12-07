@@ -9192,6 +9192,21 @@ h1, h2, h3, h4, .quiz-result-title, .duo-result-title {
 .pub.pub--bandeau > div { height: var(--bandeau-h); display: flex; align-items: center; justify-content: center; }
 .pub.pub--bandeau.pub--vide { height: 0; margin: 0; }
 
+/* Les emplacements propres à AdSense (pub.js, annonce) : posés dans le texte,
+   ou à l'écran de résultat, seulement dans le groupe AdSense. Le mot
+   « Publicité » au-dessus, comme le bandeau du test, et 280 px réservés
+   d'avance, la place d'un 336 x 280 : l'annonce ne pousse jamais le texte.
+   Vide, l'emplacement se replie hors de l'écran, étiquette comprise. */
+.pub.pub--annonce { min-height: calc(280px + 1.25rem); }
+.pub.pub--annonce::before {
+  content: attr(data-etiquette); display: block; height: 1.25rem;
+  font-size: 0.625rem; line-height: 1.25rem; letter-spacing: 0.08em; text-transform: uppercase;
+  color: hsl(var(--muted-foreground));
+}
+.pub.pub--annonce > div { height: 280px; min-height: 280px; }
+.pub.pub--annonce.pub--vide::before { display: none; }
+.pub.pub--annonce.pub--vide > div { height: 0; min-height: 0; }
+
 /* L'interstitiel se dessine par-dessus la page, pas dans le flux : son div
    n'est qu'un point d'ancrage. Il ne doit donc reserver aucune hauteur, sans
    quoi il laisserait un blanc de 250 px au milieu de l'ecran de resultat.
@@ -11307,12 +11322,24 @@ body { padding-bottom: var(--pub-footer, 0px); }
    ou le point, encartBilan) prend sa place entre le resultat et le bloc de
    renvoi ; l'ordre des autres zones est decale d'un cran. */
 .qr-zone--produits { order: 3; }
-/* Le pave de la regie, remonte dans le resultat par dispositionResultat :
-   meme rang que l'encart de nos offres, et avant lui dans le DOM, donc juste sous la
-   carte du verdict. La marge du .pub ordinaire est celle du texte courant ;
-   dans la carte, l'espacement est celui du plan. */
-.qr-zone--pub { order: 3; }
+/* L'annonce d'AdSense de l'écran de résultat (pub.js, annonceDuResultat),
+   posée dans la colonne du résultat juste avant les actions : même rang que
+   les actions et avant elles dans le DOM. Sur ordinateur, elle suit donc le
+   verdict et nos offres dans la colonne de gauche ; sur téléphone, où la
+   colonne s'efface, elle vient après « Et maintenant ? », jamais entre le
+   verdict et les tests à faire ensuite. Du 1er au 7 octobre 2026, le pavé
+   de la régie avait été remonté juste sous le verdict, au rang 3, et le CPM
+   du domaine avait chuté (voir CLAUDE.md, publicité). La marge du .pub
+   ordinaire est celle du texte courant ; dans la carte, l'espacement est
+   celui du plan. */
+.qr-zone--pub { order: 5; }
 .qr-plan .pub { margin: 0; }
+/* Des liens au-dessus (les tests à faire ensuite, nos offres), les actions
+   (partager, recommencer) au-dessous : 1 rem de plus que l'espacement du
+   plan au-dessus, 3 rem au-dessous, pour qu'un pouce qui vise un lien ou
+   un bouton ne tombe pas sur l'annonce (règles de placement d'AdSense,
+   clics accidentels). */
+.qr-plan .pub.pub--annonce { margin: 1rem 0 3rem; }
 .qr-zone--suite    { order: 4; }
 .qr-zone--actions  { order: 5; }
 .qr-zone--story    { order: 6; }
