@@ -185,6 +185,11 @@ async function principal() {
   await montre('Les connexions en ce moment', "select coalesce(backend_type, '?') as type_, coalesce(state, '') as etat, coalesce(usename::text, '') as role, coalesce(application_name, '') as application, count(*) as n from pg_stat_activity group by 1, 2, 3, 4 order by n desc limit 25");
   await montre('Les créneaux de réplication', 'select slot_name, slot_type, active, pg_size_pretty(pg_wal_lsn_diff(pg_current_wal_lsn(), restart_lsn)) as wal_retenu from pg_replication_slots');
   await montre('Le ménage en cours (autovacuum)', "select p.pid, p.relid::regclass::text as table_, p.phase, p.heap_blks_total, p.heap_blks_scanned from pg_stat_progress_vacuum p");
+  // Les fonctions de comptage que le site appelle (certaines n'existent qu'en
+  // production, créées à la main) et les index des tables qu'elles lisent.
+  await montre('Les fonctions de comptage du site (définition)', "select p.proname as fonction, regexp_replace(pg_get_functiondef(p.oid), '\\s+', ' ', 'g') as definition from pg_proc p join pg_namespace n on n.oid = p.pronamespace where n.nspname = 'public' and p.proname in ('get_quiz_counts', 'get_quiz_total', 'get_quiz_starts_counts', 'get_quiz_starts_total', 'get_dilemme_total', 'get_dilemme_counts', 'get_pour_contre_total', 'get_pour_contre_counts', 'get_oui_non_counts', 'get_purete_stats', 'get_article_lectures') order by 1");
+  await montre('Les index des tables de parties et de votes', "select tablename as table_, indexname as index_, indexdef as definition from pg_indexes where schemaname = 'public' and tablename in ('quiz_starts', 'quiz_completions', 'oui_non_votes', 'dilemme_votes', 'pour_contre_votes', 'purete_scores') order by 1, 2");
+  await montre('Les déclencheurs des tables de parties', "select c.relname as table_, t.tgname as declencheur, pg_get_triggerdef(t.oid) as definition from pg_trigger t join pg_class c on c.oid = t.tgrelid join pg_namespace n on n.oid = c.relnamespace where n.nspname = 'public' and c.relname in ('quiz_starts', 'quiz_completions') and not t.tgisinternal order by 1, 2");
 
   if (!intervalle) return;
 
