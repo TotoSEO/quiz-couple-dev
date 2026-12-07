@@ -243,6 +243,23 @@ async function principal() {
     const memD = somme(m1.m, 'node_memory_MemAvailable_bytes');
     const cache = somme(m1.m, 'node_memory_Cached_bytes');
     if (memT) console.log(`mémoire : ${mo(memT)} en tout, ${mo(memD)} disponibles, ${mo(cache)} de cache des fichiers`);
+    // La mémoire en détail, et ce qu'elle fait lire au disque : la mémoire
+    // d'échange (swap) et les défauts de page majeurs (une page de programme
+    // ou de fichier qu'il faut relire sur le disque parce qu'elle a été
+    // chassée de la mémoire).
+    const detail = ['MemFree', 'Buffers', 'Cached', 'Shmem', 'AnonPages', 'Active_file', 'Inactive_file', 'Mapped', 'SwapTotal', 'SwapFree', 'SwapCached']
+      .filter((k) => m1.m.has(`node_memory_${k}_bytes`)).map((k) => [k, somme(m1.m, `node_memory_${k}_bytes`)]);
+    console.log(`mémoire en détail : ${detail.map(([k, v]) => `${k} ${mo(v)}`).join(', ')}`);
+    const vm = (nom) => prop(nom).reduce((a, x) => a + x.d, 0);
+    const pswpin = vm('node_vmstat_pswpin'), pswpout = vm('node_vmstat_pswpout');
+    const majeurs = vm('node_vmstat_pgmajfault'), pgpgin = vm('node_vmstat_pgpgin'), pgpgout = vm('node_vmstat_pgpgout');
+    console.log(`pendant la mesure : ${(pswpin / dt).toFixed(1)} pages relues de la mémoire d'échange par seconde (${mo(pswpin * 4096)}), ${(pswpout / dt).toFixed(1)} écrites (${mo(pswpout * 4096)}), ${(majeurs / dt).toFixed(1)} défauts de page majeurs par seconde, ${(pgpgin / dt / 1024).toFixed(2)} Mo/s lus par la pagination, ${(pgpgout / dt / 1024).toFixed(2)} Mo/s écrits`);
+    titre('Les systèmes de fichiers (disque, point de montage, taille, libre)');
+    for (const s of (m1.m.get('node_filesystem_size_bytes') || [])) {
+      if (!/^\/dev\//.test(s.etiquettes.device || '')) continue;
+      const libre = (m1.m.get('node_filesystem_avail_bytes') || []).find((x) => x.etiquettes.device === s.etiquettes.device && x.etiquettes.mountpoint === s.etiquettes.mountpoint);
+      console.log(`${s.etiquettes.device} sur ${s.etiquettes.mountpoint} : ${mo(s.v)}, ${libre ? mo(libre.v) : '?'} libres`);
+    }
     const pression = prop('node_pressure_io_waiting_seconds_total')[0];
     if (pression) console.log(`pression d'entrées-sorties : des processus ont attendu le disque ${(100 * pression.d / dt).toFixed(1)} % du temps`);
     titre('Les métriques qui parlent de disque, de crédit ou de budget (valeur actuelle)');
