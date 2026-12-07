@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-06T11:52:15.967Z",
+  "genere_le": "2026-12-07T03:19:34.051Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-06",
+  "aujourdhui": "2026-12-07",
   "melange": {
     "midi": {
       "1": "choisirait",
@@ -28,39 +28,12 @@
     },
     "matin": "choisirait"
   },
-  "reserve_jours": 116,
+  "reserve_jours": 115,
   "a_remplir": [],
   "a_corriger": [],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-11-06",
-      "creneau": "matin",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-06",
-      "creneau": "midi",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-06",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "publie",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
     {
       "jour": "2026-11-07",
       "creneau": "matin",
@@ -867,7 +840,7 @@
       "creneau": "soir",
       "gabarit": "tu-preferes",
       "categorie": "tu-preferes",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": "Would you rather: couple edition",
       "erreur": null
     },
@@ -921,7 +894,7 @@
       "creneau": "soir",
       "gabarit": "connais-tu",
       "categorie": "connais-tu",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": "How well do you know your partner?",
       "erreur": null
     },
@@ -4281,7 +4254,7 @@
       "creneau": "soir"
     },
     "tu-preferes": {
-      "jour": "2026-12-06",
+      "jour": "2026-12-07",
       "creneau": "soir"
     },
     "phrase": null,
@@ -6255,18 +6228,36 @@
       "jour": "2026-11-29",
       "creneau": "midi",
       "theme": null
+    },
+    {
+      "variante_id": "6c2b3a9f-f3f9-4c98-b62d-4325413d9c8d",
+      "releve": "j7",
+      "vues": 241,
+      "portee": 199,
+      "likes": 3,
+      "commentaires": 0,
+      "partages": 2,
+      "enregistrements": 1,
+      "releve_le": "2026-12-07T03:19:32.950925+00:00",
+      "publie_le": "2026-11-29T15:20:18.226+00:00",
+      "categorie": "tu-preferes",
+      "format": "reel",
+      "gabarit": "tu-preferes",
+      "jour": "2026-11-29",
+      "creneau": "soir",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
     {
       "categorie": "tu-preferes",
-      "posts": 35,
-      "vues_mediane": 2075,
-      "vues_moyenne": 9416,
+      "posts": 36,
+      "vues_mediane": 2033,
+      "vues_moyenne": 9162,
       "vues_max": 107713,
-      "partages": 11103,
-      "enregistrements": 4198,
-      "likes": 4302,
+      "partages": 11105,
+      "enregistrements": 4199,
+      "likes": 4305,
       "commentaires": 8
     },
     {
