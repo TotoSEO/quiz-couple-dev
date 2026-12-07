@@ -67,10 +67,19 @@ et pourquoi, ce qui est posé dans le code, et ce que Thomas règle dans AdSense
   compris) ; aucun clic ; pas de pages rechargées pour regarder les
   annonces (le règlement du programme interdit « les clics ou impressions
   manuels répétés ») ; rien demandé à des proches.
-- **La part** : si le RPM de page d'AdSense passe sous celui de The
-  Moneytizer (0,44 €) pendant la limite, elle redescend à 0,3 jusqu'à la
-  levée, puis remonte par paliers (0,5, puis 0,7 quelques jours plus tard),
-  pour ne pas refaire un saut.
+- **La part** : la barre est ce que The Moneytizer rapportait pour mille
+  pages chargées, environ 0,74 € en novembre 2026 (409,76 € pour 550 713
+  pages, écrans de résultat exclus, d'après `trafic_jour_pages`). Les
+  0,44 € de son tableau de bord se comptent pour mille impressions, pas pour
+  mille pages (409,76 € à 0,44 € font 931 000, plus que les 772 599 pages
+  vues du mois, écrans de résultat compris). Si le RPM de page d'AdSense
+  descend vers 0,74 €, on compare les deux groupes au revenu pour mille
+  pages chargées de chacun (trafic-chiffres.yml, entrée `regie`), parce
+  qu'AdSense ne compte que les pages où son code s'est chargé ; si AdSense
+  est dessous, la part redescend à 0,3 jusqu'à la levée, puis remonte par
+  paliers (0,5, puis 0,7 quelques jours plus tard), pour ne pas refaire un
+  saut. Le soir du 7 décembre, son RPM de page restait entre 1,65 et
+  1,95 € : la part est restée à 0,7.
 
 ## Ce qu'on a lu
 
