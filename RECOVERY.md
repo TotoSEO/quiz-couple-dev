@@ -87,12 +87,19 @@ publique (statistiques de l'admin, purges).
 > CLAUDE.md, « Sécurité de la base »). Le workflow **Sécurité · droits
 > explicites des tables** la rejoue sur demande.
 
-> ⚠️ Quelques objets ont été créés à la main dans le tableau de bord et ne sont
-> dans **aucun fichier du dépôt** : la table `quiz_completions` et les
-> fonctions `get_quiz_counts`, `get_quiz_total`. Avant toute restauration,
-> relever leur définition sur la base en place (`pg_dump --schema-only`),
-> sinon le compteur de parties n'aura plus rien à lire. Le jeu des dilemmes,
-> lui, a son fichier (`supabase/dilemme_votes.sql`, ci-dessus).
+> ⚠️ Un objet a été créé à la main dans le tableau de bord et n'est dans
+> **aucun fichier du dépôt** : la table `quiz_completions` (les parties
+> finies : `id`, `quiz_slug`, `lang`, `visite_id`, `created_at`). Avant toute
+> restauration, relever sa définition sur la base en place (`pg_dump
+> --schema-only`) et la recréer avant les migrations, sinon le compteur de
+> parties n'aura plus rien à lire. Ses fonctions `get_quiz_counts` et
+> `get_quiz_total` sont écrites depuis le 7 décembre 2026 dans
+> `20261207120000_compteurs_tenus.sql`, qui demande `quiz_completions` et
+> `dilemme_votes` (ci-dessus) déjà là. Celle-là ne se colle pas d'un seul
+> envoi pendant que le site écrit (elle tomberait sur un interblocage et
+> serait annulée, sans rien abîmer) : elle passe par le workflow **Base ·
+> compteurs tenus à jour**, qui l'envoie en morceaux et recompte tout depuis
+> les lignes.
 
 ---
 

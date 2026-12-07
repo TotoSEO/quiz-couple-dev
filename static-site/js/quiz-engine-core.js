@@ -1290,20 +1290,6 @@ var QuizEngine = (function() {
     });
     return box;
   }
-  function pcFillCounter(node, lang) {
-    var cfg = pcConfig(); if (!cfg || !cfg.slug || !node) return;
-    var isQuiz = /^quiz/i.test(cfg.slug);
-    fetch(cfg.url + '/rest/v1/rpc/get_quiz_counts', { method: 'POST', headers: { 'apikey': cfg.key, 'Authorization': 'Bearer ' + cfg.key, 'Content-Type': 'application/json' }, body: '{}' })
-      .then(function (r) { return r.json(); })
-      .then(function (rows) {
-        if (!Array.isArray(rows)) return;
-        var row = rows.filter(function (x) { return x.quiz_slug === cfg.slug; })[0];
-        var n = row ? +row.total : 0;
-        if (n > 0) { var L = pcLabels(lang); node.textContent = (isQuiz ? L.doneQ : L.doneT).replace('{n}', n); node.style.display = ''; }
-      })
-      .catch(function () {});
-  }
-
   function shuffleArray(arr) {
     var shuffled = arr.slice();
     for (var i = shuffled.length - 1; i > 0; i--) {

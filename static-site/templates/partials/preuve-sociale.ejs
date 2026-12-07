@@ -7,9 +7,11 @@
      preuveSocialePour) et le bandeau est posé sous le dernier paragraphe du
      bloc du fil d'Ariane (pointDuBandeau), la place de l'ancienne bulle.
      La note mène aux avis du bas de page, qui gardent le détail.
-     Un chiffre que la base n'a pas donné à la construction est demandé par
-     quiz-extras.js (data-a-lire) ; data-sing et data-plur lui donnent le
-     libellé dans la langue de la page. */
+     Le nombre de parties n'est jamais demandé par la page (7 décembre 2026) :
+     une construction qui ne l'a pas lu le reprend de la précédente
+     (/donnees/compteurs.json), sinon le bloc reste caché. Seuls la note et le
+     nombre d'avis que la base n'a pas donnés à la construction sont demandés
+     par quiz-extras.js (data-a-lire). */
   var _ps = (typeof preuveSociale !== 'undefined' && preuveSociale) || {};
   var _lg = lang || 'fr';
   var _loc = { fr: 'fr-FR', en: 'en-US', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL' }[_lg] || 'fr-FR';
@@ -25,7 +27,6 @@
   var _nb = function (n) { try { return Number(n).toLocaleString(_loc); } catch (e) { return String(n); } };
 
   var _parties = _ps.parties || null;
-  var _aLire = !_ps.parties;
   var _sorte = _parties && _parties.sorte !== 'parties' ? _parties.sorte
     : ({ jeuDilemmes: 'votes', pourContre: 'votes', jeuOuiNon: 'reponses' }[routeKey]
        || (genrePage === 'outil' ? 'utilisations' : 'parties'));
@@ -39,8 +40,8 @@
   var _motAvis = _nbAvis === 1 ? _m.avis[0] : _m.avis[1];
   var _avisALire = _ps.nbAvis === null || _ps.nbAvis === undefined;
 %>
-<div class="preuve" id="preuve" data-sing="<%= _mots[0] %>" data-plur="<%= _mots[1] %>"<% if (!_n && !_avecAvis && !_aLire && !_avisALire) { %> hidden<% } %>>
-  <div class="preuve-bloc preuve-parties"<% if (_aLire) { %> data-a-lire="1"<% } %><% if (!_n) { %> hidden<% } %>>
+<div class="preuve" id="preuve"<% if (!_n && !_avecAvis && !_avisALire) { %> hidden<% } %>>
+  <div class="preuve-bloc preuve-parties"<% if (!_n) { %> hidden<% } %>>
     <span class="preuve-icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6.2v11.6c0 .8.9 1.3 1.6.9l9-5.8c.6-.4.6-1.4 0-1.8l-9-5.8C9.9 4.9 9 5.4 9 6.2z"/></svg></span>
     <span class="preuve-texte">
       <span class="preuve-chiffre"><%= _n ? _nb(_n) : '' %></span>
