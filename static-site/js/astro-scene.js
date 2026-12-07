@@ -143,6 +143,15 @@
     // mémoire) puis le lui rend. Sans ça, le ciel restait noir au retour.
     var progP, progT, locP, locT, bufFond, bufPoints, bufTraits;
     var tailleMax = 96;
+    // Un écran tactile : téléphone ou tablette, dont la carte graphique
+    // dessine bien moins de pixels qu'un ordinateur (7 décembre 2026, Thomas :
+    // la page « saccade de nouveau énormément [...] presque impossible à
+    // utiliser »). Mesuré dans Chromium sur un téléphone émulé, processeur
+    // ralenti quatre fois : 29 images par seconde au repos et 28 % d'images
+    // saccadées en défilant avec les nuées de couleur et la densité 2 ; 60
+    // images par seconde au repos et 1 % en défilant sans elles, en densité
+    // 1,5.
+    var doigt = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
     var NEB = 10;
     var capaPoints = 0, capaTraits = 0;
     function initialiserGL() {
@@ -177,7 +186,11 @@
       rnd = graine(20261123);
       var grand = W * H / (dpr * dpr) >= 500000;
       var n = grand ? 4200 : 2800;
-      var neb = tailleMax >= 256 ? 26 : 0;
+      // Les nuées de couleur sont 26 grands points de 300 à 1 000 pixels de
+      // côté, redessinés à chaque image : sur un téléphone, à elles seules,
+      // jusqu'à vingt fois les pixels de l'écran. Les dégradés du fond de la
+      // scène (.as-stage) donnent déjà la couleur du ciel.
+      var neb = !doigt && tailleMax >= 256 ? 26 : 0;
       var d = new Float32Array((n + neb) * NEB);
       var k = 0;
       function poser(x, y, z, taille, c, alpha, phase, type) {
@@ -596,8 +609,16 @@
     // ── Taille, défilement, boucle ──────────────────────────────
     var hScene = 0;
     function redimensionner() {
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      // Sur un écran tactile, 1,5 pixel par point au plus : deux fois moins de
+      // pixels qu'en densité 2 sur un iPhone, et des étoiles aussi nettes, ce
+      // sont des points flous. Et un plafond de pixels pour toute la toile
+      // (1,2 million au doigt, 2,4 millions à la souris), sans descendre sous
+      // un pixel par point : un ordinateur à écran Retina de 1 440 x 900
+      // dessinait 5,2 millions de pixels à chaque image, 2,4 maintenant. Les
+      // noms et les signes sont du texte de la page : ils restent nets.
       var w = stage.clientWidth, h = stage.clientHeight;
+      var budget = Math.sqrt((doigt ? 1.2e6 : 2.4e6) / Math.max(1, w * h));
+      dpr = Math.min(window.devicePixelRatio || 1, doigt ? 1.5 : 2, Math.max(1, budget));
       hScene = h;
       W = Math.max(1, Math.round(w * dpr)); H = Math.max(1, Math.round(h * dpr));
       canvas.width = W; canvas.height = H;
@@ -618,16 +639,19 @@
     // fluide (un amorti long faisait continuer l'image après qu'on a levé le
     // doigt) ; un peu plus long à la souris, pour lisser les crans de la
     // molette. Aux deux bouts, il se referme vite.
-    var doigt = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
     var K = doigt ? 16 : 9;
     var perdu = false;
     var pAffiche = lireProgression(), visible = true, enCours = false, dernier = 0, t0 = performance.now();
     function image(maintenant) {
       enCours = false;
       if (!visible || document.hidden) return;
+      var cible = lireProgression();
+      // Au repos (l'image a rattrapé le défilement), trente images par
+      // seconde : les étoiles scintillent et les constellations flottent
+      // lentement, et la carte graphique dessine deux fois moins.
+      if (!reduit && dernier && cible === pAffiche && maintenant - dernier < 30) { demander(); return; }
       var dt = Math.min(0.1, (maintenant - (dernier || maintenant)) / 1000);
       dernier = maintenant;
-      var cible = lireProgression();
       var k = cible <= 0 || cible >= 1 ? 24 : K;
       pAffiche += (cible - pAffiche) * (1 - Math.exp(-dt * k));
       if (Math.abs(cible - pAffiche) < 0.0004) pAffiche = cible;
