@@ -516,8 +516,8 @@
     "yourName": "パートナーの名前"
   },
   "attachment": {
-    "introTitle": "Quel est votre style d'attachement ?",
-    "yourStyle": "Votre style d'attachement"
+    "introTitle": "あなたの愛着スタイルは？",
+    "yourStyle": "あなたの愛着スタイル"
   },
   "sainMode": {
     "titre": "どの方法で診断しますか？",
