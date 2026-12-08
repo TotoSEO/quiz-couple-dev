@@ -155,6 +155,91 @@ langues comparées à celles de main construites à la même date
 (`compare.py`) : seules changent les pages de contact (le nom d'un seul kanji)
 et la version des fichiers dans la page du thème astral.
 
+## Lot 3a (8 décembre 2026) : la compatibilité
+
+Six pages, chacune avec son texte (`ja/quiz-*.json`), les textes de son
+moteur (`ja/gd.json`, parties `testerC`, `compatibilite`, `cp`, `compatSex`,
+`ameSoeur`, `ameSoeurPortrait`, `karmique`, `question`), son title et sa
+description (`ja/quizzes.json`) et le texte alternatif de son image de tête
+(`QUIZ_FEATURED` de config.js).
+
+| Page | Title | H1 |
+|---|---|---|
+| `/ja/couple-shindan/` | カップル診断【無料】ふたりの関係を20問でチェック | ふたりの絆はどれくらい強い？20問のカップル診断 |
+| `/ja/renai-aisho-shindan/` | 恋愛相性診断【無料】ふたりで答える20問で相性度がわかる | ふたりの相性度は何%？質問に答えてわかる恋愛相性診断 |
+| `/ja/ishin-denshin-game/` | 以心伝心ゲーム【カップル向け】153問から20問で共通点チェック | ふたりの答えはそろう？カップルで遊ぶ以心伝心ゲーム |
+| `/ja/karada-no-aisho-shindan/` | 体の相性診断｜ふたりで答える20問でわかる夜の相性 | 夜の相性、ふたりは合ってる？20問の体の相性診断 |
+| `/ja/soulmate-shindan/` | ソウルメイト診断【無料】恋人は運命の相手？4つの柱でチェック | この人は運命の相手？20問のソウルメイト診断 |
+| `/ja/karma-mate-shindan/` | カルマメイト診断【無料】その恋はカルマ？ツインレイ？ | 離れられない恋はカルマ？20問のカルマメイト診断 |
+
+- **Ce qui change pour le Japon** : au Japon, 「相性診断」 renvoie surtout à des
+  sites d'horoscope (prénom, date de naissance, groupe sanguin, signe) ; la
+  page de compatibilité a un bloc à elle (`section2.plus[1]`, 「名前や生年月日の
+  相性占いとのちがい」) qui dit que ce test-là se fait sur les réponses, et
+  mène aux deux outils du site qui font l'horoscope. La page karmique parle
+  des mots que les Japonais emploient : カルマメイト, ツインレイ et sa
+  「サイレント期間」, 「卒業」 pour la fin d'un lien karmique, 「腐れ縁」, le 業
+  (ごう) du bouddhisme pour « karma », la パチンコ pour le renforcement
+  intermittent, 不安型 et 回避型 pour les styles d'attachement. La page de
+  l'âme sœur cite le mythe d'Aristophane dans 『饗宴』 et les croyances de
+  destin et de croissance de C. Raymond Knee (C・R・ニー). Le quiz des points
+  communs pose 「LINEの返信は早いほう？」 et ses réponses de cuisine sont 和食,
+  イタリアン...
+- **Les numéros d'aide** (âme sœur, section 8 ; karmique, section 7), lus à
+  la source le 8 décembre 2026 : DV相談＋ (0120-279-889, téléphone 24 heures
+  sur 24, discussion en ligne de 12 h à 22 h, soudanplus.jp) et DV相談ナビ
+  (#8008, qui transfère au centre d'aide le plus proche, gender.go.jp).
+  Ni le #9110 ni la gratuité de l'appel à DV相談＋ n'ont pu être confirmés :
+  ils ne sont pas écrits.
+- **Les liens** : le français mène à des articles du blog (love bombing,
+  dépendance affective, les cinq langages de l'amour, les questions intimes)
+  qui n'ont pas encore d'adresse japonaise : le japonais mène aux tests qui
+  traitent le même sujet, et `textes ja` liste ces liens en « à faire » jusqu'au
+  lot 10. Le lien du test de compatibilité de la dernière section de la
+  compatibilité sexuelle est retiré (bas de page).
+- **Les titres de six autres pages, écrits en avance** (`ja/quizzes.json`) :
+  leurs cartes « À faire ensuite » paraissent sous les pages du lot, et la
+  carte lit la description de `quizzes.json` (pureté, date de naissance,
+  emménager, suis-je amoureux, action ou vérité coquin, qui de nous deux). À
+  relire avec leur page.
+- **ケンカ et 喧嘩** : ケンカ dans les phrases, 喧嘩 dans les mots composés et la
+  requête des quatre cavaliers (喧嘩のクセ診断, 夫婦喧嘩). STYLE.md § 2.
+- **Les tableaux** : la première colonne d'un tableau ne se coupe plus à
+  chaque caractère sur téléphone (`:lang(ja) table :is(th, td):first-child`,
+  keep-all), et un en-tête de colonne tient en cinq ou six caractères
+  (いまの状態, 行きつく先). STYLE.md § 6.
+- **Les gabarits** : le pied de page finit sa phrase par 「。」 en japonais,
+  le bouton des cartes « À faire ensuite » passe par `coupe()`, les invites de
+  l'avis n'ont plus d'espace après 「？」. Les 1 254 pages des autres langues,
+  construites avec et sans ces retouches à la même date, ne diffèrent que par
+  la version des fichiers.
+- **Les contrôles** : l'automate du contrôle `site --jouer` réessaie les
+  réponses après une pause quand tout a été tenté (le verrou de 600 ms d'un
+  moteur lui faisait abandonner le jeu des points communs, en néerlandais
+  aussi) ; `seo` compte en « à faire » une page dont le title est écrit et dont
+  le H1 est encore celui du français ou de l'anglais.
+- **La porte e-mail** s'affiche en japonais sous les résultats, mais une
+  adresse laissée sur une page /ja/ serait rangée en français tant que la base
+  ne connaît pas `ja` (lot 8, « Ce qui reste pour la base et le serveur ») :
+  à régler avant l'ouverture.
+
+Vérification : `scratchpad/ja/lot3/joue.mjs <port> <chemin> <L> <H>
+<clair|sombre> [capture.png] [max]` (une partie jouée pas à pas jusqu'au
+résultat, capturée en tranches), `vue.mjs` et `positions.mjs` (captures d'une
+page à des hauteurs données), `table-essai.mjs` (la première colonne d'un
+tableau), et les textes s'écrivent par `textes/<route>.page.tsv` et
+`textes/<route>.gd.tsv`, assemblés par `monte.py` sur la structure du
+français.
+
+## Les contrôles à la fin du lot 3a
+
+`textes ja` : aucune erreur (38 avertissements : les clés et les liens propres
+au japonais, `em` absent puisque le japonais n'a pas d'italique). `seo ja`,
+`liens ja` : aucune erreur. `site ja --jouer` sur les six pages : aucune
+erreur, chaque moteur joué jusqu'au résultat dans chacun de ses modes.
+`liens-supports` : aucune phrase-support. `code ja` : 337 erreurs, toutes
+attendues (les lots suivants).
+
 ## Les contrôles à la fin du lot 2
 
 `node build/verifie-langue.mjs code ja` : 352 erreurs, toutes attendues (les

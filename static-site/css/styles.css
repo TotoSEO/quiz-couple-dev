@@ -7777,7 +7777,7 @@ body:lang(ja) {
    de mots à la construction (coupe() de generate.js) : keep-all n'autorise
    la coupure qu'à ces endroits, sur Safari comme sur Chrome
    (« ソウルメイト / 診断 », et non « ソウルメイト診 / 断 »). */
-:lang(ja) :is(.mnav-lien-nom, .nav-sec-nom, .suite-nom, .quiz-bubble-title, .jeu-card-nom) {
+:lang(ja) :is(.mnav-lien-nom, .nav-sec-nom, .suite-nom, .suite-cta, .quiz-bubble-title, .jeu-card-nom) {
   word-break: keep-all; overflow-wrap: anywhere;
 }
 /* Le grand titre de l'accueil : un caractère japonais fait la largeur d'un
@@ -7785,6 +7785,14 @@ body:lang(ja) {
 :lang(ja) .hero-title { font-size: min(2.5rem, 8.6vw); }
 @media (min-width: 768px) { :lang(ja) .hero-title { font-size: min(3.5rem, 4.6vw); } }
 :lang(ja) :is(.seo-content, .blog-article, .prose) :is(p, li) { line-height: 1.85; }
+/* Une fin de paragraphe d'un ou deux caractères seuls (« す。 ») se rattrape :
+   le navigateur équilibre les dernières lignes. */
+:lang(ja) :is(p, li) { text-wrap: pretty; }
+/* La première colonne d'un tableau porte un libellé court (« 穏やかな絆 »,
+   « あなたのタイプ ») : sans espace pour la couper, le navigateur la
+   réduisait à un caractère par ligne sur téléphone. keep-all la garde
+   entière ; break-word coupe encore un texte qui ne tiendrait pas. */
+:lang(ja) table :is(th, td):first-child { word-break: keep-all; overflow-wrap: break-word; }
 :lang(ja) .tracking-tight { letter-spacing: 0; }
 html:lang(ja) *, html:lang(ja) *::before, html:lang(ja) *::after { font-style: normal !important; }
 

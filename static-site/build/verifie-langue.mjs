@@ -786,6 +786,11 @@ function controleSeo() {
     const cheminEn = r.cle.startsWith('blog:') ? null : getLocalizedPath(r.cle, 'en');
     const titreDe = (c) => c && fs.existsSync(fichierPage(c)) ? balisesDe(fs.readFileSync(fichierPage(c), 'utf8')).title : null;
     if ([titreDe(cheminFr), titreDe(cheminEn)].includes(b.title)) { afaire(C, chemin, 'title encore en français ou en anglais'); continue; }
+    // Un lot peut écrire le title d'une page avant son texte, quand la page
+    // paraît en carte sous celles du lot (la carte lit quizzes.json) : tant
+    // que son H1 est celui du français ou de l'anglais, elle est à traduire.
+    const h1De = (c) => c && fs.existsSync(fichierPage(c)) ? balisesDe(fs.readFileSync(fichierPage(c), 'utf8')).h1 : null;
+    if (b.h1 && [h1De(cheminFr), h1De(cheminEn)].filter(Boolean).map(normalise).includes(normalise(b.h1))) { afaire(C, chemin, 'H1 encore en français ou en anglais (le title est écrit)'); continue; }
     pages.push({ r, chemin, b });
     const ou = chemin;
     const cles = [r.principal, ...r.secondaires];
@@ -1060,6 +1065,11 @@ async function joue(page, mode) {
     if (etat.rien) {
       if (++attentes > 10) return { atteint: false, etapes: etape, raison: 'plus rien à cliquer', vus };
       await page.waitForTimeout(700);
+      // Un moteur ignore une réponse donnée moins de 600 ms après la
+      // précédente (answerLock) ou pendant que la main change (bandeau du
+      // tour) : les clics refusés pendant ce temps ont rempli la liste des
+      // essais sans que rien ne bouge. Après la pause, on les réessaie.
+      essayes.clear();
       continue;
     }
     attentes = 0;
