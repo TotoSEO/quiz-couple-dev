@@ -688,9 +688,9 @@
     "disclaimer": "この診断は、何かを証明するものでも、誰かを責めるものでもありません。あなたが見たことを整理して、どうすればいいかを考えるためのものです。"
   },
   "secret": {
-    "introQuestion": "Vous vous posez la question :",
-    "introQuote": "« Est-ce qu'il ou elle m'aime en secret… ou est-ce que je me raconte une histoire ? »",
-    "disclaimer": "Pensez à une personne précise avant de commencer, et répondez sur elle uniquement."
+    "introQuestion": "こんなふうに思っていませんか？",
+    "introQuote": "「あの人、もしかして自分のことが好き？それとも、ただの思い込み？」",
+    "disclaimer": "始める前に、ひとりの人を思い浮かべてください。答えるのは、その人のことだけです。"
   },
   "distanceAime": {
     "introQuestion": "こんな疑問はありませんか？",
@@ -749,9 +749,9 @@
     "disclaimer": "この診断は、診察でも、誰かを裁くものでもありません。見ているのはパートナーの性格ではなく、ふたりの関係のなかでのあなたの自由です。回答は保存されません。"
   },
   "amour-ami": {
-    "introQuestion": "Tu te poses la question :",
-    "introQuote": "« Est-ce que je suis amoureux(se) de mon/ma meilleur(e) ami(e)… ou est-ce que je mélange tout ? »",
-    "disclaimer": "Réponds sur ce que tu vis, pas sur ce que tu voudrais. Personne ne voit tes réponses."
+    "introQuestion": "こんな気持ちになっていませんか？",
+    "introQuote": "「親友を好きになっちゃったのかな…それとも、気持ちがごちゃごちゃになってるだけ？」",
+    "disclaimer": "こうだったらいいなではなく、実際のことで答えてください。答えは誰にも見られません。"
   },
   "salon": {
     "activer": "リモートモードをオンにする",
@@ -839,9 +839,9 @@
     "disclaimer": "この診断は、相手が男性でも女性でも「その人」について答えます。ラブボミングは、どちらからも起こりうるからです。誰かにレッテルを貼るものではなく、言動を見て、いちばん重いもの（聞いてもらえない「いや」、家族や友達から遠ざけられること、怖さ）を重く数えます。回答はどこにも保存されません。"
   },
   "situationship": {
-    "introQuestion": "Avant de commencer :",
-    "introQuote": "Pensez à ce qui se passe entre vous aujourd'hui, pas à ce que vous espérez.",
-    "disclaimer": "Le test ne lit pas dans les pensées de cette personne. Il regarde ce qu'elle fait, et donne plus de poids à ce qui compte le plus : le mot posé sur votre histoire, votre place dans sa vie et ce que vous ressentez. Vos réponses ne sont pas enregistrées."
+    "introQuestion": "始める前にひとこと",
+    "introQuote": "期待していることではなく、いまふたりのあいだで起きていることを思い浮かべてください。",
+    "disclaimer": "この診断は、相手の頭の中を読むものではありません。相手がしていることを見て、いちばん大事なことに大きな重みをつけています。ふたりの関係に名前があるか、相手の生活にあなたの居場所があるか、あなたが何を感じているか。答えは保存されません。"
   },
   "gaslighting": {
     "introQuestion": "はじめる前に",
