@@ -150,6 +150,9 @@
     "questionsWord": "問",
     "pointsWord": "点"
   },
+  "divorce": {
+    "disclaimer": "この診断は、ひとりで考えるための道具です。専門家の意見の代わりにはなりません。"
+  },
   "reviews": {
     "yourReviews": "みなさんの声",
     "whatYouThink": "感想を教えてください",
@@ -210,6 +213,12 @@
     "reseaux": "InstagramやTikTokのストーリーに投稿しよう",
     "enregistree": "画像を保存しました！InstagramやTikTokを開いて、ストーリーに追加してください。"
   },
+  "parentalite": {
+    "setupDesc": "同じ{{n}}問に、それぞれ自分で答えてください。",
+    "scoreOn60": "ひとり60点満点",
+    "combinedScore": "ふたりの合計スコア",
+    "gapWarning": "ふたりのスコアには大きな差があります。いちばん大事な話し合いのテーマは、たいていその差のなかにあります。"
+  },
   "quizNames": {
     "testDureeCelibat": "恋人はいつできる？診断",
     "testCouple": "カップル診断",
@@ -219,9 +228,9 @@
     "testRedFlag": "レッドフラッグ診断",
     "testLoveBombing": "ラブボミング診断",
     "testGaslighting": "ガスライティング診断",
-    "testCavaliers": "喧嘩のクセ診断",
+    "testCavaliers": "喧嘩が多いカップル診断",
     "testTherapieCouple": "夫婦カウンセリング診断",
-    "testCoupleSain": "健全なカップル診断",
+    "testCoupleSain": "健全な恋愛診断",
     "testMariage": "結婚すべきか診断",
     "testDivorce": "離婚すべきか診断",
     "testParentalite": "子どもを持つ準備診断",
@@ -385,6 +394,31 @@
     "namePlaceholder": "例：さくら",
     "yourName": "パートナーの名前"
   },
+  "sainMode": {
+    "titre": "どの方法で診断しますか？",
+    "sousTitre": "好きなほうを選んでください。質問はどちらも同じです。",
+    "soloNom": "まとめて答える",
+    "soloDesc": "ふたりで相談して、ひとつの答えを選びます",
+    "soloScore": "スコアはひとつ",
+    "duoNom": "交代で答える",
+    "duoDesc": "同じ質問に、それぞれが交代で答えます",
+    "duoScore": "それぞれのスコア＋ふたりの平均",
+    "soloBadge": "ふたりの答え",
+    "retour": "方法を変える"
+  },
+  "healthy": {
+    "securiteNote": "あなたの答えのなかに、恐怖、操られている感覚、人前でけなされることについてのものがありました。この点は、スコアのほかの部分より重く見るべきことです。ひとりで、または誰かの力を借りて、しっかり向き合ってください。",
+    "gapWarning": "⚠️ ふたりのスコアには大きな差があります。それぞれがどう感じているのか、時間をとって話してみてください。"
+  },
+  "finCouple": {
+    "orientationTitre": "この診断では聞かなかったこと",
+    "orient_couche_nom": "恋人は一線を越えた？",
+    "orient_couche_raison": "疑いがほかの誰かに向いているときに、具体的なサインを確かめる15問です。",
+    "orient_distance_nom": "遠距離で気持ちが冷めた？",
+    "orient_distance_raison": "遠距離だと答えましたね。離れていると、同じサインでも意味が変わります。",
+    "orient_toxique_nom": "この人と付き合ってていいの？",
+    "orient_toxique_raison": "関係が終わるのは、気持ちが冷めたからのこともあれば、関係があなたを傷つけているからのこともあります。このふたつは同じではありません。"
+  },
   "salon": {
     "activer": "リモートモードをオンにする",
     "aide": "このモードでは、それぞれが自分のスマホで遊べます。ひとりがゲームを作り、もうひとりが参加します。離れて暮らすカップルも、これなら一緒に遊べます！",
@@ -429,6 +463,16 @@
     "annulerNon": "いいえ、続ける",
     "annulee": "{{nom}}さんがゲームを終了しました。",
     "retourTest": "診断に戻る"
+  },
+  "est-ce-le-bon": {
+    "introQuestion": "はじめる前に",
+    "introQuote": "「こうなってほしい」と願うその人ではなく、いまのその人について答えてください。",
+    "disclaimer": "この診断が、あなたの代わりに決めることはありません。答えを並べてみると、本当はもうわかっていたことが見えてくることがよくあります。答えは保存されません。"
+  },
+  "therapie-couple": {
+    "introQuestion": "はじめる前に",
+    "introQuote": "いちばんいい時期や、いちばんつらい時期ではなく、いまの状態について答えてください。",
+    "disclaimer": "この診断は、専門家の意見の代わりにはなりません。いまの状態を数えて、いちばん重いこと、つまり相手を見下す態度、失われた信頼、別れたい気持ち、そして何より暴力と恐怖を重く見ています。答えは保存されません。"
   },
   "pause": {
     "titre": "もう{{n}}{{quoi}}！",
