@@ -48,6 +48,10 @@ n'est pas « est-ce juste ? » mais « une Japonaise de 25 ans l'aurait-elle
   passés dans l'usage restent en katakana (レッドフラッグ, ラブボミング,
   ガスライティング, マンネリ), avec une phrase qui les explique la première
   fois.
+- **ケンカ et 喧嘩** : 「ケンカ」 en katakana dans les phrases (plus doux, comme
+  sur les sites de couple japonais) ; 「喧嘩」 en kanji dans les mots composés
+  (夫婦喧嘩) et là où la requête l'écrit ainsi (la page des quatre cavaliers,
+  「喧嘩が多いカップル 診断」, et son libellé 「喧嘩のクセ診断」).
 
 ## 3. Adapter, pas traduire
 
@@ -154,6 +158,11 @@ Ce qui fait la différence :
   un kanji (「取り憑かれやすいのは」) ne se coupe qu'au caractère qui dépasse.
   Un libellé de menu tient en 8 caractères quand c'est possible : à 360 px, une
   carte du menu en montre 7 ou 8 par ligne.
+- **Les tableaux** : la première colonne garde ses libellés entiers
+  (`:lang(ja) table :is(th, td):first-child`, keep-all, dans styles.css) ; un
+  en-tête de colonne tient en cinq ou six caractères (「いまの状態」
+  「行きつく先」), sans quoi il se coupe avant son dernier caractère sur un
+  téléphone (「どういう状態 / か」).
 - **Le lien du blog** s'écrit 「ブログ」 (clé `Blog` de `ja/common.json`).
 - **Le contrôle des tics** : `node build/tics-redaction.mjs ../ja/<fichier>.json`
   lit le japonais (un « mot » y vaut deux caractères, un 「、」 pour moins de

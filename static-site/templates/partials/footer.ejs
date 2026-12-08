@@ -159,7 +159,8 @@
       <p class="text-center text-sm text-muted-foreground">
         &copy; <%= currentYear %> Quiz Couple. <%= t('common:footer.copyright', 'Tous droits réservés. Fait avec') %>
         <svg class="inline-block h-4 w-4 text-primary" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
-        <%= t('common:footer.inFrance', 'en France') %>.
+        <%# Une langue sans espaces finit sa phrase par son propre point (« 。 ») ; les autres gardent le point latin. %>
+        <%= t('common:footer.inFrance', 'en France') %><%= (typeof esp === 'string' && esp === '') ? '。' : '.' %>
       </p>
     </div>
   </div>
