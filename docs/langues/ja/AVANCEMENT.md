@@ -12,7 +12,7 @@ le met à jour dans la PR de chaque lot.
 | 1 | Carte des mots-clés (saisie semi-automatique de Google au Japon), adresses /ja/ des 124 pages | fait le 8 décembre 2026 |
 | 2 | Menu, accueil, pied de page, textes communs des moteurs, contact, mentions légales, confidentialité, création de quiz | fait le 8 décembre 2026 |
 | 3 | Tests de couple | fait le 8 décembre 2026 (3a compatibilité, 3b santé du couple, 3c sentiments et confiance, 3d signaux d'alerte, 3e projets à deux, tests de profil et pureté) |
-| 4 | Tests célibataires et tests « ex » | en cours : 4a (trouver l'amour) fait le 8 décembre 2026 |
+| 4 | Tests célibataires et tests « ex » | en cours : 4a (trouver l'amour) et 4b (crush et sentiments) faits le 8 décembre 2026 |
 | 5 | Quiz et questions | à faire |
 | 6 | Jeux | à faire |
 | 7 | Outils, quiz fun et de saison | à faire |
@@ -678,6 +678,64 @@ alternatif de leur image de tête.
   compris celles de l'attachement et de la dépendance, que le français écrit en
   phrases.
 
+## Lot 4b (8 décembre 2026) : crush et sentiments
+
+Les six tests de la section « crush et sentiments » des tests célibataires,
+avec leurs textes de moteur (`gd.json` : `suisjeamoureux`, `crushH`,
+`crushF`, `crush`, `situationship`, `secretH`, `secretF`, `secret`,
+`amourAmitie`, `amourAmiH`, `amourAmiF`, `amourAmi` ; `quizGames.json` :
+`secret`, `situationship`, `amour-ami`), leurs cartes (`quizzes.json`) et le
+texte alternatif de leur image de tête.
+
+| Page | Title | H1 |
+|---|---|---|
+| 好きかわからない診断 (`testSuisJeAmoureux`) | 好きかわからない診断【20問】これって恋？気持ちを確かめる | これって恋？好きかわからない気持ちを確かめる診断 |
+| 恋か憧れか診断 (`testCrush`) | 恋か憧れか診断【35問】好きな人への気持ちは本物？ | その気持ちは恋か憧れか、35問でわかる診断 |
+| 曖昧な関係診断 (`testSituationship`) | 曖昧な関係診断【15問】付き合ってる？それとも友達以上恋人未満？ | 付き合ってるの？曖昧な関係かどうかがわかる診断 |
+| 脈あり診断 (`testSecret`) | 脈あり診断【10問】あの人はあなたが好き？両思いチェック | あの人は脈あり？好きバレしているサインがわかる診断 |
+| 恋愛感情か友情か診断 (`testAmourAmitie`) | 恋愛感情か友情か診断【20問】この気持ちは恋？友情？ | 恋愛感情か友情かわからない。そんな気持ちを整理する20問の診断 |
+| 親友を好きになった？ (`testAmourAmi`) | 親友を好きになったかも？15問の診断で友達への気持ちを確かめる | 親友を好きになったかも。友達への「好き」が恋か確かめる診断 |
+
+- **Le 脈あり診断, la grosse requête de la série** : les pages qui sortent sur
+  「脈あり診断」 (zexy、smartlog、oggi、マイナビ) sont des listes de 「脈ありサイン」
+  rangées par situation (行動、会話、LINE、職場), avec les signes qu'on prend à
+  tort pour un 「脈なし」 et une façon de vérifier, et les quiz (k-calc) en 8 à
+  10 questions finissent sur quatre types, du 「友達認定」 au 「本命」. La page
+  garde le plan du français, qui couvre déjà tout cela, et le dit avec les mots
+  qu'on tape : les six signes deviennent 「好きバレしやすい6つの脈ありサイン」,
+  la question des garçons et des filles 「男性と女性で、脈ありサインは違う？」
+  (avec le 職場, où l'on cache davantage), la fin 「両思いだったら？」, et les
+  questions parlent de LINE, de 既読スルー et de ボディタッチ. La bise et
+  l'accolade des questions françaises deviennent une simple あいさつ.
+- **Le 曖昧な関係診断** dit que シチュエーションシップ se dit aussi 「友達以上
+  恋人未満」, que le couple japonais commence d'ordinaire par un 告白 (c'est le
+  「付き合おう」 qui manque), et que la dernière marche est d'être 「キープ」
+  (« vous méritez quelqu'un qui vous choisit, pas qui vous garde en réserve »).
+  Le fait du mot de l'année 2023 d'Oxford (finaliste, « rizz » l'a emporté)
+  est celui du français.
+- **Le 親友を好きになった？** est écrit au registre poli comme le reste du
+  site, quand le français tutoie ; 「幼なじみ」 entre dans la description et le
+  texte pour la requête 「幼馴染 好き 診断」 ; « faire l'amour » devient
+  「キスより先のこと」. « Ceux qui franchissent le pas disent tous... » devient
+  ce qu'on entend souvent de ceux qui l'ont fait, sans prétendre à un chiffre.
+- **Pas de « ふたりとも »** (le contrôle des tics) : 「お互いに」.
+- **Les liens** se renvoient d'un test à l'autre sur les mots qui disent leur
+  sujet (「もう友情ではない」, 「本当にただの友達」, 「脈ありのサイン」,
+  「ふたりがどういう関係なのか」, 「知り合ったばかりの人へのときめき」,
+  「友情と恋が共有しているもの」, 「友達を好きになって何も言えずにいる」...),
+  et vers 愛されてる診断 (「気持ちが冷めてきた人」) et 恋愛できない診断
+  (「恋愛がなかなか始まらない」). Deux liens posés dans la dernière section du
+  脈あり診断 ont été retirés (`liens-contenu`, « BAS ») ; celui du 親友 est
+  remonté dans l'encadré de la section 5, sur une phrase qui dit déjà le sujet.
+  Les liens vers les articles du blog (la peur de l'engagement, l'attachement
+  évitant, la dépendance affective en amitié, les questions à poser à son
+  crush) restent en texte simple jusqu'au lot 10.
+- **La carte du 花占い** (`jeuMarguerite` dans `quizzes.json`) est posée
+  d'avance, parce qu'elle apparaît sous le 脈あり診断 ; sa page vient au lot 6.
+- La description du 恋愛感情か友情か診断 dit 「診断」 (contrôle `seo`), et deux
+  phrases d'annonce (「大事なことをひとつ。」, 「最後にひとつ、大事なこと。」)
+  sont parties.
+
 ## Lot 4a (8 décembre 2026) : trouver l'amour
 
 Les cinq tests de la section « trouver l'amour » des tests célibataires, avec
@@ -797,6 +855,15 @@ lot 1) 「ピュア度診断【50問】ひとりでもカップルでもでき�
   du tableau se coupe entre groupes de mots (la règle `keep-all` des tableaux
   japonais la gardait entière et le tableau débordait), comme le titre du
   tableau et les phrases des cartes (« 20問 » reste entier).
+
+## Les contrôles à la fin du lot 4b
+
+`textes ja`, `seo ja`, `liens ja` : aucune erreur. `site ja --jouer` sur les
+six pages, dans tous leurs modes (homme et femme pour le crush, le 脈あり et le
+親友) : chaque moteur joué jusqu'au résultat, aucun texte non traduit (la carte
+du 花占い, encore en français sous le 脈あり診断, a été écrite). `latin.py` :
+aucun mot latin resté. `liens-supports` : aucune phrase-support ;
+`liens-contenu` : rien à signaler. `tics-redaction` : rien à revoir.
 
 ## Les contrôles à la fin du lot 4a
 
