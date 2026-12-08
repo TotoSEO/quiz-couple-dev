@@ -74,6 +74,9 @@ const pageRetenue = (chemin) => !PAGES.length || PAGES.some((p) => (p.endsWith('
 const AUTRES = LANGUAGES.filter((l) => l !== LANGUE && !LANGUES_CACHEES.includes(l));
 const DOC_LANGUE = path.join(REPO, 'docs', 'langues', LANGUE);
 const MARQUE_SANS = `langues: sans-${LANGUE}`;
+// Une marque peut nommer plusieurs langues : « langues: sans-nl, sans-ja (raison) ».
+const RE_MARQUE = new RegExp(`langues:(?:\\s*,?\\s*sans-[a-z]{2}(?![a-z]))*\\s*,?\\s*sans-${LANGUE}(?![a-z])`);
+const porteMarque = (l) => Boolean(l) && RE_MARQUE.test(l);
 
 // ── Le rapport ────────────────────────────────────────────────────────────
 
@@ -138,12 +141,26 @@ function feuilles(v, prefixe = '', out = new Map()) {
 }
 
 const sansBalises = (s) => String(s).replace(/<[^>]+>/g, ' ').replace(/&nbsp;| /g, ' ').replace(/\s+/g, ' ').trim();
-const normalise = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
-  .replace(/[^a-z0-9]+/g, ' ').trim();
+// Le japonais ne sépare pas ses mots : un mot-clé (« 恋愛 相性診断 ») est
+// présent quand chacun de ses termes l'est, dans n'importe quel ordre, et la
+// forme NFKC ramène les chiffres et les lettres en pleine largeur à la forme
+// ordinaire.
+const SANS_ESPACES = LANGUE === 'ja';
+const normalise = (s) => SANS_ESPACES
+  ? String(s).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
+  : String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ').trim();
 const contientMots = (texte, mots) => {
+  if (SANS_ESPACES) {
+    const t = normalise(texte).replace(/ /g, ''), termes = normalise(mots).split(' ').filter(Boolean);
+    return termes.length > 0 && termes.every((x) => t.includes(x));
+  }
   const t = ` ${normalise(texte)} `, m = normalise(mots);
   return Boolean(m) && t.includes(` ${m} `);
 };
+// La place que prend un texte dans un résultat de Google : un caractère
+// japonais compte pour deux lettres latines.
+const largeur = (s) => SANS_ESPACES ? [...String(s)].reduce((n, c) => n + (/[\u0000-\u00ff\uff61-\uff9f]/.test(c) ? 0.5 : 1), 0) : String(s).length;
 
 // Les valeurs qu'on garde telles quelles dans la nouvelle langue.
 function identiquesPermis() {
@@ -157,9 +174,12 @@ function identiquesPermis() {
 // dans docs/langues/<langue>/STIJLGIDS.md.
 const INTERDITS_TITRES = {
   nl: ['echt', 'eigenlijk', 'kortom', 'concreet', 'in een notendop'],
+  // docs/langues/ja/STYLE.md, § 5.
+  ja: ['本当に', '実は', '具体的に', '要するに', 'つまり', 'ちなみに', '徹底解説', '完全ガイド'],
 };
 const MARQUEURS = {
   nl: ['in een notendop', 'kortom', 'duik in', 'duik je', 'het draait allemaal om', 'het mooie is dat', 'of je nu', 'laten we eens kijken', 'in de wereld van', 'een reis door', 'ontdek het nu'],
+  ja: ['いかがでしたか', '過言ではありません', '過言ではない', '多いのではないでしょうか', 'ご存知でしょうか', 'ご存じでしょうか', 'この記事では', '解説します', 'ご紹介します', 'することが重要です', 'の秘訣', 'まさに', 'することで、', 'を実現', '――'],
 };
 // La typographie de chaque langue : ce qui trahit un texte recopié du français.
 const TYPO = {
@@ -168,8 +188,21 @@ const TYPO = {
     [/[\u00a0\u202f][?!:;]/, 'espace insécable avant « ? ! : ; » (français)'],
     [/(^|[^\d])\d+ ?€/, 'prix écrit à la française (« € 9,90 » en néerlandais)'],
   ],
+  // docs/langues/ja/STYLE.md, § 6.
+  ja: [
+    [/[«»“”]/, 'guillemets « » ou “ ” (le japonais écrit 「」 et 『』)'],
+    [/[\u00a0\u202f]/, 'espace insécable (le japonais n\'en met pas)'],
+    [/[\u3040-\u30ff\u3400-\u9fff][?!]/, '« ? » ou « ! » en demi-largeur après du japonais (？ ！)'],
+    [/[\u3040-\u30ff\u3400-\u9fff] +[\u3040-\u30ff\u3400-\u9fff]/, 'espace entre deux caractères japonais'],
+    [/[０-９]/, 'chiffres en pleine largeur (« 20問 », pas « ２０問 »)'],
+    [/[\uff61-\uff9f]/, 'katakana en demi-largeur'],
+    [/[àâçéèêëîïôûùüÿœæ]/i, 'lettre accentuée française restée'],
+    [/\d,\d{2} ?€/, 'prix écrit à la française (« 7,90 € »)'],
+    [/。。|、、|。、|、。/, 'ponctuation doublée'],
+  ],
 };
-const motTrouve = (texte, mot) => new RegExp(`(^|[^\\p{L}])${mot.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^\\p{L}])`, 'iu').test(texte);
+const motTrouve = (texte, mot) => SANS_ESPACES ? String(texte).includes(mot)
+  : new RegExp(`(^|[^\\p{L}])${mot.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^\\p{L}])`, 'iu').test(texte);
 
 // Les adresses du site : chemin → route ou article.
 const CIBLES = new Map();
@@ -340,7 +373,7 @@ function controleCode() {
   const fichiers = RACINES_CODE.flatMap((r) => parcours(path.join(REPO, r), (p) => EXT_CODE.test(p) && !EXCLUS_CODE.some((x) => x.test(p)) && !SANS_LA_LANGUE.some(([x]) => x.test(p))));
   const migrations = fichiers.filter((f) => f.includes('/supabase/migrations/')).sort();
   const nbLigne = (txt, idx) => txt.slice(0, idx).split('\n').length;
-  const exempt = (lignes, n) => [lignes[n - 1], lignes[n - 2]].some((l) => l && l.includes(MARQUE_SANS));
+  const exempt = (lignes, n) => [lignes[n - 1], lignes[n - 2]].some((l) => porteMarque(l));
   let total = 0;
 
   // Une migration est un historique : une liste d'une ancienne migration est
@@ -398,12 +431,12 @@ function controleCode() {
     // pour tout ce qu'il contient (une table dont chaque entrée a ses
     // langues, comme l'était celle des produits affiliés, retirée le
     // 9 novembre 2026).
-    const zones = objets.filter((o) => o.fin > o.ligne && lignes.slice(Math.max(0, o.ligne - 3), o.ligne).some((x) => x.includes(MARQUE_SANS)))
+    const zones = objets.filter((o) => o.fin > o.ligne && lignes.slice(Math.max(0, o.ligne - 3), o.ligne).some((x) => porteMarque(x)))
       .map((o) => [o.ligne, o.fin]);
     for (const o of objets) {
       const l = codes.filter((k) => o.cles.has(k));
       if (o.cles.has(LANGUE) || l.length < seuil) continue;
-      const marque = lignes.slice(Math.max(0, o.ligne - 2), o.fin).some((x) => x.includes(MARQUE_SANS))
+      const marque = lignes.slice(Math.max(0, o.ligne - 2), o.fin).some((x) => porteMarque(x))
         || zones.some(([a, b]) => o.ligne >= a && o.fin <= b);
       if (marque) continue;
       total++;
@@ -636,6 +669,10 @@ function controleTextes() {
 
         // La typographie et le ton.
         for (const [re, quoi] of TYPO[LANGUE] || []) if (re.test(v)) erreur(C, loc, quoi);
+        // Les crochets japonais vont par paires.
+        if (SANS_ESPACES) for (const [o, f] of [['「', '」'], ['『', '』'], ['（', '）'], ['【', '】']]) {
+          if (v.split(o).length !== v.split(f).length) erreur(C, loc, `${o}${f} sans sa paire`);
+        }
         // Sur le texte aux balises retirées sans espace : « <a>…</a>! » n'a pas
         // d'espace avant son point d'exclamation.
         const colle = String(v).replace(/<[^>]+>/g, '');
@@ -723,7 +760,8 @@ function controleSeo() {
     if (principaux.has(p)) erreur(C, ou, `mot-clé principal déjà pris par ${principaux.get(p)} : « ${r.principal} »`);
     principaux.set(p, r.cle);
     const motsAdresse = new Set((r.adresse || '').split('-'));
-    if (!accueil && !normalise(r.principal).split(' ').some((m) => motsAdresse.has(m))) avert(C, ou, `l'adresse ne reprend aucun mot du mot-clé principal « ${r.principal} »`);
+    // En japonais, l'adresse est le mot-clé écrit en romaji : rien à comparer.
+    if (!accueil && !SANS_ESPACES && !normalise(r.principal).split(' ').some((m) => motsAdresse.has(m))) avert(C, ou, `l'adresse ne reprend aucun mot du mot-clé principal « ${r.principal} »`);
   }
   for (const k of routes) if (!parCle.has(k)) erreur(C, k, 'page absente de la carte des mots-clés');
 
@@ -747,14 +785,18 @@ function controleSeo() {
     pages.push({ r, chemin, b });
     const ou = chemin;
     const cles = [r.principal, ...r.secondaires];
-    if (b.title.length > 60) erreur(C, ou, `title de ${b.title.length} signes : « ${b.title} »`);
-    if (!contientMots(b.title.slice(0, 30 + r.principal.length), r.principal)) erreur(C, ou, `le title ne porte pas « ${r.principal} » dans ses trente premiers signes : « ${b.title} »`);
+    // En japonais, le title tient en 32 caractères (pleine largeur), et le
+    // mot-clé principal vient dans les quinze premiers.
+    const TITRE_MAX = SANS_ESPACES ? 32 : 60, TETE = SANS_ESPACES ? 15 : 30;
+    if (largeur(b.title) > TITRE_MAX) erreur(C, ou, `title de ${largeur(b.title)} ${SANS_ESPACES ? 'caractères' : 'signes'} (${TITRE_MAX} au plus) : « ${b.title} »`);
+    if (!contientMots(b.title.slice(0, TETE + r.principal.length), r.principal)) erreur(C, ou, `le title ne porte pas « ${r.principal} » dans ses ${TETE} premiers ${SANS_ESPACES ? 'caractères' : 'signes'} : « ${b.title} »`);
     if (!b.h1) erreur(C, ou, 'pas de H1');
     else {
       if (normalise(b.h1) === normalise(b.title)) erreur(C, ou, 'H1 identique au title');
       if (!cles.some((k) => contientMots(b.h1, k))) erreur(C, ou, `le H1 ne porte ni le mot-clé principal ni un secondaire : « ${b.h1} »`);
     }
-    if (b.description.length < 120 || b.description.length > 155) erreur(C, ou, `description de ${b.description.length} signes (120 à 155)`);
+    const [DMIN, DMAX] = SANS_ESPACES ? [50, 125] : [120, 155];
+    if (b.description.length < DMIN || b.description.length > DMAX) erreur(C, ou, `description de ${b.description.length} signes (${DMIN} à ${DMAX})`);
     if (!contientMots(b.description, r.principal)) erreur(C, ou, `la description ne porte pas « ${r.principal} »`);
     for (const t of b.titres) for (const mot of INTERDITS_TITRES[LANGUE] || []) if (motTrouve(t.texte, mot)) erreur(C, ou, `H${t.n} avec « ${mot} » : « ${t.texte} »`);
     if (b.lang !== LANGUE) erreur(C, ou, `<html lang="${b.lang}">`);

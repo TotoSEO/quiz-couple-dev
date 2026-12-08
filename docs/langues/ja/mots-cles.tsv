@@ -1,0 +1,130 @@
+# Carte des mots-clés japonais (lot 1, 8 décembre 2026). Une ligne par route ;
+# « principal » : ce que les Japonais tapent (saisie semi-automatique de Google, hl=ja, gl=jp,
+# 768 requêtes relevées le 8 décembre 2026), jamais le même pour deux pages ; « - » pour une page
+# d'information. « adresse » : la valeur de ROUTE_SLUGS.ja, le mot-clé en romaji (Hepburn, sans macrons).
+# Contrôle : node build/verifie-langue.mjs seo ja (depuis static-site/).
+cle	adresse	principal	secondaires	notes
+home	-	恋愛診断	恋愛診断 無料; カップル 診断 ゲーム; 恋愛 心理テスト	
+testCouple	couple-shindan	カップル診断	カップル診断テスト; カップル 診断 2人で; 恋人 診断; 夫婦 診断	
+testCommonPoints	ishin-denshin-game	以心伝心ゲーム カップル	答え合わせゲーム カップル; 価値観 診断 カップル; 共通点 診断	les mêmes réponses, comme au 以心伝心ゲーム
+testCompatibilite	renai-aisho-shindan	恋愛 相性診断	相性診断; カップル 相性診断 質問; 恋愛 相性 診断 質問; 価値観 相性診断	la grosse requête : lire les concurrents avant d'écrire
+testCompatSexuelle	karada-no-aisho-shindan	体の相性 診断	体の相性 質問	
+testDistance	enkyori-renai-shindan	遠距離恋愛 診断	遠距離恋愛 続く 確率; 遠距離恋愛 向いてる 診断	
+testDistanceAime	enkyori-sameta-shindan	遠距離 冷めた 診断	遠距離 冷めたサイン 彼氏; 遠距離 彼氏の気持ち	
+testToxic	tsukiatte-ii-noka-shindan	付き合ってていいのか 診断	不健全な関係; トキシックな関係; 共依存カップル 診断	« toxique » ne se cherche presque pas en japonais
+testRedFlag	red-flag-shindan	レッドフラッグ 診断	レッドフラッグ 恋愛 意味; 地雷男 診断; 地雷女 診断; やばい男 診断	
+testTherapieCouple	fufu-counseling-shindan	夫婦カウンセリング 診断	夫婦カウンセリング; カップルカウンセリング; 夫婦カウンセリング 意味ない	
+testCavaliers	kenka-shindan	喧嘩が多いカップル 診断	カップル 喧嘩 多い 別れる; ゴットマン 4つの毒; 夫婦喧嘩	les quatre cavaliers de Gottman ne se cherchent pas en japonais
+testGaslighting	gaslighting-shindan	ガスライティング 診断	ガスライティング とは; 恋人 ガスライティング	
+testSituationship	aimai-na-kankei-shindan	曖昧な関係 診断	シチュエーションシップ; 友達以上恋人未満 診断; キープされてる 診断; 都合のいい女 診断	
+testLoveBombing	love-bombing-shindan	ラブボミング 診断	ラブボミング 見分け方; ラブボミング 特徴	
+testPervers	morahara-shindan	モラハラ 診断	モラハラ 診断 テスト 彼氏; モラハラ 診断 夫; モラハラ 診断 パートナー	« pervers narcissique » : モラハラ au Japon
+testEmprise	seishinteki-dv-check	精神的DV チェック	デートDV 診断; 束縛 彼氏 診断; 恋愛 洗脳 診断	
+testAmourHabitude	jo-de-tsukiatteru-shindan	情で付き合ってる 診断	好きなのか情なのか; 惰性で付き合ってる; マンネリ 診断	
+testAmourAttachement	suki-ka-shuchaku-ka-shindan	好きなのか執着なのか 診断	執着 恋愛 診断; 恋愛 執着度 診断	
+testJeLaimeEncore	sameta-shindan	冷めた 診断	恋人 冷めた 診断; 彼氏 冷めた 診断; 恋人 好きか分からない	
+testCoupleSain	kenzen-na-renai-shindan	健全な恋愛 診断	健全な恋愛とは; いいカップル 特徴	
+testMariage	kekkon-subeki-ka-shindan	結婚すべきか 診断	彼氏 結婚すべきか 診断; 結婚 向いてる 診断; 結婚相手 診断	
+testDivorce	rikon-subeki-ka-shindan	離婚すべきか 診断	離婚 診断; 離婚 した方がいい夫婦 チェック	
+testPurete	pure-do-shindan	ピュア度診断	ピュア度診断 100; 純粋度 診断	
+quizAmoureux	renai-quiz	恋愛クイズ	恋愛クイズ カップル; 恋愛クイズ 2択	
+quizTypeCouple	couple-type-shindan	カップルタイプ診断	カップル タイプ 診断; 恋愛タイプ診断 カップル	
+quizCoquin	otona-no-shitsumon	大人の質問 カップル	カップル 質問 大人; 100の質問 大人 カップル	
+quizMarrant	omoshiroi-shitsumon	カップル 面白い質問	カップル 質問 盛り上がる; カップル クイズ 面白い	
+quizKnowledge	dore-dake-shitteru-quiz	私のことどれだけ知ってるクイズ	恋人 クイズ; 彼氏 クイズ; カップル クイズ問題	
+quizMost	yubisashi-game	指差しゲーム お題	指差しゲーム ルール; 指差しゲーム 飲み会	
+questionsCouple	couple-shitsumon	カップル 質問	カップル 100の質問; 恋人に聞きたい質問; カップル 話題	
+legalMentions	unei-sha-joho	-		
+privacy	privacy-policy	-		
+blog	blog	-		
+quizAdo	chugakusei-couple-shindan	中学生 カップル 診断	恋愛診断 中学生 カップル; 高校生 カップル 診断	
+testParentalite	kodomo-junbi-shindan	子供を作る準備 診断	子作り タイミング; 親になる準備	
+testVeuxEnfant	kodomo-hoshii-ka-shindan	子供欲しいかわからない 診断	子供 欲しい 診断; 子供いらない	
+testEmmenager	dosei-shindan	同棲 診断	同棲 相性 チェック; 同棲 向いてる	
+testAstroPrenoms	namae-seiza-aisho	名前 星座 相性	相性診断 名前 星座; 名前 星座 相性 2026	
+calculatriceAmour	namae-aisho-uranai	名前 相性占い	相性診断 名前; 相性占い 名前 ひらがな; 名前 相性 計算	prénoms en hiragana
+compteurCouple	tsukiatte-nannichi	付き合って何日	付き合って何日 計算; 記念日 計算 カップル; 付き合って何日目	
+nocesMariage	kekkon-kinenbi	結婚記念日 一覧	結婚記念日 呼び方; 結婚記念日 何婚式	les noms japonais des noces
+differenceAge	toshi-no-sa	年の差カップル 計算	年の差カップル; 年齢差 計算	
+bilanCouple	kankei-shindan	夫婦関係 診断	パートナーシップ診断; 夫婦関係 チェック; カップル 関係診断	l'évaluation payante
+cgv	riyo-kiyaku	-		avec le 特定商取引法に基づく表記
+testSignesChinois	eto-aisho	干支 相性	干支 相性 恋愛; 干支 相性 カップル; 干支 相性 早見表	干支 au 1er janvier, sanglier
+testDateNaissance	tanjobi-aisho-uranai	誕生日 相性占い	生年月日 相性診断; 誕生日 相性 恋愛	
+testJalousie	shitto-shindan	嫉妬深さ 診断	やきもち 診断; 束縛度診断; 嫉妬 診断 カップル	
+testKarmique	karma-renai-shindan	カルマ 恋愛 診断	カルマ 恋愛 とは; カルマパートナー	
+testSuisJeAmoureux	suki-ka-wakaranai-shindan	好きかわからない 診断	これって恋 診断; 恋してる 診断	
+testAmeSoeur	soulmate-shindan	ソウルメイト 診断	ソウルメイト 診断 無料; 運命の相手	
+jeuActionVerite	shinjitsu-ka-chosen-ka	真実か挑戦か	真実か挑戦か 質問; 真実か挑戦か カップル	
+jeuActionVeriteHot	shinjitsu-ka-chosen-ka-otona	真実か挑戦か 大人向け	真実か挑戦か 質問 大人向け	
+jeuxCouple	couple-game	カップル ゲーム	2人で できる ゲーム; カップル ゲーム スマホ	
+jeuGages	batsu-game	カップル 罰ゲーム	カップル 罰ゲーム 一覧; カップル 罰ゲーム ルーレット	
+jeuPlateau	couple-sugoroku	カップル すごろく	大人 すごろく カップル; すごろく 恋愛	
+jeuQuiDeNous	docchi-game	どっちゲーム	どっちゲーム お題; カップル どっち	
+quizGenant	hazukashii-shitsumon	恋人 恥ずかしい 質問	恥ずかしい質問 カップル	
+testLangageAmour	love-language-shindan	ラブランゲージ 診断	愛の言語 診断; 5つの愛の言語 診断; 愛を伝える5つの方法 診断	
+testPersonnalite	renai-seikaku-shindan	恋愛性格診断	恋愛タイプ 診断; 恋愛 心理テスト 性格	
+quizTuPreferes	kyukyoku-no-sentaku	究極の選択 恋愛	究極の選択 カップル; 究極の選択 恋愛 大人	
+quizVraiFaux	marubatsu-quiz	マルバツクイズ 恋愛	〇×クイズ 恋愛	
+testAttachement	aichaku-style-shindan	愛着スタイル 診断	愛着スタイル 診断 無料; 回避型 不安型 診断	
+testDependance	renai-izonsho-shindan	恋愛依存症 診断	恋愛依存 診断; 恋愛 依存度 診断	
+testConfiance	shinrai-shindan	信頼関係 診断	彼氏 信じられない; 恋人 信頼	
+testInfidelite	uwaki-shindan	浮気 診断	浮気 診断 チェック シート; 彼氏 浮気 診断	
+testCouche	issen-check	浮気 一線を越える	浮気 体の関係 チェック	
+testSecret	myakuari-shindan	脈あり診断	脈あり診断 男性; 両思い 診断; 好きバレ 診断	grosse requête : lire les concurrents
+testEx	motokare-miren-shindan	元彼 未練 診断	元彼 どう思ってる 診断; 元彼 脈あり 診断	
+testEncoreAmoureuxEx	motokare-mada-suki-shindan	元彼 好きかわからない 診断	元彼 吹っ切れた 診断; 元彼 執着 診断	
+testOublierEx	motokare-wasureru-kikan	元彼 忘れる 期間	失恋 立ち直る 期間	
+testExRevenir	fukuen-shindan	復縁 診断	復縁 診断 無料; 復縁 診断 テスト	grosse requête : lire les concurrents
+testRemettreEx	fukuen-subeki-ka-shindan	復縁 すべきか 診断	元彼 復縁 迷う	
+testOublieSonEx	motokano-miren-shindan	彼氏 元カノ 未練 診断	彼氏 元カノ 引きずってる	
+testPourquoiQuitte	furareta-riyu-shindan	振られた 理由 診断	振られた 理由がわからない	
+testAimeEncore	aisareteru-shindan	愛されてる 診断	彼氏 愛されてる 診断; 彼氏 冷めた サイン; 彼氏の気持ち 診断	
+testTrouverAmour	renai-dekinai-shindan	恋愛できない 診断	恋愛できない 理由	
+testCelibataire	koibito-dekinai-riyu-shindan	恋人ができない理由 診断	彼氏ができない 理由 診断; モテない 診断	
+testCoupleOuCelibat	renai-muitenai-shindan	恋愛 向いてない 診断	一人が向いてる人 診断; 結婚 向いてない 診断	
+testQuiAime	suki-do-shindan	カップル 好き度 診断	愛の重さ 診断; 彼氏 好き度 診断	
+testEstCeLeBon	unmei-no-hito-shindan	運命の人 診断	この人でいいのか 診断; 運命の人 診断 当たる	
+testPretRelation	tsugi-no-koi-shindan	次の恋 診断	新しい恋 準備	
+testDureeCelibat	koibito-itsu-dekiru-shindan	恋人 いつできる 診断	彼氏 いつできる 診断	
+testAmourAmi	shinyu-suki-shindan	親友を好きになった	友達 好き 診断; 幼馴染 好き 診断	
+testChargeMentale	kaji-buntan-shindan	家事分担 診断	名もなき家事; 家事分担 夫婦	
+quizRencontre	hatsu-date-shitsumon	初デート 質問	初デート 会話 ネタ; マッチングアプリ 初デート 質問	
+jeuDilemmes	ari-nashi-shitsumon	恋愛 アリナシ 質問	恋愛 あり なし 質問; 究極の二択 恋愛	les dilemmes « ok / pas ok » : アリ / ナシ
+testAmourAmitie	renai-ka-yujo-ka-shindan	恋愛感情か友情か 診断	恋愛感情か友情かわからない	
+testCrush	koi-ka-akogare-ka-shindan	恋か憧れか 診断	好きな人 わからない	
+testFinCouple	wakareru-beki-ka-shindan	別れるべきか 診断	彼氏 別れるべきか 診断; 別れた方がいい 診断	
+pourContre	sansei-hantai-game	賛成 反対 ゲーム	カップル ディベート お題	
+jeuJamais	never-have-i-ever	ネバーハブアイエバー	したことある ゲーム	
+jeuQuiPourrait	couple-yubisashi-game	カップル 指差しゲーム	指差しゲーム 恋愛	
+jeuQuestionsRapides	ichimon-itto	一問一答 カップル	一問一答 お題 カップル	
+jeuxParMessage	line-game	LINEでできるゲーム カップル	line ゲーム カップル	LINE au lieu de WhatsApp et du SMS
+jeuMarguerite	hana-uranai	花占い	花占い 好き 嫌い; 花占い やり方	
+jeuNouvelAn	furikaeri-shitsumon	今年の振り返り 質問	1年の振り返り カップル; 年越し カップル	
+jeuOuiNon	yes-no-game	YesNoゲーム お題	イエスノー 質問	
+jeuPhrases	odai-shitsumon	カップル お題 質問	カップル 話題 ゲーム	
+jeuDixMais	yuruseru-yurusenai	恋愛 許せる 許せない	恋人 許せる 許せない	« he's a 10 but » : 許せる？許せない？
+jeuSoireeCouples	couple-party-game	カップル パーティーゲーム	ダブルデート ゲーム	
+speciauxCouple	omoshiroi-shindan	カップル 面白い診断	カップル 診断 面白い	
+quizSerialKiller	serial-killer-shindan	シリアルキラー 診断	ハロウィン 診断	
+quizMortFilmHorreur	horror-eiga-shindan	ホラー映画 最初に死ぬ	ホラー映画 最初に死ぬやつ	
+quizPossession	toritsukare-shindan	取り憑かれやすい 診断	悪霊 診断	
+quizSuperVilain	villain-shindan	ヴィラン 診断	悪役 診断	
+quizDuoVilains	villain-combi-shindan	ヴィランコンビ 診断	悪役 コンビ	
+quizChienNous	inu-shindan	犬種 診断	自分に合う 犬種 診断; 相性のいい犬 診断	
+quizMaisonNous	risou-no-ie-shindan	理想の家 診断	住む家 診断	
+quizOuVivre	sumu-basho-shindan	住む場所 診断	住むべき場所 診断	
+quizMariageNous	kekkonshiki-shindan	結婚式 スタイル 診断	理想の結婚式 診断; 結婚式 タイプ 診断	
+quizListeNoel	ii-ko-warui-ko-shindan	いい子 悪い子 診断	サンタ いい子リスト	
+quizDuoNoel	christmas-shindan	クリスマス 診断	クリスマス 心理テスト 恋愛	
+quizPorteCulotte	shudoken-shindan	カップル 主導権 診断	かかあ天下 亭主関白 診断; 尻に敷かれる 診断	
+quizCoupleLegende	yumei-couple-shindan	有名カップル 診断	伝説のカップル	
+quizEnfantsNous	kodomo-nannin-shindan	子供 何人 診断	将来 子供 何人	
+quizPartenairesNous	koibito-type-shindan	恋人 タイプ 診断	彼女タイプ診断; 彼氏タイプ診断	
+quizAnimauxNous	couple-dobutsu-shindan	カップル 動物 診断	動物 診断 恋愛	
+quizTentation	temptation-island	テンプテーション・アイランド	テンプテーション アイランド とは; 誘惑	
+admin	admin	-		
+contact	contact	-		
+about	about	-		
+customQuiz	quiz-sakusei	カップル クイズ 作成	恋人 クイズ 作成; クイズ 作成 サイト	
+sitemap	sitemap	-		
+themeAstral	horoscope-aisho	ホロスコープ 相性	西洋占星術 相性; 相性 ホロスコープ 無料	

@@ -17,10 +17,10 @@
   var SLUG = RACINE.dataset.quizSlug || 'testLangageAmour';
   var MIN_ECHANTILLON = 40; // en dessous, une répartition ne veut rien dire
   var LANGUE = document.documentElement.lang || 'fr';
-  var LOCALES = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL' };
+  var LOCALES = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL', ja: 'ja-JP' };
   // « 34 % » en français, en espagnol, en allemand et en italien, « 34% » en
-  // anglais et en néerlandais : la même liste que PCT_COLLE dans le moteur.
-  var PCT_COLLE = ['en', 'nl'];
+  // anglais, en néerlandais et en japonais : la même liste que PCT_COLLE dans le moteur.
+  var PCT_COLLE = ['en', 'nl', 'ja'];
 
   // Ordre et habillage des cinq langages. Les libellés viennent du gabarit :
   // la page est traduite, le script ne doit pas porter de français en dur.

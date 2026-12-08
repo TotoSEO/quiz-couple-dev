@@ -26,7 +26,7 @@ test('le parcours ne prend que les langues du site qui ont leurs textes, et au m
     assert.ok(LANGUAGES.includes(l), l);
     assert.doesNotThrow(() => lireTextes(l), l);
   }
-  for (const l of ['fr', 'en', 'es', 'de', 'it']) assert.ok(LANGUES.includes(l), l); // langues: sans-nl (les cinq langues qui ont toujours eu leurs e-mails)
+  for (const l of ['fr', 'en', 'es', 'de', 'it']) assert.ok(LANGUES.includes(l), l); // langues: sans-nl, sans-ja (les cinq langues qui ont toujours eu leurs e-mails)
 });
 
 test('les cinq langues ont exactement les mêmes textes que le français', () => {

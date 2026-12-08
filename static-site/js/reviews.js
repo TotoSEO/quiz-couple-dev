@@ -154,6 +154,30 @@
       noReviews: 'Laat als eerste een review achter!',
       timeAgo: { now: 'Zojuist', minutes: '{n} min. geleden', hours: '{n} uur geleden', days: '{n} d. geleden', weeks: '{n} wk. geleden', months: '{n} mnd. geleden' },
       chars: 'tekens'
+    },
+    ja: {
+      title: 'カップルのみなさんの声',
+      subtitle: '実際に診断やクイズを試した人のレビューです',
+      leaveReview: 'レビューを書く',
+      yourName: 'お名前',
+      namePlaceholder: '名前またはニックネーム',
+      ratingLabel: '評価',
+      commentLabel: 'コメント',
+      commentPlaceholder: '使ってみた感想（任意）',
+      submit: 'レビューを送る',
+      sending: '送信中…',
+      thankYou: 'レビューありがとうございます！',
+      pending: '確認後に表示されます。',
+      alreadySubmitted: 'すでにレビューをいただいています。ありがとうございます！',
+      errorGeneric: 'エラーが起きました。もう一度お試しください。',
+      errorNameRequired: 'お名前を入力してください。',
+      errorRatingRequired: '評価を選んでください。',
+      basedOn: 'レビュー数',
+      reviews: '件',
+      anonymous: '匿名',
+      noReviews: '最初のレビューを書いてみませんか？',
+      timeAgo: { now: 'たった今', minutes: '{n}分前', hours: '{n}時間前', days: '{n}日前', weeks: '{n}週間前', months: '{n}か月前' },
+      chars: '文字'
     }
   };
 
@@ -307,7 +331,7 @@
   function noteLocale(avg) {
     var n = parseFloat(avg);
     if (isNaN(n)) return String(avg);
-    return n.toFixed(1).replace('.', lang.indexOf('en') === 0 ? '.' : ',');
+    return n.toFixed(1).replace('.', (lang.indexOf('en') === 0 || lang.indexOf('ja') === 0) ? '.' : ',');
   }
 
   function updateStats(avg, total) {
@@ -333,7 +357,7 @@
     var bloc = document.querySelector('.note-site');
     var note = parseFloat(avg);
     if (!bloc || !total || isNaN(note)) return;
-    var texte = note.toFixed(1).replace('.', lang.indexOf('en') === 0 ? '.' : ',');
+    var texte = note.toFixed(1).replace('.', (lang.indexOf('en') === 0 || lang.indexOf('ja') === 0) ? '.' : ',');
     var valeur = bloc.querySelector('.note-site-valeur');
     var sur = bloc.querySelector('.note-site-sur');
     var nombre = sur ? parseInt((sur.textContent.match(/\d+/) || [])[0], 10) : NaN;
@@ -502,7 +526,7 @@
   // sans la colonne en base, ou si la base refuse la langue, l'avis repart
   // sans elle. Meme code que dans
   // quiz-extras.js et quiz-engine-core.js.
-  var LANGUES_AVIS = ['fr', 'en', 'es', 'de', 'it', 'nl'];
+  var LANGUES_AVIS = ['fr', 'en', 'es', 'de', 'it', 'nl', 'ja'];
   function langueAvis(l) {
     l = String(l || '').slice(0, 2).toLowerCase();
     return LANGUES_AVIS.indexOf(l) >= 0 ? l : null;

@@ -5,7 +5,7 @@
 Static site generator (EJS + vanilla JS) deployed to GitHub Pages.
 - **Main site**: quiz-couple.com (GitHub Pages)
 - **Backend**: Supabase (blog articles, reviews)
-- **Languages**: FR (primary), EN, ES, DE, IT, NL (ouvert le 31 octobre 2026, entièrement traduit le 2 novembre 2026 : voir « Le néerlandais ») — frOnly pages should NOT appear in non-FR navigation
+- **Languages**: FR (primary), EN, ES, DE, IT, NL (ouvert le 31 octobre 2026, entièrement traduit le 2 novembre 2026 : voir « Le néerlandais »), JA (langue cachée depuis le 8 décembre 2026, en cours de traduction : `docs/langues/CADRAGE-JA.md`, `docs/langues/ja/AVANCEMENT.md`, `docs/langues/ja/STYLE.md`) — frOnly pages should NOT appear in non-FR navigation
 
 ## Façon de travailler
 

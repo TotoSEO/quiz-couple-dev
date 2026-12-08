@@ -42,7 +42,7 @@
   function conjonction(mot, x) {
     var nu = String(x).normalize('NFD').replace(/[\u0300-\u036f]/g, '');
     if (LANG === 'es' && (mot === 'y' || mot === 'Y')) return /^h?i(?!e)/i.test(nu) ? (mot === 'Y' ? 'E' : 'e') : mot;
-    // langues: sans-nl (« ed » devant un « e » n'existe qu'en italien)
+    // langues: sans-nl, sans-ja (« ed » devant un « e » n'existe qu'en italien)
     if (LANG === 'it' && (mot === 'e' || mot === 'E')) return /^e/i.test(nu) ? mot + 'd' : mot;
     return mot;
   }
@@ -50,7 +50,7 @@
   // (« l'8 marzo », « dall'11 aprile » : eliderDates de conjonction.mjs).
   var ELISIONS_IT = { il: "l'", Il: "L'", dal: "dall'", Dal: "Dall'", al: "all'", Al: "All'", del: "dell'", Del: "Dell'", nel: "nell'", Nel: "Nell'" };
   function eliderDates(s) {
-    // langues: sans-nl (l'élision devant 8 et 11 n'existe qu'en italien)
+    // langues: sans-nl, sans-ja (l'élision devant 8 et 11 n'existe qu'en italien)
     if (LANG !== 'it') return s;
     return String(s).replace(/(^|[^A-Za-zÀ-ÖØ-öø-ÿ])(il|Il|dal|Dal|al|Al|del|Del|nel|Nel) (8|11)(?!\d)/g, function (t, avant, mot, n) { return avant + ELISIONS_IT[mot] + n; })
       // « all'1:15 » (all'una), mais « alle 11:15 ».
@@ -74,7 +74,7 @@
   // sinon dans la forme de la langue de la page (« March 1, 1995 »,
   // « 1. März 1995 », « 2:30 PM »).
   var LANG = String(document.documentElement.getAttribute('lang') || 'fr').slice(0, 2);
-  var LOCALE = { en: 'en-US', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL' }[LANG] || '';
+  var LOCALE = { en: 'en-US', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL', ja: 'ja-JP' }[LANG] || '';
   function formatIntl(o, t) {
     try { return new Intl.DateTimeFormat(LOCALE, Object.assign({ timeZone: 'UTC' }, o)).format(t); } catch (e) { return ''; }
   }
@@ -84,7 +84,7 @@
     if (LOCALE) {
       var d = formatIntl({ day: 'numeric', month: 'long', year: 'numeric' }, Date.UTC(p[0], p[1] - 1, p[2])) || String(iso).slice(0, 10);
       // « 1° marzo 1995 », comme dateCourte de rapport.mjs.
-      // langues: sans-nl (« 1° marzo » n'existe qu'en italien)
+      // langues: sans-nl, sans-ja (« 1° marzo » n'existe qu'en italien)
       return LANG === 'it' && p[2] === 1 ? d.replace(/^1 /, '1° ') : d;
     }
     return (p[2] === 1 ? '1er' : p[2]) + ' ' + MOIS[p[1] - 1] + ' ' + p[0];

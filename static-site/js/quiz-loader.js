@@ -3510,7 +3510,8 @@
       es: { t: 'La carga está tardando', p: 'Comprueba tu conexión e inténtalo de nuevo.', b: 'Reintentar' },
       de: { t: 'Das Laden dauert etwas länger', p: 'Bitte prüfe deine Verbindung und versuche es erneut.', b: 'Erneut versuchen' },
       it: { t: 'Il caricamento sta impiegando un po\'', p: 'Controlla la connessione e riprova.', b: 'Riprova' },
-      nl: { t: 'Het laden duurt even', p: 'Controleer je internetverbinding en probeer het opnieuw.', b: 'Opnieuw proberen' }
+      nl: { t: 'Het laden duurt even', p: 'Controleer je internetverbinding en probeer het opnieuw.', b: 'Opnieuw proberen' },
+      ja: { t: '読み込みに時間がかかっています', p: 'インターネットの接続を確認して、もう一度お試しください。', b: 'もう一度読み込む' }
     };
     var m = M[lang] || M.fr;
     var wrap = QuizEngine.el('div', 'quiz-engine animate-fade-in text-center');

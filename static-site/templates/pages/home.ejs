@@ -291,7 +291,7 @@
         <%
           var noteHero = parseFloat(reviewStats.avg) || 0;
           var nbAvisHero = parseInt(reviewStats.count, 10) || 0;
-          var noteLocale = noteHero.toFixed(1).replace('.', lang === 'en' ? '.' : ',');
+          var noteLocale = noteHero.toFixed(1).replace('.', (lang === 'en' || lang === 'ja') ? '.' : ',');
         %>
         <% if (nbAvisHero > 0) { %>
         <div class="note-site" role="img" aria-label="<%= t('home:noteSite.label', 'Note moyenne du site') %><%= lang === 'fr' ? ' :' : ':' %> <%= noteLocale %>/5, <%= nbAvisHero %> <%= t('common:reviews.reviews', 'avis') %>">
@@ -938,7 +938,7 @@
 <!-- Latest Articles (statically rendered at build time) -->
 <%
   const latestArticles = (typeof blogArticlesList !== 'undefined' ? blogArticlesList : []).slice(0, 3);
-  const dateLocaleHome = { fr: 'fr-FR', en: 'en-US', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL' }[lang] || 'fr-FR';
+  const dateLocaleHome = { fr: 'fr-FR', en: 'en-US', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL', ja: 'ja-JP' }[lang] || 'fr-FR';
 %>
 <%# Une langue dont aucun article n'est encore traduit (le néerlandais avant
     son lot 9) n'a pas cette section : un bloc « derniers articles » vide sur
@@ -1062,7 +1062,7 @@
           <svg viewBox="0 0 24 24" class="w-5 h-5 <%= si <= etoilesPleines ? 'star-filled' : 'star-empty' %>"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
           <% } %>
         </div>
-        <span class="avis-note-bas"><span class="text-2xl font-bold text-foreground" id="reviews-avg"><%= nbAvis > 0 ? noteMoyenne.toFixed(1).replace('.', lang === 'en' ? '.' : ',') : '-' %></span><span class="avis-sur5"<% if (!(nbAvis > 0)) { %> hidden<% } %>>/5</span></span>
+        <span class="avis-note-bas"><span class="text-2xl font-bold text-foreground" id="reviews-avg"><%= nbAvis > 0 ? noteMoyenne.toFixed(1).replace('.', (lang === 'en' || lang === 'ja') ? '.' : ',') : '-' %></span><span class="avis-sur5"<% if (!(nbAvis > 0)) { %> hidden<% } %>>/5</span></span>
         <span class="text-sm text-muted-foreground" id="reviews-count"><% if (nbAvis > 0) { %><%= t('common:reviews.basedOn', 'Basé sur') %> <%= nbAvis %> <%= t('common:reviews.reviews', 'avis') %><% } %></span>
       </div>
     </div>

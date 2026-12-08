@@ -19,7 +19,7 @@
 (function () {
   'use strict';
   var reduit = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-  var LOCALES = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL' };
+  var LOCALES = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL', ja: 'ja-JP' };
   var LOCALE = LOCALES[(document.documentElement.lang || 'fr').slice(0, 2)] || 'fr-FR';
 
   function format(n) {

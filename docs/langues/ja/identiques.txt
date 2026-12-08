@@ -1,0 +1,8 @@
+# Les valeurs gardées telles quelles en japonais (verifie-langue.mjs textes ja).
+Quiz Couple
+LINE
+Instagram
+Stripe
+Google
+PDF
+MBTI

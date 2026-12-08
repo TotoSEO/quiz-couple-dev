@@ -119,8 +119,8 @@ test('le bilan des arrivées : qui pouvait recevoir l\'e1 tout de suite, et ce q
     { abonne_id: 'a7', immediat: false },
     { abonne_id: 'x9', immediat: true }, // une adresse déjà connue, redonnée
   ];
-  // langues: sans-nl (données d'essai : sept adresses dans les cinq premières langues)
+  // langues: sans-nl, sans-ja (données d'essai : sept adresses dans les cinq premières langues)
   const b = bilanArrivees(arrivees, envois, new Set(['en', 'fr', 'it', 'de']), maintenant);
-  assert.deepEqual(b, { arrivees: 7, visees: 4, tout: 1, soir: 1, attente: 1, sans: 1, parLangue: { en: 2, fr: 1, it: 1, es: 1, de: 2 } }); // langues: sans-nl (données d'essai)
+  assert.deepEqual(b, { arrivees: 7, visees: 4, tout: 1, soir: 1, attente: 1, sans: 1, parLangue: { en: 2, fr: 1, it: 1, es: 1, de: 2 } }); // langues: sans-nl, sans-ja (données d'essai)
   assert.deepEqual(bilanArrivees([], [], new Set(['en']), maintenant), { arrivees: 0, visees: 0, tout: 0, soir: 0, attente: 0, sans: 0, parLangue: {} });
 });

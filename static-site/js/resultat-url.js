@@ -81,6 +81,12 @@
       note: 'Eén korte advertentie en hij verschijnt. Zo blijft Quiz Couple gratis, en iets beters hebben we niet gevonden ❤️',
       bouton: 'Bekijk mijn uitslag',
       attente: 'Even geduld…'
+    },
+    ja: {
+      titre: '結果が出ました！',
+      note: '短い広告のあとに表示されます。Quiz Coupleを無料で続けるための、いちばんいい方法がこれでした ❤️',
+      bouton: '結果を見る',
+      attente: '少々お待ちください…'
     }
   };
 

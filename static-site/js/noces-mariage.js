@@ -15,7 +15,7 @@
 
   var T = window.NM_I18N || {};
   var LANG = racine.getAttribute('data-lang') || 'fr';
-  var LOCALES = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL' };
+  var LOCALES = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL', ja: 'ja-JP' };
   var CLE_STOCK = 'qc-noces';
   var JOUR_MS = 86400000;
   var PREMIERE_ANNEE = 1930;

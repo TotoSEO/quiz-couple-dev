@@ -60,6 +60,7 @@
   function conjonction(mot, x) {
     var nu = String(x).replace(/<[^>]+>/g, '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
     if (CFG.lang === 'es' && (mot === 'y' || mot === 'Y')) return /^h?i(?!e)/i.test(nu) ? (mot === 'Y' ? 'E' : 'e') : mot;
+    // langues: sans-nl, sans-ja (« ed » devant un « e » n'existe qu'en italien)
     if (CFG.lang === 'it' && (mot === 'e' || mot === 'E')) return /^e/i.test(nu) ? mot + 'd' : mot;
     return mot;
   }

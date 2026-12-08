@@ -21,7 +21,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const RACINE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
-const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'nl'];
+const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'nl', 'ja'];
 
 // Les tournures qui annoncent une autre page : il suffit qu'elles soient dans
 // la phrase du lien.
@@ -47,6 +47,12 @@ export const PHRASE = [
   /\b(font|fait|prennent|prend) (très )?bien le relais\b/i, /\bprennent le relais\b/i, /\bnos (dilemmes|quiz|tests|jeux|articles)\b/i,
   /\bpour continuer (la soirée|dans l'ambiance)\b/i, /\bsi vous aimez le format\b/i, /\bs'enchaînent bien\b/i,
   /\bvous (aimiez|aimerez|aimeriez) aussi\b/i, /\bvous plaira aussi\b/i, /\bse lisent ailleurs\b/i, /\bc'est encore autre chose\b/i,
+  // japonais (8 décembre 2026, docs/langues/ja/STYLE.md, § 8) : sans \b, le
+  // japonais ne sépare pas ses mots.
+  /(別の|ほかの|他の|もうひとつの|もう一つの)(診断|クイズ|ゲーム|記事|テスト)/, /という(診断|クイズ|ゲーム|記事|テスト)(も|が)/,
+  /(診断|クイズ|ゲーム|記事|テスト)も(あります|用意して)/, /詳しくは(こちら|この|下の|上の|別の)/, /こちらの(記事|診断|クイズ|ゲーム|ページ)/,
+  /(記事|ページ)で(詳しく|くわしく)/, /当サイトの/, /このサイトには/, /あわせて読みたい/, /関連記事/, /もおすすめです/,
+  /をチェックしてみて/, /にまとめています/, /をやってみて(ください|ね)/, /を試してみて(ください|ね)/,
   // anglais
   /\banother (test|quiz|game|article)\b/i, /\bthat's another (question|test|quiz)\b/i, /\bthere's another one\b/i,
   /\bwe have (a|an) (test|quiz|game|list|article)\b/i, /\bthe site (has|offers)\b/i, /\bthe (article|guide) (on|about)\b/i,

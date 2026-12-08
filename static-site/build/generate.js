@@ -252,7 +252,7 @@ function astroArticlePour(articleMeta, lang) {
 }
 function formatPrix(centimes, lang) {
   try {
-    const bcp = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL' }[lang] || 'fr-FR';
+    const bcp = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL', ja: 'ja-JP' }[lang] || 'fr-FR';
     return new Intl.NumberFormat(bcp, { style: 'currency', currency: 'EUR' })
       .format(centimes / 100).replace(/\u202f/g, '\u00a0');
   } catch (e) {
@@ -1034,11 +1034,11 @@ const GD_QUESTION_FAMILLES = {
     prefixes: ['pourContre.projets', 'pourContre.vacances', 'pourContre.couple',
                'pourContre.quotidien', 'pourContre.moments', 'pourContre.discuter'],
     amorce: { fr: 'Pour ou contre : ', en: 'For or against: ', es: 'A favor o en contra: ',
-              de: 'Dafür oder dagegen: ', it: 'Pro o contro: ', nl: 'Voor of tegen: ' },
+              de: 'Dafür oder dagegen: ', it: 'Pro o contro: ', nl: 'Voor of tegen: ', ja: '賛成？反対？：' },
     // La proposition est écrite avec une majuscule parce qu'elle est seule sur
     // sa carte. Derrière un deux-points elle ne doit plus en porter, sauf en
     // allemand où les noms communs gardent la leur.
-    minuscule: ['fr', 'en', 'es', 'it', 'nl'],
+    minuscule: ['fr', 'en', 'es', 'it', 'nl', 'ja'],
   },
 };
 // Quiz types whose answers aren't meaningful multiple-choice options to list.
@@ -1055,6 +1055,7 @@ const STATIC_Q_LABELS = {
   de: { heading: 'Bereit für den Test?', intro: 'Alle {n} Fragen, der Reihe nach. Startet den Test oben, um euer Ergebnis zu bekommen.', introExtrait: '{n} der gestellten Fragen. Der Motor zieht bei jeder Runde neue: startet den Test oben.' },
   it: { heading: 'Pronti per il test?', intro: 'Le {n} domande, in ordine. Avvia il test qui sopra per ottenere il tuo risultato.', introExtrait: '{n} delle domande poste. Il motore ne pesca di nuove ogni partita: avvia il test qui sopra.' },
   nl: { heading: 'Klaar voor de test?', intro: 'Alle {n} vragen, op volgorde. Start de test hierboven om je uitslag te krijgen.', introExtrait: '{n} van de vragen die we stellen. De test kiest er elke keer andere uit: start hem hierboven.' },
+  ja: { heading: '準備はいいですか？', intro: '全{n}問を順番に載せています。結果を見るには、上の診断を始めてください。', introExtrait: '出題される質問のうち{n}問です。質問は毎回入れ替わるので、上から始めてみてください。' },
 };
 // Une question écrite avec le prénom de l'autre ({{name}} dans les données,
 // NAME, NOMBRE ou NOME dans les plus anciennes) s'affichait telle quelle dans
@@ -1071,20 +1072,21 @@ const NOTE_PRENOM_X = {
   de: 'Im Quiz steht statt X der Vorname der anderen Person.',
   it: "Nel quiz, al posto di X c'è il nome dell'altra persona.",
   nl: 'In de quiz staat op de plaats van X de voornaam van de ander.',
+  ja: '診断では、Xのところに相手の名前が入ります。',
 };
 // Quelques moteurs ouvrent sur une autre phrase que « Prêts pour le test ? ».
 // Le bloc statique reprend la leur, sinon le titre en dur ne correspondrait
 // pas à ce que la personne lit une fois le moteur chargé.
 const STATIC_Q_HEADINGS = {
-  coquin: { fr: 'Prêts à pimenter ?', en: 'Ready to spice things up?', es: '¿Listos para darle picante?', de: 'Bereit für etwas Würze?', it: 'Pronti a pepare la serata?', nl: 'Klaar om het wat spannender te maken?' },
-  marrant: { fr: 'Prêts à rire ensemble ?', en: 'Ready to laugh together?', es: '¿Listos para reíros juntos?', de: 'Bereit, zusammen zu lachen?', it: 'Pronti a ridere insieme?', nl: 'Klaar om samen te lachen?' },
-  'vrai-faux': { fr: 'Prêt pour le vrai ou faux ?', en: 'Ready for true or false?', es: '¿Listo para el verdadero o falso?', de: 'Bereit für Wahr oder Falsch?', it: 'Pronto per il vero o falso?', nl: 'Klaar voor waar of niet waar?' },
-  'tu-preferes': { fr: 'Prêts à trancher ?', en: 'Ready to choose?', es: '¿Listos para decidir?', de: 'Bereit, euch zu entscheiden?', it: 'Pronti a scegliere?', nl: 'Klaar om te kiezen?' },
-  'amour-amitie': { fr: 'Prêt à mettre un mot dessus ?', en: 'Ready to put a name on it?', es: '¿Listo para ponerle nombre?', de: 'Bereit, es beim Namen zu nennen?', it: 'Pronto a dargli un nome?', nl: 'Klaar om er een naam aan te geven?' },
-  'fin-couple': { fr: 'Prêt à regarder les choses en face ?', en: 'Ready to face it?', es: '¿Listo para mirarlo de frente?', de: 'Bereit, hinzusehen?', it: 'Pronto a guardarlo in faccia?', nl: 'Klaar om het onder ogen te zien?' },
+  coquin: { fr: 'Prêts à pimenter ?', en: 'Ready to spice things up?', es: '¿Listos para darle picante?', de: 'Bereit für etwas Würze?', it: 'Pronti a pepare la serata?', nl: 'Klaar om het wat spannender te maken?', ja: 'ちょっと大人の質問、始めますか？' },
+  marrant: { fr: 'Prêts à rire ensemble ?', en: 'Ready to laugh together?', es: '¿Listos para reíros juntos?', de: 'Bereit, zusammen zu lachen?', it: 'Pronti a ridere insieme?', nl: 'Klaar om samen te lachen?', ja: 'ふたりで笑う準備はいい？' },
+  'vrai-faux': { fr: 'Prêt pour le vrai ou faux ?', en: 'Ready for true or false?', es: '¿Listo para el verdadero o falso?', de: 'Bereit für Wahr oder Falsch?', it: 'Pronto per il vero o falso?', nl: 'Klaar voor waar of niet waar?', ja: 'マルバツクイズ、準備はいい？' },
+  'tu-preferes': { fr: 'Prêts à trancher ?', en: 'Ready to choose?', es: '¿Listos para decidir?', de: 'Bereit, euch zu entscheiden?', it: 'Pronti a scegliere?', nl: 'Klaar om te kiezen?', ja: 'どっちを選ぶ？' },
+  'amour-amitie': { fr: 'Prêt à mettre un mot dessus ?', en: 'Ready to put a name on it?', es: '¿Listo para ponerle nombre?', de: 'Bereit, es beim Namen zu nennen?', it: 'Pronto a dargli un nome?', nl: 'Klaar om er een naam aan te geven?', ja: 'この気持ち、確かめてみる？' },
+  'fin-couple': { fr: 'Prêt à regarder les choses en face ?', en: 'Ready to face it?', es: '¿Listo para mirarlo de frente?', de: 'Bereit, hinzusehen?', it: 'Pronto a guardarlo in faccia?', nl: 'Klaar om het onder ogen te zien?', ja: 'ちゃんと向き合ってみますか？' },
   // Le test crush tutoie : son public a l'âge du tutoiement.
-  crush: { fr: 'Prêt à mettre les choses au clair ?', en: 'Ready to figure it out?', es: '¿Listo para aclararte?', de: 'Bereit, Klarheit zu schaffen?', it: 'Pronto a fare chiarezza?', nl: 'Klaar om het uit te zoeken?' },
-  'pour-contre': { fr: 'Prêts à vous prononcer ?', en: 'Ready to take a side?', es: '¿Listos para posicionaros?', de: 'Bereit, Stellung zu beziehen?', it: 'Pronti a schierarvi?', nl: 'Klaar om een kant te kiezen?' },
+  crush: { fr: 'Prêt à mettre les choses au clair ?', en: 'Ready to figure it out?', es: '¿Listo para aclararte?', de: 'Bereit, Klarheit zu schaffen?', it: 'Pronto a fare chiarezza?', nl: 'Klaar om het uit te zoeken?', ja: 'この気持ち、はっきりさせてみる？' },
+  'pour-contre': { fr: 'Prêts à vous prononcer ?', en: 'Ready to take a side?', es: '¿Listos para posicionaros?', de: 'Bereit, Stellung zu beziehen?', it: 'Pronti a schierarvi?', nl: 'Klaar om een kant te kiezen?', ja: '賛成か反対か、決められる？' },
 };
 
 const GABARIT_PRENOM_MOTIF = '\\{\\{\\s*(?:name|nom|prenom|prénom)\\s*\\}\\}|\\b(?:NAME|NOMBRE|NOME|NAAM)\\b';
@@ -1709,6 +1711,8 @@ async function generatePage(routeKey, lang) {
       de: { title: 'Impressum - Quiz Couple', description: 'Impressum der Website Quiz Couple.' },
       it: { title: 'Note Legali - Quiz Couple', description: 'Note legali del sito Quiz Couple.' },
       nl: { title: 'Juridische informatie - Quiz Couple', description: 'Juridische informatie over de website Quiz Couple.' },
+      ja: { title: '運営者情報 - Quiz Couple', description: 'Quiz Coupleの運営者情報です。' },
+      ja: { title: '運営者情報 - Quiz Couple', description: 'Quiz Coupleの運営者情報です。' },
     };
     title = legalMeta[lang]?.title || legalMeta.fr.title;
     description = legalMeta[lang]?.description || legalMeta.fr.description;
@@ -1720,6 +1724,8 @@ async function generatePage(routeKey, lang) {
       de: { title: 'Datenschutzerklärung - Quiz Couple', description: 'Datenschutzerklärung von Quiz Couple.' },
       it: { title: 'Informativa sulla Privacy - Quiz Couple', description: 'Informativa sulla privacy di Quiz Couple.' },
       nl: { title: 'Privacybeleid - Quiz Couple', description: 'Het privacybeleid van Quiz Couple.' },
+      ja: { title: 'プライバシーポリシー - Quiz Couple', description: 'Quiz Coupleのプライバシーポリシー（個人情報の取り扱い）です。' },
+      ja: { title: 'プライバシーポリシー - Quiz Couple', description: 'Quiz Coupleのプライバシーポリシー（個人情報の取り扱い）です。' },
     };
     title = privacyMeta[lang]?.title || privacyMeta.fr.title;
     description = privacyMeta[lang]?.description || privacyMeta.fr.description;
@@ -1731,6 +1737,8 @@ async function generatePage(routeKey, lang) {
       de: { title: 'Paar-Blog: Tipps und Beziehungsratgeber', description: 'Fachartikel über Liebe, Kompatibilität und Beziehungen. Praktische Tipps und Psychologie für Paare.' },
       it: { title: 'Blog di coppia: consigli e relazioni amorose', description: 'Articoli su relazioni, compatibilità e vita di coppia. Consigli pratici e psicologia.' },
       nl: { title: 'Blog over relaties: tips en advies voor koppels', description: 'Een blog over relaties: artikelen over liefde, samenwonen en ruzie maken, met praktische tips en een beetje psychologie, in gewone taal.' },
+      ja: { title: '恋愛・カップルのお悩みブログ｜ふたりの関係のヒント', description: '恋愛やカップルの悩みに答えるブログです。喧嘩、同棲、遠距離、相性のこと。心理学の知識も交えて、すぐに役立つヒントをわかりやすく紹介します。' },
+      ja: { title: '恋愛・カップルのお悩みブログ｜ふたりの関係のヒント', description: '恋愛やカップルの悩みに答えるブログです。喧嘩、同棲、遠距離、相性のこと。心理学の知識も交えて、すぐに役立つヒントをわかりやすく紹介します。' },
     };
     title = blogMeta[lang]?.title || blogMeta.fr.title;
     description = blogMeta[lang]?.description || blogMeta.fr.description;
@@ -1742,6 +1750,8 @@ async function generatePage(routeKey, lang) {
       de: { title: 'Über mich: die Person hinter Quiz Couple', description: 'Thomas, der Gründer von Quiz Couple. Warum ich diese Seite gebaut habe und wie die Tests entstehen, ehrlich und direkt.' },
       it: { title: 'Chi sono: la persona dietro Quiz Couple', description: 'Thomas, creatore di Quiz Couple. Perché ho creato questo sito e come nascono i test, in trasparenza.' },
       nl: { title: 'Over mij: de persoon achter Quiz Couple', description: 'Thomas, de maker van Quiz Couple. Waarom ik deze site heb gemaakt, hoe de tests tot stand komen en wat ze waard zijn, eerlijk verteld.' },
+      ja: { title: '運営者について｜Quiz Coupleを作った人', description: 'Quiz Coupleを作ったThomasです。このサイトを始めた理由、診断の作り方、そして診断でわかること・わからないことを正直にお話しします。' },
+      ja: { title: '運営者について｜Quiz Coupleを作った人', description: 'Quiz Coupleを作ったThomasです。このサイトを始めた理由、診断の作り方、そして診断でわかること・わからないことを正直にお話しします。' },
     };
     title = aboutMeta[lang]?.title || aboutMeta.fr.title;
     description = aboutMeta[lang]?.description || aboutMeta.fr.description;
@@ -1753,6 +1763,8 @@ async function generatePage(routeKey, lang) {
       de: { title: 'Seitenverzeichnis | Quiz Couple', description: 'Quiz Couple Seitenverzeichnis, finde alle Seiten, Tests, Quiz und Blog-Artikel.' },
       it: { title: 'Mappa del sito | Quiz Couple', description: 'Mappa del sito Quiz Couple, trova tutte le pagine, test, quiz e articoli del blog.' },
       nl: { title: 'Sitemap | Quiz Couple', description: 'De sitemap van Quiz Couple: alle pagina\'s, tests, quizzen en blogartikelen op één plek.' },
+      ja: { title: 'サイトマップ｜Quiz Couple', description: 'Quiz Coupleのサイトマップです。診断、クイズ、ゲーム、ブログ記事など、すべてのページをまとめています。' },
+      ja: { title: 'サイトマップ｜Quiz Couple', description: 'Quiz Coupleのサイトマップです。診断、クイズ、ゲーム、ブログ記事など、すべてのページをまとめています。' },
     };
     title = sitemapMeta[lang]?.title || sitemapMeta.fr.title;
     description = sitemapMeta[lang]?.description || sitemapMeta.fr.description;
@@ -1764,6 +1776,8 @@ async function generatePage(routeKey, lang) {
       de: { title: 'Kontakt | Quiz Couple', description: 'Fragen oder Anregungen? Kontaktiere das Quiz Couple Team. Wir antworten auf jede Nachricht.' },
       it: { title: 'Contattaci | Quiz Couple', description: 'Hai domande o suggerimenti? Contatta il team Quiz Couple. Rispondiamo a tutti i messaggi.' },
       nl: { title: 'Contact | Quiz Couple', description: 'Een vraag of een idee? Neem contact op met Quiz Couple. We beantwoorden elk bericht.' },
+      ja: { title: 'お問い合わせ｜Quiz Couple', description: 'ご質問やご要望はこちらから。Quiz Coupleへのお問い合わせは、いただいたメッセージすべてに目を通しています。' },
+      ja: { title: 'お問い合わせ｜Quiz Couple', description: 'ご質問やご要望はこちらから。Quiz Coupleへのお問い合わせは、いただいたメッセージすべてに目を通しています。' },
     };
     title = contactMeta[lang]?.title || contactMeta.fr.title;
     description = contactMeta[lang]?.description || contactMeta.fr.description;
@@ -1775,6 +1789,8 @@ async function generatePage(routeKey, lang) {
       de: { title: 'Eigenes Quiz | Erstelle deinen eigenen Fragebogen!', description: 'Erstelle dein eigenes Online-Quiz kostenlos und teile es mit Freunden oder deinem Partner. Punkte-Quiz, Wahr oder Falsch oder einfach zum Spaß, in wenigen Klicks.' },
       it: { title: 'Quiz personalizzato | Crea il tuo questionario!', description: 'Crea il tuo quiz online gratis e condividilo con gli amici o il partner. Quiz a punti, vero o falso o solo per divertimento, in pochi clic.' },
       nl: { title: 'Maak je eigen quiz | Gratis en in een paar klikken', description: 'Maak je eigen quiz en deel hem met je vrienden of je partner: met punten, waar of niet waar of gewoon voor de lol, gratis en in een paar klikken.' },
+      ja: { title: 'オリジナルクイズ作成【無料】恋人や友達に出そう', description: '自分だけのクイズを無料で作って、恋人や友達に送れます。点数つきのクイズ、マルバツクイズ、ただ笑えるクイズも、数クリックで完成します。' },
+      ja: { title: 'オリジナルクイズ作成【無料】恋人や友達に出そう', description: '自分だけのクイズを無料で作って、恋人や友達に送れます。点数つきのクイズ、マルバツクイズ、ただ笑えるクイズも、数クリックで完成します。' },
     };
     title = cqMeta[lang]?.title || cqMeta.fr.title;
     description = cqMeta[lang]?.description || cqMeta.fr.description;
@@ -1786,6 +1802,8 @@ async function generatePage(routeKey, lang) {
       de: { title: 'Allgemeine Geschäftsbedingungen - Quiz Couple', description: 'Allgemeine Geschäftsbedingungen für die Beziehungsanalyse von Quiz Couple.' },
       it: { title: 'Condizioni generali di vendita - Quiz Couple', description: 'Condizioni generali di vendita della valutazione di coppia di Quiz Couple.' },
       nl: { title: 'Algemene voorwaarden - Quiz Couple', description: 'De algemene verkoopvoorwaarden van de relatiecheck van Quiz Couple.' },
+      ja: { title: '利用規約・特定商取引法に基づく表記 - Quiz Couple', description: 'Quiz Coupleの有料サービスの利用規約と、特定商取引法に基づく表記です。' },
+      ja: { title: '利用規約・特定商取引法に基づく表記 - Quiz Couple', description: 'Quiz Coupleの有料サービスの利用規約と、特定商取引法に基づく表記です。' },
     };
     title = cgvMeta[lang]?.title || cgvMeta.fr.title;
     description = cgvMeta[lang]?.description || cgvMeta.fr.description;
@@ -1816,6 +1834,7 @@ async function generatePage(routeKey, lang) {
     de: { home: 'Quiz Couple', tests: 'Tests', quiz: 'Quiz', blog: 'Blog' },
     it: { home: 'Quiz Couple', tests: 'Test', quiz: 'Quiz', blog: 'Blog' },
     nl: { home: 'Quiz Couple', tests: 'Tests', quiz: 'Quizzen', blog: 'Blog' },
+    ja: { home: 'Quiz Couple', tests: '診断', quiz: 'クイズ', blog: 'ブログ' },
   };
   const bl = breadcrumbLabels[lang] || breadcrumbLabels.fr;
 
@@ -2473,6 +2492,7 @@ const TITRES_FLUX = {
   de: { titre: 'Quiz Couple · Blog', description: 'Die Artikel von Quiz Couple über Beziehungen, Psychologie und Liebesgeschichten.' },
   it: { titre: 'Quiz Couple · Blog', description: 'Gli articoli di Quiz Couple sulla vita di coppia, la psicologia e le storie d\'amore.' },
   nl: { titre: 'Quiz Couple · Blog', description: 'De artikelen van Quiz Couple over relaties, psychologie en liefdesverhalen.' },
+  ja: { titre: 'Quiz Couple · ブログ', description: '恋愛、カップルの悩み、心理学、ラブストーリーについてのQuiz Coupleの記事です。' },
 };
 const FLUX_MAX = 30;
 
@@ -3268,6 +3288,7 @@ async function generateBlogArticle(articleMeta, lang) {
     de: { home: 'Quiz Couple', blog: 'Blog' },
     it: { home: 'Quiz Couple', blog: 'Blog' },
     nl: { home: 'Quiz Couple', blog: 'Blog' },
+    ja: { home: 'Quiz Couple', blog: 'ブログ' },
   };
   const bl = breadcrumbLabels[lang] || breadcrumbLabels.fr;
 
@@ -3452,6 +3473,7 @@ async function generate404Pages() {
       de: 'Seite nicht gefunden - Quiz Couple',
       it: 'Pagina non trovata - Quiz Couple',
       nl: 'Pagina niet gevonden - Quiz Couple',
+      ja: 'ページが見つかりません - Quiz Couple',
     };
     const desc404 = {
       fr: 'La page que vous cherchez n\'existe pas.',
@@ -3460,6 +3482,7 @@ async function generate404Pages() {
       de: 'Die Seite, die du suchst, existiert nicht.',
       it: 'La pagina che cerchi non esiste.',
       nl: 'De pagina die je zoekt, bestaat niet.',
+      ja: 'お探しのページは見つかりませんでした。',
     };
 
     const canonical = lang === 'fr' ? `${BASE_URL}/` : `${BASE_URL}/${lang}/`;
