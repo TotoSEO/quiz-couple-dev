@@ -92,30 +92,30 @@
     "beHonest": "Soyez honnête, c'est plus fun !"
   },
   "toxic": {
-    "introQuestion": "Vous vous posez la question :",
-    "introQuote": "« Est-ce que mon couple est toxique… ou est-ce que je dramatise ? »",
-    "introDesc": "Si cette interrogation revient régulièrement, ce n'est jamais par hasard. Un couple toxique ne se définit pas par des disputes, mais par des dynamiques répétées qui génèrent peur, culpabilité, perte d'estime de soi ou confusion émotionnelle.",
-    "disclaimer": "Ce test n'est ni un diagnostic médical, ni un jugement.",
-    "disclaimerDesc": "C'est un outil d'auto-évaluation lucide pour comprendre ce que vous vivez réellement.",
-    "takeTest": "Faire le test",
-    "testInfo": "25 questions • Environ 5 minutes • Anonyme et gratuit",
-    "yourScore": "Votre score",
-    "scoreTotal": "Score Total",
-    "toxicityLevel": "Niveau de Toxicité",
-    "points": "points",
-    "healthy": "Relation Saine à Tension Normale",
-    "dysfunctional": "Relation Dysfonctionnelle",
-    "highlyToxic": "Relation Hautement Toxique",
-    "importantReminder": "Rappel important :",
-    "reminderText": "Ce test est purement indicatif. Il n'est en rien un résultat exact et précis, et ne doit pas servir à remplacer l'avis d'un professionnel. Si vous estimez que votre relation amoureuse est vraiment toxique, voire dangereuse, contactez de vrais spécialistes.",
-    "retakeTest": "Refaire le test"
+    "introQuestion": "こんな疑問がありませんか？",
+    "introQuote": "「この人と付き合ってていいのかな……それとも、わたしが大げさなだけ？」",
+    "introDesc": "この疑問が何度も浮かぶなら、それには理由があります。不健全な関係は、ケンカの多さで決まるものではありません。怖さや罪悪感、自信のなさ、気持ちの混乱を生むパターンがくり返されているかどうかで決まります。",
+    "disclaimer": "この診断は、医療的な診断でも、誰かを裁くものでもありません。",
+    "disclaimerDesc": "いま自分に起きていることを、落ち着いて見つめるためのものです。",
+    "takeTest": "診断する",
+    "testInfo": "25問・約5分・匿名・無料",
+    "yourScore": "あなたのスコア",
+    "scoreTotal": "合計スコア",
+    "toxicityLevel": "不健全度",
+    "points": "点",
+    "healthy": "健全。衝突はふつうの範囲",
+    "dysfunctional": "ゆがみのある関係",
+    "highlyToxic": "とても不健全な関係",
+    "importantReminder": "忘れないでください",
+    "reminderText": "この診断は目安です。正確な結果を出すものではなく、専門家の意見のかわりにもなりません。自分の関係が本当に不健全、あるいは危険かもしれないと感じたら、専門の相談窓口に相談してください。",
+    "retakeTest": "もう一度診断する"
   },
   "pervers": {
-    "introQuestion": "Vous vous posez la question :",
-    "introQuote": "« Est-ce que je vis avec un pervers narcissique… ou est-ce que j'exagère ? »",
-    "introDesc": "Si cette question revient sans cesse, ce n'est jamais un hasard. La perversion narcissique ne se reconnaît pas à une dispute isolée, mais à des mécanismes répétés qui installent le doute, la culpabilité et la perte d'estime de soi.",
-    "disclaimer": "Ce test n'est ni un diagnostic, ni un jugement.",
-    "disclaimerDesc": "C'est un outil de réflexion bienveillant pour mettre des mots sur ce que vous vivez réellement."
+    "introQuestion": "こんな疑問を持っていませんか？",
+    "introQuote": "「これってモラハラ？それとも、わたしが大げさなだけ？」",
+    "introDesc": "この疑問が何度も浮かぶなら、それは偶然ではありません。モラハラは、一度のケンカではわかりません。迷いや罪悪感を根づかせ、自信を奪っていく、くり返されるしくみでわかるのです。",
+    "disclaimer": "この診断は、診察でも、誰かを裁くものでもありません。",
+    "disclaimerDesc": "あなたが本当に経験していることに、言葉をあてるための道具です。"
   },
   "tentation": {
     "logoTop": "L'île de la",
@@ -744,9 +744,9 @@
     "disclaimer": "人の心のなかを読むことは、誰にもできません。この診断は、あなたが見ていることを整理するためのもので、判定を下すものではありません。"
   },
   "emprise": {
-    "introQuestion": "Vous vous posez la question :",
-    "introQuote": "« Est-ce que je suis sous emprise… ou est-ce que je dramatise ? »",
-    "disclaimer": "Ce test n'est ni un diagnostic, ni un jugement. Il regarde votre liberté dans le couple, pas la personnalité de votre partenaire. Vos réponses ne sont pas enregistrées."
+    "introQuestion": "こんな疑問を持っていませんか？",
+    "introQuote": "「これって精神的DV？それとも、わたしが大げさなだけ？」",
+    "disclaimer": "この診断は、診察でも、誰かを裁くものでもありません。見ているのはパートナーの性格ではなく、ふたりの関係のなかでのあなたの自由です。回答は保存されません。"
   },
   "amour-ami": {
     "introQuestion": "Tu te poses la question :",
@@ -829,14 +829,14 @@
     "disclaimer": "この診断が、あなたの代わりに決めることはありません。答えを並べてみると、本当はもうわかっていたことが見えてくることがよくあります。答えは保存されません。"
   },
   "red-flag": {
-    "introQuestion": "Avant de commencer :",
-    "introQuote": "Répondez sur ce que cette personne fait, pas sur ce qu'elle dit qu'elle fera.",
-    "disclaimer": "Ce test ne colle une étiquette sur personne. Il compte des comportements, et il pèse plus lourd ceux qui comptent : la peur, le contrôle, le non qu'on n'entend pas. Vos réponses ne sont pas enregistrées."
+    "introQuestion": "はじめる前に",
+    "introQuote": "この人が「これからする」と言うことではなく、実際にしていることをもとに答えてください。",
+    "disclaimer": "この診断は、誰かにレッテルを貼るものではありません。言動を数えて、大事なもの（怖さ、コントロール、聞き入れられない「いや」）ほど重く数えます。回答はどこにも保存されません。"
   },
   "love-bombing": {
-    "introQuestion": "Avant de commencer :",
-    "introQuote": "Répondez sur ce que cette personne fait, pas sur ce qu'elle promet.",
-    "disclaimer": "Le test parle de « cette personne », qu'il s'agisse d'un homme ou d'une femme : le love bombing se fait dans les deux sens. Il ne colle d'étiquette sur personne, il regarde des comportements, et il donne plus de poids à ceux qui pèsent le plus : un non qui n'est pas entendu, l'éloignement de vos proches, la peur. Vos réponses ne sont pas enregistrées."
+    "introQuestion": "はじめる前に",
+    "introQuote": "その人が約束することではなく、実際にしていることをもとに答えてください。",
+    "disclaimer": "この診断は、相手が男性でも女性でも「その人」について答えます。ラブボミングは、どちらからも起こりうるからです。誰かにレッテルを貼るものではなく、言動を見て、いちばん重いもの（聞いてもらえない「いや」、家族や友達から遠ざけられること、怖さ）を重く数えます。回答はどこにも保存されません。"
   },
   "situationship": {
     "introQuestion": "Avant de commencer :",
@@ -844,9 +844,9 @@
     "disclaimer": "Le test ne lit pas dans les pensées de cette personne. Il regarde ce qu'elle fait, et donne plus de poids à ce qui compte le plus : le mot posé sur votre histoire, votre place dans sa vie et ce que vous ressentez. Vos réponses ne sont pas enregistrées."
   },
   "gaslighting": {
-    "introQuestion": "Avant de commencer :",
-    "introQuote": "Répondez en pensant aux derniers mois, et pas seulement à votre dernière dispute.",
-    "disclaimer": "Le test ne remplace pas l'avis d'un professionnel. Il compte ce que vous vivez et donne plus de poids à ce qui pèse le plus : qu'on nie ce que vous avez vu, qu'on vous dise que vous perdez la tête, et surtout la peur. Vos réponses ne sont pas enregistrées."
+    "introQuestion": "はじめる前に",
+    "introQuote": "最後のケンカだけでなく、ここ数か月をふり返って答えてください。",
+    "disclaimer": "この診断は、専門家の意見のかわりにはなりません。あなたが経験していることを数えて、いちばん重いものを重く数えます。見たことを否定されること、「頭がおかしい」と言われること、そして何より怖さです。回答は保存されません。"
   },
   "therapie-couple": {
     "introQuestion": "はじめる前に",
