@@ -809,14 +809,14 @@
     "disclaimer": "この診断は、あなたが誰かと出会えるかどうかを言うものではありません。いま心に場所が空いているかを見るもので、それは月ごとに変わります。答えは保存されません。"
   },
   "ex-revenir": {
-    "introQuestion": "Avant de commencer :",
-    "introQuote": "Répondez sur ce qui se passe en ce moment, pas sur ce que vous espérez.",
-    "disclaimer": "Le test estime des chances à partir de situations qui vont souvent avec un retour. Il ne lit pas dans les pensées de votre ex. Vos réponses ne sont pas enregistrées."
+    "introQuestion": "始める前にひとこと",
+    "introQuote": "期待していることではなく、いま起きていることで答えてください。",
+    "disclaimer": "この診断は、復縁につながることの多い状況から可能性を見積もるものです。元恋人の心を読むことはできません。答えは保存されません。"
   },
   "remettre-ex": {
-    "introQuestion": "Avant de commencer :",
-    "introQuote": "Répondez pour vous, pas pour ce que votre ex aimerait entendre.",
-    "disclaimer": "Ce test est un outil de réflexion, il ne remplace pas l'avis d'un professionnel. Vos réponses ne sont pas enregistrées."
+    "introQuestion": "始める前にひとこと",
+    "introQuote": "元恋人が聞きたがっている答えではなく、あなた自身の答えを選んでください。",
+    "disclaimer": "この診断は考えるための道具で、専門家の意見の代わりにはなりません。答えは保存されません。"
   },
   "oublie-son-ex": {
     "introQuestion": "はじめる前に",
