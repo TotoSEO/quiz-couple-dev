@@ -240,6 +240,64 @@ erreur, chaque moteur joué jusqu'au résultat dans chacun de ses modes.
 `liens-supports` : aucune phrase-support. `code ja` : 337 erreurs, toutes
 attendues (les lots suivants).
 
+## Lot 3b, première partie (8 décembre 2026) : la santé du couple
+
+Quatre pages, chacune avec son texte, les textes de son moteur (`ja/gd.json`,
+parties `healthy`, `cavaliers`, `habitude`, `estCeLeBon` ; `ja/quizGames.json`,
+parties `sainMode`, `healthy`, `est-ce-le-bon`, et déjà `parentalite`,
+`divorce`, `finCouple`, `therapie-couple` pour la seconde partie), son title
+et sa description, et le texte alternatif de son image de tête.
+
+| Page | Title | H1 |
+|---|---|---|
+| `/ja/kenzen-na-renai-shindan/` | 健全な恋愛診断【無料】ふたりの関係は健全？20問でチェック | その恋愛、健全ですか？ふたりで答える健全な恋愛診断 |
+| `/ja/kenka-shindan/` | 喧嘩が多いカップル診断【無料】ケンカのくせを20問でチェック | ケンカにひそむ4つの毒とは？喧嘩が多いカップル診断 |
+| `/ja/jo-de-tsukiatteru-shindan/` | 情で付き合ってる診断【無料】好きか情かを20問でチェック | 好き？それとも情？情で付き合ってる診断 |
+| `/ja/unmei-no-hito-shindan/` | 運命の人診断【無料】この人でいいのか20問でチェック | この人でいいの？20問で見えてくる運命の人診断 |
+
+- **Le couple sain** : le français n'a que 30 questions (partie `couple`) ; les
+  autres langues en ont 78 (partie `healthy`, la réponse a la moins saine, la d
+  la plus saine) : le japonais suit l'anglais, structure et barème compris
+  (`ORDRE=fr/gd.json` de `monte.py` range la partie comme le français).
+- **Les quatre cavaliers** ne se cherchent pas en japonais : la page part de la
+  question que se posent les gens, « on se dispute trop, est-ce grave ? »
+  (bloc 「喧嘩が多いカップルは別れる？」 sous la section 1, avec le proverbe
+  「喧嘩するほど仲がいい」), et nomme les quatre comportements 批判, 軽蔑, 自己弁護,
+  逃避, réunis sous le nom de 「4つの毒」 que la page leur donne (sans dire que
+  c'est l'usage au Japon : aucune source lue ne le montre), et cite
+  「黙示録の四騎士」 comme le nom que Gottman leur a donné.
+  Le menu et la fin de partie disent 「喧嘩が多いカップル診断」 (「喧嘩のクセ診断」
+  jusque-là), la carte de l'accueil les quatre noms.
+- **Amour ou habitude** se dit 「好きか情か」 : 情 (l'attachement né du temps
+  passé ensemble), 惰性 et マンネリ ont leur bloc, 「情と惰性とマンネリは、どう
+  ちがう？」 (`section2.plus`, que le gabarit `quiz-amour-habitude.ejs` lit
+  désormais, pour toutes les langues ; aucune autre langue n'a la clé).
+- **Est-ce le bon** : les 「運命の人 診断」 japonais sont surtout des tirages par
+  date de naissance ; la page le dit dans 「運命の人診断は当たる？」
+  (`section1.plus`).
+- **Les liens** : ceux du français vers des articles du blog (le copain qui ne
+  fait pas d'effort, le manque de communication, sauver son couple) attendent
+  leur adresse japonaise (lot 10) ; le japonais ajoute des liens entre les
+  pages de la santé du couple (家事の分担 vers la charge mentale, ケンカの終わり方
+  vers les cavaliers, カップルカウンセラーに相談すること vers la thérapie), que
+  `textes ja` compte en « lien en plus ».
+- **Deux cartes « À faire ensuite »** montraient encore la description
+  française : le title et la description japonais de 「別れるべきか診断」 (seconde
+  partie) et de 「冷めた診断」 (lot 3c) sont écrits dans `ja/quizzes.json`, à
+  relire avec leur page. La carte de 「付き合ってていい？診断」 se coupe en
+  「付き合っててい / い？診断」 sur un téléphone (libellé trop long pour la
+  demi-carte) : à revoir avec la page du test toxique (lot 3d).
+- Le contrôle `tics-redaction` a fait retirer 「と言えるでしょうか」 de
+  l'introduction du couple sain et 「まさに」 de la page amour ou habitude.
+
+## Les contrôles à la fin du lot 3b (première partie)
+
+`textes ja` : aucune erreur. `seo ja`, `liens ja` : aucune erreur. `site ja
+--jouer` sur les quatre pages : aucune erreur, chaque moteur joué jusqu'au
+résultat. `liens-supports` : aucune phrase-support. `tics-redaction` : rien à
+revoir. Résultats relus dans Chromium à 390 x 844 (`ABONNE=1 joue.mjs`, sans
+la porte e-mail).
+
 ## Les contrôles à la fin du lot 2
 
 `node build/verifie-langue.mjs code ja` : 352 erreurs, toutes attendues (les
