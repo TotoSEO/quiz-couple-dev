@@ -307,7 +307,7 @@
             <thead><tr><% s.tableau.entete.forEach(function (h) { %><th><%= h %></th><% }); %></tr></thead>
             <tbody>
               <% s.tableau.lignes.forEach(function (l) { %>
-              <tr><% l.forEach(function (c, i) { %><td<%= i ? ' class="pu-tableau-pts"' : '' %>><%= c %></td><% }); %></tr>
+              <tr><% l.forEach(function (c, i) { %><td<%- i ? ' class="pu-tableau-pts"' : '' %>><%= c %></td><% }); %></tr>
               <% }); %>
             </tbody>
           </table>
@@ -845,6 +845,19 @@
 .pu-suite-corps { display: flex; flex-direction: column; gap: .12rem; flex: 1; min-width: 0; }
 .pu-suite-nom { font-weight: 800; font-size: .95rem; }
 .pu-suite-desc { font-size: .8rem; line-height: 1.45; color: hsl(var(--muted-foreground)); }
+/* En japonais, la phrase d'une carte se coupe entre deux groupes de mots
+   (« 20問 » reste entier) : sans espace, le navigateur coupait au milieu. */
+:lang(ja) :is(.pu-suite-desc, .pu-suite-carte-texte, .pu-tableau-titre) { word-break: auto-phrase; }
+/* L'en-tête de la colonne des points (« 点数 ») ne se coupe pas : le libellé
+   de gauche, gardé entier en japonais, la réduisait à un caractère par ligne.
+   Les cellules, elles, ont leur nowrap dans .pu-tableau-pts. */
+:lang(ja) .pu-tableau th:last-child { white-space: nowrap; }
+/* Et la colonne de gauche se coupe : la règle générale des tableaux japonais
+   (keep-all sur la première colonne, faite pour les libellés courts) gardait
+   « 誰にも言わずにふたりで抜け出した » entier, et le tableau débordait.
+   Entre deux groupes de mots là où le navigateur sait le faire. */
+:lang(ja) .pu-tableau td:first-child { word-break: normal; }
+@supports (word-break: auto-phrase) { :lang(ja) .pu-tableau td:first-child { word-break: auto-phrase; } }
 .pu-suite-fleche { color: hsl(var(--primary)); font-weight: 800; flex-shrink: 0; }
 
 .pu-reprise { text-align: center; }
