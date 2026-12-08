@@ -12,7 +12,7 @@ le met à jour dans la PR de chaque lot.
 | 1 | Carte des mots-clés (saisie semi-automatique de Google au Japon), adresses /ja/ des 124 pages | fait le 8 décembre 2026 |
 | 2 | Menu, accueil, pied de page, textes communs des moteurs, contact, mentions légales, confidentialité, création de quiz | fait le 8 décembre 2026 |
 | 3 | Tests de couple | fait le 8 décembre 2026 (3a compatibilité, 3b santé du couple, 3c sentiments et confiance, 3d signaux d'alerte, 3e projets à deux, tests de profil et pureté) |
-| 4 | Tests célibataires et tests « ex » | en cours : 4a (trouver l'amour) et 4b (crush et sentiments) faits le 8 décembre 2026 |
+| 4 | Tests célibataires et tests « ex » | fait le 8 décembre 2026 : 4a (trouver l'amour), 4b (crush et sentiments) et 4c (l'ex) |
 | 5 | Quiz et questions | à faire |
 | 6 | Jeux | à faire |
 | 7 | Outils, quiz fun et de saison | à faire |
@@ -677,6 +677,63 @@ alternatif de leur image de tête.
 - **Les réponses sans point final**, comme le veut le guide de style, y
   compris celles de l'attachement et de la dépendance, que le français écrit en
   phrases.
+
+## Lot 4c (8 décembre 2026) : l'ex
+
+Les six tests de la section « votre ex » des tests célibataires, avec leurs
+textes de moteur (`gd.json` : `exH`, `exF`, `ex`, `encoreEx`, `oublierEx`,
+`exRevenir`, `remettreEx`, `pourquoiQuitte` ; `quizGames.json` : `ex-revenir`,
+`remettre-ex`), leurs cartes (`quizzes.json`) et le texte alternatif de leur
+image de tête. Le septième test sur l'ex, 元カノの未練診断 (`testOublieSonEx`),
+est un test de couple, fait au lot 3c.
+
+| Page | Title | H1 |
+|---|---|---|
+| 元彼の未練診断 (`testEx`) | 元彼の未練診断【15問】元恋人はまだあなたを想ってる？ | 元彼・元カノに未練はある？相手の行動でわかる診断 |
+| 元彼がまだ好き？診断 (`testEncoreAmoureuxEx`) | 元彼がまだ好きかわからない診断【20問】好きなのか寂しいだけか | 元彼を吹っ切れた？まだ好きなのか、寂しいだけなのかがわかる診断 |
+| 元彼を忘れる期間診断 (`testOublierEx`) | 元彼を忘れる期間はどれくらい？20問で立ち直るまでを予測 | 失恋から立ち直る期間は？元恋人を忘れるまでの月数がわかる診断 |
+| 復縁診断 (`testExRevenir`) | 復縁診断【無料】元彼・元カノが戻ってくる可能性を20問でチェック | 元彼・元カノと復縁できる？占いではなく、20問で可能性がわかる診断 |
+| 復縁すべきか診断 (`testRemettreEx`) | 復縁すべきか診断【20問】元彼・元カノとやり直していい？ | 元彼・元カノと復縁すべきか？やり直す前に確かめる20問の診断 |
+| 振られた理由診断 (`testPourquoiQuitte`) | 振られた理由診断【20問】なぜ振られたのかわからない人へ | なぜ振られたの？別れまでの数か月から、振られた理由を探す診断 |
+
+- **Le 復縁診断, la grosse requête de la série** : le H1 dit 「占いではなく」,
+  pour se distinguer des pages de voyance (占い) qui promettent de lire le cœur
+  de l'ex : le test estime des chances à partir de ce qui s'est passé, ce que
+  la page dit dès le haut et dans son avertissement. Le 「冷却期間」 (laisser passer du temps sans contact), le mot
+  que tout le monde tape avec 復縁, est le titre d'un conseil de cette page, et
+  seulement une réponse de FAQ ailleurs.
+- **Les quatre pages qui parlent de revenir ou d'oublier ont chacune leur
+  mot** : 「元彼 未練」 (ce que l'ex ressent encore), 「元彼 まだ好き」 et
+  「吹っ切れた」 (ce que la personne ressent), 「忘れる 期間」 et 「失恋 立ち直る」
+  (combien de temps), 「復縁」 (les chances) et 「復縁すべきか」 (la décision).
+  Le 振られた理由診断 vise 「振られた理由」 et 「理由がわからない」.
+- **Les faits** sont ceux du français, vérifiés quand il a été écrit (Fisher
+  2010, Chong et Fraley 2025, Halpern-Meekin 2013, Dailey 2011, Vennum 2014,
+  Sprecher et Felmlee 1992, Joel 2018, Hill, Rubin et Peplau 1976,
+  Langeslag et Sanchez 2018) ; les « 11 semaines » restent présentées pour ce
+  qu'elles sont, une fenêtre d'étude. La page du temps pour oublier donne
+  よりそいホットライン (0120-279-338, 24 heures, gratuit), relu sur la page du
+  ministère de la Santé ; les verdicts graves du 復縁すべきか診断 donnent
+  DV相談＋ (0120-279-889), DV相談ナビ (#8008), le 110 et, pour un ex qui
+  menace de se faire du mal, le 119.
+- **Les mots du Japon** : 「束縛」 pour le besoin d'air, 「重い」 pour qui
+  étouffe l'autre, 「気持ちが冷めた」 et 「好きかどうか、わからなくなった」 pour
+  la flamme éteinte, 「あなたは悪くない、自分の問題なんだ」 pour « ce n'est pas
+  toi, c'est moi », le 就活 et le 受験 parmi les mauvais moments, le mariage
+  plutôt que le bébé dans les projets, 「元彼・元カノ」 dans les titres et
+  「元恋人」 dans le texte. Le week-end chez les beaux-parents devient 「家族ぐるみ
+  の付き合い」.
+- **Les liens** se renvoient d'un test à l'autre sur les mots qui disent leur
+  sujet (「元恋人が戻ってくる」, 「相手が戻ってきそうな気配がある」, 「その人と
+  やり直したい気持ち」, 「恋人がいない寂しさ」, 「別れの理由」, 「失恋から早く
+  立ち直る」...), et vers レッドフラッグ診断 (「いちばん深刻なレッドフラッグ」),
+  好き度診断 (「片方がもう片方よりずっと関係に力を注いでいた」), 愛着スタイル診断,
+  曖昧な関係診断, 脈あり診断, 別れるべきか診断 et 次の恋の準備診断. Les liens
+  vers les articles du blog (la dépendance affective après une rupture, mon ex
+  était-il le bon, se remettre ensemble après plusieurs ruptures, quitter
+  quelqu'un pour quelqu'un d'autre) restent en texte simple jusqu'au lot 10.
+- Un tic (「あなたたちふたり」) et deux mots creux (「圧倒的に」) sont partis
+  (`tics-redaction`).
 
 ## Lot 4b (8 décembre 2026) : crush et sentiments
 
