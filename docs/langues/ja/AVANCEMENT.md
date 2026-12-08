@@ -13,7 +13,7 @@ le met à jour dans la PR de chaque lot.
 | 2 | Menu, accueil, pied de page, textes communs des moteurs, contact, mentions légales, confidentialité, création de quiz | fait le 8 décembre 2026 |
 | 3 | Tests de couple | fait le 8 décembre 2026 (3a compatibilité, 3b santé du couple, 3c sentiments et confiance, 3d signaux d'alerte, 3e projets à deux, tests de profil et pureté) |
 | 4 | Tests célibataires et tests « ex » | fait le 8 décembre 2026 : 4a (trouver l'amour), 4b (crush et sentiments) et 4c (l'ex) |
-| 5 | Quiz et questions | à faire |
+| 5 | Quiz et questions | en cours : 5a, première partie (どれだけ知ってるクイズ, 恋愛クイズ, カップルタイプ診断, 初デートの質問) faite le 8 décembre 2026 |
 | 6 | Jeux | à faire |
 | 7 | Outils, quiz fun et de saison | à faire |
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | à faire |
@@ -678,6 +678,75 @@ alternatif de leur image de tête.
   compris celles de l'attachement et de la dépendance, que le français écrit en
   phrases.
 
+## Lot 5a, première partie (8 décembre 2026) : se connaître à deux
+
+Quatre quiz de la section « se connaître à deux », avec leurs textes de moteur
+(`gd.json` : `knowledge`, `amoureux`, `typeCouple`, `rencontre`), leurs cartes
+(`quizzes.json`) et le texte alternatif de leur image de tête. Le vrai-faux
+(`quizVraiFaux`, dont les faits français deviennent des faits japonais lus à
+la source) et le quiz des collégiens (`quizAdo`, son propre moteur) suivent
+dans la seconde partie.
+
+| Page | Title | H1 |
+|---|---|---|
+| どれだけ知ってるクイズ (`quizKnowledge`) | 私のことどれだけ知ってるクイズ｜恋人と遊べる問題100 | 恋人のこと、どれだけ知ってる？ふたりで答え合わせするカップルクイズ20問 |
+| 恋愛クイズ (`quizAmoureux`) | 恋愛クイズ【カップル向け20問】ふたりの答えは同じ？ | ふたりの答えは同じ？カップルで遊ぶ恋愛クイズ20問 |
+| カップルタイプ診断 (`quizTypeCouple`) | カップルタイプ診断【15問】ふたりは密着・友達・自立・計画のどれ？ | ふたりはどんなカップル？15の場面で答えるカップルタイプ診断 |
+| 初デートの質問 (`quizRencontre`) | 初デートの質問60選｜会話が自然に深まる3つのレベル | 初デートで聞きたい質問。会話が深まる3つのレベルのゲーム |
+
+- **Les mots** : 「私のことどれだけ知ってるクイズ」 (la requête japonaise de ce
+  jeu, avec 「恋人 クイズ」 et 「カップル クイズ問題」), 「恋愛クイズ」,
+  「カップルタイプ診断」 et 「初デート 質問」. Les exemples de la page
+  どれだけ知ってる sont des questions de la banque à la forme 「私の〜は？」,
+  celle que les gens tapent, dix par catégorie au lieu de sept.
+- **La banque de 100 questions** de どれだけ知ってる est montée sur la structure
+  française (`q1` à `q100`, et les réponses `q1a` à `q30d` que lisent les
+  données structurées ; l'anglais et l'espagnol ont une autre structure),
+  avec des réponses du Japon : ラーメン, お寿司, 焼肉, カレー ; せんべい ;
+  J-POP et アニソン ; 「1億円もらったら」 ; 「コーヒー派？お茶派？」.
+- **Le type de couple** : les lettres de chaque question renvoient à un axe
+  dans le code (`TYPOLOGIES`), les réponses sont donc traduites lettre par
+  lettre ; quatre types (密着, 友達, 自立, 計画) et la カメレオン.
+- **Les phrases du moteur à deux prénoms** passent par des formes entières,
+  dans l'ordre japonais : `coquin.guessForNoms`, `coquin.passPhoneNoms`,
+  `coquin.verdictDevineNom` et `coquin.resultsOfNoms` (en plus de
+  `result.knows*Noms` du lot 2) ; les deux-points du score en cours sont en
+  pleine chasse (`deuxPoints()`), 「10/10問正解」 et 「8/15問的中」 n'ont pas
+  d'espace (`espMots()`), et la durée du quiz coquin s'écrit 「5分」
+  (`minutesTexte`). La partie `coquin` de `quizGames.json` (les 45 libellés
+  que partage le quiz coquin du lot 5b) est faite dès ce lot, parce que
+  どれだけ知ってる lit deux de ses libellés et que le contrôle `textes` veut une
+  partie entière.
+- **Un bug corrigé le même jour** : `avecNoms` (lot 2) prenait pour un texte la
+  clé que `tg()` rend quand une langue n'a pas la forme demandée. De la fusion
+  du lot 2 à ce correctif, le résultat de « qui connaît le mieux l'autre »
+  affichait « result.knowsMuchBetterNoms » (ou `Slightly`, `Little`) dans les
+  six autres langues dès qu'un joueur gagnait. `tgSi()` rend vide un texte
+  absent ; une forme facultative s'y lit toujours. Les six autres langues ont
+  reçu la même forme entière, dans leur ordre des mots : la phrase assemblée
+  disait « Alpha knows much better Beta! » ou « Alpha kennt viel besser
+  Beta! », elle dit « Alpha knows Beta far better than the other way around! »
+  et « Alpha kennt Beta viel besser als umgekehrt! ».
+- **Les liens** : 初デートの質問 garde la cible française du passage sur l'ex
+  (「元恋人の話をする」 vers 元彼の未練診断) ; どれだけ知ってる mène à la
+  création de quiz (「質問を自分で書いて」) et au compteur (「付き合って1年の
+  記念日」) ; 恋愛クイズ au 以心伝心ゲーム (「ふたりの共通点を探す」, dans une
+  phrase qui existe dans toutes les langues) et au 動物カップル診断 ; カップル
+  タイプ診断 à la カップル診断 et au 情で付き合ってる診断. Les liens vers les
+  articles du blog restent en texte simple jusqu'au lot 10.
+- **Les titres** : quatre questions du jeu du premier rendez-vous, que la page
+  montre aussi en H3, perdent 本当に et 実は (「初対面でよく誤解されるところは？」,
+  「心からうれしいほめ言葉と、何も感じないほめ言葉は？」, 「予定がまったくない日は、
+  何をして過ごす？」, 「どんなことがあれば、相手といて心から安心できる？」), et
+  la réponse 「唯一無二」 du quiz amoureux devient 「特別」 (`tics-redaction`).
+- **Les cartes du catalogue** de 一問一答ゲーム (`jeuQuestionsRapides`), 恋愛
+  アリナシ質問 (`jeuDilemmes`) et カップルの質問 (`questionsCouple`) sont
+  écrites dès ce lot, parce que ces quiz les proposent sous leur résultat ;
+  leurs pages viennent aux lots 5c et 6.
+- `TikTok` et `YouTube` sont gardés tels quels (`identiques.txt`). Le seul
+  texte latin de 初デートの質問 est le titre de l'étude d'Aron (1997) et le nom
+  de sa revue, cités tels quels.
+
 ## Lot 4c (8 décembre 2026) : l'ex
 
 Les six tests de la section « votre ex » des tests célibataires, avec leurs
@@ -912,6 +981,18 @@ lot 1) 「ピュア度診断【50問】ひとりでもカップルでもでき�
   du tableau se coupe entre groupes de mots (la règle `keep-all` des tableaux
   japonais la gardait entière et le tableau débordait), comme le titre du
   tableau et les phrases des cartes (« 20問 » reste entier).
+
+## Les contrôles à la fin du lot 5a (première partie)
+
+`textes`, `seo` et `liens` sans erreur ; `site --jouer` sur les quatre pages,
+sans erreur ni avertissement, et leurs écrans de résultat relus en capture ;
+`tics-redaction`, `liens-supports` et `liens-contenu` (les deux liens
+« en bas » signalés sont ceux du français : la page du quiz amoureux n'a
+qu'une section titrée, et celle du premier rendez-vous garde son lien vers le
+couple sain dans sa dernière section) ; `latin.py` ; le verdict de « qui
+connaît le mieux » joué avec un gagnant en français, en anglais et en
+japonais (`scratchpad/ja/lot5a/knowledge-noms.mjs`), et le quiz coquin et
+« qui connaît le mieux » joués en néerlandais.
 
 ## Les contrôles à la fin du lot 4b
 
