@@ -5,3 +5,8 @@ quiz-attachement.json section8.row2Level  # idem
 quiz-attachement.json section8.row3Level  # idem
 quiz-attachement.json section8.row4Level  # idem
 purete.json solo.questions[0].r[0].t  # « 0人 » : un nombre seul ne se lit pas comme une réponse au nombre de partenaires
+gd.json vraifaux.q43answer  # l'affirmation parle du Japon (la part des remariages, statistiques du ministère de la Santé), sa réponse aussi
+gd.json vraifaux.q56answer  # l'affirmation parle de l'âge du mariage dans le Code civil japonais (article 731)
+gd.json vraifaux.q83answer  # autre affirmation sur le même couple (la durée avant le mariage), vérifiée à la source
+gd.json vraifaux.q95answer  # l'affirmation parle du « jour des bons époux » japonais (22 novembre)
+gd.json vraifaux.q96answer  # l'affirmation parle du mariage légal au Japon (déclaration, article 739 du Code civil)

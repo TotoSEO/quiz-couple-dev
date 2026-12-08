@@ -406,6 +406,27 @@
     "quizPartenairesNous": "恋人タイプ診断",
     "quizCoupleLegende": "有名カップル診断"
   },
+  "truefalse": {
+    "ready": "マルバツクイズ、はじめますか？",
+    "statements": "問",
+    "freeAnon": "無料・匿名",
+    "howTitle": "遊び方",
+    "howDesc": "文を読んで、正しいと思えば〇、まちがっていると思えば×を選んでください。答えるたびに、正解と短い解説が出ます。",
+    "true": "正しい",
+    "false": "まちがい",
+    "correct": "正解！",
+    "wrong": "残念、不正解",
+    "correctAnswer": "正解：",
+    "explanation": "解説",
+    "score": "スコア",
+    "next": "次の問題へ",
+    "seeResults": "結果を見る",
+    "correctAnswers": "問正解",
+    "summary": "あなたの答えのまとめ",
+    "yourAnswer": "あなたの答え",
+    "iconeVrai": "〇",
+    "iconeFaux": "×"
+  },
   "coupleLevel": {
     "heading": "ふたりの関係のレベル",
     "bands": [
