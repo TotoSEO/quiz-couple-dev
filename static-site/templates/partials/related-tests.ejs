@@ -317,7 +317,7 @@
       '</span>',
       '<span class="suite-corps">',
       '<span class="suite-famille">' + _e(_tx.famille[fam] || _tx.famille.tests) + '</span>',
-      '<h3 class="suite-nom">' + _e(rTitle) + '</h3>',
+      '<h3 class="suite-nom">' + (typeof coupe === 'function' ? coupe(rTitle, _e) : _e(rTitle)) + '</h3>',
       rDesc ? '<span class="suite-desc">' + _e(rDesc) + '</span>' : '',
       '<span class="suite-cta">' + _e(rCta) + '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>',
       '</span>',

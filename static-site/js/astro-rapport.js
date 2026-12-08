@@ -202,6 +202,7 @@
         etoiles.push('<circle cx="' + f1(r() * 1000) + '" cy="' + f1(r() * 620) + '" r="' + (t > 0.94 ? 1.8 : t > 0.8 ? 1.1 : 0.6) + '" fill="#fff" opacity="' + f1(0.25 + r() * 0.6) + '"/>');
       }
       var persos = perso(A, 0, 'dos') + perso(B, 1, 'dos');
+      // langues: sans-nl, sans-ja (« Quiz Couple » est le nom du site, le même dans toutes les langues)
       return '<section class="ar-dos" aria-label="Quiz Couple">' +
         '<svg class="ar-dos-ciel" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + etoiles.join('') + '</svg>' +
         '<div class="ar-dos-scene" aria-hidden="true"><span class="ar-dos-lune"></span>' +

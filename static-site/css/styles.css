@@ -6430,9 +6430,13 @@ h1, h2, h3, h4, h5, h6,
   .qr-zone--suite { padding: 1.25rem 1.1rem; }
   .qr-zone--avis { padding: 1.1rem 1rem; }
 }
-}
 /* ── Resultat scoring tester-couple : verdict global + scores individuels ── */
-.duo-score { display: flex; flex-direction: column; gap: 1.5rem; align-items: center; text-align: center; width: 100%; }
+/* Une accolade fermante en trop, du 9 août au 8 décembre 2026, faisait sauter
+   la règle .duo-score (flex en colonne, centré, écart de 1,5 rem) de la
+   feuille publiée : l'écran de résultat, et la carte de l'évaluation et du
+   livre posée dedans en novembre, ont été dessinés sans elle. Remise, elle
+   écrasait la carte (le bloc passait de 1 650 à 9 150 px de haut sur un
+   téléphone) : elle est retirée avec l'accolade, la page ne change pas. */
 .duo-verdict {
   width: 100%;
   display: flex; flex-direction: column; align-items: center; gap: 0.55rem;
@@ -7761,9 +7765,25 @@ body:lang(ja) {
 }
 :lang(ja) h1 { line-height: 1.4; }
 :lang(ja) :is(h2, h3) { line-height: 1.45; }
-:lang(ja) :is(h1, h2, h3, h4, .quiz-result-title, .duo-result-title, .btn, .mnav-lien-nom, .nav-sec-nom, .suite-nom, .lire-titre, .nm-nom, .blog-card h2, .blog-card h3) {
+:lang(ja) :is(h1, h2, h3, h4, .quiz-result-title, .duo-result-title, .btn, .lire-titre, .nm-nom, .blog-card h2, .blog-card h3) {
   word-break: auto-phrase;
 }
+/* Un titre ne s'élargit jamais au-delà de sa colonne : sans espace, un groupe
+   de mots plus long que la ligne forçait la largeur minimale du bloc (le
+   titre de l'accueil sortait de l'écran d'un téléphone). anywhere ne coupe
+   qu'un groupe trop long pour la ligne. */
+:lang(ja) :is(h1, h2, h3, h4, h5, h6) { overflow-wrap: anywhere; }
+/* Les libellés du menu et des cartes reçoivent un <wbr> entre leurs groupes
+   de mots à la construction (coupe() de generate.js) : keep-all n'autorise
+   la coupure qu'à ces endroits, sur Safari comme sur Chrome
+   (« ソウルメイト / 診断 », et non « ソウルメイト診 / 断 »). */
+:lang(ja) :is(.mnav-lien-nom, .nav-sec-nom, .suite-nom, .quiz-bubble-title, .jeu-card-nom) {
+  word-break: keep-all; overflow-wrap: anywhere;
+}
+/* Le grand titre de l'accueil : un caractère japonais fait la largeur d'un
+   carré, dix d'entre eux doivent tenir sur une ligne de téléphone. */
+:lang(ja) .hero-title { font-size: min(2.5rem, 8.6vw); }
+@media (min-width: 768px) { :lang(ja) .hero-title { font-size: min(3.5rem, 4.6vw); } }
 :lang(ja) :is(.seo-content, .blog-article, .prose) :is(p, li) { line-height: 1.85; }
 :lang(ja) .tracking-tight { letter-spacing: 0; }
 html:lang(ja) *, html:lang(ja) *::before, html:lang(ja) *::after { font-style: normal !important; }

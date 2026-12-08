@@ -14,7 +14,7 @@ import { minify as minifyJs } from 'terser';
 import CleanCSS from 'clean-css';
 import { analyseMoteur, litQuizConfig, ensemblesPossibles, moteursDeLaPage, nomDuPaquet, ecrisPaquets, TABLE_MOTEURS } from './moteurs.js';
 import {
-  BASE_URL, INDEXNOW_KEY, INSTAGRAM_URL, LANGUAGES, LANGUES_PUBLIQUES, langueCachee, langueEnCours, PAGES_EN_ATTENTE, ROUTES_EN_PREPARATION, pageEnAttente, cheminDeclare, LOCALES, ROUTE_SLUGS, ROUTE_CONFIG, GA_ID,
+  BASE_URL, INDEXNOW_KEY, INSTAGRAM_URL, LANGUAGES, LANGUES_PUBLIQUES, langueCachee, espaceMots, LANGUES_SANS_ESPACES, segmentsJa, langueEnCours, PAGES_EN_ATTENTE, ROUTES_EN_PREPARATION, pageEnAttente, cheminDeclare, LOCALES, ROUTE_SLUGS, ROUTE_CONFIG, GA_ID,
   SUPABASE_URL, SUPABASE_ANON_KEY, BLOG_ARTICLES, BLOG_CATEGORIES, AUTHORS,
   QUIZ_RELATED_ARTICLES, ARTICLES_QUESTIONS, QUIZ_FEATURED, IMAGE_PARTAGE, FAMILLES_NAV, SECTIONS_NAV, SAISON_DES_QUIZ, getLocalizedPath, getLocalizedUrl, getRouteAlternates, escapeHtml,
   getArticlePath, getArticleUrl, getArticleAlternates,
@@ -461,6 +461,84 @@ function cssCritiquePour(cle) {
   }
   critiqueCache.set(cle, css);
   return css;
+}
+// Les règles propres à une langue dans le premier rendu de ses pages
+// (8 décembre 2026). Les feuilles critiques sont relevées sur les pages
+// françaises : la couverture ne voit jamais les règles :lang(ja) de
+// styles.css, et une page japonaise peignait son premier écran sans elles
+// (polices, interligne, titres coupés par groupes de mots) avant l'arrivée
+// de la feuille complète. Elles s'ajoutent, avec les @font-face qu'elles
+// nomment, à la feuille critique des pages de la langue, et d'elle seule.
+const LANGUES_CSS_PROPRE = ['ja']; // langues: sans-nl (ses :lang(nl) coupent les mots du menu, fermé au chargement)
+const cssLangueCache = new Map();
+function cssDeLaLangue(lang) {
+  if (!LANGUES_CSS_PROPRE.includes(lang)) return '';
+  if (cssLangueCache.has(lang)) return cssLangueCache.get(lang);
+  const css = fs.readFileSync(path.resolve(__dirname, '../css/styles.css'), 'utf-8');
+  const n = css.length;
+  let i = 0;
+  const polices = [];
+  const chaine = () => { const q = css[i++]; while (i < n && css[i] !== q) { if (css[i] === '\\') i++; i++; } i++; };
+  // Un niveau de règles : rend le texte de celles qui portent :lang(<langue>),
+  // en ouvrant les @media, @supports... pour regarder dedans. Les chaînes et
+  // les parenthèses sont respectées, comme dans build/critique.mjs, et une
+  // accolade fermante en trop au premier niveau est sautée au lieu d'arrêter
+  // la lecture.
+  function niveau(dedans) {
+    let sortie = '';
+    while (i < n) {
+      while (i < n && /\s/.test(css[i])) i++;
+      if (i >= n) break;
+      if (css[i] === '}') { i++; if (dedans) return sortie; continue; }
+      if (css[i] === '/' && css[i + 1] === '*') { const j = css.indexOf('*/', i + 2); i = j < 0 ? n : j + 2; continue; }
+      const debut = i;
+      let p = 0;
+      while (i < n) {
+        const c = css[i];
+        if (c === '"' || c === "'") { chaine(); continue; }
+        if (c === '(') p++;
+        else if (c === ')') p--;
+        else if (p <= 0 && (c === '{' || c === '}' || c === ';')) break;
+        i++;
+      }
+      const prelude = css.slice(debut, i).trim();
+      if (i >= n) break;
+      if (css[i] === ';') { i++; continue; }
+      if (css[i] === '}') { i++; if (dedans) return sortie; continue; }
+      i++;
+      if (/^@(media|supports|container|layer)\b/.test(prelude)) {
+        const interieur = niveau(true);
+        if (interieur) sortie += `${prelude}{${interieur}}`;
+        continue;
+      }
+      let d = 1;
+      while (i < n && d > 0) {
+        const c = css[i];
+        if (c === '"' || c === "'") { chaine(); continue; }
+        if (c === '{') d++;
+        else if (c === '}') d--;
+        i++;
+      }
+      const regle = css.slice(debut, i);
+      if (prelude.includes(`:lang(${lang})`)) sortie += regle;
+      else if (/^@font-face\b/.test(prelude)) polices.push(regle);
+    }
+    return sortie;
+  }
+  const regles = niveau(false);
+  const nommees = polices.filter((r) => {
+    const m = r.match(/font-family\s*:\s*(['"]?)([^;'"}]+)\1/);
+    return m && regles.includes(m[2].trim());
+  });
+  const r = new CleanCSS({ level: 1 }).minify(nommees.join('') + regles);
+  if (r.errors && r.errors.length) throw new Error(`[css] règles :lang(${lang}) de styles.css : ${r.errors.join(' ; ')}`);
+  cssLangueCache.set(lang, r.styles);
+  return r.styles;
+}
+// La feuille critique d'une page, et les règles de sa langue quand elle en a.
+function cssCritiqueDe(cle, lang) {
+  const critique = cssCritiquePour(cle);
+  return critique ? critique + cssDeLaLangue(lang) : critique;
 }
 // La feuille propre à une page (css/pages/<routeKey>.css), mise en ligne
 // dans le <head> de cette page seulement : la page du bilan de couple a son
@@ -1650,6 +1728,23 @@ async function minifyHtml(html) {
   }
 }
 
+// Un libellé court (menu, cartes) échappé pour le HTML, avec un <wbr> entre
+// ses groupes de mots dans une langue sans espaces (segmentsJa de config.js),
+// tel quel ailleurs. La fonction d'échappement est celle de l'appelant
+// (celle d'EJS par défaut), pour que la page des autres langues ne change
+// pas d'un octet.
+function coupeLibelle(lang) {
+  const sansEspaces = LANGUES_SANS_ESPACES.includes(lang);
+  return (texte, echappe = ejs.escapeXML) => (sansEspaces
+    ? segmentsJa(String(texte)).map((m) => echappe(m)).join('<wbr>')
+    : echappe(texte));
+}
+// Les groupes de mots d'un titre, pour les tuiles du menu mobile, qui
+// cherchent la coupure qui remplit le mieux le carré ; null dans une langue
+// à espaces, où l'on coupe aux espaces.
+function segmentsTitre(lang) {
+  return (texte) => (LANGUES_SANS_ESPACES.includes(lang) ? segmentsJa(String(texte)) : null);
+}
 function renderTemplate(templateName, data) {
   const templatePath = path.join(TEMPLATES_DIR, `${templateName}.ejs`);
   if (!fs.existsSync(templatePath)) {
@@ -1664,7 +1759,9 @@ function renderTemplate(templateName, data) {
   }
   // La saison du site est connue de tous les gabarits (base.ejs la pose
   // sur le body et ecrit sa feuille), sans que chaque page la passe.
-  data = Object.assign({ saison: SAISON_ACTIVE, saisonQuiz: SAISON_QUIZ_ACTIVE, cssSaison: CSS_SAISON, livreMenuPour, livreEncartPour, livreApresResultatPour }, data || {});
+  // `esp` sépare deux textes traduits que le gabarit colle : une espace,
+  // sauf dans une langue qui n'en met pas entre ses mots (le japonais).
+  data = Object.assign({ saison: SAISON_ACTIVE, saisonQuiz: SAISON_QUIZ_ACTIVE, cssSaison: CSS_SAISON, livreMenuPour, livreEncartPour, livreApresResultatPour, esp: espaceMots(data && data.lang), coupe: coupeLibelle(data && data.lang), segmentsTitre: segmentsTitre(data && data.lang) }, data || {});
   return ejs.renderFile(templatePath, data, {
     views: [TEMPLATES_DIR],
     async: false,
@@ -1711,8 +1808,7 @@ async function generatePage(routeKey, lang) {
       de: { title: 'Impressum - Quiz Couple', description: 'Impressum der Website Quiz Couple.' },
       it: { title: 'Note Legali - Quiz Couple', description: 'Note legali del sito Quiz Couple.' },
       nl: { title: 'Juridische informatie - Quiz Couple', description: 'Juridische informatie over de website Quiz Couple.' },
-      ja: { title: '運営者情報 - Quiz Couple', description: 'Quiz Coupleの運営者情報です。' },
-      ja: { title: '運営者情報 - Quiz Couple', description: 'Quiz Coupleの運営者情報です。' },
+      ja: { title: '運営者情報｜Quiz Couple', description: 'Quiz Coupleの運営者情報です。運営者、ホスティング、知的財産権、免責事項などを掲載しています。' },
     };
     title = legalMeta[lang]?.title || legalMeta.fr.title;
     description = legalMeta[lang]?.description || legalMeta.fr.description;
@@ -1724,8 +1820,7 @@ async function generatePage(routeKey, lang) {
       de: { title: 'Datenschutzerklärung - Quiz Couple', description: 'Datenschutzerklärung von Quiz Couple.' },
       it: { title: 'Informativa sulla Privacy - Quiz Couple', description: 'Informativa sulla privacy di Quiz Couple.' },
       nl: { title: 'Privacybeleid - Quiz Couple', description: 'Het privacybeleid van Quiz Couple.' },
-      ja: { title: 'プライバシーポリシー - Quiz Couple', description: 'Quiz Coupleのプライバシーポリシー（個人情報の取り扱い）です。' },
-      ja: { title: 'プライバシーポリシー - Quiz Couple', description: 'Quiz Coupleのプライバシーポリシー（個人情報の取り扱い）です。' },
+      ja: { title: 'プライバシーポリシー｜Quiz Couple', description: 'Quiz Coupleのプライバシーポリシーです。取得する情報、利用目的、保存期間、日本の個人情報保護法にもとづく公表事項を掲載しています。' },
     };
     title = privacyMeta[lang]?.title || privacyMeta.fr.title;
     description = privacyMeta[lang]?.description || privacyMeta.fr.description;
@@ -1737,7 +1832,6 @@ async function generatePage(routeKey, lang) {
       de: { title: 'Paar-Blog: Tipps und Beziehungsratgeber', description: 'Fachartikel über Liebe, Kompatibilität und Beziehungen. Praktische Tipps und Psychologie für Paare.' },
       it: { title: 'Blog di coppia: consigli e relazioni amorose', description: 'Articoli su relazioni, compatibilità e vita di coppia. Consigli pratici e psicologia.' },
       nl: { title: 'Blog over relaties: tips en advies voor koppels', description: 'Een blog over relaties: artikelen over liefde, samenwonen en ruzie maken, met praktische tips en een beetje psychologie, in gewone taal.' },
-      ja: { title: '恋愛・カップルのお悩みブログ｜ふたりの関係のヒント', description: '恋愛やカップルの悩みに答えるブログです。喧嘩、同棲、遠距離、相性のこと。心理学の知識も交えて、すぐに役立つヒントをわかりやすく紹介します。' },
       ja: { title: '恋愛・カップルのお悩みブログ｜ふたりの関係のヒント', description: '恋愛やカップルの悩みに答えるブログです。喧嘩、同棲、遠距離、相性のこと。心理学の知識も交えて、すぐに役立つヒントをわかりやすく紹介します。' },
     };
     title = blogMeta[lang]?.title || blogMeta.fr.title;
@@ -1751,7 +1845,6 @@ async function generatePage(routeKey, lang) {
       it: { title: 'Chi sono: la persona dietro Quiz Couple', description: 'Thomas, creatore di Quiz Couple. Perché ho creato questo sito e come nascono i test, in trasparenza.' },
       nl: { title: 'Over mij: de persoon achter Quiz Couple', description: 'Thomas, de maker van Quiz Couple. Waarom ik deze site heb gemaakt, hoe de tests tot stand komen en wat ze waard zijn, eerlijk verteld.' },
       ja: { title: '運営者について｜Quiz Coupleを作った人', description: 'Quiz Coupleを作ったThomasです。このサイトを始めた理由、診断の作り方、そして診断でわかること・わからないことを正直にお話しします。' },
-      ja: { title: '運営者について｜Quiz Coupleを作った人', description: 'Quiz Coupleを作ったThomasです。このサイトを始めた理由、診断の作り方、そして診断でわかること・わからないことを正直にお話しします。' },
     };
     title = aboutMeta[lang]?.title || aboutMeta.fr.title;
     description = aboutMeta[lang]?.description || aboutMeta.fr.description;
@@ -1763,7 +1856,6 @@ async function generatePage(routeKey, lang) {
       de: { title: 'Seitenverzeichnis | Quiz Couple', description: 'Quiz Couple Seitenverzeichnis, finde alle Seiten, Tests, Quiz und Blog-Artikel.' },
       it: { title: 'Mappa del sito | Quiz Couple', description: 'Mappa del sito Quiz Couple, trova tutte le pagine, test, quiz e articoli del blog.' },
       nl: { title: 'Sitemap | Quiz Couple', description: 'De sitemap van Quiz Couple: alle pagina\'s, tests, quizzen en blogartikelen op één plek.' },
-      ja: { title: 'サイトマップ｜Quiz Couple', description: 'Quiz Coupleのサイトマップです。診断、クイズ、ゲーム、ブログ記事など、すべてのページをまとめています。' },
       ja: { title: 'サイトマップ｜Quiz Couple', description: 'Quiz Coupleのサイトマップです。診断、クイズ、ゲーム、ブログ記事など、すべてのページをまとめています。' },
     };
     title = sitemapMeta[lang]?.title || sitemapMeta.fr.title;
@@ -1777,7 +1869,6 @@ async function generatePage(routeKey, lang) {
       it: { title: 'Contattaci | Quiz Couple', description: 'Hai domande o suggerimenti? Contatta il team Quiz Couple. Rispondiamo a tutti i messaggi.' },
       nl: { title: 'Contact | Quiz Couple', description: 'Een vraag of een idee? Neem contact op met Quiz Couple. We beantwoorden elk bericht.' },
       ja: { title: 'お問い合わせ｜Quiz Couple', description: 'ご質問やご要望はこちらから。Quiz Coupleへのお問い合わせは、いただいたメッセージすべてに目を通しています。' },
-      ja: { title: 'お問い合わせ｜Quiz Couple', description: 'ご質問やご要望はこちらから。Quiz Coupleへのお問い合わせは、いただいたメッセージすべてに目を通しています。' },
     };
     title = contactMeta[lang]?.title || contactMeta.fr.title;
     description = contactMeta[lang]?.description || contactMeta.fr.description;
@@ -1789,8 +1880,7 @@ async function generatePage(routeKey, lang) {
       de: { title: 'Eigenes Quiz | Erstelle deinen eigenen Fragebogen!', description: 'Erstelle dein eigenes Online-Quiz kostenlos und teile es mit Freunden oder deinem Partner. Punkte-Quiz, Wahr oder Falsch oder einfach zum Spaß, in wenigen Klicks.' },
       it: { title: 'Quiz personalizzato | Crea il tuo questionario!', description: 'Crea il tuo quiz online gratis e condividilo con gli amici o il partner. Quiz a punti, vero o falso o solo per divertimento, in pochi clic.' },
       nl: { title: 'Maak je eigen quiz | Gratis en in een paar klikken', description: 'Maak je eigen quiz en deel hem met je vrienden of je partner: met punten, waar of niet waar of gewoon voor de lol, gratis en in een paar klikken.' },
-      ja: { title: 'オリジナルクイズ作成【無料】恋人や友達に出そう', description: '自分だけのクイズを無料で作って、恋人や友達に送れます。点数つきのクイズ、マルバツクイズ、ただ笑えるクイズも、数クリックで完成します。' },
-      ja: { title: 'オリジナルクイズ作成【無料】恋人や友達に出そう', description: '自分だけのクイズを無料で作って、恋人や友達に送れます。点数つきのクイズ、マルバツクイズ、ただ笑えるクイズも、数クリックで完成します。' },
+      ja: { title: 'カップルクイズ作成サイト【無料】恋人に出す問題を作ろう', description: '恋人に出すカップルクイズを無料で作成できます。点数つきのクイズ、マルバツクイズ、笑えるだけのクイズも数クリックで完成。友達どうしでも遊べます。' },
     };
     title = cqMeta[lang]?.title || cqMeta.fr.title;
     description = cqMeta[lang]?.description || cqMeta.fr.description;
@@ -1802,8 +1892,7 @@ async function generatePage(routeKey, lang) {
       de: { title: 'Allgemeine Geschäftsbedingungen - Quiz Couple', description: 'Allgemeine Geschäftsbedingungen für die Beziehungsanalyse von Quiz Couple.' },
       it: { title: 'Condizioni generali di vendita - Quiz Couple', description: 'Condizioni generali di vendita della valutazione di coppia di Quiz Couple.' },
       nl: { title: 'Algemene voorwaarden - Quiz Couple', description: 'De algemene verkoopvoorwaarden van de relatiecheck van Quiz Couple.' },
-      ja: { title: '利用規約・特定商取引法に基づく表記 - Quiz Couple', description: 'Quiz Coupleの有料サービスの利用規約と、特定商取引法に基づく表記です。' },
-      ja: { title: '利用規約・特定商取引法に基づく表記 - Quiz Couple', description: 'Quiz Coupleの有料サービスの利用規約と、特定商取引法に基づく表記です。' },
+      ja: { title: '利用規約・特定商取引法に基づく表記｜Quiz Couple', description: 'Quiz Coupleの有料サービスの利用規約と、特定商取引法に基づく表記です。' },
     };
     title = cgvMeta[lang]?.title || cgvMeta.fr.title;
     description = cgvMeta[lang]?.description || cgvMeta.fr.description;
@@ -2140,7 +2229,7 @@ async function generatePage(routeKey, lang) {
     pageJouable: estPageJouable(routeKey),
     pagePublicitaire: pagePublicitaire(routeKey),
     adsenseJson: adsensePour(routeKey, lang),
-    cssCritique: cssCritiquePour(routeKey),
+    cssCritique: cssCritiqueDe(routeKey, lang),
     cssPage: cssPagePour(routeKey),
     genrePage: genrePageJouable(routeKey),
     pureteQuestions: routeKey === 'testPurete' ? pureteQuestions(lang) : null,
@@ -3379,7 +3468,7 @@ async function generateBlogArticle(articleMeta, lang) {
     routeKey: 'blog',
     pagePublicitaire: true,
     adsenseJson: adsensePour('blog', lang, 'article'),
-    cssCritique: cssCritiquePour('blog-article'),
+    cssCritique: cssCritiqueDe('blog-article', lang),
     pagePath,
     routeSlugs: ROUTE_SLUGS_PUBLIES,
     languages: LANGUAGES,

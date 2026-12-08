@@ -142,6 +142,22 @@ Ce qui fait la différence :
 - **Aucun** « » ni “ ”, aucune espace insécable, aucun 「?」「!」 demi-largeur
   collé à du japonais, aucune lettre accentuée française restée.
 - **Pas d'italique** : une citation se met entre 「」 ou en encadré.
+- **Les libellés courts se coupent entre deux groupes de mots** (menu, tuiles
+  du menu mobile, cartes de l'accueil et « À faire ensuite ») : la
+  construction pose un `<wbr>` entre les groupes (`segmentsJa` de config.js,
+  `coupe()` des gabarits) et la feuille les met en `keep-all`, sur Safari
+  comme sur Chrome : 「ソウルメイト / 診断」, 「誕生日の / 相性占い」,
+  「どっちが / やりそう？」, jamais 「ソウルメイト診 / 断」. Pour qu'un libellé
+  se coupe bien, il garde ses groupes courts : un mot en katakana suivi de
+  kanji (「ラブランゲージ診断」), une particule entre deux mots
+  (「名前と星座の相性」) ; une longue suite de hiragana sans particule après
+  un kanji (「取り憑かれやすいのは」) ne se coupe qu'au caractère qui dépasse.
+  Un libellé de menu tient en 8 caractères quand c'est possible : à 360 px, une
+  carte du menu en montre 7 ou 8 par ligne.
+- **Le lien du blog** s'écrit 「ブログ」 (clé `Blog` de `ja/common.json`).
+- **Le contrôle des tics** : `node build/tics-redaction.mjs ../ja/<fichier>.json`
+  lit le japonais (un « mot » y vaut deux caractères, un 「、」 pour moins de
+  douze caractères est signalé) et cherche les tournures du § 5.
 
 ## 7. Titles, H1, descriptions, gras
 

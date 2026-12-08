@@ -629,7 +629,11 @@ function controleTextes() {
         const vals = AUTRES.map((l) => F[l] && F[l].get(k));
         const invariante = vals.every((x) => x !== undefined && JSON.stringify(x) === JSON.stringify(vals[0]));
         if (invariante) {
-          const donnee = CLE_DONNEE.test(k) || typeof vals[0] !== 'string' || /^[\d\s.,:%+\-]+$/.test(vals[0]);
+          // Une ponctuation seule (« . » après un lien) n'est pas une donnée dans
+          // une langue sans espaces : le japonais finit la phrase par son verbe
+          // (« からご連絡ください。 »), ce n'est qu'un avertissement.
+          const ponctuationSeule = SANS_ESPACES && typeof vals[0] === 'string' && /^[\s.,:;!?]+$/.test(vals[0]);
+          const donnee = !ponctuationSeule && (CLE_DONNEE.test(k) || typeof vals[0] !== 'string' || /^[\d\s.,:%+\-]+$/.test(vals[0]));
           if (JSON.stringify(v) !== JSON.stringify(vals[0])) (donnee ? erreur : avert)(C, loc, `la même dans les ${AUTRES.length} langues (${String(vals[0]).slice(0, 40)}), ici « ${s.slice(0, 40)} »`);
           continue;
         }

@@ -250,6 +250,22 @@ var QuizEngine = (function() {
   function avantPonct() { return langueDuMoteur() === 'fr' ? '\u00a0' : ''; }
   var PCT_COLLE = ['en', 'nl', 'ja'];
   function pctTexte(lang, v) { return v + (PCT_COLLE.indexOf(lang) >= 0 ? '%' : '\u00a0%'); }
+  // Le japonais n'écrit pas d'espace entre les mots, ni entre un nombre et
+  // son unité : « 20問 », « 5分 », « 3回 ». Un texte que le moteur colle à un
+  // nombre ou à un autre texte passe par espMots() au lieu d'une espace.
+  var LANGUES_SANS_ESPACES = ['ja']; // langues: sans-nl (le néerlandais sépare ses mots)
+  function espMots() { return LANGUES_SANS_ESPACES.indexOf(langueDuMoteur()) >= 0 ? '' : ' '; }
+  function minutesTexte(n) { return n + (espMots() ? ' min' : '分'); }
+  // Un point d'exclamation après un texte traduit : « Bravo ! » en français,
+  // « Bravo! » ailleurs, et le point pleine chasse en japonais.
+  function exclam() { return espMots() ? avantPonct() + '!' : '！'; }
+  // Une phrase qui place deux prénoms là où la langue les veut (« {{a}}さんは
+  // {{b}}さんのことを… ») quand la langue a sa forme entière ; sinon le
+  // moteur garde l'assemblage d'avant.
+  function avecNoms(cle, a, b) {
+    var g = tg(cle, '');
+    return g ? g.replace(/\{\{a\}\}/g, a).replace(/\{\{b\}\}/g, b) : '';
+  }
 
   function ecranDepart(o) {
     var wrap = el('div', 'quiz-engine quiz-setup-screen animate-fade-in');
@@ -285,7 +301,7 @@ var QuizEngine = (function() {
   // vraiment plus longtemps passent la leur, pour ne pas annoncer cinq minutes
   // sur une page qui en promet dix juste en dessous.
   function pastilleMeta(n, mot, duree) {
-    return '📝 ' + n + ' ' + esc(mot || tg('meta.questionsWord', 'questions')) +
+    return '📝 ' + n + espMots() + esc(mot || tg('meta.questionsWord', 'questions')) +
       ' &bull; ⏱ ' + esc(duree || tg('meta.duration', '5 min'));
   }
 
@@ -1524,7 +1540,7 @@ var QuizEngine = (function() {
     // les colle au texte pour qu'un guillemet ne parte jamais seul à la ligne.
     var verdictCite = '';
     if (o.verdict) {
-      var gabarit = tg('share.verdict', ' : « {{result}} »').replace(/^\s*:\s*/, '');
+      var gabarit = tg('share.verdict', ' : « {{result}} »').replace(/^\s*[:：]\s*/, '');
       verdictCite = gabarit.replace(/\{\{result\}\}/g, o.verdict)
         .replace(/^([«„“"]) /, '$1 ').replace(/ ([»“”"])$/, ' $1');
     }
@@ -3889,7 +3905,7 @@ var QuizEngine = (function() {
       (this.calmeJusqua > 0 && rangVerdict <= this.calmeJusqua));
     scoreDiv.innerHTML = calme ? renderScoreRing(pct, undefined, false, undefined, ['repos', 'repos']) : renderScoreRing(pct);
     entete.appendChild(scoreDiv);
-    entete.appendChild(el('p', 'qr-score-label', this.totalScore + '/' + maxScore + ' ' + esc(tg('meta.pointsWord', 'points'))));
+    entete.appendChild(el('p', 'qr-score-label', this.totalScore + '/' + maxScore + espMots() + esc(tg('meta.pointsWord', 'points'))));
     resultat.appendChild(entete);
     if (result) {
       resultat.appendChild(el('h3', 'qr-title', esc(result.title)));
@@ -4302,7 +4318,7 @@ var QuizEngine = (function() {
     var ringWrap = el('div', 'duo-result-ring');
     ringWrap.innerHTML = renderScoreRing(pct, null, tier === 'high', persosDe(this.players));
     hero.appendChild(ringWrap);
-    hero.appendChild(el('div', 'duo-result-match', matchCount + '/' + total + ' ' + tg('result.identicalAnswers', 'réponses identiques')));
+    hero.appendChild(el('div', 'duo-result-match', matchCount + '/' + total + espMots() + tg('result.identicalAnswers', 'réponses identiques')));
     if (result) {
       hero.appendChild(el('h3', 'duo-result-title', esc(result.title || '')));
       if (result.description) hero.appendChild(el('p', 'duo-result-desc', result.description));
@@ -5019,7 +5035,7 @@ var QuizEngine = (function() {
       var card = el('div', 'glass-card rounded-xl p-4 text-center');
       card.appendChild(el('p', 'font-semibold mb-2', esc(this.players[i].name)));
       card.appendChild(el('div', 'quiz-score-circle quiz-score-sm mx-auto mb-2', pct + '%'));
-      card.appendChild(el('p', 'text-xs text-muted-foreground', score + '/' + Math.floor(total / 2) + ' ' + tg('coquin.correctAnswers', 'bonnes réponses')));
+      card.appendChild(el('p', 'text-xs text-muted-foreground', score + '/' + Math.floor(total / 2) + espMots() + tg('coquin.correctAnswers', 'bonnes réponses')));
       scoresGrid.appendChild(card);
     }
     wrap.appendChild(scoresGrid);
@@ -5028,9 +5044,12 @@ var QuizEngine = (function() {
     var diff = this.scores[0] - this.scores[1];
     var msg = '';
     if (diff === 0) msg = tg('result.perfectTie', 'Égalité parfaite !');
-    else if (Math.abs(diff) >= 5) msg = esc(this.players[diff > 0 ? 0 : 1].name) + ' ' + tg('result.knowsMuchBetter', 'connait beaucoup mieux') + ' ' + esc(this.players[diff > 0 ? 1 : 0].name) + avantPonct() + '!';
-    else if (Math.abs(diff) >= 3) msg = esc(this.players[diff > 0 ? 0 : 1].name) + ' ' + tg('result.knowsSlightlyBetter', 'connait légèrement mieux') + ' ' + esc(this.players[diff > 0 ? 1 : 0].name);
-    else msg = esc(this.players[diff > 0 ? 0 : 1].name) + ' ' + tg('result.knowsLittleBetter', 'connait un peu mieux') + ' ' + esc(this.players[diff > 0 ? 1 : 0].name);
+    else {
+      var nomA = esc(this.players[diff > 0 ? 0 : 1].name), nomB = esc(this.players[diff > 0 ? 1 : 0].name);
+      if (Math.abs(diff) >= 5) msg = avecNoms('result.knowsMuchBetterNoms', nomA, nomB) || (nomA + ' ' + tg('result.knowsMuchBetter', 'connait beaucoup mieux') + ' ' + nomB + avantPonct() + '!');
+      else if (Math.abs(diff) >= 3) msg = avecNoms('result.knowsSlightlyBetterNoms', nomA, nomB) || (nomA + ' ' + tg('result.knowsSlightlyBetter', 'connait légèrement mieux') + ' ' + nomB);
+      else msg = avecNoms('result.knowsLittleBetterNoms', nomA, nomB) || (nomA + ' ' + tg('result.knowsLittleBetter', 'connait un peu mieux') + ' ' + nomB);
+    }
 
     wrap.appendChild(el('p', 'text-lg font-medium mb-4', msg));
 
@@ -5237,7 +5256,7 @@ var QuizEngine = (function() {
     var wrap = el('div', 'quiz-engine quiz-result-card text-center');
     wrap.appendChild(el('div', 'text-5xl mb-4', '🎉'));
     wrap.appendChild(el('h2', 'text-2xl font-bold mb-3',
-      esc(tgd(this.prefix + '.finTitre', tg('result.bravo', 'Bravo') + avantPonct() + '!'))));
+      esc(tgd(this.prefix + '.finTitre', tg('result.bravo', 'Bravo') + exclam()))));
     wrap.appendChild(el('p', 'text-muted-foreground mb-6',
       esc(tgd(this.prefix + '.finTexte', tg('result.sharedMoment', 'Vous avez partagé un super moment ensemble !')))));
 
@@ -5456,7 +5475,7 @@ var QuizEngine = (function() {
         '<span class="quiz-player-letter-sm">' + esc(p.letter) + '</span>' +
         '<div class="flex-1"><span class="font-medium block">' + esc(p.name) + '</span>' +
         '<div class="quiz-podium-bar mt-1"><div class="quiz-podium-bar-fill" style="width:' + barPct + '%"></div></div></div>' +
-        '<span class="text-muted-foreground font-semibold">' + count + ' ' + tg('result.times', 'fois') + '</span>';
+        '<span class="text-muted-foreground font-semibold">' + count + espMots() + tg('result.times', 'fois') + '</span>';
       ranking.appendChild(card);
     });
     wrap.appendChild(ranking);
@@ -5466,8 +5485,8 @@ var QuizEngine = (function() {
     var secondCount = sorted.length > 1 ? (self.designations[sorted[1].letter] || 0) : 0;
     var msg = '';
     if (topCount === 0) msg = tg('result.nobodyDominated', 'Personne n\'a vraiment dominé ce quiz !');
-    else if (topCount - secondCount >= 5) msg = esc(sorted[0].name) + ' ' + tg('result.clearlyTheStar', 'est clairement la star !');
-    else if (topCount > secondCount) msg = esc(sorted[0].name) + ' ' + tg('result.standsOut', 'se démarque du groupe !');
+    else if (topCount - secondCount >= 5) msg = esc(sorted[0].name) + espMots() + tg('result.clearlyTheStar', 'est clairement la star !');
+    else if (topCount > secondCount) msg = esc(sorted[0].name) + espMots() + tg('result.standsOut', 'se démarque du groupe !');
     else msg = tg('result.nobodyDominated', 'Égalité ! Vous êtes tous uniques !');
     wrap.appendChild(el('p', 'text-lg font-medium mb-4', msg));
 
@@ -6131,8 +6150,8 @@ var QuizEngine = (function() {
       esc(tg('parentalite.setupDesc', 'Répondez chacun de votre côté aux mêmes {{n}} questions.').replace('{{n}}', this.limiteInitiale))));
     var minutes = Math.max(3, Math.round(this.limiteInitiale * 25 / 60));
     var meta = el('div', 'quiz-setup-meta',
-      '📝 ' + this.limiteInitiale + ' ' + esc(tg('meta.questionsWord', 'questions')) + ' &bull; ⏱ ' +
-      minutes + ' min');
+      '📝 ' + this.limiteInitiale + espMots() + esc(tg('meta.questionsWord', 'questions')) + ' &bull; ⏱ ' +
+      minutesTexte(minutes));
     wrap.appendChild(meta);
 
     var form = el('div', 'quiz-setup-grid');

@@ -20,6 +20,98 @@ export const LANGUES_CACHEES = ['ja'];
 export const LANGUES_PUBLIQUES = LANGUAGES.filter((l) => !LANGUES_CACHEES.includes(l));
 export function langueCachee(lang) { return LANGUES_CACHEES.includes(lang); }
 
+// Les langues qui n'écrivent pas d'espace entre les mots (le japonais, depuis
+// le 8 décembre 2026). Un gabarit qui colle deux textes traduits les sépare
+// par `esp` (renderTemplate) : une espace partout ailleurs, rien ici. Sans ça,
+// « カップルのみなさんの 声 » gardait l'espace du gabarit français.
+export const LANGUES_SANS_ESPACES = ['ja']; // langues: sans-nl (le néerlandais sépare ses mots)
+export function espaceMots(lang) { return LANGUES_SANS_ESPACES.includes(lang) ? '' : ' '; }
+
+// Les groupes de mots d'un libellé court en japonais (menu, tuiles, cartes),
+// pour ne couper la ligne qu'entre deux groupes : « ソウルメイト | 診断 »,
+// « 誕生日の | 相性占い », « クイズを | 作る ». Sans espace entre les mots,
+// Safari coupe entre deux caractères n'importe où (« ソウルメイト診 / 断 ») et
+// word-break: auto-phrase n'existe que dans Chrome. La construction pose un
+// <wbr> entre les groupes et la feuille met ces libellés en keep-all.
+// Une coupure se fait : après une ponctuation (「？」, 「、」...) ; devant un
+// kanji ou un katakana qui suit une particule (の, を, が, に, で, と, は,
+// も, へ, や, か, な), la fin d'un verbe (« 持つ | 準備 ») ou « 向け » ; au
+// passage des katakana aux kanji, et des kanji aux katakana, sauf devant
+// un suffixe d'un caractère (度, 性, 的, 向...) ; entre
+// l'alphabet latin et le japonais. Devant un hiragana seulement après une
+// particule qui suit un kanji ou un katakana (« 関係が | わかる »), jamais
+// devant un petit kana, un 「ー」 ou une ponctuation fermante, jamais au
+// milieu d'un nombre suivi de son compteur (« 20問 »).
+const JA_KANJI = /[㐀-䶿一-鿿豈-﫿々〆ヶ]/;
+const JA_HIRA = /[ぁ-ゟ]/;
+const JA_KATA = /[゠-ヿｦ-ﾟ]/;
+const JA_LATIN = /[A-Za-z]/;
+const JA_PARTICULES = 'のをがにでとはもへやかな';
+// La fin d'un verbe à sa forme du dictionnaire (« 持つ準備 », « わかる相性 »).
+const JA_FIN_VERBE = 'うくすつぬむるぐぶ';
+const JA_SUFFIXES = '度性的系型力感者化式風率派中用版向';
+const JA_FIN_DE_GROUPE = ['向け', '向き', 'たち', 'ごと'];
+const JA_APRES = /[？！。、・…」』）】]/;
+const JA_OUVRANTES = /[（「『【]/;
+// Une particule suivie d'un hiragana qui commence un autre mot : pas « では »,
+// « とも » (le second est encore une particule), ni « できる », « です »,
+// « として », « という », « ありがとう », où で et と ne sont pas des particules.
+function particuleAvant(avant, c) {
+  if (!'がをはでにと'.includes(avant)) return false;
+  if ('はものへとがを'.includes(c)) return false;
+  if (avant === 'で' && 'きすし'.includes(c)) return false;
+  if (avant === 'と' && 'しいう'.includes(c)) return false;
+  return true;
+}
+const JA_JAMAIS_DEVANT = /[ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮー。、？！・…」』）】]/;
+function coupureJaAvant(avant, c, debut) {
+  if (JA_JAMAIS_DEVANT.test(c)) return false;
+  // Devant un hiragana, seulement après une particule qui suit un kanji ou un
+  // katakana (« 関係が | わかる ») : dans un mot écrit en hiragana, les mêmes
+  // caractères ne sont pas des particules (« わかる », « かのじょ »).
+  if (JA_HIRA.test(c)) {
+    const avantParticule = debut.length >= 2 ? debut[debut.length - 2] : '';
+    return particuleAvant(avant, c) && (JA_KANJI.test(avantParticule) || JA_KATA.test(avantParticule));
+  }
+  if (JA_OUVRANTES.test(c)) return true;
+  if (JA_APRES.test(avant)) return true;
+  const plein = JA_KANJI.test(c) || JA_KATA.test(c);
+  if (plein && (JA_PARTICULES.includes(avant) || JA_FIN_VERBE.includes(avant))) return true;
+  if (plein && JA_FIN_DE_GROUPE.some((f) => debut.endsWith(f))) return true;
+  if (JA_KANJI.test(c) && JA_KATA.test(avant)) return !JA_SUFFIXES.includes(c);
+  if (JA_KATA.test(c) && JA_KANJI.test(avant)) return true;
+  if (JA_LATIN.test(c) !== JA_LATIN.test(avant) && (JA_LATIN.test(c) ? !/\d/.test(avant) : !/\d/.test(c))) {
+    return JA_LATIN.test(c) || JA_KANJI.test(c) || JA_KATA.test(c);
+  }
+  return false;
+}
+// Un groupe de plus de sept caractères se coupe encore, en dernier recours,
+// devant un hiragana qui suit une particule, quand chaque morceau garde au
+// moins trois caractères (« どっちが | やりそう？ ») : sans cela, le navigateur
+// le couperait à n'importe quel caractère.
+function recoupeLong(segment) {
+  const cars = Array.from(segment);
+  if (cars.length <= 7) return [segment];
+  let meilleur = -1;
+  for (let i = 3; i <= cars.length - 3; i++) {
+    if (JA_HIRA.test(cars[i]) && particuleAvant(cars[i - 1], cars[i]) && !JA_JAMAIS_DEVANT.test(cars[i])) {
+      if (meilleur < 0 || Math.abs(i - cars.length / 2) < Math.abs(meilleur - cars.length / 2)) meilleur = i;
+    }
+  }
+  return meilleur < 0 ? [segment] : [cars.slice(0, meilleur).join(''), cars.slice(meilleur).join('')];
+}
+export function segmentsJa(texte) {
+  const cars = Array.from(String(texte));
+  const segments = [];
+  let courant = '';
+  cars.forEach((c, i) => {
+    if (i > 0 && courant && coupureJaAvant(cars[i - 1], c, courant)) { segments.push(courant); courant = ''; }
+    courant += c;
+  });
+  if (courant) segments.push(courant);
+  return segments.flatMap(recoupeLong);
+}
+
 // Une langue ouverte avant d'être entièrement traduite : ses pages encore à
 // traduire n'existent pas dans cette langue tant qu'elles sont dans la liste
 // (31 octobre 2026, Thomas : « quand tous les jeux seront traduits, je veux
@@ -114,7 +206,7 @@ export const ROUTE_SLUGS = {
   testSignesChinois: { fr: 'compatibilite-amoureuse-signes-chinois', en: 'chinese-zodiac-love-compatibility', es: 'compatibilidad-amorosa-signos-chinos', de: 'chinesische-sternzeichen-liebeskompatibilitaet', it: 'compatibilita-amorosa-segni-cinesi', nl: 'chinese-sterrenbeelden-liefde', ja: 'eto-aisho' },
   testDateNaissance: { fr: 'compatibilite-amoureuse-date-de-naissance', en: 'birth-date-love-compatibility', es: 'compatibilidad-amorosa-fecha-de-nacimiento', de: 'liebeskompatibilitaet-geburtsdatum', it: 'compatibilita-amorosa-data-di-nascita', nl: 'compatibiliteit-geboortedatum', ja: 'tanjobi-aisho-uranai' },
   testJalousie: { fr: 'test-jalousie-couple', en: 'jealousy-test-couple', es: 'test-celos-pareja', de: 'eifersucht-test-paar', it: 'test-gelosia-coppia', nl: 'jaloezie-test', ja: 'shitto-shindan' },
-  testKarmique: { fr: 'test-relation-karmique', en: 'karmic-relationship-test', es: 'test-relacion-karmica', de: 'karmische-beziehung-test', it: 'test-relazione-karmica', nl: 'karmische-relatie-test', ja: 'karma-renai-shindan' },
+  testKarmique: { fr: 'test-relation-karmique', en: 'karmic-relationship-test', es: 'test-relacion-karmica', de: 'karmische-beziehung-test', it: 'test-relazione-karmica', nl: 'karmische-relatie-test', ja: 'karma-mate-shindan' },
   testSuisJeAmoureux: { fr: 'test-suis-je-amoureux', en: 'am-i-in-love-test', es: 'test-estoy-enamorado', de: 'bin-ich-verliebt-test', it: 'test-sono-innamorato', nl: 'ben-ik-verliefd-test', ja: 'suki-ka-wakaranai-shindan' },
   // Le test ame soeur ouvre en francais seulement, le temps que ses deux
   // series de questions soient traduites.
@@ -252,6 +344,7 @@ export const IMAGE_PARTAGE = {
     de: 'Die beiden Maskottchen von Quiz Couple, eines rosa und eines lila, mit dem Text „Quiz, Tests und Spiele für Paare“',
     it: 'Le due mascotte di Quiz Couple, una rosa e una viola, con la scritta «Quiz, test e giochi per coppie»',
     nl: 'De twee mascottes van Quiz Couple, een roze en een paarse, met de tekst ‘Quizzen, tests en spelletjes voor koppels’',
+    ja: 'Quiz Coupleのピンクと紫の2人のキャラクターと、「カップルで楽しむ診断・クイズ・ゲーム」の文字',
   },
 };
 
@@ -543,11 +636,12 @@ export const BILAN_OUVERT = process.env.QC_BILAN === 'ouvert' ? true
   : true;
 // Les langues où l'évaluation reste fermée alors qu'elle est ouverte
 // ailleurs : celles dont les textes ne sont pas encore écrits (le néerlandais
-// jusqu'à la fin de son lot 8, le 31 octobre 2026, docs/langues/CADRAGE-NL.md).
+// jusqu'à la fin de son lot 8, le 31 octobre 2026, docs/langues/CADRAGE-NL.md ;
+// le japonais jusqu'à son lot 8, docs/langues/CADRAGE-JA.md).
 // Fermée dans une langue, elle y est comme partout quand BILAN_OUVERT est à
 // false : aucun lien ni encart, page en noindex, hors du plan du site et du
 // hreflang.
-export const BILAN_LANGUES_FERMEES = [];
+export const BILAN_LANGUES_FERMEES = ['ja'];
 export function bilanOuvertPour(lang) {
   return BILAN_OUVERT && !BILAN_LANGUES_FERMEES.includes(lang);
 }
@@ -707,7 +801,7 @@ export const MOYENS_PAIEMENT = ['visa', 'mastercard', 'cb', 'applepay', 'googlep
 export const VENDEUR = {
   nom: 'Visibilitea',
   dirigeant: 'Thomas Owaller',
-  statut: { fr: 'Entreprise individuelle (EI) de Thomas Owaller', en: 'Sole proprietorship of Thomas Owaller (French entreprise individuelle)', es: 'Empresa individual de Thomas Owaller (entreprise individuelle francesa)', de: 'Einzelunternehmen von Thomas Owaller (französische entreprise individuelle)', it: 'Impresa individuale di Thomas Owaller (entreprise individuelle francese)', nl: 'Eenmanszaak van Thomas Owaller (Franse entreprise individuelle)' },
+  statut: { fr: 'Entreprise individuelle (EI) de Thomas Owaller', en: 'Sole proprietorship of Thomas Owaller (French entreprise individuelle)', es: 'Empresa individual de Thomas Owaller (entreprise individuelle francesa)', de: 'Einzelunternehmen von Thomas Owaller (französische entreprise individuelle)', it: 'Impresa individuale di Thomas Owaller (entreprise individuelle francese)', nl: 'Eenmanszaak van Thomas Owaller (Franse entreprise individuelle)', ja: 'Thomas Owallerの個人事業（フランスの個人企業 entreprise individuelle）' },
   siret: '940 106 800 00011',
   adresse: '4 rue de Bruges, 67000 Strasbourg',
   email: 'infoquizcouple@gmail.com',

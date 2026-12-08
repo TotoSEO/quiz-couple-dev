@@ -10,7 +10,7 @@ le met à jour dans la PR de chaque lot.
 |---|---|---|
 | 0 | `ja` caché dans le code, polices et coupures japonaises, contrôles, guide de style | fait le 8 décembre 2026 |
 | 1 | Carte des mots-clés (saisie semi-automatique de Google au Japon), adresses /ja/ des 124 pages | fait le 8 décembre 2026 |
-| 2 | Menu, accueil, pied de page, textes communs des moteurs, contact, mentions légales, confidentialité, création de quiz | à faire |
+| 2 | Menu, accueil, pied de page, textes communs des moteurs, contact, mentions légales, confidentialité, création de quiz | fait le 8 décembre 2026 |
 | 3 | Tests de couple | à faire |
 | 4 | Tests célibataires et tests « ex » | à faire |
 | 5 | Quiz et questions | à faire |
@@ -52,8 +52,8 @@ le met à jour dans la PR de chaque lot.
   Meiryo), interligne de 1,7 (1,85 dans les articles), `line-break: strict`,
   titres et libellés coupés par groupes de mots (`word-break: auto-phrase`),
   aucune italique. Ces règles ne sont pas dans les feuilles critiques (relevées
-  sur les pages françaises) : à ajouter avant l'ouverture (`TOUJOURS` de
-  critique.mjs, ou relevé sur les pages /ja/).
+  sur les pages françaises) : depuis le lot 2, `cssDeLaLangue` de generate.js
+  les ajoute à la feuille critique des pages japonaises.
 - **Les contrôles** (`verifie-langue.mjs ... ja`) : une marque d'exception
   peut nommer plusieurs langues (« langues: sans-nl, sans-ja ») ; pour le
   japonais, un mot-clé est présent quand chacun de ses termes l'est (pas
@@ -86,6 +86,81 @@ le met à jour dans la PR de chaque lot.
 - **Les adresses** : `ROUTE_SLUGS.ja`, le mot-clé en romaji (Hepburn, sans
   macrons) : `/ja/couple-shindan/`, `/ja/myakuari-shindan/`... La page du livre
   et les pages réservées au français n'en ont pas.
+
+## Lot 2 (8 décembre 2026)
+
+- **Les textes** : `ja/common.json` (menu, familles et sections, pied de page,
+  avis, porte e-mail, blog, page 404, compteurs d'achats), `ja/home.json`
+  (accueil et phrases des cartes), `ja/contact.json`, `ja/legal.json`,
+  `ja/custom-quiz.json`, `ja/quizGames.json` (les textes communs des moteurs :
+  prénoms, questions, résultat, partage, avis, mode à distance, pause des jeux
+  sans fin), `ja/gd.json` (une clé), le bloc `ja` de `about.ejs`, et
+  `ja/cgv.json` pour l'identité du vendeur seulement (le reste des CGV au
+  lot 8). Les titres des pages d'information : 運営者情報, プライバシーポリシー,
+  利用規約・特定商取引法に基づく表記 (generate.js).
+- **La confidentialité pour le Japon** (`privacy.sectionsLangue`, une
+  section que seule la page japonaise écrit) : ce que la loi japonaise sur
+  les données personnelles (個人情報保護法) demande de rendre public (le
+  responsable, les finalités, la façon de demander l'accès, la rectification
+  ou l'effacement, les mesures de sécurité, à qui se plaindre), et les données
+  traitées à l'étranger : en Allemagne (la base Supabase, région
+  eu-central-1, lue par le connecteur le 8 décembre 2026), en France, en
+  Irlande, aux États-Unis. L'Union européenne et le Royaume-Uni sont reconnus
+  par la commission japonaise (PPC) comme offrant une protection équivalente
+  (avis n° 1 de 2019, lu sur le site de la PPC le 8 décembre 2026) ; pour les
+  États-Unis, la page dit que le traitement est confié par contrat et que les
+  informations sur ces pays sont données sur demande. La fenêtre de
+  consentement aux cookies, réglée par la régie, peut ne pas s'afficher au
+  Japon : la page le dit. À faire relire par Thomas.
+- **Les espaces** : le japonais n'en met ni entre les mots ni entre un nombre
+  et son unité. `espaceMots(lang)` (config.js) et `esp` dans les gabarits
+  (accueil, mentions, confidentialité), `espMots()`, `minutesTexte()` et
+  `exclam()` dans le moteur ; une phrase à deux prénoms prend sa forme
+  japonaise entière quand elle existe (`avecNoms`, clés `*Noms`, japonais
+  seulement), sinon l'assemblage d'avant.
+- **Les coupures de ligne** (STYLE.md § 6) : `segmentsJa` (config.js, règles
+  écrites ici, sans bibliothèque) et `coupe()` des gabarits posent un `<wbr>`
+  entre les groupes de mots du menu, des tuiles du menu mobile, des cartes de
+  l'accueil et des cartes « À faire ensuite » ; la feuille les met en
+  `keep-all` et `overflow-wrap: anywhere`, et les titres en `anywhere` pour
+  qu'un groupe trop long ne fasse jamais déborder une colonne. Le grand titre
+  de l'accueil a sa taille propre (dix caractères par ligne sur un téléphone).
+- **Le premier rendu** : `cssDeLaLangue` (generate.js) ajoute les règles
+  `:lang(ja)` de styles.css, et les `@font-face` qu'elles nomment, à la
+  feuille critique des seules pages japonaises (1,4 Ko).
+- **L'image de partage** : `public/og/quiz-couple-ja.jpg` et ses trois WebP,
+  dessinée avec M PLUS Rounded 1c (licence OFL, paquet Fontsource), dont
+  `image-partage.mjs --police-ja <dossier>` n'embarque que les tranches
+  utilisées.
+- **Contact** : un nom ou un prénom d'un seul kanji est accepté (page et
+  fonction `contact-message`, déployée à la fusion).
+- **Avis** : 「12件のレビュー」 (`nAvis` de reviews.js et de common.json).
+- **L'évaluation fermée en japonais** jusqu'au lot 8 :
+  `BILAN_LANGUES_FERMEES = ['ja']`.
+- **Le blog** s'appelle 「ブログ」 (clé `Blog` de common.json, lue par le menu
+  et le pied de page ; « Blog » partout ailleurs, sans changement).
+- **Le test karmique** a l'adresse `/ja/karma-mate-shindan/` (carte des
+  mots-clés : 「カルマメイト 診断」).
+- **Les tics de rédaction** : `tics-redaction.mjs` lit le japonais.
+- **L'accueil garde du français** dans les phrases des cartes des pages pas
+  encore traduites (elles viennent de `quizzes.json`) : chaque lot écrit la
+  sienne (`home:quizGrid.cards.<clé>` et `quizzes:<clé>.description`).
+
+Vérification : `scratchpad/ja/verif/lot2.mjs <port> <L> <H> <clair|sombre>
+[captures] [chemins]` (les six pages, débordements, espaces entre deux
+caractères japonais, français resté, console) et `menu.mjs <port>
+<clair|sombre> <dossier>` (menu mobile et chaque famille, tuiles, onglets du
+menu d'ordinateur, pied de page) de la session ; les 1 254 pages des autres
+langues comparées à celles de main construites à la même date
+(`compare.py`) : seules changent les pages de contact (le nom d'un seul kanji)
+et la version des fichiers dans la page du thème astral.
+
+## Les contrôles à la fin du lot 2
+
+`node build/verifie-langue.mjs code ja` : 352 erreurs, toutes attendues (les
+mêmes qu'à la fin du lot 1, sans `about.ejs` ni `tics-redaction.mjs`).
+`textes ja` : aucune erreur (19 avertissements, les clés propres au japonais).
+`liens ja` et `seo ja` : aucune erreur.
 
 ## Les contrôles à la fin du lot 1
 

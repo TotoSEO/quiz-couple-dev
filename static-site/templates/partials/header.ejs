@@ -279,7 +279,7 @@
   function lienBureau(k) {
     return '<li><a href="' + urlNav(k) + '"' + srcNav(k) + courant(k) + ' class="nav-sec-lien">'
       + '<span class="nav-sec-ic" aria-hidden="true">' + navIcon(k) + '</span>'
-      + '<span class="nav-sec-nom">' + esc(nomPage(k)) + '</span></a></li>';
+      + '<span class="nav-sec-nom">' + coupe(nomPage(k), esc) + '</span></a></li>';
   }
   function panneauBureau(cle) {
     const f = familleDe[cle];
@@ -304,7 +304,7 @@
   function lienMobile(k) {
     return '<li><a href="' + urlNav(k) + '"' + srcNav(k) + courant(k) + ' class="mnav-lien">'
       + '<span class="mnav-lien-ic" aria-hidden="true">' + navIcon(k) + '</span>'
-      + '<span class="mnav-lien-nom">' + esc(nomPage(k)) + '</span></a></li>';
+      + '<span class="mnav-lien-nom">' + coupe(nomPage(k), esc) + '</span></a></li>';
   }
   function panneauMobile(f) {
     const seul = f.sections.length === 1;
@@ -773,16 +773,23 @@
             <% // Largeur des majuscules de Fredoka en gras, en em (relevée dans Chromium),
                // 0,7 pour un signe absent. Sert à trouver la taille qui remplit le carré.
                const chasse = { A: .71, B: .61, C: .63, D: .66, E: .6, F: .61, G: .72, H: .65, I: .24, J: .53, K: .6, L: .57, M: .81, N: .67, O: .72, P: .6, Q: .78, R: .6, S: .54, T: .64, U: .68, V: .73, W: .95, X: .69, Y: .64, Z: .6, 'À': .71, 'Â': .71, 'Ä': .71, 'Ç': .63, 'È': .6, 'É': .6, 'Ê': .6, 'Ë': .6, 'Î': .24, 'Ï': .24, 'Ô': .72, 'Ö': .72, 'Ù': .68, 'Û': .68, 'Ü': .68, ' ': .24, "'": .19, '-': .4 };
-               const largeur = (x) => Array.from(x).reduce((t, c) => t + (chasse[c] || .7), 0);
+               // Un caractère japonais (kana, kanji, signes pleine chasse) fait 1 em.
+               const pleine = /[\u3000-\u9fff\uf900-\ufaff\uff00-\uffef]/;
+               const largeur = (x) => Array.from(String(x).toUpperCase()).reduce((t, c) => t + (pleine.test(c) ? 1 : (chasse[c] || .7)), 0);
                for (const tu of tuiles) {
                  // Le titre remplit le carré : on garde la coupure qui donne la plus
                  // grande taille, entre « CRÉER / UN QUIZ » (premier mot, puis le
                  // reste), un mot par ligne et une seule ligne. La taille vient de la
                  // plus longue ligne (--l, en em) et du nombre de lignes (--n), en
                  // CSS. À moins de 10 % près, « CRÉER / UN QUIZ » l'emporte.
-                 const mots = String(tu.libelle).toUpperCase().split(' ').filter(Boolean);
-                 const essais = [[mots.join(' ')]];
-                 if (mots.length > 1) essais.push([mots[0], mots.slice(1).join(' ')], mots.slice());
+                 // Sans espaces (japonais), les groupes de mots de segmentsTitre font
+                 // les coupures possibles, deux lignes au plus, sans espace entre eux.
+                 const groupes = segmentsTitre(tu.libelle);
+                 const lien = groupes ? '' : ' ';
+                 const mots = groupes || String(tu.libelle).toUpperCase().split(' ').filter(Boolean);
+                 const essais = [[mots.join(lien)]];
+                 if (groupes) { for (let k = 1; k < mots.length; k++) essais.push([mots.slice(0, k).join(''), mots.slice(k).join('')]); }
+                 else if (mots.length > 1) essais.push([mots[0], mots.slice(1).join(' ')], mots.slice());
                  const taille = (lg) => Math.min(0.9 / Math.max.apply(null, lg.map(largeur)), 0.78 / (lg.length * 1.02));
                  let lignes = essais[0];
                  for (const e of essais) {
