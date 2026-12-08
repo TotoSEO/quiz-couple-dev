@@ -16,6 +16,12 @@
 // sharp viennent d'en dehors du dépôt :
 //   cd /tmp && npm i sharp@0.33.5 && cd -
 //   NODE_PATH=/opt/node22/lib/node_modules:/tmp/node_modules node static-site/build/image-partage.mjs [--apercu <dossier>]
+// Le japonais demande une police qui a des kana et des kanji (Fredoka n'en a
+// pas) : M PLUS Rounded 1c, licence OFL, prise dans le paquet npm
+// @fontsource/m-plus-rounded-1c déballé hors du dépôt, dont on ne garde que
+// les morceaux qui couvrent les caractères de l'image :
+//   npm pack @fontsource/m-plus-rounded-1c@5 && tar -xzf fontsource-m-plus-rounded-1c-*.tgz
+//   ... node static-site/build/image-partage.mjs --langue ja --police-ja <dossier>/package
 // Il écrit public/og/quiz-couple-<langue>.jpg ; --langue nl n'en refait qu'une
 // (les autres images ne bougent pas d'un octet), --apercu ajoute une copie PNG
 // de chaque image dans le dossier donné. Pour changer l'image, on change le nom
@@ -46,7 +52,6 @@ const TEXTES = {
   it: { avant: 'Quiz, test e giochi per', mot: 'coppie', pastille: 'Gratis, senza registrazione' },
   nl: { avant: 'Quizzen, tests en spelletjes voor', mot: 'koppels', pastille: 'Gratis, zonder account' },
   ja: { avant: 'カップルで楽しむ', mot: '診断・クイズ・ゲーム', pastille: '無料・登録不要' },
-  ja: { avant: 'カップルで楽しむ', mot: '診断・クイズ・ゲーム', pastille: '無料・登録不要' },
 };
 
 const dataUrl = (fichier, type) => `data:${type};base64,${fs.readFileSync(fichier).toString('base64')}`;
@@ -55,6 +60,30 @@ const LOGO = dataUrl(path.join(RACINE, 'assets/logo-quiz-couple.png'), 'image/pn
 const MASCOTTES = fs.readFileSync(path.join(RACINE, 'reseaux/charte/mascottes.js'), 'utf8');
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+// Les @font-face d'une police découpée par plages Unicode (paquet Fontsource),
+// réduits aux morceaux qui couvrent `texte`, chacun en data URL.
+function policeDecoupee(dossier, graisse, famille, texte) {
+  const css = fs.readFileSync(path.join(dossier, `${graisse}.css`), 'utf8');
+  const codes = [...new Set([...texte].map((c) => c.codePointAt(0)))];
+  const couvre = (plages) => plages.split(',').some((p) => {
+    const [a, b] = p.trim().replace(/^U\+/i, '').split('-');
+    const lo = parseInt(a.replace(/\?/g, '0'), 16);
+    const hi = parseInt((b || a).replace(/\?/g, 'f'), 16);
+    return codes.some((c) => c >= lo && c <= hi);
+  });
+  const regles = [];
+  for (const bloc of css.split('@font-face').slice(1)) {
+    const fichier = (bloc.match(/url\(\.\/files\/([^)]+\.woff2)\)/) || [])[1];
+    const plages = (bloc.match(/unicode-range:\s*([^;]+);/) || [])[1];
+    if (!fichier || !plages || !couvre(plages)) continue;
+    regles.push(`@font-face { font-family: '${famille}'; src: url(${dataUrl(path.join(dossier, 'files', fichier), 'font/woff2')}) format('woff2'); font-weight: 500 900; unicode-range: ${plages}; }`);
+  }
+  if (!regles.length) throw new Error(`aucun morceau de ${dossier} ne couvre le texte`);
+  return regles.join('\n');
+}
+const iPoliceJa = process.argv.indexOf('--police-ja');
+const POLICE_JA = iPoliceJa > 0 ? process.argv[iPoliceJa + 1] : null;
 
 // Les couleurs de la charte (reseaux/charte/tokens.json) : la nuit des
 // mascottes, le papier, l'encre, le rose et le violet, plus le jaune des
@@ -80,7 +109,15 @@ function confetti([x, y, forme, couleur, angle = 0]) {
 
 function page(lang) {
   const t = TEXTES[lang];
+  // Le japonais colle le mot mis en avant au reste du titre, et prend sa
+  // police (voir plus haut) ; sans elle, le script s'arrête plutôt que de
+  // dessiner l'image avec une police de secours.
+  const ja = lang === 'ja';
+  if (ja && !POLICE_JA) throw new Error('le japonais demande --police-ja <dossier du paquet @fontsource/m-plus-rounded-1c>');
+  const policeJa = ja ? policeDecoupee(POLICE_JA, 800, 'QC Maru', Object.values(t).join('') + 'Quiz Couple') : '';
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><style>
+${policeJa}
+${ja ? `.og, .titre, .pastille, .marque, .url { font-family: 'Fredoka', 'QC Maru', sans-serif !important; } .titre { word-break: auto-phrase; line-height: 1.22; letter-spacing: 0; } .titre .mot { display: inline-block; margin-top: 8px; }` : ''}
 @font-face { font-family: 'Fredoka'; src: url(${FREDOKA}) format('woff2'); font-weight: 300 700; }
 * { box-sizing: border-box; }
 html, body { margin: 0; background: ${C.nuit}; }
@@ -124,7 +161,7 @@ html, body { margin: 0; background: ${C.nuit}; }
 
   <div class="gauche">
     <div class="marque"><img src="${LOGO}" alt=""><span>Quiz Couple</span></div>
-    <h1 class="titre">${esc(t.avant)} <span class="mot">${esc(t.mot)}</span></h1>
+    <h1 class="titre">${esc(t.avant)}${ja ? '' : ' '}<span class="mot">${esc(t.mot)}</span></h1>
     <div class="bas">
       <span class="pastille"><svg viewBox="0 0 24 24" fill="none" stroke="${C.encre}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>${esc(t.pastille)}</span>
       <span class="url">quiz-couple.com</span>

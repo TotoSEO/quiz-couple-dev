@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "お問い合わせ｜Quiz Couple",
+    "description": "Quiz Coupleへのご質問、ご意見、提携のご相談はこちらのフォームからどうぞ。送信内容は安全に送られます。"
+  },
+  "hero": {
+    "title": "お問い合わせ",
+    "subtitle": "ご質問、ご意見、提携のご相談など、こちらからどうぞ。"
+  },
+  "form": {
+    "lastName": "姓",
+    "lastNamePlaceholder": "山田",
+    "firstName": "名",
+    "firstNamePlaceholder": "花子",
+    "email": "メールアドレス",
+    "emailPlaceholder": "example@email.com",
+    "phone": "電話番号",
+    "phonePlaceholder": "090-1234-5678",
+    "company": "会社名",
+    "companyPlaceholder": "株式会社〇〇",
+    "message": "お問い合わせ内容",
+    "messagePlaceholder": "ご用件をご記入ください",
+    "optional": "任意",
+    "rgpd": "Quiz Coupleの<a href=\"/ja/privacy-policy/\" class=\"text-primary hover:underline\">プライバシーポリシー</a>に沿って、入力した情報が取り扱われることに同意します。",
+    "submit": "送信する",
+    "successTitle": "送信しました！",
+    "successText": "お問い合わせありがとうございます。内容を確認のうえ、できるだけ早くご返信します。返信は英語になる場合があります。",
+    "errorLastName": "姓を入力してください",
+    "errorFirstName": "名を入力してください",
+    "errorEmail": "正しいメールアドレスを入力してください",
+    "errorMessage": "お問い合わせ内容は10文字以上で入力してください",
+    "errorMessageLong": "お問い合わせ内容が長すぎます（3000文字まで）",
+    "errorRgpd": "プライバシーポリシーへの同意が必要です",
+    "errorGeneric": "エラーが起きました。もう一度お試しください。"
+  }
+}

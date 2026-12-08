@@ -7761,9 +7761,25 @@ body:lang(ja) {
 }
 :lang(ja) h1 { line-height: 1.4; }
 :lang(ja) :is(h2, h3) { line-height: 1.45; }
-:lang(ja) :is(h1, h2, h3, h4, .quiz-result-title, .duo-result-title, .btn, .mnav-lien-nom, .nav-sec-nom, .suite-nom, .lire-titre, .nm-nom, .blog-card h2, .blog-card h3) {
+:lang(ja) :is(h1, h2, h3, h4, .quiz-result-title, .duo-result-title, .btn, .lire-titre, .nm-nom, .blog-card h2, .blog-card h3) {
   word-break: auto-phrase;
 }
+/* Un titre ne s'élargit jamais au-delà de sa colonne : sans espace, un groupe
+   de mots plus long que la ligne forçait la largeur minimale du bloc (le
+   titre de l'accueil sortait de l'écran d'un téléphone). anywhere ne coupe
+   qu'un groupe trop long pour la ligne. */
+:lang(ja) :is(h1, h2, h3, h4, h5, h6) { overflow-wrap: anywhere; }
+/* Les libellés du menu et des cartes reçoivent un <wbr> entre leurs groupes
+   de mots à la construction (coupe() de generate.js) : keep-all n'autorise
+   la coupure qu'à ces endroits, sur Safari comme sur Chrome
+   (« ソウルメイト / 診断 », et non « ソウルメイト診 / 断 »). */
+:lang(ja) :is(.mnav-lien-nom, .nav-sec-nom, .suite-nom, .quiz-bubble-title, .jeu-card-nom) {
+  word-break: keep-all; overflow-wrap: anywhere;
+}
+/* Le grand titre de l'accueil : un caractère japonais fait la largeur d'un
+   carré, dix d'entre eux doivent tenir sur une ligne de téléphone. */
+:lang(ja) .hero-title { font-size: min(2.5rem, 8.6vw); }
+@media (min-width: 768px) { :lang(ja) .hero-title { font-size: min(3.5rem, 4.6vw); } }
 :lang(ja) :is(.seo-content, .blog-article, .prose) :is(p, li) { line-height: 1.85; }
 :lang(ja) .tracking-tight { letter-spacing: 0; }
 html:lang(ja) *, html:lang(ja) *::before, html:lang(ja) *::after { font-style: normal !important; }

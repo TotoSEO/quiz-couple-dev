@@ -9,13 +9,13 @@
         <ul class="list-none space-y-2 text-foreground">
           <%# Le responsable du traitement est l'entreprise (VENDEUR, config.js), comme dans les mentions légales et les CGV. %>
           <% const _v = (typeof vendeur !== 'undefined' && vendeur && vendeur.siret) ? vendeur : null; %>
-          <li><strong><%= t('legal:privacy.s1Name', '') %></strong> <%= _v ? (_v.dirigeant ? _v.dirigeant + ' EI · ' : '') + _v.nom : t('legal:privacy.s1NameValue', '') %></li>
-          <% if (_v) { %><li><strong><%= t('cgv:vendeur.statut', lang === 'fr' ? 'Statut :' : 'Status:') %></strong> <%= _v.statut[lang] || _v.statut.fr %></li>
-          <li><strong><%= t('cgv:vendeur.siret', lang === 'fr' ? 'SIRET :' : 'SIRET:') %></strong> <%= _v.siret %></li>
-          <% if (_v.adresse) { %><li><strong><%= t('cgv:vendeur.adresse', lang === 'fr' ? 'Adresse :' : 'Address:') %></strong> <%= _v.adresse %></li><% } %>
-          <% if (_v.telephone) { %><li><strong><%= t('cgv:vendeur.telephone', lang === 'fr' ? 'Téléphone :' : 'Phone:') %></strong> <a href="tel:<%= _v.telephone.replace(/[^+\d]/g, '') %>" class="text-primary hover:underline"><%= _v.telephone %></a></li><% } %><% } %>
-          <li><strong><%= t('legal:privacy.s1Email', '') %></strong> <a href="mailto:infoquizcouple@gmail.com" class="text-primary hover:underline">infoquizcouple@gmail.com</a></li>
-          <li><strong><%= t('legal:privacy.s1Website', '') %></strong> quiz-couple.com</li>
+          <li><strong><%= t('legal:privacy.s1Name', '') %></strong><%= esp %><%= _v ? (_v.dirigeant ? _v.dirigeant + ' EI · ' : '') + _v.nom : t('legal:privacy.s1NameValue', '') %></li>
+          <% if (_v) { %><li><strong><%= t('cgv:vendeur.statut', lang === 'fr' ? 'Statut :' : 'Status:') %></strong><%= esp %><%= _v.statut[lang] || _v.statut.fr %></li>
+          <li><strong><%= t('cgv:vendeur.siret', lang === 'fr' ? 'SIRET :' : 'SIRET:') %></strong><%= esp %><%= _v.siret %></li>
+          <% if (_v.adresse) { %><li><strong><%= t('cgv:vendeur.adresse', lang === 'fr' ? 'Adresse :' : 'Address:') %></strong><%= esp %><%= _v.adresse %></li><% } %>
+          <% if (_v.telephone) { %><li><strong><%= t('cgv:vendeur.telephone', lang === 'fr' ? 'Téléphone :' : 'Phone:') %></strong><%= esp %><a href="tel:<%= _v.telephone.replace(/[^+\d]/g, '') %>" class="text-primary hover:underline"><%= _v.telephone %></a></li><% } %><% } %>
+          <li><strong><%= t('legal:privacy.s1Email', '') %></strong><%= esp %><a href="mailto:infoquizcouple@gmail.com" class="text-primary hover:underline">infoquizcouple@gmail.com</a></li>
+          <li><strong><%= t('legal:privacy.s1Website', '') %></strong><%= esp %>quiz-couple.com</li>
         </ul>
       </div>
     </section>
@@ -30,28 +30,28 @@
         <li><%= t('legal:privacy.s2_1Item3', '') %></li>
       </ul>
       <div class="bg-accent/30 rounded-lg p-4 border border-border">
-        <p class="text-foreground text-sm"><strong><%= t('legal:privacy.s2_1Important', '') %></strong> <%= t('legal:privacy.s2_1ImportantText', '') %></p>
+        <p class="text-foreground text-sm"><strong><%= t('legal:privacy.s2_1Important', '') %></strong><%= esp %><%= t('legal:privacy.s2_1ImportantText', '') %></p>
       </div>
 
       <h3 class="text-xl font-medium text-foreground mb-3 mt-6"><%= t('legal:privacy.s2_2Title', '') %></h3>
       <p class="text-foreground mb-4"><%= t('legal:privacy.s2_2Intro', '') %></p>
       <ul class="list-disc pl-6 space-y-2 text-foreground mb-4">
-        <li><strong><%= t('legal:privacy.s2_2Item1Label', '') %></strong> <%= t('legal:privacy.s2_2Item1Text', '') %></li>
-        <li><strong><%= t('legal:privacy.s2_2Item2Label', '') %></strong> <%= t('legal:privacy.s2_2Item2Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s2_2Item1Label', '') %></strong><%= esp %><%= t('legal:privacy.s2_2Item1Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s2_2Item2Label', '') %></strong><%= esp %><%= t('legal:privacy.s2_2Item2Text', '') %></li>
       </ul>
       <div class="bg-accent/30 rounded-lg p-4 border border-border">
-        <p class="text-foreground text-sm"><strong><%= t('legal:privacy.s2_2Important', '') %></strong> <%- t('legal:privacy.s2_2ImportantText', '') %></p>
+        <p class="text-foreground text-sm"><strong><%= t('legal:privacy.s2_2Important', '') %></strong><%= esp %><%- t('legal:privacy.s2_2ImportantText', '') %></p>
       </div>
 
       <h3 class="text-xl font-medium text-foreground mb-3 mt-6"><%= t('legal:privacy.s2_3Title', '') %></h3>
       <p class="text-foreground mb-4"><%= t('legal:privacy.s2_3Intro', '') %></p>
       <ul class="list-disc pl-6 space-y-2 text-foreground mb-4">
-        <li><strong><%= t('legal:privacy.s2_3Item1Label', '') %></strong> <%= t('legal:privacy.s2_3Item1Text', '') %></li>
-        <li><strong><%= t('legal:privacy.s2_3Item2Label', '') %></strong> <%= t('legal:privacy.s2_3Item2Text', '') %></li>
-        <li><strong><%= t('legal:privacy.s2_3Item3Label', '') %></strong> <%= t('legal:privacy.s2_3Item3Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s2_3Item1Label', '') %></strong><%= esp %><%= t('legal:privacy.s2_3Item1Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s2_3Item2Label', '') %></strong><%= esp %><%= t('legal:privacy.s2_3Item2Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s2_3Item3Label', '') %></strong><%= esp %><%= t('legal:privacy.s2_3Item3Text', '') %></li>
       </ul>
       <div class="bg-accent/30 rounded-lg p-4 border border-border">
-        <p class="text-foreground text-sm"><strong><%= t('legal:privacy.s2_3Important', '') %></strong> <%= t('legal:privacy.s2_3ImportantText', '') %></p>
+        <p class="text-foreground text-sm"><strong><%= t('legal:privacy.s2_3Important', '') %></strong><%= esp %><%= t('legal:privacy.s2_3ImportantText', '') %></p>
       </div>
 
       <%# Mesure d'audience premiere partie. Elle se passe de consentement au
@@ -60,15 +60,15 @@
       <h3 class="text-xl font-medium text-foreground mb-3 mt-6"><%= t('legal:privacy.s2_4Title', '') %></h3>
       <p class="text-foreground mb-4"><%= t('legal:privacy.s2_4Intro', '') %></p>
       <ul class="list-disc pl-6 space-y-2 text-foreground mb-4">
-        <li><strong><%= t('legal:privacy.s2_4Item1Label', '') %></strong> <%= t('legal:privacy.s2_4Item1Text', '') %></li>
-        <li><strong><%= t('legal:privacy.s2_4Item2Label', '') %></strong> <%= t('legal:privacy.s2_4Item2Text', '') %></li>
-        <li><strong><%= t('legal:privacy.s2_4Item3Label', '') %></strong> <%= t('legal:privacy.s2_4Item3Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s2_4Item1Label', '') %></strong><%= esp %><%= t('legal:privacy.s2_4Item1Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s2_4Item2Label', '') %></strong><%= esp %><%= t('legal:privacy.s2_4Item2Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s2_4Item3Label', '') %></strong><%= esp %><%= t('legal:privacy.s2_4Item3Text', '') %></li>
         <% if (t('legal:privacy.s2_4Item4Label', '')) { %>
-        <li><strong><%= t('legal:privacy.s2_4Item4Label', '') %></strong> <%= t('legal:privacy.s2_4Item4Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s2_4Item4Label', '') %></strong><%= esp %><%= t('legal:privacy.s2_4Item4Text', '') %></li>
         <% } %>
       </ul>
       <div class="bg-accent/30 rounded-lg p-4 border border-border">
-        <p class="text-foreground text-sm"><strong><%= t('legal:privacy.s2_4Important', '') %></strong> <%= t('legal:privacy.s2_4ImportantText', '') %></p>
+        <p class="text-foreground text-sm"><strong><%= t('legal:privacy.s2_4Important', '') %></strong><%= esp %><%= t('legal:privacy.s2_4ImportantText', '') %></p>
       </div>
     </section>
 
@@ -88,10 +88,10 @@
       <h2 class="text-2xl font-semibold text-foreground mb-4"><%= t('legal:privacy.s4Title', '') %></h2>
       <p class="text-foreground mb-4"><%= t('legal:privacy.s4Intro', '') %></p>
       <ul class="list-disc pl-6 space-y-2 text-foreground">
-        <li><strong><%= t('legal:privacy.s4Item1Label', '') %></strong> <%= t('legal:privacy.s4Item1Text', '') %></li>
-        <li><strong><%= t('legal:privacy.s4Item2Label', '') %></strong> <%= t('legal:privacy.s4Item2Text', '') %></li>
-        <li><strong><%= t('legal:privacy.s4Item3Label', '') %></strong> <%= t('legal:privacy.s4Item3Text', '') %></li>
-        <li><strong><%= t('legal:privacy.s4Item4Label', '') %></strong> <%= t('legal:privacy.s4Item4Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s4Item1Label', '') %></strong><%= esp %><%= t('legal:privacy.s4Item1Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s4Item2Label', '') %></strong><%= esp %><%= t('legal:privacy.s4Item2Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s4Item3Label', '') %></strong><%= esp %><%= t('legal:privacy.s4Item3Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s4Item4Label', '') %></strong><%= esp %><%= t('legal:privacy.s4Item4Text', '') %></li>
       </ul>
     </section>
 
@@ -99,14 +99,14 @@
       <h2 class="text-2xl font-semibold text-foreground mb-4"><%= t('legal:privacy.s5Title', '') %></h2>
       <p class="text-foreground mb-4"><%= t('legal:privacy.s5Intro', '') %></p>
       <ul class="list-disc pl-6 space-y-2 text-foreground mb-4">
-        <li><strong><%= t('legal:privacy.s5Item1Label', '') %></strong> <%= t('legal:privacy.s5Item1Text', '') %></li>
-        <li><strong><%= t('legal:privacy.s5Item2Label', '') %></strong> <%= t('legal:privacy.s5Item2Text', '') %></li>
-        <li><strong><%= t('legal:privacy.s5Item3Label', '') %></strong> <%= t('legal:privacy.s5Item3Text', '') %></li>
-        <li><strong><%= t('legal:privacy.s5Item4Label', '') %></strong> <%= t('legal:privacy.s5Item4Text', '') %></li>
-        <li><strong><%= t('legal:privacy.s5Item5Label', '') %></strong> <%= t('legal:privacy.s5Item5Text', '') %></li>
-        <li><strong><%= t('legal:privacy.s5Item6Label', '') %></strong> <%= t('legal:privacy.s5Item6Text', '') %></li>
-        <li><strong><%= t('legal:privacy.s5Item7Label', '') %></strong> <%= t('legal:privacy.s5Item7Text', '') %></li>
-        <li><strong><%= t('legal:privacy.s5Item8Label', '') %></strong> <%= t('legal:privacy.s5Item8Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s5Item1Label', '') %></strong><%= esp %><%= t('legal:privacy.s5Item1Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s5Item2Label', '') %></strong><%= esp %><%= t('legal:privacy.s5Item2Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s5Item3Label', '') %></strong><%= esp %><%= t('legal:privacy.s5Item3Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s5Item4Label', '') %></strong><%= esp %><%= t('legal:privacy.s5Item4Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s5Item5Label', '') %></strong><%= esp %><%= t('legal:privacy.s5Item5Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s5Item6Label', '') %></strong><%= esp %><%= t('legal:privacy.s5Item6Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s5Item7Label', '') %></strong><%= esp %><%= t('legal:privacy.s5Item7Text', '') %></li>
+        <li><strong><%= t('legal:privacy.s5Item8Label', '') %></strong><%= esp %><%= t('legal:privacy.s5Item8Text', '') %></li>
       </ul>
       <p class="text-foreground"><%= t('legal:privacy.s5Outro', '') %></p>
     </section>
@@ -147,6 +147,23 @@
       </ul>
     </section>
     <% } %>
+
+    <%# Les sections propres à une langue : ce que la loi du pays de ses lecteurs
+        demande en plus (au Japon, les points à rendre publics selon la loi sur
+        la protection des informations personnelles, et les informations
+        envoyées à des services extérieurs). Absentes ailleurs. %>
+    <% const _sectionsLangue = t('legal:privacy.sectionsLangue', []); %>
+    <% if (Array.isArray(_sectionsLangue)) { for (const _sl of _sectionsLangue) { %>
+    <section class="mb-10">
+      <h2 class="text-2xl font-semibold text-foreground mb-4"><%= _sl.titre %></h2>
+      <% if (_sl.intro) { %><p class="text-foreground mb-4"><%- _sl.intro %></p><% } %>
+      <% if (Array.isArray(_sl.items) && _sl.items.length) { %>
+      <ul class="list-disc pl-6 space-y-2 text-foreground">
+        <% for (const _pt of _sl.items) { %><li><%- _pt %></li><% } %>
+      </ul>
+      <% } %>
+    </section>
+    <% } } %>
 
     <% for (let i = 6; i <= 9; i++) { %>
     <section class="mb-10">

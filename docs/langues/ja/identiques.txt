@@ -6,3 +6,5 @@ Stripe
 Google
 PDF
 MBTI
+All rights reserved. Made with
+in France

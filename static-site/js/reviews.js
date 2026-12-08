@@ -174,6 +174,7 @@
       errorRatingRequired: '評価を選んでください。',
       basedOn: 'レビュー数',
       reviews: '件',
+      nAvis: '{n}件のレビュー',
       anonymous: '匿名',
       noReviews: '最初のレビューを書いてみませんか？',
       timeAgo: { now: 'たった今', minutes: '{n}分前', hours: '{n}時間前', days: '{n}日前', weeks: '{n}週間前', months: '{n}か月前' },
@@ -341,7 +342,10 @@
     if (avgEl) avgEl.textContent = noteLocale(avg);
     var sur5 = document.querySelector('.avis-sur5');
     if (sur5) sur5.hidden = false;
-    if (countEl) countEl.textContent = t('basedOn') + ' ' + total + ' ' + t('reviews');
+    // Une langue qui écrit le nombre au milieu de la phrase (« 12件のレビュー »)
+    // a sa phrase entière ; les autres gardent « Basé sur 12 avis ».
+    var nAvis = (UI[lang] || {}).nAvis;
+    if (countEl) countEl.textContent = nAvis ? nAvis.replace('{n}', total) : t('basedOn') + ' ' + total + ' ' + t('reviews');
     if (starsEl) starsEl.innerHTML = starsHtml(Math.round(parseFloat(avg) || 0), 'sm');
     // Update JSON-LD AggregateRating with real data
     updateJsonLdRating(avg, total);

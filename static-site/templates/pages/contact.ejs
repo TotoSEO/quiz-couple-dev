@@ -148,8 +148,10 @@
 
     var valid = true;
 
-    if (!lastName || lastName.length < 2) { showError('lastname', '<%= t(ns + ":form.errorLastName", "Veuillez renseigner votre nom") %>'); valid = false; }
-    if (!firstName || firstName.length < 2) { showError('firstname', '<%= t(ns + ":form.errorFirstName", "Veuillez renseigner votre prénom") %>'); valid = false; }
+    // Un nom en kanji ou en kana peut tenir en un caractère (林, 愛).
+    var minNom = function (s) { return /[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff]/.test(s) ? 1 : 2; };
+    if (!lastName || lastName.length < minNom(lastName)) { showError('lastname', '<%= t(ns + ":form.errorLastName", "Veuillez renseigner votre nom") %>'); valid = false; }
+    if (!firstName || firstName.length < minNom(firstName)) { showError('firstname', '<%= t(ns + ":form.errorFirstName", "Veuillez renseigner votre prénom") %>'); valid = false; }
     if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showError('email', '<%= t(ns + ":form.errorEmail", "Veuillez renseigner un e-mail valide") %>'); valid = false; }
     if (!message || message.length < 10) { showError('message', '<%= t(ns + ":form.errorMessage", "Votre message doit contenir au moins 10 caractères") %>'); valid = false; }
     if (message.length > 3000) { showError('message', '<%= t(ns + ":form.errorMessageLong", "Votre message est trop long (3000 caractères max)") %>'); valid = false; }

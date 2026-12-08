@@ -30,11 +30,19 @@ const TICS = {
   de: ['euch beiden', 'euch beide', 'ihr beiden', 'ihr beide', 'uns beiden', 'uns beide', 'wir beiden', 'wir beide', 'alle beide'],
   it: ['tutti e due', 'tutte e due', 'voi due', 'noi due', 'entrambi'],
   nl: ['jullie allebei', 'jullie beiden', 'jullie twee', 'ons allebei', 'ons beiden', 'wij allebei', 'we allebei'],
+  // « ふたりで » n'y est pas : c'est « à deux », le nom du mode
+  ja: ['ふたりとも', '二人とも', 'お二人とも', 'おふたりとも', 'あなたたちふたり', 'あなたたち二人'],
 };
+// Le japonais n'écrit pas d'espace entre les mots : un « mot » y vaut deux
+// caractères (la longueur moyenne d'un mot japonais écrit), les tournures se
+// cherchent sans bornes de mot, et les phrases finissent par 「。」「！」「？」.
+const SANS_ESPACES = ['ja'];
 // Un mot par virgule en dessous de ce seuil : le texte enchaîne les incises.
 // L'allemand met une virgule devant chaque subordonnée et chaque groupe infinitif :
 // ses pages de référence (« Würdest du eher », le Partnertest) sont à une pour 10 mots.
-const MOTS_PAR_VIRGULE = { fr: 18, en: 18, es: 18, it: 18, nl: 18, de: 11 };
+// Le japonais place un 「、」 tous les quinze à vingt-cinq caractères : sous un
+// pour douze (six « mots »), la phrase est hachée.
+const MOTS_PAR_VIRGULE = { fr: 18, en: 18, es: 18, it: 18, nl: 18, de: 11, ja: 6 };
 // Au plus tant de tics par fichier (un nom de jeu comme « Qui de nous deux » en est un).
 const TICS_MAX = 2;
 const EXCLAMATIONS_MAX = 4;
@@ -60,6 +68,12 @@ const ROBOTS = {
     "non c'è dubbio"],
   nl: ['het is belangrijk om op te merken', 'het is belangrijk te benadrukken', 'het is vermeldenswaard', 'in de huidige tijd',
     'in een wereld waarin', 'al met al', 'concluderend', 'tevens', 'derhalve'],
+  // Les tournures des textes japonais écrits à la chaîne : la question finale
+  // des blogs (« いかがでしたか »), l'annonce de l'article, la conclusion
+  // obligée, et « 〜ことが大切です » à chaque paragraphe.
+  ja: ['いかがでしたか', 'と言えるでしょう', 'ではないでしょうか', '本記事では', 'この記事では', '結論から言うと', '結論から言えば',
+    'について解説します', 'を解説します', '重要なのは', '注目すべきは', 'ことが重要です', 'ことが大切です', 'ことが不可欠です',
+    '言うまでもなく', '現代社会において', '今日の社会において', 'まとめると', '総じて'],
 };
 // L'emphase vide et les mots de publicité de nos pages de février (section 16).
 const CREUX = {
@@ -87,6 +101,9 @@ const CREUX = {
   nl: ['cruciale rol', 'sleutelrol', 'sleutelelement', 'de band versterken', 'jullie band versterken', 'band te versterken',
     'verrijkend', 'verrijkende', 'onvergetelijke herinneringen', 'onvergetelijke momenten', 'duik in', 'aarzel niet',
     'ideaal voor', 'perfect voor', '100% gratis', '100 % gratis', 'zonder reclame'],
+  ja: ['重要な役割', '鍵となる', '絆を深める', '絆が深まる', '絆を強める', '忘れられない思い出', 'かけがえのない時間', '素敵な時間を',
+    '最高の時間', '徹底解説', '完全ガイド', '必見', '圧倒的', '唯一無二', 'ぜひ試して', 'お気軽に', '完全無料', '広告なし',
+    'にぴったり', 'に最適'],
 };
 // L'analyse collée en participe présent, après une virgule (section 16).
 const PARTICIPES = {
@@ -96,6 +113,7 @@ const PARTICIPES = {
   it: /,\s+(?:permettendo|offrendo|sottolineando|garantendo|favorendo|creando|rafforzando|aggiungendo|rendendo)(?![\p{L}])/giu,
   de: null,
   nl: null,
+  ja: null,
 };
 // Les adjectifs de jugement : une fois par page au plus, et la phrase dit pourquoi.
 const JUGEMENTS = {
@@ -105,6 +123,8 @@ const JUGEMENTS = {
   de: /(?<![\p{L}])(?:unglaublich\p{L}*|perfekt\p{L}*|ideal\p{L}*|unvergesslich\p{L}*|außergewöhnlich\p{L}*|magisch\p{L}*|faszinierend\p{L}*|genial\p{L}*|großartig\p{L}*)(?![\p{L}])/giu,
   it: /(?<![\p{L}])(?:incredibil[ei]|perfett[oaie]|ideal[ei]|indimenticabil[ei]|eccezional[ei]|straordinari[oaie]|magic[oa]|magich[ei]|affascinant[ei]|fantastic[oa]|fantastich[ei])(?![\p{L}])/giu,
   nl: /(?<![\p{L}])(?:ongelooflijk\p{L}*|perfect\p{L}*|ideaal|ideale|onvergetelijk\p{L}*|uitzonderlijk\p{L}*|magisch\p{L}*|fascinerend\p{L}*|geweldig\p{L}*|fantastisch\p{L}*)(?![\p{L}])/giu,
+  // « 究極の選択 » est le nom du jeu « tu préfères », « 理想の相手 » une requête : ni l'un ni l'autre n'y sont.
+  ja: /(?:最高の|最高に|完璧な|完璧に|理想的な|素晴らしい|すばらしい|魅力的な|驚くべき|最強の|奇跡の|感動的な)/gu,
 };
 // « Car » s'écrit, « parce que » se dit ; ailleurs, les connecteurs de dissertation.
 const CAR = {
@@ -114,17 +134,19 @@ const CAR = {
   de: /(?<![\p{L}])(?:somit|folglich|demnach)(?![\p{L}])/giu,
   it: /(?<![\p{L}])(?:perciò|di conseguenza)(?![\p{L}])/giu,
   nl: /(?<![\p{L}])(?:dientengevolge|aldus|bijgevolg)(?![\p{L}])/giu,
+  // en tête de phrase seulement : « 〜にしたがって » (« selon ») n'est pas un connecteur
+  ja: /(?:^|[。！？]\s*)(?:したがって|ゆえに|よって)、/gu,
 };
 const CAR_MAX = 2;
 const JUGEMENTS_MAX = 2;
 
 const echappe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-function motifListe(liste) {
+function motifListe(liste, sansEspaces) {
   const debut = liste.filter((x) => x.startsWith('^')).map((x) => echappe(x.slice(1)));
   const partout = liste.filter((x) => !x.startsWith('^')).map(echappe);
   const morceaux = [];
-  if (partout.length) morceaux.push(`(?<![\\p{L}])(?:${partout.join('|')})(?![\\p{L}])`);
-  if (debut.length) morceaux.push(`(?:^|[.!?…]\\s+)(?:${debut.join('|')})`);
+  if (partout.length) morceaux.push(sansEspaces ? `(?:${partout.join('|')})` : `(?<![\\p{L}])(?:${partout.join('|')})(?![\\p{L}])`);
+  if (debut.length) morceaux.push(sansEspaces ? `(?:^|[。！？]\\s*)(?:${debut.join('|')})` : `(?:^|[.!?…]\\s+)(?:${debut.join('|')})`);
   return new RegExp(morceaux.join('|'), 'giu');
 }
 
@@ -134,9 +156,19 @@ function* textes(d, chemin = '') {
   else if (d && typeof d === 'object') for (const k of Object.keys(d)) yield* textes(d[k], chemin ? `${chemin}.${k}` : k);
 }
 const nu = (s) => s.replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/[  ]/g, ' ').replace(/[ \t]+/g, ' ').trim();
-const compteMots = (t) => (t.match(/[\p{L}\p{N}]+/gu) || []).length;
-const phrasesDe = (t) => (t.match(/[^.!?…]+(?:[.!?…]+["»”]?|$)/g) || []).map((x) => x.trim()).filter((x) => compteMots(x) > 0);
-const premierMot = (p) => ((p.replace(/^[\s«"“„'(¿¡-]+/u, '').match(/^[\p{L}\p{N}']+/u) || [''])[0]).toLowerCase();
+// Réglées pour la langue du fichier (lue plus bas, une fois par fichier).
+let japonais = false;
+const JA_CAR = /[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff\uff10-\uff19\uff21-\uff5a]/gu;
+const compteMots = (t) => (japonais
+  ? Math.round(((t.match(JA_CAR) || []).length + ((t.replace(JA_CAR, ' ').match(/[\p{L}\p{N}]+/gu) || []).length) * 2) / 2)
+  : (t.match(/[\p{L}\p{N}]+/gu) || []).length);
+const phrasesDe = (t) => (japonais
+  ? (t.match(/[^。！？!?]+(?:[。！？!?]+[」』]?|$)/g) || [])
+  : (t.match(/[^.!?…]+(?:[.!?…]+["»”]?|$)/g) || [])).map((x) => x.trim()).filter((x) => compteMots(x) > 0);
+// En japonais, les deux premiers caractères tiennent lieu de premier mot (« この », « また »).
+const premierMot = (p) => (japonais
+  ? p.replace(/^[\s「『（(]+/u, '').slice(0, 2)
+  : ((p.replace(/^[\s«"“„'(¿¡-]+/u, '').match(/^[\p{L}\p{N}']+/u) || [''])[0]).toLowerCase());
 
 // Les paragraphes d'un texte : les <p>, <li> ou <blockquote> d'un HTML, sinon le texte entier.
 function paragraphesDe(brut) {
@@ -170,13 +202,14 @@ if (!cibles.length) {
 let signales = 0;
 for (const cible of cibles) {
   const [fichier, bloc] = cible.split(':');
-  const lang = (fichier.match(/(?:^|\/)(fr|en|es|de|it|nl)\//) || [])[1] || 'fr';
+  const lang = (fichier.match(/(?:^|\/)(fr|en|es|de|it|nl|ja)\//) || [])[1] || 'fr';
+  japonais = SANS_ESPACES.includes(lang);
   let d = fichier.endsWith('.ts') ? lireArticle(fichier) : JSON.parse(fs.readFileSync(fichier, 'utf8'));
   if (bloc) d = d[bloc];
   if (!d) { console.error(`bloc absent : ${cible}`); process.exit(2); }
-  const reRobot = motifListe(ROBOTS[lang]);
-  const reCreux = motifListe(CREUX[lang]);
-  const reTic = new RegExp(`(?<![\\p{L}])(${TICS[lang].join('|')})(?![\\p{L}])`, 'iu');
+  const reRobot = motifListe(ROBOTS[lang], japonais);
+  const reCreux = motifListe(CREUX[lang], japonais);
+  const reTic = japonais ? new RegExp(`(${TICS[lang].join('|')})`, 'u') : new RegExp(`(?<![\\p{L}])(${TICS[lang].join('|')})(?![\\p{L}])`, 'iu');
   let mots = 0, virgules = 0, exclamations = 0, style = 0, tics = 0;
   const n = { ROBOT: 0, CREUX: 0, PARTICIPE: 0, TIRET: 0, ANNONCE: 0, REPRISE: 0, LONGUEURS: 0, JUGEMENT: 0, CAR: 0 };
   let phraseCourte = false, motsLongs = 0;
@@ -187,8 +220,8 @@ for (const cible of cibles) {
     if (IGNORER.test(chemin)) continue;
     const t = nu(brut);
     mots += compteMots(t);
-    virgules += (t.match(/,/g) || []).length;
-    exclamations += (t.match(/!/g) || []).length;
+    virgules += (t.match(japonais ? /[,、]/g : /,/g) || []).length;
+    exclamations += (t.match(japonais ? /[!！]/g : /!/g) || []).length;
     for (const m of t.matchAll(/[^.!?]*: \p{Ll}[^.!?]*/gu)) {
       // une énumération après « : » est une vraie liste, pas un effet
       if ((m[0].split(':')[1].match(/,/g) || []).length >= 2) continue;
@@ -196,7 +229,7 @@ for (const cible of cibles) {
       lignes.push(`   DEUX-POINTS ${chemin} → ${m[0].trim().slice(0, 150)}`);
     }
     // chaque phrase qui porte un tic compte une fois, quel que soit le nombre de formes qui s'y trouvent
-    for (const m of t.matchAll(/[^.!?]+[.!?]*/g)) {
+    for (const m of t.matchAll(japonais ? /[^。！？!?]+[。！？!?]*/g : /[^.!?]+[.!?]*/g)) {
       if (!reTic.test(m[0])) continue;
       // « Qui de nous deux », « qui de vous deux » : le nom d'un jeu et une vraie question, dans chaque langue
       if (/qui de (nous|vous) deux|wer von (uns|euch) beiden|chi di (noi|voi) due|qui[eé]n de (los|las|nosotros|vosotros) dos|wie van (ons|jullie) (twee|beiden)|which of (you|us) two/i.test(m[0])) continue;
@@ -205,7 +238,7 @@ for (const cible of cibles) {
       tics++;
       lignes.push(`   TIC ${chemin} → ${m[0].trim().slice(0, 150)}`);
     }
-    for (const m of t.matchAll(/[^.!?«»“”„"]*,[^.!?«»“”„"]*,[^.!?«»“”„"]*,[^.!?«»“”„"]*/g)) {
+    for (const m of t.matchAll(japonais ? /[^。！？「」]*、[^。！？「」]*、[^。！？「」]*、[^。！？「」]*/g : /[^.!?«»“”„"]*,[^.!?«»“”„"]*,[^.!?«»“”„"]*,[^.!?«»“”„"]*/g)) {
       lignes.push(`   3 VIRGULES ${chemin} → ${m[0].trim().slice(0, 150)}`);
     }
     // Les signaux du 4 décembre 2026
@@ -238,11 +271,11 @@ for (const cible of cibles) {
       if (nb >= 25) {
         longueurs.push([chemin, nb]);
         motsLongs += nb;
-        if (ph.some((x) => compteMots(x) <= 6 && /[.!?…]["»”]?$/.test(x))) phraseCourte = true;
+        if (ph.some((x) => compteMots(x) <= 6 && (japonais ? /[。！？!?][」』]?$/ : /[.!?…]["»”]?$/).test(x))) phraseCourte = true;
       }
       // une réponse de FAQ qui commence par « Oui. » ou par le chiffre répond d'abord : c'est voulu
       const reponse = /faq|\.a$|\dA$|quickSummary/i.test(chemin);
-      if (!reponse && ph.length >= 2 && compteMots(ph[0]) <= 7 && /[^.…]\.$/.test(ph[0]) && !/[:\d]|\bvs\.$/.test(ph[0])) {
+      if (!reponse && ph.length >= 2 && compteMots(ph[0]) <= 7 && (japonais ? /[^。]。$/ : /[^.…]\.$/).test(ph[0]) && !/[:\d：０-９]|\bvs\.$/.test(ph[0])) {
         n.ANNONCE++;
         lignes.push(`   ANNONCE ? ${chemin} → ${ph[0]}`);
       }

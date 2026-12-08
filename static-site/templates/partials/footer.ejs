@@ -16,7 +16,8 @@
     { routeKey: 'privacy', labelKey: 'footer.privacy' },
     // Les conditions de vente n'ont de sens qu'une fois le bilan payant ouvert.
     ...((typeof bilanOuvert !== 'undefined' && bilanOuvert) ? [{ routeKey: 'cgv', labelKey: 'footer.cgv' }] : []),
-    { routeKey: 'blog', label: 'Blog' },
+    // Le libellé du blog est « Blog » partout, sauf là où common.json le traduit (« ブログ »).
+    { routeKey: 'blog', labelKey: 'Blog' },
     { routeKey: 'contact', labelKey: 'nav.contact' },
     { routeKey: 'sitemap', labelKey: 'footer.sitemap' },
   ];

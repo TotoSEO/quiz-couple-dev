@@ -65,13 +65,15 @@ serve(async (req) => {
     const message = sanitize(body.message, 3000);
     const lang = sanitize(body.lang, 5) || 'fr';
 
-    // Validation
-    if (!lastName || lastName.length < 2) {
+    // Validation. Un nom écrit en kanji ou en kana peut tenir en un seul
+    // caractère (林, 森, 愛) : un caractère suffit alors, deux ailleurs.
+    const minNom = (s: string) => (/[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff]/.test(s) ? 1 : 2);
+    if (!lastName || lastName.length < minNom(lastName)) {
       return new Response(JSON.stringify({ error: 'Invalid last name' }), {
         status: 400, headers: { ...corsHeaders, 'Content-Type': 'application/json' },
       });
     }
-    if (!firstName || firstName.length < 2) {
+    if (!firstName || firstName.length < minNom(firstName)) {
       return new Response(JSON.stringify({ error: 'Invalid first name' }), {
         status: 400, headers: { ...corsHeaders, 'Content-Type': 'application/json' },
       });
