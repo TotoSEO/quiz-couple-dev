@@ -259,11 +259,21 @@ var QuizEngine = (function() {
   // Un point d'exclamation après un texte traduit : « Bravo ! » en français,
   // « Bravo! » ailleurs, et le point pleine chasse en japonais.
   function exclam() { return espMots() ? avantPonct() + '!' : '！'; }
+  // Deux-points après un libellé traduit : « Score actuel : » en français,
+  // « Score: » ailleurs, et les deux-points pleine chasse en japonais.
+  function deuxPoints() { return espMots() ? avantPonct() + ': ' : '\uff1a'; }
   // Une phrase qui place deux prénoms là où la langue les veut (« {{a}}さんは
   // {{b}}さんのことを… ») quand la langue a sa forme entière ; sinon le
   // moteur garde l'assemblage d'avant.
+  // Un texte facultatif : vide quand la langue ne l'a pas. tg() rend la clé
+  // elle-même quand elle manque, que l'on prendrait sinon pour le texte.
+  function tgSi(cle) {
+    var v = tg(cle, '');
+    return (typeof v === 'string' && v && v !== cle) ? v : '';
+  }
+
   function avecNoms(cle, a, b) {
-    var g = tg(cle, '');
+    var g = tgSi(cle);
     return g ? g.replace(/\{\{a\}\}/g, a).replace(/\{\{b\}\}/g, b) : '';
   }
 
@@ -4523,7 +4533,7 @@ var QuizEngine = (function() {
   // vingt secondes est plus honnête que d'annoncer cinq minutes pour trente.
   CoquinQuiz.prototype.metaLongueur = function() {
     var minutes = Math.max(3, Math.round(this.limite * 20 / 60));
-    return pastilleMeta(this.limite, null, minutes + ' min');
+    return pastilleMeta(this.limite, null, minutesTexte(minutes));
   };
 
   CoquinQuiz.prototype.render = function() {
@@ -4633,7 +4643,8 @@ var QuizEngine = (function() {
     wrap.appendChild(bandeauTour(this, {
       nom: guesser.name, rang: round.guesser,
       phrase: tg('coquin.tourDevine', '{{name}}, c\'est à toi de deviner !'),
-      note: guesser.name + ' ' + tg('coquin.guessFor', 'devine pour') + ' ' + target.name
+      note: avecNoms('coquin.guessForNoms', guesser.name, target.name) ||
+        (guesser.name + ' ' + tg('coquin.guessFor', 'devine pour') + ' ' + target.name)
     }));
 
     var qText = tgd(this.prefix + '.q' + q.id, q.text);
@@ -4683,7 +4694,8 @@ var QuizEngine = (function() {
     wrap.appendChild(bandeauTour(this, {
       nom: target.name, rang: round.target,
       phrase: tg('coquin.tourRevele', '{{name}}, révèle ta vraie réponse !'),
-      note: '📱 ' + tg('coquin.passPhone', 'Passez le téléphone à') + ' ' + target.name
+      note: '📱 ' + (avecNoms('coquin.passPhoneNoms', target.name, '') ||
+        (tg('coquin.passPhone', 'Passez le téléphone à') + ' ' + target.name))
     }));
 
     var qText = tgd(this.prefix + '.q' + q.id, q.text);
@@ -4761,7 +4773,9 @@ var QuizEngine = (function() {
       var duel = el('div', 'coquin-duel');
       var carteD = el('div', 'coquin-carte coquin-carte--devine');
       carteD.innerHTML =
-        '<span class="coquin-carte-etiquette">' + esc(guesser.name) + ' ' + esc(tg('coquin.verdictDevine', 'a devine')) + '</span>' +
+        '<span class="coquin-carte-etiquette">' + (tgSi('coquin.verdictDevineNom')
+          ? esc(tgSi('coquin.verdictDevineNom').replace('{{nom}}', guesser.name))
+          : esc(guesser.name) + ' ' + esc(tg('coquin.verdictDevine', 'a devine'))) + '</span>' +
         '<span class="coquin-carte-reponse">' + esc(texteDevine) + '</span>';
       var carteV = el('div', 'coquin-carte coquin-carte--vraie');
       carteV.innerHTML =
@@ -4841,11 +4855,12 @@ var QuizEngine = (function() {
     var pct = Math.round((score / jouees) * 100);
 
     wrap.appendChild(el('div', 'text-5xl mb-4', '🔥'));
-    wrap.appendChild(el('h2', 'text-2xl font-bold mb-2', tg('coquin.resultsOf', 'Résultats de') + ' ' + esc(this.players[0].name) + ' & ' + esc(this.players[1].name)));
+    wrap.appendChild(el('h2', 'text-2xl font-bold mb-2', avecNoms('coquin.resultsOfNoms', esc(this.players[0].name), esc(this.players[1].name)) ||
+      (tg('coquin.resultsOf', 'Résultats de') + ' ' + esc(this.players[0].name) + ' & ' + esc(this.players[1].name))));
     var cercle = el('div', 'mb-4');
     cercle.innerHTML = feteAutour('<div class="quiz-score-circle">' + pct + '%</div>', persosDe(this.players));
     wrap.appendChild(cercle);
-    wrap.appendChild(el('p', 'text-muted-foreground mb-6', score + '/' + jouees + ' ' + tg('coquin.goodGuesses', 'bonnes devinettes')));
+    wrap.appendChild(el('p', 'text-muted-foreground mb-6', score + '/' + jouees + espMots() + tg('coquin.goodGuesses', 'bonnes devinettes')));
 
 
     renderActionButtons(wrap, {
@@ -4955,7 +4970,7 @@ var QuizEngine = (function() {
     // Le score du moment, que montrait l'ecran de transition entre deux
     // questions.
     if (this.currentQ > 0) {
-      wrap.appendChild(el('p', 'kq-score', esc(tg('coquin.currentScore', 'Score') + avantPonct() + ': ' +
+      wrap.appendChild(el('p', 'kq-score', esc(tg('coquin.currentScore', 'Score') + deuxPoints() +
         this.players[0].name + ' ' + this.scores[0] + ' – ' + this.scores[1] + ' ' + this.players[1].name)));
     }
 
@@ -4964,7 +4979,7 @@ var QuizEngine = (function() {
     // question comme « quel est son plat prefere » ne dit pas de qui on parle.
     qText = injecterPrenom(qText, target.name);
     var carte = el('div', 'kq-question');
-    carte.appendChild(el('span', 'kq-question-sur', esc(tg('question.aboutPerson', 'Question sur') + ' ' + target.name)));
+    carte.appendChild(el('span', 'kq-question-sur', esc(tg('question.aboutPerson', 'Question sur') + espMots() + target.name)));
     carte.appendChild(el('h3', 'kq-question-texte', esc(qText)));
     wrap.appendChild(carte);
 
