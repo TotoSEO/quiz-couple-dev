@@ -13,7 +13,7 @@ le met à jour dans la PR de chaque lot.
 | 2 | Menu, accueil, pied de page, textes communs des moteurs, contact, mentions légales, confidentialité, création de quiz | fait le 8 décembre 2026 |
 | 3 | Tests de couple | fait le 8 décembre 2026 (3a compatibilité, 3b santé du couple, 3c sentiments et confiance, 3d signaux d'alerte, 3e projets à deux, tests de profil et pureté) |
 | 4 | Tests célibataires et tests « ex » | fait le 8 décembre 2026 : 4a (trouver l'amour), 4b (crush et sentiments) et 4c (l'ex) |
-| 5 | Quiz et questions | en cours : 5a, première partie (どれだけ知ってるクイズ, 恋愛クイズ, カップルタイプ診断, 初デートの質問) faite le 8 décembre 2026 |
+| 5 | Quiz et questions | en cours : 5a, première partie (どれだけ知ってるクイズ, 恋愛クイズ, カップルタイプ診断, 初デートの質問) et deuxième partie (マルバツクイズ) faites le 8 décembre 2026 |
 | 6 | Jeux | à faire |
 | 7 | Outils, quiz fun et de saison | à faire |
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | à faire |
@@ -678,6 +678,56 @@ alternatif de leur image de tête.
   compris celles de l'attachement et de la dépendance, que le français écrit en
   phrases.
 
+## Lot 5a, deuxième partie (8 décembre 2026) : la マルバツクイズ
+
+Le vrai ou faux (`quizVraiFaux`, `/ja/marubatsu-quiz/`) : les cent
+affirmations avec leur réponse et leur explication (`vraifaux` de `gd.json`),
+les libellés du moteur (`truefalse` de `quizGames.json`), la page
+(`ja/quiz-vrai-faux.json`), sa carte (`quizzes.json`) et le texte alternatif
+de son image de tête. Le quiz des collégiens (`quizAdo`) suit dans une
+troisième partie.
+
+| Page | Title | H1 |
+|---|---|---|
+| マルバツクイズ (`quizVraiFaux`) | 恋愛マルバツクイズ【無料】心理学と雑学の〇×100問 | 恋愛マルバツクイズ100問、ふたりで何問正解できる？ |
+
+- **Les mots** : 「マルバツクイズ 恋愛」 dans le title, le H1 et la
+  description ; 「〇×クイズ」 dans un H2 et dans le title.
+- **Les faits du Japon** : les affirmations françaises sur la France (Insee,
+  Ifop, Code civil français) deviennent des affirmations sur le Japon, lues à
+  la source : le 人口動態統計 du ministère de la Santé (489 158 mariages et
+  179 073 divorces en 2025, âge moyen au premier mariage et par préfecture,
+  part des remariages, durée de vie commune des divorcés, le record de 1972 et
+  ses 1 099 984 mariages), le recensement de 2020 (38,1 % de ménages d'une
+  personne), la part des personnes jamais mariées à 50 ans (28,3 % des hommes
+  et 17,8 % des femmes en 2020), le Code civil (articles 4, 731, 734, 739 et
+  750), le 「ゼクシィ結婚トレンド調査2024」 (343,9万円), la Saint-Valentin et le
+  White Day, le 「いい夫婦の日」 du 22 novembre, le voyage de 坂本龍馬 et お龍.
+  Cinq réponses changent avec leur affirmation (q43, q56, q83, q95, q96,
+  dans `ecarts.txt`).
+- **Un chiffre lu à la source** : l'étude d'imagerie de Fisher (Acevedo et
+  al., 2012, lue dans Europe PMC) portait sur 17 personnes mariées depuis
+  21 ans en moyenne ; la question 5 et la page le disent, là où le français
+  écrit « plus de 20 ans ».
+- **〇 et ×** : au Japon, on corrige par 〇 et ×, et la coche marque souvent
+  une faute. Les boutons prennent 〇 et × (`truefalse.iconeVrai` et
+  `iconeFaux`, des clés du seul japonais, lues par `iconeVraiFaux()` dans le
+  socle du moteur), la bulle 「正解！」 un rond, et le récapitulatif ⭕ et ❌.
+  Les autres langues gardent ✓, ✗ et ✅.
+- **Le gabarit** : le H1 colle le titre et sa partie surlignée sans espace en
+  japonais (`esp`), et les réponses des données structurées viennent des
+  libellés du moteur (`truefalse.true` et `false`) au lieu de « Vrai » et
+  « Faux » écrits en dur (même sortie dans les six autres langues). Le score
+  en cours passe par `deuxPoints()` : 「スコア：1/1」 en japonais, et le
+  français y gagne son espace insécable (« Score : »).
+- **Trois explications** commençaient par 「まちがい。」 puis disaient
+  「そうです」 (le « Faux, en moyenne » français pris à l'envers) : q7, q12 et
+  q35 sont réécrites. La question 7 perd 「ふたりとも」 (`tics-redaction`).
+- **Les liens** : les cibles du français, sur des mots japonais :
+  「健全な関係」 (健全な恋愛診断), 「大事な価値観」 (恋愛相性診断),
+  「恋人の浮気」 (浮気診断). Le gras, absent du français, marque ce qu'un
+  lecteur pressé doit retenir (une ou deux fois par paragraphe).
+
 ## Lot 5a, première partie (8 décembre 2026) : se connaître à deux
 
 Quatre quiz de la section « se connaître à deux », avec leurs textes de moteur
@@ -981,6 +1031,17 @@ lot 1) 「ピュア度診断【50問】ひとりでもカップルでもでき�
   du tableau se coupe entre groupes de mots (la règle `keep-all` des tableaux
   japonais la gardait entière et le tableau débordait), comme le titre du
   tableau et les phrases des cartes (« 20問 » reste entier).
+
+## Les contrôles à la fin du lot 5a (deuxième partie)
+
+`textes`, `seo` et `liens` sans erreur ; `site --jouer` sur la マルバツクイズ,
+son écran de résultat relu en capture ; l'écran de départ, une question et la
+correction relus en clair et en sombre à 390 px
+(`scratchpad/ja/lot5a2/outils/vf-ecrans.mjs`), et le français et le
+néerlandais rejoués (✓ et ✗, la coche dans la bulle) ; `tics-redaction`,
+`liens-supports` et `liens-contenu` (les trois liens « en bas » sont signalés
+aussi en français et en néerlandais : l'outil ne lit pas les sections de ce
+gabarit) ; `latin.py`.
 
 ## Les contrôles à la fin du lot 5a (première partie)
 

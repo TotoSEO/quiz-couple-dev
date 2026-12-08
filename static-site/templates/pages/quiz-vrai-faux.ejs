@@ -1,7 +1,8 @@
 <%
   var quizType = 'vrai-faux';
   var ns = 'quiz-vrai-faux';
-  const quizTitle = t(ns + ':hero.title', 'Quiz vrai ou faux') + ' ' + t(ns + ':hero.titleHighlight', 'pour les couples');
+  // esp : l'espace entre les mots, absente en japonais (config.js, espaceMots).
+  const quizTitle = t(ns + ':hero.title', 'Quiz vrai ou faux') + esp + t(ns + ':hero.titleHighlight', 'pour les couples');
   const quizDesc = t('quizzes:quizVraiFaux.metaDescription', '');
 
   const faqItems = t(ns + ':seo.faq', []);
@@ -16,8 +17,8 @@
       "position": hasPart.length + 1,
       "name": qText,
       "suggestedAnswer": [
-        { "@type": "Answer", "position": 1, "text": lang === 'fr' ? 'Vrai' : lang === 'en' ? 'True' : lang === 'es' ? 'Verdadero' : lang === 'de' ? 'Richtig' : lang === 'nl' ? 'Waar' : 'Vero' },
-        { "@type": "Answer", "position": 2, "text": lang === 'fr' ? 'Faux' : lang === 'en' ? 'False' : lang === 'es' ? 'Falso' : lang === 'de' ? 'Falsch' : lang === 'nl' ? 'Niet waar' : 'Falso' }
+        { "@type": "Answer", "position": 1, "text": t('quizGames:truefalse.true', 'Vrai') },
+        { "@type": "Answer", "position": 2, "text": t('quizGames:truefalse.false', 'Faux') }
       ]
     });
   }
@@ -64,7 +65,7 @@
         <%= t(ns + ':hero.badge', '100 Questions') %>
       </span>
       <h1 class="mb-6 text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-foreground">
-        <%= t(ns + ':hero.title', 'Quiz vrai ou faux') %> <span class="text-gradient"><%= t(ns + ':hero.titleHighlight', 'pour les couples') %></span>
+        <%= t(ns + ':hero.title', 'Quiz vrai ou faux') %><%= esp %><span class="text-gradient"><%= t(ns + ':hero.titleHighlight', 'pour les couples') %></span>
       </h1>
       <p class="text-lg text-muted-foreground md:text-xl mb-4"><%= t(ns + ':hero.description', '') %></p>
       <p class="text-sm text-muted-foreground"><%= t(ns + ':hero.subtitle', '') %></p>

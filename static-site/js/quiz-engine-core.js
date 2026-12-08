@@ -262,9 +262,6 @@ var QuizEngine = (function() {
   // Deux-points après un libellé traduit : « Score actuel : » en français,
   // « Score: » ailleurs, et les deux-points pleine chasse en japonais.
   function deuxPoints() { return espMots() ? avantPonct() + ': ' : '\uff1a'; }
-  // Une phrase qui place deux prénoms là où la langue les veut (« {{a}}さんは
-  // {{b}}さんのことを… ») quand la langue a sa forme entière ; sinon le
-  // moteur garde l'assemblage d'avant.
   // Un texte facultatif : vide quand la langue ne l'a pas. tg() rend la clé
   // elle-même quand elle manque, que l'on prendrait sinon pour le texte.
   function tgSi(cle) {
@@ -272,6 +269,17 @@ var QuizEngine = (function() {
     return (typeof v === 'string' && v && v !== cle) ? v : '';
   }
 
+  // Le signe des deux boutons du vrai ou faux : la coche et la croix, sauf
+  // dans une langue qui a les siens (au Japon, on corrige par 〇 et ×, et la
+  // coche y marque souvent une faute). Dans le socle, comme tout ce qu'un
+  // moteur appelle hors de ses propres methodes (build/moteurs.js).
+  function iconeVraiFaux(vrai) {
+    return esc(tgSi(vrai ? 'truefalse.iconeVrai' : 'truefalse.iconeFaux')) || (vrai ? '✓' : '✗');
+  }
+
+  // Une phrase qui place deux prénoms là où la langue les veut (« {{a}}さんは
+  // {{b}}さんのことを… ») quand la langue a sa forme entière ; sinon le
+  // moteur garde l'assemblage d'avant.
   function avecNoms(cle, a, b) {
     var g = tgSi(cle);
     return g ? g.replace(/\{\{a\}\}/g, a).replace(/\{\{b\}\}/g, b) : '';
@@ -6466,7 +6474,7 @@ var QuizEngine = (function() {
     // Score display
     var scoreDisp = el('div', 'text-center mb-4');
     scoreDisp.innerHTML = '<span class="inline-flex items-center gap-2 text-sm font-medium text-primary bg-primary/10 rounded-full px-3 py-1">' +
-      esc(tg('truefalse.score', 'Score')) + ': ' + this.score + '/' + this.currentQ + '</span>';
+      esc(tg('truefalse.score', 'Score')) + deuxPoints() + this.score + '/' + this.currentQ + '</span>';
     wrap.appendChild(scoreDisp);
 
     // Statement
@@ -6478,11 +6486,11 @@ var QuizEngine = (function() {
     var btnWrap = el('div', 'grid grid-cols-2 gap-4 max-w-md mx-auto');
 
     var trueBtn = el('button', 'quiz-tf-btn quiz-tf-btn--true');
-    trueBtn.innerHTML = '<span class="quiz-tf-icon">✓</span><span class="quiz-tf-label">' + esc(tg('truefalse.true', 'Vrai')) + '</span>';
+    trueBtn.innerHTML = '<span class="quiz-tf-icon">' + iconeVraiFaux(true) + '</span><span class="quiz-tf-label">' + esc(tg('truefalse.true', 'Vrai')) + '</span>';
     trueBtn.addEventListener('click', function() { self.handleAnswer('true'); });
 
     var falseBtn = el('button', 'quiz-tf-btn quiz-tf-btn--false');
-    falseBtn.innerHTML = '<span class="quiz-tf-icon">✗</span><span class="quiz-tf-label">' + esc(tg('truefalse.false', 'Faux')) + '</span>';
+    falseBtn.innerHTML = '<span class="quiz-tf-icon">' + iconeVraiFaux(false) + '</span><span class="quiz-tf-label">' + esc(tg('truefalse.false', 'Faux')) + '</span>';
     falseBtn.addEventListener('click', function() { self.handleAnswer('false'); });
 
     btnWrap.appendChild(trueBtn);
@@ -6532,7 +6540,9 @@ var QuizEngine = (function() {
     var badge = el('div', 'text-center mb-4 quiz-reveal-enter');
     badge.innerHTML = '<span class="quiz-verdict quiz-verdict--' + (isCorrect ? 'juste' : 'faux') + '">' +
       (isCorrect
-        ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>'
+        ? (tgSi('truefalse.iconeVrai')
+          ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="7.5"/></svg>'
+          : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>')
         : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>') +
       esc(isCorrect ? tg('truefalse.correct', 'Bonne réponse !') : tg('truefalse.wrong', 'Mauvaise réponse')) + '</span>';
     wrap.appendChild(badge);
@@ -6549,7 +6559,7 @@ var QuizEngine = (function() {
       var etat = valeur === correctAnswer ? ' quiz-tf-btn--bonne'
         : (valeur === lastAnswer.userAnswer ? ' quiz-tf-btn--mauvaise' : ' quiz-tf-btn--eteint');
       var b = el('div', 'quiz-tf-btn quiz-tf-btn--' + (valeur === 'true' ? 'true' : 'false') + etat);
-      b.innerHTML = '<span class="quiz-tf-icon">' + (valeur === 'true' ? '✓' : '✗') + '</span>' +
+      b.innerHTML = '<span class="quiz-tf-icon">' + iconeVraiFaux(valeur === 'true') + '</span>' +
         '<span class="quiz-tf-label">' + esc(valeur === 'true' ? tg('truefalse.true', 'Vrai') : tg('truefalse.false', 'Faux')) + '</span>' +
         (valeur === lastAnswer.userAnswer ? '<span class="quiz-tf-vous">' + esc(tg('truefalse.yourAnswer', 'votre réponse')) + '</span>' : '');
       rappel.appendChild(b);
@@ -6562,14 +6572,14 @@ var QuizEngine = (function() {
       var expBox = el('div', 'glass-card rounded-xl p-5 mb-6 max-w-lg mx-auto text-left quiz-reveal-enter');
       expBox.style.animationDelay = '200ms';
       expBox.innerHTML = '<p class="text-sm text-muted-foreground leading-relaxed">' +
-        '<strong class="text-foreground">' + esc(tg('truefalse.explanation', 'Explication')) + avantPonct() + ':</strong> ' + esc(expText) + '</p>';
+        '<strong class="text-foreground">' + esc(tg('truefalse.explanation', 'Explication')) + deuxPoints().replace(/ $/, '') + '</strong>' + espMots() + esc(expText) + '</p>';
       wrap.appendChild(expBox);
     }
 
     // Score tracker with pulse
     var scoreDisp = el('div', 'text-center mb-6 quiz-score-tracker');
     scoreDisp.innerHTML = '<span class="text-sm font-medium text-muted-foreground">' +
-      esc(tg('truefalse.score', 'Score')) + ': <span class="text-primary font-bold quiz-score-pulse">' + this.score + '</span>/' + (this.currentQ + 1) + '</span>';
+      esc(tg('truefalse.score', 'Score')) + deuxPoints() + '<span class="text-primary font-bold quiz-score-pulse">' + this.score + '</span>/' + (this.currentQ + 1) + '</span>';
     wrap.appendChild(scoreDisp);
 
     // Next button
@@ -6603,7 +6613,7 @@ var QuizEngine = (function() {
     var scoreRingTf = el('div', '');
     scoreRingTf.innerHTML = renderScoreRing(pct);
     wrap.appendChild(scoreRingTf);
-    wrap.appendChild(el('p', 'text-sm text-muted-foreground mb-6 quiz-reveal-enter', this.score + '/' + total + ' ' + tg('truefalse.correctAnswers', 'bonnes réponses')));
+    wrap.appendChild(el('p', 'text-sm text-muted-foreground mb-6 quiz-reveal-enter', this.score + '/' + total + espMots() + tg('truefalse.correctAnswers', 'bonnes réponses')));
 
     // Find matching result
     var result = null;
@@ -6630,7 +6640,8 @@ var QuizEngine = (function() {
       var a = this.answers[j];
       var qObj = this.questions[j];
       var qTextSum = tgd(this.prefix + '.q' + qObj.id, qObj.text);
-      var icon = a.correct ? '✅' : '❌';
+      // Le rond rouge 〇 dit « juste » là où la langue corrige par 〇 et ×.
+      var icon = a.correct ? (tgSi('truefalse.iconeVrai') ? '⭕' : '✅') : '❌';
       var row = el('div', 'flex items-start gap-2 py-2 border-b border-border last:border-0');
       row.innerHTML = '<span class="shrink-0 mt-0.5">' + icon + '</span>' +
         '<span class="text-sm text-muted-foreground">' + esc(qTextSum) + '</span>';
