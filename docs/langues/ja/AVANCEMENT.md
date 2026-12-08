@@ -11,7 +11,7 @@ le met à jour dans la PR de chaque lot.
 | 0 | `ja` caché dans le code, polices et coupures japonaises, contrôles, guide de style | fait le 8 décembre 2026 |
 | 1 | Carte des mots-clés (saisie semi-automatique de Google au Japon), adresses /ja/ des 124 pages | fait le 8 décembre 2026 |
 | 2 | Menu, accueil, pied de page, textes communs des moteurs, contact, mentions légales, confidentialité, création de quiz | fait le 8 décembre 2026 |
-| 3 | Tests de couple | à faire |
+| 3 | Tests de couple | en cours : 3a (compatibilité) et 3b (santé du couple) faits le 8 décembre 2026 |
 | 4 | Tests célibataires et tests « ex » | à faire |
 | 5 | Quiz et questions | à faire |
 | 6 | Jeux | à faire |
@@ -289,6 +289,80 @@ et sa description, et le texte alternatif de son image de tête.
   demi-carte) : à revoir avec la page du test toxique (lot 3d).
 - Le contrôle `tics-redaction` a fait retirer 「と言えるでしょうか」 de
   l'introduction du couple sain et 「まさに」 de la page amour ou habitude.
+
+## Lot 3b, seconde partie (8 décembre 2026) : la santé du couple
+
+Cinq pages, avec les textes de leur moteur (`ja/gd.json`, parties
+`chargeMentale`, `distance`, `therapieCouple`, `finCouple`, `divorce`), leur
+title et leur description, et le texte alternatif de leur image de tête.
+
+| Page | Title | H1 |
+|---|---|---|
+| `/ja/kaji-buntan-shindan/` | 家事分担診断【無料】名もなき家事、考えているのはどっち？ | 名もなき家事を考えているのはどっち？家事分担診断 |
+| `/ja/enkyori-renai-shindan/` | 遠距離恋愛診断【無料】ふたりの遠距離は続く？15問でチェック | 離れていても続く？ふたりで答える遠距離恋愛診断 |
+| `/ja/fufu-counseling-shindan/` | 夫婦カウンセリング診断【無料】相談すべき？20問でチェック | わたしたちにカウンセリングは必要？20問の夫婦カウンセリング診断 |
+| `/ja/wakareru-beki-ka-shindan/` | 別れるべきか診断【無料】別れた方がいいか24問でチェック | ふたりの関係はもう終わり？24問の別れるべきか診断 |
+| `/ja/rikon-subeki-ka-shindan/` | 離婚すべきか診断【無料】離婚した方がいいか15問でチェック | 離婚したほうがいい？迷ったときの離婚すべきか診断 |
+
+- **La charge mentale** se dit 「名もなき家事」 et 「家事分担」 ; la FAQ cite
+  l'enquête sur l'emploi du temps de 2021 (総務省統計局, 令和3年社会生活基本調査,
+  le résumé gaiyoua.pdf, lu à la source : dans les couples avec un enfant de
+  moins de 6 ans, 1 h 54 de tâches domestiques et de soins par jour pour le
+  mari, 7 h 28 pour la femme).
+- **La distance** : le français a des chiffres sans source (14 à 15 millions
+  d'Américains, 18 à 24 mois) et deux témoignages signés de prénoms inventés.
+  Le japonais n'en reprend aucun : les deux témoignages deviennent les deux
+  façons dont une relation à distance tourne le plus souvent (「続いていくふたり
+  によくある考え方」, 「終わってしまうふたりによくある流れ」), et la section des
+  chiffres cite Kelmer et al. 2013 et Stafford, Merolla et Castle 2006, déjà
+  vérifiés pour le cocon de la distance. 「日本の遠距離恋愛」 parle du 転勤 et du
+  prix du 新幹線, sans chiffre. Le lien vers l'article sur Marie-Antoinette et
+  Fersen attend son adresse japonaise (lot 10).
+- **La thérapie** se dit 「夫婦カウンセリング」 (et 「カップルカウンセリング」 dans
+  le texte) ; la FAQ répond à 「夫婦カウンセリングは意味ない？」. Aucun prix ni
+  remboursement japonais n'est donné (rien de lu à la source) : la page dit que
+  le prix change d'un lieu à l'autre. Les six liens vers les articles du cocon
+  de la thérapie attendent leur adresse japonaise (lot 10).
+- **Les numéros d'aide** (dernier verdict de la thérapie, réponses sur la peur
+  et la violence et dernier verdict du divorce, section 4 de la thérapie,
+  section 2 du divorce, `emergencyNotice` du divorce) : 「DV相談＋（プラス）」
+  0120-279-889, 24 heures sur 24 au téléphone, aussi par messagerie ;
+  「DV相談ナビ」 #8008, qui renvoie vers le centre le plus proche ; le 110 en cas
+  de danger immédiat. Ni « gratuit » ni « confidentiel » ne sont écrits : rien
+  ne l'a montré à la source.
+- **La fin de couple** se cherche en 「別れるべきか」 ; la « zone tiède » est
+  「ぬるま湯の関係」. Le lien vers l'article « arrêter ou continuer » attend son
+  adresse : la phrase ne cite plus ses 11 et 7 signaux.
+- **Le divorce** : la section 5 parle du divorce au Japon, faits lus à la
+  source le 8 décembre 2026 : les trois façons de divorcer, 協議・調停・裁判
+  (法テラス, FAQ rikon-dv-008), le 協議離婚 par le 離婚届 au 市区町村役場 avec deux
+  témoins majeurs (rikon-dv-009), 88,3 % de 協議離婚 en 2020 (厚生労働省, 令和4年度
+  「離婚に関する統計」の概況), le 調停 du 家庭裁判所 quand on ne s'entend pas
+  (courts.go.jp, kazi_07_01), la loi en vigueur depuis le 1er avril 2026
+  (kazi_kaisei) qui laisse choisir 共同親権 ou 単独親権, toujours 単独親権 en cas
+  de violence (kazi_shinken, 民法819条7項), et le 無料法律相談 du 法テラス sous
+  conditions de revenus et de biens. Les pages du 法務省 et de gov-online
+  refusent les lectures automatiques (403) : rien n'est écrit qui ne se lise
+  qu'à cet endroit (法定養育費, durée du 財産分与, 調停前置). Le français dit que
+  rester pour les enfants est « la raison la plus fréquente » : le japonais dit
+  seulement que beaucoup le font.
+- **Trois cartes « À faire ensuite »** montraient encore la description
+  française : 「遠距離で冷めた？診断」 (lot 3c), 「LINEでできるゲーム」 (lot 6) et
+  「一線を越えた？チェック」 (lot 3c) ont leur title et leur description dans
+  `ja/quizzes.json`. La description des jeux par message dit qu'on copie la
+  question pour l'envoyer : le partage par LINE est à faire avec sa page (lot 6),
+  la page française envoyant par WhatsApp et SMS.
+- Le joueur automatique de `site --jouer` n'a pas atteint le résultat du
+  divorce deux fois sur six (700 étapes sans résultat) ; les quatre autres
+  essais et `joue.mjs` vont jusqu'au bout. La cause n'est pas établie (ce test
+  a aussi les boutons 「前の質問」 et 「この質問をとばす」).
+
+## Les contrôles à la fin du lot 3b (seconde partie)
+
+`textes ja` : aucune erreur. `seo ja`, `liens ja` : aucune erreur. `site ja
+--jouer` sur les cinq pages : aucune erreur. `liens-supports` : aucune
+phrase-support. `tics-redaction` : rien à revoir. Résultats relus dans Chromium
+à 390 x 844.
 
 ## Les contrôles à la fin du lot 3b (première partie)
 
