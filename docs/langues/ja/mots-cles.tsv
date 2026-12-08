@@ -69,7 +69,7 @@ testAttachement	aichaku-style-shindan	愛着スタイル 診断	愛着スタイ�
 testDependance	renai-izonsho-shindan	恋愛依存症 診断	恋愛依存 診断; 恋愛 依存度 診断	
 testConfiance	shinrai-shindan	信頼関係 診断	彼氏 信じられない; 恋人 信頼	
 testInfidelite	uwaki-shindan	浮気 診断	浮気 診断 チェック シート; 彼氏 浮気 診断	
-testCouche	issen-check	浮気 一線を越える	浮気 体の関係 チェック	
+testCouche	issen-check	浮気 一線を越えた	浮気 体の関係 チェック	la page dit le passé (« 一線を越えた？ »), la question du visiteur ; Google lit 越える et 越えた comme un seul verbe
 testSecret	myakuari-shindan	脈あり診断	脈あり診断 男性; 両思い 診断; 好きバレ 診断	grosse requête : lire les concurrents
 testEx	motokare-miren-shindan	元彼 未練 診断	元彼 どう思ってる 診断; 元彼 脈あり 診断	
 testEncoreAmoureuxEx	motokare-mada-suki-shindan	元彼 好きかわからない 診断	元彼 吹っ切れた 診断; 元彼 執着 診断	

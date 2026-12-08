@@ -11,7 +11,7 @@ le met à jour dans la PR de chaque lot.
 | 0 | `ja` caché dans le code, polices et coupures japonaises, contrôles, guide de style | fait le 8 décembre 2026 |
 | 1 | Carte des mots-clés (saisie semi-automatique de Google au Japon), adresses /ja/ des 124 pages | fait le 8 décembre 2026 |
 | 2 | Menu, accueil, pied de page, textes communs des moteurs, contact, mentions légales, confidentialité, création de quiz | fait le 8 décembre 2026 |
-| 3 | Tests de couple | en cours : 3a (compatibilité) et 3b (santé du couple) faits le 8 décembre 2026 |
+| 3 | Tests de couple | en cours : 3a (compatibilité), 3b (santé du couple) et 3c (sentiments, confiance) faits le 8 décembre 2026 |
 | 4 | Tests célibataires et tests « ex » | à faire |
 | 5 | Quiz et questions | à faire |
 | 6 | Jeux | à faire |
@@ -356,6 +356,152 @@ title et leur description, et le texte alternatif de leur image de tête.
   divorce deux fois sur six (700 étapes sans résultat) ; les quatre autres
   essais et `joue.mjs` vont jusqu'au bout. La cause n'est pas établie (ce test
   a aussi les boutons 「前の質問」 et 「この質問をとばす」).
+
+## Lot 3c, première partie (8 décembre 2026) : les sentiments
+
+Cinq pages, avec les textes de leur moteur (`ja/gd.json`, parties
+`aimeEncore`, `jeLaime`, `distanceAime`, `attache`, `quiAime` ;
+`ja/quizGames.json`, parties `aime-encore` et `distanceAime`), leur title et
+leur description, et le texte alternatif de leur image de tête.
+
+| Page | Title | H1 |
+|---|---|---|
+| `/ja/aisareteru-shindan/` | 愛されてる診断【無料】まだ好きでいてくれてる？20問でチェック | まだ愛されてる？毎日の20の場面で見る愛されてる診断 |
+| `/ja/sameta-shindan/` | 冷めた診断【無料】恋人への気持ちは冷めた？20問でチェック | 恋人への気持ち、冷めた？20問でわかる冷めた診断 |
+| `/ja/enkyori-sameta-shindan/` | 遠距離で冷めた？診断【無料】恋人の気持ちを15問でチェック | 距離のせい？気持ちのせい？遠距離で冷めたか見分ける診断 |
+| `/ja/suki-ka-shuchaku-ka-shindan/` | 好きなのか執着なのか診断【無料】20問でわかる恋人への気持ち | 好きなのか執着なのか。ふたつの目盛りではかる恋愛診断 |
+| `/ja/suki-do-shindan/` | カップル好き度診断【無料】どっちがより好き？20問でチェック | ふたりのうち、相手をより好きなのはどっち？20問のカップル好き度診断 |
+
+- **Qui pense quoi** : 「愛されてる診断」 regarde les sentiments de l'autre
+  (« m'aime-t-il encore »), 「冷めた診断」 les siens (« je l'aime encore »),
+  sans 「好きかわからない」, le mot du test « suis-je amoureux » ;
+  「好きか執着か」 parle de 執着, quand 「情で付き合ってる？」 (amour ou habitude)
+  parle de 情.
+- **Les affirmations sans source** du français sont adoucies ou retirées :
+  « les papillons durent rarement plus de deux ans » (je l'aime encore), « le
+  meilleur prédicteur connu », « facteur numéro un », « dans la majorité des
+  cas » (distance), « le résultat le plus courant », « l'un des moins
+  fréquents », « le cas le plus fréquent dans les couples qui durent » (amour ou
+  attachement). La page de la distance s'appuie sur Maguire et Kinney 2010,
+  vérifié pour le cocon de la distance.
+- **Qui aime le plus l'autre** : 「カップル好き度診断」, les réponses 「自分」, le
+  prénom de l'autre et 「同じくらい」, les questions en 「〜のは、どっち？」, le premier
+  message devient une LINE et « je t'aime » 「好き」. Les prénoms prennent
+  「さん」 dans les phrases du résultat ; seul(e), ces phrases ne nomment jamais
+  que l'autre, dont le prénom par défaut est 「パートナー」 (d'où 「パートナーさん」,
+  naturel en japonais). Ackerman 2011 parle d'un « I love you » américain : la
+  FAQ dit 「愛してる」 et « une étude américaine ». Un bloc ajouté (section 1,
+  `plus`) dit ce que le test ne mesure pas : 「愛が重い」, en japonais, c'est un
+  amour qui étouffe, et 「愛の重さ診断」 est une requête à part ; le contrôle
+  `textes` le signale en « clé en trop », voulu. Le lien du français vers
+  l'article du copain qui ne fait pas d'effort attend son adresse (lot 10).
+- **Deux cartes « À faire ensuite »** montraient encore la description
+  française : 「ラブランゲージ診断」 et 「恋愛依存度診断」 ont leur title et leur
+  description dans `ja/quizzes.json` (leurs pages viennent au lot 3e).
+- **Un titre** de la page 「愛されてる診断」 disait 「本当に」 : 「心が離れてしまった
+  とき」.
+- **Le nombre de réponses communes** du test « qui aime le plus l'autre »
+  (`quiAime.accordTexte`) se coupait au milieu d'un mot sur un téléphone
+  (「しま / した」) : il dit 「{{total}}問中{{n}}問で一致」, et `.qa-accord-nb` a
+  rejoint les éléments en `word-break: auto-phrase` (`:lang(ja)`, styles.css).
+  Les 127 feuilles critiques sont régénérées après ce changement
+  (`npm run critique -- --fusion`).
+
+## Lot 3c, seconde partie (8 décembre 2026) : la confiance
+
+Cinq pages, avec les textes de leur moteur (`ja/gd.json`, parties
+`confiance`, `jalousie1`, `jalousie2`, `infidelite`, `coucheH`, `coucheF`,
+`couche`, `sonExH`, `sonExF` ; `ja/quizGames.json`, parties `couche` et
+`oublie-son-ex`), leur title et leur description, et le texte alternatif de
+leur image de tête.
+
+| Page | Title | H1 |
+|---|---|---|
+| `/ja/shinrai-shindan/` | 信頼関係診断【無料】恋人を信じられる？20問でチェック | 恋人を心から信じられる？20問でわかる信頼関係診断 |
+| `/ja/shitto-shindan/` | 嫉妬深さ診断【無料】やきもち焼き度と恋人の束縛度をチェック | わたしって嫉妬深い？恋人はどう？ふたつの嫉妬深さ診断 |
+| `/ja/uwaki-shindan/` | 浮気診断【無料】恋人の浮気サインを20問でチェック | 恋人の浮気サイン、見逃していない？20問でわかる浮気診断 |
+| `/ja/issen-check/` | 一線を越えた？浮気チェック【無料】体の関係があったか15問でわかる | 恋人は一線を越えた？体の関係があったか見きわめる浮気チェック |
+| `/ja/motokano-miren-shindan/` | 元カノ未練診断【無料】彼氏はまだ引きずってる？20問でチェック | 彼氏は元カノに未練がある？20のサインで見分ける診断 |
+
+- **La confiance** : le français dit que Gottman tient la confiance et
+  l'engagement pour « les deux facteurs les plus prédictifs », et sa FAQ
+  donne « 1 à 3 ans » et « 35 à 40 % des couples », sans source lue. Le
+  japonais garde ce qui est établi (la confiance et l'engagement, les deux
+  piliers de Gottman) et retire les chiffres. « Les amis du sexe opposé »
+  deviennent 「異性の友だち」, la question qui fâche au Japon (男女の友情).
+- **La jalousie** : deux tests sur une page, sa propre jalousie
+  (「嫉妬深さ」, 「やきもち」) et celle de l'autre (「束縛」). La section
+  `questions` cite les questions japonaises des deux tests mot pour mot ;
+  l'échelle de Pfeiffer et Wong (1989 : 24 affirmations, huit par forme, de
+  1 à 7) a été vérifiée pour la page française le 4 décembre 2026. Les deux
+  liens du français vers des articles (le téléphone fouillé, réservé au
+  français ; l'amitié dont on dépend) attendent le lot 10.
+- **L'infidélité** se cherche en 「浮気 診断」 et 「浮気 チェックシート」. Le
+  français a des chiffres sans source lue (« environ la moitié » d'après
+  Baucom et Gordon, « 1 à 3 ans », le tableau des chiffres de l'infidélité
+  « en France » d'après l'IFOP) et des superlatifs : le japonais n'en garde
+  aucun, et le tableau de la section 8 devient les signes et ce qu'ils peuvent
+  vouloir dire d'autre. « Les hommes plus touchés par l'infidélité physique »
+  devient ce qu'on dit au Japon (「よく言われます」), sans étude. Fouiller un
+  compte ou poser une application de suivi 「法律にふれることもあります」, sans
+  nommer de texte (aucune loi japonaise lue à la source).
+- **Le test « a couché avec un(e) autre »** : la requête japonaise dit
+  「一線を越えた」, au passé, comme la question du visiteur ; la carte des
+  mots-clés passe de 「浮気 一線を越える」 à 「浮気 一線を越えた」 (Google lit les
+  deux formes du verbe comme un seul). Le français donne le 3919 et une loi
+  « en France » : le japonais donne DV相談＋ (0120-279-889, 24 heures sur 24
+  au téléphone) et le 110. « Entre un et trois ans » et « le faisceau des
+  enquêteurs » n'ont pas de source : retirés. Le français n'a qu'un lien dans
+  son texte : le japonais en ajoute un, 「ふたりのあいだの信頼」 vers le test de
+  confiance (section 1), que `textes ja` compte en « lien en plus ». Son title
+  ne dit pas 「診断」 : avec 「浮気」, ce serait le mot-clé de 「浮気診断」. Les
+  numéros d'aide de la dernière section sont en gras, exprès (`textes ja` le
+  signale : le français n'a pas de gras à cet endroit).
+- **« A-t-il oublié son ex ? »** devient 「元カノ未練診断」 (「彼氏 元カノ 未練」,
+  et 「引きずってる」 dans le title et un H2) ; l'écran des modes dit 「恋人は
+  男性」 (元カノ) ou 「恋人は女性」 (元カレ). La question 19 dit ce que veut dire
+  le français, l'ex qui manque (「恋しい」, 「なつかしい」), jamais 「後悔」. Les
+  études citées (Marshall 2012, Brumbaugh et Fraley 2015, l'étude de 2013 sur
+  six mois, Chong et Fraley 2025) sont celles de la page française, vérifiées
+  à sa création. Les deux liens du français vers des articles (les photos de
+  l'ex, réservé au français ; rester ami avec son ex) attendent le lot 10.
+- **Le gabarit de la jalousie** écrivait ses onglets et les deux paragraphes de
+  son introduction langue par langue (`tabLabels`, deux chaînes de ternaires) :
+  la page japonaise montrait les onglets en français et les paragraphes en
+  italien, la dernière valeur des chaînes. Il a sa branche japonaise (`code ja`
+  compte trois erreurs de moins). Le contrôle `site` ne voit que le français et
+  l'anglais restés dans une page : une chaîne qui retombe sur l'italien lui
+  échappe, `code ja` la trouve.
+- **Une carte « À faire ensuite »** du test d'infidélité montrait encore la
+  description française : 「誘惑に勝てる？」 (L'Île de la tentation, lot 5) a son
+  title et sa description dans `ja/quizzes.json`, à relire avec sa page.
+- **Le bouton de retour de l'écran des modes** (`modesRetour`) dit 「選び直す」
+  sur les deux tests à modes de ce lot.
+- **Cinq 「〜ことが大切です」**, que `tics-redaction` compte parmi les tournures
+  automatiques, sont réécrits (deux dans la page de la confiance, le tableau
+  et le dernier verdict de la jalousie, la reconstruction après une
+  infidélité).
+
+## Les contrôles à la fin du lot 3c (seconde partie)
+
+`textes ja` : aucune erreur (deux avertissements voulus sur la page
+「一線を越えた？チェック」 : le lien en plus et le gras des numéros d'aide).
+`seo ja` : aucune erreur (l'avertissement sur le title de l'accueil date du
+lot 2). `liens ja` : aucune erreur. `site ja --jouer` sur les cinq pages :
+aucune erreur, chaque moteur joué jusqu'au résultat, dans chacun de ses modes.
+`liens-supports` : aucune phrase-support sur tout le site. `tics-redaction` :
+rien à revoir. `code ja` : 315 erreurs, toutes attendues (318 avant le
+gabarit de la jalousie). Aucune phrase latine de quatre mots ou plus ne reste
+dans les pages japonaises déjà traduites, hors noms propres
+(`scratchpad/ja/lot3/latin.py` de la session, sur `dist/ja/`).
+
+## Les contrôles à la fin du lot 3c (première partie)
+
+`textes ja` : aucune erreur (deux « clés en trop » voulues, le bloc de la
+section 1 du test « qui aime le plus »). `seo ja`, `liens ja` : aucune erreur.
+`site ja --jouer` sur les cinq pages : aucune erreur, chaque moteur joué
+jusqu'au résultat, dans chacun de ses modes. `liens-supports` : aucune
+phrase-support. `tics-redaction` : rien à revoir.
 
 ## Les contrôles à la fin du lot 3b (seconde partie)
 
