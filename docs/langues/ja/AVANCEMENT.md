@@ -11,7 +11,7 @@ le met à jour dans la PR de chaque lot.
 | 0 | `ja` caché dans le code, polices et coupures japonaises, contrôles, guide de style | fait le 8 décembre 2026 |
 | 1 | Carte des mots-clés (saisie semi-automatique de Google au Japon), adresses /ja/ des 124 pages | fait le 8 décembre 2026 |
 | 2 | Menu, accueil, pied de page, textes communs des moteurs, contact, mentions légales, confidentialité, création de quiz | fait le 8 décembre 2026 |
-| 3 | Tests de couple | en cours : 3a (compatibilité), 3b (santé du couple), 3c (sentiments, confiance) et 3d (signaux d'alerte) faits le 8 décembre 2026 |
+| 3 | Tests de couple | en cours : 3a (compatibilité), 3b (santé du couple), 3c (sentiments, confiance), 3d (signaux d'alerte) et la première partie de 3e (projets à deux) faits le 8 décembre 2026 |
 | 4 | Tests célibataires et tests « ex » | à faire |
 | 5 | Quiz et questions | à faire |
 | 6 | Jeux | à faire |
@@ -557,6 +557,77 @@ texte alternatif de leur image de tête.
   sans particule (「付き合ってていい？診断」) se coupait au milieu d'un mot sur
   téléphone. Après les particules, le découpage essaie la forme en 「て」 (jamais
   entre deux 「て」 ni devant une particule) : 「付き合ってて／いい？診断」.
+
+## Lot 3e, première partie (8 décembre 2026) : les projets à deux
+
+Quatre pages, avec les textes de leur moteur (`ja/gd.json`, parties
+`marriage`, `emmenager`, `parentalite`, `veuxEnfant` ; la partie `parentalite`
+de `ja/quizGames.json` était déjà écrite), leur title et leur description, et
+le texte alternatif de leur image de tête.
+
+| Page | Title | H1 |
+|---|---|---|
+| `/ja/kekkon-subeki-ka-shindan/` | 結婚すべきか診断【無料】ふたりは結婚の準備ができている？ | この人と結婚すべきか迷ったら。ふたりで答える20問の結婚準備診断 |
+| `/ja/dosei-shindan/` | 同棲診断【無料】ふたりは一緒に暮らせる？20問でチェック | 同棲しても大丈夫？ふたりの相性をチェックする同棲診断 |
+| `/ja/kodomo-junbi-shindan/` | 子供を作る準備診断【無料】ふたりは親になる準備ができてる？ | 親になる準備はできてる？ふたりで確かめる子供を作る準備診断 |
+| `/ja/kodomo-hoshii-ka-shindan/` | 子供が欲しいかわからない診断【無料】欲しい気持ちと迷いを整理 | 子供が欲しいのか、自分でもわからない。気持ちを整理する20問の診断 |
+
+- **Le mariage** : la requête japonaise est 「結婚すべきか」 (« dois-je
+  l'épouser ? »), pas « prêts à se marier ». Le compte commun et le 家計 sont
+  ceux des couples japonais, la belle-famille devient 義実家, le thérapeute de
+  couple 夫婦カウンセリング. Le lien vers l'évaluation de couple reste dans le
+  texte : il est neutralisé tant que l'évaluation est fermée en japonais
+  (lot 8).
+- **Le vivre ensemble** est le 同棲 : le couple n'est pas marié, la famille de
+  l'autre est 相手の家族. Le loyer, les charges et les courses deviennent 家賃,
+  光熱費 et 食費, la colocation ルームシェア. Le loyer moyen « en France » et les
+  règles du bail français ne sont pas transposés (aucune source japonaise
+  lue) : la page dit ce qu'il faut décider, sans chiffre.
+- **La parentalité** : les chiffres français sans source lue (67 % des couples
+  d'après le Journal of Family Psychology, 500 à 800 € par mois, 70 % des
+  tâches, 6 000 à 10 000 € la première année, la fertilité après 35 ans) ne
+  sont pas transposés. À leur place, le 産後クライシス (ja.wikipedia, lu le
+  8 décembre 2026 : « 出産後から2 - 3年ほどの間に、夫婦仲が悪化するという現象 »,
+  mot lancé par l'émission あさイチ de la NHK en septembre 2012). Le congé
+  parental devient 育休, le CDI 正社員.
+- **L'envie d'enfant** : la requête est 「子供欲しいかわからない」. La carte des
+  mots-clés l'écrit désormais en trois termes (「子供 欲しいかわからない 診断」),
+  pour que le title garde sa particule (「子供が欲しいかわからない」). Les chiffres
+  de l'Ined, propres à la France, sont remplacés par ceux de l'enquête
+  nationale japonaise, lus dans こども家庭庁『こども白書』令和7年版, 第2部第1章
+  (p. 99 et 100), qui cite 国立社会保障・人口問題研究所「出生動向基本調査」
+  (2021) : les personnes non mariées souhaitent en moyenne 1,82 enfant chez
+  les hommes et 1,79 chez les femmes, sous 2 pour la première fois chez les
+  femmes ; et les couples qui prévoient moins d'enfants que leur idéal
+  donnent d'abord « 子育てや教育にお金がかかりすぎるから » (52,6 %). Le passage lu
+  ne donne pas la tranche d'âge du premier chiffre : la page ne la donne pas.
+  Le site de l'institut (ipss.go.jp) refuse les lectures automatiques. Les
+  chiffres du Pew Research Center (2024) restent. Les mercredis après-midi des
+  enfants français deviennent le 運動会.
+- **La carte des noces de mariage**, écrite en avance (`nocesMariage` de
+  `ja/quizzes.json`, la page vient au lot 7) : le test de mariage la propose
+  sous son résultat, et sa description française y passait.
+- **Les liens** : ceux du français vers le blog (faire chambre à part, la peur
+  de l'engagement, les questions sur l'avenir) attendent le lot 10. Les pages
+  se renvoient l'une à l'autre sur des mots de leur texte
+  (「子どもと一緒の自分を想像したとき」, 「ふたりで安心して子どもを迎えられること」).
+- **Les mots interdits dans les titres** : la liste des questions de la page
+  met chaque question en titre, et trois questions perdent 「本当に」 ou
+  「具体的に」. Les réponses à deux disent 「どちらも」 ou 「ふたりそろって」, jamais
+  「ふたりとも」, que `tics-redaction` signale.
+
+## Les contrôles à la fin du lot 3e (première partie)
+
+`textes ja` : aucune erreur. `seo ja`, `liens ja` : aucune erreur
+(l'avertissement de l'accueil, qui porte 「カップル診断」, reste). `site ja
+--jouer` sur les quatre pages : aucune erreur, chaque moteur joué jusqu'au
+résultat, les deux formats de la parentalité compris. `code ja` : 305
+erreurs, toutes attendues (309 à la fin du lot 3d). `liens-supports` : aucune
+phrase-support. `tics-redaction` : rien à revoir. `liens-contenu` signale
+« BAS » sur le mariage, le vivre ensemble et la parentalité, dont il ne
+reconnaît pas les sections : les liens y sont aux places du français. Aucune
+phrase latine dans les pages (`latin.py`). Résultats relus dans Chromium à
+390 x 844.
 
 ## Les contrôles à la fin du lot 3d
 
