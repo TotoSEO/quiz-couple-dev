@@ -252,7 +252,7 @@
     "pointsWord": "点"
   },
   "divorce": {
-    "disclaimer": "Ce test est un outil de réflexion personnel. Il ne remplace en aucun cas l'avis d'un professionnel."
+    "disclaimer": "この診断は、ひとりで考えるための道具です。専門家の意見の代わりにはなりません。"
   },
   "reviews": {
     "yourReviews": "みなさんの声",
@@ -315,10 +315,10 @@
     "enregistree": "画像を保存しました！InstagramやTikTokを開いて、ストーリーに追加してください。"
   },
   "parentalite": {
-    "setupDesc": "Répondez chacun de votre côté aux mêmes {{n}} questions.",
-    "scoreOn60": "Score sur 60 par personne",
-    "combinedScore": "Score global du couple",
-    "gapWarning": "Il y a un écart significatif entre vos deux scores. C'est souvent dans ces écarts que se trouvent les discussions les plus importantes à avoir."
+    "setupDesc": "同じ{{n}}問に、それぞれ自分で答えてください。",
+    "scoreOn60": "ひとり60点満点",
+    "combinedScore": "ふたりの合計スコア",
+    "gapWarning": "ふたりのスコアには大きな差があります。いちばん大事な話し合いのテーマは、たいていその差のなかにあります。"
   },
   "quizNames": {
     "testDureeCelibat": "恋人はいつできる？診断",
@@ -329,9 +329,9 @@
     "testRedFlag": "レッドフラッグ診断",
     "testLoveBombing": "ラブボミング診断",
     "testGaslighting": "ガスライティング診断",
-    "testCavaliers": "喧嘩のクセ診断",
+    "testCavaliers": "喧嘩が多いカップル診断",
     "testTherapieCouple": "夫婦カウンセリング診断",
-    "testCoupleSain": "健全なカップル診断",
+    "testCoupleSain": "健全な恋愛診断",
     "testMariage": "結婚すべきか診断",
     "testDivorce": "離婚すべきか診断",
     "testParentalite": "子どもを持つ準備診断",
@@ -520,20 +520,20 @@
     "yourStyle": "Votre style d'attachement"
   },
   "sainMode": {
-    "titre": "Comment voulez-vous passer le test ?",
-    "sousTitre": "Choisissez votre formule, le questionnaire est le même dans les deux cas.",
-    "soloNom": "SOLO",
-    "soloDesc": "Vous répondez à deux aux questions",
-    "soloScore": "Score unique",
-    "duoNom": "DUO",
-    "duoDesc": "Vous répondez aux mêmes questions à tour de rôle",
-    "duoScore": "Scores individuels + moyenne",
-    "soloBadge": "Votre réponse commune",
-    "retour": "Changer de mode"
+    "titre": "どの方法で診断しますか？",
+    "sousTitre": "好きなほうを選んでください。質問はどちらも同じです。",
+    "soloNom": "まとめて答える",
+    "soloDesc": "ふたりで相談して、ひとつの答えを選びます",
+    "soloScore": "スコアはひとつ",
+    "duoNom": "交代で答える",
+    "duoDesc": "同じ質問に、それぞれが交代で答えます",
+    "duoScore": "それぞれのスコア＋ふたりの平均",
+    "soloBadge": "ふたりの答え",
+    "retour": "方法を変える"
   },
   "healthy": {
-    "securiteNote": "Une de vos réponses porte sur la peur, la manipulation ou l'humiliation. Ce point compte davantage que le reste du score : il mérite d'être regardé de près, seul·e ou accompagné·e.",
-    "gapWarning": "⚠️ L'écart entre vos scores est significatif. Prenez le temps de discuter de vos perceptions respectives."
+    "securiteNote": "あなたの答えのなかに、恐怖、操られている感覚、人前でけなされることについてのものがありました。この点は、スコアのほかの部分より重く見るべきことです。ひとりで、または誰かの力を借りて、しっかり向き合ってください。",
+    "gapWarning": "⚠️ ふたりのスコアには大きな差があります。それぞれがどう感じているのか、時間をとって話してみてください。"
   },
   "jeu": {
     "setupTitre": "Qui joue ce soir ?",
@@ -730,13 +730,13 @@
     "bravoSuite": "Enchaînez sur les dilemmes"
   },
   "finCouple": {
-    "orientationTitre": "Ce que ce test ne vous a pas demandé",
-    "orient_couche_nom": "S'il ou elle a couché avec quelqu'un d'autre",
-    "orient_couche_raison": "Quinze questions sur les signes concrets, quand le doute porte sur une autre personne.",
-    "orient_distance_nom": "À distance : m'aime-t-il ou m'aime-t-elle encore ?",
-    "orient_distance_raison": "Vous avez répondu que vous vivez à distance. Les signaux n'y ont pas le même sens.",
-    "orient_toxique_nom": "Est-ce que mon couple est toxique ?",
-    "orient_toxique_raison": "Une relation peut finir parce qu'elle s'éteint, ou parce qu'elle abîme. Ce n'est pas la même chose."
+    "orientationTitre": "この診断では聞かなかったこと",
+    "orient_couche_nom": "恋人は一線を越えた？",
+    "orient_couche_raison": "疑いがほかの誰かに向いているときに、具体的なサインを確かめる15問です。",
+    "orient_distance_nom": "遠距離で気持ちが冷めた？",
+    "orient_distance_raison": "遠距離だと答えましたね。離れていると、同じサインでも意味が変わります。",
+    "orient_toxique_nom": "この人と付き合ってていいの？",
+    "orient_toxique_raison": "関係が終わるのは、気持ちが冷めたからのこともあれば、関係があなたを傷つけているからのこともあります。このふたつは同じではありません。"
   },
   "aime-encore": {
     "introQuestion": "Avant de commencer :",
@@ -824,9 +824,9 @@
     "disclaimer": "Le test mesure des signes, il ne lit pas dans les pensées de votre partenaire. Vos réponses ne sont pas enregistrées."
   },
   "est-ce-le-bon": {
-    "introQuestion": "Avant de commencer :",
-    "introQuote": "Répondez sur la personne telle qu'elle est aujourd'hui, pas sur celle que vous espérez qu'elle devienne.",
-    "disclaimer": "Ce test ne décide pas à votre place. Il met vos réponses côte à côte, et c'est souvent là qu'on voit ce qu'on savait déjà. Vos réponses ne sont pas enregistrées."
+    "introQuestion": "はじめる前に",
+    "introQuote": "「こうなってほしい」と願うその人ではなく、いまのその人について答えてください。",
+    "disclaimer": "この診断が、あなたの代わりに決めることはありません。答えを並べてみると、本当はもうわかっていたことが見えてくることがよくあります。答えは保存されません。"
   },
   "red-flag": {
     "introQuestion": "Avant de commencer :",
@@ -849,9 +849,9 @@
     "disclaimer": "Le test ne remplace pas l'avis d'un professionnel. Il compte ce que vous vivez et donne plus de poids à ce qui pèse le plus : qu'on nie ce que vous avez vu, qu'on vous dise que vous perdez la tête, et surtout la peur. Vos réponses ne sont pas enregistrées."
   },
   "therapie-couple": {
-    "introQuestion": "Avant de commencer :",
-    "introQuote": "Répondez pour la période actuelle, pas pour vos meilleurs ni pour vos pires moments.",
-    "disclaimer": "Le test ne remplace pas l'avis d'un professionnel. Il compte ce que vous vivez et donne plus de poids à ce qui pèse le plus : le mépris, la confiance perdue, l'envie de partir, et surtout la violence et la peur. Vos réponses ne sont pas enregistrées."
+    "introQuestion": "はじめる前に",
+    "introQuote": "いちばんいい時期や、いちばんつらい時期ではなく、いまの状態について答えてください。",
+    "disclaimer": "この診断は、専門家の意見の代わりにはなりません。いまの状態を数えて、いちばん重いこと、つまり相手を見下す態度、失われた信頼、別れたい気持ち、そして何より暴力と恐怖を重く見ています。答えは保存されません。"
   },
   "pause": {
     "titre": "もう{{n}}{{quoi}}！",
