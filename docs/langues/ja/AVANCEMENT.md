@@ -11,8 +11,8 @@ le met à jour dans la PR de chaque lot.
 | 0 | `ja` caché dans le code, polices et coupures japonaises, contrôles, guide de style | fait le 8 décembre 2026 |
 | 1 | Carte des mots-clés (saisie semi-automatique de Google au Japon), adresses /ja/ des 124 pages | fait le 8 décembre 2026 |
 | 2 | Menu, accueil, pied de page, textes communs des moteurs, contact, mentions légales, confidentialité, création de quiz | fait le 8 décembre 2026 |
-| 3 | Tests de couple | en cours : 3a (compatibilité), 3b (santé du couple), 3c (sentiments, confiance), 3d (signaux d'alerte) et 3e (projets à deux, tests de profil, pureté) faits le 8 décembre 2026 |
-| 4 | Tests célibataires et tests « ex » | à faire |
+| 3 | Tests de couple | fait le 8 décembre 2026 (3a compatibilité, 3b santé du couple, 3c sentiments et confiance, 3d signaux d'alerte, 3e projets à deux, tests de profil et pureté) |
+| 4 | Tests célibataires et tests « ex » | en cours : 4a (trouver l'amour) fait le 8 décembre 2026 |
 | 5 | Quiz et questions | à faire |
 | 6 | Jeux | à faire |
 | 7 | Outils, quiz fun et de saison | à faire |
@@ -678,6 +678,56 @@ alternatif de leur image de tête.
   compris celles de l'attachement et de la dépendance, que le français écrit en
   phrases.
 
+## Lot 4a (8 décembre 2026) : trouver l'amour
+
+Les cinq tests de la section « trouver l'amour » des tests célibataires, avec
+leurs textes de moteur (`gd.json` : `trouverAmour`, `celib`, `dureeCelib`,
+`balance`, `pretRelation` ; `quizGames.json` : `trouver-amour`,
+`pret-nouvelle-relation`), leurs cartes (`quizzes.json`) et le texte
+alternatif de leur image de tête.
+
+| Page | Title | H1 |
+|---|---|---|
+| 恋愛できない診断 (`testTrouverAmour`) | 恋愛できない診断【無料】15問で恋愛できない理由がわかる | 恋愛できない理由を、15の質問で見つける診断 |
+| 恋人ができない理由診断 (`testCelibataire`) | 恋人ができない理由診断【20問】彼氏・彼女ができない原因は？ | 恋人ができない理由はひとつじゃない。20問で原因を探る診断 |
+| 恋人いつできる診断 (`testDureeCelibat`) | 恋人いつできる診断【20問】あと何か月か計算する無料テスト | 彼氏・彼女はいつできる？あと何か月かを20問で計算する診断 |
+| 恋愛に向いてない診断 (`testCoupleOuCelibat`) | 恋愛に向いてない診断【20問】ひとりとふたり、どっちが合う？ | 恋愛に向いてない？ひとりとふたり、合う暮らし方を20問で測る診断 |
+| 次の恋診断 (`testPretRelation`) | 次の恋診断【20問】新しい恋の準備はできてる？ | 新しい恋をする準備はできている？20問でわかる次の恋診断 |
+
+- **Adaptés au Japon, pas traduits** : 合コン et 街コン à la place des soirées
+  et des bars, 社会人サークル et 習いごと, la LINE des amis qu'on ne voit plus,
+  le 「いいね」 des applications japonaises, 年収 dans la liste des critères,
+  縁があれば, 予防線を張る, 駆け引き, 自然消滅, 「恋人いない歴＝年齢」 dans la
+  FAQ, おひとりさま pour la vie seul(e), 穴埋めの恋 pour la relation pansement,
+  吹っ切れた, 未練 et 復縁 pour l'ex. Parler à un inconnu dans une file
+  d'attente ne se fait guère au Japon : l'exemple devient le voisin d'un cours
+  ou une phrase à un commerçant.
+- **Le temps dans le test de la durée** : 「約7か月」, 「1年と3か月」 (la clé
+  `et` vaut 「と」 : vide, le moteur écrirait « + »), la fourchette 「たいていは
+  11か月〜3年のあいだ」 et la date par `Intl.DateTimeFormat` en japonais,
+  「2028年10月ごろ」. La page dit que ce n'est pas de la divination (占い), ce
+  que cherchent beaucoup de requêtes 「彼氏 いつできる」.
+- **L'enquête Épic de l'Ined n'est pas reprise** : le français s'appuie sur
+  elle pour dire où se forment les couples en France. Le pendant japonais,
+  la question 「夫婦が知り合ったきっかけ」 du 出生動向基本調査, n'a pas pu être
+  lu à sa source (ipss.go.jp refuse les lectures automatiques, et l'article
+  de Jiji qui le citait répondait 404). La page garde l'effet de simple
+  exposition de Zajonc (1968, 「単純接触効果（ザイアンス効果）」, très connu au
+  Japon) et l'étude de Festinger (1950), et ne dit plus que « la grande
+  majorité des couples se sont rencontrés dans la vraie vie ».
+- **Les liens** : chaque page renvoie aux autres tests de la série sur les
+  mots qui disent leur sujet (「しばらく恋人がいない」, 「恋人のいない期間が長く
+  続く」, 「新しい人とすれ違うことがほとんどありません」, 「ふたりでいる毎日が、
+  そもそも自分に向いていない」...), au test de l'attachement, au 脈あり診断,
+  au test de dépendance, au test d'emménagement (「ひとつ屋根の下」) et aux
+  tests de l'ex. Les liens vers des articles du blog (la peur de
+  l'engagement) restent en texte simple jusqu'au lot 10.
+- **La carte du test de l'ex** (`testEx` dans `quizzes.json` : 元彼の未練診断)
+  est posée d'avance, parce qu'elle apparaît sous le 次の恋診断 ; sa page vient
+  au lot 4c.
+- Le titre H2 du 恋愛できない診断 qui disait 「本当に起きていること」 dit
+  「実際に起きていること」 (mot interdit dans les titres).
+
 ## Lot 3e, troisième partie (8 décembre 2026) : la ピュア度診断
 
 La page (`ja/test-purete.json`) et sa banque de questions (`ja/purete.json`,
@@ -747,6 +797,15 @@ lot 1) 「ピュア度診断【50問】ひとりでもカップルでもでき�
   du tableau se coupe entre groupes de mots (la règle `keep-all` des tableaux
   japonais la gardait entière et le tableau débordait), comme le titre du
   tableau et les phrases des cartes (« 20問 » reste entier).
+
+## Les contrôles à la fin du lot 4a
+
+`textes ja`, `seo ja`, `liens ja` : aucune erreur. `site ja --jouer` sur les
+cinq pages : chaque moteur joué jusqu'au résultat, aucun texte non traduit
+(la carte de `testEx`, encore en français sous le 次の恋診断, a été écrite).
+`latin.py` : aucun mot latin resté dans le texte visible. `liens-supports` :
+aucune phrase-support ; `liens-contenu` : rien à signaler. `tics-redaction` :
+rien à revoir (« 〜ことが大切です » et « ふたりとも » retirés).
 
 ## Les contrôles à la fin du lot 3e (troisième partie)
 
