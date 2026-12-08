@@ -22,6 +22,7 @@ on:
       - 'de/**'
       - 'it/**'
       - 'nl/**'
+      - 'ja/**'
       - 'data/blog/**'
       - 'static-site/build/liens-supports.mjs'
       - '.github/workflows/contenus-liens.yml'
