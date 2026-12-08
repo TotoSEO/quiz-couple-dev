@@ -6430,9 +6430,13 @@ h1, h2, h3, h4, h5, h6,
   .qr-zone--suite { padding: 1.25rem 1.1rem; }
   .qr-zone--avis { padding: 1.1rem 1rem; }
 }
-}
 /* ── Resultat scoring tester-couple : verdict global + scores individuels ── */
-.duo-score { display: flex; flex-direction: column; gap: 1.5rem; align-items: center; text-align: center; width: 100%; }
+/* Une accolade fermante en trop, du 9 août au 8 décembre 2026, faisait sauter
+   la règle .duo-score (flex en colonne, centré, écart de 1,5 rem) de la
+   feuille publiée : l'écran de résultat, et la carte de l'évaluation et du
+   livre posée dedans en novembre, ont été dessinés sans elle. Remise, elle
+   écrasait la carte (le bloc passait de 1 650 à 9 150 px de haut sur un
+   téléphone) : elle est retirée avec l'accolade, la page ne change pas. */
 .duo-verdict {
   width: 100%;
   display: flex; flex-direction: column; align-items: center; gap: 0.55rem;
