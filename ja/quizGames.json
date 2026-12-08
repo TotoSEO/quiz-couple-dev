@@ -420,6 +420,10 @@
     "namePlaceholder": "例：さくら",
     "yourName": "パートナーの名前"
   },
+  "attachment": {
+    "introTitle": "あなたの愛着スタイルは？",
+    "yourStyle": "あなたの愛着スタイル"
+  },
   "sainMode": {
     "titre": "どの方法で診断しますか？",
     "sousTitre": "好きなほうを選んでください。質問はどちらも同じです。",

@@ -1,0 +1,6 @@
+# Les valeurs que les cinq autres langues écrivent pareil et que le japonais écrit autrement, exprès.
+# Une ligne par valeur : « fichier clé », puis « # » et la raison. Lu par build/verifie-langue.mjs (contrôle textes).
+quiz-attachement.json section8.row1Level  # parts de la population sans source lue : la table donne la réaction après une dispute
+quiz-attachement.json section8.row2Level  # idem
+quiz-attachement.json section8.row3Level  # idem
+quiz-attachement.json section8.row4Level  # idem

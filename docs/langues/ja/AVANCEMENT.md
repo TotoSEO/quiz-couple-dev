@@ -11,7 +11,7 @@ le met à jour dans la PR de chaque lot.
 | 0 | `ja` caché dans le code, polices et coupures japonaises, contrôles, guide de style | fait le 8 décembre 2026 |
 | 1 | Carte des mots-clés (saisie semi-automatique de Google au Japon), adresses /ja/ des 124 pages | fait le 8 décembre 2026 |
 | 2 | Menu, accueil, pied de page, textes communs des moteurs, contact, mentions légales, confidentialité, création de quiz | fait le 8 décembre 2026 |
-| 3 | Tests de couple | en cours : 3a (compatibilité), 3b (santé du couple), 3c (sentiments, confiance), 3d (signaux d'alerte) et la première partie de 3e (projets à deux) faits le 8 décembre 2026 |
+| 3 | Tests de couple | en cours : 3a (compatibilité), 3b (santé du couple), 3c (sentiments, confiance), 3d (signaux d'alerte) et 3e (projets à deux, puis les tests de profil ; la pureté reste) faits le 8 décembre 2026 |
 | 4 | Tests célibataires et tests « ex » | à faire |
 | 5 | Quiz et questions | à faire |
 | 6 | Jeux | à faire |
@@ -615,6 +615,78 @@ le texte alternatif de leur image de tête.
   met chaque question en titre, et trois questions perdent 「本当に」 ou
   「具体的に」. Les réponses à deux disent 「どちらも」 ou 「ふたりそろって」, jamais
   「ふたりとも」, que `tics-redaction` signale.
+
+## Lot 3e, seconde partie (8 décembre 2026) : les tests de profil
+
+Quatre pages, avec les textes de leur moteur (`ja/gd.json`, parties
+`loveLanguage`, `attachement`, `personnalite`, `dependance` ;
+`ja/quizGames.json`, partie `attachment`), leur title et leur description
+(la dépendance avait déjà les siens, les langages de l'amour reçoivent les
+noms japonais des cinq langages dans leur description), et le texte
+alternatif de leur image de tête.
+
+| Page | Title | H1 |
+|---|---|---|
+| `/ja/love-language-shindan/` | ラブランゲージ診断【無料】5つの愛の言語、あなたはどれ？ | あなたのラブランゲージは？5つの愛の言語から、30問で見つける診断 |
+| `/ja/aichaku-style-shindan/` | 愛着スタイル診断【無料】安定型・不安型・回避型、あなたは？ | 恋愛の愛着スタイル診断：あなたは安定型？不安型？回避型？ |
+| `/ja/renai-seikaku-shindan/` | 恋愛性格診断【無料】15問でわかるあなたの愛し方 | 恋愛性格診断：恋人の前のあなたは、どんなタイプ？ |
+| `/ja/renai-izonsho-shindan/` | 恋愛依存症診断【無料】恋人がいないと不安？20問でチェック | 恋人に依存していませんか？恋愛依存度をチェックする20問の診断 |
+
+- **Les langages de l'amour** ont leurs noms japonais courants : 肯定的な言葉,
+  サービス行為, プレゼント, クオリティタイム, スキンシップ. Le livre de
+  Chapman (1992) a paru au Japon sous le titre 『愛を伝える5つの方法』 (relevé
+  le 8 décembre 2026 dans les résultats d'une recherche, page Audible du
+  livre ; l'éditeur n'est pas nommé, faute de l'avoir lu). La Saint-Valentin
+  d'une question devient Noël, la fête des couples au Japon ; le déjeuner
+  emballé devient le お弁当, le cadeau pour l'hôte le 手みやげ, « je t'aime »
+  「好きだよ」. Retirés, faute de source lue : « un des outils les plus
+  utilisés en thérapie de couple », « plus de 50 langues », « des dizaines de
+  millions de lecteurs », les tendances des questionnaires de Chapman. Le
+  joueur automatique de `site --jouer` n'atteint pas le résultat de cette page
+  (700 étapes), en japonais comme en néerlandais : la partie a été jouée
+  jusqu'au résultat avec `joue.mjs` de la session (32 étapes, cinq jauges et
+  le titre affichés).
+- **L'attachement** : 安定型, 不安型 (とらわれ型), 回避型 (拒絶型), 恐れ・回避型
+  (混乱型). Retirés, faute de source lue : « test scientifique », les parts de
+  la population de chaque style (50-60 %, 20-25 %, 15-20 %, 5-10 %), le taux
+  de réussite de l'EFT (70-75 %), le cerveau « recâblé ». À la place, lu le
+  8 décembre 2026 sur en.wikipedia (« Attachment in adults ») : les quatre
+  styles de l'adulte, le style craintif « least common », et environ 70 à
+  80 % des personnes sans changement important de style au fil du temps,
+  20 à 30 % qui changent. La table de la section 8 donne la réaction après une
+  dispute au lieu de la prévalence : ces quatre valeurs sont les premières de
+  `docs/langues/ja/ecarts.txt`, la liste des valeurs que les cinq autres
+  langues écrivent pareil et que le japonais écrit autrement, exprès, lue
+  depuis ce lot par le contrôle `textes` (sinon, « la même dans les
+  6 langues » est une erreur).
+- **La personnalité amoureuse** : 情熱タイプ, 尽くすタイプ, 親友タイプ,
+  堅実タイプ, et バランスタイプ quand aucune ne domine. Le français tutoie ;
+  le japonais garde la forme polie du guide de style, sur un ton d'amie. La
+  classification de John Alan Lee (1973) reste, sans son nom japonais, non
+  vérifié.
+- **La dépendance affective** est le 恋愛依存 (恋愛依存症 dans le title, la
+  requête). Le DSM-5 et son 依存性パーソナリティ障害 restent ; « les TCC bien
+  documentées » devient une simple mention du 認知行動療法.
+- **Les liens** : ceux du français vers le blog (les cinq langages, les styles
+  d'attachement, l'attachement anxieux et évitant, amour ou dépendance, les
+  symptômes, la rupture) attendent le lot 10 ; celui de « dépendant affectif
+  et manipulateur » devient un lien vers le test du 精神的DV, sur
+  「支配される関係」. Les pages se renvoient l'une à l'autre sur des mots de leur
+  texte (「相手なしではいられない状態」, 「距離ができたときに、自分のなかで起きること」,
+  「毎日の暮らしでの愛情の示し方」).
+- **Les réponses sans point final**, comme le veut le guide de style, y
+  compris celles de l'attachement et de la dépendance, que le français écrit en
+  phrases.
+
+## Les contrôles à la fin du lot 3e (seconde partie)
+
+`textes ja` : aucune erreur. `seo ja`, `liens ja` : aucune erreur. `site ja
+--jouer` : l'attachement, la personnalité et la dépendance jouées jusqu'au
+résultat sans erreur ; les langages de l'amour jouées par `joue.mjs` (voir
+plus haut). `code ja` : 301 erreurs, toutes attendues. `liens-supports` :
+aucune phrase-support. `tics-redaction` : rien à revoir. `liens-contenu`
+signale « BAS » sur la personnalité, dont il ne reconnaît pas les sections :
+les liens y sont aux places du français. Aucune phrase latine dans les pages.
 
 ## Les contrôles à la fin du lot 3e (première partie)
 
