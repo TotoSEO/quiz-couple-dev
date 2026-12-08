@@ -4,3 +4,4 @@ quiz-attachement.json section8.row1Level  # parts de la population sans source l
 quiz-attachement.json section8.row2Level  # idem
 quiz-attachement.json section8.row3Level  # idem
 quiz-attachement.json section8.row4Level  # idem
+purete.json solo.questions[0].r[0].t  # « 0人 » : un nombre seul ne se lit pas comme une réponse au nombre de partenaires

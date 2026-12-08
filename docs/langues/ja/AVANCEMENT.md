@@ -11,7 +11,7 @@ le met à jour dans la PR de chaque lot.
 | 0 | `ja` caché dans le code, polices et coupures japonaises, contrôles, guide de style | fait le 8 décembre 2026 |
 | 1 | Carte des mots-clés (saisie semi-automatique de Google au Japon), adresses /ja/ des 124 pages | fait le 8 décembre 2026 |
 | 2 | Menu, accueil, pied de page, textes communs des moteurs, contact, mentions légales, confidentialité, création de quiz | fait le 8 décembre 2026 |
-| 3 | Tests de couple | en cours : 3a (compatibilité), 3b (santé du couple), 3c (sentiments, confiance), 3d (signaux d'alerte) et 3e (projets à deux, puis les tests de profil ; la pureté reste) faits le 8 décembre 2026 |
+| 3 | Tests de couple | en cours : 3a (compatibilité), 3b (santé du couple), 3c (sentiments, confiance), 3d (signaux d'alerte) et 3e (projets à deux, tests de profil, pureté) faits le 8 décembre 2026 |
 | 4 | Tests célibataires et tests « ex » | à faire |
 | 5 | Quiz et questions | à faire |
 | 6 | Jeux | à faire |
@@ -677,6 +677,87 @@ alternatif de leur image de tête.
 - **Les réponses sans point final**, comme le veut le guide de style, y
   compris celles de l'attachement et de la dépendance, que le français écrit en
   phrases.
+
+## Lot 3e, troisième partie (8 décembre 2026) : la ピュア度診断
+
+La page (`ja/test-purete.json`) et sa banque de questions (`ja/purete.json`,
+copiée par la construction en `/js/data/purete-ja.json`) : 50 questions en
+solo, 50 en couple, onze catégories, quatorze paliers. Title (déjà posé au
+lot 1) 「ピュア度診断【50問】ひとりでもカップルでもできる無料テスト」, H1
+「ピュア度診断 ひとりでもカップルでも」.
+
+- **La banque est écrite par `scratchpad/ja/lot3g/purete_ja.py`** de la
+  session, montée sur le français : seuls les textes changent (questions,
+  réponses, noms des catégories, titres et textes des paliers), les
+  identifiants, catégories, drapeaux `ado`, points et bornes sont ceux du
+  français, et le script refuse un nombre de réponses différent. Questions en
+  forme polie, réponses courtes en forme simple, chiffres arabes (「1回」
+  「2回」).
+- **Adaptées au Japon**, pas traduites : 経験人数 pour le « bodycount »,
+  セフレ, 3P, スワッピング, la ハプニングバー à la place du club libertin,
+  マッチングアプリ, 心の浮気 pour la relation trop proche sans rien de
+  physique, 裏アカ et 見る専 pour le compte secret, la トーク履歴 effacée,
+  グループLINE pour le message envoyé au mauvais groupe, 宅飲み pour la soirée
+  chez quelqu'un, オール pour la nuit blanche, 飲み会のノリ et 罰ゲーム pour le
+  défi de soirée, ドタキャン, 口裏を合わせる, よりを戻す, 距離を置く, le
+  駄菓子 volé enfant, le cadeau revendu sur une フリマアプリ, les fêtes passées
+  ensemble devenues クリスマスや年末年始, le repas de Noël du palier « sage »
+  devenu la お正月, le casino devenu 競馬やパチンコ (pas de casino légal au
+  Japon), la カラオケ à côté du cinéma vide. Catégories : エッチ, 浮気, ウソ,
+  お酒と夜遊び, 家族, スマホ・SNS, ルール違反, 大胆さ, オープンな関係, ハメ外し,
+  秘密.
+- **L'âge de la version tout public est 18 ans** en japonais, 16 dans les cinq
+  autres langues : 18 ans est l'âge de la majorité au Japon depuis 2022, et
+  celui des contenus réservés aux adultes. Seuls les textes changent (le
+  moteur ne lit qu'un oui ou un non).
+- **« 0人 »** répond à « 経験人数は何人ですか？ » : un « 0 » seul ne se lit pas
+  comme une réponse. C'est la cinquième ligne de `docs/langues/ja/ecarts.txt`.
+- **Deux phrases du français ne sont pas reprises**, parce que les scores
+  enregistrés les contredisent (`purete_scores`, comptes seulement, lus le
+  8 décembre 2026 : 7 279 parties en solo, 2 979 en couple) : « La majorité
+  des gens se situent entre 25 et 40 % du maximum » (30,6 % des parties en
+  solo, 18 % en couple ; médianes 24 % et 16 %) et « C'est le score le plus
+  fréquent » sous le palier de 22 à 38 % en couple (24,5 %, quand 49,4 % font
+  de 9 à 22 %). La FAQ japonaise renvoie à la jauge du score moyen, en haut de
+  la page. Et la deuxième ligne du tableau des points dit 「外でエッチして、
+  人に見られた」 pour 26 points : le français écrit « là où on aurait pu vous
+  voir », la réponse qui en vaut 19.
+- **Le Rice Purity Test**, relu sur en.wikipedia (« Purity test ») : né d'un
+  questionnaire du journal étudiant de l'université Rice (le Rice Thresher,
+  Houston, 1924), et sa version en 100 questions s'est répandue sur TikTok
+  chez les plus jeunes (The Independent, cité par l'article). La page le dit,
+  et dit que les deux modes du test font 100 questions à eux deux, pour la
+  requête 「ピュア度診断 100」.
+- **Les liens** : `{{jeuxCouple}}` sur 「ふたりや仲間で遊べるゲーム」,
+  `{{questionsCouple}}` sur 「恋人になかなか聞けないこと」, `{{quizAdo}}` sur
+  「中高生カップル」 (le français l'annonçait par « il y a aussi un quiz »),
+  `{{testCouple}}` sur 「ふたりの関係がいまうまくいっているか」 dans une phrase
+  qui dit qu'un score élevé n'en dit rien, `{{testCompatibilite}}` sur
+  「価値観や将来の考え方」.
+- **Quatre titres posés d'avance** dans `ja/quizzes.json`, pour les cartes de
+  la fin du test : 大人の質問 (quizCoquin), 真実か挑戦か (jeuActionVerite),
+  究極の選択 (quizTuPreferes), 罰ゲームルーレット (jeuGages). Leurs pages
+  viennent aux lots 5 et 6, qui pourront revoir ces titres.
+- **Trois corrections du gabarit et du moteur, pour toutes les langues** :
+  l'étiquette « Tu es ici » sortait à moitié de la carte à 0 point et au
+  maximum (`placeEtiquette` de purete.js l'aligne sur le curseur aux deux
+  bouts de la jauge) ; la classe de la colonne des points du tableau était
+  échappée par `<%=` (`class="&#34;pu-tableau-pts&#34;"`), et son style (gras,
+  sur une ligne) ne s'appliquait nulle part ; en japonais, la colonne de gauche
+  du tableau se coupe entre groupes de mots (la règle `keep-all` des tableaux
+  japonais la gardait entière et le tableau débordait), comme le titre du
+  tableau et les phrases des cartes (« 20問 » reste entier).
+
+## Les contrôles à la fin du lot 3e (troisième partie)
+
+`textes ja`, `seo ja`, `liens ja` : aucune erreur. `site ja --jouer` : les
+deux modes joués jusqu'au résultat. `scratchpad/ja/lot3g/joue-purete.mjs
+<port> <chemin> <solo|couple> <rang> <L> <H> <clair|sombre> <capture>` de la
+session joue le test avec la réponse de rang donné : à 0 point (清廉潔白) et au
+maximum (規格外), en solo et en couple, l'étiquette reste dans la carte, sans
+débordement ; la page française aussi, à 0 point. Le tableau tient à 320, 390
+et 1 280 px. `liens-supports` : aucune phrase-support. `tics-redaction` :
+rien à revoir.
 
 ## Les contrôles à la fin du lot 3e (seconde partie)
 

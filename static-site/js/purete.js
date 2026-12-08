@@ -547,7 +547,7 @@
       '<div class="pu-jauge-axes"><span>0</span><span>' + esc(nb(scoreMax)) + '</span></div>';
 
     var etiq = el('span', 'pu-jauge-ici', TV('jauge_ici_solo', 'jauge_ici_couple', 'Tu es ici', 'Vous êtes ici'));
-    etiq.style.left = ((res.x / res.L) * 100).toFixed(2) + '%';
+    placeEtiquette(etiq, (res.x / res.L) * 100);
     boite.firstChild.appendChild(etiq);
 
     // Sous la jauge : la comparaison si elle existe, sinon le rappel du sens
@@ -571,6 +571,16 @@
   }
 
   // La jauge du hero : le même graphique que sur le résultat, mais le
+  // L'étiquette est centrée sur le curseur, sauf aux deux bouts de la jauge :
+  // à 0 point, centrée sur le bord gauche, elle sortait à moitié de la carte
+  // (« u es ici », « なたはここ »). Elle s'aligne alors sur le curseur, du
+  // côté de la jauge.
+  function placeEtiquette(etiq, x) {
+    etiq.style.left = x.toFixed(2) + '%';
+    if (x < 12) etiq.style.transform = 'translateX(-.35rem)';
+    else if (x > 88) etiq.style.transform = 'translateX(calc(-100% + .35rem))';
+  }
+
   // curseur marque le score moyen des parties enregistrées. Rien d'autre :
   // ni axes, ni phrase, juste le dessin et son étiquette.
   function jaugeMoyenneHero(s) {
@@ -580,7 +590,7 @@
     var boite = el('div', 'pu-jauge pu-jauge--hero');
     boite.innerHTML = '<div class="pu-jauge-boite">' + res.svg + '</div>';
     var etiq = el('span', 'pu-jauge-ici', T('hero_jauge_moyenne', 'Score moyen'));
-    etiq.style.left = ((res.x / res.L) * 100).toFixed(2) + '%';
+    placeEtiquette(etiq, (res.x / res.L) * 100);
     boite.firstChild.appendChild(etiq);
     return boite;
   }
