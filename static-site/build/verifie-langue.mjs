@@ -169,6 +169,16 @@ function identiquesPermis() {
   return new Set(fs.readFileSync(f, 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#')));
 }
 
+// Les valeurs que les autres langues écrivent pareil et que celle-ci écrit
+// autrement, exprès : un chiffre que la page française donne sans source et
+// que la nouvelle langue remplace par un fait lu. Une ligne par valeur dans
+// docs/langues/<langue>/ecarts.txt : « fichier clé », puis « # » et la raison.
+function ecartsPermis() {
+  const f = path.join(DOC_LANGUE, 'ecarts.txt');
+  if (!fs.existsSync(f)) return new Set();
+  return new Set(fs.readFileSync(f, 'utf8').split('\n').map((l) => l.replace(/#.*$/, '').trim()).filter(Boolean));
+}
+
 // Les mots qu'une langue n'écrit jamais dans un titre, et les tics de
 // rédaction automatique, transposés de CLAUDE.md (« Tonalité de rédaction »)
 // dans docs/langues/<langue>/STIJLGIDS.md.
@@ -552,6 +562,7 @@ function controleTextes() {
   const complet = drapeau('--complet');
   const marque = complet ? erreur : afaire;
   const permis = identiquesPermis();
+  const ecarts = ecartsPermis();
   const dirL = (l) => path.join(REPO, l);
   const fichiers = fs.readdirSync(dirL('fr')).filter((f) => f.endsWith('.json') && fs.existsSync(path.join(dirL('en'), f))).sort();
   let unites = 0, faites = 0;
@@ -634,7 +645,7 @@ function controleTextes() {
           // (« からご連絡ください。 »), ce n'est qu'un avertissement.
           const ponctuationSeule = SANS_ESPACES && typeof vals[0] === 'string' && /^[\s.,:;!?]+$/.test(vals[0]);
           const donnee = !ponctuationSeule && (CLE_DONNEE.test(k) || typeof vals[0] !== 'string' || /^[\d\s.,:%+\-]+$/.test(vals[0]));
-          if (JSON.stringify(v) !== JSON.stringify(vals[0])) (donnee ? erreur : avert)(C, loc, `la même dans les ${AUTRES.length} langues (${String(vals[0]).slice(0, 40)}), ici « ${s.slice(0, 40)} »`);
+          if (JSON.stringify(v) !== JSON.stringify(vals[0]) && !ecarts.has(`${f} ${k}`)) (donnee ? erreur : avert)(C, loc, `la même dans les ${AUTRES.length} langues (${String(vals[0]).slice(0, 40)}), ici « ${s.slice(0, 40)} »`);
           continue;
         }
         if (typeof v !== 'string') continue;
