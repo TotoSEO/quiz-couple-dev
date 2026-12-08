@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Quiz Couple articles on relationships, psychology and love stories.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:31:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/en/blog/</link>
     </image>
+    <item>
+      <title>Fear of commitment: what is hiding behind it (and how to move forward)</title>
+      <link>https://quiz-couple.com/en/blog/fear-of-commitment/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/en/blog/fear-of-commitment/</guid>
+      <pubDate>Tue, 08 Dec 2026 07:31:00 GMT</pubDate>
+      <category>Psychology</category>
+      <description>Has he been saying he is «not ready» for two years? Or are you the one who freezes? Fear of commitment decoded: its real causes, its signs... and how to get out of it.</description>
+      <media:content url="https://quiz-couple.com/blog/peur-de-l-engagement.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Doing couples therapy alone: what it changes, and what it won&#39;t</title>
       <link>https://quiz-couple.com/en/blog/couples-therapy-alone/</link>
@@ -272,15 +281,6 @@
       <category>Psychology</category>
       <description>Jealousy, anger, need for control, back-to-back relationships... Male emotional dependency doesn&#39;t look like the cliché, and that&#39;s why we miss it.</description>
       <media:content url="https://quiz-couple.com/blog/dependance-affective-chez-l-homme.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>60 questions to get to know each other better, even if you think you know everything</title>
-      <link>https://quiz-couple.com/en/blog/questions-to-get-to-know-each-other/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/en/blog/questions-to-get-to-know-each-other/</guid>
-      <pubDate>Sat, 10 Oct 2026 11:37:00 GMT</pubDate>
-      <category>Relationship</category>
-      <description>After years together, you think you&#39;ve covered it all. Wrong! 60 questions to ask each other to check... and rediscover yourselves along the way.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-pour-mieux-se-connaitre-en-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

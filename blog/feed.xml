@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Les articles de Quiz Couple sur la vie de couple, la psychologie et les histoires d&#39;amour.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:31:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Le blog</title>
       <link>https://quiz-couple.com/blog/</link>
     </image>
+    <item>
+      <title>La peur de l&#39;engagement : ce qui se cache derrière (et comment avancer)</title>
+      <link>https://quiz-couple.com/blog/peur-de-l-engagement/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/blog/peur-de-l-engagement/</guid>
+      <pubDate>Tue, 08 Dec 2026 07:31:00 GMT</pubDate>
+      <category>Psychologie</category>
+      <description>Il dit qu&#39;il n&#39;est « pas prêt » depuis deux ans ? Ou c&#39;est toi qui bloques ? La peur de l&#39;engagement décodée : ses vraies causes, ses signes... et comment en sortir.</description>
+      <media:content url="https://quiz-couple.com/blog/peur-de-l-engagement.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Faire une thérapie de couple seul(e) : ce que ça change, et ce que ça ne changera pas</title>
       <link>https://quiz-couple.com/blog/therapie-de-couple-seul/</link>
@@ -272,15 +281,6 @@
       <category>Ex</category>
       <description>Rester ami avec son ex, c&#39;est possible, mais pas pour n&#39;importe quelle raison. Les 4 raisons qui y poussent, et les signes que ça vous empêche d&#39;avancer.</description>
       <media:content url="https://quiz-couple.com/blog/rester-ami-avec-son-ex.webp" medium="image" type="image/webp" width="1536" height="864"/>
-    </item>
-    <item>
-      <title>60 questions d&#39;avenir à se poser en couple avant les grandes décisions</title>
-      <link>https://quiz-couple.com/blog/questions-avenir-couple/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/blog/questions-avenir-couple/</guid>
-      <pubDate>Tue, 27 Oct 2026 13:30:00 GMT</pubDate>
-      <category>Vie de couple</category>
-      <description>Emménager, se marier, un enfant... On saute rarement le pas faute d&#39;amour, mais souvent faute d&#39;en avoir parlé. Les 60 questions d&#39;avenir à se poser avant.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-avenir-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/nl/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>De artikelen van Quiz Couple over relaties, psychologie en liefdesverhalen.</description>
     <language>nl</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:31:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/nl/blog/</link>
     </image>
+    <item>
+      <title>Bindingsangst: wat erachter zit, en hoe je verder komt</title>
+      <link>https://quiz-couple.com/nl/blog/bindingsangst/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/bindingsangst/</guid>
+      <pubDate>Tue, 08 Dec 2026 07:31:00 GMT</pubDate>
+      <category>Psychologie</category>
+      <description>Zegt hij al twee jaar dat hij er ‘niet klaar voor is’? Of blokkeer jij? Bindingsangst uitgelegd: de echte oorzaken, de signalen en hoe je eruit komt.</description>
+      <media:content url="https://quiz-couple.com/blog/peur-de-l-engagement.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Alleen relatietherapie volgen: wat het verandert, en wat niet</title>
       <link>https://quiz-couple.com/nl/blog/relatietherapie-alleen/</link>
@@ -272,15 +281,6 @@
       <category>Psychologie</category>
       <description>Jaloezie, woede, controle, de ene relatie na de andere... Emotionele afhankelijkheid bij mannen lijkt niet op het cliché, en daarom mis je het.</description>
       <media:content url="https://quiz-couple.com/blog/dependance-affective-chez-l-homme.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>60 vragen om elkaar beter te leren kennen, ook als je denkt dat je alles al weet</title>
-      <link>https://quiz-couple.com/nl/blog/vragen-om-elkaar-beter-te-leren-kennen/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/vragen-om-elkaar-beter-te-leren-kennen/</guid>
-      <pubDate>Sat, 10 Oct 2026 11:37:00 GMT</pubDate>
-      <category>Relatie</category>
-      <description>Na jaren samen denk je alles van elkaar te weten. Mis! 60 vragen om elkaar beter te leren kennen, en elkaar onderweg opnieuw te ontdekken.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-pour-mieux-se-connaitre-en-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

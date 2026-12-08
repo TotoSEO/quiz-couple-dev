@@ -2179,6 +2179,14 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://quiz-couple.com/es/blog/borrar-las-fotos-de-tu-ex/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiz-couple.com/es/blog/borrar-las-fotos-de-tu-ex/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/es/blog/borrar-las-fotos-de-tu-ex/"/>
+    <lastmod>2026-12-08T08:30:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://quiz-couple.com/es/blog/hombre-toxico-en-el-amor/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://quiz-couple.com/blog/homme-toxique-en-amour/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://quiz-couple.com/en/blog/toxic-man-in-love/"/>
@@ -2344,6 +2352,19 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://quiz-couple.com/nl/blog/vermijdende-hechting-in-een-relatie/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/blog/attachement-evitant/"/>
     <lastmod>2026-12-05T16:21:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://quiz-couple.com/es/blog/miedo-al-compromiso/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quiz-couple.com/blog/peur-de-l-engagement/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quiz-couple.com/en/blog/fear-of-commitment/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiz-couple.com/es/blog/miedo-al-compromiso/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quiz-couple.com/de/blog/bindungsangst/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://quiz-couple.com/it/blog/paura-dell-impegno/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://quiz-couple.com/nl/blog/bindingsangst/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/blog/peur-de-l-engagement/"/>
+    <lastmod>2026-12-08T08:31:00+01:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

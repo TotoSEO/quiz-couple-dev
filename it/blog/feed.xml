@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/it/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Gli articoli di Quiz Couple sulla vita di coppia, la psicologia e le storie d&#39;amore.</description>
     <language>it</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:31:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/it/blog/</link>
     </image>
+    <item>
+      <title>La paura dell&#39;impegno: cosa si nasconde dietro (e come andare avanti)</title>
+      <link>https://quiz-couple.com/it/blog/paura-dell-impegno/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/it/blog/paura-dell-impegno/</guid>
+      <pubDate>Tue, 08 Dec 2026 07:31:00 GMT</pubDate>
+      <category>Psicologia</category>
+      <description>Dice che «non è pronto» da due anni? O sei tu che ti blocchi? La paura dell&#39;impegno decifrata: le sue cause reali, i suoi segnali... e come uscirne.</description>
+      <media:content url="https://quiz-couple.com/blog/peur-de-l-engagement.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Fare una terapia di coppia da soli: cosa cambia, e cosa non cambierà</title>
       <link>https://quiz-couple.com/it/blog/terapia-di-coppia-da-soli/</link>
@@ -272,15 +281,6 @@
       <category>Psicologia</category>
       <description>Gelosia, rabbia, bisogno di controllo, relazioni in serie... La dipendenza affettiva maschile non somiglia al cliché, ed è per questo che ci sfugge.</description>
       <media:content url="https://quiz-couple.com/blog/dependance-affective-chez-l-homme.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>60 domande per conoscervi meglio, anche se credete di sapere tutto</title>
-      <link>https://quiz-couple.com/it/blog/domande-per-conoscersi-meglio/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/it/blog/domande-per-conoscersi-meglio/</guid>
-      <pubDate>Sat, 10 Oct 2026 11:37:00 GMT</pubDate>
-      <category>Vita di coppia</category>
-      <description>Dopo anni insieme si crede di aver visto tutto. Errore! 60 domande da farvi in due per verificarlo... e riscoprirvi lungo la strada.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-pour-mieux-se-connaitre-en-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

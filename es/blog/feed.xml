@@ -6,12 +6,30 @@
     <atom:link href="https://quiz-couple.com/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Los artículos de Quiz Couple sobre la vida en pareja, la psicología y las historias de amor.</description>
     <language>es</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:31:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/es/blog/</link>
     </image>
+    <item>
+      <title>El miedo al compromiso: lo que se esconde detrás (y cómo avanzar)</title>
+      <link>https://quiz-couple.com/es/blog/miedo-al-compromiso/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/es/blog/miedo-al-compromiso/</guid>
+      <pubDate>Tue, 08 Dec 2026 07:31:00 GMT</pubDate>
+      <category>Psicología</category>
+      <description>¿Lleva dos años diciendo que «no está preparado»? ¿O eres tú quien se bloquea? El miedo al compromiso descifrado: sus causas reales, sus señales... y cómo salir de ahí.</description>
+      <media:content url="https://quiz-couple.com/blog/peur-de-l-engagement.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
+    <item>
+      <title>Borrar las fotos de tu ex: el 87 % de la gente dice que sí</title>
+      <link>https://quiz-couple.com/es/blog/borrar-las-fotos-de-tu-ex/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/es/blog/borrar-las-fotos-de-tu-ex/</guid>
+      <pubDate>Tue, 08 Dec 2026 07:30:00 GMT</pubDate>
+      <category>En cifras</category>
+      <description>¿Hay que borrar las fotos de tu ex? El 87 % de la gente dice que sí. Y el 86 % no seguiría siendo amigo de su ex.</description>
+      <media:content url="https://quiz-couple.com/blog/supprimer-les-photos-de-son-ex.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Hacer terapia de pareja solo o sola: lo que cambia, y lo que no va a cambiar</title>
       <link>https://quiz-couple.com/es/blog/terapia-de-pareja-solo/</link>
@@ -263,24 +281,6 @@
       <category>Vida en pareja</category>
       <description>Las primeras semanas no te atreves a preguntar nada por miedo a romperlo todo. Error: aquí están las 60 preguntas de inicio de relación, dosificadas sin saltarse etapas.</description>
       <media:content url="https://quiz-couple.com/blog/questions-debut-de-relation.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Romper con un narcisista: cómo hacerlo</title>
-      <link>https://quiz-couple.com/es/blog/ruptura-con-un-narcisista/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/es/blog/ruptura-con-un-narcisista/</guid>
-      <pubDate>Sat, 17 Oct 2026 07:54:00 GMT</pubDate>
-      <category>Psicología</category>
-      <description>Dejar a un narcisista no se parece a ninguna otra ruptura. Qué preparar antes, qué va a hacer después y cómo sostener el contacto cero.</description>
-      <media:content url="https://quiz-couple.com/blog/rupture-pervers-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>La dependencia emocional en el hombre: el mal de amores que nadie ve</title>
-      <link>https://quiz-couple.com/es/blog/dependencia-emocional-en-el-hombre/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/es/blog/dependencia-emocional-en-el-hombre/</guid>
-      <pubDate>Tue, 13 Oct 2026 15:47:00 GMT</pubDate>
-      <category>Psicología</category>
-      <description>Celos, rabia, necesidad de control, relaciones encadenadas... La dependencia emocional masculina no se parece al cliché, y por eso se nos escapa.</description>
-      <media:content url="https://quiz-couple.com/blog/dependance-affective-chez-l-homme.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>
