@@ -91,11 +91,11 @@
   const urlSpeciaux = getLocalizedUrl('speciauxCouple', lang);
 
   // Language names for selector
-  const langNames = { fr: 'FR', en: 'EN', es: 'ES', de: 'DE', it: 'IT', nl: 'NL' };
-  const langFullNames = { fr: 'Français', en: 'English', es: 'Español', de: 'Deutsch', it: 'Italiano', nl: 'Nederlands' };
+  const langNames = { fr: 'FR', en: 'EN', es: 'ES', de: 'DE', it: 'IT', nl: 'NL', ja: 'JA' };
+  const langFullNames = { fr: 'Français', en: 'English', es: 'Español', de: 'Deutsch', it: 'Italiano', nl: 'Nederlands', ja: '日本語' };
   // Les langues publiques, plus la langue de la page si elle est encore
   // cachée (languesMenu, generate.js). La liste écrite n'est qu'un repli pour
-  // un rendu qui ne passerait pas languesMenu. langues: sans-nl
+  // un rendu qui ne passerait pas languesMenu. langues: sans-nl, sans-ja
   const languesDuMenu = (typeof languesMenu !== 'undefined' && languesMenu) || ['fr', 'en', 'es', 'de', 'it'];
 
   // Jeu d'icones SVG du menu (remplace les emojis, rendu plus travaille)

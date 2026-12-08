@@ -259,9 +259,15 @@
           essayer: 'Proberen',
           blogPastille: 'De blog', blogTitre: 'Lees verder', blogSous: 'Onze artikelen over dit onderwerp',
           lire: 'Lees het artikel', minutes: '{n} min', lu: '{n} keer gelezen' },
+    ja: { pastille: '次はこちら', titre: 'まだまだ楽しめます',
+          sous: { tests: 'こんな診断もおすすめです', quiz: 'こんなクイズもおすすめです', jeux: 'こんなゲームもおすすめです', mix: 'ほかにもこんな楽しみ方があります' },
+          famille: { tests: 'カップル診断', celib: 'シングル向け診断', quiz: 'カップルクイズ', jeux: 'カップルゲーム', outil: 'ツール', speciaux: 'おもしろ診断' },
+          essayer: 'やってみる',
+          blogPastille: 'ブログ', blogTitre: 'もっと知りたい人へ', blogSous: 'このテーマの記事',
+          lire: '記事を読む', minutes: '{n}分', lu: '{n}回読まれています' },
   };
   const _tx = _TXT[lang] || _TXT.fr;
-  const _locale = { fr: 'fr-FR', en: 'en-US', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL' }[lang] || 'fr-FR';
+  const _locale = { fr: 'fr-FR', en: 'en-US', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL', ja: 'ja-JP' }[lang] || 'fr-FR';
   const _nombre = function (n) { try { return Number(n).toLocaleString(_locale); } catch (e) { return String(n); } };
 
   // Le sous-titre suit ce qui est proposé : « ces tests » sous une liste de

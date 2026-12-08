@@ -618,9 +618,9 @@ export function rapportHtml(d, T, Q, o) {
   // navigateur, sans import.
   const conjonction = (mot, suivant) => {
     const nu = String(suivant || '').normalize('NFD').replace(/\p{M}/gu, '');
-    // langues: sans-nl (« e » devant un son « i » n'existe qu'en espagnol)
+    // langues: sans-nl, sans-ja (« e » devant un son « i » n'existe qu'en espagnol)
     if (lang === 'es' && mot === 'y') return /^h?i(?!e)/i.test(nu) ? 'e' : mot;
-    // langues: sans-nl (« ed » devant un « e » n'existe qu'en italien)
+    // langues: sans-nl, sans-ja (« ed » devant un « e » n'existe qu'en italien)
     if (lang === 'it' && mot === 'e') return /^e/i.test(nu) ? 'ed' : mot;
     return mot;
   };

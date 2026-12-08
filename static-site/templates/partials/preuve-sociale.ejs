@@ -14,7 +14,7 @@
      par quiz-extras.js (data-a-lire). */
   var _ps = (typeof preuveSociale !== 'undefined' && preuveSociale) || {};
   var _lg = lang || 'fr';
-  var _loc = { fr: 'fr-FR', en: 'en-US', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL' }[_lg] || 'fr-FR';
+  var _loc = { fr: 'fr-FR', en: 'en-US', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL', ja: 'ja-JP' }[_lg] || 'fr-FR';
   var _MOTS = {
     fr: { parties: ['partie jouée', 'parties jouées'], utilisations: ['utilisation', 'utilisations'], votes: ['vote', 'votes'], reponses: ['réponse', 'réponses'], avis: ['avis', 'avis'], note: '{n} sur 5' },
     en: { parties: ['play', 'plays'], utilisations: ['use', 'uses'], votes: ['vote', 'votes'], reponses: ['answer', 'answers'], avis: ['review', 'reviews'], note: '{n} out of 5' },
@@ -22,6 +22,7 @@
     de: { parties: ['Mal gespielt', 'Mal gespielt'], utilisations: ['Nutzung', 'Nutzungen'], votes: ['Stimme', 'Stimmen'], reponses: ['Antwort', 'Antworten'], avis: ['Bewertung', 'Bewertungen'], note: '{n} von 5' },
     it: { parties: ['partita giocata', 'partite giocate'], utilisations: ['utilizzo', 'utilizzi'], votes: ['voto', 'voti'], reponses: ['risposta', 'risposte'], avis: ['recensione', 'recensioni'], note: '{n} su 5' },
     nl: { parties: ['keer gespeeld', 'keer gespeeld'], utilisations: ['keer gebruikt', 'keer gebruikt'], votes: ['stem', 'stemmen'], reponses: ['antwoord', 'antwoorden'], avis: ['review', 'reviews'], note: '{n} van 5' },
+    ja: { parties: ['回プレイ', '回プレイ'], utilisations: ['回利用', '回利用'], votes: ['票', '票'], reponses: ['件の回答', '件の回答'], avis: ['件のレビュー', '件のレビュー'], note: '5点中{n}点' },
   };
   var _m = _MOTS[_lg] || _MOTS.fr;
   var _nb = function (n) { try { return Number(n).toLocaleString(_loc); } catch (e) { return String(n); } };
@@ -36,7 +37,7 @@
   var _note = Number(_ps.note) || 0;
   var _nbAvis = Number(_ps.nbAvis) || 0;
   var _avecAvis = _nbAvis > 0 && _note > 0;
-  var _noteTxt = _note.toFixed(1).replace('.', _lg === 'en' ? '.' : ',');
+  var _noteTxt = _note.toFixed(1).replace('.', (_lg === 'en' || _lg === 'ja') ? '.' : ',');
   var _motAvis = _nbAvis === 1 ? _m.avis[0] : _m.avis[1];
   var _avisALire = _ps.nbAvis === null || _ps.nbAvis === undefined;
 %>
@@ -54,7 +55,7 @@
     <span class="preuve-icone preuve-icone--note" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.8l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 16.8l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></span>
     <span class="preuve-texte">
       <span class="preuve-chiffre"><span class="preuve-note-valeur"><%= _avecAvis ? _noteTxt : '' %></span><span class="preuve-sur5">/5</span></span>
-      <span class="preuve-legende preuve-legende--lien"><%= _avecAvis ? _nb(_nbAvis) + '\u00a0' + _motAvis : '' %></span>
+      <span class="preuve-legende preuve-legende--lien"><%= _avecAvis ? _nb(_nbAvis) + (_lg === 'ja' ? '' : '\u00a0') + _motAvis : '' %></span>
     </span>
   </a>
 </div>

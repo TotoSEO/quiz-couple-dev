@@ -46,7 +46,7 @@ jobs:
         run: |
           git fetch --no-tags --depth=1 origin "$BASE_SHA"
           git diff --name-only --diff-filter=d "$BASE_SHA" HEAD \
-            | grep -E '^((fr|en|es|de|it|nl)/[^/]+\.json|data/blog/(fr|en|es|de|it|nl)/[^/]+\.ts)$' > fichiers.txt || true
+            | grep -E '^((fr|en|es|de|it|nl|ja)/[^/]+\.json|data/blog/(fr|en|es|de|it|nl|ja)/[^/]+\.ts)$' > fichiers.txt || true
           echo "$(wc -l < fichiers.txt) fichier(s) de contenu modifié(s)"
       - name: Pas de phrase-support autour des liens
         run: |

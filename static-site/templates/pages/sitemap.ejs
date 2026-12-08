@@ -66,6 +66,17 @@ const i18n = {
     articles: 'Blogartikelen',
     info: 'Informatie',
   },
+  ja: {
+    title: 'サイトマップ',
+    subtitle: 'Quiz Coupleのすべてのページはこちら',
+    pages: 'ページ',
+    tests: 'カップル診断',
+    singles: 'シングル向け診断',
+    quizzes: 'カップルクイズ',
+    tools: 'ツール',
+    articles: 'ブログ記事',
+    info: 'サイト情報',
+  },
 };
 const s = i18n[lang] || i18n.fr;
 
@@ -253,7 +264,7 @@ function listePlan(cle, liensSimples, tete) {
             <span class="text-xs text-primary font-medium"><%= article.categoryLabel %></span>
             <% } %>
             <h3 class="text-sm font-semibold text-foreground group-hover:text-primary transition-colors line-clamp-2"><%= article.title %></h3>
-            <time class="text-xs text-muted-foreground" datetime="<%= article.publishedAt %>"><%= new Date(article.publishedAt).toLocaleDateString(lang === 'fr' ? 'fr-FR' : lang === 'de' ? 'de-DE' : lang === 'es' ? 'es-ES' : lang === 'it' ? 'it-IT' : lang === 'nl' ? 'nl-NL' : 'en-GB', { year: 'numeric', month: 'long', day: 'numeric' }) %></time>
+            <time class="text-xs text-muted-foreground" datetime="<%= article.publishedAt %>"><%= new Date(article.publishedAt).toLocaleDateString(lang === 'fr' ? 'fr-FR' : lang === 'de' ? 'de-DE' : lang === 'es' ? 'es-ES' : lang === 'it' ? 'it-IT' : lang === 'nl' ? 'nl-NL' : lang === 'ja' ? 'ja-JP' : 'en-GB', { year: 'numeric', month: 'long', day: 'numeric' }) %></time>
           </div>
         </a>
         <% } %>

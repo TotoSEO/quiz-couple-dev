@@ -45,6 +45,8 @@ const TEXTES = {
   de: { avant: 'Quiz, Tests und Spiele für', mot: 'Paare', pastille: 'Kostenlos, ohne Anmeldung' },
   it: { avant: 'Quiz, test e giochi per', mot: 'coppie', pastille: 'Gratis, senza registrazione' },
   nl: { avant: 'Quizzen, tests en spelletjes voor', mot: 'koppels', pastille: 'Gratis, zonder account' },
+  ja: { avant: 'カップルで楽しむ', mot: '診断・クイズ・ゲーム', pastille: '無料・登録不要' },
+  ja: { avant: 'カップルで楽しむ', mot: '診断・クイズ・ゲーム', pastille: '無料・登録不要' },
 };
 
 const dataUrl = (fichier, type) => `data:${type};base64,${fs.readFileSync(fichier).toString('base64')}`;

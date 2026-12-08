@@ -7730,6 +7730,44 @@ h1, h2, h3, h4, .quiz-result-title, .duo-result-title {
   -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 12 5 4;
 }
 
+/* ── Le japonais (8 décembre 2026, docs/langues/CADRAGE-JA.md) ─────────────
+   Fredoka, Poppins et Inter n'ont pas de japonais : leurs lettres latines
+   restent, et les caractères japonais prennent les polices du système,
+   nommées dans l'ordre (aucune police japonaise téléchargée, elles pèsent
+   des centaines de kilo-octets par page). Les titres prennent d'abord la
+   Hiragino Maru Gothic, l'arrondie des iPhone et des Mac, l'écho de Fredoka.
+   « QC Yu Gothic » est la Yu Gothic de Windows en graisse Medium : en
+   Regular, elle est trop maigre à l'écran. Pas d'italique (les polices
+   japonaises n'en ont pas, le navigateur pencherait les caractères), un
+   interligne plus haut, et des titres coupés par groupes de mots
+   (word-break: auto-phrase, Chrome 119 et plus ; ignoré ailleurs, où le
+   navigateur coupe entre deux caractères). line-break: strict interdit un
+   « 。 », un « ー » ou un petit kana en début de ligne. */
+@font-face { font-family: 'QC Yu Gothic'; src: local('Yu Gothic Medium'), local('YuGothic-Medium'); font-weight: 100 500; }
+@font-face { font-family: 'QC Yu Gothic'; src: local('Yu Gothic Bold'), local('YuGothic-Bold'); font-weight: 600 900; }
+:root:lang(ja) {
+  --font-display: 'Fredoka', 'Hiragino Maru Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', 'Noto Sans CJK JP', 'QC Yu Gothic', 'Yu Gothic UI', YuGothic, Meiryo, ui-rounded, system-ui, sans-serif;
+  --font-sans: 'Inter', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Noto Sans CJK JP', 'QC Yu Gothic', 'Yu Gothic UI', YuGothic, Meiryo, system-ui, sans-serif;
+}
+body:lang(ja) {
+  font-family: var(--font-sans);
+  line-height: 1.7;
+  line-break: strict;
+  overflow-wrap: break-word;
+}
+:lang(ja) :is(h1, h2, h3, h4, h5, h6) {
+  font-family: 'Poppins', 'Hiragino Maru Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', 'Noto Sans CJK JP', 'QC Yu Gothic', 'Yu Gothic UI', YuGothic, Meiryo, system-ui, sans-serif;
+  letter-spacing: 0.01em;
+}
+:lang(ja) h1 { line-height: 1.4; }
+:lang(ja) :is(h2, h3) { line-height: 1.45; }
+:lang(ja) :is(h1, h2, h3, h4, .quiz-result-title, .duo-result-title, .btn, .mnav-lien-nom, .nav-sec-nom, .suite-nom, .lire-titre, .nm-nom, .blog-card h2, .blog-card h3) {
+  word-break: auto-phrase;
+}
+:lang(ja) :is(.seo-content, .blog-article, .prose) :is(p, li) { line-height: 1.85; }
+:lang(ja) .tracking-tight { letter-spacing: 0; }
+html:lang(ja) *, html:lang(ja) *::before, html:lang(ja) *::after { font-style: normal !important; }
+
 /* .btn force white-space: nowrap, ce qui fait sortir de l'écran les
    libellés longs (« Meinen Standort verwenden », « Commencer le quiz
    maintenant »). On borne la largeur partout, et on autorise le retour

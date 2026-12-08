@@ -929,7 +929,9 @@
   // ou Sponsored Links, Anuncios ou Enlaces patrocinados, Werbung ou Anzeigen,
   // Pubblicità ou Link sponsorizzati, Advertenties ou Gesponsorde links. Le
   // singulier (Publicité, Advertisement, Anzeige, Advertentie) n'y est pas.
-  var ETIQUETTES = { fr: 'Publicités', en: 'Advertisements', es: 'Anuncios', de: 'Werbung', it: 'Pubblicità', nl: 'Advertenties' };
+  // En japonais, la page dit 「広告」 ou 「スポンサーリンク」, et rien d'autre
+  // (support.google.com/adsense/answer/1346295?hl=ja, lue le 8 décembre 2026).
+  var ETIQUETTES = { fr: 'Publicités', en: 'Advertisements', es: 'Anuncios', de: 'Werbung', it: 'Pubblicità', nl: 'Advertenties', ja: '広告' };
 
   // Le geste qui lance la partie. Ecoute des l'execution du script, avant
   // l'evenement load : sur une connexion lente, on peut commencer un test

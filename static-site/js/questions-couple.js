@@ -15,7 +15,8 @@
     es: { next: 'Otra pregunta', categories: 'Temas', all: 'Todas' },
     de: { next: 'Andere Frage', categories: 'Themen', all: 'Alle' },
     it: { next: 'Un’altra domanda', categories: 'Temi', all: 'Tutte' },
-    nl: { next: 'Andere vraag', categories: 'Thema’s', all: 'Alle' }
+    nl: { next: 'Andere vraag', categories: 'Thema’s', all: 'Alle' },
+    ja: { next: 'ほかの質問', categories: 'テーマ', all: 'すべて' }
   };
   var t = labels[lang] || labels.fr;
 

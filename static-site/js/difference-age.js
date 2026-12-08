@@ -15,7 +15,7 @@
 
   var T = window.DA_I18N || {};
   var LANG = racine.getAttribute('data-lang') || 'fr';
-  var LOCALES = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL' };
+  var LOCALES = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL', ja: 'ja-JP' };
   var CLE_STOCK = 'qc-ecart-age';
   var JOUR_MS = 86400000;
   var ANS_MAX = 110;
@@ -114,7 +114,7 @@
   // En italien, « dal », « al » et « il » s'élident devant 8 et 11 (otto,
   // undici) : « dall'8 marzo », « all'11 luglio ».
   function elisions(s) {
-    // langues: sans-nl (l'élision devant 8 et 11 n'existe qu'en italien)
+    // langues: sans-nl, sans-ja (l'élision devant 8 et 11 n'existe qu'en italien)
     if (LANG !== 'it') return s;
     return String(s)
       .replace(/\b([Dd])al (8|11)(?=\D|$)/g, "$1all'$2")

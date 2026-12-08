@@ -248,7 +248,7 @@ var QuizEngine = (function() {
   // neerlandais, apres une espace insecable ailleurs.
   function langueDuMoteur() { return (document.documentElement.lang || 'fr').slice(0, 2); }
   function avantPonct() { return langueDuMoteur() === 'fr' ? '\u00a0' : ''; }
-  var PCT_COLLE = ['en', 'nl'];
+  var PCT_COLLE = ['en', 'nl', 'ja'];
   function pctTexte(lang, v) { return v + (PCT_COLLE.indexOf(lang) >= 0 ? '%' : '\u00a0%'); }
 
   function ecranDepart(o) {
@@ -1076,7 +1076,8 @@ var QuizEngine = (function() {
       es: { share: 'Compartir', close: 'Cerrar', rate: 'Tu opinión en 1 clic', more: '¡Solo tu(s) nombre(s) y se publica!', name: 'Tu nombre (o nombres)', comment: 'Una palabra (opcional)', submit: 'Publicar mi opinión', thanks: 'Tu opinión se verá tras la validación.', merci: '¡Muchísimas gracias por tu apoyo!', insta: 'Síguenos en Instagram ❤️', err: 'Error, inténtalo de nuevo.', doneT: 'Este test se ha realizado {n} veces', doneQ: 'Este quiz se ha jugado {n} veces', minAvis: '¿Tres estrellas o menos? Cuéntanos qué no ha funcionado, con 90 caracteres como mínimo.', minReste: 'Faltan {n} caracteres.', minPlace: 'Qué no ha funcionado (90 caracteres mínimo)', nomRegle: 'Tu nombre debe tener entre 3 y 60 caracteres, espacios incluidos.' },
       de: { share: 'Teilen', close: 'Schließen', rate: 'Bewertung mit 1 Klick', more: 'Nur noch dein(e) Vorname(n), dann ist sie online!', name: 'Dein Vorname (oder Vornamen)', comment: 'Ein Wort (optional)', submit: 'Bewertung veröffentlichen', thanks: 'Deine Bewertung erscheint nach der Prüfung.', merci: 'Vielen, vielen Dank für deine Unterstützung!', insta: 'Folge uns auf Instagram ❤️', err: 'Fehler, bitte erneut.', doneT: 'Dieser Test wurde {n} mal gemacht', doneQ: 'Dieses Quiz wurde {n} mal gespielt', minAvis: 'Drei Sterne oder weniger? Schreib uns, was nicht gepasst hat, mit mindestens 90 Zeichen.', minReste: 'Noch {n} Zeichen.', minPlace: 'Was nicht gepasst hat (mindestens 90 Zeichen)', nomRegle: 'Dein Vorname muss 3 bis 60 Zeichen lang sein, Leerzeichen eingeschlossen.' },
       it: { share: 'Condividi', close: 'Chiudi', rate: 'La tua opinione in 1 clic', more: 'Solo il tuo/i vostri nome(i) e va online!', name: 'Il tuo nome (o i vostri nomi)', comment: 'Una parola (facoltativo)', submit: 'Pubblica', thanks: 'La recensione sarà visibile dopo la moderazione.', merci: 'Grazie infinite per il tuo sostegno!', insta: 'Seguici su Instagram ❤️', err: 'Errore, riprova.', doneT: 'Questo test è stato fatto {n} volte', doneQ: 'Questo quiz è stato giocato {n} volte', minAvis: 'Tre stelle o meno? Dicci cosa non ha funzionato, con almeno 90 caratteri.', minReste: 'Ancora {n} caratteri.', minPlace: 'Cosa non ha funzionato (minimo 90 caratteri)', nomRegle: 'Il tuo nome deve avere da 3 a 60 caratteri, spazi inclusi.' },
-      nl: { share: 'Delen', close: 'Sluiten', rate: 'Je review in 1 klik', more: 'Alleen nog je voornaam (of jullie voornamen) en hij staat online!', name: 'Je voornaam (of jullie voornamen)', comment: 'Een woord (optioneel)', submit: 'Plaats mijn review', thanks: 'Je review is zichtbaar zodra hij is gecontroleerd.', merci: 'Heel erg bedankt voor je steun!', insta: 'Volg ons op Instagram ❤️', err: 'Er ging iets mis, probeer het opnieuw.', doneT: 'Deze test is al {n} keer gedaan', doneQ: 'Deze quiz is al {n} keer gespeeld', minAvis: 'Drie sterren of minder? Vertel ons wat er niet goed ging, in minstens 90 tekens.', minReste: 'Nog {n} tekens.', minPlace: 'Wat er niet goed ging (minstens 90 tekens)', nomRegle: 'Je voornaam moet 3 tot 60 tekens hebben, spaties meegeteld.' }
+      nl: { share: 'Delen', close: 'Sluiten', rate: 'Je review in 1 klik', more: 'Alleen nog je voornaam (of jullie voornamen) en hij staat online!', name: 'Je voornaam (of jullie voornamen)', comment: 'Een woord (optioneel)', submit: 'Plaats mijn review', thanks: 'Je review is zichtbaar zodra hij is gecontroleerd.', merci: 'Heel erg bedankt voor je steun!', insta: 'Volg ons op Instagram ❤️', err: 'Er ging iets mis, probeer het opnieuw.', doneT: 'Deze test is al {n} keer gedaan', doneQ: 'Deze quiz is al {n} keer gespeeld', minAvis: 'Drie sterren of minder? Vertel ons wat er niet goed ging, in minstens 90 tekens.', minReste: 'Nog {n} tekens.', minPlace: 'Wat er niet goed ging (minstens 90 tekens)', nomRegle: 'Je voornaam moet 3 tot 60 tekens hebben, spaties meegeteld.' },
+      ja: { share: 'シェア', close: '閉じる', rate: 'この診断を1クリックで評価', more: 'あとは名前を入れるだけで公開されます！', name: 'お名前（ニックネームでもOK）', comment: 'ひとこと（任意）', submit: 'レビューを投稿する', thanks: 'レビューは確認後に表示されます。', merci: '応援、本当にありがとうございます！', insta: 'Instagramもフォローしてね ❤️', err: 'エラーが起きました。もう一度お試しください。', doneT: 'この診断はこれまでに{n}回行われました', doneQ: 'このクイズはこれまでに{n}回プレイされました', minAvis: '星3つ以下の場合は、よくなかった点を40文字以上で教えてください。', minReste: 'あと{n}文字です。', minPlace: 'よくなかった点（40文字以上）', nomRegle: 'お名前は1〜60文字で入力してください。' },
     };
     return M[lang] || M.fr;
   }
@@ -1131,11 +1132,15 @@ var QuizEngine = (function() {
   // Une note de trois ou moins arrive presque toujours toute seule : c'est
   // quelqu'un qui n'a pas eu le score qu'il esperait. Sous quatre etoiles, le
   // message devient obligatoire, avec quatre-vingt-dix caracteres au minimum.
+  // En japonais, un caractère porte bien plus qu'une lettre : quarante y
+  // demandent autant qu'ici quatre-vingt-dix, et un prénom peut tenir en un
+  // seul kanji (愛, 蓮). Jumeau de l'autre formulaire, comme le reste.
+  var AVIS_JA = String(document.documentElement.lang || '').slice(0, 2) === 'ja';
   var AVIS_MIN_NOTE = 3;
-  var AVIS_MIN_SIGNES = 90;
+  var AVIS_MIN_SIGNES = AVIS_JA ? 40 : 90;
   // Le prenom : de trois a soixante caracteres, espaces compris (Thomas,
   // 7 octobre 2026). Jumeau de quiz-extras.js, comme le reste.
-  var AVIS_NOM_MIN = 3;
+  var AVIS_NOM_MIN = AVIS_JA ? 1 : 3;
   var AVIS_NOM_MAX = 60;
 
   function nomAvis(champ) {
@@ -1149,7 +1154,7 @@ var QuizEngine = (function() {
   // langue (contrainte reviews_lang_valeur), l'avis repart sans elle, il ne
   // se perd jamais pour une information en plus. Jumeau de
   // quiz-extras.js (et de reviews.js pour l'accueil).
-  var LANGUES_AVIS = ['fr', 'en', 'es', 'de', 'it', 'nl'];
+  var LANGUES_AVIS = ['fr', 'en', 'es', 'de', 'it', 'nl', 'ja'];
   function langueAvis(l) {
     l = String(l || '').slice(0, 2).toLowerCase();
     return LANGUES_AVIS.indexOf(l) >= 0 ? l : null;

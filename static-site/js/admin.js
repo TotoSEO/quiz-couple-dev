@@ -1628,7 +1628,7 @@
   // Des libellés courts : le tableau tient dans une demi-largeur, et la
   // bulle d'aide du panneau dit ce que chacun recouvre.
   // Les langues des pages du livre (la langue de la page vue).
-  var LIVRE_LANGUES = { fr: 'Français', en: 'Anglais', es: 'Espagnol', de: 'Allemand', it: 'Italien', nl: 'Néerlandais' };
+  var LIVRE_LANGUES = { fr: 'Français', en: 'Anglais', es: 'Espagnol', de: 'Allemand', it: 'Italien', nl: 'Néerlandais', ja: 'Japonais' };
   var LIVRE_SOURCES = {
     menu: 'Menu (ordinateur)',
     'menu-mobile': 'Menu (téléphone)',
@@ -1960,7 +1960,7 @@
       // Les commandes et les ventes par langue de la page (par_langue, depuis
       // le 24 novembre 2026 au soir : la page existe dans plusieurs langues).
       var pl = d.par_langue || {};
-      var NOMS_LANGUES = { fr: 'Français', en: 'Anglais', es: 'Espagnol', de: 'Allemand', it: 'Italien', nl: 'Néerlandais', inconnue: 'Rapport supprimé' };
+      var NOMS_LANGUES = { fr: 'Français', en: 'Anglais', es: 'Espagnol', de: 'Allemand', it: 'Italien', nl: 'Néerlandais', ja: 'Japonais', inconnue: 'Rapport supprimé' };
       var langues = Object.keys(pl).sort(function (a, b) {
         if ((a === 'inconnue') !== (b === 'inconnue')) return a === 'inconnue' ? 1 : -1;
         return (Number(pl[b].commandes) || 0) - (Number(pl[a].commandes) || 0);
