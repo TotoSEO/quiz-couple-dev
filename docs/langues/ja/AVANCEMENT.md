@@ -11,7 +11,7 @@ le met à jour dans la PR de chaque lot.
 | 0 | `ja` caché dans le code, polices et coupures japonaises, contrôles, guide de style | fait le 8 décembre 2026 |
 | 1 | Carte des mots-clés (saisie semi-automatique de Google au Japon), adresses /ja/ des 124 pages | fait le 8 décembre 2026 |
 | 2 | Menu, accueil, pied de page, textes communs des moteurs, contact, mentions légales, confidentialité, création de quiz | fait le 8 décembre 2026 |
-| 3 | Tests de couple | en cours : 3a (compatibilité), 3b (santé du couple) et 3c (sentiments, confiance) faits le 8 décembre 2026 |
+| 3 | Tests de couple | en cours : 3a (compatibilité), 3b (santé du couple), 3c (sentiments, confiance) et 3d (signaux d'alerte) faits le 8 décembre 2026 |
 | 4 | Tests célibataires et tests « ex » | à faire |
 | 5 | Quiz et questions | à faire |
 | 6 | Jeux | à faire |
@@ -481,6 +481,95 @@ leur image de tête.
   automatiques, sont réécrits (deux dans la page de la confiance, le tableau
   et le dernier verdict de la jalousie, la reconstruction après une
   infidélité).
+
+## Lot 3d (8 décembre 2026) : les signaux d'alerte
+
+Six pages, avec les textes de leur moteur (`ja/gd.json`, parties `toxic`,
+`redFlag`, `redFlagH`, `redFlagF`, `loveBombing`, `gaslighting`, `pervers`,
+`emprise` ; `ja/quizGames.json`, parties `toxic`, `red-flag`, `love-bombing`,
+`gaslighting`, `pervers`, `emprise`), leur title et leur description, et le
+texte alternatif de leur image de tête.
+
+| Page | Title | H1 |
+|---|---|---|
+| `/ja/tsukiatte-ii-noka-shindan/` | 付き合ってていいのか診断【無料】不健全な関係か25問でチェック | この人と付き合ってていいの？不健全な関係を見分ける25問の診断 |
+| `/ja/red-flag-shindan/` | レッドフラッグ診断【無料】地雷男・地雷女か20問でチェック | その人、レッドフラッグかも？20の場面で見る恋愛のレッドフラッグ診断 |
+| `/ja/love-bombing-shindan/` | ラブボミング診断【無料】ひとめぼれか、手口か20問で見分ける | その愛情、ラブボミングかも？見分け方がわかる20問の診断 |
+| `/ja/gaslighting-shindan/` | ガスライティング診断【無料】恋人に自分を疑わされていない？ | 恋人といると自分を信じられない？ガスライティングを見抜く20問の診断 |
+| `/ja/morahara-shindan/` | モラハラ診断【無料】彼氏・夫はモラハラ？20問でチェック | パートナーはモラハラ？彼氏・夫のモラハラを見抜く20問の診断 |
+| `/ja/seishinteki-dv-check/` | 精神的DVチェック【無料】束縛や支配はない？20問で診断 | これって精神的DV？ふたりの関係のなかでの自由をはかる20のチェック |
+
+- **Les numéros d'aide** : partout où le français donne le 3919, le 116 006,
+  le 17 ou le 112, le japonais donne DV相談＋ (0120-279-889, 24 heures sur 24
+  au téléphone, discussion en ligne de 12 h à 22 h), DV相談ナビ (#8008) et le
+  110. Relu le 8 décembre 2026 sur soudanplus.jp : le service parle des
+  « 様々な暴力（DV） » subies d'un « 配偶者やパートナー », et cite
+  「これってDVかな？」 parmi ce qu'on peut lui demander ; les pages disent donc
+  qu'on peut appeler en hésitant encore. La gratuité de l'appel n'est toujours
+  pas écrite (non confirmée).
+- **Le 精神的DV** : « l'emprise » n'a pas de mot courant en japonais ; la page
+  dit 精神的DV et 精神的な支配 (束縛 et 洗脳 une fois chacun, デートDV pour les
+  couples non mariés). La définition de la DV et ses formes viennent du 内閣府
+  男女共同参画局 (pages « DVとは » et « 暴力の形態 » de gender.go.jp, lues le
+  8 décembre 2026 : « 配偶者や恋人など親密な関係にある、又はあった者から振るわれる
+  暴力 », des formes 身体的, 精神的 et 性的, et ses exemples de 精神的なもの, cités
+  dans la FAQ). La FAQ française cite la loi française sur le harcèlement dans
+  le couple : aucune loi japonaise n'a été lue à la source, la réponse
+  s'appuie sur la seule définition du 内閣府.
+- **Le « pervers narcissique » devient la モラハラ** : le mot n'existe pas en
+  japonais, et モラハラ (モラル・ハラスメント) est justement le mot de
+  Marie-France Hirigoyen (livre de 1998, traduit au Japon en 1999 sous le
+  titre 『モラル・ハラスメント―人を傷つけずにはいられない』, 高野優訳, 紀伊國屋書店 ;
+  lu sur ja.wikipedia le 8 décembre 2026). Le test parle de la パートナー
+  (恋人, 夫, 妻 : 「モラハラ夫」 et 「モラハラ彼氏」 sont les requêtes), ses
+  verdicts disent 「モラハラの特徴によく当てはまる」 et jamais une étiquette, et
+  le double visage est le 「外面がいい」 qu'on dit au Japon. Le français, plus
+  ancien que les autres pages, est réécrit au ton du site.
+- **Le gaslighting** : la pièce de Patrick Hamilton (1938) et le film de 1944
+  s'appellent 『ガス燈』 au Japon, où le film est sorti en 1947 (ja.wikipedia,
+  « ガス燈 (映画) », lu le 8 décembre 2026, avec l'Oscar de la meilleure
+  actrice d'Ingrid Bergman). Les phrases du gaslighting sont celles qu'on
+  entend au Japon : 「そんなこと言ってない」「気にしすぎだよ」「思い込みでしょ」
+  「被害妄想だよ」.
+- **Le love bombing** garde son nom (ラブボミング) ; l'origine du mot
+  (統一教会, années 1970) et l'étude de l'université de l'Arkansas (2017,
+  484 étudiants) sont celles de la page française. Les messages sont ceux de
+  LINE.
+- **Le test toxique** : « toxique » se cherche peu en japonais, la page dit
+  不健全な関係 (トキシックな関係 une fois). **Le test red flag** explique
+  レッドフラッグ à sa première occurrence (危険信号) et le rapproche de
+  地雷男・地雷女 ; les « ex toutes folles » de la série femme deviennent
+  「モラハラ男」.
+- **Les liens** : les liens du français vers le blog (signes d'une relation
+  toxique, homme et femme toxiques, red flags chez l'homme et chez la femme,
+  le love bombing, le gaslighting, les phrases des manipulateurs, la
+  dépendance affective, les choses à ne pas accepter, la femme perverse
+  narcissique) attendent le lot 10. Les six pages se renvoient l'une à l'autre
+  sur des mots de leur texte (「精神的な支配」, 「見下す言葉」, 「人をあやつる人の
+  口ぐせ」, 「激しいアプローチ」...), et mènent au 嫉妬深さ診断, au 健全な恋愛診断,
+  au 運命の人診断 et au 恋愛依存症診断 (traduit au lot 3e) ; `textes ja` compte
+  ces liens en « lien en plus ».
+- **Les tournures** : cinq 「まさに」 (à éviter, d'après le guide de style), un
+  「〜ではないでしょうか」 (`tics-redaction` le compte parmi les tournures
+  automatiques) et un 「ふたりとも」 (l'équivalent de « tous les deux ») sont
+  réécrits.
+- **Le découpage des libellés** (`segmentsJa`, config.js) : un libellé long
+  sans particule (「付き合ってていい？診断」) se coupait au milieu d'un mot sur
+  téléphone. Après les particules, le découpage essaie la forme en 「て」 (jamais
+  entre deux 「て」 ni devant une particule) : 「付き合ってて／いい？診断」.
+
+## Les contrôles à la fin du lot 3d
+
+`textes ja` : aucune erreur (les avertissements des six pages sont voulus :
+le gras ajouté, les liens en plus vers les autres tests). `seo ja` sur les six
+pages : aucune erreur, aucun avertissement. `liens ja` : aucune erreur.
+`site ja --jouer` sur les six pages : aucune erreur, chaque moteur joué
+jusqu'au résultat, les deux séries du test red flag comprises.
+`liens-supports` : aucune phrase-support. `tics-redaction` : rien à revoir.
+`code ja` : 309 erreurs, toutes attendues. Aucune phrase latine de quatre mots
+ou plus dans les six pages construites (`scratchpad/ja/lot3/latin.py` de la
+session). Le découpage des libellés ne change que quatre libellés sur 210
+(`scratchpad/ja/lot3d/segments.mjs` de la session, avant et après).
 
 ## Les contrôles à la fin du lot 3c (seconde partie)
 
