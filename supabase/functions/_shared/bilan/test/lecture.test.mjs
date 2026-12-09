@@ -1,6 +1,6 @@
 // La lecture du couple (version 5 du rapport, 29 novembre 2026) : les axes
 // des profils, les cercles et les forces repérés en lisant les réponses
-// ensemble, le plan de quatre semaines, et leurs textes dans les six langues
+// ensemble, le plan de quatre semaines, et leurs textes dans chaque langue
 // (partie `analyse` de {lang}/bilan-questions.json).
 // Lancer : node --test supabase/functions/_shared/bilan/test/*.test.mjs
 import { test } from 'node:test';
@@ -12,7 +12,7 @@ import * as C from '../coeur.mjs';
 
 const ici = path.dirname(fileURLToPath(import.meta.url));
 const RACINE = path.resolve(ici, '../../../../..');
-const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'nl'];
+const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'nl', 'ja'];
 const lireQ = (lang) => JSON.parse(fs.readFileSync(path.join(RACINE, lang, 'bilan-questions.json'), 'utf8'));
 
 const SIT = { ensemble: 'oui', engagement: 'rien', enfants: 'non', enfantsAvant: 'non', proprio: 'non', animal: 'non' };
@@ -160,7 +160,7 @@ function chaines(o, p = '', out = {}) {
 }
 const variables = (s) => [...new Set(String(s).match(/\{\{\w+\}\}/g) || [])].sort();
 
-test('les textes de la lecture ont la même forme et les mêmes variables dans les six langues', () => {
+test('les textes de la lecture ont la même forme et les mêmes variables dans chaque langue', () => {
   const ref = chaines(lireQ('fr').analyse);
   for (const lang of LANGUES.slice(1)) {
     const t = chaines(lireQ(lang).analyse);
@@ -173,7 +173,7 @@ test('les textes de la lecture ont la même forme et les mêmes variables dans l
   }
 });
 
-test('chaque axe, cercle, force et exercice qui peut sortir a ses textes, dans les six langues', () => {
+test('chaque axe, cercle, force et exercice qui peut sortir a ses textes, dans chaque langue', () => {
   const r = hasard(7);
   const vus = { alertes: new Map(), forces: new Map(), exercices: new Set(C.EXERCICES) };
   const mal = Object.fromEntries(C.DOMAINES.find((d) => d.id === 'meteo').questions.map((q) => [q.id, 3]));

@@ -869,6 +869,60 @@ la fin du lot 8 : sa page est en noindex et liée nulle part, comme les CGV.
   du thème astral en japonais) : les conditions publiées des cinq autres
   langues sont identiques, vérifiées contre le site en ligne.
 
+## Lot 8d (9 décembre 2026) : les cent questions et la lecture du couple
+
+`ja/bilan-questions.json` : les 118 questions de la réserve (cent posées à
+chacun), les sept questions de situation, les réponses communes des questions
+« qui », les douze domaines et leurs textes du rapport, puis la partie
+`analyse` (la lettre, les dix axes des profils, les forces et les cercles, le
+plan de quatre semaines, les quinze exercices, les rôles, les conversations).
+1 141 textes, écrits par `scratchpad/ja/lot8/questions.py <dépôt> --ecrire`
+de la session (quatre modules de questions `q_ja1.py` à `q_ja4.py` et
+`a_ja.py` pour l'analyse), qui compare chaque chemin au français (clés,
+listes, variables simples `{autre}` et doubles `{{nom}}`), refuse un prénom
+sans 「さん」, les mots de `STYLE.md` et la ponctuation demi-largeur, et
+signale les phrases à trois virgules (48 restent, presque toutes des
+énumérations entre parenthèses).
+
+- **Des questions qu'un couple japonais se pose**, pas des phrases traduites :
+  les domaines s'appellent 家での毎日の暮らし, ふたりの時間と、ひとりの時間,
+  家族と友だち, 仕事と、これからの目標, お金, どこで、どんなふうに暮らすか,
+  子ども, 価値観, 話し合いとケンカ, 信頼と、浮気の境界線, スキンシップと夜の生活
+  et いまの気持ち. L'argent parle de 財布 (「財布はひとつにする」 et
+  「財布は別々で、支払いは分ける」, la vraie question de la page de vente,
+  `arg1`, mot pour mot), d'un achat de plus de 3万円 et de 10万円 reçus
+  par surprise ; le logement, d'une 35年のローン et d'un 転勤 ; la famille,
+  de 年末年始 (à la place de Noël) et d'un parent qu'on prend chez soi (親との
+  同居) ; la confiance, de 「どこからが浮気？」, la formule japonaise ; les
+  mots d'amour, de 「好き」 plutôt que 「愛してる」 ; la religion, de la
+  お宮参り à côté du baptême.
+- **La situation suit le droit japonais** : 「結婚している」, 「事実婚、または
+  パートナーシップ制度を利用」 (à la place du pacs : la valeur `pacses` de
+  `coeur.mjs` garde le même rôle, la question sur le mariage `val3b` étant
+  posée aux deux) et 「どちらでもない」.
+- **La lecture** donne à chacun son 「さん」 (「{{a}}さん、{{b}}さんへ」), appelle
+  le mode d'emploi de chacun トリセツ, les semaines 「{{n}}週目」, le pacte
+  「ふたりの約束」, et ses exercices sont ceux d'un couple japonais (la pause de
+  20 minutes, le dimanche soir pour faire le point, l'inventaire des tâches,
+  le budget en trois parts, un rendez-vous par semaine).
+- **Les cartes de paiement** : la page de vente et l'écran de paiement
+  montrent la JCB à la place de la CB (`moyensPaiementPour(lang)` de
+  config.js, dessin `jcb` de `PICTOS_PAIEMENT`). La page « Supported card
+  brands » de Stripe, lue le 9 décembre 2026, dit la JCB acceptée sans
+  réglage par un compte de l'Espace économique européen, pour des porteurs du
+  monde entier ; les porteurs de la CB sont en France.
+- **Les contrôles** : `node --test supabase/functions/_shared/bilan/test/*.test.mjs`
+  lit désormais le japonais dans `coeur.test.mjs` (la structure des questions,
+  les jetons) et `lecture.test.mjs` (les variables de chaque texte de la
+  lecture, un texte pour chaque cercle et chaque exercice qui peut sortir) :
+  139 tests ; `cd bilan && npm test` : 49 ; `node build/verifie-langue.mjs
+  textes ja` : aucune erreur.
+- **Vérification** : `scratchpad/ja/lot8/ecran8d.mjs <dépôt> <port> <dossier>
+  <clair|sombre> [largeur] [hauteur]` de la session répond aux cent questions
+  à l'écran, sur deux téléphones, contre le site construit et la fonction en
+  mémoire : aucune lettre latine, aucune accolade ni rien qui déborde sur un
+  écran de question, puis le rapport payé, rouvert par le lien personnel.
+
 ## Lot 8c (9 décembre 2026) : l'application, l'écran de commande et le rapport
 
 L'évaluation reste fermée en japonais : ce lot écrit tout ce qui s'affiche
