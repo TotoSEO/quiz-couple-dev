@@ -73,3 +73,23 @@ test('le ciel du couple : domaines de 0 à 100, un archétype, des atouts', () =
   assert.equal(c.annee.mois.length, 12);
   assert.ok(c.annee.meilleur && c.annee.prudence);
 });
+
+test("en japonais, le signe chinois suit l'année civile", () => {
+  assert.equal(signeChinois('1997-01-20', true).an, 1997);
+  assert.equal(signeChinois('1997-01-20').an, 1996);
+  const c = cielDuCouple([{ date: '1997-01-20', heure: null, fuseau: 'Asia/Tokyo' }, { date: '1996-04-03', heure: null, fuseau: 'Asia/Tokyo' }], new Date('2026-11-24T12:00:00Z'), { anneeCivile: true });
+  assert.equal(c.chinois.a.an, 1997);
+});
+
+test('le mois à surveiller dit sa raison : jamais « tranquille » ni heureux quand Mercure recule', () => {
+  let graine = 11;
+  const alea = () => { graine = (graine * 1103515245 + 12345) % 2147483648; return graine / 2147483648; };
+  const date = () => new Date(Date.UTC(1965, 0, 1) + Math.floor(alea() * 40 * 365.25) * 86400000).toISOString().slice(0, 10);
+  for (let i = 0; i < 60; i++) {
+    const c = cielDuCouple([{ date: date(), heure: null, fuseau: 'Europe/Paris' }, { date: date(), heure: null, fuseau: 'Europe/Paris' }], new Date('2026-12-09T12:00:00Z'));
+    const m = c.annee.mois.find((x) => x.mois === c.annee.prudence);
+    if (m.mercureRetro && m.mercureRetro.jours >= 10) assert.equal(m.ton, 'malentendus', m.mois);
+    else if (Math.max(-m.tendresse, -m.desir) > 0) assert.equal(m.ton, 'turbulences', m.mois);
+    assert.ok(!['tendre', 'passion', 'elan'].includes(m.ton) || !(m.mercureRetro && m.mercureRetro.jours >= 10), m.mois);
+  }
+});

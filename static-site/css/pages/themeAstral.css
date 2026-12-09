@@ -290,6 +290,13 @@ html:is(:lang(de), :lang(nl)) :is(h1, h2, h3, h4) { -webkit-hyphens: manual; hyp
   .as-date { grid-template-columns: 4.6rem minmax(0, 1fr); }
   .as-champ--annee { grid-column: 1 / -1; }
 }
+/* Le japonais lit la date année, mois, jour (2026年9月1日, ordreDatePour de
+   config.js) : l'année d'abord, puis le mois, court (« 12月 »), et le jour.
+   Sur un petit téléphone, l'année prend la première ligne. */
+.as-date--amj { grid-template-columns: minmax(5.6rem, 1.25fr) minmax(4.4rem, 1fr) minmax(4.4rem, 1fr); }
+@media (max-width: 379.98px) {
+  .as-date--amj { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
 .as-champ--heure { margin-top: 0.9rem; }
 .as-erreur { margin-top: 0.8rem; color: #ffb3b3; font-size: 0.9rem; font-weight: 500; }
 .as-manque { border-color: #ff8a8a !important; box-shadow: 0 0 0 2px rgba(255, 138, 138, 0.25); }
@@ -413,3 +420,36 @@ html:is(:lang(de), :lang(nl)) :is(h1, h2, h3, h4) { -webkit-hyphens: manual; hyp
 .as-attente-astre { width: 54px; height: 54px; border-radius: 50%; border: 2px solid rgba(240, 207, 134, 0.25); border-top-color: #f0cf86; animation: as-tourne 1.1s linear infinite; }
 @keyframes as-tourne { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .as-attente-astre { animation: none; } }
+
+/* ── Le japonais (9 décembre 2026) ────────────────────────────
+   Cormorant Garamond n'a ni kana ni kanji : les titres passent au mincho du
+   système (Hiragino Mincho sur iPhone et Mac, Yu Mincho sous Windows, Noto
+   Serif CJK sur Android), sans police téléchargée, et l'esperluette et les
+   chiffres gardent Cormorant. Un caractère japonais remplit son carré : les
+   interlignes serrés des titres latins (0,95 à 1,1) colleraient deux lignes
+   l'une à l'autre, et un titre se coupe par groupes de mots. Les petites
+   étiquettes perdent leurs capitales espacées, qui n'existent pas en
+   japonais. */
+.as-page:lang(ja) {
+  --as-titre: 'Cormorant Garamond', 'Hiragino Mincho ProN', 'Yu Mincho', YuMincho, 'Noto Serif JP', 'Noto Serif CJK JP', 'Source Han Serif JP', 'Times New Roman', serif;
+  font-family: var(--font-sans, 'Inter', system-ui, sans-serif);
+}
+.as-page:lang(ja) .as-titre { font-size: clamp(2.5rem, 11vw, 5.6rem); line-height: 1.2; }
+.as-page:lang(ja) .as-prenom { font-size: clamp(2.2rem, 9vw, 3.8rem); line-height: 1.2; }
+.as-page:lang(ja) .as-grand { font-size: clamp(1.75rem, 7.2vw, 2.9rem); line-height: 1.35; }
+.as-page:lang(ja) .as-h2 { font-size: clamp(1.7rem, 6vw, 2.6rem); line-height: 1.4; }
+.as-page:lang(ja) .as-h3 { font-size: clamp(1.35rem, 4.2vw, 1.7rem); line-height: 1.45; }
+.as-page:lang(ja) .as-prix-grand { font-size: clamp(1.6rem, 5.4vw, 2rem); line-height: 1.4; }
+.as-page:lang(ja) .as-profil-nom { font-size: clamp(2rem, 8vw, 3rem); line-height: 1.25; }
+.as-page:lang(ja) :is(.as-chapitre-titre, .as-teaser h4) { font-size: 1.3rem; line-height: 1.45; }
+.as-page:lang(ja) .as-placement h4 { font-size: 1.35rem; line-height: 1.35; }
+/* La règle des titres japonais de styles.css (« :lang(ja) :is(h1, h2...) »,
+   la gothique ronde du site) l'emporte sur une simple classe : la police des
+   titres de la page est redite ici, plus précise qu'elle. Les chiffres
+   s'alignent sur les caractères (« 12か月 », et non un 12 bas de casse). */
+.as-page:lang(ja) :is(.as-titre, .as-prenom, .as-grand, .as-h2, .as-h3, .as-prix-grand, .as-profil-nom, .as-chapitre-titre, .as-teaser h4, .as-placement h4) {
+  font-family: var(--as-titre); font-variant-numeric: lining-nums;
+  letter-spacing: 0.02em; word-break: auto-phrase; overflow-wrap: anywhere;
+}
+.as-page:lang(ja) :is(.as-kicker, .as-indice, .as-etiquette--nom small, .as-etiquette-champ, .as-jauge-tete) { letter-spacing: 0.08em; }
+.as-page:lang(ja) :is(.as-faq-item p, .as-prix-note, .as-credits) { line-height: 1.8; }

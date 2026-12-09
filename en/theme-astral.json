@@ -134,6 +134,7 @@
   "scene": {
     "aria": "Animation: your two constellations",
     "passer": "Skip the animation",
+    "et": "and",
     "intro": {
       "kicker": "Your couple's birth chart",
       "titre": "{{a}} & {{b}}",

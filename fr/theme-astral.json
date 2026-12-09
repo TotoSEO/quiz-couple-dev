@@ -134,6 +134,7 @@
   "scene": {
     "aria": "Animation : vos deux constellations",
     "passer": "Passer l'animation",
+    "et": "et",
     "intro": {
       "kicker": "Votre thème astral de couple",
       "titre": "{{a}} & {{b}}",

@@ -80,9 +80,9 @@
   function ecrireJSON(cle, v) { try { localStorage.setItem(cle, JSON.stringify(v)); } catch (e) { /* navigation privée */ } }
   function prixTexte(c) {
     var n = (c / 100).toFixed(2);
-    // « €4.90 », « € 4,90 » en néerlandais, « 4,90 € » ailleurs, comme le
-    // gabarit.
-    if (CFG.lang === 'en') return '€' + n;
+    // « €4.90 » en anglais et en japonais, « € 4,90 » en néerlandais,
+    // « 4,90 € » ailleurs, comme le gabarit.
+    if (CFG.lang === 'en' || CFG.lang === 'ja') return '€' + n;
     return CFG.lang === 'nl' ? '€ ' + n.replace('.', ',') : n.replace('.', ',') + ' €';
   }
 
@@ -344,10 +344,12 @@
     }
     ecrireJSON(CLE_SAISIE, { a: a, b: b });
     personnes = [a, b];
+    // Au Japon, le 干支 d'une année vaut du 1er janvier au 31 décembre :
+    // l'aperçu compte comme le rapport (anneeCivile, serveur.mjs).
     ciel = window.QCAstroCiel.cielDuCouple([
       { date: a.date, heure: a.heure, fuseau: FUSEAU },
       { date: b.date, heure: b.heure, fuseau: FUSEAU }
-    ], new Date());
+    ], new Date(), { anneeCivile: CFG.lang === 'ja' });
     afficherCiel();
   });
 
@@ -355,6 +357,15 @@
   var PLANETES = ['soleil', 'lune', 'mercure', 'venus', 'mars'];
   var GLYPHES_P = { soleil: '☉', lune: '☽', mercure: '☿', venus: '♀', mars: '♂' };
   function nomSigne(i) { return lireT('signes.' + SIGNES[i] + '.nom', SIGNES[i]); }
+  // Le nom traditionnel d'une année (十干十二支) et sa lecture, quand la langue
+  // les donne (rapport.chinois.tronc et .branche, les tables des pages 干支 du
+  // site) : 1966 → 丙午, ひのえうま. 1924 est l'année 甲子.
+  function kanshi(an) {
+    var t = lireT('rapport.chinois.tronc', null), b = lireT('rapport.chinois.branche', null);
+    var i = ((an - 1924) % 10 + 10) % 10, j = ((an - 1924) % 12 + 12) % 12;
+    if (!Array.isArray(t) || !Array.isArray(b) || !t[i] || !b[j]) return { k: '', y: '' };
+    return { k: t[i].k + b[j].k, y: t[i].y + b[j].y };
+  }
 
   function afficherCiel() {
     var sCiel = document.getElementById('as-ciel'), sPrix = document.getElementById('as-prix');
@@ -426,10 +437,13 @@
     if (x.doute && x.doute.length > 1) return tpl(lireT('ciel.enOu', ''), { s1: dansSigne(x.doute[0]), s2: dansSigne(x.doute[1]) });
     return dansSigne(x.signe);
   }
+  // « mars 2027 », ou la forme de la langue quand elle en a une
+  // (ciel.moisDe : « {{a}}年{{m}} », 2027年3月).
   function nomMois(iso) {
     var p = String(iso || '').split('-');
-    var noms = lireT('ciel.moisNoms', []);
-    return (noms[Number(p[1]) - 1] || '') + ' ' + p[0];
+    var nom = lireT('ciel.moisNoms', [])[Number(p[1]) - 1] || '';
+    var modele = lireT('ciel.moisDe', '');
+    return modele ? tpl(modele, { m: nom, a: p[0] }) : nom + ' ' + p[0];
   }
   function teasers(noms) {
     var TA = ciel.themes[0].planetes, TB = ciel.themes[1].planetes;
@@ -474,11 +488,13 @@
     });
     var ch = ciel.chinois;
     // « Rat de Bois », « Cochon d'Eau » (tpl élide en français), « Wood
-    // Rat » : la forme de ciel.animalDe dans chaque langue.
+    // Rat », « うま年（丙午・ひのえうま） » : la forme de ciel.animalDe dans
+    // chaque langue.
     var animalDe = function (c) {
       var el = lireT('rapport.chinois.elements.' + ELEMENTS_CH[c.element], '');
       var an = lireT('rapport.chinois.animaux.' + ANIMAUX[c.animal], '');
-      return tpl(lireT('ciel.animalDe', '{{animal}} ({{element}})'), { animal: an, element: el });
+      var k = kanshi(c.an);
+      return tpl(lireT('ciel.animalDe', '{{animal}} ({{element}})'), { animal: an, element: el, kanshi: k.k, lecture: k.y });
     };
     out.push({
       cle: 'chinois', titre: lireT('ciel.teasers.chinois.titre', ''),

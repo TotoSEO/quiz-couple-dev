@@ -18,7 +18,7 @@ le met à jour dans la PR de chaque lot.
 | 7 | Outils, quiz fun et de saison | fait le 9 décembre 2026 : 7a (付き合って何日, 結婚記念日, 年の差カップル計算, 名前の相性占い, 名前と星座の相性, 誕生日の相性占い, 干支の相性), 7b (les onze quiz fun et おもしろ診断一覧), 7c (les cinq quiz d'Halloween) |
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | à faire |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | fait le 9 décembre 2026 : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente), 8c (application, écran de commande, rapport, serveur et base), 8d (les cent questions), 8e (le point), 8f (e-mails, PDF) et 8g (l'évaluation ouverte en japonais, ses encarts, la porte e-mail) |
-| 9 | Thème astral | à faire |
+| 9 | Thème astral | fait le 9 décembre 2026 : la page 「ふたりのホロスコープ相性」, le rapport, l'e-mail, la page de paiement, les conditions, les cartes sous 誕生日 et 名前×星座, les aperçus |
 | 10 | Blog | à faire |
 | 11 | E-mails du parcours | à faire |
 
@@ -868,6 +868,97 @@ la fin du lot 8 : sa page est en noindex et liée nulle part, comme les CGV.
 - **Hors du japonais**, seul cgv.ejs change (le tableau, la garde `si`, le prix
   du thème astral en japonais) : les conditions publiées des cinq autres
   langues sont identiques, vérifiées contre le site en ligne.
+
+## Lot 9 (9 décembre 2026) : le thème astral (ふたりのホロスコープ相性)
+
+- **La page** : `/ja/horoscope-aisho/` (adresse du lot 1), textes
+  `ja/theme-astral.json` (toutes les clés du français, écrits par
+  `scratchpad/ja/lot9/page_ja.py <dépôt>` de la session), title
+  「ホロスコープで見るふたりの相性｜月・金星・火星まで読み解く」, le nom du produit
+  「ふたりのホロスコープ相性」 partout (fil d'Ariane, page de paiement de Stripe,
+  e-mail, conditions). En です・ます au lecteur, les prénoms suivis de 「さん」,
+  les signes en hiragana (おひつじ座), les éléments 火・地・風・水 (「火の星座」),
+  les aspects en katakana (コンジャンクション, トライン...), le couple d'exemple
+  美咲さんと蓮さん, comme la page de vente de l'évaluation. Rien d'invérifiable :
+  la page dit 「占星術のレポートなので、ふたりで楽しむ読みものとしてお読みください。
+  何かを予言するものではありません。」, et aucun superlatif (景品表示法).
+- **Le code** : le formulaire range ses listes dans l'ordre 年・月・日
+  (`ordreDate` passé au gabarit, `.as-date--amj` de themeAstral.css, deux
+  colonnes sous 380 px) ; le prix s'écrit 「€4.90」 comme en anglais
+  (`prixTexte` du gabarit et de js/astro.js) ; le 干支 se prend à l'année
+  civile, la règle des outils japonais (`cielDuCouple(personnes, debut,
+  { anneeCivile })` et `signeChinois(date, civile)` de ciel.mjs, passé par
+  js/astro.js et par `cielDe` de serveur.mjs pour une commande en japonais) ;
+  l'année se nomme par son 十干十二支 et sa lecture, 「うま年（丙午・ひのえうま）」
+  (`rapport.chinois.tronc` et `branche` de ja/theme-astral.json, `kanshi` de
+  js/astro.js et de js/astro-rapport.js, qui met aussi le bon tronc et la
+  bonne branche dans le sceau) ; les mois du rapport s'écrivent 「2027年5月」
+  et 「1月10日〜4月1日」 (`MOIS`, `nomMois`, `dateCourte` de rapport.mjs,
+  `ciel.moisDe` de la page) ; une phrase finit par 「。」「！」「？」, et le
+  résumé d'un lien prend la phrase suivante quand la première fait moins de
+  40 signes (`premiere` de rapport.mjs : elle redit souvent le titre). Le
+  « et » du grand titre, que seul un lecteur d'écran entend, était écrit en
+  français dans le gabarit : il vient désormais de `scene.et`, dans les sept
+  langues.
+- **Le rapport** : `supabase/functions/_shared/astro/textes/ja/` (`base.mjs`,
+  `planetes.mjs` : les soixante textes des planètes, `liens.mjs`, `couple.mjs`,
+  `ailleurs.mjs`, `annee.mjs`), mêmes clés que le français, réunis par
+  `textes/index.mjs`. Les quatre profils du couple sont 炎のふたり, 港のふたり,
+  磁石のふたり et 冒険家のふたり, sur deux notes, やすらぎ et ときめき ; les six
+  domaines 愛情, 情熱, 会話, 仲のよさ, 毎日の暮らし, 長続き ; les relations du
+  干支 三合, 支合, 同じ干支, 害, 冲 et 「味方でもライバルでもない」, les éléments
+  相生 et 相剋 ; les ライフパスナンバー de 1 à 9, 11, 22 et 33. Les questions
+  que le couple se pose sont écrites entre partenaires, sans 「わたし」 ni
+  pronom genré, comme celles des jeux.
+- **L'e-mail** (`courriel.mjs` du thème astral) : 「美咲さんと蓮さんのホロスコープ
+  相性レポート」, envoyé de `results@` comme le lien du rapport de l'évaluation,
+  avec la confirmation de la renonciation au droit de rétractation et le lien
+  des conditions (`/ja/riyo-kiyaku/`). La page de paiement de Stripe a son nom,
+  sa description et sa mention (`PRODUIT.ja` de serveur.mjs). `lien.mjs`
+  connaît `ja` et son adresse.
+- **Les conditions** : la section 11 des CGV et la section de la
+  confidentialité existaient depuis le lot 8a ; le 特定商取引法に基づく表記 dit
+  aussi la nature de la ホロスコープ相性 (`tokushoho`, 「サービスの性質」).
+- **La typographie** : Cormorant Garamond n'a ni kana ni kanji ; les titres
+  de la page et du rapport passent au mincho du système (Hiragino Mincho, Yu
+  Mincho, Noto Serif CJK), aucune police téléchargée, avec des interlignes de
+  1,2 à 1,45 et des chiffres alignés (fin de themeAstral.css et
+  d'astro-rapport.css). La règle des titres japonais de styles.css
+  (« :lang(ja) :is(h1, h2...) », la gothique ronde) l'emportait sur une
+  simple classe : la police des titres y est redite, plus précise. Les sceaux
+  du 干支 prennent un mincho japonais (`--ar-han`), les tailles d'impression
+  du livret restent. Le compteur d'achats (「31組のカップルがすでにホロスコープを
+  受け取っています」) et le bouton de la carte se coupent par groupes de mots
+  (styles.css et astro-carte.ejs).
+- **Les entrées** : la carte 「ふたりのホロスコープを見る」 s'affiche sous le
+  誕生日の相性占い (deux majeurs, dates reprises dans l'ordre 年月日) et sous le
+  名前×星座の相性 (prénoms en kana repris) ; pas sous le 干支の相性, qui ne
+  demande que l'année et ne peut pas dire si les deux ont 18 ans. Les articles
+  d'astrologie l'auront au lot 10.
+- **Le mois à surveiller, dans toutes les langues** : relu en japonais, un
+  mois marqué 「気をつけたい月」 se disait 「おだやかな月」 (« Le mois à surveiller »,
+  « Un mois tranquille » en français) : la troisième rétrogradation de Mercure
+  de l'année perdait son ton par l'usure (`USURE`), alors qu'elle faisait
+  choisir ce mois. `moisAVenir` (ciel.mjs) lui rend sa raison :
+  「すれ違いに気をつけたい月」 avec une rétrogradation de Mercure d'au moins dix
+  jours, sinon 「波の高い月」 quand des planètes frottent. Sur 400 couples tirés
+  au hasard, il ne reste que 4 mois à surveiller « tranquilles », faute de
+  toute raison (un test le vérifie, ciel.test.mjs).
+- **Les aperçus** : `public/astro/apercu-{couverture,carte,mois}-ja.webp` et
+  leurs `-360`, rendus par la vraie page avec 美咲さん et 蓮さん, les polices
+  Noto JP du PDF de l'évaluation servies à la capture
+  (`scratchpad/astro-i18n/polices-ja.mjs` de la session : le Chromium de la
+  session n'a qu'une gothique chinoise).
+- **Vérification** : `node --test supabase/functions/_shared/astro/test/*.test.mjs`
+  (27 tests, deux cents couples assemblés par langue, japonais compris) ;
+  `scratchpad/astro-i18n/parcours.mjs <L> <H> <clair|sombre> <dossier> ja
+  [mobile]` (la page de la fin de l'animation au prix : aucun débordement,
+  aucun mot français, aucune accolade) ; `cartes-ja.mjs <L> <H> <clair|sombre>
+  <dossier>` (les cartes sous les outils japonais, les bornes de 18 ans au
+  jour près en heure de Tokyo, le clic jusqu'à la page préremplie, la source
+  et la langue de chaque commande, l'arrivée directe) ; `apercus.mjs <dossier>
+  ja <captures>` ; `scratchpad/ja/lot9/assemble.mjs <dépôt> [dateA] [dateB]
+  [heureA]` (tous les textes d'un rapport assemblé, pour relire les accords).
 
 ## Lot 8g (9 décembre 2026) : l'évaluation ouverte en japonais
 

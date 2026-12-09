@@ -7805,6 +7805,10 @@ body:lang(ja) {
    réduisait à un caractère par ligne sur téléphone. keep-all la garde
    entière ; break-word coupe encore un texte qui ne tiendrait pas. */
 :lang(ja) table :is(th, td):first-child { word-break: keep-all; overflow-wrap: break-word; }
+/* Les compteurs d'achats (« 31組のカップルがすでにホロスコープを受け取って
+   います ») : coupés par groupes de mots, jamais au milieu d'un mot
+   (« ホロ / スコープ »). */
+:lang(ja) [class$="achats-texte"] { word-break: auto-phrase; }
 :lang(ja) .tracking-tight { letter-spacing: 0; }
 html:lang(ja) *, html:lang(ja) *::before, html:lang(ja) *::after { font-style: normal !important; }
 
