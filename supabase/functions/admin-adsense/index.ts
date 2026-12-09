@@ -9,7 +9,7 @@
 // connexion), SUPABASE_URL et SUPABASE_SERVICE_ROLE_KEY (fournis par
 // Supabase). Le jeton de renouvellement de Google vit dans le Vault
 // (adsense_jeton_lire, adsense_jeton_ecrire, adsense_jeton_effacer :
-// migration 20261209120000_adsense_jeton.sql, appliquée par adsense-base.yml).
+// migration 20261209130000_adsense_jeton.sql, appliquée par adsense-base.yml).
 //
 // GET ?sante=1 : { ok, configure, connecte }, sans jeton, pour adsense-base.yml.
 // GET ?state=...&code=... (ou &error=...) : le retour de Google après
@@ -17,12 +17,16 @@
 // (https://quiz-couple.com/admin/#adsense-<résultat>), jamais une page :
 // Supabase sert une page HTML en texte brut.
 // POST avec x-admin-token : { action: 'etat' | 'connecter' | 'deconnecter' |
-// 'rapport' | 'quotidien', debut, fin }.
+// 'rapport' | 'quotidien', debut, fin }, ou { action: 'ga_trafic', jours }
+// et { action: 'ga_direct' } pour Google Analytics dans la page Trafic
+// (../_shared/adsense/analytics.mjs : même connexion, même jeton).
 //
 // Les journaux ne disent que l'action et son code : ni jeton, ni montant.
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
 // @ts-ignore module JavaScript partagé avec les tests Node
 import { creerAdsense, ErreurAdsense } from "../_shared/adsense/adsense.mjs";
+// @ts-ignore module JavaScript partagé avec les tests Node
+import { creerAnalytics } from "../_shared/adsense/analytics.mjs";
 
 const corsHeaders = {
   'Access-Control-Allow-Origin': '*',
@@ -97,6 +101,9 @@ const adsense = creerAdsense({
   effacerJeton: async () => { await rpc('adsense_jeton_effacer'); },
 });
 
+// Google Analytics passe par la même connexion que AdSense.
+const analytics = creerAnalytics({ appelGoogle: adsense.appelGoogle });
+
 function json(corps: unknown, statut = 200): Response {
   return new Response(JSON.stringify(corps), {
     status: statut,
@@ -156,6 +163,8 @@ serve(async (req) => {
       const r = action === 'rapport' ? await adsense.rapport(debut, fin) : await adsense.quotidien(debut, fin);
       return json(r);
     }
+    if (action === 'ga_trafic') return json(await analytics.trafic(Number(corps.jours)));
+    if (action === 'ga_direct') return json(await analytics.direct());
     return erreur('action', 'Action inconnue.', 400);
   } catch (e) {
     if (e instanceof ErreurAdsense) {

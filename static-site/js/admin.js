@@ -2150,13 +2150,13 @@
   // ═══════════════════════════════════════════════════════════════════════
   var revenusPeriode = null; // le sélecteur de la période
   var revenusUnite = 'euros';
-  // « cumul », par défaut : le total de chaque produit depuis le début de la
-  // période, qui monte les jours de vente et finit sur le total de sa
-  // vignette ; « jour » : chaque jour (chaque semaine au-delà de deux mois,
-  // chaque mois au-delà de six).
-  var revenusVue = 'cumul';
+  // Le graphique montre ce qui a été gagné chaque jour (chaque semaine
+  // au-delà de deux mois, chaque mois au-delà de six). La vue « Cumul », qui
+  // montait jusqu'au total de la période, est partie le 9 décembre 2026
+  // (Thomas : « je n'aime pas du tout la vue "cumul", laisse par jour par
+  // défaut, retire le sélecteur »). Le détail d'un jour finit sur son total.
   var revenusDonnees = null;
-  var revenusAdsense = null; // { cle, etat, jours: { 'AAAA-MM-JJ': centimes }, total, pages, message }
+  var revenusAdsense = null; // { cle, etat, jours: { 'AAAA-MM-JJ': centimes }, total, pages, impressions, message }
   var revenusCouchesVues = { duo: true, solo: true, astro: true, adsense: true };
   var _revenusCouches = null;
   var _revenusOpts = {};
@@ -2210,8 +2210,8 @@
       rendRevenus();
       return;
     }
-    if (b.aVenir) { revenusAdsense = { cle: cle, etat: 'ok', jours: {}, total: 0, pages: 0 }; rendRevenus(); return; }
-    revenusAdsense = { cle: cle, etat: 'charge', jours: {}, total: 0, pages: 0 };
+    if (b.aVenir) { revenusAdsense = { cle: cle, etat: 'ok', jours: {}, total: 0, pages: 0, impressions: 0 }; rendRevenus(); return; }
+    revenusAdsense = { cle: cle, etat: 'charge', jours: {}, total: 0, pages: 0, impressions: 0 };
     rendRevenus();
     adsenseLu('quotidien', { debut: b.debut, fin: b.fin }).then(function (r) {
       if (!revenusAdsense || revenusAdsense.cle !== cle) return;
@@ -2220,14 +2220,15 @@
       } else if (r.devise && r.devise !== 'EUR') {
         revenusAdsense = { cle: cle, etat: 'devise', message: r.devise, jours: {}, total: 0, pages: 0 };
       } else {
-        var jours = {}, total = 0, pages = 0;
+        var jours = {}, total = 0, pages = 0, impressions = 0;
         r.jours.forEach(function (j) {
           var c = Math.round((Number(j.revenu) || 0) * 100);
           jours[j.jour] = (jours[j.jour] || 0) + c;
           total += c;
           pages += Number(j.pages) || 0;
+          impressions += Number(j.impressions) || 0;
         });
-        revenusAdsense = { cle: cle, etat: 'ok', jours: jours, total: total, pages: pages };
+        revenusAdsense = { cle: cle, etat: 'ok', jours: jours, total: total, pages: pages, impressions: impressions };
       }
       rendRevenus();
     });
@@ -2239,9 +2240,8 @@
     var aujourdhui = aujourdhuiParis();
     var b = bornesRevenus();
     var euros = revenusUnite === 'euros';
-    var cumul = revenusVue === 'cumul';
     var nbAxe = ecartJours(b.debut, b.finAxe) + 1;
-    var grain = cumul ? 'jour' : grainDe(nbAxe);
+    var grain = grainDe(nbAxe);
     var parJour = {};
     d.jours.forEach(function (j) { parJour[String(j.jour).slice(0, 10)] = j; });
     var ads = revenusAdsense && revenusAdsense.etat === 'ok' ? revenusAdsense : null;
@@ -2286,11 +2286,8 @@
       ecrit('admin-revenus-total', nbVentes);
       ecrit('admin-revenus-sub', b.libelle + ' · ' + eurosBilan(encaisse) + ' encaissés');
     }
-    var btnJour = document.querySelector('#admin-revenus-vue [data-revenus-vue="jour"]');
-    if (btnJour) btnJour.textContent = GRAINS[grainDe(nbAxe)];
-    document.querySelectorAll('#admin-revenus-vue [data-revenus-vue]').forEach(function (x) {
-      x.classList.toggle('active', x.dataset.revenusVue === revenusVue);
-    });
+    rendMoyennesRevenus(b, euros ? encaisse + adsTotal : ventes, euros);
+    ecrit('admin-revenus-grain', (euros ? 'Revenus ' : 'Ventes ') + GRAINS[grain].toLowerCase());
     document.querySelectorAll('#admin-revenus-unite [data-revenus-unite]').forEach(function (x) {
       x.classList.toggle('active', x.dataset.revenusUnite === revenusUnite);
     });
@@ -2300,11 +2297,12 @@
       var estAds = p.cle === 'adsense';
       var legende;
       if (estAds) {
-        legende = ads ? eurosBilan(adsTotal) + (ads.pages ? ' · RPM ' + eurosBilan(Math.round(adsTotal / ads.pages * 1000)) : '') : texteAdsenseIndispo();
+        // Le RPM des impressions (le revenu pour mille annonces vues), celui
+        // que Thomas suit dans AdSense, plutôt que celui des pages.
+        legende = ads ? eurosBilan(adsTotal) + (ads.impressions ? ' · RPM impr. ' + eurosBilan(Math.round(adsTotal / ads.impressions * 1000)) : '') : texteAdsenseIndispo();
       } else {
         legende = nombreBilan(tot[p.cle]) + ' vente' + (tot[p.cle] > 1 ? 's' : '') + ' · ' + eurosBilan(tot[p.cle + '_montant']);
       }
-      var somme = 0;
       return {
         cle: p.cle, teinte: p.teinte, nom: p.nom, couleur: p.couleur, axe: 'gauche', unite: '',
         indispo: estAds && !ads,
@@ -2313,23 +2311,63 @@
           if (c.aVenir || (estAds && !ads)) return { label: c.label, infobulle: c.infobulle, total: null };
           var n = 0;
           c.jours.forEach(function (iso) { n += valeur(p, iso); });
-          if (!cumul) return { label: c.label, infobulle: c.infobulle, total: euros ? n / 100 : n, texte: texte(n) };
-          somme += n;
           // Un point sur chaque jour de vente ; AdSense rapporte tous les
-          // jours, ses points brouilleraient la courbe.
-          return {
-            label: c.label, infobulle: c.infobulle, total: euros ? somme / 100 : somme, marque: !estAds && n > 0,
-            texte: texte(somme) + (n && !estAds ? ' (+' + texte(n) + ')' : '')
-          };
+          // jours, ses points brouilleraient la courbe. « brut » (centimes ou
+          // ventes) sert à la ligne « Total » du détail.
+          return { label: c.label, infobulle: c.infobulle, total: euros ? n / 100 : n, brut: n, marque: !estAds && n > 0, texte: texte(n) };
         })
       };
     });
     _revenusOpts = {
       marqueurs: true,
       uniteAxe: euros ? ' €' : '',
-      messageVide: b.aVenir ? "Cette période n'a pas encore commencé" : undefined
+      messageVide: b.aVenir ? "Cette période n'a pas encore commencé" : undefined,
+      // Le détail d'un jour finit sur son total, toutes courbes affichées.
+      totalBulle: function (i, couches) {
+        var t = 0, vu = false;
+        couches.forEach(function (c) {
+          var pt = c.points[i];
+          if (pt && pt.brut !== undefined && pt.total !== null) { t += pt.brut; vu = true; }
+        });
+        return vu ? texte(t) : null;
+      }
     };
     dessineRevenus();
+  }
+
+  // Le revenu journalier moyen de la période : son total divisé par ses jours
+  // écoulés, aujourd'hui compris, comptés depuis la première vente quand la
+  // période commence avant (une année 2026 ne se divise pas par les neuf mois
+  // où rien n'était encore en vente, et « Tout » ajoute cinq jours avant la
+  // première vente pour l'axe seulement). Le MRR, à partir de
+  // trois mois : ce revenu moyen d'un jour fois 30,4, un mois moyen (365,25
+  // jours sur 12). Thomas, 9 décembre 2026 : « un truc "revenu journalier
+  // moyen" qui fait la moyenne gagné par jour sur la période sélectionné et
+  // quand je clique sur 3 mois ou plus, tu peux me mettre le MRR ».
+  var JOURS_PAR_MOIS = 365.25 / 12;
+  function rendMoyennesRevenus(b, total, euros) {
+    var jourEl = document.getElementById('admin-revenus-jour');
+    var jourNom = document.getElementById('admin-revenus-jour-nom');
+    var mrrBloc = document.getElementById('admin-revenus-mrr-bloc');
+    var mrrEl = document.getElementById('admin-revenus-mrr');
+    if (!jourEl) return;
+    var p = revenusPeriode ? revenusPeriode.etat() : { type: 'mois' };
+    var debut = b.debut;
+    var premiere = revenusDonnees && revenusDonnees.premiere_vente ? String(revenusDonnees.premiere_vente).slice(0, 10) : '';
+    if (premiere && premiere > debut) debut = premiere;
+    var jours = b.aVenir || debut > b.fin ? 0 : ecartJours(debut, b.fin) + 1;
+    var parJour = jours ? total / jours : 0;
+    if (euros) {
+      jourEl.textContent = jours ? eurosBilan(Math.round(parJour)) : '-';
+      if (jourNom) jourNom.textContent = 'par jour en moyenne';
+    } else {
+      jourEl.textContent = jours ? (Math.round(parJour * 10) / 10).toLocaleString('fr-FR') : '-';
+      if (jourNom) jourNom.textContent = (parJour >= 2 ? 'ventes' : 'vente') + ' par jour en moyenne';
+    }
+    jourEl.title = jours ? 'Sur ' + jours + ' jour' + (jours > 1 ? 's' : '') : '';
+    var longue = p.type === 'derniers' || p.type === 'annee' || p.type === 'tout';
+    if (mrrBloc) mrrBloc.hidden = !(euros && longue && jours);
+    if (mrrEl) mrrEl.textContent = jours ? eurosBilan(Math.round(parJour * JOURS_PAR_MOIS)) : '-';
   }
 
   function texteAdsenseIndispo() {
@@ -3868,7 +3906,7 @@
     for (var i = 0; i < n; i += pas) ctx.fillText(visibles[0].points[i].label, xAt(i), cssH - padB / 2 + 3);
     ctx.textAlign = 'left';
 
-    cv._geo = { couches: visibles, n: n, padL: padL, padR: padR, padT: padT, plotH: plotH, xAt: xAt, yAt: yAt, cssW: cssW, cssH: cssH };
+    cv._geo = { couches: visibles, n: n, padL: padL, padR: padR, padT: padT, plotH: plotH, xAt: xAt, yAt: yAt, cssW: cssW, cssH: cssH, totalBulle: opts.totalBulle || null };
     brancheInfobulle(cv);
   }
 
@@ -3941,6 +3979,17 @@
           + '<span class="stats-infobulle-val">' + v + '</span>'
           + '</span>';
       });
+      // Une ligne « Total » quand plusieurs courbes sont affichées
+      // (opts.totalBulle, qui rend le texte du total, ou null).
+      if (g.totalBulle && g.couches.length > 1) {
+        var total = g.totalBulle(i, g.couches);
+        if (total !== null && total !== undefined) {
+          html += '<span class="stats-infobulle-ligne stats-infobulle-total">'
+            + '<span class="stats-infobulle-nom">Total</span>'
+            + '<span class="stats-infobulle-val">' + esc(total) + '</span>'
+            + '</span>';
+        }
+      }
       bulle.innerHTML = html;
       bulle.classList.remove('est-cachee');
       var x = g.xAt(i);
@@ -4083,6 +4132,9 @@
   function loadTrafic() {
     var tz = fuseau();
     var n = traficPeriode;
+    // La durée des sessions et le globe viennent de Google Analytics, à part :
+    // ils ne retiennent pas le reste de la page.
+    chargeMonde();
     var vide = { resume: null, daily: [], sources: [], sourcePref: [], sourceDaily: [] };
     drawChart(document.getElementById('trafic-chart'), [], { loading: true });
     drawChart(document.getElementById('blog-sourcepref-chart'), [], { loading: true });
@@ -4363,6 +4415,790 @@
     el.textContent = nb(visites) + ' visite' + (visites > 1 ? 's' : '') + ' (' + detail + ') · ' + nb(total) + ' clics depuis toujours';
   }
 
+  // ═══════════════════════════════════════════════════════════════════════
+  // LE MONDE, D'APRÈS GOOGLE ANALYTICS (page Trafic, 9 décembre 2026)
+  //
+  // Thomas : « ne fait pas d'onglet analytics, utilise la page "Trafic" de
+  // l'admin pour mettre les trucs principaux dedans, durée de session
+  // moyenne, et une carte du monde 3D avec le trafic géographique, et genre
+  // je veux pouvoir cliquer sur "Direct" pour voir ou se situe les gens
+  // actuellement sur quiz couple dans le monde ».
+  //
+  // Les chiffres viennent de la fonction admin-adsense (actions ga_trafic et
+  // ga_direct, supabase/functions/_shared/adsense/analytics.mjs), par la
+  // connexion Google de l'onglet AdSense. Le globe est une projection
+  // orthographique de d3-geo dessinée sur un canevas : les pays de
+  // world-atlas (Natural Earth au 1:110 millions) colorés selon leurs
+  // visiteurs, une lumière et une ombre pour le relief. d3-array, d3-geo,
+  // topojson-client et la carte viennent de jsDelivr, à version fixe et avec
+  // leur empreinte (SRI) : un fichier modifié n'est pas exécuté, et le globe
+  // dit qu'il n'a pas pu se charger. Rien n'est chargé avant l'ouverture de
+  // la page Trafic.
+  //
+  // Google Analytics ne donne ni latitude ni longitude, seulement le pays et
+  // la ville : un point du direct est posé au milieu de son pays (de sa plus
+  // grande terre, pour que la France ne tombe pas entre Paris et la Guyane),
+  // ou, pour les territoires trop petits pour la carte (la Réunion, la
+  // Guadeloupe, Monaco...), à leurs coordonnées (GLOBE_PETITS).
+  // ═══════════════════════════════════════════════════════════════════════
+  var GLOBE_SCRIPTS = [
+    ['https://cdn.jsdelivr.net/npm/d3-array@3.2.4/dist/d3-array.min.js', 'sha384-VpKMdU+TlpggHFip46tJ/xkFUs8NFBwLqUMo3+3uiu411lU6eUQYsHVU+JFpA5ja'],
+    ['https://cdn.jsdelivr.net/npm/d3-geo@3.1.1/dist/d3-geo.min.js', 'sha384-VNiKRUXp0MmglFfqDwkfuk+Y78C3WTJShdKSaFwOacLR3UmamxHIJLBTD3BadIXD'],
+    ['https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js', 'sha384-Ukv1p/xTma6P4/2bY5KzWBw+ydSpXmhCMtyciIQVDJ1RmOxtCYNMF1uXT9T63H67']
+  ];
+  var GLOBE_CARTE = ['https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json', 'sha384-yOCJ+8ShBm8UDqtAVtAvxTDDf4gXo5edxl/YG0FmVC5OTmqVLl7utuVGBDEeZWHf'];
+  // Le code ISO à deux lettres de chaque pays de la carte, dont l'id est le
+  // code numérique ISO 3166-1 (table de i18n-iso-countries 7.14.0). Le
+  // Kosovo, que la carte dessine sans code, est reconnu à son nom.
+  var GLOBE_ISO = '004:AF,008:AL,010:AQ,012:DZ,024:AO,031:AZ,032:AR,036:AU,040:AT,044:BS,050:BD,051:AM,056:BE,064:BT,068:BO,'
+    + '070:BA,072:BW,076:BR,084:BZ,090:SB,096:BN,100:BG,104:MM,108:BI,112:BY,116:KH,120:CM,124:CA,140:CF,144:LK,148:TD,'
+    + '152:CL,156:CN,158:TW,170:CO,178:CG,180:CD,188:CR,191:HR,192:CU,196:CY,203:CZ,204:BJ,208:DK,214:DO,218:EC,222:SV,'
+    + '226:GQ,231:ET,232:ER,233:EE,238:FK,242:FJ,246:FI,250:FR,260:TF,262:DJ,266:GA,268:GE,270:GM,275:PS,276:DE,288:GH,'
+    + '300:GR,304:GL,320:GT,324:GN,328:GY,332:HT,340:HN,348:HU,352:IS,356:IN,360:ID,364:IR,368:IQ,372:IE,376:IL,380:IT,'
+    + '384:CI,388:JM,392:JP,398:KZ,400:JO,404:KE,408:KP,410:KR,414:KW,417:KG,418:LA,422:LB,426:LS,428:LV,430:LR,434:LY,'
+    + '440:LT,442:LU,450:MG,454:MW,458:MY,466:ML,478:MR,484:MX,496:MN,498:MD,499:ME,504:MA,508:MZ,512:OM,516:NA,524:NP,'
+    + '528:NL,540:NC,548:VU,554:NZ,558:NI,562:NE,566:NG,578:NO,586:PK,591:PA,598:PG,600:PY,604:PE,608:PH,616:PL,620:PT,'
+    + '624:GW,626:TL,630:PR,634:QA,642:RO,643:RU,646:RW,682:SA,686:SN,688:RS,694:SL,703:SK,704:VN,705:SI,706:SO,710:ZA,'
+    + '716:ZW,724:ES,728:SS,729:SD,732:EH,740:SR,748:SZ,752:SE,756:CH,760:SY,762:TJ,764:TH,768:TG,780:TT,784:AE,788:TN,'
+    + '792:TR,795:TM,800:UG,804:UA,807:MK,818:EG,826:GB,834:TZ,840:US,854:BF,858:UY,860:UZ,862:VE,887:YE,894:ZM';
+  // [longitude, latitude] des territoires que la carte ne dessine pas.
+  var GLOBE_PETITS = {
+    RE: [55.54, -21.12], GP: [-61.58, 16.25], MQ: [-61.02, 14.64], GF: [-53.13, 3.93], YT: [45.17, -12.83],
+    PF: [-149.43, -17.65], PM: [-56.2, 46.78], BL: [-62.83, 17.9], MF: [-63.05, 18.07], WF: [-177.16, -13.77],
+    MC: [7.42, 43.74], AD: [1.57, 42.55], LI: [9.55, 47.14], SM: [12.46, 43.94], VA: [12.45, 41.9], MT: [14.45, 35.9],
+    GI: [-5.35, 36.14], JE: [-2.13, 49.21], GG: [-2.58, 49.45], IM: [-4.55, 54.24], AX: [19.92, 60.18], FO: [-6.79, 62.0],
+    SG: [103.82, 1.35], HK: [114.17, 22.32], MO: [113.55, 22.2], BH: [50.55, 26.07], MV: [73.22, 3.2],
+    MU: [57.58, -20.3], SC: [55.49, -4.68], KM: [43.87, -11.88], CV: [-23.61, 15.12], ST: [6.61, 0.19],
+    BB: [-59.54, 13.19], AW: [-69.97, 12.52], CW: [-68.98, 12.17], SX: [-63.07, 18.04], BQ: [-68.24, 12.18],
+    BM: [-64.76, 32.32], KY: [-81.25, 19.31], LC: [-60.98, 13.91], GD: [-61.68, 12.12], VC: [-61.2, 13.25],
+    AG: [-61.8, 17.06], KN: [-62.72, 17.3], DM: [-61.37, 15.41], VI: [-64.9, 18.34],
+    WS: [-172.1, -13.76], TO: [-175.2, -21.18], GU: [144.79, 13.44], MP: [145.7, 15.1], AS: [-170.13, -14.27]
+  };
+  var GLOBE_SPHERE = { type: 'Sphere' };
+  var DIRECT_MS = 60000;
+
+  var monde = {
+    vue: 'periode',            // ou 'direct'
+    cle: 0,                    // la période (en jours) de la dernière lecture demandée
+    periode: null, erreurPeriode: null,
+    direct: null, erreurDirect: null, directA: 0, minuteur: 0, directEnCours: false,
+    formes: null, parCode: null, frontieres: null, grille: null, indispo: false,
+    rot: [-2.5, -42, 0], vers: null, prise: false, survol: null,
+    proj: null, r: 0, w: 0, couleurs: null, centre: false, centreDirect: false
+  };
+  var globeCharge = null;
+  var globeScripts = {};
+  var globeVisible = true, globeBoucle = 0, globeDernier = 0, globeRepos = 0, bulleMinuteur = 0;
+
+  function reduit() {
+    return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+  function maintenantMs() { return (window.performance && performance.now) ? performance.now() : Date.now(); }
+
+  // ── Les bibliothèques et la carte, une fois ─────────────────────────────
+  function chargeScriptGlobe(src, sri) {
+    if (globeScripts[src]) return globeScripts[src];
+    globeScripts[src] = new Promise(function (ok, ko) {
+      var s = document.createElement('script');
+      s.src = src;
+      s.integrity = sri;
+      s.crossOrigin = 'anonymous';
+      s.referrerPolicy = 'no-referrer';
+      s.async = false;
+      s.onload = function () { ok(); };
+      s.onerror = function () { delete globeScripts[src]; s.remove(); ko(new Error('script')); };
+      document.head.appendChild(s);
+    });
+    return globeScripts[src];
+  }
+  function chargeGlobe() {
+    if (monde.formes) return Promise.resolve(true);
+    if (globeCharge) return globeCharge;
+    monde.indispo = false;
+    globeCharge = GLOBE_SCRIPTS.reduce(function (p, x) {
+      return p.then(function () { return chargeScriptGlobe(x[0], x[1]); });
+    }, Promise.resolve())
+      .then(function () {
+        return fetch(GLOBE_CARTE[0], { integrity: GLOBE_CARTE[1], mode: 'cors', credentials: 'omit', referrerPolicy: 'no-referrer' });
+      })
+      .then(function (r) { if (!r.ok) throw new Error('carte'); return r.json(); })
+      .then(function (topo) { prepareMonde(topo); return true; })
+      .catch(function () { monde.indispo = true; return false; })
+      .then(function (ok) { globeCharge = null; return ok; });
+    return globeCharge;
+  }
+  // Le centre d'un pays : celui de sa plus grande terre.
+  function centreDe(f) {
+    var d3 = window.d3, g = f.geometry;
+    if (!g) return null;
+    if (g.type === 'MultiPolygon') {
+      var meilleur = null, aire = -1;
+      g.coordinates.forEach(function (poly) {
+        var p = { type: 'Polygon', coordinates: poly };
+        var a = d3.geoArea(p);
+        if (a > aire) { aire = a; meilleur = p; }
+      });
+      return meilleur ? d3.geoCentroid(meilleur) : null;
+    }
+    return d3.geoCentroid(f);
+  }
+  function prepareMonde(topo) {
+    var d3 = window.d3, tj = window.topojson;
+    if (!d3 || !d3.geoOrthographic || !tj || !topo || !topo.objects || !topo.objects.countries) throw new Error('carte');
+    var iso = {};
+    GLOBE_ISO.split(',').forEach(function (x) { var p = x.split(':'); iso[p[0]] = p[1]; });
+    var objets = topo.objects.countries;
+    var formes = tj.feature(topo, objets).features.map(function (f) {
+      var code = f.id ? (iso[f.id] || '') : (f.properties && f.properties.name === 'Kosovo' ? 'XK' : '');
+      return { code: code, f: f, centre: centreDe(f) };
+    });
+    var parCode = {};
+    formes.forEach(function (p) { if (p.code) parCode[p.code] = p; });
+    monde.frontieres = tj.mesh(topo, objets, function (a, b) { return a !== b; });
+    monde.grille = d3.geoGraticule10();
+    monde.parCode = parCode;
+    monde.formes = formes;
+  }
+
+  // ── Les noms, les nombres, les durées ──────────────────────────────────
+  var nomsRegions = null;
+  function nomPays(code, repli) {
+    if (code === 'XK') return 'Kosovo';
+    try {
+      if (!nomsRegions && window.Intl && Intl.DisplayNames) nomsRegions = new Intl.DisplayNames(['fr'], { type: 'region' });
+      var n = code && nomsRegions ? nomsRegions.of(code) : '';
+      if (n && n !== code) return n;
+    } catch (e) { /* code inconnu d'Intl */ }
+    return repli || code || 'Pays inconnu';
+  }
+  // 154,5 s → « 2 min 35 s » ; au-delà d'une heure, « 1 h 05 min ».
+  function dureeTexte(s) {
+    if (s === null || s === undefined || !isFinite(s)) return '-';
+    var t = Math.max(0, Math.round(s));
+    if (t < 60) return t + ' s';
+    if (t < 3600) {
+      var m = Math.floor(t / 60), r = t % 60;
+      return m + ' min' + (r ? ' ' + (r < 10 ? '0' : '') + r + ' s' : '');
+    }
+    var h = Math.floor(t / 3600), mm = Math.round((t % 3600) / 60);
+    if (mm === 60) { h++; mm = 0; }
+    return h + ' h ' + (mm < 10 ? '0' : '') + mm + ' min';
+  }
+  function personnes(n) {
+    return n === 1 || n === 0 ? 'personne' : 'personnes';
+  }
+
+  // ── Les couleurs, relues dans la feuille au changement de thème ────────
+  function hexRgb(h) {
+    var n = parseInt(String(h).slice(1), 16);
+    return [n >> 16 & 255, n >> 8 & 255, n & 255];
+  }
+  function couleursGlobe() {
+    if (monde.couleurs) return monde.couleurs;
+    var app = document.getElementById('admin-app');
+    var cs = app ? getComputedStyle(app) : null;
+    var lis = function (nom, repli) { var x = cs ? cs.getPropertyValue(nom).trim() : ''; return x || repli; };
+    var hex = function (nom, repli) { var x = lis(nom, repli); return /^#[0-9a-fA-F]{6}$/.test(x) ? x : repli; };
+    monde.couleurs = {
+      ocean1: lis('--adm-globe-ocean-1', '#f5f8fc'), ocean2: lis('--adm-globe-ocean-2', '#dbe3ee'),
+      terre: lis('--adm-globe-terre', '#cfd5dd'), bord: lis('--adm-globe-bord', '#f8fafc'),
+      grille: lis('--adm-globe-grille', 'rgba(71,85,105,.14)'), halo: lis('--adm-globe-halo', 'rgba(37,99,235,.16)'),
+      reflet: lis('--adm-globe-reflet', 'rgba(255,255,255,.55)'), ombre: lis('--adm-globe-ombre', 'rgba(15,23,42,.2)'),
+      contour: lis('--adm-globe-contour', 'rgba(15,23,42,.16)'),
+      rampe: [['--adm-globe-r1', '#bfdbfe'], ['--adm-globe-r2', '#93c5fd'], ['--adm-globe-r3', '#3b82f6'], ['--adm-globe-r4', '#1d4ed8'], ['--adm-globe-r5', '#1e3a8a']]
+        .map(function (x) { return hexRgb(hex(x[0], x[1])); }),
+      direct: lis('--adm-live', '#e11d48'), surface: lis('--adm-card', '#ffffff'), encre: lis('--adm-ink', '#18181b')
+    };
+    return monde.couleurs;
+  }
+  // Une seule teinte, du clair au foncé (au sombre, du foncé au clair).
+  function rampeGlobe(stops, t) {
+    t = Math.max(0, Math.min(1, t));
+    var x = t * (stops.length - 1), i = Math.min(stops.length - 2, Math.floor(x)), f = x - i;
+    var a = stops[i], b = stops[i + 1];
+    return 'rgb(' + Math.round(a[0] + (b[0] - a[0]) * f) + ',' + Math.round(a[1] + (b[1] - a[1]) * f) + ',' + Math.round(a[2] + (b[2] - a[2]) * f) + ')';
+  }
+
+  // ── Ce que montre le globe ─────────────────────────────────────────────
+  function donneesMonde() {
+    return monde.vue === 'direct' ? monde.direct : monde.periode;
+  }
+  function valeursMonde() {
+    var src = donneesMonde();
+    var v = {}, max = 0, total = 0;
+    ((src && src.pays) || []).forEach(function (p) {
+      total += p.visiteurs;
+      if (p.code) v[p.code] = (v[p.code] || 0) + p.visiteurs;
+    });
+    Object.keys(v).forEach(function (k) { if (v[k] > max) max = v[k]; });
+    return { v: v, max: max, total: total };
+  }
+  function positionPays(code) {
+    var p = monde.parCode && monde.parCode[code];
+    if (p && p.centre) return p.centre;
+    return GLOBE_PETITS[code] || null;
+  }
+  function pointVisible(pt) {
+    return window.d3.geoDistance(pt, [-monde.rot[0], -monde.rot[1]]) < Math.PI / 2 - 0.04;
+  }
+  // Les points posés sur le globe : le direct, et sur la période les
+  // territoires que la carte ne dessine pas (la Réunion, Monaco...).
+  function pointsGlobe(val) {
+    var direct = monde.vue === 'direct', l = [];
+    Object.keys(val.v).forEach(function (code) {
+      var v = val.v[code];
+      if (!v) return;
+      if (!direct && monde.parCode && monde.parCode[code]) return;
+      var pt = positionPays(code);
+      if (pt) l.push({ code: code, v: v, pt: pt });
+    });
+    return l.sort(function (a, b) { return b.v - a.v; });
+  }
+  function rayonPoint(p, val) {
+    return monde.vue === 'direct' ? 3 + 6 * Math.sqrt(p.v / (val.max || 1)) : 3.5;
+  }
+  function teinteValeur(c, v, max) {
+    var lmax = Math.log(1 + (max || 0));
+    return rampeGlobe(c.rampe, lmax > 0 ? 0.12 + 0.88 * Math.log(1 + v) / lmax : 0.12);
+  }
+
+  function dessineGlobe(t) {
+    var cv = document.getElementById('trafic-globe');
+    if (!cv || !monde.formes || !window.d3) return;
+    var cadre = cv.parentElement;
+    var w = cadre ? cadre.clientWidth : 0;
+    if (!w) return;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var px = Math.round(w * dpr);
+    if (cv.width !== px || cv.height !== px) { cv.width = px; cv.height = px; }
+    var ctx = cv.getContext('2d');
+    if (!ctx) return;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, w, w);
+    var d3 = window.d3, c = couleursGlobe();
+    var r = w * 0.44, cx = w / 2, cy = w / 2;
+    var proj = d3.geoOrthographic().scale(r).translate([cx, cy]).rotate(monde.rot).clipAngle(90).precision(0.6);
+    var path = d3.geoPath(proj, ctx);
+    monde.proj = proj; monde.r = r; monde.w = w;
+
+    // Le halo autour de la Terre
+    var halo = ctx.createRadialGradient(cx, cy, r * 0.96, cx, cy, r * 1.13);
+    halo.addColorStop(0, c.halo);
+    halo.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = halo;
+    ctx.beginPath(); ctx.arc(cx, cy, r * 1.13, 0, 2 * Math.PI); ctx.fill();
+    // La mer, plus claire du côté de la lumière
+    var mer = ctx.createRadialGradient(cx - r * 0.35, cy - r * 0.4, r * 0.05, cx, cy, r);
+    mer.addColorStop(0, c.ocean1);
+    mer.addColorStop(1, c.ocean2);
+    ctx.beginPath(); path(GLOBE_SPHERE); ctx.fillStyle = mer; ctx.fill();
+    ctx.beginPath(); path(monde.grille); ctx.strokeStyle = c.grille; ctx.lineWidth = 0.5; ctx.stroke();
+    // Les pays : sur la période, plus il y a de visiteurs, plus c'est foncé
+    var val = valeursMonde(), periode = monde.vue === 'periode';
+    monde.formes.forEach(function (p) {
+      var v = periode && p.code ? (val.v[p.code] || 0) : 0;
+      ctx.beginPath(); path(p.f);
+      ctx.fillStyle = v > 0 ? teinteValeur(c, v, val.max) : c.terre;
+      ctx.fill();
+    });
+    ctx.beginPath(); path(monde.frontieres); ctx.strokeStyle = c.bord; ctx.lineWidth = 0.5; ctx.stroke();
+    if (monde.survol && monde.survol.f) {
+      ctx.beginPath(); path(monde.survol.f); ctx.strokeStyle = c.encre; ctx.lineWidth = 1.25; ctx.stroke();
+    }
+    // Le relief : un reflet en haut à gauche, une ombre sur le bord opposé
+    var reflet = ctx.createRadialGradient(cx - r * 0.42, cy - r * 0.48, 0, cx - r * 0.42, cy - r * 0.48, r * 1.25);
+    reflet.addColorStop(0, c.reflet);
+    reflet.addColorStop(1, 'rgba(255,255,255,0)');
+    ctx.beginPath(); path(GLOBE_SPHERE); ctx.fillStyle = reflet; ctx.fill();
+    var ombre = ctx.createRadialGradient(cx - r * 0.25, cy - r * 0.3, r * 0.5, cx, cy, r * 1.02);
+    ombre.addColorStop(0, 'rgba(0,0,0,0)');
+    ombre.addColorStop(1, c.ombre);
+    ctx.fillStyle = ombre; ctx.fill();
+    ctx.strokeStyle = c.contour; ctx.lineWidth = 1; ctx.stroke();
+
+    // Les points, du plus gros au plus petit
+    var bouge = monde.vue === 'direct' && !reduit();
+    pointsGlobe(val).forEach(function (p, i) {
+      if (!pointVisible(p.pt)) return;
+      var xy = proj(p.pt);
+      if (!xy) return;
+      var rr = rayonPoint(p, val);
+      var couleur = monde.vue === 'direct' ? c.direct : teinteValeur(c, p.v, val.max);
+      if (bouge) {
+        var ph = (((t || 0) / 1800) + i * 0.23) % 1;
+        ctx.beginPath(); ctx.arc(xy[0], xy[1], rr + 2 + 12 * ph, 0, 2 * Math.PI);
+        ctx.globalAlpha = 0.5 * (1 - ph);
+        ctx.strokeStyle = c.direct; ctx.lineWidth = 1.5; ctx.stroke();
+        ctx.globalAlpha = 1;
+      }
+      ctx.beginPath(); ctx.arc(xy[0], xy[1], rr, 0, 2 * Math.PI);
+      ctx.fillStyle = couleur; ctx.fill();
+      ctx.lineWidth = 1.5; ctx.strokeStyle = c.surface; ctx.stroke();
+    });
+  }
+
+  // ── La rotation : toute seule, à la main, ou vers un pays ──────────────
+  function animerGlobe() {
+    if (globeBoucle || !monde.formes) return;
+    globeBoucle = requestAnimationFrame(tourGlobe);
+  }
+  function tourGlobe(t) {
+    globeBoucle = 0;
+    if (currentTab !== 'trafic' || !globeVisible || document.hidden || !monde.formes) { globeDernier = 0; return; }
+    var ecoule = globeDernier ? t - globeDernier : 16;
+    // Trente images par seconde suffisent à une rotation lente.
+    if (globeDernier && ecoule < 30) { animerGlobe(); return; }
+    var dt = Math.min(100, ecoule);
+    globeDernier = t;
+    var bouge = false;
+    if (monde.vers) {
+      if (!monde.vers.t0) monde.vers.t0 = t;
+      var k = Math.min(1, (t - monde.vers.t0) / monde.vers.duree);
+      var e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+      monde.rot = [monde.vers.de[0] + monde.vers.dl * e, monde.vers.de[1] + (monde.vers.a[1] - monde.vers.de[1]) * e, 0];
+      if (k >= 1) { monde.vers = null; globeRepos = t + 4000; }
+      bouge = true;
+    } else if (!monde.prise && !reduit() && t > globeRepos) {
+      monde.rot = [(monde.rot[0] + dt * 0.006) % 360, monde.rot[1], 0]; // 6° par seconde
+      bouge = true;
+    }
+    var pulse = monde.vue === 'direct' && !reduit() && monde.direct && monde.direct.total > 0;
+    if (bouge || pulse) dessineGlobe(t);
+    if (bouge || pulse || monde.vers) animerGlobe();
+  }
+  function tourneVers(code) {
+    var pt = positionPays(code);
+    if (!pt || !monde.formes) return;
+    var a = [-pt[0], Math.max(-60, Math.min(60, -pt[1]))];
+    var dl = ((a[0] - monde.rot[0]) % 360 + 540) % 360 - 180;
+    if (reduit()) {
+      monde.rot = [a[0], a[1], 0];
+      globeRepos = maintenantMs() + 4000;
+      dessineGlobe(maintenantMs());
+      return;
+    }
+    monde.vers = { de: monde.rot.slice(), a: a, dl: dl, t0: 0, duree: 900 };
+    animerGlobe();
+  }
+  // À la première lecture, le globe se tourne vers le pays en tête.
+  function tourneVersTete() {
+    var src = donneesMonde();
+    var tete = src && src.pays && src.pays.filter(function (p) { return p.code && positionPays(p.code); })[0];
+    if (tete) tourneVers(tete.code);
+  }
+
+  // ── La bulle d'un pays, au survol ou au doigt ──────────────────────────
+  function cacheBulle() {
+    var b = document.getElementById('trafic-globe-bulle');
+    if (b) b.hidden = true;
+    clearTimeout(bulleMinuteur);
+  }
+  function texteBulle(code, nom) {
+    var direct = monde.vue === 'direct', src = donneesMonde();
+    var v = 0;
+    ((src && src.pays) || []).forEach(function (p) { if (p.code === code) v += p.visiteurs; });
+    var titre = nomPays(code, nom);
+    if (!src) return titre;
+    if (direct) return titre + ' · ' + (v ? nb(v) + ' ' + personnes(v) + ' en ce moment' : 'personne en ce moment');
+    var total = (src.totaux && src.totaux.visiteurs) || valeursMonde().total;
+    return titre + ' · ' + (v ? nb(v) + ' visiteur' + (v > 1 ? 's' : '') + (total ? ' · ' + partTexte(v, total) : '') : 'aucun visiteur');
+  }
+  function partTexte(v, total) {
+    var p = total ? (v / total) * 100 : 0;
+    return (p > 0 && p < 1 ? '< 1' : Math.round(p)) + ' %';
+  }
+  function montreBulle(x, y, texte, tenir) {
+    var b = document.getElementById('trafic-globe-bulle');
+    if (!b) return;
+    b.textContent = texte;
+    b.hidden = false;
+    var w = monde.w || 300;
+    var bw = b.offsetWidth || 120;
+    b.style.left = Math.max(bw / 2 + 4, Math.min(w - bw / 2 - 4, x)) + 'px';
+    b.style.top = Math.max(b.offsetHeight + 14, y) + 'px';
+    clearTimeout(bulleMinuteur);
+    if (tenir) bulleMinuteur = setTimeout(cacheBulle, 2600);
+  }
+  function paysSous(x, y) {
+    if (!monde.proj || !monde.formes) return null;
+    var cx = monde.w / 2, cy = monde.w / 2;
+    if ((x - cx) * (x - cx) + (y - cy) * (y - cy) > monde.r * monde.r) return null;
+    // Un point (direct, petit territoire) passe avant le pays dessous.
+    var val = valeursMonde(), points = pointsGlobe(val);
+    for (var i = 0; i < points.length; i++) {
+      if (!pointVisible(points[i].pt)) continue;
+      var xy = monde.proj(points[i].pt);
+      if (xy && Math.hypot(xy[0] - x, xy[1] - y) <= rayonPoint(points[i], val) + 4) {
+        return { code: points[i].code, f: monde.parCode && monde.parCode[points[i].code] ? monde.parCode[points[i].code].f : null };
+      }
+    }
+    var ll = monde.proj.invert([x, y]);
+    if (!ll) return null;
+    for (var j = 0; j < monde.formes.length; j++) {
+      if (window.d3.geoContains(monde.formes[j].f, ll)) {
+        return { code: monde.formes[j].code, f: monde.formes[j].f, nom: monde.formes[j].f.properties && monde.formes[j].f.properties.name };
+      }
+    }
+    return null;
+  }
+  function survoleGlobe(e, tenir) {
+    var cv = document.getElementById('trafic-globe');
+    if (!cv) return;
+    var b = cv.getBoundingClientRect();
+    var x = e.clientX - b.left, y = e.clientY - b.top;
+    var p = paysSous(x, y);
+    var avant = monde.survol;
+    monde.survol = p && p.f ? p : null;
+    if (p) {
+      montreBulle(x, y - 12, texteBulle(p.code, p.nom), tenir);
+      globeRepos = maintenantMs() + 3000;
+    } else cacheBulle();
+    if (avant !== monde.survol) dessineGlobe(maintenantMs());
+  }
+
+  function brancheGlobe() {
+    var cv = document.getElementById('trafic-globe');
+    if (!cv || cv.dataset.branche) return;
+    cv.dataset.branche = '1';
+    var depart = null;
+    cv.addEventListener('pointerdown', function (e) {
+      if (!monde.formes) return;
+      depart = { x: e.clientX, y: e.clientY, rot: monde.rot.slice(), id: e.pointerId, bouge: false };
+      monde.prise = true;
+      monde.vers = null;
+      try { cv.setPointerCapture(e.pointerId); } catch (x) { /* rien */ }
+    });
+    cv.addEventListener('pointermove', function (e) {
+      if (!monde.formes) return;
+      if (depart && depart.id === e.pointerId) {
+        var dx = e.clientX - depart.x, dy = e.clientY - depart.y;
+        if (Math.abs(dx) + Math.abs(dy) > 4) depart.bouge = true;
+        if (!depart.bouge) return;
+        // Un rayon de glissé fait un quart de tour.
+        var k = 90 / (monde.r || 150);
+        monde.rot = [depart.rot[0] + dx * k, Math.max(-70, Math.min(70, depart.rot[1] - dy * k)), 0];
+        monde.survol = null;
+        cacheBulle();
+        dessineGlobe(maintenantMs());
+        return;
+      }
+      if (e.pointerType === 'mouse') survoleGlobe(e, false);
+    });
+    var fin = function (e) {
+      if (!depart || depart.id !== e.pointerId) return;
+      var tape = !depart.bouge;
+      depart = null;
+      monde.prise = false;
+      globeRepos = maintenantMs() + 2500;
+      if (tape) survoleGlobe(e, e.pointerType !== 'mouse');
+      animerGlobe();
+    };
+    cv.addEventListener('pointerup', fin);
+    cv.addEventListener('pointercancel', fin);
+    cv.addEventListener('pointerleave', function (e) {
+      if (e.pointerType !== 'mouse' || depart) return;
+      monde.survol = null;
+      cacheBulle();
+      dessineGlobe(maintenantMs());
+      globeRepos = maintenantMs() + 800;
+      animerGlobe();
+    });
+    // Au clavier : les flèches tournent le globe.
+    cv.addEventListener('keydown', function (e) {
+      var pas = { ArrowLeft: [20, 0], ArrowRight: [-20, 0], ArrowUp: [0, -10], ArrowDown: [0, 10] }[e.key];
+      if (!pas || !monde.formes) return;
+      e.preventDefault();
+      monde.vers = null;
+      monde.rot = [monde.rot[0] + pas[0], Math.max(-70, Math.min(70, monde.rot[1] + pas[1])), 0];
+      globeRepos = maintenantMs() + 4000;
+      dessineGlobe(maintenantMs());
+    });
+    if (window.ResizeObserver && cv.parentElement) {
+      new ResizeObserver(function () { dessineGlobe(maintenantMs()); }).observe(cv.parentElement);
+    }
+    if (window.IntersectionObserver) {
+      new IntersectionObserver(function (entrees) {
+        globeVisible = entrees.some(function (x) { return x.isIntersecting; });
+        if (globeVisible) animerGlobe();
+      }).observe(cv);
+    }
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden || currentTab !== 'trafic') return;
+      animerGlobe();
+      if (monde.vue === 'direct' && Date.now() - monde.directA > DIRECT_MS - 5000) litDirect();
+    });
+    var cote = document.getElementById('trafic-monde-cote');
+    if (cote) cote.addEventListener('click', function (e) {
+      var l = e.target.closest('[data-monde-pays]');
+      if (!l) return;
+      var code = l.getAttribute('data-monde-pays');
+      monde.survol = monde.parCode && monde.parCode[code] ? monde.parCode[code] : null;
+      tourneVers(code);
+      clearTimeout(bulleMinuteur);
+      bulleMinuteur = setTimeout(function () { monde.survol = null; dessineGlobe(maintenantMs()); }, 3500);
+    });
+    var con = document.getElementById('trafic-monde-connexion');
+    if (con) con.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b) return;
+      if (b.hasAttribute('data-monde-adsense')) switchTab('adsense');
+      else if (b.hasAttribute('data-monde-connecter')) connecterAdsense(b);
+      else if (b.hasAttribute('data-monde-reessayer')) { oublieMonde(); chargeMonde(); }
+    });
+    document.querySelectorAll('[data-monde-vue]').forEach(function (b) {
+      b.addEventListener('click', function () { changeVueMonde(this.getAttribute('data-monde-vue')); });
+    });
+  }
+
+  // ── Les lectures ───────────────────────────────────────────────────────
+  function oublieMonde() {
+    Object.keys(memo).forEach(function (k) { if (k.indexOf('adsense:ga_') === 0) delete memo[k]; });
+    try {
+      Object.keys(sessionStorage).forEach(function (k) { if (k.indexOf(MEMO_PREFIXE + 'adsense:ga_') === 0) sessionStorage.removeItem(k); });
+    } catch (e) { /* rien */ }
+  }
+  function chargeMonde() {
+    brancheGlobe();
+    majEtatGlobe();
+    chargeGlobe().then(function () {
+      majEtatGlobe();
+      if (!monde.formes) return;
+      // Les chiffres ont pu arriver avant la carte : la liste se refait pour
+      // que chaque pays de la carte se touche.
+      rendMonde();
+      if (!monde.centre && donneesMonde()) { monde.centre = true; tourneVersTete(); }
+      dessineGlobe(maintenantMs());
+      animerGlobe();
+    });
+    var n = traficPeriode;
+    monde.cle = n;
+    monde.periode = null;
+    monde.erreurPeriode = null;
+    rendDuree();
+    rendMonde();
+    adsenseLu('ga_trafic', { jours: n }).then(function (r) {
+      if (monde.cle !== n) return;
+      if (!r || r.code) { monde.periode = null; monde.erreurPeriode = r || { code: 'reponse', message: 'Réponse vide.' }; }
+      else { monde.periode = r; monde.erreurPeriode = null; }
+      rendDuree();
+      rendMonde();
+      if (monde.formes && monde.vue === 'periode' && !monde.centre && monde.periode) { monde.centre = true; tourneVersTete(); }
+      dessineGlobe(maintenantMs());
+      animerGlobe();
+    });
+    if (monde.vue === 'direct') demarreDirect();
+  }
+  function litDirect() {
+    if (monde.directEnCours) return;
+    monde.directEnCours = true;
+    appelAdsense('ga_direct').then(function (r) {
+      monde.directEnCours = false;
+      if (!r || r.code) monde.erreurDirect = r || { code: 'reponse', message: 'Réponse vide.' };
+      else { monde.direct = r; monde.erreurDirect = null; monde.directA = Date.now(); }
+      if (monde.vue !== 'direct') return;
+      rendMonde();
+      if (monde.formes && !monde.centreDirect && monde.direct && monde.direct.total) { monde.centreDirect = true; tourneVersTete(); }
+      dessineGlobe(maintenantMs());
+      animerGlobe();
+    });
+  }
+  // Le direct se relit chaque minute, tant que la vue est ouverte et
+  // l'onglet du navigateur au premier plan.
+  function demarreDirect() {
+    arreteDirect();
+    if (!monde.direct || Date.now() - monde.directA > 15000) litDirect();
+    monde.minuteur = setInterval(function () {
+      if (!document.hidden && currentTab === 'trafic' && monde.vue === 'direct') litDirect();
+    }, DIRECT_MS);
+  }
+  function arreteDirect() {
+    if (monde.minuteur) { clearInterval(monde.minuteur); monde.minuteur = 0; }
+  }
+  function changeVueMonde(vue) {
+    if (vue !== 'direct' && vue !== 'periode') return;
+    document.querySelectorAll('[data-monde-vue]').forEach(function (b) {
+      var actif = b.getAttribute('data-monde-vue') === vue;
+      b.classList.toggle('active', actif);
+      b.setAttribute('aria-pressed', actif ? 'true' : 'false');
+    });
+    if (vue === monde.vue) return;
+    monde.vue = vue;
+    monde.survol = null;
+    cacheBulle();
+    if (vue === 'direct') demarreDirect();
+    else { arreteDirect(); if (monde.formes && monde.periode) tourneVersTete(); }
+    rendMonde();
+    dessineGlobe(maintenantMs());
+    animerGlobe();
+  }
+  // En quittant la page Trafic : plus de rotation ni de lecture du direct.
+  function arreteMonde() {
+    arreteDirect();
+    if (globeBoucle) { cancelAnimationFrame(globeBoucle); globeBoucle = 0; }
+    globeDernier = 0;
+    cacheBulle();
+  }
+
+  // ── L'affichage ────────────────────────────────────────────────────────
+  function majEtatGlobe() {
+    var el = document.getElementById('trafic-globe-etat');
+    if (!el) return;
+    if (monde.formes) { el.hidden = true; return; }
+    el.hidden = false;
+    el.textContent = monde.indispo ? 'Le globe n\'a pas pu se charger (jsDelivr ne répond pas).' : 'Chargement du globe...';
+  }
+  // La tuile de la durée moyenne, avec l'écart sur la période d'avant.
+  var DUREE_INDISPO = {
+    non_configure: 'Google non configuré', non_connecte: 'Google non connecté', reconnecter: 'Google à reconnecter',
+    ga_portee: 'Analytics non autorisé', ga_propriete: 'propriété refusée', ga_api: 'API Analytics désactivée', jeton: 'session expirée'
+  };
+  function rendDuree() {
+    var val = document.getElementById('trafic-duree');
+    var sub = document.getElementById('trafic-duree-sub');
+    var delta = document.getElementById('adm-delta-trafic-duree');
+    if (!val) return;
+    var p = monde.periode, err = monde.erreurPeriode;
+    if (delta) delta.classList.add('hidden');
+    if (!p) {
+      val.textContent = '-';
+      if (sub) sub.textContent = err ? (DUREE_INDISPO[err.code] || 'Google Analytics indisponible') : 'Google Analytics';
+      return;
+    }
+    var d = p.totaux ? p.totaux.duree : null;
+    val.textContent = dureeTexte(d);
+    if (sub) sub.textContent = 'par session · Google Analytics';
+    var avant = p.avant ? p.avant.duree : null;
+    if (delta && d !== null && avant !== null && avant !== undefined) {
+      var ecart = Math.round(d) - Math.round(avant);
+      delta.classList.remove('hidden', 'est-plus', 'est-moins');
+      if (ecart > 0) delta.classList.add('est-plus'); else if (ecart < 0) delta.classList.add('est-moins');
+      delta.textContent = (ecart > 0 ? '+' : ecart < 0 ? '−' : '') + dureeTexte(Math.abs(ecart)) + ' ' + (traficPeriode === 1 ? 'vs hier' : 'vs ' + traficPeriode + ' j préc.');
+      delta.title = (traficPeriode === 1 ? 'Hier : ' : 'Période précédente : ') + dureeTexte(avant);
+    }
+  }
+  function montreConnexionMonde(erreur) {
+    var el = document.getElementById('trafic-monde-connexion');
+    if (!el) return;
+    if (!erreur) { el.classList.add('hidden'); el.innerHTML = ''; return; }
+    var code = erreur.code, texte, boutons = '';
+    if (code === 'non_connecte' || code === 'reconnecter') {
+      texte = code === 'reconnecter' ? 'Google a retiré l\'accès : reconnectez Google dans l\'onglet AdSense, la même connexion sert à Google Analytics.'
+        : 'Connectez Google une fois, dans l\'onglet AdSense : la même connexion sert à Google Analytics.';
+      boutons = '<button type="button" class="btn btn-sm btn-primary" data-monde-adsense>Ouvrir AdSense</button>';
+    } else if (code === 'non_configure') {
+      texte = 'Il manque <strong>ADSENSE_CLIENT_ID</strong> ou <strong>ADSENSE_CLIENT_SECRET</strong> dans les secrets de Supabase.';
+    } else if (code === 'ga_portee') {
+      texte = 'Google Analytics n\'a pas été coché quand vous avez connecté Google : reconnectez-vous et cochez les deux autorisations.';
+      boutons = '<button type="button" class="btn btn-sm btn-primary" data-monde-connecter>Reconnecter Google</button>';
+    } else if (code === 'ga_propriete') {
+      texte = 'Ce compte Google n\'a pas accès à la propriété Google Analytics 525651350 (Google Analytics › Administration › Gestion des accès à la propriété).';
+      boutons = '<button type="button" class="btn btn-sm" data-monde-reessayer>Réessayer</button>';
+    } else if (code === 'ga_api') {
+      texte = 'Activez <strong>Google Analytics Data API</strong> dans Google Cloud (API et services › Bibliothèque), puis réessayez.';
+      boutons = '<button type="button" class="btn btn-sm" data-monde-reessayer>Réessayer</button>';
+    } else if (code === 'jeton') {
+      texte = 'La session de l\'admin a expiré : rechargez la page et reconnectez-vous.';
+    } else {
+      texte = 'Google Analytics ne répond pas' + (erreur.message ? ' : ' + esc(String(erreur.message).slice(0, 200)) : '.');
+      boutons = '<button type="button" class="btn btn-sm" data-monde-reessayer>Réessayer</button>';
+    }
+    el.className = 'adm-ads-connexion est-a-faire';
+    el.innerHTML = '<p>' + texte + '</p>' + (boutons ? '<div class="adm-ads-connexion-actions">' + boutons + '</div>' : '');
+  }
+  function lignesPays(pays, total, max) {
+    return pays.slice(0, 10).map(function (p) {
+      var nom = nomPays(p.code, p.nom);
+      var attr = p.code && positionPays(p.code) ? ' data-monde-pays="' + esc(p.code) + '"' : ' disabled';
+      return '<button type="button" class="adm-monde-ligne"' + attr + '>'
+        + '<span class="adm-monde-nom" title="' + esc(nom) + '">' + esc(nom) + '</span>'
+        + '<span class="adm-monde-piste"><span class="adm-monde-jauge" style="width:' + (max ? Math.max(2, (p.visiteurs / max) * 100) : 0).toFixed(1) + '%"></span></span>'
+        + '<span class="adm-monde-val">' + nb(p.visiteurs) + (total ? '<span class="adm-monde-pct">' + partTexte(p.visiteurs, total) + '</span>' : '') + '</span>'
+        + '</button>';
+    }).join('');
+  }
+  function lignesVilles(villes) {
+    return villes.slice(0, 8).map(function (v) {
+      return '<div class="adm-monde-ville"><span class="adm-monde-nom">' + esc(v.nom)
+        + (v.pays ? ' <span class="adm-monde-pays">' + esc(nomPays(v.pays)) + '</span>' : '') + '</span>'
+        + '<span class="adm-monde-val">' + nb(v.visiteurs) + '</span></div>';
+    }).join('');
+  }
+  function rendMonde() {
+    var direct = monde.vue === 'direct';
+    var src = donneesMonde();
+    var erreur = direct ? monde.erreurDirect : monde.erreurPeriode;
+    montreConnexionMonde(src ? null : erreur);
+    var panneau = document.getElementById('trafic-monde');
+    if (panneau) panneau.classList.toggle('est-direct', direct);
+    var blocDirect = document.getElementById('trafic-direct');
+    if (blocDirect) blocDirect.classList.toggle('hidden', !direct);
+    var resume = document.getElementById('trafic-monde-resume');
+    var lp = document.getElementById('trafic-monde-pays');
+    var lv = document.getElementById('trafic-monde-villes');
+    var cv = document.getElementById('trafic-globe');
+    var titreVilles = document.getElementById('trafic-monde-villes-titre');
+    if (!lp || !lv) return;
+    if (!src) {
+      var attente = erreur ? '<p class="stats-movers-vide">—</p>' : '<p class="stats-movers-vide">Chargement...</p>';
+      lp.innerHTML = attente;
+      lv.innerHTML = '';
+      if (titreVilles) titreVilles.hidden = true;
+      if (resume) resume.textContent = '';
+      if (direct) rendDirectTete(null);
+      return;
+    }
+    var pays = src.pays || [];
+    var total = direct ? (src.total || 0) : ((src.totaux && src.totaux.visiteurs) || pays.reduce(function (s, p) { return s + p.visiteurs; }, 0));
+    var max = pays.reduce(function (m, p) { return Math.max(m, p.visiteurs); }, 0);
+    var nbPays = pays.filter(function (p) { return p.code; }).length;
+    lp.innerHTML = pays.length ? lignesPays(pays, total, max)
+      : '<p class="stats-movers-vide">' + (direct ? 'Personne sur le site en ce moment, d\'après Google Analytics.' : 'Aucun visiteur sur la période.') + '</p>';
+    var villes = src.villes || [];
+    lv.innerHTML = lignesVilles(villes);
+    if (titreVilles) titreVilles.hidden = !villes.length;
+    if (resume) {
+      resume.textContent = direct ? (nbPays ? nbPays + ' pays en ce moment' : '')
+        : nb(total) + ' visiteur' + (total > 1 ? 's' : '') + ' · ' + nbPays + ' pays';
+    }
+    if (direct) rendDirectTete(src);
+    if (cv) {
+      var tete = pays.slice(0, 3).map(function (p) { return nomPays(p.code, p.nom) + ' ' + (direct ? nb(p.visiteurs) : partTexte(p.visiteurs, total)); }).join(', ');
+      cv.setAttribute('aria-label', (direct ? nb(total) + ' ' + personnes(total) + ' sur le site en ce moment' : nb(total) + (total > 1 ? ' visiteurs' : ' visiteur') + ' dans ' + nbPays + ' pays')
+        + (tete ? ' ; en tête : ' + tete : '') + '. Faites tourner le globe avec les flèches du clavier.');
+    }
+  }
+  function rendDirectTete(src) {
+    var nbEl = document.getElementById('trafic-direct-nb');
+    var txt = document.getElementById('trafic-direct-texte');
+    var bars = document.getElementById('trafic-direct-minutes');
+    var maj = document.getElementById('trafic-direct-maj');
+    if (!nbEl) return;
+    if (!src) {
+      nbEl.textContent = '-';
+      if (txt) txt.textContent = 'en ce moment';
+      if (bars) bars.innerHTML = '';
+      if (maj) maj.textContent = monde.erreurDirect ? '' : 'Lecture du direct...';
+      return;
+    }
+    var total = src.total || 0;
+    nbEl.textContent = nb(total);
+    if (txt) txt.textContent = personnes(total) + ' en ce moment';
+    var minutes = Array.isArray(src.minutes) ? src.minutes : [];
+    var max = minutes.reduce(function (m, x) { return Math.max(m, x || 0); }, 0);
+    if (bars) {
+      bars.innerHTML = minutes.map(function (x, i) {
+        var ilya = minutes.length - 1 - i;
+        return '<span style="height:' + (max ? Math.max(4, (x / max) * 100) : 4).toFixed(1) + '%"' + (x ? '' : ' class="est-vide"')
+          + ' title="' + (ilya ? 'Il y a ' + ilya + ' min' : 'Cette minute') + ' : ' + nb(x || 0) + '"></span>';
+      }).join('');
+      bars.setAttribute('aria-label', 'Sur les 30 dernières minutes : jusqu\'à ' + nb(max) + ' ' + personnes(max) + ' par minute.');
+    }
+    if (maj) {
+      var lu = src.lu ? new Date(src.lu) : new Date();
+      maj.textContent = 'Mis à jour à ' + lu.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' }) + ' · chaque minute';
+    }
+  }
+
   // ── Tab switching ──
   // Le titre de la zone principale suit l'onglet : c'est lui qui dit ou on est.
   // Le nom seul, sans sous-titre depuis le 29 novembre 2026 (Thomas : « tu
@@ -4437,6 +5273,7 @@
     if (statsTab) statsTab.classList.toggle('hidden', tab !== 'stats');
     var trTab = document.getElementById('admin-trafic-tab');
     if (trTab) trTab.classList.toggle('hidden', tab !== 'trafic');
+    if (tab !== 'trafic') arreteMonde();
     var diTab = document.getElementById('admin-distance-tab');
     if (diTab) diTab.classList.toggle('hidden', tab !== 'distance');
     var reTab = document.getElementById('admin-revenus-tab');
@@ -5641,13 +6478,6 @@
       revenusUnite = b.dataset.revenusUnite === 'ventes' ? 'ventes' : 'euros';
       rendRevenus();
     });
-    var vueRe = document.getElementById('admin-revenus-vue');
-    if (vueRe) vueRe.addEventListener('click', function (e) {
-      var b = e.target.closest('[data-revenus-vue]');
-      if (!b) return;
-      revenusVue = b.dataset.revenusVue === 'cumul' ? 'cumul' : 'jour';
-      rendRevenus();
-    });
     var legRe = document.getElementById('admin-revenus-legende');
     if (legRe) legRe.addEventListener('click', function (e) {
       if (e.target.closest('[data-revenus-aller]')) { switchTab('adsense'); return; }
@@ -5732,6 +6562,8 @@
       if (currentTab === 'trafic') {
         if (_sourceCouches) renderSourceCourbe();
         if (_traficCouches) renderTraficCourbe();
+        monde.couleurs = null;
+        dessineGlobe(maintenantMs());
         return;
       }
       if (currentTab === 'revenus') { dessineRevenus(); return; }

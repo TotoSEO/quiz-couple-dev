@@ -54,6 +54,15 @@
   --adm-s-astro:#18181b;
   --adm-s-adsense:#be185d;
   --adm-s-impr:#2563eb;
+  /* Le globe de la page Trafic (Google Analytics) : une seule teinte du clair
+     au foncé pour les visiteurs, le rose du direct, une mer et des terres
+     neutres. */
+  --adm-live:#e11d48;
+  --adm-globe-ocean-1:#f3f7fd;--adm-globe-ocean-2:#d3dfed;
+  --adm-globe-terre:#cbd2dc;--adm-globe-bord:#f8fafc;
+  --adm-globe-grille:rgba(71,85,105,.14);--adm-globe-halo:rgba(37,99,235,.16);
+  --adm-globe-reflet:rgba(255,255,255,.55);--adm-globe-ombre:rgba(15,23,42,.2);--adm-globe-contour:rgba(15,23,42,.16);
+  --adm-globe-r1:#bfdbfe;--adm-globe-r2:#93c5fd;--adm-globe-r3:#3b82f6;--adm-globe-r4:#1d4ed8;--adm-globe-r5:#1e3a8a;
   --adm-fam-test:#18181b;--adm-fam-quiz:#2563eb;--adm-fam-jeu:#d97706;
   --adm-grid:rgba(24,24,27,.08);
   --adm-axis:rgba(24,24,27,.55);
@@ -99,6 +108,12 @@
   --adm-s-astro:#fafafa;
   --adm-s-adsense:#fb7185;
   --adm-s-impr:#60a5fa;
+  --adm-live:#fb7185;
+  --adm-globe-ocean-1:#1a2232;--adm-globe-ocean-2:#0b0f17;
+  --adm-globe-terre:#363c48;--adm-globe-bord:#131316;
+  --adm-globe-grille:rgba(148,163,184,.12);--adm-globe-halo:rgba(96,165,250,.22);
+  --adm-globe-reflet:rgba(255,255,255,.1);--adm-globe-ombre:rgba(0,0,0,.45);--adm-globe-contour:rgba(148,163,184,.22);
+  --adm-globe-r1:#1e40af;--adm-globe-r2:#2563eb;--adm-globe-r3:#3b82f6;--adm-globe-r4:#60a5fa;--adm-globe-r5:#bfdbfe;
   --adm-fam-test:#fafafa;--adm-fam-quiz:#60a5fa;--adm-fam-jeu:#fbbf24;
   --adm-grid:rgba(250,250,250,.08);
   --adm-axis:rgba(250,250,250,.5);
@@ -379,11 +394,13 @@ button.adm-retour-site:disabled{opacity:.6;cursor:progress;}
    sur tablette, pour qu'aucune tuile ne reste seule sur sa rangée. */
 @media (min-width:1025px){
   .adm .stats-tetes:has(> :nth-child(4)),.adm .trafic-kpis{grid-template-columns:repeat(4,minmax(0,1fr));}
-  .adm .stats-tetes.stats-tetes--cinq{grid-template-columns:repeat(5,minmax(0,1fr));}
+  .adm .stats-tetes.stats-tetes--cinq,.adm .trafic-kpis:has(> :nth-child(5)){grid-template-columns:repeat(5,minmax(0,1fr));}
+  .adm .trafic-kpis:has(> :nth-child(5)) .stats-tete-jour{font-size:clamp(1.3rem,1.9vw,1.75rem);}
 }
 @media (max-width:1024px){
   .adm .stats-tetes:has(> :nth-child(4)),.adm .trafic-kpis{grid-template-columns:repeat(2,minmax(0,1fr));}
-  .adm .stats-tetes:has(> :nth-child(4)) .stats-tete:last-child:nth-child(odd){grid-column:1/-1;}
+  .adm .stats-tetes:has(> :nth-child(4)) .stats-tete:last-child:nth-child(odd),
+  .adm .trafic-kpis .stats-tete:last-child:nth-child(odd){grid-column:1/-1;}
 }
 .adm .stats-tetes--une{grid-template-columns:minmax(13rem,22rem);}
 .adm .stats-tetes--cinq{grid-template-columns:repeat(auto-fit,minmax(10.5rem,1fr));}
@@ -404,6 +421,7 @@ button.adm-retour-site:disabled{opacity:.6;cursor:progress;}
 .adm .trafic-kpi--vues{--tete:var(--adm-s-vues);}
 .adm .trafic-kpi--profondeur{--tete:var(--adm-ink-3);}
 .adm .trafic-kpi--rebond{--tete:var(--adm-ink-3);}
+.adm .trafic-kpi--duree{--tete:var(--adm-ink-3);}
 /* La mini-courbe sous le chiffre : le trait de la série, un voile très léger. */
 .adm-spark{display:block;width:100%;height:2.25rem;margin:.5rem 0 .1rem;pointer-events:none;}
 .adm-spark path{fill:none;stroke:var(--tete,var(--adm-accent));stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;}
@@ -492,6 +510,9 @@ button.adm-retour-site:disabled{opacity:.6;cursor:progress;}
 .stats-infobulle-puce{width:.45rem;height:.45rem;border-radius:999px;flex:0 0 auto;}
 .stats-infobulle-nom{color:var(--adm-ink-2);}
 .stats-infobulle-ligne .stats-infobulle-val{margin-left:auto;font-weight:600;font-variant-numeric:tabular-nums;color:var(--adm-ink);}
+/* La ligne « Total » du détail d'un jour (revenus globaux). */
+.stats-infobulle-total{margin-top:.2rem;padding-top:.3rem;border-top:1px solid var(--adm-line);}
+.stats-infobulle-total .stats-infobulle-nom{color:var(--adm-ink);font-weight:600;}
 .adm .stats-souscourbe{margin-top:0;}
 .blog-sourcepref-note{margin-top:.75rem;font-size:.75rem;line-height:1.5;color:var(--adm-ink-3);}
 .blog-sourcepref-note:empty{display:none;}
@@ -812,9 +833,78 @@ p.bil-fait-l{margin:1rem 0 .5rem;font-size:.8125rem;font-weight:600;color:var(--
   .adm .stats-tete{padding:.8rem .85rem .75rem;}
   .adm .stats-tete-jour{font-size:1.3rem;}
   /* Une tuile seule sur la dernière rangée prend toute la largeur. */
-  .adm .stats-tetes .stats-tete:last-child:nth-child(odd){grid-column:1/-1;}
+  .adm .stats-tetes .stats-tete:last-child:nth-child(odd),
+  .adm .trafic-kpis .stats-tete:last-child:nth-child(odd){grid-column:1/-1;}
   .adm-login-carte{padding:1.5rem 1.25rem 1.25rem;}
 }
 @media (prefers-reduced-motion:reduce){
   .adm *,.adm *::before,.adm *::after{transition:none !important;animation:none !important;}
 }
+
+/* ── Le monde, d'après Google Analytics (page Trafic, 9 décembre 2026) ───
+   Un globe dessiné sur un canevas par admin.js (dessineGlobe), la liste des
+   pays et des villes à côté, et le direct des 30 dernières minutes. */
+.adm .adm-monde .adm-ads-connexion{margin-bottom:1rem;}
+.adm-monde-corps{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(15rem,1fr);gap:1.25rem 1.75rem;align-items:start;}
+.adm-globe-cadre{position:relative;width:100%;max-width:30rem;margin:0 auto;aspect-ratio:1/1;}
+.adm-globe{display:block;width:100%;height:100%;border-radius:50%;cursor:grab;touch-action:pan-y;-webkit-tap-highlight-color:transparent;}
+.adm-globe:active{cursor:grabbing;}
+.adm-globe:focus-visible{outline:2px solid var(--adm-accent);outline-offset:4px;}
+.adm .adm-globe-etat{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:2rem;text-align:center;font-size:.8125rem;color:var(--adm-ink-3);pointer-events:none;}
+.adm .adm-globe-etat[hidden]{display:none;}
+.adm-globe-bulle{position:absolute;z-index:2;left:0;top:0;transform:translate(-50%,-100%);max-width:min(18rem,90%);padding:.3rem .55rem;border-radius:var(--adm-r-sm);
+  background:var(--adm-ink);color:var(--adm-card);font-size:.75rem;font-weight:500;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none;box-shadow:var(--adm-ombre-2);}
+.adm-globe-bulle[hidden]{display:none;}
+.adm-monde-cote{min-width:0;}
+.adm .adm-monde-resume{margin:0 0 .25rem;font-size:.8125rem;color:var(--adm-ink-2);font-variant-numeric:tabular-nums;}
+.adm .adm-monde-resume:empty{display:none;}
+.adm .adm-monde-titre{margin:.9rem 0 .35rem;font-size:.72rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--adm-ink-3);}
+.adm .adm-monde-titre[hidden]{display:none;}
+.adm-monde-liste{display:flex;flex-direction:column;gap:1px;}
+.adm-monde-ligne{display:grid;grid-template-columns:minmax(0,9rem) minmax(2rem,1fr) auto;align-items:center;gap:.6rem;width:100%;min-height:2rem;padding:.25rem .45rem;
+  border:0;border-radius:var(--adm-r-sm);background:none;color:var(--adm-ink);font:inherit;font-size:.8125rem;text-align:left;cursor:pointer;}
+.adm-monde-ligne:hover{background:var(--adm-muted);}
+.adm-monde-ligne:focus-visible{outline:2px solid var(--adm-accent);outline-offset:1px;}
+.adm-monde-ligne:disabled{cursor:default;background:none;color:var(--adm-ink-2);}
+.adm-monde-nom{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.adm-monde-piste{height:.45rem;border-radius:999px;background:var(--adm-muted-2);overflow:hidden;}
+.adm-monde-jauge{display:block;height:100%;border-radius:999px;background:var(--adm-globe-r3);}
+.adm-monde.est-direct .adm-monde-jauge{background:var(--adm-live);}
+.adm-monde-val{font-weight:600;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;}
+.adm-monde-pct{display:inline-block;min-width:3.2em;margin-left:.35rem;font-weight:400;color:var(--adm-ink-3);}
+.adm-monde-ville{display:flex;align-items:baseline;justify-content:space-between;gap:.75rem;min-height:1.75rem;padding:.2rem .45rem;font-size:.8125rem;}
+.adm-monde-ville .adm-monde-nom{flex:1 1 auto;}
+.adm-monde-pays{margin-left:.25rem;font-size:.75rem;color:var(--adm-ink-3);}
+/* Le point du bouton « Direct » : il bat comme un signal en direct. */
+.adm .stats-comp-btn span.adm-live-point{position:relative;display:inline-block;width:.45rem;height:.45rem;margin-right:.4rem;border-radius:50%;background:var(--adm-live);vertical-align:.08em;}
+.adm .stats-comp-btn span.adm-live-point::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--adm-live);animation:adm-live 1.8s ease-out infinite;}
+@keyframes adm-live{from{transform:scale(1);opacity:.55;}to{transform:scale(2.6);opacity:0;}}
+.adm-direct{margin:0 0 .5rem;padding:.8rem .9rem .7rem;border:1px solid var(--adm-line);border-radius:var(--adm-r);background:var(--adm-muted);}
+.adm-direct.hidden{display:none;}
+.adm .adm-direct-tete{display:flex;align-items:baseline;flex-wrap:wrap;gap:.25rem .5rem;margin:0;}
+.adm-direct-nb{font-size:2rem;font-weight:600;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--adm-ink);}
+.adm-direct-texte{font-size:.8125rem;color:var(--adm-ink-2);}
+.adm-direct-minutes{display:flex;align-items:flex-end;gap:2px;height:2.75rem;margin:.8rem 0 .25rem;}
+.adm-direct-minutes span{flex:1 1 0;min-width:0;border-radius:2px 2px 0 0;background:var(--adm-live);}
+.adm-direct-minutes span.est-vide{background:var(--adm-line-2);}
+.adm-direct-axe{display:flex;justify-content:space-between;font-size:.6875rem;color:var(--adm-ink-3);}
+.adm .adm-direct-maj{margin:.4rem 0 0;font-size:.72rem;color:var(--adm-ink-3);}
+.adm .adm-direct-maj:empty{display:none;}
+@media (max-width:900px){
+  .adm-monde-corps{grid-template-columns:minmax(0,1fr);}
+  .adm-globe-cadre{max-width:24rem;}
+}
+@media (max-width:480px){
+  .adm-monde-ligne{grid-template-columns:minmax(0,7.5rem) minmax(1.5rem,1fr) auto;gap:.45rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  .adm .stats-comp-btn span.adm-live-point::after{animation:none;opacity:0;}
+}
+
+/* ── Revenus globaux : la moyenne d'un jour, le MRR, le pas du graphique ── */
+.adm .adm-revenus-moyennes{display:flex;flex-wrap:wrap;gap:.35rem 1.25rem;margin-top:.6rem;}
+.adm .adm-revenus-moyenne{display:flex;align-items:baseline;gap:.35rem;font-size:.8125rem;color:var(--adm-ink-3);}
+.adm .adm-revenus-moyenne[hidden]{display:none;}
+.adm .adm-revenus-moyenne-val{font-size:1rem;font-weight:600;color:var(--adm-ink);font-variant-numeric:tabular-nums;}
+.adm .adm-revenus-grain{margin:.25rem 0 .4rem;font-size:.75rem;color:var(--adm-ink-3);}
+.adm .adm-revenus-grain:empty{display:none;}
