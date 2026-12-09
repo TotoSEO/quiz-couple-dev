@@ -298,6 +298,12 @@
               <p class="stats-tete-jour" id="trafic-rebond">-</p>
               <p class="stats-tete-sub" id="trafic-rebond-sub">&nbsp;</p>
             </div>
+            <%# La durée moyenne d'une session, d'après Google Analytics (9 décembre 2026) : notre propre mesure ne la connaît pas. Le script écrit dans #trafic-duree, #trafic-duree-sub et #adm-delta-trafic-duree. %>
+            <div class="stats-tete trafic-kpi--duree">
+              <p class="stats-tete-titre">Durée moyenne <%- aide(`Le temps moyen d'une session sur le site, d'après Google Analytics, sur la période choisie en haut. Google Analytics ne voit que les visiteurs qui ont accepté ses cookies.`) %></p>
+              <p class="stats-tete-jour"><span id="trafic-duree">-</span><span class="adm-delta hidden" id="adm-delta-trafic-duree"></span></p>
+              <p class="stats-tete-sub" id="trafic-duree-sub">Google Analytics</p>
+            </div>
           </div>
 
           <div class="stats-panel">
@@ -309,6 +315,41 @@
             </div>
             <div class="stats-legende" id="trafic-legende" role="group" aria-label="Courbes affichées"></div>
             <canvas id="trafic-chart" class="stats-canvas adm-canvas--hero"></canvas>
+          </div>
+
+          <%# Le monde, d'après Google Analytics (9 décembre 2026, Thomas : « une carte du monde 3D avec le trafic géographique, et genre je veux pouvoir cliquer sur "Direct" pour voir ou se situe les gens actuellement sur quiz couple dans le monde »). Les identifiants sont le contrat de chargeMonde, rendMonde et dessineGlobe (admin.js). %>
+          <div class="stats-panel adm-monde" id="trafic-monde">
+            <div class="stats-panel-head">
+              <div class="stats-panel-titre">
+                <h2 class="stats-panel-title">Dans le monde</h2>
+                <%- aide(`D'après Google Analytics, qui ne voit que les visiteurs qui ont accepté ses cookies : ses chiffres sont plus bas que nos visites. <strong>Période</strong> : les visiteurs de chaque pays sur la période choisie en haut ; plus un pays est foncé, plus il en a eu. <strong>Direct</strong> : les visiteurs des 30 dernières minutes, relus chaque minute tant que la vue reste ouverte. Google Analytics ne donne que le pays et la ville, jamais une position précise : chaque point est posé au milieu de son pays. Faites tourner le globe à la souris, au doigt ou avec les flèches du clavier, et touchez un pays de la liste pour le voir.`) %>
+              </div>
+              <div class="stats-comp adm-monde-vues" role="group" aria-label="Vue du globe">
+                <button class="stats-comp-btn active" type="button" data-monde-vue="periode" aria-pressed="true">Période</button>
+                <button class="stats-comp-btn" type="button" data-monde-vue="direct" aria-pressed="false"><span class="adm-live-point" aria-hidden="true"></span>Direct</button>
+              </div>
+            </div>
+            <div class="adm-ads-connexion hidden" id="trafic-monde-connexion"></div>
+            <div class="adm-monde-corps">
+              <div class="adm-globe-cadre">
+                <canvas id="trafic-globe" class="adm-globe" tabindex="0" role="img" aria-label="Globe du trafic par pays"></canvas>
+                <p class="adm-globe-etat" id="trafic-globe-etat">Chargement du globe...</p>
+                <div class="adm-globe-bulle" id="trafic-globe-bulle" hidden></div>
+              </div>
+              <div class="adm-monde-cote" id="trafic-monde-cote">
+                <div class="adm-direct hidden" id="trafic-direct">
+                  <p class="adm-direct-tete"><span class="adm-direct-nb" id="trafic-direct-nb">-</span><span class="adm-direct-texte" id="trafic-direct-texte">en ce moment</span></p>
+                  <div class="adm-direct-minutes" id="trafic-direct-minutes" role="img" aria-label="Les 30 dernières minutes"></div>
+                  <div class="adm-direct-axe" aria-hidden="true"><span>il y a 30 min</span><span>maintenant</span></div>
+                  <p class="adm-direct-maj" id="trafic-direct-maj"></p>
+                </div>
+                <p class="adm-monde-resume" id="trafic-monde-resume"></p>
+                <h3 class="adm-monde-titre">Pays</h3>
+                <div class="adm-monde-liste" id="trafic-monde-pays"><p class="stats-movers-vide">Chargement...</p></div>
+                <h3 class="adm-monde-titre" id="trafic-monde-villes-titre" hidden>Villes</h3>
+                <div class="adm-monde-liste" id="trafic-monde-villes"></div>
+              </div>
+            </div>
           </div>
 
           <%# Depuis le 20 octobre 2026, l'onglet s'arrête aux visites par jour, aux pages vues, aux pages par visite et aux sources (Thomas : « ça ne me sert à rien de savoir combien de visite par page, sauf pour l'évaluation », qui a son onglet). La profondeur de visite, l'entonnoir des pages jouables et la liste de toutes les pages ont été retirés ; leurs fonctions restent en base. %>
@@ -367,19 +408,21 @@
               <div>
                 <p class="adm-revenus-total" id="admin-revenus-total">-</p>
                 <p class="adm-revenus-sub" id="admin-revenus-sub">&nbsp;</p>
+                <%# Le revenu journalier moyen de la période, et le MRR à partir de trois mois (9 décembre 2026) : rendMoyennesRevenus (admin.js). %>
+                <div class="adm-revenus-moyennes">
+                  <p class="adm-revenus-moyenne"><span class="adm-revenus-moyenne-val" id="admin-revenus-jour">-</span> <span class="adm-revenus-moyenne-nom" id="admin-revenus-jour-nom">par jour en moyenne</span></p>
+                  <p class="adm-revenus-moyenne" id="admin-revenus-mrr-bloc" hidden><span class="adm-revenus-moyenne-val" id="admin-revenus-mrr">-</span> <span class="adm-revenus-moyenne-nom">MRR</span></p>
+                </div>
               </div>
               <div class="adm-revenus-choix">
                 <div class="stats-comp" id="admin-revenus-unite" role="group" aria-label="Unité">
                   <button class="stats-comp-btn active" data-revenus-unite="euros" type="button">Euros</button>
                   <button class="stats-comp-btn" data-revenus-unite="ventes" type="button">Ventes</button>
                 </div>
-                <div class="stats-comp" id="admin-revenus-vue" role="group" aria-label="Lecture">
-                  <button class="stats-comp-btn active" data-revenus-vue="cumul" type="button">Cumul</button>
-                  <button class="stats-comp-btn" data-revenus-vue="jour" type="button">Par jour</button>
-                </div>
-                <%- aide(`Ce qui a été payé sur la période : l'évaluation à deux, l'évaluation seul(e) (le point sur ma relation compris) et le thème astral, comptés par la base au paiement, et les revenus estimés d'AdSense, lus chez Google (onglet AdSense). « Euros » additionne tout ; « Ventes » compte les ventes, sans AdSense. « 3 mois » va du 1er du mois d'il y a deux mois à aujourd'hui. Le livre n'y est pas : ses ventes ne se lisent que chez Amazon.`) %>
+                <%- aide(`Ce qui a été payé sur la période : l'évaluation à deux, l'évaluation seul(e) (le point sur ma relation compris) et le thème astral, comptés par la base au paiement, et les revenus estimés d'AdSense, lus chez Google (onglet AdSense), avec leur RPM des impressions. « Euros » additionne tout ; « Ventes » compte les ventes, sans AdSense. Le graphique montre chaque jour (chaque semaine au-delà de deux mois, chaque mois au-delà de six) ; touchez-le pour le détail et le total. <strong>Par jour en moyenne</strong> : le total de la période divisé par ses jours écoulés, aujourd'hui compris, depuis la première vente si la période commence avant. <strong>MRR</strong>, à partir de trois mois : ce revenu moyen d'un jour fois 30,4, un mois moyen. « 3 mois » va du 1er du mois d'il y a deux mois à aujourd'hui. Le livre n'y est pas : ses ventes ne se lisent que chez Amazon, comme les revenus de The Moneytizer dans son tableau de bord.`) %>
               </div>
             </div>
+            <p class="adm-revenus-grain" id="admin-revenus-grain"></p>
             <div class="stats-legende" id="admin-revenus-legende" role="group" aria-label="Courbes affichées"></div>
             <canvas id="admin-revenus-chart" class="stats-canvas adm-canvas--hero"></canvas>
           </div>

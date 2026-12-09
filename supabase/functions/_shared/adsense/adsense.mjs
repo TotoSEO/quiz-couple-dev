@@ -446,6 +446,19 @@ export function creerAdsense({
     return j || {};
   }
 
+  // Pour Google Analytics (analytics.mjs) : la même connexion, le même jeton.
+  // Rend la réponse brute de Google, après un second essai si le jeton a
+  // expiré entre-temps ; c'est l'appelant qui lit ses erreurs.
+  async function appelGoogle(url, init = {}) {
+    const avec = (jeton) => ({ ...init, headers: { ...(init.headers || {}), Authorization: 'Bearer ' + jeton } });
+    let r = await appel(url, avec(await jetonAcces()));
+    if (r.status === 401) {
+      acces = null;
+      r = await appel(url, avec(await jetonAcces()));
+    }
+    return r;
+  }
+
   // Un rapport, avec des mesures de moins en moins nombreuses si Google
   // refuse une combinaison (400) : une mesure qu'une dimension n'accepte pas
   // ne doit pas faire perdre tout le tableau.
@@ -662,7 +675,7 @@ export function creerAdsense({
     return sortie;
   }
 
-  return { configure, etat, urlConnexion, rappel, deconnecter, quotidien, rapport };
+  return { configure, etat, urlConnexion, rappel, deconnecter, quotidien, rapport, appelGoogle };
 }
 
 function has(o, k) { return !!o && Object.prototype.hasOwnProperty.call(o, k); }
