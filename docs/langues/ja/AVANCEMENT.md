@@ -16,7 +16,7 @@ le met à jour dans la PR de chaque lot.
 | 5 | Quiz et questions | fait le 8 et le 9 décembre 2026 : 5a (どれだけ知ってるクイズ, 恋愛クイズ, カップルタイプ診断, 初デートの質問, マルバツクイズ, 中高生カップルクイズ), 5b (指差しゲーム, おもしろ質問, 恥ずかしい質問, 大人の質問, テンプテーション・アイランド) et 5c (カップルの質問) |
 | 6 | Jeux | fait le 9 décembre 2026 : 6a (究極の選択, ネバーハブアイエバー, お題トーク, YES/NOゲーム, 恋愛アリナシ質問, 賛成反対ゲーム), 6b (どっちゲーム, カップルの指差しゲーム, 許せる？許せない？, 一問一答ゲーム, 花占い), 6c (真実か挑戦か et sa version adulte, 罰ゲームルーレット) et 6d (パーティーゲーム, カップルすごろく, 1年の振り返り, LINEでできるゲーム, la page des jeux) |
 | 7 | Outils, quiz fun et de saison | fait le 9 décembre 2026 : 7a (付き合って何日, 結婚記念日, 年の差カップル計算, 名前の相性占い, 名前と星座の相性, 誕生日の相性占い, 干支の相性), 7b (les onze quiz fun et おもしろ診断一覧), 7c (les cinq quiz d'Halloween) |
-| Ouverture | `ja` sort de `LANGUES_CACHEES` | à faire |
+| Ouverture | `ja` sort de `LANGUES_CACHEES` | fait le 9 décembre 2026 : `LANGUES_CACHEES` vide, `PAGES_EN_ATTENTE.ja` vide (le blog arrive par lots) |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | fait le 9 décembre 2026 : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente), 8c (application, écran de commande, rapport, serveur et base), 8d (les cent questions), 8e (le point), 8f (e-mails, PDF) et 8g (l'évaluation ouverte en japonais, ses encarts, la porte e-mail) |
 | 9 | Thème astral | fait le 9 décembre 2026 : la page 「ふたりのホロスコープ相性」, le rapport, l'e-mail, la page de paiement, les conditions, les cartes sous 誕生日 et 名前×星座, les aperçus |
 | 10 | Blog | en cours : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026 |
@@ -868,6 +868,35 @@ la fin du lot 8 : sa page est en noindex et liée nulle part, comme les CGV.
 - **Hors du japonais**, seul cgv.ejs change (le tableau, la garde `si`, le prix
   du thème astral en japonais) : les conditions publiées des cinq autres
   langues sont identiques, vérifiées contre le site en ligne.
+
+## L'ouverture (9 décembre 2026)
+
+Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pages
+étaient traduites (lots 2 à 9) ; le blog arrive par lots.
+
+- **L'interrupteur** : `LANGUES_CACHEES = []` (config.js). Les pages /ja/
+  passent en « index, follow » (le thème astral reste en noindex, comme dans
+  les autres langues), entrent dans le hreflang des autres langues
+  (`hreflang="ja"`), dans `sitemap-ja.xml` (130 adresses ce jour-là), dans
+  IndexNow à la mise en ligne suivante, et dans le sélecteur de langue de
+  toutes les pages (vers l'accueil /ja/ quand la page n'existe pas en
+  japonais). Le blog a son flux, `/ja/blog/feed.xml`.
+- **`PAGES_EN_ATTENTE.ja = []`** : la clé reste, vide, tant que des articles
+  attendent leur traduction. `langueEnCours('ja')` la lit : un article n'existe
+  en japonais qu'avec son fichier `data/blog/ja/<slug>.ts`, et les liens vers
+  un article pas encore écrit restent en texte simple jusqu'à son arrivée.
+  Sans elle, les 125 articles qui ont une adresse /ja/ (lot 10a) seraient
+  construits sans leur texte. On retire la clé quand le dernier article est
+  écrit.
+- **La carte des mots-clés** : la page du thème astral, en noindex, a « - »
+  pour mot-clé (comme en néerlandais) ; son H1 porte les prénoms saisis.
+- **Les contrôles** : `seo ja` 0 erreur (15 avertissements : des titles de
+  jeux qui portent 「カップル ゲーム」, la requête que tapent les Japonais pour
+  chacun) ; `liens ja` 0 erreur sur 55 672 liens ; `site ja` 0 erreur sur 136
+  pages, chacune ouverte à 360 et 1 280 px, en clair et en sombre.
+- **Reste** : les 113 articles du blog (lot 10, sous-lots 10c à 10n) et le
+  parcours e-mail (lot 11 : une adresse laissée à la porte d'une page /ja/ est
+  rangée en japonais, sans e-mail du parcours tant qu'il n'a pas ses textes).
 
 ## Lot 10a et 10b (9 décembre 2026) : le blog, et les douze 星座の相性
 
