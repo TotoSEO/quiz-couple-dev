@@ -14,7 +14,7 @@ le met à jour dans la PR de chaque lot.
 | 3 | Tests de couple | fait le 8 décembre 2026 (3a compatibilité, 3b santé du couple, 3c sentiments et confiance, 3d signaux d'alerte, 3e projets à deux, tests de profil et pureté) |
 | 4 | Tests célibataires et tests « ex » | fait le 8 décembre 2026 : 4a (trouver l'amour), 4b (crush et sentiments) et 4c (l'ex) |
 | 5 | Quiz et questions | fait le 8 et le 9 décembre 2026 : 5a (どれだけ知ってるクイズ, 恋愛クイズ, カップルタイプ診断, 初デートの質問, マルバツクイズ, 中高生カップルクイズ), 5b (指差しゲーム, おもしろ質問, 恥ずかしい質問, 大人の質問, テンプテーション・アイランド) et 5c (カップルの質問) |
-| 6 | Jeux | en cours : 6a (究極の選択, ネバーハブアイエバー, お題トーク, YES/NOゲーム, 恋愛アリナシ質問, 賛成反対ゲーム) et 6b (どっちゲーム, カップルの指差しゲーム, 許せる？許せない？, 一問一答ゲーム, 花占い) faits le 9 décembre 2026 ; 6c (真実か挑戦か et sa version adulte, 罰ゲームルーレット), 6d (パーティーゲーム, すごろく, 1年の振り返り), la LINEゲーム et la page des jeux à faire |
+| 6 | Jeux | fait le 9 décembre 2026 : 6a (究極の選択, ネバーハブアイエバー, お題トーク, YES/NOゲーム, 恋愛アリナシ質問, 賛成反対ゲーム), 6b (どっちゲーム, カップルの指差しゲーム, 許せる？許せない？, 一問一答ゲーム, 花占い), 6c (真実か挑戦か et sa version adulte, 罰ゲームルーレット) et 6d (パーティーゲーム, カップルすごろく, 1年の振り返り, LINEでできるゲーム, la page des jeux) |
 | 7 | Outils, quiz fun et de saison | à faire |
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | à faire |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | à faire |
@@ -678,6 +678,83 @@ alternatif de leur image de tête.
   compris celles de l'attachement et de la dépendance, que le français écrit en
   phrases.
 
+## Lot 6c et 6d (9 décembre 2026) : pimenter, la soirée, la LINE et la page des jeux
+
+Huit pages : les banques de `gd.json` (70 cartes du 真実か挑戦か, 70 de sa
+version adulte, 140 罰ゲーム de la ルーレット, les cases de la すごろく avec 20
+思い出 et 20 どっち？, les 55 questions et 賞 du 1年の振り返り), les textes des
+moteurs (`jeu`, `roue` et `plateau` de `quizGames.json`), les 36 questions et
+14 manches spéciales de la パーティーゲーム, les pages, leurs cartes et les
+textes alternatifs de leurs images.
+
+| Page | Title | H1 |
+|---|---|---|
+| 真実か挑戦か (`jeuActionVerite`) | 真実か挑戦か【カップル向け】70枚のカードで遊べる無料ゲーム | 準備なしで遊べる、カップルの真実か挑戦か |
+| 大人向け (`jeuActionVeriteHot`) | 真実か挑戦か【大人向け】カップルで遊べる70のお題 | ふたりきりの夜に、大人向けの真実か挑戦か |
+| 罰ゲームルーレット (`jeuGages`) | カップルの罰ゲーム140個【ルーレット】ランダムで決まる | 何度でも回せる、カップルの罰ゲームルーレット |
+| カップルすごろく (`jeuPlateau`) | カップルすごろく【無料】40マスで勝負する恋愛すごろく | 勝ち負けがつく、カップルのすごろく |
+| 1年の振り返り (`jeuNouvelAn`) | 今年の振り返り質問｜カップルで1年を振り返る年越しゲーム | カップルで1年の振り返り。年越しの夜の質問ゲーム |
+| パーティーゲーム (`jeuSoireeCouples`) | カップルのパーティーゲーム｜4〜10人でスマホで遊ぼう | 何組かのカップルで遊べるパーティーゲーム。最大10人まで |
+| LINEでできるゲーム (`jeuxParMessage`) | LINEでできるゲーム【カップル向け】質問を選んで送るだけ | LINEでできるゲーム12選。カップルで質問を送り合って遊ぼう |
+| カップルゲーム (`jeuxCouple`) | カップルゲーム18選｜2人でできる無料のスマホゲーム | 2人でできるカップルゲーム。スマホ1台ですぐに遊べる18種類 |
+
+- **Les mots du Japon** : le « gage » est le 罰ゲーム, le mot japonais de la
+  punition d'un jeu, d'où la recherche 「カップル 罰ゲーム」 ; le « show » de la
+  roue devient l'一発芸 ; le jeu de plateau est la すごろく, le jeu de dés et
+  de cases japonais ; « action ou vérité » garde 「真実か挑戦か」, le nom
+  sous lequel les Japonais cherchent le jeu, et sa version coquine dit
+  「大人向け」 (`textes` avertit seulement : « Hot » dans les six autres
+  langues) avec deux ambiances, 「ドキドキ」 et 「大人向け」. Les cartes parlent de
+  l'un à l'autre au tutoiement des couples (「私の目を見ながら、好きなところを
+  3つ言って。」), les 罰ゲーム à la forme d'une règle, sans point final.
+- **Le 1年の振り返り** : 「今年の振り返り」 est le mot des fins d'année au Japon,
+  et le jeu se joue le soir du 大みそか. Les 賞 sont ceux d'un couple
+  japonais (ねぼすけ賞, 遅刻魔賞, シェフ賞, リモコン支配賞, 幹事賞...), et le
+  bilan liste les gagnants avec 「、」 (`virguleListe()` du socle de
+  quiz-engine-core.js, `', '` dans les autres langues).
+- **La パーティーゲーム** : 「以心伝心ラウンド」 pour les manches d'accord
+  (以心伝心ゲーム est le nom japonais du jeu où il faut donner la même
+  réponse que l'autre),
+  「スペシャルラウンド」, 「ゲームマスター」 et 「ルーム」 ; les titres des manches
+  spéciales sont des surnoms japonais (パリピカップル, 遅刻常習カップル,
+  おしどりカップル, カーナビ必須カップル). soiree.js colle ce qu'il assemble
+  sans espace en japonais (`LANGUES_SANS_ESPACES`, `esp()`, `liste()` avec
+  「、」, `entre()` avec les parenthèses pleine chasse) : 「（あなた）」, la liste
+  des arrivées, les égalités.
+- **La LINEでできるゲーム** : au Japon, on s'écrit sur LINE, pas sur WhatsApp.
+  Le bouton du générateur ouvre l'écran de partage de LINE
+  (`https://line.me/R/share?text=` et le message encodé en UTF-8, format lu à
+  sa source le 9 décembre 2026 : https://developers.line.biz/en/docs/line-login/using-line-url-scheme/ ;
+  il marche dans LINE pour iOS et Android, pas dans LINE pour PC, d'où le
+  bouton caché sur ordinateur, où l'on copie le message). La messagerie de
+  chaque langue est `MESSAGERIE_PAR_LANGUE` de config.js (`{ ja: 'line' }`,
+  WhatsApp partout ailleurs), passée aux gabarits par `messagerie` ;
+  jeux-par-message.ejs dessine la bulle de LINE et jeux-message.js écrit
+  l'adresse de LINE. Les exemples de la page sont des questions des banques,
+  mot pour mot avec le modèle de chaque jeu (「ふたりのうち、どっちが1日に送る
+  メッセージが多い？」, 「どっちが高級時計を衝動買いしそう？」).
+- **La page des jeux** : le tableau devient 「お家デート、ドライブ、通話中…
+  シーン別のおすすめカップルゲーム」, avec les situations où les couples
+  japonais cherchent un jeu (お家デート, ドライブ, 通話, 付き合いたて, 年越し) ;
+  un bloc 「道具なしでできる2人のゲーム」 et un autre 「遠距離でもできる
+  カップルゲーム」 reprennent deux autres recherches.
+- **Le moteur** (pour toutes les langues, sans rien changer ailleurs) : le
+  tour d'un joueur s'écrit par une forme à variable quand la langue en a une
+  (`jeu.tourForme`, 「{{nom}}さんの番」, lue par `annonce` de `PartyGame` et
+  de `BoardGame`), et les compteurs passent par `espMots()`.
+- **La feuille de style** (règles `:lang(ja)` seulement) : le tableau
+  「シーン別」 de la page des jeux avait sa première colonne à 324 px sur un
+  téléphone (la règle `keep-all` des premières colonnes, écrite pour des
+  libellés courts, gardait les scènes entières) et le nom du jeu à une lettre
+  par ligne ; il a des largeurs fixes en japonais (`table-layout: fixed`,
+  38rem, 30 % et 32 %) et des coupures aux groupes de mots. Les deux retouches
+  mises de côté aux lots 3 et 5a sont faites : le fil d'Ariane coupé par
+  groupes de mots (`.breadcrumb-current`, `word-break: auto-phrase`) et la
+  description d'un mode équilibrée (`.choix-mode-desc`, `text-wrap: pretty`).
+  Les 127 feuilles critiques sont refaites (`npm run critique -- --fusion`).
+- **« 罰ゲームルーレット »** (noté au lot 3) se coupe en 「罰ゲーム / ルーレット」
+  dans le menu et sur les cartes (`<wbr>` posé par `coupe()` de generate.js).
+
 ## Lot 6b (9 décembre 2026) : les jeux pour rire
 
 Cinq jeux : les banques de `gd.json` (80 questions de la どっちゲーム, 108 du
@@ -861,11 +938,13 @@ cartes et les textes alternatifs de leurs images.
   en katakana en fait partie (« 元カノ », « 初デート », « 罰ゲーム »). Sur les 208
   libellés courts du japonais, seuls ces cinq changent.
 - **À reprendre au lot 6** : 「罰ゲームルーレット」 n'a plus de coupure
-  possible ; sur une carte étroite, il se coupe où il peut.
+  possible ; sur une carte étroite, il se coupe où il peut (réglé : voir les
+  lots 6c et 6d).
 - **À reprendre au prochain changement de styles.css** : le fil d'Ariane
   (`.breadcrumb-current`) montre le title entier dans une vingtaine de
   gabarits et le coupe au milieu d'un mot (「テー / マ別に」) ;
-  `word-break: auto-phrase`, comme pour les titres, le rattrapera.
+  `word-break: auto-phrase`, comme pour les titres, le rattrapera (fait aux
+  lots 6c et 6d).
 
 ## Lot 5a, troisième partie (9 décembre 2026) : le 中高生カップルクイズ
 
@@ -921,7 +1000,7 @@ alternatif de son image (ミサンガ, le mot japonais des bracelets d'amitié).
   mode (`.choix-mode-desc`) peut finir sur un seul caractère (「遊べま / す」) ;
   `text-wrap: pretty`, déjà posé sur les `p` et les `li` japonais, la
   rattrapera. Pas fait ici : toucher la feuille demande de refaire les
-  127 feuilles critiques.
+  127 feuilles critiques (fait aux lots 6c et 6d).
 
 ## Lot 5a, deuxième partie (8 décembre 2026) : la マルバツクイズ
 
@@ -1276,6 +1355,24 @@ lot 1) 「ピュア度診断【50問】ひとりでもカップルでもでき�
   du tableau se coupe entre groupes de mots (la règle `keep-all` des tableaux
   japonais la gardait entière et le tableau débordait), comme le titre du
   tableau et les phrases des cartes (« 20問 » reste entier).
+
+## Les contrôles à la fin des lots 6c et 6d
+
+`textes`, `seo` et `liens` sans erreur ; `site --jouer` sur les huit pages ;
+la すごろく et le 1年の振り返り relus en capture à 390 px ; la パーティーゲーム
+jouée à quatre téléphones dans Chromium (doublure du canal sur
+BroadcastChannel : création, arrivées par le lien, couples dans l'ordre
+d'arrivée, dix questions dont des manches spéciales, 「まだの人：そうた」, la
+prolongation proposée, le podium derrière la porte e-mail, console sans
+erreur) ; le bouton LINE essayé sur téléphone (adresse `line.me/R/share`,
+message avec l'appel, le lien et l'ancre du jeu, autre question, ancre reçue)
+et caché sur ordinateur, et le français qui garde WhatsApp sur téléphone et
+sur ordinateur ; `tics-redaction`, `liens-supports` et `liens-contenu` sur
+les huit pages (les points d'exclamation de la パーティーゲーム sont ceux de
+l'application, 2 dans le texte). `code` ne signale que les textes
+alternatifs des pages du lot 7, les catégories et les articles du blog
+(lot 10), les aperçus de l'évaluation (lot 8) et l'image de l'e-mail du
+究極の選択 (lot 11).
 
 ## Les contrôles à la fin des lots 6a et 6b
 

@@ -7786,8 +7786,12 @@ body:lang(ja) {
 @media (min-width: 768px) { :lang(ja) .hero-title { font-size: min(3.5rem, 4.6vw); } }
 :lang(ja) :is(.seo-content, .blog-article, .prose) :is(p, li) { line-height: 1.85; }
 /* Une fin de paragraphe d'un ou deux caractères seuls (« す。 ») se rattrape :
-   le navigateur équilibre les dernières lignes. */
-:lang(ja) :is(p, li) { text-wrap: pretty; }
+   le navigateur équilibre les dernières lignes. La description d'un mode de
+   jeu aussi (« 遊べま / す »). */
+:lang(ja) :is(p, li, .choix-mode-desc) { text-wrap: pretty; }
+/* Le fil d'Ariane montre le title entier : coupé par groupes de mots, comme
+   les titres (« テーマ別に », et non « テー / マ別に »). */
+:lang(ja) :is(.breadcrumb-current, .blog-breadcrumb-current) { word-break: auto-phrase; overflow-wrap: anywhere; }
 /* La première colonne d'un tableau porte un libellé court (« 穏やかな絆 »,
    « あなたのタイプ ») : sans espace pour la couper, le navigateur la
    réduisait à un caractère par ligne sur téléphone. keep-all la garde
@@ -8058,6 +8062,15 @@ html:lang(ja) *, html:lang(ja) *::before, html:lang(ja) *::after { font-style: n
 .jeux-table tbody tr:last-child th, .jeux-table tbody tr:last-child td { border-bottom: 0; }
 .jeux-table tbody a { color: hsl(var(--primary)); font-weight: 600; text-decoration: none; }
 .jeux-table tbody a:hover { text-decoration: underline; }
+/* En japonais, la première colonne d'un tableau garde ses phrases entières
+   (keep-all, plus haut) : ici elle prenait 324 px sur un téléphone, et le nom
+   du jeu tombait à une lettre par ligne. Des largeurs fixes (dix caractères
+   par ligne pour la scène, « ネバーハブアイエバー » sur une ligne), et des
+   coupures aux groupes de mots. */
+:lang(ja) .jeux-table { table-layout: fixed; min-width: 38rem; }
+:lang(ja) .jeux-table thead th:nth-child(1) { width: 30%; }
+:lang(ja) .jeux-table thead th:nth-child(2) { width: 32%; }
+:lang(ja) .jeux-table :is(th, td):nth-child(n) { word-break: auto-phrase; overflow-wrap: anywhere; }
 
 /* ─────────────────────────────────────────────
    Roue des gages : plateau, aiguille et resultat
