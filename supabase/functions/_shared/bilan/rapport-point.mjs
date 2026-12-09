@@ -382,7 +382,7 @@ export function rapportPointHtml(d, TP, o) {
   };
   const corps = R.DEFS + couverture + analyse.chapitres.map((c) => parCle[c] || '').join('')
     + R.quatrieme(o, R.personnage(o, perso, 'dos'), logo, brut('dos') ? tx('dos') : '');
-  const html = '<div class="rap rap--' + format + ' rap--solo rap--point" lang="' + R.esc(lang) + '">' + corps + '</div>';
+  const html = '<div class="rap rap--' + format + ' rap--solo rap--point" lang="' + R.esc(lang) + '">' + (R.sansEspaceJa ? R.sansEspaceJa(corps, lang) : corps) + '</div>';
   return { html, analyse, chapitres: ['couverture', ...analyse.chapitres] };
 }
 

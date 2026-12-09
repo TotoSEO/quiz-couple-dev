@@ -17,7 +17,7 @@ le met à jour dans la PR de chaque lot.
 | 6 | Jeux | fait le 9 décembre 2026 : 6a (究極の選択, ネバーハブアイエバー, お題トーク, YES/NOゲーム, 恋愛アリナシ質問, 賛成反対ゲーム), 6b (どっちゲーム, カップルの指差しゲーム, 許せる？許せない？, 一問一答ゲーム, 花占い), 6c (真実か挑戦か et sa version adulte, 罰ゲームルーレット) et 6d (パーティーゲーム, カップルすごろく, 1年の振り返り, LINEでできるゲーム, la page des jeux) |
 | 7 | Outils, quiz fun et de saison | fait le 9 décembre 2026 : 7a (付き合って何日, 結婚記念日, 年の差カップル計算, 名前の相性占い, 名前と星座の相性, 誕生日の相性占い, 干支の相性), 7b (les onze quiz fun et おもしろ診断一覧), 7c (les cinq quiz d'Halloween) |
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | à faire |
-| 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | en cours : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente) et 8c (application, écran de commande, rapport, serveur et base) faits le 9 décembre 2026 |
+| 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | en cours : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente), 8c (application, écran de commande, rapport, serveur et base), 8d (les cent questions), 8e (le point) et 8f (e-mails, PDF) faits le 9 décembre 2026 ; reste 8g (l'ouverture de l'évaluation en japonais) |
 | 9 | Thème astral | à faire |
 | 10 | Blog | à faire |
 | 11 | E-mails du parcours | à faire |
@@ -868,6 +868,69 @@ la fin du lot 8 : sa page est en noindex et liée nulle part, comme les CGV.
 - **Hors du japonais**, seul cgv.ejs change (le tableau, la garde `si`, le prix
   du thème astral en japonais) : les conditions publiées des cinq autres
   langues sont identiques, vérifiées contre le site en ligne.
+
+## Lot 8f (9 décembre 2026) : les e-mails et le PDF
+
+- **Les e-mails** (`courriel.mjs`) : toutes les tables de textes ont leur
+  japonais (`TEXTES`, le lien du rapport ; `TEXTES_LIEN`, les liens perdus ;
+  `TEXTES_RAPPEL`, le « prêt » et, arrêtés, le rappel et la reprise ;
+  `TEXTES_OFFRE`, qui ne partira pas, aucune case d'accord n'existant en
+  japonais ; `TEXTES_POINT`). Un prénom prend toujours 「さん」, la
+  partenaire sans prénom est 「パートナー」, sans 「さん」. Le salut est
+  「さくらさん、こんにちは！」, la signature 「これからもよろしくお願いします。」
+  puis 「Quiz Couple　トマ」. Le ticket du prix compare la part de chacun à
+  une place de cinéma (2 000 yens chez TOHO, lu sur ses pages de tarifs) ;
+  la phrase sur la séance chez un conseiller conjugal est vide en japonais :
+  on n'a pas lu à la source ce que coûte une séance au Japon. La confirmation
+  légale du lien du rapport reprend la demande de fourniture immédiate et la
+  fin du droit de rétractation, puis l'article 293 B du code général des
+  impôts et le lien des 利用規約・特定商取引法に基づく表記. L'expéditeur est
+  `Quiz Couple <results@quiz-couple.com>`, comme en anglais : une adresse en
+  romaji se lit mal.
+- **La carte commune des e-mails** (`emails/carte.mjs`) : en japonais, la
+  citation n'est pas en italique, la bulle ne coupe qu'entre deux groupes de
+  mots (`word-break: keep-all`, 「さくらさん、 / こんにちは！」 et non plus
+  「こんにち / は！」), et les deux-points du texte brut sont 「：」.
+- **Le nom du PDF** (`nomFichier`) : 「kankei-shindan-sakura-to-haruto.pdf」.
+  Les prénoms en hiragana ou en kanji n'ont pas de lettres latines : le nom
+  n'en garde que la forme latine (NFKC, puis les lettres et les chiffres), et
+  se réduit à `kankei-shindan.pdf` quand l'un des deux n'en a pas ;
+  `hitori-kankei-shindan` pour le point.
+- **Les polices du PDF** : Noto Sans JP et Noto Serif JP (fontsource 5.3.2,
+  licence OFL, `bilan/polices/ja/` avec `OFL.txt`), en 120 tranches chacune,
+  décrites par `polices.json`. `policesPour(lang, texte)` (document.mjs)
+  n'écrit en data URI que les tranches dont le document utilise un caractère
+  à partir de U+2000 : un rapport japonais pèse environ 3,8 Mo. Les familles
+  japonaises passent devant Fraunces et Inter dans les piles de
+  `.rap:lang(ja)` (rapport.css), sans prendre l'alphabet latin, qui reste à
+  Fraunces et à Inter (`unicode-range` à partir de U+2000) : sinon Fraunces
+  dessinait 「…」 en points bas. `pdf.mjs` charge toutes les polices avant
+  l'impression (le pied de page n'est mis en page qu'à l'impression), et
+  `mise-en-page.mjs` vérifie que les deux familles japonaises se sont
+  chargées. À l'écran, les polices du système (Hiragino, Yu, Noto CJK).
+- **La typographie du rapport** (`.rap:lang(ja)` de rapport.css) : interligne
+  de 1,8 pour le texte, des titres serrés, aucune italique ni espacement de
+  lettres, `line-break: strict`, des titres coupés par groupes de mots
+  (`word-break: auto-phrase`, `text-wrap: balance`). `rapport.mjs` termine
+  un intitulé en gras par 「。」 (`finTitre`), retire l'espace qu'un assemblage
+  laissait après 「。」, 「！」, 「？」 ou 「」」 (`sansEspaceJa`, aussi dans
+  rapport-point.mjs), et compte double un caractère japonais dans la taille
+  des prénoms de la couverture (`largeurNom`). Pas de césure en japonais
+  (`bilan/cesure.mjs`).
+- **Les rapports d'exemple** (`bilan/exemples.mjs`) : さくら et はると, et pour
+  les noms longs deux noms en katakana de plus de vingt signes. Les soixante-dix
+  rapports (sept langues, dix cas) passent les deux contrôles de mise en page ;
+  en japonais, 38 à 62 pages pour l'évaluation, 12 à 14 pour le point.
+  `bilan-rapport.yml` récupère le dossier `ja`.
+- **Les aperçus de la page de vente** : `public/bilan/apercu-*-ja.webp`
+  (`node bilan/apercus.mjs ja`, `--point ja`), avec les polices japonaises.
+- **Vérification** : `node --test supabase/functions/_shared/bilan/test/*.test.mjs`
+  (142 tests, dont les e-mails japonais : 「さん」, ponctuation japonaise,
+  confirmation légale, nom du PDF), `cd bilan && npm test` (50 tests),
+  `node bilan/exemples.mjs <dossier>` (soixante-dix PDF), et de la session
+  `scratchpad/ja/lot8f/un-exemple.mjs <dépôt> <dossier> <langue> <nom...>` (un
+  rapport) et `courriels.mjs <dépôt> <dossier> [largeur] [clair|sombre]` (les
+  e-mails japonais rendus dans Chromium).
 
 ## Lot 8e (9 décembre 2026) : le point sur ma relation (ひとりで受ける関係診断)
 
@@ -2058,16 +2121,15 @@ Fichiers propres à la langue, à faire : l'image de partage
 
 ## Ce qui reste pour la base et le serveur (lot 8)
 
-- Les contraintes de langue (`reviews_lang_valeur`, `abonnes`, `bilans`,
-  `bilan_celib`, `emails_*`, `astro_rapports`, `custom_quizzes`) : une
-  migration qui ajoute `ja`, sur le modèle de `20261031130000_langue_nl.sql`.
+- Faits : les contraintes de langue de la base (lot 8c), `CHEMINS` et
+  `PRODUIT` de l'évaluation (lot 8c), les e-mails, la césure et les polices
+  japonaises du PDF de l'évaluation (lot 8f).
 - `capture.js` et `lead-capture` (`LANGUES` de `_shared/abonnes/regles.mjs`) :
-  une adresse laissée sur une page /ja/ est rangée en français tant que la base
-  ne connaît pas `ja`.
-- `LANGUES_ABONNES` de l'admin, `CHEMINS` de l'évaluation, les textes de
-  `courriel.mjs` (évaluation et thème astral), `PRODUIT` de Stripe, la césure
-  (`bilan/cesure.mjs` : rien à couper en japonais), les polices japonaises du
-  PDF.
+  une adresse laissée sur une page /ja/ est rangée en français tant que ces
+  listes ne connaissent pas `ja` (lot 8g).
+- `LANGUES_ABONNES` de l'admin (lot 8g), et pour le thème astral `CHEMINS`
+  de `_shared/astro/lien.mjs`, ses textes, son e-mail et son `PRODUIT`
+  (lot 9).
 
 ## Les phrases que le code assemble (à reprendre avec chaque page)
 

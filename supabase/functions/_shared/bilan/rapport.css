@@ -1058,6 +1058,41 @@
 .rap--pdf:not(.rap--point) .rap-chap--plan { page: rap-plan; }
 .rap--pdf:not(.rap--point) .rap-chap--suite { page: rap-suite; }
 
+/* ── Le japonais (9 décembre 2026) ───────────────────────────────────────
+   Les lettres latines (un prénom en romaji, les chiffres) restent en
+   Fraunces et en Inter ; les caractères japonais passent au mincho (Noto
+   Serif JP) là où le rapport met Fraunces, et à la gothique (Noto Sans JP) là
+   où il met Inter. Dans le PDF, ces deux polices sont embarquées
+   (bilan/document.mjs) et viennent en premier, limitées aux caractères à
+   partir de U+2000 : la ponctuation japonaise (「…」 centré) est la leur, les
+   lettres latines restent aux deux autres ; à l'écran, celles de l'appareil
+   servent : Hiragino
+   sur l'iPhone et le Mac, Yu Mincho et Yu Gothic sous Windows, Noto sur
+   Android. Pas d'italique (le japonais n'en a pas : le navigateur
+   pencherait les caractères), pas d'espacement serré, des interlignes plus
+   hauts, aucun 「。」 ni petit kana en début de ligne, et les grands titres
+   coupés entre deux groupes de mots (word-break: auto-phrase, Chrome 119 et
+   plus ; ailleurs, entre deux caractères). */
+.rap:lang(ja) {
+  --titre: 'QC Noto Serif JP', 'QC Fraunces', 'Hiragino Mincho ProN', 'Yu Mincho', YuMincho, 'Noto Serif JP', 'Noto Serif CJK JP', serif;
+  --texte: 'QC Noto Sans JP', 'QC Inter', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Noto Sans CJK JP', 'Yu Gothic UI', YuGothic, Meiryo, sans-serif;
+  --marque: 'QC Fredoka', 'Fredoka', 'QC Noto Sans JP', 'Hiragino Maru Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', 'Noto Sans CJK JP', ui-rounded, sans-serif;
+  line-height: 1.8;
+  line-break: strict;
+}
+.rap:lang(ja) *, .rap:lang(ja) *::before, .rap:lang(ja) *::after { font-style: normal !important; letter-spacing: normal !important; }
+.rap:lang(ja) :is(.rap-ouv-titre, .rap-chap-titre, .rap-dom-titre, .rap-pacte-titre) { line-height: 1.32; }
+.rap:lang(ja) :is(.rap-h3, .rap-score-titre, .rap-carte-titre, .rap-etat-titre, .rap-fin-socle-lib, .rap-route-sujet,
+  .rap-lettre-titre, .rap-lettre-bonjour, .rap-axe-titre, .rap-portrait-nom, .rap-mode-nom, .rap-force-titre, .rap-dyn-titre,
+  .rap-semaine-titre, .rap-semaine-sujet, .rap-barre-nom, .rap-rep-texte, .rpt-couv-etat-titre, .rap-dos-phrase, .rap-couv-de) { line-height: 1.5; }
+.rap:lang(ja) :is(.rap-ouv-accroche, .rap-carte-q, .rap-dom-texte, .rap-lettre-fin, .rap-accord-rep, .rap-guide .rap-puces li,
+  .rap-renvoi, .rap-couv-solo, .rap-couv-date) { line-height: 1.75; }
+.rap:lang(ja) .rap-couv-noms { line-height: 1.15; }
+/* Les numéros d'aide du point : 「DV相談ナビ（#8008）」 tient sur sa colonne. */
+.rap:lang(ja) .rpt-numero-n { font-size: 1.3em; line-height: 1.4; }
+.rap:lang(ja) :is(.rap-ouv-titre, .rap-chap-titre, .rap-dom-titre, .rap-h3, .rap-carte-titre, .rap-score-titre, .rap-dyn-titre,
+  .rap-semaine-titre, .rap-lettre-titre, .rap-dos-phrase, .rpt-couv-etat-titre) { word-break: auto-phrase; text-wrap: balance; }
+
 /* ── Écran seulement ─────────────────────────────────────────────────── */
 
 @media print {

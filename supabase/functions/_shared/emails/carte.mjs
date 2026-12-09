@@ -97,7 +97,11 @@ export function carte(o) {
     `<td width="${barre.pct}%" height="12" bgcolor="${M.bouton}" style="width:${barre.pct}%;height:12px;background-color:${M.bouton};border-radius:6px 0 0 6px;font-size:0;line-height:0;">&#8202;</td>` +
     `<td height="12" bgcolor="${M.lavande}" style="height:12px;background-color:${M.lavande};border-radius:0 6px 6px 0;font-size:0;line-height:0;">&#8202;</td>` +
     `<td width="64" align="right" style="width:64px;padding-left:10px;font-family:${M.ronde};font-size:15px;line-height:18px;font-weight:800;color:${M.violet};white-space:nowrap;">${esc(barre.texte)}</td></tr></table>` : '';
-  const cite = citation ? `<table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin:6px 0 4px;"><tr><td style="border-left:4px solid ${M.roseVif};padding:4px 0 4px 16px;font-family:${M.police};font-size:16px;line-height:24px;font-style:italic;color:${M.encre};">${esc(insec(citation, lang))}</td></tr></table>` : '';
+  // Le japonais n'a pas d'italique : la messagerie pencherait les caractères.
+  const penche = lang === 'ja' ? 'normal' : 'italic';
+  // La bulle japonaise se coupe après 「、」, pas au milieu de 「こんにちは」.
+  const coupeJa = lang === 'ja' ? 'word-break:keep-all;overflow-wrap:anywhere;' : '';
+  const cite = citation ? `<table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="margin:6px 0 4px;"><tr><td style="border-left:4px solid ${M.roseVif};padding:4px 0 4px 16px;font-family:${M.police};font-size:16px;line-height:24px;font-style:${penche};color:${M.encre};">${esc(insec(citation, lang))}</td></tr></table>` : '';
   const prix = ticket ? `<tr><td class="px" style="padding:20px 40px 4px;">
 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"><tr>
 <td width="12" valign="middle" bgcolor="${M.roseVif}" style="width:12px;background-color:${M.roseVif};border-radius:18px 0 0 18px;"><!--[if !mso]><!--><div style="width:12px;height:24px;background-color:${M.blanc};border-radius:0 12px 12px 0;font-size:0;line-height:0;">&#8202;</div><!--<![endif]--></td>
@@ -164,7 +168,7 @@ ${avant ? `<div style="display:none;font-size:1px;line-height:1px;max-height:0;m
 <table role="presentation" align="center" cellspacing="0" cellpadding="0" border="0" style="margin:0 auto;"><tr>
 <td class="duo-td" width="190" valign="bottom" style="width:190px;"><img class="duo" src="${IMAGES}mascottes-coucou.png" width="180" height="122" alt="${esc(alt || '')}" style="display:block;width:180px;height:122px;border:0;font-family:${M.police};font-size:14px;line-height:20px;color:${M.rose};"></td>
 <td valign="middle" style="padding:0 0 40px 2px;"><table role="presentation" cellspacing="0" cellpadding="0" border="0"><tr>
-<td class="bulle" bgcolor="${M.blanc}" style="background-color:${M.blanc};border:2px solid #4a3540;border-radius:22px 22px 22px 4px;padding:13px 20px;font-family:${M.ronde};font-size:19px;line-height:24px;font-weight:800;color:${M.rose};">${esc(insec(bonjour || '', lang))}</td>
+<td class="bulle" bgcolor="${M.blanc}" style="background-color:${M.blanc};border:2px solid #4a3540;border-radius:22px 22px 22px 4px;padding:13px 20px;font-family:${M.ronde};font-size:19px;line-height:24px;font-weight:800;color:${M.rose};${coupeJa}">${esc(insec(bonjour || '', lang))}</td>
 </tr></table></td>
 </tr></table>
 </td></tr>
@@ -202,7 +206,9 @@ ${arret && arretUrl ? `<div style="padding-top:8px;"><a href="${esc(arretUrl)}" 
 // Le texte brut, à côté du HTML : même ordre, sans mise en forme.
 export function texteCarte(o) {
   const { lang, bonjour, titre, phrase, barre, puces, citation, ticket, bouton, url, lien2, blocs, note, seul, signature, pied, legal, arret, arretUrl } = o;
-  const dp = lang === 'fr' ? ' : ' : ': ';
+  // Les deux-points avant une adresse : avec ses espaces en français, en
+  // pleine chasse et sans espace en japonais.
+  const dp = lang === 'fr' ? ' : ' : lang === 'ja' ? '：' : ': ';
   return (bonjour ? [insec(bonjour, lang), ''] : []).concat([titre, ''])
     .concat(phrase ? [phrase] : [])
     .concat(barre ? [barre.texte] : [])

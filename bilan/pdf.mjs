@@ -17,6 +17,10 @@ export async function fabriquerPdf(navigateur, donnees) {
   await page.route('**/*', (route) => (route.request().url().startsWith('data:') ? route.continue() : route.abort()));
   try {
     await page.setContent(html, { waitUntil: 'load' });
+    // Toutes les polices du document chargées avant de mesurer et
+    // d'imprimer : une tranche japonaise ne se charge sinon qu'à son premier
+    // caractère, et le pied de page n'est posé qu'à l'impression.
+    await page.evaluate(() => Promise.all([...document.fonts].map((f) => f.load().catch(() => null))));
     const problemes = await verifierMiseEnPage(page);
     const pdf = await page.pdf({ preferCSSPageSize: true, printBackground: true, tagged: true, outline: false });
     const controle = await controlerPdf(pdf, { marges: MARGES });

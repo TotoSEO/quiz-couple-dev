@@ -29,6 +29,9 @@ export const EXPEDITEURS = {
   de: 'Quiz Couple <ergebnisse@quiz-couple.com>',
   it: 'Quiz Couple <risultati@quiz-couple.com>',
   nl: 'Quiz Couple <resultaten@quiz-couple.com>',
+  // En japonais, l'adresse reste en anglais : les services japonais écrivent
+  // leurs adresses d'envoi en anglais, et « kekka » en romaji se lirait mal.
+  ja: 'Quiz Couple <results@quiz-couple.com>',
 };
 export const EXPEDITEUR = EXPEDITEURS.fr;
 export const REPONDRE_A = 'infoquizcouple@gmail.com';
@@ -41,6 +44,7 @@ const PAGES = {
   de: '/de/beziehungsanalyse/',
   it: '/it/valutazione-di-coppia/',
   nl: '/nl/relatiecheck/',
+  ja: '/ja/kankei-shindan/',
 };
 const PREFIXE_FICHIER = {
   fr: 'evaluation-de-couple',
@@ -49,6 +53,7 @@ const PREFIXE_FICHIER = {
   de: 'beziehungsanalyse',
   it: 'valutazione-di-coppia',
   nl: 'relatiecheck',
+  ja: 'kankei-shindan',
 };
 
 // « Le point sur ma relation » (le seul(e) depuis le 4 novembre 2026) : ce qui
@@ -225,6 +230,37 @@ const TEXTES_POINT = {
       p1RepriseDebut: 'Je 50 vragen wachten op je: begin wanneer je wilt, in je eigen tempo.',
     },
   },
+  // Le japonais : le nom du point, 「ひとりで受ける関係診断」, tel que la page
+  // l'écrit (ja/bilan-point.json), et les noms de ses chapitres
+  // (「まとめ」「これからの話し合い」).
+  ja: {
+    fichier: 'hitori-kankei-shindan',
+    ligne: '{a}さん（ひとりで受ける関係診断）',
+    intro: 'ひとりで受ける関係診断を、止めたところから再開するためのリンクです。',
+    lienSujet: 'ひとりで受ける関係診断を再開するためのリンク',
+    lienBouton: '続きから答える',
+    lienPied: 'quiz-couple.comの「ひとりで受ける関係診断」でこのアドレスが入力されたか、このアドレスで診断を探すご依頼があったため、このメールをお送りしています。',
+    rapport: {
+      sujet: '{a}さんの「ひとりで受ける関係診断」のレポートです',
+      phrase: '診断が終わりました。レポートはPDFでダウンロードするか、オンラインで読めます。',
+      puces: ['**落ち着ける場所で**、自分のペースで読んでください', '**どこから読む？** 「まとめ」から読んで、次に「これからの話し合い」へ', '**このリンクはあなた専用です**。6か月間、どの端末からでも開けます'],
+      note: 'このレポートには、関係についてのあなたの回答が載っています。あなただけのためのものです。',
+    },
+    rappel: {
+      pied: 'quiz-couple.comの「ひとりで受ける関係診断」でこのアドレスが入力されたため、このメールをお送りしています。',
+      arret: 'この診断についてのメールを受け取らない',
+      sujetRelance: 'ひとりで受ける関係診断のレポートができあがっています',
+      avantRelance: '回答は保存されています。あとはレポートを読むだけです。',
+      titreRelance: 'レポートはできあがっています',
+      p1Relance: '50問の回答が終わり、レポートができあがっています。',
+      citation: 'いちばん時間のかかるところは終わりました。あとは読むだけです！',
+      bouton: 'レポートを見る',
+      puces: ['**関係のいまの状態**と、負担になっていること', '**気をつけたいサイン**と、支えになること', '**あなたの愛し方**と、この関係にとどまる理由', '**3つの話し合い**と、その切り出し方'],
+      sujetRepriseMoi: 'ひとりで受ける関係診断は、途中から再開できます',
+      titreRepriseMoi: '続きから再開できます',
+      p1RepriseDebut: '50問は、いつでも好きなときに、自分のペースで始められます。',
+    },
+  },
 };
 const textesPoint = (lang) => TEXTES_POINT[lang] || TEXTES_POINT.fr;
 
@@ -237,6 +273,7 @@ export const CGV = {
   de: '/de/agb/',
   it: '/it/condizioni-generali-di-vendita/',
   nl: '/nl/algemene-voorwaarden/',
+  ja: '/ja/riyo-kiyaku/',
 };
 // L'e-mail du lien du rapport, dans la carte commune depuis le 24 octobre
 // 2026 (Thomas : « tu peux redesigner comme pour les mails marketing les
@@ -354,6 +391,26 @@ const TEXTES = {
     aide: 'Een vraag, of een probleem met downloaden? Beantwoord dit bericht gewoon.',
     pied: 'Je krijgt dit bericht omdat dit adres is opgegeven om dit rapport te ontvangen. We sturen je verder niets.',
     legal: 'Voor de betaling heeft de koper gevraagd om dit rapport te krijgen zodra het klaar was, zonder het einde van de herroepingstermijn af te wachten, en erkend dat het herroepingsrecht vervalt zodra het rapport geleverd is. Dit bericht is die bevestiging: het rapport is geleverd. Geen btw van toepassing, art. 293 B van de Franse Code général des impôts. Algemene voorwaarden: {cgv}',
+  },
+  // Le japonais : la confirmation légale reprend les mots de la case cochée
+  // avant de payer et des conditions de vente japonaises (ja/bilan.json,
+  // paywall.renonciation ; ja/cgv.json, articles 5 et 2).
+  ja: {
+    sujet: '{a}さんと{b}さんの関係診断レポートができました',
+    sujetSolo: '{a}さんの関係診断レポートができました',
+    avant: 'レポートができました。PDFでダウンロードするか、オンラインで読めます。',
+    titre: 'レポートができました',
+    phrase: '{a}さんと{b}さんの関係診断が終わりました。レポートはPDFでダウンロードするか、オンラインで読めます。',
+    phraseSolo: '関係診断が終わりました。レポートはPDFでダウンロードするか、オンラインで読めます。',
+    puces: ['**まずはひとりずつ読んで**、それからふたりで話してみてください', '**どこから読む？** 「次に話したい4つのテーマ」の章がおすすめです', '**このリンクはあなた専用です**。6か月間、どの端末からでも開けます'],
+    pucesSolo: ['**落ち着ける場所で**、自分のペースで読んでください', '**どこから読む？** 「次に話したい4つのテーマ」の章がおすすめです', '**このリンクはあなた専用です**。6か月間、どの端末からでも開けます'],
+    bouton: 'レポートをダウンロード（PDF）',
+    enLigne: 'オンラインで読む',
+    note: 'このレポートには、ふたりの回答が載っています。ふたりだけで読んでください。',
+    noteSolo: 'このレポートには、あなたの回答と、関係についてのあなたの考えが載っています。あなただけのためのものです。',
+    aide: 'ご質問や、ダウンロードがうまくいかないときは、このメールにそのまま返信してください。',
+    pied: 'レポートを受け取るアドレスとして入力されたため、このメールをお送りしています。これ以外のメールはお送りしません。',
+    legal: 'お支払いの前に、購入者は、14日間の撤回期間が終わるのを待たずに、レポートができしだい提供を受けることを求め、レポートが提供された時点で撤回する権利が終わることを認めました。このメールはその確認です。レポートは、これをもって提供されました。フランス一般税法典第293条Bにより、付加価値税は課税されません。利用規約・特定商取引法に基づく表記：{cgv}',
   },
 };
 
@@ -508,6 +565,30 @@ const TEXTES_LIEN = {
     nouveauPlusieurs: 'Had je al links voor deze relatiechecks, dan gelden voortaan deze: de oude werken niet meer.',
     pied: 'Je krijgt dit bericht omdat dit adres is opgegeven voor een relatiecheck op quiz-couple.com, of omdat iemand met dit adres een relatiecheck wilde terugvinden.',
   },
+  ja: {
+    sujet: '関係診断を再開するためのリンク',
+    sujetPlusieurs: '関係診断を再開するためのリンクをまとめてお送りします',
+    sujetAucun: 'このアドレスで受けた関係診断は見つかりませんでした',
+    avant: 'このメールは保存しておいてください。リンクから、回答を止めたところに戻れます。',
+    avantPlusieurs: 'このメールは保存しておいてください。それぞれのリンクから、回答を止めたところに戻れます。',
+    avantAucun: 'このアドレスにつながる関係診断はありません。探す場所をご案内します。',
+    titre: 'あなた専用のリンク',
+    titrePlusieurs: 'あなた専用のリンク一覧',
+    titreAucun: 'このアドレスの診断はありません',
+    intro: '{a}さんと{b}さんの関係診断を、止めたところから再開するためのリンクです。',
+    introPlusieurs: 'あなたの関係診断を、それぞれ止めたところから再開するためのリンクです。',
+    aucun: 'このメールアドレスにつながる関係診断はありません。次のどちらかかもしれません。',
+    puces: ['**このメールを保存してください**。このリンクが、あなたの回答を開く鍵になります', '**誰にも教えないでください**。パスワードなしで、あなたの回答が開きます', '**どの端末でも開けます**。スマホでも、パソコンやタブレットでも'],
+    pucesPlusieurs: ['**このメールを保存してください**。これらのリンクが、あなたの回答を開く鍵になります', '**誰にも教えないでください**。パスワードなしで、あなたの回答が開きます', '**どの端末でも開けます**。スマホでも、パソコンやタブレットでも'],
+    pucesAucun: ['**別のアドレス**：診断を、別のメールアドレスで受けたのかもしれません', '**アドレスを入力していない場合**：回答に使ったスマホで診断のページを開き直すと、続きが表示されます'],
+    ligne: '{a}さんと{b}さん',
+    ligneSolo: '{a}さん（ひとりで回答）',
+    bouton: '診断を再開する',
+    boutonAucun: '関係診断のページへ',
+    nouveau: 'この診断のリンクをすでにお持ちだった場合は、これからはこのリンクを使ってください。前のリンクは使えなくなりました。',
+    nouveauPlusieurs: 'これらの診断のリンクをすでにお持ちだった場合は、これからはこちらのリンクを使ってください。前のリンクは使えなくなりました。',
+    pied: 'quiz-couple.comの関係診断でこのアドレスが入力されたか、このアドレスで診断を探すご依頼があったため、このメールをお送りしています。',
+  },
 };
 
 // Une adresse e-mail raisonnable, en minuscules, ou null.
@@ -535,13 +616,28 @@ export function masquerEmail(e) {
 // evaluation-de-couple-lea-et-thomas.pdf, ou evaluation-de-couple-lea.pdf
 // pour une évaluation faite seule, le-point-sur-ma-relation-lea.pdf pour un
 // point sur ma relation.
+// En japonais, un prénom écrit en kanji ou en kana ne garde aucune lettre :
+// le nom du fichier s'en passe (kankei-shindan.pdf) plutôt que de dire « x »,
+// et garde les prénoms écrits en lettres latines, pleine chasse comprise
+// (kankei-shindan-misaki-to-ren.pdf). À deux, les deux prénoms ou aucun.
+function nomFichierJa(a, b, mode, formule) {
+  const propre = (s) => String(s || '').normalize('NFKC').normalize('NFD').replace(/[̀-ͯ]/g, '')
+    .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 20);
+  const seul = mode === 'solo' || formule === 'point';
+  const noms = seul ? [propre(a)] : [propre(a), propre(b)];
+  const parties = noms.every(Boolean) ? (seul ? noms : [noms[0], 'to', noms[1]]) : [];
+  const prefixe = formule === 'point' ? textesPoint('ja').fichier : PREFIXE_FICHIER.ja;
+  return [prefixe].concat(parties).join('-') + '.pdf';
+}
+
 export function nomFichier(lang, a, b, mode, formule) {
+  if (lang === 'ja') return nomFichierJa(a, b, mode, formule);
   const propre = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '')
     .toLowerCase().replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 20) || 'x';
   if (formule === 'point') return `${textesPoint(lang).fichier}-${propre(a)}.pdf`;
   const prefixe = PREFIXE_FICHIER[lang] || PREFIXE_FICHIER.fr;
   if (mode === 'solo') return `${prefixe}-${propre(a)}.pdf`;
-  const et = { fr: 'et', en: 'and', es: 'y', de: 'und', it: 'e', nl: 'en' }[lang] || 'et';
+  const et = { fr: 'et', en: 'and', es: 'y', de: 'und', it: 'e', nl: 'en', ja: 'to' }[lang] || 'et';
   return `${prefixe}-${propre(a)}-${et}-${propre(b)}.pdf`;
 }
 
@@ -1005,11 +1101,73 @@ const TEXTES_RAPPEL = {
     boutonRepriseInvite: 'Uitnodiging opnieuw versturen',
     seulRepriseAutre: 'Dit is het enige bericht dat we je hierover sturen.',
   },
+  // Le japonais : 「さん」 après chaque prénom, comme sur le site ; pas de
+  // prix d'une séance chez un conseiller (`conseiller` vide : aucun tarif
+  // japonais vérifié à la source), le billet de cinéma étant, lui, vérifié
+  // (2 000 yens la place adulte dans les cinémas TOHO, le 8 décembre 2026).
+  // Les variantes *Solo là où la phrase à deux dit 「ふたりの」.
+  ja: {
+    bonjour: '{moi}さん、こんにちは！',
+    bonjourSans: 'こんにちは！',
+    alt: '手をふるQuiz Coupleのキャラクターたち',
+    signature: ['これからもよろしくお願いします。', 'Quiz Couple　トマ'],
+    pied: 'quiz-couple.comの関係診断でこのアドレスが入力されたため、このメールをお送りしています。',
+    arret: 'この診断についてのメールを受け取らない',
+    conseiller: '',
+    chacun: 'ひとりあたり{prixChacun}。映画のチケット1枚より安い金額です',
+    ticketSolo: '1回かぎりのお支払いで、定期購入ではありません',
+    ticketSoloPromo: 'いまなら{pourcent}%オフ。お支払いのときに自動で適用されます',
+    puces: ['**一致したところと、すれ違ったところ**が1問ずつわかる', '**譲れないこと**と、最優先で話すこと', '**次に話したい4つのテーマ**と、その切り出し方', '**PDFで手元に残せて**、6か月間はオンラインでも読める'],
+    pucesSolo: ['**ふたりが近いところと、すれ違うところ**がわかる', '**{autre}さんならこう答えると思うこと**を、あなたの回答と並べて見られる', '**見えていないところ**と、どこから始めればいいか', '**PDFで手元に残せて**、6か月間はオンラインでも読める'],
+    sujetPret: '{autre}さんが回答を終えました。ふたりのレポートができています',
+    avantPret: 'あとはご注文いただくだけで、ふたりで読めるようになります。',
+    titrePret: 'レポートができました',
+    p1Pret: '{autre}さんがいま回答を終えました。あなたの回答と、1問ずつ比べてあります。',
+    sujetRelance: 'ふたりのレポート、まだ読んでいませんよね？',
+    sujetRelanceSolo: 'あなたのレポート、まだ読んでいませんよね？',
+    sujetRelancePromo: 'ふたりのレポートが、いまなら{pourcent}%オフです',
+    sujetRelancePromoSolo: 'あなたのレポートが、いまなら{pourcent}%オフです',
+    avantRelance: '回答は保存されています。あとはレポートを読むだけです。',
+    titreRelance: 'レポートはできあがっています',
+    p1Relance: 'あなたと{autre}さんの回答を比べて、レポートができあがっています。',
+    p1RelanceSolo: '100問の回答が終わり、レポートができあがっています。',
+    citation: 'いちばん時間のかかる回答は、もうふたりで終えています。あとは読むだけです！',
+    citationSolo: 'いちばん時間のかかるところは終わりました。あとは読むだけです！',
+    bouton: 'ふたりのレポートを見る',
+    boutonSolo: 'レポートを見る',
+    seul: 'このお知らせをお送りするのは、この1回だけです。',
+    sujetRepriseMoi: '関係診断は、途中から再開できます',
+    avantRepriseMoi: '回答は保存されています。止めたところから再開できます。',
+    titreRepriseMoi: '続きから再開できます',
+    p1RepriseMoi: '{total}問のうち、{repondu}問に答えています。回答は保存されているので、止めたところから再開できます。',
+    p1RepriseDebut: '100問の質問は、いつでも好きなときに、自分のペースで始められます。',
+    temps: '終わるまで、**あと{minutes}分ほど**',
+    autreFini: '**{autre}さんはもう答え終えています**。あとはあなたの回答だけです',
+    autreEnCours: '**{autre}さんは別々に答えます**。あなたの回答は見えません',
+    rienAutre: '**{autre}さんには何も送られません**。回答はあなただけのものです',
+    gratuit: '**質問に答えるのは無料です**。お支払いは最後に、レポートがほしいときだけです',
+    boutonRepriseMoi: '続きから答える',
+    boutonRepriseDebut: '答えはじめる',
+    seulRepriseMoi: '続きのご案内をお送りするのは、この1回だけです。',
+    sujetRepriseAutre: '{autre}さんの回答が、まだ終わっていません',
+    sujetRepriseInvite: '{autre}さんが、まだ招待を開いていません',
+    avantRepriseAutre: '{autre}さんが答え終えたら、すぐにレポートができます。ひと声かけてみませんか？',
+    titreRepriseAutre: 'あとは{autre}さんだけです',
+    p1RepriseAutre: 'あなたの回答は保存されています。{autre}さんは、{total}問のうち{repondu}問まで答えています。',
+    p1RepriseInvite: 'あなたの回答は保存されていますが、{autre}さんはまだ招待を開いていません。',
+    unMessage: '**ひと言送るだけで大丈夫**。{autre}さんは自分のスマホで、止めたところから再開できます',
+    renvoyer: '**招待は送り直せます**。あなたのページから、ワンタップで',
+    pretDeux: '**ふたりの回答がそろうと**、すぐにレポートができます',
+    onEcrit: '**そのときは、メールでお知らせします**',
+    boutonRepriseAutre: '{autre}さんに声をかける',
+    boutonRepriseInvite: '招待を送り直す',
+    seulRepriseAutre: 'この件でメールをお送りするのは、この1回だけです。',
+  },
 };
 
 // 7,92 € dans la langue du message (centimes en entrée).
 export function prixEcrit(centimes, lang) {
-  const loc = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL' }[lang] || 'fr-FR';
+  const loc = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL', ja: 'ja-JP' }[lang] || 'fr-FR';
   return new Intl.NumberFormat(loc, { style: 'currency', currency: 'EUR' }).format((Number(centimes) || 0) / 100)
     .replace(/[\u202f\u00a0 ]/g, '\u00a0');
 }
@@ -1220,6 +1378,26 @@ const TEXTES_OFFRE = {
     note: 'De korting gaat er bij het betalen vanzelf af. Na {heures} uur geldt weer de gewone prijs.',
     seul: 'Dit is de enige aanbieding die we je voor dit rapport sturen.',
     pied: 'Je krijgt dit bericht omdat je hebt ingestemd met aanbiedingen van Quiz Couple over dit rapport, toen je dit adres op quiz-couple.com opgaf.',
+  },
+  // Le japonais, pour que la carte soit complète : aucune évaluation
+  // japonaise n'a la case de l'accord (retirée le 4 décembre 2026, avant
+  // l'ouverture du japonais), cet e-mail ne part donc à personne.
+  ja: {
+    sujet: '{heures}時間限定：ふたりのレポートが{pourcent}%オフ',
+    sujetSolo: '{heures}時間限定：あなたのレポートが{pourcent}%オフ',
+    avant: 'レポートができあがっています。割引は、お支払いのときに自動で適用されます。',
+    titre: 'ふたりのレポートが{pourcent}%オフ',
+    titreSolo: 'あなたのレポートが{pourcent}%オフ',
+    phrase: 'レポートができあがっています。あなたと{autre}さんの回答を、1問ずつ比べました。',
+    phraseSolo: 'レポートができあがっています。100問の回答が終わっています。',
+    phrasePoint: 'レポートができあがっています。50問の回答が終わっています。',
+    ticketPrix: '{pourcent}%OFF',
+    ticketPhrase: '{heures}時間限定。コードの入力はいりません',
+    bouton: 'ふたりのレポートを{pourcent}%オフで見る',
+    boutonSolo: 'レポートを{pourcent}%オフで見る',
+    note: '割引は、お支払いのときに自動で適用されます。{heures}時間が過ぎると、通常の価格に戻ります。',
+    seul: 'このレポートについての割引のご案内は、この1回だけです。',
+    pied: 'quiz-couple.comでこのアドレスを入力したときに、このレポートについてQuiz Coupleからのお得なご案内を受け取ることに同意いただいたため、このメールをお送りしています。',
   },
 };
 

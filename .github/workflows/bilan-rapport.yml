@@ -46,6 +46,7 @@ jobs:
             de
             it
             nl
+            ja
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

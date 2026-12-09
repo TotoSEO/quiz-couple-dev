@@ -15,7 +15,7 @@ import { jeuxDEssai as tousLesJeux, couple } from '../exemples.mjs';
 const jeuxDEssai = (lang) => tousLesJeux(lang).filter((j) => j.d.formule !== 'point');
 
 const RACINE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'nl'];
+const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'nl', 'ja'];
 const lire = (lang, f) => JSON.parse(fs.readFileSync(path.join(RACINE, lang, f), 'utf8'));
 
 function cles(o, p = '') {

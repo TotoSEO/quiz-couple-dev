@@ -18,7 +18,7 @@ import path from 'node:path';
 import { createRequire } from 'node:module';
 import { lancer } from './navigateur.mjs';
 import { couple, point } from './exemples.mjs';
-import { feuilleEnLigne, textes, textesPoint, RACINE, logoEnLigne, personnages } from './document.mjs';
+import { feuilleEnLigne, policesPour, textes, textesPoint, RACINE, logoEnLigne, personnages } from './document.mjs';
 import { rapportHtml } from '../supabase/functions/_shared/bilan/rapport.mjs';
 import { rapportPointHtml } from '../supabase/functions/_shared/bilan/rapport-point.mjs';
 import { couperPour } from './cesure.mjs';
@@ -36,6 +36,7 @@ const COUPLES = {
   de: ['Hannah', 'Lukas'],
   it: ['Giulia', 'Marco'],
   nl: ['Sanne', 'Daan'],
+  ja: ['さくら', 'はると'],
 };
 // Les pages montrées dans le curseur de la page de vente, dans l'ordre du
 // rapport : la couverture, la lettre du début, la synthèse, les profils, la
@@ -56,6 +57,7 @@ const LARGEUR = 240;
 
 function documentApercu(lang, html) {
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><style>${feuilleEnLigne()}
+${policesPour(lang, html)}
 html, body { margin: 0; background: #faf6f1; }
 .feuille { width: 210mm; height: 297mm; box-sizing: border-box; overflow: hidden; position: relative; background: #faf6f1; }
 .feuille--marges { padding: 16mm 16mm 18mm; }
