@@ -1,6 +1,6 @@
 // « Le point sur ma relation » (le seul(e) depuis le 4 novembre 2026) : la
 // structure des 50 questions, la validation, le calcul du rapport et
-// l'aperçu gratuit, puis l'accord avec les textes des six langues
+// l'aperçu gratuit, puis l'accord avec les textes de chaque langue
 // ({lang}/bilan-point.json).
 // Lancer : node --test supabase/functions/_shared/bilan/test/*.test.mjs
 import { test } from 'node:test';
@@ -12,7 +12,7 @@ import * as C from '../coeur.mjs';
 
 const ici = path.dirname(fileURLToPath(import.meta.url));
 const RACINE = path.resolve(ici, '../../../../..');
-const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'nl'];
+const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'nl', 'ja'];
 
 // Toutes les réponses à la valeur `defaut` (la plus favorable avec 0), sauf
 // celles données ; les choix multiples cochent leur première réponse.
@@ -182,11 +182,14 @@ test('l\'aperçu gratuit ne dit que des chiffres', () => {
   assert.ok(!/mepris|ecoute/.test(texte), 'aucun nom de signal ni de besoin');
 });
 
-// La même forme dans les six langues : les mêmes clés et les mêmes listes
-// que le français, sauf les numéros d'aide, propres à chaque pays ; et
-// app.point de bilan.json pareil.
+// La même forme dans chaque langue : les mêmes clés et les mêmes listes
+// que le français, sauf les numéros d'aide, propres à chaque pays, et le
+// récapitulatif de commande de l'écran « prêt » (paywall.commande), que seul
+// le japonais affiche (特定商取引法第12条の6, blocCommande de bilan.js) ;
+// et app.point de bilan.json pareil.
 function formeDe(o, p = '') {
   if (Array.isArray(o) && p.endsWith('numeros')) return [p + '[]'];
+  if (p === 'paywall.commande') return [];
   if (Array.isArray(o)) return [p + '[' + o.length + ']'].concat(...o.map((x, i) => (x && typeof x === 'object' ? formeDe(x, p + '[' + i + ']') : [])));
   if (o && typeof o === 'object') return Object.keys(o).sort().flatMap((k) => formeDe(o[k], p ? p + '.' + k : k));
   return [p];

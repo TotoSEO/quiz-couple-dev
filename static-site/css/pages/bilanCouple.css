@@ -1017,3 +1017,10 @@ body.bilan-focus .related-tests-section, body.bilan-focus .pqx-section { display
 .bilan-scene .bilan-verrou-liste li { display: grid; grid-template-columns: 1.1rem minmax(0, 1fr); gap: .55rem; align-items: start; font-size: .9rem; line-height: 1.42; overflow-wrap: break-word; hyphens: auto; }
 .bilan-scene .bilan-verrou-liste svg { width: 1.05rem; height: 1.05rem; margin-top: .12rem; color: hsl(var(--secondary-texte)); }
 .bilan-scene .bilan-couv--point::after { display: none; }
+
+/* En japonais (9 décembre 2026) : les libellés courts de l'écran « prêt »
+   (tuiles, ce que contient le rapport) se coupent par groupes de mots,
+   jamais au milieu d'un mot (« ありま / せん ») : auto-phrase dans Chrome ;
+   ailleurs, le navigateur coupe entre deux caractères, comme avant. */
+:lang(ja) .bilan-scene :is(.bilan-tuile-l, .bilan-inclus-titre, .bilan-inclus-liste li) { word-break: auto-phrase; }
+:lang(ja) .bilan-scene .bilan-inclus-titre { text-wrap: balance; }

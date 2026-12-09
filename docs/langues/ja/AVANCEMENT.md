@@ -869,6 +869,44 @@ la fin du lot 8 : sa page est en noindex et liée nulle part, comme les CGV.
   du thème astral en japonais) : les conditions publiées des cinq autres
   langues sont identiques, vérifiées contre le site en ligne.
 
+## Lot 8e (9 décembre 2026) : le point sur ma relation (ひとりで受ける関係診断)
+
+`ja/bilan-point.json` : le nom (ひとりで受ける関係診断, celui de la page de
+vente et de `app.point`), les neuf parties, les cinquante questions et tout
+le rapport du point (522 textes). Écrits par `scratchpad/ja/lot8/point.py
+<dépôt> --ecrire` de la session (modules `p_ja.py` pour les questions et
+`pr_ja.py` pour le rapport), avec les contrôles de `questions.py`, plus le
+refus de 「無料」 et 「匿名」 : on n'a pas lu à la source que les lignes d'aide
+japonaises sont gratuites ou anonymes (le français le dit du 3919), les
+textes ne le promettent donc pas.
+
+- **Les numéros d'aide** sont ceux du reste du site japonais, lus le
+  8 décembre 2026 : DV相談＋ (0120-279-889, le téléphone 24 heures sur 24, la
+  discussion en ligne de 12 h à 22 h pour qui ne peut pas parler), DV相談ナビ
+  (#8008, le centre de consultation le plus proche) et le 110. « Votre
+  médecin est tenu au secret » devient 「かかりつけの医師に話すこともできます」,
+  sans promesse sur le secret.
+- **Les mots** : 名もなき家事 pour la charge mentale (le mot du test de la
+  charge mentale), 安定型, 不安型, 回避型 et 恐れ・回避型 pour les quatre
+  styles (ceux du test d'attachement), 「求められていると感じる」 pour se sentir
+  désiré(e), DV, et 「医学的な診断ではありません」 là où le français dit « pas un
+  diagnostic » (le produit s'appelle 診断). Les phrases que la personne peut
+  dire à son ou sa partenaire évitent 「わたし」 et 「おれ」 (« 自分も »), qui
+  diraient son genre.
+- **L'écran « prêt » du point** : les libellés courts des tuiles et la liste
+  de ce que contient le rapport se coupent par groupes de mots
+  (`word-break: auto-phrase`, fin de bilanCouple.css) : 「注意したいサインはありま
+  / せん」 se coupait au milieu du mot.
+- **Les contrôles** : `point.test.mjs` lit le japonais ; son test de forme
+  laisse de côté `paywall.commande` de `app.point`, le récapitulatif de
+  commande que seul le japonais affiche (lot 8c). 141 tests passent.
+- **Vérification** : `scratchpad/ja/lot8/ecran8e.mjs <dépôt> <port> <dossier>
+  [clair|sombre]` répond aux cinquante questions à l'écran, jusqu'au rapport
+  payé et rouvert ; `rapport-point-cas.mjs <dépôt>` rend le rapport pour neuf
+  jeux de réponses (épanouie, solide, fragile, en train de partir, sécurité,
+  refus de répondre, les quatre styles d'attachement) sans accolade, mot latin
+  ni marque de prénom restée.
+
 ## Lot 8d (9 décembre 2026) : les cent questions et la lecture du couple
 
 `ja/bilan-questions.json` : les 118 questions de la réserve (cent posées à
