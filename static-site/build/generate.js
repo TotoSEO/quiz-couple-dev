@@ -18,7 +18,7 @@ import {
   SUPABASE_URL, SUPABASE_ANON_KEY, BLOG_ARTICLES, BLOG_CATEGORIES, AUTHORS,
   QUIZ_RELATED_ARTICLES, ARTICLES_QUESTIONS, QUIZ_FEATURED, IMAGE_PARTAGE, FAMILLES_NAV, SECTIONS_NAV, SAISON_DES_QUIZ, getLocalizedPath, getLocalizedUrl, getRouteAlternates, escapeHtml,
   getArticlePath, getArticleUrl, getArticleAlternates,
-  estPageJouable, genrePageJouable, pagePublicitaire, adsensePour, BILAN_OUVERT, bilanOuvertPour, BILAN_ENTREES, CAPTURE_PAGES, PREUVES_MIN, VENDEUR, MOYENS_PAIEMENT, ROUTES_JEUX,
+  estPageJouable, genrePageJouable, pagePublicitaire, adsensePour, BILAN_OUVERT, bilanOuvertPour, BILAN_ENTREES, CAPTURE_PAGES, PREUVES_MIN, VENDEUR, moyensPaiementPour, ROUTES_JEUX,
 } from './config.js';
 import { saisonActive, saisonQuizActive, LIVRE, livreNoelActif, LIVRE_APRES_RESULTAT } from './config.js';
 import { createT, createTgd, loadTranslations } from './i18n.js';
@@ -2282,7 +2282,7 @@ async function generatePage(routeKey, lang) {
     preuveHtml,
     bandeauPromo: bandeauPromoPour(routeKey, null, lang),
     bandeauLivre: bandeauLivrePour(routeKey, null, lang),
-    moyensPaiement: MOYENS_PAIEMENT,
+    moyensPaiement: moyensPaiementPour(lang),
     bilanPrixCentimes: prixBilanCentimes(),
     bilanPrixPoint: prixBilanPoint(lang),
     bilanPrixPointCentimes: BILAN_CONST.prixPoint,
@@ -3505,7 +3505,7 @@ async function generateBlogArticle(articleMeta, lang) {
     // Le compteur d'achats de la bannière du bas (bilan-banniere.ejs).
     preuves: preuvesPour(lang),
     preuveHtml,
-    moyensPaiement: MOYENS_PAIEMENT,
+    moyensPaiement: moyensPaiementPour(lang),
     bilanPrixCentimes: prixBilanCentimes(),
     bilanPrixPoint: prixBilanPoint(lang),
     bilanPrixPointCentimes: BILAN_CONST.prixPoint,
@@ -3629,7 +3629,7 @@ async function generate404Pages() {
       bilanPromo: promoBilanPour(lang),
       bandeauPromo: bandeauPromoPour('404', null, lang),
       bandeauLivre: bandeauLivrePour('404', null, lang),
-      moyensPaiement: MOYENS_PAIEMENT,
+      moyensPaiement: moyensPaiementPour(lang),
       bilanPrixCentimes: prixBilanCentimes(),
       bilanPrixPoint: prixBilanPoint(lang),
       bilanPrixPointCentimes: BILAN_CONST.prixPoint,

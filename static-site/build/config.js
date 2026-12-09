@@ -840,6 +840,16 @@ export const PREUVES_MIN = { evaluation: 30, seul: 30, theme: 30 };
 // de la liste le 23 octobre 2026, à la demande de Thomas (son dessin reste).
 export const MOYENS_PAIEMENT = ['visa', 'mastercard', 'cb', 'applepay', 'googlepay'];
 
+// La liste d'une langue dont les acheteurs ont d'autres cartes : au Japon, la
+// JCB, que Stripe accepte sur un compte français sans réglage (page
+// « Supported card brands » de Stripe, lue le 9 décembre 2026 : compte de
+// l'Espace économique européen, porteurs du monde entier), à la place de la
+// CB, dont les porteurs sont en France.
+const MOYENS_PAIEMENT_LANGUE = { ja: ['visa', 'mastercard', 'jcb', 'applepay', 'googlepay'] }; // langues: sans-nl (seul le japonais a sa liste, les autres prennent MOYENS_PAIEMENT)
+export function moyensPaiementPour(lang) {
+  return MOYENS_PAIEMENT_LANGUE[lang] || MOYENS_PAIEMENT;
+}
+
 export const VENDEUR = {
   nom: 'Visibilitea',
   dirigeant: 'Thomas Owaller',
