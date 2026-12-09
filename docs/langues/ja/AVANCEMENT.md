@@ -17,7 +17,7 @@ le met à jour dans la PR de chaque lot.
 | 6 | Jeux | fait le 9 décembre 2026 : 6a (究極の選択, ネバーハブアイエバー, お題トーク, YES/NOゲーム, 恋愛アリナシ質問, 賛成反対ゲーム), 6b (どっちゲーム, カップルの指差しゲーム, 許せる？許せない？, 一問一答ゲーム, 花占い), 6c (真実か挑戦か et sa version adulte, 罰ゲームルーレット) et 6d (パーティーゲーム, カップルすごろく, 1年の振り返り, LINEでできるゲーム, la page des jeux) |
 | 7 | Outils, quiz fun et de saison | fait le 9 décembre 2026 : 7a (付き合って何日, 結婚記念日, 年の差カップル計算, 名前の相性占い, 名前と星座の相性, 誕生日の相性占い, 干支の相性), 7b (les onze quiz fun et おもしろ診断一覧), 7c (les cinq quiz d'Halloween) |
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | à faire |
-| 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | à faire |
+| 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | en cours : 8a (conditions et 特定商取引法に基づく表記) et 8b (page de vente) faits le 9 décembre 2026 |
 | 9 | Thème astral | à faire |
 | 10 | Blog | à faire |
 | 11 | E-mails du parcours | à faire |
@@ -786,6 +786,88 @@ alternatif de leur image de tête.
   les deux cartes, quelle que soit leur hauteur (vérifié à 320 et 390 px, en
   clair et en sombre, en français et en japonais, `scratchpad/ja/lot7c/coeur.mjs`
   de la session).
+
+## Lot 8a et 8b (9 décembre 2026) : les conditions, le 特定商取引法に基づく表記 et la page de vente
+
+L'évaluation reste fermée en japonais (`BILAN_LANGUES_FERMEES = ['ja']`) jusqu'à
+la fin du lot 8 : sa page est en noindex et liée nulle part, comme les CGV.
+
+- **La loi japonaise, lue à la source le 9 décembre 2026** : le texte du
+  特定商取引法 (昭和51年法律第57号) et de son règlement d'application
+  (施行規則), par l'API d'e-Gov (`laws.e-gov.go.jp/api/2/law_data/351AC0000000057`
+  et `351M50000400089`), la page du 消費者庁 sur la vente à distance
+  (no-trouble.caa.go.jp/what/mailorder/) et sa directive sur l'écran de
+  confirmation (「通信販売の申込み段階における表示についてのガイドライン」,
+  20230421la02_09.pdf). Ce qu'on en retient :
+  - les mentions de la publicité (法第11条, 規則第23条) : le nom civil de la
+    personne (un nom commercial seul ne suffit pas), l'adresse où l'on exerce
+    vraiment, le téléphone, le prix total, les frais en plus, le paiement, le
+    délai de fourniture, l'annulation, les conditions particulières ;
+  - le téléphone peut ne pas être publié si la page dit qu'il est communiqué
+    « 遅滞なく » sur demande (法第11条ただし書, 規則第25条第2項, qui n'exclut
+    pas le 第23条第1号) : la page l'écrit, et **Thomas doit alors le donner
+    par e-mail, sans délai, à qui le demande** ;
+  - le retour de 8 jours (法第15条の3) ne vise que la vente de biens et de
+    « 特定権利 », pas un service comme le rapport : les conditions d'annulation
+    sont les nôtres (14 jours tant que le rapport n'est pas fourni, rien après),
+    et elles doivent être affichées ;
+  - **l'écran de confirmation (法第12条の6)** : quand le paiement se fait sur
+    une page à part (Stripe), l'écran final est celui d'avant la redirection
+    (note 2 de la directive). Il affiche la quantité, le prix, le paiement, le
+    délai de fourniture et l'annulation, ou un lien clair vers eux, et son
+    bouton dit que c'est une commande. À écrire au lot 8c sur l'écran
+    « rapport prêt ». L'offre de 48 heures est une condition de prix, pas un
+    « 申込みの期間 » : rien à afficher à ce titre.
+- **La page** `/ja/riyo-kiyaku/` (title 「利用規約・特定商取引法に基づく表記｜Quiz
+  Couple」, le pied de page dit 「利用規約・特商法表記」) commence par le tableau
+  (`tokushoho` de `ja/cgv.json`, `#tokushoho`, dessiné par cgv.ejs à la place du
+  bloc du vendeur quand la langue l'a) : 販売事業者 « Thomas Owaller（フランスの
+  個人事業。屋号：Visibilitea）», 運営責任者, 所在地, 電話番号 sur demande,
+  e-mail, SIRET, prix (en euros, « 表示価格がお支払いいただく総額です »), frais
+  en plus (connexion, conversion et frais de la carte), paiement, moment du
+  paiement, délai de fourniture, キャンセル・返金, 18 ans et plus, navigateurs,
+  nature du service. Une ligne ou une section marquée `si: "theme"` (le thème
+  astral) n'est écrite que si sa page existe dans la langue, et `introSansTheme`
+  remplace l'introduction sans elle.
+- **Les conditions** : les onze articles du français, en です・ます, au plus
+  près du texte (droit français, articles du Code de la consommation nommés
+  « フランス消費法典L221-28条13号 »), avec ce que le japonais ajoute : le
+  « 188 » (消費者ホットライン, qui oriente vers le 消費生活センター le plus
+  proche ; conseil gratuit, appel payant : caa.go.jp, lu le 9 décembre 2026)
+  et, à l'article 10, le 法の適用に関する通則法 第11条第1項 (le consommateur
+  peut demander les règles impératives japonaises) et le 民事訴訟法 第3条の4第1項
+  (il peut saisir un tribunal japonais), tous deux lus sur e-Gov. Les numéros
+  d'aide sont DV相談＋, DV相談ナビ (#8008) et le 110. Le site du 越境消費者センター
+  ne répond pas depuis une session de travail : il n'est pas cité. Les phrases
+  sur les offres envoyées par e-mail avant le 4 décembre 2026 et sur les
+  évaluations seul(e) d'avant le 4 novembre ne concernent aucun acheteur
+  japonais et ne sont pas traduites.
+- **Les noms** : 「ふたりの関係診断」 pour l'évaluation (comme le menu et la
+  confidentialité du lot 2), 「ひとりで受ける関係診断」 pour le point sur ma
+  relation, 「ふたりのホロスコープ相性」 pour le thème astral.
+- **La page de vente** (`lp` et `jsonLd` de `ja/bilan.json`, `bilanCouple` de
+  `ja/quizzes.json`, texte alternatif de l'image) :
+
+  | Page | Title | H1 |
+  |---|---|---|
+  | `/ja/kankei-shindan/` | 夫婦関係診断｜ふたりで答える100問とPDFレポート | カウンセリングに行く前に。ふたりで受ける夫婦関係診断 |
+
+  Le mot-clé 「夫婦関係 診断」 ne sort, dans les résultats japonais lus le
+  9 décembre 2026, que des listes de cases à cocher d'une minute (All About,
+  le site d'un cabinet d'avocats) : la page dit ce qu'elles n'ont pas (les
+  deux répondent, 100 questions, 12 thèmes, un rapport). H2 : 「夫婦関係診断の
+  レポートでわかること」, 「夫婦関係診断とは？」, 「夫婦関係をチェックすると、何が
+  わかる？」 (le secondaire 夫婦関係 チェック). La FAQ dit que l'évaluation ne
+  remplace pas un 夫婦カウンセリング (une requête très cherchée au Japon). Le
+  couple d'exemple s'appelle 美咲 et 蓮. La citation du prix d'une séance de
+  conseil conjugal n'a pas d'équivalent : aucun tarif japonais n'a pu être lu à
+  sa source, la citation dit autre chose. La question de l'argent citée et ses
+  deux réponses extrêmes (「ふたりのお金は、理想を言えば…」, 「財布はひとつにする」,
+  「財布は別々で、その都度決める」) seront celles de `ja/bilan-questions.json`
+  (lot 8d), mot pour mot.
+- **Hors du japonais**, seul cgv.ejs change (le tableau, la garde `si`, le prix
+  du thème astral en japonais) : les conditions publiées des cinq autres
+  langues sont identiques, vérifiées contre le site en ligne.
 
 ## Lot 7c (9 décembre 2026) : les quiz d'Halloween
 
