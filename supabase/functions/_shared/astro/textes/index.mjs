@@ -8,5 +8,6 @@ import es from './es/index.mjs';
 import de from './de/index.mjs';
 import it from './it/index.mjs';
 import nl from './nl/index.mjs';
+import ja from './ja/index.mjs';
 
-export default { fr, en, es, de, it, nl };
+export default { fr, en, es, de, it, nl, ja };

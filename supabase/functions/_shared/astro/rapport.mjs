@@ -87,18 +87,21 @@ const MOIS = {
   de: ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
   it: ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'],
   nl: ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'],
+  ja: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
 };
-// « mars 2027 », « March 2027 », « marzo de 2027 ».
+// « mars 2027 », « March 2027 », « marzo de 2027 », « 2027年3月 ».
 function nomMois(lang, iso) {
   const [a, m] = iso.split('-').map(Number);
   const nom = (MOIS[lang] || MOIS.fr)[m - 1];
+  if (lang === 'ja') return a + '年' + nom;
   return lang === 'es' ? nom + ' de ' + a : nom + ' ' + a;
 }
 // « 1er mars », « March 1 », « 1 de marzo », « 1. März », « 1° marzo »,
-// « 1 maart ».
+// « 1 maart », « 3月1日 ».
 function dateCourte(lang, iso) {
   const [, m, j] = iso.split('-').map(Number);
   const nom = (MOIS[lang] || MOIS.fr)[m - 1];
+  if (lang === 'ja') return nom + j + '日';
   if (lang === 'en') return nom + ' ' + j;
   if (lang === 'es') return j + ' de ' + nom;
   if (lang === 'de') return j + '. ' + nom;
@@ -189,11 +192,16 @@ export function assembler({ ciel, personnes, lang = 'fr', textes: T, date }) {
   }
 
   // Un atout ou un défi : le titre de la paire, et la première phrase de son
-  // texte (les deux premières quand la première est courte).
+  // texte (les deux premières quand la première est courte). En japonais,
+  // une phrase finit par 「。」「！」「？」 et se colle à la suivante sans
+  // espace ; la première redit souvent le titre (« 美咲さんの月と蓮さんの金星は、
+  // いい関係にあります。 »), si bien qu'on prend la suivante sous 40 signes
+  // du modèle (« {{x}} » compris).
+  const ja = lang === 'ja';
   const premiere = (t) => {
-    const phrases = String(t || '').match(/[^.!?]+[.!?]+/g) || [String(t || '')];
+    const phrases = String(t || '').match(ja ? /[^。！？]+[。！？]+/g : /[^.!?]+[.!?]+/g) || [String(t || '')];
     const un = phrases[0].trim();
-    return un.length < 70 && phrases[1] ? un + ' ' + phrases[1].trim() : un;
+    return un.length < (ja ? 40 : 70) && phrases[1] ? un + (ja ? '' : ' ') + phrases[1].trim() : un;
   };
   const atout = (l) => {
     const x = l.sens === 'ab' ? pa : pb, y = l.sens === 'ab' ? pb : pa;
@@ -261,7 +269,7 @@ export function assembler({ ciel, personnes, lang = 'fr', textes: T, date }) {
     if (m.marsRetro) periode('mars', m.marsRetro);
     m.anniversaires.forEach((q) => notes.push({ type: 'anniv', qui: q, texte: acc(T.mois.notes.anniversaire, qui(q)) }));
     let texte = acc(rem(liste[(k - 1) % liste.length], v), null, pa, pb);
-    if (m.vedette && T.mois.vedette[m.ton]) texte += ' ' + acc(T.mois.vedette[m.ton], qui(m.vedette));
+    if (m.vedette && T.mois.vedette[m.ton]) texte += (ja ? '' : ' ') + acc(T.mois.vedette[m.ton], qui(m.vedette));
     return {
       mois: m.mois, libelle: nomMois(lang, m.mois), ton: m.ton, titre: T.mois.titres[m.ton],
       texte, notes, vedette: m.vedette,

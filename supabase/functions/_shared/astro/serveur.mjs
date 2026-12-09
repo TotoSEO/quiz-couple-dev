@@ -61,6 +61,13 @@ const PRODUIT = {
     description: 'Jullie relatiehoroscoop, online: jullie gedeelde hemelkaart, de Zon, de Maan, Mercurius, Venus en Mars van ieder van jullie een voor een gelezen, de verbindingen tussen jullie horoscopen, jullie Chinese tekens, jullie levenspaden en jullie komende 12 maanden.',
     mention: 'Geen btw van toepassing, art. 293 B van de Franse Code général des impôts. Het rapport verschijnt zodra de betaling bevestigd is: je hebt om directe levering gevraagd en afgezien van het herroepingsrecht.',
   },
+  // Le nom des conditions de vente japonaises (ja/cgv.json, article 11), et
+  // la mention de l'évaluation (../bilan/serveur.mjs).
+  ja: {
+    nom: 'ふたりのホロスコープ相性：レポート',
+    description: 'ふたりのホロスコープ相性のレポートです（オンライン）。ふたりのホロスコープを1つにまとめた図、それぞれの太陽・月・水星・金星・火星の読み解き、ふたりのホロスコープの結びつき、干支、ライフパスナンバー、これからの12か月の流れ。',
+    mention: 'お支払いの確認後、ただちにレポートを表示します。提供された時点で撤回できなくなることを了承いただいています。フランスの付加価値税はかかりません（CGI第293条B）。',
+  },
 };
 
 export function zoneValide(zone) {
@@ -214,7 +221,7 @@ export function creerServeur({ stockage, stripe = null, courriel = null, textes,
     return cielDuCouple([
       { date: ligne.a_date, heure: ligne.a_heure, fuseau: ligne.a_fuseau },
       { date: ligne.b_date, heure: ligne.b_heure, fuseau: ligne.b_fuseau },
-    ], new Date(ligne.paye_le || ligne.cree_le || maintenant()));
+    ], new Date(ligne.paye_le || ligne.cree_le || maintenant()), { anneeCivile: ligne.lang === 'ja' });
   }
 
   async function rapport(corps) {

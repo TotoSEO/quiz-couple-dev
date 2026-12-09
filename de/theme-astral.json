@@ -134,6 +134,7 @@
   "scene": {
     "aria": "Animation: eure beiden Sternbilder",
     "passer": "Animation überspringen",
+    "et": "und",
     "intro": {
       "kicker": "Euer Partnerhoroskop",
       "titre": "{{a}} & {{b}}",

@@ -99,6 +99,12 @@
   .at-carte .at-achats-etoile svg { width: 15px; height: 15px; fill: #f0cf86; }
   .at-carte .at-achats-n { font-weight: 700; color: #f0cf86; white-space: nowrap; }
   .at-carte .at-achats-texte { text-align: center; text-wrap: balance; }
+  /* Le japonais (9 décembre 2026) : le bouton, les puces et le titre coupés
+     par groupes de mots et équilibrés (« ふたりの / ホロスコープを見る », et
+     non « 見る » seul sur sa ligne), des interlignes un peu plus hauts. */
+  .at-carte:lang(ja) :is(.at-bouton, .at-puces li, .at-titre, .at-note) { word-break: auto-phrase; text-wrap: balance; }
+  .at-carte:lang(ja) .at-titre { line-height: 1.4; }
+  .at-carte:lang(ja) .at-texte { line-height: 1.8; }
   @media (prefers-reduced-motion: reduce) {
     .at-carte, .at-carte .at-bouton span[aria-hidden], .at-carte .at-fil-trace { transition: none; }
     .at-carte .at-ciel i, .at-carte .at-signe { animation: none; }

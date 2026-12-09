@@ -21,3 +21,6 @@ difference-age.json resultat.annee  # « 4歳差 » : un écart d'âge se dit en
 difference-age.json resultat.anneeConstante  # idem, {{nN}}
 quiz-date-naissance.json resultat.chinoisValeur  # 「うま年（庚午・かのえうま）」 : l'année se dit par son animal, ses deux caractères (十干十二支) et leur lecture ; l'élément est dans le premier caractère (庚 = 金), d'où {{k}} et {{y}} au lieu de {{e}}
 bilan.json app.paywall.conseiller  # aucun tarif japonais du conseil conjugal lu à sa source (lot 8b) : texte vide, et bilan.js n'écrit pas la phrase
+theme-astral.json ciel.animalDe  # le japonais nomme l'année par son 干支 (うま年（丙午・ひのえうま）) : le 十干 dit déjà l'élément (丙 = 火)
+theme-astral.json rapport.chinois.annee  # idem, sous le sceau du rapport
+theme-astral.json rapport.chinois.portrait  # « 美咲さん・うま年 » : l'élément est dans le nom de l'année, au-dessus

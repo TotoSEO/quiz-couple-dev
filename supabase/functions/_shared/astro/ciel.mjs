@@ -277,10 +277,13 @@ export const ANIMAUX = ['rat', 'buffle', 'tigre', 'lapin', 'dragon', 'serpent',
   'cheval', 'chevre', 'singe', 'coq', 'chien', 'cochon'];
 export const ELEMENTS_CHINOIS = ['bois', 'feu', 'terre', 'metal', 'eau'];
 
-export function signeChinois(date) {
+// `civile` : l'année du calendrier, sans le nouvel an chinois. Au Japon, le
+// 干支 d'une année vaut du 1er janvier au 31 décembre (les pages 干支 du site
+// comptent ainsi, calcul.annee « civile ») : le rapport japonais aussi.
+export function signeChinois(date, civile = false) {
   const [a, m, j] = date.split('-').map(Number);
   let an = a;
-  if (a >= 1924 && a <= 2043) {
+  if (!civile && a >= 1924 && a <= 2043) {
     const debut = Date.UTC(a, 0, 21 + NOUVEL_AN.charCodeAt(a - 1924) - 65);
     if (Date.UTC(a, m - 1, j) < debut) an = a - 1;
   }
@@ -461,19 +464,31 @@ export function moisAVenir(debut, thA, thB, combien = 12) {
   // Le mois le plus doux et le mois à surveiller.
   const score = (m) => m.tendresse + 0.8 * m.desir + 0.5 * m.chance - (m.mercureRetro ? m.mercureRetro.jours / 12 : 0);
   const tri = out.slice().sort((x, y) => score(y) - score(x));
-  return { mois: out, meilleur: tri[0].mois, prudence: tri[tri.length - 1].mois };
+  // Le mois à surveiller dit la raison qui l'a fait choisir : l'usure pouvait
+  // avoir éteint son ton (la troisième rétrogradation de Mercure de l'année),
+  // ou un peu de chance le teinter d'élan, et il gardait le badge sans sa
+  // raison (« Le mois à surveiller », « Un mois tranquille »). Une
+  // rétrogradation de Mercure d'au moins dix jours le dit d'abord, sinon des
+  // planètes qui frottent ; sans l'une ni l'autre, il garde son ton.
+  const prudence = tri[tri.length - 1];
+  if (prudence.mercureRetro && prudence.mercureRetro.jours >= 10) prudence.ton = 'malentendus';
+  else if (Math.max(-prudence.tendresse, -prudence.desir) > 0) prudence.ton = 'turbulences';
+  if (prudence.ton === 'malentendus' || prudence.ton === 'turbulences') prudence.vedette = null;
+  return { mois: out, meilleur: tri[0].mois, prudence: prudence.mois };
 }
 
 // ── Tout le ciel d'un couple ──────────────────────────────────
 // personnes : [{ date, heure, fuseau }, { ... }] ; debut : l'instant de la
-// commande (pour les mois à venir).
-export function cielDuCouple(personnes, debut = new Date()) {
+// commande (pour les mois à venir) ; options.anneeCivile : le signe chinois
+// à l'année civile (le japonais, voir signeChinois).
+export function cielDuCouple(personnes, debut = new Date(), options = {}) {
   const [pA, pB] = personnes;
   const thA = theme(pA), thB = theme(pB);
   thA.moisNaissance = Number(pA.date.slice(5, 7));
   thB.moisNaissance = Number(pB.date.slice(5, 7));
   const lectures = synastrie(thA, thB);
-  const chA = signeChinois(pA.date), chB = signeChinois(pB.date);
+  const civile = !!(options && options.anneeCivile);
+  const chA = signeChinois(pA.date, civile), chB = signeChinois(pB.date, civile);
   const vA = cheminDeVie(pA.date), vB = cheminDeVie(pB.date);
   return {
     themes: [thA, thB],

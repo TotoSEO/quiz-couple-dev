@@ -13,6 +13,7 @@ const CGV = {
   de: '/de/agb/',
   it: '/it/condizioni-generali-di-vendita/',
   nl: '/nl/algemene-voorwaarden/',
+  ja: '/ja/riyo-kiyaku/',
 };
 
 const TEXTES = {
@@ -123,6 +124,26 @@ const TEXTES = {
     signature: ['Veel leesplezier,', 'Thomas, van Quiz Couple'],
     pied: 'Jullie krijgen dit bericht omdat dit adres is opgegeven bij de betaling van de relatiehoroscoop op quiz-couple.com. We sturen jullie geen ander bericht.',
     legal: 'Voor de betaling heeft de koper gevraagd om dit rapport meteen te krijgen, zonder het einde van de herroepingstermijn af te wachten, en erkend dat het herroepingsrecht vervalt zodra het rapport geleverd is. Dit bericht is die bevestiging: het rapport is geleverd. Geen btw van toepassing, art. 293 B van de Franse Code général des impôts. Algemene voorwaarden: {cgv}',
+  },
+  // La confirmation légale reprend celle du rapport de l'évaluation
+  // (../bilan/courriel.mjs) ; l'expéditeur est celui de l'évaluation.
+  ja: {
+    sujet: '{a}さんと{b}さんのホロスコープ相性レポート',
+    avant: 'ふたりのホロスコープができました。いつでも読み返せるリンクをお送りします。',
+    bonjour: '{a}さん、{b}さん、こんにちは！',
+    alt: '手をふるQuiz Coupleのキャラクターたち',
+    titre: 'ふたりのホロスコープ相性レポートができました',
+    phrase: 'レポートのリンクをお送りします。このメールは残しておいてください。リンクは6か月間、どの端末からでも開けます。',
+    puces: [
+      '**ふたりのホロスコープの図**と、カップルとしてのタイプ',
+      'それぞれの**太陽・月・水星・金星・火星**と、ふたりをつなぐもの',
+      '**これからの12か月**を、1か月ずつ',
+    ],
+    bouton: 'ふたりのホロスコープを読む',
+    note: 'このリンクはおふたり専用です。ほかの人には送らないでください。',
+    signature: ['ゆっくり読んでみてください。', 'Quiz Couple　トマ'],
+    pied: 'quiz-couple.comでホロスコープ相性レポートをご購入いただいた際にこのアドレスが入力されたため、このメールをお送りしています。これ以外のメールはお送りしません。',
+    legal: 'お支払いの前に、購入者は、14日間の撤回期間が終わるのを待たずに、ただちにレポートの提供を受けることを求め、レポートが提供された時点で撤回する権利が終わることを認めました。このメールはその確認です。レポートは、これをもって提供されました。フランス一般税法典第293条Bにより、付加価値税は課税されません。利用規約・特定商取引法に基づく表記：{cgv}',
   },
 };
 

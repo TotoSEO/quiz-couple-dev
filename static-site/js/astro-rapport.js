@@ -470,22 +470,34 @@
     }
 
     // ── Les signes chinois ────────────────────────────────────
+    // Le nom traditionnel de l'année (十干十二支) quand la langue en donne les
+    // tables (chinois.tronc et chinois.branche, celles des pages 干支 du
+    // site) : 1966 → 丙午, ひのえうま. Le sceau montre alors la branche (午)
+    // et le tronc (丙), ce qu'on lit au Japon, au lieu de l'animal et de
+    // l'élément en caractères chinois.
+    var kanshi = function (an) {
+      var t = lire('chinois.tronc', null), b = lire('chinois.branche', null);
+      var i = ((an - 1924) % 10 + 10) % 10, j = ((an - 1924) % 12 + 12) % 12;
+      if (!Array.isArray(t) || !Array.isArray(b) || !t[i] || !b[j]) return null;
+      return { k: t[i].k + b[j].k, y: t[i].y + b[j].y, tronc: t[i].k, branche: b[j].k };
+    };
+    var hanDe = function (c) { var k = kanshi(c.an); return k ? k.branche : HAN[c.animal]; };
     function chinois() {
       var C = R.chinois;
       var sceau = function (k) {
-        var c = C[k], p = qui(k);
+        var c = C[k], p = qui(k), ks = kanshi(c.an);
         var nom = lire('chinois.animaux.' + c.animal, c.animal), el = lire('chinois.elements.' + c.element, c.element);
-        return '<div class="ar-sceau ar-sceau--' + k + ' ar-revele"><div class="ar-sceau-rond" aria-hidden="true"><span class="ar-sceau-han">' + HAN[c.animal] + '</span><span class="ar-sceau-el">' + HAN_EL[c.element] + '</span></div>' +
-          '<p class="ar-sceau-nom">' + esc(p.prenom) + '</p><p class="ar-sceau-an">' + esc(tpl(lire('chinois.annee', ''), { animal: nom, element: el, an: c.an })) + '</p></div>';
+        return '<div class="ar-sceau ar-sceau--' + k + ' ar-revele"><div class="ar-sceau-rond" aria-hidden="true"><span class="ar-sceau-han">' + hanDe(c) + '</span><span class="ar-sceau-el">' + (ks ? ks.tronc : HAN_EL[c.element]) + '</span></div>' +
+          '<p class="ar-sceau-nom">' + esc(p.prenom) + '</p><p class="ar-sceau-an">' + esc(tpl(lire('chinois.annee', ''), { animal: nom, element: el, an: c.an, kanshi: ks ? ks.k : '', lecture: ks ? ks.y : '' })) + '</p></div>';
       };
       return section('ar-chinois',
         tete('ar-chinois', lire('sections.chinois', ''), lire('intros.chinois', '')) +
         '<div class="ar-sceaux">' + sceau('a') + '<div class="ar-sceaux-lien"><span>' + esc(C.titre) + '</span></div>' + sceau('b') + '</div>' +
         '<div class="ar-texte ar-texte--centre ar-revele">' + C.texte.map(function (t) { return '<p>' + esc(t) + '</p>'; }).join('') + '</div>' +
         '<div class="ar-duo">' + C.portraits.map(function (pt2) {
-          var c = C[pt2.qui];
-          var kicker = tpl(lire('chinois.portrait', ''), { p: qui(pt2.qui).prenom, animal: lire('chinois.animaux.' + c.animal, c.animal), element: lire('chinois.elements.' + c.element, c.element) });
-          return '<article class="ar-perso ar-perso--' + pt2.qui + ' ar-revele"><span class="ar-perso-filigrane ar-perso-filigrane--han" aria-hidden="true">' + HAN[c.animal] + '</span>' +
+          var c = C[pt2.qui], ks = kanshi(c.an);
+          var kicker = tpl(lire('chinois.portrait', ''), { p: qui(pt2.qui).prenom, animal: lire('chinois.animaux.' + c.animal, c.animal), element: lire('chinois.elements.' + c.element, c.element), kanshi: ks ? ks.k : '', lecture: ks ? ks.y : '' });
+          return '<article class="ar-perso ar-perso--' + pt2.qui + ' ar-revele"><span class="ar-perso-filigrane ar-perso-filigrane--han" aria-hidden="true">' + hanDe(c) + '</span>' +
             '<p class="ar-perso-kicker">' + esc(kicker) + '</p><p>' + esc(pt2.texte) + '</p></article>';
         }).join('') + '</div>');
     }

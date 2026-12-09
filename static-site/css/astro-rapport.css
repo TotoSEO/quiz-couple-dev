@@ -649,3 +649,43 @@
   .ar-marque--dos { font-size: 15pt; }
   .ar-marque--dos img { width: 10mm; }
 }
+
+/* ── Le japonais (9 décembre 2026) ────────────────────────────
+   Les titres en mincho du système, qui a les kana et les kanji que
+   Cormorant Garamond n'a pas ; les sceaux du 干支 en mincho japonais (les
+   polices chinoises simplifiées dessinent autrement quelques caractères) ;
+   pas d'italique (styles.css l'interdit sur toute la page) ; des
+   interlignes de titre assez hauts pour que deux lignes de caractères, qui
+   remplissent chacun leur carré, ne se touchent pas ; des titres coupés par
+   groupes de mots, et des étiquettes sans capitales espacées. Le texte du
+   rapport respire un peu plus, comme le reste du site en japonais. */
+.ar:lang(ja) {
+  --ar-titre: 'Cormorant Garamond', 'Hiragino Mincho ProN', 'Yu Mincho', YuMincho, 'Noto Serif JP', 'Noto Serif CJK JP', 'Source Han Serif JP', 'Times New Roman', serif;
+  --ar-han: 'Hiragino Mincho ProN', 'Yu Mincho', YuMincho, 'Noto Serif JP', 'Noto Serif CJK JP', 'Source Han Serif JP', serif;
+  line-height: 1.85;
+}
+/* Les tailles à l'écran ; à l'impression, celles du livret (pt) restent. */
+@media screen {
+  .ar:lang(ja) .ar-couv-titre { font-size: clamp(2.4rem, 10vw, 5rem); }
+  .ar:lang(ja) .ar-tete-titre { font-size: clamp(1.8rem, 5.6vw, 2.9rem); }
+  .ar:lang(ja) .ar-profil-nom { font-size: clamp(2rem, 7.5vw, 2.8rem); }
+  .ar:lang(ja) :is(.ar-domaine-tete h3, .ar-colonne-titre, .ar-mois-tete h3, .ar-pont h3) { font-size: 1.35rem; }
+  .ar:lang(ja) .ar-perso h3 { font-size: 1.45rem; }
+  .ar:lang(ja) .ar-sceau-nom { font-size: 1.3rem; }
+  .ar:lang(ja) .ar-question p { font-size: 1.15rem; }
+  .ar:lang(ja) .ar-dos-phrase { font-size: clamp(1.25rem, 3.6vw, 1.6rem); }
+}
+.ar:lang(ja) .ar-couv-titre { line-height: 1.2; }
+.ar:lang(ja) .ar-tete-titre { line-height: 1.38; }
+.ar:lang(ja) .ar-profil-nom { line-height: 1.25; }
+.ar:lang(ja) :is(.ar-sommaire h2, .ar-places-table caption, .ar-domaine-tete h3, .ar-colonne-titre, .ar-mois-tete h3, .ar-pont h3, .ar-perso h3, .ar-sceau-nom) { line-height: 1.4; }
+.ar:lang(ja) .ar-question p { line-height: 1.75; }
+.ar:lang(ja) .ar-dos-phrase { line-height: 1.6; max-width: 18em; }
+.ar:lang(ja) .ar-rappel { line-height: 1.7; }
+/* La police des titres redite plus précise que la règle des titres
+   japonais de styles.css, qui l'emporterait sinon (gothique ronde). */
+.ar:lang(ja) :is(.ar-couv-titre, .ar-tete-titre, .ar-profil-nom, .ar-sommaire h2, .ar-domaine-tete h3, .ar-colonne-titre, .ar-mois-tete h3, .ar-pont h3, .ar-perso h3, .ar-sceau-nom, .ar-dos-phrase, .ar-places-table caption) {
+  font-family: var(--ar-titre); font-variant-numeric: lining-nums;
+  letter-spacing: 0.02em; word-break: auto-phrase; overflow-wrap: anywhere;
+}
+.ar:lang(ja) :is(.ar-couv-kicker, .ar-profil-kicker, .ar-el-nom, .ar-perso-kicker, .ar-vie-lib, .ar-sceaux-lien span, .ar-places-table thead th, .ar-niveau, .ar-el-marque, .ar-places-table td::before) { letter-spacing: 0.06em; }
