@@ -898,6 +898,47 @@ Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pa
   parcours e-mail (lot 11 : une adresse laissée à la porte d'une page /ja/ est
   rangée en japonais, sans e-mail du parcours tant qu'il n'a pas ses textes).
 
+## Lot 10c (9 décembre 2026) : les dix listes de questions
+
+Thomas, ce jour-là : « attention à ce qu'ils soient bien optimisés SEO pour
+le japonais ». Chaque article part de la requête japonaise (saisie
+semi-automatique de Google au Japon, `kw/res.json` de la session), pas du
+titre français :
+
+| Article | Requête visée | Ce qui change par rapport au français |
+|---|---|---|
+| `kareshi-ni-kikitai-shitsumon` | 彼氏に聞きたい質問 | 100 questions et vingt questions façon 心理テスト |
+| `suki-na-hito-ni-kiku-shitsumon` | 好きな人に聞く質問 | les questions qui s'envoient par LINE, le 脈あり |
+| `onnanoko-ni-kiku-shitsumon` | 女の子に聞く質問 | les premiers messages d'une マッチングアプリ, polis |
+| `kanojo-ni-kikitai-shitsumon` | 彼女に聞きたい質問 | 75 questions, du nouveau même après des années |
+| `couple-fukai-shitsumon` | カップル 深い質問 | 65 questions pour un soir calme |
+| `otagai-wo-shiru-shitsumon` | お互いを知る質問 | les deux répondent à la même question, à tour de rôle |
+| `tsukiaitate-shitsumon` | 付き合いたて 質問 | 告白 : la question de l'exclusivité devient celle des règles (LINE, rythme des rendez-vous, SNS, 記念日), le 100日目 mène au compteur, et 「経験人数は？」 parmi les questions à ne pas poser |
+| `kekkon-mae-hanashiau-koto` | 結婚前に話し合うこと | le nom de famille (民法750条), 転勤, お盆やお正月, 奨学金, et le régime des biens (民法755・756・758・762条), lus sur e-Gov |
+| `koi-ni-ochiru-36-no-shitsumon` | 恋に落ちる36の質問 | les 36 questions d'Aron et al. (1997) en japonais, 模範解答, 友達 |
+| `couple-denwa-wadai` | カップル 電話 話題 | LINE通話, 寝落ち電話, 作業通話 |
+
+- **Les faits** : les 36 questions sont celles de la page « 36 Questions for
+  Increasing Closeness » de Greater Good in Action (UC Berkeley, lue le
+  9 décembre 2026 : 45 minutes, trois séries de douze, chacun répond à tout,
+  on alterne qui commence, deux couples ensemble) et l'étude d'Aron, Melinat,
+  Aron, Vallone et Bator (1997, titre et auteurs lus sur Semantic Scholar).
+  Les quatre minutes de regard, le couple marié et l'essai du New York Times,
+  que la page française raconte, ne sont pas écrits : aucune source n'a pu
+  être lue (le New York Times et la revue refusent les lectures
+  automatiques).
+- **Les liens** vont aux tests et aux articles japonais sur les mots du
+  texte ; ceux qui mènent à un article pas encore écrit (la demande en
+  mariage, l'argent, la relation à distance) restent en texte simple jusqu'à
+  son arrivée.
+
+Vérification : `scratchpad/ja/lot10/articles/ecrire.py <dépôt> <ids>` écrit
+les fichiers depuis `textes/<id>.py` (marqueurs de liens, mots interdits du
+guide de style, ponctuation pleine chasse) ; `node build/tics-redaction.mjs`
+et `node build/liens-supports.mjs` passent sur les dix ; `liens ja` 0 erreur
+sur 59 820 liens ; `scratchpad/ja/lot10/voir.mjs` à 390 px en clair et à
+1 280 px en sombre : aucun débordement, aucun lien mort, aucune erreur.
+
 ## Lot 10a et 10b (9 décembre 2026) : le blog, et les douze 星座の相性
 
 - **Les fondations (10a, PR 955)** : l'adresse japonaise des 125 articles
