@@ -683,7 +683,10 @@ export const BILAN_OUVERT = process.env.QC_BILAN === 'ouvert' ? true
 // Fermée dans une langue, elle y est comme partout quand BILAN_OUVERT est à
 // false : aucun lien ni encart, page en noindex, hors du plan du site et du
 // hreflang.
-export const BILAN_LANGUES_FERMEES = ['ja'];
+// Le japonais en est sorti le 9 décembre 2026 (lot 8g), ses textes, ses
+// e-mails, son PDF et ses conditions prêts ; la langue reste cachée
+// (LANGUES_CACHEES), donc ses pages restent en noindex jusqu'à l'ouverture.
+export const BILAN_LANGUES_FERMEES = [];
 export function bilanOuvertPour(lang) {
   return BILAN_OUVERT && !BILAN_LANGUES_FERMEES.includes(lang);
 }

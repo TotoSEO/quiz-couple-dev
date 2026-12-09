@@ -32,7 +32,7 @@
 //
 // Ce qui est contrôlé : la forme stricte de l'adresse, les fournisseurs
 // jetables, le domaine (un enregistrement MX ou A, tolérant quand le DNS ne
-// répond pas), le consentement coché, la langue parmi les six (LANGUES de
+// répond pas), le consentement coché, la langue parmi les sept (LANGUES de
 // abonnes/regles.mjs), la source (l'id de la page), trente envois par heure
 // et par adresse IP (mémoire de la fonction, repart à zéro à chaque
 // redémarrage), un pot de miel (`hp`,

@@ -17,7 +17,7 @@ le met à jour dans la PR de chaque lot.
 | 6 | Jeux | fait le 9 décembre 2026 : 6a (究極の選択, ネバーハブアイエバー, お題トーク, YES/NOゲーム, 恋愛アリナシ質問, 賛成反対ゲーム), 6b (どっちゲーム, カップルの指差しゲーム, 許せる？許せない？, 一問一答ゲーム, 花占い), 6c (真実か挑戦か et sa version adulte, 罰ゲームルーレット) et 6d (パーティーゲーム, カップルすごろく, 1年の振り返り, LINEでできるゲーム, la page des jeux) |
 | 7 | Outils, quiz fun et de saison | fait le 9 décembre 2026 : 7a (付き合って何日, 結婚記念日, 年の差カップル計算, 名前の相性占い, 名前と星座の相性, 誕生日の相性占い, 干支の相性), 7b (les onze quiz fun et おもしろ診断一覧), 7c (les cinq quiz d'Halloween) |
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | à faire |
-| 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | en cours : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente), 8c (application, écran de commande, rapport, serveur et base), 8d (les cent questions), 8e (le point) et 8f (e-mails, PDF) faits le 9 décembre 2026 ; reste 8g (l'ouverture de l'évaluation en japonais) |
+| 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | fait le 9 décembre 2026 : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente), 8c (application, écran de commande, rapport, serveur et base), 8d (les cent questions), 8e (le point), 8f (e-mails, PDF) et 8g (l'évaluation ouverte en japonais, ses encarts, la porte e-mail) |
 | 9 | Thème astral | à faire |
 | 10 | Blog | à faire |
 | 11 | E-mails du parcours | à faire |
@@ -868,6 +868,46 @@ la fin du lot 8 : sa page est en noindex et liée nulle part, comme les CGV.
 - **Hors du japonais**, seul cgv.ejs change (le tableau, la garde `si`, le prix
   du thème astral en japonais) : les conditions publiées des cinq autres
   langues sont identiques, vérifiées contre le site en ligne.
+
+## Lot 8g (9 décembre 2026) : l'évaluation ouverte en japonais
+
+- **L'interrupteur** : `BILAN_LANGUES_FERMEES` est vide (config.js). Le
+  japonais restant une langue cachée, la page de vente et toutes les pages
+  /ja/ restent en noindex jusqu'à l'ouverture ; mais l'évaluation y est
+  proposée partout comme ailleurs : le bouton 「関係を診断する」 du menu (bureau
+  et téléphone), la section de l'accueil, la carte sous le moteur de la
+  カップル診断 et du 恋愛相性診断, la bannière du bas des pages jouables, des
+  questions et des articles, la carte sous le score et l'encart sous le
+  verdict, et sur les tests où l'on doute seul(e) l'encart du point.
+- **Les textes des encarts** : `BILAN_TEXTES`, `BILAN_POINT_TEXTES` et
+  `BILAN_SCORE_TEXTES` (quiz-engine-core.js), `_BILAN_BAS` et `_POINT_BAS`
+  (bilan-banniere.ejs), `_SM` (bilan-sous-moteur.ejs). Le japonais ne dit pas
+  « l'évaluation la plus complète en ligne » : un superlatif qu'on ne peut pas
+  prouver est interdit par la loi japonaise sur les représentations
+  (景品表示法, 優良誤認) comme par le droit français (L121-2) ; il dit
+  「Quiz Coupleの、ふたりで受ける本格診断です！」. La carte sous le score met
+  「さん」 aux deux prénoms et colle 「と」 (« さくらさんとはるとさんは、20問の診断で
+  88%でした。 »), et sa phrase se colle à la suivante sans espace (`espMots`).
+- **La porte e-mail** : une adresse laissée sur une page /ja/ est rangée en
+  japonais (`LANGUES` de `_shared/abonnes/regles.mjs`, la liste de
+  capture.js), et non plus en français. Le parcours e-mail la laisse de côté
+  tant qu'il n'a pas ses textes japonais : l'envoi du soir saute une langue
+  absente de `LANGUES` de emails/contenu.mjs, et l'`e1` dans la minute ne part
+  que dans les langues de `immediat.langues`. Un prénom peut porter le point
+  médian (「マリア・ルイーザ」). La page de désinscription a ses textes
+  japonais : « #ja-ok » y passait pour un lien invalide.
+- **L'admin et les quiz personnalisés** : la colonne JA des abonnés
+  (`LANGUES_ABONNES`), et un quiz créé sur une page /ja/ garde sa langue
+  (manage-custom-quiz).
+- **Vérification** : `scratchpad/ja/lot8g/encarts.mjs <dépôt> <port> <L> <H>
+  <clair|sombre> [captures]` de la session, contre le site construit, à
+  390 x 844 en clair et 1 280 x 800 en sombre : la section de l'accueil, le
+  menu, la carte sous le moteur des deux tests, la bannière du bas (et celle du
+  point), le test de couple joué à deux jusqu'au bout avec la porte e-mail
+  (langue envoyée : `ja`) et la carte sous le score, le clic qui garde les
+  prénoms jusqu'à la page de vente, l'encart sous le verdict du 「結婚すべきか診断」
+  et celui du point (「運命の人診断」) ; aucun débordement ni erreur dans la console.
+  `node --test supabase/functions/_shared/abonnes/test/*.test.mjs` (8 tests).
 
 ## Lot 8f (9 décembre 2026) : les e-mails et le PDF
 
@@ -2124,12 +2164,12 @@ Fichiers propres à la langue, à faire : l'image de partage
 - Faits : les contraintes de langue de la base (lot 8c), `CHEMINS` et
   `PRODUIT` de l'évaluation (lot 8c), les e-mails, la césure et les polices
   japonaises du PDF de l'évaluation (lot 8f).
-- `capture.js` et `lead-capture` (`LANGUES` de `_shared/abonnes/regles.mjs`) :
-  une adresse laissée sur une page /ja/ est rangée en français tant que ces
-  listes ne connaissent pas `ja` (lot 8g).
-- `LANGUES_ABONNES` de l'admin (lot 8g), et pour le thème astral `CHEMINS`
-  de `_shared/astro/lien.mjs`, ses textes, son e-mail et son `PRODUIT`
-  (lot 9).
+- Faits au lot 8g : `capture.js` et `lead-capture` (une adresse laissée sur
+  une page /ja/ est rangée en japonais), `LANGUES_ABONNES` de l'admin, les
+  quiz personnalisés, la page de désinscription.
+- Pour le thème astral (lot 9) : `CHEMINS` de `_shared/astro/lien.mjs`, ses
+  textes, son e-mail et son `PRODUIT`. Pour le parcours e-mail (ouverture) :
+  les textes japonais de emails/, `immediat.langues`, et la file du soir.
 
 ## Les phrases que le code assemble (à reprendre avec chaque page)
 

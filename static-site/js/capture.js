@@ -33,8 +33,10 @@
   var lang = (document.documentElement.lang || 'fr').slice(0, 2).toLowerCase();
   // Les langues que lead-capture accepte (LANGUES de abonnes/regles.mjs) ;
   // le néerlandais depuis le 31 octobre 2026, avec ses e-mails (rangé en
-  // anglais du 31 octobre au matin jusque-là).
-  if (['fr', 'en', 'es', 'de', 'it', 'nl'].indexOf(lang) < 0) lang = 'fr';
+  // anglais du 31 octobre au matin jusque-là) ; le japonais depuis le
+  // 9 décembre 2026 (rangé en japonais, il ne reçoit aucun e-mail du parcours
+  // tant que celui-ci n'a pas ses textes japonais).
+  if (['fr', 'en', 'es', 'de', 'it', 'nl', 'ja'].indexOf(lang) < 0) lang = 'fr';
   // La même forme que le serveur, en plus simple : le serveur tranche.
   var EMAIL_RE = /^[^\s@]+@([a-z0-9-]+\.)+[a-z]{2,24}$/i;
   // Les fautes de frappe des grands fournisseurs : on propose, on n'impose pas.
