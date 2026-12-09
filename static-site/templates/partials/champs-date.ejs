@@ -6,10 +6,12 @@
   les retrouve par leur identifiant.
     ids      { jour, mois, annee } : les identifiants des trois listes
     libelles { jour, mois, annee } : leurs libellés (masqués, pour les lecteurs d'écran)
-    ordre    l'ordre des trois listes
+    ordre    l'ordre des trois listes, ou l'année seule (['annee'], le signe
+             chinois en japonais, qui suit l'année civile)
 %>
-<div class="dn-champs">
-<% for (const k of (typeof ordre !== 'undefined' && Array.isArray(ordre) && ordre.length === 3 ? ordre : ['jour', 'mois', 'annee'])) { %>
+<% const _ordre = typeof ordre !== 'undefined' && Array.isArray(ordre) && ordre.length >= 1 && ordre.length <= 3 ? ordre : ['jour', 'mois', 'annee']; %>
+<div class="dn-champs<%= _ordre.length === 1 ? ' dn-champs--seul' : '' %>">
+<% for (const k of _ordre) { %>
   <div class="astro-field">
     <label class="astro-field-label" for="<%= ids[k] %>"><%= libelles[k] %></label>
     <div class="astro-select-wrap"><select id="<%= ids[k] %>" class="astro-input astro-select"></select></div>

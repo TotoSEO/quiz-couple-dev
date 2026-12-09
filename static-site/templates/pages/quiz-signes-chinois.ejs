@@ -7,12 +7,24 @@
   const ns = 'quiz-signes-chinois';
   const quizTitle = t('quizzes:testSignesChinois.title', 'Compatibilité amoureuse des signes chinois');
   // Tout ce que le calculateur doit pouvoir afficher, dans la langue de la page.
+  // L'année seule (9 décembre 2026) : là où le signe chinois suit l'année
+  // civile (le japonais, `calcul.annee` à « civile »), le jour et le mois ne
+  // changent rien et la page ne demande que l'année de naissance.
+  const anneeSeule = t(ns + ':calcul.anneeSeule', false) === true && t(ns + ':calcul.annee', '') === 'civile';
   const scI18n = {
     form: {
+      // Les libellés des trois listes (9 décembre 2026) : sans eux, le script
+      // écrivait « Jour », « Mois » et « Année » en français dans toutes les
+      // langues depuis le 18 novembre 2026. erreurVide n'arrivait pas non plus.
+      jour: t(ns + ':form.jour', 'Jour'),
+      moisLabel: t(ns + ':form.moisLabel', 'Mois'),
+      annee: t(ns + ':form.annee', 'Année'),
       mois: t(ns + ':form.mois', []),
       moisDate: t(ns + ':form.moisDate', []),
       dateAffichee: t(ns + ':form.dateAffichee', '{{j}} {{mois}} {{a}}'),
+      anneeAffichee: t(ns + ':form.anneeAffichee', ''),
       erreur: t(ns + ':form.erreur', ''),
+      erreurVide: t(ns + ':form.erreurVide', ''),
     },
     animaux: t(ns + ':animaux', {}),
     elements: t(ns + ':elements', {}),
@@ -23,6 +35,10 @@
     portraits: t(ns + ':portraits', {}),
     paires: t(ns + ':paires', {}),
     conseils: t(ns + ':conseils', {}),
+    // Les réglages propres à une langue (année du signe, 十干十二支) et le
+    // dessin des animaux qui changent de pays en pays : absents en français.
+    calcul: t(ns + ':calcul', {}),
+    emojis: t(ns + ':emojis', {}),
   };
 
   const faqEntrees = [];
@@ -98,7 +114,7 @@
           <% personnes.forEach(function (p, idx) { %>
           <div class="dn-personne dn-personne--<%= p.n %>">
             <p class="dn-personne-titre"><span class="outil-avatar" aria-hidden="true"><%- mascotteSvg(p.n === '1' ? 'rose' : 'violet', p.n === '1' ? 'salut' : 'mignon', {}, '') %></span><%= t(ns + ':form.' + p.cle, '') %></p>
-            <%- include('../partials/champs-date', { ordre: ordreDate, ids: { jour: 'sc-jour' + p.n, mois: 'sc-mois' + p.n, annee: 'sc-annee' + p.n }, libelles: { jour: t(ns + ':form.jour', 'Jour'), mois: t(ns + ':form.moisLabel', 'Mois'), annee: t(ns + ':form.annee', 'Année') } }) %>
+            <%- include('../partials/champs-date', { ordre: anneeSeule ? ['annee'] : ordreDate, ids: { jour: 'sc-jour' + p.n, mois: 'sc-mois' + p.n, annee: 'sc-annee' + p.n }, libelles: { jour: t(ns + ':form.jour', 'Jour'), mois: t(ns + ':form.moisLabel', 'Mois'), annee: t(ns + ':form.annee', 'Année') } }) %>
             <p id="sc-apercu<%= p.n %>" class="outil-apercu" aria-live="polite"></p>
           </div>
           <% }); %>
