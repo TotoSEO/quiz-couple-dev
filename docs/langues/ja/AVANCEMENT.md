@@ -14,7 +14,7 @@ le met à jour dans la PR de chaque lot.
 | 3 | Tests de couple | fait le 8 décembre 2026 (3a compatibilité, 3b santé du couple, 3c sentiments et confiance, 3d signaux d'alerte, 3e projets à deux, tests de profil et pureté) |
 | 4 | Tests célibataires et tests « ex » | fait le 8 décembre 2026 : 4a (trouver l'amour), 4b (crush et sentiments) et 4c (l'ex) |
 | 5 | Quiz et questions | fait le 8 et le 9 décembre 2026 : 5a (どれだけ知ってるクイズ, 恋愛クイズ, カップルタイプ診断, 初デートの質問, マルバツクイズ, 中高生カップルクイズ), 5b (指差しゲーム, おもしろ質問, 恥ずかしい質問, 大人の質問, テンプテーション・アイランド) et 5c (カップルの質問) |
-| 6 | Jeux | à faire |
+| 6 | Jeux | en cours : 6a (究極の選択, ネバーハブアイエバー, お題トーク, YES/NOゲーム, 恋愛アリナシ質問, 賛成反対ゲーム) et 6b (どっちゲーム, カップルの指差しゲーム, 許せる？許せない？, 一問一答ゲーム, 花占い) faits le 9 décembre 2026 ; 6c (真実か挑戦か et sa version adulte, 罰ゲームルーレット), 6d (パーティーゲーム, すごろく, 1年の振り返り), la LINEゲーム et la page des jeux à faire |
 | 7 | Outils, quiz fun et de saison | à faire |
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | à faire |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | à faire |
@@ -678,6 +678,102 @@ alternatif de leur image de tête.
   compris celles de l'attachement et de la dépendance, que le français écrit en
   phrases.
 
+## Lot 6b (9 décembre 2026) : les jeux pour rire
+
+Cinq jeux : les banques de `gd.json` (80 questions de la どっちゲーム, 108 du
+指差しゲーム, 60 cartes du 許せる？許せない？, 75 questions du 一問一答), les textes
+des moteurs, les pages, leurs cartes et les textes alternatifs de leurs
+images.
+
+| Page | Title | H1 |
+|---|---|---|
+| どっちゲーム (`jeuQuiDeNous`) | どっちゲーム【カップル向け】80のお題で答え合わせ | カップルで遊ぶどっちゲーム：こっそり投票して、同時に答え合わせ |
+| カップルの指差しゲーム (`jeuQuiPourrait`) | カップルの指差しゲーム｜どっちがやりそう？全108問 | カップルで遊ぶ指差しゲーム：どっちがやりそう？お題108 |
+| 許せる？許せない？ (`jeuDixMais`) | 恋愛で許せる？許せない？｜10点の恋人、でも…60枚 | 恋人の欠点、許せる？許せない？10点満点から点数をつけるゲーム |
+| 一問一答ゲーム (`jeuQuestionsRapides`) | カップルの一問一答ゲーム｜3・2・1で答える75のお題 | 早く答えたほうが勝ち！カップルの一問一答ゲーム |
+| 花占い (`jeuMarguerite`) | 花占い【無料】好き、嫌い、好き…オンラインで花びらをつむ | 花占いをオンラインで：好き、嫌い、好き…最後の1枚はどっち？ |
+
+- **Deux jeux de doigt pointé** : le 指差しゲーム des soirées entre amis
+  (`quizMost`, lot 5b) garde 「指差しゲーム お題」, le jeu « qui pourrait »
+  prend 「カップル 指差しゲーム」 ; son title ne dit plus « お題 » (「全108問」),
+  que `seo` comptait comme une cannibalisation. Dans le menu, il s'appelle
+  「どっちがやりそう？」, pour ne pas mettre deux « 指差しゲーム » dans le site.
+- **« C'est un 10 mais... » devient 「許せる？許せない？」** : la tendance
+  « He's a 10 but... » n'a pas de nom au Japon, la recherche est 「恋愛 許せる
+  許せない」. L'accroche porte le genre (「10点満点の彼。でも…」, 「10点満点の彼女。
+  でも…」), les cartes n'ont pas de sujet, sauf la dernière
+  (「『{俺|私}はこういう人間だから』で、全部すませる」). Les cartes sont
+  japonaises : la réponse 「りょ」 à un long message LINE, le 既読 qui reste deux
+  jours sans réponse, le 「。」 au bout des messages quand on est fâché, le 割り勘
+  au yen près, la パイナップル du 酢豚 (à la place de l'ananas sur la pizza),
+  「マクド」 (à la place de « chocolatine »), l'âge 「サバ読み」, la ドタキャン.
+  Le dernier groupe de la liste s'appelle 「見すごせない地雷」 : 地雷 est le mot
+  du test red flag (地雷男・地雷女), vers lequel la page renvoie.
+- **Le 一問一答** : 「一問一答」 est le mot que les couples japonais emploient
+  pour ces questions rapides. Les questions sont japonaises : 「相手の最寄り
+  駅」 (au lieu de la rue où l'autre habitait), 「名前の最初の一文字で始まる言葉」
+  (au lieu de la rime), 「共通の知り合いのカップル」 (sans « ふたりとも »). Le
+  « this or that » de la page devient le 「〇〇派？」 japonais (「犬派？猫派？」,
+  「きのこの山派？たけのこの里派？」). Le cri du jeu (「答えて！」) n'est plus cité
+  avec son point d'exclamation dans le texte, qui en comptait huit.
+- **Le 花占い** : la formule japonaise est 「好き、嫌い」, un pétale sur deux ;
+  elle est par défaut, sous une tête (「彼は私のこと…」, 「ゆうとは私のこと…」)
+  et un mot (「好き」, 「嫌い」), et la formule française en cinq mots reste en
+  second, 「フランス式」. La page dit ce qu'est la formule française sans la
+  citer en français (`textes` refuse les lettres accentuées), et la scène de
+  *Faust* sans la citation allemande. `PROPRES_A_LA_LANGUE` de
+  verifie-langue.mjs compte `versions` de `jeu-marguerite.json` comme propre à
+  la langue (une tête et des mots là où le français a deux phrases).
+- **Le code** (pour toutes les langues, sans rien changer ailleurs) : l'amorce
+  et la question se suivent sans espace en japonais (`esp` dans
+  jeu-qui-pourrait.ejs et jeu-dix-mais.ejs, `espMots()` dans `ligneCarte` du
+  許せる？許せない？ et le rappel de la どっちゲーム), et le texte copié du
+  花占い colle la tête et le mot (`esp` passé par le gabarit, `D.esp` dans
+  marguerite.js).
+- **Les cartes du catalogue écrites d'avance** : la page des jeux
+  (`jeuxCouple`, 「カップルゲーム18選」, dont le texte vient au lot 6d : son nom
+  court sert au fil d'Ariane des jeux), et la calculatrice (`calculatriceAmour`,
+  「名前の相性占い」, lot 7), qui est dans les « À faire ensuite » du 花占い.
+- **Les noms alignés** : 「YES/NOゲーム」 et 「賛成反対ゲーム」 dans le menu et les
+  fins de partie, comme dans les titles.
+
+## Lot 6a (9 décembre 2026) : les jeux de questions
+
+Six jeux : les banques de `gd.json` (300 clés du 究極の選択, 100 phrases de la
+ネバーハブアイエバー, 20 phrases à compléter, 120 situations du YES/NO, 100 dilemmes,
+60 propositions du 賛成反対), les textes des moteurs, les pages, leurs cartes et
+les textes alternatifs de leurs images.
+
+| Page | Title | H1 |
+|---|---|---|
+| 究極の選択 (`quizTuPreferes`) | 究極の選択【恋愛編】カップルで遊べる100問 | 恋愛の究極の選択100問：カップルで答えをくらべよう |
+| ネバーハブアイエバー (`jeuJamais`) | ネバーハブアイエバーのお題100｜カップル版で遊べる無料ゲーム | カップルで遊ぶネバーハブアイエバー：「したことない」お題100問 |
+| お題トーク (`jeuPhrases`) | カップルのお題質問20｜穴埋めで答える会話ゲーム | カップルのお題トーク：20の穴埋め質問に、ふたりで答えよう |
+| YES/NOゲーム (`jeuOuiNon`) | YES/NOゲームのお題120｜カップル版、みんなの答えもわかる | カップルで遊ぶYES/NOゲーム：120のお題に、ふたりで答えよう |
+| 恋愛アリナシ質問 (`jeuDilemmes`) | 恋愛アリナシ質問100選｜ふたりで答えてみんなと比べる | 恋愛のアリナシ質問100問：ふたりで決めて、みんなの答えも見てみよう |
+| 賛成反対ゲーム (`pourContre`) | 賛成反対ゲームのお題60｜カップルで決めて、みんなの答えと比べる | カップルで遊ぶ賛成反対ゲーム：60のお題に、ふたりで答えを出そう |
+
+- **Les jeux de vote** (YES/NO, アリナシ, 賛成反対) : les votes de toutes les
+  langues partagent le numéro de la question, et la page montre le compte de
+  toutes les langues. Une question japonaise garde donc le sens exact de la
+  question française qui porte le même numéro ; seuls les montants changent
+  de monnaie et de mesure (10 millions d'euros → 10億円, 5 000 € par mois →
+  毎月80万円, mille euros → 15万円), et Noël en famille devient 年末年始.
+- **Ce que les pages françaises disaient à tort, et que le japonais ne dit
+  pas** : le YES/NO « sans question coquine » (quelques situations parlent de
+  la nuit), les dilemmes « sans publicité » ; les FAQ parlent de la
+  リモートモード là où le jeu l'a (`distance: true`).
+- **Le 究極の選択** : les libellés de l'écran de départ et des résultats sont
+  dans le gabarit (`uiLabels.ja` de quiz-tu-preferes.ejs), avec le compteur
+  「3問目／全15問」 et 「15問中13問で同じ答え」 (`compteur`, `scoreSub`).
+- **Le moteur** (pour toutes les langues) : les deux-points que le moteur
+  ajoute après un libellé passent par `deuxPoints()` (「：」 en japonais), et
+  l'espace entre un nombre et son mot, ou une amorce et sa question, par
+  `espMots()`.
+- **La LINEゲーム** (`jeuxParMessage`) passe à la fin du lot 6 : elle pioche
+  dans les banques des lots 6b et 6c, et son bouton LINE demande d'abord de
+  lire le format de partage de LINE à sa source.
+
 ## Lot 5c (9 décembre 2026) : les questions pour couple
 
 La page 「カップルの質問」 (`questionsCouple`, `/ja/couple-shitsumon/`) : le
@@ -1180,6 +1276,20 @@ lot 1) 「ピュア度診断【50問】ひとりでもカップルでもでき�
   du tableau se coupe entre groupes de mots (la règle `keep-all` des tableaux
   japonais la gardait entière et le tableau débordait), comme le titre du
   tableau et les phrases des cartes (« 20問 » reste entier).
+
+## Les contrôles à la fin des lots 6a et 6b
+
+`textes`, `seo` et `liens` sans erreur ; `site --jouer` sur les onze pages,
+les deux modes du 究極の選択 compris, et les écrans de résultat relus en
+capture à 390 px (la carte de la calculatrice, en français sous le 花占い,
+a reçu son entrée de catalogue) ; le 花占い joué trois fois dans Chromium
+(formule 「好き・嫌い」 avec 「彼」, puis un prénom, 「彼女」 et la 「フランス式」,
+résultat attendu recalculé sur le nombre de pétales, texte copié sans espace
+entre la tête et le mot) ; `tics-redaction` (les annonces restantes sont des
+réponses courtes, des cases du barème et des descriptions de jeux),
+`liens-supports` et `liens-contenu` sur les onze pages. `code` ne signale que
+les textes alternatifs des pages des lots 6c, 6d et 7 et les aperçus de
+l'évaluation (lot 8).
 
 ## Les contrôles à la fin des lots 5b et 5c
 

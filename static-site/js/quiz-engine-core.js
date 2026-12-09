@@ -375,7 +375,7 @@ var QuizEngine = (function() {
       carte.type = 'button';
       if (grand) {
         carte.setAttribute('aria-label',
-          (m.titre || '') + avantPonct() + ': ' + (m.desc || '') + (m.meta ? '. ' + m.meta : ''));
+          (m.titre || '') + deuxPoints() + (m.desc || '') + (m.meta ? '. ' + m.meta : ''));
         carte.innerHTML =
           '<span class="choix-mode-nom">' + esc(m.titre || '') + '</span>' +
           '<span class="choix-mode-desc">' + esc(m.desc || '') + '</span>' +
@@ -5861,7 +5861,7 @@ var QuizEngine = (function() {
     modes.forEach(function(m) {
       var carte = el('button', 'choix-mode choix-mode--' + m.id);
       carte.type = 'button';
-      carte.setAttribute('aria-label', m.nom + avantPonct() + ': ' + m.desc + '. ' + m.score);
+      carte.setAttribute('aria-label', m.nom + deuxPoints() + m.desc + '. ' + m.score);
       carte.innerHTML =
         '<span class="choix-mode-nom">' + esc(m.nom) + '</span>' +
         '<span class="choix-mode-desc">' + esc(m.desc) + '</span>' +
@@ -7895,7 +7895,7 @@ var QuizEngine = (function() {
       bloc.innerHTML =
         '<div class="axe-tete"><span class="axe-lib">' + esc(t[1] || '') + '</span>'
         + '<span class="axe-nb">' + t[2] + '<span class="axe-pct">%</span></span></div>'
-        + '<div class="axe-piste" role="img" aria-label="' + esc(t[1] || '') + avantPonct() + ': ' + pctTexte(langueDuMoteur(), t[2]) + '">'
+        + '<div class="axe-piste" role="img" aria-label="' + esc(t[1] || '') + deuxPoints() + pctTexte(langueDuMoteur(), t[2]) + '">'
         + '<span class="axe-part" style="width:0%"></span></div>';
       zone.appendChild(bloc);
     });
@@ -10517,7 +10517,7 @@ var QuizEngine = (function() {
         var m = self.manches[idx];
         return {
           sur: self.emojiTheme(m.theme) + ' ' + tgd(self.prefix + '.theme_' + m.theme, m.theme),
-          texte: tg('quiDeNous.amorce', 'Qui de vous deux…') + ' ' + m.texte,
+          texte: tg('quiDeNous.amorce', 'Qui de vous deux…') + espMots() + m.texte,
           options: [
             { id: 0, texte: self.joueur(0) },
             { id: 1, texte: self.joueur(1) },
@@ -10699,7 +10699,7 @@ var QuizEngine = (function() {
     wrap.appendChild(this.barre());
     // Le rappel reprend l'amorce : sans elle la question se lit comme un
     // fragment (« change d'avis toutes les cinq minutes ? »).
-    wrap.appendChild(el('p', 'qdn-rappel', esc(tg('quiDeNous.amorce', 'Qui de vous deux…') + ' ' + m.texte)));
+    wrap.appendChild(el('p', 'qdn-rappel', esc(tg('quiDeNous.amorce', 'Qui de vous deux…') + espMots() + m.texte)));
 
     var duo = el('div', 'qdn-reveal' + (ensemble ? ' qdn-reveal--seul' : ''));
     (ensemble ? [0] : [0, 1]).forEach(function(j) {
@@ -10809,7 +10809,7 @@ var QuizEngine = (function() {
     var m = this.manches[this.idx];
     var wrap = el('div', 'quiz-engine qdn-jeu text-center');
     wrap.appendChild(this.barre());
-    wrap.appendChild(el('p', 'qdn-rappel', esc(tg('quiDeNous.amorce', 'Qui de vous deux…') + ' ' + m.texte)));
+    wrap.appendChild(el('p', 'qdn-rappel', esc(tg('quiDeNous.amorce', 'Qui de vous deux…') + espMots() + m.texte)));
 
     var bloc = el('div', 'qdn-debat qdn-debat--tranche');
     bloc.innerHTML = '<p class="qdn-debat-question">' +
@@ -10959,7 +10959,7 @@ var QuizEngine = (function() {
       var amorce = tg('quiDeNous.amorce', 'Qui de vous deux…');
       aReparler.forEach(function(h) {
         lignes += '<li><span aria-hidden="true">' + self.emojiTheme(h.theme) + '</span> ' +
-          '<span><em class="qdn-recap-amorce">' + esc(amorce) + '</em> ' + esc(h.texte) + '</span></li>';
+          '<span><em class="qdn-recap-amorce">' + esc(amorce) + '</em>' + espMots() + esc(h.texte) + '</span></li>';
       });
       liste.innerHTML = lignes + '</ul>';
       wrap.appendChild(liste);
@@ -11098,7 +11098,7 @@ var QuizEngine = (function() {
           (c.sien ? ' est-le-votre' : '') + '">' +
         '<span class="' + p + '-camp-lbl">' + c.emoji + ' ' + esc(c.libelle) + '</span>' +
         '<span class="' + p + '-camp-pct">' + c.pct + '%</span>' +
-        '<span class="' + p + '-camp-nb">' + fmtNombre(c.voix, opts.lang) + ' ' +
+        '<span class="' + p + '-camp-nb">' + fmtNombre(c.voix, opts.lang) + espMots() +
           esc(c.voix === 1 ? opts.voix1 : opts.voix) + '</span>' +
       '</div>';
     }
@@ -12002,7 +12002,7 @@ var QuizEngine = (function() {
     carte.innerHTML =
       '<span class="jnj-resultat-nom">' + esc(this.joueur(j)) + '</span>' +
       '<div class="jnj-camembert">' +
-        '<svg viewBox="0 0 120 120" role="img" aria-label="' + esc(this.joueur(j) + avantPonct() + ': ' + c.jai + ' / ' + total) + '">' +
+        '<svg viewBox="0 0 120 120" role="img" aria-label="' + esc(this.joueur(j) + deuxPoints() + c.jai + ' / ' + total) + '">' +
           '<circle class="jnj-camembert-fond" cx="60" cy="60" r="46"></circle>' +
           '<circle class="jnj-camembert-part" cx="60" cy="60" r="46" ' +
             'stroke-dasharray="' + (frac * circ).toFixed(2) + ' ' + circ.toFixed(2) + '"></circle>' +
@@ -13231,10 +13231,10 @@ var QuizEngine = (function() {
     [0, 1, 2].forEach(function(k) {
       if (!listes[k].length) return;
       var qui = k === 2 ? self.qtg('pourLesDeux', 'Pour vous deux') : self.joueur(k, b.noms);
-      lignes.push('🏆 ' + qui + avantPonct() + ': ' + listes[k].map(function(t) { return t.emoji + ' ' + t.texte; }).join(', '));
+      lignes.push('🏆 ' + qui + deuxPoints() + listes[k].map(function(t) { return t.emoji + ' ' + t.texte; }).join(', '));
     });
     if (b.resolution) {
-      lignes.push('✨ ' + this.avecAnnee(this.qtg('resolutionFin', 'Notre résolution pour {{suivante}}'), b.annee) + avantPonct() + ': ' +
+      lignes.push('✨ ' + this.avecAnnee(this.qtg('resolutionFin', 'Notre résolution pour {{suivante}}'), b.annee) + deuxPoints() +
         this.qtg('guillemets', '« {{t}} »').replace('{{t}}', b.resolution));
     }
     return lignes.join('\n');
@@ -13370,7 +13370,7 @@ var QuizEngine = (function() {
       icone: '✅',
       titre: this.qtg('introTitre', 'Oui ou non ?'),
       desc: this.qtg('introTexte', ''),
-      meta: '💬 ' + this.pool.length + ' ' + esc(this.qtg('metaQuestions', 'situations')) +
+      meta: '💬 ' + this.pool.length + espMots() + esc(this.qtg('metaQuestions', 'situations')) +
         ' &bull; ⏱ ' + esc(this.qtg('metaDuree', 'vous arrêtez quand vous voulez')),
       bouton: this.qtg('commencer', 'Première situation'),
       onStart: function () { self.phase = 'jeu'; self.render(); smoothScroll(self.container, 'start'); }
@@ -14295,7 +14295,7 @@ var QuizEngine = (function() {
 
   DixMaisGame.prototype.ligneCarte = function(q, a, b) {
     var li = el('li', 'dixm-liste-item');
-    li.innerHTML = '<span class="dixm-liste-texte"><span class="dixm-liste-accroche">' + esc(this.accroche(q.g)) + '</span> ' +
+    li.innerHTML = '<span class="dixm-liste-texte"><span class="dixm-liste-accroche">' + esc(this.accroche(q.g)) + '</span>' + espMots() +
       esc(this.forme(q.texte, q.g)) + '</span>' +
       '<span class="dixm-liste-notes">' +
         '<span class="dixm-pastille dixm-pastille--j1">' + esc(this.joueur(0)) + ' <b>' + a + '</b></span>' +
@@ -15991,7 +15991,7 @@ var QuizEngine = (function() {
     var note = this.etg('noteFin', '');
     if (note) wrap.appendChild(el('p', 'port-note', escRiche(note)));
     renderActionButtons(wrap, {
-      share: { noms: nomsPartage(this), type: 'profil', verdict: this.formate(v) + avantPonct() + ': ' + titre },
+      share: { noms: nomsPartage(this), type: 'profil', verdict: this.formate(v) + deuxPoints() + titre },
       restart: function() {
         self.phase = (self.modes.solo && self.modes.duo) ? 'modes' : 'setup';
         if (self.phase === 'modes') self.mode = null;
@@ -16029,7 +16029,7 @@ var QuizEngine = (function() {
       wrap.appendChild(this.blocFaits(this.answers.p1));
       partage = this.echelle === 'pourcent'
         ? { noms: nomsPartage(this), type: 'solo', pct: v, verdict: titre }
-        : { noms: nomsPartage(this), type: 'profil', verdict: this.formate(v) + avantPonct() + ': ' + titre };
+        : { noms: nomsPartage(this), type: 'profil', verdict: this.formate(v) + deuxPoints() + titre };
     } else {
       var vA = this.valeur(this.answers.p1), vB = this.valeur(this.answers.p2);
       var persos = persosDe(this.players);

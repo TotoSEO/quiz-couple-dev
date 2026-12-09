@@ -537,6 +537,9 @@ const CLE_DONNEE = /(_pts|_axes|_axe|_si|_miroir|_cle|answer|\.(id|cat|p|min|max
 const PROPRES_A_LA_LANGUE = {
   'noces-mariage.json': ['liste'],
   'compteur-couple.json': ['noces', 'section5.tableRows'],
+  // La formule du jeu de la marguerite est celle du pays («好き、嫌い » en
+  // japonais, avec une tête et des mots là où le français a deux phrases).
+  'jeu-marguerite.json': ['versions'],
 };
 const horsPropres = (f, m) => {
   const pref = PROPRES_A_LA_LANGUE[f];
