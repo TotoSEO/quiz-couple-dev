@@ -14,9 +14,9 @@ export const LANGUAGES = ['fr', 'en', 'es', 'de', 'it', 'nl', 'ja'];
 // publiées en noindex, hors des sitemaps, du hreflang, des flux RSS et du
 // sélecteur de langue, et un article n'y existe que traduit. On retire une
 // langue de la liste le jour de son ouverture. Le néerlandais y a été du 30
-// au 31 octobre 2026 (docs/langues/CADRAGE-NL.md) ; le japonais y est depuis
-// le 8 décembre 2026 (docs/langues/CADRAGE-JA.md).
-export const LANGUES_CACHEES = ['ja'];
+// au 31 octobre 2026 (docs/langues/CADRAGE-NL.md), le japonais du 8 au
+// 9 décembre 2026 (docs/langues/CADRAGE-JA.md).
+export const LANGUES_CACHEES = [];
 export const LANGUES_PUBLIQUES = LANGUAGES.filter((l) => !LANGUES_CACHEES.includes(l));
 export function langueCachee(lang) { return LANGUES_CACHEES.includes(lang); }
 
@@ -172,6 +172,10 @@ export const PAGES_EN_ATTENTE = {
   // traduction : langueEnCours() la lit, et sans elle un article déclaré dans
   // BLOG_ARTICLES (slugs.<langue>) serait construit sans son fichier
   // data/blog/<langue>/<slug>.ts.
+  // Le japonais, ouvert le 9 décembre 2026 avec toutes ses pages : sa clé
+  // reste, vide, tant que les articles du blog arrivent par lots (lot 10 de
+  // docs/langues/ja/AVANCEMENT.md).
+  ja: [],
 };
 // Une langue dont le contenu n'est pas encore entièrement traduit, cachée ou
 // déjà ouverte : un article n'y existe que traduit, et un fichier de textes
