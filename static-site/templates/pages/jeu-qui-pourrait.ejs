@@ -138,7 +138,7 @@
       <ol class="quiz-static-list">
         <% exemples.slice(0, exemplesVisibles).forEach(function(q) { %>
         <li class="quiz-static-item">
-          <% if (listeEntiere) { %><p class="quiz-static-q"><%= exAvant %><%= amorce %> <%= q %><%= exApres %></p><% } else { %><h3 class="quiz-static-q"><%= exAvant %><%= amorce %> <%= q %><%= exApres %></h3><% } %>
+          <% if (listeEntiere) { %><p class="quiz-static-q"><%= exAvant %><%= amorce %><%= esp %><%= q %><%= exApres %></p><% } else { %><h3 class="quiz-static-q"><%= exAvant %><%= amorce %><%= esp %><%= q %><%= exApres %></h3><% } %>
         </li>
         <% }) %>
       </ol>
@@ -149,7 +149,7 @@
           <ol class="quiz-static-list" start="<%= exemplesVisibles + 1 %>" style="counter-reset: exq <%= exemplesVisibles %>;">
             <% exemples.slice(exemplesVisibles).forEach(function(q) { %>
             <li class="quiz-static-item">
-              <p class="quiz-static-q"><%= exAvant %><%= amorce %> <%= q %><%= exApres %></p>
+              <p class="quiz-static-q"><%= exAvant %><%= amorce %><%= esp %><%= q %><%= exApres %></p>
             </li>
             <% }) %>
           </ol>

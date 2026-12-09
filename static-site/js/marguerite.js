@@ -169,7 +169,8 @@
     etat.fini = true;
     arreterAuto();
     boutonTout.disabled = true;
-    etat.finale = e.tete ? e.tete + ' ' + e.mot : e.mot;
+    // En japonais, la tête et le mot se suivent sans espace (D.esp vaut '').
+    etat.finale = e.tete ? e.tete + (typeof D.esp === 'string' ? D.esp : ' ') + e.mot : e.mot;
     var cle = e.sens === 'positif' ? 'finPositif' : (e.sens === 'negatif' ? 'finNegatif' : 'finMoyen');
     var html = '<div class="quiz-result-card mg-carte mg-carte--' + esc(e.sens) + '">' +
       '<p class="mg-carte-titre">' + esc(O.finTitre) + '</p>' +
