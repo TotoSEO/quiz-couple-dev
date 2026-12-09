@@ -3180,7 +3180,7 @@ function carteArticle(internalSlug, lang) {
       image,
       imageSrcset: image ? srcsetImage(image) : null,
       imageAlt: (imageBase && o.featuredImageAlt) || (aData && (aData.featuredImageAlt || aData.title)) || '',
-      minutes: aData ? tempsDeLecture(aData).readingMinutes : null,
+      minutes: aData ? tempsDeLecture(aData, lang).readingMinutes : null,
       lectures: lecturesDe(getArticlePath(slug, lang)),
     };
   }
@@ -3326,12 +3326,20 @@ function preuveSocialePour(routeKey) {
 // reviendrait a annoncer au lecteur autre chose qu'a Google.
 // 200 mots par minute, la vitesse de lecture courante a l'ecran pour de la
 // prose grand public. Jamais moins d'une minute : « 0 min de lecture » ne
-// veut rien dire.
-function tempsDeLecture(article) {
+// veut rien dire. Le japonais n'a pas d'espaces entre les mots : on y compte
+// les caractères (sans les blancs), lus à 500 par minute, la vitesse qu'on
+// retient d'ordinaire pour un texte japonais à l'écran ; wordCount donne
+// alors le nombre de caractères, comme le font les sites japonais.
+function tempsDeLecture(article, lang) {
   const texteArticle = (article.introduction || '') + ' ' + (article.sections || []).map(s =>
     (s.content || '') + ' ' + (s.subsections || []).map(sub => sub.content || '').join(' ')
   ).join(' ');
-  const wordCount = texteArticle.replace(/<[^>]+>/g, '').split(/\s+/).filter(Boolean).length;
+  const nu = texteArticle.replace(/<[^>]+>/g, '');
+  if (lang === 'ja') {
+    const caracteres = nu.replace(/\s+/g, '').length;
+    return { wordCount: caracteres, readingMinutes: Math.max(1, Math.round(caracteres / 500)) };
+  }
+  const wordCount = nu.split(/\s+/).filter(Boolean).length;
   return { wordCount, readingMinutes: Math.max(1, Math.round(wordCount / 200)) };
 }
 
@@ -3390,7 +3398,7 @@ async function generateBlogArticle(articleMeta, lang) {
   };
   const bl = breadcrumbLabels[lang] || breadcrumbLabels.fr;
 
-  const { wordCount, readingMinutes } = tempsDeLecture(article);
+  const { wordCount, readingMinutes } = tempsDeLecture(article, lang);
   const suite = suiteArticle(articleMeta, article, lang);
 
   const jsonLdItems = [
