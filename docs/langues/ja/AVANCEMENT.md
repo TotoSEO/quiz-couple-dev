@@ -19,7 +19,7 @@ le met à jour dans la PR de chaque lot.
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | à faire |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | fait le 9 décembre 2026 : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente), 8c (application, écran de commande, rapport, serveur et base), 8d (les cent questions), 8e (le point), 8f (e-mails, PDF) et 8g (l'évaluation ouverte en japonais, ses encarts, la porte e-mail) |
 | 9 | Thème astral | fait le 9 décembre 2026 : la page 「ふたりのホロスコープ相性」, le rapport, l'e-mail, la page de paiement, les conditions, les cartes sous 誕生日 et 名前×星座, les aperçus |
-| 10 | Blog | à faire |
+| 10 | Blog | en cours : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026 |
 | 11 | E-mails du parcours | à faire |
 
 ## Lot 0 (8 décembre 2026)
@@ -868,6 +868,63 @@ la fin du lot 8 : sa page est en noindex et liée nulle part, comme les CGV.
 - **Hors du japonais**, seul cgv.ejs change (le tableau, la garde `si`, le prix
   du thème astral en japonais) : les conditions publiées des cinq autres
   langues sont identiques, vérifiées contre le site en ligne.
+
+## Lot 10a et 10b (9 décembre 2026) : le blog, et les douze 星座の相性
+
+- **Les fondations (10a, PR 955)** : l'adresse japonaise des 125 articles
+  qui ne sont réservés ni au français ni à l'espagnol (`slugs.ja` de
+  `BLOG_ARTICLES`, prises dans la saisie semi-automatique de Google au Japon :
+  `ohitsujiza-aisho` pour le Bélier, `12-seiza-renai` pour le pilier de
+  l'astrologie, `tsukiatte-wa-ikenai-otoko` pour les red flags chez un
+  homme, `renai-izonsho` pour la dépendance affective...), les catégories
+  (星座占い, 恋愛・カップル, 恋愛心理, 元カレ・元カノ, ラブストーリー, データで見る恋愛),
+  la présentation de l'auteur, le compteur de lectures qui accepte
+  `/ja/blog/` (migration `20261011110000_compteur_lectures_articles.sql`,
+  rejouée par securite-base.yml), et les textes alternatifs japonais de cinq
+  images de tête restés en français. Le temps de lecture se compte en
+  caractères, 500 par minute (`tempsDeLecture` de generate.js) : le japonais
+  n'a pas d'espace entre les mots, et chaque article aurait dit 「1分」. Un
+  article n'existe en japonais qu'avec son fichier `data/blog/ja/<slug
+  interne>.ts` ; un lien vers un article pas encore écrit reste en texte
+  simple.
+- **Les douze 星座の相性 (10b)** : au Japon, on tape 「牡羊座 相性」,
+  「相性のいい星座」, 「相性悪い星座」 ou 「相性ランキング」 (saisie
+  semi-automatique, `kw/res.json` de la session), et les pages qui sortent
+  en tête, comme celle de マイナビウーマン sur le 牡羊座, classent les douze
+  signes. Chaque article suit donc la forme de ces pages, pas celle du
+  français : H1 「牡羊座（おひつじ座）と相性のいい星座は？12星座の恋愛相性ランキング」,
+  title 「牡羊座の相性ランキング｜相性のいい星座・悪い星座【12星座】」 (29 ou
+  30 signes), description de 74 à 85 signes ; le résumé (les plus
+  compatibles, les plus difficiles, ce que le signe cherche), le classement
+  en tableau (chaque signe mène à sa carte, `#aisho-<signe>`), 「こんな人」, la
+  エレメント (火・地・風・水, et les deux groupes qui vont bien au signe, comme
+  l'expliquent les sites japonais), les douze cartes de la meilleure note à
+  la plus basse, 「相性の悪い星座は？」, trois questions et les liens vers les
+  onze autres signes. Les notes sont celles du français, des cinq autres
+  langues et de `zodiac-data-ja.json` (le générateur le vérifie), les dates
+  celles du Japon (蠍座 du 24 octobre au 22 novembre, 射手座 du 23 novembre au
+  21 décembre). Les cartes sont réécrites en japonais d'après les
+  françaises, jamais traduites mot à mot. L'introduction mène au pilier
+  「12星座の恋愛」 (`12-seiza-renai`, en texte simple tant qu'il n'est pas écrit)
+  sur une phrase qui dit comment le signe aime, et la FAQ au test de
+  compatibilité et au thème astral. Comme les articles d'astrologie des
+  autres langues, ils ont en bas la carte du thème astral, à la place de
+  l'évaluation. Un article japonais porte le `publishedAt` et le
+  `modifiedAt` du fichier français, comme le néerlandais.
+- **La typographie** : un intertitre japonais ne laisse plus un 「人」 ou un
+  「？」 seul sur sa dernière ligne (`text-wrap: balance` sur les h2 et h3 des
+  textes, styles.css) ; les feuilles critiques n'ont changé que d'empreinte,
+  la règle étant en `:lang(ja)`, que `cssDeLaLangue` ajoute aux pages
+  japonaises.
+
+Vérification : `scratchpad/ja/lot10/zodiaque/ecrire_ja.py <dépôt> [signes]`
+écrit les douze fichiers depuis `textes/<signe>.py` (notes comparées à
+`zodiac-data-ja.json`, ponctuation pleine chasse, ni accent grave ni `${`),
+`node build/tics-redaction.mjs` et `node build/liens-supports.mjs` passent
+sur les douze, et `scratchpad/ja/lot10/voir.mjs <dossier> <L> <H>
+<clair|sombre> <chemins>` les ouvre dans Chromium (390 px en clair et 1 280
+px en sombre : aucun débordement, aucun lien mort, aucune erreur, la carte du
+thème astral, 「7分で読めます」).
 
 ## Lot 9 (9 décembre 2026) : le thème astral (ふたりのホロスコープ相性)
 
