@@ -11,6 +11,12 @@
 
   var T = window.SC_I18N || {};
   var LANG = racine.getAttribute('data-lang') || 'fr';
+  // Les réglages de la langue (9 décembre 2026, pour le japonais) : le début
+  // de l'année du signe et le nom traditionnel de l'année (十干十二支).
+  var CAL = T.calcul || {};
+  // L'année seule : le gabarit ne pose que la liste des années quand le signe
+  // suit l'année civile (calcul.anneeSeule), le jour et le mois n'y changent rien.
+  var ANNEE_SEULE = !document.getElementById('sc-jour1');
   // La place de l'avis et des cartes « À faire ensuite » (.outil-fin). On
   // garde l'élément lui-même : chaque résultat remplace le contenu de
   // #sc-resultat, et il doit survivre au suivant avec ce qu'il contient.
@@ -47,6 +53,9 @@
   var ELEMENTS = ['bois', 'feu', 'terre', 'metal', 'eau'];
 
   function anLunaire(j, m, a) {
+    // Au Japon, le 干支 d'une année s'applique le plus souvent à l'année
+    // civile (Wikipédia japonais, « 干支 », lu le 9 décembre 2026).
+    if (CAL.annee === 'civile') return a;
     if (a < 1924 || a > 2043) return a;
     var decalage = NOUVEL_AN.charCodeAt(a - 1924) - 65;
     var debut = new Date(Date.UTC(a, 0, 21 + decalage));
@@ -60,8 +69,19 @@
       an: an,
       animal: mod(an - 1924, 12),
       element: Math.floor(mod(an - 1924, 10) / 2),
-      yang: mod(an - 1924, 2) === 0
+      yang: mod(an - 1924, 2) === 0,
+      // Le tronc céleste (1924 est l'année 甲子, la première du cycle).
+      tronc: mod(an - 1924, 10)
     };
+  }
+
+  // Le nom traditionnel de l'année (十干十二支) : ses deux caractères et leur
+  // lecture, quand la langue les donne (庚午, かのえうま). Même calcul que
+  // date-naissance.js.
+  function kanshi(c) {
+    var t = CAL.tronc, b = CAL.branche;
+    if (!Array.isArray(t) || !Array.isArray(b) || !t[c.tronc] || !b[c.animal]) return null;
+    return { k: t[c.tronc].k + b[c.animal].k, y: t[c.tronc].y + b[c.animal].y };
   }
 
   // Relations traditionnelles entre les douze branches terrestres.
@@ -131,16 +151,23 @@
       // Des listes vides au départ (18 novembre 2026) : la page proposait
       // deux dates toutes faites, et l'aperçu montre maintenant ce que donne
       // chaque date dès qu'elle est choisie.
-      sj.appendChild(new Option(tr('form.jour', 'Jour'), '', true, true));
-      sm.appendChild(new Option(tr('form.moisLabel', 'Mois'), '', true, true));
+      if (sj) {
+        sj.appendChild(new Option(tr('form.jour', 'Jour'), '', true, true));
+        for (var j = 1; j <= 31; j++) sj.appendChild(new Option(j, j));
+      }
+      if (sm) {
+        sm.appendChild(new Option(tr('form.moisLabel', 'Mois'), '', true, true));
+        for (var m = 1; m <= 12; m++) sm.appendChild(new Option(mois[m - 1] || m, m));
+      }
       sa.appendChild(new Option(tr('form.annee', 'Année'), '', true, true));
-      for (var j = 1; j <= 31; j++) sj.appendChild(new Option(j, j));
-      for (var m = 1; m <= 12; m++) sm.appendChild(new Option(mois[m - 1] || m, m));
       for (var a = anneeMax; a >= 1924; a--) sa.appendChild(new Option(a, a));
     });
   }
 
   function lire(n) {
+    // L'année seule : le 1er janvier tient lieu de date, l'année civile fait
+    // tout le calcul.
+    if (ANNEE_SEULE) return { j: 1, m: 1, a: parseInt(el('sc-annee' + n).value, 10) };
     return {
       j: parseInt(el('sc-jour' + n).value, 10),
       m: parseInt(el('sc-mois' + n).value, 10),
@@ -169,6 +196,7 @@
   }
 
   function dateLisible(d) {
+    if (ANNEE_SEULE) return remplir(tr('form.anneeAffichee', '{{a}}'), { a: d.a });
     var mois = (tr('form.moisDate', [])[d.m - 1]) || tr('form.mois', [])[d.m - 1] || d.m;
     return remplir(tr('form.dateAffichee', '{{j}} {{mois}} {{a}}'), { j: d.j, mois: mois, a: d.a });
   }
@@ -209,7 +237,8 @@
     // 2026), comme sur la date de naissance : seulement si les deux personnes
     // ont 18 ans ou plus. Elle montre les signes du zodiaque que donnent les
     // deux dates, qui passent toutes remplies à la page du thème astral.
-    if (window.QCAstroCarte) html += window.QCAstroCarte.html({ source: 'chinois', a: { d: x.d1 }, b: { d: x.d2 } });
+    // Jamais avec l'année seule : la carte a besoin des deux dates complètes.
+    if (window.QCAstroCarte && !ANNEE_SEULE) html += window.QCAstroCarte.html({ source: 'chinois', a: { d: x.d1 }, b: { d: x.d2 } });
 
     // Les deux cartes : date, animal, élément, polarité.
     html += '<div class="dn-fiches">';
@@ -220,7 +249,11 @@
         '<dt>' + echapper(tr('resultat.animal', 'Signe')) + '</dt><dd>' + echapper(nomAnimal(f[2].animal)) + '</dd>' +
         '<dt>' + echapper(tr('resultat.element', 'Élément')) + '</dt><dd>' + echapper(nomElement(f[2].element)) + '</dd>' +
         '<dt>' + echapper(tr('resultat.polarite', 'Polarité')) + '</dt><dd>' + echapper(tr(f[2].yang ? 'resultat.yang' : 'resultat.yin', f[2].yang ? 'Yang' : 'Yin')) + '</dd>' +
-        '<dt>' + echapper(tr('resultat.anneeLunaire', 'Année chinoise')) + '</dt><dd>' + f[2].an + '</dd>' +
+        // L'année chinoise, ou le nom traditionnel de l'année quand la langue le
+        // donne (庚午（かのえうま）) : en année civile, l'année chinoise ne
+        // serait que l'année de naissance redite.
+        '<dt>' + echapper(tr('resultat.anneeLunaire', 'Année chinoise')) + '</dt><dd>' +
+        (kanshi(f[2]) ? echapper(remplir(tr('resultat.kanshiValeur', '{{k}}（{{y}}）'), kanshi(f[2]))) : f[2].an) + '</dd>' +
         '</dl></div>';
     });
     html += '</div>';
@@ -303,7 +336,9 @@
       var d = lire(n), html = '';
       if (dateValide(d.j, d.m, d.a)) {
         var c = signeChinois(d.j, d.m, d.a);
-        html = '<span class="outil-puce">' + (EMOJI_ANIMAL[ANIMAUX[c.animal]] || '') + ' <b>' + echapper(nomAnimal(c.animal)) + '</b></span>' +
+        // Le dessin de l'animal suit la langue : 亥 est un sanglier au Japon
+        // et 未 un mouton (emojis de ja/quiz-signes-chinois.json).
+        html = '<span class="outil-puce">' + (tr('emojis.' + ANIMAUX[c.animal], '') || EMOJI_ANIMAL[ANIMAUX[c.animal]] || '') + ' <b>' + echapper(nomAnimal(c.animal)) + '</b></span>' +
           '<span class="outil-puce">' + (EMOJI_ELEMENT[ELEMENTS[c.element]] || '') + ' ' + echapper(nomElement(c.element)) + '</span>';
       } else {
         tout = false;
@@ -315,12 +350,12 @@
 
   remplirSelects();
   ['1', '2'].forEach(function (n) {
-    ['sc-jour', 'sc-mois', 'sc-annee'].forEach(function (id) { el(id + n).addEventListener('change', apercu); });
+    ['sc-jour', 'sc-mois', 'sc-annee'].forEach(function (id) { if (el(id + n)) el(id + n).addEventListener('change', apercu); });
   });
   apercu();
   el('sc-lancer').addEventListener('click', calculer);
   el('sc-refaire').addEventListener('click', recommencer);
 
   // Pour les essais : le calcul exposé, sans rien afficher.
-  window.QCSignesChinois = { signe: signeChinois, compat: compat, relation: relationChinoise, animaux: ANIMAUX, elements: ELEMENTS };
+  window.QCSignesChinois = { signe: signeChinois, compat: compat, relation: relationChinoise, animaux: ANIMAUX, elements: ELEMENTS, kanshi: kanshi };
 })();

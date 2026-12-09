@@ -15,7 +15,7 @@ le met à jour dans la PR de chaque lot.
 | 4 | Tests célibataires et tests « ex » | fait le 8 décembre 2026 : 4a (trouver l'amour), 4b (crush et sentiments) et 4c (l'ex) |
 | 5 | Quiz et questions | fait le 8 et le 9 décembre 2026 : 5a (どれだけ知ってるクイズ, 恋愛クイズ, カップルタイプ診断, 初デートの質問, マルバツクイズ, 中高生カップルクイズ), 5b (指差しゲーム, おもしろ質問, 恥ずかしい質問, 大人の質問, テンプテーション・アイランド) et 5c (カップルの質問) |
 | 6 | Jeux | fait le 9 décembre 2026 : 6a (究極の選択, ネバーハブアイエバー, お題トーク, YES/NOゲーム, 恋愛アリナシ質問, 賛成反対ゲーム), 6b (どっちゲーム, カップルの指差しゲーム, 許せる？許せない？, 一問一答ゲーム, 花占い), 6c (真実か挑戦か et sa version adulte, 罰ゲームルーレット) et 6d (パーティーゲーム, カップルすごろく, 1年の振り返り, LINEでできるゲーム, la page des jeux) |
-| 7 | Outils, quiz fun et de saison | en cours : 7a, première partie, faite le 9 décembre 2026 (付き合って何日, 結婚記念日, 年の差カップル計算, 名前の相性占い, 名前と星座の相性) ; restent le 誕生日の相性占い, le 干支の相性, les quiz fun et ceux de saison |
+| 7 | Outils, quiz fun et de saison | en cours : 7a faite le 9 décembre 2026 (付き合って何日, 結婚記念日, 年の差カップル計算, 名前の相性占い, 名前と星座の相性, 誕生日の相性占い, 干支の相性) ; restent les quiz fun et ceux de saison |
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | à faire |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | à faire |
 | 9 | Thème astral | à faire |
@@ -734,6 +734,58 @@ alternatif de leur image de tête.
   traduction qui n'a pas son `theme-astral.json` (`themeAstralTraduit` des
   gabarits, `astroArticlePour`) : sous un résultat japonais, elle parlait
   français et menait à une page en français. Elle revient avec le lot 9.
+
+## Lot 7a, deuxième partie (9 décembre 2026) : 誕生日 et 干支
+
+- **Le 干支 suit l'année civile.** « 現在の日本においては、太陽暦の年に対して
+  干支を適用することが多い » (Wikipédia japonaise, « 干支 », lue le 9 décembre
+  2026) : `calcul.annee` vaut `civile` dans `ja/quiz-date-naissance.json` et
+  `ja/quiz-signes-chinois.json`, et `anLunaire` des deux scripts rend alors
+  l'année de naissance telle quelle, sans la table du nouvel an lunaire. Les
+  pages disent que certains 占い coupent l'année au 立春 (2月4日ごろ) et que la
+  Chine la coupe au nouvel an lunaire, avec un exemple (2000年1月1日 : 庚辰 ici,
+  己卯 au 立春).
+- **Le nom de l'année** : `calcul.tronc` (les dix 十干 et leur lecture, les
+  troncs cadets avec le « の » qui les relie au 十二支, 乙丑 = きのとのうし, la
+  règle de la même page) et `calcul.branche` (les douze 十二支) donnent
+  « 庚午（かのえうま） » (`kanshi` des deux scripts ; 1924 est l'année 甲子).
+  L'animal s'écrit comme on le dit, « うま年 », 亥 est le sanglier (いのしし年,
+  🐗) et 未 le mouton (ひつじ年, 🐑) : `emojis` des deux fichiers.
+- **Les 星座 du Japon** : かに座 commence le 22 juin, さそり座 le 24 octobre et
+  いて座 le 23 novembre (`calcul.bascule`, lu par date-naissance.js : les tables
+  d'oggi.jp et d'All About ; k-calc.com met さそり座 au 23 octobre, la page dit
+  que les jours du bord changent d'une année à l'autre).
+- **誕生日の相性占い** (`/ja/tanjobi-aisho-uranai/`) : ライフパスナンバー
+  (11, 22 et 33 restent), 星座 et 干支, les 78 textes de `zodiac-data-ja.json`,
+  le 干支 de la fiche « うま年（庚午・かのえうま） ».
+- **干支の相性** (`/ja/eto-aisho/`) : la page ne demande que les deux années de
+  naissance (`calcul.anneeSeule`, avec l'année civile seulement : le gabarit ne
+  pose alors que la liste des années, `ordre: ['annee']` du partial
+  `champs-date.ejs`, classe `dn-champs--seul`, et le script prend le 1er
+  janvier), et la fiche dit « 1990年生まれ » (`form.anneeAffichee`) et
+  « 十干十二支 : 庚午（かのえうま） » à la place de l'année chinoise
+  (`resultat.kanshiValeur`). Les relations s'appellent 三合, 支合, 冲 et 害 ; le
+  早見表 de la section 4 donne pour chaque 干支 ceux qui vont bien et ceux qui
+  demandent de l'attention. Les 78 textes de paires et les 12 portraits sont
+  écrits pour le Japon (いのしし年 : 「猪突猛進」), avec les notes du français. La
+  section 2 parle du 丙午 : le vieux préjugé, les quelque 136万 naissances de
+  1966, environ 50万 de moins que les années voisines, et le 丙午 suivant, 2026
+  (nippon.com, 吉川徹, 2 octobre 2025).
+- **Pour toutes les langues** : les deux gabarits ne donnaient pas au script les
+  libellés de leurs listes (`form.jour`, `form.moisLabel`, `form.annee`), et les
+  pages anglaise, espagnole, allemande, italienne et néerlandaise affichaient
+  « Jour », « Mois » et « Année » depuis le 18 novembre 2026 ; la page des signes
+  chinois ne donnait pas non plus `form.erreurVide`.
+- **Le cœur entre les deux personnes, sur téléphone** (les cinq outils à
+  `.outil-duo` : différence d'âge, calculatrice, prénoms et signes, date de
+  naissance, signes chinois, dans toutes les langues) : sous 560 px, les deux
+  cartes s'empilent et le cœur se posait au milieu du bloc, sur la ligne
+  d'aperçu de la première carte dès qu'elle était remplie. Il est désormais
+  placé dans la grille, sur la rangée de la seconde carte, et remonté de la
+  moitié de sa hauteur plus la moitié de l'écart : il tient dans l'espace entre
+  les deux cartes, quelle que soit leur hauteur (vérifié à 320 et 390 px, en
+  clair et en sombre, en français et en japonais, `scratchpad/ja/lot7c/coeur.mjs`
+  de la session).
 
 ## Lot 6c et 6d (9 décembre 2026) : pimenter, la soirée, la LINE et la page des jeux
 

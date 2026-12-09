@@ -23,6 +23,10 @@
 
   var T = window.DN_I18N || {};
   var LANG = racine.getAttribute('data-lang') || 'fr';
+  // Les réglages de la langue (9 décembre 2026, pour le japonais) : les dates
+  // des signes, le début de l'année du signe chinois et le nom traditionnel de
+  // l'année (十干十二支). Sans eux, rien ne change.
+  var CAL = T.calcul || {};
 
   // La place de l'avis et des cartes « À faire ensuite » (.outil-fin). On
   // garde l'élément lui-même : chaque résultat remplace le contenu de
@@ -98,6 +102,10 @@
   // Premier signe de chaque mois (janvier → décembre) et jour de bascule.
   var PREMIER = [9, 10, 11, 0, 1, 2, 3, 4, 5, 6, 7, 8];
   var BASCULE = [20, 19, 21, 20, 21, 21, 23, 23, 23, 23, 22, 22];
+  // Le Japon fait commencer かに座 le 22 juin, さそり座 le 24 octobre et いて座
+  // le 23 novembre, les dates de ses magazines et de ses sites d'horoscope
+  // (calcul.bascule de ja/quiz-date-naissance.json).
+  if (Array.isArray(CAL.bascule) && CAL.bascule.length === 12) BASCULE = CAL.bascule.map(Number);
 
   function signeSolaire(j, m) {
     var i = m - 1;
@@ -114,6 +122,10 @@
   var ELEMENTS = ['bois', 'feu', 'terre', 'metal', 'eau'];
 
   function anLunaire(j, m, a) {
+    // Au Japon, le 干支 d'une année s'applique le plus souvent à l'année
+    // civile, du 1er janvier au 31 décembre (Wikipédia japonais, « 干支 »,
+    // lu le 9 décembre 2026) : calcul.annee vaut alors « civile ».
+    if (CAL.annee === 'civile') return a;
     if (a < 1924 || a > 2043) return a;              // hors table, repli neutre
     var decalage = NOUVEL_AN.charCodeAt(a - 1924) - 65;
     var debut = new Date(Date.UTC(a, 0, 21 + decalage));
@@ -127,8 +139,20 @@
       an: an,
       animal: mod(an - 1924, 12),
       element: Math.floor(mod(an - 1924, 10) / 2),
-      yang: mod(an - 1924, 2) === 0
+      yang: mod(an - 1924, 2) === 0,
+      // Le tronc céleste (1924 est l'année 甲子, la première du cycle).
+      tronc: mod(an - 1924, 10)
     };
+  }
+
+  // Le nom traditionnel de l'année (十干十二支, 9 décembre 2026) : ses deux
+  // caractères et leur lecture, quand la langue les donne (庚午, かのえうま).
+  // La lecture du tronc porte déjà le « の » des troncs cadets (乙丑 se lit
+  // きのとのうし).
+  function kanshi(c) {
+    var t = CAL.tronc, b = CAL.branche;
+    if (!Array.isArray(t) || !Array.isArray(b) || !t[c.tronc] || !b[c.animal]) return { k: '', y: '' };
+    return { k: t[c.tronc].k + b[c.animal].k, y: t[c.tronc].y + b[c.animal].y };
   }
 
   // Relations traditionnelles entre les douze branches terrestres.
@@ -297,6 +321,8 @@
       n1: r.v1, n2: r.v2,
       t1: tr('cheminsTraits.' + r.v1, ''), t2: tr('cheminsTraits.' + r.v2, '')
     };
+    var g1 = kanshi(r.c1), g2 = kanshi(r.c2);
+    vars.k1 = g1.k; vars.y1 = g1.y; vars.k2 = g2.k; vars.y2 = g2.y;
 
     var bandeVie = r.noteVie >= 8 ? 'haute' : r.noteVie >= 6 ? 'moyenne' : r.noteVie >= 4 ? 'basse' : 'tendue';
 
@@ -337,7 +363,7 @@
         '<dt>' + echapper(tr('resultat.chemin', 'Chemin de vie')) + '</dt><dd>' + x[2] + '</dd>' +
         '<dt>' + echapper(tr('resultat.chinois', 'Signe chinois')) + '</dt><dd>' +
         echapper(remplir(tr('resultat.chinoisValeur', '{{a}} de {{e}}'),
-          { a: nomAnimal(x[3].animal), e: nomElement(x[3].element) })) + '</dd>' +
+          { a: nomAnimal(x[3].animal), e: nomElement(x[3].element), k: kanshi(x[3]).k, y: kanshi(x[3]).y })) + '</dd>' +
         '</dl></div>';
     });
     html += '</div>';
@@ -442,7 +468,9 @@
       }
       if (dateValide(d.j, d.m, d.a)) {
         var c = signeChinois(d.j, d.m, d.a);
-        html += '<span class="outil-puce">' + (EMOJI_ANIMAL[ANIMAUX[c.animal]] || '') + ' ' + echapper(nomAnimal(c.animal)) + '</span>' +
+        // Le dessin de l'animal suit la langue : 亥 est un sanglier au Japon
+        // et 未 un mouton (emojis de ja/quiz-date-naissance.json).
+        html += '<span class="outil-puce">' + (tr('emojis.' + ANIMAUX[c.animal], '') || EMOJI_ANIMAL[ANIMAUX[c.animal]] || '') + ' ' + echapper(nomAnimal(c.animal)) + '</span>' +
           '<span class="outil-puce">\u2728 ' + echapper(tr('resultat.chemin', '')) + ' <b>' + cheminDeVie(d.j, d.m, d.a) + '</b></span>';
       } else {
         tout = false;

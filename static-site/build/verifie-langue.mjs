@@ -546,6 +546,12 @@ const PROPRES_A_LA_LANGUE = {
   // La calculatrice japonaise lit des kana (`calcul.methode`), a son message
   // pour un prénom en kanji, sa pyramide des traits et ses couples célèbres.
   'calculatrice-amour.json': ['calcul', 'couples', 'form.erreurKana', 'resultat.pyramide', 'resultat.noms'],
+  // Le japonais a ses dates des signes, son année du 干支 (civile), le nom
+  // 十干十二支 de l'année et le dessin de ses animaux (亥 en sanglier).
+  'quiz-date-naissance.json': ['calcul', 'emojis'],
+  // Le même japonais pour le signe chinois, qui ne demande que l'année
+  // (form.anneeAffichee) et nomme l'année par ses deux caractères.
+  'quiz-signes-chinois.json': ['calcul', 'emojis', 'form.anneeAffichee', 'resultat.kanshiValeur'],
 };
 const horsPropres = (f, m) => {
   const pref = PROPRES_A_LA_LANGUE[f];
