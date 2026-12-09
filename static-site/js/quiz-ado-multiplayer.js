@@ -81,7 +81,11 @@
       nomLabel: 'Ton prénom',
       roleTitre: 'Comment on se retrouve ?',
       pareil: 'identique',
-      different: 'différent'
+      different: 'différent',
+      // Le signe d'une même réponse et d'une réponse différente, dans le
+      // tableau du résultat (les autres langues reprennent ceux-ci).
+      signePareil: '✓',
+      signeDifferent: '✗'
     },
     en: {
       modeTitle: 'Teen Couple Quiz',
@@ -322,10 +326,71 @@
       roleTitre: 'Hoe spelen jullie samen?',
       pareil: 'hetzelfde',
       different: 'anders'
+    },
+    // Le japonais : questions et consignes en forme polie, prénoms suivis de
+    // さん, comme sur le reste du site (docs/langues/ja/STYLE.md). Au Japon on
+    // corrige par 〇 et ×, la coche y marque souvent une faute : le tableau des
+    // réponses dit « même réponse » par 〇 (signePareil, signeDifferent).
+    ja: {
+      modeTitle: '中高生カップルクイズ',
+      modeSubtitle: '同じ質問に答えて、ふたりの相性を確かめましょう！',
+      localBtn: '1台のスマホで',
+      localDesc: '同じスマホで、交代で答えます',
+      onlineBtn: 'それぞれのスマホで',
+      onlineDesc: 'ゲームコードを使えば、離れていても遊べます',
+      player1Name: '1人目の名前',
+      player2Name: '2人目の名前',
+      namePlaceholder: '名前を入力',
+      sessionCode: 'ゲームコード',
+      codePlaceholder: '例：ABC123',
+      startLocal: 'クイズをはじめる',
+      createGame: 'ゲームをつくる',
+      joinGame: '参加する',
+      back: '戻る',
+      waitingTitle: '相手を待っています…',
+      waitingDesc: 'このコードを相手に送ってください：',
+      copyCode: 'コードをコピー',
+      copied: 'コピーしました！',
+      passPhoneDesc: '{{name}}さんが答え終わりました。次は{{name2}}さんが、同じ質問に答えます。',
+      serieDebut: '{{n}}問に答えたら、{{name}}さんにスマホを渡してください。',
+      questionOf: '中',
+      turnOf: '{{name}}さんの番です',
+      waitingAnswer: '{{name}}さんを待っています…',
+      waitingProgress: '{{name}}さん：{{n}}/{{total}}問',
+      resultsTitle: 'ふたりの結果',
+      matchPercent: '相性{{pct}}%',
+      identical: '問が同じ答え',
+      playAgain: 'もう一度遊ぶ',
+      backHome: 'トップに戻る',
+      errorGeneric: '接続できませんでした。「1台のスマホで」を試してください。',
+      errorCodeInvalid: 'コードがまちがっているか、ゲームが見つかりません。',
+      errorTimeout: '接続が切れました。もう一度試してください。',
+      comparison: 'ふたりの答えをくわしく見る',
+      connecting: '接続中…',
+      createDesc2: 'コードをつくって、相手に送ります',
+      joinDesc2: '相手から届いたコードを入力します',
+      joueur: 'プレイヤー',
+      prenomCourt: '名前',
+      questionLabel: '質問',
+      metaQuestions: 'ひとり{{n}}問',
+      notreConseil: 'アドバイス',
+      nomLabel: 'あなたの名前',
+      roleTitre: 'どうやって一緒に遊びますか？',
+      pareil: '同じ',
+      different: 'ちがう',
+      signePareil: '〇',
+      signeDifferent: '×'
     }
   };
 
   function t(key) { return (UI[lang] || UI.fr)[key] || UI.fr[key] || key; }
+  // Le japonais n'écrit pas d'espace entre les mots, ni entre un nombre et son
+  // unité (espMots du moteur commun, que cette page ne charge pas).
+  var LANGUES_SANS_ESPACES = ['ja']; // langues: sans-nl (le néerlandais sépare ses mots)
+  function espMots() { return LANGUES_SANS_ESPACES.indexOf(lang) >= 0 ? '' : ' '; }
+  // Les deux-points entre un libellé et sa description : « : » en français
+  // avec son espace insécable, « ： » en japonais.
+  function deuxPoints() { return espMots() ? (lang === 'fr' ? '\u00a0' : '') + ': ' : '\uff1a'; }
 
   // ── Les briques d'ecran, calquees sur le moteur commun ──
   // Ce moteur est a part, mais ses ecrans reprennent les memes classes que
@@ -347,7 +412,7 @@
     return '<div class="quiz-player-card quiz-player-card--j' + num + '">' +
       '<div class="quiz-player-tete">' +
         '<span class="quiz-player-number" aria-hidden="true">' + num + '</span>' +
-        '<label class="quiz-player-libelle" for="' + inputId + '">' + esc(libelle || (t('joueur') + ' ' + num)) + '</label>' +
+        '<label class="quiz-player-libelle" for="' + inputId + '">' + esc(libelle || (t('joueur') + espMots() + num)) + '</label>' +
       '</div>' +
       '<div class="quiz-player-ligne">' +
         '<input id="' + inputId + '" type="text" class="input quiz-player-champ" placeholder="' + esc(champ || t('prenomCourt')) + '" maxlength="30" autocomplete="off" value="' + esc(valeur || '') + '" />' +
@@ -356,7 +421,7 @@
   }
   function progression(courant, total, droite) {
     var pct = Math.round(courant / total * 100);
-    var libelle = t('questionLabel') + ' ' + Math.min(courant + 1, total) + '/' + total;
+    var libelle = t('questionLabel') + espMots() + Math.min(courant + 1, total) + '/' + total;
     return '<div class="quiz-progress-wrapper">' +
       '<div class="quiz-progress-header">' +
         '<span class="quiz-progress-label">' + esc(libelle) + '</span>' +
@@ -542,12 +607,12 @@
       '<div class="quiz-engine quiz-setup-screen quiz-modes animate-fade-in">' +
         enTete(ICONE_DEUX, t('modeTitle'), t('modeSubtitle')) +
         '<div class="choix-modes choix-modes--longs">' +
-          '<button id="btn-local" type="button" class="choix-mode choix-mode--solo" aria-label="' + esc(t('localBtn') + (lang === 'fr' ? '\u00a0' : '') + ': ' + t('localDesc')) + '">' +
+          '<button id="btn-local" type="button" class="choix-mode choix-mode--solo" aria-label="' + esc(t('localBtn') + deuxPoints() + t('localDesc')) + '">' +
             '<span class="ado-mode-icon" aria-hidden="true">' + ICONE_TEL + '</span>' +
             '<span class="choix-mode-nom">' + esc(t('localBtn')) + '</span>' +
             '<span class="choix-mode-desc">' + esc(t('localDesc')) + '</span>' +
           '</button>' +
-          '<button id="btn-online" type="button" class="choix-mode choix-mode--duo" aria-label="' + esc(t('onlineBtn') + (lang === 'fr' ? '\u00a0' : '') + ': ' + t('onlineDesc')) + '">' +
+          '<button id="btn-online" type="button" class="choix-mode choix-mode--duo" aria-label="' + esc(t('onlineBtn') + deuxPoints() + t('onlineDesc')) + '">' +
             '<span class="ado-mode-icon ado-mode-icon--alt" aria-hidden="true">' + ICONE_DEUX + '</span>' +
             '<span class="choix-mode-nom">' + esc(t('onlineBtn')) + '</span>' +
             '<span class="choix-mode-desc">' + esc(t('onlineDesc')) + '</span>' +
@@ -779,7 +844,7 @@
     // chaque joueur a sa barre.
     var barre = (state.gameMode === 'online')
       ? progressionDuo(getMyName(), partnerName, state.answers1.length, state.partnerAnswers.length) +
-        '<p class="quiz-progress-label ado-question-numero">' + esc(t('questionLabel') + ' ' + (qi + 1) + '/' + totalQ) + '</p>'
+        '<p class="quiz-progress-label ado-question-numero">' + esc(t('questionLabel') + espMots() + (qi + 1) + '/' + totalQ) + '</p>'
       : progression(qi, totalQ) + bandeauTour(currentName, state.currentPlayer, qi === 0, noteDeSerie(qi));
 
     container.innerHTML =
@@ -887,7 +952,7 @@
           '<td class="ado-col-num">' + (j + 1) + '</td>' +
           '<td>' + esc(c1) + '</td>' +
           '<td>' + esc(c2) + '</td>' +
-          '<td class="ado-col-verdict">' + (same ? '<span class="ado-pareil" aria-label="' + esc(t('pareil')) + '">✓</span>' : '<span class="ado-different" aria-label="' + esc(t('different')) + '">✗</span>') + '</td>' +
+          '<td class="ado-col-verdict">' + (same ? '<span class="ado-pareil" aria-label="' + esc(t('pareil')) + '">' + esc(t('signePareil')) + '</span>' : '<span class="ado-different" aria-label="' + esc(t('different')) + '">' + esc(t('signeDifferent')) + '</span>') + '</td>' +
         '</tr>';
     }
 
@@ -902,7 +967,7 @@
           '<div class="duo-result-hero duo-result-hero--' + palier + '">' +
             '<div class="duo-result-emoji">' + (palier === 'high' ? '🎉' : palier === 'mid' ? '😊' : '🤔') + '</div>' +
             '<div class="duo-result-ring">' + anneauScore(pct) + '</div>' +
-            '<div class="duo-result-match">' + matches + '/' + totalQ + ' ' + esc(t('identical')) + '</div>' +
+            '<div class="duo-result-match">' + matches + '/' + totalQ + espMots() + esc(t('identical')) + '</div>' +
             (resultTitle ? '<h3 class="duo-result-title">' + esc(resultTitle) + '</h3>' : '') +
             (resultDesc ? '<p class="duo-result-desc">' + esc(resultDesc) + '</p>' : '') +
           '</div>' +

@@ -13,7 +13,7 @@ le met à jour dans la PR de chaque lot.
 | 2 | Menu, accueil, pied de page, textes communs des moteurs, contact, mentions légales, confidentialité, création de quiz | fait le 8 décembre 2026 |
 | 3 | Tests de couple | fait le 8 décembre 2026 (3a compatibilité, 3b santé du couple, 3c sentiments et confiance, 3d signaux d'alerte, 3e projets à deux, tests de profil et pureté) |
 | 4 | Tests célibataires et tests « ex » | fait le 8 décembre 2026 : 4a (trouver l'amour), 4b (crush et sentiments) et 4c (l'ex) |
-| 5 | Quiz et questions | en cours : 5a, première partie (どれだけ知ってるクイズ, 恋愛クイズ, カップルタイプ診断, 初デートの質問) et deuxième partie (マルバツクイズ) faites le 8 décembre 2026 |
+| 5 | Quiz et questions | en cours : 5a fait le 8 et le 9 décembre 2026 (どれだけ知ってるクイズ, 恋愛クイズ, カップルタイプ診断, 初デートの質問, マルバツクイズ, 中高生カップルクイズ) ; 5b et 5c à faire |
 | 6 | Jeux | à faire |
 | 7 | Outils, quiz fun et de saison | à faire |
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | à faire |
@@ -678,6 +678,62 @@ alternatif de leur image de tête.
   compris celles de l'attachement et de la dépendance, que le français écrit en
   phrases.
 
+## Lot 5a, troisième partie (9 décembre 2026) : le 中高生カップルクイズ
+
+Le quiz des collégiens et lycéens (`quizAdo`, `/ja/chugakusei-couple-shindan/`),
+qui a son propre moteur (`quiz-ado-multiplayer.js`, un seul téléphone ou deux
+téléphones par un code) : les quatre-vingts questions et leurs réponses, les
+verdicts, les textes de la page (`ja/quiz-ado.json`), sa carte et le texte
+alternatif de son image (ミサンガ, le mot japonais des bracelets d'amitié).
+
+| Page | Title | H1 |
+|---|---|---|
+| 中高生カップルクイズ (`quizAdo`) | 中学生カップル診断【無料】ふたりで答える20問の相性チェック | 中学生・高校生のためのカップル診断。ふたりの答えはいくつ同じ？ |
+
+- **Les mots** : 「中学生 カップル 診断」 dans le title et le H1, 「高校生」 dans
+  le H1, la description et les intertitres (「中学生・高校生のカップル診断」,
+  「中高生の恋は長続きする？」).
+- **Le collège et le lycée japonais** : le bac et le lycée français deviennent
+  「同じ高校や大学」, 「進学」, 「別々の学校」, 「クラス替え」 ; le voyage d'été à
+  deux, impensable pour des collégiens japonais, devient 「ふたりで夏祭りに行こう」 ;
+  la réussite scolaire, 「勉強や部活」 ; « je t'aime », 「好き」 (「愛してる」
+  est trop lourd à cet âge) ; les messages, 「LINEや電話」 ; les « inside
+  jokes », 「ふたりにしか通じないネタや、ふたりだけの呼び方」 ; « je joue un
+  rôle », 「キャラを作ってしまう」 ; les mille euros du dernier bloc, 「1万円」.
+- **Les registres** : questions en forme polie avec 「{{name}}さん」, réponses
+  courtes sans point final, comme les autres tests ; les exemples de
+  questions à se poser (bloc `seo.plus`) restent dans la langue que deux
+  collégiens s'écrivent sur LINE (「最近、何の曲をずっと聴いてる？」).
+- **Le moteur** : il a reçu son dictionnaire japonais (`UI.ja`), et ce qu'il
+  assemble passe par `espMots()` et `deuxPoints()` (copies de celles du moteur
+  commun, que la page ne charge pas) : 「プレイヤー1」, 「質問3/20」,
+  「12/20問が同じ答え」, 「{{name}}さんの番です」. Le tableau des réponses dit
+  « même réponse » par 〇 et « réponse différente » par × en japonais
+  (`signePareil`, `signeDifferent`, la coche et la croix ailleurs).
+- **Le gabarit** : le libellé des encadrés (「知っておきたいこと：」) se colle à
+  son texte sans espace en japonais (`esp`).
+- **Les liens** : 「健全な関係」 (健全な恋愛診断), 「離れたまま付き合い続けること」
+  (遠距離恋愛診断), 「不健全な関係」 (付き合ってていいのか診断), et, à la place de
+  l'article du blog sur les phases de la rupture (lot 10), 「立ち直るまでの時間」
+  (元彼を忘れる期間診断) ; `textes` garde le lien de l'article en « à faire ».
+- **Ce que la page ne dit plus** : la FAQ française parle de sessions qui
+  expirent au bout de 30 minutes, ce que faisait l'ancienne version du jeu ;
+  la japonaise dit ce qui est vrai aujourd'hui (rien n'est gardé, les réponses
+  passent d'un téléphone à l'autre) et décrit les deux façons de jouer.
+  « Une des premières causes de rupture » (la jalousie), sans source, devient
+  une cause fréquente de rupture.
+- **Les débuts de paragraphe** que `tics-redaction` lisait comme des annonces
+  (「よく聞かれる質問のひとつです。」, 「はっきり言います。」, 「これは悪い疑問では
+  ありません。」, 「これは判定ではありません。」) entrent dans le sujet ; une
+  réponse qui portait un 。 au milieu (q14d) devient 「ふたりで話し合ったから、
+  きっと続く」 ; deux phrases qui redisaient la précédente sont parties, et
+  quatre paragraphes de la même longueur n'en ont plus.
+- **À reprendre au prochain changement de styles.css** : la description d'un
+  mode (`.choix-mode-desc`) peut finir sur un seul caractère (「遊べま / す」) ;
+  `text-wrap: pretty`, déjà posé sur les `p` et les `li` japonais, la
+  rattrapera. Pas fait ici : toucher la feuille demande de refaire les
+  127 feuilles critiques.
+
 ## Lot 5a, deuxième partie (8 décembre 2026) : la マルバツクイズ
 
 Le vrai ou faux (`quizVraiFaux`, `/ja/marubatsu-quiz/`) : les cent
@@ -1031,6 +1087,18 @@ lot 1) 「ピュア度診断【50問】ひとりでもカップルでもでき�
   du tableau se coupe entre groupes de mots (la règle `keep-all` des tableaux
   japonais la gardait entière et le tableau débordait), comme le titre du
   tableau et les phrases des cartes (« 20問 » reste entier).
+
+## Les contrôles à la fin du lot 5a (troisième partie)
+
+`textes`, `seo`, `liens` et `site --jouer` sans erreur sur le 中高生カップルクイズ ;
+une partie entière sur un seul téléphone (`scratchpad/ja/lot5a3/jouer-ado.mjs`,
+« 12/20問が同じ答え », 〇 et ×, aucun prénom ni jeton resté), ses écrans relus
+en capture à 390 px ; le français et le néerlandais rejoués (« 12/20 RÉPONSES
+IDENTIQUES », « 12/20 DEZELFDE ANTWOORDEN », ✓ et ✗) ; `tics-redaction` (les
+« ！ » restants sont ceux des textes de partage et de « コピーしました！ »),
+`liens-supports` et `liens-contenu` (les quatre liens « en bas » sont signalés
+aussi en français et en néerlandais : l'outil ne lit pas les sections de ce
+gabarit) ; `latin.py`.
 
 ## Les contrôles à la fin du lot 5a (deuxième partie)
 
