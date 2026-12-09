@@ -15,7 +15,7 @@ le met à jour dans la PR de chaque lot.
 | 4 | Tests célibataires et tests « ex » | fait le 8 décembre 2026 : 4a (trouver l'amour), 4b (crush et sentiments) et 4c (l'ex) |
 | 5 | Quiz et questions | fait le 8 et le 9 décembre 2026 : 5a (どれだけ知ってるクイズ, 恋愛クイズ, カップルタイプ診断, 初デートの質問, マルバツクイズ, 中高生カップルクイズ), 5b (指差しゲーム, おもしろ質問, 恥ずかしい質問, 大人の質問, テンプテーション・アイランド) et 5c (カップルの質問) |
 | 6 | Jeux | fait le 9 décembre 2026 : 6a (究極の選択, ネバーハブアイエバー, お題トーク, YES/NOゲーム, 恋愛アリナシ質問, 賛成反対ゲーム), 6b (どっちゲーム, カップルの指差しゲーム, 許せる？許せない？, 一問一答ゲーム, 花占い), 6c (真実か挑戦か et sa version adulte, 罰ゲームルーレット) et 6d (パーティーゲーム, カップルすごろく, 1年の振り返り, LINEでできるゲーム, la page des jeux) |
-| 7 | Outils, quiz fun et de saison | en cours : 7a faite le 9 décembre 2026 (付き合って何日, 結婚記念日, 年の差カップル計算, 名前の相性占い, 名前と星座の相性, 誕生日の相性占い, 干支の相性), 7b le même jour (les onze quiz fun et おもしろ診断一覧) ; restent les cinq quiz d'Halloween (7c) |
+| 7 | Outils, quiz fun et de saison | fait le 9 décembre 2026 : 7a (付き合って何日, 結婚記念日, 年の差カップル計算, 名前の相性占い, 名前と星座の相性, 誕生日の相性占い, 干支の相性), 7b (les onze quiz fun et おもしろ診断一覧), 7c (les cinq quiz d'Halloween) |
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | à faire |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | à faire |
 | 9 | Thème astral | à faire |
@@ -786,6 +786,61 @@ alternatif de leur image de tête.
   les deux cartes, quelle que soit leur hauteur (vérifié à 320 et 390 px, en
   clair et en sombre, en français et en japonais, `scratchpad/ja/lot7c/coeur.mjs`
   de la session).
+
+## Lot 7c (9 décembre 2026) : les quiz d'Halloween
+
+Les cinq quiz de la section Halloween des quiz fun, chacun sur la requête de
+la carte : シリアルキラー診断 (« シリアルキラー 診断 »), ホラー映画で最初に死ぬのは？
+(« ホラー映画 最初に死ぬ » ; le menu disait « 先に »), 取り憑かれやすい診断,
+ヴィラン診断 et ヴィランコンビ診断. Barèmes, paliers et images du français.
+
+- **Les tueurs en série** : les faits des portraits et de la page sont lus sur
+  Wikipédia en japonais (切り裂きジャック, 1888, jamais identifié ; ゾディアック事件,
+  les lettres codées, le chiffre de 340 signes décodé le 5 décembre 2020 ;
+  デニス・レイダー, BTK, de 1974 à son arrestation en 2005, marié, président du
+  conseil de son église, et la disquette de 2005 qui a mis la police sur sa
+  piste, l'arrestation reposant sur l'ADN ; チャールズ・マンソン, qui n'a pas tué
+  lui-même et a été condamné pour complot ; H・H・ホームズ, l'immeuble aux
+  pièces cachées appelé « 殺人の城 », dont la partie hôtel n'a jamais été
+  finie). La page le dit : ces personnes ont fait de vraies victimes, et le
+  quiz ne garde qu'un trait de caractère, très grossi ; rien n'y décrit un
+  crime. Les scènes deviennent japonaises : le cimetière à minuit est un
+  肝試し, la maison hantée du village est celle du 町内会, la brocante un
+  古本屋.
+- **Le film d'horreur** : les « règles » s'appellent les お約束 de la ホラー映画 ;
+  la poupée de porcelaine devient un 日本人形, que la bonne réponse fait
+  « 人形供養 » au temple et qu'on donne à la « お祓い » au lieu de la vendre ;
+  l'appel « Je suis dans la maison » prend le ton de la légende de メリーさん
+  (« わたし、いま家の中にいるの »), sans la nommer.
+- **La possession** : la maison dont on tait l'histoire est un logement
+  « いわくつき » à petit loyer ; la planche de Ouija une こっくりさん (le papier et
+  la pièce de 10 yens, qu'on dépense tout de suite) ; le sel un 盛り塩 ; le
+  prêtre qui passe un 神主 qui propose une お祓い, l'eau bénite une お札 ; la
+  maison hantée visitée de jour un 心霊スポット ; la statue sans yeux une
+  お地蔵さん usée dans un temple abandonné. Le texte alternatif de l'image dit
+  ウィジャボード : c'est ce que montre la photo.
+- **Les super-vilains** : les noms des films et des éditions japonaises
+  (ジョーカー, ハーレイ・クイン, ロキ, サノス, ダース・ベイダー, ヴォルデモート,
+  マレフィセント, クルエラ・ド・ヴィル) ; les devises ne sont pas présentées
+  comme des répliques de film, sauf « Why so serious? », connue en anglais.
+- **Les duos** : Jessie et James sont ムサシとコジロウ de la ロケット団, qui
+  s'envolent sur un « やなかんじ〜！ » et récitent leur 口上 ; Minus et Cortex
+  sont ピンキーとブレイン. Le moteur nomme le rôle de chacun par « Léaさんは »
+  (`roleLibelle`).
+- **Le moteur** : un prénom suivi de son libellé (« Léaさんに似ているのは »,
+  « Léaさんは ») et la phrase qui suit le nombre de réponses identiques
+  s'écrivent sans espace en japonais (`espMots()` dans `cartePortrait`,
+  `renderResults` de `PortraitQuiz`) ; la ligne du temps du film d'horreur
+  gradue « 1時間 », « 2時間 », une durée s'écrit « 1時間5分 » sans zéro, et le
+  texte partagé à deux « レア：45分、トム：1時間2分 » (`formate`, `ligne`,
+  `renderResults` de `SurvieQuiz`). Rien ne change dans les autres langues.
+- **Les liens** : le texte du quiz des tueurs mène au 主導権診断 (« なんでも仕切り
+  たい気持ち ») et au film d'horreur (« ホラー映画を見る »), celui de la
+  possession au 恋人タイプ診断 (« 心霊スポットに行きたがる人と、車で待っている人 »),
+  celui des super-vilains au 恋愛性格診断 (« 性格診断 ») ; le français n'en a
+  aucun.
+- Les textes s'écrivent par `scratchpad/ja/lot7e/ecrire.py <dépôt> <modules>`
+  de la session, les textes alternatifs par `scratchpad/ja/lot3/alt.py`.
 
 ## Lot 7b (9 décembre 2026) : les quiz fun
 
