@@ -208,7 +208,7 @@
         <p class="text-muted-foreground mb-4 leading-relaxed"><%= _insec(_conseils.intro) %></p>
         <ul class="qc-conseils">
           <% for (const c of _conseils.items) { %>
-          <li><strong><%= _insec(c.titre) %></strong> <%= _insec(c.texte) %></li>
+          <li><strong><%= _insec(c.titre) %></strong><%= esp %><%= _insec(c.texte) %></li>
           <% } %>
         </ul>
       </section>

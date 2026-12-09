@@ -13,7 +13,7 @@ le met à jour dans la PR de chaque lot.
 | 2 | Menu, accueil, pied de page, textes communs des moteurs, contact, mentions légales, confidentialité, création de quiz | fait le 8 décembre 2026 |
 | 3 | Tests de couple | fait le 8 décembre 2026 (3a compatibilité, 3b santé du couple, 3c sentiments et confiance, 3d signaux d'alerte, 3e projets à deux, tests de profil et pureté) |
 | 4 | Tests célibataires et tests « ex » | fait le 8 décembre 2026 : 4a (trouver l'amour), 4b (crush et sentiments) et 4c (l'ex) |
-| 5 | Quiz et questions | en cours : 5a fait le 8 et le 9 décembre 2026 (どれだけ知ってるクイズ, 恋愛クイズ, カップルタイプ診断, 初デートの質問, マルバツクイズ, 中高生カップルクイズ) ; 5b et 5c à faire |
+| 5 | Quiz et questions | fait le 8 et le 9 décembre 2026 : 5a (どれだけ知ってるクイズ, 恋愛クイズ, カップルタイプ診断, 初デートの質問, マルバツクイズ, 中高生カップルクイズ), 5b (指差しゲーム, おもしろ質問, 恥ずかしい質問, 大人の質問, テンプテーション・アイランド) et 5c (カップルの質問) |
 | 6 | Jeux | à faire |
 | 7 | Outils, quiz fun et de saison | à faire |
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | à faire |
@@ -678,6 +678,99 @@ alternatif de leur image de tête.
   compris celles de l'attachement et de la dépendance, que le français écrit en
   phrases.
 
+## Lot 5c (9 décembre 2026) : les questions pour couple
+
+La page 「カップルの質問」 (`questionsCouple`, `/ja/couple-shitsumon/`) : le
+tirage au sort, les 120 questions en cinq thèmes, les dix situations et leurs
+exemples, les dix jeux à questions, les conseils et la FAQ
+(`ja/quiz-questions-couple.json`), et sa carte.
+
+| Page | Title | H1 |
+|---|---|---|
+| カップルの質問 (`questionsCouple`) | カップルの質問120選｜恋人に聞きたいことをテーマ別に | カップルで聞き合う質問120：恋人のことをもっと知るために |
+
+- **Les mots** : 「カップル 質問」 en tête du title, avec le nombre de la page
+  (la carte disait « 100選 » pour 120 questions) ; 「恋人に聞きたい」 dans le
+  title et la description ; 「カップル 100の質問」, un genre à part entière au
+  Japon, dans l'introduction de la liste (「ここから好きな100問を選んでください」).
+  Les pages qui sortent sur 「カップル 質問」 (smartlog.jp : 150 questions, et
+  240 pour un « jeu de questions », rangées par scène) sont des listes par
+  thèmes ; la nôtre en a cinq, écrites dans la page.
+- **Le registre** : les 120 questions et les exemples sont dits par l'un à
+  l'autre, en langue parlée (「〜は？」), comme les autres banques que les
+  partenaires se posent ; le texte de la page reste poli.
+- **Ce que la page ne dit pas** : chaque situation renvoyait à une liste du
+  blog (lot 10) ; en japonais, elle donne ses trois exemples sans annoncer de
+  liste, et `textes` garde les onze liens d'articles en « à faire ». Les 36
+  questions d'Arthur Aron : l'étude de 1997 (*Personality and Social
+  Psychology Bulletin*), trois séries de douze questions ; ni les quatre
+  minutes de regard ni la durée de la version française, qu'on n'a pas pu
+  vérifier dans l'étude.
+- **Les liens** : 「どこに住むか」 (住む場所診断), 「ふたりで過ごしたこの1年をふり
+  返る」 (1年のふり返り), 「なかなか会えないふたり」 (遠距離恋愛診断), 「会話がまた
+  動き出します」 (LINEゲーム).
+- **Le gabarit** : le titre en gras d'un conseil se colle à son texte sans
+  espace en japonais (`esp`).
+
+## Lot 5b (9 décembre 2026) : pour s'amuser
+
+Cinq pages : les banques de `gd.json` (244 お題 du 指差しゲーム, 150 questions
+drôles, 80 questions gênantes et les quinze questions du test, 60 questions
+d'adulte, 30 situations de l'île), les textes des moteurs, les pages, leurs
+cartes et les textes alternatifs de leurs images.
+
+| Page | Title | H1 |
+|---|---|---|
+| 指差しゲーム (`quizMost`) | 指差しゲームのお題244選｜飲み会で盛り上がる無料ゲーム | みんなで遊べる指差しゲーム：お題はスマホが出します |
+| おもしろ質問 (`quizMarrant`) | カップルで盛り上がる面白い質問150｜ふたりで遊べる無料ゲーム | 恋人と笑える面白い質問150：出会いの話から「もしも」まで |
+| 恥ずかしい質問 (`quizGenant`) | 恋人への恥ずかしい質問80選｜バカップル度診断つき | 恋人に聞きたい恥ずかしい質問と、ふたりのバカップル度診断 |
+| 大人の質問 (`quizCoquin`) | 大人の質問【カップル向け】30問でふたりの本音をチェック | カップルで答える大人の質問：ふたりの「好き」を当て合おう |
+| テンプテーション・アイランド (`quizTentation`) | テンプテーション・アイランド診断【無料】誘惑に勝てる？ | もしもテンプテーション・アイランドに参加したら？12日間の誘惑診断 |
+
+- **Un mot-clé par page** : le « qui est le plus » se joue entre amis, c'est
+  le 指差しゲーム des soirées (« せーの » et tout le monde pointe), et son title
+  vise 飲み会 pour laisser 「カップル 指差しゲーム」 au jeu « qui pourrait »
+  (lot 6) ; les questions drôles prennent 「面白い質問」, et 「カップル 質問」
+  reste à la page des questions (lot 5c) ; le test du couple gênant devient
+  la バカップル度診断, à côté des 「恥ずかしい質問」 de son jeu.
+- **Les registres** : questions des banques en langue parlée entre
+  partenaires, avec 「私」 pour celui qui lit et 「あなた」 seulement quand il le
+  faut ; les phrases du résultat du 指差しゲーム disent qu'on « a été montré du
+  doigt » (`voteInstruction`, `clearlyTheStar`, `standsOut`). Les questions
+  d'adulte sont suggestives, jamais crues, comme en français.
+- **Le 大人の質問** : sa banque est sous `coquinQ`, le nom que les autres
+  langues donnent à la partie (`coquin` en français, l'alias du moteur).
+- **La テンプテーション・アイランド** : aucune version japonaise ; la page dit ce
+  qu'est l'émission, d'après l'article de Wikipédia en anglais lu ce jour-là
+  (Fox, 10 janvier 2001 ; quatre couples non mariés séparés deux semaines,
+  avec des célibataires de l'autre sexe chargés de les séduire ; une douzaine
+  par groupe la première saison ; nouvelle série sur USA Network en 2019,
+  passée sur Netflix en 2024 ; TF1 en 2002, Canale 5 en 2005, RTL en 2019,
+  JioCinema en 2023) et ne dit rien de l'endroit où la regarder au Japon :
+  la question « où regarder » de la FAQ devient « d'autres pays la font-ils ? ».
+  L'alliance ou le bracelet de couple sont la 「ペアリング」, le feu de camp la
+  「たき火」, les tentateurs les 「誘惑役」.
+- **Le moteur de l'île** (pour toutes les langues) : les douze situations
+  tirées au sort gardent l'ordre de la banque, qui suit le séjour, si bien
+  que « Jour 1 » ou « Dernier feu de camp » ne tombent plus au milieu ;
+  le jour se dit 「3日目（全12日）」 et 「3日目」 au feu de camp (`jourSur`,
+  `jourN`), le prénom tapé prend 「さん」 et le mot générique 「恋人」 non
+  (`suffixeNom`), et le score s'écrit 「誘惑ポイント：9/36」 (`deuxPoints()`).
+  Les situations japonaises ne portent aucun numéro de jour.
+- **La carte du jeu de soirée** (lot 6) est traduite dès maintenant : elle
+  est dans les « À faire ensuite » du 指差しゲーム.
+- **Le découpage des libellés** (`segmentsJa`) : après 「を」 ou 「が」, le
+  hiragana qui suit commence un mot (« クイズを | はじめる », qui se coupait en
+  « クイズをは | じめる » sur le bouton des cartes) ; un kanji seul devant un mot
+  en katakana en fait partie (« 元カノ », « 初デート », « 罰ゲーム »). Sur les 208
+  libellés courts du japonais, seuls ces cinq changent.
+- **À reprendre au lot 6** : 「罰ゲームルーレット」 n'a plus de coupure
+  possible ; sur une carte étroite, il se coupe où il peut.
+- **À reprendre au prochain changement de styles.css** : le fil d'Ariane
+  (`.breadcrumb-current`) montre le title entier dans une vingtaine de
+  gabarits et le coupe au milieu d'un mot (「テー / マ別に」) ;
+  `word-break: auto-phrase`, comme pour les titres, le rattrapera.
+
 ## Lot 5a, troisième partie (9 décembre 2026) : le 中高生カップルクイズ
 
 Le quiz des collégiens et lycéens (`quizAdo`, `/ja/chugakusei-couple-shindan/`),
@@ -1087,6 +1180,21 @@ lot 1) 「ピュア度診断【50問】ひとりでもカップルでもでき�
   du tableau se coupe entre groupes de mots (la règle `keep-all` des tableaux
   japonais la gardait entière et le tableau débordait), comme le titre du
   tableau et les phrases des cartes (« 20問 » reste entier).
+
+## Les contrôles à la fin des lots 5b et 5c
+
+`textes`, `seo` et `liens` sans erreur (le H1 des questions drôles a pris
+« カップル », mot-clé principal de la page ; `seo` signale encore que le title
+des questions gênantes contient « カップル » et « 質問 », par « バカップル ») ;
+`site --jouer` sur les six pages, les deux modes du test gênant compris, et
+leurs écrans de résultat relus en capture à 390 px ; l'île rejouée en japonais
+avec et sans prénom (« ゆうとさん », « 恋人 », « 4日目 », « 誘惑ポイント：18/36 »),
+en français (« Jour 4/12 », « Score de tentation : 18/36 », situations dans
+l'ordre du séjour) et en néerlandais ; `tics-redaction` (les annonces
+restantes sont des réponses courtes des banques et des descriptions de
+jeux), `liens-supports` sur les 1 608 fichiers, `liens-contenu`. `code`
+compte 60 erreurs, les textes alternatifs des pages des lots 6 et 7 et les
+aperçus de l'évaluation (lot 8).
 
 ## Les contrôles à la fin du lot 5a (troisième partie)
 
