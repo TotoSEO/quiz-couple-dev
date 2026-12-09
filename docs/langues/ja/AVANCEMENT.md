@@ -898,6 +898,68 @@ Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pa
   parcours e-mail (lot 11 : une adresse laissée à la porte d'une page /ja/ est
   rangée en japonais, sans e-mail du parcours tant qu'il n'a pas ses textes).
 
+## Lot 10d (9 décembre 2026) : モラハラ, relations toxiques, red flags
+
+Quatorze articles, chacun sur la requête japonaise que la saisie
+semi-automatique de Google propose au Japon (`kw/graines-10d.json` et
+`kw/res.json` de la session), pas sur le titre français :
+
+| Article | Requête visée | Ce qui change par rapport au français |
+|---|---|---|
+| `morahara-renai` | モラハラ 恋愛 | « pervers narcissique » devient モラハラ, le mot de Marie-France Hirigoyen au Japon ; le 正論 qui écrase, l'外面がいい |
+| `morahara-otoko-tokucho` | モラハラ男 特徴 | モラハラ彼氏 et モラハラ夫, dans l'ordre où les signes apparaissent |
+| `morahara-kotoba` | モラハラ 言葉一覧 | 40 phrases entendues au Japon (「誰のおかげで…」), et comment y répondre |
+| `jikoaisei-personality-renai` | 自己愛性パーソナリティ障害 恋愛 | les faits du manuel MSD (version japonaise) ; aucun diagnostic posé sur un partenaire |
+| `morahara-onna-tokucho` | モラハラ妻 特徴 | le 外の顔 et le 家の顔 ; la ligne des hommes de DV相談＋ |
+| `toxic-na-kankei` | トキシックな恋愛, 不健全な恋愛 | « toxique » se cherche peu : le test garde 付き合ってていいのか 診断, l'article prend とは et サイン |
+| `morahara-wakarekata` | モラハラ 別れ方, 別れた後 | LINE ou en face, le 同棲, la ストーカー規制法 et le 保護命令 de la loi DV |
+| `dameo-tokucho` | ダメ男 特徴, ダメンズ | les six profils, avec 重い, 既読無視, 沼る, いじり, 門限 |
+| `toxic-na-onna` | 地雷女 特徴 | séparé du style vestimentaire 地雷系 ; jamais メンヘラ comme étiquette ; 尻に敷かれる |
+| `morahara-nukedasu` | モラハラ 抜け出す, 洗脳 | les quatre étapes, 洗脳がとける ; trauma bond cité comme mot, sans étude |
+| `gaslighting` | ガスライティング とは, 例 | 『ガス燈』 (lot 3d), Merriam-Webster 2022, les phrases japonaises, le 無意識 |
+| `tsukiatte-wa-ikenai-otoko` | 付き合ってはいけない男 | 13 signes ; les listes « 3B », « 3C » citées sans être définies |
+| `tsukiatte-wa-ikenai-onna` | 付き合ってはいけない女 | 12 signes, même règle pour « 3C » |
+| `love-bombing` | ラブボミング | 統一教会 et l'étude de l'université de l'Arkansas (2017, 484 étudiants), comme la page du test |
+
+- **Les faits lus à la source** (e-Gov, 9 décembre 2026) : la ストーカー行為等の
+  規制等に関する法律, article 2 (la つきまとい等 : appels, messages et
+  « 電子メールの送信等 » répétés malgré un refus, SNS comprises par le
+  paragraphe 2 ; ce qui nuit à l'honneur, porté à la connaissance de la
+  personne ; dans le but de satisfaire un sentiment amoureux ou la rancune
+  qui suit), article 4 (警告, sur demande) et article 5 (禁止命令 du
+  公安委員会) ; la loi DV (配偶者からの暴力の防止及び被害者の保護等に関する
+  法律), article 1 (« これに準ずる心身に有害な影響を及ぼす言動 »), article 10
+  (保護命令 après des violences ou des menaces contre la vie, le corps, la
+  liberté, l'honneur ou les biens, quand le risque est grand ; 接近禁止命令
+  d'un an) et article 28-2 (les partenaires qui vivent ensemble, même après
+  la séparation) ; 民法 709 et 710. DV相談＋ (0120-279-889, 24 heures sur
+  24, chat de 12 h à 22 h, ligne réservée aux hommes le dimanche de 15 h à
+  21 h, lue sur soudanplus.jp), DV相談ナビ (#8008) et le 110. Le manuel MSD
+  (« 自己愛性パーソナリティ症 », version japonaise) pour le trouble de la
+  personnalité narcissique.
+- **Ce qui n'est pas écrit**, faute de source lue : « la plupart des victimes
+  partent en plusieurs fois », « les vagues durent vingt minutes », les
+  circuits de la récompense du cerveau, « des milliers de femmes » ; l'article
+  dit plutôt qu'un premier départ raté n'est pas rare. Les sites qui refusent
+  les lectures automatiques (Semantic Scholar sur Dutton et Painter) ne sont
+  pas cités.
+- **Le gras** : une phrase entière n'est jamais en gras (STYLE.md, § 7) ;
+  `scratchpad/ja/lot10/articles/gras.py <fichiers>` liste celles qui le sont.
+  Le lot 10d en avait 37 et le lot 10c 8 : toutes resserrées sur les mots
+  qui portent le sens.
+- **Les liens** vont aux tests japonais (モラハラ診断, 精神的DVチェック, 診断
+  de la レッドフラッグ, de la ガスライティング, de la ラブボミング, 曖昧な関係,
+  愛着スタイル, 別れるべきか, 付き合ってていいのか) et aux articles de ce lot,
+  sur les mots du texte ; ceux qui mènent à un article pas encore écrit
+  (恋愛依存, 嫉妬, 許せないこと, 夫婦カウンセリング) restent en texte simple
+  jusqu'à son arrivée. Les encarts d'appel des articles français (« Situer ma
+  relation ») ne sont pas repris : un lien vers un test se pose sur les mots
+  qui disent son sujet, jamais dans une phrase qui annonce le test.
+
+Vérification : `ecrire.py <dépôt> <id>` (un article par appel),
+`precheck.py <id>` (tous les mots interdits d'un coup), `tics-redaction`
+et `liens-supports` sans signal sur les quatorze.
+
 ## Lot 10c (9 décembre 2026) : les dix listes de questions
 
 Thomas, ce jour-là : « attention à ce qu'ils soient bien optimisés SEO pour
