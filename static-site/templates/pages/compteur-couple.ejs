@@ -28,6 +28,9 @@
     etapes: t(ns + ':etapes', {}),
     fete: t(ns + ':fete', {}),
     noces: t(ns + ':noces', []),
+    // Les réglages du calcul propres à la langue (le premier jour compté,
+    // les caps de jours, les mois ronds qui ont un nom) : voir le script.
+    calcul: t(ns + ':calcul', {}),
     resultat: t(ns + ':resultat', {}),
     partage: t(ns + ':partage', {}),
   };
@@ -105,20 +108,7 @@
 
           <div class="dn-personne dn-personne--1">
             <p class="dn-personne-titre"><%= t(ns + ':form.dateTitre', '') %></p>
-            <div class="dn-champs">
-              <div class="astro-field">
-                <label class="astro-field-label" for="cc-jour"><%= t(ns + ':form.jour', 'Jour') %></label>
-                <div class="astro-select-wrap"><select id="cc-jour" class="astro-input astro-select"></select></div>
-              </div>
-              <div class="astro-field">
-                <label class="astro-field-label" for="cc-mois"><%= t(ns + ':form.moisLabel', 'Mois') %></label>
-                <div class="astro-select-wrap"><select id="cc-mois" class="astro-input astro-select"></select></div>
-              </div>
-              <div class="astro-field">
-                <label class="astro-field-label" for="cc-annee"><%= t(ns + ':form.annee', 'Année') %></label>
-                <div class="astro-select-wrap"><select id="cc-annee" class="astro-input astro-select"></select></div>
-              </div>
-            </div>
+            <%- include('../partials/champs-date', { ordre: ordreDate, ids: { jour: 'cc-jour', mois: 'cc-mois', annee: 'cc-annee' }, libelles: { jour: t(ns + ':form.jour', 'Jour'), mois: t(ns + ':form.moisLabel', 'Mois'), annee: t(ns + ':form.annee', 'Année') } }) %>
             <p id="cc-apercu" class="outil-apercu" aria-live="polite"></p>
             <p class="outil-aide"><%= t(ns + ':form.dateAide', '') %></p>
           </div>

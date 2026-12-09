@@ -536,10 +536,16 @@ const CLE_DONNEE = /(_pts|_axes|_axe|_si|_miroir|_cle|answer|\.(id|cat|p|min|max
 // connaît que onze), et le tableau du compteur qui en reprend les plus connues.
 const PROPRES_A_LA_LANGUE = {
   'noces-mariage.json': ['liste'],
-  'compteur-couple.json': ['noces', 'section5.tableRows'],
+  // Le compteur japonais compte le premier jour (1日目) et a ses propres
+  // caps et mois nommés (半年記念日) : la partie « calcul » est celle de la
+  // langue, absente en français.
+  'compteur-couple.json': ['noces', 'section5.tableRows', 'section4.tableRows', 'calcul'],
   // La formule du jeu de la marguerite est celle du pays («好き、嫌い » en
   // japonais, avec une tête et des mots là où le français a deux phrases).
   'jeu-marguerite.json': ['versions'],
+  // La calculatrice japonaise lit des kana (`calcul.methode`), a son message
+  // pour un prénom en kanji, sa pyramide des traits et ses couples célèbres.
+  'calculatrice-amour.json': ['calcul', 'couples', 'form.erreurKana', 'resultat.pyramide', 'resultat.noms'],
 };
 const horsPropres = (f, m) => {
   const pref = PROPRES_A_LA_LANGUE[f];
@@ -636,7 +642,11 @@ function controleTextes() {
         if (typeof vr === 'string' && typeof v !== 'string') { erreur(C, loc, `devrait être un texte (${typeof v})`); continue; }
         if (typeof vr !== 'string' && typeof v === 'string' && vr !== null) { erreur(C, loc, `devrait être ${typeof vr}`); continue; }
         const s = typeof v === 'string' ? v : JSON.stringify(v);
-        if (typeof vr === 'string' && vr.trim() && !s.trim()) { erreur(C, loc, 'texte vide'); continue; }
+        // Un écart déclaré dans docs/langues/<langue>/ecarts.txt couvre aussi un
+        // texte vide voulu (le japonais n'a pas de séparateur dans « 1年3か月と8日 »)
+        // et d'autres variables {{ }} (« 4歳差 » prend le nombre seul).
+        const ecartDeclare = ecarts.has(`${f} ${k}`);
+        if (typeof vr === 'string' && vr.trim() && !s.trim() && !ecartDeclare) { erreur(C, loc, 'texte vide'); continue; }
 
         // Une valeur que les cinq langues écrivent pareil (barème, identifiant,
         // nom propre) se recopie telle quelle.
@@ -658,7 +668,7 @@ function controleTextes() {
           erreur(C, loc, `identique au ${v === vfr ? 'français' : 'anglais'} : « ${texte.slice(0, 60)} »`);
         }
         const vv = variables(v);
-        if (vv !== variables(vfr ?? '') && vv !== variables(ven ?? '')) erreur(C, loc, `variables {{ }} : ${vv || 'aucune'} au lieu de ${variables(ven ?? vfr ?? '') || 'aucune'}`);
+        if (vv !== variables(vfr ?? '') && vv !== variables(ven ?? '') && !ecartDeclare) erreur(C, loc, `variables {{ }} : ${vv || 'aucune'} au lieu de ${variables(ven ?? vfr ?? '') || 'aucune'}`);
 
         // Les liens : mêmes cibles que l'anglais, dans la nouvelle langue.
         const lRef = liens(ven ?? vfr ?? ''), lN = liens(v);

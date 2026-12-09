@@ -1,0 +1,18 @@
+<%#
+  Les trois listes d'une date dans les outils (9 décembre 2026) : jour,
+  mois, année, ou année, mois, jour là où la date se lit ainsi (2026年9月1日,
+  ordreDatePour dans config.js). L'ordre du code est celui de l'écran et de
+  la tabulation. Les listes sont remplies par le script de chaque outil, qui
+  les retrouve par leur identifiant.
+    ids      { jour, mois, annee } : les identifiants des trois listes
+    libelles { jour, mois, annee } : leurs libellés (masqués, pour les lecteurs d'écran)
+    ordre    l'ordre des trois listes
+%>
+<div class="dn-champs">
+<% for (const k of (typeof ordre !== 'undefined' && Array.isArray(ordre) && ordre.length === 3 ? ordre : ['jour', 'mois', 'annee'])) { %>
+  <div class="astro-field">
+    <label class="astro-field-label" for="<%= ids[k] %>"><%= libelles[k] %></label>
+    <div class="astro-select-wrap"><select id="<%= ids[k] %>" class="astro-input astro-select"></select></div>
+  </div>
+<% } %>
+</div>

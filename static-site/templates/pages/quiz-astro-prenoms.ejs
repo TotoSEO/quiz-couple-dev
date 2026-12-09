@@ -59,9 +59,14 @@
       <%
         const heroTitle = t(ns + ':hero.title', quizTitle);
         const heroHighlight = t(ns + ':hero.highlight', 'Compatibilité amoureuse');
-        const libPersonne = { fr: 'Personne', es: 'Persona', de: 'Person', it: 'Persona', nl: 'Persoon', en: 'Person' }[lang] || 'Person';
-        const libPrenom = { fr: 'Prénom', es: 'Nombre', de: 'Vorname', it: 'Nome', nl: 'Voornaam', en: 'First name' }[lang] || 'First name';
+        const libPersonne = { fr: 'Personne', es: 'Persona', de: 'Person', it: 'Persona', nl: 'Persoon', en: 'Person' }[lang] || 'Person'; // langues: sans-ja (le japonais écrit form.personne1 et form.personne2)
+        const libPrenom = { fr: 'Prénom', es: 'Nombre', de: 'Vorname', it: 'Nome', nl: 'Voornaam', en: 'First name' }[lang] || 'First name'; // langues: sans-ja (le japonais écrit form.prenom)
+        // Une langue qui écrit ses prénoms en kana (le japonais) les lit avec
+        // js/kana.js, chargé pour elle seule juste avant le script de la page.
+        const methodeKana = t(ns + ':calcul.methode', '') === 'kana';
         const apI18n = {
+          kana: methodeKana,
+          erreurKana: methodeKana ? t(ns + ':form.erreurKana', '') : '',
           erreurVide: t(ns + ':form.erreurVide', ''),
           titre: t(ns + ':results.title', ''),
           astroLabel: t(ns + ':results.astroLabel', ''),
@@ -85,10 +90,10 @@
           <div class="outil-duo">
           <% [1, 2].forEach(function (n) { %>
             <div class="dn-personne dn-personne--<%= n %>">
-              <p class="dn-personne-titre"><span class="outil-avatar" aria-hidden="true"><%- mascotteSvg(n === 1 ? 'rose' : 'violet', n === 1 ? 'salut' : 'mignon', {}, '') %></span><%= libPersonne %> <%= n %></p>
+              <p class="dn-personne-titre"><span class="outil-avatar" aria-hidden="true"><%- mascotteSvg(n === 1 ? 'rose' : 'violet', n === 1 ? 'salut' : 'mignon', {}, '') %></span><%= t(ns + ':form.personne' + n, libPersonne + ' ' + n) %></p>
               <div class="ap-champs">
                 <div class="astro-field">
-                  <label class="astro-field-label" for="name<%= n %>"><%= libPrenom %></label>
+                  <label class="astro-field-label" for="name<%= n %>"><%= t(ns + ':form.prenom', libPrenom) %></label>
                   <input type="text" id="name<%= n %>" class="astro-input" placeholder="<%= t(ns + ':form.name' + n + 'Placeholder', '') %>" autocomplete="off" maxlength="30">
                 </div>
                 <div class="astro-field">
@@ -128,7 +133,7 @@
             </button>
             <a href="#pq-reviews" class="btn btn-outline px-6 py-2.5 text-sm">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-4 w-4"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-              <%= lang === 'fr' ? 'Laisser un avis' : lang === 'es' ? 'Dejar una opinión' : lang === 'de' ? 'Bewertung abgeben' : lang === 'it' ? 'Lascia una recensione' : lang === 'nl' ? 'Laat een review achter' : 'Leave a review' %>
+              <%= lang === 'fr' ? 'Laisser un avis' : lang === 'es' ? 'Dejar una opinión' : lang === 'de' ? 'Bewertung abgeben' : lang === 'it' ? 'Lascia una recensione' : lang === 'nl' ? 'Laat een review achter' : lang === 'ja' ? 'レビューを書く' : 'Leave a review' %>
             </a>
             <% if (lang === 'fr') { %>
             <a href="#ebook-form-section" class="btn btn-primary px-6 py-2.5 text-sm">
@@ -318,6 +323,7 @@
 <%- include('../partials/related-tests', { routeKey, lang, t, getLocalizedUrl }) %>
 
 <script src="/js/outils.js" defer></script>
+<% if (methodeKana) { %><script src="/js/kana.js"></script><% } %>
 <!-- Zodiac Compatibility Data & Logic -->
 <script>
 (function() {
@@ -345,6 +351,10 @@
   }
 
   function getNameNumber(name) {
+    // En japonais, les kana dans l'ordre du 五十音 (js/kana.js), même réduction.
+    if (window.__QC_AP && window.__QC_AP.kana && window.QCKana) {
+      return reduceToSingle(window.QCKana.somme(window.QCKana.lire(name)));
+    }
     var sum = 0;
     var clean = name.toLowerCase()
       .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
@@ -377,17 +387,17 @@
 
   // Number meanings for explanations
   var NUMBER_TRAITS = {
-    1: { fr: "leader, indépendant, pionnier", en: "leader, independent, pioneer", es: "líder, independiente, pionero", de: "Anführer, unabhängig, Pionier", it: "leader, indipendente, pioniere", nl: "leider, onafhankelijk, pionier" },
-    2: { fr: "diplomate, sensible, partenaire", en: "diplomat, sensitive, partner", es: "diplomático, sensible, compañero", de: "Diplomat, sensibel, Partner", it: "diplomatico, sensibile, partner", nl: "diplomaat, gevoelig, partner" },
-    3: { fr: "créatif, sociable, expressif", en: "creative, sociable, expressive", es: "creativo, sociable, expresivo", de: "kreativ, gesellig, ausdrucksvoll", it: "creativo, socievole, espressivo", nl: "creatief, sociaal, expressief" },
-    4: { fr: "stable, organisé, loyal", en: "stable, organized, loyal", es: "estable, organizado, leal", de: "stabil, organisiert, loyal", it: "stabile, organizzato, leale", nl: "stabiel, georganiseerd, trouw" },
-    5: { fr: "aventurier, libre, dynamique", en: "adventurous, free, dynamic", es: "aventurero, libre, dinámico", de: "abenteuerlustig, frei, dynamisch", it: "avventuriero, libero, dinamico", nl: "avontuurlijk, vrij, dynamisch" },
-    6: { fr: "protecteur, harmonieux, responsable", en: "protective, harmonious, responsible", es: "protector, armonioso, responsable", de: "beschützend, harmonisch, verantwortungsvoll", it: "protettivo, armonioso, responsabile", nl: "beschermend, harmonieus, verantwoordelijk" },
-    7: { fr: "spirituel, analytique, introspectif", en: "spiritual, analytical, introspective", es: "espiritual, analítico, introspectivo", de: "spirituell, analytisch, introspektiv", it: "spirituale, analitico, introspettivo", nl: "spiritueel, analytisch, naar binnen gekeerd" },
-    8: { fr: "ambitieux, puissant, déterminé", en: "ambitious, powerful, determined", es: "ambicioso, poderoso, determinado", de: "ehrgeizig, kraftvoll, entschlossen", it: "ambizioso, potente, determinato", nl: "ambitieus, krachtig, vastberaden" },
-    9: { fr: "altruiste, sage, universel", en: "altruistic, wise, universal", es: "altruista, sabio, universal", de: "altruistisch, weise, universell", it: "altruista, saggio, universale", nl: "onbaatzuchtig, wijs, universeel" },
-    11: { fr: "visionnaire, inspiré, intuitif", en: "visionary, inspired, intuitive", es: "visionario, inspirado, intuitivo", de: "visionär, inspiriert, intuitiv", it: "visionario, ispirato, intuitivo", nl: "visionair, geïnspireerd, intuïtief" },
-    22: { fr: "bâtisseur, visionnaire, maître", en: "builder, visionary, master", es: "constructor, visionario, maestro", de: "Erbauer, Visionär, Meister", it: "costruttore, visionario, maestro", nl: "bouwer, visionair, meester" }
+    1: { fr: "leader, indépendant, pionnier", en: "leader, independent, pioneer", es: "líder, independiente, pionero", de: "Anführer, unabhängig, Pionier", it: "leader, indipendente, pioniere", nl: "leider, onafhankelijk, pionier", ja: "リーダー気質、自立、行動派" },
+    2: { fr: "diplomate, sensible, partenaire", en: "diplomat, sensitive, partner", es: "diplomático, sensible, compañero", de: "Diplomat, sensibel, Partner", it: "diplomatico, sensibile, partner", nl: "diplomaat, gevoelig, partner", ja: "協調性、思いやり、パートナー思い" },
+    3: { fr: "créatif, sociable, expressif", en: "creative, sociable, expressive", es: "creativo, sociable, expresivo", de: "kreativ, gesellig, ausdrucksvoll", it: "creativo, socievole, espressivo", nl: "creatief, sociaal, expressief", ja: "明るい、社交的、表現力がある" },
+    4: { fr: "stable, organisé, loyal", en: "stable, organized, loyal", es: "estable, organizado, leal", de: "stabil, organisiert, loyal", it: "stabile, organizzato, leale", nl: "stabiel, georganiseerd, trouw", ja: "まじめ、堅実、誠実" },
+    5: { fr: "aventurier, libre, dynamique", en: "adventurous, free, dynamic", es: "aventurero, libre, dinámico", de: "abenteuerlustig, frei, dynamisch", it: "avventuriero, libero, dinamico", nl: "avontuurlijk, vrij, dynamisch", ja: "自由、冒険好き、行動的" },
+    6: { fr: "protecteur, harmonieux, responsable", en: "protective, harmonious, responsible", es: "protector, armonioso, responsable", de: "beschützend, harmonisch, verantwortungsvoll", it: "protettivo, armonioso, responsabile", nl: "beschermend, harmonieus, verantwoordelijk", ja: "面倒見がいい、愛情深い、責任感" },
+    7: { fr: "spirituel, analytique, introspectif", en: "spiritual, analytical, introspective", es: "espiritual, analítico, introspectivo", de: "spirituell, analytisch, introspektiv", it: "spirituale, analitico, introspettivo", nl: "spiritueel, analytisch, naar binnen gekeerd", ja: "探究心、分析力、ひとりの時間が大事" },
+    8: { fr: "ambitieux, puissant, déterminé", en: "ambitious, powerful, determined", es: "ambicioso, poderoso, determinado", de: "ehrgeizig, kraftvoll, entschlossen", it: "ambizioso, potente, determinato", nl: "ambitieus, krachtig, vastberaden", ja: "向上心、パワフル、意志が強い" },
+    9: { fr: "altruiste, sage, universel", en: "altruistic, wise, universal", es: "altruista, sabio, universal", de: "altruistisch, weise, universell", it: "altruista, saggio, universale", nl: "onbaatzuchtig, wijs, universeel", ja: "やさしい、包容力、人のために動ける" },
+    11: { fr: "visionnaire, inspiré, intuitif", en: "visionary, inspired, intuitive", es: "visionario, inspirado, intuitivo", de: "visionär, inspiriert, intuitiv", it: "visionario, ispirato, intuitivo", nl: "visionair, geïnspireerd, intuïtief", ja: "直感が鋭い、ひらめき、理想が高い" },
+    22: { fr: "bâtisseur, visionnaire, maître", en: "builder, visionary, master", es: "constructor, visionario, maestro", de: "Erbauer, Visionär, Meister", it: "costruttore, visionario, maestro", nl: "bouwer, visionair, meester", ja: "大きな夢を形にする、実行力、スケールが大きい" }
   };
 
   var LANG = '<%= lang %>';
@@ -402,13 +412,14 @@
       es: name1 + ' lleva el número ' + n1 + ' (' + t1 + ') y ' + name2 + ' lleva el número ' + n2 + ' (' + t2 + '). ',
       de: name1 + ' trägt die Zahl ' + n1 + ' (' + t1 + ') und ' + name2 + ' trägt die Zahl ' + n2 + ' (' + t2 + '). ',
       it: name1 + ' porta il numero ' + n1 + ' (' + t1 + ') e ' + name2 + ' porta il numero ' + n2 + ' (' + t2 + '). ',
-      nl: name1 + ' heeft het getal ' + n1 + ' (' + t1 + ') en ' + name2 + ' heeft het getal ' + n2 + ' (' + t2 + '). '
+      nl: name1 + ' heeft het getal ' + n1 + ' (' + t1 + ') en ' + name2 + ' heeft het getal ' + n2 + ' (' + t2 + '). ',
+      ja: name1 + 'の名前の数は' + n1 + '（' + t1 + '）、' + name2 + 'は' + n2 + '（' + t2 + '）です。'
     };
     var base = templates[LANG] || templates.fr;
 
-    var high = { fr: 'Ces vibrations se complètent naturellement, créant une belle harmonie entre vos prénoms.', en: 'These vibrations complement each other naturally, creating beautiful harmony between your names.', es: 'Estas vibraciones se complementan naturalmente, creando una hermosa armonía entre vuestros nombres.', de: 'Diese Schwingungen ergänzen sich auf natürliche Weise und schaffen eine schöne Harmonie zwischen euren Namen.', it: 'Queste vibrazioni si completano naturalmente, creando una bella armonia tra i vostri nomi.', nl: 'Die getallen vullen elkaar vanzelf aan: jullie namen passen mooi bij elkaar.' };
-    var med = { fr: 'Vos vibrations sont différentes mais peuvent créer une dynamique intéressante si vous apprenez à apprécier vos différences.', en: 'Your vibrations are different but can create an interesting dynamic if you learn to appreciate your differences.', es: 'Vuestras vibraciones son diferentes pero pueden crear una dinámica interesante si aprendéis a apreciar vuestras diferencias.', de: 'Eure Schwingungen sind unterschiedlich, können aber eine interessante Dynamik schaffen, wenn ihr lernt, eure Unterschiede zu schätzen.', it: 'Le vostre vibrazioni sono diverse ma possono creare una dinamica interessante se imparate ad apprezzare le vostre differenze.', nl: 'Jullie getallen verschillen, maar dat kan juist goed uitpakken als jullie die verschillen leren waarderen.' };
-    var low = { fr: 'Vos vibrations sont contrastées, ce qui peut créer de la tension mais aussi une forte attirance magnétique. L\'effort de compréhension mutuelle sera la clé.', en: 'Your vibrations are contrasting, which can create tension but also strong magnetic attraction. Mutual understanding will be key.', es: 'Vuestras vibraciones son contrastadas, lo que puede crear tensión pero también una fuerte atracción magnética. La comprensión mutua será la clave.', de: 'Eure Schwingungen sind gegensätzlich, was Spannung aber auch eine starke magnetische Anziehung erzeugen kann. Gegenseitiges Verständnis wird der Schlüssel sein.', it: 'Le vostre vibrazioni sono contrastanti, il che può creare tensione ma anche una forte attrazione magnetica. La comprensione reciproca sarà la chiave.', nl: 'Jullie getallen liggen ver uit elkaar. Dat kan voor spanning zorgen, maar ook voor een sterke aantrekking. Elkaar proberen te begrijpen is hier het belangrijkste.' };
+    var high = { fr: 'Ces vibrations se complètent naturellement, créant une belle harmonie entre vos prénoms.', en: 'These vibrations complement each other naturally, creating beautiful harmony between your names.', es: 'Estas vibraciones se complementan naturalmente, creando una hermosa armonía entre vuestros nombres.', de: 'Diese Schwingungen ergänzen sich auf natürliche Weise und schaffen eine schöne Harmonie zwischen euren Namen.', it: 'Queste vibrazioni si completano naturalmente, creando una bella armonia tra i vostri nomi.', nl: 'Die getallen vullen elkaar vanzelf aan: jullie namen passen mooi bij elkaar.', ja: 'ふたりの数は自然に補い合う組み合わせで、名前どうしの相性はとてもいいです。' };
+    var med = { fr: 'Vos vibrations sont différentes mais peuvent créer une dynamique intéressante si vous apprenez à apprécier vos différences.', en: 'Your vibrations are different but can create an interesting dynamic if you learn to appreciate your differences.', es: 'Vuestras vibraciones son diferentes pero pueden crear una dinámica interesante si aprendéis a apreciar vuestras diferencias.', de: 'Eure Schwingungen sind unterschiedlich, können aber eine interessante Dynamik schaffen, wenn ihr lernt, eure Unterschiede zu schätzen.', it: 'Le vostre vibrazioni sono diverse ma possono creare una dinamica interessante se imparate ad apprezzare le vostre differenze.', nl: 'Jullie getallen verschillen, maar dat kan juist goed uitpakken als jullie die verschillen leren waarderen.', ja: 'ふたりの数はタイプがちがいますが、そのちがいをおもしろがれれば、いい刺激になる組み合わせです。' };
+    var low = { fr: 'Vos vibrations sont contrastées, ce qui peut créer de la tension mais aussi une forte attirance magnétique. L\'effort de compréhension mutuelle sera la clé.', en: 'Your vibrations are contrasting, which can create tension but also strong magnetic attraction. Mutual understanding will be key.', es: 'Vuestras vibraciones son contrastadas, lo que puede crear tensión pero también una fuerte atracción magnética. La comprensión mutua será la clave.', de: 'Eure Schwingungen sind gegensätzlich, was Spannung aber auch eine starke magnetische Anziehung erzeugen kann. Gegenseitiges Verständnis wird der Schlüssel sein.', it: 'Le vostre vibrazioni sono contrastanti, il che può creare tensione ma anche una forte attrazione magnetica. La comprensione reciproca sarà la chiave.', nl: 'Jullie getallen liggen ver uit elkaar. Dat kan voor spanning zorgen, maar ook voor een sterke aantrekking. Elkaar proberen te begrijpen is hier het belangrijkste.', ja: 'ふたりの数は対照的で、ぶつかることもありますが、そのぶん強くひかれ合うこともあります。相手を理解しようとする気持ちを大切にしてください。' };
 
     if (score >= 7) return base + (high[LANG] || high.fr);
     if (score >= 5) return base + (med[LANG] || med.fr);
@@ -467,6 +478,10 @@
     });
   }
   function lettres(nom) {
+    if (T.kana && window.QCKana) {
+      var lu = window.QCKana.lire(nom);
+      return lu.autre ? '' : lu.base;
+    }
     return String(nom || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z]/g, '');
   }
   function traits(n) { return NUMBER_TRAITS[n] ? (NUMBER_TRAITS[n][LANG] || NUMBER_TRAITS[n].fr) : ''; }
@@ -529,6 +544,15 @@
     var sign1 = champ('sign1').value;
     var sign2 = champ('sign2').value;
 
+    // En japonais, un prénom en kanji ou en romaji ne se lit pas : on demande des kana.
+    var enKana = T.kana && window.QCKana ? [window.QCKana.lire(name1), window.QCKana.lire(name2)] : null;
+    if (enKana && name1 && name2 && (enKana[0].autre || enKana[1].autre)) {
+      erreur.textContent = T.erreurKana || T.erreurVide || '';
+      erreur.classList.remove('hidden');
+      champ(enKana[0].autre ? 'name1' : 'name2').focus();
+      return;
+    }
+    if (enKana && (!enKana[0].kana.length || !enKana[1].kana.length)) { name1 = enKana[0].kana.length ? name1 : ''; name2 = enKana[1].kana.length ? name2 : ''; }
     if (!name1 || !name2 || !sign1 || !sign2) {
       erreur.textContent = T.erreurVide || '';
       erreur.classList.remove('hidden');

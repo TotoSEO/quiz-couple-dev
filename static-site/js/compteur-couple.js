@@ -19,6 +19,10 @@
   var CLE_STOCK = 'qc-compteur';
   var JOUR_MS = 86400000;
   var PREMIERE_ANNEE = 1940;
+  // Les langues qui n'écrivent pas d'espace entre un nombre et son unité
+  // (« 3か月と8日 »).
+  var LANGUES_SANS_ESPACES = ['ja']; // langues: sans-nl (le néerlandais sépare ses mots)
+  function esp() { return LANGUES_SANS_ESPACES.indexOf(LANG) >= 0 ? '' : ' '; }
 
   function el(id) { return document.getElementById(id); }
   function tr(chemin, defaut) {
@@ -42,6 +46,24 @@
   function nombre(n) {
     try { return new Intl.NumberFormat(LOCALES[LANG] || 'fr-FR').format(n); }
     catch (e) { return String(n); }
+  }
+
+  // ── Les réglages de la langue (9 décembre 2026) ───────────
+  // Le premier jour compté : 0 par défaut, on compte les jours écoulés (le
+  // jour même, « 0 jour ensemble ») ; 1 quand le jour où tout a commencé est
+  // le premier jour, comme au Japon, où le 100日記念日 tombe le centième jour
+  // en comptant celui-là. Les caps de jours peuvent aussi être ceux de la
+  // langue (le japonais n'a pas le cap des 365 jours, qui tomberait la veille
+  // de l'anniversaire), et certains mois ronds ont un nom (半年記念日).
+  var PREMIER_JOUR = tr('calcul.premierJour', 0) === 1 ? 1 : 0;
+  function nombreCap(cap) {
+    // Les caps écrits comme on les écrit dans une langue qui compte par
+    // dizaines de milliers (calcul.unite10000, « 万 » en japonais) : 1000日,
+    // 1万日, 1万2500日, 1万時間, 100万分, sans séparateur de milliers.
+    var man = tr('calcul.unite10000', '');
+    if (!man) return nombre(cap.valeur);
+    var haut = Math.floor(cap.valeur / 10000), bas = cap.valeur % 10000;
+    return haut ? haut + man + (bas ? String(bas) : '') : String(cap.valeur);
   }
 
   // ── Les dates ─────────────────────────────────────────────
@@ -96,15 +118,25 @@
   // minutes (le jour où l'on y arrive est arrondi au-dessus).
   var CAPS_JOURS = [100, 200, 300, 365, 400, 500, 600, 700, 800, 900, 1000, 1500, 2000, 2500, 3000,
     3500, 4000, 4500, 5000, 6000, 7000, 7500, 8000, 9000, 10000, 11000, 12000, 12500, 15000, 17500, 20000, 25000, 30000];
+  var capsDeLaLangue = tr('calcul.capsJours', null);
+  if (Array.isArray(capsDeLaLangue)) {
+    capsDeLaLangue = capsDeLaLangue.filter(function (n) { return typeof n === 'number' && n > 0 && n % 1 === 0; });
+    if (capsDeLaLangue.length) CAPS_JOURS = capsDeLaLangue;
+  }
   var CAPS_INSOLITES = [
     { jours: Math.ceil(10000 / 24), type: 'heures', valeur: 10000 },
     { jours: Math.ceil(1000000 / 1440), type: 'minutes', valeur: 1000000 },
     { jours: Math.ceil(100000 / 24), type: 'heures', valeur: 100000 },
     { jours: Math.ceil(10000000 / 1440), type: 'minutes', valeur: 10000000 }
   ];
+  // Le nombre de jours écoulés depuis le début le jour où l'on atteint un
+  // cap : le cap des 100 jours tombe 99 jours après le début quand le premier
+  // jour compte pour un ; les caps en heures et en minutes se comptent
+  // toujours en temps écoulé.
+  function decalage(cap) { return cap.type === 'jours' ? cap.jours - PREMIER_JOUR : cap.jours; }
   var CAPS = CAPS_JOURS.map(function (n) { return { jours: n, type: 'jours', valeur: n }; })
     .concat(CAPS_INSOLITES)
-    .sort(function (x, y) { return x.jours - y.jours; });
+    .sort(function (x, y) { return decalage(x) - decalage(y); });
 
   function nocesPour(n) {
     var liste = tr('noces', []);
@@ -117,7 +149,10 @@
   // de la date du jour (passée en paramètre pour les essais).
   function calcul(debut, ref) {
     ref = ref || aujourdhui();
-    var jours = ecartJours(debut, ref);
+    // ecart : les jours écoulés ; jours : le nombre affiché, qui compte le
+    // premier jour quand la langue le compte (PREMIER_JOUR).
+    var ecart = ecartJours(debut, ref);
+    var jours = ecart + PREMIER_JOUR;
     var d = decomposer(debut, ref);
 
     // Les tuiles
@@ -127,7 +162,7 @@
       if (v >= utc(debut) && v <= utc(ref)) valentins++;
     }
     var premierDimanche = (7 - jourSemaine(debut)) % 7;
-    var dimanches = premierDimanche > jours ? 0 : Math.floor((jours - premierDimanche) / 7) + 1;
+    var dimanches = premierDimanche > ecart ? 0 : Math.floor((ecart - premierDimanche) / 7) + 1;
 
     // Ce qui se fête aujourd'hui : chaque mois rond, l'anniversaire tous les
     // douze. (Jusqu'au 31 octobre 2026 la condition exigeait aussi d.mois === 0,
@@ -139,7 +174,7 @@
     }
     var i;
     if (!fete) {
-      for (i = 0; i < CAPS.length; i++) if (CAPS[i].jours === jours) { fete = { type: 'cap', cap: CAPS[i] }; break; }
+      for (i = 0; i < CAPS.length; i++) if (decalage(CAPS[i]) === ecart) { fete = { type: 'cap', cap: CAPS[i] }; break; }
     }
 
     // Les prochaines dates
@@ -154,19 +189,19 @@
     }
     var suivants = 0, dernierCap = null;
     for (i = 0; i < CAPS.length; i++) {
-      if (CAPS[i].jours <= jours) { dernierCap = CAPS[i]; continue; }
+      if (decalage(CAPS[i]) <= ecart) { dernierCap = CAPS[i]; continue; }
       if (suivants >= 2) break;
       suivants++;
-      etapes.push({ type: 'cap', cap: CAPS[i], date: depuisUtc(utc(debut) + CAPS[i].jours * JOUR_MS), dans: CAPS[i].jours - jours });
+      etapes.push({ type: 'cap', cap: CAPS[i], date: depuisUtc(utc(debut) + decalage(CAPS[i]) * JOUR_MS), dans: decalage(CAPS[i]) - ecart });
     }
     etapes.sort(function (x, y) { return x.dans - y.dans; });
 
     return {
       debut: debut, ref: ref, jours: jours, duree: d,
-      semaines: Math.floor(jours / 7), mois: d.totalMois, heures: jours * 24, minutes: jours * 1440,
+      semaines: Math.floor(ecart / 7), mois: d.totalMois, heures: ecart * 24, minutes: ecart * 1440,
       valentins: valentins, dimanches: dimanches,
       fete: fete, etapes: etapes.slice(0, 4),
-      dernierCap: dernierCap ? { cap: dernierCap, date: depuisUtc(utc(debut) + dernierCap.jours * JOUR_MS), ilYA: jours - dernierCap.jours } : null
+      dernierCap: dernierCap ? { cap: dernierCap, date: depuisUtc(utc(debut) + decalage(dernierCap) * JOUR_MS), ilYA: ecart - decalage(dernierCap) } : null
     };
   }
 
@@ -175,10 +210,14 @@
     var u = tr('unites.' + cle, [cle, cle]);
     return n === 1 ? u[0] : u[1];
   }
-  function avecUnite(cle, n) { return nombre(n) + ' ' + unite(cle, n); }
+  function avecUnite(cle, n) { return nombre(n) + esp() + unite(cle, n); }
+  // Le séparateur et la conjonction d'une liste peuvent être vides (le
+  // japonais écrit « 1年3か月と8日 ») : tr() remplacerait un texte vide par
+  // le texte par défaut, d'où cette lecture directe.
+  function brut(cle, defaut) { return typeof T[cle] === 'string' ? T[cle] : defaut; }
   function liste(parts) {
     if (parts.length <= 1) return parts.join('');
-    return parts.slice(0, -1).join(tr('virgule', ', ')) + tr('et', ' et ') + parts[parts.length - 1];
+    return parts.slice(0, -1).join(brut('virgule', ', ')) + brut('et', ' et ') + parts[parts.length - 1];
   }
   function dureeLisible(d) {
     var parts = [];
@@ -203,22 +242,32 @@
     return remplir(tr('form.dateAvecJour', '{{js}} {{date}}'), { js: js, date: dateLisible(d) }).trim();
   }
   function libelleCap(cap) {
-    if (cap.type === 'jours') return remplir(tr('etapes.capJours', 'Le cap des {{n}} jours'), { n: nombre(cap.valeur) });
-    return remplir(tr('etapes.cap' + (cap.type === 'heures' ? 'Heures' : 'Minutes'), '{{n}}'), { n: nombre(cap.valeur) });
+    if (cap.type === 'jours') return remplir(tr('etapes.capJours', 'Le cap des {{n}} jours'), { n: nombreCap(cap) });
+    return remplir(tr('etapes.cap' + (cap.type === 'heures' ? 'Heures' : 'Minutes'), '{{n}}'), { n: nombreCap(cap) });
+  }
+  // Un mois rond, ou son nom quand la langue lui en donne un (半年記念日).
+  // Passé la première année, une langue peut dire les années et les mois
+  // (calcul.moisAns : « 1年2か月記念日 » plutôt que « 14か月記念日 »).
+  function libelleMois(n) {
+    var noms = tr('calcul.moisNommes', null);
+    if (noms && typeof noms === 'object' && typeof noms[String(n)] === 'string' && noms[String(n)]) return noms[String(n)];
+    var moisAns = tr('calcul.moisAns', '');
+    if (moisAns && n > 12) return remplir(moisAns, { ans: nombre(Math.floor(n / 12)), mois: nombre(n % 12), n: nombre(n) });
+    return remplir(tr('etapes.mois', '{{n}} mois ensemble'), { n: nombre(n), mois: unite('mois', n) });
   }
   function libelleEtape(e) {
     if (e.type === 'anniversaire') return remplir(tr('etapes.anniversaire', '{{n}} {{ans}} ensemble'), { n: nombre(e.n), ans: unite('an', e.n) });
-    if (e.type === 'mois') return remplir(tr('etapes.mois', '{{n}} mois ensemble'), { n: nombre(e.n), mois: unite('mois', e.n) });
+    if (e.type === 'mois') return libelleMois(e.n);
     return libelleCap(e.cap);
   }
   function detailEtape(e) {
     if (e.type === 'anniversaire' && e.noces) return remplir(tr('etapes.noces', 'les noces de {{noces}}'), { noces: e.noces });
-    if (e.type === 'cap' && e.cap.type !== 'jours') return remplir(tr('etapes.capDetail', 'soit {{n}} jours'), { n: nombre(e.cap.jours) });
+    if (e.type === 'cap' && e.cap.type !== 'jours') return remplir(tr('etapes.capDetail', 'soit {{n}} jours'), { n: nombre(decalage(e.cap) + PREMIER_JOUR) });
     return '';
   }
   function libelleFete(f) {
     if (f.type === 'anniversaire') return remplir(tr('fete.anniversaire', ''), { n: nombre(f.n), ans: unite('an', f.n), noces: nocesPour(f.n) }).replace(/\s*\(\s*\)/, '');
-    if (f.type === 'mois') return remplir(tr('fete.mois', ''), { n: nombre(f.n), mois: unite('mois', f.n) });
+    if (f.type === 'mois') return remplir(tr('fete.mois', ''), { n: nombre(f.n), mois: unite('mois', f.n), nom: libelleMois(f.n) });
     return remplir(tr('fete.cap', ''), { cap: libelleCap(f.cap) });
   }
   function nomsLisibles(a, b) {
@@ -449,8 +498,8 @@
     var d = lireDate(), html = '';
     var ok = !!(d.j && d.m && d.a) && dateValide(d) && ecartJours(d, aujourdhui()) >= 0;
     if (ok) {
-      var n = ecartJours(d, aujourdhui());
-      html = '<span class="outil-puce">\uD83D\uDC9E <b>' + nombre(n) + '</b> ' +
+      var n = ecartJours(d, aujourdhui()) + PREMIER_JOUR;
+      html = '<span class="outil-puce">\uD83D\uDC9E <b>' + nombre(n) + '</b>' + esp() +
         echapper(remplir(tr('resultat.joursEnsemble', '{{jours}} ensemble'), { jours: unite('jour', n) })) + '</span>';
     }
     window.QCOutil.apercu(el('cc-apercu'), html);
@@ -480,5 +529,5 @@
   }
 
   // Pour les essais : le calcul exposé, sans rien afficher.
-  window.QCCompteur = { calcul: calcul, decomposer: decomposer, moisVersaire: moisVersaire, caps: CAPS, oublier: oublier };
+  window.QCCompteur = { calcul: calcul, decomposer: decomposer, moisVersaire: moisVersaire, caps: CAPS, oublier: oublier, premierJour: PREMIER_JOUR };
 })();

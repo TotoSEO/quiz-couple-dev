@@ -35,8 +35,12 @@
 
   // Tout ce que le script a besoin de lire est prepare ici, dans la langue de la
   // page seulement : le gabarit n'embarque jamais les cinq langues.
+  // Une langue qui écrit ses prénoms en kana (le japonais) les calcule avec
+  // js/kana.js, chargé pour elle seule juste avant le script de la page.
+  const methodeKana = t(ns + ':calcul.methode', '') === 'kana';
   const donneesJs = {
     lang: lang,
+    methode: methodeKana ? 'kana' : 'lettres',
     mot: t(ns + ':calcul.mot', 'amour'),
     dims: ['lettres', 'mot', 'rythme', 'numero', 'longueur'].map(function (k) {
       return { cle: k, nom: t(ns + ':dimensions.' + k + 'Nom', k), desc: t(ns + ':dimensions.' + k + 'Desc', '') };
@@ -52,8 +56,11 @@
       partageTexte: t(ns + ':resultat.partageTexte', ''),
       copie: t(ns + ':resultat.copie', ''),
       erreur: t(ns + ':form.erreur', ''),
+      erreurKana: methodeKana ? t(ns + ':form.erreurKana', '') : '',
       celebreTitre: t(ns + ':celebres.titre', ''),
-      chemin: t(ns + ':resultat.chemin', '')
+      chemin: t(ns + ':resultat.chemin', ''),
+      pyramide: methodeKana ? t(ns + ':resultat.pyramide', '') : '',
+      noms: t(ns + ':resultat.noms', '{{a}} + {{b}}')
     }
   };
 %>
@@ -295,6 +302,7 @@
 <%- include('../partials/related-tests', { routeKey, lang, t, getLocalizedUrl }) %>
 
 <script src="/js/outils.js" defer></script>
+<% if (methodeKana) { %><script src="/js/kana.js"></script><% } %>
 <script>
 (function () {
   'use strict';
@@ -364,15 +372,47 @@
     '7_7':78,'7_8':52,'7_9':68,
     '8_8':78,'8_9':62,'9_9':86
   };
-  function dNumero(a, b) {
-    var x = chemin(a), y = chemin(b);
-    return GRILLE[Math.min(x, y) + '_' + Math.max(x, y)] || 68;
-  }
+  function grille(x, y) { return GRILLE[Math.min(x, y) + '_' + Math.max(x, y)] || 68; }
+  function dNumero(a, b) { return grille(chemin(a), chemin(b)); }
   function dLongueur(a, b) { return borne(100 - Math.abs(a.length - b.length) * 14); }
 
   var POIDS = { lettres: 22, mot: 26, rythme: 16, numero: 22, longueur: 14 };
 
+  function total(d) {
+    var tot = 0, p = 0, k;
+    for (k in POIDS) { tot += d[k] * POIDS[k]; p += POIDS[k]; }
+    return borne(tot / p);
+  }
+
+  // Les prénoms en kana (japonais) : les mêmes cinq mesures, lues dans les
+  // hiragana par js/kana.js. Rend { erreur, champ } quand un prénom manque ou
+  // qu'il contient des kanji ou du romaji, qu'on ne sait pas lire.
+  function calculeKana(n1, n2) {
+    var K = window.QCKana;
+    if (!K) return null;
+    var lus = [K.lire(n1), K.lire(n2)], i;
+    for (i = 0; i < 2; i++) {
+      if (!lus[i].kana.length && !lus[i].autre) return { erreur: 'vide', champ: i };
+      if (lus[i].autre) return { erreur: 'kana', champ: i };
+    }
+    var a = lus[0], b = lus[1], pyr = K.pyramide(a, b);
+    var d = {
+      lettres: K.lettres(a, b), mot: pyr.valeur, rythme: K.rythme(a, b),
+      numero: grille(K.nombre(a), K.nombre(b)), longueur: K.longueur(a, b)
+    };
+    var res = { score: total(d), d: d, chemins: [K.nombre(a), K.nombre(b)], pyramide: pyr, celebre: null };
+    var paire = [a.texte, b.texte].sort().join('|');
+    for (i = 0; i < (D.couples || []).length; i++) {
+      var c = D.couples[i];
+      if ([K.lire(c.a).texte, K.lire(c.b).texte].sort().join('|') === paire) {
+        res.score = c.score; res.celebre = c.mot; break;
+      }
+    }
+    return res;
+  }
+
   function calcule(n1, n2) {
+    if (D.methode === 'kana') return calculeKana(n1, n2);
     var a = norm(n1), b = norm(n2);
     if (!a || !b) return null;
     var mot = norm(D.mot) || 'love';
@@ -380,9 +420,7 @@
       lettres: dLettres(a, b), mot: dMot(a, b, mot), rythme: dRythme(a, b),
       numero: dNumero(a, b), longueur: dLongueur(a, b)
     };
-    var tot = 0, p = 0, k;
-    for (k in POIDS) { tot += d[k] * POIDS[k]; p += POIDS[k]; }
-    var res = { score: borne(tot / p), d: d, chemins: [chemin(a), chemin(b)], celebre: null };
+    var res = { score: total(d), d: d, chemins: [chemin(a), chemin(b)], celebre: null };
     // Les couples celebres remplacent le score, jamais le detail : les barres
     // continuent de montrer le vrai calcul des deux prenoms.
     var paire = [a, b].sort().join('|');
@@ -525,7 +563,7 @@
 
   function affiche(n1, n2, r) {
     dernier = { a: n1, b: n2, score: r.score };
-    document.getElementById('calc-noms').textContent = n1 + ' + ' + n2;
+    document.getElementById('calc-noms').textContent = remplit(D.textes.noms || '{{a}} + {{b}}', { a: n1, b: n2 });
 
     var titre = document.getElementById('calc-verdict-titre');
     var texte = document.getElementById('calc-verdict-texte');
@@ -551,6 +589,11 @@
         ? ' <span class="calc-barre-note">' + esc(remplit(D.textes.chemin, { n: r.chemins[0] })) +
           ' / ' + esc(remplit(D.textes.chemin, { n: r.chemins[1] })) + '</span>'
         : '';
+      if (dim.cle === 'mot' && r.pyramide && D.textes.pyramide) {
+        extra = ' <span class="calc-barre-note">' + esc(remplit(D.textes.pyramide, {
+          ligne: r.pyramide.depart.join('・'), n: (r.pyramide.valeur < 10 ? '0' : '') + r.pyramide.valeur
+        })) + '</span>';
+      }
       return '<li class="calc-barre">' +
         '<div class="calc-barre-tete"><span class="calc-barre-nom">' + esc(dim.nom) + extra + '</span>' +
         '<span class="calc-barre-val">' + v + '</span></div>' +
@@ -606,10 +649,10 @@
     e.preventDefault();
     var n1 = elA.value.trim(), n2 = elB.value.trim();
     var r = calcule(n1, n2);
-    if (!r) {
-      erreur.textContent = D.textes.erreur;
+    if (!r || r.erreur) {
+      erreur.textContent = (r && r.erreur === 'kana' && D.textes.erreurKana) || D.textes.erreur;
       erreur.hidden = false;
-      (norm(n1) ? elB : elA).focus();
+      (r && r.erreur ? (r.champ ? elB : elA) : (norm(n1) ? elB : elA)).focus();
       return;
     }
     erreur.hidden = true;
