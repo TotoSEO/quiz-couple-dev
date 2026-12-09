@@ -898,6 +898,65 @@ Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pa
   parcours e-mail (lot 11 : une adresse laissée à la porte d'une page /ja/ est
   rangée en japonais, sans e-mail du parcours tant qu'il n'a pas ses textes).
 
+## Lot 10f (9 décembre 2026) : la psychologie masculine et l'ex
+
+Neuf articles, chacun sur la requête que la saisie semi-automatique de
+Google propose au Japon (`kw/graines-10f2.json`, `kw/graines-10f3.json` et
+`kw/res.json` de la session) :
+
+| Article | Requête visée | Ce qui change par rapport au français |
+|---|---|---|
+| `wakareta-ato-dansei-shinri` | 別れた後 男性心理, 振った側 男性心理 | les six étapes de celui qui est quitté et le cycle de celui qui quitte ; Chong et Fraley 2025 ; 「男は名前を付けて保存、女は上書き保存」 donné comme un dicton ; #いのちSOS et よりそいホットライン |
+| `dansei-honki-sign` | 男性 本気 サイン, 男性が本気で好きになると | six étapes ; Del Giudice 2011 (113 échantillons, 66 132 personnes) ; sans les durées de la FAQ |
+| `dansei-kincho-koui` | 好きな人の前 緊張 男, 緊張する男性 好意 | douze signes, 奥手男子 ; le regard détourné (Glenberg 1998), le rougissement (Darwin 1872, chapitre XIII et non le dernier) |
+| `dansei-mushi-shinri` | 冷却期間 男性心理, 既読スルー 男性心理 | 冷却期間 et 既読スルー ; Cyberball (Williams 2000, 1 486 personnes de 62 pays), Eisenberger 2003, Zadro 2004, Gonsalkorale 2006, Onoda 2010 (université de Hiroshima) ; sans les délais du tableau |
+| `dotakyan-dansei-shinri` | ドタキャン 男性心理, デート ドタキャン 男 | les LINE à envoyer, le 代替案 ; Rempel 1985, Bradbury et Fincham 1990 |
+| `motokare-unmei-no-hito` | 元彼 運命の人, 元彼が忘れられない 運命 | 赤い糸 ; six questions ; Walker et Skowronski 2009, Spielmann 2012 et 2015, Morrison et Roese 2011, Franiuk 2002, Langeslag 2018, Tashiro et Frazier 2003 |
+| `wakaretari-kuttsuitari` | 別れたりくっついたり, 復縁 繰り返す | le mot japonais à la place de « on-off » ; Dailey 2009 et 2013, Halpern-Meekin 2012 et 2013, Vennum 2013 et 2014, Monk 2018 ; DV相談＋ et #8008 |
+| `hoka-ni-suki-na-hito-ga-dekita` | 他に好きな人ができた 別れ, 乗り換え | 「男は次の相手がいないと別れない」 à la place de « un homme quitte toujours pour une autre » ; Joel 2017, Rosenfeld 2018, Amato et Previti 2003, Marshall 2012 |
+| `motokare-tomodachi` | 元彼 友達に戻る, 元彼 友達として会う (復縁, 辛い, 今彼) | une section 復縁 et une section « 今の恋人が元恋人と友達だったら » ; Griffith 2017 (université du Kansas), Busboom 2002, Rodriguez 2016 |
+
+- **Les faits lus à la source** (résumés sur OpenAlex, sauf mention, 9
+  décembre 2026) : Joel, MacDonald et Page-Gould 2017 (27 raisons de rester,
+  23 de partir, beaucoup veulent les deux à la fois) ; Rosenfeld, chapitre
+  de 2018 (résumé sur link.springer.com : la majorité des divorces voulue
+  par la femme, autant d'hommes que de femmes hors mariage) ; Amato et
+  Previti 2003 (208 divorcés, l'infidélité d'abord, l'ex accusé plus que
+  soi) ; Marshall 2012 (464 personnes, regarder le Facebook de l'ex va avec
+  plus de détresse) ; Griffith, Gillath, Zhao et Martinez 2017 (quatre
+  raisons de rester amis ; le désir pas réglé mène à de moins bonnes
+  issues) ; Busboom et al. 2002 (386 étudiants, trois freins à l'amitié) ;
+  Rodriguez et al. 2016 (environ 40 % des étudiants en couple parlent à un
+  ex) ; et ceux qu'indique l'en-tête de chaque module dans
+  `scratchpad/ja/lot10/articles/textes/` de la session. Le texte de Darwin
+  est celui du projet Gutenberg (n° 1227), l'étude de Glenberg celle de
+  link.springer.com, les numéros d'aide ceux de mhlw.go.jp.
+- **Ce qui n'est pas écrit**, faute de source lue : Shirley Glass (56 % et
+  34 %, liaisons sexuelles ou émotionnelles), les 69 % et les 2 000 adultes
+  de Rosenfeld, l'Insee, les 33 % et 5 % d'Amato et Previti, les « 370 » et
+  « 18 % » de Morrison et Roese, l'étude de 2011 sur les raisons du retour,
+  les « quinze mois », Sprecher et Felmlee, Mogilski et Welling 2016, ce que
+  le français prête à Griffith (« amitiés moins proches ») et à Rodriguez
+  (« moins engagés »), Foster et al. 2014 sur les couples formés en
+  « volant » le partenaire d'un autre (ScienceDirect refuse), les durées des
+  tableaux et des FAQ.
+- **Le gras** : jamais une phrase entière (`gras.py` à 0 sur les neuf).
+- **Les liens** : les tests japonais de l'ex (元彼未練, 復縁, 復縁すべきか,
+  まだ好き, 忘れるまでの期間, 振られた理由, 元カノ未練) et de la
+  rencontre (脈あり, 運命の人, 曖昧な関係) sont liés sur des mots qui disent
+  leur sujet ; les articles du lot se renvoient par des cartes « あわせて
+  読みたい ». Le lien de « 彼氏に聞きたい質問 » vers l'amitié avec un ex
+  (lot 10c) devient actif avec ce lot.
+- **Vérification** : `tics-redaction`, `liens-supports` et `gras.py` sans
+  signal sur les neuf, construction, `verifie-langue liens ja`,
+  `verifie-article` sur les neuf adresses, pages ouvertes dans Chromium.
+- **Les outils** du blog japonais (écriture d'un article depuis son module,
+  contrôles, lecture des études sur OpenAlex, saisie semi-automatique de
+  Google au Japon, captures) sont dans `docs/langues/ja/outils-blog/`, avec
+  leur mode d'emploi, et `restants.py` y liste les articles qui attendent
+  encore leur texte japonais (68 après ce lot) : la suite du lot 10 ne
+  dépend plus du dossier temporaire d'une session.
+
 ## Lot 10e (9 décembre 2026) : 恋愛依存, attachement, peur de l'engagement
 
 Douze articles, chacun sur la requête que la saisie semi-automatique de
