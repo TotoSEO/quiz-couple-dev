@@ -47,3 +47,6 @@ verify_jwt = false
 
 [functions.recettes]
 verify_jwt = false
+
+[functions.admin-adsense]
+verify_jwt = false
