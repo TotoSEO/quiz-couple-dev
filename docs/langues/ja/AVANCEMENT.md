@@ -766,6 +766,10 @@ cartes et les textes alternatifs de leurs images.
   libellés courts du japonais, seuls ces cinq changent.
 - **À reprendre au lot 6** : 「罰ゲームルーレット」 n'a plus de coupure
   possible ; sur une carte étroite, il se coupe où il peut.
+- **À reprendre au prochain changement de styles.css** : le fil d'Ariane
+  (`.breadcrumb-current`) montre le title entier dans une vingtaine de
+  gabarits et le coupe au milieu d'un mot (「テー / マ別に」) ;
+  `word-break: auto-phrase`, comme pour les titres, le rattrapera.
 
 ## Lot 5a, troisième partie (9 décembre 2026) : le 中高生カップルクイズ
 
@@ -1176,6 +1180,21 @@ lot 1) 「ピュア度診断【50問】ひとりでもカップルでもでき�
   du tableau se coupe entre groupes de mots (la règle `keep-all` des tableaux
   japonais la gardait entière et le tableau débordait), comme le titre du
   tableau et les phrases des cartes (« 20問 » reste entier).
+
+## Les contrôles à la fin des lots 5b et 5c
+
+`textes`, `seo` et `liens` sans erreur (le H1 des questions drôles a pris
+« カップル », mot-clé principal de la page ; `seo` signale encore que le title
+des questions gênantes contient « カップル » et « 質問 », par « バカップル ») ;
+`site --jouer` sur les six pages, les deux modes du test gênant compris, et
+leurs écrans de résultat relus en capture à 390 px ; l'île rejouée en japonais
+avec et sans prénom (« ゆうとさん », « 恋人 », « 4日目 », « 誘惑ポイント：18/36 »),
+en français (« Jour 4/12 », « Score de tentation : 18/36 », situations dans
+l'ordre du séjour) et en néerlandais ; `tics-redaction` (les annonces
+restantes sont des réponses courtes des banques et des descriptions de
+jeux), `liens-supports` sur les 1 608 fichiers, `liens-contenu`. `code`
+compte 60 erreurs, les textes alternatifs des pages des lots 6 et 7 et les
+aperçus de l'évaluation (lot 8).
 
 ## Les contrôles à la fin du lot 5a (troisième partie)
 
