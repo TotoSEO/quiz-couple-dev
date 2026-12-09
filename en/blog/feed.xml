@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Quiz Couple articles on relationships, psychology and love stories.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:31:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/en/blog/</link>
     </image>
+    <item>
+      <title>Online couples therapy: how it works, whether it&#39;s any good, and what to check</title>
+      <link>https://quiz-couple.com/en/blog/online-couples-therapy/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/en/blog/online-couples-therapy/</guid>
+      <pubDate>Wed, 09 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Relationship</category>
+      <description>Online couples therapy over video: how it works, what studies say about how well it works, prices, and the traps to avoid before you sign up.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple-en-ligne.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Fear of commitment: what is hiding behind it (and how to move forward)</title>
       <link>https://quiz-couple.com/en/blog/fear-of-commitment/</link>
@@ -272,15 +281,6 @@
       <category>Psychology</category>
       <description>Leaving a narcissist is like no other break-up. What to prepare beforehand, what he&#39;ll do afterwards, and how to hold the no contact.</description>
       <media:content url="https://quiz-couple.com/blog/rupture-pervers-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Emotional dependency in men: the love-sickness nobody sees</title>
-      <link>https://quiz-couple.com/en/blog/emotional-dependency-in-men/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/en/blog/emotional-dependency-in-men/</guid>
-      <pubDate>Tue, 13 Oct 2026 15:47:00 GMT</pubDate>
-      <category>Psychology</category>
-      <description>Jealousy, anger, need for control, back-to-back relationships... Male emotional dependency doesn&#39;t look like the cliché, and that&#39;s why we miss it.</description>
-      <media:content url="https://quiz-couple.com/blog/dependance-affective-chez-l-homme.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

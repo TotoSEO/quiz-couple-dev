@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/it/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Gli articoli di Quiz Couple sulla vita di coppia, la psicologia e le storie d&#39;amore.</description>
     <language>it</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:31:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/it/blog/</link>
     </image>
+    <item>
+      <title>Terapia di coppia online: come funziona, cosa vale e cosa controllare prima</title>
+      <link>https://quiz-couple.com/it/blog/terapia-di-coppia-online/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/it/blog/terapia-di-coppia-online/</guid>
+      <pubDate>Wed, 09 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Vita di coppia</category>
+      <description>Terapia di coppia online, in videochiamata: come si svolge, cosa dicono gli studi, i prezzi e le trappole da evitare prima di iscriversi a una piattaforma.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple-en-ligne.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>La paura dell&#39;impegno: cosa si nasconde dietro (e come andare avanti)</title>
       <link>https://quiz-couple.com/it/blog/paura-dell-impegno/</link>
@@ -272,15 +281,6 @@
       <category>Psicologia</category>
       <description>Lasciare un narcisista non somiglia a nessun&#39;altra rottura. Cosa preparare prima, cosa farà dopo, e come tenere il contatto zero.</description>
       <media:content url="https://quiz-couple.com/blog/rupture-pervers-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>La dipendenza affettiva negli uomini: il mal d&#39;amore che nessuno vede</title>
-      <link>https://quiz-couple.com/it/blog/dipendenza-affettiva-negli-uomini/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/it/blog/dipendenza-affettiva-negli-uomini/</guid>
-      <pubDate>Tue, 13 Oct 2026 15:47:00 GMT</pubDate>
-      <category>Psicologia</category>
-      <description>Gelosia, rabbia, bisogno di controllo, relazioni in serie... La dipendenza affettiva maschile non somiglia al cliché, ed è per questo che ci sfugge.</description>
-      <media:content url="https://quiz-couple.com/blog/dependance-affective-chez-l-homme.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

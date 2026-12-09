@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/nl/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>De artikelen van Quiz Couple over relaties, psychologie en liefdesverhalen.</description>
     <language>nl</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:31:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/nl/blog/</link>
     </image>
+    <item>
+      <title>Online relatietherapie: hoe het werkt, wat het waard is en wat je vooraf checkt</title>
+      <link>https://quiz-couple.com/nl/blog/online-relatietherapie/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/online-relatietherapie/</guid>
+      <pubDate>Wed, 09 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Relatie</category>
+      <description>Online relatietherapie via video: hoe het gaat, wat onderzoeken zeggen, de prijzen, en de valkuilen die je moet kennen voordat je je bij een platform inschrijft.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple-en-ligne.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Bindingsangst: wat erachter zit, en hoe je verder komt</title>
       <link>https://quiz-couple.com/nl/blog/bindingsangst/</link>
@@ -272,15 +281,6 @@
       <category>Psychologie</category>
       <description>Breken met een narcist lijkt op geen enkele andere breuk. Wat je vooraf regelt, wat hij daarna gaat doen en hoe je het volhoudt zonder contact.</description>
       <media:content url="https://quiz-couple.com/blog/rupture-pervers-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Emotioneel afhankelijke mannen: het liefdesgemis dat niemand ziet</title>
-      <link>https://quiz-couple.com/nl/blog/emotionele-afhankelijkheid-bij-mannen/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/emotionele-afhankelijkheid-bij-mannen/</guid>
-      <pubDate>Tue, 13 Oct 2026 15:47:00 GMT</pubDate>
-      <category>Psychologie</category>
-      <description>Jaloezie, woede, controle, de ene relatie na de andere... Emotionele afhankelijkheid bij mannen lijkt niet op het cliché, en daarom mis je het.</description>
-      <media:content url="https://quiz-couple.com/blog/dependance-affective-chez-l-homme.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

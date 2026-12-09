@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Los artículos de Quiz Couple sobre la vida en pareja, la psicología y las historias de amor.</description>
     <language>es</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:31:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/es/blog/</link>
     </image>
+    <item>
+      <title>Terapia de pareja online: cómo funciona, qué vale y qué hay que comprobar</title>
+      <link>https://quiz-couple.com/es/blog/terapia-de-pareja-online/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/es/blog/terapia-de-pareja-online/</guid>
+      <pubDate>Wed, 09 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Vida en pareja</category>
+      <description>La terapia de pareja online, por videollamada: cómo es, qué dicen los estudios sobre su eficacia, los precios, y las trampas que evitar antes de apuntarse.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple-en-ligne.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>El miedo al compromiso: lo que se esconde detrás (y cómo avanzar)</title>
       <link>https://quiz-couple.com/es/blog/miedo-al-compromiso/</link>
@@ -272,15 +281,6 @@
       <category>Historias de amor</category>
       <description>Algunos pasajes de las cartas entre María Antonieta y Axel von Fersen estaban cubiertos de tinta. Unos investigadores los leyeron con rayos X: esto es lo que escondían y quién los tachó.</description>
       <media:content url="https://quiz-couple.com/blog/marie-antoinette-fersen-lettres.webp" medium="image" type="image/webp" width="1600" height="900"/>
-    </item>
-    <item>
-      <title>60 preguntas perfectas para hacerse al inicio de una relación</title>
-      <link>https://quiz-couple.com/es/blog/preguntas-inicio-relacion/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/es/blog/preguntas-inicio-relacion/</guid>
-      <pubDate>Tue, 20 Oct 2026 09:16:00 GMT</pubDate>
-      <category>Vida en pareja</category>
-      <description>Las primeras semanas no te atreves a preguntar nada por miedo a romperlo todo. Error: aquí están las 60 preguntas de inicio de relación, dosificadas sin saltarse etapas.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-debut-de-relation.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

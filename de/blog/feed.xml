@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Die Artikel von Quiz Couple über Beziehungen, Psychologie und Liebesgeschichten.</description>
     <language>de</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:31:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/de/blog/</link>
     </image>
+    <item>
+      <title>Paartherapie online: wie sie funktioniert, was sie taugt, und was du vorher prüfen solltest</title>
+      <link>https://quiz-couple.com/de/blog/paartherapie-online/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/de/blog/paartherapie-online/</guid>
+      <pubDate>Wed, 09 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Beziehung</category>
+      <description>Paartherapie online per Video: wie sie abläuft, was Studien sagen, was sie kostet, und die Fallen, die du vor der Anmeldung bei einer Plattform kennen solltest.</description>
+      <media:content url="https://quiz-couple.com/blog/therapie-de-couple-en-ligne.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Bindungsangst: was dahintersteckt (und wie es weitergeht)</title>
       <link>https://quiz-couple.com/de/blog/bindungsangst/</link>
@@ -272,15 +281,6 @@
       <category>Psychologie</category>
       <description>Einen Narzissten zu verlassen gleicht keiner anderen Trennung. Was du vorher vorbereiten musst, was er danach tun wird, und wie du den Kontaktabbruch durchhältst.</description>
       <media:content url="https://quiz-couple.com/blog/rupture-pervers-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Emotionale Abhängigkeit bei Männern: der Liebeskummer, den niemand sieht</title>
-      <link>https://quiz-couple.com/de/blog/emotionale-abhaengigkeit-bei-maennern/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/de/blog/emotionale-abhaengigkeit-bei-maennern/</guid>
-      <pubDate>Tue, 13 Oct 2026 15:47:00 GMT</pubDate>
-      <category>Psychologie</category>
-      <description>Eifersucht, Wut, Kontrollbedürfnis, Beziehungen am Fließband... Männliche emotionale Abhängigkeit sieht nicht aus wie das Klischee, deshalb übersieht man sie.</description>
-      <media:content url="https://quiz-couple.com/blog/dependance-affective-chez-l-homme.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

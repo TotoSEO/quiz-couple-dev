@@ -492,7 +492,7 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://quiz-couple.com/it/valutazione-di-coppia/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://quiz-couple.com/nl/relatiecheck/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/evaluation-de-couple/"/>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2469,6 +2469,19 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://quiz-couple.com/nl/blog/relatietherapie-alleen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/blog/therapie-de-couple-seul/"/>
     <lastmod>2026-12-07T08:30:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://quiz-couple.com/nl/blog/online-relatietherapie/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quiz-couple.com/blog/therapie-de-couple-en-ligne/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quiz-couple.com/en/blog/online-couples-therapy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiz-couple.com/es/blog/terapia-de-pareja-online/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quiz-couple.com/de/blog/paartherapie-online/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://quiz-couple.com/it/blog/terapia-di-coppia-online/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://quiz-couple.com/nl/blog/online-relatietherapie/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/blog/therapie-de-couple-en-ligne/"/>
+    <lastmod>2026-12-09T08:30:00+01:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
