@@ -58,7 +58,7 @@ import * as C from './coeur.mjs';
 // décisif (sans juste milieu, ou qui se négocie).
 export const VERSION_RAPPORT = 5;
 
-const LOCALES = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL' };
+const LOCALES = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL', ja: 'ja-JP' };
 
 // La couleur de chaque chapitre (maquette du 30 novembre 2026) : son bloc
 // d'ouverture, son numéro dans le sommaire, et dans le PDF son pied de page
@@ -548,10 +548,10 @@ function barreEmpilee(accords, proches, ecarts) {
 export function rapportHtml(d, T, Q, o) {
   o = o || {};
   const lang = d.lang || 'fr';
-  // Le signe % après un nombre : collé en néerlandais (« 75% »), précédé
-  // d'une espace insécable dans les autres langues, comme le rapport l'a
-  // toujours écrit.
-  const pcSuffixe = lang === 'nl' ? '%' : ' %';
+  // Le signe % après un nombre : collé en néerlandais et en japonais
+  // (« 75% »), précédé d'une espace insécable dans les autres langues, comme
+  // le rapport l'a toujours écrit.
+  const pcSuffixe = lang === 'nl' || lang === 'ja' ? '%' : ' %';
   const format = o.format === 'pdf' ? 'pdf' : 'ecran';
   const solo = d.mode === 'solo';
   const couper = typeof o.couper === 'function' ? o.couper : (s) => s;
@@ -595,8 +595,9 @@ export function rapportHtml(d, T, Q, o) {
     ? nomSeul(p) + '<span class="rap-selon">' + tx('rapport.solo.selonSuffixe') + '</span>'
     : nomSeul(p));
   const pastille = (p) => '<span class="rap-pastille rap-pastille--' + p.couleur + '" aria-hidden="true"></span>';
-  // Les deux-points d'une ligne « Camille : réponse ».
-  const dp = lang === 'fr' ? ' : ' : ': ';
+  // Les deux-points d'une ligne « Camille : réponse » (pleine largeur en
+  // japonais, « 美咲：回答 »).
+  const dp = lang === 'fr' ? ' : ' : lang === 'ja' ? '：' : ': ';
 
   // Les textes de la lecture du couple ({lang}/bilan-questions.json,
   // `analyse`) : accordés au genre donné ({m|f}), remplis, coupés, échappés.
@@ -860,7 +861,7 @@ export function rapportHtml(d, T, Q, o) {
   // ligne de A.
   function lignesReponses(id) {
     const l = (p) => '<li class="rap-qui-dit">' + pastille(p) + '<span class="rap-qui-dit-texte">' + nomH(p)
-      + '<span class="rap-deux-points">' + (lang === 'fr' ? ' : ' : ': ') + '</span>' + tl(reponseLue(id, p)) + '</span></li>';
+      + '<span class="rap-deux-points">' + (lang === 'fr' ? ' : ' : lang === 'ja' ? '：' : ': ') + '</span>' + tl(reponseLue(id, p)) + '</span></li>';
     return '<ul class="rap-qui-dits">' + l(P.a) + (reponseLue(id, P.b) ? l(P.b) : '') + '</ul>';
   }
 
@@ -1324,7 +1325,7 @@ export function rapportHtml(d, T, Q, o) {
         .sort((u, v) => v.prio - u.prio);
       const texteDom = texteDomaine(x, false);
       const inconnusDom = solo ? analyse.inconnus.filter((i) => i.domaine === x.id) : [];
-      const etiquetteNn = (i) => ((i.nnA || i.nnB) ? '<span class="rap-tag rap-tag--nn">' + tx('rapport.nnDe', { nom: i.nnA && i.nnB ? P.a.nom + ' & ' + P.b.nom : (i.nnA ? P.a.nom : P.b.nom) }) + '</span>' : '');
+      const etiquetteNn = (i) => ((i.nnA || i.nnB) ? '<span class="rap-tag rap-tag--nn">' + tx('rapport.nnDe', { nom: i.nnA && i.nnB ? P.a.nom + (lang === 'ja' ? 'さんと' : ' & ') + P.b.nom : (i.nnA ? P.a.nom : P.b.nom) }) + '</span>' : '');
       const casesAccord = accords.length
         ? '<div class="rap-accords">' + accords.map((i) => caseAccord(i, 'accord', etiquetteNn(i))).join('') + '</div>'
         : (accordsPenchent.length ? '' : '<p class="rap-vide">' + tx('rapport.domaines.accordsAucun') + '</p>');

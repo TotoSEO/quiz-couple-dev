@@ -11,6 +11,8 @@ name: Évaluation de couple · base Supabase
 # puis 20261031130000_langue_nl.sql (le néerlandais dans les contraintes de
 # langue de toutes les tables, en dernier : deux des migrations d'avant
 # recréent bilans_bornes et bilan_celib_bornes) puis
+# 20261209120000_langue_ja.sql (le japonais dans les mêmes contraintes, juste
+# après le néerlandais) puis
 # 20261104120000_evaluation_point.sql (« Le point sur ma relation », le
 # seul(e) refait : colonne formule, compteurs du point, source et situation
 # des célibataires, get_bilan_point pour l'admin ; ses contraintes sont à part
@@ -50,6 +52,7 @@ on:
       - 'supabase/migrations/20261024140000_bilan_reprise.sql'
       - 'supabase/migrations/20261025140000_bilan_celib.sql'
       - 'supabase/migrations/20261031130000_langue_nl.sql'
+      - 'supabase/migrations/20261209120000_langue_ja.sql'
       - 'supabase/migrations/20261104120000_evaluation_point.sql'
       - 'supabase/migrations/20261119120000_bilan_personnes.sql'
       - 'supabase/migrations/20261122130000_bilan_sans_rappel.sql'
@@ -82,6 +85,7 @@ jobs:
                    supabase/migrations/20261024140000_bilan_reprise.sql \
                    supabase/migrations/20261025140000_bilan_celib.sql \
                    supabase/migrations/20261031130000_langue_nl.sql \
+                   supabase/migrations/20261209120000_langue_ja.sql \
                    supabase/migrations/20261104120000_evaluation_point.sql \
                    supabase/migrations/20261119120000_bilan_personnes.sql \
                    supabase/migrations/20261122130000_bilan_sans_rappel.sql \

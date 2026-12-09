@@ -42,9 +42,9 @@ export function rapportPointHtml(d, TP, o) {
   const lang = d.lang || 'fr';
   const format = o.format === 'pdf' ? 'pdf' : 'ecran';
   const couper = typeof o.couper === 'function' ? o.couper : (s) => s;
-  const pc = (n) => n + (lang === 'nl' ? '%' : '\u00a0%');
+  const pc = (n) => n + (lang === 'nl' || lang === 'ja' ? '%' : '\u00a0%');
   // Les deux-points après un intitulé : insécable devant en français.
-  const deuxPoints = lang === 'fr' ? '\u00a0:' : ':';
+  const deuxPoints = lang === 'fr' ? '\u00a0:' : lang === 'ja' ? '：' : ':';
   const rep = (d.a && d.a.reponses) || {};
   const analyse = C.analyserPoint(rep);
   const genre = (d.a && d.a.genre) || null;
@@ -188,7 +188,7 @@ export function rapportPointHtml(d, TP, o) {
     + '<p class="rap-score-titre">' + tx('etats.' + analyse.etat + '.titre') + '</p>'
     + '<p class="rap-score-desc">' + tx('etats.' + analyse.etat + '.texte') + '</p></div></div>'
     + '<div class="rap-tuiles rpt-tuiles">'
-    + tuile('climat', analyse.climat + '<span class="rpt-pc">' + (lang === 'nl' ? '%' : '\u00a0%') + '</span>')
+    + tuile('climat', analyse.climat + '<span class="rpt-pc">' + (lang === 'nl' || lang === 'ja' ? '%' : '\u00a0%') + '</span>')
     + tuile('signaux', analyse.signaux.length)
     + tuile('manques', analyse.besoins.manques.length)
     + tuile('attachement', tx('styles.' + analyse.attachement.style + '.titre'), true)
