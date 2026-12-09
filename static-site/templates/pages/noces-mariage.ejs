@@ -12,11 +12,12 @@
   const avecOok = listeNoces.some(function (x) { return x.ook; });
   const FRACTIONS = { 3: '¼', 4: '⅓', 6: '½', 9: '¾' };
   const unitesAn = t(ns + ':unites.an', ['an', 'ans']);
-  // La même écriture des années que le script : « 12 ans », « 12½ ans ».
+  // La même écriture des années que le script : « 12 ans », « 12½ ans »,
+  // et sans espace dans une langue qui n'en met pas (« 25年 », `esp`).
   function anneesNoces(an) {
     const mois = Math.round(an * 12), entier = Math.floor(mois / 12), reste = mois % 12;
-    if (!reste) return entier + ' ' + (entier === 1 ? unitesAn[0] : unitesAn[1]);
-    return (entier ? entier : '') + (FRACTIONS[reste] || '') + ' ' + unitesAn[1];
+    if (!reste) return entier + esp + (entier === 1 ? unitesAn[0] : unitesAn[1]);
+    return (entier ? entier : '') + (FRACTIONS[reste] || '') + esp + unitesAn[1];
   }
   function majuscule(s) { s = String(s || ''); return s.charAt(0).toUpperCase() + s.slice(1); }
 
@@ -109,20 +110,7 @@
           </div>
           <div class="dn-personne dn-personne--1">
             <p class="dn-personne-titre"><%= t(ns + ':form.dateTitre', '') %></p>
-            <div class="dn-champs">
-              <div class="astro-field">
-                <label class="astro-field-label" for="nm-jour"><%= t(ns + ':form.jour', 'Jour') %></label>
-                <div class="astro-select-wrap"><select id="nm-jour" class="astro-input astro-select"></select></div>
-              </div>
-              <div class="astro-field">
-                <label class="astro-field-label" for="nm-mois"><%= t(ns + ':form.moisLabel', 'Mois') %></label>
-                <div class="astro-select-wrap"><select id="nm-mois" class="astro-input astro-select"></select></div>
-              </div>
-              <div class="astro-field">
-                <label class="astro-field-label" for="nm-annee"><%= t(ns + ':form.annee', 'Année') %></label>
-                <div class="astro-select-wrap"><select id="nm-annee" class="astro-input astro-select"></select></div>
-              </div>
-            </div>
+            <%- include('../partials/champs-date', { ordre: ordreDate, ids: { jour: 'nm-jour', mois: 'nm-mois', annee: 'nm-annee' }, libelles: { jour: t(ns + ':form.jour', 'Jour'), mois: t(ns + ':form.moisLabel', 'Mois'), annee: t(ns + ':form.annee', 'Année') } }) %>
             <p id="nm-apercu" class="outil-apercu" aria-live="polite"></p>
             <p class="outil-aide"><%= t(ns + ':form.dateAide', '') %></p>
           </div>

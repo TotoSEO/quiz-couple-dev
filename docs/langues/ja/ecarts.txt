@@ -1,4 +1,5 @@
-# Les valeurs que les cinq autres langues écrivent pareil et que le japonais écrit autrement, exprès.
+# Les valeurs que les cinq autres langues écrivent pareil et que le japonais écrit autrement, exprès,
+# et les textes vides ou aux variables {{ }} différentes, voulus eux aussi.
 # Une ligne par valeur : « fichier clé », puis « # » et la raison. Lu par build/verifie-langue.mjs (contrôle textes).
 quiz-attachement.json section8.row1Level  # parts de la population sans source lue : la table donne la réaction après une dispute
 quiz-attachement.json section8.row2Level  # idem
@@ -10,3 +11,11 @@ gd.json vraifaux.q56answer  # l'affirmation parle de l'âge du mariage dans le C
 gd.json vraifaux.q83answer  # autre affirmation sur le même couple (la durée avant le mariage), vérifiée à la source
 gd.json vraifaux.q95answer  # l'affirmation parle du « jour des bons époux » japonais (22 novembre)
 gd.json vraifaux.q96answer  # l'affirmation parle du mariage légal au Japon (déclaration, article 739 du Code civil)
+compteur-couple.json virgule  # « 1年3か月と8日 » : rien entre les parties d'une durée, seule la dernière prend « と »
+compteur-couple.json etapes.anniversaire  # « 1周年記念日 » : l'unité est dans le mot (周年), sans {{ans}}
+compteur-couple.json fete.anniversaire  # idem
+compteur-couple.json fete.mois  # {{nom}} : le nom du mois rond (半年記念日, 1年2か月記念日), calcul.moisNommes et calcul.moisAns
+noces-mariage.json virgule  # idem compteur-couple.json virgule
+difference-age.json virgule  # idem compteur-couple.json virgule
+difference-age.json resultat.annee  # « 4歳差 » : un écart d'âge se dit en 歳, pas avec l'unité des durées (年) ; {{hautN}} et {{basN}} sont les nombres seuls
+difference-age.json resultat.anneeConstante  # idem, {{nN}}

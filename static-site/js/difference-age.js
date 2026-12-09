@@ -22,6 +22,10 @@
   var BANDES = [1, 3, 6, 10, 15];       // bornes hautes, en années d'écart
   var CUMULS = [50, 100, 150, 200];      // les âges additionnés qu'on fête
   var NOM_MAX = 30;
+  // Les langues qui n'écrivent pas d'espace entre un nombre et son unité
+  // (« 3年2か月と5日 »).
+  var LANGUES_SANS_ESPACES = ['ja']; // langues: sans-nl (le néerlandais sépare ses mots)
+  function esp() { return LANGUES_SANS_ESPACES.indexOf(LANG) >= 0 ? '' : ' '; }
 
   function el(id) { return document.getElementById(id); }
   function tr(chemin, defaut) {
@@ -86,10 +90,14 @@
 
   // ── Les mots ──────────────────────────────────────────────
   function unite(cle, n) { var u = tr('unites.' + cle, [cle, cle]); return n === 1 ? u[0] : u[1]; }
-  function avecUnite(cle, n) { return nombre(n) + ' ' + unite(cle, n); }
+  function avecUnite(cle, n) { return nombre(n) + esp() + unite(cle, n); }
+  // Le séparateur et la conjonction d'une liste peuvent être vides (le
+  // japonais écrit « 3年2か月と5日 ») : tr() remplacerait un texte vide par
+  // le texte par défaut, d'où cette lecture directe.
+  function brut(cle, defaut) { return typeof T[cle] === 'string' ? T[cle] : defaut; }
   function liste(parts) {
     if (parts.length <= 1) return parts.join('');
-    return parts.slice(0, -1).join(tr('virgule', ', ')) + tr('et', ' et ') + parts[parts.length - 1];
+    return parts.slice(0, -1).join(brut('virgule', ', ')) + brut('et', ' et ') + parts[parts.length - 1];
   }
   function dureeLisible(d) {
     var parts = [];
@@ -286,12 +294,15 @@
       faits.push(remplir(tr('resultat.naissance', ''), { ecart: dureeLisible(r.ecart), jours: avecUnite('jour', r.ecartJours) }));
       if (r.annee) {
         // Moins d'un an d'écart : le reste de l'année, vous avez le même âge.
+        // hautN, basN et nN : les nombres seuls, pour une langue qui ne dit
+        // pas l'écart d'âge avec l'unité des durées (« 4歳差 » et pas « 4年 »).
         faits.push(remplir(tr(r.annee.bas === 0 ? 'resultat.anneeMemeAge' : 'resultat.annee', ''), {
           du: jourMois(r.annee.du.j, r.annee.du.m), au: jourMois(r.annee.au.j, r.annee.au.m),
-          haut: avecUnite('an', r.annee.haut), bas: avecUnite('an', r.annee.bas)
+          haut: avecUnite('an', r.annee.haut), bas: avecUnite('an', r.annee.bas),
+          hautN: nombre(r.annee.haut), basN: nombre(r.annee.bas)
         }));
       } else {
-        faits.push(remplir(tr('resultat.anneeConstante', ''), { n: avecUnite('an', r.ecart.ans) }));
+        faits.push(remplir(tr('resultat.anneeConstante', ''), { n: avecUnite('an', r.ecart.ans), nN: nombre(r.ecart.ans) }));
       }
       if (r.cumul) {
         faits.push(r.cumul.dans === 0

@@ -21,6 +21,10 @@
   var PREMIERE_ANNEE = 1930;
   var ANNEES_AVANT = 3;   // un mariage prévu peut se saisir jusqu'à trois ans à l'avance
   var FRACTIONS = { 3: '¼', 4: '⅓', 6: '½', 9: '¾' };
+  // Les langues qui n'écrivent pas d'espace entre un nombre et son unité
+  // (« 25年 », « 1年3か月と8日 »).
+  var LANGUES_SANS_ESPACES = ['ja']; // langues: sans-nl (le néerlandais sépare ses mots)
+  function esp() { return LANGUES_SANS_ESPACES.indexOf(LANG) >= 0 ? '' : ' '; }
 
   function el(id) { return document.getElementById(id); }
   function tr(chemin, defaut) {
@@ -99,18 +103,22 @@
     var u = tr('unites.' + cle, [cle, cle]);
     return n === 1 ? u[0] : u[1];
   }
-  function avecUnite(cle, n) { return nombre(n) + ' ' + unite(cle, n); }
+  function avecUnite(cle, n) { return nombre(n) + esp() + unite(cle, n); }
   // « 12 ans », « 12½ ans » : la fraction s'écrit collée au nombre.
   function annees(entree) {
     var entier = Math.floor(entree.mois / 12), reste = entree.mois % 12;
     if (!reste) return avecUnite('an', entier);
     var f = FRACTIONS[reste];
     if (!f) return avecUnite('mois', entree.mois);
-    return (entier ? nombre(entier) : '') + f + ' ' + unite('an', 2);
+    return (entier ? nombre(entier) : '') + f + esp() + unite('an', 2);
   }
+  // Le séparateur et la conjonction d'une liste peuvent être vides (le
+  // japonais écrit « 1年3か月と8日 ») : tr() remplacerait un texte vide par
+  // le texte par défaut, d'où cette lecture directe.
+  function brut(cle, defaut) { return typeof T[cle] === 'string' ? T[cle] : defaut; }
   function liste(parts) {
     if (parts.length <= 1) return parts.join('');
-    return parts.slice(0, -1).join(tr('virgule', ', ')) + tr('et', ' et ') + parts[parts.length - 1];
+    return parts.slice(0, -1).join(brut('virgule', ', ')) + brut('et', ' et ') + parts[parts.length - 1];
   }
   function dureeLisible(d) {
     var parts = [];

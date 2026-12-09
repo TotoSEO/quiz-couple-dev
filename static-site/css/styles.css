@@ -7792,6 +7792,14 @@ body:lang(ja) {
 /* Le fil d'Ariane montre le title entier : coupé par groupes de mots, comme
    les titres (« テーマ別に », et non « テー / マ別に »). */
 :lang(ja) :is(.breadcrumb-current, .blog-breadcrumb-current) { word-break: auto-phrase; overflow-wrap: anywhere; }
+/* Les lignes courtes des résultats des outils (9 décembre 2026) : coupées
+   seulement à la ponctuation (« 2026年12月9日（水）の今日で、 | 結婚25年に
+   なりました。 | おめでとうございます。 »), jamais au milieu d'un mot comme
+   « おめでと / う ». keep-all marche aussi dans Safari, qui n'a pas
+   auto-phrase ; un morceau trop long pour la ligne se coupe quand même.
+   Jamais sur un paragraphe : sans ponctuation, keep-all n'aurait plus que
+   la coupure de secours, au hasard. */
+:lang(ja) :is(.cc-fete, .cc-depuis, .cc-duree, .cc-etape-quoi, .cc-etape-detail, .nm-depuis, .nm-duree, .nm-detail, .nm-ook, .da-phrase, .da-etiquette, .dn-bloc-titre, .outil-titre, .dn-personne-titre) { word-break: keep-all; overflow-wrap: anywhere; }
 /* La première colonne d'un tableau porte un libellé court (« 穏やかな絆 »,
    « あなたのタイプ ») : sans espace pour la couper, le navigateur la
    réduisait à un caractère par ligne sur téléphone. keep-all la garde

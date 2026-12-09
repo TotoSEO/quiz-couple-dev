@@ -14,7 +14,7 @@ import { minify as minifyJs } from 'terser';
 import CleanCSS from 'clean-css';
 import { analyseMoteur, litQuizConfig, ensemblesPossibles, moteursDeLaPage, nomDuPaquet, ecrisPaquets, TABLE_MOTEURS } from './moteurs.js';
 import {
-  BASE_URL, INDEXNOW_KEY, INSTAGRAM_URL, LANGUAGES, LANGUES_PUBLIQUES, langueCachee, espaceMots, messageriePour, LANGUES_SANS_ESPACES, segmentsJa, langueEnCours, PAGES_EN_ATTENTE, ROUTES_EN_PREPARATION, pageEnAttente, cheminDeclare, LOCALES, ROUTE_SLUGS, ROUTE_CONFIG, GA_ID,
+  BASE_URL, INDEXNOW_KEY, INSTAGRAM_URL, LANGUAGES, LANGUES_PUBLIQUES, langueCachee, espaceMots, messageriePour, ordreDatePour, LANGUES_SANS_ESPACES, segmentsJa, langueEnCours, PAGES_EN_ATTENTE, ROUTES_EN_PREPARATION, pageEnAttente, cheminDeclare, LOCALES, ROUTE_SLUGS, ROUTE_CONFIG, GA_ID,
   SUPABASE_URL, SUPABASE_ANON_KEY, BLOG_ARTICLES, BLOG_CATEGORIES, AUTHORS,
   QUIZ_RELATED_ARTICLES, ARTICLES_QUESTIONS, QUIZ_FEATURED, IMAGE_PARTAGE, FAMILLES_NAV, SECTIONS_NAV, SAISON_DES_QUIZ, getLocalizedPath, getLocalizedUrl, getRouteAlternates, escapeHtml,
   getArticlePath, getArticleUrl, getArticleAlternates,
@@ -247,6 +247,9 @@ const SIGNES_ASTRO = ['belier', 'taureau', 'gemeaux', 'cancer', 'lion', 'vierge'
 function astroArticlePour(articleMeta, lang) {
   if (!articleMeta || articleMeta.category !== 'astrologie') return null;
   if (!ROUTE_SLUGS.themeAstral || !ROUTE_SLUGS.themeAstral[lang]) return null;
+  // Une langue en cours de traduction sans ses textes du thème astral n'a pas
+  // la carte (elle parlerait français) : l'article garde la bannière.
+  if (langueEnCours(lang) && !fs.existsSync(path.resolve(__dirname, '../../', lang, 'theme-astral.json'))) return null;
   const m = /^compatibilite-amoureuse-([a-z]+)$/.exec(articleMeta.internalSlug || '');
   return { signe: m && SIGNES_ASTRO.includes(m[1]) ? m[1] : '' };
 }
@@ -1761,7 +1764,7 @@ function renderTemplate(templateName, data) {
   // sur le body et ecrit sa feuille), sans que chaque page la passe.
   // `esp` sépare deux textes traduits que le gabarit colle : une espace,
   // sauf dans une langue qui n'en met pas entre ses mots (le japonais).
-  data = Object.assign({ saison: SAISON_ACTIVE, saisonQuiz: SAISON_QUIZ_ACTIVE, cssSaison: CSS_SAISON, livreMenuPour, livreEncartPour, livreApresResultatPour, esp: espaceMots(data && data.lang), messagerie: messageriePour(data && data.lang), coupe: coupeLibelle(data && data.lang), segmentsTitre: segmentsTitre(data && data.lang) }, data || {});
+  data = Object.assign({ saison: SAISON_ACTIVE, saisonQuiz: SAISON_QUIZ_ACTIVE, cssSaison: CSS_SAISON, livreMenuPour, livreEncartPour, livreApresResultatPour, esp: espaceMots(data && data.lang), messagerie: messageriePour(data && data.lang), ordreDate: ordreDatePour(data && data.lang), coupe: coupeLibelle(data && data.lang), segmentsTitre: segmentsTitre(data && data.lang) }, data || {});
   return ejs.renderFile(templatePath, data, {
     views: [TEMPLATES_DIR],
     async: false,
@@ -2308,6 +2311,12 @@ async function generatePage(routeKey, lang) {
         key,
         label: labels[lang] || labels.fr,
       })),
+    // La carte du thème astral (partials/astro-carte.ejs) ne se montre que dans
+    // une langue qui a ses propres textes du thème astral : sinon, sous un
+    // résultat japonais, elle parlerait français et mènerait à une page en
+    // français (9 décembre 2026, avant le lot du thème astral japonais).
+    themeAstralTraduit: lang === 'fr' || !langueEnCours(lang)
+      || fs.existsSync(path.resolve(__dirname, '../../', lang, 'theme-astral.json')),
     // Zodiac compatibility data for astro-prenoms page (per-language)
     zodiacDataJson: routeKey === 'testAstroPrenoms' ? (() => {
       const langFile = path.resolve(__dirname, `zodiac-data-${lang}.json`);

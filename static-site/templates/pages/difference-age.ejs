@@ -100,20 +100,7 @@
           <% personnes.forEach(function (p) { %>
           <div class="dn-personne dn-personne--<%= p.n %>">
             <p class="dn-personne-titre"><span class="outil-avatar" aria-hidden="true"><%- mascotteSvg(p.n === 1 || p.n === '1' ? 'rose' : 'violet', p.n === 1 || p.n === '1' ? 'salut' : 'mignon', {}, '') %></span><%= p.titre %></p>
-            <div class="dn-champs">
-              <div class="astro-field">
-                <label class="astro-field-label" for="da-jour-<%= p.n %>"><%= t(ns + ':form.jour', 'Jour') %></label>
-                <div class="astro-select-wrap"><select id="da-jour-<%= p.n %>" class="astro-input astro-select"></select></div>
-              </div>
-              <div class="astro-field">
-                <label class="astro-field-label" for="da-mois-<%= p.n %>"><%= t(ns + ':form.moisLabel', 'Mois') %></label>
-                <div class="astro-select-wrap"><select id="da-mois-<%= p.n %>" class="astro-input astro-select"></select></div>
-              </div>
-              <div class="astro-field">
-                <label class="astro-field-label" for="da-annee-<%= p.n %>"><%= t(ns + ':form.annee', 'Année') %></label>
-                <div class="astro-select-wrap"><select id="da-annee-<%= p.n %>" class="astro-input astro-select"></select></div>
-              </div>
-            </div>
+            <%- include('../partials/champs-date', { ordre: ordreDate, ids: { jour: 'da-jour-' + p.n, mois: 'da-mois-' + p.n, annee: 'da-annee-' + p.n }, libelles: { jour: t(ns + ':form.jour', 'Jour'), mois: t(ns + ':form.moisLabel', 'Mois'), annee: t(ns + ':form.annee', 'Année') } }) %>
             <p id="da-apercu-<%= p.n %>" class="outil-apercu" aria-live="polite"></p>
             <div class="astro-field outil-champ-nom">
               <label class="astro-field-label" for="da-nom-<%= p.n %>"><%= t(ns + ':form.prenom', '') %></label>

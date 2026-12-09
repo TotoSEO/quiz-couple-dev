@@ -15,7 +15,7 @@ le met à jour dans la PR de chaque lot.
 | 4 | Tests célibataires et tests « ex » | fait le 8 décembre 2026 : 4a (trouver l'amour), 4b (crush et sentiments) et 4c (l'ex) |
 | 5 | Quiz et questions | fait le 8 et le 9 décembre 2026 : 5a (どれだけ知ってるクイズ, 恋愛クイズ, カップルタイプ診断, 初デートの質問, マルバツクイズ, 中高生カップルクイズ), 5b (指差しゲーム, おもしろ質問, 恥ずかしい質問, 大人の質問, テンプテーション・アイランド) et 5c (カップルの質問) |
 | 6 | Jeux | fait le 9 décembre 2026 : 6a (究極の選択, ネバーハブアイエバー, お題トーク, YES/NOゲーム, 恋愛アリナシ質問, 賛成反対ゲーム), 6b (どっちゲーム, カップルの指差しゲーム, 許せる？許せない？, 一問一答ゲーム, 花占い), 6c (真実か挑戦か et sa version adulte, 罰ゲームルーレット) et 6d (パーティーゲーム, カップルすごろく, 1年の振り返り, LINEでできるゲーム, la page des jeux) |
-| 7 | Outils, quiz fun et de saison | à faire |
+| 7 | Outils, quiz fun et de saison | en cours : 7a, première partie, faite le 9 décembre 2026 (付き合って何日, 結婚記念日, 年の差カップル計算, 名前の相性占い, 名前と星座の相性) ; restent le 誕生日の相性占い, le 干支の相性, les quiz fun et ceux de saison |
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | à faire |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | à faire |
 | 9 | Thème astral | à faire |
@@ -677,6 +677,63 @@ alternatif de leur image de tête.
 - **Les réponses sans point final**, comme le veut le guide de style, y
   compris celles de l'attachement et de la dépendance, que le français écrit en
   phrases.
+
+## Lot 7a, première partie (9 décembre 2026) : cinq outils
+
+- **付き合って何日** (`/ja/tsukiatte-nannichi/`, compteurCouple) : au Japon, le
+  jour où l'on commence à sortir ensemble est le 1日目, et le 100日記念日 tombe
+  99 jours plus tard. `calcul.premierJour: 1` de `ja/compteur-couple.json`,
+  lu par compteur-couple.js, décale les caps en jours (`decalage(cap)`), pas
+  ceux en heures ni en minutes ; la langue a ses caps (`calcul.capsJours`,
+  sans 365, que le 1周年 dit déjà), ses mois nommés (`moisNommes` : 半年記念日),
+  `moisAns` (« 1年2か月記念日 » plutôt que « 14か月記念日 ») et ses dizaines de
+  milliers (`unite10000` : 万). La section 5 donne les noms des 結婚記念日 aux
+  couples mariés.
+- **結婚記念日** (`/ja/kekkon-kinenbi/`) : la liste japonaise, 26 noces du
+  紙婚式 au 70e anniversaire (Wikipédia japonaise et mwed.jp), 銀婚式 et 金婚式
+  en gras, l'origine (les noces d'argent de l'empereur Meiji en 1894,
+  « とされています »), la question du 入籍日.
+- **年の差カップル計算** (`/ja/toshi-no-sa/`) : les phrases japonaises (« あなたの
+  ほうが…年上で、その差は…です »), les chiffres du ministère de la Santé
+  (平成28年度「婚姻に関する統計」) et, pour un mineur, le 24時間こどもSOSダイヤル.
+- **L'ordre des dates** : 年・月・日 en japonais, par l'ordre des listes dans la
+  page (partial `champs-date.ejs`, `ORDRE_DATE_PAR_LANGUE` et `ordreDatePour`
+  de config.js), dans les cinq outils à dates ; l'ordre visuel seul aurait
+  laissé la tabulation et les feuilles critiques dans l'ordre français.
+- **Les lignes courtes des résultats** (« 100日記念日おめでとう！ », le nom des
+  noces, la phrase du 年の差) ne se coupent qu'à la ponctuation (`keep-all` et
+  `overflow-wrap: anywhere` sous `:lang(ja)`, styles.css), jamais un
+  paragraphe : Safari n'a pas `word-break: auto-phrase`.
+- **名前の相性占い** (`/ja/namae-aisho-uranai/`, calculatriceAmour) : les
+  prénoms se lisent en kana, par `js/kana.js` (chargé seulement quand
+  `calcul.methode` vaut `kana`) : NFKC, katakana en hiragana, petites kana en
+  grandes, ー comme la voyelle d'avant, ゝ et ゞ ; un kanji ou du romaji donne
+  `form.erreurKana`. Les cinq mesures en kana : 同じ音 (kana et voyelles en
+  commun), 画数ピラミッド (le test coréen des prénoms, d'après k-calc.com : une
+  kana de chaque prénom tour à tour, ses traits d'après le tableau d'une école,
+  eleschool-compass.com, ゛ 2 traits et ゜ 1, puis la somme des voisins au
+  chiffre des unités jusqu'à deux chiffres, le prénom qui vient d'abord dans le
+  五十音 en premier), 音の響き (la part de a, i, u, e, o), 名前の数秘術 (le
+  五十音 numéroté de 1 à 9) et 文字数. Les réglages de kana.js (`REGLAGES`)
+  donnent sur 3 160 paires de 80 prénoms japonais courants des scores de 35 à
+  96 %, médiane 67, comme les prénoms français (36 à 92 %, 66). Vingt couples
+  célèbres en hiragana (おりひめとひこぼし, いざなぎといざなみ, かぐやひめとみかど,
+  のびたとしずか, たきとみつは...). La pyramide est écrite sous sa barre
+  (« 画数 3・3・1・1・2・2 → 73 »).
+- **名前と星座の相性** (`/ja/namae-seiza-aisho/`, testAstroPrenoms) : la même
+  lecture des kana (`QCKana.somme`, réduite en gardant 11 et 22), les 12 星座,
+  `form.personne1`, `form.personne2` et `form.prenom`, les traits des nombres
+  et leur phrase en japonais, et `static-site/build/zodiac-data-ja.json` :
+  78 textes, un par paire de signes, servis dans les deux sens (le test par
+  date de naissance les lira aussi).
+- **Pour toutes les langues** : trois paires de signes avaient une note qui
+  changeait avec l'ordre des deux personnes (Bélier et Balance 9 ou 8, Bélier
+  et Poissons 6 ou 5, Cancer et Poissons 8 ou 9) dans les six
+  `zodiac-data-*.json` ; elles ont la note des articles du blog (9, 5 et 9).
+- **La carte du thème astral** ne se montre plus dans une langue en cours de
+  traduction qui n'a pas son `theme-astral.json` (`themeAstralTraduit` des
+  gabarits, `astroArticlePour`) : sous un résultat japonais, elle parlait
+  français et menait à une page en français. Elle revient avec le lot 9.
 
 ## Lot 6c et 6d (9 décembre 2026) : pimenter, la soirée, la LINE et la page des jeux
 
@@ -1355,6 +1412,23 @@ lot 1) 「ピュア度診断【50問】ひとりでもカップルでもでき�
   du tableau se coupe entre groupes de mots (la règle `keep-all` des tableaux
   japonais la gardait entière et le tableau débordait), comme le titre du
   tableau et les phrases des cartes (« 20問 » reste entier).
+
+## Les contrôles à la fin du lot 7a (première partie)
+
+`textes`, `seo`, `liens` et `site` (les cinq pages, 360 et 1 280 px, clair et
+sombre) sans erreur ; les cinq outils joués dans Chromium à 320, 390 et
+1 280 px, clair et sombre, horloge figée au 9 décembre 2026
+(`scratchpad/ja/lot7a/{compteur,noces,age}.mjs` et
+`scratchpad/ja/lot7b/{calc,astro}.mjs` de la session : 100日記念日 le jour même,
+半年記念日, 銀婚式, un mariage à venir, l'écart d'âge et ses faits, さくら et
+はると à 79 %, katakana et demi-chasse, kanji et romaji refusés, おりひめ et
+ひこぼし, みさき et はると à 64 %, les nombres maîtres, la paire おひつじ座×うお座
+dans les deux sens), et les pages françaises rejouées (99 jours ensemble,
+Thomas et Elisa à 59 %, Emma et Hugo à 64 %, aucun kana.js) ;
+`tics-redaction`, `liens-supports` et `liens-contenu` sur les cinq fichiers ;
+les 127 feuilles critiques régénérées (`--fusion`). `code` compte 226
+erreurs : les textes alternatifs des pages qui restent, la date de naissance
+(lot 7a, seconde partie), le blog, l'évaluation et le thème astral.
 
 ## Les contrôles à la fin des lots 6c et 6d
 
