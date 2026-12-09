@@ -14,7 +14,7 @@ import { minify as minifyJs } from 'terser';
 import CleanCSS from 'clean-css';
 import { analyseMoteur, litQuizConfig, ensemblesPossibles, moteursDeLaPage, nomDuPaquet, ecrisPaquets, TABLE_MOTEURS } from './moteurs.js';
 import {
-  BASE_URL, INDEXNOW_KEY, INSTAGRAM_URL, LANGUAGES, LANGUES_PUBLIQUES, langueCachee, espaceMots, LANGUES_SANS_ESPACES, segmentsJa, langueEnCours, PAGES_EN_ATTENTE, ROUTES_EN_PREPARATION, pageEnAttente, cheminDeclare, LOCALES, ROUTE_SLUGS, ROUTE_CONFIG, GA_ID,
+  BASE_URL, INDEXNOW_KEY, INSTAGRAM_URL, LANGUAGES, LANGUES_PUBLIQUES, langueCachee, espaceMots, messageriePour, LANGUES_SANS_ESPACES, segmentsJa, langueEnCours, PAGES_EN_ATTENTE, ROUTES_EN_PREPARATION, pageEnAttente, cheminDeclare, LOCALES, ROUTE_SLUGS, ROUTE_CONFIG, GA_ID,
   SUPABASE_URL, SUPABASE_ANON_KEY, BLOG_ARTICLES, BLOG_CATEGORIES, AUTHORS,
   QUIZ_RELATED_ARTICLES, ARTICLES_QUESTIONS, QUIZ_FEATURED, IMAGE_PARTAGE, FAMILLES_NAV, SECTIONS_NAV, SAISON_DES_QUIZ, getLocalizedPath, getLocalizedUrl, getRouteAlternates, escapeHtml,
   getArticlePath, getArticleUrl, getArticleAlternates,
@@ -1761,7 +1761,7 @@ function renderTemplate(templateName, data) {
   // sur le body et ecrit sa feuille), sans que chaque page la passe.
   // `esp` sépare deux textes traduits que le gabarit colle : une espace,
   // sauf dans une langue qui n'en met pas entre ses mots (le japonais).
-  data = Object.assign({ saison: SAISON_ACTIVE, saisonQuiz: SAISON_QUIZ_ACTIVE, cssSaison: CSS_SAISON, livreMenuPour, livreEncartPour, livreApresResultatPour, esp: espaceMots(data && data.lang), coupe: coupeLibelle(data && data.lang), segmentsTitre: segmentsTitre(data && data.lang) }, data || {});
+  data = Object.assign({ saison: SAISON_ACTIVE, saisonQuiz: SAISON_QUIZ_ACTIVE, cssSaison: CSS_SAISON, livreMenuPour, livreEncartPour, livreApresResultatPour, esp: espaceMots(data && data.lang), messagerie: messageriePour(data && data.lang), coupe: coupeLibelle(data && data.lang), segmentsTitre: segmentsTitre(data && data.lang) }, data || {});
   return ejs.renderFile(templatePath, data, {
     views: [TEMPLATES_DIR],
     async: false,

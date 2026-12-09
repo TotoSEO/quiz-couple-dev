@@ -1,5 +1,5 @@
 /* Jeux de couple par message : un jeu, une question tirée au hasard, et un
-   message prêt à partir sur WhatsApp, par SMS, par le partage du téléphone
+   message prêt à partir sur WhatsApp (sur LINE en japonais), par SMS, par le partage du téléphone
    ou en copie, avec le lien de la page pour que l'autre en renvoie une.
    Les questions arrivent dans window.PM_DATA (gabarit jeux-par-message.ejs).
    WhatsApp et SMS sont de vrais liens, mis à jour à chaque question : le
@@ -45,6 +45,16 @@
     var base = D.url || (location.origin + location.pathname);
     return base.split('#')[0] + '#' + (JEUX[id].ancre || id);
   }
+  // Le bouton de la messagerie : WhatsApp, ou LINE en japonais
+  // (data-messagerie, posé par le gabarit). Le lien de partage de LINE
+  // (https://line.me/R/share?text=, texte encodé en UTF-8) ne marche que
+  // dans LINE pour iOS et Android : sur ordinateur, on cache le bouton, et
+  // « Copier » reste.
+  var boutonMessagerie = document.getElementById('pm-wa');
+  var parLine = boutonMessagerie && boutonMessagerie.getAttribute('data-messagerie') === 'line';
+  if (parLine && window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    boutonMessagerie.hidden = true;
+  }
   function texteQuestion() { return JEUX[courant].modele.replace('{{q}}', question); }
   function message() { return texteQuestion() + '\n\n' + (O.appel || '') + '\n' + lien(courant); }
 
@@ -53,7 +63,7 @@
     q('.pm-question').textContent = texteQuestion();
     q('.pm-aide').textContent = j.aide || '';
     var m = encodeURIComponent(message());
-    document.getElementById('pm-wa').href = 'https://wa.me/?text=' + m;
+    boutonMessagerie.href = (parLine ? 'https://line.me/R/share?text=' : 'https://wa.me/?text=') + m;
     document.getElementById('pm-sms').href = 'sms:?&body=' + m;
     var boutons = racine.querySelectorAll('.pm-jeu');
     for (var i = 0; i < boutons.length; i++) {

@@ -262,6 +262,9 @@ var QuizEngine = (function() {
   // Deux-points après un libellé traduit : « Score actuel : » en français,
   // « Score: » ailleurs, et les deux-points pleine chasse en japonais.
   function deuxPoints() { return espMots() ? avantPonct() + ': ' : '\uff1a'; }
+  // La virgule entre les éléments d'une liste : « , » suivie d'une espace,
+  // et la virgule japonaise, sans espace.
+  function virguleListe() { return espMots() ? ', ' : '\u3001'; }
   // Un texte facultatif : vide quand la langue ne l'a pas. tg() rend la clé
   // elle-même quand elle manque, que l'on prendrait sinon pour le texte.
   function tgSi(cle) {
@@ -9391,6 +9394,10 @@ var QuizEngine = (function() {
     var nom = this.joueur();
     var voyelle = /^[aeiouyàâäéèêëîïôöùûüh]/i.test(nom);
     var prefixe = voyelle ? tg('jeu.tourDeVoyelle', tg('jeu.tourDe', 'Au tour de')) : tg('jeu.tourDe', 'Au tour de');
+    // Une langue qui met le prénom en tête (« ゆいさんの番 ») a une forme
+    // entière, avec {{nom}}, lue en premier.
+    var forme = tg('jeu.tourForme', '');
+    if (forme.indexOf('{{nom}}') >= 0) return forme.replace('{{nom}}', nom);
     return /['\u2019]$/.test(prefixe) ? prefixe + nom : prefixe + ' ' + nom;
   };
 
@@ -9429,7 +9436,7 @@ var QuizEngine = (function() {
       choix.appendChild(b);
     });
     wrap.appendChild(choix);
-    wrap.appendChild(el('p', 'party-compteur', (this.releves + this.passes) + ' ' + tg('jeu.cartes', 'cartes jouées')));
+    wrap.appendChild(el('p', 'party-compteur', (this.releves + this.passes) + espMots() + tg('jeu.cartes', 'cartes jouées')));
     this.container.appendChild(wrap);
   };
 
@@ -9478,7 +9485,7 @@ var QuizEngine = (function() {
       actions.appendChild(passe);
     }
     wrap.appendChild(actions);
-    wrap.appendChild(el('p', 'party-compteur', (this.releves + this.passes) + ' ' + tg('jeu.cartes', 'cartes jouées')));
+    wrap.appendChild(el('p', 'party-compteur', (this.releves + this.passes) + espMots() + tg('jeu.cartes', 'cartes jouées')));
     this.container.appendChild(wrap);
   };
 
@@ -9847,6 +9854,8 @@ var QuizEngine = (function() {
     var nom = this.joueur();
     var voyelle = /^[aeiouyàâäéèêëîïôöùûüh]/i.test(nom);
     var prefixe = voyelle ? tg('jeu.tourDeVoyelle', tg('jeu.tourDe', 'Au tour de')) : tg('jeu.tourDe', 'Au tour de');
+    var forme = tg('jeu.tourForme', '');
+    if (forme.indexOf('{{nom}}') >= 0) return forme.replace('{{nom}}', nom);
     return /['’]$/.test(prefixe) ? prefixe + nom : prefixe + ' ' + nom;
   };
 
@@ -13231,7 +13240,7 @@ var QuizEngine = (function() {
     [0, 1, 2].forEach(function(k) {
       if (!listes[k].length) return;
       var qui = k === 2 ? self.qtg('pourLesDeux', 'Pour vous deux') : self.joueur(k, b.noms);
-      lignes.push('🏆 ' + qui + deuxPoints() + listes[k].map(function(t) { return t.emoji + ' ' + t.texte; }).join(', '));
+      lignes.push('🏆 ' + qui + deuxPoints() + listes[k].map(function(t) { return t.emoji + ' ' + t.texte; }).join(virguleListe()));
     });
     if (b.resolution) {
       lignes.push('✨ ' + this.avecAnnee(this.qtg('resolutionFin', 'Notre résolution pour {{suivante}}'), b.annee) + deuxPoints() +

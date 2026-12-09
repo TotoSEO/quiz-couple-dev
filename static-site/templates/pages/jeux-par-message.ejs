@@ -134,8 +134,10 @@
         </div>
 
         <div class="pm-envois">
-          <a id="pm-wa" class="btn pm-envoi pm-envoi--wa" href="https://wa.me/?text=<%= encodeURIComponent(premiereQuestion) %>" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+          <%# Le bouton de la messagerie : WhatsApp, ou LINE en japonais (messageriePour de config.js). Le lien de LINE ne marche que dans l'application pour téléphone : jeux-message.js le cache sur ordinateur. %>
+          <% const parLine = typeof messagerie !== 'undefined' && messagerie === 'line'; %>
+          <a id="pm-wa" class="btn pm-envoi pm-envoi--wa<%= parLine ? ' pm-envoi--line' : '' %>" data-messagerie="<%= parLine ? 'line' : 'whatsapp' %>" href="<%= parLine ? 'https://line.me/R/share?text=' : 'https://wa.me/?text=' %><%= encodeURIComponent(premiereQuestion) %>" target="_blank" rel="noopener">
+            <% if (parLine) { %><svg viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6c1.4-1.6 2-3.2 2-4.9C22 6.6 17.5 3 12 3z"/></svg><% } else { %><svg viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><% } %>
             <%= t(ns + ':outil.whatsapp', '') %>
           </a>
           <a id="pm-sms" class="btn btn-outline pm-envoi pm-envoi--sms" href="sms:?&amp;body=<%= encodeURIComponent(premiereQuestion) %>">

@@ -72,6 +72,13 @@
   // En français, « ? ! : ; » restent collés à leur mot (le « ? » d'une
   // question passait seul à la ligne sur un téléphone).
   function inse(texte) { return CFG.lang === 'fr' ? String(texte || '').replace(/ ([?!:;])/g, '\u00a0$1') : String(texte || ''); }
+  // Le japonais n'a pas d'espace entre les mots : sa virgule de liste est
+  // 「、」 et ses parenthèses sont pleine chasse.
+  var LANGUES_SANS_ESPACES = ['ja']; // langues: sans-nl (le néerlandais sépare ses mots)
+  function sansEspaces() { return LANGUES_SANS_ESPACES.indexOf(CFG.lang) >= 0; }
+  function esp() { return sansEspaces() ? '' : ' '; }
+  function liste(a) { return a.join(sansEspaces() ? '\u3001' : ', '); }
+  function entre(x) { return sansEspaces() ? '\uff08' + x + '\uff09' : '(' + x + ')'; }
   function pts(n) { return n === 1 ? tx('fin.point') : tx('fin.points', { n: n }); }
   function votes(n) { return n === 1 ? tx('revele.vote') : tx('revele.votes', { n: n }); }
   function aleatoire(n) {
@@ -826,8 +833,8 @@
       mjEtat.classList.toggle('soiree-mj-etat--pret', tousOk);
       var manquent = racine.querySelector('[data-manquent]');
       if (manquent) {
-        var noms = tous.filter(function (id) { return !aRepondu(id); }).map(function (id) { return nomDe(id) + (presents[id] ? '' : ' (' + tx('bandeau.deconnecte') + ')'); });
-        manquent.textContent = noms.length ? tx('partie.manquent', { noms: noms.join(', ') }) : '';
+        var noms = tous.filter(function (id) { return !aRepondu(id); }).map(function (id) { return nomDe(id) + (presents[id] ? '' : esp() + entre(tx('bandeau.deconnecte'))); });
+        manquent.textContent = noms.length ? tx('partie.manquent', { noms: liste(noms) }) : '';
       }
       var bouton = racine.querySelector('[data-act="reveler"]');
       if (bouton) { bouton.textContent = tousOk ? tx('partie.reveler') : tx('partie.revelerQuandMeme'); bouton.classList.toggle('soiree-pulse', tousOk); bouton.classList.toggle('btn-cta', tousOk); bouton.classList.toggle('btn-outline', !tousOk); }
@@ -846,8 +853,8 @@
     return '<' + (o.bouton ? 'button type="button"' : 'span') + ' class="soiree-chip' + (o.choisi ? ' soiree-chip--choisi' : '') + (o.bouton ? '' : ' soiree-chip--fixe') + '"' + (o.bouton ? ' data-chip="' + esc(j.id) + '"' : '') + '>' +
       '<span class="soiree-point' + (presents[j.id] || moiMeme ? '' : ' soiree-point--hors') + '" data-presence="' + esc(j.id) + '" aria-hidden="true"></span>' +
       '<span>' + esc(j.nom) + '</span>' +
-      (moiMeme ? '<span class="soiree-chip-mj">(' + esc(tx('salle.vous')) + ')</span>' : (j.id === etat.mj.id ? '<span class="soiree-chip-mj">(' + esc(tx('salle.mj')) + ')</span>' : '')) +
-      (o.retirer && !moiMeme ? '<span class="soiree-chip-x" role="button" tabindex="0" data-retirer="' + esc(j.id) + '" aria-label="' + esc(tx('salle.retirer')) + ' ' + esc(j.nom) + '">×</span>' : '') +
+      (moiMeme ? '<span class="soiree-chip-mj">' + esc(entre(tx('salle.vous'))) + '</span>' : (j.id === etat.mj.id ? '<span class="soiree-chip-mj">' + esc(entre(tx('salle.mj'))) + '</span>' : '')) +
+      (o.retirer && !moiMeme ? '<span class="soiree-chip-x" role="button" tabindex="0" data-retirer="' + esc(j.id) + '" aria-label="' + esc(tx('salle.retirer')) + esp() + esc(j.nom) + '">×</span>' : '') +
       '</' + (o.bouton ? 'button' : 'span') + '>';
   }
   function dessinerQr(zone, texte) {
@@ -946,7 +953,7 @@
       '<h2 class="soiree-titre">' + esc(tx('salle.attente')) + '</h2>' +
       '<p class="soiree-texte">' + esc(tx('salle.attenteTexte', { mj: etat.mj.nom })) + '</p></div>' +
       (c >= 0 ? '<p class="soiree-partenaire" style="' + couleur(c) + '">' + esc(tx('salle.avec', { nom: nomDe(part) })) + '</p>' : '<p class="soiree-note">' + esc(tx('salle.pasEncore')) + '</p>') +
-      (autres.length ? '<p class="soiree-note">' + esc(tx('salle.arrives')) + ' ' + esc(autres.join(', ')) + '</p>' : '')
+      (autres.length ? '<p class="soiree-note">' + esc(tx('salle.arrives')) + esp() + esc(liste(autres)) + '</p>' : '')
     );
   }
   function blocMj(qc) {
@@ -1035,7 +1042,7 @@
       var g = Array.isArray(rev.gagnants) ? rev.gagnants : [];
       if (!max) html += '<p class="soiree-gagnant">' + esc(tx('revele.aucunVote')) + '</p>';
       else if (g.length === 1) html += '<p class="soiree-gagnant">🏆 ' + esc(tx('revele.gagnant', { couple: nomCouple(g[0]), titre: qc.s.titre })) + '</p>';
-      else html += '<p class="soiree-gagnant">' + esc(tx('revele.egalite', { couples: g.map(nomCouple).join(', ') })) + '</p>';
+      else html += '<p class="soiree-gagnant">' + esc(tx('revele.egalite', { couples: liste(g.map(nomCouple)) })) + '</p>';
     }
     html += blocScores();
     if (moi.role === 'mj') {
@@ -1060,7 +1067,7 @@
       '<h2 class="soiree-titre">' + esc(tx('fin.titre')) + '</h2>' +
       '<p class="soiree-fin-sous">' + esc(tx('fin.sousTitre', { n: etat.nb, couples: etat.couples.length })) + '</p>' +
       duo('joie', 'joie', 64, 'soiree-duo--petit') +
-      '<p class="soiree-gagnant">' + esc(tete.length === 1 ? tx('fin.gagnant', { couple: nomCouple(tete[0]) }) : tx('fin.egalite', { couples: tete.map(nomCouple).join(', ') })) + '</p>' +
+      '<p class="soiree-gagnant">' + esc(tete.length === 1 ? tx('fin.gagnant', { couple: nomCouple(tete[0]) }) : tx('fin.egalite', { couples: liste(tete.map(nomCouple)) })) + '</p>' +
       '<div class="soiree-podium">' + ordre.map(function (i, rang) {
         var titres = titresDe(i);
         return '<div class="soiree-rang soiree-rang--' + (rang + 1) + '" style="' + couleur(i) + '">' +
