@@ -12,6 +12,11 @@
   const med = v.mediateur || {};
   const vars = {
     nom: escapeHtml(v.nom || ''),
+    // Le tableau japonais (tokushoho) nomme la personne, l'adresse et le
+    // SIRET dans ses lignes.
+    dirigeant: escapeHtml(v.dirigeant || ''),
+    adresse: escapeHtml(v.adresse || ''),
+    siret: escapeHtml(v.siret || ''),
     prix,
     // Le point sur ma relation (le seul(e) depuis le 4 novembre 2026).
     prixPoint: typeof bilanPrixPoint !== 'undefined' ? bilanPrixPoint : '',
@@ -23,19 +28,57 @@
     // Le thème astral de couple (24 novembre 2026), dans les langues où sa
     // page existe (section 11 de {lang}/cgv.json).
     theme: getLocalizedPath('themeAstral', lang) ? lien('themeAstral', t('cgv:liens.theme', 'thème astral de couple')) : '',
-    prixTheme: lang === 'en' ? '€4.90' : lang === 'nl' ? '€\u00a04,90' : '4,90\u00a0€',
+    prixTheme: (lang === 'en' || lang === 'ja') ? '€4.90' : lang === 'nl' ? '€\u00a04,90' : '4,90\u00a0€',
     mediateur: med.nom ? escapeHtml(med.nom) + (med.site ? ' (<a class="text-primary hover:underline" href="' + med.site + '" rel="noopener">' + escapeHtml(med.site.replace(/^https?:\/\//, '')) + '</a>)' : '') : '',
   };
   const rp = (s) => String(s || '').replace(/\{\{(\w+)\}\}/g, (m, k) => vars[k] !== undefined ? vars[k] : m);
-  const sections = t('cgv:sections', []);
+  // Une section, une ligne ou un paragraphe marqué `si: "theme"` n'est
+  // écrit que si la page du thème astral existe dans la langue.
+  const garde = (x) => !(x && typeof x === 'object' && x.si === 'theme' && !vars.theme);
+  const sections = (t('cgv:sections', []) || []).filter(garde);
   const statut = (v.statut && (v.statut[lang] || v.statut.fr)) || '';
+  const intro = (!vars.theme && t('cgv:introSansTheme', '')) || t('cgv:intro', '');
+  // Le tableau « 特定商取引法に基づく表記 » (japonais, 9 décembre 2026) : la
+  // loi japonaise sur la vente à distance demande ces mentions, en tête de
+  // page, où l'écran de paiement renvoie (#tokushoho). Il remplace le bloc
+  // du vendeur, dont il reprend chaque ligne.
+  const tokushoho = t('cgv:tokushoho', null);
+  const lignesTokushoho = tokushoho && Array.isArray(tokushoho.lignes) ? tokushoho.lignes.filter(garde) : [];
 %>
 <section class="container mx-auto px-4 py-12 md:py-16">
   <article class="max-w-3xl mx-auto">
     <h1 class="text-3xl md:text-4xl font-bold text-foreground mb-4"><%= t('cgv:title', 'Conditions générales de vente') %></h1>
     <p class="text-sm text-muted-foreground mb-8"><%= t('cgv:majLe', '') %></p>
-    <p class="text-muted-foreground mb-8 leading-relaxed"><%- rp(t('cgv:intro', '')) %></p>
+    <p class="text-muted-foreground mb-8 leading-relaxed"><%- rp(intro) %></p>
 
+    <% if (lignesTokushoho.length) { %>
+    <%# Le tableau en deux colonnes à partir de 640 px, l'intitulé au-dessus de sa valeur en dessous. Styles écrits ici : la page n'a pas d'autre règle à elle. %>
+    <style>
+      .cgv-tableau { margin: 0; overflow: hidden; }
+      .cgv-ligne { display: grid; gap: .25rem; padding: .9rem 1.1rem; border-top: 1px solid hsl(var(--border)); }
+      .cgv-ligne:first-child { border-top: 0; }
+      .cgv-terme { font-weight: 700; color: hsl(var(--foreground)); }
+      .cgv-valeur { margin: 0; color: hsl(var(--muted-foreground)); line-height: 1.7; }
+      .cgv-valeur p { margin: 0; }
+      .cgv-valeur p + p { margin-top: .4rem; }
+      .cgv-valeur a { color: hsl(var(--primary-texte, var(--primary))); }
+      #tokushoho { scroll-margin-top: 6rem; }
+      @media (min-width: 640px) { .cgv-ligne { grid-template-columns: 11rem 1fr; gap: 1.25rem; } }
+    </style>
+    <section class="mb-10 cgv-tokushoho" id="tokushoho">
+      <h2 class="text-2xl font-semibold text-foreground mb-4"><%= tokushoho.titre || '' %></h2>
+      <% if (tokushoho.intro) { %><p class="text-muted-foreground mb-4 leading-relaxed"><%- rp(tokushoho.intro) %></p><% } %>
+      <dl class="bg-card rounded-lg border border-border cgv-tableau">
+        <% for (const l of lignesTokushoho) { %>
+        <% const vals = (Array.isArray(l.valeur) ? l.valeur : [l.valeur]).filter(garde).map((x) => (x && typeof x === 'object') ? x.t : x); %>
+        <div class="cgv-ligne">
+          <dt class="cgv-terme"><%= l.terme %></dt>
+          <dd class="cgv-valeur"><% for (const x of vals) { %><p><%- rp(x) %></p><% } %></dd>
+        </div>
+        <% } %>
+      </dl>
+    </section>
+    <% } else { %>
     <section class="mb-10">
       <h2 class="text-2xl font-semibold text-foreground mb-4"><%= t('cgv:vendeur.titre', '') %></h2>
       <div class="bg-card rounded-lg p-6 border border-border">
@@ -50,6 +93,7 @@
         </ul>
       </div>
     </section>
+    <% } %>
 
     <% for (const s of sections) { %>
     <%# Sans médiateur renseigné, la section de médiation garde son texte sans nom (pSans). %>
