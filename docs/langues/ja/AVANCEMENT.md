@@ -898,6 +898,70 @@ Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pa
   parcours e-mail (lot 11 : une adresse laissée à la porte d'une page /ja/ est
   rangée en japonais, sans e-mail du parcours tant qu'il n'a pas ses textes).
 
+## Lot 10e (9 décembre 2026) : 恋愛依存, attachement, peur de l'engagement
+
+Douze articles, chacun sur la requête que la saisie semi-automatique de
+Google propose au Japon (`kw/graines-10e.json` et `kw/res.json` de la
+session) :
+
+| Article | Requête visée | Ce qui change par rapport au français |
+|---|---|---|
+| `renai-izonsho` | 恋愛依存症, 恋愛依存症 特徴 | le pilier : 8 signes, causes, 5 étapes, « 恋愛依存症は病気？ » (Earp 2017), le lien avec l'attachement anxieux (Cavalli 2025) |
+| `renai-izonsho-check` | 恋愛依存症 チェック, 恋愛依存 症状 | les 16 symptômes en quatre domaines, trois repères, FAQ |
+| `renai-izonsho-naoshikata` | 恋愛依存症 治し方, 恋愛依存 克服 | 3 étapes, 12 exercices ; sans les « 15-20 minutes » d'une vague, ni le livre français |
+| `suki-to-izon-no-chigai` | 好きと依存の違い, 執着と愛の違い | les 7 différences, le week-end sans nouvelles, une section 片思い (« 好きと依存の違い 片思い »), le 情 à la place de l'habitude |
+| `renai-izon-dansei` | 恋愛依存 男 特徴, 依存する男 | 8 visages ; « メンヘラ彼氏 » cité comme mot ; DV相談＋ quand le contrôle devient violence |
+| `kyoizon-morahara` | 共依存 モラハラ | le mot japonais 共依存 ; Kirkpatrick et Davis 1994 à la place de « c'est bien documenté » |
+| `tomodachi-izon` | 友達依存 | écrit au neutre (友達, 親友), bloc fort / étouffant |
+| `shitsuren-tachinaorenai` | 失恋 立ち直れない | Chong et Fraley 2025 (320 personnes, point médian 4,18 ans) |
+| `aichaku-style` | 愛着スタイル, 種類 | les noms du test japonais (安定型, 不安型, 回避型, 恐れ・回避型) ; Hazan et Shaver 1987, Bartholomew et Horowitz 1991, Mickelson 1997, Kirkpatrick et Davis 1994, Fraley 2002 |
+| `fuangata-aichaku` | 不安型愛着, 不安型 恋愛 | 11 % (Mickelson 1997) à la place d'« une personne sur cinq » ; « 不安型愛着障害 » cité comme mot, sans affirmation médicale |
+| `kaihigata-aichaku` | 回避型愛着, 回避型 男性 特徴 | 25 % (Mickelson 1997) ; la stabilité des couples homme évitant et femme anxieuse (Kirkpatrick et Davis) |
+| `commitment-kyofusho` | コミットメント恐怖症, 付き合うのが怖い | 結婚 怖い dans le H1 |
+
+- **Les faits lus à la source** (résumés sur OpenAlex, 9 décembre 2026) :
+  Hazan et Shaver 1987 (Journal of Personality and Social Psychology,
+  l'amour adulte comme processus d'attachement, trois styles, répartition à
+  peu près la même que chez le petit enfant, en partie déterminée par les
+  relations avec les parents) ; Bartholomew et Horowitz 1991 (quatre groupes,
+  image de soi et image des autres) ; Mickelson, Kessler et Shaver 1997
+  (échantillon représentatif d'adultes américains : 59 % sécures, 25 %
+  évitants, 11 % anxieux) ; Kirkpatrick et Davis 1994 (354 couples, aucune
+  paire anxieux-anxieux ni évitant-évitant, couples homme évitant et femme
+  anxieuse étonnamment stables sur trois ans malgré de mauvaises
+  évaluations) ; Fraley 2002 (sécurité modérément stable de 0 à 19 ans) ;
+  Earp, Wudarczyk, Foddy et Savulescu 2017 (le lien entre amour et addiction
+  décrit de façon incohérente ; décider d'aider selon le tort et le
+  bien-être, pas selon une définition de maladie) ; Cavalli, Feeney, Rogier
+  et Velotti 2025 (Journal of Behavioral Addictions, 15 études, 3 628
+  personnes, lien positif avec l'attachement anxieux, faible et négatif avec
+  l'évitant) ; Chong et Fraley 2025 (Social Psychological and Personality
+  Science, 320 personnes, lien avec l'ex défait à moitié en 4,18 ans en
+  médiane, plus lentement selon l'attachement et le contact maintenu).
+  OpenAlex (`api.openalex.org/works/doi:...`) répond depuis une session de
+  travail, là où Semantic Scholar et Crossref refusent.
+- **Ce qui n'est pas écrit**, faute de source lue : « environ la moitié des
+  gens sont sécures », « un quart change de style », « une personne sur cinq
+  est anxieuse » (remplacé par les chiffres de 1997), « la recherche est
+  formelle », « le couple le plus fréquent des cabinets », « les stratégies
+  de désactivation » comme terme des chercheurs (le résumé de Mikulincer et
+  Shaver 2003 n'est pas sur OpenAlex), « ce n'est pas un diagnostic
+  officiel » pour la dépendance affective (la page MSD japonaise sur
+  l'attachement n'a pas été trouvée), la durée d'une vague d'angoisse, les
+  témoignages de survivants. Aucun article n'affirme que 「不安型愛着障害」
+  est ou n'est pas un diagnostic : il dit seulement de quoi il parle.
+- **Le gras** : jamais une phrase entière (`gras.py` à 0 sur les douze).
+- **Les liens** : chaque article renvoie au pilier ou à un voisin du lot sur
+  des mots du texte ; les tests japonais (恋愛依存度診断, 愛着スタイル診断,
+  好きか執着か, 好きか情か, 脈あり, 精神的DVチェック, 曖昧な関係診断,
+  健全な恋愛診断) sont liés sur des mots qui disent leur sujet. Les liens vers
+  des articles pas encore écrits en japonais (受け入れてはいけないこと, 女性
+  の不幸, 別れの段階, ドタキャン, 結婚したくない彼, 続けるか終わりにするか)
+  restent en texte simple jusqu'à leur lot.
+- **Vérification** : `tics-redaction`, `liens-supports` et `gras.py` sans
+  signal sur les douze, construction, `verifie-langue liens ja`,
+  `verifie-article` sur les douze adresses, pages ouvertes dans Chromium.
+
 ## Lot 10d (9 décembre 2026) : モラハラ, relations toxiques, red flags
 
 Quatorze articles, chacun sur la requête japonaise que la saisie
