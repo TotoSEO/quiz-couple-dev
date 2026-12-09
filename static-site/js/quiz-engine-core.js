@@ -15277,7 +15277,7 @@ var QuizEngine = (function() {
     // aucun attribut, le prenom est donc pose ici, pas dans le texte).
     if (o.etiquette || o.nom) {
       var etiquette = el('p', 'port-etiquette');
-      etiquette.innerHTML = (o.nom ? '<b class="port-nom--' + esc(o.perso || 'rose') + '">' + esc(o.nom) + '</b> ' : '') + escRiche(o.etiquette || '');
+      etiquette.innerHTML = (o.nom ? '<b class="port-nom--' + esc(o.perso || 'rose') + '">' + esc(o.nom) + '</b>' + espMots() : '') + escRiche(o.etiquette || '');
       corps.appendChild(etiquette);
     }
     corps.appendChild(el('h2', 'port-titre' + (o.petit ? ' port-titre--petit' : ''), esc(profil.title || '')));
@@ -15497,7 +15497,7 @@ var QuizEngine = (function() {
         [[0, rA], [1, rB]].forEach(function(x) {
           var k = x[0], r = x[1];
           var role = el('div', 'port-role port-role--' + persos[k]);
-          role.innerHTML = '<p class="port-role-nom"><b class="port-nom--' + persos[k] + '">' + esc(self.players[k].name) + '</b> ' + esc(self.etg('roleLibelle', '')) + '</p>' +
+          role.innerHTML = '<p class="port-role-nom"><b class="port-nom--' + persos[k] + '">' + esc(self.players[k].name) + '</b>' + espMots() + esc(self.etg('roleLibelle', '')) + '</p>' +
             '<p class="port-role-titre">' + esc(self.etg('axe_' + r.id, (self.profils[r.id] || {}).title || r.id)) + '</p>' +
             '<p class="port-role-desc">' + escRiche((self.profils[r.id] || {}).description || '') + '</p>';
           roles.appendChild(role);
@@ -15515,7 +15515,7 @@ var QuizEngine = (function() {
         wrap.appendChild(deux);
         var n = this.memesReponses();
         var phrase = rA.id === rB.id ? this.etg('memePortrait', '') : this.etg('portraitsDifferents', '');
-        var bilan = el('p', 'port-bilan', esc(this.etg('memesReponses', '{{n}} réponses identiques sur {{total}}').replace('{{n}}', n).replace('{{total}}', this.questions.length)) + (phrase ? ' ' + escRiche(phrase) : ''));
+        var bilan = el('p', 'port-bilan', esc(this.etg('memesReponses', '{{n}} réponses identiques sur {{total}}').replace('{{n}}', n).replace('{{total}}', this.questions.length)) + (phrase ? espMots() + escRiche(phrase) : ''));
         wrap.appendChild(bilan);
         enregistreProfilResultat(this, rA.id);
         partage = { noms: nomsPartage(this), type: 'profil', verdict: (self.profils[rA.id] || {}).title + ' & ' + (self.profils[rB.id] || {}).title };
@@ -15750,7 +15750,8 @@ var QuizEngine = (function() {
     if (v >= this.max) return this.etg('generique', 'jusqu\'au générique');
     var h = Math.floor(v / 60), m = v % 60;
     if (h === 0) return this.etg('minutes', '{{n}} min').replace('{{n}}', m);
-    return this.etg('heures', '{{h}} h {{m}}').replace('{{h}}', h).replace('{{m}}', m < 10 ? '0' + m : m);
+    // « 1 h 05 » partout, « 1時間5分 » en japonais, qui n'écrit pas le zéro.
+    return this.etg('heures', '{{h}} h {{m}}').replace('{{h}}', h).replace('{{m}}', m < 10 && espMots() ? '0' + m : m);
   };
   // La ligne du temps du film (ou la jauge du risque), avec un repere par
   // joueur : la mascotte quand on sait qui joue, un point sinon.
@@ -15765,7 +15766,7 @@ var QuizEngine = (function() {
     pas.forEach(function(p) {
       var g = el('span', 'surv-graduation');
       g.style.left = (p / self.max * 100) + '%';
-      g.innerHTML = '<i></i><b>' + (self.echelle === 'pourcent' ? saisonPct(self.lang, p) : (p === 0 ? '0' : (p % 60 === 0 ? (p / 60) + ' h' : p))) + '</b>';
+      g.innerHTML = '<i></i><b>' + (self.echelle === 'pourcent' ? saisonPct(self.lang, p) : (p === 0 ? '0' : (p % 60 === 0 ? (p / 60) + (espMots() ? ' h' : '時間') : p))) + '</b>';
       piste.appendChild(g);
     });
     reperes.forEach(function(r, k) {
@@ -16096,7 +16097,7 @@ var QuizEngine = (function() {
         be.appendChild(ul);
         wrap.appendChild(be);
       }
-      partage = { noms: nomsPartage(this), type: 'profil', verdict: this.players[0].name + ' ' + this.formate(vA) + ', ' + this.players[1].name + ' ' + this.formate(vB) };
+      partage = { noms: nomsPartage(this), type: 'profil', verdict: this.players[0].name + (espMots() || deuxPoints()) + this.formate(vA) + virguleListe() + this.players[1].name + (espMots() || deuxPoints()) + this.formate(vB) };
     }
     var note = this.etg('noteFin', '');
     if (note) wrap.appendChild(el('p', 'port-note', escRiche(note)));
