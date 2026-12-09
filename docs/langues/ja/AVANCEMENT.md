@@ -15,7 +15,7 @@ le met à jour dans la PR de chaque lot.
 | 4 | Tests célibataires et tests « ex » | fait le 8 décembre 2026 : 4a (trouver l'amour), 4b (crush et sentiments) et 4c (l'ex) |
 | 5 | Quiz et questions | fait le 8 et le 9 décembre 2026 : 5a (どれだけ知ってるクイズ, 恋愛クイズ, カップルタイプ診断, 初デートの質問, マルバツクイズ, 中高生カップルクイズ), 5b (指差しゲーム, おもしろ質問, 恥ずかしい質問, 大人の質問, テンプテーション・アイランド) et 5c (カップルの質問) |
 | 6 | Jeux | fait le 9 décembre 2026 : 6a (究極の選択, ネバーハブアイエバー, お題トーク, YES/NOゲーム, 恋愛アリナシ質問, 賛成反対ゲーム), 6b (どっちゲーム, カップルの指差しゲーム, 許せる？許せない？, 一問一答ゲーム, 花占い), 6c (真実か挑戦か et sa version adulte, 罰ゲームルーレット) et 6d (パーティーゲーム, カップルすごろく, 1年の振り返り, LINEでできるゲーム, la page des jeux) |
-| 7 | Outils, quiz fun et de saison | en cours : 7a faite le 9 décembre 2026 (付き合って何日, 結婚記念日, 年の差カップル計算, 名前の相性占い, 名前と星座の相性, 誕生日の相性占い, 干支の相性) ; restent les quiz fun et ceux de saison |
+| 7 | Outils, quiz fun et de saison | en cours : 7a faite le 9 décembre 2026 (付き合って何日, 結婚記念日, 年の差カップル計算, 名前の相性占い, 名前と星座の相性, 誕生日の相性占い, 干支の相性), 7b le même jour (les onze quiz fun et おもしろ診断一覧) ; restent les cinq quiz d'Halloween (7c) |
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | à faire |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | à faire |
 | 9 | Thème astral | à faire |
@@ -786,6 +786,67 @@ alternatif de leur image de tête.
   les deux cartes, quelle que soit leur hauteur (vérifié à 320 et 390 px, en
   clair et en sombre, en français et en japonais, `scratchpad/ja/lot7c/coeur.mjs`
   de la session).
+
+## Lot 7b (9 décembre 2026) : les quiz fun
+
+- **Onze quiz et la page qui les réunit** : ふたりに合う犬種
+  (`/ja/inu-shindan/`), 理想の家 (`/ja/risou-no-ie-shindan/`), 10年後に住む場所
+  (`/ja/sumu-basho-shindan/`), ふたりに合う結婚式
+  (`/ja/kekkonshiki-shindan/`), 子どもは何人？ (`/ja/kodomo-nannin-shindan/`),
+  主導権診断 (`/ja/shudoken-shindan/`), 動物カップル診断
+  (`/ja/couple-dobutsu-shindan/`), 恋人タイプ診断
+  (`/ja/koibito-type-shindan/`), 有名カップル診断
+  (`/ja/yumei-couple-shindan/`), クリスマス診断 (`/ja/christmas-shindan/`),
+  いい子悪い子診断 (`/ja/ii-ko-warui-ko-shindan/`) et おもしろ診断一覧
+  (`/ja/omoshiroi-shindan/`). Les barèmes (`_axes`, `_pts`, `_poids`) et les
+  identifiants des photos sont ceux du français ; les titles prennent la
+  requête de la carte des mots-clés dans leurs quinze premiers signes, les H1
+  une autre forme (「かかあ天下？亭主関白？ふたりの主導権がわかる20の質問」).
+- **Ce qui est propre au Japon, lu à la source** : le chien se déclare à la
+  commune et reçoit son vaccin contre la rage chaque année (狂犬病予防法,
+  articles 4 et 5, e-Gov), et la puce d'un chien acheté se met à jour dans les
+  30 jours (動物愛護管理法, articles 39-2 et 39-6) ; le mariage tient au
+  婚姻届 et à ses deux témoins majeurs (民法, article 739), et un mariage
+  célébré à l'étranger se déclare dans les trois mois (戸籍法, article 41) ;
+  les naissances de 2025 (67万1,236, un taux de 1,14, 31,0 ans au premier
+  enfant : 人口動態統計月報年計（概数） du ministère de la Santé) ; かかあ天下 et
+  亭主関白 (Wikipédia japonaise : 「からっ風」と並んで上州名物, le 養蚕,
+  « うちのかかあは天下一 », « 夫を尻に敷く強い妻 ») ; おしどり夫婦 et les vraies
+  オシドリ, qui changent de partenaire chaque hiver ; 犬猿の仲 (« 非常に仲が悪い
+  ことの例え », Wiktionnaire), pour dire que le couple « 犬と猫 » ne l'est pas ;
+  『俺たちに明日はない』 (1967) pour Bonnie et Clyde ; 『高慢と偏見』 (1813) ;
+  『サンタが街にやってくる』 (ヘヴン・ギレスピー et フレッド・クーツ, première
+  diffusion à la radio en novembre 1934) ; la ベファーナ, 魔女 qui met du 炭
+  dans le 靴下 des enfants pas sages le 1月6日 ; スクルージ et 1843. Le « une
+  fois par an » de 七夕 n'a pas pu être lu en entier : la page parle seulement
+  du 天の川 qui sépare 織姫 et 彦星. La Wikipédia japonaise n'a pas de page sur
+  Philémon et Baucis, écrits フィレモンとバウキス.
+- **Le Noël japonais** : la クリスマスケーキ à la place de la bûche, la
+  フライドチキン, les イルミネーション, la コンビニ du 24 au soir, le budget de
+  1万円, le repas chez les parents de l'autre avec la こたつ, la フリマアプリ du
+  26 ; pour l'un, Noël se passe en famille avec une ケーキ, pour l'autre avec
+  son amoureux devant les イルミネーション (section 4 des personnages).
+- **Les liens** : le texte mène au 家事分担診断, au ケンカ診断 (les quatre
+  cavaliers, sur « よくケンカになる »), au 精神的DV check, au 遠距離恋愛診断, au
+  恋人タイプ診断, au 好き度診断, à la カップルタイプ診断, au 1年の振り返り et
+  d'un quiz fun à l'autre ; les liens du français vers des articles (les Curie,
+  Juliette Drouet, les questions sur l'avenir, la demande en mariage, « mon
+  copain ne fait pas d'effort ») attendent le lot 10, et celui de l'article sur
+  les disputes, réservé au français, n'existe pas en japonais.
+- **La page qui les réunit** nomme aussi les cinq quiz d'Halloween, dont les
+  pages restent pour le lot 7c.
+- Les textes s'écrivent par `scratchpad/ja/lot7d/ecrire.py <dépôt> <modules>`
+  de la session (un module par quiz, le même contrôle de structure, de clés et
+  de variables que le français), les textes alternatifs par
+  `scratchpad/ja/lot3/alt.py`.
+- **Les mots-clés dans les balises** : le contrôle `seo` voulait le mot-clé de
+  la carte dans chaque description et dans le H1 de cinq pages ; le title et le
+  H1 du quiz des enfants disent « 子供は何人？ » (la requête, comme 子供を作る準備診断
+  et 子供が欲しいかわからない診断), le menu et le nom du quiz aussi, et le texte
+  garde 子ども. La page qui les réunit dit « 面白い診断 » dans son H1.
+- **Les contrôles à la fin du lot** : `textes`, `seo` et `liens` sans erreur,
+  `code` sans erreur nouvelle, et `site --jouer` sur les douze pages (22 parties
+  jusqu'au résultat, deux formules par quiz) sans erreur.
 
 ## Lot 6c et 6d (9 décembre 2026) : pimenter, la soirée, la LINE et la page des jeux
 
