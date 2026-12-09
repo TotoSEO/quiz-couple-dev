@@ -79,9 +79,27 @@
     return v == null ? defaut : v;
   }
   function remplir(texte, vars) {
-    return String(texte == null ? '' : texte).replace(/\{\{(\w+)\}\}/g, function (m, k) {
+    return sansSan(String(texte == null ? '' : texte).replace(/\{\{(\w+)\}\}/g, function (m, k) {
       return vars && vars[k] != null ? vars[k] : '';
-    });
+    }));
+  }
+  // En japonais, un prénom prend « さん » (les textes écrivent « {{autre}}さん »),
+  // jamais le mot qui le remplace tant qu'il n'est pas écrit (creation.autreDefaut,
+  // « パートナー ») : « パートナーさん » redevient « パートナー ».
+  function sansSan(s) {
+    if (LANG !== 'ja') return s;
+    var d = tr('creation.autreDefaut', '');
+    return d ? String(s).split(d + 'さん').join(d) : s;
+  }
+  // Le prénom de l'autre dans un span que la saisie met à jour : en japonais,
+  // le « さん » qui suit le prénom entre dans le span (data-san), pour
+  // disparaître avec lui quand le mot par défaut le remplace.
+  function nomAutreSpan(nom, ecrit, debut, suite) {
+    var san = LANG === 'ja' && suite.indexOf('さん') === 0;
+    if (san) suite = suite.slice(2);
+    var t = debut ? majuscule(nom) : nom;
+    return '<span class="bilan-nom-autre"' + (debut ? ' data-debut' : '') + (san ? ' data-san' : '') + '>' +
+      esc(san && ecrit ? t + 'さん' : t) + '</span>' + suite;
   }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -816,8 +834,7 @@
     var morceaux = x(cle, { autre: '\u0001' }).split('\u0001');
     return morceaux.map(function (m, i) {
       if (!i) return m;
-      var debut = i === 1 && !morceaux[0];
-      return '<span class="bilan-nom-autre"' + (debut ? ' data-debut' : '') + '>' + esc(debut ? majuscule(nom) : nom) + '</span>' + m;
+      return nomAutreSpan(nom, !!brouillon.autre, i === 1 && !morceaux[0], m);
     }).join('');
   }
   function majuscule(t) {
@@ -934,8 +951,12 @@
     // Les phrases sous les cases nomment le partenaire dès qu'on l'écrit.
     var champAutre = document.getElementById('bilan-autre');
     if (champAutre) champAutre.addEventListener('input', function () {
-      var nom = this.value.trim() || tr('creation.autreDefaut', '');
-      racine.querySelectorAll('.bilan-nom-autre').forEach(function (n) { n.textContent = n.hasAttribute('data-debut') ? majuscule(nom) : nom; });
+      var ecrit = this.value.trim();
+      var nom = ecrit || tr('creation.autreDefaut', '');
+      racine.querySelectorAll('.bilan-nom-autre').forEach(function (n) {
+        var t = n.hasAttribute('data-debut') ? majuscule(nom) : nom;
+        n.textContent = n.hasAttribute('data-san') && ecrit ? t + 'さん' : t;
+      });
     });
 
     function erreur(cle, cause) {
@@ -1083,10 +1104,12 @@
   function apportSolo() {
     var points = tr('creation.apport', []);
     if (!Array.isArray(points) || !points.length) return '';
-    var nom = '<span class="bilan-nom-autre">' + esc(brouillon.autre || tr('creation.autreDefaut', '')) + '</span>';
+    var nom = brouillon.autre || tr('creation.autreDefaut', '');
     return '<div class="bilan-apport"><p class="bilan-apport-titre">' + x('creation.apportTitre') + '</p>' +
       '<ul class="bilan-apport-liste">' + points.map(function (p) {
-        return '<li>' + esc(ins(remplir(p, { autre: '\u0001' }))).split('\u0001').join(nom) + '</li>';
+        return '<li>' + esc(ins(remplir(p, { autre: '\u0001' }))).split('\u0001').map(function (m, i) {
+          return i ? nomAutreSpan(nom, !!brouillon.autre, false, m) : m;
+        }).join('') + '</li>';
       }).join('') + '</ul>' +
       '<p class="bilan-note">' + x('creation.apportNote') + '</p></div>';
   }
@@ -1649,7 +1672,7 @@
       '<div class="bilan-points" aria-hidden="true">' + points + '</div>' +
       '<h2 class="bilan-titre">' + esc(ins(D.titre || dom)) + '</h2>' +
       // L'intro s'adresse aux deux : « {autre} » devient « votre partenaire ».
-      '<p class="bilan-texte">' + esc(ins(C.remplir(D.intro || '', { autre: tr('creation.autreDefaut', '') }))) + '</p>' +
+      '<p class="bilan-texte">' + esc(ins(sansSan(C.remplir(D.intro || '', { autre: tr('creation.autreDefaut', '') })))) + '</p>' +
       '<p class="bilan-pastille-info">' + x('domaine.nb', { n: nb, min: min }) + '</p>' +
       '<div class="bilan-actions">' + bouton('go', x('domaine.go')) + bouton('pause', x('domaine.pause'), 'btn-outline') + '</div>',
       'bilan-domaine-intro'));
@@ -2978,7 +3001,33 @@
       (promo && !r ? '<p class="bilan-note bilan-prix-code">' + esc(promo.code) + '</p>' : '') +
       (comparaison ? '<p class="bilan-note bilan-prix-cine">' + x('paywall.comparaison') + '</p>' : '') +
       '<p class="bilan-note">' + x('paywall.prixAide', { autre: etat.autre.prenom }) + '</p></div>' +
-      '<p class="bilan-note bilan-centre bilan-prix-conseiller">' + x('paywall.conseiller') + '</p>';
+      // Le prix d'une séance chez un conseiller conjugal : une langue qui n'a
+      // pas de prix lu à sa source laisse le texte vide (japonais).
+      (tr('paywall.conseiller', '') ? '<p class="bilan-note bilan-centre bilan-prix-conseiller">' + x('paywall.conseiller') + '</p>' : '');
+  }
+
+  // Le récapitulatif de la commande, juste avant la case et le bouton, pour
+  // une langue qui l'écrit (`paywall.commande`, le japonais : 特定商取引法
+  // 第12条の6, l'écran d'avant la page de paiement Stripe étant l'écran
+  // final de la commande d'après la directive du 消費者庁) : ce qu'on achète,
+  // le prix payé (barré devant quand une offre ou une région le change), le
+  // paiement, le moment où le rapport est fourni (`attente` tant que l'autre
+  // n'a pas fini) et l'annulation, avec le lien vers le tableau du vendeur.
+  function blocCommande(etat, pret, r, promo) {
+    var c = tr('paywall.commande', null);
+    if (!c || typeof c !== 'object' || !Array.isArray(c.lignes) || !c.lignes.length) return '';
+    var vars = { autre: etat.autre.prenom, moi: etat.moi.prenom };
+    var prix = function (html) { return r ? avecRegion(html, r, true) : avecPromo(html, !!promo); };
+    return '<div class="bilan-commande">' +
+      (c.titre ? '<p class="bilan-commande-titre">' + esc(ins(remplir(c.titre, vars))) + '</p>' : '') +
+      '<dl class="bilan-commande-lignes">' + c.lignes.map(function (l) {
+        if (!l || !l.terme) return '';
+        var v = (!pret && l.attente) ? l.attente : l.valeur;
+        return '<div class="bilan-commande-ligne"><dt>' + esc(ins(remplir(l.terme, vars))) + '</dt><dd>' +
+          prix(esc(ins(remplir(v, vars)))) + '</dd></div>';
+      }).join('') + '</dl>' +
+      (c.lien && CFG.cgv ? '<p class="bilan-commande-lien"><a href="' + esc(CFG.cgv) + '#tokushoho" target="_blank" rel="noopener">' + esc(ins(remplir(c.lien, vars))) + '</a></p>' : '') +
+      '</div>';
   }
 
   // Sous le bouton : le paiement par Stripe, les moyens de paiement de la
@@ -3118,6 +3167,7 @@
       // Sans adresse connue (évaluation d'avant le 20 octobre 2026), le champ
       // reste ici ; sinon il est replié sous le sommaire.
       (etat.moi.email ? '' : champEmail('', 'bilan-email-paie')) +
+      blocCommande(etat, pret, r, promo) +
       '<label class="bilan-case bilan-case--serree"><input type="checkbox" id="bilan-renonce"> <span>' + x('paywall.renonciation') + '</span></label>' +
       '<p class="bilan-alerte" id="bilan-erreur" hidden></p>' +
       '<div class="bilan-actions">' + bouton('payer', texteBoutonPayer(), 'btn-cta btn-gradient btn-lg') + '</div>' +
@@ -3406,7 +3456,7 @@
     }
     var nb = function (n, cle) { return x('paywall.tuiles.' + cle + (n === 0 ? '0' : n === 1 ? 'Un' : 'N')); };
     var tuiles = [
-      ['climat', esc(nombre(ap.climat)) + '<span class="bilan-tuile-pc">' + (LANG === 'nl' ? '%' : '\u00a0%') + '</span>', x('paywall.tuiles.climat')],
+      ['climat', esc(nombre(ap.climat)) + '<span class="bilan-tuile-pc">' + (LANG === 'nl' || LANG === 'ja' ? '%' : '\u00a0%') + '</span>', x('paywall.tuiles.climat')],
       ['signaux', esc(nombre(ap.signaux)), nb(ap.signaux, 'signaux')],
       ['manques', esc(nombre(ap.manques)), nb(ap.manques, 'manques')],
       ['attachement', acc(style), x('paywall.tuiles.attachement')],

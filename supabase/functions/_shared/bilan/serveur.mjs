@@ -28,7 +28,7 @@
 import * as C from './coeur.mjs';
 import { emailPropre, masquerEmail, messageRapport, messageLien, messagePret, messageRelance, messageReprise, messageOffre, nomFichier } from './courriel.mjs';
 
-export const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'nl'];
+export const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'nl', 'ja'];
 export const SITE = 'https://quiz-couple.com';
 // Les adresses de la page, les mêmes que ROUTES.bilanCouple dans
 // static-site/build/config.js (test/serveur.test.mjs le vérifie).
@@ -39,6 +39,7 @@ export const CHEMINS = {
   de: '/de/beziehungsanalyse/',
   it: '/it/valutazione-di-coppia/',
   nl: '/nl/relatiecheck/',
+  ja: '/ja/kankei-shindan/',
 };
 
 // Ce que Stripe affiche sur sa page de paiement, dans la langue de la page.
@@ -100,6 +101,18 @@ const PRODUIT = {
     mentionSolo: 'Geen btw van toepassing, art. 293 B van de Franse Code général des impôts. Het rapport wordt geleverd zodra de betaling bevestigd is: je hebt om directe levering gevraagd en afgezien van het herroepingsrecht.',
     nomPoint: 'Waar staat mijn relatie? Het rapport',
     descriptionPoint: "Je persoonlijke rapport, als pdf per e-mail en online: hoe je relatie ervoor staat, je behoeften, de signalen om op te letten, hoe je liefhebt, wat je vasthoudt en drie gesprekken om verder te komen.",
+  },
+  // Le japonais (9 décembre 2026) : les noms de ja/bilan.json (「ふたりの関係診断」,
+  // 「ひとりで受ける関係診断」) ; la mention dit ce que la case cochée avant de
+  // payer dit (fourniture immédiate, plus d'annulation une fois fourni).
+  ja: {
+    nom: 'ふたりの関係診断：レポート全文',
+    description: 'ふたり分の関係診断のレポート全文です。PDFをメールでお届けし、オンラインでも見られます。考えが一致しているところ、ふたりの回答を並べたすべてのすれ違い、注意したいサイン、関係の雰囲気、次に話したい4つのテーマ。',
+    descriptionSolo: 'ひとりで受けた関係診断のレポート全文です。PDFをメールでお届けし、オンラインでも見られます。テーマごとのあなたの見方、あなたが感じているすれ違い、見えていないところ、注意したいサイン、何からはじめるか。',
+    mention: 'お支払いの確認後、ふたりの回答がそろった時点で、ただちにレポートを提供します。提供された時点で撤回できなくなることを了承いただいています。フランスの付加価値税はかかりません（CGI第293条B）。',
+    mentionSolo: 'お支払いの確認後、ただちにレポートを提供します。提供された時点で撤回できなくなることを了承いただいています。フランスの付加価値税はかかりません（CGI第293条B）。',
+    nomPoint: 'ひとりで受ける関係診断：レポート',
+    descriptionPoint: 'あなただけのレポートです。PDFをメールでお届けし、オンラインでも見られます。いまの関係、あなたが必要としていること、注意したいサイン、あなたの愛し方、関係にとどまっている理由、前に進むための3つの話し合い。',
   },
 };
 

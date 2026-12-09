@@ -20,3 +20,4 @@ difference-age.json virgule  # idem compteur-couple.json virgule
 difference-age.json resultat.annee  # « 4歳差 » : un écart d'âge se dit en 歳, pas avec l'unité des durées (年) ; {{hautN}} et {{basN}} sont les nombres seuls
 difference-age.json resultat.anneeConstante  # idem, {{nN}}
 quiz-date-naissance.json resultat.chinoisValeur  # 「うま年（庚午・かのえうま）」 : l'année se dit par son animal, ses deux caractères (十干十二支) et leur lecture ; l'élément est dans le premier caractère (庚 = 金), d'où {{k}} et {{y}} au lieu de {{e}}
+bilan.json app.paywall.conseiller  # aucun tarif japonais du conseil conjugal lu à sa source (lot 8b) : texte vide, et bilan.js n'écrit pas la phrase

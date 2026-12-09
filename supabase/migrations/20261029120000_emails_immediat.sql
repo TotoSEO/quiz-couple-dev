@@ -74,7 +74,7 @@ CREATE TABLE IF NOT EXISTS public.emails_modeles (
   PRIMARY KEY (type, lang, version),
   CONSTRAINT emails_modeles_bornes CHECK (
     type IN ('e1', 'e2')
-    AND lang IN ('fr', 'en', 'es', 'de', 'it', 'nl')
+    AND lang IN ('fr', 'en', 'es', 'de', 'it', 'nl', 'ja')
     AND version IN ('a', 'b')
     AND char_length(sujet) <= 300
     AND char_length(html) <= 300000

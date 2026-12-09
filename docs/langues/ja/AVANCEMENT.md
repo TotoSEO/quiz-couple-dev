@@ -17,7 +17,7 @@ le met à jour dans la PR de chaque lot.
 | 6 | Jeux | fait le 9 décembre 2026 : 6a (究極の選択, ネバーハブアイエバー, お題トーク, YES/NOゲーム, 恋愛アリナシ質問, 賛成反対ゲーム), 6b (どっちゲーム, カップルの指差しゲーム, 許せる？許せない？, 一問一答ゲーム, 花占い), 6c (真実か挑戦か et sa version adulte, 罰ゲームルーレット) et 6d (パーティーゲーム, カップルすごろく, 1年の振り返り, LINEでできるゲーム, la page des jeux) |
 | 7 | Outils, quiz fun et de saison | fait le 9 décembre 2026 : 7a (付き合って何日, 結婚記念日, 年の差カップル計算, 名前の相性占い, 名前と星座の相性, 誕生日の相性占い, 干支の相性), 7b (les onze quiz fun et おもしろ診断一覧), 7c (les cinq quiz d'Halloween) |
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | à faire |
-| 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | en cours : 8a (conditions et 特定商取引法に基づく表記) et 8b (page de vente) faits le 9 décembre 2026 |
+| 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | en cours : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente) et 8c (application, écran de commande, rapport, serveur et base) faits le 9 décembre 2026 |
 | 9 | Thème astral | à faire |
 | 10 | Blog | à faire |
 | 11 | E-mails du parcours | à faire |
@@ -868,6 +868,78 @@ la fin du lot 8 : sa page est en noindex et liée nulle part, comme les CGV.
 - **Hors du japonais**, seul cgv.ejs change (le tableau, la garde `si`, le prix
   du thème astral en japonais) : les conditions publiées des cinq autres
   langues sont identiques, vérifiées contre le site en ligne.
+
+## Lot 8c (9 décembre 2026) : l'application, l'écran de commande et le rapport
+
+L'évaluation reste fermée en japonais : ce lot écrit tout ce qui s'affiche
+autour des questions, et fait accepter le japonais au serveur et à la base.
+
+- **Les 640 textes de l'application** (`app` de `ja/bilan.json`) : l'accueil,
+  le départ, l'invitation, le téléphone partagé, les questions, l'adresse,
+  l'attente, l'écran « prêt », le paiement, le rapport et ses chapitres, les
+  célibataires et le point (ひとりで受ける関係診断). Écrits par
+  `scratchpad/ja/lot8/app.py` de la session (quatre modules `app_ja1.py` à
+  `app_ja4.py`), qui compare chaque chemin au français (clés, listes,
+  variables), refuse 「ふたりとも」「まさに」「さまざま」, les guillemets
+  français, les lettres accentuées et un « ? » demi-largeur, et signale toute
+  phrase à trois virgules. Les mots : 一致, 近い回答, すれ違い (accords, réponses
+  proches, écarts), 一致度 et 関係の雰囲気 (alignement et climat, ceux de la
+  page de vente), 重要な質問 (sujet décisif), 譲れない (non négociable),
+  最優先 (point bloquant), 見えていないところ (zones d'ombre), 夫婦・カップル
+  カウンセラー, ケンカ en katakana (la page de vente disait けんか, corrigé).
+- **Les prénoms prennent 「さん」**, jamais le mot qui les remplace tant qu'ils
+  ne sont pas écrits (「パートナー」, `creation.autreDefaut`) : les textes
+  écrivent 「{{autre}}さん」, `remplir` de bilan.js retire le 「さん」 qui suit
+  le mot par défaut (`sansSan`), et le prénom qui se met à jour pendant la
+  saisie emporte son 「さん」 dans son span (`nomAutreSpan`, `data-san`). Sur
+  la couverture du rapport, les prénoms restent seuls (「美咲 と 蓮」) ; deux
+  prénoms à la fois s'écrivent 「美咲さんと蓮さん」 (`rapport.nnDe`).
+- **L'écran de commande** (特定商取引法第12条の6) : l'écran « prêt » est le
+  dernier avant la page de Stripe, donc l'écran final de la commande. Juste
+  avant la case et le bouton, le récapitulatif `paywall.commande` (et
+  `point.paywall.commande`) : ご注文 (la quantité : 1件), 価格 (le prix payé,
+  barré devant quand une offre le change), お支払い, 提供時期 (une variante
+  tant que l'autre n'a pas fini), キャンセル, et le lien vers
+  `/ja/riyo-kiyaku/#tokushoho`. `blocCommande` de bilan.js ne l'écrit que pour
+  une langue qui a ces textes (le japonais seul), styles `.bilan-commande*`.
+  Le bouton dit 「注文を確定する · €7.90」 ; la case reprend la renonciation
+  des conditions (提供された時点で撤回できなくなることを了承します).
+- **Ce qui ne se traduit pas** : le prix d'une séance de conseil conjugal
+  (aucun tarif japonais lu à sa source) laisse `paywall.conseiller` vide, et
+  bilan.js n'écrit alors pas la phrase (écart déclaré dans `ecarts.txt`) ; la
+  mention de la TVA française devient 「表示価格がお支払いの総額です（ユーロ建て）」.
+  「ひとりあたり、映画のチケット1枚より安い金額です」 (`paywall.cine`, et
+  `point.paywall.comparaison`) s'appuie sur les tarifs de TOHOシネマズ, lus le
+  9 décembre 2026 (tohotheater.jp, ららぽーと門真 : 一般 2 000 yens, 1 400 yens
+  le mercredi pour tous) : 3,95 € et 4,90 € restent en dessous à tout taux
+  de change plausible. Les numéros d'aide sont ceux lus le 8 décembre 2026
+  (DV相談＋ 0120-279-889 au téléphone 24 heures sur 24, sa discussion en ligne
+  de 12 h à 22 h pour qui ne peut pas parler, DV相談ナビ #8008, le 110).
+- **Les formats** : `%` collé et 「：」 en pleine largeur dans les deux rapports
+  (`pcSuffixe`, `dp`, `pc`, `deuxPoints` de rapport.mjs et rapport-point.mjs),
+  dates par `ja-JP` (« 2026年12月9日 »), l'heure de fin d'une offre
+  「19時05分」, 「残り47時間59分」.
+- **Le serveur et la base acceptent le japonais** : `LANGUES`, l'adresse de la
+  page (`CHEMINS.ja`) et les textes de la page Stripe (`PRODUIT.ja`) de
+  serveur.mjs ; la migration `20261209120000_langue_ja.sql`, appliquée par
+  bilan-base.yml juste après celle du néerlandais, ajoute « ja » aux sept
+  contraintes de langue (relues dans la base, comme pour le néerlandais), et
+  les migrations qui recréent `bilans_bornes`, `bilan_celib_bornes` et les
+  tables des abonnés et des e-mails portent « ja » elles aussi. Vérifiée sur
+  un Postgres en mémoire (`scratchpad/pglite/sql-langue-ja.mjs`). Les e-mails
+  partent encore en français jusqu'au lot 8f (`courriel.mjs` retombe sur le
+  français), et l'évaluation reste fermée en japonais.
+- **Les textes que le point partage avec le parcours à deux** restent vrais
+  pour une personne seule : la barre collée dit 「診断レポート」, l'écran de
+  paiement fermé 「レポート全文」, et l'accueil 「{{autre}}さんとの診断」. Le nom
+  du point, l'état de la relation et le style d'attachement de l'écran
+  « prêt » viennent de `bilan-point.json` et restent en français jusqu'au
+  lot 8e, comme les questions jusqu'au lot 8d.
+- **Vérification** : `scratchpad/offre25/essai.mjs <dépôt> <port> duo|point ja
+  390 844 <clair|sombre> <dossier>` de la session joue les deux parcours contre
+  le site construit et la fonction en mémoire, jusqu'au paiement au prix de
+  l'offre (5,92 € à deux, 3,67 € seul), sans erreur dans la console ; les
+  tests du serveur (139) et du rapport (49) passent.
 
 ## Lot 7c (9 décembre 2026) : les quiz d'Halloween
 

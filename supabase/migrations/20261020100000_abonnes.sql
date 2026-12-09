@@ -30,7 +30,7 @@ CREATE TABLE IF NOT EXISTS public.abonnes (
   CONSTRAINT abonnes_jeton_unique UNIQUE (jeton),
   CONSTRAINT abonnes_bornes CHECK (
     char_length(email) BETWEEN 6 AND 254 AND email = lower(email) AND position('@' IN email) > 1
-    AND lang IN ('fr', 'en', 'es', 'de', 'it', 'nl')
+    AND lang IN ('fr', 'en', 'es', 'de', 'it', 'nl', 'ja')
     AND source ~ '^[a-z0-9-]{1,40}$'
     AND (page IS NULL OR char_length(page) <= 200)
     AND statut IN ('actif', 'desinscrit', 'invalide')
