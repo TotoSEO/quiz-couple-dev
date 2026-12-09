@@ -27,6 +27,7 @@ test('les adresses jetables sont refusées, sous-domaines compris', () => {
 test('langue, source et page sont bornées', () => {
   assert.equal(R.langueValide('de'), 'de');
   assert.equal(R.langueValide('nl'), 'nl');
+  assert.equal(R.langueValide('ja'), 'ja');
   assert.equal(R.langueValide('pt'), null);
   assert.equal(R.sourceValide('tester-couple'), 'tester-couple');
   assert.equal(R.sourceValide('Tester Couple'), null);
@@ -68,6 +69,9 @@ test('le prénom : des lettres seulement, mis en forme quand il est tout en minu
   assert.equal(R.prenomPropre('McKenzie'), 'McKenzie', 'une casse mixte reste telle quelle');
   assert.equal(R.prenomPropre('Zoë'), 'Zoë');
   assert.equal(R.prenomPropre('Ελένη'), 'Ελένη');
+  assert.equal(R.prenomPropre('さくら'), 'さくら');
+  assert.equal(R.prenomPropre('陽翔'), '陽翔');
+  assert.equal(R.prenomPropre('マリア・ルイーザ'), 'マリア・ルイーザ');
   for (const faux of ['', ' ', 'Léa2', 'http://x.fr', 'a@b.fr', '<b>', 'Léa!', '-Léa', "Léa--Rose", 'x'.repeat(41), null, undefined, 42]) {
     assert.equal(R.prenomPropre(faux), null, String(faux));
   }

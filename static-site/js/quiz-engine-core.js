@@ -3187,6 +3187,12 @@ var QuizEngine = (function() {
           commun: ['Quiz Couple heeft de meest complete relatiecheck die je online kunt doen!', 'Daarvoor hoef je niet naar een therapeut. Sta samen stil bij jullie relatie en ontdek hoe stevig die staat.'],
           points: ['Samen te doen, ieder op de eigen telefoon', 'Gebaseerd op onderzoek naar relaties', 'Een minuut of twintig, zonder de antwoorden van de ander te zien', 'Meteen resultaat & rapport online + pdf'],
           bouton: 'Ontdek de relatiecheck', prix: 'Vragen gratis · rapport {{prix}} voor jullie samen' },
+    // Le japonais ne dit pas « la plus complète » : un superlatif qu'on ne
+    // peut pas prouver (景品表示法, et L121-2 en France) ; 本格診断 dit le sérieux.
+    ja: { sur: 'ふたりの関係診断',
+          commun: ['Quiz Coupleの、ふたりで受ける本格診断です！', '専門家に相談しなくても大丈夫。ふたりの関係を見つめ直して、本当にしっかりした関係かどうか確かめてみましょう。'],
+          points: ['ふたりで、それぞれのスマホから答えます', 'カップル心理学の研究をもとにした質問', 'ひとり約20分。相手の答えは見えません', '結果はすぐにわかり、レポートはオンラインとPDFで'],
+          bouton: 'ふたりの関係診断を見る', prix: '質問は無料・レポートはふたりで{{prix}}' },
   };
   // « Le point sur ma relation » (4 novembre 2026, Thomas : « que du coup le
   // test solo est mis en avant sur les pages de tests à faire seul les plus
@@ -3232,6 +3238,12 @@ var QuizEngine = (function() {
           points: ['Alleen, zonder je partner op de hoogte te brengen', '50 vragen, een minuut of twaalf', 'Gebaseerd op onderzoek naar relaties', 'Je rapport meteen, online en als pdf'],
           bouton: 'De check alleen doen', prix: 'Vragen gratis · rapport {{prix}}',
           duoAvant: 'Liever samen, ieder op de eigen telefoon?', duoLien: 'Bekijk de relatiecheck' },
+    ja: { sur: 'ひとりで受ける関係診断',
+          titre: 'ひとりで、いまの関係を見つめ直してみませんか？',
+          texte: 'パートナーに知らせる必要はありません。いまの気持ちについての50問と、あなただけのレポート。関係がいまどんな状態か、何が重荷になっているか、何があなたをこの関係にとどめているか、そしてどう話せばいいかがわかります。',
+          points: ['パートナーに知らせずに、ひとりで', '50問、約12分', 'カップル心理学の研究をもとにした質問', 'レポートはすぐに、オンラインとPDFで'],
+          bouton: 'ひとりで診断する', prix: '質問は無料・レポートは{{prix}}',
+          duoAvant: 'ふたりで答えたいときは？', duoLien: 'ふたりの関係診断を見る' },
   };
   var COCHE_BILAN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
   // La carte sous le score (10 novembre 2026, Thomas : « Je suis d'accord
@@ -3272,6 +3284,10 @@ var QuizEngine = (function() {
           titre: 'Jullie scoorden {{pct}} op {{n}} vragen. De relatiecheck stelt er 100.',
           suite: 'Ieder antwoordt op de eigen telefoon, zonder de antwoorden van de ander te zien, en het rapport laat zien waar jullie het eens zijn en waarover jullie zouden moeten praten.',
           bouton: 'Doe de relatiecheck samen', et: 'en' },
+    ja: { titreNoms: '{{noms}}は、{{n}}問の診断で{{pct}}でした。ふたりの関係診断の質問は100問です。',
+          titre: 'ふたりは、{{n}}問の診断で{{pct}}でした。ふたりの関係診断の質問は100問です。',
+          suite: 'それぞれが自分のスマホで、相手の答えを見ずに答えます。レポートを見れば、ふたりの考えが合っているところと、話し合ったほうがいいところがわかります。',
+          bouton: 'ふたりで関係診断を受ける', et: 'と' },
   };
   var CLE_PRENOMS_BILAN = 'qc-bilan-prenoms';
   // La moitié « livre » de l'encart (14 novembre 2026, Thomas : « scinde
@@ -3348,7 +3364,11 @@ var QuizEngine = (function() {
     var et = t.et;
     // En espagnol, « y » devient « e » devant un son « i » (Pablo e Inés).
     if (lang === 'es' && deuxNoms && /^h?[ií](?![aeouáéóú])/i.test(joueurs[1].prenom)) et = 'e';
-    var vars = { pct: pctTexte(lang, Math.round(pct)), n: String(Math.round(n)), noms: deuxNoms ? joueurs[0].prenom + ' ' + et + ' ' + joueurs[1].prenom : '' };
+    // En japonais, chaque prénom prend « さん » et « と » se colle aux deux
+    // (« さくらさんとはるとさん »).
+    var noms = !deuxNoms ? '' : lang === 'ja' ? joueurs[0].prenom + 'さん' + et + joueurs[1].prenom + 'さん'
+      : joueurs[0].prenom + ' ' + et + ' ' + joueurs[1].prenom;
+    var vars = { pct: pctTexte(lang, Math.round(pct)), n: String(Math.round(n)), noms: noms };
     var remplit = function (s) { return s.replace(/\{\{(\w+)\}\}/g, function (m, k) { return vars[k] != null ? vars[k] : m; }); };
     var prix = corps.getAttribute('data-bilan-prix') || '';
     var id = corps.getAttribute('data-bilan-id') || cle || 'test';
@@ -3356,7 +3376,7 @@ var QuizEngine = (function() {
     zone.setAttribute('aria-label', tb.sur);
     zone.innerHTML = '<div class="qr-bilan-corps"><p class="qr-bilan-sur">' + esc(tb.sur) + '</p>' +
       '<p class="qr-bilan-titre">' + esc(insecables(remplit(deuxNoms ? t.titreNoms : t.titre))) + '</p>' +
-      '<p class="qr-bilan-texte">' + esc(insecables(tb.commun[0] + ' ' + t.suite)) + '</p>' + lignePreuveCarte() +
+      '<p class="qr-bilan-texte">' + esc(insecables(tb.commun[0] + espMots() + t.suite)) + '</p>' + lignePreuveCarte() +
       '<div class="qr-bilan-boutons"><a class="qr-bilan-bouton" href="' + esc(chemin) + '" data-bilan-src="' + esc('score-' + id) + '">' + esc(t.bouton) +
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>' +
       (prix ? '<p class="qr-bilan-prix">' + esc(insecables(tb.prix.replace('{{prix}}', prix))) + '</p>' : '') +

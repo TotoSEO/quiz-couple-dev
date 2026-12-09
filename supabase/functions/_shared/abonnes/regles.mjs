@@ -10,7 +10,10 @@
 // serveur (un enregistrement MX ou A, Deno.resolveDns) ; les rebonds des
 // envois à venir finiront le ménage (statut `invalide`).
 
-export const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'nl'];
+// Le japonais depuis le 9 décembre 2026 : une adresse laissée sur une page
+// /ja/ est rangée en japonais (la contrainte abonnes_lang l'accepte), et le
+// parcours e-mail la laisse de côté tant qu'il n'a pas de textes japonais.
+export const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'nl', 'ja'];
 export const EMAIL_MAX = 254;
 export const LOCAL_MAX = 64;
 export const PAGE_MAX = 200;
@@ -83,7 +86,7 @@ export function pagePropre(p) {
 // d'autre, donc ni chiffre, ni lien, ni symbole. Tout en minuscules ou tout
 // en capitales, il reçoit une majuscule au début de chaque partie.
 export const PRENOM_MAX = 40;
-const PRENOM_RE = /^[\p{L}\p{M}](?:[\p{L}\p{M}' \u2019.-]*[\p{L}\p{M}.])?$/u;
+const PRENOM_RE = /^[\p{L}\p{M}](?:[\p{L}\p{M}' \u2019.\u30fb-]*[\p{L}\p{M}.])?$/u;
 export function prenomPropre(brut) {
   let p = String(brut == null ? '' : brut).normalize('NFC').replace(/[\u0000-\u001f\u007f]/g, '').replace(/\s+/g, ' ').trim();
   if (!p || p.length > PRENOM_MAX || !PRENOM_RE.test(p) || /[-'\u2019]{2}|\.\./.test(p)) return null;

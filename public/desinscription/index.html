@@ -143,7 +143,7 @@
 </main>
 <script>
   (function () {
-    // Les textes des six langues, et les quatre résultats que la fonction
+    // Les textes des sept langues, et les quatre résultats que la fonction
     // lead-capture peut renvoyer : ok (désinscrit à l'instant), deja (l'adresse
     // l'était déjà), invalide (lien mal formé ou inconnu), erreur (la base n'a
     // pas répondu). « invalide » et « erreur » ne promettent rien : ils disent
@@ -191,12 +191,19 @@
         invalide: ['Deze link werkt niet', 'We herkennen deze afmeldlink niet. Komt hij uit een e\u2011mail van Quiz Couple en krijg je nog steeds e\u2011mails van ons? Stuur ons dan een bericht met je e\u2011mailadres, dan halen we je met de hand van de lijst.'],
         erreur: ['Er ging iets mis bij ons', 'Afmelden lukte net niet. Klik over een paar minuten nog eens op de link in de e\u2011mail, of stuur ons een bericht met je e\u2011mailadres, dan halen we je met de hand van de lijst.'],
         page: 'Afmelden', accueil: 'Terug naar Quiz Couple', contact: 'Stuur ons een bericht'
+      },
+      ja: {
+        ok: ['配信を停止しました', 'このアドレスには、Quiz Coupleからメールをお送りしません。診断の結果もサイトも、これまでどおり無料でご利用いただけます。'],
+        deja: ['すでに配信停止されています', 'このアドレスには、Quiz Coupleからメールをお送りしていません。ほかに手続きは必要ありません。'],
+        invalide: ['このリンクは使えません', 'この配信停止リンクを確認できませんでした。Quiz Coupleからのメールにあったリンクで、まだメールが届いている場合は、メールアドレスを書いてお問い合わせください。こちらで配信リストから外します。'],
+        erreur: ['こちらで問題が起きました', '配信停止ができませんでした。数分後にもう一度メールのリンクを押すか、メールアドレスを書いてお問い合わせください。こちらで配信リストから外します。'],
+        page: '配信停止', accueil: 'Quiz Coupleに戻る', contact: 'お問い合わせ'
       }
     };
-    var ACCUEIL = { fr: '/', en: '/en/', es: '/es/', de: '/de/', it: '/it/', nl: '/nl/' };
-    var CONTACT = { fr: '/contact/', en: '/en/contact/', es: '/es/contacto/', de: '/de/kontakt/', it: '/it/contatto/', nl: '/nl/contact/' };
+    var ACCUEIL = { fr: '/', en: '/en/', es: '/es/', de: '/de/', it: '/it/', nl: '/nl/', ja: '/ja/' };
+    var CONTACT = { fr: '/contact/', en: '/en/contact/', es: '/es/contacto/', de: '/de/kontakt/', it: '/it/contatto/', nl: '/nl/contact/', ja: '/ja/contact/' };
 
-    var m = /^#?(?:(fr|en|es|de|it|nl)-)?(ok|deja|invalide|erreur)$/.exec(location.hash || '');
+    var m = /^#?(?:(fr|en|es|de|it|nl|ja)-)?(ok|deja|invalide|erreur)$/.exec(location.hash || '');
     var lang = m && m[1];
     if (!lang) {
       var prefs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']);
