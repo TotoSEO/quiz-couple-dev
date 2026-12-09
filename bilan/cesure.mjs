@@ -12,6 +12,7 @@ import motifsIt from 'hyphen/it/index.js';
 import motifsNl from 'hyphen/nl/index.js';
 
 // Le paquet est en CommonJS : chaque langue exporte un objet.
+// langues: sans-ja (le japonais ne se coupe pas au tiret : SANS_CESURE, plus bas)
 const PAR_LANGUE = {
   fr: motifsFr.hyphenateSync,
   en: motifsEn.hyphenateSync,
@@ -25,7 +26,13 @@ const PAR_LANGUE = {
 // texte se lit moins bien.
 const OPTIONS = { minWordLength: 8 };
 
+// Le japonais ne se coupe pas au tiret : une ligne passe d'elle-même entre
+// deux caractères, et la feuille du rapport interdit un 「。」 ou un petit kana
+// en début de ligne (line-break: strict). Ses textes restent tels quels.
+const SANS_CESURE = new Set(['ja']);
+
 export function couperPour(lang) {
+  if (SANS_CESURE.has(lang)) return (texte) => String(texte == null ? '' : texte);
   const f = PAR_LANGUE[lang] || PAR_LANGUE.fr;
   return (texte) => {
     const s = String(texte == null ? '' : texte);

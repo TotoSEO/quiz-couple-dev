@@ -13,7 +13,7 @@ import { couperPour } from '../cesure.mjs';
 import { jeuxDEssai, point } from '../exemples.mjs';
 
 const RACINE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'nl'];
+const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'nl', 'ja'];
 const fichier = (lang) => path.join(RACINE, lang, 'bilan-point.json');
 const lire = (lang) => JSON.parse(fs.readFileSync(fichier(lang), 'utf8'));
 const cas = (lang) => jeuxDEssai(lang).filter((j) => j.d.formule === 'point');

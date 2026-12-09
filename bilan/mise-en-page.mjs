@@ -144,6 +144,12 @@ export function verifierDansLaPage(hauteurPagePx) {
   const chargees = new Set();
   for (const f of document.fonts) if (f.status === 'loaded') chargees.add(f.family.replace(/["']/g, ''));
   const demandees = new Set(['QC Fraunces', 'QC Inter', 'QC Fredoka']);
+  // Un rapport japonais (9 décembre 2026) : ses deux polices japonaises,
+  // embarquées par bilan/document.mjs, doivent s'être chargées.
+  if ((document.documentElement.lang || '').startsWith('ja')) {
+    demandees.add('QC Noto Sans JP');
+    demandees.add('QC Noto Serif JP');
+  }
   const lecteur = document.createTreeWalker(racine, NodeFilter.SHOW_TEXT);
   while (lecteur.nextNode()) {
     const el = lecteur.currentNode.parentElement;

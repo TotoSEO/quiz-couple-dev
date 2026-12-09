@@ -1,4 +1,4 @@
-// Des rapports d'exemple, pour vérifier le gabarit dans les cinq langues et
+// Des rapports d'exemple, pour vérifier le gabarit dans les sept langues et
 // dans les cas difficiles (prénoms de trente signes, couple sans genre
 // déclaré, couple d'accord sur tout, couple d'accord sur rien, évaluation
 // faite seul(e) avec peu ou beaucoup de « je ne sais pas »), avec les mêmes
@@ -33,8 +33,13 @@ export const PRENOMS = {
   de: ['Hannah', 'Lukas'],
   it: ['Giulia', 'Marco'],
   nl: ['Sanne', 'Daan'],
+  ja: ['さくら', 'はると'],
 };
 const LONGS = ['Anna-Katharina Schwarzenberger', 'Maximilian-Alexander Ostermann'];
+// En japonais, les prénoms longs sont en katakana : chaque caractère est deux
+// fois plus large qu'une lettre latine, et une ligne s'y coupe n'importe où.
+const LONGS_JA = ['アレクサンドラ＝マリアンヌ・ド・ラ・フォンテーヌ', 'マクシミリアン＝アレクサンダー・オスターマン'];
+const longs = (lang) => (lang === 'ja' ? LONGS_JA : LONGS);
 
 // pareil : la chance que B réponde comme A ; voisin : à une case. En solo
 // (`solo`), les réponses de B deviennent ce que A imagine (a.percu), et
@@ -122,15 +127,15 @@ export function point({ lang, graine = 23, biais = 0.3, prenoms, genres = ['f', 
 export function jeuxDEssai(lang) {
   return [
     { nom: 'equilibre', d: couple({ lang }) },
-    { nom: 'longs', d: couple({ lang, graine: 11, prenoms: LONGS, genres: [null, null], pareil: 0.3, voisin: 0.2, climat: 0.4 }) },
+    { nom: 'longs', d: couple({ lang, graine: 11, prenoms: longs(lang), genres: [null, null], pareil: 0.3, voisin: 0.2, climat: 0.4 }) },
     { nom: 'proches', d: couple({ lang, graine: 3, pareil: 0.92, voisin: 0.08, climat: 0.95, genres: ['h', 'f'] }) },
     { nom: 'eloignes', d: couple({ lang, graine: 5, pareil: 0.05, voisin: 0.1, climat: 0.1, genres: ['f', 'f'] }) },
     { nom: 'solo', d: couple({ lang, graine: 17, solo: true, inconnu: 0.15, genres: ['h', 'f'] }) },
-    { nom: 'solo-ombre', d: couple({ lang, graine: 19, solo: true, partout: true, inconnu: 0.45, pareil: 0.35, voisin: 0.25, climat: 0.5, prenoms: LONGS, genres: [null, null] }) },
+    { nom: 'solo-ombre', d: couple({ lang, graine: 19, solo: true, partout: true, inconnu: 0.45, pareil: 0.35, voisin: 0.25, climat: 0.5, prenoms: longs(lang), genres: [null, null] }) },
     { nom: 'point-bien', d: point({ lang, graine: 29, biais: 0.08, autres: { pd2: 0, pp3: 8 } }) },
     { nom: 'point-tensions', d: point({ lang, graine: 31, biais: 0.4, genres: ['h', 'f'], autres: { pd2: 3, pp1: 2, pp2: 1 } }) },
     { nom: 'point-fragile', d: point({ lang, graine: 37, biais: 0.7, autres: { pd1: 3, pd2: 2, px3: 3, ps3: 1, ps5: 4 } }) },
-    { nom: 'point-secu', d: point({ lang, graine: 41, biais: 0.6, prenoms: LONGS, genres: [null, null], autres: { pd1: 1, ps1: 2, ps2: 2, ps5: 1, ps6: 4 } }) },
+    { nom: 'point-secu', d: point({ lang, graine: 41, biais: 0.6, prenoms: longs(lang), genres: [null, null], autres: { pd1: 1, ps1: 2, ps2: 2, ps5: 1, ps6: 4 } }) },
   ];
 }
 
@@ -140,7 +145,7 @@ async function principal() {
     console.error('usage : node bilan/exemples.mjs <dossier> [langue...]');
     process.exit(2);
   }
-  const langues = process.argv.slice(3).length ? process.argv.slice(3) : ['fr', 'en', 'es', 'de', 'it', 'nl'];
+  const langues = process.argv.slice(3).length ? process.argv.slice(3) : ['fr', 'en', 'es', 'de', 'it', 'nl', 'ja'];
   fs.mkdirSync(sortie, { recursive: true });
   const navigateur = await lancer();
   let erreurs = 0;

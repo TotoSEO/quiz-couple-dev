@@ -21,7 +21,63 @@ const ici = path.dirname(fileURLToPath(import.meta.url));
 export const RACINE = path.resolve(ici, '..');
 const BILAN = path.join(RACINE, 'supabase', 'functions', '_shared', 'bilan');
 const POLICES = path.join(RACINE, 'public', 'fonts', 'bilan');
+const POLICES_JA = path.join(ici, 'polices', 'ja');
 const MARQUE = path.join(RACINE, 'public', 'bilan', 'marque');
+
+// Les polices japonaises du PDF (9 décembre 2026) : Noto Sans JP pour le
+// texte, à côté d'Inter, et Noto Serif JP (un mincho) pour les titres, les
+// questions et les réponses, à côté de Fraunces ; licence OFL (OFL.txt). Les
+// fichiers sont les tranches de fontsource (un axe de graisse, 120 tranches
+// par famille, polices.json dit les caractères de chacune) : un rapport
+// n'emporte que les tranches dont il a besoin, souvent une cinquantaine par
+// famille, et un prénom en kanji rare trouve la sienne (JIS X 0208 et 0213
+// sont couverts). Sans elles, Chrome prendrait la police japonaise de la
+// machine, s'il y en a une, et dessinerait parfois des formes chinoises.
+let manifesteJa = null;
+function manifesteJaponais() {
+  if (!manifesteJa) manifesteJa = JSON.parse(fs.readFileSync(path.join(POLICES_JA, 'polices.json'), 'utf8'));
+  return manifesteJa;
+}
+// Les lettres latines (jusqu'à U+1FFF) restent à Fraunces et à Inter, même
+// quand la police japonaise vient en premier dans la pile (rapport.css) : seuls
+// les caractères japonais et la ponctuation à partir de U+2000 (「…」 centré,
+// 「—」) passent par elle.
+const DEBUT_JAPONAIS = 0x2000;
+// U+3042, U+3044-3046 : les plages d'une tranche, pour unicode-range.
+function plagesUnicode(caracteres) {
+  const cps = [...caracteres].map((c) => c.codePointAt(0)).filter((cp) => cp >= DEBUT_JAPONAIS).sort((x, y) => x - y);
+  const plages = [];
+  for (const cp of cps) {
+    const der = plages[plages.length - 1];
+    if (der && cp === der[1] + 1) der[1] = cp;
+    else plages.push([cp, cp]);
+  }
+  const hex = (n) => n.toString(16).toUpperCase();
+  return plages.map(([a, b]) => (a === b ? 'U+' + hex(a) : 'U+' + hex(a) + '-' + hex(b))).join(', ');
+}
+// Les @font-face japonais d'un document, en data: URI, pour les seuls
+// caractères de `texte` (le document entier, pied de page compris). Rien
+// pour une autre langue.
+export function policesPour(lang, texte) {
+  if (lang !== 'ja') return '';
+  const presents = new Set();
+  for (const c of String(texte || '')) if (c.codePointAt(0) >= DEBUT_JAPONAIS) presents.add(c);
+  let css = '';
+  for (const [famille, { poids, tranches }] of Object.entries(manifesteJaponais())) {
+    for (const [fichier, caracteres] of tranches) {
+      let utile = false;
+      for (const c of caracteres) {
+        if (presents.has(c)) { utile = true; break; }
+      }
+      const plages = plagesUnicode(caracteres);
+      if (!utile || !plages) continue;
+      const octets = fs.readFileSync(path.join(POLICES_JA, fichier));
+      css += `@font-face { font-family: '${famille}'; font-style: normal; font-weight: ${poids}; font-display: block;`
+        + ` src: url(data:font/woff2;base64,${octets.toString('base64')}) format('woff2'); unicode-range: ${plages}; }\n`;
+    }
+  }
+  return css;
+}
 
 // Les deux personnages de la charte (le même fichier que le site sert en
 // /js/mascottes.js) et le logo, en data: URI : rien ne se charge pendant
@@ -83,9 +139,12 @@ export const MARGES = { haut: 16, droite: 16, bas: 18, gauche: 16 };
 // (leur couleur, leur numéro et leur hauteur viennent de styleDePage). Le
 // numéro de l'onglet est le seul texte hors des marges, et le contrôle du
 // PDF le sait (controle-pdf.mjs).
-function regleDePage(stylePied) {
+function regleDePage(stylePied, lang) {
   const m = MARGES;
-  const pied = 'font-family: "QC Inter", Helvetica, Arial, sans-serif; font-size: 7pt; font-weight: 600; letter-spacing: .06em; color: #75636d; vertical-align: top; padding-top: 5mm;';
+  // En japonais, le titre du chapitre du pied de page a sa police japonaise,
+  // sans l'espacement des lettres latines.
+  const ja = lang === 'ja';
+  const pied = `font-family: "QC Inter", ${ja ? '"QC Noto Sans JP", ' : ''}Helvetica, Arial, sans-serif; font-size: 7pt; font-weight: 600; letter-spacing: ${ja ? '.02em' : '.06em'}; color: #75636d; vertical-align: top; padding-top: 5mm;`;
   return `@page { size: A4; margin: ${m.haut}mm ${m.droite}mm ${m.bas}mm ${m.gauche}mm; background: #faf6f1;
   @bottom-left { ${pied} }
   @bottom-right { content: counter(page) " / " counter(pages); ${pied} text-align: right; }
@@ -117,10 +176,11 @@ export function documentPdf(donnees) {
       + (donnees.mode === 'solo' ? '' : ' & ' + donnees.b.prenom);
     pied = styleDePage(T, r.chapitres);
   }
+  const page = regleDePage(pied, lang);
   const html = `<!doctype html>
 <html lang="${esc(lang)}"><head><meta charset="utf-8"><title>${esc(titre)}</title>
 <style>${feuilleEnLigne()}
-${regleDePage(pied)}</style></head>
+${policesPour(lang, titre + page + r.html)}${page}</style></head>
 <body>${r.html}</body></html>`;
   return { html, analyse: r.analyse, titre };
 }

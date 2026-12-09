@@ -371,8 +371,18 @@ export function dateLongue(iso, lang) {
 }
 
 // La taille des prénoms sur la couverture, selon le plus long.
+// En japonais, deux phrases mises bout à bout par le gabarit (« A. » + ' ' +
+// « B. ») ne gardent pas l'espace : rien ne suit un 「。」 ni un 「」」.
+export function sansEspaceJa(html, lang) {
+  return lang === 'ja' ? String(html).replace(/([。！？」』）])[ \u00a0]+(?=\S)/g, '$1') : html;
+}
+
+// Un caractère japonais, chinois ou coréen (pleine chasse) est deux fois plus
+// large qu'une lettre latine : il compte double (9 décembre 2026).
+const PLEINE_CHASSE = /[ᄀ-ᅟ⺀-〾ぁ-㏿㐀-䶿一-鿿ꀀ-꓏가-힣豈-﫿︰-﹏＀-｠￠-￦]/g;
+const largeurNom = (s) => String(s || '').length + (String(s || '').match(PLEINE_CHASSE) || []).length;
 export function tailleCouverture(a, b) {
-  const n = Math.max(String(a).length, String(b || '').length);
+  const n = Math.max(largeurNom(a), largeurNom(b));
   if (n <= 9) return 'xl';
   if (n <= 14) return 'l';
   if (n <= 20) return 'm';
@@ -598,6 +608,9 @@ export function rapportHtml(d, T, Q, o) {
   // Les deux-points d'une ligne « Camille : réponse » (pleine largeur en
   // japonais, « 美咲：回答 »).
   const dp = lang === 'fr' ? ' : ' : lang === 'ja' ? '：' : ': ';
+  // Le titre en gras qui ouvre une ligne (« Spontanés. Vous… ») : un point et
+  // une espace, en japonais un 「。」 collé à la phrase qui suit.
+  const finTitre = lang === 'ja' ? '。</strong>' : '.</strong> ';
 
   // Les textes de la lecture du couple ({lang}/bilan-questions.json,
   // `analyse`) : accordés au genre donné ({m|f}), remplis, coupés, échappés.
@@ -1467,7 +1480,7 @@ export function rapportHtml(d, T, Q, o) {
     const ligneDom = (cle, x) => '<li>' + ta('lettre.' + cle, { titre: titreDomaine(x.id), score: pctTexte(x.score) }) + '</li>';
     const porte = '<h3 class="rap-lettre-titre rap-lettre-titre--porte">' + ta('lettre.porte') + '</h3>'
       + '<ul class="rap-lettre-liste rap-lettre-liste--porte">'
-      + forces.map((f) => '<li><strong>' + titreForce(f) + '.</strong> ' + phraseForce(f) + '</li>').join('')
+      + forces.map((f) => '<li><strong>' + titreForce(f) + finTitre + phraseForce(f) + '</li>').join('')
       + (domFort ? ligneDom('domaineFort', domFort) : '') + '</ul>'
       + (accordsLourds.length
         ? '<p class="rap-lettre-sous">' + ta('lettre.accordsLourds') + '</p><ul class="rap-lettre-accords">'
@@ -1480,7 +1493,7 @@ export function rapportHtml(d, T, Q, o) {
     const attention = '<h3 class="rap-lettre-titre rap-lettre-titre--attention">' + ta('lettre.attention') + '</h3>'
       + (alertes.length || ecartLourd || domFaible
         ? '<ul class="rap-lettre-liste rap-lettre-liste--attention">'
-          + alertes.map((x) => '<li><strong>' + titreAlerte(x) + '.</strong> ' + resumeAlerte(x) + '</li>').join('')
+          + alertes.map((x) => '<li><strong>' + titreAlerte(x) + finTitre + resumeAlerte(x) + '</li>').join('')
           + (domFaible && domFaible.score < 85 ? ligneDom('domaineFaible', domFaible) : '') + '</ul>'
         : '')
       + (!alertes.length ? '<p>' + ta('lettre.rienAttention') + '</p>' : '')
@@ -1498,7 +1511,7 @@ export function rapportHtml(d, T, Q, o) {
         + (loin.length
           ? '<ul class="rap-lettre-liste rap-lettre-liste--distingue">' + loin.map((x) => {
             const g = x.droite === 'a' ? 'b' : 'a';
-            return '<li><strong>' + ta('profils.axe.' + x.id + '.titre') + '.</strong> '
+            return '<li><strong>' + ta('profils.axe.' + x.id + '.titre') + finTitre
               + ta('lettre.distingueLigne', { gauche: P[g].nom, traitG: trait(x, g), droite: P[x.droite].nom, traitD: trait(x, x.droite) }) + '</li>';
           }).join('') + '</ul><p>' + ta('lettre.distingueRenvoi', { n: numeroDe('profils') }) + '</p>'
           : '<p>' + ta('lettre.distingueProches', { n: axesMontres.length }) + ' ' + ta('lettre.distingueRenvoi', { n: numeroDe('profils') }) + '</p>')
@@ -1581,7 +1594,7 @@ export function rapportHtml(d, T, Q, o) {
         detail.length ? detail.map(carteAlerte) : ['<p class="rap-vide">' + ta('dynamiques.aucunCercle') + '</p>'])
       + (reste.length
         ? '<div class="rap-encadre rap-encadre--doux"><p class="rap-encadre-titre">' + ta('dynamiques.aussi') + '</p><ul class="rap-puces">'
-          + reste.map((x) => '<li><strong>' + titreAlerte(x) + '.</strong> ' + resumeAlerte(x) + '</li>').join('') + '</ul></div>'
+          + reste.map((x) => '<li><strong>' + titreAlerte(x) + finTitre + resumeAlerte(x) + '</li>').join('') + '</ul></div>'
         : '');
   }
 
@@ -1644,7 +1657,7 @@ export function rapportHtml(d, T, Q, o) {
   }
 
   const corps = DEFS + couverture + lire + chapitresListe.map((c) => blocs[c] || '').join('') + dos;
-  const html = '<div class="rap rap--' + format + (solo ? ' rap--solo' : '') + '" lang="' + esc(lang) + '">' + corps + '</div>';
+  const html = '<div class="rap rap--' + format + (solo ? ' rap--solo' : '') + '" lang="' + esc(lang) + '">' + sansEspaceJa(corps, lang) + '</div>';
   return { html, analyse, chapitres: ['couverture', 'lire', ...chapitresListe] };
 }
 

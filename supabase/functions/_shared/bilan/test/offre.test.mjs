@@ -536,8 +536,8 @@ test('une base sans les colonnes de l\'offre : l\'adresse et le paiement passent
   void stripe;
 });
 
-test('l\'e-mail de l\'offre : six langues, trois formules, sujet qui dit l\'offre, aucun reste de variable ni montant', () => {
-  for (const lang of ['fr', 'en', 'es', 'de', 'it', 'nl']) {
+test('l\'e-mail de l\'offre : sept langues, trois formules, sujet qui dit l\'offre, aucun reste de variable ni montant', () => {
+  for (const lang of ['fr', 'en', 'es', 'de', 'it', 'nl', 'ja']) {
     for (const [mode, formule] of [['duo', null], ['solo', null], ['solo', 'point']]) {
       const msg = messageOffre({ lang, mode, formule, moi: 'Léa', autre: 'Tom', url: 'https://quiz-couple.com/x#b=1&t=2', arret: 'https://quiz-couple.com/x#b=1&t=2&arret=1', pourcent: C.OFFRE_POURCENT, heures: 48 });
       const tout = msg.sujet + '\n' + msg.texte;
