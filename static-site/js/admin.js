@@ -154,6 +154,7 @@
     // trafic sinon : c'est le chiffre qu'on vient regarder en premier le
     // matin. Recharger la page relit cet onglet-là, et lui seul.
     var demande = (location.hash || '').slice(1);
+    if (/^adsense-[a-z_]{1,30}$/.test(demande)) { adsenseRetour = demande.slice(8); demande = 'adsense'; }
     if (TITRES_ONGLETS[demande] && document.querySelector('.admin-tab[data-tab="' + demande + '"]')) currentTab = demande;
     fraisDepuis[currentTab] = Date.now();
     switchTab(currentTab);
@@ -1989,50 +1990,201 @@
   }
 
   // ═══════════════════════════════════════════════════════════════════════
-  // REVENUS GLOBAUX (29 novembre 2026)
+  // LA PÉRIODE DES REVENUS (9 décembre 2026)
+  //
+  // Thomas : « je veux que tu modifies la partie "revenus globaux" avec un
+  // filtre par mois, genre octobre, novembre... et sélectionner l'année à
+  // partir de 2026 evidement. Prévois déjà 2027. En gros une vue
+  // supplémentaire par défaut le mois en cours, puis les 3 derniers mois,
+  // etc. » Le même sélecteur sert l'onglet AdSense, chacun avec sa période.
+  // Le gabarit écrit les raccourcis (data-periode : mois, 3, 6, 12, tout) et
+  // deux listes vides, le mois et l'année, que creeSelecteurPeriode remplit :
+  // de 2026 à l'année en cours, et au moins jusqu'à 2027.
+  // ═══════════════════════════════════════════════════════════════════════
+  var MOIS_NOMS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+  var MOIS_COURTS = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
+  var ANNEE_PREMIERE = 2026;
+  var JOUR_MS = 86400000;
+  function aujourdhuiParis() { return new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' }); }
+  function isoDe(a, m, j) { return a + '-' + (m < 10 ? '0' : '') + m + '-' + (j < 10 ? '0' : '') + j; }
+  function finDuMois(a, m) { return new Date(Date.UTC(a, m, 0)).getUTCDate(); }
+  function majuscule(t) { return t ? t.charAt(0).toUpperCase() + t.slice(1) : ''; }
+  function isoPlus(iso, jours) { return new Date(Date.parse(iso + 'T00:00:00Z') + jours * JOUR_MS).toISOString().slice(0, 10); }
+  function ecartJours(a, b) { return Math.round((Date.parse(b + 'T00:00:00Z') - Date.parse(a + 'T00:00:00Z')) / JOUR_MS); }
+  function etiquetteJour(iso) { var d = new Date(iso + 'T12:00:00Z'); return d.getUTCDate() + '/' + (d.getUTCMonth() + 1); }
+  function jourLong(iso, sansAnnee) {
+    var j = +iso.slice(8, 10);
+    return (j === 1 ? '1er' : String(j)) + ' ' + MOIS_NOMS[+iso.slice(5, 7) - 1] + (sansAnnee ? '' : ' ' + iso.slice(0, 4));
+  }
+  function periodeDuMois(aujourdhui) { return { type: 'mois', annee: +aujourdhui.slice(0, 4), mois: +aujourdhui.slice(5, 7) }; }
+
+  // Les bornes d'une période : debut et fin en AAAA-MM-JJ (la fin jamais
+  // après aujourd'hui), finAxe la fin du mois ou de l'année (la courbe va
+  // jusque-là, les jours à venir sans valeur), le libellé, et aVenir quand
+  // la période n'a pas commencé (un mois de 2027 choisi en 2026).
+  function bornesPeriode(p, aujourdhui, debutTout) {
+    var a = +aujourdhui.slice(0, 4), m = +aujourdhui.slice(5, 7);
+    var debut, finAxe, libelle;
+    if (p.type === 'mois') {
+      debut = isoDe(p.annee, p.mois, 1);
+      finAxe = isoDe(p.annee, p.mois, finDuMois(p.annee, p.mois));
+      libelle = majuscule(MOIS_NOMS[p.mois - 1]) + ' ' + p.annee;
+    } else if (p.type === 'annee') {
+      debut = isoDe(p.annee, 1, 1);
+      finAxe = isoDe(p.annee, 12, 31);
+      libelle = 'Année ' + p.annee;
+    } else if (p.type === 'derniers') {
+      var mm = m - (p.n - 1), aa = a;
+      while (mm < 1) { mm += 12; aa--; }
+      debut = isoDe(aa, mm, 1);
+      finAxe = aujourdhui;
+      libelle = 'Du ' + jourLong(debut, debut.slice(0, 4) === aujourdhui.slice(0, 4)) + ' au ' + jourLong(aujourdhui);
+    } else {
+      debut = debutTout && debutTout < aujourdhui ? debutTout : isoDe(a, m, 1);
+      finAxe = aujourdhui;
+      libelle = 'Depuis le ' + jourLong(debut);
+    }
+    return { debut: debut, fin: finAxe > aujourdhui ? aujourdhui : finAxe, finAxe: finAxe, libelle: libelle, aVenir: debut > aujourdhui };
+  }
+
+  function creeSelecteurPeriode(id, surChange) {
+    var el = document.getElementById(id);
+    if (!el) return null;
+    var etat = periodeDuMois(aujourdhuiParis());
+    var selMois = el.querySelector('[data-periode-mois]');
+    var selAnnee = el.querySelector('[data-periode-annee]');
+    if (selMois && !selMois.options.length) {
+      var vide = new Option('Mois', '');
+      vide.disabled = true;
+      selMois.add(vide);
+      selMois.add(new Option("Toute l'année", '0'));
+      MOIS_NOMS.forEach(function (nom, i) { selMois.add(new Option(majuscule(nom), String(i + 1))); });
+    }
+    if (selAnnee && !selAnnee.options.length) {
+      var anneeMax = Math.max(2027, +aujourdhuiParis().slice(0, 4));
+      for (var an = ANNEE_PREMIERE; an <= anneeMax; an++) selAnnee.add(new Option(String(an), String(an)));
+    }
+    function maj() {
+      var cour = periodeDuMois(aujourdhuiParis());
+      el.querySelectorAll('[data-periode]').forEach(function (b) {
+        var v = b.dataset.periode;
+        var actif = v === 'mois' ? (etat.type === 'mois' && etat.annee === cour.annee && etat.mois === cour.mois)
+          : v === 'tout' ? etat.type === 'tout'
+          : (etat.type === 'derniers' && String(etat.n) === v);
+        b.classList.toggle('active', actif);
+        b.setAttribute('aria-pressed', actif ? 'true' : 'false');
+      });
+      var choisi = etat.type === 'mois' || etat.type === 'annee';
+      if (selMois) selMois.value = etat.type === 'mois' ? String(etat.mois) : etat.type === 'annee' ? '0' : '';
+      if (selAnnee) selAnnee.value = String(choisi ? etat.annee : cour.annee);
+      var boite = el.querySelector('.adm-periode-choix');
+      if (boite) boite.classList.toggle('est-inactif', !choisi);
+    }
+    el.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-periode]');
+      if (!b) return;
+      var v = b.dataset.periode;
+      etat = v === 'mois' ? periodeDuMois(aujourdhuiParis()) : v === 'tout' ? { type: 'tout' } : { type: 'derniers', n: Number(v) || 3 };
+      maj();
+      surChange(etat);
+    });
+    // Changer l'année puis le mois fait deux changements : on attend un
+    // instant avant de lire, pour ne demander que la période choisie.
+    var minuterie = 0;
+    function choix() {
+      var mois = selMois && selMois.value !== '' ? Number(selMois.value) : 0;
+      var annee = selAnnee ? Number(selAnnee.value) : periodeDuMois(aujourdhuiParis()).annee;
+      etat = mois ? { type: 'mois', annee: annee, mois: mois } : { type: 'annee', annee: annee };
+      maj();
+      clearTimeout(minuterie);
+      minuterie = setTimeout(function () { surChange(etat); }, 450);
+    }
+    if (selMois) selMois.addEventListener('change', choix);
+    if (selAnnee) selAnnee.addEventListener('change', choix);
+    maj();
+    return { etat: function () { return etat; } };
+  }
+
+  // Les cases d'une courbe : un jour, une semaine (du lundi au dimanche, la
+  // première et la dernière peuvent être entamées) ou un mois. Une case dont
+  // tous les jours sont à venir reste vide (aVenir), et la courbe s'arrête.
+  function casesPeriode(debut, finAxe, aujourdhui, grain) {
+    var cases = [];
+    var n = ecartJours(debut, finAxe) + 1;
+    for (var i = 0; i < n; i++) {
+      var iso = isoPlus(debut, i);
+      var neuve = grain === 'jour' || !cases.length
+        || (grain === 'semaine' && (new Date(iso + 'T12:00:00Z').getUTCDay() + 6) % 7 === 0)
+        || (grain === 'mois' && iso.slice(8, 10) === '01');
+      if (neuve) {
+        var m = +iso.slice(5, 7);
+        cases.push({
+          debut: iso,
+          jours: [],
+          aVenir: true,
+          label: grain === 'mois' ? MOIS_COURTS[m - 1] : etiquetteJour(iso),
+          infobulle: grain === 'semaine' ? 'Semaine du ' + etiquetteJour(iso) : grain === 'mois' ? majuscule(MOIS_NOMS[m - 1]) + ' ' + iso.slice(0, 4) : etiquetteJour(iso)
+        });
+      }
+      var c = cases[cases.length - 1];
+      if (iso <= aujourdhui) { c.aVenir = false; c.jours.push(iso); }
+    }
+    return cases;
+  }
+  function grainDe(nbJours) { return nbJours <= 62 ? 'jour' : nbJours <= 200 ? 'semaine' : 'mois'; }
+  var GRAINS = { jour: 'Par jour', semaine: 'Par semaine', mois: 'Par mois' };
+
+  // ═══════════════════════════════════════════════════════════════════════
+  // REVENUS GLOBAUX (29 novembre 2026, AdSense et la période le 9 décembre)
   //
   // Thomas : « une page revenus globaux qui comprend l'evaluation des revenus
-  // UNIQUEMENT du bilan duo bilan solo et thème astral. Dans cette page je
-  // veux juste une courbe sympa avec le nombre de vente total de chacun avec
-  // un sélecteur de date : 30 jours 90 180 et all Time à partir de 5 jours
-  // avant la toute première vente du bilan ». Une seule lecture,
-  // get_revenus_globaux (migration 20261129120000, par admin-stats) : les
-  // jours qui ont une vente ou un remboursement, depuis la première vente ;
-  // la période se choisit ici, sans relire la base. Jusqu'à 60 jours, la
-  // courbe compte par jour ; au-delà, par semaine (du lundi au dimanche) :
-  // 180 points de 0, 1 ou 2 ventes ne se lisent pas. Le livre n'y est pas :
-  // ses ventes ne se lisent que chez Amazon.
+  // UNIQUEMENT du bilan duo bilan solo et thème astral », puis, le 9 décembre
+  // 2026 : « dans cette partie revenus globaux il va aussi falloir prendre en
+  // compte Adsense ». Deux lectures : get_revenus_globaux (migration
+  // 20261129120000, par admin-stats) pour les ventes, tous les jours qui en
+  // ont une depuis la première, et les revenus d'AdSense jour par jour sur la
+  // période (action « quotidien » de admin-adsense, gardée dix minutes).
+  // « Euros » additionne tout ; « Ventes » compte les ventes, sans AdSense,
+  // qui n'en a pas. Le livre n'y est pas : ses ventes ne se lisent que chez
+  // Amazon.
   // ═══════════════════════════════════════════════════════════════════════
-  var revenusPeriode = 30; // 0 : depuis cinq jours avant la première vente de l'évaluation
+  var revenusPeriode = null; // le sélecteur de la période
+  var revenusUnite = 'euros';
   // « cumul », par défaut : le total de chaque produit depuis le début de la
-  // période, qui monte d'un cran les jours de vente et finit sur le total de
-  // sa vignette (« le nombre de vente total de chacun ») ; « jour » : les
-  // ventes de chaque jour (de chaque semaine au-delà de 60 jours). 30 jours
-  // de 0, 1 ou 2 ventes font une courbe en dents de scie ; le cumul se lit
-  // d'un coup d'œil.
+  // période, qui monte les jours de vente et finit sur le total de sa
+  // vignette ; « jour » : chaque jour (chaque semaine au-delà de deux mois,
+  // chaque mois au-delà de six).
   var revenusVue = 'cumul';
   var revenusDonnees = null;
-  var revenusCouchesVues = { duo: true, solo: true, astro: true };
+  var revenusAdsense = null; // { cle, etat, jours: { 'AAAA-MM-JJ': centimes }, total, pages, message }
+  var revenusCouchesVues = { duo: true, solo: true, astro: true, adsense: true };
   var _revenusCouches = null;
+  var _revenusOpts = {};
   var REVENUS_PRODUITS = [
     { cle: 'duo', nom: 'Évaluation à deux', teinte: 'duo', couleur: '#2563EB' },
     { cle: 'solo', nom: 'Évaluation seul(e)', teinte: 'solo', couleur: '#D97706' },
     { cle: 'astro', nom: 'Thème astral', teinte: 'astro', couleur: '#18181B' }
   ];
-  var JOUR_MS = 86400000;
-  function isoPlus(iso, jours) { return new Date(Date.parse(iso + 'T00:00:00Z') + jours * JOUR_MS).toISOString().slice(0, 10); }
-  function ecartJours(a, b) { return Math.round((Date.parse(b + 'T00:00:00Z') - Date.parse(a + 'T00:00:00Z')) / JOUR_MS); }
-  function etiquetteJour(iso) { var d = new Date(iso + 'T12:00:00Z'); return d.getUTCDate() + '/' + (d.getUTCMonth() + 1); }
+  var REVENUS_ADSENSE = { cle: 'adsense', nom: 'AdSense', teinte: 'adsense', couleur: '#BE185D' };
+
+  function bornesRevenus() {
+    var aujourdhui = aujourdhuiParis();
+    var d = revenusDonnees;
+    var debutTout = d && d.premiere_vente ? isoPlus(String(d.premiere_vente).slice(0, 10), -5) : '2026-10-01';
+    return bornesPeriode(revenusPeriode ? revenusPeriode.etat() : periodeDuMois(aujourdhui), aujourdhui, debutTout);
+  }
 
   function loadRevenus() {
-    document.querySelectorAll('#admin-revenus-periode [data-revenus-jours]').forEach(function (b) {
-      b.classList.toggle('active', Number(b.dataset.revenusJours) === revenusPeriode);
-    });
+    if (!revenusPeriode) {
+      revenusPeriode = creeSelecteurPeriode('admin-revenus-periode', function () { rendRevenus(); chargeAdsenseRevenus(); });
+    }
+    revenusAdsense = null;
     if (!revenusDonnees) drawChart(document.getElementById('admin-revenus-chart'), [], { loading: true });
     statsRpc('get_revenus_globaux').then(function (d) {
       if (!d || typeof d !== 'object' || !Array.isArray(d.jours)) throw new Error((d && (d.message || d.erreur)) || 'réponse inattendue');
       revenusDonnees = d;
       rendRevenus();
+      chargeAdsenseRevenus();
     }).catch(function (e) {
       revenusDonnees = null;
       _revenusCouches = null;
@@ -2046,32 +2198,64 @@
     });
   }
 
+  // Les revenus d'AdSense de la période, jour par jour, en centimes.
+  function chargeAdsenseRevenus() {
+    var b = bornesRevenus();
+    var cle = b.debut + ':' + b.fin;
+    if (revenusAdsense && revenusAdsense.cle === cle && revenusAdsense.etat !== 'erreur') return;
+    // AdSense pas configuré ou pas connecté : changer de période n'y change
+    // rien, on ne redemande qu'à la prochaine ouverture de l'onglet.
+    if (revenusAdsense && /^(non_configure|non_connecte|reconnecter)$/.test(revenusAdsense.etat)) {
+      revenusAdsense.cle = cle;
+      rendRevenus();
+      return;
+    }
+    if (b.aVenir) { revenusAdsense = { cle: cle, etat: 'ok', jours: {}, total: 0, pages: 0 }; rendRevenus(); return; }
+    revenusAdsense = { cle: cle, etat: 'charge', jours: {}, total: 0, pages: 0 };
+    rendRevenus();
+    adsenseLu('quotidien', { debut: b.debut, fin: b.fin }).then(function (r) {
+      if (!revenusAdsense || revenusAdsense.cle !== cle) return;
+      if (!r || r.code || !Array.isArray(r.jours)) {
+        revenusAdsense = { cle: cle, etat: etatAdsense(r && r.code), message: (r && r.message) || '', jours: {}, total: 0, pages: 0 };
+      } else if (r.devise && r.devise !== 'EUR') {
+        revenusAdsense = { cle: cle, etat: 'devise', message: r.devise, jours: {}, total: 0, pages: 0 };
+      } else {
+        var jours = {}, total = 0, pages = 0;
+        r.jours.forEach(function (j) {
+          var c = Math.round((Number(j.revenu) || 0) * 100);
+          jours[j.jour] = (jours[j.jour] || 0) + c;
+          total += c;
+          pages += Number(j.pages) || 0;
+        });
+        revenusAdsense = { cle: cle, etat: 'ok', jours: jours, total: total, pages: pages };
+      }
+      rendRevenus();
+    });
+  }
+
   function rendRevenus() {
     var d = revenusDonnees;
     if (!d) return;
-    var aujourdhui = String(d.aujourdhui || new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' })).slice(0, 10);
-    var debut = revenusPeriode
-      ? isoPlus(aujourdhui, -(revenusPeriode - 1))
-      : (d.premiere_vente ? isoPlus(String(d.premiere_vente).slice(0, 10), -5) : isoPlus(aujourdhui, -29));
-    var nbJours = ecartJours(debut, aujourdhui) + 1;
+    var aujourdhui = aujourdhuiParis();
+    var b = bornesRevenus();
+    var euros = revenusUnite === 'euros';
     var cumul = revenusVue === 'cumul';
-    var parSemaine = !cumul && nbJours > 60;
+    var nbAxe = ecartJours(b.debut, b.finAxe) + 1;
+    var grain = cumul ? 'jour' : grainDe(nbAxe);
     var parJour = {};
     d.jours.forEach(function (j) { parJour[String(j.jour).slice(0, 10)] = j; });
+    var ads = revenusAdsense && revenusAdsense.etat === 'ok' ? revenusAdsense : null;
+    var produits = euros ? REVENUS_PRODUITS.concat([REVENUS_ADSENSE]) : REVENUS_PRODUITS;
 
-    // Les cases de la courbe : un jour, ou une semaine du lundi au dimanche
-    // (la première et la dernière peuvent être entamées).
-    var cases = [];
-    for (var i = 0; i < nbJours; i++) {
-      var iso = isoPlus(debut, i);
-      var jourSemaine = (new Date(iso + 'T12:00:00Z').getUTCDay() + 6) % 7; // 0 = lundi
-      if (!parSemaine || !cases.length || jourSemaine === 0) {
-        cases.push({ debut: iso, label: etiquetteJour(iso), infobulle: parSemaine ? 'Semaine du ' + etiquetteJour(iso) : etiquetteJour(iso), duo: 0, solo: 0, astro: 0 });
-      }
-      var c = cases[cases.length - 1];
+    // La valeur d'un produit un jour donné : des centimes en euros, un nombre
+    // de ventes sinon.
+    function valeur(p, iso) {
+      if (p.cle === 'adsense') return ads ? (ads.jours[iso] || 0) : 0;
       var j = parJour[iso];
-      if (j) REVENUS_PRODUITS.forEach(function (p) { c[p.cle] += Number(j[p.cle]) || 0; });
+      if (!j) return 0;
+      return euros ? (Number(j[p.cle + '_montant']) || 0) : (Number(j[p.cle]) || 0);
     }
+    var cases = casesPeriode(b.debut, b.finAxe, aujourdhui, grain);
 
     // Les totaux de la période : ce qui a été payé, sans rien retirer. Les
     // remboursements que Stripe annonce restent en base (get_revenus_globaux
@@ -2081,7 +2265,7 @@
     REVENUS_PRODUITS.forEach(function (p) { tot[p.cle] = 0; tot[p.cle + '_montant'] = 0; });
     d.jours.forEach(function (j) {
       var k = String(j.jour).slice(0, 10);
-      if (k < debut || k > aujourdhui) return;
+      if (k < b.debut || k > b.fin) return;
       REVENUS_PRODUITS.forEach(function (p) {
         tot[p.cle] += Number(j[p.cle]) || 0;
         tot[p.cle + '_montant'] += Number(j[p.cle + '_montant']) || 0;
@@ -2089,42 +2273,90 @@
     });
     var ventes = tot.duo + tot.solo + tot.astro;
     var encaisse = tot.duo_montant + tot.solo_montant + tot.astro_montant;
+    var adsTotal = ads ? ads.total : 0;
     var ecrit = function (id, texte) { var e = document.getElementById(id); if (e) e.textContent = texte; };
-    ecrit('admin-revenus-total', eurosBilan(encaisse));
-    ecrit('admin-revenus-sub', nombreBilan(ventes) + ' vente' + (ventes > 1 ? 's' : ''));
+    var nbVentes = nombreBilan(ventes) + ' vente' + (ventes > 1 ? 's' : '');
+    if (b.aVenir) {
+      ecrit('admin-revenus-total', euros ? eurosBilan(0) : '0 vente');
+      ecrit('admin-revenus-sub', b.libelle + ' · pas encore commencé');
+    } else if (euros) {
+      ecrit('admin-revenus-total', eurosBilan(encaisse + adsTotal));
+      ecrit('admin-revenus-sub', b.libelle + ' · ' + nbVentes + ' · ' + (ads ? 'AdSense ' + eurosBilan(adsTotal) : texteAdsenseIndispo()));
+    } else {
+      ecrit('admin-revenus-total', nbVentes);
+      ecrit('admin-revenus-sub', b.libelle + ' · ' + eurosBilan(encaisse) + ' encaissés');
+    }
     var btnJour = document.querySelector('#admin-revenus-vue [data-revenus-vue="jour"]');
-    if (btnJour) btnJour.textContent = nbJours > 60 ? 'Par semaine' : 'Par jour';
-    document.querySelectorAll('#admin-revenus-vue [data-revenus-vue]').forEach(function (b) {
-      b.classList.toggle('active', b.dataset.revenusVue === revenusVue);
+    if (btnJour) btnJour.textContent = GRAINS[grainDe(nbAxe)];
+    document.querySelectorAll('#admin-revenus-vue [data-revenus-vue]').forEach(function (x) {
+      x.classList.toggle('active', x.dataset.revenusVue === revenusVue);
+    });
+    document.querySelectorAll('#admin-revenus-unite [data-revenus-unite]').forEach(function (x) {
+      x.classList.toggle('active', x.dataset.revenusUnite === revenusUnite);
     });
 
-    _revenusCouches = REVENUS_PRODUITS.map(function (p) {
+    function texte(n) { return euros ? eurosBilan(n) : nombreBilan(n); }
+    _revenusCouches = produits.map(function (p) {
+      var estAds = p.cle === 'adsense';
+      var legende;
+      if (estAds) {
+        legende = ads ? eurosBilan(adsTotal) + (ads.pages ? ' · RPM ' + eurosBilan(Math.round(adsTotal / ads.pages * 1000)) : '') : texteAdsenseIndispo();
+      } else {
+        legende = nombreBilan(tot[p.cle]) + ' vente' + (tot[p.cle] > 1 ? 's' : '') + ' · ' + eurosBilan(tot[p.cle + '_montant']);
+      }
+      var somme = 0;
       return {
         cle: p.cle, teinte: p.teinte, nom: p.nom, couleur: p.couleur, axe: 'gauche', unite: '',
-        legende: nombreBilan(tot[p.cle]) + ' vente' + (tot[p.cle] > 1 ? 's' : '') + ' · ' + eurosBilan(tot[p.cle + '_montant']),
-        points: (function () {
-          var somme = 0;
-          return cases.map(function (c) {
-            var n = c[p.cle];
-            if (!cumul) return { label: c.label, infobulle: c.infobulle, total: n };
-            somme += n;
-            return { label: c.label, infobulle: c.infobulle, total: somme, marque: n > 0, texte: nombreBilan(somme) + (n ? ' (+' + n + ')' : '') };
-          });
-        })()
+        indispo: estAds && !ads,
+        legende: legende,
+        points: cases.map(function (c) {
+          if (c.aVenir || (estAds && !ads)) return { label: c.label, infobulle: c.infobulle, total: null };
+          var n = 0;
+          c.jours.forEach(function (iso) { n += valeur(p, iso); });
+          if (!cumul) return { label: c.label, infobulle: c.infobulle, total: euros ? n / 100 : n, texte: texte(n) };
+          somme += n;
+          // Un point sur chaque jour de vente ; AdSense rapporte tous les
+          // jours, ses points brouilleraient la courbe.
+          return {
+            label: c.label, infobulle: c.infobulle, total: euros ? somme / 100 : somme, marque: !estAds && n > 0,
+            texte: texte(somme) + (n && !estAds ? ' (+' + texte(n) + ')' : '')
+          };
+        })
       };
     });
+    _revenusOpts = {
+      marqueurs: true,
+      uniteAxe: euros ? ' €' : '',
+      messageVide: b.aVenir ? "Cette période n'a pas encore commencé" : undefined
+    };
     dessineRevenus();
+  }
+
+  function texteAdsenseIndispo() {
+    var e = revenusAdsense ? revenusAdsense.etat : 'charge';
+    if (e === 'charge') return 'AdSense : chargement…';
+    if (e === 'non_configure') return 'AdSense : à configurer';
+    if (e === 'non_connecte') return 'AdSense : à connecter';
+    if (e === 'reconnecter') return 'AdSense : à reconnecter';
+    if (e === 'devise') return 'AdSense : en ' + (revenusAdsense.message || 'autre devise');
+    return 'AdSense : indisponible';
   }
 
   function dessineRevenus() {
     if (!_revenusCouches) return;
     _revenusCouches.forEach(function (c) {
-      c.visible = revenusCouchesVues[c.cle];
+      c.visible = !c.indispo && revenusCouchesVues[c.cle];
       c.couleur = teinte(c.teinte, c.couleur);
     });
     var el = document.getElementById('admin-revenus-legende');
     if (el) {
       el.innerHTML = _revenusCouches.map(function (c) {
+        if (c.indispo) {
+          return '<button type="button" class="stats-leg est-eteinte est-indispo" style="--leg:' + c.couleur + '" data-revenus-aller="adsense">'
+            + '<span class="stats-leg-nom"><span class="stats-leg-puce"></span>' + esc(c.nom) + '</span>'
+            + '<span class="stats-leg-val">' + esc(c.legende.replace(/^AdSense : /, '')) + '</span>'
+            + '</button>';
+        }
         return '<button type="button" class="stats-leg' + (c.visible ? '' : ' est-eteinte') + '"'
           + ' style="--leg:' + c.couleur + '" data-revenus-courbe="' + c.cle + '"'
           + ' aria-pressed="' + (c.visible ? 'true' : 'false') + '">'
@@ -2133,7 +2365,425 @@
           + '</button>';
       }).join('');
     }
-    drawChart(document.getElementById('admin-revenus-chart'), _revenusCouches, { marqueurs: true });
+    drawChart(document.getElementById('admin-revenus-chart'), _revenusCouches, _revenusOpts);
+  }
+
+  // ═══════════════════════════════════════════════════════════════════════
+  // ADSENSE (9 décembre 2026)
+  //
+  // Thomas : « Création d'une nouvelle partie "AdSense" [...] RPM
+  // Impressions, RPM Pages (les deux par pays aussi), Pages qui rapportent le
+  // plus, Clics et CTR, Et d'autres trucs que tu pourrai juger intéressant
+  // [...] Revenus évidement ». La fonction admin-adsense lit tout chez Google
+  // (API de gestion d'AdSense, en lecture seule) : neuf lectures pour
+  // l'onglet, une seule pour les revenus globaux. Quotas de Google : 10 000
+  // requêtes par jour, 100 par minute ; un onglet ouvert en fait une dizaine,
+  // et chaque réponse est gardée dix minutes (memoire), comme le reste de
+  // l'admin. La connexion à Google se fait une fois, par le bouton de
+  // l'onglet ; Google renvoie ensuite sur /admin/#adsense-<résultat>.
+  // ═══════════════════════════════════════════════════════════════════════
+  var adsensePeriode = null;
+  var adsenseDonnees = null; // { cle, r, b } ou { cle, charge: true }
+  var adsenseRetour = ''; // le résultat de la connexion, lu une fois dans l'adresse
+  var _adsenseCouches = null, _adsenseRpm = null, _adsenseOpts = {}, _adsenseRpmOpts = {};
+  var adsenseRpmVues = { rpmPages: true, rpmImpr: true };
+  var ADSENSE_DEBUT = '2026-12-01';
+  // L'adresse de la fonction (et l'URI de redirection à déclarer dans Google
+  // Cloud) : SUPABASE_URL n'est connue qu'à l'ouverture de la page (init).
+  function urlAdsense() { return SUPABASE_URL + '/functions/v1/admin-adsense'; }
+  var ADSENSE_RETOURS = {
+    ok: ['ok', 'AdSense est connecté. Les chiffres arrivent.'],
+    refus: ['warn', "Vous avez refusé l'accès sur l'écran de Google : rien n'a changé."],
+    etat: ['warn', 'Le lien de connexion a expiré (il vaut un quart d’heure) : recommencez.'],
+    code: ['bad', "Google n'a pas renvoyé de code d'accès : recommencez."],
+    echange: ['bad', "Google n'a pas accepté la connexion : recommencez. Si ça se répète, vérifiez ADSENSE_CLIENT_SECRET dans les secrets de Supabase."],
+    redirection: ['bad', "L'URI de redirection ne correspond pas : dans Google Cloud, elle doit être exactement l'adresse de la fonction admin-adsense (https://…supabase.co/functions/v1/admin-adsense)."],
+    client: ['bad', "Google n'accepte pas ADSENSE_CLIENT_ID ou ADSENSE_CLIENT_SECRET : vérifiez-les dans les secrets de Supabase."],
+    portee: ['warn', "L'accès aux données AdSense n'a pas été coché sur l'écran de Google : recommencez et cochez-le."],
+    sans_renouvellement: ['bad', "Google n'a pas donné d'accès durable : recommencez."],
+    compte: ['bad', "Ce compte Google n'a pas accès au compte AdSense de Quiz Couple (pub-3699606544344200) : recommencez avec le bon compte."],
+    api: ['bad', "L'API AdSense Management n'est pas activée dans Google Cloud (APIs et services › Bibliothèque)."],
+    comptes: ['bad', "Google n'a pas pu lister les comptes AdSense : recommencez."],
+    base: ['bad', "Le jeton n'a pas pu être rangé dans Supabase : recommencez."],
+    config: ['bad', 'Il manque ADSENSE_CLIENT_ID ou ADSENSE_CLIENT_SECRET dans les secrets de Supabase.'],
+    reseau: ['bad', 'Google ne répond pas : recommencez dans un instant.'],
+    google: ['bad', 'Google a renvoyé une erreur : recommencez.']
+  };
+  var ADSENSE_LANGUES = { fr: 'Français', en: 'Anglais', es: 'Espagnol', de: 'Allemand', it: 'Italien', nl: 'Néerlandais', ja: 'Japonais', autre: 'Autres sites (traduction, copies)' };
+  var ADSENSE_SITES = { READY: ['ok', 'Prêt'], GETTING_READY: ['info', 'En préparation'], REQUIRES_REVIEW: ['warn', 'À examiner'], NEEDS_ATTENTION: ['bad', 'À corriger'] };
+  var ADSENSE_GRAVITES = { INFO: ['info', 'Info'], WARNING: ['warn', 'Attention'], SEVERE: ['bad', 'Grave'] };
+
+  function etatAdsense(code) {
+    return code === 'non_configure' || code === 'non_connecte' || code === 'reconnecter' ? code : 'erreur';
+  }
+  function appelAdsense(action, corps) {
+    return fetch(urlAdsense(), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'apikey': SUPABASE_KEY, 'Authorization': 'Bearer ' + SUPABASE_KEY, 'x-admin-token': adminToken || '' },
+      body: JSON.stringify(Object.assign({ action: action }, corps || {}))
+    }).then(function (r) {
+      return r.json().catch(function () { return null; }).then(function (j) {
+        if (!r.ok) return j && j.code ? j : { code: 'http', message: 'La fonction admin-adsense répond ' + r.status + '.' };
+        return j || { code: 'reponse', message: 'Réponse vide.' };
+      });
+    }, function (e) { return { code: 'reseau', message: String((e && e.message) || e) }; });
+  }
+  // Une lecture gardée dix minutes. Une erreur (un objet avec un code) n'est
+  // jamais gardée.
+  function adsenseLu(action, corps) {
+    return memoire('adsense:' + action + ':' + JSON.stringify(corps || {}), function () { return appelAdsense(action, corps); });
+  }
+  function oublieAdsense() {
+    Object.keys(memo).forEach(function (k) { if (k.indexOf('adsense:') === 0) delete memo[k]; });
+    try {
+      Object.keys(sessionStorage).forEach(function (k) { if (k.indexOf(MEMO_PREFIXE + 'adsense:') === 0) sessionStorage.removeItem(k); });
+    } catch (e) {}
+    revenusAdsense = null;
+  }
+
+  function eurosAds(v) {
+    if (v === null || v === undefined || isNaN(v)) return '—';
+    return Number(v).toLocaleString('fr-FR', { style: 'currency', currency: (adsenseDonnees && adsenseDonnees.r && adsenseDonnees.r.devise) || 'EUR', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  function pctAds(v) {
+    if (v === null || v === undefined || isNaN(v)) return '—';
+    var p = v * 100;
+    return p.toLocaleString('fr-FR', { maximumFractionDigits: p < 1 ? 2 : p < 10 ? 1 : 0 }) + ' %';
+  }
+  function nbAds(v) { return v === null || v === undefined ? '—' : nombreBilan(v); }
+
+  function bornesAdsense() {
+    var a = aujourdhuiParis();
+    return bornesPeriode(adsensePeriode ? adsensePeriode.etat() : periodeDuMois(a), a, ADSENSE_DEBUT);
+  }
+
+  function loadAdsense() {
+    if (!adsensePeriode) adsensePeriode = creeSelecteurPeriode('admin-adsense-periode', function () { chargeRapportAdsense(); });
+    montreRetourAdsense();
+    chargeRapportAdsense();
+  }
+
+  // Le résultat de la connexion, une fois, en haut de l'onglet.
+  function montreRetourAdsense() {
+    var el = document.getElementById('admin-adsense-message');
+    if (!el) return;
+    if (!adsenseRetour) { el.textContent = ''; el.className = 'adm-ads-message'; return; }
+    var m = ADSENSE_RETOURS[adsenseRetour] || ADSENSE_RETOURS.google;
+    el.className = 'adm-ads-message est-' + m[0];
+    el.textContent = m[1];
+    adsenseRetour = '';
+  }
+
+  function chargeRapportAdsense() {
+    var b = bornesAdsense();
+    var lib = document.getElementById('admin-adsense-libelle');
+    if (lib) lib.textContent = b.libelle;
+    var cle = b.debut + ':' + b.fin;
+    if (b.aVenir) {
+      adsenseDonnees = { cle: cle, aVenir: true };
+      contenuAdsense(false);
+      var con = document.getElementById('admin-adsense-connexion');
+      if (con) { con.className = 'adm-ads-connexion'; con.innerHTML = "<p>Cette période n'a pas encore commencé.</p>"; }
+      return;
+    }
+    adsenseDonnees = { cle: cle, charge: true };
+    chargementAdsense();
+    adsenseLu('rapport', { debut: b.debut, fin: b.fin }).then(function (r) {
+      if (!adsenseDonnees || adsenseDonnees.cle !== cle) return;
+      if (!r || r.code) {
+        adsenseDonnees = { cle: cle, erreur: r || { code: 'reponse', message: 'Réponse vide.' } };
+        contenuAdsense(false);
+        montreConnexion(adsenseDonnees.erreur);
+        return;
+      }
+      adsenseDonnees = { cle: cle, r: r, b: b };
+      montreConnexion(null, r);
+      rendAdsense();
+    });
+  }
+
+  function contenuAdsense(visible) {
+    var c = document.getElementById('admin-adsense-contenu');
+    if (c) c.classList.toggle('hidden', !visible);
+  }
+  function chargementAdsense() {
+    contenuAdsense(true);
+    ['admin-adsense-revenu', 'admin-adsense-rpm-pages', 'admin-adsense-rpm-impr', 'admin-adsense-clics', 'admin-adsense-cpc'].forEach(function (id) {
+      var e = document.getElementById(id);
+      if (e) e.textContent = '-';
+    });
+    ['admin-adsense-pays', 'admin-adsense-pages', 'admin-adsense-langues', 'admin-adsense-appareils', 'admin-adsense-formats', 'admin-adsense-blocs', 'admin-adsense-paiements', 'admin-adsense-compte'].forEach(function (id) {
+      var e = document.getElementById(id);
+      if (e) e.innerHTML = '<p class="bil-vide">Chargement...</p>';
+    });
+    drawChart(document.getElementById('admin-adsense-chart'), [], { loading: true });
+    drawChart(document.getElementById('admin-adsense-rpm-chart'), [], { loading: true });
+  }
+
+  // La ligne de la connexion : ce qui manque et le bouton qui va avec, ou le
+  // compte connecté et « Déconnecter ».
+  function montreConnexion(erreur, r) {
+    var el = document.getElementById('admin-adsense-connexion');
+    if (!el) return;
+    var aFaire = true, texte, boutons = '';
+    var code = erreur ? erreur.code : '';
+    if (!erreur && !r) {
+      el.innerHTML = '';
+      return;
+    }
+    if (!erreur) {
+      aFaire = false;
+      texte = 'Connecté au compte <strong>' + esc(r.compte || 'pub-3699606544344200') + '</strong>' + (r.fuseau ? ' · jours de ' + esc(r.fuseau) : '');
+      boutons = '<button type="button" class="btn btn-sm adm-btn--discret" data-adsense-deconnecter>Déconnecter</button>';
+    } else if (code === 'non_configure') {
+      texte = "Il manque <strong>ADSENSE_CLIENT_ID</strong> ou <strong>ADSENSE_CLIENT_SECRET</strong> dans les secrets de Supabase (Edge Functions › Secrets).";
+    } else if (code === 'non_connecte') {
+      texte = "AdSense n'est pas encore connecté. Le bouton ouvre Google : choisissez le compte qui possède le compte AdSense et acceptez la lecture des données.";
+      boutons = '<button type="button" class="btn btn-sm btn-primary" data-adsense-connecter>Connecter AdSense</button>';
+    } else if (code === 'reconnecter') {
+      texte = "Google a retiré l'accès (mot de passe changé, accès révoqué, ou application restée en statut «\u00a0Test\u00a0» plus de 7\u00a0jours)\u00a0: reconnectez AdSense.";
+      boutons = '<button type="button" class="btn btn-sm btn-primary" data-adsense-connecter>Reconnecter AdSense</button>';
+    } else if (code === 'api_desactivee') {
+      texte = "L'API <strong>AdSense Management</strong> n'est pas activée dans le projet Google Cloud (APIs et services › Bibliothèque).";
+      boutons = '<button type="button" class="btn btn-sm" data-adsense-reessayer>Réessayer</button>';
+    } else if (code === 'jeton') {
+      texte = "La session de l'admin a expiré : rechargez la page et reconnectez-vous.";
+    } else {
+      texte = 'Lecture impossible' + (erreur.message ? ' : ' + esc(String(erreur.message).slice(0, 300)) : '.');
+      boutons = '<button type="button" class="btn btn-sm" data-adsense-reessayer>Réessayer</button>'
+        + (code === 'refuse' || code === 'client' ? '<button type="button" class="btn btn-sm" data-adsense-connecter>Reconnecter</button>' : '');
+    }
+    el.className = 'adm-ads-connexion' + (aFaire ? ' est-a-faire' : '');
+    el.innerHTML = '<p>' + texte + '</p>' + (boutons ? '<div class="adm-ads-connexion-actions">' + boutons + '</div>' : '');
+  }
+
+  function connecterAdsense(bouton) {
+    if (bouton) { bouton.disabled = true; bouton.textContent = 'Ouverture de Google…'; }
+    appelAdsense('connecter').then(function (r) {
+      if (r && r.url && /^https:\/\/accounts\.google\.com\//.test(r.url)) { location.href = r.url; return; }
+      if (bouton) bouton.disabled = false;
+      montreConnexion(r && r.code ? r : { code: 'reponse', message: 'Pas de lien de connexion.' });
+    });
+  }
+  var _deconnexionArmee = 0;
+  function deconnecterAdsense(bouton) {
+    var maintenant = Date.now();
+    // Un second appui dans les cinq secondes confirme (jamais un double
+    // clic : il faut au moins 0,4 s entre les deux).
+    if (!_deconnexionArmee || maintenant - _deconnexionArmee > 5000 || maintenant - _deconnexionArmee < 400) {
+      if (_deconnexionArmee && maintenant - _deconnexionArmee < 400) return;
+      _deconnexionArmee = maintenant;
+      bouton.textContent = 'Confirmer la déconnexion';
+      bouton.classList.add('adm-btn--danger');
+      setTimeout(function () {
+        if (_deconnexionArmee === maintenant && bouton.isConnected) {
+          _deconnexionArmee = 0;
+          bouton.textContent = 'Déconnecter';
+          bouton.classList.remove('adm-btn--danger');
+        }
+      }, 5000);
+      return;
+    }
+    _deconnexionArmee = 0;
+    bouton.disabled = true;
+    appelAdsense('deconnecter').then(function (r) {
+      oublieAdsense();
+      if (r && r.code) { bouton.disabled = false; montreConnexion(r); return; }
+      chargeRapportAdsense();
+    });
+  }
+
+  function rendAdsense() {
+    var x = adsenseDonnees;
+    if (!x || !x.r) return;
+    var r = x.r, b = x.b;
+    var t = r.totaux || null;
+    var aujourdhui = aujourdhuiParis();
+    contenuAdsense(true);
+    var ecrit = function (id, texte) { var e = document.getElementById(id); if (e) e.textContent = texte; };
+    var erreurs = r.erreurs || {};
+    if (t) {
+      var joursEcoules = ecartJours(b.debut, b.fin) + 1;
+      ecrit('admin-adsense-revenu', eurosAds(t.revenu));
+      ecrit('admin-adsense-revenu-sub', joursEcoules > 1 ? eurosAds(t.revenu / joursEcoules) + ' par jour en moyenne' : ' ');
+      ecrit('admin-adsense-rpm-pages', eurosAds(t.rpmPages));
+      ecrit('admin-adsense-rpm-pages-sub', t.pages !== null ? nbAds(t.pages) + ' pages vues' : ' ');
+      ecrit('admin-adsense-rpm-impr', eurosAds(t.rpmImpr));
+      ecrit('admin-adsense-rpm-impr-sub', t.impressions !== null ? nbAds(t.impressions) + ' impressions' : ' ');
+      ecrit('admin-adsense-clics', nbAds(t.clics));
+      ecrit('admin-adsense-clics-sub', t.ctr !== null ? 'CTR ' + pctAds(t.ctr) + ' des pages vues' : (t.ctrImpr !== null ? 'CTR ' + pctAds(t.ctrImpr) + ' des impressions' : ' '));
+      ecrit('admin-adsense-cpc', eurosAds(t.cpc));
+      ecrit('admin-adsense-cpc-sub', t.visibilite !== null && t.visibilite !== undefined ? 'Visibilité ' + pctAds(t.visibilite) : ' ');
+      var note = [];
+      if (t.demandes) note.push(nbAds(t.demandes) + " demandes d'annonces, servies à " + pctAds(t.couverture));
+      if (t.pages && t.impressions !== null) note.push((t.impressions / t.pages).toLocaleString('fr-FR', { maximumFractionDigits: 1 }) + ' annonces affichées par page vue');
+      if (b.fin === aujourdhui) note.push("les chiffres d'aujourd'hui sont partiels");
+      ecrit('admin-adsense-note', note.length ? majuscule(note.join(' · ')) + '.' : '');
+    } else {
+      ['admin-adsense-revenu', 'admin-adsense-rpm-pages', 'admin-adsense-rpm-impr', 'admin-adsense-clics', 'admin-adsense-cpc'].forEach(function (id) { ecrit(id, '—'); });
+      ecrit('admin-adsense-note', erreurs.jours ? 'Les revenus par jour ne se lisent pas : ' + erreurs.jours.texte : '');
+    }
+
+    // Les courbes : le revenu, puis les deux RPM, sur les cases de la période.
+    var nbAxe = ecartJours(b.debut, b.finAxe) + 1;
+    var grain = grainDe(nbAxe);
+    var cases = casesPeriode(b.debut, b.finAxe, aujourdhui, grain);
+    var parJour = {};
+    (r.jours || []).forEach(function (j) { parJour[j.jour] = j; });
+    var sommes = cases.map(function (c) {
+      var s = { revenu: 0, pages: 0, impressions: 0, aPages: false, aImpr: false };
+      c.jours.forEach(function (iso) {
+        var j = parJour[iso];
+        if (!j) return;
+        s.revenu += Number(j.revenu) || 0;
+        if (j.pages !== null && j.pages !== undefined) { s.pages += Number(j.pages) || 0; s.aPages = true; }
+        if (j.impressions !== null && j.impressions !== undefined) { s.impressions += Number(j.impressions) || 0; s.aImpr = true; }
+      });
+      return s;
+    });
+    ecrit('admin-adsense-chart-titre', 'Revenus ' + GRAINS[grain].toLowerCase());
+    ecrit('admin-adsense-rpm-titre', 'RPM ' + GRAINS[grain].toLowerCase());
+    _adsenseCouches = [{
+      cle: 'adsense', teinte: 'adsense', nom: 'Revenus', couleur: '#BE185D', axe: 'gauche', unite: '',
+      points: cases.map(function (c, i) {
+        if (c.aVenir) return { label: c.label, infobulle: c.infobulle, total: null };
+        return { label: c.label, infobulle: c.infobulle, total: sommes[i].revenu, texte: eurosAds(sommes[i].revenu) };
+      })
+    }];
+    _adsenseOpts = { uniteAxe: ' €', decimal: true, messageVide: erreurs.jours ? 'Revenus indisponibles' : undefined };
+    function rpm(cle, nom, teinteCle, couleur, champ, drapeau) {
+      return {
+        cle: cle, teinte: teinteCle, nom: nom, couleur: couleur, axe: 'gauche', unite: '',
+        legende: t ? eurosAds(t[cle]) : '—',
+        points: cases.map(function (c, i) {
+          var s = sommes[i];
+          if (c.aVenir || !s[drapeau] || !s[champ]) return { label: c.label, infobulle: c.infobulle, total: null };
+          var v = s.revenu / s[champ] * 1000;
+          return { label: c.label, infobulle: c.infobulle, total: v, texte: eurosAds(v) };
+        })
+      };
+    }
+    _adsenseRpm = [
+      rpm('rpmPages', 'RPM des pages', 'adsense', '#BE185D', 'pages', 'aPages'),
+      rpm('rpmImpr', 'RPM des impressions', 'impr', '#2563EB', 'impressions', 'aImpr')
+    ];
+    _adsenseRpmOpts = { uniteAxe: ' €', decimal: true };
+    dessineAdsense();
+
+    // Les tableaux.
+    var totalRevenu = t ? t.revenu : 0;
+    function part(v) { return totalRevenu ? pctAds((Number(v) || 0) / totalRevenu) : '—'; }
+    function place(id, html) { var e = document.getElementById(id); if (e) e.innerHTML = html; }
+    function vide(cle, texte) {
+      return '<p class="bil-vide">' + (erreurs[cle] ? 'Lecture impossible : ' + esc(erreurs[cle].texte) : texte) + '</p>';
+    }
+    function table(entetes, lignes, totalLigne) {
+      return '<div class="adm-table-defile"><table class="adm-table"><thead><tr>' + entetes.map(function (h, i) {
+        return '<th' + (i === 0 ? ' class="bil-gauche"' : '') + '>' + h + '</th>';
+      }).join('') + '</tr></thead><tbody>' + lignes.join('') + (totalLigne || '') + '</tbody></table></div>';
+    }
+    function cellules(vals) { return vals.map(function (v, i) { return i === 0 ? v : '<td>' + v + '</td>'; }).join(''); }
+
+    var pays = r.pays || [];
+    place('admin-adsense-pays', pays.length ? table(
+      ['Pays', 'Revenus', 'Part', 'Pages vues', 'RPM pages', 'Impressions', 'RPM impr.', 'Clics', 'CTR'],
+      pays.slice(0, 25).map(function (p) {
+        return '<tr>' + cellules(['<td class="bil-gauche">' + esc(p.nom || p.code) + '</td>', eurosAds(p.revenu), part(p.revenu), nbAds(p.pages), eurosAds(p.rpmPages), nbAds(p.impressions), eurosAds(p.rpmImpr), nbAds(p.clics), pctAds(p.ctr)]) + '</tr>';
+      }),
+      t ? '<tr class="adm-table-total">' + cellules(['<td class="bil-gauche">Tous les pays</td>', eurosAds(t.revenu), '100 %', nbAds(t.pages), eurosAds(t.rpmPages), nbAds(t.impressions), eurosAds(t.rpmImpr), nbAds(t.clics), pctAds(t.ctr)]) + '</tr>' : ''
+    ) + (pays.length > 25 ? '<p class="bil-vide">Les 25 premiers pays sur ' + pays.length + '.</p>' : '') : vide('pays', 'Aucun revenu sur la période.'));
+
+    var pages = r.pages || [];
+    var notePages = r.pagesTotal > r.pagesLues
+      ? '<p class="bil-vide">Calculé sur les ' + nombreBilan(r.pagesLues) + ' adresses qui rapportent le plus (' + nombreBilan(r.pagesTotal) + ' en tout).</p>' : '';
+    place('admin-adsense-pages', pages.length ? table(
+      ['Page', 'Revenus', 'Part', 'Pages vues', 'RPM pages', 'Clics', 'CTR'],
+      pages.map(function (p) {
+        return '<tr>' + cellules(['<td class="adm-ads-page">' + esc(p.chemin) + '</td>', eurosAds(p.revenu), part(p.revenu), nbAds(p.pages), eurosAds(p.rpmPages), nbAds(p.clics), pctAds(p.ctr)]) + '</tr>';
+      })
+    ) + notePages : vide('pages', 'Aucune page sur la période.'));
+
+    var langues = r.langues || [];
+    place('admin-adsense-langues', langues.length ? table(
+      ['Langue', 'Revenus', 'Part', 'Pages vues', 'RPM pages', 'CTR'],
+      langues.map(function (l) {
+        return '<tr>' + cellules(['<td class="bil-gauche">' + esc(ADSENSE_LANGUES[l.langue] || l.langue) + '</td>', eurosAds(l.revenu), part(l.revenu), nbAds(l.pages), eurosAds(l.rpmPages), pctAds(l.ctr)]) + '</tr>';
+      })
+    ) : vide('pages', 'Aucune page sur la période.'));
+
+    var appareils = r.appareils || [];
+    place('admin-adsense-appareils', appareils.length ? table(
+      ['Appareil', 'Revenus', 'Part', 'Pages vues', 'RPM pages', 'CTR'],
+      appareils.map(function (a) {
+        return '<tr>' + cellules(['<td class="bil-gauche">' + esc(a.nom || a.code) + '</td>', eurosAds(a.revenu), part(a.revenu), nbAds(a.pages), eurosAds(a.rpmPages), pctAds(a.ctr)]) + '</tr>';
+      })
+    ) : vide('appareils', 'Aucun revenu sur la période.'));
+
+    var formats = r.formats || [];
+    place('admin-adsense-formats', formats.length ? table(
+      ['Format', 'Revenus', 'Part', 'Impressions', 'RPM impr.', 'CTR'],
+      formats.map(function (f) {
+        return '<tr>' + cellules(['<td class="bil-gauche">' + esc(f.nom || f.code) + '</td>', eurosAds(f.revenu), part(f.revenu), nbAds(f.impressions), eurosAds(f.rpmImpr), pctAds(f.ctrImpr)]) + '</tr>';
+      })
+    ) : vide('formats', 'Aucun revenu sur la période.'));
+
+    var blocs = r.blocs || [];
+    place('admin-adsense-blocs', blocs.length ? table(
+      ['Bloc', 'Revenus', 'Impressions', 'RPM impr.', 'CTR'],
+      blocs.map(function (u) {
+        return '<tr>' + cellules(['<td class="bil-gauche">' + esc(u.nom || u.id || 'Sans nom') + '</td>', eurosAds(u.revenu), nbAds(u.impressions), eurosAds(u.rpmImpr), pctAds(u.ctrImpr)]) + '</tr>';
+      })
+    ) : vide('blocs', 'Aucun bloc sur la période.'));
+
+    var pai = r.paiements;
+    place('admin-adsense-paiements', pai ? (
+      '<p class="adm-ads-solde">' + esc(pai.solde || '—') + '</p><p class="adm-ads-solde-sub">Solde pas encore payé</p>'
+      + (pai.derniers && pai.derniers.length ? table(['Payé le', 'Montant'], pai.derniers.map(function (p) {
+        return '<tr><td class="bil-gauche">' + (p.jour ? esc(jourLong(p.jour)) : '—') + '</td><td>' + esc(p.montant) + '</td></tr>';
+      })) : '<p class="bil-vide">Aucun paiement encore.</p>')
+    ) : vide('paiements', 'Aucun paiement.'));
+
+    var sites = r.sites || [], alertes = r.alertes || [];
+    var htmlCompte = '';
+    if (sites.length) {
+      htmlCompte += '<ul class="adm-ads-liste">' + sites.map(function (s) {
+        var e = ADSENSE_SITES[s.etat] || ['info', s.etat || '?'];
+        return '<li><span class="adm-badge adm-badge--' + e[0] + '">' + esc(e[1]) + '</span><span><strong>' + esc(s.domaine) + '</strong> · annonces automatiques ' + (s.annoncesAuto ? 'activées' : 'désactivées') + '</span></li>';
+      }).join('') + '</ul>';
+    } else if (erreurs.sites) htmlCompte += vide('sites', '');
+    if (alertes.length) {
+      htmlCompte += '<ul class="adm-ads-liste" style="margin-top:.9rem">' + alertes.map(function (a) {
+        var g = ADSENSE_GRAVITES[a.gravite] || ['info', a.gravite || 'Info'];
+        return '<li><span class="adm-badge adm-badge--' + g[0] + '">' + esc(g[1]) + '</span><span>' + esc(a.message) + '</span></li>';
+      }).join('') + '</ul>';
+    } else if (erreurs.alertes) htmlCompte += vide('alertes', '');
+    else htmlCompte += '<p class="bil-vide">Aucune alerte.</p>';
+    place('admin-adsense-compte', htmlCompte);
+  }
+
+  function dessineAdsense() {
+    if (_adsenseCouches) {
+      _adsenseCouches.forEach(function (c) { c.couleur = teinte(c.teinte, c.couleur); });
+      drawChart(document.getElementById('admin-adsense-chart'), _adsenseCouches, _adsenseOpts);
+    }
+    if (_adsenseRpm) {
+      _adsenseRpm.forEach(function (c) {
+        c.visible = adsenseRpmVues[c.cle];
+        c.couleur = teinte(c.teinte, c.couleur);
+      });
+      var el = document.getElementById('admin-adsense-rpm-legende');
+      if (el) {
+        el.innerHTML = _adsenseRpm.map(function (c) {
+          return '<button type="button" class="stats-leg' + (c.visible ? '' : ' est-eteinte') + '"'
+            + ' style="--leg:' + c.couleur + '" data-adsense-courbe="' + c.cle + '"'
+            + ' aria-pressed="' + (c.visible ? 'true' : 'false') + '">'
+            + '<span class="stats-leg-nom"><span class="stats-leg-puce"></span>' + esc(c.nom) + '</span>'
+            + '<span class="stats-leg-val">' + esc(c.legende) + '</span>'
+            + '</button>';
+        }).join('');
+      }
+      drawChart(document.getElementById('admin-adsense-rpm-chart'), _adsenseRpm, _adsenseRpmOpts);
+    }
   }
 
   function loadDistance() {
@@ -3054,17 +3704,20 @@
       return c.points.some(function (p) { return p.total !== null && p.total !== undefined && p.total !== 0; });
     });
     if (!visibles.length || !aQuelqueChose) {
-      ctx.fillStyle = muted; ctx.fillText('Aucune donnée sur la période', 12, cssH / 2);
+      ctx.fillStyle = muted; ctx.fillText(opts.messageVide || 'Aucune donnée sur la période', 12, cssH / 2);
       cv._geo = null;
       return;
     }
 
     var aDroite = visibles.some(function (c) { return c.axe === 'droite'; });
-    var padL = 46, padR = aDroite ? 46 : 14, padT = 14, padB = 26;
-    var plotW = cssW - padL - padR, plotH = cssH - padT - padB;
     var n = visibles[0].points.length;
 
-    var maxG = 1;
+    // opts.decimal : des valeurs sous l'unité (un RPM de 1,85 €) ont des
+    // graduations décimales ; opts.uniteAxe s'écrit après chaque graduation
+    // de gauche (« 12 € »).
+    var decimal = !!opts.decimal;
+    var uniteAxe = opts.uniteAxe || '';
+    var maxG = decimal ? 0 : 1;
     visibles.forEach(function (c) {
       if (c.axe === 'droite') return;
       c.points.forEach(function (p) { if (p.total > maxG) maxG = p.total; });
@@ -3077,8 +3730,17 @@
     var hautG, hautD = 100;
     // Jusqu'à quatre, une graduation par unité et le haut sur le maximum :
     // deux ventes au plus haut ne laissent plus la moitié du graphique vide.
-    if (maxG <= 4) { nbPaliers = Math.max(2, Math.ceil(maxG)); hautG = nbPaliers; }
+    if (decimal) hautG = echelleFine(maxG, nbPaliers);
+    else if (maxG <= 4) { nbPaliers = Math.max(2, Math.ceil(maxG)); hautG = nbPaliers; }
     else hautG = echelle(maxG, nbPaliers);
+    function etiquetteAxe(v) {
+      return (decimal ? (Math.round(v * 100) / 100).toLocaleString('fr-FR', { maximumFractionDigits: 2 }) : Math.round(v).toLocaleString('fr-FR')) + uniteAxe;
+    }
+    // La marge de gauche suit l'étiquette la plus large (« 12 000 € »).
+    var largeurEtiquettes = 0;
+    for (var pe = 0; pe <= nbPaliers; pe++) largeurEtiquettes = Math.max(largeurEtiquettes, ctx.measureText(etiquetteAxe(hautG * pe / nbPaliers)).width);
+    var padL = Math.max(46, Math.ceil(largeurEtiquettes) + 14), padR = aDroite ? 46 : 14, padT = 14, padB = 26;
+    var plotW = cssW - padL - padR, plotH = cssH - padT - padB;
 
     var xAt = function (i) { return padL + (n === 1 ? plotW / 2 : (i / (n - 1)) * plotW); };
     function yAt(v, axe) {
@@ -3098,7 +3760,7 @@
       ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(cssW - padR, y); ctx.stroke();
       ctx.fillStyle = muted;
       ctx.textAlign = 'right';
-      ctx.fillText(Math.round(hautG * f).toLocaleString('fr-FR'), padL - 8, y);
+      ctx.fillText(etiquetteAxe(hautG * f), padL - 8, y);
       if (aDroite) {
         ctx.textAlign = 'left';
         ctx.fillText(Math.round(hautD * f) + ' %', cssW - padR + 8, y);
@@ -3328,6 +3990,14 @@
     var pas = (pow >= 10 ? [1, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10] : [1, 2, 3, 4, 5, 6, 8, 10])
       .filter(function (p) { return p * pow >= x; })[0];
     return pas * pow * nbPaliers;
+  }
+  // La même chose pour des valeurs décimales (un RPM, des euros) : un pas de
+  // 1, 2, 2,5 ou 5 fois une puissance de dix, jamais sous le centime.
+  function echelleFine(max, nbPaliers) {
+    var x = Math.max(max, 0.01) / nbPaliers;
+    var pow = Math.pow(10, Math.floor(Math.log10(x)));
+    var pas = [1, 2, 2.5, 5, 10].filter(function (p) { return p * pow >= x - 1e-12; })[0];
+    return Math.max(0.01, Math.round(pas * pow * nbPaliers * 1e6) / 1e6);
   }
   function niceCeil(n) {
     if (n <= 5) return 5;
@@ -3702,6 +4372,7 @@
     trafic: ['Trafic', ''],
     distance: ['À distance', ''],
     revenus: ['Revenus globaux', ''],
+    adsense: ['AdSense', ''],
     bilan: ['Évaluation', ''],
     livre: ['Livre', ''],
     astro: ['Thème astral', ''],
@@ -3717,7 +4388,7 @@
     if (sub && t) sub.textContent = t[1];
   }
 
-  var ONGLETS_A_MEMOIRE = ['trafic', 'stats', 'distance', 'revenus', 'bilan', 'livre', 'astro', 'leads'];
+  var ONGLETS_A_MEMOIRE = ['trafic', 'stats', 'distance', 'revenus', 'adsense', 'bilan', 'livre', 'astro', 'leads'];
   // « Actualiser » : l'onglet ouvert se relit, lui seul.
   function rechargeOnglet(tab) {
     fraisDepuis[tab] = Date.now();
@@ -3726,6 +4397,7 @@
     else if (tab === 'trafic') loadTrafic();
     else if (tab === 'distance') loadDistance();
     else if (tab === 'revenus') loadRevenus();
+    else if (tab === 'adsense') loadAdsense();
     else if (tab === 'bilan') loadBilan();
     else if (tab === 'livre') loadLivre();
     else if (tab === 'astro') loadAstro();
@@ -3770,6 +4442,9 @@
     var reTab = document.getElementById('admin-revenus-tab');
     if (reTab) reTab.classList.toggle('hidden', tab !== 'revenus');
     if (tab === 'revenus') loadRevenus();
+    var adTab = document.getElementById('admin-adsense-tab');
+    if (adTab) adTab.classList.toggle('hidden', tab !== 'adsense');
+    if (tab === 'adsense') loadAdsense();
     var biTab = document.getElementById('admin-bilan-tab');
     if (biTab) biTab.classList.toggle('hidden', tab !== 'bilan');
     if (tab === 'bilan') loadBilan();
@@ -4959,14 +5634,11 @@
       bilanJours = Number(b.dataset.bilanJours) || 30;
       loadBilan();
     });
-    var perRe = document.getElementById('admin-revenus-periode');
-    if (perRe) perRe.addEventListener('click', function (e) {
-      var b = e.target.closest('[data-revenus-jours]');
+    var uniRe = document.getElementById('admin-revenus-unite');
+    if (uniRe) uniRe.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-revenus-unite]');
       if (!b) return;
-      revenusPeriode = Number(b.dataset.revenusJours) || 0;
-      document.querySelectorAll('#admin-revenus-periode [data-revenus-jours]').forEach(function (x) {
-        x.classList.toggle('active', Number(x.dataset.revenusJours) === revenusPeriode);
-      });
+      revenusUnite = b.dataset.revenusUnite === 'ventes' ? 'ventes' : 'euros';
       rendRevenus();
     });
     var vueRe = document.getElementById('admin-revenus-vue');
@@ -4978,6 +5650,7 @@
     });
     var legRe = document.getElementById('admin-revenus-legende');
     if (legRe) legRe.addEventListener('click', function (e) {
+      if (e.target.closest('[data-revenus-aller]')) { switchTab('adsense'); return; }
       var b = e.target.closest('[data-revenus-courbe]');
       if (!b) return;
       var cle = b.dataset.revenusCourbe;
@@ -4985,6 +5658,24 @@
       if (revenusCouchesVues[cle] && allumees.length === 1) return;
       revenusCouchesVues[cle] = !revenusCouchesVues[cle];
       dessineRevenus();
+    });
+    var conAds = document.getElementById('admin-adsense-connexion');
+    if (conAds) conAds.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b || b.disabled) return;
+      if (b.hasAttribute('data-adsense-connecter')) connecterAdsense(b);
+      else if (b.hasAttribute('data-adsense-deconnecter')) deconnecterAdsense(b);
+      else if (b.hasAttribute('data-adsense-reessayer')) { oublieAdsense(); chargeRapportAdsense(); }
+    });
+    var legAds = document.getElementById('admin-adsense-rpm-legende');
+    if (legAds) legAds.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-adsense-courbe]');
+      if (!b) return;
+      var cle = b.dataset.adsenseCourbe;
+      var allumees = Object.keys(adsenseRpmVues).filter(function (k) { return adsenseRpmVues[k]; });
+      if (adsenseRpmVues[cle] && allumees.length === 1) return;
+      adsenseRpmVues[cle] = !adsenseRpmVues[cle];
+      dessineAdsense();
     });
     var perLi = document.getElementById('admin-livre-periode');
     if (perLi) perLi.addEventListener('click', function (e) {
@@ -5044,6 +5735,7 @@
         return;
       }
       if (currentTab === 'revenus') { dessineRevenus(); return; }
+      if (currentTab === 'adsense') { dessineAdsense(); return; }
       if (currentTab === 'bilan') { dessineBilan(); return; }
       if (currentTab === 'livre') { dessineLivre(); return; }
       if (currentTab === 'astro') { dessineAstro(); return; }

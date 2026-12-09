@@ -1,0 +1,96 @@
+name: Admin · AdSense (jeton et fonction)
+
+# AdSense dans l'admin (9 décembre 2026). Applique
+# 20261209130000_adsense_jeton.sql par l'API de gestion de Supabase, comme
+# admin-base.yml, avec les secrets déjà là (SUPABASE_ACCESS_TOKEN et
+# SUPABASE_PROJECT_REF) : les trois fonctions qui rangent, lisent et effacent
+# dans le Vault le jeton de renouvellement de Google AdSense, réservées à la
+# clé de service. Puis attend que la fonction admin-adsense soit déployée
+# (deploy-functions.yml part en même temps) et dit si l'ID client et le
+# secret sont posés chez Supabase (ADSENSE_CLIENT_ID, ADSENSE_CLIENT_SECRET)
+# et si AdSense est connecté. Idempotente : la relancer (« Run workflow ») est
+# sans risque. Le journal est public : il ne dit que oui ou non, jamais un
+# jeton ni un montant.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'supabase/migrations/20261209130000_adsense_jeton.sql'
+      - 'supabase/functions/admin-adsense/**'
+      - 'supabase/functions/_shared/adsense/**'
+      - '.github/workflows/adsense-base.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: adsense-base
+  cancel-in-progress: false
+
+jobs:
+  adsense:
+    name: Jeton AdSense et fonction
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Les tests du module (doublure de Google)
+        run: node --test supabase/functions/_shared/adsense/test/*.test.mjs
+      - name: Appliquer la migration
+        run: |
+          f=supabase/migrations/20261209130000_adsense_jeton.sql
+          jq -Rs '{query: .}' "$f" > requete.json
+          code=$(curl -sS -o reponse.json -w '%{http_code}' -X POST \
+            "https://api.supabase.com/v1/projects/$SUPABASE_PROJECT_REF/database/query" \
+            -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" -H 'Content-Type: application/json' \
+            --data @requete.json)
+          echo "$f : réponse $code"
+          head -c 800 reponse.json; echo
+          if [ "$code" -ge 300 ]; then exit 1; fi
+      - name: Vérifier les fonctions et les droits
+        run: |
+          q="select to_regprocedure('public.adsense_jeton_ecrire(text)') is not null as ecrire_ok,
+                    to_regprocedure('public.adsense_jeton_lire()') is not null as lire_ok,
+                    to_regprocedure('public.adsense_jeton_effacer()') is not null as effacer_ok,
+                    (select bool_and(prosecdef) from pg_proc p join pg_namespace n on n.oid = p.pronamespace
+                      where n.nspname = 'public' and p.proname in ('adsense_jeton_ecrire', 'adsense_jeton_lire', 'adsense_jeton_effacer')) as definer,
+                    has_function_privilege('anon', 'public.adsense_jeton_lire()', 'execute') as anon_lire,
+                    has_function_privilege('anon', 'public.adsense_jeton_ecrire(text)', 'execute') as anon_ecrire,
+                    has_function_privilege('authenticated', 'public.adsense_jeton_lire()', 'execute') as auth_lire,
+                    has_function_privilege('service_role', 'public.adsense_jeton_lire()', 'execute') as service_lire,
+                    has_function_privilege('service_role', 'public.adsense_jeton_ecrire(text)', 'execute') as service_ecrire,
+                    has_function_privilege('service_role', 'public.adsense_jeton_effacer()', 'execute') as service_effacer"
+          jq -n --arg q "$q" '{query: $q}' > requete.json
+          curl -sS -X POST "https://api.supabase.com/v1/projects/$SUPABASE_PROJECT_REF/database/query" \
+            -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" -H 'Content-Type: application/json' \
+            --data @requete.json | tee reponse.json; echo
+          jq -e '.[0].ecrire_ok == true and .[0].lire_ok == true and .[0].effacer_ok == true and .[0].definer == true
+                 and .[0].anon_lire == false and .[0].anon_ecrire == false and .[0].auth_lire == false
+                 and .[0].service_lire == true and .[0].service_ecrire == true and .[0].service_effacer == true' reponse.json > /dev/null
+      # La fonction est déployée par deploy-functions.yml, qui part en même
+      # temps : on lui laisse dix minutes. Ne fait jamais échouer le workflow ;
+      # l'admin dit de toute façon ce qui manque.
+      - name: La fonction admin-adsense répond
+        run: |
+          url="https://$SUPABASE_PROJECT_REF.supabase.co/functions/v1/admin-adsense?sante=1"
+          code=000
+          for i in $(seq 1 30); do
+            code=$(curl -sS -o reponse.json -w '%{http_code}' "$url" || echo 000)
+            if [ "$code" = "200" ] && jq -e '.ok == true' reponse.json > /dev/null 2>&1; then break; fi
+            sleep 20
+          done
+          echo "admin-adsense : réponse $code"
+          if [ "$code" != "200" ]; then
+            echo "::warning::admin-adsense ne répond pas encore : relancer ce workflow quand deploy-functions.yml aura fini"
+            exit 0
+          fi
+          jq -c '{configure, connecte}' reponse.json
+          if jq -e '.configure != true' reponse.json > /dev/null; then
+            echo "::warning::ADSENSE_CLIENT_ID ou ADSENSE_CLIENT_SECRET manque dans les secrets de Supabase (Edge Functions › Secrets)"
+          elif jq -e '.connecte != true' reponse.json > /dev/null; then
+            echo "::notice::AdSense n'est pas encore connecté : bouton « Connecter AdSense » dans l'onglet AdSense de l'admin"
+          fi
