@@ -7789,6 +7789,9 @@ body:lang(ja) {
    le navigateur équilibre les dernières lignes. La description d'un mode de
    jeu aussi (« 遊べま / す »). */
 :lang(ja) :is(p, li, .choix-mode-desc) { text-wrap: pretty; }
+/* Les intertitres d'un texte, de même : un 「人」 ou un 「？」 ne reste jamais
+   seul sur la dernière ligne (« 牡羊座と相性がいいのはこんな / 人 »). */
+:lang(ja) :is(.seo-content, .blog-article, .prose) :is(h2, h3) { text-wrap: balance; }
 /* Le fil d'Ariane montre le title entier : coupé par groupes de mots, comme
    les titres (« テーマ別に », et non « テー / マ別に »). */
 :lang(ja) :is(.breadcrumb-current, .blog-breadcrumb-current) { word-break: auto-phrase; overflow-wrap: anywhere; }
