@@ -82,7 +82,7 @@
           <%= heroTitle %>
         <% } %>
       </h1>
-      <p class="text-lg text-muted-foreground md:text-xl"><%= t(ns + ':hero.description', '') %> <strong><%= t(ns + ':hero.descriptionBold', '') %></strong> <%= t(ns + ':hero.descriptionEnd', '') %></p>
+      <p class="text-lg text-muted-foreground md:text-xl"><%= t(ns + ':hero.description', '') %><%= esp %><strong><%= t(ns + ':hero.descriptionBold', '') %></strong><%= esp %><%= t(ns + ':hero.descriptionEnd', '') %></p>
     </div>
   </div>
   <%# L'image de tete vient en dernier dans le code : sur mobile, elle s'affiche sous le texte (order: 99) et sur grand ecran elle est posee en absolu. Placee en tete, elle etait peinte seule pendant que le reste de la section arrivait encore, puis sautait de 300 px quand le texte se mettait en place. %>
@@ -111,7 +111,7 @@
         <% for (let i = 1; i <= 3; i++) { const sTitle = t(ns + ':howToPlay.step' + i + 'Title', ''); if (sTitle) { %>
         <div class="bg-card border border-border rounded-lg p-5">
           <h3 class="text-lg font-semibold mb-2 text-primary"><%= sTitle %></h3>
-          <p class="text-muted-foreground"><%= t(ns + ':howToPlay.step' + i + 'Text', '') %></p>
+          <p class="text-muted-foreground"><%- t(ns + ':howToPlay.step' + i + 'Text', '') %></p>
         </div>
         <% } } %>
       </div>
@@ -166,7 +166,7 @@
         <% for (let i = 1; i <= 3; i++) { const tTitle = t(ns + ':tips.tip' + i + 'Title', ''); if (tTitle) { %>
         <div class="bg-card border border-border rounded-lg p-5">
           <h3 class="text-lg font-semibold mb-2 text-primary"><%= tTitle %></h3>
-          <p class="text-muted-foreground"><%= t(ns + ':tips.tip' + i + 'Text', '') %></p>
+          <p class="text-muted-foreground"><%- t(ns + ':tips.tip' + i + 'Text', '') %></p>
         </div>
         <% } } %>
       </div>

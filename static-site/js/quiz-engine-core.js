@@ -9050,7 +9050,12 @@ var QuizEngine = (function() {
   };
 
   TentationQuiz.prototype.initStay = function () {
-    this.deck = shuffleArray(this.pool.slice()).slice(0, this.days);
+    // Les douze situations tirées au sort gardent l'ordre de la banque, qui
+    // suit le séjour : l'arrivée, les feux de camp, la dernière soirée.
+    // Mélangées, « Jour 1 » ou « Dernier feu de camp » tombaient n'importe
+    // quel jour du séjour.
+    this.deck = shuffleArray(this.pool.slice()).slice(0, this.days)
+      .sort(function (a, b) { return a.id - b.id; });
     this.dayIdx = 0;
     this.score = 0;          // temptation points accumulated
     this.answers = [];
@@ -9062,6 +9067,20 @@ var QuizEngine = (function() {
       }
       this.maxScore += best;
     }
+  };
+
+  // Le jour du séjour, « Jour 3/12 » dans le badge et « Jour 3 » au feu de
+  // camp. Une langue qui dit le rang autrement (« 3日目 ») donne ses modèles,
+  // {{n}} pour le jour et {{total}} pour la durée du séjour.
+  TentationQuiz.prototype.jourBadge = function (n, total) {
+    var modele = tgSi('tentation.jourSur');
+    if (modele) return esc(modele).replace('{{n}}', '<strong>' + n + '</strong>').replace('{{total}}', total);
+    return esc(this.tt('day', 'Jour')) + ' <strong>' + n + '</strong>/' + total;
+  };
+  TentationQuiz.prototype.jourSimple = function (n) {
+    var modele = tgSi('tentation.jourN');
+    if (modele) return esc(modele.replace('{{n}}', n));
+    return esc(this.tt('day', 'Jour')) + ' ' + n;
   };
 
   TentationQuiz.prototype.qText = function (q) {
@@ -9140,7 +9159,9 @@ var QuizEngine = (function() {
       var you = (document.getElementById('tentation-you').value || '').trim();
       var partner = (document.getElementById('tentation-partner').value || '').trim();
       self.you = you || self.tt('defaultYou', 'Vous');
-      self.partner = partner || self.tt('defaultPartner', 'votre partenaire');
+      // En japonais, le prénom tapé prend « さん » ; le mot générique
+      // (« 恋人 ») n'en prend pas. Les autres langues n'ont pas ce suffixe.
+      self.partner = partner ? partner + tgSi('tentation.suffixeNom') : self.tt('defaultPartner', 'votre partenaire');
       self.initStay();
       self.phase = 'day';
       self.render();
@@ -9155,7 +9176,7 @@ var QuizEngine = (function() {
     var hud = el('div', 'tentation-hud');
     var pct = this.maxScore > 0 ? Math.round(100 - (this.score / this.maxScore) * 100) : 100;
     hud.innerHTML =
-      '<div class="tentation-day-badge">' + esc(this.tt('day', 'Jour')) + ' <strong>' + (this.dayIdx + 1) + '</strong>/' + this.deck.length + '</div>'
+      '<div class="tentation-day-badge">' + this.jourBadge(this.dayIdx + 1, this.deck.length) + '</div>'
       + '<div class="tentation-meter" role="img" aria-label="' + esc(this.tt('resistance', 'Résistance')) + ' ' + pct + '%">'
       + '<span class="tentation-meter-fill" style="width:' + pct + '%"></span>'
       + '</div>'
@@ -9230,7 +9251,7 @@ var QuizEngine = (function() {
     wrap.innerHTML =
       '<div class="tentation-bonfire-head">'
       + '<span class="tentation-bonfire-kicker">' + esc(isFinal ? this.tt('finalBonfire', 'Dernier feu de camp') : this.tt('bonfire', 'Feu de camp')) + '</span>'
-      + (isFinal ? '' : '<span class="tentation-bonfire-day">' + esc(this.tt('day', 'Jour')) + ' ' + (this.dayIdx + 1) + '</span>')
+      + (isFinal ? '' : '<span class="tentation-bonfire-day">' + this.jourSimple(this.dayIdx + 1) + '</span>')
       + '</div>'
       + '<div class="tentation-fire">' + this._flame('tentation-flame--big') + '</div>'
       + '<p class="tentation-bonfire-text">' + esc(String(moodCopy).replace(/\{\{name\}\}/g, this.partner)) + '</p>';
@@ -9272,7 +9293,7 @@ var QuizEngine = (function() {
       + '<h2 class="tentation-results-title">' + esc(result ? result.title : '') + '</h2>'
       + '<p class="tentation-results-sub">' + (result ? result.description : '') + '</p>'
       + (result && result.advice ? '<p class="tentation-results-advice">' + result.advice + '</p>' : '')
-      + '<p class="tentation-results-couple">' + esc(this.tt('scoreLabel', 'Score de tentation')) + avantPonct() + ': <strong>'
+      + '<p class="tentation-results-couple">' + esc(this.tt('scoreLabel', 'Score de tentation')) + deuxPoints() + '<strong>'
       + this.score + '/' + this.maxScore + '</strong></p>';
     wrap.appendChild(hero);
 
