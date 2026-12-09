@@ -6,12 +6,48 @@
     <atom:link href="https://quiz-couple.com/ja/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>恋愛、カップルの悩み、心理学、ラブストーリーについてのQuiz Coupleの記事です。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 24 Nov 2026 09:38:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:31:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · ブログ</title>
       <link>https://quiz-couple.com/ja/blog/</link>
     </image>
+    <item>
+      <title>付き合うのが怖い、結婚が怖い｜コミットメント恐怖症の4つの原因と、待つ側の見きわめ方</title>
+      <link>https://quiz-couple.com/ja/blog/commitment-kyofusho/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/commitment-kyofusho/</guid>
+      <pubDate>Tue, 08 Dec 2026 07:31:00 GMT</pubDate>
+      <category>恋愛心理</category>
+      <description>「まだ準備ができてない」という言葉で、関係が何年も宙ぶらりんになることがあります。付き合うことや結婚が怖くなる4つの原因、こわさと気持ちがないことの見分け方、怖い側が前に進む方法、待つ側がいつまで待つかの決め方。</description>
+      <media:content url="https://quiz-couple.com/blog/peur-de-l-engagement.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
+    <item>
+      <title>回避型の恋愛の特徴6つ｜本気になると冷める恋人の心理と、うまく付き合う方法</title>
+      <link>https://quiz-couple.com/ja/blog/kaihigata-aichaku/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/kaihigata-aichaku/</guid>
+      <pubDate>Sat, 05 Dec 2026 15:21:00 GMT</pubDate>
+      <category>恋愛心理</category>
+      <description>うまくいっていたのに、関係が本気になったところで連絡が減り、距離ができる。回避型の愛着スタイルの6つの特徴、内側で起きていること、不安型との組み合わせ、好きな人が回避型のとき、自分が回避型のときにできること。</description>
+      <media:content url="https://quiz-couple.com/blog/attachement-evitant.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
+    <item>
+      <title>不安型の恋愛の特徴6つ｜好きなのに疑ってしまう悪循環と、安心するためにできること</title>
+      <link>https://quiz-couple.com/ja/blog/fuangata-aichaku/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/fuangata-aichaku/</guid>
+      <pubDate>Tue, 01 Dec 2026 11:20:00 GMT</pubDate>
+      <category>恋愛心理</category>
+      <description>ふたりはうまくいっているのに、少しそっけない返事で不安になる。それが不安型の愛着スタイルです。恋愛での6つの特徴、安心させてもらうほど不安が強くなる悪循環、効かないことと、落ち着くための3つのことを。</description>
+      <media:content url="https://quiz-couple.com/blog/attachement-anxieux.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
+    <item>
+      <title>恋愛の愛着スタイル4タイプ｜安定型・不安型・回避型・恐れ・回避型の特徴と変え方</title>
+      <link>https://quiz-couple.com/ja/blog/aichaku-style/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/aichaku-style/</guid>
+      <pubDate>Sat, 28 Nov 2026 07:25:00 GMT</pubDate>
+      <category>恋愛心理</category>
+      <description>不安型は追いかけ、回避型は逃げる。恋愛での反応のくせは、愛着スタイルで説明できることがあります。安定型、不安型、回避型、恐れ・回避型の4つの特徴、カップルの組み合わせ、変えられるのかどうかを、研究をもとに。</description>
+      <media:content url="https://quiz-couple.com/blog/styles-attachement-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>電話の話題がないカップルへ｜夜の電話・遠距離・LINE・寝落ち電話で使える60の質問</title>
       <link>https://quiz-couple.com/ja/blog/couple-denwa-wadai/</link>
@@ -31,6 +67,24 @@
       <media:content url="https://quiz-couple.com/blog/gaslighting.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
     <item>
+      <title>失恋が苦しすぎるのは依存のせい？立ち直れない時期の5つの落とし穴と立ち直り方</title>
+      <link>https://quiz-couple.com/ja/blog/shitsuren-tachinaorenai/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/shitsuren-tachinaorenai/</guid>
+      <pubDate>Tue, 17 Nov 2026 13:15:00 GMT</pubDate>
+      <category>恋愛心理</category>
+      <description>朝起きてすぐ、もう来ないLINEを確かめてしまう。恋愛依存の人にとって、失恋はふつうの悲しみではなく、禁断症状に近いものです。苦しすぎる理由、最初の数週間の5つの落とし穴、まっすぐには進まない回復、失恋を変わるきっかけにする方法。</description>
+      <media:content url="https://quiz-couple.com/blog/dependance-affective-rupture.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
+    <item>
+      <title>友達に依存してしまうのはなぜ？親友との息苦しい関係の6つのサインと整え方</title>
+      <link>https://quiz-couple.com/ja/blog/tomodachi-izon/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/tomodachi-izon/</guid>
+      <pubDate>Sat, 14 Nov 2026 15:55:00 GMT</pubDate>
+      <category>恋愛心理</category>
+      <description>親友がほかの子と仲よくすると胸がざわつく、返信の速さで一日の気分が決まる。友達依存の6つのサイン、健全な友情とのちがい、どこから来るのか、友情を壊さずに距離を整える4つのことを。</description>
+      <media:content url="https://quiz-couple.com/blog/dependance-affective-amitie.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
+    <item>
       <title>モラハラの洗脳をとくには｜恋愛のマインドコントロールから抜け出す4ステップ</title>
       <link>https://quiz-couple.com/ja/blog/morahara-nukedasu/</link>
       <guid isPermaLink="true">https://quiz-couple.com/ja/blog/morahara-nukedasu/</guid>
@@ -38,6 +92,15 @@
       <category>恋愛心理</category>
       <description>モラハラの支配は、家を出ただけでは終わりません。わかっているのに離れられない理由と、気づく、自分を責めるのをやめる、離れる、立て直す、という抜け出すまでの4つの段階、戻ってしまったときの考え方まで。</description>
       <media:content url="https://quiz-couple.com/blog/sortir-emprise-pervers-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
+    <item>
+      <title>モラハラ彼氏との共依存｜「なぜ私ばかり」の答えと、関係から抜け出す順番</title>
+      <link>https://quiz-couple.com/ja/blog/kyoizon-morahara/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/kyoizon-morahara/</guid>
+      <pubDate>Sat, 07 Nov 2026 11:21:00 GMT</pubDate>
+      <category>恋愛心理</category>
+      <description>なぜか毎回、支配的な人を好きになってしまう。それは運が悪いからではありません。モラハラをする人が恋愛依存の人を見つけるしくみ、ふたりがぴったりはまる理由、似た者どうしのカップルとの見分け方、抜け出す順番まで。</description>
+      <media:content url="https://quiz-couple.com/blog/dependant-affectif-et-manipulateur.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
     <item>
       <title>恋に落ちる36の質問の一覧｜アーサー・アーロンの研究とカップルでのやり方</title>
@@ -94,6 +157,15 @@
       <media:content url="https://quiz-couple.com/blog/rupture-pervers-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
     <item>
+      <title>恋愛依存の男の特徴｜嫉妬、怒り、尽くしすぎ…見えにくい8つの顔と抜け出し方</title>
+      <link>https://quiz-couple.com/ja/blog/renai-izon-dansei/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/renai-izon-dansei/</guid>
+      <pubDate>Tue, 13 Oct 2026 15:47:00 GMT</pubDate>
+      <category>恋愛心理</category>
+      <description>恋愛依存というと、すがりつく姿を思い浮かべがちです。男性の場合は、束縛する嫉妬、急な怒り、尽くしすぎ、恋人が途切れないことの形で出ることもあります。8つの顔と、関係に起きる悪循環、抜け出すための3つのこと。</description>
+      <media:content url="https://quiz-couple.com/blog/dependance-affective-chez-l-homme.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
+    <item>
       <title>恋人ともっとわかり合える質問60個｜過去・今・心の中・ふたりの関係・未来</title>
       <link>https://quiz-couple.com/ja/blog/otagai-wo-shiru-shitsumon/</link>
       <guid isPermaLink="true">https://quiz-couple.com/ja/blog/otagai-wo-shiru-shitsumon/</guid>
@@ -101,6 +173,15 @@
       <category>恋愛・カップル</category>
       <description>カップルでお互いを知る質問を60個集めました。同じ質問にふたりで交互に答えるだけ。育った環境、今の毎日、ふだん聞かない心の中、ふたりの関係、これからのことまで、5つのテーマで。</description>
       <media:content url="https://quiz-couple.com/blog/questions-pour-mieux-se-connaitre-en-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
+    <item>
+      <title>好きなのか、失うのがこわいだけなのか｜恋愛と依存の7つの違い</title>
+      <link>https://quiz-couple.com/ja/blog/suki-to-izon-no-chigai/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/suki-to-izon-no-chigai/</guid>
+      <pubDate>Tue, 06 Oct 2026 07:45:00 GMT</pubDate>
+      <category>恋愛心理</category>
+      <description>返事がないと胃が痛くなるのは、好きだから？それとも依存？ちがうのは強さではなく、気持ちの向きです。好きと依存を見分ける7つのポイントと、連絡のない週末を思い浮かべる思考実験、両方がまざっているときの考え方まで。</description>
+      <media:content url="https://quiz-couple.com/blog/amour-ou-dependance-affective.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
     <item>
       <title>不健全な恋愛の見分け方｜トキシックな関係と、つらい時期のちがい</title>
@@ -130,6 +211,15 @@
       <media:content url="https://quiz-couple.com/blog/femme-perverse-narcissique-signes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
     <item>
+      <title>恋愛依存を克服する方法｜不安をしずめ、自分の生活を取りもどす12の練習</title>
+      <link>https://quiz-couple.com/ja/blog/renai-izonsho-naoshikata/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/renai-izonsho-naoshikata/</guid>
+      <pubDate>Tue, 22 Sep 2026 09:32:00 GMT</pubDate>
+      <category>恋愛心理</category>
+      <description>「自分を大切に」と言われても、夜十一時にスマホを見つめているときには役に立ちません。恋愛依存をやめたい人のために、3つの段階と12の練習を、急ぐものから順番に。つまずきやすい3つの落とし穴も。</description>
+      <media:content url="https://quiz-couple.com/blog/sortir-de-la-dependance-affective.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
+    <item>
       <title>恋人に聞きたい深い質問65個｜気持ち・価値観・ふたりの関係を話す夜に</title>
       <link>https://quiz-couple.com/ja/blog/couple-fukai-shitsumon/</link>
       <guid isPermaLink="true">https://quiz-couple.com/ja/blog/couple-fukai-shitsumon/</guid>
@@ -146,6 +236,15 @@
       <category>恋愛心理</category>
       <description>自己愛性パーソナリティ障害（自己愛性パーソナリティ症）とはどんなものか、恋愛でよく見られる手口、自己愛の強い人の弱点、反発したときや無視したとき、別れを切り出したときの反応まで。モラハラとの違いもわかります。</description>
       <media:content url="https://quiz-couple.com/blog/manipulateur-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
+    <item>
+      <title>恋愛依存の症状チェックリスト｜頭・恋愛・体・人間関係にあらわれる16のサイン</title>
+      <link>https://quiz-couple.com/ja/blog/renai-izonsho-check/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/renai-izonsho-check/</guid>
+      <pubDate>Sat, 12 Sep 2026 09:33:00 GMT</pubDate>
+      <category>恋愛心理</category>
+      <description>LINEの返事を何度も確かめる、沈黙がこわい、恋愛が生活のすべてになる。恋愛依存の16の症状を、頭のなか、恋愛、体、人間関係の4つに分けてチェック。どこからが依存なのか、3つの目安も。</description>
+      <media:content url="https://quiz-couple.com/blog/dependance-affective-symptomes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
     <item>
       <title>気になる女の子に聞く質問90個｜最初のメッセージから恋愛の質問まで</title>
@@ -182,105 +281,6 @@
       <category>恋愛心理</category>
       <description>モラハラ男の特徴を12個、出てくる順に並べました。外面のよさ、付き合う前のスピード、LINEの使い方、同棲や結婚後の支配、別れ話のときの態度まで。モラハラ彼氏・モラハラ夫かもしれないと感じている人へ。</description>
       <media:content url="https://quiz-couple.com/blog/homme-pervers-narcissique-signes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>彼氏に聞きたいことリスト100｜もっと仲よくなれる質問をテーマ別に</title>
-      <link>https://quiz-couple.com/ja/blog/kareshi-ni-kikitai-shitsumon/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/kareshi-ni-kikitai-shitsumon/</guid>
-      <pubDate>Tue, 25 Aug 2026 11:18:00 GMT</pubDate>
-      <category>恋愛・カップル</category>
-      <description>彼氏に聞きたい質問を100個、テーマ別に集めました。恋愛・面白い質問・2択・少し深い質問から、電話やLINEで聞ける質問まで。答えで考え方が見える心理テスト風の質問20個つき。</description>
-      <media:content url="https://quiz-couple.com/blog/questions-a-poser-a-son-copain.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>恋愛のモラハラとは？外では優しい恋人が、ふたりきりになると変わるとき</title>
-      <link>https://quiz-couple.com/ja/blog/morahara-renai/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/morahara-renai/</guid>
-      <pubDate>Sat, 22 Aug 2026 13:20:00 GMT</pubDate>
-      <category>恋愛心理</category>
-      <description>恋愛のモラハラとは何か、理想化からこき下ろしへと続くサイクル、自分の側に出るサイン、モラハラは治るのか、確かめ方と相談先までまとめました。外では優しいのに、ふたりきりになると変わる恋人に悩む人へ。</description>
-      <media:content url="https://quiz-couple.com/blog/pervers-narcissique-amour.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>ラブボミングの特徴と見分け方｜本気の恋か、支配の始まりか</title>
-      <link>https://quiz-couple.com/ja/blog/love-bombing/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/love-bombing/</guid>
-      <pubDate>Sun, 02 Aug 2026 06:00:00 GMT</pubDate>
-      <category>恋愛・カップル</category>
-      <description>出会ってすぐに毎日たくさんのLINE、プレゼント、「運命の人」という言葉。ラブボミングとは何か、理想化・こき下ろし・突き放しの3つの段階、本気の恋との見分け方、抜け出しにくい理由まで。</description>
-      <media:content url="https://quiz-couple.com/blog/love-bombing.webp" medium="image" type="image/webp" width="1200" height="800"/>
-    </item>
-    <item>
-      <title>付き合ってはいけない女の特徴｜男性が見落としがちな12の危険信号と、見分け方</title>
-      <link>https://quiz-couple.com/ja/blog/tsukiatte-wa-ikenai-onna/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/tsukiatte-wa-ikenai-onna/</guid>
-      <pubDate>Sat, 07 Mar 2026 06:00:00 GMT</pubDate>
-      <category>恋愛・カップル</category>
-      <description>付き合ってはいけない女の特徴を、12のレッドフラッグにまとめました。気分で態度が変わる、打ち明けた弱みをケンカで使う、ケンカがいつもあなたのせいで終わる、友達から遠ざけるなど、よくある場面と一緒に。</description>
-      <media:content url="https://quiz-couple.com/blog/red-flags-femme.webp" medium="image" type="image/webp" width="1200" height="800"/>
-    </item>
-    <item>
-      <title>付き合ってはいけない男の特徴｜危険信号（レッドフラッグ）13のサインと、見分け方</title>
-      <link>https://quiz-couple.com/ja/blog/tsukiatte-wa-ikenai-otoko/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/tsukiatte-wa-ikenai-otoko/</guid>
-      <pubDate>Thu, 05 Mar 2026 06:00:00 GMT</pubDate>
-      <category>恋愛・カップル</category>
-      <description>付き合ってはいけない男の特徴を、13のレッドフラッグにまとめました。あなたの気持ちを軽く扱う、機嫌で振り回す、元カノを全員悪く言う、あなたを友達から遠ざけるなど、よくある場面と一緒に。職業より、見るべきはふるまいです。</description>
-      <media:content url="https://quiz-couple.com/blog/red-flags-homme.webp" medium="image" type="image/webp" width="1200" height="800"/>
-    </item>
-    <item>
-      <title>牡羊座（おひつじ座）と相性のいい星座は？12星座の恋愛相性ランキング</title>
-      <link>https://quiz-couple.com/ja/blog/ohitsujiza-aisho/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/ohitsujiza-aisho/</guid>
-      <pubDate>Tue, 03 Mar 2026 06:00:00 GMT</pubDate>
-      <category>星座占い</category>
-      <description>占星術で見ると、牡羊座といちばん相性がいいのは獅子座・天秤座・射手座（10点中9点）。相性の悪い星座と、12星座それぞれとの恋愛の相性も、組み合わせごとにまとめました。</description>
-      <media:content url="https://quiz-couple.com/blog/compatibilite-amoureuse-belier.svg" medium="image" type="image/webp" width="1200" height="630"/>
-    </item>
-    <item>
-      <title>牡牛座（おうし座）と相性のいい星座は？12星座の恋愛相性ランキング</title>
-      <link>https://quiz-couple.com/ja/blog/oushiza-aisho/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/oushiza-aisho/</guid>
-      <pubDate>Tue, 03 Mar 2026 06:00:00 GMT</pubDate>
-      <category>星座占い</category>
-      <description>占星術で見ると、牡牛座といちばん相性がいいのは蟹座・乙女座・山羊座（10点中9点）。相性の悪い星座と、12星座それぞれとの恋愛の相性も、組み合わせごとにまとめました。</description>
-      <media:content url="https://quiz-couple.com/blog/compatibilite-amoureuse-taureau.svg" medium="image" type="image/webp" width="1200" height="630"/>
-    </item>
-    <item>
-      <title>双子座（ふたご座）と相性のいい星座は？12星座の恋愛相性ランキング</title>
-      <link>https://quiz-couple.com/ja/blog/futagoza-aisho/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/futagoza-aisho/</guid>
-      <pubDate>Tue, 03 Mar 2026 06:00:00 GMT</pubDate>
-      <category>星座占い</category>
-      <description>占星術で見ると、双子座といちばん相性がいいのは天秤座・射手座・水瓶座（10点中9点）。相性の悪い星座と、12星座それぞれとの恋愛の相性も、組み合わせごとにまとめました。</description>
-      <media:content url="https://quiz-couple.com/blog/compatibilite-amoureuse-gemeaux.svg" medium="image" type="image/webp" width="1200" height="630"/>
-    </item>
-    <item>
-      <title>蟹座（かに座）と相性のいい星座は？12星座の恋愛相性ランキング</title>
-      <link>https://quiz-couple.com/ja/blog/kaniza-aisho/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/kaniza-aisho/</guid>
-      <pubDate>Tue, 03 Mar 2026 06:00:00 GMT</pubDate>
-      <category>星座占い</category>
-      <description>占星術で見ると、蟹座といちばん相性がいいのは牡牛座・蠍座・山羊座・魚座（10点中9点）。相性の悪い星座と、12星座それぞれとの恋愛の相性も、組み合わせごとにまとめました。</description>
-      <media:content url="https://quiz-couple.com/blog/compatibilite-amoureuse-cancer.svg" medium="image" type="image/webp" width="1200" height="630"/>
-    </item>
-    <item>
-      <title>獅子座（しし座）と相性のいい星座は？12星座の恋愛相性ランキング</title>
-      <link>https://quiz-couple.com/ja/blog/shishiza-aisho/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/shishiza-aisho/</guid>
-      <pubDate>Tue, 03 Mar 2026 06:00:00 GMT</pubDate>
-      <category>星座占い</category>
-      <description>占星術で見ると、獅子座といちばん相性がいいのは牡羊座・射手座（10点中9点）。相性の悪い星座と、12星座それぞれとの恋愛の相性も、組み合わせごとにまとめました。</description>
-      <media:content url="https://quiz-couple.com/blog/compatibilite-amoureuse-lion.svg" medium="image" type="image/webp" width="1200" height="630"/>
-    </item>
-    <item>
-      <title>乙女座（おとめ座）と相性のいい星座は？12星座の恋愛相性ランキング</title>
-      <link>https://quiz-couple.com/ja/blog/otomeza-aisho/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/otomeza-aisho/</guid>
-      <pubDate>Tue, 03 Mar 2026 06:00:00 GMT</pubDate>
-      <category>星座占い</category>
-      <description>占星術で見ると、乙女座といちばん相性がいいのは牡牛座・蠍座・山羊座（10点中9点）。相性の悪い星座と、12星座それぞれとの恋愛の相性も、組み合わせごとにまとめました。</description>
-      <media:content url="https://quiz-couple.com/blog/compatibilite-amoureuse-vierge.svg" medium="image" type="image/webp" width="1200" height="630"/>
     </item>
   </channel>
 </rss>
