@@ -44,7 +44,7 @@
     "text": "Bélier (Feu) et Verseau (Air) s’entendent très bien grâce à leur besoin commun de liberté. Ils respectent tous deux l’indépendance de l’autre et échangent en harmonie. Leur relation n’est pas chargée d’exigences excessives : ils comprennent les rêves et la vision de chacun. Le Verseau, plus détaché, équilibre le Bélier plus passionné. C’est un des couples du zodiaque parmi les plus heureux, même s’ils doivent veiller à ne pas se blesser mutuellement (ex. différences sur l’intimité)."
   },
   "belier_poissons": {
-    "score": 6,
+    "score": 5,
     "text": "Bélier (Feu) et Poissons (Eau) forment une combinaison profondément émotionnelle. Ensemble, ils peuvent vivre une grande passion et un don mutuel. Le Bélier, d’ordinaire agressif, se laisse attendrir par la dévotion du Poissons, qui s’investit totalement. Ils peuvent donc créer une alchimie intense : le Poissons réconforte le Bélier, qui à son tour apporte de la vivacité. Cependant, leurs éléments étant contraires (Feu vs Eau), la relation nécessite beaucoup de compréhension : sans vrai amour, les différences (précipitation du Bélier vs rêverie du Poissons) peuvent causer des tensions."
   },
   "taureau_belier": {
@@ -184,7 +184,7 @@
     "text": "Cancer (Eau) et Verseau (Air) ont des façons de voir le monde très différentes. Le Verseau innovant et distant peut sembler froid au Cancer émotif. Leur relation manque d’éléments communs : le Cancer veut s’attacher, le Verseau privilégie la liberté. Sans efforts colossaux pour se comprendre, ils risquent de manquer de connexion émotionnelle."
   },
   "cancer_poissons": {
-    "score": 8,
+    "score": 9,
     "text": "Cancer (Eau) et Poissons (Eau) s’entendent très bien. Les deux signes d’Eau partagent une grande empathie et douceur. Le Cancer sécurisant et maternel apporte au Poissons soutien et réconfort, et le Poissons, imaginatif et altruiste, apporte au Cancer de la romance et du dévouement. Leur relation est très tendre : ils nourrissent mutuellement leurs rêves et leur fidélité, formant un couple complice et protecteur."
   },
   "lion_belier": {
@@ -280,7 +280,7 @@
     "text": "Vierge (Terre) et Poissons (Eau) sont opposés, mais cette polarité crée une belle complémentarité. Le Poissons rêveur et sensible adoucit le quotidien de la Vierge, qui en retour offre au Poissons un soutien solide et concret. Ils partagent un grand respect mutuel. Le Poissons apporte de l’imagination aux plans de la Vierge, et la Vierge aide le Poissons à organiser ses rêves. Leur union peut être très harmonieuse si chacun valorise l’autre."
   },
   "balance_belier": {
-    "score": 8,
+    "score": 9,
     "text": "Balance (Air) et Bélier (Feu) sont opposés, ce qui engendre une alchimie particulière. La Balance équilibrée tempère l’impétuosité du Bélier, et le Bélier réveille la Balance à l’action. Ensemble, ils équilibrent leurs différences : le Bélier apporte passion et franchise, la Balance apporte diplomatie et romantisme. C’est une relation dynamique où chacun valorise les qualités de l’autre."
   },
   "balance_taureau": {
