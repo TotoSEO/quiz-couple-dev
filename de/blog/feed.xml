@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/de/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Die Artikel von Quiz Couple über Beziehungen, Psychologie und Liebesgeschichten.</description>
     <language>de</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/de/blog/</link>
     </image>
+    <item>
+      <title>10 Paartherapie-Übungen, die ihr zu Hause machen könnt</title>
+      <link>https://quiz-couple.com/de/blog/paartherapie-uebungen/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/de/blog/paartherapie-uebungen/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Beziehung</category>
+      <description>Zehn Paartherapie-Übungen für zu Hause: reden ohne zu unterbrechen, die Zwanzig-Minuten-Pause, der sanfte Einstieg, das Wochengespräch, und wie ihr sie macht.</description>
+      <media:content url="https://quiz-couple.com/blog/exercices-therapie-de-couple.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Paartherapie online: wie sie funktioniert, was sie taugt, und was du vorher prüfen solltest</title>
       <link>https://quiz-couple.com/de/blog/paartherapie-online/</link>
@@ -272,15 +281,6 @@
       <category>Beziehung</category>
       <description>In den ersten Wochen traut man sich nichts zu fragen, aus Angst, alles kaputtzumachen. Irrtum: Hier sind die 60 Fragen für den Beziehungsanfang, dosiert ohne Etappen zu überspringen.</description>
       <media:content url="https://quiz-couple.com/blog/questions-debut-de-relation.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Trennung von einem Narzissten: wie du es angehst</title>
-      <link>https://quiz-couple.com/de/blog/trennung-von-einem-narzissten/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/de/blog/trennung-von-einem-narzissten/</guid>
-      <pubDate>Sat, 17 Oct 2026 07:54:00 GMT</pubDate>
-      <category>Psychologie</category>
-      <description>Einen Narzissten zu verlassen gleicht keiner anderen Trennung. Was du vorher vorbereiten musst, was er danach tun wird, und wie du den Kontaktabbruch durchhältst.</description>
-      <media:content url="https://quiz-couple.com/blog/rupture-pervers-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Les articles de Quiz Couple sur la vie de couple, la psychologie et les histoires d&#39;amour.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Le blog</title>
       <link>https://quiz-couple.com/blog/</link>
     </image>
+    <item>
+      <title>10 exercices de thérapie de couple à faire à la maison</title>
+      <link>https://quiz-couple.com/blog/exercices-therapie-de-couple/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/blog/exercices-therapie-de-couple/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Vie de couple</category>
+      <description>Dix exercices de thérapie de couple à faire chez vous : parler sans se couper, la pause de vingt minutes, le démarrage en douceur, le rendez-vous de la semaine.</description>
+      <media:content url="https://quiz-couple.com/blog/exercices-therapie-de-couple.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Thérapie de couple en ligne : comment ça marche, ce que ça vaut, et ce qu&#39;il faut vérifier</title>
       <link>https://quiz-couple.com/blog/therapie-de-couple-en-ligne/</link>
@@ -272,15 +281,6 @@
       <category>Ex</category>
       <description>Votre ex était-il le bon, ou la bonne ? Pourquoi cette idée revient, ce que la mémoire fait aux souvenirs, et 6 questions pour y voir plus clair.</description>
       <media:content url="https://quiz-couple.com/blog/mon-ex-etait-il-le-bon.webp" medium="image" type="image/webp" width="1536" height="864"/>
-    </item>
-    <item>
-      <title>On ne quitte pas quelqu&#39;un pour quelqu&#39;un d&#39;autre : vrai ou faux ?</title>
-      <link>https://quiz-couple.com/blog/on-ne-quitte-pas-quelqu-un-pour-quelqu-un-d-autre/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/blog/on-ne-quitte-pas-quelqu-un-pour-quelqu-un-d-autre/</guid>
-      <pubDate>Wed, 28 Oct 2026 20:45:00 GMT</pubDate>
-      <category>Ex</category>
-      <description>« On ne quitte pas quelqu&#39;un pour quelqu&#39;un d&#39;autre », « un homme quitte toujours pour une autre » : ce que disent les études, et que faire si ça vous arrive.</description>
-      <media:content url="https://quiz-couple.com/blog/quitter-quelqu-un-pour-quelqu-un-d-autre.webp" medium="image" type="image/webp" width="1536" height="864"/>
     </item>
   </channel>
 </rss>

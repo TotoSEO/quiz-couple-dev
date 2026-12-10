@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Los artículos de Quiz Couple sobre la vida en pareja, la psicología y las historias de amor.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/es/blog/</link>
     </image>
+    <item>
+      <title>10 ejercicios de terapia de pareja para hacer en casa</title>
+      <link>https://quiz-couple.com/es/blog/ejercicios-terapia-de-pareja/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/es/blog/ejercicios-terapia-de-pareja/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Vida en pareja</category>
+      <description>Diez ejercicios de terapia de pareja para hacer en casa: hablar sin interrumpir, la pausa de veinte minutos, el arranque suave y la reunión semanal.</description>
+      <media:content url="https://quiz-couple.com/blog/exercices-therapie-de-couple.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Terapia de pareja online: cómo funciona, qué vale y qué hay que comprobar</title>
       <link>https://quiz-couple.com/es/blog/terapia-de-pareja-online/</link>
@@ -272,15 +281,6 @@
       <category>Historias de amor</category>
       <description>Un encuentro en 1894, una boda sin vestido blanco, dos bicicletas para la luna de miel, el radio y el accidente de 1906. La historia de amor de Pierre y Marie Curie.</description>
       <media:content url="https://quiz-couple.com/blog/pierre-marie-curie-histoire-amour.webp" medium="image" type="image/webp" width="1600" height="900"/>
-    </item>
-    <item>
-      <title>María Antonieta y Fersen: lo que los rayos X revelaron bajo los tachones de sus cartas</title>
-      <link>https://quiz-couple.com/es/blog/maria-antonieta-fersen-cartas/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/es/blog/maria-antonieta-fersen-cartas/</guid>
-      <pubDate>Thu, 22 Oct 2026 14:30:00 GMT</pubDate>
-      <category>Historias de amor</category>
-      <description>Algunos pasajes de las cartas entre María Antonieta y Axel von Fersen estaban cubiertos de tinta. Unos investigadores los leyeron con rayos X: esto es lo que escondían y quién los tachó.</description>
-      <media:content url="https://quiz-couple.com/blog/marie-antoinette-fersen-lettres.webp" medium="image" type="image/webp" width="1600" height="900"/>
     </item>
   </channel>
 </rss>

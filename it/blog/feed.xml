@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/it/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Gli articoli di Quiz Couple sulla vita di coppia, la psicologia e le storie d&#39;amore.</description>
     <language>it</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/it/blog/</link>
     </image>
+    <item>
+      <title>10 esercizi di terapia di coppia da fare a casa</title>
+      <link>https://quiz-couple.com/it/blog/esercizi-terapia-di-coppia/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/it/blog/esercizi-terapia-di-coppia/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Vita di coppia</category>
+      <description>Dieci esercizi di terapia di coppia da fare a casa: parlare senza interrompersi, la pausa di venti minuti, l&#39;inizio morbido, l&#39;appuntamento della settimana.</description>
+      <media:content url="https://quiz-couple.com/blog/exercices-therapie-de-couple.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Terapia di coppia online: come funziona, cosa vale e cosa controllare prima</title>
       <link>https://quiz-couple.com/it/blog/terapia-di-coppia-online/</link>
@@ -272,15 +281,6 @@
       <category>Vita di coppia</category>
       <description>Nelle prime settimane non si osa chiedere niente per paura di rompere tutto. Errore: ecco le 60 domande di inizio relazione, dosate senza bruciare tappe.</description>
       <media:content url="https://quiz-couple.com/blog/questions-debut-de-relation.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Rompere con un narcisista: come fare</title>
-      <link>https://quiz-couple.com/it/blog/rottura-con-un-narcisista/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/it/blog/rottura-con-un-narcisista/</guid>
-      <pubDate>Sat, 17 Oct 2026 07:54:00 GMT</pubDate>
-      <category>Psicologia</category>
-      <description>Lasciare un narcisista non somiglia a nessun&#39;altra rottura. Cosa preparare prima, cosa farà dopo, e come tenere il contatto zero.</description>
-      <media:content url="https://quiz-couple.com/blog/rupture-pervers-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

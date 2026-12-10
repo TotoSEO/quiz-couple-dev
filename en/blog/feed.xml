@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Quiz Couple articles on relationships, psychology and love stories.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/en/blog/</link>
     </image>
+    <item>
+      <title>10 couples therapy exercises to do at home</title>
+      <link>https://quiz-couple.com/en/blog/couples-therapy-exercises/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/en/blog/couples-therapy-exercises/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Relationship</category>
+      <description>Ten couples therapy exercises to do at home: talking without interrupting, the twenty-minute break, the soft start-up, the weekly meeting... and how to do them.</description>
+      <media:content url="https://quiz-couple.com/blog/exercices-therapie-de-couple.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Online couples therapy: how it works, whether it&#39;s any good, and what to check</title>
       <link>https://quiz-couple.com/en/blog/online-couples-therapy/</link>
@@ -272,15 +281,6 @@
       <category>Relationship</category>
       <description>In the first weeks you don&#39;t dare ask anything for fear of breaking it all. Wrong: here are the 60 early-relationship questions, paced so no stage gets skipped.</description>
       <media:content url="https://quiz-couple.com/blog/questions-debut-de-relation.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Breaking up with a narcissist: how to go about it</title>
-      <link>https://quiz-couple.com/en/blog/breaking-up-with-a-narcissist/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/en/blog/breaking-up-with-a-narcissist/</guid>
-      <pubDate>Sat, 17 Oct 2026 07:54:00 GMT</pubDate>
-      <category>Psychology</category>
-      <description>Leaving a narcissist is like no other break-up. What to prepare beforehand, what he&#39;ll do afterwards, and how to hold the no contact.</description>
-      <media:content url="https://quiz-couple.com/blog/rupture-pervers-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/nl/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>De artikelen van Quiz Couple over relaties, psychologie en liefdesverhalen.</description>
     <language>nl</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/nl/blog/</link>
     </image>
+    <item>
+      <title>10 oefeningen uit de relatietherapie die je thuis kunt doen</title>
+      <link>https://quiz-couple.com/nl/blog/relatietherapie-oefeningen/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/relatietherapie-oefeningen/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Relatie</category>
+      <description>Tien oefeningen uit de relatietherapie voor thuis: praten zonder elkaar te onderbreken, de pauze van twintig minuten, de zachte start, het wekelijkse gesprek.</description>
+      <media:content url="https://quiz-couple.com/blog/exercices-therapie-de-couple.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>Online relatietherapie: hoe het werkt, wat het waard is en wat je vooraf checkt</title>
       <link>https://quiz-couple.com/nl/blog/online-relatietherapie/</link>
@@ -272,15 +281,6 @@
       <category>Relatie</category>
       <description>In de eerste weken durf je niets te vragen, bang om alles kapot te maken. Fout: hier zijn 60 vragen voor het begin van een relatie, per fase gedoseerd.</description>
       <media:content url="https://quiz-couple.com/blog/questions-debut-de-relation.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Een narcist verlaten: hoe pak je dat aan?</title>
-      <link>https://quiz-couple.com/nl/blog/breken-met-een-narcist/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/breken-met-een-narcist/</guid>
-      <pubDate>Sat, 17 Oct 2026 07:54:00 GMT</pubDate>
-      <category>Psychologie</category>
-      <description>Breken met een narcist lijkt op geen enkele andere breuk. Wat je vooraf regelt, wat hij daarna gaat doen en hoe je het volhoudt zonder contact.</description>
-      <media:content url="https://quiz-couple.com/blog/rupture-pervers-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>
