@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Quiz Couple articles on relationships, psychology and love stories.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/en/blog/</link>
     </image>
+    <item>
+      <title>Relationship crisis: what to do, step by step, when everything seems to be falling apart</title>
+      <link>https://quiz-couple.com/en/blog/relationship-crisis-what-to-do/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/en/blog/relationship-crisis-what-to-do/</guid>
+      <pubDate>Fri, 11 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Relationship</category>
+      <description>Relationship crisis: the signs, what sets it off, and what to do in order, from the first calm conversation to the decision to stay or go.</description>
+      <media:content url="https://quiz-couple.com/blog/crise-de-couple-que-faire.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>10 couples therapy exercises to do at home</title>
       <link>https://quiz-couple.com/en/blog/couples-therapy-exercises/</link>
@@ -272,15 +281,6 @@
       <category>Love stories</category>
       <description>Parts of the letters between Marie Antoinette and Axel von Fersen were blacked out with ink. Researchers read them with X-rays: here is what they said, and who hid them.</description>
       <media:content url="https://quiz-couple.com/blog/marie-antoinette-fersen-lettres.webp" medium="image" type="image/webp" width="1600" height="900"/>
-    </item>
-    <item>
-      <title>60 perfect questions to ask early in a relationship</title>
-      <link>https://quiz-couple.com/en/blog/questions-early-relationship/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/en/blog/questions-early-relationship/</guid>
-      <pubDate>Tue, 20 Oct 2026 09:16:00 GMT</pubDate>
-      <category>Relationship</category>
-      <description>In the first weeks you don&#39;t dare ask anything for fear of breaking it all. Wrong: here are the 60 early-relationship questions, paced so no stage gets skipped.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-debut-de-relation.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

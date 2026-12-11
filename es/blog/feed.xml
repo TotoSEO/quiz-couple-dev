@@ -6,12 +6,30 @@
     <atom:link href="https://quiz-couple.com/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Los artículos de Quiz Couple sobre la vida en pareja, la psicología y las historias de amor.</description>
     <language>es</language>
-    <lastBuildDate>Thu, 10 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/es/blog/</link>
     </image>
+    <item>
+      <title>Leer los mensajes de tu pareja: el 50 % de la gente está a favor</title>
+      <link>https://quiz-couple.com/es/blog/leer-los-mensajes-de-tu-pareja/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/es/blog/leer-los-mensajes-de-tu-pareja/</guid>
+      <pubDate>Fri, 11 Dec 2026 07:30:00 GMT</pubDate>
+      <category>En cifras</category>
+      <description>¿Leer los mensajes de tu pareja? La gente está dividida: el 50 % a favor y el 50 % en contra. Pero el 89 % se da el código del móvil.</description>
+      <media:content url="https://quiz-couple.com/blog/lire-les-messages-de-son-partenaire.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
+    <item>
+      <title>Crisis de pareja: qué hacer, paso a paso, cuando todo parece deshacerse</title>
+      <link>https://quiz-couple.com/es/blog/crisis-de-pareja-que-hacer/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/es/blog/crisis-de-pareja-que-hacer/</guid>
+      <pubDate>Fri, 11 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Vida en pareja</category>
+      <description>Crisis de pareja: las señales, lo que la provoca, y qué hacer en orden, desde la primera conversación tranquila hasta la decisión de quedarse o irse.</description>
+      <media:content url="https://quiz-couple.com/blog/crise-de-couple-que-faire.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>10 ejercicios de terapia de pareja para hacer en casa</title>
       <link>https://quiz-couple.com/es/blog/ejercicios-terapia-de-pareja/</link>
@@ -263,24 +281,6 @@
       <category>Psicología</category>
       <description>No todos los hombres tóxicos son narcisistas. Los 6 perfiles de hombre tóxico en el amor, lo que te hacen vivir y cuáles pueden cambiar.</description>
       <media:content url="https://quiz-couple.com/blog/homme-toxique-en-amour.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Juliette Drouet escribió 22.000 cartas de amor a Victor Hugo: su historia</title>
-      <link>https://quiz-couple.com/es/blog/juliette-drouet-victor-hugo-cartas/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/es/blog/juliette-drouet-victor-hugo-cartas/</guid>
-      <pubDate>Sat, 24 Oct 2026 06:20:00 GMT</pubDate>
-      <category>Historias de amor</category>
-      <description>Juliette Drouet escribió a Victor Hugo casi cada día durante cincuenta años. Vivió casi encerrada por él y le salvó la vida en 1851. Esta es su historia.</description>
-      <media:content url="https://quiz-couple.com/blog/juliette-drouet-victor-hugo-lettres.webp" medium="image" type="image/webp" width="1600" height="900"/>
-    </item>
-    <item>
-      <title>Tras la muerte de Pierre, Marie Curie siguió escribiéndole: la historia de amor de los Curie</title>
-      <link>https://quiz-couple.com/es/blog/pierre-marie-curie-historia-amor/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/es/blog/pierre-marie-curie-historia-amor/</guid>
-      <pubDate>Fri, 23 Oct 2026 06:10:00 GMT</pubDate>
-      <category>Historias de amor</category>
-      <description>Un encuentro en 1894, una boda sin vestido blanco, dos bicicletas para la luna de miel, el radio y el accidente de 1906. La historia de amor de Pierre y Marie Curie.</description>
-      <media:content url="https://quiz-couple.com/blog/pierre-marie-curie-histoire-amour.webp" medium="image" type="image/webp" width="1600" height="900"/>
     </item>
   </channel>
 </rss>

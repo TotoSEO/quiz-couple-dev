@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/nl/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>De artikelen van Quiz Couple over relaties, psychologie en liefdesverhalen.</description>
     <language>nl</language>
-    <lastBuildDate>Thu, 10 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:30:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/nl/blog/</link>
     </image>
+    <item>
+      <title>Relatiecrisis: wat je doet, stap voor stap, als alles uit elkaar lijkt te vallen</title>
+      <link>https://quiz-couple.com/nl/blog/relatiecrisis-wat-te-doen/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/relatiecrisis-wat-te-doen/</guid>
+      <pubDate>Fri, 11 Dec 2026 07:30:00 GMT</pubDate>
+      <category>Relatie</category>
+      <description>Relatiecrisis: de signalen, wat ze uitlokt, en wat je in de goede volgorde doet, van het eerste rustige gesprek tot de beslissing om te blijven of weg te gaan.</description>
+      <media:content url="https://quiz-couple.com/blog/crise-de-couple-que-faire.webp" medium="image" type="image/webp" width="1536" height="864"/>
+    </item>
     <item>
       <title>10 oefeningen uit de relatietherapie die je thuis kunt doen</title>
       <link>https://quiz-couple.com/nl/blog/relatietherapie-oefeningen/</link>
@@ -272,15 +281,6 @@
       <category>Liefdesverhalen</category>
       <description>Passages in de brieven tussen Marie-Antoinette en Axel von Fersen waren met inkt bedekt. Onderzoekers lazen ze met röntgenstralen: dit stond eronder.</description>
       <media:content url="https://quiz-couple.com/blog/marie-antoinette-fersen-lettres.webp" medium="image" type="image/webp" width="1600" height="900"/>
-    </item>
-    <item>
-      <title>60 perfecte vragen om elkaar te stellen aan het begin van een relatie</title>
-      <link>https://quiz-couple.com/nl/blog/vragen-begin-relatie/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/vragen-begin-relatie/</guid>
-      <pubDate>Tue, 20 Oct 2026 09:16:00 GMT</pubDate>
-      <category>Relatie</category>
-      <description>In de eerste weken durf je niets te vragen, bang om alles kapot te maken. Fout: hier zijn 60 vragen voor het begin van een relatie, per fase gedoseerd.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-debut-de-relation.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>
