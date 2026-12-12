@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Los artículos de Quiz Couple sobre la vida en pareja, la psicología y las historias de amor.</description>
     <language>es</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:37:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/es/blog/</link>
     </image>
+    <item>
+      <title>Los 5 lenguajes del amor: por qué os queréis sin entenderos</title>
+      <link>https://quiz-couple.com/es/blog/5-lenguajes-del-amor/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/es/blog/5-lenguajes-del-amor/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:37:00 GMT</pubDate>
+      <category>Vida en pareja</category>
+      <description>Él te trae regalos, tú querías tiempo. Tú le haces cumplidos, él quería gestos... Los 5 lenguajes del amor explicados, con el manual de uso que cambia una pareja.</description>
+      <media:content url="https://quiz-couple.com/blog/5-langages-de-l-amour.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Leer los mensajes de tu pareja: el 50 % de la gente está a favor</title>
       <link>https://quiz-couple.com/es/blog/leer-los-mensajes-de-tu-pareja/</link>
@@ -272,15 +281,6 @@
       <category>Vida en pareja</category>
       <description>Vivir juntos, casarse, un hijo... Rara vez se falla por falta de amor, pero a menudo por no haberlo hablado. Las 60 preguntas sobre el futuro que hacerse antes.</description>
       <media:content url="https://quiz-couple.com/blog/questions-avenir-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Hombre tóxico en el amor: los 6 perfiles que dañan (y cómo reconocerlos)</title>
-      <link>https://quiz-couple.com/es/blog/hombre-toxico-en-el-amor/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/es/blog/hombre-toxico-en-el-amor/</guid>
-      <pubDate>Sat, 24 Oct 2026 11:37:00 GMT</pubDate>
-      <category>Psicología</category>
-      <description>No todos los hombres tóxicos son narcisistas. Los 6 perfiles de hombre tóxico en el amor, lo que te hacen vivir y cuáles pueden cambiar.</description>
-      <media:content url="https://quiz-couple.com/blog/homme-toxique-en-amour.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

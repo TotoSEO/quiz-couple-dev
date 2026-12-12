@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/nl/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>De artikelen van Quiz Couple over relaties, psychologie en liefdesverhalen.</description>
     <language>nl</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:37:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/nl/blog/</link>
     </image>
+    <item>
+      <title>De 5 liefdestalen: waarom jullie van elkaar houden zonder elkaar te begrijpen</title>
+      <link>https://quiz-couple.com/nl/blog/de-5-liefdestalen/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/de-5-liefdestalen/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:37:00 GMT</pubDate>
+      <category>Relatie</category>
+      <description>Hij geeft je cadeaus, jij wilde tijd. Jij geeft complimenten, hij wilde aanraking... De 5 liefdestalen uitgelegd, en hoe je ze in je relatie gebruikt.</description>
+      <media:content url="https://quiz-couple.com/blog/5-langages-de-l-amour.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Relatiecrisis: wat je doet, stap voor stap, als alles uit elkaar lijkt te vallen</title>
       <link>https://quiz-couple.com/nl/blog/relatiecrisis-wat-te-doen/</link>
@@ -272,15 +281,6 @@
       <category>Liefdesverhalen</category>
       <description>Een bruiloft zonder witte jurk, twee fietsen als huwelijksreis, het radium en het ongeluk van 1906: het liefdesverhaal van Pierre en Marie Curie.</description>
       <media:content url="https://quiz-couple.com/blog/pierre-marie-curie-histoire-amour.webp" medium="image" type="image/webp" width="1600" height="900"/>
-    </item>
-    <item>
-      <title>Marie-Antoinette en Fersen: wat röntgenstralen onthulden onder de doorhalingen in hun brieven</title>
-      <link>https://quiz-couple.com/nl/blog/marie-antoinette-fersen-brieven/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/marie-antoinette-fersen-brieven/</guid>
-      <pubDate>Thu, 22 Oct 2026 14:30:00 GMT</pubDate>
-      <category>Liefdesverhalen</category>
-      <description>Passages in de brieven tussen Marie-Antoinette en Axel von Fersen waren met inkt bedekt. Onderzoekers lazen ze met röntgenstralen: dit stond eronder.</description>
-      <media:content url="https://quiz-couple.com/blog/marie-antoinette-fersen-lettres.webp" medium="image" type="image/webp" width="1600" height="900"/>
     </item>
   </channel>
 </rss>

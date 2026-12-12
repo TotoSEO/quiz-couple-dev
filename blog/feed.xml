@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Les articles de Quiz Couple sur la vie de couple, la psychologie et les histoires d&#39;amour.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:37:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Le blog</title>
       <link>https://quiz-couple.com/blog/</link>
     </image>
+    <item>
+      <title>Les 5 langages de l&#39;amour : pourquoi vous vous aimez sans vous comprendre</title>
+      <link>https://quiz-couple.com/blog/5-langages-de-l-amour/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/blog/5-langages-de-l-amour/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:37:00 GMT</pubDate>
+      <category>Vie de couple</category>
+      <description>Il t&#39;offre des cadeaux, tu voulais du temps. Tu le complimentes, il voulait des gestes... Les 5 langages de l&#39;amour expliqués, avec le mode d&#39;emploi qui change un couple.</description>
+      <media:content url="https://quiz-couple.com/blog/5-langages-de-l-amour.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Crise de couple : que faire, étape par étape, quand tout semble se défaire</title>
       <link>https://quiz-couple.com/blog/crise-de-couple-que-faire/</link>
@@ -272,15 +281,6 @@
       <category>Psychologie</category>
       <description>Drames à répétition, culpabilisation, contrôle déguisé en amour... Les signes de la femme toxique en couple, les 6 profils types, et la question que personne n&#39;ose : et si c&#39;était moi ?</description>
       <media:content url="https://quiz-couple.com/blog/femme-toxique-en-amour.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Se remettre ensemble après plusieurs ruptures : est-ce une bonne idée ?</title>
-      <link>https://quiz-couple.com/blog/se-remettre-ensemble-apres-plusieurs-ruptures/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/blog/se-remettre-ensemble-apres-plusieurs-ruptures/</guid>
-      <pubDate>Wed, 28 Oct 2026 21:25:00 GMT</pubDate>
-      <category>Ex</category>
-      <description>Vous vous êtes quittés puis remis ensemble plusieurs fois ? Ce que disent les études sur les couples « on-off », et quand un nouvel essai peut marcher.</description>
-      <media:content url="https://quiz-couple.com/blog/se-remettre-ensemble-apres-plusieurs-ruptures.webp" medium="image" type="image/webp" width="1536" height="864"/>
     </item>
   </channel>
 </rss>

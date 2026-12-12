@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Quiz Couple articles on relationships, psychology and love stories.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:37:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/en/blog/</link>
     </image>
+    <item>
+      <title>The 5 love languages: why you love each other without understanding each other</title>
+      <link>https://quiz-couple.com/en/blog/5-love-languages/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/en/blog/5-love-languages/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:37:00 GMT</pubDate>
+      <category>Relationship</category>
+      <description>He brings you gifts, you wanted time. You compliment him, he wanted gestures... The 5 love languages explained, with the instruction manual that changes a relationship.</description>
+      <media:content url="https://quiz-couple.com/blog/5-langages-de-l-amour.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Relationship crisis: what to do, step by step, when everything seems to be falling apart</title>
       <link>https://quiz-couple.com/en/blog/relationship-crisis-what-to-do/</link>
@@ -272,15 +281,6 @@
       <category>Love stories</category>
       <description>A meeting in 1894, a wedding with no white dress, two bicycles for a honeymoon, radium, then the accident of 1906. The love story of Pierre and Marie Curie.</description>
       <media:content url="https://quiz-couple.com/blog/pierre-marie-curie-histoire-amour.webp" medium="image" type="image/webp" width="1600" height="900"/>
-    </item>
-    <item>
-      <title>Marie Antoinette and Fersen: what X-rays found under the scribbled-out lines of their letters</title>
-      <link>https://quiz-couple.com/en/blog/marie-antoinette-fersen-letters/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/en/blog/marie-antoinette-fersen-letters/</guid>
-      <pubDate>Thu, 22 Oct 2026 14:30:00 GMT</pubDate>
-      <category>Love stories</category>
-      <description>Parts of the letters between Marie Antoinette and Axel von Fersen were blacked out with ink. Researchers read them with X-rays: here is what they said, and who hid them.</description>
-      <media:content url="https://quiz-couple.com/blog/marie-antoinette-fersen-lettres.webp" medium="image" type="image/webp" width="1600" height="900"/>
     </item>
   </channel>
 </rss>

@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/it/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Gli articoli di Quiz Couple sulla vita di coppia, la psicologia e le storie d&#39;amore.</description>
     <language>it</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:37:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/it/blog/</link>
     </image>
+    <item>
+      <title>I 5 linguaggi dell&#39;amore: perché vi amate senza capirvi</title>
+      <link>https://quiz-couple.com/it/blog/5-linguaggi-dell-amore/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/it/blog/5-linguaggi-dell-amore/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:37:00 GMT</pubDate>
+      <category>Vita di coppia</category>
+      <description>Lui ti fa regali, tu volevi tempo. Tu gli fai complimenti, lui voleva gesti... I 5 linguaggi dell&#39;amore spiegati, con le istruzioni che cambiano una coppia.</description>
+      <media:content url="https://quiz-couple.com/blog/5-langages-de-l-amour.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Crisi di coppia: cosa fare, passo dopo passo, quando tutto sembra sfaldarsi</title>
       <link>https://quiz-couple.com/it/blog/crisi-di-coppia-cosa-fare/</link>
@@ -272,15 +281,6 @@
       <category>Storie d&#39;amore</category>
       <description>Un incontro nel 1894, un matrimonio senza abito bianco, due biciclette per il viaggio di nozze, il radio e l&#39;incidente del 1906. La storia d&#39;amore di Pierre e Marie Curie.</description>
       <media:content url="https://quiz-couple.com/blog/pierre-marie-curie-histoire-amour.webp" medium="image" type="image/webp" width="1600" height="900"/>
-    </item>
-    <item>
-      <title>Maria Antonietta e Fersen: cosa hanno rivelato i raggi X sotto le cancellature delle loro lettere</title>
-      <link>https://quiz-couple.com/it/blog/maria-antonietta-fersen-lettere/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/it/blog/maria-antonietta-fersen-lettere/</guid>
-      <pubDate>Thu, 22 Oct 2026 14:30:00 GMT</pubDate>
-      <category>Storie d&#39;amore</category>
-      <description>Alcuni passaggi delle lettere tra Maria Antonietta e Axel von Fersen erano coperti d&#39;inchiostro. Dei ricercatori li hanno letti ai raggi X: ecco cosa nascondevano e chi li aveva cancellati.</description>
-      <media:content url="https://quiz-couple.com/blog/marie-antoinette-fersen-lettres.webp" medium="image" type="image/webp" width="1600" height="900"/>
     </item>
   </channel>
 </rss>
