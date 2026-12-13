@@ -725,6 +725,93 @@
     };
   }
 
+  // ── Une évaluation déjà commencée avec les mêmes prénoms ────────────────
+  // Le 13 décembre 2026, un couple avait créé cinq évaluations en une heure
+  // sur le même téléphone : lui avait répondu dans l'une, elle dans une
+  // autre, et le rapport payé attendait des réponses qui étaient ailleurs.
+  // Avant de créer une évaluation à deux, la page cherche sur l'appareil une
+  // évaluation de moins de trente jours aux mêmes prénoms (dans un sens ou
+  // dans l'autre, accents et majuscules ignorés), pas encore débloquée, et
+  // propose de la reprendre. « Non, en commencer une nouvelle » crée quand
+  // même la nouvelle. Comptés : `doublon` avec la clé `vu`, `reprendre` ou
+  // `nouvelle`.
+  var DOUBLON_JOURS = 30;
+  function clePrenom(p) {
+    var s = String(p || '').trim().toLowerCase();
+    try { s = s.normalize('NFD').replace(/[̀-ͯ]/g, ''); } catch (e) { /* ancien navigateur */ }
+    return s;
+  }
+  function doublonDe(moi, autre) {
+    var a = clePrenom(moi), b = clePrenom(autre);
+    if (!a || !b) return null;
+    var limite = Date.now() - DOUBLON_JOURS * 864e5;
+    var liste = lireListe();
+    var debloque = {};
+    liste.forEach(function (e) { if (e.statut === 'resultat') debloque[e.id] = true; });
+    var trouve = liste.filter(function (e) {
+      if (e.mode === 'solo' || debloque[e.id] || !(e.maj > limite)) return false;
+      var m = clePrenom(e.moi), o = clePrenom(e.autre);
+      return (m === a && o === b) || (m === b && o === a);
+    })[0];
+    return trouve ? entreeAOuvrir(trouve.id) || trouve : null;
+  }
+  function proposerReprise(e) {
+    var o = entreeRole(e.id, roleAutre(e.role));
+    var a = e.role === 'a' || !o ? e : o;
+    var ligne = function (en) {
+      return en.statut === 'fini' ? x('accueil.ligneFini', { nom: en.moi })
+        : en.total ? x('accueil.ligneProgression', { nom: en.moi, n: nombre(en.repondu || 0), total: nombre(en.total) })
+        : x('accueil.ligneAttente', { nom: en.moi });
+    };
+    var pret = e.statut === 'pret' || !!(o && o.statut === 'pret');
+    var statut = pret ? x('accueil.pret') : [e, o].filter(Boolean).map(ligne).join('<br>');
+    // Le prénom de l'autre tel que l'évaluation existante l'écrit (« julién »
+    // tapé ce soir reste « Julien »).
+    var cleAutre = clePrenom(brouillon.autre);
+    var nomAutre = clePrenom(a.autre) === cleAutre ? a.autre : clePrenom(a.moi) === cleAutre ? a.moi : brouillon.autre;
+    afficher(carte(
+      '<h2 class="bilan-titre">' + x('creation.doublon.titre', { autre: nomAutre }) + '</h2>' +
+      '<p class="bilan-texte">' + x('creation.doublon.texte') + '</p>' +
+      '<ul class="bilan-reprises"><li class="bilan-reprise"><div><strong>' + x('accueil.deux', { moi: a.moi || '', autre: a.autre || '' }) + '</strong>' +
+      '<span class="bilan-reprise-statut">' + statut + '</span></div></li></ul>' +
+      '<div class="bilan-actions">' + bouton('reprendre', x('creation.doublon.reprendre'), 'btn-cta btn-gradient btn-lg') + '</div>' +
+      '<div class="bilan-q-bas">' + bouton('nouvelle', x('creation.doublon.nouvelle'), 'btn-link') + '</div>',
+      'bilan-doublon'));
+    compterVue('doublon', { mode: 'duo', cle: 'vu' });
+    ACTIONS = {
+      reprendre: function () {
+        compterVue('doublon', { mode: 'duo', cle: 'reprendre' });
+        reprendreDoublon(e);
+      },
+      // La nouvelle, quand même : le départ revient tel qu'il était rempli et
+      // crée l'évaluation, sans redemander.
+      nouvelle: function () {
+        compterVue('doublon', { mode: 'duo', cle: 'nouvelle' });
+        brouillon.doublonVu = true;
+        creation();
+        var b = racine.querySelector('[data-action="valider"]');
+        if (b && ACTIONS.valider) ACTIONS.valider(b);
+      },
+    };
+  }
+  function reprendreDoublon(e) {
+    chargement();
+    appel('etat', { id: e.id, jeton: e.jeton }).then(function (r) {
+      // Effacée depuis (soixante jours sans réponse, ou supprimée) :
+      // l'appareil l'oublie, et le départ rempli revient pour créer la
+      // nouvelle.
+      if (r.statut === 404) { oublier(e.id, e.role); return creation(); }
+      if (r.statut !== 200) return messageErreur(r.json.erreur, function () { reprendreDoublon(e); });
+      var etat = r.json;
+      brouillon = null;
+      // L'autre n'a pas encore rejoint : l'invitation d'abord (le QR code et
+      // le lien de celle-ci), pour qu'il réponde dans la même évaluation.
+      var autreAbsent = etat.mode !== 'solo' && etat.role === 'a' && !(etat.autre && etat.autre.rejoint);
+      if (autreAbsent && !etat.verrouille && !etat.moi.fini && e.invitation && !unTelDe(e)) return invitation(e, etat);
+      suiteEtat(e, etat);
+    }).catch(function () { messageErreur('reseau', function () { reprendreDoublon(e); }); });
+  }
+
   function carteDeux(a, b) {
     var fini = function (e) { return e.statut === 'fini' || e.statut === 'pret' || e.statut === 'resultat'; };
     var rapport = a.statut === 'resultat' || b.statut === 'resultat';
@@ -1053,6 +1140,13 @@
         // « accord » (de 21 au 25 octobre 2026, deux cases, « majeur » et
         // « consentement » comptées à part).
         if (!brouillon.consent) return erreur('creation.accordManque', 'accord');
+        // À deux, une évaluation déjà commencée sur ce téléphone avec les
+        // mêmes prénoms se reprend plutôt qu'on en crée une seconde
+        // (doublonDe, 13 décembre 2026).
+        if (!solo && !brouillon.doublonVu) {
+          var double = doublonDe(brouillon.moi, brouillon.autre);
+          if (double) return proposerReprise(double);
+        }
         b.disabled = true;
         var formule = FORMULE === 'point' ? 'point' : undefined;
         appel('creer', {

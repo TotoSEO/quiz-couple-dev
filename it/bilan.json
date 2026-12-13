@@ -33,6 +33,12 @@
     },
     "creation": {
       "titre": "La vostra valutazione",
+      "doublon": {
+        "titre": "Hai già iniziato una valutazione con {{autre}} su questo telefono",
+        "texte": "Il report mette insieme solo le risposte date nella stessa valutazione. Riprendi questa: le tue risposte sono salvate lì.",
+        "reprendre": "Riprendi questa valutazione",
+        "nouvelle": "No, iniziane una nuova"
+      },
       "modeTitre": "Come fate la valutazione?",
       "modeDuo": "In due",
       "modeDuoAide": "Ciascuno risponde per conto suo, senza vedere le risposte dell'altro. Il report le mette a confronto.",

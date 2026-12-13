@@ -33,6 +33,12 @@
     },
     "creation": {
       "titre": "Je relatiecheck",
+      "doublon": {
+        "titre": "Je bent op deze telefoon al een relatiecheck met {{autre}} begonnen",
+        "texte": "Het rapport brengt alleen de antwoorden uit dezelfde relatiecheck samen. Ga met deze verder: je antwoorden zijn daar bewaard.",
+        "reprendre": "Met deze relatiecheck verdergaan",
+        "nouvelle": "Nee, een nieuwe beginnen"
+      },
       "modeTitre": "Hoe vul je de relatiecheck in?",
       "modeDuo": "Samen",
       "modeDuoAide": "Jullie antwoorden ieder apart, zonder de antwoorden van de ander te zien. Het rapport zet ze naast elkaar.",

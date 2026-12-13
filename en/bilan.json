@@ -33,6 +33,12 @@
     },
     "creation": {
       "titre": "Your assessment",
+      "doublon": {
+        "titre": "You've already started an assessment with {{autre}} on this phone",
+        "texte": "The report only brings together answers given in the same assessment. Pick this one back up: your answers are saved there.",
+        "reprendre": "Continue this assessment",
+        "nouvelle": "No, start a new one"
+      },
       "modeTitre": "How are you doing the assessment?",
       "modeDuo": "Together",
       "modeDuoAide": "You each answer on your own, without seeing the other's answers. The report puts them side by side.",
