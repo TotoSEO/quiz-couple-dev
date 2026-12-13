@@ -908,3 +908,19 @@ p.bil-fait-l{margin:1rem 0 .5rem;font-size:.8125rem;font-weight:600;color:var(--
 .adm .adm-revenus-moyenne-val{font-size:1rem;font-weight:600;color:var(--adm-ink);font-variant-numeric:tabular-nums;}
 .adm .adm-revenus-grain{margin:.25rem 0 .4rem;font-size:.75rem;color:var(--adm-ink-3);}
 .adm .adm-revenus-grain:empty{display:none;}
+
+/* Dépanner une évaluation (13 décembre 2026) */
+.adm-depannage-form{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin:.25rem 0 .5rem;}
+.adm-depannage-form input{flex:1 1 18rem;min-width:0;font:inherit;font-size:.875rem;padding:.45rem .65rem;border-radius:var(--adm-r);border:1px solid var(--adm-line);background:var(--adm-bg);color:var(--adm-ink);}
+.adm-depannage-form input:focus-visible{outline:2px solid var(--adm-accent);outline-offset:1px;}
+.adm-dep-carte{margin-top:.6rem;}
+.adm-dep-carte--jumelle{background:var(--adm-bg);}
+.adm-dep-tete{display:flex;flex-wrap:wrap;gap:.35rem .5rem;align-items:center;font-size:.8125rem;}
+.adm-dep-tete code{font-size:.78rem;padding:.05rem .3rem;border-radius:.3rem;background:var(--adm-line);}
+.adm-dep-quand{color:var(--adm-ink-3);}
+.adm-dep-roles{list-style:none;margin:.5rem 0 0;padding:0;display:grid;gap:.3rem;}
+.adm-dep-role{font-size:.8125rem;display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;}
+.adm-dep-compte,.adm-dep-mail{color:var(--adm-ink-3);}
+.adm-dep-traits{margin:.45rem 0 0;font-size:.78rem;color:var(--adm-ink-3);}
+.adm-dep-actions{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.55rem;}
+.adm-dep-sous{font-size:.8125rem;font-weight:600;margin:1rem 0 0;color:var(--adm-ink-2);}
