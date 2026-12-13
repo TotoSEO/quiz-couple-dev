@@ -33,6 +33,12 @@
     },
     "creation": {
       "titre": "Euer Check",
+      "doublon": {
+        "titre": "Du hast auf diesem Handy schon eine Analyse mit {{autre}} angefangen",
+        "texte": "Der Bericht bringt nur die Antworten aus derselben Analyse zusammen. Mach mit dieser weiter: Deine Antworten sind dort gespeichert.",
+        "reprendre": "Mit dieser Analyse weitermachen",
+        "nouvelle": "Nein, eine neue anfangen"
+      },
       "modeTitre": "Wie macht ihr die Analyse?",
       "modeDuo": "Zu zweit",
       "modeDuoAide": "Jeder antwortet für sich, ohne die Antworten des anderen zu sehen. Der Bericht stellt sie nebeneinander.",

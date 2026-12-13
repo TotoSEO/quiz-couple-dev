@@ -1474,6 +1474,16 @@ test('l\'offre : le bouton de paiement vu, la barre collée touchée, la case co
   assert.equal((await s.appel({ action: 'vue', quoi: 'achat_clic', mode: 'duo' })).statut, 400);
 });
 
+test('le départ : une évaluation aux mêmes prénoms proposée, reprise ou laissée', async () => {
+  const m = monter();
+  for (const cle of ['vu', 'reprendre', 'nouvelle', '<script>', undefined]) {
+    const r = await m.appel({ action: 'vue', quoi: 'doublon', mode: 'duo', cle });
+    assert.equal(r.statut, 200, String(cle) + ' ' + JSON.stringify(r.json));
+  }
+  assert.deepEqual(m.stockage.compteurs.map((x) => `${x.evenement}:${x.cle}`),
+    ['doublon:vu', 'doublon:reprendre', 'doublon:nouvelle', 'doublon:vu', 'doublon:vu']);
+});
+
 test('l\'aperçu de l\'admin au prix de l\'Amérique latine', async () => {
   const m = monter();
   const r = await m.traiter({ action: 'apercu_paiement', lang: 'es', zone: 'latam' }, { ip: '1.2.3.4', admin: true });

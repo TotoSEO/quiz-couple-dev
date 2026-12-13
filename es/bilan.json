@@ -33,6 +33,12 @@
     },
     "creation": {
       "titre": "Vuestra evaluación",
+      "doublon": {
+        "titre": "Ya has empezado una evaluación con {{autre}} en este teléfono",
+        "texte": "El informe solo junta las respuestas dadas en la misma evaluación. Retoma esta: tus respuestas están guardadas ahí.",
+        "reprendre": "Retomar esta evaluación",
+        "nouvelle": "No, empezar una nueva"
+      },
       "modeTitre": "¿Cómo hacéis la evaluación?",
       "modeDuo": "En pareja",
       "modeDuoAide": "Cada uno responde por su lado, sin ver las respuestas del otro. El informe las pone frente a frente.",

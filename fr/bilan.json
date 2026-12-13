@@ -33,6 +33,12 @@
     },
     "creation": {
       "titre": "Votre évaluation",
+      "doublon": {
+        "titre": "Vous avez déjà commencé une évaluation avec {{autre}} sur ce téléphone",
+        "texte": "Le rapport ne réunit que les réponses données dans la même évaluation. Reprenez celle-ci : vos réponses y sont gardées.",
+        "reprendre": "Reprendre cette évaluation",
+        "nouvelle": "Non, en commencer une nouvelle"
+      },
       "modeTitre": "Comment faites-vous l'évaluation ?",
       "modeDuo": "À deux",
       "modeDuoAide": "Vous répondez chacun de votre côté, sans voir les réponses de l'autre. Le rapport les met face à face.",

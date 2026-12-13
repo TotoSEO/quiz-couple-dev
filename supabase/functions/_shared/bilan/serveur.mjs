@@ -249,7 +249,7 @@ export const JETONS_MAIL_MAX = ENVOIS_MAX + 7;
 // d'attente, quand l'autre n'a pas fini ; sans clé, l'écran « rapport prêt ».
 // `offre_perso_vue` (30 novembre 2026) : l'écran « rapport prêt » vu pendant
 // l'offre personnelle (coeur.mjs, OFFRE_POURCENT), une fois par visite.
-export const ETAPES_PAGE = ['depart', 'depart_erreur', 'invitation_vue', 'situation_vue', 'email_vue', 'offre_vue', 'attente_vue', 'case_manquante', 'statut_solo', 'celib_carte_vue', 'celib_carte_clic', 'un_telephone', 'achat_vu', 'colle_clic', 'case_cochee', 'offre_perso_vue'];
+export const ETAPES_PAGE = ['depart', 'depart_erreur', 'invitation_vue', 'situation_vue', 'email_vue', 'offre_vue', 'attente_vue', 'case_manquante', 'statut_solo', 'celib_carte_vue', 'celib_carte_clic', 'un_telephone', 'achat_vu', 'colle_clic', 'case_cochee', 'offre_perso_vue', 'doublon'];
 // Les écrans comptés une seconde fois avec `_point` pour le point sur ma
 // relation (la page envoie `formule: 'point'`).
 const ETAPES_POINT = ['depart', 'depart_erreur', 'email_vue', 'offre_vue', 'case_manquante', 'achat_vu', 'colle_clic', 'case_cochee', 'offre_perso_vue'];
@@ -625,6 +625,10 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     else if (quoi === 'un_telephone') cle = corps.cle === 'question' || corps.cle === 'suite' ? corps.cle : '';
     else if (quoi === 'offre_vue') cle = C.zoneValide(corps.cle);
     else if (quoi === 'achat_vu' || quoi === 'case_cochee') cle = corps.cle === 'attente' ? 'attente' : '';
+    // Le 13 décembre 2026 : une évaluation aux mêmes prénoms déjà commencée
+    // sur l'appareil, proposée au départ (`vu`), reprise (`reprendre`) ou
+    // laissée pour une nouvelle (`nouvelle`).
+    else if (quoi === 'doublon') cle = corps.cle === 'reprendre' || corps.cle === 'nouvelle' ? corps.cle : 'vu';
     else if (quoi === 'celib_carte_vue' || quoi === 'celib_carte_clic') cle = typeof corps.cle === 'string' && PAGE_SITE.test(corps.cle) ? corps.cle : 'autre';
     // Le départ du point : la page a déjà compté le départ (et le départ
     // seul(e)) au premier écran de création ; le formulaire du point, qui
