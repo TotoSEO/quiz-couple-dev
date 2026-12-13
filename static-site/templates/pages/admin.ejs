@@ -727,6 +727,22 @@
             <div id="admin-bilan-attente" class="stats-list"><p class="text-center text-muted-foreground py-6">Chargement...</p></div>
           </div>
 
+          <%# Le dépannage (13 décembre 2026, après un client qui avait payé pendant que sa partenaire répondait dans une autre évaluation) : actions depanner_* de la fonction bilan, avec le jeton de l'admin (depannage* dans admin.js). Rien ne se lit avant qu'on colle un lien. %>
+          <div class="stats-panel" id="admin-depannage">
+            <div class="stats-panel-head">
+              <div class="stats-panel-titre">
+                <h2 class="stats-panel-title">Dépanner une évaluation</h2>
+                <%- aide(`Collez le lien qu'un client vous envoie (ou l'identifiant qui suit b=). Vous voyez où en est chacun, sans prénom ni réponse, et les autres évaluations du même couple créées à trois jours près. « Rattacher » reprend les réponses d'une de ces évaluations ; s'il reste des questions, un lien neuf part par e-mail à la personne. « Lien neuf » renvoie à quelqu'un son lien (l'ancien ne marche plus). « Refaire le rapport » refait le PDF d'une évaluation payée et finie, et renvoie l'e-mail du lien, dans les dix minutes. Chaque geste se confirme par un second clic.`) %>
+              </div>
+            </div>
+            <form class="adm-depannage-form" id="depannage-form">
+              <input id="depannage-lien" type="text" inputmode="url" placeholder="Lien du client ou identifiant" autocomplete="off" spellcheck="false" aria-label="Lien du client ou identifiant de l'évaluation">
+              <button id="depannage-voir" class="btn btn-sm" type="submit">Voir</button>
+            </form>
+            <p class="adm-apercu-msg" id="depannage-msg" aria-live="polite"></p>
+            <div id="depannage-resultat"></div>
+          </div>
+
           <%# La page de paiement telle qu'un client la voit, sans faire les cent questions : action apercu_paiement de la fonction bilan (jeton admin), aucune évaluation créée, rien de compté ici (apercuStripe dans admin.js). %>
           <div class="adm-apercu" id="admin-apercu-stripe">
             <span class="adm-apercu-titre">Page de paiement Stripe <%- aide(`La même page qu'un client, réduction comprise, sans faire le test. Rien n'est créé ni compté dans cet onglet. Un paiement fait sur cette page serait un vrai paiement, rattaché à aucune évaluation : à rembourser depuis Stripe.`) %></span>

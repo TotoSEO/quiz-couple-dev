@@ -195,6 +195,7 @@
     "attente": {
       "titre": "C'est fini pour vous !",
       "texte": "Vos réponses sont enregistrées. Votre rapport sera prêt dès que {{autre}} aura fini les siennes.",
+      "payerApres": "Vous réglerez le rapport une fois que vous aurez fini tous les deux : rien à payer pour l'instant.",
       "autreProgression": "{{autre}} : {{n}} questions sur {{total}}",
       "autrePasRejoint": "{{autre}} n'a pas encore ouvert l'invitation.",
       "renvoyer": "Renvoyer l'invitation",

@@ -195,6 +195,7 @@
     "attente": {
       "titre": "Du bist fertig!",
       "texte": "Deine Antworten sind gespeichert. Euer Bericht ist fertig, sobald {{autre}} die eigenen Antworten fertig hat.",
+      "payerApres": "Bezahlt wird der Bericht erst, wenn ihr beide fertig seid: Im Moment ist nichts zu zahlen.",
       "autreProgression": "{{autre}}: {{n}} von {{total}} Fragen",
       "autrePasRejoint": "{{autre}} hat die Einladung noch nicht geöffnet.",
       "renvoyer": "Einladung noch einmal senden",

@@ -1043,6 +1043,178 @@
     }).then(function () { bouton.disabled = false; });
   }
 
+  // ── Dépanner une évaluation (13 décembre 2026) ────────────────────────────
+  // Un client avait payé pendant que sa partenaire répondait dans une autre
+  // évaluation, créée par erreur. On colle son lien : l'état de chacun (des
+  // comptes, des dates, jamais un prénom ni une réponse), les évaluations du
+  // même couple à trois jours près, et les gestes : rattacher les réponses
+  // d'une jumelle, un lien neuf, refaire le rapport (actions depanner_* de la
+  // fonction bilan, avec le jeton de l'admin). Chaque geste se confirme par
+  // un second clic sur le même bouton.
+  var ERREURS_DEPANNAGE = {
+    id: 'Lien ou identifiant illisible : collez le lien complet du client, ou l\'identifiant qui suit b=.',
+    introuvable: 'Aucune évaluation à cet identifiant (supprimée, ou effacée 60 jours après la dernière réponse).',
+    admin: 'Jeton refusé : reconnecte-toi à l\'admin.',
+    action: 'La fonction bilan n\'a pas encore cette action : attends la fin du déploiement.',
+    prenoms: 'Les prénoms ne vont pas ensemble : ce n\'est pas le même couple.',
+    deja_fini: 'Cette personne a déjà fini ici : ses réponses ne changent pas.',
+    consentement: 'Cette personne n\'a pas encore accepté l\'invitation dans cette évaluation.',
+    source_vide: 'L\'autre évaluation n\'a aucune réponse pour cette personne.',
+    mode: 'Seulement pour les évaluations à deux.',
+    langue: 'Les deux évaluations ne sont pas dans la même langue.',
+    non_paye: 'Pas encore payée : il n\'y a pas de rapport à refaire.',
+    pas_fini: 'Les deux n\'ont pas encore fini : le rapport partira tout seul quand ce sera le cas.',
+    email: 'Aucune adresse connue pour cette personne.',
+    courriel: 'L\'e-mail n\'est pas parti (Resend ne répond pas) : réessaie dans un moment.',
+    role: 'Rôle inconnu.'
+  };
+  var depannageCourant = null;
+  function appelDepannage(corps) {
+    return fetch(SUPABASE_URL + '/functions/v1/bilan', {
+      method: 'POST',
+      headers: { 'Authorization': 'Bearer ' + SUPABASE_KEY, 'Content-Type': 'application/json', 'x-admin-token': adminToken },
+      body: JSON.stringify(corps)
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (j) { return { statut: r.status, json: j || {} }; });
+    });
+  }
+  function msgDepannage(texte, classe) {
+    var msg = document.getElementById('depannage-msg');
+    if (!msg) return;
+    msg.textContent = texte || '';
+    msg.className = 'adm-apercu-msg' + (classe ? ' adm-apercu-msg--' + classe : '');
+  }
+  function erreurDepannage(r) {
+    var e = r && r.json && r.json.erreur;
+    if (r && r.statut === 403) return ERREURS_DEPANNAGE.admin;
+    return ERREURS_DEPANNAGE[e] || ('Erreur ' + (r ? r.statut : '') + (e ? ' (' + e + ')' : ''));
+  }
+  function quandDepannage(iso) {
+    if (!iso) return '';
+    var d = new Date(iso);
+    if (isNaN(d)) return '';
+    return d.toLocaleString('fr-FR', { timeZone: 'Europe/Paris', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+  }
+  var NOMS_RAPPORT = { a_faire: 'à faire', en_cours: 'en cours', pret: 'prêt', envoye: 'envoyé', erreur: 'en erreur' };
+  function roleDepannage(nom, r) {
+    if (!r) return '';
+    var etat = !r.rejoint ? '<span class="adm-badge adm-badge--warn">pas venu</span>'
+      : r.fini ? '<span class="adm-badge adm-badge--ok">fini · ' + esc(quandDepannage(r.fini)) + '</span>'
+      : '<span class="adm-badge adm-badge--info">en cours</span>';
+    return '<li class="adm-dep-role"><strong>' + nom + '</strong> ' + etat +
+      ' <span class="adm-dep-compte">' + Number(r.repondu || 0) + ' / ' + Number(r.total || 0) + ' réponses</span>' +
+      ' <span class="adm-dep-mail">' + (r.email ? 'adresse connue' : 'pas d\'adresse') + '</span></li>';
+  }
+  function boutonDepannage(libelle, attrs, classe) {
+    return '<button type="button" class="btn btn-sm ' + (classe || 'adm-btn--discret') + '" data-dep-libelle="' + esc(libelle) + '" ' + attrs + '>' + esc(libelle) + '</button>';
+  }
+  function carteDepannage(e, jumelle, principale) {
+    var paye = e.payeLe ? '<span class="adm-badge adm-badge--ok">payée ' + esc(quandDepannage(e.payeLe)) + (e.payePar ? ' par ' + esc(e.payePar.toUpperCase()) : '') + '</span>' : '<span class="adm-badge">pas payée</span>';
+    var rp = e.rapport || {};
+    var rapport = rp.statut ? '<span class="adm-badge ' + (rp.statut === 'erreur' ? 'adm-badge--bad' : rp.envoye ? 'adm-badge--ok' : 'adm-badge--info') + '">rapport ' + esc(NOMS_RAPPORT[rp.statut] || rp.statut) + (rp.envoye ? ', e-mail parti' : '') + '</span>' : '';
+    var tete = '<div class="adm-dep-tete"><code>' + esc(e.id.slice(0, 8)) + '</code> <span class="adm-dep-quand">créée ' + esc(quandDepannage(e.creeLe)) + ' · ' + esc((e.lang || '').toUpperCase()) + '</span> ' + paye + ' ' + rapport + '</div>';
+    var roles = '<ul class="adm-dep-roles">' + roleDepannage('A (créateur)', e.a) + roleDepannage('B (invité)', e.b) + '</ul>';
+    var plus = '';
+    if (jumelle) {
+      var traits = [];
+      traits.push(jumelle.prenoms === 'memes' ? 'mêmes prénoms' : jumelle.prenoms === 'inverses' ? 'prénoms échangés' : 'autres prénoms');
+      if (jumelle.memeConnexion) traits.push('même connexion');
+      if ((jumelle.situationDifferente || []).length) traits.push('situation différente : ' + jumelle.situationDifferente.join(', '));
+      plus += '<p class="adm-dep-traits">' + esc(traits.join(' · ')) + '</p>';
+      // Rattacher : les réponses d'un rôle d'ici vont au rôle de la même
+      // personne dans l'évaluation dépannée.
+      var dest = principale;
+      var boutons = [];
+      if (dest && jumelle.prenoms !== 'autres') {
+        ['a', 'b'].forEach(function (rs) {
+          var src = jumelle[rs];
+          if (!src || !src.repondu) return;
+          var rd = jumelle.prenoms === 'memes' ? rs : (rs === 'a' ? 'b' : 'a');
+          var cible = dest[rd];
+          if (!cible || !cible.rejoint || cible.fini) return;
+          boutons.push(boutonDepannage('Rattacher les ' + src.repondu + ' réponses de ' + rs.toUpperCase() + ' à ' + rd.toUpperCase(), 'data-dep="rattacher" data-source="' + esc(jumelle.id) + '" data-role="' + rd + '" data-role-source="' + rs + '"', 'adm-btn--warn'));
+        });
+      }
+      if (boutons.length) plus += '<div class="adm-dep-actions">' + boutons.join('') + '</div>';
+    } else {
+      var b = [];
+      if (e.a && e.a.rejoint) b.push(boutonDepannage('Lien neuf à A', 'data-dep="lien" data-role="a"'));
+      if (e.b && e.b.rejoint) b.push(boutonDepannage('Lien neuf à B', 'data-dep="lien" data-role="b"'));
+      if (e.payeLe && e.a && e.a.fini && (!e.b || e.b.fini)) b.push(boutonDepannage('Refaire le rapport', 'data-dep="rapport"', 'adm-btn--warn'));
+      if (b.length) plus += '<div class="adm-dep-actions">' + b.join('') + '</div>';
+      if (rp.erreur) plus += '<p class="adm-dep-traits">Dernière erreur du rapport : ' + esc(rp.erreur) + '</p>';
+    }
+    return '<div class="adm-carte adm-dep-carte' + (jumelle ? ' adm-dep-carte--jumelle' : '') + '">' + tete + roles + plus + '</div>';
+  }
+  function dessineDepannage(json) {
+    var zone = document.getElementById('depannage-resultat');
+    if (!zone) return;
+    depannageCourant = json;
+    var e = json.evaluation;
+    var j = json.jumelles || [];
+    zone.innerHTML = carteDepannage(e, null, e) +
+      '<h3 class="adm-dep-sous">' + (j.length ? 'Autres évaluations du même couple (' + j.length + ')' : 'Aucune autre évaluation du même couple à trois jours près') + '</h3>' +
+      j.map(function (x) { return carteDepannage(x, x, e); }).join('');
+  }
+  function voirDepannage(ev) {
+    if (ev) ev.preventDefault();
+    var champ = document.getElementById('depannage-lien');
+    var brut = (champ && champ.value || '').trim();
+    if (!brut) { msgDepannage('Collez le lien du client, ou l\'identifiant qui suit b=.', 'erreur'); return; }
+    var corps = /^[0-9a-f-]{36}$/i.test(brut) ? { action: 'depanner_etat', id: brut } : { action: 'depanner_etat', lien: brut };
+    msgDepannage('Lecture…');
+    appelDepannage(corps).then(function (r) {
+      if (r.statut !== 200) throw new Error(erreurDepannage(r));
+      msgDepannage('');
+      dessineDepannage(r.json);
+    }).catch(function (e) {
+      msgDepannage(e && e.message ? e.message : 'Erreur réseau.', 'erreur');
+    });
+  }
+  function agirDepannage(btn) {
+    if (!depannageCourant) return;
+    if (!suppressionConfirmeeDep(btn)) return;
+    var id = depannageCourant.evaluation.id;
+    var quoi = btn.getAttribute('data-dep');
+    var corps = quoi === 'rattacher'
+      ? { action: 'depanner_rattacher', id: id, source: btn.getAttribute('data-source'), role: btn.getAttribute('data-role'), roleSource: btn.getAttribute('data-role-source'), envoyerLien: true }
+      : quoi === 'lien' ? { action: 'depanner_lien', id: id, role: btn.getAttribute('data-role') }
+      : { action: 'depanner_rapport', id: id };
+    btn.disabled = true;
+    msgDepannage('En cours…');
+    appelDepannage(corps).then(function (r) {
+      if (r.statut !== 200) throw new Error(erreurDepannage(r));
+      var t = quoi === 'rattacher'
+        ? r.json.copiees + ' réponses reprises. ' + (r.json.fini ? 'Fini : ' + (depannageCourant.evaluation.payeLe ? 'le rapport part dans les dix minutes.' : 'l\'écran « rapport prêt » attend le paiement.') : 'Il reste ' + r.json.manque + ' question(s) : ' + (r.json.lienEnvoye ? 'un lien neuf est parti par e-mail.' : 'aucune adresse, envoie-lui un lien.'))
+        : quoi === 'lien' ? 'Lien neuf envoyé par e-mail. L\'ancien ne marche plus.'
+        : 'Le rapport repart : PDF et e-mail dans les dix minutes.';
+      return appelDepannage({ action: 'depanner_etat', id: id }).then(function (e) {
+        if (e.statut === 200) dessineDepannage(e.json);
+        msgDepannage(t, 'ok');
+      });
+    }).catch(function (e) {
+      btn.disabled = false;
+      desarmerDep(btn);
+      msgDepannage(e && e.message ? e.message : 'Erreur réseau.', 'erreur');
+    });
+  }
+  function suppressionConfirmeeDep(btn) {
+    var arme = Number(btn.getAttribute('data-arme') || 0);
+    if (arme) return Date.now() - arme > 400;
+    btn.setAttribute('data-arme', String(Date.now()));
+    btn.classList.add('est-arme');
+    btn.textContent = 'Confirmer : ' + btn.getAttribute('data-dep-libelle');
+    clearTimeout(btn._desarme);
+    btn._desarme = setTimeout(function () { desarmerDep(btn); }, 5000);
+    return false;
+  }
+  function desarmerDep(btn) {
+    clearTimeout(btn._desarme);
+    btn.removeAttribute('data-arme');
+    btn.classList.remove('est-arme');
+    btn.textContent = btn.getAttribute('data-dep-libelle');
+  }
+
   function eurosBilan(centimes) {
     return ((Number(centimes) || 0) / 100).toLocaleString('fr-FR', { style: 'currency', currency: 'EUR' });
   }
@@ -6460,6 +6632,13 @@
     });
     var btnStripe = document.getElementById('apercu-stripe');
     if (btnStripe) btnStripe.addEventListener('click', apercuStripe);
+    var depForm = document.getElementById('depannage-form');
+    if (depForm) depForm.addEventListener('submit', voirDepannage);
+    var depZone = document.getElementById('depannage-resultat');
+    if (depZone) depZone.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-dep]');
+      if (b && !b.disabled) agirDepannage(b);
+    });
     // Les réponses des célibataires ne se lisent qu'à l'ouverture de leur
     // panneau replié.
     var celibD = document.getElementById('admin-bilan-celib-details');

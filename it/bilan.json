@@ -195,6 +195,7 @@
     "attente": {
       "titre": "Hai finito!",
       "texte": "Le tue risposte sono salvate. Il vostro report sarà pronto appena {{autre}} avrà finito le sue.",
+      "payerApres": "Pagherete il report quando avrete finito tutti e due: per ora non c'è niente da pagare.",
       "autreProgression": "{{autre}}: {{n}} domande su {{total}}",
       "autrePasRejoint": "{{autre}} non ha ancora aperto l'invito.",
       "renvoyer": "Invia di nuovo l'invito",

@@ -940,9 +940,13 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     if (c.erreur) return c.erreur;
     const { ligne, role } = c;
     if (!ligne[role + '_consent']) return non(403, 'consentement');
-    // On paie quand on a fini ses propres réponses : c'est là que la page
-    // propose le rapport. Le rapport, lui, attend que les deux aient fini.
+    // À deux, on ne paie qu'une fois les deux séries finies (13 décembre
+    // 2026, Thomas, après un paiement fait pendant que l'autre n'avait pas
+    // fini : « un paiement ne peut pas être initié tant que les deux n'ont
+    // pas fini à 100 % »). Jusque-là, la page proposait l'offre dès qu'on
+    // avait fini ses propres réponses, et le rapport attendait l'autre.
     if (!ligne[role + '_fini']) return non(409, 'pas_fini');
+    if (!estSolo(ligne) && !estVerrouille(ligne)) return non(409, 'attente');
     if (ligne.paye_le) return ok({ paye: true });
     if (!stripe) return non(503, 'paiement_ferme');
     if (corps.renonciation !== true) return non(400, 'renonciation');
@@ -1825,10 +1829,247 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     return ok({ enregistre: true, email: !!email });
   }
 
+  // ── Le dépannage (13 décembre 2026) ─────────────────────────────────────
+  // Thomas, après la plainte d'un client : il avait fini ses cent questions
+  // et payé, et sa partenaire, qui avait aussi tout répondu, restait « pas
+  // finie ». Elle avait répondu dans une autre évaluation, créée quelques
+  // minutes plus tôt depuis le même téléphone (le couple en avait créé
+  // cinq). Réservé à l'admin (jeton vérifié par index.ts) et à
+  // bilan/depannage.mjs (clé de service, workflow bilan-depannage.yml) :
+  // l'état d'une évaluation, sans un prénom, une adresse ni une réponse, ses
+  // jumelles (les évaluations du même couple, créées à trois jours près
+  // depuis la même connexion ou aux mêmes prénoms), et trois gestes :
+  // rattacher les réponses d'une jumelle, envoyer à quelqu'un un lien neuf,
+  // refaire le rapport.
+  const DEPANNAGE_FENETRE_MS = 3 * 86400e3;
+  const prenomCle = (p) => (typeof p === 'string' ? p.normalize('NFD').replace(/[̀-ͯ]/g, '').trim().toLowerCase() : '');
+  const memesPrenoms = (x, y) => !!prenomCle(x) && prenomCle(x) === prenomCle(y);
+  const autreRole = (r) => (r === 'a' ? 'b' : 'a');
+  const autorise = (ctx) => !!(ctx?.admin || ctx?.interne);
+
+  // L'identifiant d'une évaluation, donné tel quel ou dans un lien
+  // (…#b=<id>&t=<jeton>, ?b=<id>…), comme un client l'envoie.
+  function idDepannage(corps) {
+    const brut = typeof corps.id === 'string' ? corps.id.trim().toLowerCase() : '';
+    if (UUID.test(brut)) return brut;
+    const m = typeof corps.lien === 'string' ? corps.lien.toLowerCase().match(/[#?&]b=([0-9a-f-]{36})/) : null;
+    return m && UUID.test(m[1]) ? m[1] : null;
+  }
+
+  function progressionRole(ligne, r) {
+    if (estPoint(ligne)) return r === 'a' ? C.progressionPoint(ligne.a_reponses || {}) : { repondu: 0, total: 0 };
+    if (estSolo(ligne) && r === 'b') return { repondu: 0, total: 0 };
+    return C.progression(ligne.situation, ligne[r + '_reponses'] || {}, estSolo(ligne) ? (ligne.a_percu || {}) : undefined);
+  }
+
+  function resumeDepannage(ligne) {
+    const role = (r) => {
+      const p = progressionRole(ligne, r);
+      return {
+        rejoint: !!ligne[r + '_consent'],
+        fini: ligne[r + '_fini'] || null,
+        etape: ligne[r + '_etape'] || null,
+        repondu: p.repondu,
+        total: p.total,
+        email: !!ligne[r + '_email'],
+      };
+    };
+    const solo = estSolo(ligne);
+    return {
+      id: ligne.id,
+      lang: ligne.lang,
+      mode: solo ? 'solo' : 'duo',
+      formule: ligne.formule || null,
+      creeLe: ligne.cree_le,
+      majLe: ligne.maj_le,
+      payeLe: ligne.paye_le || null,
+      payePar: ligne.paiement_role || null,
+      rembourseLe: ligne.rembourse_le || null,
+      rapport: {
+        statut: ligne.rapport_statut || null,
+        essais: ligne.rapport_essais || 0,
+        majLe: ligne.rapport_maj || null,
+        erreur: ligne.rapport_erreur ? String(ligne.rapport_erreur).slice(0, 160) : null,
+        envoye: (ligne.envois || []).some((e) => e && e.ok),
+      },
+      a: role('a'),
+      b: solo ? null : role('b'),
+    };
+  }
+
+  // Les évaluations du même couple : à trois jours près, depuis la même
+  // connexion ou aux mêmes prénoms (à leur place ou échangés). On dit
+  // seulement si les prénoms sont les mêmes, jamais lesquels.
+  async function jumellesDe(ligne) {
+    if (!stockage.trouverJumelles) return [];
+    const t = Date.parse(ligne.cree_le);
+    if (!Number.isFinite(t)) return [];
+    const lignes = await stockage.trouverJumelles({
+      ipHash: ligne.ip_hash || null,
+      prenoms: [ligne.a_prenom || null, ligne.b_prenom || null],
+      depuis: new Date(t - DEPANNAGE_FENETRE_MS).toISOString(),
+      jusqua: new Date(t + DEPANNAGE_FENETRE_MS).toISOString(),
+    });
+    const vues = new Set([ligne.id]);
+    const sortie = [];
+    for (const l of lignes || []) {
+      if (!l || vues.has(l.id)) continue;
+      vues.add(l.id);
+      const memes = memesPrenoms(l.a_prenom, ligne.a_prenom) && memesPrenoms(l.b_prenom, ligne.b_prenom);
+      const inverses = !memes && memesPrenoms(l.a_prenom, ligne.b_prenom) && memesPrenoms(l.b_prenom, ligne.a_prenom);
+      const sit1 = C.nettoieSituation(ligne.situation);
+      const sit2 = C.nettoieSituation(l.situation);
+      const differences = [...new Set([...Object.keys(sit1), ...Object.keys(sit2)])]
+        .filter((k) => sit1[k] !== undefined && sit2[k] !== undefined && sit1[k] !== sit2[k]);
+      sortie.push({
+        ...resumeDepannage(l),
+        prenoms: memes ? 'memes' : inverses ? 'inverses' : 'autres',
+        memeConnexion: !!ligne.ip_hash && l.ip_hash === ligne.ip_hash,
+        situationDifferente: differences,
+      });
+    }
+    return sortie.sort((x, y) => String(x.creeLe).localeCompare(String(y.creeLe)));
+  }
+
+  async function depannerEtat(corps, ctx) {
+    if (!autorise(ctx)) return non(403, 'admin');
+    const id = idDepannage(corps);
+    if (!id) return non(400, 'id');
+    const ligne = await stockage.lire(id);
+    if (!ligne) return non(404, 'introuvable');
+    return ok({ evaluation: resumeDepannage(ligne), jumelles: await jumellesDe(ligne) });
+  }
+
+  // Un lien neuf pour un rôle qui a déjà accepté : son ancien lien ne marche
+  // plus, l'e-mail le dit (messageLien, rotation).
+  async function envoyerLienNeuf(ligne, role, e) {
+    const jeton = nouveauJeton();
+    const champs = { [role + '_jeton']: await empreinte(jeton), maj_le: maintenant().toISOString() };
+    if (!ligne[role + '_email']) champs[role + '_email'] = e;
+    const maj = await majSure(ligne.id, champs);
+    const msg = messageLien({ lang: ligne.lang, liens: [{ ...entreeLien(maj, role), url: lienDe(maj, jeton) }], rotation: true });
+    await courriel.envoyer({ a: e, sujet: msg.sujet, html: msg.html, texte: msg.texte, lang: ligne.lang });
+    await compter('lien_envoye');
+    return maj;
+  }
+
+  // Les réponses d'un rôle d'une jumelle passent dans l'évaluation à
+  // dépanner, au rôle de la même personne (les deux prénoms doivent être
+  // les mêmes, à leur place ou échangés : `roleSource` dit lequel). Celles
+  // que la jumelle n'a pas gardent la valeur d'ici ; une question que seule
+  // la situation d'ici pose reste à répondre : la personne reçoit alors un
+  // lien pour la finir (`envoyerLien`). Fini dès que tout y est et qu'une
+  // adresse est connue ; payé, le rapport part par le déclencheur de la
+  // base. La jumelle ne prévient plus personne ensuite (rappels_off).
+  async function depannerRattacher(corps, ctx) {
+    if (!autorise(ctx)) return non(403, 'admin');
+    const id = idDepannage(corps);
+    const source = typeof corps.source === 'string' && UUID.test(corps.source.trim().toLowerCase()) ? corps.source.trim().toLowerCase() : null;
+    const role = corps.role === 'a' || corps.role === 'b' ? corps.role : null;
+    const roleSource = corps.roleSource === 'a' || corps.roleSource === 'b' ? corps.roleSource : role;
+    if (!id || !source || id === source) return non(400, 'id');
+    if (!role) return non(400, 'role');
+    const [ligne, jumelle] = await Promise.all([stockage.lire(id), stockage.lire(source)]);
+    if (!ligne || !jumelle) return non(404, 'introuvable');
+    if (estSolo(ligne) || estSolo(jumelle) || estPoint(ligne) || estPoint(jumelle)) return non(400, 'mode');
+    if (ligne.lang !== jumelle.lang) return non(409, 'langue');
+    const autre = autreRole(role);
+    const autreSource = autreRole(roleSource);
+    if (!memesPrenoms(ligne[role + '_prenom'], jumelle[roleSource + '_prenom'])
+      || !memesPrenoms(ligne[autre + '_prenom'], jumelle[autreSource + '_prenom'])) return non(409, 'prenoms');
+    if (!ligne[role + '_consent']) return non(409, 'consentement');
+    if (ligne[role + '_fini']) return non(409, 'deja_fini');
+    const venues = jumelle[roleSource + '_reponses'] || {};
+    if (!Object.keys(venues).length) return non(409, 'source_vide');
+    const v = C.valideReponses({ ...(ligne[role + '_reponses'] || {}), ...venues },
+      [...new Set([...(ligne[role + '_nn'] || []), ...(jumelle[roleSource + '_nn'] || [])])]);
+    if (v.erreur) return non(409, 'source_' + v.erreur);
+    const complet = C.complet(ligne.situation, v.reponses);
+    const adresse = ligne[role + '_email'] || jumelle[roleSource + '_email'] || null;
+    const fini = complet && adresse ? maintenant().toISOString() : null;
+    const champs = {
+      [role + '_reponses']: v.reponses,
+      [role + '_nn']: v.nn,
+      [role + '_fini']: fini,
+      [role + '_etape']: fini ? 'fini' : complet ? 'email' : etapeDe(ligne.situation, v.reponses),
+      maj_le: maintenant().toISOString(),
+    };
+    if (!ligne[role + '_email'] && adresse) champs[role + '_email'] = adresse;
+    let maj = await majSure(ligne.id, champs);
+    if (!jumelle.rappels_off) await stockage.maj(jumelle.id, { rappels_off: true });
+    await compter('depannage', 'rattacher');
+    // Les deux ont fini, rien n'est payé : celui qui attendait est prévenu,
+    // comme quand le second finit sur sa page.
+    if (fini && estVerrouille(maj) && !maj.paye_le) await avertirPret(maj, autre);
+    let lienEnvoye = false;
+    if (!fini && corps.envoyerLien === true && adresse && courriel) {
+      try {
+        maj = await envoyerLienNeuf(maj, role, adresse);
+        lienEnvoye = true;
+      } catch (err) {
+        console.error('[bilan] depannage lien', String(err && err.message || err).slice(0, 200));
+      }
+    }
+    const p = C.progression(maj.situation, v.reponses);
+    return ok({
+      evaluation: resumeDepannage(maj),
+      copiees: Object.keys(venues).length,
+      manque: Math.max(0, p.total - p.repondu),
+      fini: !!fini,
+      lienEnvoye,
+    });
+  }
+
+  // Un lien neuf pour quelqu'un qui a perdu le sien (ou pour finir après un
+  // rattachement), à l'adresse gardée ou à celle donnée.
+  async function depannerLien(corps, ctx) {
+    if (!autorise(ctx)) return non(403, 'admin');
+    const id = idDepannage(corps);
+    const role = corps.role === 'a' || corps.role === 'b' ? corps.role : null;
+    if (!id) return non(400, 'id');
+    if (!role) return non(400, 'role');
+    const ligne = await stockage.lire(id);
+    if (!ligne) return non(404, 'introuvable');
+    if (role === 'b' && estSolo(ligne)) return non(400, 'role');
+    if (!ligne[role + '_consent']) return non(409, 'consentement');
+    const e = emailPropre(corps.email) || ligne[role + '_email'] || null;
+    if (!e) return non(400, 'email');
+    if (!courriel) return non(503, 'courriel');
+    let maj;
+    try {
+      maj = await envoyerLienNeuf(ligne, role, e);
+    } catch (err) {
+      console.error('[bilan] depannage lien', String(err && err.message || err).slice(0, 200));
+      return non(502, 'courriel');
+    }
+    await compter('depannage', 'lien');
+    return ok({ evaluation: resumeDepannage(maj), envoye: true });
+  }
+
+  // Refaire le rapport d'une évaluation payée et finie des deux côtés : la
+  // fabrique (bilan-rapport.yml) le reprend au prochain passage de pg_cron,
+  // dans les dix minutes, refait le PDF et renvoie l'e-mail du lien.
+  async function depannerRapport(corps, ctx) {
+    if (!autorise(ctx)) return non(403, 'admin');
+    const id = idDepannage(corps);
+    if (!id) return non(400, 'id');
+    const ligne = await stockage.lire(id);
+    if (!ligne) return non(404, 'introuvable');
+    if (!ligne.paye_le) return non(409, 'non_paye');
+    if (!estVerrouille(ligne)) return non(409, 'pas_fini');
+    const maj = await stockage.maj(ligne.id, {
+      rapport_statut: 'a_faire', rapport_essais: 0, rapport_erreur: null, rapport_maj: maintenant().toISOString(),
+    });
+    await compter('depannage', 'rapport');
+    return ok({ evaluation: resumeDepannage(maj) });
+  }
+
   const ACTIONS = {
     vue, creer, etat, consentir, situation, repondre, resultat, payer, verifier,
     email, pdf, supprimer, lien, retrouver, rappels, envoyer_rapport: envoyerRapport, relancer, inviter,
     apercu_paiement: apercuPaiement, celib, code_promo: codePromo,
+    depanner_etat: depannerEtat, depanner_rattacher: depannerRattacher,
+    depanner_lien: depannerLien, depanner_rapport: depannerRapport,
   };
 
   async function traiter(corps, ctx) {

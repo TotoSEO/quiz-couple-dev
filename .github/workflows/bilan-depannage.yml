@@ -1,0 +1,90 @@
+name: Évaluation de couple · dépannage
+
+# Dépanner une évaluation de couple (bilan/depannage.mjs, qui appelle les
+# actions internes `depanner_*` de la fonction bilan ; docs/bilan/CONCEPTION.md,
+# section du 13 décembre 2026). L'admin a les mêmes gestes, onglet Évaluation.
+#
+# À lancer à la main (« Run workflow »), jamais programmé. « etat » ne change
+# rien : il dit où en est chacun et liste les évaluations jumelles du même
+# couple. « rattacher » reprend les réponses d'une jumelle ; « lien » envoie un
+# lien neuf ; « rapport » refait le rapport d'une évaluation payée et finie.
+# Le journal est public : il ne dit que des identifiants, des dates, des
+# comptes et des oui ou non.
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'etat (ne change rien), rattacher, lien ou rapport'
+        type: choice
+        options:
+          - etat
+          - rattacher
+          - lien
+          - rapport
+        default: etat
+      evaluation:
+        description: "Identifiant de l'évaluation à dépanner (le b=... du lien du client)"
+        required: true
+        type: string
+      source:
+        description: 'rattacher : identifiant de la jumelle dont on reprend les réponses'
+        required: false
+        type: string
+      role:
+        description: "rattacher, lien : le rôle à dépanner ici (a = qui l'a créée, b = l'invité)"
+        type: choice
+        options:
+          - a
+          - b
+        default: a
+      role_source:
+        description: 'rattacher : le rôle de la même personne dans la jumelle (vide = le même)'
+        required: false
+        type: string
+      envoyer_lien:
+        description: "rattacher : envoyer un lien neuf s'il lui reste des questions"
+        type: boolean
+        default: true
+
+concurrency:
+  group: bilan-depannage
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  depanner:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
+      # Les saisies passent par l'environnement, jamais dans la ligne de
+      # commande : le script les contrôle avant tout appel.
+      D_ACTION: ${{ inputs.action }}
+      D_ID: ${{ inputs.evaluation }}
+      D_SOURCE: ${{ inputs.source }}
+      D_ROLE: ${{ inputs.role }}
+      D_ROLE_SOURCE: ${{ inputs.role_source }}
+      D_LIEN: ${{ inputs.envoyer_lien }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            bilan/depannage.mjs
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Dépannage
+        run: |
+          case "$D_ACTION" in
+            etat|rapport) node bilan/depannage.mjs "$D_ACTION" "$D_ID" ;;
+            lien) node bilan/depannage.mjs lien "$D_ID" "$D_ROLE" ;;
+            rattacher)
+              RS="$D_ROLE_SOURCE"; [ -z "$RS" ] && RS="$D_ROLE"
+              L=""; [ "$D_LIEN" = "true" ] && L="lien"
+              node bilan/depannage.mjs rattacher "$D_ID" "$D_SOURCE" "$D_ROLE" "$RS" $L ;;
+          esac
