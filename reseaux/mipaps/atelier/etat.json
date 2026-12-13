@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-12T18:10:13.159Z",
+  "genere_le": "2026-12-13T03:19:41.255Z",
   "langue": "fr",
   "compte": {
     "nom": "mipaps_stories",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-12",
+  "aujourdhui": "2026-12-13",
   "melange": {
     "midi": {
       "1": null,
@@ -28,39 +28,12 @@
     },
     "matin": "mipaps-anime"
   },
-  "reserve_jours": 110,
+  "reserve_jours": 109,
   "a_remplir": [],
   "a_corriger": [],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-11-12",
-      "creneau": "matin",
-      "gabarit": "mipaps-reel",
-      "categorie": "mipaps-anime",
-      "statut": "publie",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-12",
-      "creneau": "midi",
-      "gabarit": "mipaps-post",
-      "categorie": "mipaps-post",
-      "statut": "echec",
-      "texte": "« t'as quoi ? » « rien, c'est juste ma tête »",
-      "erreur": "créneau fermé par la grille (huit reels par semaine depuis le 26 octobre 2026) : rien n'y part"
-    },
-    {
-      "jour": "2026-11-12",
-      "creneau": "soir",
-      "gabarit": "mipaps-statique",
-      "categorie": "mipaps-statique",
-      "statut": "echec",
-      "texte": "quand ça va pas, c'est ton nom que je cherche dans mon téléphone",
-      "erreur": "créneau fermé par la grille (huit reels par semaine depuis le 26 octobre 2026) : rien n'y part"
-    },
     {
       "jour": "2026-11-13",
       "creneau": "matin",
@@ -1973,7 +1946,7 @@
   "idees": [],
   "prochain_creneau": {
     "mipaps-anime": {
-      "jour": "2026-12-13",
+      "jour": "2026-12-14",
       "creneau": "matin"
     },
     "mipaps-statique": null,
