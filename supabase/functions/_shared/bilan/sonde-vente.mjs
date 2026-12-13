@@ -75,6 +75,17 @@ try {
   if (!r.json.etat || !r.json.etat.moi || !r.json.etat.moi.fini) throw new Error('repondre : la personne n\'est pas marquée finie ' + JSON.stringify(r.json).slice(0, 300));
   console.log('réponses complètes (' + Object.keys(rep).length + ' questions), première personne finie');
 
+  // Depuis le 13 décembre 2026, on ne paie qu'une fois les deux séries
+  // finies : avant, le paiement doit être refusé.
+  const tot = await appel({ action: 'payer', id, jeton, renonciation: true, lang: 'fr' });
+  if (!(tot.statut === 409 && tot.json && tot.json.erreur === 'attente')) throw new Error('payer avant que l\'autre ait fini : 409 attente attendu, reçu ' + tot.statut + ' ' + JSON.stringify(tot.json).slice(0, 200));
+  console.log('paiement refusé tant que la seconde personne n\'a pas fini');
+  const b = await appel({ action: 'consentir', id, jeton: c.json.invitation, prenom: 'Sonde', email: 'sonde@quiz-couple.com', consentement: true, majeur: true });
+  if (b.statut !== 200) throw new Error('consentir : ' + b.statut + ' ' + JSON.stringify(b.json));
+  const rb = await appel({ action: 'repondre', id, jeton: b.json.jeton, reponses: rep, nn: [], fini: true });
+  if (rb.statut !== 200 || !rb.json.fini) throw new Error('repondre (seconde personne) : ' + rb.statut + ' ' + JSON.stringify(rb.json).slice(0, 300));
+  console.log('seconde personne finie');
+
   const p = await appel({ action: 'payer', id, jeton, renonciation: true, lang: 'fr' });
   if (p.statut === 503) throw new Error('payer : 503 paiement_ferme, la fonction n\'a pas de clé Stripe (STRIPE_SECRET_KEY)');
   if (p.statut !== 200) throw new Error('payer : ' + p.statut + ' ' + JSON.stringify(p.json));

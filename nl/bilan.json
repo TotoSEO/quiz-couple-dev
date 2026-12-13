@@ -195,6 +195,7 @@
     "attente": {
       "titre": "Je bent klaar!",
       "texte": "Je antwoorden zijn opgeslagen. Jullie rapport is klaar zodra {{autre}} ook alle vragen heeft beantwoord.",
+      "payerApres": "Jullie betalen het rapport pas als jullie allebei klaar zijn: voorlopig hoef je niets te betalen.",
       "autreProgression": "{{autre}}: {{n}} van de {{total}} vragen",
       "autrePasRejoint": "{{autre}} heeft de uitnodiging nog niet geopend.",
       "renvoyer": "Uitnodiging opnieuw versturen",

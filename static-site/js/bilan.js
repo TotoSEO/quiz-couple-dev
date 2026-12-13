@@ -3203,6 +3203,9 @@
         appel('payer', { id: entree.id, jeton: entree.jeton, renonciation: true, lang: LANG, email: email || undefined }).then(function (r) {
           if (r.statut === 200 && r.json.url) { location.href = r.json.url; return; }
           if (r.statut === 200 && r.json.paye) { ouvrir(entree); return; }
+          // L'autre n'a pas encore fini : on ne paie qu'une fois les deux
+          // séries finies, l'état dit la suite (l'attente).
+          if (r.statut === 409 && r.json.erreur === 'attente') { ouvrir(entree); return; }
           b.disabled = false;
           b.innerHTML = texteBoutonPayer();
           montre(r.json.erreur === 'paiement_ferme' ? 'paywall.ferme' : 'erreurs.serveur');
@@ -3265,6 +3268,9 @@
       duo('joie', 'repos', 86, etat.moi.genre, etat.autre.genre) +
       '<h2 class="bilan-titre">' + (paye ? x('attente.payeTitre') : tel ? x('attente.titreNom', { moi: etat.moi.prenom }) : x('attente.titre')) + '</h2>' +
       '<p class="bilan-texte">' + x(paye ? 'attente.payeTexte' : 'attente.texte', { autre: autre }) + '</p>' +
+      // On ne paie qu'une fois les deux séries finies (13 décembre 2026) :
+      // l'attente ne montre plus l'offre, elle le dit.
+      (paye ? '' : '<p class="bilan-note">' + x('attente.payerApres', { autre: autre }) + '</p>') +
       // Sur un seul téléphone, et s'il préfère le sien : l'écran du lien
       // (passerTelephone, son code et son lien).
       (o && tel ? '<div class="bilan-actions">' + bouton('tourAutre', x('attente.tourAutre', { autre: autre }), 'btn-cta btn-gradient') + '</div>' +
@@ -3277,12 +3283,10 @@
         bouton('tourAutre', x('attente.iciBouton', { autre: autre }), 'btn-outline') + '</div>' : '') +
       (paye ? blocEmail(etat) : '') +
       '<p class="bilan-note">' + x('attente.maj') + '</p>', 'bilan-attente') +
-      (paye ? '' : offre(etat, false)) +
       carte('<div class="bilan-actions bilan-actions--gauche">' + bouton('revoir', x('attente.revoir'), 'btn-outline btn-sm') + '</div>' +
         '<p class="bilan-note">' + x('attente.revoirAide', { autre: autre }) + '</p>', 'bilan-carte--discrete');
     afficher(html);
     if (!paye) compterVue('attente_vue', { mode: etat.mode, id: entree.id });
-    if (!paye) surveillerAchat(entree, etat.mode, true);
     var actions = actionsOffre(entree, etat.mode);
     actions.renvoyer = function (b) {
       if (entree.invitation) return invitation(entree, etat);

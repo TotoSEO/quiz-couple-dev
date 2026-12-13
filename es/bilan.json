@@ -195,6 +195,7 @@
     "attente": {
       "titre": "¡Ya has terminado!",
       "texte": "Tus respuestas están guardadas. Vuestro informe estará listo en cuanto {{autre}} termine las suyas.",
+      "payerApres": "Pagaréis el informe cuando hayáis terminado los dos: de momento no hay nada que pagar.",
       "autreProgression": "{{autre}}: {{n}} preguntas de {{total}}",
       "autrePasRejoint": "{{autre}} todavía no ha abierto la invitación.",
       "renvoyer": "Volver a enviar la invitación",

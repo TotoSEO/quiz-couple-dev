@@ -75,6 +75,22 @@ export function creerStockageRest({ url, cle, fetch: f = fetch }) {
       const r = await appel(base + '?or=(a_email.eq.' + e + ',b_email.eq.' + e + ',paiement_email.eq.' + e + ')&select=*&order=cree_le.desc&limit=10', { headers: entetes() });
       return r.json();
     },
+    // Les évaluations créées entre `depuis` et `jusqua` depuis la même
+    // connexion, ou aux mêmes deux prénoms (à leur place ou échangés) : les
+    // jumelles qu'on montre au dépannage (13 décembre 2026). Vingt au plus
+    // par lecture ; le serveur trie et compare.
+    async trouverJumelles({ ipHash, prenoms, depuis, jusqua }) {
+      const fenetre = '&cree_le=gte.' + encodeURIComponent(depuis) + '&cree_le=lte.' + encodeURIComponent(jusqua) + '&select=*&order=cree_le.asc&limit=20';
+      const lectures = [];
+      if (ipHash) lectures.push(base + '?ip_hash=eq.' + encodeURIComponent(ipHash) + fenetre);
+      const [p1, p2] = prenoms || [];
+      if (p1 && p2) {
+        lectures.push(base + '?a_prenom=eq.' + encodeURIComponent(p1) + '&b_prenom=eq.' + encodeURIComponent(p2) + fenetre);
+        lectures.push(base + '?a_prenom=eq.' + encodeURIComponent(p2) + '&b_prenom=eq.' + encodeURIComponent(p1) + fenetre);
+      }
+      const lots = await Promise.all(lectures.map((u) => appel(u, { headers: entetes() }).then((r) => r.json())));
+      return lots.flat();
+    },
     // Les rapports prêts avant `avantIso` et pas débloqués, dont une adresse
     // a été donnée sous l'annonce du rappel et qui n'ont jamais été relancés :
     // le rappel unique (action `relancer`). Fini des deux côtés en duo, de la
@@ -263,6 +279,13 @@ export function creerStockageMemoire() {
       const m = (x) => typeof x === 'string' && x.toLowerCase() === e;
       return [...lignes.values()].filter((l) => m(l.a_email) || m(l.b_email) || m(l.paiement_email))
         .sort((x, y) => (y.cree_le || '').localeCompare(x.cree_le || '')).slice(0, 10).map(copie);
+    },
+    async trouverJumelles({ ipHash, prenoms, depuis, jusqua }) {
+      const [p1, p2] = prenoms || [];
+      return [...lignes.values()].filter((l) => l.cree_le >= depuis && l.cree_le <= jusqua
+        && ((ipHash && l.ip_hash === ipHash)
+          || (p1 && p2 && ((l.a_prenom === p1 && l.b_prenom === p2) || (l.a_prenom === p2 && l.b_prenom === p1)))))
+        .sort((x, y) => x.cree_le.localeCompare(y.cree_le)).slice(0, 20).map(copie);
     },
     async aRelancer(avantIso, limite) {
       return [...lignes.values()].filter((l) => !l.paye_le && !l.relance_le && !l.rappels_off

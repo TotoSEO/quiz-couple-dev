@@ -195,6 +195,7 @@
     "attente": {
       "titre": "You're done!",
       "texte": "Your answers are saved. Your report will be ready as soon as {{autre}} has finished theirs.",
+      "payerApres": "You'll pay for the report once you've both finished: nothing to pay for now.",
       "autreProgression": "{{autre}}: {{n}} questions out of {{total}}",
       "autrePasRejoint": "{{autre}} hasn't opened the invitation yet.",
       "renvoyer": "Send the invitation again",

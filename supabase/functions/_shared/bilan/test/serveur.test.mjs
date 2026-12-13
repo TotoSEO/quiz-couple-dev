@@ -236,7 +236,7 @@ test('les écrans du parcours comptés par la page, seul(e) à part', async () =
   assert.equal((await appel({ action: 'vue', quoi: 'vue_solo' })).statut, 400);
 });
 
-test('le parcours complet à deux : rien sans payer, paiement dès sa fin, rapport par e-mail', async () => {
+test('le parcours complet à deux : rien sans payer, paiement quand les deux ont fini, rapport par e-mail', async () => {
   const { appel, stripe, stockage, courriel } = monter();
   const c = await creerCouple(appel);
   const A = { id: c.id, jeton: c.jeton };
@@ -302,7 +302,24 @@ test('le parcours complet à deux : rien sans payer, paiement dès sa fin, rappo
     assert.ok(!JSON.stringify(g.json).includes('"' + interdit + '"'), interdit);
   }
 
-  // A paie avant que B ait fini : renonciation obligatoire, puis Stripe.
+  // A ne peut pas payer tant que B n'a pas fini (13 décembre 2026) : ni page
+  // Stripe, ni renonciation enregistrée.
+  assert.equal((await appel({ action: 'payer', ...A, renonciation: true })).json.erreur, 'attente');
+  assert.equal(stripe.sessions.size, 0);
+  assert.equal(stockage.lignes.get(c.id).renonciation_le, null);
+
+  // B finit : le rapport est prêt, rien n'est payé, A est prévenu par e-mail.
+  const rb = toutRepondre(SIT, (q) => (q.type === 'qui' ? 1 : q.n - 1));
+  r = await appel({ action: 'repondre', ...B, reponses: rb, nn: ['log2'], fini: true });
+  assert.equal(r.json.fini, true);
+  assert.equal(r.json.etat.verrouille, true);
+  assert.equal(stockage.lignes.get(c.id).rapport_statut, null, 'pas encore payé : pas de rapport à faire');
+  courriel.envoyes.length = 0;
+  g = await appel({ action: 'resultat', ...A });
+  assert.equal(g.statut, 402);
+  assert.equal(g.json.deuxFinis, true);
+
+  // A paie : renonciation obligatoire, puis Stripe.
   assert.equal((await appel({ action: 'payer', ...A })).json.erreur, 'renonciation');
   const p = await appel({ action: 'payer', ...A, renonciation: true, lang: 'en', email: 'thomas@exemple.fr' });
   assert.equal(p.statut, 200);
@@ -330,27 +347,16 @@ test('le parcours complet à deux : rien sans payer, paiement dès sa fin, rappo
   assert.equal(payee.paiement_role, 'a');
   assert.equal(payee.paiement_email, 'thomas.paie@exemple.fr');
   assert.equal(payee.paiement_intent, 'pi_1234567890');
-  assert.equal(payee.rapport_statut, null, 'B n\'a pas fini : pas encore de rapport à faire');
+  // Payé et fini des deux côtés : le rapport passe « à faire ».
+  assert.equal(payee.rapport_statut, 'a_faire');
 
-  // Payé, mais B n'a pas fini : toujours rien à lire.
-  g = await appel({ action: 'resultat', ...A });
-  assert.equal(g.statut, 409);
-  assert.equal(g.json.erreur, 'pas_fini');
-  assert.equal(g.json.paye, true);
-  assert.equal(g.json.payeParMoi, true);
   // B l'apprend sur son écran.
   const eB2 = (await appel({ action: 'etat', ...B })).json;
   assert.equal(eB2.paye, true);
   assert.equal(eB2.payeParMoi, false);
   // Payer une seconde fois ne crée pas de session.
-  const rb = toutRepondre(SIT, (q) => (q.type === 'qui' ? 1 : q.n - 1));
-  r = await appel({ action: 'repondre', ...B, reponses: rb, nn: ['log2'], fini: true });
-  assert.equal(r.json.fini, true);
-  assert.equal(r.json.etat.verrouille, true);
   assert.equal((await appel({ action: 'payer', ...B, renonciation: true })).json.paye, true);
   assert.equal(stripe.sessions.size, 1);
-  // Les deux ont fini et c'est payé : le rapport passe « à faire ».
-  assert.equal(stockage.lignes.get(c.id).rapport_statut, 'a_faire');
   // Plus aucune modification une fois les deux finis.
   assert.equal((await appel({ action: 'repondre', ...A, reponses: ra })).json.erreur, 'verrouille');
 
@@ -446,9 +452,13 @@ test('payer quand les deux ont fini, puis rapport à faire tout de suite', async
 });
 
 // Une évaluation à deux où A a fini ses réponses : prête à payer.
+// Prêt à payer : à deux, les deux ont fini (on ne paie qu'à ce moment-là
+// depuis le 13 décembre 2026).
 async function pretAPayer(appel) {
   const c = await creerCouple(appel);
   await appel({ action: 'repondre', id: c.id, jeton: c.jeton, reponses: toutRepondre(SIT, () => 0), fini: true });
+  const ok = await appel({ action: 'consentir', id: c.id, jeton: c.invitation, email: 'lea@exemple.fr', consentement: true, majeur: true });
+  await appel({ action: 'repondre', id: c.id, jeton: ok.json.jeton, reponses: toutRepondre(SIT, () => 0), fini: true });
   return { id: c.id, jeton: c.jeton };
 }
 
@@ -1027,10 +1037,11 @@ test('reprise : rien sans l\'annonce, ni payé, ni après « ne plus recevoir »
   const invitee = await evaluation(3);
   assert.equal(stockage.lignes.get(ancienne.id).a_reprise, false);
   assert.equal((await appel({ action: 'rappels', id: arretee.id, jeton: arretee.jeton, off: true })).statut, 200);
-  const p = await appel({ action: 'payer', id: payee.id, jeton: payee.jeton, renonciation: true });
-  const session = new URL(p.json.url).pathname.split('/').pop();
-  stripe.payer(session);
-  assert.equal((await appel({ action: 'verifier', id: payee.id, jeton: payee.jeton, session })).json.paye, true);
+  // Payée avant que Jack ait répondu : possible jusqu'au 13 décembre 2026,
+  // et ces évaluations-là existent encore. Depuis, payer attend les deux.
+  assert.equal((await appel({ action: 'payer', id: payee.id, jeton: payee.jeton, renonciation: true })).json.erreur, 'attente');
+  await stockage.maj(payee.id, { paye_le: t.toISOString(), paiement_role: 'a', paiement_montant: C.PRIX_CENTIMES });
+  assert.equal(stripe.sessions.size, 0);
   const avant = courriel.envoyes.length;
   plus(49);
   const r = (await appel({ action: 'relancer' }, '1.2.3.4', true)).json;
@@ -1585,4 +1596,112 @@ test('creerStripe : lire un code de promotion, puis l\'arrêter', async () => {
   assert.equal(appels[1].body, 'active=false');
   assert.equal(appels[1].headers['Content-Type'], 'application/x-www-form-urlencoded');
   assert.equal(appels[1].headers.Authorization, 'Bearer sk_test_essai');
+});
+
+// Le dépannage (13 décembre 2026) : un couple crée plusieurs évaluations ; il
+// répond et paie dans l'une, elle répond dans une autre. On rattache ses
+// réponses à l'évaluation payée ; la question que seule la situation d'ici
+// pose lui reste, par un lien neuf ; puis le rapport part.
+test('dépannage : jumelles, rattacher ses réponses, un lien pour finir, refaire le rapport', async () => {
+  const { stockage, courriel, traiter } = monter();
+  const appel = (corps) => traiter(corps, { ip: '1.2.3.4' });
+  const admin = (corps) => traiter(corps, { ip: '1.2.3.4', admin: true });
+  const SIT_NON = { ...SIT, animal: 'non' };
+  const reponses = (sit) => toutRepondre(sit, (q) => (q.type === 'qui' ? 1 : 0));
+  // La jumelle : elle (A) a tout répondu, avec son adresse ; lui n'est jamais venu.
+  const s = (await appel({ action: 'creer', lang: 'es', situation: SIT, moi: { prenom: 'Angélica', genre: 'f' }, autre: { prenom: 'Kevin', genre: 'h' }, email: 'angelica@exemple.fr', consentement: true, majeur: true })).json;
+  assert.equal((await appel({ action: 'repondre', id: s.id, jeton: s.jeton, reponses: reponses(SIT), fini: true })).json.fini, true);
+  // L'évaluation payée : lui (B) a tout répondu ; elle, huit questions, sans adresse.
+  const d = (await appel({ action: 'creer', lang: 'es', situation: SIT_NON, moi: { prenom: 'Angelica', genre: 'f' }, autre: { prenom: 'kevin', genre: 'h' }, consentement: true, majeur: true })).json;
+  // Ses huit réponses d'ici, comme sur sa page : dans le premier domaine posé (le temps à deux), pas dans le quotidien.
+  const huit = Object.fromEntries(Object.entries(reponses(SIT_NON)).filter(([id]) => !id.startsWith('quo')).slice(0, 8));
+  await appel({ action: 'repondre', id: d.id, jeton: d.jeton, reponses: huit });
+  const b = (await appel({ action: 'consentir', id: d.id, jeton: d.invitation, email: 'kevin@exemple.fr', consentement: true, majeur: true })).json;
+  assert.equal((await appel({ action: 'repondre', id: d.id, jeton: b.jeton, reponses: reponses(SIT_NON), fini: true })).json.fini, true);
+  // Payée avant que l'autre ait fini, comme on le pouvait jusqu'au 13 décembre 2026.
+  await stockage.maj(d.id, { paye_le: new Date().toISOString(), paiement_role: 'b', paiement_montant: C.PRIX_CENTIMES });
+  assert.equal(stockage.lignes.get(d.id).rapport_statut, null);
+
+  // Réservé à l'admin et aux scripts internes.
+  assert.equal((await appel({ action: 'depanner_etat', id: d.id })).statut, 403);
+  // L'état, depuis le lien d'un client : sans un prénom, une adresse ni une réponse.
+  const e = await admin({ action: 'depanner_etat', lien: 'https://quiz-couple.com/es/evaluacion-de-pareja/#b=' + d.id + '&t=XXXX' });
+  assert.equal(e.statut, 200);
+  assert.equal(e.json.evaluation.a.repondu, 8);
+  assert.equal(e.json.evaluation.b.fini !== null, true);
+  assert.equal(e.json.evaluation.a.email, false);
+  assert.equal(e.json.jumelles.length, 1);
+  const j = e.json.jumelles[0];
+  assert.equal(j.id, s.id);
+  assert.equal(j.prenoms, 'memes', 'accents et majuscules ne comptent pas');
+  assert.equal(j.memeConnexion, true);
+  assert.deepEqual(j.situationDifferente, ['animal']);
+  assert.equal(j.a.repondu, j.a.total);
+  const texte = JSON.stringify(e.json);
+  for (const interdit of ['Angelica', 'Angélica', 'kevin', 'exemple.fr', 'reponses']) assert.ok(!texte.includes(interdit), interdit);
+
+  // Lui a déjà fini ici : on ne touche pas à ses réponses.
+  assert.equal((await admin({ action: 'depanner_rattacher', id: d.id, source: s.id, role: 'b' })).json.erreur, 'deja_fini');
+  // Des prénoms qui ne vont pas ensemble : refusé.
+  assert.equal((await admin({ action: 'depanner_rattacher', id: d.id, source: s.id, role: 'b', roleSource: 'a' })).json.erreur, 'prenoms');
+
+  // Rattacher ses réponses : la question du chien reste, un lien neuf part à son adresse.
+  const avant = courriel.envoyes.length;
+  const r = await admin({ action: 'depanner_rattacher', id: d.id, source: s.id, role: 'a', envoyerLien: true });
+  assert.equal(r.statut, 200, JSON.stringify(r.json));
+  assert.equal(r.json.manque, 1);
+  assert.equal(r.json.fini, false);
+  assert.equal(r.json.lienEnvoye, true);
+  const apres = stockage.lignes.get(d.id);
+  assert.equal(apres.a_email, 'angelica@exemple.fr', 'son adresse vient de la jumelle');
+  assert.equal(apres.a_fini, null);
+  assert.equal(stockage.lignes.get(s.id).rappels_off, true, 'la jumelle ne prévient plus personne');
+  const m = courriel.envoyes.slice(avant);
+  assert.deepEqual(m.map((x) => x.a), ['angelica@exemple.fr']);
+  const lien = m[0].texte.match(/#b=([0-9a-f-]+)&t=([A-Za-z0-9_-]+)/);
+  assert.equal(lien[1], d.id);
+  // L'ancien lien de son téléphone ne marche plus ; le nouveau, si.
+  assert.equal((await appel({ action: 'etat', id: d.id, jeton: d.jeton })).statut, 404);
+  const A = { id: d.id, jeton: lien[2] };
+  const eA = (await appel({ action: 'etat', ...A })).json;
+  assert.equal(eA.moi.fini, false);
+  // Elle répond à la dernière question : fini, payé, le rapport passe « à faire ».
+  const fin = await appel({ action: 'repondre', ...A, reponses: { ...eA.moi.reponses, ...reponses(SIT_NON) }, fini: true });
+  assert.equal(fin.json.fini, true);
+  assert.equal(stockage.lignes.get(d.id).rapport_statut, 'a_faire');
+  assert.equal((await admin({ action: 'depanner_rattacher', id: d.id, source: s.id, role: 'a' })).json.erreur, 'deja_fini');
+
+  // Refaire le rapport : il repasse « à faire », essais remis à zéro.
+  await stockage.maj(d.id, { rapport_statut: 'erreur', rapport_essais: 3, rapport_erreur: 'boum' });
+  const rr = await admin({ action: 'depanner_rapport', id: d.id });
+  assert.equal(rr.statut, 200);
+  assert.equal(stockage.lignes.get(d.id).rapport_statut, 'a_faire');
+  assert.equal(stockage.lignes.get(d.id).rapport_essais, 0);
+  assert.equal((await admin({ action: 'depanner_rapport', id: s.id })).json.erreur, 'non_paye');
+
+  // Un lien neuf pour lui, à son adresse.
+  const n = courriel.envoyes.length;
+  const l = await admin({ action: 'depanner_lien', id: d.id, role: 'b' });
+  assert.equal(l.statut, 200);
+  assert.deepEqual(courriel.envoyes.slice(n).map((x) => x.a), ['kevin@exemple.fr']);
+  assert.equal((await appel({ action: 'etat', id: d.id, jeton: b.jeton })).statut, 404, 'son ancien lien ne marche plus');
+  assert.equal((await traiter({ action: 'depanner_lien', id: d.id, role: 'b' }, { ip: '1.2.3.4', interne: true })).statut, 200, 'aussi par la clé de service');
+});
+
+test('à deux, payer attend que les deux aient fini', async () => {
+  const { appel, stripe } = monter();
+  const c = await creerCouple(appel);
+  await appel({ action: 'repondre', id: c.id, jeton: c.jeton, reponses: toutRepondre(SIT, () => 0), fini: true });
+  // Lui n'a pas encore ouvert l'invitation.
+  assert.equal((await appel({ action: 'payer', id: c.id, jeton: c.jeton, renonciation: true })).json.erreur, 'attente');
+  const b = (await appel({ action: 'consentir', id: c.id, jeton: c.invitation, email: 'lea@exemple.fr', consentement: true, majeur: true })).json;
+  // Elle a commencé, pas fini.
+  await appel({ action: 'repondre', id: c.id, jeton: b.jeton, reponses: { quo1: 0 } });
+  assert.equal((await appel({ action: 'payer', id: c.id, jeton: b.jeton, renonciation: true })).json.erreur, 'pas_fini');
+  assert.equal((await appel({ action: 'payer', id: c.id, jeton: c.jeton, renonciation: true })).json.erreur, 'attente');
+  assert.equal(stripe.sessions.size, 0);
+  // Les deux ont fini : la page de paiement s'ouvre, pour l'un ou l'autre.
+  await appel({ action: 'repondre', id: c.id, jeton: b.jeton, reponses: toutRepondre(SIT, () => 0), fini: true });
+  assert.equal((await appel({ action: 'payer', id: c.id, jeton: b.jeton, renonciation: true })).statut, 200);
+  assert.equal(stripe.sessions.size, 1);
 });
