@@ -114,8 +114,11 @@ export const REGLAGES = {
   // d'un jour, pour un e-mail en campagne que presque personne n'ouvrait
   // (Gmail : 30 ouvertures pour 1 731 e-mails remis depuis le 24 octobre).
   // Le même nombre d'e-mails part, mais au moment où la personne l'attend.
-  // Section du 30 novembre 2026 de docs/emailing/CONCEPTION.md.
-  immediat: { actif: true, parJour: 270, langues: ['en', 'fr', 'it', 'de', 'nl', 'es'] },
+  // Section du 30 novembre 2026 de docs/emailing/CONCEPTION.md. Le japonais
+  // depuis le 14 décembre 2026 (emails/textes/ja.json, lot 11 de
+  // docs/langues/ja/AVANCEMENT.md), au prix habituel, avec le pied que
+  // demande la loi japonaise sur les e-mails publicitaires.
+  immediat: { actif: true, parJour: 270, langues: ['en', 'fr', 'it', 'de', 'nl', 'es', 'ja'] },
   // Les e-mails que le soir envoie par l'API transactionnelle de Brevo, une
   // requête par personne, au lieu d'une liste et d'une campagne (3 novembre
   // 2026, Thomas : « Ok pour les mails ») : le même e1 était ouvert par 44 %

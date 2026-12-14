@@ -142,8 +142,9 @@ test('les champs du contact : salutation avec ou sans prénom, intro de la famil
           assert.ok(!/[<>&{}]|\[\[/.test(a.SALUTATION + a.INTRO), `${type} ${lang} ${angle}`);
           assert.equal(a.SALUTATION.includes('Zoë-Marie'), !!prenom);
           assert.ok(a.INTRO.length > 40);
-          // L'accroche suit le titre : elle commence par une majuscule, en allemand aussi.
-          assert.match(a.INTRO, /^[A-ZÀ-ÖØ-Þ¡¿]/u, `${type} ${lang} ${angle}`);
+          // L'accroche suit le titre : elle commence par une majuscule, en allemand aussi
+          // (en japonais, par un caractère japonais ou par « Quiz Couple »).
+          assert.match(a.INTRO, /^[A-ZÀ-ÖØ-Þ¡¿\p{sc=Hiragana}\p{sc=Katakana}\p{sc=Han}]/u, `${type} ${lang} ${angle}`);
         }
       }
     }
@@ -195,14 +196,53 @@ test('la maquette : tout dans la langue, les images du site, les liens des tests
     }
   }
   // Le pied : le nom de l'éditeur et un lien vers les mentions légales, jamais l'adresse postale.
+  // En japonais, le nom officiel de l'expéditeur (voir le test de la loi japonaise, plus bas).
   for (const lang of LANGUES) {
     const c = campagne('e2', lang, SOIR);
     assert.ok(!/Bruges|67000/.test(c.html), `${lang} : adresse postale dans l'e-mail`);
-    assert.ok(c.html.includes('Quiz Couple · Visibilitea'));
-    assert.match(c.html, /href="https:\/\/quiz-couple\.com\/(?:[a-z]{2}\/)?(?:mentions-legales|legal-notice|aviso-legal|impressum|note-legali|juridische-informatie)\/"/);
+    assert.ok(c.html.includes(lang === 'ja' ? 'Thomas Owaller' : 'Quiz Couple · Visibilitea'), lang);
+    assert.match(c.html, /href="https:\/\/quiz-couple\.com\/(?:[a-z]{2}\/)?(?:mentions-legales|legal-notice|aviso-legal|impressum|note-legali|juridische-informatie|unei-sha-joho)\/"/);
   }
   // Les images existent bien dans le dossier que le site publie.
   for (const l of LANGUES) assert.ok(readFileSync(new URL(`../../public/email/voir-tu-preferes-${l}.png`, import.meta.url)).length > 1000);
+});
+
+// La loi japonaise sur les e-mails publicitaires (特定電子メール法, article 4,
+// et article 7 de son règlement d'application, relus dans la ligne directrice
+// du ministère des Affaires intérieures et de l'Agence de la consommation,
+// août 2011, p. 24 à 27) vaut aussi pour un e-mail envoyé de l'étranger qui
+// arrive au Japon. Dans l'e-mail même : le nom officiel de l'expéditeur, pas
+// seulement une marque, et le lien de désinscription avec, juste à côté, la
+// phrase qui dit qu'on peut se désinscrire ; l'adresse et le contact peuvent
+// être sur une page liée, à un clic, pourvu qu'on le voie. 14 décembre 2026,
+// lot 11 de docs/langues/ja/AVANCEMENT.md.
+test('le japonais : le pied que demande la loi japonaise sur les e-mails publicitaires, dans les deux versions', { skip: !LANGUES.includes('ja') }, () => {
+  for (const type of TYPES) {
+    for (const version of VERSIONS) {
+      const c = campagne(type, 'ja', SOIR, { version });
+      assert.ok(c.html.includes('送信者：Thomas Owaller（フランスの個人事業。屋号：Visibilitea）'), `${type} ${version} : expéditeur`);
+      // La phrase de désinscription est le texte même du lien de désinscription.
+      assert.match(c.html, /<a href="\{\{ unsubscribe \}\}"[^>]*>配信停止の手続きはこちら<\/a>/, `${type} ${version} : désinscription`);
+      assert.match(c.html, /<a href="https:\/\/quiz-couple\.com\/ja\/unei-sha-joho\/"[^>]*>運営者情報（住所・お問い合わせ先）<\/a>/, `${type} ${version} : adresse et contact à un clic`);
+      assert.ok(!/Bruges|67000/.test(c.html), `${type} ${version} : adresse postale`);
+      // Pas de guillemets français ni d'espace insécable dans un texte japonais.
+      assert.ok(!/[«»“”]|\u00a0/.test(c.sujet + c.apercu), `${type} ${version} : typographie`);
+    }
+  }
+  // Le prix au format japonais, en euros, comme sur la page de vente.
+  assert.equal(prixDu('ja', SOIR, false).prix, '€7.90');
+  assert.equal(prixDu('ja', SOIR, false).prixChacun, '€3.95');
+  const b = campagne('e1', 'ja', SOIR, { version: 'b' });
+  // Le nom d'expéditeur reste en lettres latines, comme dans les autres
+  // langues : Brevo ne dit nulle part qu'il accepte un nom en japonais, et
+  // un refus arrêterait tout le passage du soir.
+  assert.equal(b.expediteur, 'Quiz Couple (Thomas)');
+  assert.match(b.expediteur, /^[\x20-\x7e]+$/);
+  // Deux phrases japonaises se suivent sans espace.
+  assert.ok(b.html.includes('レポートはふたりで€7.90です。恋人が乗り気でないときは'), b.html.slice(0, 2000));
+  // Pas d'édition japonaise du livre : le PS reste la phrase de la page de vente.
+  assert.ok(!LANGUES_LIVRE.includes('ja'));
+  assert.ok(b.html.includes('<strong>追伸：</strong>カップルは、'));
 });
 
 test('pourContact remplit les champs comme Brevo le ferait', () => {

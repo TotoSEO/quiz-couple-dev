@@ -128,7 +128,7 @@ export function typo(texte, lang) {
 }
 
 export function formatPrix(centimes, lang) {
-  const bcp = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL' }[lang] || 'fr-FR';
+  const bcp = { fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', nl: 'nl-NL', ja: 'ja-JP' }[lang] || 'fr-FR';
   return new Intl.NumberFormat(bcp, { style: 'currency', currency: 'EUR' })
     .format(centimes / 100).replace(/ /g, ' ');
 }
@@ -284,7 +284,9 @@ function campagneSobre({ type, lang, t, e, ecrire, liens, variante, ev, sujet, a
   const s = t.sobre;
   const enTexte = (x) => enLigne(ecrire(x), liens, LIEN_SOBRE);
   const p = (html) => `<p style="margin:0 0 16px;">${html}</p>`;
-  const prixEtSolo = p(`${enTexte(sansPrix ? t.e1.note : s.prix[variante])} ${enTexte(s.solo)}`);
+  // Le japonais ne met pas d'espace entre deux phrases.
+  const entrePhrases = lang === 'ja' ? '' : ' ';
+  const prixEtSolo = p(`${enTexte(sansPrix ? t.e1.note : s.prix[variante])}${entrePhrases}${enTexte(s.solo)}`);
   const corps = type === 'e1'
     ? [p('{{ contact.INTRO }}'), p(enTexte(s.e1.texte)), prixEtSolo, p(enTexte(s.e1.lien)), p(enTexte(s.e1.reponse))]
     : [p('{{ contact.INTRO }}'), questionSobre(ev), p(enTexte(e.exemple)), prixEtSolo, p(enTexte(s.e2.lien))];

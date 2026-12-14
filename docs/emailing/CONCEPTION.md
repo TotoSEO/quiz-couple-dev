@@ -1158,3 +1158,61 @@ Un e-mail de Noël à toute la base toucherait donc peu de monde, et l'offre
 gratuite de Brevo (300 envois par jour, que l'`e1` occupe déjà presque
 entière) ne permettrait de l'envoyer que par petits lots. Pour le livre, le
 PS de l'`e1` dans la minute (français et anglais) reste le moment qui marche.
+
+## 14 décembre 2026 : le japonais, et la loi japonaise sur les e-mails publicitaires
+
+Le japonais est ouvert depuis le 9 décembre 2026, et une adresse laissée à la
+porte des résultats d'une page /ja/ est rangée en japonais depuis le lot 8g.
+Mais sans `emails/textes/ja.json`, le parcours ne la prenait pas : une
+trentaine d'adresses japonaises attendaient, sans aucun e-mail. Le lot 11 de
+docs/langues/ja/AVANCEMENT.md les fait entrer dans le parcours.
+
+- **Les textes** : `emails/textes/ja.json`, les mêmes clés que les autres
+  langues, en です・ます, 「さくらさん、こんにちは！」, l'évaluation sous son
+  nom japonais (「ふたりの関係診断」, le point 「ひとりで受ける関係診断」), le
+  prix au format japonais (€7.90, `ja-JP` dans `formatPrix`), le billet de
+  cinéma des e-mails de l'évaluation (vérifié au lot 8f) et, pour la note de
+  l'`e2`, la séance de la FPIC, 9 900 yens les 90 minutes à deux, lue à la
+  source pour l'article japonais sur le prix du 夫婦カウンセリング. Signé
+  「Quiz Couple　トマ」 dans la maquette, 「トマ」 dans la version sobre, la
+  seule envoyée. Pas de livre en japonais : le PS de l'`e1` reste la phrase
+  de la page de vente.
+- **Le nom d'expéditeur reste en lettres latines** (« Quiz Couple (Thomas) ») :
+  Brevo ne dit nulle part qu'il accepte un nom en japonais (une réponse de son
+  forum dit qu'il refuse les caractères spéciaux), et un refus arrêterait tout
+  le passage du soir, toutes langues comprises (`envoyerGroupe`, une langue
+  après l'autre).
+- **La loi** : le 特定電子メール法 vaut aussi pour un e-mail envoyé de
+  l'étranger qui arrive au Japon (dépliant du ministère des Affaires
+  intérieures et de l'Agence de la consommation, p. 1). L'article 4 et les
+  articles 7 et 9 de son règlement d'application, relus dans la ligne
+  directrice d'août 2011 (p. 24 à 27), demandent dans l'e-mail même le nom
+  officiel de l'expéditeur, jamais une marque ni le nom d'un site, et le
+  lien de désinscription, avec juste à côté la phrase qui dit qu'on peut se
+  désinscrire. L'adresse postale et un contact peuvent être sur une page
+  liée, à un clic, pourvu qu'on le voie. D'où le pied japonais :
+  「送信者：Thomas Owaller（フランスの個人事業。屋号：Visibilitea）」, la forme de
+  la page 特商法, le lien 「配信停止の手続きはこちら」, et
+  「運営者情報（住所・お問い合わせ先）」, qui mène à /ja/unei-sha-joho/ (adresse
+  et e-mail de contact). Le pied des autres langues ne change pas. Le
+  consentement : la case de la porte (「Quiz Coupleからのアドバイスやお知らせ」)
+  et la politique de confidentialité, liée sous la case, qui annonce
+  l'e-mail présentant l'évaluation ; la ligne directrice (p. 3 et 4) demande
+  qu'on sache, en donnant son accord, que des e-mails publicitaires
+  arriveront et de qui, et admet qu'une lettre d'information commerciale
+  porte aussi des annonces sans que l'accord le précise. Le registre de l'accord (`consent_at`, `source`) est gardé
+  tant que l'adresse est inscrite et trois mois après la désinscription ; la
+  loi demande un mois après le dernier e-mail.
+- **Le reste** : la carte 「究極の選択」 avec « VS » dans la bulle, comme le jeu
+  du site (`public/email/voir-tu-preferes-ja.png`), l'`e1` dans la minute
+  (`immediat.langues`), aucune espace entre deux phrases japonaises dans la
+  version sobre, la file du soir (le japonais juste avant l'espagnol, qui reste
+  le dernier, et dans la liste de repli des langues), la colonne JA par
+  source de l'onglet Leads (`get_abonnes_tableau`), le dossier `ja/` dans les
+  listes sparse-checkout d'emails-parcours.yml et de brevo-reglages.yml.
+  `lead-capture`, la page de désinscription et `capture.js` connaissaient déjà
+  le japonais (lot 8g).
+- **À la fusion** : le premier passage du soir réécrit les réglages et les
+  modèles de l'envoi immédiat. Une adresse japonaise reçoit ensuite son `e1`
+  dans la minute ; celles des sept derniers jours le reçoivent ce soir-là, en
+  campagne.
