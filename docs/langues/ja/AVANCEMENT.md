@@ -19,7 +19,7 @@ le met à jour dans la PR de chaque lot.
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | fait le 9 décembre 2026 : `LANGUES_CACHEES` vide, `PAGES_EN_ATTENTE.ja` vide (le blog arrive par lots) |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | fait le 9 décembre 2026 : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente), 8c (application, écran de commande, rapport, serveur et base), 8d (les cent questions), 8e (le point), 8f (e-mails, PDF) et 8g (l'évaluation ouverte en japonais, ses encarts, la porte e-mail) |
 | 9 | Thème astral | fait le 9 décembre 2026 : la page 「ふたりのホロスコープ相性」, le rapport, l'e-mail, la page de paiement, les conditions, les cartes sous 誕生日 et 名前×星座, les aperçus |
-| 10 | Blog | en cours : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g, 10h (le 夫婦カウンセリング et le 夫婦の危機), 10n (les trois histoires d'amour), 10i (le cocon de la プロポーズ), 10j (le cocon de la マンネリ), 10k (le cocon de l'argent) et 10l (le cocon du 遠距離恋愛) le 14 décembre 2026 ; restent les 9 articles du cocon 星座と恋愛 (lot 10m) |
+| 10 | Blog | en cours : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g, 10h (le 夫婦カウンセリング et le 夫婦の危機), 10n (les trois histoires d'amour), 10i (le cocon de la プロポーズ), 10j (le cocon de la マンネリ), 10k (le cocon de l'argent), 10l (le cocon du 遠距離恋愛) et 10m (le cocon 星座と恋愛) le 14 décembre 2026 : tous les articles ont leur texte japonais |
 | 11 | E-mails du parcours | à faire |
 
 ## Lot 0 (8 décembre 2026)
@@ -897,6 +897,53 @@ Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pa
 - **Reste** : les 113 articles du blog (lot 10, sous-lots 10c à 10n) et le
   parcours e-mail (lot 11 : une adresse laissée à la porte d'une page /ja/ est
   rangée en japonais, sans e-mail du parcours tant qu'il n'a pas ses textes).
+
+## Lot 10m (14 décembre 2026) : le cocon des signes
+
+Les neuf articles du sixième et dernier cocon, programmés comme en français,
+du 18 mars au 2 avril 2027 : un pilier et huit articles, écrits pour les
+requêtes japonaises (`kw/graines-10m.json` et sa réponse dans le scratchpad
+de la session), jamais traduits du français. Les classements sont ceux du
+français (le plus fidèle, le plus jaloux...), donnés « 男女共通 » pour les
+recherches 男性 et 女性.
+
+| Article | Requête visée | Ce qui change par rapport au français |
+|---|---|---|
+| `12-seiza-renai` (pilier, 18 mars) | 12星座 恋愛 (傾向), 星座別 恋愛傾向, エレメント 相性, 星座占い 当たらない (理由), 星座 相性 当たる のか | Helgertz et Scott 2020 (registres suédois de 1968 à 2001, université de Lund) à la place de David Voas ; l'étude de 縄田健悟 (京都文教大学, 2014 : plus de 10 000 personnes au Japon et aux États-Unis, 65 items sur 68 sans différence, moins de 0,3 % de la personnalité) pour 「星座 血液型」 ; l'effet Barnum défini d'après Poškus et al. 2014 ; sans Forer, Carlson ni le Pew Research Center |
+| `ichizu-na-seiza` (19 mars) | 一途な星座 (ランキング, 男性, 女性, 血液型), 浮気しない星座 (ランキング) | 不動宮・活動宮・柔軟宮 et les 守護星 ; Helgertz et Scott, 縄田 |
+| `shittobukai-seiza` (21 mars) | 嫉妬深い星座 (ランキング, 女性, 男性), やきもち焼きな星座 | aucun fait chiffré, comme le français |
+| `romanchisuto-seiza` (23 mars) | ロマンチストな星座, ロマンチックな星座, 恋愛体質 星座 | les cinq langages de l'amour sous les noms de l'article japonais (肯定的な言葉, クオリティタイム, サービス行為, プレゼント, スキンシップ) |
+| `uwakisho-seiza` (25 mars) | 浮気しやすい星座 (ランキング, 女, 男, 血液型), 統計学 浮気しやすい星座, 浮気性の星座 | une section 「統計で見ると」 (Helgertz et Scott, 縄田) ; sans « ce que la recherche sur l'infidélité trouve toujours », qu'aucun résumé lu ne dit |
+| `sokubaku-seiza` (27 mars) | 束縛が強い星座, 束縛する星座, 独占欲が強い星座 | « beaucoup de possessifs découvrent » devient une possibilité |
+| `jonetsuteki-na-seiza` (29 mars) | 情熱的な星座, 愛が重い星座, クールな星座 | Aron et al. 2000 (Stony Brook : sept minutes d'une activité nouvelle à deux) et Bao et Lyubomirsky 2013 (Riverside : l'adaptation hédonique) ; sans « entre la première et la deuxième année » |
+| `aisho-no-warui-seiza` (31 mars) | 相性の悪い星座 (カップル), 相性最悪 星座, 星座 スクエア 相性, 星座 180度 相性 | chaque paire en スクエア avec sa note des articles 星座の相性 (3 à 5 sur 10) et un lien vers sa carte (`#aisho-<signe>`) ; une section 「相性最悪の組み合わせは、スクエアだけではない」 (les seules paires à 2 points : le 水瓶座 avec le 蟹座, le 乙女座, le 山羊座 et le 魚座) ; les oppositions à 8 ou 9 points ; sans Voas |
+| `ascendant-renai` (2 avril) | アセンダント とは, アセンダント 恋愛, アセンダント 調べ方 (無料), アセンダント 出生時間 わからない, アセンダント 相性 | le 母子健康手帳 : le modèle officiel de こども家庭庁 (府令様式, en vigueur le 1er avril 2026) a, page 「出産の状態」, la ligne 「娩出日時 … 時 分」 (lue dans le PDF du modèle) ; le lien vers le thème astral sur la Lune, Vénus et Mars, jamais pour l'ascendant, qu'il ne calcule pas |
+
+- **Les faits lus à la source** (14 décembre 2026) : par OpenAlex, les
+  résumés et les affiliations de Helgertz et Scott (2020), de 縄田 (2014,
+  titre japonais, nom et affiliation relus sur J-STAGE), de Poškus,
+  Kairys, Liniauskaitė et Žukauskienė (2014), d'Aron et al. (2000) et de
+  Bao et Lyubomirsky (2013). L'étude de David Voas n'a pas de notice
+  lisible, les résumés de Forer (1949) et de Carlson (1985) manquent à
+  OpenAlex et la page de Nature demande une connexion, kotobank n'a pas
+  d'entrée 「バーナム効果」 : rien de cela n'est cité.
+- **Les liens** : le pilier ouvre sur la liste des huit articles, mène aux
+  douze articles 星座の相性, au 恋愛相性診断, au 名前×星座の相性 et au
+  誕生日の相性占い, et finit sur la carte de 結婚前に話し合うことリスト ;
+  les autres articles se renvoient entre eux (un, jaloux, possessif,
+  infidèle, passionné, romantique, incompatibles) et mènent au
+  信頼関係診断, au 嫉妬深さ診断, au 精神的DVチェック, au 浮気診断, au
+  love-language診断, au 体の相性診断, aux articles 5つの愛の言語 et
+  マンネリ解消法, et au thème astral. Chaque article finit sur la carte du
+  pilier. Les identifiants de section ne commencent jamais par un chiffre
+  (`kumiawase`, `oposition`, `betsu`).
+- **Vérification** : `tics-redaction`, `liens-supports` et `gras.py` sans
+  signal sur les neuf, construction datée du 3 avril 2027 (1 767 pages,
+  0 échec), `verifie-langue liens ja` (0 erreur), `verifie-article` (« Tout
+  est bon », ancres `#aisho-<signe>` comprises), pages ouvertes dans
+  Chromium à 360, 390 et 1 280 px, en clair et en sombre (aucun débordement,
+  aucune erreur, aucun lien mort, la carte du thème astral en bas).
+  `restants.py` ne compte plus aucun article sans texte japonais.
 
 ## Lot 10l (14 décembre 2026) : le cocon de la distance
 
