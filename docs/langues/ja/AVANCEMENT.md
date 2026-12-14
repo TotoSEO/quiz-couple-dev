@@ -898,13 +898,52 @@ Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pa
   parcours e-mail (lot 11 : une adresse laissée à la porte d'une page /ja/ est
   rangée en japonais, sans e-mail du parcours tant qu'il n'a pas ses textes).
 
+## Lot 10g, seconde partie (14 décembre 2026) : le 浮気
+
+Les trois derniers articles du lot, publiés les 19, 22 et 26 décembre, comme
+en français (`kw/graines-10g2.json` et `kw/res-10g2.json` de la session pour
+les requêtes ajoutées) :
+
+| Article | Requête visée | Ce qui change par rapport au français |
+|---|---|---|
+| `uwaki-sign` | 浮気 サイン (彼氏, 夫, 彼女), 浮気 兆候, 浮気してる サイン, 浮気 見抜く, 浮気 疑う | la LINE et ses notifications, le 「逆ギレ」, le 「投影」 donné comme une possibilité, « 探偵にならなくてもいい関係 » ; « 浮気 診断 » reste au test, lié dans le texte |
+| `uwaki-no-kyokaisen` | どこからが浮気 (質問, チェックリスト, シート, カップル), 浮気 グレーゾーン, 心の浮気 | « マイクロチーティング » n'a aucune demande au Japon (Google propose マイクロティーチング) : l'article vise どこからが浮気 et la グレーゾーン, le mot anglais n'est cité qu'une fois ; une liste de neuf situations à remplir à deux (「OK」「いやだ」「場合による」) ; « 浮気 一線を越えた » reste au test, lié sur « 体の関係はなかった » |
+| `uwaki-yurusu` | 浮気 許すべきか, 浮気 許す 条件, 浮気 再構築, 浮気 フラッシュバック, 浮気 許せない | 再構築, フラッシュバック (et le 心療内科 quand elle empêche de dormir ou de travailler), 誓約書 ; Atkins, Eldridge, Baucom et Christensen 2005 à la place de « les couples accompagnés s'en sortent nettement mieux » |
+
+- **Les faits lus à la source** (14 décembre 2026) : Atkins, Eldridge,
+  Baucom et Christensen 2005 (résumé sur OpenAlex : étude exploratoire,
+  19 couples touchés par une infidélité parmi les 134 d'un essai de thérapie
+  de couple, plus en détresse au départ ; ceux dont l'infidélité avait été
+  révélée avant ou pendant la thérapie semblent avoir gagné davantage en
+  satisfaction que les autres).
+- **Ce qui n'est pas écrit**, faute de source lue : la définition juridique
+  du 「不貞行為」 (la page de l'arrêt sur courts.go.jp répond 404), Knopp et
+  al. 2017 sur l'infidélité répétée (résumé absent d'OpenAlex, PubMed refuse
+  la lecture automatique), « tous les thérapeutes le confirment », « les
+  vagues s'espacent », « le concept a explosé avec les réseaux sociaux »,
+  « presque aucun couple ne le fait » ; les blocs d'appel vers un test.
+- **Les liens** : le gaslighting (« あなたの記憶のほうを疑わせる »), la
+  jalousie (« 証拠のない嫉妬をくり返してきた »), l'amitié avec un ex
+  (« 元恋人と友達でいる »), les relations toxiques, la モラハラ, le
+  依存 après une rupture, les tests de fin de couple, du 浮気 et du
+  « 一線 », la page des questions ; les trois articles se renvoient par des
+  cartes « あわせて読みたい ».
+- **Vérification** : `tics-redaction`, `liens-supports` et `gras.py` sans
+  signal sur les trois, construction datée du 27 décembre (1 440 pages) et à
+  la date du jour (1 412 pages : les articles programmés restent cachés
+  jusqu'à leur date), `verifie-langue liens ja` (0 erreur), `verifie-article`
+  sur les trois adresses, pages ouvertes dans Chromium à 360, 390 et 1 280
+  px, en clair et en sombre (aucun débordement, aucune erreur, aucun lien
+  mort). `restants.py` compte 57 articles sans texte japonais après le lot
+  10g : le cocon de la thérapie de couple et la crise (lot 10h), les trois
+  histoires, puis les cocons de 2027.
+
 ## Lot 10g, première partie (14 décembre 2026) : la vie de couple, les langages de l'amour, la jalousie
 
 Huit des onze articles du lot, chacun sur la requête que la saisie
 semi-automatique de Google propose au Japon (`kw/graines-10g.json` et
 `kw/res-10g.json` de la session : 168 requêtes). Les trois articles sur le
-浮気 (signes, micro-tromperie, pardon, publiés les 19, 22 et 26 décembre)
-viennent dans la seconde partie, avant leur date.
+浮気 sont dans la seconde partie, juste au-dessus.
 
 | Article | Requête visée | Ce qui change par rapport au français |
 |---|---|---|
