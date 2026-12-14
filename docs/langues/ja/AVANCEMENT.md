@@ -19,7 +19,7 @@ le met à jour dans la PR de chaque lot.
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | fait le 9 décembre 2026 : `LANGUES_CACHEES` vide, `PAGES_EN_ATTENTE.ja` vide (le blog arrive par lots), clé retirée le 14 décembre 2026 avec le dernier article |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | fait le 9 décembre 2026 : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente), 8c (application, écran de commande, rapport, serveur et base), 8d (les cent questions), 8e (le point), 8f (e-mails, PDF) et 8g (l'évaluation ouverte en japonais, ses encarts, la porte e-mail) |
 | 9 | Thème astral | fait le 9 décembre 2026 : la page 「ふたりのホロスコープ相性」, le rapport, l'e-mail, la page de paiement, les conditions, les cartes sous 誕生日 et 名前×星座, les aperçus |
-| 10 | Blog | fait : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g, 10h (le 夫婦カウンセリング et le 夫婦の危機), 10n (les trois histoires d'amour), 10i (le cocon de la プロポーズ), 10j (le cocon de la マンネリ), 10k (le cocon de l'argent), 10l (le cocon du 遠距離恋愛) et 10m (le cocon 星座と恋愛) le 14 décembre 2026 : tous les articles ont leur texte japonais, et la clé `ja` de `PAGES_EN_ATTENTE` est retirée le même jour |
+| 10 | Blog | fait : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g, 10h (le 夫婦カウンセリング et le 夫婦の危機), 10n (les trois histoires d'amour), 10i (le cocon de la プロポーズ), 10j (le cocon de la マンネリ), 10k (le cocon de l'argent), 10l (le cocon du 遠距離恋愛) et 10m (le cocon 星座と恋愛) le 14 décembre 2026 : tous les articles ont leur texte japonais, et la clé `ja` de `PAGES_EN_ATTENTE` est retirée le même jour ; 10o (les liens des pages vers les articles) le 14 décembre 2026 |
 | 11 | E-mails du parcours | à faire |
 
 ## Lot 0 (8 décembre 2026)
@@ -898,6 +898,55 @@ Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pa
   parcours e-mail (lot 11 : une adresse laissée à la porte d'une page /ja/ est
   rangée en japonais, sans e-mail du parcours tant qu'il n'a pas ses textes).
 
+## Lot 10o (14 décembre 2026) : les liens des pages vers les articles
+
+Les pages japonaises écrites aux lots 3 à 7 n'avaient aucun lien vers un
+article du blog, qui n'existait pas encore en japonais. Là où l'anglais en
+avait un, le japonais avait laissé le texte simple, ou mis un lien vers un test
+voisin. Les 73 liens que `verifie-langue textes ja --complet` attendait sont
+repris dans 40 fichiers, 74 placements en tout (`poser.py` de la session :
+chaque remplacement doit trouver son passage une fois et une seule).
+
+- **Sur les mots du texte japonais** : 「結婚や約束が怖くなる気持ち」,
+  「電話で話すことがなくなった夜」, 「記憶はいい思い出ばかりを残します」,
+  「やめたほうがいいサイン」, 「相手のいない自分がよくわからなくなる」,
+  「まず気になるのは料金」, 「パートナーがカウンセリングを嫌がったら」...,
+  au premier passage qui dit le sujet de l'article. `liens-contenu` ne
+  signale rien de nouveau (les « BAS » du quiz ado, du quiz coquin et de
+  la page 同棲 sont ceux de l'outil sur ces gabarits, les mêmes qu'en
+  français), `liens-supports` aucune phrase-support.
+- **Sept liens vers un test rendus à l'article** que visent le français et
+  l'anglais, l'ancre disant le sujet de l'article : 「どうしても許せない地雷」
+  (恋人に許せないこと, au lieu de la レッドフラッグ診断), 「愛情を伝える言葉の
+  ひとつ」 (5つの愛の言語), 「ひそかな願望を話してみる」 (カップルの深い質問,
+  qui a sa partie 大人のスキンシップ), 「人をあやつる人の口ぐせ」
+  (モラハラの言葉一覧), 「本当の恋愛依存」 (恋愛依存症とは),
+  「関係をいちばん壊す危険信号」 (付き合ってはいけない男の特徴) et
+  「ラブボミングという手口」 (ラブボミングとは). Sur la page de la カルマ,
+  le lien vers le test de la ラブボミング et celui vers le test du 恋愛依存
+  restent, l'article prenant les mots voisins.
+- **Les liens du français en plus** sur la page モラハラ (モラハラな恋愛,
+  モラハラから抜け出す方法, モラハラ彼氏・夫との別れ方, ガスライティングとは)
+  et sur le 浮気診断 (どこからが浮気？, sur 「どこからが浮気か」, en ligne le
+  22 décembre ; les 浮気のサイン, montés de la FAQ au premier passage qui les
+  dit, 「浮気を疑う人がよく気づく」, en ligne le 19 décembre). Jusqu'à leur
+  date, ces deux liens restent en texte simple.
+- **Les phrases retouchées pour porter le mot** : le 遠距離恋愛診断 dit
+  maintenant que des lettres que Marie-Antoinette et Fersen s'envoyaient en
+  1791 ne se sont lues qu'en 2021, aux rayons X (le fait de l'article
+  japonais) ; le 浮気診断 dit 「彼の危険信号でも彼女の危険信号でも」 ; la page
+  des questions ajoute 「気になる女の子を知りたいとき」 ; le 好きか憧れか
+  診断 dit 「好きな人に送る質問」 ; la page du test toxique compare les
+  comportements à ceux 「ダメ男と呼ばれる人」 ou 「地雷女と呼ばれる人」.
+- **Un lien laissé** : celui du 健全な恋愛診断 vers l'article
+  「彼女・妻が冷めたサイン」. L'article japonais parle à celui qui voit
+  l'autre s'éloigner, le passage à celle qui n'est pas heureuse : l'ancre
+  mentirait sur la page visée (seule erreur restante de `textes ja`).
+- **Vérification** : `verifie-langue textes ja` (1 erreur, celle-là),
+  `liens ja` (0 erreur), aucune page construite avec un lien échappé,
+  douze pages ouvertes dans Chromium à 390 px (43 liens d'article visibles,
+  aucun débordement ni erreur), deux passages en image, clair et sombre.
+
 ## Le retrait de la clé (14 décembre 2026)
 
 Avec le lot 10m, `restants.py` ne compte plus aucun article sans texte
@@ -929,8 +978,8 @@ japonais : ni un fichier de textes absent, ni une clé des textes des moteurs
 - **Ce qui reste du blog** : les pages japonaises écrites aux lots 3 à 7 n'ont
   aucun lien vers un article (ils n'existaient pas encore en japonais), là où
   les pages françaises en ont 73 (`textes --complet`, « lien manquant ») : ils
-  se posent sur les mots du texte japonais, page par page, au lot 10o. Le
-  contrôle `code ja` ne signale plus que le parcours e-mail (lot 11).
+  sont posés au lot 10o. Le contrôle `code ja` ne signale plus que le parcours
+  e-mail (lot 11).
 
 ## Lot 10m (14 décembre 2026) : le cocon des signes
 
