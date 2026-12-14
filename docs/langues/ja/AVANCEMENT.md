@@ -19,7 +19,7 @@ le met à jour dans la PR de chaque lot.
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | fait le 9 décembre 2026 : `LANGUES_CACHEES` vide, `PAGES_EN_ATTENTE.ja` vide (le blog arrive par lots) |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | fait le 9 décembre 2026 : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente), 8c (application, écran de commande, rapport, serveur et base), 8d (les cent questions), 8e (le point), 8f (e-mails, PDF) et 8g (l'évaluation ouverte en japonais, ses encarts, la porte e-mail) |
 | 9 | Thème astral | fait le 9 décembre 2026 : la page 「ふたりのホロスコープ相性」, le rapport, l'e-mail, la page de paiement, les conditions, les cartes sous 誕生日 et 名前×星座, les aperçus |
-| 10 | Blog | en cours : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g, 10h (le 夫婦カウンセリング et le 夫婦の危機), 10n (les trois histoires d'amour), 10i (le cocon de la プロポーズ), 10j (le cocon de la マンネリ) et 10k (le cocon de l'argent) le 14 décembre 2026 ; restent les 18 articles des cocons de 2027 (遠距離恋愛, 星座と恋愛) |
+| 10 | Blog | en cours : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g, 10h (le 夫婦カウンセリング et le 夫婦の危機), 10n (les trois histoires d'amour), 10i (le cocon de la プロポーズ), 10j (le cocon de la マンネリ), 10k (le cocon de l'argent) et 10l (le cocon du 遠距離恋愛) le 14 décembre 2026 ; restent les 9 articles du cocon 星座と恋愛 (lot 10m) |
 | 11 | E-mails du parcours | à faire |
 
 ## Lot 0 (8 décembre 2026)
@@ -897,6 +897,51 @@ Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pa
 - **Reste** : les 113 articles du blog (lot 10, sous-lots 10c à 10n) et le
   parcours e-mail (lot 11 : une adresse laissée à la porte d'une page /ja/ est
   rangée en japonais, sans e-mail du parcours tant qu'il n'a pas ses textes).
+
+## Lot 10l (14 décembre 2026) : le cocon de la distance
+
+Les neuf articles du cinquième cocon, programmés comme en français, du
+2 au 17 mars 2027 : un pilier et huit articles, écrits pour les requêtes
+japonaises (`kw/graines-10l.json` et sa réponse dans le scratchpad de la
+session), jamais traduits du français.
+
+| Article | Requête visée | Ce qui change par rapport au français |
+|---|---|---|
+| `enkyori-renai` (pilier, 2 mars) | 遠距離恋愛 (コツ, 結婚, どこから, 定義), 遠距離恋愛 続く (確率, 割合), 遠距離恋愛 うまくいく, 遠距離 カップル 別れる確率 | Kelmer et al. 2013 (870 personnes, université de Denver), Dargie et al. 2015 (717 personnes à distance, 425 proches, université Queen's), Jiang et Hancock 2013 (Cornell et City University of Hong Kong), Maguire 2007 (Cleveland State), Stafford et al. 2006 (Ohio State : la moitié arrive à vivre près de l'autre, un tiers des couples réunis se séparent en trois mois) ; une section 「遠距離恋愛はどこからか」 sans définition chiffrée ; sans « 63 couples », « 285 à distance », ni les chiffres du centre d'études de Guldner (200 km, 1,5 visite, 14 mois) |
+| `enkyori-renai-kotsu` (3 mars) | 遠距離恋愛 コツ (社会人, 海外, 大学生, 高校生), 遠距離恋愛 連絡頻度 (合わない, 毎日), 遠距離恋愛 会う頻度 (平均), 遠距離 交通費 (折半, 彼氏持ち), 遠距離 電話 毎日 | Guldner et Swensen 1995 (194 et 190 personnes, université Purdue : aucune différence de satisfaction, d'intimité ni de confiance), Maguire 2007, un exemple de frais de trajet (1 万 5 000 円 l'aller), le 寝落ち通話, le décalage Japon–Royaume-Uni (9 heures, 8 en été) et une section pour les lycéens et étudiants, les salariés et l'étranger |
+| `enkyori-renai-kikan` (5 mars) | 遠距離恋愛 期間 (平均, 限界), 遠距離恋愛 何年 (続く, で結婚, で同棲), 遠距離恋愛 いつまで, 遠距離恋愛 終わりが見えない, ゴールが見えない | Stafford et al. 2006, Kelmer et al. 2013, Maguire 2007 ; les étapes de la distance données comme ce qui arrive souvent, sans « entre douze et dix-huit mois » ni « un à deux ans » |
+| `enkyori-renai-tsukareta` (7 mars) | 遠距離恋愛 疲れた (別れたい), 遠距離恋愛 冷める (理由), 遠距離恋愛 寂しい (伝える, 言えない, 泣く, と言われたら), 遠距離恋愛 マンネリ | Jiang et Hancock 2013 ; Maguire et Kinney 2010 (étudiantes, université Wayne State : quand la distance pèse, se confier va avec la satisfaction), d'où une section 「寂しいときは、寂しいと言っていい」 |
+| `enkyori-renai-fuan` (9 mars) | 遠距離恋愛 不安 (にさせない方法, 伝える), 遠距離恋愛 浮気 (確率, 心配, どこから), 遠距離恋愛 信頼関係, 遠距離恋愛 嫉妬 | Guldner et Swensen 1995 (aucune différence de confiance), Jiang et Hancock 2013 ; une section 「遠距離だと浮気されやすいのか」 sans chiffre d'infidélité, avec les articles どこからが浮気 et 浮気のサイン |
+| `enkyori-online-date` (11 mars) | 遠距離 オンラインデート, 遠距離恋愛 電話 話題, 遠距離 カップル ゲーム, 遠距離恋愛 ビデオ通話, 遠距離 一緒に できること | les jeux du site qui ont la リモートモード (カップル診断, 以心伝心ゲーム, ネバーハブアイエバー, どっちゲーム, 指差しゲーム, 許せる？許せない？, 遠距離恋愛診断), le 一問一答 joué pendant un appel vidéo, la page des jeux par LINE ; aucun fait chiffré |
+| `enkyori-renai-present` (13 mars) | 遠距離 プレゼント (送り方, 郵送, 彼氏, 彼女, 海外), 遠距離 誕生日 (会えない, 祝い方, ライン だけ), 遠距離 サプライズ (会いに行く), 遠距離 手紙 (例文, 重い, 頻度) | le 交換日記, le 宅配便 à date fixée, une section 「誕生日に会えないときの祝い方」 et un exemple de lettre ; sans « le cadeau le plus cité » ni « le plus apprécié, de loin » |
+| `enkyori-hisashiburi` (15 mars) | 遠距離 久しぶりに会う (何する, ハグ, 緊張, 生理), 遠距離 会った後 寂しい, 遠距離恋愛 再会, 遠距離恋愛 同棲 | Stafford et al. 2006 (dont : ceux qui se sont séparés regrettaient davantage la distance), Jiang et Hancock 2013 ; une section 「会った後の寂しさ」 ; le seul lien du cocon vers l'évaluation (`data-bilan-src="article-distance"`) ; « entre le deuxième et le quatrième mois » devient une possibilité |
+| `enkyori-renai-wakare` (17 mars) | 遠距離恋愛 別れ方 (line), 遠距離恋愛 別れるべきか, 遠距離 別れ話 (会いに行く, 泊まり, 電話, line), 遠距離 振られた (復縁) | Chong et Fraley 2025 (320 personnes, université de l'Illinois : 4,18 ans en point médian, le contact gardé avec l'ex fait durer le lien) à la place de « toutes les études sur l'après-rupture » ; le 復縁診断 pour qui a été quitté |
+
+- **Les faits lus à la source** (14 décembre 2026) : par OpenAlex, les
+  résumés et les affiliations de Jiang et Hancock (2013), de Kelmer, Rhoades,
+  Stanley et Markman (2013), de Dargie, Blair, Goldfinger et Pukall (2015), de
+  Stafford, Merolla et Castle (2006), de Maguire (2007), de Maguire et Kinney
+  (2010), de Guldner et Swensen (1995) et de Chong et Fraley (2025). Les
+  chiffres du centre d'études de Guldner, cités par le français, ne sont lus
+  nulle part et ne sont pas repris. Le dictionnaire de kotobank n'a pas
+  d'entrée pour 遠距離恋愛 : aucune définition n'est citée.
+- **Les liens** : le pilier ouvre sur la liste des huit articles et mène au
+  同棲診断, au 別れるべきか診断 et à l'article des questions pour le
+  téléphone ; les autres articles se renvoient entre eux et mènent aux jeux
+  (カップルゲーム, LINEでできるゲーム, et les sept jeux à distance), au
+  遠距離で冷めた？診断, au 嫉妬深さ診断, au 精神的DVチェック, au
+  信頼関係診断, au 復縁診断, aux articles どこからが浮気, 浮気のサイン,
+  夫婦のお金の管理, カップルの習慣, デートで何する, サプライズ,
+  別れるか迷う時 et 別れた後の男性心理. Chaque article finit sur la carte du
+  pilier, et le pilier sur celle des questions pour le téléphone.
+- **Vérification** : `tics-redaction`, `liens-supports` et `gras.py` sans
+  signal sur les neuf, construction datée du 18 mars 2027 (1 710 pages,
+  0 échec), `verifie-langue liens ja` (0 erreur), `verifie-article` (« Tout
+  est bon »), pages ouvertes dans Chromium à 360, 390 et 1 280 px, en clair
+  et en sombre (aucun débordement, aucune erreur, aucun lien mort), le bloc
+  de chiffres du pilier et l'exemple de lettre relus à 360 et 390 px.
+  `restants.py` compte 9 articles sans texte japonais : le cocon des signes
+  (dès le 18 mars 2027).
 
 ## Lot 10k (14 décembre 2026) : le cocon de l'argent
 
