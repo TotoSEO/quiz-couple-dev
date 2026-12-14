@@ -19,7 +19,7 @@ le met à jour dans la PR de chaque lot.
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | fait le 9 décembre 2026 : `LANGUES_CACHEES` vide, `PAGES_EN_ATTENTE.ja` vide (le blog arrive par lots) |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | fait le 9 décembre 2026 : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente), 8c (application, écran de commande, rapport, serveur et base), 8d (les cent questions), 8e (le point), 8f (e-mails, PDF) et 8g (l'évaluation ouverte en japonais, ses encarts, la porte e-mail) |
 | 9 | Thème astral | fait le 9 décembre 2026 : la page 「ふたりのホロスコープ相性」, le rapport, l'e-mail, la page de paiement, les conditions, les cartes sous 誕生日 et 名前×星座, les aperçus |
-| 10 | Blog | en cours : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g, 10h (le 夫婦カウンセリング et le 夫婦の危機), 10n (les trois histoires d'amour), 10i (le cocon de la プロポーズ) et 10j (le cocon de la マンネリ) le 14 décembre 2026 ; restent les 27 articles des cocons de 2027 (お金, 遠距離恋愛, 星座と恋愛) |
+| 10 | Blog | en cours : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g, 10h (le 夫婦カウンセリング et le 夫婦の危機), 10n (les trois histoires d'amour), 10i (le cocon de la プロポーズ), 10j (le cocon de la マンネリ) et 10k (le cocon de l'argent) le 14 décembre 2026 ; restent les 18 articles des cocons de 2027 (遠距離恋愛, 星座と恋愛) |
 | 11 | E-mails du parcours | à faire |
 
 ## Lot 0 (8 décembre 2026)
@@ -897,6 +897,59 @@ Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pa
 - **Reste** : les 113 articles du blog (lot 10, sous-lots 10c à 10n) et le
   parcours e-mail (lot 11 : une adresse laissée à la porte d'une page /ja/ est
   rangée en japonais, sans e-mail du parcours tant qu'il n'a pas ses textes).
+
+## Lot 10k (14 décembre 2026) : le cocon de l'argent
+
+Les neuf articles du quatrième cocon, programmés comme en français, du
+14 février au 1er mars 2027 : un pilier et huit articles, écrits pour les
+requêtes japonaises (`kw/graines-10k.json` et sa réponse dans le scratchpad de
+la session), jamais traduits du français.
+
+| Article | Requête visée | Ce qui change par rapport au français |
+|---|---|---|
+| `couple-okane` (pilier, 14 février) | 夫婦 お金 管理 (共働き, 割合, 方法, どうしてる), カップル お金 (ルール, 管理, 割合), お金の価値観 合わない, 結婚前 お金の話し合い | Dew et al. 2012 (4 574 couples), Papp et al. 2009 (748 disputes), Olson et al. 2023, Rick et al. 2011, NEFE 2021 ; l'enquête 2024 de SBI新生銀行 (55,3 %, 39 081 円, 45,9 / 30,0 / 23,3 %), le 司法統計年報 2024 (29,5 % des épouses qui saisissent le tribunal citent 「生活費を渡さない」), le 白書 令和7年版 (trois fois plus de 共働き que de femmes au foyer), le 民法 760, 761, 762 et 768 ; ni l'Insee, ni le pacs, ni « 230 couples », ni les « cinq ans » de Dew |
+| `fufu-kyotsu-koza` (15 février) | 夫婦 共通口座 (贈与税, 名義, いくら入れる, 割合), 共通口座 作り方, 別財布 夫婦 (離婚率, 老後, 子供, 財産分与) | le 新婚生活実態調査2020 de la リクルートブライダル総研 (13,1 / 23,9 / 59,4 % contre 9,8 / 16,9 / 69,9 % en 2018), SBI 2024 selon les enfants (61,3 % des femmes sans enfant gèrent à part, 33,2 % avec), le 贈与税 (国税庁 No.4405 et No.4408), le 財産分与 (民法768) ; sans le compte joint français (solidarité, interdiction bancaire), ni une règle des banques japonaises sur les comptes à deux noms, non vérifiée |
+| `dosei-seikatsuhi-wariai` (17 février) | 同棲 生活費 (折半 おかしい, 割合, 収入差, 内訳), 生活費 折半 (家事しない, 家事は妻), 夫婦 生活費 負担割合 収入差 計算 | un exemple en yens (20 et 30 万円, 25 万円 de dépenses), le 民法760, le 社会生活基本調査 2021 (51 min contre 3 h 24 ; 1 h 54 contre 7 h 28 avec un enfant de moins de six ans) ; sans « la méthode qu'on recommande » ni « celle qui fait le plus de disputes » |
+| `okane-no-hanashi` (19 février) | 夫婦 お金の話 (できない, 切り出し方), 彼氏 お金の話 (嫌がる, 心理), 彼氏 貯金額 聞く | quinze questions en quatre groupes, le 貯金額 d'un petit ami, le 車検 et la ご祝儀 dans le rendez-vous du mois ; Dew 2012 seul ; sans « un couple sur deux ne connaît pas le salaire de l'autre » ni le notaire |
+| `nenshu-sa-couple` (21 février) | 年収差 夫婦 (生活費, 家事), 妻の方が年収が高い (離婚), 夫婦 収入差 | le 賃金構造基本統計調査 2024 (363 100 et 275 300 円, 75,8, le plus petit écart depuis 1976), le 白書 令和7年版, Bertrand et al. 2015, la page 「暴力の形態」 du 内閣府 (「誰のおかげで生活できるんだ」) avec les numéros DV ; sans l'Insee (trois femmes sur quatre, 42 %) ni « un couple sur quatre » |
+| `rohi-guse` (23 février) | 浪費癖 (病気, 治し方, 治らない), 浪費癖 夫, 浪費癖 彼氏, ケチな夫 (疲れる, 心理, 離婚), ケチ 彼氏 | Rick et al. 2011 (résumé relu), Kelley et al. 2022 (1 585 couples de jeunes mariés), le 司法統計年報 2024 (« 浪費する » : 1 764 maris sur 15 406, 3 665 épouses sur 43 046), la page 「依存症対策」 du 厚生労働省 (保健所, 精神保健福祉センター), 法テラス ; sans « plus de mille personnes mariées » |
+| `okane-kenka` (25 février) | 夫婦 お金 喧嘩 (離婚, 仲直り), お金のことで喧嘩 (カップル, 彼氏, 同棲), 夫婦喧嘩 原因 お金 | Papp 2009 et Dew 2012 pour ce que disent leurs résumés, le 司法統計年報 (« 生活費を渡さない », deuxième motif des épouses), l'argent de la famille (仕送り, 結婚祝い) ; sans « quinze jours », « cinq ans » ni la liste des autres sujets de dispute |
+| `fufu-kakei-kanri` (27 février) | 夫婦 家計管理 (やり方, アプリ, 共働き, エクセル, お小遣い制), お小遣い制 (平均, ありえない, おかしい), 先取り貯金 夫婦 | un budget de 40 万円 (17, 13, 6 et 4 万円), le 50/30/20 donné comme repère, SBI 2024 (39 081 et 34 921 円, 45 779 円, de 31 000 à 33 000 円 et des poussières avec enfants, le déjeuner puis le téléphone), le 生活防衛資金, le 袋分け, le 贈与税 entre époux (No.4408) ; sans la reconnaissance de dette française |
+| `okane-no-kakushigoto` (1er mars) | へそくり (語源, 意味), へそくり バレた, 夫 借金 発覚 (離婚), 夫婦 隠し口座 | la définition et l'étymologie de へそくり (日本大百科全書 : 綜麻繰), NEFE 2021 (43, 39 et 21 % ; 47 contre 39 % ; raisons 38, 34, 33 et 27 % ; effets 85, 42, 32 et 16 %), le 民法761 (日常家事債務) et 768, 法テラス ; NEFE 2018 remplacé par 2021, sans le recel de communauté du droit français |
+
+- **Les faits lus à la source** (14 décembre 2026) : par OpenAlex, les
+  résumés de Dew, Lutter (Britt) et Huston (2012), de Papp, Cummings et
+  Goeke-Morey (2009), d'Olson, Rick, Small et Finkel (2023), de Rick, Small et
+  Finkel (2011), de Bertrand, Kamenica et Pan (2015) et de Kelley et al.
+  (2022) ; le communiqué de la NEFE du 18 novembre 2021 (Harris Poll, 2 073
+  adultes, juin 2021) ; le PDF de l'enquête 2024 de SBI新生銀行 sur l'argent
+  de poche (avril 2024, 2 718 personnes) ; le PDF du 新婚生活実態調査2020
+  (femmes de 20 à 49 ans mariées dans l'année, couples où les deux se marient
+  pour la première fois) ; le tableau 19 du
+  令和6年 司法統計年報（家事編）, vérifié contre son erratum ; le communiqué du
+  令和6年賃金構造基本統計調査 ; le 白書 令和7年版 ; le 結果の概要 du 令和3年
+  社会生活基本調査 ; les fiches No.4405 et No.4408 du 国税庁 ; la page
+  「暴力の形態」 du 内閣府 et la page 「依存症対策」 du 厚生労働省 ; la page
+  d'accueil du 法テラス ; l'article 「へそくり」 du 日本大百科全書, lu par
+  l'agent de lecture web sur kotobank ; le 民法 (e-Gov, texte XML).
+- **Les liens** : le pilier ouvre sur la liste des huit articles et mène au
+  同棲診断, au 夫婦カウンセリング et à l'évaluation
+  (`data-bilan-src="article-argent"`), et finit sur la carte de la liste des
+  60 questions avant le mariage ; les autres articles se renvoient entre eux et
+  mènent au 家事分担診断, au 精神的DVチェック, au 喧嘩が多いカップル診断, au
+  信頼関係診断, à 「どこからが浮気」, au 浮気を許すべきか et au 夫婦カウンセリング.
+  Chaque article finit sur la carte du pilier. Le lien de
+  `couple-ryoko-yasui` (lot 10j) vers `dosei-seikatsuhi-wariai` devient actif
+  à la date de sa cible.
+- **Vérification** : `tics-redaction`, `liens-supports` et `gras.py` sans
+  signal sur les neuf, construction datée du 2 mars 2027 (1 647 pages,
+  0 échec), `verifie-langue liens ja` (0 erreur), `verifie-article` (« Tout
+  est bon »), pages ouvertes dans Chromium à 360, 390 et 1 280 px, en clair
+  et en sombre (aucun débordement, aucune erreur, aucun lien mort). Les blocs
+  de chiffres du pilier et du budget, relus à 360 px, ont été resserrés : des
+  nombres comme « 12,681件 » s'y coupaient en deux lignes. `restants.py` compte
+  18 articles sans texte japonais : les cocons de la distance (dès le
+  2 mars 2027) et des signes.
 
 ## Lot 10j (14 décembre 2026) : le cocon de la マンネリ
 
