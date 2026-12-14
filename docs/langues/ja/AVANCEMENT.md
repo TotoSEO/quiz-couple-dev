@@ -958,6 +958,16 @@ japonaises, arrivées depuis le 10 décembre, n'avaient reçu aucun e-mail.
   sparse-checkout d'emails-parcours.yml et de brevo-reglages.yml.
   `lead-capture`, la page de désinscription et `capture.js` le connaissaient
   déjà.
+- **Les e-mails de Resend** (évaluation : rapport prêt, lien du rapport, lien
+  perdu ; thème astral : lien du rapport) ont le même pied en japonais, le
+  même jour : leur ligne d'éditeur, « Quiz Couple · Visibilitea ·
+  quiz-couple.com » dans toutes les langues, ne donnait que le 屋号.
+  `editeurDe(lang)` de `supabase/functions/_shared/emails/carte.mjs` écrit en
+  japonais 「送信者：Thomas Owaller（フランスの個人事業。屋号：Visibilitea）」 puis le
+  lien 「運営者情報（住所・お問い合わせ先）」 vers /ja/unei-sha-joho/, dans le HTML et
+  dans le texte brut ; les autres langues gardent leur ligne. Tests :
+  `emails/test/carte.test.mjs` et « les e-mails japonais » de
+  `bilan/test/courriel.test.mjs`.
 - **À la fusion** : le passage du soir réécrit les réglages et les modèles
   de l'envoi immédiat ; une adresse japonaise reçoit ensuite son `e1` dans la
   minute, et celles des sept derniers jours le reçoivent ce soir-là, en

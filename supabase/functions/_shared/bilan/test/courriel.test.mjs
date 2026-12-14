@@ -74,8 +74,13 @@ test('les e-mails japonais : さん, ponctuation japonaise, confirmation légale
   assert.ok(m.texte.includes('レポートをダウンロード（PDF）：https://quiz-couple.com/ja/kankei-shindan/#b=1&t=2&pdf=1'), m.texte);
   assert.ok(m.texte.includes('14日間の撤回期間') && m.texte.includes('第293条B'));
   assert.ok(m.html.includes('<a href="https://quiz-couple.com/ja/riyo-kiyaku/"'));
+  // Le nom officiel de l'expéditeur, en lettres latines, et la page de
+  // l'adresse et du contact, à un clic (le 特定電子メール法, 14 décembre 2026).
+  assert.ok(m.html.includes('送信者：Thomas Owaller（フランスの個人事業。屋号：Visibilitea）'));
+  assert.ok(m.html.includes('<a href="https://quiz-couple.com/ja/unei-sha-joho/"'));
+  assert.ok(m.texte.includes('運営者情報（住所・お問い合わせ先）：https://quiz-couple.com/ja/unei-sha-joho/'));
   for (const s of [m.sujet, m.texte]) {
-    assert.ok(!/[«»“”]|\s[:;!?]|[a-zà-ÿ]{3,} [a-zà-ÿ]{3,}/i.test(s.replace(/https?:\S+|quiz-couple\.com|Quiz Couple|Visibilitea|PDF/g, '')), s.slice(0, 120));
+    assert.ok(!/[«»“”]|\s[:;!?]|[a-zà-ÿ]{3,} [a-zà-ÿ]{3,}/i.test(s.replace(/https?:\S+|quiz-couple\.com|Quiz Couple|Thomas Owaller|Visibilitea|PDF/g, '')), s.slice(0, 120));
   }
   // La citation n'est pas en italique.
   const r = messageRelance({ lang: 'ja', mode: 'duo', moi: 'さくら', autre: 'はると', url: 'https://quiz-couple.com/x/', arret: 'https://quiz-couple.com/x/&arret=1', prix: 790, prixBase: 790, promo: null });
