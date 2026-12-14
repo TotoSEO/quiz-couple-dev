@@ -413,3 +413,29 @@ test('se déconnecter révoque chez Google et efface le jeton', async () => {
   assert.equal(new URL(rev.url).searchParams.get('token'), RT);
   await assert.rejects(s.quotidien('2026-12-01', '2026-12-09'), (e) => e.code === 'non_connecte');
 });
+
+// ── L'analyse jour par jour (lue par la clé de service) ─────────────────
+test('l\'analyse croise le jour avec neuf dimensions, en un seul renouvellement', async () => {
+  const g = google();
+  const { s } = service(g);
+  const r = await s.analyse('2026-12-05', '2026-12-09');
+  assert.equal(jetons(g), 1);
+  assert.deepEqual(Object.keys(r.tableaux).sort(), ['acheteurs', 'appareils', 'blocs', 'ciblage', 'encheres', 'formats', 'jours', 'pays', 'servies']);
+  assert.deepEqual(r.erreurs, {});
+  assert.equal(r.devise, 'EUR');
+  assert.equal(r.tableaux.jours.length, 2);
+  assert.equal(r.tableaux.jours[1].ESTIMATED_EARNINGS, 10.5);
+  const rapports = g.appels.filter((a) => a.url.includes('reports:generate')).map((a) => new URL(a.url).searchParams);
+  const croises = rapports.map((p) => p.getAll('dimensions').join('+')).sort();
+  assert.deepEqual(croises, ['DATE', 'DATE+AD_FORMAT_NAME', 'DATE+AD_UNIT_NAME', 'DATE+BID_TYPE_NAME', 'DATE+BUY_SIDE_NAME', 'DATE+COUNTRY_CODE', 'DATE+PLATFORM_TYPE_NAME', 'DATE+SERVED_AD_TYPE_NAME', 'DATE+TARGETING_TYPE_NAME']);
+  for (const p of rapports) assert.equal(p.get('orderBy'), '+DATE');
+});
+
+test('l\'analyse retombe sur moins de mesures quand Google refuse une combinaison', async () => {
+  const g = google({ refuserMetrique: 'ACTIVE_VIEW_MEASURABILITY' });
+  const { s } = service(g);
+  const r = await s.analyse('2026-12-05', '2026-12-09');
+  assert.deepEqual(r.erreurs, {});
+  assert.equal(r.tableaux.jours[0].AD_REQUESTS, 6000);
+  assert.equal(Object.prototype.hasOwnProperty.call(r.tableaux.jours[0], 'ACTIVE_VIEW_MEASURABILITY'), false);
+});

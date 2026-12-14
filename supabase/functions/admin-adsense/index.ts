@@ -17,9 +17,11 @@
 // (https://quiz-couple.com/admin/#adsense-<résultat>), jamais une page :
 // Supabase sert une page HTML en texte brut.
 // POST avec x-admin-token : { action: 'etat' | 'connecter' | 'deconnecter' |
-// 'rapport' | 'quotidien', debut, fin }, ou { action: 'ga_trafic', jours }
+// 'rapport' | 'quotidien' | 'analyse', debut, fin }, ou { action: 'ga_trafic', jours }
 // et { action: 'ga_direct' } pour Google Analytics dans la page Trafic
 // (../_shared/adsense/analytics.mjs : même connexion, même jeton).
+// POST avec la clé de service (Authorization ou x-cle-service) : { action:
+// 'analyse', debut, fin } seulement, pour adsense/lecture.mjs.
 //
 // Les journaux ne disent que l'action et son code : ni jeton, ni montant.
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
@@ -64,6 +66,39 @@ async function jetonValide(jeton: string): Promise<boolean> {
   const encodeur = new TextEncoder();
   const cle = await crypto.subtle.importKey('raw', encodeur.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['verify']);
   return crypto.subtle.verify('HMAC', cle, signature, encodeur.encode(horodatageHex));
+}
+
+// La clé de service, comparée en temps constant, en Authorization ou dans
+// l'en-tête x-cle-service : SUPABASE_SERVICE_ROLE_KEY et, quand Supabase la
+// fournit, chaque clé de SUPABASE_SECRET_KEYS (la même règle que bilan et
+// recettes). Elle n'ouvre que l'action « analyse » (adsense/lecture.mjs,
+// workflow adsense-lecture.yml, réponse chiffrée).
+const CLES_INTERNES: string[] = (() => {
+  const l = [Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') ?? ''];
+  try {
+    const brut = Deno.env.get('SUPABASE_SECRET_KEYS');
+    if (brut) for (const v of Object.values(JSON.parse(brut))) if (typeof v === 'string') l.push(v);
+  } catch (_e) { /* format inattendu : la clé de service seule */ }
+  return l.filter(Boolean);
+})();
+async function empreinte(s: string): Promise<Uint8Array> {
+  return new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)));
+}
+async function estInterne(req: Request): Promise<boolean> {
+  const auth = req.headers.get('authorization') || '';
+  const recues = [auth.startsWith('Bearer ') ? auth.slice(7) : '', req.headers.get('x-cle-service') || ''].filter(Boolean);
+  if (!recues.length || !CLES_INTERNES.length) return false;
+  const attendues = await Promise.all(CLES_INTERNES.map(empreinte));
+  let ok = false;
+  for (const r of recues) {
+    const x = await empreinte(r);
+    for (const y of attendues) {
+      let diff = 0;
+      for (let i = 0; i < x.length; i++) diff |= x[i] ^ y[i];
+      if (diff === 0) ok = true;
+    }
+  }
+  return ok;
 }
 
 // Les trois fonctions du Vault, avec la clé de service.
@@ -141,14 +176,16 @@ serve(async (req) => {
   }
   if (req.method !== 'POST') return erreur('methode', 'POST seulement', 405);
 
-  const jeton = req.headers.get('x-admin-token') ?? '';
-  if (!jeton || !(await jetonValide(jeton))) return erreur('jeton', 'Jeton admin invalide ou expiré', 401);
-
   let corps: Record<string, unknown> = {};
   try { corps = await req.json(); } catch (_e) { corps = {}; }
   const action = String(corps.action ?? '');
   const debut = String(corps.debut ?? '');
   const fin = String(corps.fin ?? '');
+
+  const jeton = req.headers.get('x-admin-token') ?? '';
+  const admin = !!jeton && (await jetonValide(jeton));
+  const interne = !admin && action === 'analyse' && (await estInterne(req));
+  if (!admin && !interne) return erreur('jeton', 'Jeton admin invalide ou expiré', 401);
 
   try {
     if (action === 'etat') return json(await adsense.etat());
@@ -158,9 +195,12 @@ serve(async (req) => {
       console.log('admin-adsense deconnecter ok');
       return json(r);
     }
-    if (action === 'rapport' || action === 'quotidien') {
+    if (action === 'rapport' || action === 'quotidien' || action === 'analyse') {
       if (!ISO.test(debut) || !ISO.test(fin)) return erreur('periode', 'Période invalide.', 400);
-      const r = action === 'rapport' ? await adsense.rapport(debut, fin) : await adsense.quotidien(debut, fin);
+      const r = action === 'rapport' ? await adsense.rapport(debut, fin)
+        : action === 'analyse' ? await adsense.analyse(debut, fin)
+        : await adsense.quotidien(debut, fin);
+      if (action === 'analyse') console.log('admin-adsense analyse ok', interne ? 'interne' : 'admin');
       return json(r);
     }
     if (action === 'ga_trafic') return json(await analytics.trafic(Number(corps.jours)));
