@@ -37,7 +37,7 @@ test('les réglages lus par la base : actifs en mode réel seulement, toutes les
   const r = reglagesImmediat('reel');
   assert.equal(r.actif, REGLAGES.immediat.actif);
   assert.equal(r.parJour, REGLAGES.immediat.parJour);
-  assert.deepEqual(r.langues, ['en', 'fr', 'it', 'de', 'nl', 'es']);
+  assert.deepEqual(r.langues, ['en', 'fr', 'it', 'de', 'nl', 'es', 'ja']);
   // L'e1 espagnol envoyé dans la minute ne dit aucun prix.
   for (const l of modeles(SOIR).filter((x) => x.lang === 'es')) {
     assert.equal(l.promo, false);
@@ -58,8 +58,9 @@ test('la publication : les modèles puis les réglages, en remplaçant ceux de l
   const ecrits = [];
   const base = { insert: async (table, lignes, o) => { ecrits.push({ table, lignes, o }); return lignes; } };
   const r = await publierImmediat(base, { instant: SOIR, mode: 'reel' });
-  // Une langue du parcours sur deux versions (a, b) : six langues, douze modèles.
-  assert.deepEqual(r, { actif: true, modeles: 12, types: ['e1'] });
+  // Une langue du parcours sur deux versions (a, b) : sept langues, quatorze
+  // modèles (le japonais depuis le 14 décembre 2026).
+  assert.deepEqual(r, { actif: true, modeles: 14, types: ['e1'] });
   assert.deepEqual(ecrits.map((e) => [e.table, e.o]), [
     ['emails_modeles', { conflit: 'type,lang,version' }],
     ['emails_reglages', { conflit: 'cle' }],

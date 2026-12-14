@@ -20,7 +20,7 @@ le met à jour dans la PR de chaque lot.
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | fait le 9 décembre 2026 : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente), 8c (application, écran de commande, rapport, serveur et base), 8d (les cent questions), 8e (le point), 8f (e-mails, PDF) et 8g (l'évaluation ouverte en japonais, ses encarts, la porte e-mail) |
 | 9 | Thème astral | fait le 9 décembre 2026 : la page 「ふたりのホロスコープ相性」, le rapport, l'e-mail, la page de paiement, les conditions, les cartes sous 誕生日 et 名前×星座, les aperçus |
 | 10 | Blog | fait : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g, 10h (le 夫婦カウンセリング et le 夫婦の危機), 10n (les trois histoires d'amour), 10i (le cocon de la プロポーズ), 10j (le cocon de la マンネリ), 10k (le cocon de l'argent), 10l (le cocon du 遠距離恋愛) et 10m (le cocon 星座と恋愛) le 14 décembre 2026 : tous les articles ont leur texte japonais, et la clé `ja` de `PAGES_EN_ATTENTE` est retirée le même jour ; 10o (les liens des pages vers les articles) le 14 décembre 2026 |
-| 11 | E-mails du parcours | à faire |
+| 11 | E-mails du parcours | fait le 14 décembre 2026 : l'`e1` et l'`e2` en japonais (la version sobre est celle qui part), l'`e1` dans la minute, le pied que demande le 特定電子メール法, la carte 「究極の選択」 |
 
 ## Lot 0 (8 décembre 2026)
 
@@ -897,6 +897,80 @@ Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pa
 - **Reste** : les 113 articles du blog (lot 10, sous-lots 10c à 10n) et le
   parcours e-mail (lot 11 : une adresse laissée à la porte d'une page /ja/ est
   rangée en japonais, sans e-mail du parcours tant qu'il n'a pas ses textes).
+
+## Lot 11 (14 décembre 2026) : le parcours e-mail
+
+Depuis le lot 8g, une adresse laissée à la porte des résultats d'une page /ja/
+est rangée en japonais, mais le parcours ne prenait pas les langues sans
+textes (`LANGUES` de `emails/contenu.mjs`) : une trentaine d'adresses
+japonaises, arrivées depuis le 10 décembre, n'avaient reçu aucun e-mail.
+
+- **Les textes** (`emails/textes/ja.json`, les mêmes clés que les autres
+  langues) : です・ます, 「さくらさん、こんにちは！」, l'évaluation sous son nom
+  du site (「ふたりの関係診断」, et 「ひとりで受ける関係診断」 pour le point), ce
+  que la page de vente japonaise dit des questions (la recherche sur le
+  couple, sans le « plus de 30 études » des autres langues, que la page
+  japonaise ne dit pas), le prix au format japonais (€7.90, `ja-JP` dans
+  `formatPrix`), le billet de cinéma des e-mails de l'évaluation (lot 8f) et,
+  dans la note de l'`e2`, la séance de la FPIC (夫婦そろっての面談, 90分
+  9,900円), lue à la source pour l'article 夫婦カウンセリングの料金. Le PS de
+  l'`e1` est la phrase de la page de vente (`lp.prix.accroche`) : pas
+  d'édition japonaise du livre, mais `sobre.livre` est écrit pour le jour où
+  il y en aura une. Signé 「Quiz Couple　トマ」 dans la maquette, 「トマ」 dans la
+  version sobre, la seule qui part.
+- **Le nom d'expéditeur** reste en lettres latines, « Quiz Couple (Thomas) » :
+  Brevo ne dit nulle part qu'il accepte un nom en japonais, une réponse de son
+  forum dit qu'il refuse les caractères spéciaux, et un refus arrêterait le
+  passage du soir pour toutes les langues.
+- **Le 特定電子メール法** vaut pour un e-mail envoyé de l'étranger qui arrive au
+  Japon (dépliant 「特定電子メールの送信の適正化等に関する法律のポイント」,
+  p. 1). L'article 4 de la loi et les articles 7 et 9 de son règlement,
+  relus dans la ligne directrice du 総務省 et du 消費者庁 (août 2011, p. 24 à
+  27), demandent dans l'e-mail même le nom officiel de l'expéditeur (une
+  marque ou le nom d'un site ne suffit pas, dit la note de la p. 27) et le
+  lien de désinscription, avec juste à côté la phrase qui dit qu'on peut se
+  désinscrire ; l'adresse et un contact peuvent être sur une page liée, à un
+  clic. Le pied japonais : 「送信者：Thomas Owaller（フランスの個人事業。屋号：
+  Visibilitea）」 (la forme de la page 特商法), le lien
+  「配信停止の手続きはこちら」 et 「運営者情報（住所・お問い合わせ先）」 vers
+  /ja/unei-sha-joho/, qui donne l'adresse et l'e-mail de contact. Le test
+  « le japonais : le pied que demande la loi japonaise » de
+  `emails/test/contenu.test.mjs` vérifie les trois dans les deux versions.
+  L'accord (p. 3 et 4 de la ligne directrice : savoir que des e-mails
+  publicitaires arriveront, et de qui) : la case de la porte
+  (「Quiz Coupleからのアドバイスやお知らせ」) et la politique de confidentialité
+  liée dessous, qui annonce l'e-mail présentant l'évaluation. Le registre de
+  l'accord (`consent_at`, `source`) est gardé au-delà du mois que demande
+  la loi après le dernier e-mail.
+- **La carte 「究極の選択」** : « VS » dans la bulle, comme le jeu du site
+  (`or: 'VS'`), en Inter ExtraBold 19,5 px sur la carte anglaise
+  (`public/email/voir-tu-preferes-ja.png`, ImageMagick, palette de 182
+  couleurs, 10 Ko).
+- **Le reste** : l'`e1` dans la minute (`immediat.langues` de
+  `emails/reglages.mjs`), aucune espace entre deux phrases japonaises dans la
+  version sobre (`campagneSobre`), la file du soir (le japonais juste avant
+  l'espagnol, qui reste le dernier, et dans la liste de repli des langues :
+  `20261029120000_emails_immediat.sql`, `20261122120000_emails_sans_e2.sql`,
+  rejouées par emails-base.yml), la colonne JA par source de l'onglet Leads
+  (`get_abonnes_tableau` de `20261020100000_abonnes.sql` et
+  `20261022140000_abonnes_prenom.sql`, rejouées par abonnes-base.yml ; elle
+  restait vide depuis le lot 8g), le dossier `ja/` dans les listes
+  sparse-checkout d'emails-parcours.yml et de brevo-reglages.yml.
+  `lead-capture`, la page de désinscription et `capture.js` le connaissaient
+  déjà.
+- **À la fusion** : le passage du soir réécrit les réglages et les modèles
+  de l'envoi immédiat ; une adresse japonaise reçoit ensuite son `e1` dans la
+  minute, et celles des sept derniers jours le reçoivent ce soir-là, en
+  campagne.
+- **Vérifications** : 79 tests (`node --test emails/test/*.test.mjs
+  supabase/functions/_shared/emails/test/*.test.mjs`), les tests des abonnés,
+  `verifie-langue code ja` à 0 erreur (8 avant, toutes dans le parcours), les
+  224 aperçus (`node emails/apercu.mjs`) et les e-mails japonais regardés
+  dans Chromium à 390 px (`scratchpad/ja/lot11/cap.mjs` de la session :
+  images servies depuis `public/email/`, aucune erreur), les migrations
+  jouées deux fois sur un Postgres en mémoire (`scratchpad/pglite/
+  sql-lot11.mjs` : file du soir avec et sans réglage, colonne JA, droits).
+  Dans la maquette, la bulle coupe 「こん/にちは」 à 390 px ; elle ne part pas.
 
 ## Lot 10o (14 décembre 2026) : les liens des pages vers les articles
 

@@ -118,7 +118,7 @@ AS $$
       (SELECT CASE WHEN COALESCE(r.valeur->>'actif', 'false') = 'true' AND jsonb_typeof(r.valeur->'langues') = 'array'
                    THEN r.valeur->'langues' END
          FROM public.emails_reglages r WHERE r.cle = 'immediat'),
-      '["fr", "en", "es", "de", "it", "nl"]'::jsonb) AS langues
+      '["fr", "en", "es", "de", "it", "nl", "ja"]'::jsonb) AS langues
   ),
   evaluations AS (
     SELECT lower(x.e) AS email FROM (
@@ -161,8 +161,9 @@ AS $$
                       WHERE ev.abonne_id = c.id
                         AND COALESCE(ev.envoye_le, ev.cree_le) > p_maintenant - interval '44 hours')
    ORDER BY c.priorite,
-            -- le néerlandais (31 octobre 2026) avant l'espagnol, qui reste le dernier
-            CASE c.lang WHEN 'en' THEN 1 WHEN 'fr' THEN 2 WHEN 'it' THEN 3 WHEN 'de' THEN 4 WHEN 'nl' THEN 5 ELSE 6 END,
+            -- le néerlandais (31 octobre 2026) puis le japonais (14 décembre 2026)
+            -- avant l'espagnol, qui reste le dernier
+            CASE c.lang WHEN 'en' THEN 1 WHEN 'fr' THEN 2 WHEN 'it' THEN 3 WHEN 'de' THEN 4 WHEN 'nl' THEN 5 WHEN 'ja' THEN 6 ELSE 7 END,
             c.depuis DESC, c.id
    LIMIT GREATEST(0, LEAST(COALESCE(p_limite, 0), 5000));
 $$;
