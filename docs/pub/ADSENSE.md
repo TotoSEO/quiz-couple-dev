@@ -243,7 +243,53 @@ Annonces → crayon à côté de quiz-couple.com :
   d'éditeur AdSense), accord non garanti ; il faudrait d'abord savoir si
   Google accepte un site de quiz et de jeux de cartes.
 
+## La baisse du 8 au 14 décembre 2026
+
+Thomas, le 14 décembre : « Le RPM adsense s'effondre. Il est passé de 1.21 le
+8 décembre à 0.82 le 13 et 0.79 aujourd'hui [...] Les annonces sont pas opti ?
+Il manque des trucs ? Les formats sont pas bons ? » Ces chiffres sont le RPM
+des impressions. Lu dans le rapport d'AdSense croisé jour par jour
+(`adsense-lecture.yml`, ci-dessous), du 5 au 14 décembre.
+
+- **Rien n'est cassé.** De 81 à 84 % des demandes sont servies et on affiche
+  2 annonces par page, avec 66 % des annonces vues. Le groupe AdSense fait de
+  13 500 à 14 200 pages par jour (`page_views`). Le mélange de pays n'y est
+  pour rien : aux prix du 8 décembre, les pays du 13 auraient donné un RPM de
+  page plus haut que celui du 8.
+- **C'est le prix de la vignette.** Elle s'affiche autant (2 550 puis
+  2 590 fois), mais son RPM d'impression passe de 4,78 € le 8 décembre à
+  2,50 € le 13. Elle fait 82 % de la baisse du revenu entre ces deux jours.
+  L'ancre passe de 1,16 € à 0,97 €, et les blocs dans la page restent à
+  0,25 €. Les enchères sont toutes au CPM.
+- **La demande européenne.** RPM de page en France 3,44 € puis 1,92 €, en
+  Italie 2,13 € puis 1,17 €, en Espagne 2,28 € puis 1,50 € ; aux États-Unis
+  4,86 € puis 4,16 €.
+- **Le 8 décembre était un pic.** Le RPM de page faisait 1,73 à 1,99 € du 5
+  au 7, 2,46 € le 8, puis 1,81 à 2,18 €, et 1,66 € le dimanche 13.
+- **Une journée en cours se lit mal.** La nuit, l'Amérique latine fait 29 %
+  des pages d'AdSense (17 % sur une journée entière), à 0,30-0,70 € pour
+  1 000 pages.
+- **Le RPM des impressions sous-estime ce qui rentre.** Les blocs dans la
+  page font 41 % des annonces affichées, sont vus de 22 % (dans le texte) à
+  44 % (sous le jeu) et sont payés 0,25 € pour 1 000. La vignette et l'ancre
+  font de 85 à 90 % du revenu. Le chiffre qui compte est le revenu pour 1 000
+  pages : du 7 au 13 décembre, AdSense a fait environ deux fois ce que The
+  Moneytizer faisait pour 1 000 pages chargées en novembre, et 1,6 fois le
+  dimanche 13, son plus mauvais jour.
+- Rien n'a été changé ce jour-là.
+
 ## Comment on mesure
+
+- **Le rapport croisé jour par jour** : « Run workflow » sur « Admin ·
+  AdSense, lecture chiffrée » (`adsense-lecture.yml`), avec le premier et le
+  dernier jour et une clé publique RSA (PEM encodé en base64 sur une ligne).
+  `adsense/lecture.mjs` appelle l'action `analyse` de la fonction
+  `admin-adsense` avec la clé de service : neuf rapports qui croisent le
+  jour avec le format, le bloc, le pays, l'appareil, le ciblage, l'enchère,
+  l'acheteur et le type d'annonce servie, plus les demandes et la
+  visibilité. Google ne connaît pas `BUY_SIDE_NAME`, le tableau des
+  acheteurs revient donc en erreur. Le journal, public, n'écrit la réponse
+  que chiffrée, avec le même procédé que `compta-paiements.yml`.
 
 - Bloc par bloc dans AdSense (Rapports, par bloc d'annonces), et par format
   (ancre, vignette, annonces latérales).
