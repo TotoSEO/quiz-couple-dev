@@ -19,7 +19,7 @@ le met à jour dans la PR de chaque lot.
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | fait le 9 décembre 2026 : `LANGUES_CACHEES` vide, `PAGES_EN_ATTENTE.ja` vide (le blog arrive par lots) |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | fait le 9 décembre 2026 : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente), 8c (application, écran de commande, rapport, serveur et base), 8d (les cent questions), 8e (le point), 8f (e-mails, PDF) et 8g (l'évaluation ouverte en japonais, ses encarts, la porte e-mail) |
 | 9 | Thème astral | fait le 9 décembre 2026 : la page 「ふたりのホロスコープ相性」, le rapport, l'e-mail, la page de paiement, les conditions, les cartes sous 誕生日 et 名前×星座, les aperçus |
-| 10 | Blog | en cours : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026 |
+| 10 | Blog | en cours : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g et 10h (le 夫婦カウンセリング et le 夫婦の危機) le 14 décembre 2026 ; restent les trois histoires et les 45 articles des cocons de 2027 |
 | 11 | E-mails du parcours | à faire |
 
 ## Lot 0 (8 décembre 2026)
@@ -897,6 +897,68 @@ Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pa
 - **Reste** : les 113 articles du blog (lot 10, sous-lots 10c à 10n) et le
   parcours e-mail (lot 11 : une adresse laissée à la porte d'une page /ja/ est
   rangée en japonais, sans e-mail du parcours tant qu'il n'a pas ses textes).
+
+## Lot 10h (14 décembre 2026) : le 夫婦カウンセリング et le 夫婦の危機
+
+Le cocon de la thérapie de couple, le pilier et ses huit articles. Leurs dates
+françaises, du 29 novembre au 11 décembre, sont passées : les neuf articles
+sont en ligne dès la fusion (`kw/graines-10h.json` et `kw/res-10h.json` de la
+session pour les requêtes).
+
+| Article | Requête visée | Ce qui change par rapport au français |
+|---|---|---|
+| `fufu-counseling-towa` (pilier) | 夫婦カウンセリングとは, カップルカウンセリング, 夫婦カウンセリング 効果, 意味ない, 臨床心理士 | qui consulter au Japon (le 公認心理師, titre réservé par la loi ; le 臨床心理士 ; « カウンセラー » n'est pas un titre protégé) et où (カウンセリングルーム, 心療内科・精神科, FPIC, 円満調停 du tribunal de la famille), le 健康保険 ; Doherty 2021 à la place des « six ans » ; « un mariage sur deux », la Sécurité sociale et les mutuelles retirés |
+| `fufu-counseling-nagare` | 夫婦カウンセリング 流れ, 何を話す, 内容, 回数 | la durée d'une séance d'après la FPIC (90 ou 120 minutes à deux) ; le rythme et le nombre de séances, sans source japonaise, deviennent « à demander » |
+| `fufu-counseling-ryokin` | 夫婦カウンセリング 料金, 費用, 保険適用, 無料 | les tarifs de la FPIC (janvier 2025) en tableau, un calcul sur six et douze séances, le 健康保険 réservé aux 保険医療機関, le 円満調停 (1 200 yens de timbre fiscal et des timbres postaux), le téléphone gratuit de la FPIC, ce qu'il faut demander avant de réserver |
+| `fufu-counseling-timing` | 夫婦カウンセリング 受けるべき, タイミング (aucune proposition), 夫婦関係 修復 | les huit signes, Doherty 2021, les numéros DV japonais |
+| `fufu-counseling-kyohi` | 夫婦カウンセリング 拒否, 誘い方 | « ce sont souvent les hommes qui refusent » retiré (rien de lu à la source) |
+| `fufu-counseling-hitori` | 夫婦カウンセリング 一人で | la FPIC reçoit aussi une seule personne ; Gottman sur le début d'une discussion |
+| `fufu-counseling-online` | 夫婦カウンセリング オンライン (おすすめ, 口コミ, 無料) | Doss 2016 et Doss 2020, dits américains ; aucune plateforme nommée |
+| `fufu-kankei-kaizen` | 夫婦関係 改善 (方法), 夫婦関係 修復, 夫婦 会話 増やす | dix exercices ; n'est attribué à Gottman que ce qui a été lu sur le site du Gottman Institute ; la « conversation de décompression » reste sans attribution (sa page répond 404) |
+| `fufu-no-kiki` | 夫婦の危機 (何年目, 乗り越え方, 必ずある), 離婚の危機 | une section « 何年目 » avec les divorces de 2023 par durée de vie commune, le 産後クライシス ; la charge mentale (article réservé au français) sans lien |
+
+- **Les faits lus à la source** (14 décembre 2026) : Lebow, Chambers,
+  Christensen et Johnson 2012 (OpenAlex : 70 % des couples aidés, IBCT et
+  EFT prometteuses) ; Doherty, Harris, Hall et Hubbard 2021 (les « six ans »
+  très cités et mal étayés, 270 couples, 2,68 ans en moyenne, la plupart en
+  moins de deux ans) ; Doss et al. 2016 (300 couples, programme en ligne de
+  huit heures contre une liste d'attente de deux mois) et 2020 (742 couples
+  à petits revenus, mieux sur cinq points pendant quatre mois, pas moins de
+  séparations à six mois) ; le 「公認心理師法概要」 du ministère de la Santé
+  (PDF lu en texte : objet, quatre missions, titre et mot « 心理師 »
+  réservés, sanctions) ; la page des tribunaux sur le 夫婦関係調整調停（円満）
+  (retrouver une relation harmonieuse, aussi quand on hésite à divorcer,
+  demandé par le mari ou la femme, 収入印紙1200円分 et timbres postaux qui
+  varient d'un tribunal à l'autre) ; la page de la FPIC mise à jour le
+  28 octobre 2026 (tarifs de janvier 2025, téléphone gratuit les lundis,
+  mercredis et vendredis) ; le 「令和5年(2023) 人口動態統計月報年計（概数）の概況」,
+  tableau 12 (183 808 divorces, dont 52 783 après moins de cinq ans de vie
+  commune et 39 812 après vingt ans ou plus ; parts calculées sur le total,
+  durées inconnues comprises) ; quatre pages du Gottman Institute (« Soften
+  Your Start-Up », « The Six-Second Kiss », « R is for Repair », « The Magic
+  Relationship Ratio »).
+- **Ce qui n'est pas écrit**, faute de source lue : l'enquête de Benesse sur
+  l'amour après la naissance (ses deux adresses redirigent ailleurs), le
+  確定数 des divorces (seul le 概数 a été lu), la date d'entrée en vigueur de
+  la loi sur les 公認心理師, une prise en charge de séances par l'assurance
+  maladie, les tarifs des cabinets privés, les capteurs du laboratoire de
+  Gottman.
+- **L'évaluation** : quatre liens vers `/ja/kankei-shindan/` (tarifs, bon
+  moment, exercices, crise) et deux vers `#point` avec `data-bilan-mode="solo"`
+  (refus, seul(e)), tous avec `data-bilan-src="article-therapie"` comme en
+  français ; ce sont les premiers liens du blog japonais vers l'évaluation,
+  posés sur des mots qui disent ce qu'on y fait.
+- **Les cartes** : chaque article finit sur la carte du pilier, le pilier
+  sur celle du 夫婦の危機.
+- **Vérification** : `tics-redaction`, `liens-supports` et `gras.py` sans
+  signal sur les neuf, construction à la date du jour (1 421 pages, 0 échec),
+  `verifie-langue liens ja` (0 erreur), `verifie-article` sur les neuf
+  adresses (« Tout est bon »), pages ouvertes dans Chromium à 360, 390 et
+  1 280 px, en clair et en sombre (aucun débordement, aucune erreur, aucun
+  lien mort). Le tableau des lieux de consultation du pilier, illisible sur
+  téléphone (la colonne des tarifs tombait à un caractère par ligne), est
+  devenu une liste. `restants.py` compte 48 articles sans texte japonais :
+  les trois histoires, puis les cocons de 2027.
 
 ## Lot 10g, seconde partie (14 décembre 2026) : le 浮気
 
