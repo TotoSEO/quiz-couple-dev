@@ -3332,3 +3332,34 @@ première heure. À lire le 14 décembre : les offres ouvertes par jour
 (`bilan-chiffres.yml`), les ventes au prix de l'offre (`offre_payee`) et au
 prix habituel, et le revenu de la semaine contre celui de la semaine d'avant
 (dans l'admin : les journaux, publics, ne disent aucun montant).
+
+### Le bilan du 14 décembre
+
+Lu dans `bilan_compteurs` et dans `bilans` par le connecteur de Supabase, en
+comptes seulement et sans la sonde. Les montants se lisent dans l'admin.
+
+- **L'offre s'ouvre, personne ne l'a payée.** Du 7 au 13 décembre, 8 offres
+  se sont ouvertes au retour sur l'écran du rapport, toutes à deux (et une de
+  plus le 14), alors qu'aucune ne s'était ouverte du 4 au 7 décembre avec
+  six heures. Aucune vente au prix de l'offre (`offre_payee` à 0). Pour les
+  5 rapports prêts dans la semaine où l'offre s'est ouverte, personne n'a
+  ouvert la page de paiement.
+- **Les ventes au prix habituel n'ont pas disparu.** 5 ventes du 7 au
+  13 décembre, contre 10 du 30 novembre au 6 décembre. Sur quatre semaines,
+  sans autre changement de l'offre : 11, 5, 10 puis 5. La semaine de l'offre
+  à une heure vaut celle du 23 au 29 novembre, d'avant toute offre. Moins de
+  couples sont allés au bout (97 secondes séries finies, 116 la semaine
+  d'avant), et la part de ceux qui paient ne bouge pas : 4 couples sur 80
+  dont le rapport est devenu prêt du 7 au 13 décembre (5 %), 7 sur 124 du
+  30 novembre au 7 décembre (5,6 %), 11 sur 178 du 16 au 29 novembre (6,2 %).
+- **Le moment où l'on paie.** Sur les 18 ventes à deux du 16 novembre au
+  7 décembre, 15 se sont faites dans l'heure qui a suivi le rapport prêt, 2
+  entre une et six heures, une avant que l'autre ait fini, aucune après six
+  heures. L'offre à une heure ne peut donc prendre qu'une vente sur dix
+  environ au prix habituel, celle qui se décide entre une et six heures. Il
+  n'y en a eu aucune dans sa première semaine.
+- **La suite.** L'offre reste à une heure : elle n'a fait perdre aucune vente
+  au prix habituel, et aucune vente n'est partie avec la réduction. Elle n'a
+  pas non plus ramené d'acheteur. Huit offres ne suffisent pas pour trancher,
+  et les semaines de Noël ne ressemblent pas aux autres : on la relit avec
+  trois semaines de chiffres.
