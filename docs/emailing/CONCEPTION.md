@@ -1216,3 +1216,11 @@ docs/langues/ja/AVANCEMENT.md les fait entrer dans le parcours.
   modèles de l'envoi immédiat. Une adresse japonaise reçoit ensuite son `e1`
   dans la minute ; celles des sept derniers jours le reçoivent ce soir-là, en
   campagne.
+
+Les e-mails envoyés par Resend (l'évaluation, le thème astral) suivent la même
+règle en japonais, le même jour : leur pied commun disait « Quiz Couple ·
+Visibilitea · quiz-couple.com », le seul 屋号, que la note de la p. 27 de la
+ligne directrice ne compte pas comme le nom de l'expéditeur. `editeurDe(lang)`
+de `supabase/functions/_shared/emails/carte.mjs` y met en japonais le nom
+officiel et le lien 運営者情報, dans le HTML et dans le texte brut ; les autres
+langues gardent leur ligne.

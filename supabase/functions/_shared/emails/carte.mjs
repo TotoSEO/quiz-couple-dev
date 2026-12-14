@@ -20,6 +20,16 @@ const IMAGES = SITE + '/email/';
 // (`EDITEUR` de bilan/document.mjs), et sur les mentions légales et les CGV
 // du site, dont l'e-mail du rapport donne le lien.
 export const EDITEUR = 'Quiz Couple · Visibilitea · quiz-couple.com';
+// Le japonais (14 décembre 2026, lot 11 de docs/langues/ja/AVANCEMENT.md) : le
+// 特定電子メール法 (article 4 de la loi, articles 7 et 9 de son règlement), qui
+// vaut aussi pour un e-mail envoyé de l'étranger, veut dans l'e-mail même le
+// nom officiel de l'expéditeur, une marque ou un nom de site ne suffisant pas,
+// et accepte l'adresse et le contact sur une page liée, à un clic. Un e-mail
+// qui annonce un rapport à payer s'y range : tous les e-mails japonais de la
+// carte prennent le pied du parcours (emails/textes/ja.json).
+const EDITEUR_JA = '送信者：Thomas Owaller（フランスの個人事業。屋号：Visibilitea）';
+const OPERATEUR_JA = { texte: '運営者情報（住所・お問い合わせ先）', url: SITE + '/ja/unei-sha-joho/' };
+export function editeurDe(lang) { return lang === 'ja' ? EDITEUR_JA : EDITEUR; }
 
 export function remplir(texte, valeurs) {
   return String(texte).replace(/\{(\w+)\}/g, (tout, cle) => (cle in valeurs ? String(valeurs[cle]) : tout));
@@ -191,7 +201,8 @@ ${seul ? `<tr><td class="px" style="padding:0 40px 30px;font-family:${M.police};
 </td></tr>
 <tr><td align="center" class="px" style="padding:22px 28px 0;font-family:${M.police};font-size:13px;line-height:19px;color:${M.doux};">
 ${esc(insec(pied, lang))}${legalHtml}
-<div style="padding-top:10px;">${esc(EDITEUR)}</div>
+<div style="padding-top:10px;">${esc(editeurDe(lang))}</div>
+${lang === 'ja' ? `<div style="padding-top:6px;"><a href="${esc(OPERATEUR_JA.url)}" target="_blank" style="color:${M.violet};text-decoration:underline;">${esc(OPERATEUR_JA.texte)}</a></div>` : ''}
 ${arret && arretUrl ? `<div style="padding-top:8px;"><a href="${esc(arretUrl)}" target="_blank" style="color:${M.violet};text-decoration:underline;">${esc(arret)}</a></div>` : ''}
 </td></tr>
 </table>
@@ -226,6 +237,7 @@ export function texteCarte(o) {
     .concat(['', '--', pied])
     .concat(legal ? [legal.texte] : [])
     .concat(arret && arretUrl ? [arret + dp + arretUrl] : [])
-    .concat([EDITEUR])
+    .concat([editeurDe(lang)])
+    .concat(lang === 'ja' ? [OPERATEUR_JA.texte + dp + OPERATEUR_JA.url] : [])
     .join('\n');
 }
