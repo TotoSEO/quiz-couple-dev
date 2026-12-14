@@ -172,10 +172,9 @@ export const PAGES_EN_ATTENTE = {
   // traduction : langueEnCours() la lit, et sans elle un article déclaré dans
   // BLOG_ARTICLES (slugs.<langue>) serait construit sans son fichier
   // data/blog/<langue>/<slug>.ts.
-  // Le japonais, ouvert le 9 décembre 2026 avec toutes ses pages : sa clé
-  // reste, vide, tant que les articles du blog arrivent par lots (lot 10 de
-  // docs/langues/ja/AVANCEMENT.md).
-  ja: [],
+  // Le japonais, ouvert le 9 décembre 2026 avec toutes ses pages, en est sorti
+  // le 14 décembre 2026, quand le dernier de ses 125 articles a eu son texte
+  // (lot 10 de docs/langues/ja/AVANCEMENT.md).
 };
 // Une langue dont le contenu n'est pas encore entièrement traduit, cachée ou
 // déjà ouverte : un article n'y existe que traduit, et un fichier de textes

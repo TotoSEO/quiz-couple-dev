@@ -16,10 +16,10 @@ le met à jour dans la PR de chaque lot.
 | 5 | Quiz et questions | fait le 8 et le 9 décembre 2026 : 5a (どれだけ知ってるクイズ, 恋愛クイズ, カップルタイプ診断, 初デートの質問, マルバツクイズ, 中高生カップルクイズ), 5b (指差しゲーム, おもしろ質問, 恥ずかしい質問, 大人の質問, テンプテーション・アイランド) et 5c (カップルの質問) |
 | 6 | Jeux | fait le 9 décembre 2026 : 6a (究極の選択, ネバーハブアイエバー, お題トーク, YES/NOゲーム, 恋愛アリナシ質問, 賛成反対ゲーム), 6b (どっちゲーム, カップルの指差しゲーム, 許せる？許せない？, 一問一答ゲーム, 花占い), 6c (真実か挑戦か et sa version adulte, 罰ゲームルーレット) et 6d (パーティーゲーム, カップルすごろく, 1年の振り返り, LINEでできるゲーム, la page des jeux) |
 | 7 | Outils, quiz fun et de saison | fait le 9 décembre 2026 : 7a (付き合って何日, 結婚記念日, 年の差カップル計算, 名前の相性占い, 名前と星座の相性, 誕生日の相性占い, 干支の相性), 7b (les onze quiz fun et おもしろ診断一覧), 7c (les cinq quiz d'Halloween) |
-| Ouverture | `ja` sort de `LANGUES_CACHEES` | fait le 9 décembre 2026 : `LANGUES_CACHEES` vide, `PAGES_EN_ATTENTE.ja` vide (le blog arrive par lots) |
+| Ouverture | `ja` sort de `LANGUES_CACHEES` | fait le 9 décembre 2026 : `LANGUES_CACHEES` vide, `PAGES_EN_ATTENTE.ja` vide (le blog arrive par lots), clé retirée le 14 décembre 2026 avec le dernier article |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | fait le 9 décembre 2026 : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente), 8c (application, écran de commande, rapport, serveur et base), 8d (les cent questions), 8e (le point), 8f (e-mails, PDF) et 8g (l'évaluation ouverte en japonais, ses encarts, la porte e-mail) |
 | 9 | Thème astral | fait le 9 décembre 2026 : la page 「ふたりのホロスコープ相性」, le rapport, l'e-mail, la page de paiement, les conditions, les cartes sous 誕生日 et 名前×星座, les aperçus |
-| 10 | Blog | en cours : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g, 10h (le 夫婦カウンセリング et le 夫婦の危機), 10n (les trois histoires d'amour), 10i (le cocon de la プロポーズ), 10j (le cocon de la マンネリ), 10k (le cocon de l'argent), 10l (le cocon du 遠距離恋愛) et 10m (le cocon 星座と恋愛) le 14 décembre 2026 : tous les articles ont leur texte japonais |
+| 10 | Blog | fait : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g, 10h (le 夫婦カウンセリング et le 夫婦の危機), 10n (les trois histoires d'amour), 10i (le cocon de la プロポーズ), 10j (le cocon de la マンネリ), 10k (le cocon de l'argent), 10l (le cocon du 遠距離恋愛) et 10m (le cocon 星座と恋愛) le 14 décembre 2026 : tous les articles ont leur texte japonais, et la clé `ja` de `PAGES_EN_ATTENTE` est retirée le même jour |
 | 11 | E-mails du parcours | à faire |
 
 ## Lot 0 (8 décembre 2026)
@@ -887,7 +887,7 @@ Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pa
   un article pas encore écrit restent en texte simple jusqu'à son arrivée.
   Sans elle, les 125 articles qui ont une adresse /ja/ (lot 10a) seraient
   construits sans leur texte. On retire la clé quand le dernier article est
-  écrit.
+  écrit : c'est fait le 14 décembre 2026 (voir « Le retrait de la clé »).
 - **La carte des mots-clés** : la page du thème astral, en noindex, a « - »
   pour mot-clé (comme en néerlandais) ; son H1 porte les prénoms saisis.
 - **Les contrôles** : `seo ja` 0 erreur (15 avertissements : des titles de
@@ -897,6 +897,40 @@ Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pa
 - **Reste** : les 113 articles du blog (lot 10, sous-lots 10c à 10n) et le
   parcours e-mail (lot 11 : une adresse laissée à la porte d'une page /ja/ est
   rangée en japonais, sans e-mail du parcours tant qu'il n'a pas ses textes).
+
+## Le retrait de la clé (14 décembre 2026)
+
+Avec le lot 10m, `restants.py` ne compte plus aucun article sans texte
+japonais : la clé `ja` sort de `PAGES_EN_ATTENTE` (config.js), et
+`langueEnCours('ja')` devient faux. Plus rien ne vient du français pour le
+japonais : ni un fichier de textes absent, ni une clé des textes des moteurs
+(`games-ja.json`), ni une clé des questions de l'évaluation.
+
+- **Ce qui manquait encore** (`verifie-langue textes ja --complet` et une
+  comparaison des clés de chaque `fr/*.json` avec `ja/*.json`) : rien qu'une
+  page japonaise lise. `livre.json` et la carte du livre (aucune édition
+  japonaise, `LIVRE` n'a que fr, en et es), `quiz-zamours.json`, `nav.zamours`,
+  `quizNames.zamours` et la partie `zamours` de `gd.json` (Les Z'amours n'a
+  pas de page japonaise, comme l'e-book), la partie `couple` de `gd.json` (le
+  japonais a son alias `testerC`, comme l'anglais), `calcul.mot` de la
+  calculatrice (le japonais compte en kana, `calcul.methode`) et
+  `versions.courte.phrases` de la marguerite (le japonais a `mots`, que le
+  script lit d'abord). La partie `funny` que le contrôle demande dans `gd.json`
+  n'existe pas en français et aucun script ne la lit.
+- **La preuve** : le site construit deux fois à la même date, avec et sans la
+  clé (`BUILD_DATE_OVERRIDE`, `QC_PREUVES`, `QC_BILAN_PERSONNES`, `QC_SAISON`,
+  `QC_SAISON_QUIZ`, `QC_LIVRE_NOEL` figés), 1 424 pages chaque fois : sur les
+  2 467 fichiers de texte (HTML, JSON, XML, JS), une fois neutralisé
+  l'identifiant tiré au hasard du dégradé des vagues, un seul diffère,
+  `js/data/games-ja.json`, où `quizNames.zamours` (le nom français de
+  Les Z'amours) n'est plus recopié. Mêmes pages, mêmes sitemaps, même
+  hreflang. `verifie-langue liens ja` (0 erreur) et `seo ja` (0 erreur) sur
+  la construction sans la clé.
+- **Ce qui reste du blog** : les pages japonaises écrites aux lots 3 à 7 n'ont
+  aucun lien vers un article (ils n'existaient pas encore en japonais), là où
+  les pages françaises en ont 73 (`textes --complet`, « lien manquant ») : ils
+  se posent sur les mots du texte japonais, page par page, au lot 10o. Le
+  contrôle `code ja` ne signale plus que le parcours e-mail (lot 11).
 
 ## Lot 10m (14 décembre 2026) : le cocon des signes
 
