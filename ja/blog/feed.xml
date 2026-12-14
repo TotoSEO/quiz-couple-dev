@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/ja/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>恋愛、カップルの悩み、心理学、ラブストーリーについてのQuiz Coupleの記事です。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:31:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:37:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · ブログ</title>
       <link>https://quiz-couple.com/ja/blog/</link>
     </image>
+    <item>
+      <title>愛の言語（ラブランゲージ）とは？5つの種類と、すれちがうふたりのための使い方</title>
+      <link>https://quiz-couple.com/ja/blog/ai-no-gengo/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/ai-no-gengo/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:37:00 GMT</pubDate>
+      <category>恋愛・カップル</category>
+      <description>プレゼントより、いっしょにいる時間がほしかった。5つの愛の言語（ラブランゲージ）の種類と意味、自分と相手の言語の見つけ方、ふたりで使うための3つのルール、研究でわかっている限界まで。</description>
+      <media:content url="https://quiz-couple.com/blog/5-langages-de-l-amour.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>付き合うのが怖い、結婚が怖い｜コミットメント恐怖症の4つの原因と、待つ側の見きわめ方</title>
       <link>https://quiz-couple.com/ja/blog/commitment-kyofusho/</link>
@@ -272,15 +281,6 @@
       <category>恋愛心理</category>
       <description>自己愛性パーソナリティ障害（自己愛性パーソナリティ症）とはどんなものか、恋愛でよく見られる手口、自己愛の強い人の弱点、反発したときや無視したとき、別れを切り出したときの反応まで。モラハラとの違いもわかります。</description>
       <media:content url="https://quiz-couple.com/blog/manipulateur-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>恋愛依存の症状チェックリスト｜頭・恋愛・体・人間関係にあらわれる16のサイン</title>
-      <link>https://quiz-couple.com/ja/blog/renai-izonsho-check/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/renai-izonsho-check/</guid>
-      <pubDate>Sat, 12 Sep 2026 09:33:00 GMT</pubDate>
-      <category>恋愛心理</category>
-      <description>LINEの返事を何度も確かめる、沈黙がこわい、恋愛が生活のすべてになる。恋愛依存の16の症状を、頭のなか、恋愛、体、人間関係の4つに分けてチェック。どこからが依存なのか、3つの目安も。</description>
-      <media:content url="https://quiz-couple.com/blog/dependance-affective-symptomes.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>
