@@ -19,7 +19,7 @@ le met à jour dans la PR de chaque lot.
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | fait le 9 décembre 2026 : `LANGUES_CACHEES` vide, `PAGES_EN_ATTENTE.ja` vide (le blog arrive par lots) |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | fait le 9 décembre 2026 : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente), 8c (application, écran de commande, rapport, serveur et base), 8d (les cent questions), 8e (le point), 8f (e-mails, PDF) et 8g (l'évaluation ouverte en japonais, ses encarts, la porte e-mail) |
 | 9 | Thème astral | fait le 9 décembre 2026 : la page 「ふたりのホロスコープ相性」, le rapport, l'e-mail, la page de paiement, les conditions, les cartes sous 誕生日 et 名前×星座, les aperçus |
-| 10 | Blog | en cours : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g, 10h (le 夫婦カウンセリング et le 夫婦の危機) 10n (les trois histoires d'amour) et 10i (le cocon de la プロポーズ) le 14 décembre 2026 ; restent les 36 articles des cocons de 2027 (マンネリ, お金, 遠距離恋愛, 星座と恋愛) |
+| 10 | Blog | en cours : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g, 10h (le 夫婦カウンセリング et le 夫婦の危機), 10n (les trois histoires d'amour), 10i (le cocon de la プロポーズ) et 10j (le cocon de la マンネリ) le 14 décembre 2026 ; restent les 27 articles des cocons de 2027 (お金, 遠距離恋愛, 星座と恋愛) |
 | 11 | E-mails du parcours | à faire |
 
 ## Lot 0 (8 décembre 2026)
@@ -897,6 +897,56 @@ Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pa
 - **Reste** : les 113 articles du blog (lot 10, sous-lots 10c à 10n) et le
   parcours e-mail (lot 11 : une adresse laissée à la porte d'une page /ja/ est
   rangée en japonais, sans e-mail du parcours tant qu'il n'a pas ses textes).
+
+## Lot 10j (14 décembre 2026) : le cocon de la マンネリ
+
+Les neuf articles du troisième cocon, programmés comme en français, du
+29 janvier au 13 février 2027 : un pilier et huit articles, écrits pour les
+requêtes japonaises (`kw/graines-10j.json` et sa réponse dans le scratchpad de
+la session), jamais traduits du français.
+
+| Article | Requête visée | Ce qui change par rapport au français |
+|---|---|---|
+| `manneri-kaisho` (pilier, 29 janvier) | マンネリ 解消 (解消法, 解消方法), マンネリ カップル (特徴, とは), マンネリ化 カップル (いつ, 対策), マンネリ 夫婦 (改善, 防止), ときめき 取り戻す | trois leviers lus dans leurs résumés (Aron et al. 2000 : sept minutes d'une activité nouvelle ; Bao et Lyubomirsky 2013 : la variété et l'appréciation ; Lucas et al. 2003 : en moyenne, le retour au niveau de départ après le mariage), la soirée à deux chiffrée par l'édition 2023 du National Marriage Project (83 et 84 % de « très heureux » contre 68 et 70 %), Gottman (86 % contre 33 %), le 日本家族計画協会 (51,9 %) ; ni « deux ans », ni « trois fois et demie », ni « 1 600 couples » |
+| `kentaiki-couple` (30 janvier) | 倦怠期 カップル (いつ, 乗り越え方, 特徴), 倦怠期 いつ (来る, 終わる), 倦怠期 彼氏だけ, 倦怠期 夫婦 | « 3か月、1年、3年 » donnés pour ce qui se dit, sans valeur prouvée ; le cas où un seul des deux s'ennuie (片方だけ) ; sans « entre la deuxième et la cinquième année » |
+| `date-idea` (1er février) | デート 何する (社会人, 大学生, 大人), デート アイデア (雨の日), デートプラン 考えてくれない, デート 行き先 決まらない, デート 安い | cinquante idées en cinq groupes, puis le jour de pluie ; le 吊り橋効果 (Dutton et Aron 1974, lu dans son résumé) ; sans prix en euros, ni le premier dimanche gratuit des musées, ni le mardi du cinéma |
+| `ouchi-date` (3 février) | お家デート (何する, やること, 社会人), おうちデート (アイデア, ゲーム, 夫婦), 家デート (映画, ご飯) | 鍋, たこ焼き, 手巻き寿司 et ホットプレート à la place de la fondue et de la raclette, le 入浴剤, l'album, la タイムカプセル ; une partie pour les couples qui viennent de se mettre ensemble (付き合いたて), que demandent les requêtes |
+| `couple-ryoko-yasui` (5 février) | カップル 旅行 安い (1泊2日, 温泉), 1泊2日 カップル 旅行 (持ち物), カップル 旅行 予算, カップル 旅行 費用 割り勘 | aucun prix relevé : un budget proposé (« ふたりで3万円以内 »), dit comme un plan ; ゲストハウスの個室, 民宿, 素泊まり, 日帰り温泉 ; la liste des affaires et le 割り勘, que le français n'avait pas |
+| `fuyu-date` (7 février) | 冬デート (何する, スポット, 大人), 冬 デート 室内, 冬 デート 夜, 冬 カップル | こたつ, 鍋, 雪見露天風呂, 銭湯とサウナ et la Saint-Valentin du 14 février ; le coup de mou de l'hiver d'après la page du NIMH, sans « on se dispute plus en janvier » |
+| `surprise-koibito` (9 février) | サプライズ 彼氏 (誕生日, 1年記念日), サプライズ 彼女 (日常, 誕生日), ちょっとしたサプライズ, サプライズ 手紙 (書き方, 渡し方) | cinquante surprises en six groupes, la お弁当, la LINE, les 記念日, le White Day, la lettre (書き方, 渡し方) et quatre surprises qui tombent à plat ; sans « les hommes reçoivent moins de surprises » |
+| `couple-shukan` (11 février) | 夫婦 習慣, カップル ルール (一覧, 決め方), 夫婦 ルール, 夫婦 ハグ (毎日, 効果), 仲良し 夫婦 | trente habitudes, du matin à l'année, avec les six heures par semaine de Gottman (six secondes au retour, vingt minutes pour se raconter la journée, le 夫婦会議 de la semaine) et Fiese et al. 2002 ; ce qui sépare une habitude d'une règle de couple ; sans « prédire en quinze minutes » ni « quarante ans » |
+| `yoru-no-manneri` (13 février) | 夜 マンネリ (解消, 防止, 対策), 夫婦 夜 マンネリ, カップル 夜 マンネリ, レス 解消 きっかけ | les 51,9 % de mariés de 20 à 49 ans et le « 気乗りしないのに応じることがある » (68,4 % des femmes, 45,0 % des hommes) du 日本家族計画協会, Muise et al. 2015 (30 645 personnes, une fois par semaine), Esther Perel lue dans la transcription japonaise de sa conférence TED ; suggestif, jamais cru ; ni les 41,1 % et 49,5 % de « 1年以上していない » (tous les répondants, célibataires compris), ni « 30 000 Américains sur vingt ans », ni « la plupart des couples » |
+
+- **Les faits lus à la source** (14 décembre 2026) : par OpenAlex, les
+  résumés d'Aron et al. (2000), de Lucas et al. (2003), de Bao et Lyubomirsky
+  (2013), de Dutton et Aron (1974), de Fiese et al. (2002) et de Muise,
+  Schimmack et Impett (2015) ; le PDF de « The Date Night Opportunity »
+  (2e édition, 2023 ; l'édition de 2012, celle des « trois fois et demie »,
+  n'a pas été retrouvée) ; trois pages du Gottman Institute (« Turn Towards
+  Instead of Away », « 6 Hours a Week to a Better Relationship », « The
+  Six-Second Kiss ») ; le résumé du « 第4回ジャパン・セックス・サーベイ2020 »
+  du 日本家族計画協会 (5 029 personnes de 20 à 69 ans, février 2020) ; la
+  transcription japonaise de la conférence TED d'Esther Perel (2013), citée
+  sous son titre anglais, son titre japonais contenant 「の秘訣」, que les
+  contrôles refusent ; la page du NIMH sur le trouble affectif saisonnier.
+- **Les liens** : le pilier ouvre sur la liste des huit articles et mène au
+  好きか情か診断, à la カップル質問集, aux langages de l'amour, au 夫婦の危機,
+  au 夫婦カウンセリング et à l'évaluation (`data-bilan-src="article-flamme"`) ;
+  les autres articles aux jeux (究極の選択, ネバーハブアイエバー, 真実か挑戦か
+  et sa version adulte, 大人の質問クイズ, どっちゲーム, どれだけ知ってる？クイズ),
+  au compteur 付き合って何日？, aux 結婚記念日の名前, à l'一年の振り返り, au
+  家事分担診断, au 体の相性診断, à la ラブランゲージ診断 et aux 深い質問.
+  Chaque article finit sur la carte du pilier, et le pilier sur celle du
+  夫婦の危機. Le lien de `couple-ryoko-yasui` vers le partage des dépenses
+  (`dosei-seikatsuhi-wariai`, cocon de l'argent) reste en texte simple jusqu'à
+  ce que sa cible soit écrite.
+- **Vérification** : `tics-redaction`, `liens-supports` et `gras.py` sans
+  signal sur les neuf, construction datée du 14 février 2027 (1 584 pages,
+  0 échec), `verifie-langue liens ja` (0 erreur), `verifie-article` (« Tout
+  est bon »), pages ouvertes dans Chromium à 360, 390 et 1 280 px, en clair
+  et en sombre (aucun débordement, aucune erreur, aucun lien mort).
+  `restants.py` compte 27 articles sans texte japonais : les cocons de
+  l'argent (dès le 14 février 2027), de la distance et des signes.
 
 ## Lot 10i (14 décembre 2026) : le cocon de la プロポーズ
 
