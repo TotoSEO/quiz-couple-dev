@@ -898,6 +898,74 @@ Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pa
   parcours e-mail (lot 11 : une adresse laissée à la porte d'une page /ja/ est
   rangée en japonais, sans e-mail du parcours tant qu'il n'a pas ses textes).
 
+## Lot 10g, première partie (14 décembre 2026) : la vie de couple, les langages de l'amour, la jalousie
+
+Huit des onze articles du lot, chacun sur la requête que la saisie
+semi-automatique de Google propose au Japon (`kw/graines-10g.json` et
+`kw/res-10g.json` de la session : 168 requêtes). Les trois articles sur le
+浮気 (signes, micro-tromperie, pardon, publiés les 19, 22 et 26 décembre)
+viennent dans la seconde partie, avant leur date.
+
+| Article | Requête visée | Ce qui change par rapport au français |
+|---|---|---|
+| `koibito-yurusenai-koto` | 恋人 許せないこと, 恋愛 我慢しすぎ, 彼氏 見下してくる | sept choses à ne pas accepter ; Gottman et Levenson 2000 ; DV相談＋, #8008, 110番 |
+| `shiawase-janai-renai` | 彼女 冷めた サイン, 妻 冷めた サイン | neuf signes, sans le tableau ; « 彼氏 冷めた サイン » reste au test « m'aime-t-il encore » |
+| `kareshi-nanimo-shite-kurenai` | 彼氏 何もしてくれない, 彼氏 私ばっかり, 釣った魚に餌をやらない | クリスマスイブ, 誕生日, quand on est malade ; Hill, Rubin et Peplau 1976 ; l'article français n'a pas d'image, le japonais non plus |
+| `natsu-date` | 夏 デート 何する, 夏 カップル やること, 夏 デート 安い | 熱中症, 川遊び et 増水, 蚊取り線香, 朝市, 使い捨てカメラ ; les Perséides d'après le 国立天文台 (極大 vers le 13 août, juste avant お盆) ; aucun prix |
+| `wakareru-ka-tsuzukeru-ka` | 別れるか迷う 判断基準, 別れるべきサイン | onze signes ; Gottman 1993, Amato, Loomis et Booth 1995, Basson 2000 ; « 別れるべきか 診断 » reste au test de fin de couple |
+| `ryoko-kenka-couple` | カップル 旅行 喧嘩, 旅行中 喧嘩 仲直り, 成田離婚 | une section 成田離婚 ; l'IFOP de 2022, Talker Research de 2026, Coffey et al. 2024 ; ligne de sources |
+| `ai-no-gengo` | 愛の言語, 5つの愛の言語 (とは, 相性, 本), ラブランゲージ (とは, 種類, 意味) | 『愛を伝える5つの方法』, la お弁当 et la LINE, Noël ; Impett, Park et Muise 2024, Mostova, Stolarski et Matthews 2022 ; « 診断 » et « テスト » restent au test |
+| `shitto-ijo` | 異常な嫉妬 (病気), 嫉妬心 強い, 嫉妬深い 治し方 | 既読スルー, 羹に懲りて膾を吹く ; une section « 異常な嫉妬は病気？ » d'après MSDマニュアル家庭版 (妄想症, 嫉妬型) ; « 嫉妬深さ 診断 » reste au test |
+
+- **Les faits lus à la source** (14 décembre 2026, résumés sur OpenAlex sauf
+  mention) : Gottman et Levenson 2000 (14 ans de suivi, les émotions
+  négatives pendant les disputes prédisent les divorces précoces) ; Hill,
+  Rubin et Peplau 1976 (deux ans, l'implication inégale prédit la rupture) ;
+  Gottman 1993 (73 couples suivis quatre ans, trois façons stables de se
+  disputer, deux instables) ; Amato, Loomis et Booth 1995 (douze ans : les
+  enfants des familles très conflictuelles vont mieux si les parents se
+  séparent, ceux des familles peu conflictuelles s'ils restent) ; Basson 2000
+  (le désir « réactif » des relations longues) ; Coffey, Shahvali, Kerstetter
+  et Aron 2024 (238 partenaires et 102 couples : les expériences nouvelles en
+  vacances vont avec plus de passion et d'intimité au retour) ; Impett, Park
+  et Muise 2024 (peu de recherches, qui n'appuient pas solidement les trois
+  hypothèses du livre de Chapman ; l'amour comme une alimentation
+  équilibrée) ; Mostova, Stolarski et Matthews 2022 (100 couples : exprimer
+  son affection comme l'autre préfère la recevoir va avec plus de
+  satisfaction, l'empathie aide chez les hommes seulement). Lus sur leur
+  page : le 国立天文台 (« 主な流星群 »), l'IFOP pour Voyage Avec Nous
+  (1 099 personnes en couple, juin 2022), Talker Research pour Club Wyndham
+  (2 000 Américains, mars 2026), l'article 成田離婚 de ja.wikipedia.org et la
+  page « 妄想症 » de MSDマニュアル家庭版 (revue en juillet 2025 :
+  le type « 嫉妬型 », un mois au moins, la conviction qui résiste aux
+  preuves, le risque de violence).
+- **Ce qui n'est pas écrit**, faute de source lue : « le mépris, parmi les
+  plus prédictifs d'une rupture », « l'une des causes les plus fréquentes de
+  rupture », les chiffres d'OpinionWay (28 %, 83 %), « deux heures par
+  jour » et « 70 % des parents » (introuvables sur la page de Talker
+  Research que cite le français), « la hiérarchie des langages bouge selon
+  les périodes », « au bout d'un mois, l'effet est déjà là », la réassurance
+  qui « soulage vingt minutes », « un psy accélère énormément », le terme
+  「嫉妬妄想」 (aucune source lue ne l'emploie). Les blocs d'appel vers un
+  test sont partis : le test est lié dans le texte, sur des mots qui disent
+  ce qu'il mesure.
+- **Les liens** : chaque article a au moins deux liens dans le texte, sur des
+  mots qui disent le sujet de la page visée (le test des langages sur
+  « 自分のいちばん強い愛の言語 », celui de la jalousie sur « どんな場面で
+  嫉妬し », « qui aime le plus » sur « 自分のほうが多く与えている ») ; les
+  articles réservés au français (manque de communication, disputes, sauver
+  son couple) ne sont pas liés ; les articles du lot se renvoient par des
+  cartes « あわせて読みたい ».
+- **L'outil d'écriture** (`ecrire.py`) accepte désormais un article français
+  sans image : l'article japonais reste alors sans image lui aussi.
+- **Vérification** : `tics-redaction`, `liens-supports` et `gras.py` sans
+  signal sur les huit, construction datée du 16 décembre (l'article sur la
+  jalousie sort le 15), `verifie-langue liens ja` (0 erreur),
+  `verifie-article` sur les huit adresses, pages ouvertes dans Chromium à
+  360, 390 et 1 280 px, en clair et en sombre (aucun débordement, aucune
+  erreur, aucun lien mort). `restants.py` compte 60 articles sans texte
+  japonais après ce lot.
+
 ## Lot 10f (9 décembre 2026) : la psychologie masculine et l'ex
 
 Neuf articles, chacun sur la requête que la saisie semi-automatique de

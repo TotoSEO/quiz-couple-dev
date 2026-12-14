@@ -113,7 +113,8 @@ for interne in QUELS:
     image = champ_fr(fr, 'featuredImage')
     pub = champ_fr(fr, 'publishedAt')
     mod = champ_fr(fr, 'modifiedAt')
-    assert image and pub, interne
+    # un article français sans image (featuredImage: '') reste sans image en japonais
+    assert image is not None and pub, interne
 
     sections = []
     for s in A['sections']:
