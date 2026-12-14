@@ -19,7 +19,7 @@ le met à jour dans la PR de chaque lot.
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | fait le 9 décembre 2026 : `LANGUES_CACHEES` vide, `PAGES_EN_ATTENTE.ja` vide (le blog arrive par lots) |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | fait le 9 décembre 2026 : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente), 8c (application, écran de commande, rapport, serveur et base), 8d (les cent questions), 8e (le point), 8f (e-mails, PDF) et 8g (l'évaluation ouverte en japonais, ses encarts, la porte e-mail) |
 | 9 | Thème astral | fait le 9 décembre 2026 : la page 「ふたりのホロスコープ相性」, le rapport, l'e-mail, la page de paiement, les conditions, les cartes sous 誕生日 et 名前×星座, les aperçus |
-| 10 | Blog | en cours : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g, 10h (le 夫婦カウンセリング et le 夫婦の危機) et 10n (les trois histoires d'amour) le 14 décembre 2026 ; restent les 45 articles des cocons de 2027 |
+| 10 | Blog | en cours : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g, 10h (le 夫婦カウンセリング et le 夫婦の危機) 10n (les trois histoires d'amour) et 10i (le cocon de la プロポーズ) le 14 décembre 2026 ; restent les 36 articles des cocons de 2027 (マンネリ, お金, 遠距離恋愛, 星座と恋愛) |
 | 11 | E-mails du parcours | à faire |
 
 ## Lot 0 (8 décembre 2026)
@@ -897,6 +897,51 @@ Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pa
 - **Reste** : les 113 articles du blog (lot 10, sous-lots 10c à 10n) et le
   parcours e-mail (lot 11 : une adresse laissée à la porte d'une page /ja/ est
   rangée en japonais, sans e-mail du parcours tant qu'il n'a pas ses textes).
+
+## Lot 10i (14 décembre 2026) : le cocon de la プロポーズ
+
+Les neuf articles du deuxième cocon, programmés comme en français, du
+13 au 28 janvier 2027 : un pilier et huit articles, écrits pour les requêtes
+japonaises (`kw/graines-10i.json` et sa réponse dans le scratchpad de la
+session), jamais traduits du français.
+
+| Article | Requête visée | Ce qui change par rapport au français |
+|---|---|---|
+| `propose` (pilier, 13 janvier) | プロポーズ (とは, とは 婚約, いつ, 準備, 流れ, 言葉, 場所, 指輪なし) | les chiffres de la ゼクシィ (75.6 %, 57.5 mois, 55.9 %, 43.8万円), le 婚約 au sens du droit (法テラス), le mariage par le 婚姻届 (民法739 et 731) ; ni « deux à cinq ans », ni « trois ans, moins de divorces », ni « une demande sur vingt par une femme » |
+| `propose-hoho` (14 janvier) | プロポーズ やり方, 方法, 手順, 流れ 当日, 準備 いつから, 言葉 例, 指輪なし 何渡す | sept étapes, des exemples de phrases écrits en japonais, le 婚約記念品 acheté à deux (13.0 %) et les cadeaux autres que la bague ; la visite aux parents après la demande et le 顔合わせ (74.2 %) à la place de la demande de la main |
+| `propose-idea` (16 janvier) | プロポーズ アイデア, サプライズ, 自宅, 演出, 旅行, 夜景 | trente idées (le français en annonce trente et en liste trente-cinq), avec le 夜景, le 観覧車, le 旅館, le 花火, l'イルミネーション et le 初日の出 |
+| `kosai-kikan-kekkon` (18 janvier) | 付き合って何年で結婚 (平均, 中央値, 30代, 20代後半), 交際期間 結婚 (マッチングアプリ, 結婚相談所) | le tableau de la ゼクシィ : 57.5 mois de moyenne, 49.3 % sous trois ans (médiane entre trois et quatre ans), par âge et par lieu de rencontre (école 80.8, travail 61.6, applis 32.3, agence 16.0 mois, ses 22 réponses dites) ; l'âge au premier mariage (こども白書) ; sans l'étude d'Emory sur la durée avant les fiançailles, absente du résumé lu |
+| `propose-zencho` (20 janvier) | プロポーズ 前兆 (旅行, なし, 彼氏), プロポーズ サイン, プロポーズ 予感 外れ | douze signes, les faux signes avec l'anniversaire et le jour anniversaire (« 予感 外れ ») ; ni スピリチュアル, ni タロット |
+| `konyaku-yubiwa-soba` (22 janvier) | 婚約指輪 相場 (20代, 30代), 値段 (平均, 中央値), 給料3ヶ月分, いらない, 男性 お返し | la répartition des 258 bagues (60.7 % sous 40万円, médiane dans les 30万円), l'âge (les petits effectifs dits), le 「給料の3か月分」 des CM de De Beers (1971-2001, Wikipédia, « と言われています »), le collier (22.5万円), la paire d'alliances (32.1万円), la お返し (18.6万円) ; ni euros, ni dollars, ni « deux à trois fois moins cher » |
+| `konyaku-kikan` (24 janvier) | 婚約期間 (とは, 平均, 何する, 長い), 婚約から入籍まで, 顔合わせ 結納 | pas de durée moyenne inventée : la durée dépend du 結婚式 ; 顔合わせ 74.2 % et 結納 26.5 % ; le coût des 挙式・披露宴・食事会 (210.1万円, 298.6万円) et la ご祝儀 (161.7万円) ; le nom (民法750), le régime des biens (762) et le contrat de mariage avant le 婚姻届 (755, 758) |
+| `gyaku-propose` (26 janvier) | 逆プロポーズ (やり方, 言葉, プレゼント, 指輪の代わり, 情けない), 女性からプロポーズ | des phrases écrites en japonais, les cadeaux pour lui, la お返し de la ゼクシィ en repère ; sans pourcentage de demandes faites par une femme (le rapport ne sépare pas les sexes), sans la légende du 29 février |
+| `kareshi-kekkon-suru-ki-ga-nai` (28 janvier) | 結婚する気がない彼氏 (特徴, 見切り, 別れるべき, バツイチ), 事実婚 (とは, デメリット, 相続, 子供) | le 事実婚 à la place du pacs : 配偶者 au sens du 国民年金法 (5条7項) et du 健康保険法 (3条7項), pas au sens du 民法 (739, 890 : pas d'héritage sans testament, 964), la reconnaissance de l'enfant (772, 779), le nom de chacun (750) |
+
+- **Les faits lus à la source** (14 décembre 2026) : le rapport détaillé du
+  « 結婚マーケット調査2025 » de la リクルートブライダル総研 (publié le
+  22 janvier 2026 ; 821 personnes de 20 à 49 ans mariées d'avril 2024 à mars
+  2025), lu tableau par tableau, sans comparaison avec l'ancienne « ゼクシィ
+  結婚トレンド調査 », comme le rapport le demande ; le Code civil, le
+  国民年金法 et le 健康保険法 par l'API des lois d'e-Gov (textes XML) ; la
+  FAQ du 法テラス sur la rupture des fiançailles ; le résumé de Francis-Tan et
+  Mialon (Economic Inquiry, 2015) par OpenAlex ; la page « デビアス » de
+  Wikipédia en japonais, qui signale elle-même des sources insuffisantes ;
+  la こども白書 de 2025 pour l'âge au premier mariage.
+- **Les liens** : le pilier ouvre sur la liste des huit articles et mène au
+  結婚すべきか診断, à l'article des questions d'avenir (結婚前に話し合うこと) et à l'évaluation
+  (`data-bilan-src="article-mariage"`) ; les autres pages au 同棲診断, au
+  結婚式スタイル診断, au 運命の人診断, à la peur de l'engagement et à 別れるか
+  迷う時. Chaque article finit sur la carte du pilier, et le pilier sur celle
+  des questions d'avenir. Les liens déjà écrits vers `/ja/blog/propose/` (les
+  questions d'avenir) et `/ja/blog/kareshi-kekkon-suru-ki-ga-nai/` (la peur de
+  l'engagement) deviennent actifs le jour de leur cible.
+- **Vérification** : `tics-redaction`, `liens-supports` et `gras.py` sans
+  signal sur les neuf, construction datée du 29 janvier 2027 (1 521 pages,
+  0 échec), `verifie-langue liens ja` (0 erreur), `verifie-article` (« Tout
+  est bon »), pages ouvertes dans Chromium à 360, 390 et 1 280 px, en clair
+  et en sombre (aucun débordement, aucune erreur, aucun lien mort).
+  `restants.py` compte 36 articles sans texte japonais : les cocons de la
+  マンネリ (dès le 29 janvier 2027), de l'argent, de la distance et des signes.
 
 ## Lot 10n (14 décembre 2026) : les trois histoires d'amour
 
