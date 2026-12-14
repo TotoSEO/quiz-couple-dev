@@ -19,7 +19,7 @@ le met à jour dans la PR de chaque lot.
 | Ouverture | `ja` sort de `LANGUES_CACHEES` | fait le 9 décembre 2026 : `LANGUES_CACHEES` vide, `PAGES_EN_ATTENTE.ja` vide (le blog arrive par lots) |
 | 8 | Évaluation payante, CGV, 特定商取引法, e-mails, PDF, base | fait le 9 décembre 2026 : 8a (conditions et 特定商取引法に基づく表記), 8b (page de vente), 8c (application, écran de commande, rapport, serveur et base), 8d (les cent questions), 8e (le point), 8f (e-mails, PDF) et 8g (l'évaluation ouverte en japonais, ses encarts, la porte e-mail) |
 | 9 | Thème astral | fait le 9 décembre 2026 : la page 「ふたりのホロスコープ相性」, le rapport, l'e-mail, la page de paiement, les conditions, les cartes sous 誕生日 et 名前×星座, les aperçus |
-| 10 | Blog | en cours : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g et 10h (le 夫婦カウンセリング et le 夫婦の危機) le 14 décembre 2026 ; restent les trois histoires et les 45 articles des cocons de 2027 |
+| 10 | Blog | en cours : 10a (adresses des 125 articles, catégories, auteur, temps de lecture, compteur de lectures) et 10b (les douze 星座の相性) faits le 9 décembre 2026, 10c à 10f le même jour, 10g, 10h (le 夫婦カウンセリング et le 夫婦の危機) et 10n (les trois histoires d'amour) le 14 décembre 2026 ; restent les 45 articles des cocons de 2027 |
 | 11 | E-mails du parcours | à faire |
 
 ## Lot 0 (8 décembre 2026)
@@ -897,6 +897,48 @@ Thomas, ce jour-là : « continue jusqu'à ce que ce soit fini ». Toutes les pa
 - **Reste** : les 113 articles du blog (lot 10, sous-lots 10c à 10n) et le
   parcours e-mail (lot 11 : une adresse laissée à la porte d'une page /ja/ est
   rangée en japonais, sans e-mail du parcours tant qu'il n'a pas ses textes).
+
+## Lot 10n (14 décembre 2026) : les trois histoires d'amour
+
+Les trois articles de la catégorie ラブストーリー. Leurs dates françaises (22,
+23 et 24 octobre) sont passées : ils sont en ligne dès la fusion
+(`kw2/graines.json`, `kw2/graines2.json` et leurs réponses dans le scratchpad
+de la session pour les requêtes).
+
+| Article | Requête visée | Ce qui change par rapport au français |
+|---|---|---|
+| `marie-antoinette-fersen` | マリーアントワネット フェルゼン (実話, 出会い, 年齢, 最後, 手紙), フェルゼン (実在, 最期, 死因), マリーアントワネット 手紙 (内容, 暗号, 黒塗り), ヴァレンヌ逃亡事件 | la フェルゼン de 『ベルサイユのばら』 en tête (l'un des quatre 主人公, 『週刊マーガレット』 1972-1973, film d'animation du 31 janvier 2025), フェルセン donné une fois ; le même âge (nés en 1755) et la date du bal (30 janvier 1774) ; ヴァレンヌ逃亡事件 nommé ; « encre sympathique, cryptage » (暗号) ; sa mort racontée (rumeur d'empoisonnement du prince héritier, foule, innocenté), et le manga qui le fait mourir ce jour-là ; Bondy, « jamais marié » et « dernière rencontre » retirés (rien de lu à la source) |
+| `curie-fusai` | キュリー夫人 夫 (名前, 死因), キュリー夫妻 (死因, 娘, 映画), キュリー夫人 (結婚 いつ, 自転車, 日記, パンテオン, 死因) | les deux causes de décès (le chariot de six tonnes rue Dauphine ; l'anémie aplasique, d'après le directeur du sanatorium cité par l'AIP), Ève Curie et 『キュリー夫人伝』 (河野万里子訳, 白水社), le film 『キュリー夫人 天才科学者の愛と情熱』 (2019, sorti au Japon en 2022) ; la phrase de Pierre traduite d'après l'AIP ; Kowalski, l'été 1894 en Pologne, « le soleil et les fleurs », 1908 retirés |
+| `juliette-drouet-victor-hugo` | ジュリエット・ドルーエ, ヴィクトル・ユゴー (手紙, 記念館), ヴィクトル・ユーゴー (レ・ミゼラブル), レ・ミゼラブル 作者 ユゴー | 『レ・ミゼラブル』 et le mariage de マリユス et コゼット le 16 février 1833 en tête, la ヴィクトル・ユゴー記念館 ; ユーゴー donné une fois (seul, ce mot renvoie à des personnages d'anime) ; le « mariage symbolique » de 1839 et la tuberculose de Claire (chronologie de Rouen) ; l'adresse de la fin de leur vie n'est pas écrite (Wikipédia dit 124, avenue Victor-Hugo ; Rouen, le 130, avenue d'Eylau en 1878, avenue renommée en 1881) |
+
+- **Les faits lus à la source** (14 décembre 2026) : l'étude de Michelin,
+  Pottier et Andraud (Science Advances, 2021, texte de PubMed Central) et
+  l'article d'Anne Michelin dans The Conversation (3 janvier 2022) ; les
+  pages de Wikipédia sur Fersen (français et anglais), la fuite à Varennes et
+  『ベルサイユのばら』 (japonais) ; dix-sept pages de l'exposition de l'AIP
+  sur Marie Curie et sa page de citations ; Wikipédia en français et en
+  japonais pour le lieu du mariage (Sceaux), la première femme au Panthéon
+  pour ses propres mérites, la rue Dauphine, la traduction et le film ;
+  l'édition des lettres de Juliette Drouet de l'université de Rouen
+  (présentation, biographie, chronologie : 17 647 lettres en ligne le
+  14 décembre 2026) ; Wikipédia en français pour l'interdiction de sortir
+  seule, le cortège de Claire, la tombe de Saint-Mandé et le texte de Hugo
+  du 25 septembre 1870, qu'aucune source primaire lisible depuis la session
+  n'a donné (le site des ressources de la Maison de Victor Hugo répondait
+  503). Les lignes de sources des trois articles citent ces pages.
+- **Les liens** : le test 恋か友情か (« 恋だったのか、熱い友情だったのか ») et
+  le 遠距離恋愛診断 pour Marie-Antoinette ; le 結婚式スタイル診断, le
+  健全な恋愛診断 et le 以心伝心ゲーム (« ふたりの共通点 ») pour les Curie ; le
+  ラブランゲージ診断 (« 彼女なりの愛情表現 ») et le 浮気診断 pour Drouet. Le
+  脈あり診断, cible du lien français « garder secret », ne parle pas de ça en
+  japonais : pas de lien. Chaque article finit sur les cartes des deux autres.
+- **Vérification** : `tics-redaction`, `liens-supports` et `gras.py` sans
+  signal sur les trois, construction à la date du jour (1 424 pages,
+  0 échec), `verifie-langue liens ja` (0 erreur), `verifie-article` (« Tout
+  est bon »), pages ouvertes dans Chromium à 360, 390 et 1 280 px, en clair
+  et en sombre (aucun débordement, aucune erreur, aucun lien mort).
+  `restants.py` compte 45 articles sans texte japonais : les cocons de 2027,
+  du 13 janvier au 2 avril.
 
 ## Lot 10h (14 décembre 2026) : le 夫婦カウンセリング et le 夫婦の危機
 
