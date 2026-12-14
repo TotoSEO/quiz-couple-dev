@@ -675,7 +675,54 @@ export function creerAdsense({
     return sortie;
   }
 
-  return { configure, etat, urlConnexion, rappel, deconnecter, quotidien, rapport, appelGoogle };
+  // Pour comprendre une baisse (14 décembre 2026, Thomas : « Le RPM adsense
+  // s'effondre [...] Les annonces sont pas opti ? Il manque des trucs ? Les
+  // formats sont pas bons ? ») : chaque tableau croise le jour avec une autre
+  // dimension, pour voir ce qui a bougé d'un jour à l'autre (format, bloc,
+  // pays, appareil, ciblage personnalisé ou contextuel, type d'enchère,
+  // acheteur, type d'annonce servie). Lu par la clé de service seulement
+  // (adsense/lecture.mjs, workflow adsense-lecture.yml, réponse chiffrée).
+  async function analyse(debut, fin) {
+    await jetonAcces();
+    const p = await periodeDemandee(debut, fin);
+    const base = { debut: p.debut, fin: p.fin, tri: '+DATE', limite: 5000 };
+    const DEMANDES = ['AD_REQUESTS', 'MATCHED_AD_REQUESTS'];
+    const VUES = ['ACTIVE_VIEW_VIEWABILITY', 'ACTIVE_VIEW_MEASURABILITY'];
+    const croise = (dim, essais) => () => rapportEchelle({ ...base, dimensions: ['DATE', dim] }, essais);
+    const taches = {
+      jours: () => rapportEchelle({ ...base, dimensions: ['DATE'] },
+        [[...SOMMES, ...DEMANDES, ...VUES], [...SOMMES, ...DEMANDES], SOMMES, SOMMES_ANNONCES]),
+      formats: croise('AD_FORMAT_NAME', [[...SOMMES_ANNONCES, ...DEMANDES, ...VUES], [...SOMMES_ANNONCES, ...DEMANDES], SOMMES_ANNONCES]),
+      blocs: croise('AD_UNIT_NAME', [[...SOMMES_ANNONCES, ...DEMANDES, ...VUES], [...SOMMES_ANNONCES, ...DEMANDES], SOMMES_ANNONCES]),
+      pays: croise('COUNTRY_CODE', [SOMMES, SOMMES_ANNONCES]),
+      appareils: croise('PLATFORM_TYPE_NAME', [[...SOMMES, ...DEMANDES], SOMMES, SOMMES_ANNONCES]),
+      ciblage: croise('TARGETING_TYPE_NAME', [SOMMES_ANNONCES]),
+      encheres: croise('BID_TYPE_NAME', [SOMMES_ANNONCES]),
+      acheteurs: croise('BUY_SIDE_NAME', [SOMMES_ANNONCES]),
+      servies: croise('SERVED_AD_TYPE_NAME', [SOMMES_ANNONCES]),
+    };
+    const cles = Object.keys(taches);
+    const res = await Promise.allSettled(cles.map((k) => taches[k]()));
+    const tableaux = {};
+    const erreurs = {};
+    let devise = null;
+    res.forEach((x, i) => {
+      if (x.status === 'fulfilled') {
+        tableaux[cles[i]] = x.value.lignes.filter((l) => isoValide(l.DATE));
+        devise = devise || x.value.devise;
+      } else {
+        erreurs[cles[i]] = x.reason instanceof ErreurAdsense ? { code: x.reason.code, texte: x.reason.message } : { code: 'interne', texte: 'Erreur inattendue.' };
+      }
+    });
+    if (!Object.keys(tableaux).length) {
+      const premiere = res.find((x) => x.status === 'rejected');
+      if (premiere && premiere.reason instanceof ErreurAdsense) throw premiere.reason;
+      throw new ErreurAdsense('google', 'Aucune lecture n\'a abouti.', 502);
+    }
+    return { compte: COMPTE_COURT, devise, fuseau: p.fuseau, debut: p.debut, fin: p.fin, tableaux, erreurs };
+  }
+
+  return { configure, etat, urlConnexion, rappel, deconnecter, quotidien, rapport, analyse, appelGoogle };
 }
 
 function has(o, k) { return !!o && Object.prototype.hasOwnProperty.call(o, k); }

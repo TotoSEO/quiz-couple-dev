@@ -1,0 +1,82 @@
+name: Admin · AdSense, lecture chiffrée
+
+# Le rapport AdSense croisé jour par jour (format, bloc, pays, appareil,
+# ciblage, enchère, acheteur, type d'annonce servie), pour comprendre une
+# variation du RPM (adsense/lecture.mjs, qui appelle l'action « analyse » de
+# la fonction admin-adsense avec la clé de service).
+#
+# À lancer à la main (« Run workflow »), jamais programmé. Le journal est
+# public, comme le dépôt : la réponse n'y est écrite que chiffrée avec la clé
+# publique donnée en entrée (une clé RSA, PEM encodé en base64 sur une ligne),
+# dont seule la personne qui a lancé le workflow a la clé privée. Même
+# chiffrement et même lecture que compta-paiements.yml (AES-256-CBC, clé
+# chiffrée en RSA-OAEP SHA-256), le fichier déchiffré s'appelant ici
+# adsense.json.
+
+on:
+  workflow_dispatch:
+    inputs:
+      debut:
+        description: 'Premier jour lu (AAAA-MM-JJ, fuseau du compte AdSense)'
+        required: true
+        default: '2026-12-01'
+        type: string
+      fin:
+        description: 'Dernier jour lu (AAAA-MM-JJ)'
+        required: true
+        type: string
+      cle_publique:
+        description: 'Clé publique RSA (PEM encodé en base64 sur une ligne) qui chiffre la réponse'
+        required: true
+        type: string
+
+concurrency:
+  group: adsense-lecture
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  lecture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
+      DEBUT: ${{ inputs.debut }}
+      FIN: ${{ inputs.fin }}
+      CLE_PUBLIQUE: ${{ inputs.cle_publique }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            adsense/lecture.mjs
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Rapport AdSense, chiffré
+        run: |
+          set -euo pipefail
+          umask 077
+          d=$(mktemp -d)
+          trap 'rm -rf "$d"' EXIT
+          printf '%s' "$CLE_PUBLIQUE" | tr -d ' \n\r' | base64 -d > "$d/publique.pem"
+          bits=$(openssl pkey -pubin -in "$d/publique.pem" -noout -text | sed -nE 's/.*Public-Key: \(([0-9]+) bit\).*/\1/p')
+          if [ -z "$bits" ] || [ "$bits" -lt 2048 ]; then echo "clé publique RSA de 2048 bits au moins attendue"; exit 1; fi
+          node adsense/lecture.mjs "$DEBUT" "$FIN" "$d/adsense.json"
+          gzip -9 -c "$d/adsense.json" > "$d/adsense.gz"
+          openssl rand 32 > "$d/cle"
+          openssl rand 16 > "$d/iv"
+          K=$(od -An -tx1 "$d/cle" | tr -d ' \n')
+          IV=$(od -An -tx1 "$d/iv" | tr -d ' \n')
+          openssl enc -aes-256-cbc -K "$K" -iv "$IV" -in "$d/adsense.gz" -out "$d/donnees"
+          cat "$d/cle" "$d/iv" | openssl pkeyutl -encrypt -pubin -inkey "$d/publique.pem" \
+            -pkeyopt rsa_padding_mode:oaep -pkeyopt rsa_oaep_md:sha256 -pkeyopt rsa_mgf1_md:sha256 > "$d/cle.enc"
+          unset K IV
+          echo '----- CLE -----'
+          base64 -w 76 "$d/cle.enc"
+          echo '----- DONNEES -----'
+          base64 -w 76 "$d/donnees"
+          echo '----- FIN -----'
