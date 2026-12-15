@@ -278,6 +278,38 @@ des impressions. Lu dans le rapport d'AdSense croisé jour par jour
   dimanche 13, son plus mauvais jour.
 - Rien n'a été changé ce jour-là.
 
+## Les pages sans AdSense (15 décembre 2026)
+
+Thomas, le 15 décembre : « on est forcément passé à côté de quelque chose dans
+la config ou les emplacements ». Oui : sur trois pages sur dix du groupe
+AdSense, Google ne se chargeait jamais.
+
+- **Ce qui se passait.** Le script d'AdSense ne partait qu'au premier
+  défilement ou au premier geste dans le moteur, la règle écrite pour The
+  Moneytizer (« rien dans le premier écran avant que la personne ait bougé »).
+  Une page lue sans défiler, ou quittée par un lien du premier écran (le menu,
+  une carte de l'accueil), n'avait ni bandeau en bas ni vignette au lien
+  suivi, et AdSense ne la comptait pas.
+- **Ce que ça faisait.** Du 8 au 13 décembre, AdSense a compté de 69,8 à
+  72,5 % des pages chargées par le groupe AdSense (`PAGE_VIEWS` du rapport
+  jour par jour contre `page_views` du groupe, écrans de résultat exclus) :
+  de 3 800 à 4 100 pages par jour sans aucune annonce. Les pages sans
+  publicité (`ROUTES_SANS_PUB`) n'y sont pour rien : elles ne tirent pas de
+  groupe.
+- **Ce qui change.** Le script part au chargement complet de chaque page, sur
+  un moment libre du navigateur (`requestIdleCallback`, deux secondes au
+  plus) : le bandeau du bas et la vignette valent pour toutes les pages. Les
+  blocs dans la page attendent toujours le premier défilement ou le premier
+  geste dans le moteur, et rien ne change pour le groupe de la régie.
+- **Ce qu'on attend.** Une part des pages comptées par AdSense au-dessus de
+  95 %, et plus d'ancres et de vignettes. Ces pages-là rapportent moins que la
+  moyenne (on y reste peu), le gain se lit donc au revenu pour 1 000 pages du
+  groupe, sur trois jours entiers, à partir du 16 décembre.
+- **Ce que The Moneytizer faisait de plus.** Ses 40 000 impressions par jour
+  venaient du rafraîchissement de ses emplacements toutes les 37 secondes, vus
+  ou non. AdSense n'a pas de rafraîchissement automatique : chaque page affiche
+  ses annonces une fois, et chacune est payée plus cher.
+
 ## Comment on mesure
 
 - **Le rapport croisé jour par jour** : « Run workflow » sur « Admin ·

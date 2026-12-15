@@ -178,9 +178,15 @@
   // data-regie sur <html>). Les emplacements dans le flux reçoivent un bloc
   // d'annonces AdSense (ADSENSE.blocs, par format) ; le bandeau collé en bas et
   // la pleine page entre deux pages viennent des annonces automatiques,
-  // réglées dans AdSense. Le script d'AdSense ne part qu'au premier défilement
-  // ou au premier geste dans le moteur : son bandeau collé en bas arrive avec
-  // lui, et rien ne doit être à l'écran avant que la personne ait bougé.
+  // réglées dans AdSense. Le script d'AdSense part au chargement complet de
+  // la page, sur un moment libre du navigateur : le bandeau collé en bas
+  // arrive avec lui, et la vignette peut s'afficher au premier lien suivi,
+  // même sans défilement. Les blocs dans la page attendent, eux, le premier
+  // défilement ou le premier geste dans le moteur. Jusqu'au 15 décembre 2026,
+  // le script attendait lui aussi ce premier mouvement, et Google ne se
+  // chargeait que sur sept pages sur dix du groupe AdSense (9 014 à
+  // 10 302 pages comptées par AdSense, du 8 au 13 décembre, pour 12 861 à
+  // 14 218 pages chargées) : les autres n'avaient ni bandeau ni vignette.
   //
   // ?qc-regie=adsense ou ?qc-regie=regie dans l'adresse force le groupe de
   // l'appareil pour sept jours, pour regarder une page avec l'une ou l'autre.
@@ -1066,12 +1072,27 @@
     verifie();
   }
 
-  // Le groupe AdSense : pas d'interstitiel ni de footer de la regie ; les
-  // emplacements dans le flux qui ont un bloc AdSense partent a l'approche,
-  // comme ceux de la regie, mais seulement apres le premier defilement ou le
-  // premier geste dans le moteur, avec le script d'AdSense (voir en tete du
-  // bloc AdSense). Un emplacement sans bloc se replie hors de l'ecran.
+  // Le groupe AdSense : pas d'interstitiel ni de footer de la regie. Le
+  // script d'AdSense part tout de suite (on est deja a l'evenement load),
+  // sur un moment libre, au plus tard deux secondes apres : ses annonces
+  // automatiques, l'ancre en bas et la vignette entre deux pages, valent
+  // pour toute la page. Les emplacements dans le flux qui ont un bloc
+  // AdSense partent a l'approche, comme ceux de la regie, mais seulement
+  // apres le premier defilement ou le premier geste dans le moteur (voir en
+  // tete du bloc AdSense). Un emplacement sans bloc se replie hors de l'ecran.
+  function scriptAdsenseAuRepos() {
+    var fait = false;
+    function lance() {
+      if (fait) return;
+      fait = true;
+      try { chargeAdsense(); } catch (e) {}
+    }
+    if ('requestIdleCallback' in window) window.requestIdleCallback(lance, { timeout: 2000 });
+    else setTimeout(lance, 200);
+  }
+
   function demarreAdsense() {
+    scriptAdsenseAuRepos();
     try { surveilleAncre(); } catch (e) {}
     try { sansVignetteVersNosOffres(); } catch (e) {}
     try { bandeauDuTest(); } catch (e) {}
