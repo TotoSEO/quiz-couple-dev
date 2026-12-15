@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-14T19:09:01.435Z",
+  "genere_le": "2026-12-15T03:23:27.508Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-14",
+  "aujourdhui": "2026-12-15",
   "melange": {
     "midi": {
       "1": "choisirait",
@@ -28,39 +28,12 @@
     },
     "matin": "choisirait"
   },
-  "reserve_jours": 108,
+  "reserve_jours": 107,
   "a_remplir": [],
   "a_corriger": [],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-11-14",
-      "creneau": "matin",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-14",
-      "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "publie",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-14",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "publie",
-      "texte": null,
-      "erreur": null
-    },
     {
       "jour": "2026-11-15",
       "creneau": "matin",
