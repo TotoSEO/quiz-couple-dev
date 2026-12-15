@@ -4,9 +4,12 @@
   const quizTitle = t('quizzes:testSuisJeAmoureux.title', 'Test suis-je amoureux');
   const quizDesc = t('quizzes:testSuisJeAmoureux.metaDescription', '');
 
-  // Les 20 questions du test, reprises de gd.json pour le balisage Quiz
+  // Les 20 questions du test, reprises de gd.json pour le balisage Quiz : la
+  // série « femme », celle que lisent aussi les langues sans choix (anglais,
+  // néerlandais, japonais). Huit questions ont une cinquième réponse, la peur
+  // ou le non-dit.
   const hasPart = [];
-  const optLetters = ['a', 'b', 'c', 'd'];
+  const optLetters = ['a', 'b', 'c', 'd', 'e'];
   for (let qi = 1; qi <= 20; qi++) {
     const qText = tgd('suisjeamoureux.q' + qi, '');
     if (!qText || qText === 'suisjeamoureux.q' + qi) break;
