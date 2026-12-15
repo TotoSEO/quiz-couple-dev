@@ -288,7 +288,20 @@
                                  ] },
 
     // ── Suis-je amoureux (solo, ascendant : plus de signes = plus de points) ──
-    'suis-je-amoureux': { prefix: 'suisjeamoureux', engine: 'solo', totalQ: 20, pool: 20, quizType: 'suisjeamoureux', ascending: true },
+    // On dit d'abord si l'on pense a un homme ou a une femme (avis du
+    // 15 decembre 2026 : « toutes les questions sont genrees comme si la
+    // personne visee etait une femme »). En francais, en espagnol, en
+    // italien et en allemand, chaque serie parle de lui ou d'elle ; l'anglais
+    // (« they »), le neerlandais (« die persoon ») et le japonais (« その人 »)
+    // sont neutres, ils prennent la serie « femme » sans ecran de choix
+    // (modeParLangue). Les points sont ecrits dans gd.json (ptsExplicites) :
+    // le poids de chaque question fois 0, 1, 3, 5, comme l'ancien bareme
+    // pondere, et la reponse « e » de huit questions (la peur, le non-dit)
+    // vaut entre les deux plus fortes. Le maximum reste 205.
+    'suis-je-amoureux': { modeParLangue: { en: 'femme', nl: 'femme', ja: 'femme' }, modes: [
+      { id: 'homme', emoji: '👨', prefix: 'suisjeamoureuxH', engine: 'solo', totalQ: 20, pool: 20, quizType: 'suisjeamoureux', ascending: true, ptsExplicites: true },
+      { id: 'femme', emoji: '👩', prefix: 'suisjeamoureux', engine: 'solo', totalQ: 20, pool: 20, quizType: 'suisjeamoureux', ascending: true, ptsExplicites: true }
+    ] },
 
     // ── Karmique (typologie du lien : apaisé / miroir / karmique → 4 profils) ──
     'karmique':       { prefix: 'karmique', engine: 'profile', totalQ: 20, pool: 20, quizType: 'karmique', typologie: 'karmique', categoryMap: { a: 'apaise', b: 'miroir', c: 'karmique' } },
@@ -864,6 +877,15 @@
   if (!config) {
     container.innerHTML = '<p class="text-center text-muted-foreground">Quiz non disponible.</p>';
     return;
+  }
+  // Une page a deux formats peut en imposer un dans certaines langues
+  // (modeParLangue : { en: 'femme' }) : quand les textes de la langue sont
+  // neutres, l'ecran de choix ne servirait a rien. Le mode retenu devient la
+  // configuration, comme si la page n'en avait qu'un.
+  if (config.modes && config.modeParLangue && config.modeParLangue[lang]) {
+    for (var mi = 0; mi < config.modes.length; mi++) {
+      if (config.modes[mi].id === config.modeParLangue[lang]) { config = config.modes[mi]; break; }
+    }
   }
 
   // Préfixes de données dont ce quiz a besoin. tgd ne consulte jamais que le
@@ -1797,30 +1819,6 @@
       18: { d: 'curiosite',  w: 2 },
       19: { d: 'ancrage',    w: 2 },
       20: { d: 'synthese',   w: 3 }
-    },
-    // Suis-je amoureux : voir ses defauts, se projeter et accepter que ce reste
-    // amical sont les questions qui tranchent.
-    suisjeamoureux: {
-      1:  { d: 'pensee',       w: 2 },
-      2:  { d: 'corps',        w: 2 },
-      3:  { d: 'pensee',       w: 1 },
-      4:  { d: 'absence',      w: 2 },
-      5:  { d: 'partage',      w: 2 },
-      6:  { d: 'lucidite',     w: 3 },
-      7:  { d: 'exclusivite',  w: 3 },
-      8:  { d: 'place',        w: 1 },
-      9:  { d: 'partage',      w: 2 },
-      10: { d: 'projection',   w: 3 },
-      11: { d: 'entourage',    w: 1 },
-      12: { d: 'apres',        w: 2 },
-      13: { d: 'absence',      w: 2 },
-      14: { d: 'attention',    w: 2 },
-      15: { d: 'don',          w: 2 },
-      16: { d: 'authenticite', w: 3 },
-      17: { d: 'comparaison',  w: 1 },
-      18: { d: 'memoire',      w: 1 },
-      19: { d: 'exclusivite',  w: 3 },
-      20: { d: 'aveu',         w: 3 }
     },
     // Divorce : la peur et les violences sont des questions de securite. Avoir
     // des enfants communs ou etre suivi par un professionnel decrit une

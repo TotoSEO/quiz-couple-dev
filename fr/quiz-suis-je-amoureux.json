@@ -31,7 +31,7 @@
   },
   "section3": {
     "title": "Comment lire votre score",
-    "intro": "Chaque question porte un poids selon sa gravité, et chaque réponse une valeur selon son rang. Le total va de 0 à 205 points. Les réponses les plus intenses ne sont pas toujours celles qui rapportent le plus : idéaliser quelqu'un ou jouer un rôle pour lui plaire vaut moins de points que le connaître avec ses défauts. C'est volontaire, et c'est ce qui permet de séparer l'amour du béguin.",
+    "intro": "Chaque question porte un poids selon sa gravité, et chaque réponse une valeur selon son rang. Le total va de 0 à 205 points. Les réponses les plus intenses ne sont pas toujours celles qui rapportent le plus : idéaliser quelqu'un ou jouer un rôle pour lui plaire vaut moins de points que le connaître avec ses défauts. C'est volontaire, et c'est ce qui permet de séparer l'amour du béguin. Huit questions ont aussi une réponse pour ce qu'on n'ose pas montrer, comme la peur d'être deviné·e ou ce qu'on garde pour soi. Elle rapporte bien plus que les réponses tièdes, parce qu'un sentiment qu'on cache reste un sentiment.",
     "headerScore": "Score total",
     "headerLevel": "Votre situation",
     "headerAnalysis": "Ce que cela signifie",

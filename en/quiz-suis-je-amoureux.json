@@ -31,7 +31,7 @@
   },
   "section3": {
     "title": "How to read your score",
-    "intro": "Each question carries a weight matching how serious it is, and each answer a value matching its rank. The total runs from 0 to 205 points. The most intense answers are not always the ones that score highest: idealising someone or playing a part to please them is worth fewer points than knowing them with their flaws. That is deliberate, and it is what separates love from a crush.",
+    "intro": "Each question carries a weight matching how serious it is, and each answer a value matching its rank. The total runs from 0 to 205 points. The most intense answers are not always the ones that score highest: idealising someone or playing a part to please them is worth fewer points than knowing them with their flaws. That is deliberate, and it is what separates love from a crush. Eight questions also have an answer for what you do not dare to show, such as the fear of being found out or what you keep to yourself. It scores far more than the lukewarm answers, because a feeling you hide is still a feeling.",
     "headerScore": "Total score",
     "headerLevel": "Where you stand",
     "headerAnalysis": "What it means",
