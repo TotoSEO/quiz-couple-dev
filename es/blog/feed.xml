@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Los artículos de Quiz Couple sobre la vida en pareja, la psicología y las historias de amor.</description>
     <language>es</language>
-    <lastBuildDate>Sat, 12 Dec 2026 15:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:15:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/es/blog/</link>
     </image>
+    <item>
+      <title>Celos patológicos: cuando el amor se convierte en vigilancia</title>
+      <link>https://quiz-couple.com/es/blog/celos-patologicos/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/es/blog/celos-patologicos/</guid>
+      <pubDate>Tue, 15 Dec 2026 13:15:00 GMT</pubDate>
+      <category>Psicología</category>
+      <description>Revisar su móvil, imaginar escenarios, sufrir sin pruebas... Los celos patológicos explicados: la frontera con los celos normales, sus raíces y el camino de salida.</description>
+      <media:content url="https://quiz-couple.com/blog/jalousie-maladive.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Los 5 lenguajes del amor: por qué os queréis sin entenderos</title>
       <link>https://quiz-couple.com/es/blog/5-lenguajes-del-amor/</link>
@@ -272,15 +281,6 @@
       <category>Ex</category>
       <description>Ser amigo de tu ex es posible, pero no por cualquier motivo. Las 4 razones que llevan a hacerlo, y las señales de que te impide pasar página.</description>
       <media:content url="https://quiz-couple.com/blog/rester-ami-avec-son-ex.webp" medium="image" type="image/webp" width="1536" height="864"/>
-    </item>
-    <item>
-      <title>60 preguntas sobre el futuro para hacerse en pareja antes de las grandes decisiones</title>
-      <link>https://quiz-couple.com/es/blog/preguntas-sobre-el-futuro-pareja/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/es/blog/preguntas-sobre-el-futuro-pareja/</guid>
-      <pubDate>Tue, 27 Oct 2026 13:30:00 GMT</pubDate>
-      <category>Vida en pareja</category>
-      <description>Vivir juntos, casarse, un hijo... Rara vez se falla por falta de amor, pero a menudo por no haberlo hablado. Las 60 preguntas sobre el futuro que hacerse antes.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-avenir-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

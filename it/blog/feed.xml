@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/it/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Gli articoli di Quiz Couple sulla vita di coppia, la psicologia e le storie d&#39;amore.</description>
     <language>it</language>
-    <lastBuildDate>Sat, 12 Dec 2026 15:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:15:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/it/blog/</link>
     </image>
+    <item>
+      <title>Gelosia patologica: quando l&#39;amore diventa una sorveglianza</title>
+      <link>https://quiz-couple.com/it/blog/gelosia-patologica/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/it/blog/gelosia-patologica/</guid>
+      <pubDate>Tue, 15 Dec 2026 13:15:00 GMT</pubDate>
+      <category>Psicologia</category>
+      <description>Controllare il telefono, immaginare scenari, soffrire senza prove... La gelosia patologica spiegata: il confine con la gelosia normale, le sue radici e la via d&#39;uscita.</description>
+      <media:content url="https://quiz-couple.com/blog/jalousie-maladive.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>I 5 linguaggi dell&#39;amore: perché vi amate senza capirvi</title>
       <link>https://quiz-couple.com/it/blog/5-linguaggi-dell-amore/</link>
@@ -272,15 +281,6 @@
       <category>Storie d&#39;amore</category>
       <description>Per cinquant&#39;anni Juliette Drouet ha scritto a Victor Hugo quasi tutti i giorni. Ha vissuto quasi rinchiusa per lui, poi lo ha seguito in esilio dopo avergli salvato la vita. Ecco la loro storia.</description>
       <media:content url="https://quiz-couple.com/blog/juliette-drouet-victor-hugo-lettres.webp" medium="image" type="image/webp" width="1600" height="900"/>
-    </item>
-    <item>
-      <title>Dopo la morte di Pierre, Marie Curie ha continuato a scrivergli: la storia d&#39;amore dei Curie</title>
-      <link>https://quiz-couple.com/it/blog/pierre-marie-curie-storia-amore/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/it/blog/pierre-marie-curie-storia-amore/</guid>
-      <pubDate>Fri, 23 Oct 2026 06:10:00 GMT</pubDate>
-      <category>Storie d&#39;amore</category>
-      <description>Un incontro nel 1894, un matrimonio senza abito bianco, due biciclette per il viaggio di nozze, il radio e l&#39;incidente del 1906. La storia d&#39;amore di Pierre e Marie Curie.</description>
-      <media:content url="https://quiz-couple.com/blog/pierre-marie-curie-histoire-amour.webp" medium="image" type="image/webp" width="1600" height="900"/>
     </item>
   </channel>
 </rss>

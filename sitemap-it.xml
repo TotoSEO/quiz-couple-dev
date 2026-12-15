@@ -2537,6 +2537,20 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://quiz-couple.com/it/blog/gelosia-patologica/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quiz-couple.com/blog/jalousie-maladive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quiz-couple.com/en/blog/pathological-jealousy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiz-couple.com/es/blog/celos-patologicos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quiz-couple.com/de/blog/krankhafte-eifersucht/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://quiz-couple.com/it/blog/gelosia-patologica/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://quiz-couple.com/nl/blog/ziekelijke-jaloezie/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quiz-couple.com/ja/blog/shitto-ijo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/blog/jalousie-maladive/"/>
+    <lastmod>2026-12-15T14:15:00+01:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://quiz-couple.com/it/blog/restare-amici-con-l-ex/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://quiz-couple.com/blog/rester-ami-avec-son-ex/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://quiz-couple.com/en/blog/can-you-be-friends-with-your-ex/"/>

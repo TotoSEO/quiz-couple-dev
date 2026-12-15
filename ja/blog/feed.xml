@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/ja/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>恋愛、カップルの悩み、心理学、ラブストーリーについてのQuiz Coupleの記事です。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 15:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:15:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · ブログ</title>
       <link>https://quiz-couple.com/ja/blog/</link>
     </image>
+    <item>
+      <title>嫉妬が苦しい、止まらない。ふつうの嫉妬と異常な嫉妬の境目と、原因、治し方</title>
+      <link>https://quiz-couple.com/ja/blog/shitto-ijo/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/shitto-ijo/</guid>
+      <pubDate>Tue, 15 Dec 2026 13:15:00 GMT</pubDate>
+      <category>恋愛心理</category>
+      <description>スマホを確かめずにいられない、証拠もないのに想像が止まらない。ふつうの嫉妬と異常な嫉妬の境目、嫉妬心が強くなる原因、病気との境目、そして抜け出すための4つの練習。</description>
+      <media:content url="https://quiz-couple.com/blog/jalousie-maladive.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>愛の言語（ラブランゲージ）とは？5つの種類と、すれちがうふたりのための使い方</title>
       <link>https://quiz-couple.com/ja/blog/ai-no-gengo/</link>
@@ -272,15 +281,6 @@
       <category>ラブストーリー</category>
       <description>『レ・ミゼラブル』の作者ヴィクトル・ユゴーには、50年にわたって手紙を書きつづけた恋人がいました。女優のジュリエット・ドルーエです。妻にはなれず、家にこもって暮らし、それでも追われるユゴーの命を救った女性の物語。</description>
       <media:content url="https://quiz-couple.com/blog/juliette-drouet-victor-hugo-lettres.webp" medium="image" type="image/webp" width="1600" height="900"/>
-    </item>
-    <item>
-      <title>キュリー夫妻の恋の物語。自転車の新婚旅行から、亡き夫にあてた日記まで</title>
-      <link>https://quiz-couple.com/ja/blog/curie-fusai/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/curie-fusai/</guid>
-      <pubDate>Fri, 23 Oct 2026 06:10:00 GMT</pubDate>
-      <category>ラブストーリー</category>
-      <description>キュリー夫人の夫は、物理学者のピエール・キュリー。1894年にパリで出会い、翌年、白いドレスも指輪もない結婚式を挙げました。新婚旅行は自転車、ふたりでラジウムを発見し、1906年の事故で突然の別れ。そのあとの日記まで、ふたりの物語。</description>
-      <media:content url="https://quiz-couple.com/blog/pierre-marie-curie-histoire-amour.webp" medium="image" type="image/webp" width="1600" height="900"/>
     </item>
   </channel>
 </rss>

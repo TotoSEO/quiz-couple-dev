@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Quiz Couple articles on relationships, psychology and love stories.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 15:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:15:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/en/blog/</link>
     </image>
+    <item>
+      <title>Pathological jealousy: when love turns into surveillance</title>
+      <link>https://quiz-couple.com/en/blog/pathological-jealousy/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/en/blog/pathological-jealousy/</guid>
+      <pubDate>Tue, 15 Dec 2026 13:15:00 GMT</pubDate>
+      <category>Psychology</category>
+      <description>Checking their phone, imagining scenarios, suffering without proof... Pathological jealousy explained: the line with normal jealousy, its roots, and the way out.</description>
+      <media:content url="https://quiz-couple.com/blog/jalousie-maladive.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>The 5 love languages: why you love each other without understanding each other</title>
       <link>https://quiz-couple.com/en/blog/5-love-languages/</link>
@@ -272,15 +281,6 @@
       <category>Love stories</category>
       <description>For fifty years, Juliette Drouet wrote to Victor Hugo almost every day. She lived almost shut away for him, then followed him into exile after saving his life. Here is their story.</description>
       <media:content url="https://quiz-couple.com/blog/juliette-drouet-victor-hugo-lettres.webp" medium="image" type="image/webp" width="1600" height="900"/>
-    </item>
-    <item>
-      <title>After Pierre died, Marie Curie kept writing to him: the Curies&#39; love story</title>
-      <link>https://quiz-couple.com/en/blog/pierre-marie-curie-love-story/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/en/blog/pierre-marie-curie-love-story/</guid>
-      <pubDate>Fri, 23 Oct 2026 06:10:00 GMT</pubDate>
-      <category>Love stories</category>
-      <description>A meeting in 1894, a wedding with no white dress, two bicycles for a honeymoon, radium, then the accident of 1906. The love story of Pierre and Marie Curie.</description>
-      <media:content url="https://quiz-couple.com/blog/pierre-marie-curie-histoire-amour.webp" medium="image" type="image/webp" width="1600" height="900"/>
     </item>
   </channel>
 </rss>
