@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-15T23:07:42.369Z",
+  "genere_le": "2026-12-16T03:24:23.356Z",
   "langue": "fr",
   "compte": {
     "nom": "mipaps_stories",
@@ -1865,7 +1865,7 @@
   "idees": [],
   "prochain_creneau": {
     "mipaps-anime": {
-      "jour": "2026-12-16",
+      "jour": "2026-12-17",
       "creneau": "matin"
     },
     "mipaps-statique": null,
