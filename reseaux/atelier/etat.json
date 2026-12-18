@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-18T03:19:53.183Z",
+  "genere_le": "2026-12-18T09:35:33.923Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
@@ -849,7 +849,7 @@
       "creneau": "matin",
       "gabarit": "choisirait",
       "categorie": "choisirait",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": "What would he choose?",
       "erreur": null
     },
@@ -903,7 +903,7 @@
       "creneau": "matin",
       "gabarit": "choisirait",
       "categorie": "choisirait",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": "What would she choose?",
       "erreur": null
     },
@@ -6543,6 +6543,24 @@
       "jour": "2026-12-10",
       "creneau": "midi",
       "theme": null
+    },
+    {
+      "variante_id": "86faaefc-43fe-4615-bdce-658fa009c028",
+      "releve": "j7",
+      "vues": 189,
+      "portee": 166,
+      "likes": 1,
+      "commentaires": 0,
+      "partages": 1,
+      "enregistrements": 0,
+      "releve_le": "2026-12-18T09:35:27.365058+00:00",
+      "publie_le": "2026-12-11T06:00:13.052+00:00",
+      "categorie": "choisirait",
+      "format": "reel",
+      "gabarit": "choisirait",
+      "jour": "2026-12-11",
+      "creneau": "matin",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
@@ -6625,13 +6643,13 @@
     },
     {
       "categorie": "choisirait",
-      "posts": 34,
-      "vues_mediane": 198,
-      "vues_moyenne": 406,
+      "posts": 35,
+      "vues_mediane": 196,
+      "vues_moyenne": 400,
       "vues_max": 2580,
-      "partages": 228,
+      "partages": 229,
       "enregistrements": 48,
-      "likes": 106,
+      "likes": 107,
       "commentaires": 0
     },
     {
