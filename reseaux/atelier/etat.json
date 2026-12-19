@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-18T09:35:33.923Z",
+  "genere_le": "2026-12-19T03:20:34.948Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-18",
+  "aujourdhui": "2026-12-19",
   "melange": {
     "midi": {
       "1": "choisirait",
@@ -28,39 +28,12 @@
     },
     "matin": "choisirait"
   },
-  "reserve_jours": 104,
+  "reserve_jours": 103,
   "a_remplir": [],
   "a_corriger": [],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-11-18",
-      "creneau": "matin",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-18",
-      "creneau": "midi",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-18",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "publie",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
     {
       "jour": "2026-11-19",
       "creneau": "matin",
@@ -858,7 +831,7 @@
       "creneau": "midi",
       "gabarit": "choisirait",
       "categorie": "choisirait",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": "What would she choose?",
       "erreur": null
     },
@@ -867,7 +840,7 @@
       "creneau": "soir",
       "gabarit": "connais-tu",
       "categorie": "connais-tu",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": "How well do you know your partner?",
       "erreur": null
     },
@@ -912,7 +885,7 @@
       "creneau": "midi",
       "gabarit": "choisirait",
       "categorie": "choisirait",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": "What would he choose?",
       "erreur": null
     },
@@ -921,7 +894,7 @@
       "creneau": "soir",
       "gabarit": "tu-preferes",
       "categorie": "tu-preferes",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": "Would you rather: couple edition",
       "erreur": null
     },
@@ -3953,7 +3926,7 @@
   "idees": [],
   "prochain_creneau": {
     "connais-tu": {
-      "jour": "2026-12-18",
+      "jour": "2027-01-05",
       "creneau": "soir"
     },
     "tu-preferes": {
@@ -6561,6 +6534,42 @@
       "jour": "2026-12-11",
       "creneau": "matin",
       "theme": null
+    },
+    {
+      "variante_id": "cc686db0-07de-4b02-bdf3-d9a64acf5431",
+      "releve": "j7",
+      "vues": 205,
+      "portee": 191,
+      "likes": 0,
+      "commentaires": 0,
+      "partages": 1,
+      "enregistrements": 0,
+      "releve_le": "2026-12-19T03:20:26.533161+00:00",
+      "publie_le": "2026-12-11T11:10:10.223+00:00",
+      "categorie": "choisirait",
+      "format": "reel",
+      "gabarit": "choisirait",
+      "jour": "2026-12-11",
+      "creneau": "midi",
+      "theme": null
+    },
+    {
+      "variante_id": "5cf6ec8e-95a0-4635-81f8-10b75ff26bd2",
+      "releve": "j7",
+      "vues": 204,
+      "portee": 172,
+      "likes": 1,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 1,
+      "releve_le": "2026-12-19T03:20:27.597618+00:00",
+      "publie_le": "2026-12-11T15:00:13.993+00:00",
+      "categorie": "connais-tu",
+      "format": "reel",
+      "gabarit": "connais-tu",
+      "jour": "2026-12-11",
+      "creneau": "soir",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
@@ -6599,13 +6608,13 @@
     },
     {
       "categorie": "connais-tu",
-      "posts": 21,
-      "vues_mediane": 394,
-      "vues_moyenne": 1145,
+      "posts": 22,
+      "vues_mediane": 393,
+      "vues_moyenne": 1102,
       "vues_max": 3589,
       "partages": 495,
-      "enregistrements": 235,
-      "likes": 316,
+      "enregistrements": 236,
+      "likes": 317,
       "commentaires": 0
     },
     {
@@ -6643,11 +6652,11 @@
     },
     {
       "categorie": "choisirait",
-      "posts": 35,
-      "vues_mediane": 196,
-      "vues_moyenne": 400,
+      "posts": 36,
+      "vues_mediane": 198,
+      "vues_moyenne": 395,
       "vues_max": 2580,
-      "partages": 229,
+      "partages": 230,
       "enregistrements": 48,
       "likes": 107,
       "commentaires": 0
