@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/ja/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>恋愛、カップルの悩み、心理学、ラブストーリーについてのQuiz Coupleの記事です。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:18:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · ブログ</title>
       <link>https://quiz-couple.com/ja/blog/</link>
     </image>
+    <item>
+      <title>恋人が浮気してるサインは？気をつけたい6つの兆候と、証拠にならないこと</title>
+      <link>https://quiz-couple.com/ja/blog/uwaki-sign/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/uwaki-sign/</guid>
+      <pubDate>Sat, 19 Dec 2026 11:18:00 GMT</pubDate>
+      <category>恋愛心理</category>
+      <description>スマホを伏せて置く、予定があいまい、急に心が遠くなった。重なったときに気をつけたい浮気のサイン6つと、それだけでは証拠にならないこと、疑いを抱えたままにしないための話し方。</description>
+      <media:content url="https://quiz-couple.com/blog/signes-infidelite.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>嫉妬が苦しい、止まらない。ふつうの嫉妬と異常な嫉妬の境目と、原因、治し方</title>
       <link>https://quiz-couple.com/ja/blog/shitto-ijo/</link>
@@ -272,15 +281,6 @@
       <category>恋愛心理</category>
       <description>ダメ男といっても、未熟なだけで変われる男と、何年待っても変わらない男がいます。子どものままの男、気分で態度が変わる男、嫉妬して監視する男など、6タイプの特徴と、変われるかどうかの見分け方。</description>
       <media:content url="https://quiz-couple.com/blog/homme-toxique-en-amour.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>50年で2万通の恋文。ユゴーの恋人、ジュリエット・ドルーエの物語</title>
-      <link>https://quiz-couple.com/ja/blog/juliette-drouet-victor-hugo/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/juliette-drouet-victor-hugo/</guid>
-      <pubDate>Sat, 24 Oct 2026 06:20:00 GMT</pubDate>
-      <category>ラブストーリー</category>
-      <description>『レ・ミゼラブル』の作者ヴィクトル・ユゴーには、50年にわたって手紙を書きつづけた恋人がいました。女優のジュリエット・ドルーエです。妻にはなれず、家にこもって暮らし、それでも追われるユゴーの命を救った女性の物語。</description>
-      <media:content url="https://quiz-couple.com/blog/juliette-drouet-victor-hugo-lettres.webp" medium="image" type="image/webp" width="1600" height="900"/>
     </item>
   </channel>
 </rss>

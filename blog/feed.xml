@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Les articles de Quiz Couple sur la vie de couple, la psychologie et les histoires d&#39;amour.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:18:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Le blog</title>
       <link>https://quiz-couple.com/blog/</link>
     </image>
+    <item>
+      <title>Les signes d&#39;infidélité : ce qui doit alerter, ce qui ne prouve rien</title>
+      <link>https://quiz-couple.com/blog/signes-infidelite/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/blog/signes-infidelite/</guid>
+      <pubDate>Sat, 19 Dec 2026 11:18:00 GMT</pubDate>
+      <category>Psychologie</category>
+      <description>Téléphone retourné, horaires flous, distance soudaine... Les signes d&#39;infidélité qui comptent vraiment, ceux qui ne prouvent rien, et quoi faire du doute sans y laisser ta santé.</description>
+      <media:content url="https://quiz-couple.com/blog/signes-infidelite.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Jalousie maladive : quand l&#39;amour devient une surveillance</title>
       <link>https://quiz-couple.com/blog/jalousie-maladive/</link>
@@ -272,15 +281,6 @@
       <category>Psychologie</category>
       <description>Le manipulateur détecte le dépendant affectif comme un radar. Pourquoi ces deux profils s&#39;attirent, ce que ce couple fait vivre, et comment casser le duo.</description>
       <media:content url="https://quiz-couple.com/blog/dependant-affectif-et-manipulateur.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>36 questions pour tomber amoureux</title>
-      <link>https://quiz-couple.com/blog/36-questions-pour-tomber-amoureux/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/blog/36-questions-pour-tomber-amoureux/</guid>
-      <pubDate>Tue, 03 Nov 2026 09:33:00 GMT</pubDate>
-      <category>Vie de couple</category>
-      <description>Deux inconnus, 36 questions, 4 minutes de regard... et un mariage six mois plus tard. L&#39;expérience d&#39;Arthur Aron, les questions traduites, et comment la faire ce soir.</description>
-      <media:content url="https://quiz-couple.com/blog/36-questions-pour-tomber-amoureux.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

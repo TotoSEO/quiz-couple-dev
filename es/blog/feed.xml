@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Los artículos de Quiz Couple sobre la vida en pareja, la psicología y las historias de amor.</description>
     <language>es</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:18:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/es/blog/</link>
     </image>
+    <item>
+      <title>Las señales de infidelidad: lo que debe alertarte, lo que no prueba nada</title>
+      <link>https://quiz-couple.com/es/blog/senales-de-infidelidad/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/es/blog/senales-de-infidelidad/</guid>
+      <pubDate>Sat, 19 Dec 2026 11:18:00 GMT</pubDate>
+      <category>Psicología</category>
+      <description>Móvil boca abajo, horarios difusos, distancia repentina... Las señales de infidelidad que cuentan de verdad, las que no prueban nada y qué hacer con la duda sin dejarte la salud.</description>
+      <media:content url="https://quiz-couple.com/blog/signes-infidelite.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Celos patológicos: cuando el amor se convierte en vigilancia</title>
       <link>https://quiz-couple.com/es/blog/celos-patologicos/</link>
@@ -272,15 +281,6 @@
       <category>Ex</category>
       <description>«Nadie deja a alguien por otra persona», «un hombre siempre deja a una mujer por otra»: lo que dicen los estudios, y qué hacer si te pasa a ti.</description>
       <media:content url="https://quiz-couple.com/blog/quitter-quelqu-un-pour-quelqu-un-d-autre.webp" medium="image" type="image/webp" width="1536" height="864"/>
-    </item>
-    <item>
-      <title>¿Se puede ser amigo de tu ex? Lo que dicen los estudios</title>
-      <link>https://quiz-couple.com/es/blog/se-puede-ser-amigo-de-tu-ex/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/es/blog/se-puede-ser-amigo-de-tu-ex/</guid>
-      <pubDate>Wed, 28 Oct 2026 20:30:00 GMT</pubDate>
-      <category>Ex</category>
-      <description>Ser amigo de tu ex es posible, pero no por cualquier motivo. Las 4 razones que llevan a hacerlo, y las señales de que te impide pasar página.</description>
-      <media:content url="https://quiz-couple.com/blog/rester-ami-avec-son-ex.webp" medium="image" type="image/webp" width="1536" height="864"/>
     </item>
   </channel>
 </rss>

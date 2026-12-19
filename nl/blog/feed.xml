@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/nl/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>De artikelen van Quiz Couple over relaties, psychologie en liefdesverhalen.</description>
     <language>nl</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:18:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/nl/blog/</link>
     </image>
+    <item>
+      <title>Tekenen van vreemdgaan: wat je alert moet maken, en wat niets bewijst</title>
+      <link>https://quiz-couple.com/nl/blog/tekenen-van-vreemdgaan/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/tekenen-van-vreemdgaan/</guid>
+      <pubDate>Sat, 19 Dec 2026 11:18:00 GMT</pubDate>
+      <category>Psychologie</category>
+      <description>Een omgedraaide telefoon, vage tijden, plotselinge afstand... De tekenen van vreemdgaan die tellen, die niets bewijzen, en wat je met je twijfel doet.</description>
+      <media:content url="https://quiz-couple.com/blog/signes-infidelite.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Ziekelijke jaloezie: als liefhebben op controleren gaat lijken</title>
       <link>https://quiz-couple.com/nl/blog/ziekelijke-jaloezie/</link>
@@ -272,15 +281,6 @@
       <category>Psychologie</category>
       <description>Niet elke toxische man is een narcist. De 6 profielen van een toxische man in een relatie, wat ze met je doen, en welke van hen kunnen veranderen.</description>
       <media:content url="https://quiz-couple.com/blog/homme-toxique-en-amour.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Juliette Drouet schreef 22.000 liefdesbrieven aan Victor Hugo: hun verhaal</title>
-      <link>https://quiz-couple.com/nl/blog/juliette-drouet-victor-hugo-brieven/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/juliette-drouet-victor-hugo-brieven/</guid>
-      <pubDate>Sat, 24 Oct 2026 06:20:00 GMT</pubDate>
-      <category>Liefdesverhalen</category>
-      <description>Vijftig jaar lang schreef Juliette Drouet Victor Hugo bijna elke dag. Ze leefde voor hem bijna opgesloten, redde zijn leven en volgde hem in ballingschap.</description>
-      <media:content url="https://quiz-couple.com/blog/juliette-drouet-victor-hugo-lettres.webp" medium="image" type="image/webp" width="1600" height="900"/>
     </item>
   </channel>
 </rss>
