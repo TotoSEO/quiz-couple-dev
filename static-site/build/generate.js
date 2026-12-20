@@ -18,7 +18,7 @@ import {
   SUPABASE_URL, SUPABASE_ANON_KEY, BLOG_ARTICLES, BLOG_CATEGORIES, AUTHORS,
   QUIZ_RELATED_ARTICLES, ARTICLES_QUESTIONS, QUIZ_FEATURED, IMAGE_PARTAGE, FAMILLES_NAV, SECTIONS_NAV, SAISON_DES_QUIZ, getLocalizedPath, getLocalizedUrl, getRouteAlternates, escapeHtml,
   getArticlePath, getArticleUrl, getArticleAlternates,
-  estPageJouable, genrePageJouable, pagePublicitaire, adsensePour, BILAN_OUVERT, bilanOuvertPour, BILAN_ENTREES, CAPTURE_PAGES, PREUVES_MIN, VENDEUR, moyensPaiementPour, ROUTES_JEUX,
+  estPageJouable, genrePageJouable, pagePublicitaire, adsensePour, BILAN_OUVERT, bilanOuvertPour, BILAN_ENTREES, CAPTURE_PAGES, PORTE_EMAIL, PREUVES_MIN, VENDEUR, moyensPaiementPour, ROUTES_JEUX,
 } from './config.js';
 import { saisonActive, saisonQuizActive, LIVRE, livreNoelActif, LIVRE_APRES_RESULTAT } from './config.js';
 import { createT, createTgd, loadTranslations } from './i18n.js';
@@ -2260,7 +2260,8 @@ async function generatePage(routeKey, lang) {
     bilanEntree: bilanOuvertPour(lang) ? (BILAN_ENTREES[routeKey] || null) : null,
     // La porte e-mail des résultats (capture.js) : l'id de la page, gardé
     // comme source avec l'adresse. Indépendante de l'ouverture de l'évaluation.
-    captureId: CAPTURE_PAGES[routeKey] || null,
+    // Éteinte depuis le 18 décembre 2026 (PORTE_EMAIL, config.js).
+    captureId: PORTE_EMAIL ? (CAPTURE_PAGES[routeKey] || null) : null,
     // La carte « le bilan célibataire arrive bientôt » (celib-bientot.js) des
     // tests célibataires : l'id de la page, ses textes, les verdicts sans carte.
     carteCelib: carteCelibPour(routeKey, lang, t),

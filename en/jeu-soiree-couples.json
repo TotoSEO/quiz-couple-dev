@@ -690,7 +690,7 @@
     "a4": "The host forms them, by tapping two names in the waiting room. They can also let the game pair people up in order of arrival. A player without a couple can't play: the host has to pair them up or remove them before starting the game.",
     "q5": "Can you extend the game?",
     "a5": "Yes. The host picks the number of questions at the start, 10, 20, 30 or 40, and at the last question the page offers to add ten more, as long as some are left in the bank. A game stops at 40 questions at most.",
-    "q6": "Why do you need an email address to see the results?",
-    "a6": "The podium sits behind a small gate: everyone leaves their email address on their own phone, once, and all the results on the site unlock on that device. We use it to send Quiz Couple's news and tips, and you can unsubscribe in one click."
+    "q6": "Can we play another round with the same couples?",
+    "a6": "Yes. At the end, the host taps “Play again with the same players”: everyone goes back to the waiting room with the same couples, and the scores start again from zero. Nobody needs to scan the code a second time."
   }
 }

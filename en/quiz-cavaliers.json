@@ -52,7 +52,7 @@
     "faq5Q": "Can the quiz predict a breakup?",
     "faq5A": "No. It shows you habits, not the future. John Gottman's work describes trends seen in thousands of couples, and lots of couples change the way they argue with a little help.",
     "faq6Q": "Are my answers saved?",
-    "faq6A": "No. Your answers stay in your browser and nobody reads them. To see the full result, we just ask for your email address once, without your answers."
+    "faq6A": "No. Your answers stay in your browser and nobody reads them."
   },
   "jsonLd": {
     "about": "Gottman's four horsemen in a relationship"

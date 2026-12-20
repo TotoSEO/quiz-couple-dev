@@ -1224,3 +1224,13 @@ ligne directrice ne compte pas comme le nom de l'expéditeur. `editeurDe(lang)`
 de `supabase/functions/_shared/emails/carte.mjs` y met en japonais le nom
 officiel et le lien 運営者情報, dans le HTML et dans le texte brut ; les autres
 langues gardent leur ligne.
+
+## 18 décembre 2026 : la porte des résultats retirée
+
+Thomas : « retire la récolte d'email des résultats. Je veux augmenter le nb de pages vues et les achats de tests et livre ».
+
+- Ce que la porte coûtait : environ 0,4 page par visite sur les pages où elle se posait (2,40 contre 2,00, relevé `coupure` du workflow « Trafic · chiffres »). Elle floutait aussi l'encart de l'évaluation et celui du livre, posés sous le verdict, jusqu'à ce qu'une adresse soit laissée.
+- Ce qu'elle rapportait : l'`e1` dans la minute, seul e-mail du parcours qu'on lit encore, a amené une vente de l'évaluation sur trente jours au 30 novembre, et le PS du livre quelques visites de sa page (section du 30 novembre).
+- Ce qui change : `PORTE_EMAIL = false` (config.js). Plus aucune page ne charge capture.js. `lead-capture` reste en place pour les liens de désinscription des e-mails déjà envoyés, et le parcours garde sa liste : l'`e1` du soir part encore aux adresses des sept derniers jours, puis la file se vide.
+- À relire dans une semaine : les pages par visite des pages qui avaient la porte (`coupure` au 2026-12-21, premier jour entier en ligne), et ce que deviennent les clics sur l'évaluation et le livre depuis les écrans de résultat.
+- Remettre la porte : `PORTE_EMAIL` à true, et les phrases des FAQ qui disaient que l'adresse est demandée une fois (retirées le même jour dans les sept langues, voir CLAUDE.md).

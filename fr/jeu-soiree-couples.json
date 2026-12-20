@@ -690,7 +690,7 @@
     "a4": "C'est le maître du jeu qui les forme, en touchant deux prénoms dans la salle d'attente. Il peut aussi laisser le jeu les former dans l'ordre d'arrivée. Un joueur sans couple ne peut pas jouer : le maître du jeu doit le mettre en couple ou le retirer avant de lancer la partie.",
     "q5": "Peut-on prolonger la partie ?",
     "a5": "Oui. Le maître du jeu choisit le nombre de questions au départ, 10, 20, 30 ou 40, et à la dernière question la page lui propose de prolonger de dix questions, tant qu'il en reste en réserve. La partie s'arrête au plus à 40 questions.",
-    "q6": "Pourquoi faut-il une adresse e-mail pour voir les résultats ?",
-    "a6": "Le podium s'affiche derrière une petite porte : chacun laisse son adresse sur son téléphone, une seule fois, et tous les résultats du site se débloquent sur cet appareil. On s'en sert pour envoyer les nouveautés et les conseils de Quiz Couple, et on se désinscrit en un clic."
+    "q6": "Peut-on refaire une partie avec les mêmes couples ?",
+    "a6": "Oui. À la fin, le maître du jeu touche « Rejouer avec les mêmes joueurs » : tout le monde revient dans la salle d'attente avec les mêmes couples, et les scores repartent de zéro. Personne n'a besoin de scanner le code une deuxième fois."
   }
 }
