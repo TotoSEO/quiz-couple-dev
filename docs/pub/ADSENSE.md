@@ -344,3 +344,13 @@ téléphone et dans la colonne de gauche sur ordinateur, les liens vers nos
 pages de vente marqués, rien dans le groupe de la régie ni sans numéro.
 Passé à 360 x 640, 390 x 844, 1 366 x 768 et 1 920 x 1 080, en clair et en
 sombre.
+
+## La mesure de la PR 982 (lue le 20 décembre 2026)
+
+Depuis le 15 décembre 2026 à 17 h 10 UTC, le script d'AdSense part au chargement de chaque page (`scriptAdsenseAuRepos`) au lieu d'attendre le premier défilement ou le premier geste. Lecture du 7 au 19 décembre (adsense-lecture.yml, et `page_views` avec `regie = 'adsense'`, écrans de résultat exclus) :
+
+- **Pages comptées par AdSense, rapportées aux pages du groupe** : 70 à 72 % du 7 au 14 décembre, 75 % le 15, puis 78 à 80 % du 16 au 19. L'objectif de 95 % n'était pas réaliste : notre mesure compte aussi les navigateurs qui bloquent les publicités et les visites qui partent avant le chargement complet, qu'AdSense ne voit jamais. Environ un visiteur sur cinq bloquant les publicités, ce chiffre est à peu près le plafond.
+- **Revenu pour mille pages du groupe** : environ +30 % du 16 au 19 décembre par rapport aux 14 et 15, revenu au niveau du 7 au 13. Le prix de la vignette est remonté en même temps (+25 % pour mille impressions). Les deux effets ne se séparent pas, mais le revenu a monté alors que le site perdait 10 % de pages (mise à jour de Google de décembre).
+- **Impressions par page vue AdSense** : environ 0,8 pour l'ancre et 0,23 pour la vignette, sans changement : le gain vient des pages en plus, pas d'annonces en plus par page.
+- **Pages par visite** : 2,17 pour le groupe AdSense et 2,20 pour celui de The Moneytizer du 7 au 20 décembre, les mêmes chaque jour à quelques centièmes près. Seules les visites arrivées par l'accueil gardent un écart (3,19 contre 3,44), sans doute à cause de la vignette entre deux pages.
+- **Blocs dans la page** : trois à quatre fois moins payés pour mille impressions que l'ancre, selon le bloc. Le bloc de l'écran de résultat (`resultat`) est le plus petit en revenu, et il est posé au même endroit que l'encart de l'évaluation et que la carte du livre.
