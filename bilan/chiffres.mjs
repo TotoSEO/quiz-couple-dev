@@ -226,7 +226,7 @@ export function visitesParJour(fenetres, pages, aujourdhui) {
 const PAGES_DU_JOUR = [
   ['éval fr', '/evaluation-de-couple/'], ['éval en', '/en/relationship-assessment/'], ['éval es', '/es/evaluacion-de-pareja/'],
   ['éval it', '/it/valutazione-di-coppia/'], ['éval de', '/de/beziehungsanalyse/'], ['éval nl', '/nl/relatiecheck/'],
-  ['test en', '/en/couple-compatibility-test/'], ['résultat en', '/en/couple-compatibility-test/resultat/'],
+  ['test en', '/en/relationship-test/'], ['résultat en', '/en/relationship-test/resultat/'],
   ['accueil en', '/en/'],
 ];
 

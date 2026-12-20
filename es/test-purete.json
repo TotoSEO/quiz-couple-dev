@@ -114,10 +114,29 @@
       "sub3P1": "Existen los dos, y es la edad que indicas al principio la que decide. Por debajo de 16 años tienes la versión para todos los públicos, y para una pareja de adolescentes también hay <a class=\"pu-lien-int\" href=\"{{quizAdo}}\">un quiz sobre su relación</a>, pensado para su edad. A partir de 16, es la versión completa, la versión hard si quieres: las preguntas sobre sexo y drogas van lejos, y ¡algunas no se hacen delante de todo el mundo!"
     },
     "s5": {
-      "titre": "¿Una puntuación alta es grave?",
+      "titre": "¿Cuál es la puntuación media del test de pureza?",
       "citation": "Una puntuación alta solo quiere decir que has vivido bastantes cosas, no que seas mala persona.",
-      "p1": "Hay recuerdos de fiesta y hay errores, y el test no distingue entre los dos: suma puntos. Eres tú quien decide qué dice la cifra.",
-      "p2": "Donde el resultado se pone interesante es cuando dos personas lo comparan. Trescientos puntos de diferencia entre dos no son un problema en sí, pero a veces explican tensiones que no se sabían nombrar. En cambio, dos puntuaciones cercanas no quieren decir que estéis de acuerdo en <a class=\"pu-lien-int\" href=\"{{testCompatibilite}}\">vuestros valores y vuestros proyectos</a>: el test de pureza solo mira el pasado.",
+      "p1": "En la web se registraron más de 12.000 partidas de la versión adulta entre el 12 de agosto y el 21 de diciembre de 2026, todos los idiomas juntos. En solitario, una partida de cada dos termina por debajo de 219 puntos sobre 899. En pareja, una partida de cada dos se queda por debajo de 152 puntos sobre 927.",
+      "chiffres": [
+        {
+          "val": "219",
+          "lib": "puntuación mediana en solitario, sobre 899"
+        },
+        {
+          "val": "445",
+          "lib": "una partida en solitario de cada diez la supera"
+        },
+        {
+          "val": "152",
+          "lib": "puntuación mediana en pareja, sobre 927"
+        },
+        {
+          "val": "318",
+          "lib": "una partida en pareja de cada diez la supera"
+        }
+      ],
+      "p2": "Hay recuerdos de fiesta y hay errores, y el test no distingue entre los dos: suma puntos. Eres tú quien decide qué dice la cifra.",
+      "p3": "Donde el resultado se pone interesante es cuando dos personas lo comparan. Trescientos puntos de diferencia entre dos no son un problema en sí, pero a veces explican tensiones que no se sabían nombrar. En cambio, dos puntuaciones cercanas no quieren decir que estéis de acuerdo en <a class=\"pu-lien-int\" href=\"{{testCompatibilite}}\">vuestros valores y vuestros proyectos</a>: el test de pureza solo mira el pasado.",
       "encart": {
         "titre": "Y si la puntuación del otro duele",
         "texte": "Pasa. El test habla de todo un pasado, y la mayor parte suele haber ocurrido antes de ti. Lo más útil es lo que la persona acepta contarte detrás de la cifra."
@@ -133,7 +152,7 @@
     "q3": "¿Cuánto se tarda?",
     "a3": "De cinco a siete minutos para las cincuenta preguntas en solitario. En pareja es más largo, porque seguro que vais a parar para comentarlo.",
     "q4": "¿Qué es una buena puntuación?",
-    "a4": "No la hay. La puntuación media de todos los que han hecho el test aparece en el indicador, arriba de la página. Por debajo eres muy formal, por encima tienes historial, pero ninguno de los dos es mejor.",
+    "a4": "No la hay. Para situarte, una partida en solitario de cada dos termina por debajo de 219 puntos, y una en pareja por debajo de 152. La puntuación media también aparece en el indicador del resultado. Por debajo eres muy formal, por encima tienes historial, pero ninguno de los dos es mejor.",
     "q5": "¿Se puede jugar entre más de dos?",
     "a5": "El modo en pareja está pensado para dos. Nada impide en cambio que todo un grupo haga el modo solo cada uno por su lado y compare las puntuaciones después: es incluso el mejor uso del test cuando sois varios.",
     "q6": "¿A partir de qué edad?",

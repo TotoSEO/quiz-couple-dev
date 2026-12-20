@@ -3777,6 +3777,9 @@ async function main() {
     { from: 'es/test-pareja', to: '/es/test-compatibilidad-pareja/' },
     { from: 'de/gemeinsamkeiten-test-paar', to: '/de/gemeinsamkeiten-test-paare/' },
     { from: 'en/love-quiz-couples', to: '/en/love-quiz/' },
+    // Les deux tests anglais ont échangé leurs adresses le 21 décembre 2026
+    // (ROUTE_SLUGS, config.js) : le test de compatibilité a quitté celle-ci.
+    { from: 'en/love-compatibility-test', to: '/en/couple-compatibility-test/' },
     { from: 'de/beziehungsproblem-loesen', to: '/de/fragen-fuer-paare/' },
     { from: 'it/test-coppia', to: '/it/test-compatibilita-coppia/' },
     { from: 'es/test-cosas-en-comun-pareja', to: '/es/test-puntos-comunes-pareja/' },

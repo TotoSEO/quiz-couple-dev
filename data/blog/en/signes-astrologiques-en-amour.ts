@@ -106,7 +106,7 @@ const article: BlogArticleData = {
     {
       id: "what-the-stars-will-never-say",
       title: "What the stars will never tell you about your relationship",
-      content: `<p>Your sign tells you how you love in general, in a portrait wide enough for you to find yourself in it. It doesn't tell you whether you both want children, how you handle money, what you do when you argue, or whether one of you is scared of the future. For that there's only one way, and it has nothing to do with the stars: <a href="/en/love-compatibility-test/">ask the questions, and compare the answers</a>.</p>
+      content: `<p>Your sign tells you how you love in general, in a portrait wide enough for you to find yourself in it. It doesn't tell you whether you both want children, how you handle money, what you do when you argue, or whether one of you is scared of the future. For that there's only one way, and it has nothing to do with the stars: <a href="/en/couple-compatibility-test/">ask the questions, and compare the answers</a>.</p>
 <p>And alongside, there's still the game: <a href="/en/zodiac-signs-names-compatibility/">looking at your two signs</a>, laughing at what lands, and talking about what doesn't. That's what astrology does best, and it's not nothing.</p>`,
     },
   ],

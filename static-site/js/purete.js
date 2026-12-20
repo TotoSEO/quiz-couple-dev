@@ -365,6 +365,13 @@
 
     tete.appendChild(el('p', 'pu-verdict-texte', esc(p.texte)));
     w.appendChild(tete);
+    // La place des étoiles « votre avis en 1 clic » (quiz-extras.js, qui les
+    // pose dans tout élément data-avis-ici) : juste sous le verdict, comme sur
+    // les autres tests. Le test n'en avait pas, Thomas l'a demandé le
+    // 21 décembre 2026.
+    var avis = el('div', 'pu-avis');
+    avis.setAttribute('data-avis-ici', '');
+    w.appendChild(avis);
 
     w.appendChild(blocPartage(score, pct));
     w.appendChild(blocCategories());

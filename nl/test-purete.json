@@ -114,10 +114,29 @@
       "sub3P1": "Ze bestaan allebei, en de leeftijd die je aan het begin opgeeft, beslist. Onder de 16 krijg je de versie voor iedereen, en voor een tienerstel is er ook <a class=\"pu-lien-int\" href=\"{{quizAdo}}\">een quiz over hun relatie</a>, gemaakt voor hun leeftijd. Vanaf 16 is het de volledige versie, de harde versie zo je wilt: de vragen over seks en drugs gaan ver, en sommige stel je niet waar iedereen bij is!"
     },
     "s5": {
-      "titre": "Is een hoge score erg?",
+      "titre": "Wat is de gemiddelde score in de puriteitstest?",
       "citation": "Een hoge score betekent gewoon dat je best veel hebt meegemaakt, niet dat je een slecht mens bent.",
-      "p1": "Er zijn herinneringen aan feestjes en er zijn fouten, en de test maakt geen verschil tussen die twee: hij telt punten op. Wat het getal vertelt, bepaal je zelf.",
-      "p2": "Interessant wordt de uitslag pas als twee mensen hem vergelijken. Driehonderd punten verschil tussen twee partners is op zich geen probleem, maar het verklaart soms spanningen die je niet kon benoemen. Twee scores die dicht bij elkaar liggen, betekenen daarentegen niet dat jullie het eens zijn over <a class=\"pu-lien-int\" href=\"{{testCompatibilite}}\">jullie waarden en jullie plannen</a>: de puriteitstest kijkt alleen naar het verleden.",
+      "p1": "Op de site zijn tussen 12 augustus en 21 december 2026 meer dan 12.000 potjes van de versie voor volwassenen opgeslagen, alle talen samen. Alleen eindigt de helft van de potjes onder 219 van de 899 punten. Samen blijft de helft van de potjes onder 152 van de 927 punten.",
+      "chiffres": [
+        {
+          "val": "219",
+          "lib": "mediaan alleen, van 899"
+        },
+        {
+          "val": "445",
+          "lib": "maar één op de tien potjes alleen komt hoger"
+        },
+        {
+          "val": "152",
+          "lib": "mediaan samen, van 927"
+        },
+        {
+          "val": "318",
+          "lib": "maar één op de tien potjes samen komt hoger"
+        }
+      ],
+      "p2": "Er zijn herinneringen aan feestjes en er zijn fouten, en de test maakt geen verschil tussen die twee: hij telt punten op. Wat het getal vertelt, bepaal je zelf.",
+      "p3": "Interessant wordt de uitslag pas als twee mensen hem vergelijken. Driehonderd punten verschil tussen twee partners is op zich geen probleem, maar het verklaart soms spanningen die je niet kon benoemen. Twee scores die dicht bij elkaar liggen, betekenen daarentegen niet dat jullie het eens zijn over <a class=\"pu-lien-int\" href=\"{{testCompatibilite}}\">jullie waarden en jullie plannen</a>: de puriteitstest kijkt alleen naar het verleden.",
       "encart": {
         "titre": "En als de score van de ander pijn doet",
         "texte": "Dat gebeurt. De test gaat over een heel verleden, en het grootste deel daarvan was vaak vóór jou. Het nuttigst is wat de ander je wil vertellen achter dat getal."
@@ -133,7 +152,7 @@
     "q3": "Hoe lang duurt het?",
     "a3": "Vijf tot zeven minuten voor de vijftig vragen alleen. Als koppel duurt het langer, omdat jullie vast af en toe stoppen om erover te praten!",
     "q4": "Wat is een goede score?",
-    "a4": "Die bestaat niet. De gemiddelde score van iedereen die de test heeft gedaan, zie je op de meter bovenaan de pagina. Daaronder ben je heel braaf, daarboven heb je een verleden, maar geen van beide is beter dan het andere.",
+    "a4": "Die bestaat niet. Om te zien waar je staat: de helft van de potjes alleen eindigt onder 219 punten, en de helft van de potjes samen onder 152. De gemiddelde score zie je ook op de meter bij de uitslag. Daaronder ben je heel braaf, daarboven heb je een verleden, maar geen van beide is beter dan het andere.",
     "q5": "Kun je hem met meer dan twee mensen doen?",
     "a5": "De koppelmodus is voor twee mensen gemaakt. Maar niets houdt een hele groep tegen om ieder voor zich de modus alleen te doen en daarna de scores te vergelijken: als je met meer bent, is dat zelfs de beste manier om de test te gebruiken.",
     "q6": "Vanaf welke leeftijd?",

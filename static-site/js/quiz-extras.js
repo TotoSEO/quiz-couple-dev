@@ -511,7 +511,10 @@
     // qu'un moteur peut poser en cours de route (.qr-invite). Les jeux tres
     // longs n'ont sinon qu'une seule occasion de demander un avis, celle que
     // presque personne n'atteint : la toute derniere carte.
-    var SELECTEUR = '.quiz-result-card, .qr-invite, [data-quiz-avis]';
+    // data-avis-ici : une place que l'écran de résultat d'un moteur écrit à
+    // part réserve aux étoiles, sans les coller en haut (le test de pureté,
+    // juste sous son verdict, depuis le 21 décembre 2026).
+    var SELECTEUR = '.quiz-result-card, .qr-invite, [data-quiz-avis], [data-avis-ici]';
     function injecteTout() {
       var cibles = document.querySelectorAll(SELECTEUR);
       for (var i = 0; i < cibles.length; i++) {

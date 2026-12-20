@@ -114,10 +114,29 @@
       "sub3P1": "Beides gibt es, und das Alter, das ihr am Anfang angebt, entscheidet. Unter 16 Jahren gibt es die Version für alle, und für ein Teenager-Paar gibt es außerdem <a class=\"pu-lien-int\" href=\"{{quizAdo}}\">ein Quiz über ihre Beziehung</a>, passend zu ihrem Alter. Ab 16 ist es die vollständige Version, die harte Version, wenn man so will: Die Fragen zu Sex und Drogen gehen weit, und manche stellt man nicht vor allen!"
     },
     "s5": {
-      "titre": "Ist eine hohe Punktzahl schlimm?",
+      "titre": "Wie hoch ist die durchschnittliche Punktzahl im Reinheitstest?",
       "citation": "Eine hohe Punktzahl heißt nur, dass ihr schon einiges erlebt habt, nicht, dass ihr schlechte Menschen seid.",
-      "p1": "Manches sind Partyerinnerungen, manches sind Fehler, und der Test macht keinen Unterschied zwischen beidem: Er zählt Punkte zusammen. Was die Zahl bedeutet, entscheidet ihr.",
-      "p2": "Interessant wird das Ergebnis, wenn zwei Menschen es vergleichen. Dreihundert Punkte Abstand zwischen zwei Partnern sind an sich kein Problem, erklären aber manchmal Spannungen, die man vorher nicht benennen konnte. Umgekehrt heißen zwei ähnliche Punktzahlen noch nicht, dass ihr euch bei <a class=\"pu-lien-int\" href=\"{{testCompatibilite}}\">euren Werten und euren Plänen</a> einig seid: Der Reinheitstest schaut nur auf die Vergangenheit.",
+      "p1": "Auf der Website wurden zwischen dem 12. August und dem 21. Dezember 2026 mehr als 12.000 Runden der Version für Erwachsene gespeichert, alle Sprachen zusammen. Allein endet jede zweite Runde unter 219 von 899 Punkten. Zu zweit bleibt jede zweite Runde unter 152 von 927 Punkten.",
+      "chiffres": [
+        {
+          "val": "219",
+          "lib": "Median allein, von 899"
+        },
+        {
+          "val": "445",
+          "lib": "nur jede zehnte Runde allein liegt darüber"
+        },
+        {
+          "val": "152",
+          "lib": "Median zu zweit, von 927"
+        },
+        {
+          "val": "318",
+          "lib": "nur jede zehnte Runde zu zweit liegt darüber"
+        }
+      ],
+      "p2": "Manches sind Partyerinnerungen, manches sind Fehler, und der Test macht keinen Unterschied zwischen beidem: Er zählt Punkte zusammen. Was die Zahl bedeutet, entscheidet ihr.",
+      "p3": "Interessant wird das Ergebnis, wenn zwei Menschen es vergleichen. Dreihundert Punkte Abstand zwischen zwei Partnern sind an sich kein Problem, erklären aber manchmal Spannungen, die man vorher nicht benennen konnte. Umgekehrt heißen zwei ähnliche Punktzahlen noch nicht, dass ihr euch bei <a class=\"pu-lien-int\" href=\"{{testCompatibilite}}\">euren Werten und euren Plänen</a> einig seid: Der Reinheitstest schaut nur auf die Vergangenheit.",
       "encart": {
         "titre": "Und wenn die Punktzahl der anderen Person wehtut",
         "texte": "Das kommt vor. Der Test spricht von einer ganzen Vergangenheit, und das meiste davon ist oft vor euch passiert. Am meisten hilft, was die Person bereit ist, euch hinter der Zahl zu erzählen."
@@ -133,7 +152,7 @@
     "q3": "Wie lange dauert das?",
     "a3": "Fünf bis sieben Minuten für die fünfzig Fragen im Solomodus. Zu zweit dauert es länger, weil ihr bestimmt anhaltet, um darüber zu reden!",
     "q4": "Was ist eine gute Punktzahl?",
-    "a4": "Es gibt keine. Den Durchschnitt aller, die den Test gemacht haben, zeigt die Skala oben auf der Seite. Darunter seid ihr sehr brav, darüber habt ihr eine Vorgeschichte, aber keines von beiden ist besser.",
+    "a4": "Es gibt keine. Zur Einordnung: Allein endet jede zweite Runde unter 219 Punkten, zu zweit jede zweite unter 152. Den Durchschnitt zeigt auch die Skala beim Ergebnis. Darunter seid ihr sehr brav, darüber habt ihr eine Vorgeschichte, aber keines von beiden ist besser.",
     "q5": "Kann man zu mehr als zweit spielen?",
     "a5": "Der Paarmodus ist für zwei gedacht. Nichts hindert eine ganze Runde daran, den Solomodus jeder für sich zu machen und die Punktzahlen danach zu vergleichen: das ist sogar die beste Verwendung des Tests, wenn ihr zu mehreren seid.",
     "q6": "Ab welchem Alter?",

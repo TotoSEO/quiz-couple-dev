@@ -4042,41 +4042,48 @@ var QuizEngine = (function() {
   // un texte sur ses « zones de friction ». Une reponse neutre sort donc du
   // calcul, au numerateur comme au denominateur : la note se fait sur ce que
   // le couple a reellement vecu. Un jalon franchi compte toujours pour lui.
+  // `p` range chaque question dans l'un des cinq piliers que montre le
+  // résultat (21 décembre 2026) : la confiance, les disputes, l'avenir, la
+  // place dans la vie de l'autre (engagement) et l'équilibre (épreuves
+  // traversées, vie à soi). Le même jour, trois poids revus : la dernière fois
+  // que l'un a envisagé de partir (28) et le sens des douze derniers mois (32)
+  // passent à 3, ce sont parmi les signaux les plus forts du test ; la durée
+  // de la relation (1) passe à 1, elle ne dit pas à elle seule la solidité.
   var TESTER_BAREME = {
     testerC: {
-      1:  { d: 'anciennete', w: 2, n: [2, 3] },
-      2:  { d: 'jalons',     w: 2, n: [2, 3] },
-      3:  { d: 'social',     w: 2, n: [3] },
-      4:  { d: 'ancrage',    w: 3, n: [2, 3] },
-      5:  { d: 'jalons',     w: 1, n: [3] },
-      6:  { d: 'epreuves',   w: 3, n: [3] },
-      7:  { d: 'projection', w: 3, n: [3] },
-      8:  { d: 'ancrage',    w: 2, n: [2] },
-      9:  { d: 'epreuves',   w: 3 },
-      10: { d: 'fiabilite',  w: 3 },
-      11: { d: 'securite',   w: 3 },
-      12: { d: 'reparation', w: 2 },
-      13: { d: 'projection', w: 3 },
-      14: { d: 'social',     w: 2 },
-      15: { d: 'social',     w: 2 },
-      16: { d: 'social',     w: 2, n: [3] },
-      17: { d: 'fiabilite',  w: 2 },
-      18: { d: 'epreuves',   w: 2 },
-      19: { d: 'reparation', w: 3 },
-      20: { d: 'ancrage',    w: 2 },
-      21: { d: 'projection', w: 2 },
-      22: { d: 'autonomie',  w: 1 },
-      23: { d: 'fiabilite',  w: 2 },
-      24: { d: 'securite',   w: 3 },
-      25: { d: 'jalons',     w: 1, n: [2] },
-      26: { d: 'epreuves',   w: 3 },
-      27: { d: 'projection', w: 2 },
-      28: { d: 'anciennete', w: 1 },
-      29: { d: 'ancrage',    w: 2 },
-      30: { d: 'securite',   w: 2 },
-      31: { d: 'epreuves',   w: 2, n: [3] },
-      32: { d: 'anciennete', w: 2 },
-      33: { d: 'autonomie',  w: 1 }
+      1:  { d: 'anciennete', w: 1, n: [2, 3], p: 'equilibre' },
+      2:  { d: 'jalons',     w: 2, n: [2, 3], p: 'engagement' },
+      3:  { d: 'social',     w: 2, n: [3], p: 'engagement' },
+      4:  { d: 'ancrage',    w: 3, n: [2, 3], p: 'engagement' },
+      5:  { d: 'jalons',     w: 1, n: [3], p: 'equilibre' },
+      6:  { d: 'epreuves',   w: 3, n: [3], p: 'equilibre' },
+      7:  { d: 'projection', w: 3, n: [3], p: 'avenir' },
+      8:  { d: 'ancrage',    w: 2, n: [2], p: 'engagement' },
+      9:  { d: 'epreuves',   w: 3, p: 'disputes' },
+      10: { d: 'fiabilite',  w: 3, p: 'confiance' },
+      11: { d: 'securite',   w: 3, p: 'disputes' },
+      12: { d: 'reparation', w: 2, p: 'disputes' },
+      13: { d: 'projection', w: 3, p: 'avenir' },
+      14: { d: 'social',     w: 2, p: 'engagement' },
+      15: { d: 'social',     w: 2, p: 'engagement' },
+      16: { d: 'social',     w: 2, n: [3], p: 'engagement' },
+      17: { d: 'fiabilite',  w: 2, p: 'confiance' },
+      18: { d: 'epreuves',   w: 2, p: 'disputes' },
+      19: { d: 'reparation', w: 3, p: 'disputes' },
+      20: { d: 'ancrage',    w: 2, p: 'engagement' },
+      21: { d: 'projection', w: 2, p: 'avenir' },
+      22: { d: 'autonomie',  w: 1, p: 'equilibre' },
+      23: { d: 'fiabilite',  w: 2, p: 'confiance' },
+      24: { d: 'securite',   w: 3, p: 'confiance' },
+      25: { d: 'jalons',     w: 1, n: [2], p: 'engagement' },
+      26: { d: 'epreuves',   w: 3, p: 'confiance' },
+      27: { d: 'projection', w: 2, p: 'avenir' },
+      28: { d: 'anciennete', w: 3, p: 'confiance' },
+      29: { d: 'ancrage',    w: 2, p: 'avenir' },
+      30: { d: 'securite',   w: 2, p: 'confiance' },
+      31: { d: 'epreuves',   w: 2, n: [3], p: 'equilibre' },
+      32: { d: 'anciennete', w: 3, p: 'avenir' },
+      33: { d: 'autonomie',  w: 1, p: 'equilibre' }
     }
   };
 
@@ -4381,6 +4388,131 @@ var QuizEngine = (function() {
     smoothScroll(wrap, 'center');
   };
 
+  // Le détail du test de couple (21 décembre 2026, Thomas : « les gens ne
+  // doivent pas se barrer après leur premier test ») : une jauge par pilier,
+  // le pilier le plus fort et le plus faible, chacun avec sa phrase, le test à
+  // faire pour creuser le plus faible, et à deux, jusqu'à trois questions où
+  // les réponses sont à deux crans ou plus l'une de l'autre. Un pilier ne
+  // s'affiche qu'avec deux questions comptées au moins (les réponses neutres
+  // ne comptent pas, comme dans la note). Textes : coupleDetail de
+  // quizGames.json.
+  var PILIERS_COUPLE = ['confiance', 'disputes', 'avenir', 'engagement', 'equilibre'];
+  var SUITE_PILIER = { confiance: 'testConfiance', disputes: 'testCavaliers', avenir: 'testCompatibilite', engagement: 'testEstCeLeBon', equilibre: 'testDependance' };
+  DuoMatchQuiz.prototype.blocPiliers = function(bareme, rangDe, valeurDe, nameA, nameB, colorA, colorB) {
+    var self = this;
+    var T = tg('coupleDetail', null);
+    if (!T || !T.piliers) return null;
+    var acc = {};
+    PILIERS_COUPLE.forEach(function(pi) { acc[pi] = { sa: 0, ma: 0, na: 0, sb: 0, mb: 0, nb: 0 }; });
+    var ecarts = [];
+    for (var i = 0; i < this.questions.length; i++) {
+      var q = this.questions[i];
+      var fiche = bareme[q.id];
+      if (!fiche || !fiche.p || !acc[fiche.p]) continue;
+      var w = fiche.w || 1, neutres = fiche.n || [];
+      var a = acc[fiche.p];
+      var rA = rangDe(i, this.answers.p1[i]);
+      if (rA >= 0 && neutres.indexOf(rA) === -1) { a.sa += w * valeurDe(rA); a.ma += w; a.na++; }
+      if (!this.modeSolo) {
+        var rB = rangDe(i, this.answers.p2[i]);
+        if (rB >= 0 && neutres.indexOf(rB) === -1) { a.sb += w * valeurDe(rB); a.mb += w; a.nb++; }
+        if (rA >= 0 && rB >= 0 && Math.abs(rA - rB) >= 2) ecarts.push({ i: i, d: Math.abs(rA - rB), w: w, a: this.answers.p1[i], b: this.answers.p2[i] });
+      }
+    }
+    var liste = [];
+    PILIERS_COUPLE.forEach(function(pi) {
+      var a = acc[pi], parts = [];
+      if (a.na >= 2) parts.push(a.sa / a.ma);
+      if (!self.modeSolo && a.nb >= 2) parts.push(a.sb / a.mb);
+      if (!parts.length || !T.piliers[pi]) return;
+      var moy = parts.reduce(function(x, y) { return x + y; }, 0) / parts.length;
+      liste.push({ id: pi, pct: Math.round(moy * 100), t: T.piliers[pi] });
+    });
+    if (liste.length < 3) return null;
+
+    var bloc = el('div', 'tc-detail');
+    bloc.appendChild(el('p', 'tc-titre', esc(T.titre || '')));
+    var jauges = el('div', 'tc-jauges');
+    liste.forEach(function(p) {
+      var ligne = el('div', 'tc-jauge');
+      ligne.innerHTML = '<span class="tc-jauge-nom">' + esc(p.t.nom) + '</span>' +
+        '<span class="tc-jauge-barre" aria-hidden="true"><span style="width:' + p.pct + '%"></span></span>' +
+        '<span class="tc-jauge-pct">' + pctTexte(self.lang, p.pct) + '</span>';
+      jauges.appendChild(ligne);
+    });
+    bloc.appendChild(jauges);
+
+    var tri = liste.slice().sort(function(x, y) { return y.pct - x.pct; });
+    var fort = tri[0], faible = tri[tri.length - 1];
+    var cartes = el('div', 'tc-cartes');
+    // Des piliers proches et tous hauts : une seule carte, positive. Proches
+    // mais bas, ou éloignés, le point fort et le point faible.
+    var equilibres = fort.pct - faible.pct < 8 && faible.pct >= 75;
+    if (equilibres) {
+      var c0 = el('div', 'tc-carte tc-carte--fort');
+      c0.appendChild(el('p', 'tc-carte-titre', esc(T.equilibreTitre || '')));
+      c0.appendChild(el('p', 'tc-carte-texte', esc(T.equilibreTexte || '')));
+      cartes.appendChild(c0);
+      bloc.appendChild(cartes);
+      cartes.classList.add('tc-cartes--une');
+    } else if (fort.pct >= 60 && fort.pct - faible.pct >= 8) {
+      // Le point fort n'est montré que s'il en est un : à 60 % au moins, et
+      // huit points au-dessus du plus faible. Sinon ses phrases (« vous savez
+      // sur qui compter ») ne seraient pas vraies.
+      var c1 = el('div', 'tc-carte tc-carte--fort');
+      c1.appendChild(el('p', 'tc-carte-titre', esc(T.fortTitre || '') + ' <strong>' + esc(fort.t.nom) + '</strong>'));
+      c1.appendChild(el('p', 'tc-carte-texte', esc(fort.t.fort || '')));
+      cartes.appendChild(c1);
+    }
+    if (!equilibres) {
+    var c2 = el('div', 'tc-carte tc-carte--faible');
+    var titreFaible = faible.pct >= 75 ? (T.entretenirTitre || '') : (T.faibleTitre || '');
+    c2.appendChild(el('p', 'tc-carte-titre', esc(titreFaible) + ' <strong>' + esc(faible.t.nom) + '</strong>'));
+    c2.appendChild(el('p', 'tc-carte-texte', esc(faible.pct >= 75 ? (faible.t.entretenir || faible.t.faible || '') : (faible.t.faible || ''))));
+    var route = SUITE_PILIER[faible.id];
+    var nomTest = route ? tg('quizNames.' + route, '') : '';
+    if (route && nomTest && nomTest.indexOf('quizNames.') !== 0) {
+      var lien = document.createElement('a');
+      lien.className = 'tc-carte-lien';
+      lien.href = getRelatedQuizUrl(route, this.lang);
+      lien.setAttribute('data-suite-pilier', faible.id);
+      lien.innerHTML = esc(T.lien || '') + ' <strong>' + esc(nomTest) + '</strong> <span aria-hidden="true">→</span>';
+      lien.addEventListener('click', function() {
+        try { if (window.gtag) window.gtag('event', 'suite_pilier_clic', { pilier: faible.id, test: route }); } catch (e) {}
+      });
+      if (lien.getAttribute('href') !== '/') c2.appendChild(lien);
+    }
+    cartes.appendChild(c2);
+    if (cartes.children.length < 2) cartes.classList.add('tc-cartes--une');
+    bloc.appendChild(cartes);
+    }
+
+    if (!this.modeSolo && ecarts.length) {
+      ecarts.sort(function(x, y) { return (y.d - x.d) || (y.w - x.w); });
+      var zone = el('div', 'tc-ecarts');
+      zone.appendChild(el('p', 'tc-titre', esc(T.ecartsTitre || '')));
+      if (T.ecartsSous) zone.appendChild(el('p', 'tc-ecarts-sous', esc(T.ecartsSous)));
+      ecarts.slice(0, 3).forEach(function(e) {
+        var q = self.questions[e.i];
+        function rep(id) {
+          var opts = q.options || [];
+          for (var k = 0; k < opts.length; k++) if (opts[k].id === id) return tgd(self.prefix + '.q' + q.id + id, opts[k].text);
+          return '';
+        }
+        var item = el('div', 'tc-ecart');
+        item.appendChild(el('p', 'tc-ecart-q', esc(tgd(self.prefix + '.q' + q.id, q.text))));
+        var ra = el('p', 'tc-ecart-r');
+        ra.innerHTML = '<span class="tc-ecart-nom"' + (colorA ? ' style="color:' + colorA.bg + '"' : '') + '>' + esc(nameA) + '</span> ' + esc(rep(e.a));
+        var rb = el('p', 'tc-ecart-r');
+        rb.innerHTML = '<span class="tc-ecart-nom"' + (colorB ? ' style="color:' + colorB.bg + '"' : '') + '>' + esc(nameB) + '</span> ' + esc(rep(e.b));
+        item.appendChild(ra); item.appendChild(rb);
+        zone.appendChild(item);
+      });
+      bloc.appendChild(zone);
+    }
+    return bloc;
+  };
+
   // Resultat scoring (tester-couple) : score par joueur + score global, 3 blocs.
   DuoMatchQuiz.prototype.renderScoringResults = function() {
     var self = this;
@@ -4490,11 +4622,25 @@ var QuizEngine = (function() {
     box.appendChild(row);
     }
 
+    // Le test de couple (testerC) détaille son score pilier par pilier, et à
+    // deux, les questions où les réponses s'écartent le plus (21 décembre
+    // 2026). La tranche de dix points du score part dans profil_resultats,
+    // une fois par navigateur, pour caler un jour les paliers sur les vrais
+    // résultats.
+    var detail = null;
+    if (bareme && this.prefix === 'testerC') {
+      detail = this.blocPiliers(bareme, rangDe, valeurDe, nameA, nameB, colorA, colorB);
+      if (detail) box.appendChild(detail);
+      enregistreProfilResultat(this, (this.modeSolo ? 'solo-' : 'duo-') + Math.min(9, Math.floor(pctG / 10)));
+    }
+
     wrap.appendChild(box);
 
     renderActionButtons(wrap, {
       share: { noms: nomsPartage(this), type: 'duo', pct: pctG, verdict: (bG && bG.title) || '' },
-      bilan: { pct: pctG, n: total, joueurs: this.modeSolo ? [] : this.players, moi: this._moiDistance, apres: verdict },
+      // La carte de l'évaluation se pose sous le détail des piliers quand il
+      // existe : on lit d'abord tout son résultat, puis l'offre.
+      bilan: { pct: pctG, n: total, joueurs: this.modeSolo ? [] : this.players, moi: this._moiDistance, apres: detail || verdict },
       restart: function() { self.phase = 'setup'; self.render(); }
     });
 

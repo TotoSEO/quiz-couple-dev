@@ -112,7 +112,7 @@ const article: BlogArticleData = {
 <div class="blog-cta">
 <p class="blog-cta-titre">After the 36 questions, how compatible are you?</p>
 <p class="blog-cta-texte">The experiment creates closeness; compatibility, on the other hand, can be measured. A set of questions cross-checks your visions, your rhythms and your values, and tells you where your duo is solid, and where it will rub.</p>
-<a class="blog-cta-btn" href="/en/love-compatibility-test/">Measure our compatibility</a>
+<a class="blog-cta-btn" href="/en/couple-compatibility-test/">Measure our compatibility</a>
 <p class="blog-cta-note">Free &middot; No sign-up &middot; To do as a pair</p>
 </div>
 <p>And if the full protocol intimidates you for a first date, start lighter: the <a href="/en/blog/questions-to-ask-your-crush/">questions to ask your crush</a> make an excellent warm-up. The 36 can wait for the third date. They lose nothing by waiting, believe me.</p>
