@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-19T09:16:12.518Z",
+  "genere_le": "2026-12-20T03:21:14.339Z",
   "langue": "fr",
   "compte": {
     "nom": "mipaps_stories",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-19",
+  "aujourdhui": "2026-12-20",
   "melange": {
     "midi": {
       "1": null,
@@ -28,39 +28,12 @@
     },
     "matin": "mipaps-anime"
   },
-  "reserve_jours": 103,
+  "reserve_jours": 102,
   "a_remplir": [],
   "a_corriger": [],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-11-19",
-      "creneau": "matin",
-      "gabarit": "mipaps-reel",
-      "categorie": "mipaps-anime",
-      "statut": "publie",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-19",
-      "creneau": "midi",
-      "gabarit": "mipaps-post",
-      "categorie": "mipaps-post",
-      "statut": "echec",
-      "texte": "les signes qu'on est ensemble depuis longtemps",
-      "erreur": "créneau fermé par la grille (huit reels par semaine depuis le 26 octobre 2026) : rien n'y part"
-    },
-    {
-      "jour": "2026-11-19",
-      "creneau": "soir",
-      "gabarit": "mipaps-statique",
-      "categorie": "mipaps-statique",
-      "statut": "echec",
-      "texte": "j'aime bien quand tu me racontes un truc et que tu ris avant la fin",
-      "erreur": "créneau fermé par la grille (huit reels par semaine depuis le 26 octobre 2026) : rien n'y part"
-    },
     {
       "jour": "2026-11-20",
       "creneau": "matin",
@@ -696,7 +669,7 @@
       "creneau": "soir",
       "gabarit": "mipaps-reel",
       "categorie": "mipaps-anime",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": null,
       "erreur": null
     },
@@ -1784,8 +1757,8 @@
   "idees": [],
   "prochain_creneau": {
     "mipaps-anime": {
-      "jour": "2026-12-19",
-      "creneau": "soir"
+      "jour": "2026-12-21",
+      "creneau": "matin"
     },
     "mipaps-statique": null,
     "mipaps-histoire": null,
@@ -3591,18 +3564,36 @@
       "jour": "2026-12-12",
       "creneau": "matin",
       "theme": null
+    },
+    {
+      "variante_id": "b4fa3d3e-ec5a-4244-9c6e-e698b2807027",
+      "releve": "j7",
+      "vues": 596,
+      "portee": 479,
+      "likes": 14,
+      "commentaires": 0,
+      "partages": 1,
+      "enregistrements": 0,
+      "releve_le": "2026-12-20T03:21:07.874451+00:00",
+      "publie_le": "2026-12-12T15:10:08.823+00:00",
+      "categorie": "mipaps-anime",
+      "format": "reel",
+      "gabarit": "mipaps-reel",
+      "jour": "2026-12-12",
+      "creneau": "soir",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
     {
       "categorie": "mipaps-anime",
-      "posts": 70,
-      "vues_mediane": 544,
-      "vues_moyenne": 910,
+      "posts": 71,
+      "vues_mediane": 551,
+      "vues_moyenne": 905,
       "vues_max": 3437,
-      "partages": 257,
+      "partages": 258,
       "enregistrements": 90,
-      "likes": 2030,
+      "likes": 2044,
       "commentaires": 0
     },
     {
