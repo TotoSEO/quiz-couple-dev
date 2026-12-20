@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-19T09:16:06.892Z",
+  "genere_le": "2026-12-20T03:21:10.261Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-19",
+  "aujourdhui": "2026-12-20",
   "melange": {
     "midi": {
       "1": "choisirait",
@@ -28,39 +28,12 @@
     },
     "matin": "choisirait"
   },
-  "reserve_jours": 103,
+  "reserve_jours": 102,
   "a_remplir": [],
   "a_corriger": [],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-11-19",
-      "creneau": "matin",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-19",
-      "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-19",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "publie",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
     {
       "jour": "2026-11-20",
       "creneau": "matin",
@@ -858,7 +831,7 @@
       "creneau": "midi",
       "gabarit": "tu-preferes",
       "categorie": "tu-preferes",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": "Would you rather: couple edition",
       "erreur": null
     },
@@ -867,7 +840,7 @@
       "creneau": "soir",
       "gabarit": "baton",
       "categorie": "baton",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": null,
       "erreur": null
     },
@@ -912,7 +885,7 @@
       "creneau": "midi",
       "gabarit": "choisirait",
       "categorie": "choisirait",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": "What would he choose?",
       "erreur": null
     },
@@ -921,7 +894,7 @@
       "creneau": "soir",
       "gabarit": "tu-preferes",
       "categorie": "tu-preferes",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": "Would you rather: couple edition",
       "erreur": null
     },
@@ -6588,25 +6561,61 @@
       "jour": "2026-12-12",
       "creneau": "matin",
       "theme": null
+    },
+    {
+      "variante_id": "6259a0db-5bda-4d4d-92c1-00d635c0ab44",
+      "releve": "j7",
+      "vues": 213,
+      "portee": 191,
+      "likes": 0,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 0,
+      "releve_le": "2026-12-20T03:21:05.17548+00:00",
+      "publie_le": "2026-12-12T15:30:10.145+00:00",
+      "categorie": "baton",
+      "format": "reel",
+      "gabarit": "baton",
+      "jour": "2026-12-12",
+      "creneau": "soir",
+      "theme": null
+    },
+    {
+      "variante_id": "e51314fd-8da7-4ab5-bae7-094a81deac00",
+      "releve": "j7",
+      "vues": 247,
+      "portee": 197,
+      "likes": 2,
+      "commentaires": 0,
+      "partages": 8,
+      "enregistrements": 3,
+      "releve_le": "2026-12-20T03:21:06.604489+00:00",
+      "publie_le": "2026-12-12T10:20:15.443+00:00",
+      "categorie": "tu-preferes",
+      "format": "reel",
+      "gabarit": "tu-preferes",
+      "jour": "2026-12-12",
+      "creneau": "midi",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
     {
       "categorie": "tu-preferes",
-      "posts": 44,
-      "vues_mediane": 1669,
-      "vues_moyenne": 7849,
+      "posts": 45,
+      "vues_mediane": 1622,
+      "vues_moyenne": 7680,
       "vues_max": 107713,
-      "partages": 11599,
-      "enregistrements": 4364,
-      "likes": 4480,
+      "partages": 11607,
+      "enregistrements": 4367,
+      "likes": 4482,
       "commentaires": 8
     },
     {
       "categorie": "baton",
-      "posts": 15,
-      "vues_mediane": 1326,
-      "vues_moyenne": 1103,
+      "posts": 16,
+      "vues_mediane": 1314,
+      "vues_moyenne": 1048,
       "vues_max": 1647,
       "partages": 40,
       "enregistrements": 21,
