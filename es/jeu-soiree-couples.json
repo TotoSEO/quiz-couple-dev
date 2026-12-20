@@ -690,7 +690,7 @@
     "a4": "Las forma el maestro del juego, tocando dos nombres en la sala de espera. También puede dejar que el juego las forme por orden de llegada. Un jugador sin pareja no puede jugar: el maestro del juego tiene que emparejarlo o quitarlo antes de empezar.",
     "q5": "¿Se puede alargar la partida?",
     "a5": "Sí. El maestro del juego elige el número de preguntas al principio, 10, 20, 30 o 40, y en la última pregunta la página le propone alargar diez preguntas más, mientras queden en reserva. Una partida se para como mucho en 40 preguntas.",
-    "q6": "¿Por qué hace falta un correo electrónico para ver los resultados?",
-    "a6": "El podio está detrás de una pequeña puerta: cada uno deja su correo en su móvil, una sola vez, y todos los resultados del sitio se desbloquean en ese dispositivo. Lo usamos para enviar las novedades y los consejos de Quiz Couple, y uno se da de baja con un clic."
+    "q6": "¿Se puede jugar otra partida con las mismas parejas?",
+    "a6": "Sí. Al final, el maestro del juego toca «Volver a jugar con los mismos jugadores»: todos vuelven a la sala de espera con las mismas parejas, y los puntos empiezan de cero. Nadie tiene que escanear el código otra vez."
   }
 }

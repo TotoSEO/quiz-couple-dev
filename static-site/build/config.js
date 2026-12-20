@@ -813,6 +813,17 @@ export const BILAN_ENTREES = {
 // (27 octobre 2026, Thomas : « pour avoir les résultats, il faut qu'ils
 // mettent leur mail, 5 couples c'est 5 adresses voire 10 ! ») : le podium
 // s'affiche sur chaque téléphone derrière la porte, source `soiree`.
+// Retirée le 18 décembre 2026 (Thomas : « retire la récolte d'email des
+// résultats. Je veux augmenter le nb de pages vues et les achats de tests et
+// livre ») : PORTE_EMAIL à false, aucune page ne charge plus capture.js ni ne
+// porte data-capture, et le résultat s'affiche en entier, avec les offres de
+// l'évaluation et du livre lisibles tout de suite. CAPTURE_PAGES reste : le
+// relevé du trafic (trafic-chiffres.yml, entrée coupure) s'en sert pour
+// comparer ces pages avant et après, et l'admin pour le taux de capture.
+// Remettre la porte : PORTE_EMAIL à true, et les phrases des FAQ qui disaient
+// « votre adresse est demandée une fois » (retirées le même jour, sept langues).
+export const PORTE_EMAIL = false;
+
 export const CAPTURE_PAGES = {
   ...Object.fromEntries(Object.entries(BILAN_ENTREES)
     .filter(([, e]) => e.groupe === 'score' || e.groupe === 'projet' || e.groupe === 'doute')
