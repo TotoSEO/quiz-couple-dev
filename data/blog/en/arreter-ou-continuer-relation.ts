@@ -209,7 +209,7 @@ const article: BlogArticleData = {
 
 <p><strong>Talk to someone who does not love you too much:</strong> your best friends will tell you what you want to hear. A therapist, a slightly blunt sibling, anyone without a stake in the story will be more useful.</p>
 
-<p><strong>And if you do not know how to open the conversation</strong>, the simplest route is a questionnaire you each fill in separately before talking. Answering apart and then comparing defuses a lot: it stops being you against them and becomes the two of you facing a measured gap. For that, the most telling thing is to <a href="/en/couple-compatibility-test/">put your two views of the relationship side by side</a>, then measure more precisely <a href="/en/healthy-relationship-test/">what makes a relationship healthy</a>.</p>
+<p><strong>And if you do not know how to open the conversation</strong>, the simplest route is a questionnaire you each fill in separately before talking. Answering apart and then comparing defuses a lot: it stops being you against them and becomes the two of you facing a measured gap. For that, the most telling thing is to <a href="/en/relationship-test/">put your two views of the relationship side by side</a>, then measure more precisely <a href="/en/healthy-relationship-test/">what makes a relationship healthy</a>.</p>
 
 <p>When the question is heavier and <a href="/en/should-i-divorce-test/">the word divorce is already on the table</a>, the signs to look at are no longer the same.</p>`,
     },

@@ -1,8 +1,8 @@
 {
   "nav": {
-    "testCouple": "Couple Compatibility Test",
+    "testCouple": "Relationship Test",
     "testCommonPoints": "Common Points Test",
-    "testCompatibilite": "Love Compatibility",
+    "testCompatibilite": "Couple Compatibility Test",
     "testCompatSexuelle": "Sexual compatibility",
     "testQuiAime": "Who Loves More?",
     "testDistance": "Long Distance Test",
@@ -312,7 +312,7 @@
     "quizKnowledge": "You have quite a lot in common. Now let's see which of you knows the other one best!",
     "testMariage": "With a score like that, the next question is obvious: are you ready to get married?",
     "testCompatibilite": "You have a lot in common. This test checks whether your values and plans point the same way.",
-    "testCouple": "Names are just for fun. For a real result, take the compatibility test with your own answers."
+    "testCouple": "Names are just for fun. For a real result, take the relationship test with your own answers."
   },
   "preuves": {
     "rapport": "[[{{n}} people]] have already unlocked their report",

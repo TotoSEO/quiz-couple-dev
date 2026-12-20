@@ -323,7 +323,7 @@
   "quizNames": {
     "testDureeCelibat": "How long will I stay single?",
     "testPurete": "Purity test",
-    "testCouple": "Couple Compatibility Test",
+    "testCouple": "Relationship Test",
     "testCommonPoints": "Common Points Test",
     "testDistance": "Distance Test",
     "testToxic": "Toxic Test",
@@ -347,7 +347,7 @@
     "quizGenant": "Embarrassing Quiz",
     "quizTuPreferes": "Would You Rather Quiz",
     "quizVraiFaux": "True or False Quiz",
-    "testCompatibilite": "Love Compatibility Test",
+    "testCompatibilite": "Couple Compatibility Test",
     "testSuisJeAmoureux": "Am I in Love test",
     "testPervers": "Narcissist Test",
     "testAmourHabitude": "Love or Habit test",
@@ -454,20 +454,20 @@
     "bands": [
       {
         "min": 0,
-        "max": 19,
+        "max": 24,
         "tag": "Worth talking about",
         "title": "A lot to talk about",
         "desc": "On most questions your answers point the same way: trust has taken some hits, and arguments don't close well. A test doesn't know what you're living, so it won't tell you what your relationship is worth. What it can say is that these subjects deserve a real conversation, calmly, on a day when things are fine. And if you can't get there as a couple, talking to someone neutral often helps."
       },
       {
-        "min": 20,
-        "max": 34,
+        "min": 25,
+        "max": 39,
         "tag": "To rebuild",
         "title": "A few foundations to rebuild",
         "desc": "Several answers show that things get stuck in the same place: the way you talk to each other, or what's left after an argument. Nothing irreversible, plenty of couples go through this. The most useful thing is to pick the subject that weighs the most and open it calmly, not in the middle of a fight."
       },
       {
-        "min": 35,
+        "min": 40,
         "max": 49,
         "tag": "Under construction",
         "title": "A couple looking for its balance",
@@ -475,13 +475,20 @@
       },
       {
         "min": 50,
-        "max": 62,
+        "max": 59,
         "tag": "To consolidate",
         "title": "A real base, known worksites",
         "desc": "Your relationship stands on real foundations, with friction zones you probably already know. The difference between couples who progress and the others: the first talk about it before it jams, not after."
       },
       {
-        "min": 63,
+        "min": 60,
+        "max": 67,
+        "tag": "On the right track",
+        "title": "A relationship moving in the right direction",
+        "desc": "The basics are there: you trust each other on what matters, and your arguments end up getting sorted out. One or two topics are pulling the score down, and the breakdown just below tells you which ones. That's often where a couple gains the most in very little time."
+      },
+      {
+        "min": 68,
         "max": 74,
         "tag": "Solid",
         "title": "A solid couple",
@@ -489,15 +496,22 @@
       },
       {
         "min": 75,
-        "max": 84,
+        "max": 81,
         "tag": "Very solid",
         "title": "A very solid couple",
         "desc": "You've built something stable and balanced that rides out storms without taking on water. Maintain what works, and keep an eye on routine: it's the only real threat at this level."
       },
       {
-        "min": 85,
-        "max": 94,
+        "min": 82,
+        "max": 88,
         "tag": "In sync",
+        "title": "A very close couple",
+        "desc": "You trust each other, you see a future together and your arguments get resolved. Not much is missing to go even higher, and that little bit shows in the breakdown below. Hold on to the small rituals that got you here."
+      },
+      {
+        "min": 89,
+        "max": 94,
+        "tag": "Rare",
         "title": "A rare couple",
         "desc": "Trust, complicity, plans, repair: almost everything is there, and your answers meet where it matters. This kind of balance owes nothing to luck; it shows the work you do for each other daily."
       },
@@ -861,5 +875,48 @@
     "quoi_dilemmes": "dilemmas",
     "quoi_propositions": "statements",
     "quoi_gages": "forfeits"
+  },
+  "coupleDetail": {
+    "titre": "The breakdown, pillar by pillar",
+    "fortTitre": "Your strong point:",
+    "faibleTitre": "What weakens it most:",
+    "entretenirTitre": "The one to look after first:",
+    "equilibreTitre": "Pillars that hold together",
+    "equilibreTexte": "No pillar pulls your score down: they're within a few points of each other. That's often the sign of a couple who deal with things as they come.",
+    "lien": "To dig into this:",
+    "ecartsTitre": "Where you didn't answer the same",
+    "ecartsSous": "These are often the best questions to talk about tonight.",
+    "piliers": {
+      "confiance": {
+        "nom": "Trust",
+        "fort": "You know you can count on each other: promises are kept, and nobody lives in fear of the other one leaving. It's the base that lets you get through the rest.",
+        "faible": "This is where it hurts most: a broken promise, something unclear, or the fear that the other one will leave. Until trust is repaired, the rest struggles to hold.",
+        "entretenir": "It's still good, but it's your lowest pillar. A promise kept or an honest question is often enough to keep it where it is."
+      },
+      "disputes": {
+        "nom": "Arguments",
+        "fort": "Your arguments get resolved: you talk again quickly, and breaking up is never used as a weapon. It's one of the best signs of a strong relationship there is.",
+        "faible": "Your arguments leave marks: they keep coming back to the same topics, or it takes days to talk again. It's not how often you argue that matters, it's how you make up.",
+        "entretenir": "Your arguments get resolved fairly well, but it's your lowest pillar. The day a topic comes back for the third time is the day to talk about it calmly."
+      },
+      "avenir": {
+        "nom": "Your future together",
+        "fort": "You can picture yourselves in five years, and your plans point the same way. Big decisions are made together.",
+        "faible": "Your plans don't point the same way yet, or it's hard to picture the future. Better to talk about it now than find out in two years that you didn't want the same life.",
+        "entretenir": "You can picture the future, but it's your lowest pillar. A plan for the two of you, even a small one, keeps the future alive."
+      },
+      "engagement": {
+        "nom": "Your place in each other's life",
+        "fort": "You're part of each other's life: family, friends, everyday routine. People around you know your relationship and support it.",
+        "faible": "Your relationship still stands a bit apart: friends, family or concrete commitments aren't there yet. Sometimes it's just a matter of time, sometimes it's a question worth asking.",
+        "entretenir": "You each have your place in the other's life, but it's your lowest pillar. A dinner with their friends or a weekend with their family counts more than you'd think."
+      },
+      "equilibre": {
+        "nom": "Hard times and balance",
+        "fort": "You've been through things together, and each of you keeps a life of your own. The relationship carries you without closing you in.",
+        "faible": "It's the balance that's missing: a hard time that left marks, or a life that revolves too much around the other person. Keeping friends and time for yourself protects the relationship too.",
+        "entretenir": "You're fairly well balanced, but it's your lowest pillar. Some time for yourself now and then is good for the relationship too."
+      }
+    }
   }
 }

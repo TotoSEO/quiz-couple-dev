@@ -108,7 +108,7 @@ const article: BlogArticleData = {
       id: 'setting-boundaries',
       title: 'What setting boundaries says about you',
       content: `<p><strong>Setting boundaries in a relationship</strong> is not an act of hostility. It's not being "difficult," "demanding," or "hard to live with." It simply means knowing your worth and <strong>refusing to erase yourself</strong> to please someone else.</p>
-<p>The <strong><a href="/en/couple-compatibility-test/">strongest relationships</a></strong> are those where both partners can say no, can express their discomforts, know that love doesn't justify everything. Because <strong>true love</strong>, the kind that lasts, the kind that builds, doesn't need you to disappear to exist.</p>
+<p>The <strong><a href="/en/relationship-test/">strongest relationships</a></strong> are those where both partners can say no, can express their discomforts, know that love doesn't justify everything. Because <strong>true love</strong>, the kind that lasts, the kind that builds, doesn't need you to disappear to exist.</p>
 <p>You have the right to demand respect, consideration, honesty. You have the right to feel <strong>emotionally safe</strong> in your relationship.</p>`,
       tip: "Setting boundaries doesn't mean controlling everything. It means identifying your <strong>fundamental needs</strong> and communicating them clearly. If your partner respects them, that's the sign of a healthy relationship. If they ignore them, that's valuable information about the future of this relationship.",
     },

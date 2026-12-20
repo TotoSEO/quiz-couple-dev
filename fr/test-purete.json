@@ -114,10 +114,29 @@
       "sub3P1": "Les deux existent, et c'est l'âge donné au départ qui décide. En dessous de 16 ans, c'est la version tout public, et pour un couple d'ados, il y a aussi <a class=\"pu-lien-int\" href=\"{{quizAdo}}\">un quiz sur leur relation</a>, fait pour leur âge. À partir de 16 ans, c'est la version complète, la version hard si vous voulez : les questions sur le sexe et les drogues y vont loin, et certaines ne se posent pas devant tout le monde !"
     },
     "s5": {
-      "titre": "Un score élevé, c'est grave ?",
+      "titre": "Quel est le score moyen au test de pureté ?",
       "citation": "Un score élevé veut juste dire que vous avez vécu pas mal de choses, pas que vous êtes quelqu'un de mal.",
-      "p1": "Il y a des souvenirs de soirée et il y a des erreurs, et le test ne fait pas la différence entre les deux : il additionne des points. C'est à vous de voir ce que le chiffre raconte.",
-      "p2": "Là où le résultat devient intéressant, c'est quand deux personnes le comparent. Trois cents points d'écart entre deux partenaires, ce n'est pas un problème en soi, mais ça explique parfois des tensions qu'on n'arrivait pas à nommer. En revanche, deux scores proches ne veulent pas dire que vous êtes d'accord sur <a class=\"pu-lien-int\" href=\"{{testCompatibilite}}\">vos valeurs et vos projets</a> : le test de pureté ne regarde que le passé.",
+      "p1": "Sur le site, plus de 12 000 parties de la version adulte ont été enregistrées entre le 12 août et le 21 décembre 2026, toutes langues réunies. En solo, une partie sur deux finit sous 219 points sur 899. À deux, une partie sur deux reste sous 152 points sur 927.",
+      "chiffres": [
+        {
+          "val": "219",
+          "lib": "score médian en solo, sur 899"
+        },
+        {
+          "val": "445",
+          "lib": "une partie solo sur dix va au-delà"
+        },
+        {
+          "val": "152",
+          "lib": "score médian à deux, sur 927"
+        },
+        {
+          "val": "318",
+          "lib": "une partie à deux sur dix va au-delà"
+        }
+      ],
+      "p2": "Il y a des souvenirs de soirée et il y a des erreurs, et le test ne fait pas la différence entre les deux : il additionne des points. C'est à vous de voir ce que le chiffre raconte.",
+      "p3": "Là où le résultat devient intéressant, c'est quand deux personnes le comparent. Trois cents points d'écart entre deux partenaires, ce n'est pas un problème en soi, mais ça explique parfois des tensions qu'on n'arrivait pas à nommer. En revanche, deux scores proches ne veulent pas dire que vous êtes d'accord sur <a class=\"pu-lien-int\" href=\"{{testCompatibilite}}\">vos valeurs et vos projets</a> : le test de pureté ne regarde que le passé.",
       "encart": {
         "titre": "Et si le score de l'autre fait mal",
         "texte": "Ça arrive. Le test parle de tout un passé, et la plus grande partie s'est souvent passée avant vous. Le plus utile, c'est ce que la personne accepte de vous raconter derrière le chiffre."
@@ -132,7 +151,7 @@
     "q3": "Combien de temps ça prend ?",
     "a3": "Cinq à sept minutes pour les cinquante questions en solo. En couple, c'est plus long, parce que vous allez forcément vous arrêter pour en discuter !",
     "q4": "C'est quoi un bon score ?",
-    "a4": "Il n'y en a pas. Le score moyen de tous ceux qui ont fait le test s'affiche sur la jauge, en haut de la page. En dessous vous êtes très sage, au-dessus vous avez un passif, mais aucun des deux n'est mieux que l'autre.",
+    "a4": "Il n'y en a pas. Pour vous situer, une partie solo sur deux finit sous 219 points, et une partie à deux sous 152. Le score moyen s'affiche aussi sur la jauge du résultat. En dessous vous êtes très sage, au-dessus vous avez un passif, mais aucun des deux n'est mieux que l'autre.",
     "q5": "On peut le faire à plus de deux ?",
     "a5": "Le mode couple est prévu pour deux. Rien n'empêche en revanche toute une bande de faire le mode solo chacun de son côté et de comparer les scores après : c'est même le meilleur usage du test quand vous êtes plusieurs.",
     "q6": "À partir de quel âge ?",

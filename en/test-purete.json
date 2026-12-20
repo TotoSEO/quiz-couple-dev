@@ -114,10 +114,29 @@
       "sub3P1": "Both exist, and the age you give at the start decides. Under 16, you get the all-audiences version, and for a teen couple there's also <a class=\"pu-lien-int\" href=\"{{quizAdo}}\">a quiz about their relationship</a>, made for their age. From 16 up, it's the full version, the hard version if you like: the questions about sex and drugs go a long way, and some of them aren't ones you'd ask in front of everyone!"
     },
     "s5": {
-      "titre": "Is a high score bad?",
+      "titre": "What's the average purity test score?",
       "citation": "A high score just means you've been through quite a lot, not that you're a bad person.",
-      "p1": "Some of it is memories from nights out and some of it is mistakes, and the test doesn't tell them apart: it adds up points. It's up to you to decide what the number says.",
-      "p2": "Where the result gets interesting is when two people compare it. Three hundred points between two partners isn't a problem in itself, but it sometimes explains tensions nobody could put a name on. On the other hand, two close scores don't mean you agree on <a class=\"pu-lien-int\" href=\"{{testCompatibilite}}\">your values and your plans</a>: the purity test only looks at the past.",
+      "p1": "On the site, more than 12,000 games of the adult version were recorded between August 12 and December 21, 2026, all languages combined. On your own, one game in two ends under 219 points out of 899. As a couple, one game in two stays under 152 points out of 927.",
+      "chiffres": [
+        {
+          "val": "219",
+          "lib": "median score on your own, out of 899"
+        },
+        {
+          "val": "445",
+          "lib": "one solo game in ten goes higher"
+        },
+        {
+          "val": "152",
+          "lib": "median score as a couple, out of 927"
+        },
+        {
+          "val": "318",
+          "lib": "one couple game in ten goes higher"
+        }
+      ],
+      "p2": "Some of it is memories from nights out and some of it is mistakes, and the test doesn't tell them apart: it adds up points. It's up to you to decide what the number says.",
+      "p3": "Where the result gets interesting is when two people compare it. Three hundred points between two partners isn't a problem in itself, but it sometimes explains tensions nobody could put a name on. On the other hand, two close scores don't mean you agree on <a class=\"pu-lien-int\" href=\"{{testCompatibilite}}\">your values and your plans</a>: the purity test only looks at the past.",
       "encart": {
         "titre": "And if the other person's score hurts",
         "texte": "It happens. The test covers a whole past, and most of it often happened before you. What helps most is what the person is willing to tell you behind the number."
@@ -133,7 +152,7 @@
     "q3": "How long does it take?",
     "a3": "Five to seven minutes for the fifty questions solo. As a couple it takes longer, because you'll definitely stop to talk about it!",
     "q4": "What counts as a good score?",
-    "a4": "There isn't one. The average score of everyone who has taken the test is shown on the gauge at the top of the page. Below that you're very well behaved, above it you have a history, but neither is better than the other.",
+    "a4": "There isn't one. To see where you stand, one solo game in two ends under 219 points, and one couple game in two under 152. The average score is also shown on the result gauge. Below it you're very well behaved, above it you have a history, but neither is better than the other.",
     "q5": "Can more than two people play?",
     "a5": "Couple mode is built for two. Nothing stops a whole group from taking the solo mode separately and comparing scores afterwards though: that's the best use of the test when there are several of you.",
     "q6": "What's the minimum age?",

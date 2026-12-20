@@ -114,10 +114,29 @@
       "sub3P1": "Esistono tutti e due, ed è l'età indicata all'inizio a decidere. Sotto i 16 anni c'è la versione per tutti, e per una coppia di adolescenti c'è anche <a class=\"pu-lien-int\" href=\"{{quizAdo}}\">un quiz sulla loro relazione</a>, pensato per la loro età. Dai 16 anni in su è la versione completa, la versione hard se volete: le domande su sesso e droghe vanno lontano, e alcune non si fanno davanti a tutti!"
     },
     "s5": {
-      "titre": "Un punteggio alto è grave?",
+      "titre": "Qual è il punteggio medio del test di purezza?",
       "citation": "Un punteggio alto vuol dire solo che avete vissuto parecchie cose, non che siete cattive persone.",
-      "p1": "Ci sono ricordi di serata e ci sono errori, e il test non fa distinzione tra i due: somma punti. Sta a voi decidere che cosa racconta il numero.",
-      "p2": "Il risultato diventa interessante quando due persone lo confrontano. Trecento punti di scarto tra due partner non sono un problema di per sé, ma a volte spiegano tensioni che non si riuscivano a nominare. Al contrario, due punteggi vicini non vogliono dire che siete d'accordo sui <a class=\"pu-lien-int\" href=\"{{testCompatibilite}}\">vostri valori e sui vostri progetti</a>: il test di purezza guarda solo il passato.",
+      "p1": "Sul sito sono state registrate più di 12.000 partite della versione per adulti tra il 12 agosto e il 21 dicembre 2026, tutte le lingue insieme. Da soli, una partita su due finisce sotto i 219 punti su 899. In coppia, una partita su due resta sotto i 152 punti su 927.",
+      "chiffres": [
+        {
+          "val": "219",
+          "lib": "punteggio mediano da soli, su 899"
+        },
+        {
+          "val": "445",
+          "lib": "una partita da soli su dieci va oltre"
+        },
+        {
+          "val": "152",
+          "lib": "punteggio mediano in coppia, su 927"
+        },
+        {
+          "val": "318",
+          "lib": "una partita in coppia su dieci va oltre"
+        }
+      ],
+      "p2": "Ci sono ricordi di serata e ci sono errori, e il test non fa distinzione tra i due: somma punti. Sta a voi decidere che cosa racconta il numero.",
+      "p3": "Il risultato diventa interessante quando due persone lo confrontano. Trecento punti di scarto tra due partner non sono un problema di per sé, ma a volte spiegano tensioni che non si riuscivano a nominare. Al contrario, due punteggi vicini non vogliono dire che siete d'accordo sui <a class=\"pu-lien-int\" href=\"{{testCompatibilite}}\">vostri valori e sui vostri progetti</a>: il test di purezza guarda solo il passato.",
       "encart": {
         "titre": "E se il punteggio dell'altro fa male",
         "texte": "Capita. Il test parla di tutto un passato, e gran parte spesso si è svolta prima di voi. La cosa più utile è quello che la persona accetta di raccontarvi dietro al numero."
@@ -133,7 +152,7 @@
     "q3": "Quanto tempo ci vuole?",
     "a3": "Dai cinque ai sette minuti per le cinquanta domande da soli. In coppia ci vuole di più, perché vi fermerete di sicuro a parlarne!",
     "q4": "Qual è un buon punteggio?",
-    "a4": "Non esiste. Il punteggio medio di tutti quelli che hanno fatto il test compare sull'indicatore in cima alla pagina. Sotto siete molto a posto, sopra avete dei precedenti, ma nessuno dei due è meglio dell'altro.",
+    "a4": "Non esiste. Per capire dove vi trovate, una partita da soli su due finisce sotto i 219 punti, e una in coppia sotto i 152. Il punteggio medio compare anche sull'indicatore del risultato. Sotto siete molto a posto, sopra avete dei precedenti, ma nessuno dei due è meglio dell'altro.",
     "q5": "Si può giocare in più di due?",
     "a5": "La modalità in coppia è pensata per due. Niente impedisce però a un gruppo intero di fare la modalità in solitaria ciascuno per conto proprio e confrontare i punteggi dopo: è anzi l'uso migliore del test quando siete in tanti.",
     "q6": "Da che età?",

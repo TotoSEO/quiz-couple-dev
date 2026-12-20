@@ -6467,6 +6467,39 @@ h1, h2, h3, h4, h5, h6,
 .duo-pcard-name { font-family: var(--font-display); font-weight: 800; font-size: 1.02rem; }
 .duo-pcard-ring { margin: 0.1rem 0; }
 @media (max-width: 420px) { .duo-players-scores { gap: 0.6rem; } .duo-pcard { padding: 0.95rem 0.5rem; } }
+/* Le détail du test de couple (21 décembre 2026) : une jauge par pilier,
+   le point fort et le point faible, le test à faire ensuite, et à deux les
+   questions où les réponses s'écartent (blocPiliers, quiz-engine-core.js). */
+.tc-detail { width: 100%; display: flex; flex-direction: column; gap: 1.1rem; text-align: left; }
+.tc-titre { margin: 0.4rem 0 0; font-family: var(--font-display); font-weight: 700; font-size: 1.08rem; text-align: center; }
+.tc-jauges { display: flex; flex-direction: column; gap: 0.6rem; background: hsl(var(--card)); border: 2px solid hsl(var(--border)); border-radius: 1.1rem; padding: 1rem 1.1rem; }
+.tc-jauge { display: grid; grid-template-columns: minmax(0, 11rem) 1fr auto; align-items: center; gap: 0.75rem; }
+.tc-jauge-nom { font-weight: 600; font-size: 0.92rem; line-height: 1.25; }
+.tc-jauge-barre { display: block; height: 0.6rem; border-radius: 999px; background: hsl(var(--primary) / 0.12); overflow: hidden; }
+.tc-jauge-barre > span { display: block; height: 100%; border-radius: 999px; background: hsl(var(--primary)); }
+.tc-jauge-pct { font-family: var(--font-display); font-weight: 700; font-size: 0.92rem; min-width: 3.2em; text-align: right; }
+@media (max-width: 480px) {
+  .tc-jauge { grid-template-columns: 1fr auto; gap: 0.3rem 0.6rem; }
+  .tc-jauge-barre { grid-column: 1 / -1; grid-row: 2; }
+}
+.tc-cartes { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+@media (max-width: 640px) { .tc-cartes { grid-template-columns: 1fr; } }
+.tc-cartes--une { grid-template-columns: 1fr; }
+.tc-carte { border-radius: 1.1rem; padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: 0.45rem; }
+.tc-carte--fort { background: hsl(var(--secondary) / 0.07); border: 2px solid hsl(var(--secondary) / 0.25); }
+.tc-carte--faible { background: hsl(var(--primary) / 0.06); border: 2px solid hsl(var(--primary) / 0.25); }
+.tc-carte-titre { margin: 0; font-size: 0.95rem; line-height: 1.35; }
+.tc-carte-texte { margin: 0; font-size: 0.93rem; line-height: 1.55; color: hsl(var(--foreground) / 0.85); }
+.tc-carte-lien { margin-top: 0.2rem; align-self: flex-start; font-size: 0.92rem; font-weight: 600; color: hsl(var(--primary-texte)); text-decoration: underline; text-underline-offset: 3px; }
+.tc-ecarts { display: flex; flex-direction: column; gap: 0.6rem; }
+.tc-ecarts-sous { margin: -0.3rem 0 0; text-align: center; font-size: 0.9rem; color: hsl(var(--foreground) / 0.75); }
+.tc-ecart { background: hsl(var(--card)); border: 2px solid hsl(var(--border)); border-radius: 1rem; padding: 0.85rem 1rem; }
+.tc-ecart-q { margin: 0 0 0.4rem; font-weight: 700; font-size: 0.93rem; line-height: 1.35; }
+.tc-ecart-r { margin: 0.15rem 0 0; font-size: 0.9rem; line-height: 1.4; }
+.tc-ecart-nom { font-weight: 700; margin-right: 0.3rem; }
+.tc-ecart-nom::after { content: '\00a0:'; }
+:lang(en) .tc-ecart-nom::after, :lang(es) .tc-ecart-nom::after, :lang(de) .tc-ecart-nom::after, :lang(it) .tc-ecart-nom::after, :lang(nl) .tc-ecart-nom::after { content: ':'; }
+:lang(ja) .tc-ecart-nom::after { content: '：'; }
 /* Le conseil du verdict (test a distance a deux) : l'espace du bloc suffit,
    sans la marge haute qu'il a sous le resultat des autres moteurs. */
 .duo-score > .duo-verdict-conseil { margin: 0 auto; width: 100%; }

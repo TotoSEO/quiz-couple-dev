@@ -115,7 +115,7 @@ const article: BlogArticleData = {
 <div class="blog-cta">
 <p class="blog-cta-titre">Where do the two of you really stand?</p>
 <p class="blog-cta-texte">A series of questions takes stock of your relationship: how much each of you invests, the steps already crossed, the direction. Enough to replace impressions with a calm snapshot, before the big decisions.</p>
-<a class="blog-cta-btn" href="/en/couple-compatibility-test/">Take stock together</a>
+<a class="blog-cta-btn" href="/en/relationship-test/">Take stock together</a>
 <p class="blog-cta-note">Free &middot; No sign-up &middot; Instant result</p>
 </div>
 <p>One last thing, for both sides of the problem. Commitment frightens people because they take it for a loss of freedom, whereas couples who last all tell the opposite story: the security of the bond is precisely what allowed them to dare more, outside as well as inside. Freedom isn't what you give up by committing: quite often, it's what you gain.</p>

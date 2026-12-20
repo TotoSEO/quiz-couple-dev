@@ -205,9 +205,17 @@ export const LOCALES = {
 // Route slugs per language (mirrored from i18n/routes.ts)
 export const ROUTE_SLUGS = {
   home: { fr: '', en: '', es: '', de: '', it: '', nl: '', ja: '' },
-  testCouple: { fr: 'tester-son-couple', en: 'couple-compatibility-test', es: 'test-compatibilidad-pareja', de: 'paar-kompatibilitaetstest', it: 'test-compatibilita-coppia', nl: 'relatietest', ja: 'couple-shindan' },
+  // En anglais, les deux tests ont échangé leurs adresses le 21 décembre 2026
+  // (Thomas : « inverser le test de compatibilité anglais avec le test de
+  // couple anglais ») : l'adresse qui recevait les recherches « compatibility
+  // test » montrait un test de solidité, et la mise à jour de Google de
+  // décembre l'avait fait passer de la 2e à la 5e place. Le vrai test de
+  // compatibilité y est désormais, le test de couple est sur
+  // /en/relationship-test/, et /en/love-compatibility-test/ renvoie au premier
+  // (REDIRECTS de generate.js).
+  testCouple: { fr: 'tester-son-couple', en: 'relationship-test', es: 'test-compatibilidad-pareja', de: 'paar-kompatibilitaetstest', it: 'test-compatibilita-coppia', nl: 'relatietest', ja: 'couple-shindan' },
   testCommonPoints: { fr: 'test-points-communs-couples', en: 'couple-common-points-test', es: 'test-puntos-comunes-pareja', de: 'gemeinsamkeiten-test-paare', it: 'test-punti-comuni-coppia', nl: 'hoeveel-hebben-we-gemeen', ja: 'ishin-denshin-game' },
-  testCompatibilite: { fr: 'test-compatibilite-amoureuse', en: 'love-compatibility-test', es: 'test-compatibilidad-amorosa', de: 'liebeskompatibilitaet-test', it: 'test-compatibilita-amorosa', nl: 'passen-we-bij-elkaar', ja: 'renai-aisho-shindan' },
+  testCompatibilite: { fr: 'test-compatibilite-amoureuse', en: 'couple-compatibility-test', es: 'test-compatibilidad-amorosa', de: 'liebeskompatibilitaet-test', it: 'test-compatibilita-amorosa', nl: 'passen-we-bij-elkaar', ja: 'renai-aisho-shindan' },
   testDistance: { fr: 'quiz-couple-distance', en: 'long-distance-relationship-quiz', es: 'quiz-pareja-distancia', de: 'fernbeziehung-quiz', it: 'quiz-coppia-distanza', nl: 'lange-afstandsrelatie-test', ja: 'enkyori-renai-shindan' },
   testToxic: { fr: 'test-couple-toxique', en: 'toxic-relationship-test', es: 'test-relacion-toxica', de: 'toxische-beziehung-test', it: 'test-relazione-tossica', nl: 'toxische-relatie-test', ja: 'tsukiatte-ii-noka-shindan' },
   testRedFlag: { fr: 'test-red-flag', en: 'red-flag-test', es: 'test-red-flag', de: 'red-flag-test', it: 'test-red-flag', nl: 'red-flag-test', ja: 'red-flag-shindan' },

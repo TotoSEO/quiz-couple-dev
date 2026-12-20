@@ -1,8 +1,8 @@
 {
   "hero": {
     "badge": "Play as a couple 💞",
-    "title": "Love Compatibility Test: Are You Made for Each Other?",
-    "titleHighlight": "Love Compatibility",
+    "title": "Couple Compatibility Test: Are You Made for Each Other?",
+    "titleHighlight": "Compatibility Test",
     "description": "Each answer 20 questions about what really matters (your values, your plans, your lifestyle) and discover your <strong>love compatibility score</strong>. A real couple's test, free and no sign-up.",
     "subtitle": "2 players · 20 questions · instant result in %"
   },
@@ -19,7 +19,7 @@
     ]
   },
   "section2": {
-    "title": "How does our love compatibility test work?",
+    "title": "How does our couple compatibility test work?",
     "p1": "The test is played <strong>as a couple</strong>. Each of you answers the same 20 questions, in turn, about the big dimensions of a relationship. There are no right or wrong answers, you just have to answer honestly.",
     "p2": "At the end, we compare your answers. Each matching answer reveals a point of alignment. Your <strong>compatibility score</strong> is the percentage of answers where you're on the same wavelength, with a verdict and things to talk about.",
     "plus": [
@@ -60,7 +60,7 @@
     "p2": "Remember: a test is no substitute for a real conversation. The best use of your score is to talk it through together."
   },
   "seo": {
-    "howTitle": "How to take the love compatibility test in 4 steps",
+    "howTitle": "How to take the compatibility test in 4 steps",
     "step1Title": "Enter your names",
     "step1Text": "Add both first names to personalise the test.",
     "step2Title": "Answer in turn",
@@ -69,7 +69,7 @@
     "step3Text": "Each matching answer reveals a point of alignment between you.",
     "step4Title": "Get your score",
     "step4Text": "Receive your compatibility percentage, a verdict and things to discuss.",
-    "faqTitle": "FAQ: Love Compatibility Test"
+    "faqTitle": "FAQ: Couple Compatibility Test"
   },
   "jsonLd": {
     "faq1Q": "What is love compatibility?",

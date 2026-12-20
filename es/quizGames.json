@@ -454,20 +454,20 @@
     "bands": [
       {
         "min": 0,
-        "max": 19,
+        "max": 24,
         "tag": "Para hablarlo",
         "title": "Muchas cosas que deciros",
         "desc": "En la mayoría de las preguntas, vuestras respuestas van en el mismo sentido: la confianza ha recibido golpes, y las peleas no se cierran bien. Un test no sabe lo que vivís, así que no va a deciros lo que vale vuestra pareja. Lo que sí puede decir es que estos temas merecen una conversación de verdad, con calma, un día en que las cosas vayan bien. Y si no lo conseguís los dos solos, hablarlo con alguien neutral suele ayudar."
       },
       {
-        "min": 20,
-        "max": 34,
+        "min": 25,
+        "max": 39,
         "tag": "Por retomar",
         "title": "Algunos cimientos por retomar",
         "desc": "Varias respuestas muestran que se atasca en el mismo sitio: la manera de hablaros, o lo que queda después de una pelea. Nada irreversible, muchas parejas pasan por ahí. Lo más útil es elegir el tema que más pesa y abrirlo con calma, no en medio de una discusión."
       },
       {
-        "min": 35,
+        "min": 40,
         "max": 49,
         "tag": "En obras",
         "title": "Una pareja buscando su equilibrio",
@@ -475,13 +475,20 @@
       },
       {
         "min": 50,
-        "max": 62,
+        "max": 59,
         "tag": "Por consolidar",
         "title": "Una base real, frentes conocidos",
         "desc": "Vuestra pareja se sostiene sobre cimientos reales, con zonas de fricción que probablemente ya conocéis. La diferencia entre las parejas que progresan y las demás: las primeras lo hablan antes de que se atasque, no después."
       },
       {
-        "min": 63,
+        "min": 60,
+        "max": 67,
+        "tag": "Por buen camino",
+        "title": "Una pareja que avanza en la buena dirección",
+        "desc": "Las bases están: confiáis el uno en el otro en lo importante, y las discusiones acaban resolviéndose. Quedan uno o dos temas que bajan la puntuación, y el detalle de aquí abajo os dice cuáles. Suele ser ahí donde una pareja gana más en poco tiempo."
+      },
+      {
+        "min": 68,
         "max": 74,
         "tag": "Sólida",
         "title": "Una pareja sólida",
@@ -489,15 +496,22 @@
       },
       {
         "min": 75,
-        "max": 84,
+        "max": 81,
         "tag": "Muy sólida",
         "title": "Una pareja muy sólida",
         "desc": "Habéis construido algo estable y equilibrado que atraviesa tormentas sin hacer agua. Cuidad lo que funciona y vigilad la rutina: es la única amenaza real a este nivel."
       },
       {
-        "min": 85,
-        "max": 94,
+        "min": 82,
+        "max": 88,
         "tag": "Compenetrada",
+        "title": "Una pareja muy compenetrada",
+        "desc": "Confiáis el uno en el otro, os veis en el futuro juntos y vuestras discusiones se cierran bien. Falta poco para llegar todavía más alto, y ese poco se ve en el detalle de los pilares. No dejéis los pequeños rituales que os han traído hasta aquí."
+      },
+      {
+        "min": 89,
+        "max": 94,
+        "tag": "Poco común",
         "title": "Una pareja poco común",
         "desc": "Confianza, complicidad, proyectos, reparación: casi todo está, y vuestras respuestas coinciden donde importa. Este equilibrio no es suerte; refleja el trabajo que hacéis el uno por el otro a diario."
       },
@@ -861,5 +875,48 @@
     "quoi_dilemmes": "dilemas",
     "quoi_propositions": "propuestas",
     "quoi_gages": "prendas"
+  },
+  "coupleDetail": {
+    "titre": "El detalle, pilar por pilar",
+    "fortTitre": "Vuestro punto fuerte:",
+    "faibleTitre": "Lo que más os debilita:",
+    "entretenirTitre": "Lo primero que cuidar:",
+    "equilibreTitre": "Pilares que se sostienen",
+    "equilibreTexte": "Ningún pilar baja vuestra puntuación: están a pocos puntos unos de otros. Suele ser señal de una pareja que va resolviendo las cosas sobre la marcha.",
+    "lien": "Para profundizar en esto:",
+    "ecartsTitre": "Donde no habéis respondido lo mismo",
+    "ecartsSous": "Suelen ser las mejores preguntas para hablar esta noche.",
+    "piliers": {
+      "confiance": {
+        "nom": "La confianza",
+        "fort": "Sabéis con quién contar: las promesas se cumplen, y nadie vive con miedo a que el otro se vaya. Es la base que permite superar todo lo demás.",
+        "faible": "Es aquí donde más falla: una promesa incumplida, algo poco claro, o el miedo a que el otro se vaya. Mientras la confianza no se repare, lo demás cuesta que se sostenga.",
+        "entretenir": "Sigue siendo buena, pero es vuestro pilar más bajo. Una promesa cumplida o una pregunta hecha con franqueza suele bastar para mantenerla donde está."
+      },
+      "disputes": {
+        "nom": "Las discusiones",
+        "fort": "Vuestras discusiones se arreglan: os volvéis a hablar pronto, y romper nunca se usa como arma. Es una de las mejores señales de solidez que hay.",
+        "faible": "Vuestras discusiones dejan huella: vuelven sobre los mismos temas, o tardáis días en volver a hablaros. No importa cuánto discutáis, importa cómo os reconciliáis.",
+        "entretenir": "Vuestras discusiones se arreglan bastante bien, pero es vuestro pilar más bajo. El día que un tema vuelva por tercera vez, es el momento de hablarlo con calma."
+      },
+      "avenir": {
+        "nom": "El futuro juntos",
+        "fort": "Os veis dentro de cinco años, y vuestros proyectos van en la misma dirección. Las grandes decisiones se toman entre los dos.",
+        "faible": "Vuestros proyectos todavía no van en la misma dirección, o os cuesta imaginaros el futuro. Mejor hablarlo ahora que descubrir dentro de dos años que no queríais la misma vida.",
+        "entretenir": "Os imagináis bien el futuro, pero es vuestro pilar más bajo. Un proyecto en común, aunque sea pequeño, mantiene vivo el futuro."
+      },
+      "engagement": {
+        "nom": "El lugar en la vida del otro",
+        "fort": "Formáis parte de la vida del otro: su familia, sus amigos, su día a día. Vuestra relación es conocida y apoyada a vuestro alrededor.",
+        "faible": "Vuestra relación todavía va un poco aparte: los amigos, las familias o los compromisos concretos aún no están. A veces es solo cuestión de tiempo, a veces es una pregunta que hay que hacer.",
+        "entretenir": "Cada uno tiene su lugar en la vida del otro, pero es vuestro pilar más bajo. Una cena con sus amigos o un fin de semana con su familia cuenta más de lo que parece."
+      },
+      "equilibre": {
+        "nom": "Pruebas y equilibrio",
+        "fort": "Habéis pasado cosas juntos, y cada uno conserva una vida propia. La pareja os sostiene sin encerraros.",
+        "faible": "Lo que falta es equilibrio: una prueba que dejó huella, o una vida que gira demasiado alrededor del otro. Conservar amigos y momentos propios también protege la pareja.",
+        "entretenir": "Estáis bastante equilibrados, pero es vuestro pilar más bajo. Un rato para uno mismo de vez en cuando también le sienta bien a la pareja."
+      }
+    }
   }
 }

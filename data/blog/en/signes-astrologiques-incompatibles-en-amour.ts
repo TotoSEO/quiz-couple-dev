@@ -11,7 +11,7 @@ const article: BlogArticleData = {
   publishedAt: "2027-03-31T08:30:00+02:00",
   author: AUTHORS['thomas'],
   excerpt: "Aries and Cancer, Taurus and Aquarius, Leo and Scorpio: the couples astrology advises against are the ones that want opposite things. The twelve pairings that clash, what clashes in each one, and why, in real life, many hold very well.",
-  introduction: `<p>Incompatible zodiac signs in love are the couples tradition advises against: Aries and Cancer, Taurus and Aquarius, Gemini and Virgo, Leo and Scorpio, Sagittarius and Pisces, Libra and Capricorn. <strong>They all have the same thing in common: <a href="/en/love-compatibility-test/">the two want opposite things</a>. One wants to leave when the other wants to stay, one wants to talk when the other wants to feel.</strong></p>
+  introduction: `<p>Incompatible zodiac signs in love are the couples tradition advises against: Aries and Cancer, Taurus and Aquarius, Gemini and Virgo, Leo and Scorpio, Sagittarius and Pisces, Libra and Capricorn. <strong>They all have the same thing in common: <a href="/en/couple-compatibility-test/">the two want opposite things</a>. One wants to leave when the other wants to stay, one wants to talk when the other wants to feel.</strong></p>
 <p>Here's where the idea comes from (the signs “in square”, the elements that don't feed each other), the twelve pairings that clash with what clashes in each, and why, in real life, millions of “incompatible” couples hold very well, sometimes better than the ones that are perfect on paper.</p>`,
   quickSummary: [
     "Astrology calls two signs incompatible when they're “in square”: three signs apart on the wheel, with elements that don't feed each other (Fire and Water, Earth and Air).",
