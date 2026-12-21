@@ -159,7 +159,7 @@ reste.
 | Une sauvegarde de la base (plan payant de Supabase, ou export régulier chiffré) | risque 5 | Thomas | quand les ventes commencent |
 | Relire cette analyse à chaque changement de l'évaluation, et une fois par an | suivi | Thomas | octobre 2027 au plus tard |
 | Le point sur ma relation : numéros d'aide gratuits en tête en cas d'alerte, plus d'e-mail non demandé dès un signal de sécurité | risques 2 et 4 | mis en place | fait le 4 novembre 2026 (relue ce jour-là) |
-| L'offre personnelle : une case à part, facultative, jamais cochée d'avance ; un seul e-mail, sans rien des réponses ; jamais au point après un signal de sécurité, la case n'y est même pas montrée. Depuis le 4 décembre 2026, plus de case : l'offre s'ouvre sur la page au retour, sans e-mail, et jamais au point après un signal de sécurité | risques 2 et 3 | mis en place | fait le 30 novembre 2026, revu le 4 décembre 2026 |
+| L'offre personnelle : une case à part, facultative, jamais cochée d'avance ; un seul e-mail, sans rien des réponses ; jamais au point après un signal de sécurité, la case n'y est même pas montrée. Depuis le 4 décembre 2026, plus de case : l'offre s'ouvre sur la page au retour, sans e-mail, et jamais au point après un signal de sécurité | risques 2 et 3 | mis en place, puis arrêtée | fait le 30 novembre 2026, revu le 4 décembre 2026, offre arrêtée le 21 décembre 2026 |
 
 ## 5. Validation
 

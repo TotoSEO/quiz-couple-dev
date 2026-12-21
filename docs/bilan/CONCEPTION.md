@@ -3389,3 +3389,18 @@ heure).
   (`OFFRE_AU_RETOUR` à faux), qui n'a amené aucune vente en trois semaines,
   la garder dans le code pour un autre essai, et regarder les pages de
   paiement ouvertes hors Amérique latine dans les semaines qui suivent Noël.
+
+### Arrêtée le 21 décembre 2026
+
+Thomas, le 21 décembre 2026 : « Arrêter l'offre ». Fait le jour même :
+`OFFRE_AU_RETOUR` et `OFFRES_ACTIVES` à faux dans serveur.mjs (plus aucune
+offre ne s'ouvre au retour, et l'e-mail des accords donnés du 30 novembre au
+4 décembre ne part plus), `bilan_relances_dues()` qui rend 0
+(`20261221100000_bilan_sans_offre.sql`, en dernier dans bilan-base.yml : pg_cron
+ne lance plus `bilan-relance.yml`). Une offre déjà ouverte garde son prix
+jusqu'à sa fin, comme la page l'avait promis (test « l'offre arrêtée le
+21 décembre 2026 »). Les CGV (section 2, sept langues, mise à jour du
+21 décembre 2026) et `privacy.bilanItems` en parlent au passé. Le mécanisme
+reste dans le code, avec ses tests, qui l'allument (`monter` d'offre.test.mjs) :
+pour la remettre, les deux valeurs, le corps de `bilan_relances_dues()` dans une
+nouvelle migration, les CGV et la politique de confidentialité.
