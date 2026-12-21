@@ -1,7 +1,7 @@
 name: Réseaux · synchro et rendu
 
-# Toutes les heures : relit les posts écrits par la routine Claude sur la
-# branche reseaux-atelier, les écrit dans Supabase, puis rend les fichiers des
+# Toutes les heures : relit les posts (Les mipaps sur leur branche, Quiz
+# Couple sur main), les écrit dans Supabase, puis rend les fichiers des
 # posts publiés dans les 48 prochaines heures (studio Remotion). Un post
 # écrit pour le jour même est ainsi rendu dans l'heure. Deux jours d'avance
 # plutôt qu'un : GitHub saute la plupart des départs programmés de ce dépôt
@@ -26,17 +26,16 @@ jobs:
       SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
     steps:
       - uses: actions/checkout@v4
-      # Deux ateliers, une branche chacun : reseaux-atelier (Quiz Couple,
-      # reseaux/atelier/posts) et mipaps-atelier (Les mipaps,
-      # reseaux/mipaps/atelier/posts). Un dossier absent est vide.
+      # Les posts des mipaps vivent sur leur branche (mipaps-atelier,
+      # reseaux/mipaps/atelier/posts). Ceux de Quiz Couple sont sur main
+      # depuis le 22 décembre 2026 (reseaux/emotion/posts) : l'ancienne
+      # réserve de la branche reseaux-atelier n'est plus lue, Thomas ayant
+      # demandé de supprimer tout ce qui était à venir. Un dossier absent est
+      # vide.
       - name: Posts des ateliers
         id: atelier
         run: |
-          if git ls-remote --exit-code --heads origin reseaux-atelier >/dev/null; then
-            git fetch --depth 1 origin reseaux-atelier
-            mkdir -p atelier && git --work-tree=atelier checkout FETCH_HEAD -- reseaux/atelier || true
-            echo "present=true" >> "$GITHUB_OUTPUT"
-          fi
+          echo "present=true" >> "$GITHUB_OUTPUT"
           if git ls-remote --exit-code --heads origin mipaps-atelier >/dev/null; then
             git fetch --depth 1 origin mipaps-atelier
             mkdir -p mipaps && git --work-tree=mipaps checkout FETCH_HEAD -- reseaux/mipaps/atelier || true
@@ -69,9 +68,6 @@ jobs:
         run: cd reseaux/studio && node scripts/sons.mjs
       - name: Synchro
         if: steps.atelier.outputs.present == 'true'
-        # « What would he/she choose? » (23 novembre 2026) : ses posts sont
-        # écrits par la fabrique sur main (reseaux/atelier/choisirait/posts),
-        # pas par une routine sur une branche d'atelier
-        run: node reseaux/automates/synchro.mjs atelier/reseaux/atelier/posts mipaps/reseaux/mipaps/atelier/posts reseaux/atelier/choisirait/posts
+        run: node reseaux/automates/synchro.mjs mipaps/reseaux/mipaps/atelier/posts reseaux/emotion/posts
       - name: Rendu
         run: node reseaux/automates/rendu.mjs --heures 48

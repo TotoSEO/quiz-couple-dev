@@ -1,0 +1,31 @@
+name: Réseaux · chercher des chansons
+
+# À la main : dit, titre par titre, si la bibliothèque d'Instagram laisse notre
+# application poser une chanson sur un reel (reseaux/automates/chercher-sons.mjs).
+# Lecture seule : rien n'est publié, et le journal n'écrit que des titres.
+
+on:
+  workflow_dispatch:
+    inputs:
+      titres:
+        description: "Titre et artiste, séparés par des barres verticales"
+        required: true
+        default: 'sailor song gigi perez|space song beach house'
+
+jobs:
+  chercher:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: reseaux
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Chercher
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
+          TITRES: ${{ inputs.titres }}
+        run: node reseaux/automates/chercher-sons.mjs "$TITRES"
