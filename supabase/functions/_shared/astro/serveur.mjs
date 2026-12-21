@@ -22,7 +22,10 @@ export const PRIX_REGIONS = { latam: 199 };
 // compte carte_vue et carte_clic, les autres carte_vue_<source> et
 // carte_clic_<source> ; l'arrivée sur la page, page_vue_<source>.
 export const SOURCES = ['test', 'date', 'chinois', 'article'];
-export const ETAPES = ['page_vue', 'ciel_vu', 'paiement_clic', 'rapport_vu', 'carte_vue', 'carte_clic',
+// Depuis le 21 décembre 2026 (la page refaite) : `prix_vu`, le bouton de
+// paiement arrivé à l'écran ; `colle_clic`, l'appui sur la barre du bas ;
+// `case_manquante`, l'appui sur « Débloquer » sans la case.
+export const ETAPES = ['page_vue', 'ciel_vu', 'prix_vu', 'colle_clic', 'case_manquante', 'paiement_clic', 'rapport_vu', 'carte_vue', 'carte_clic',
   ...SOURCES.map((s) => 'page_vue_' + s),
   ...SOURCES.filter((s) => s !== 'test').flatMap((s) => ['carte_vue_' + s, 'carte_clic_' + s])];
 const SESSION = /^cs_(test|live)_[A-Za-z0-9]{10,200}$/;

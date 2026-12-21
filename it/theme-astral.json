@@ -172,89 +172,41 @@
   },
   "contenu": {
     "kicker": "Il report",
-    "titre": "Cosa contiene il report che potete ottenere",
-    "intro": [
-      "Il vostro segno è solo la posizione del Sole il giorno della vostra nascita. Quel giorno, anche la Luna, Mercurio, Venere e Marte erano da qualche parte nel cielo. In astrologia, ognuno di loro parla di una parte di voi.",
-      "Il report colloca questi cinque astri per ognuno di voi. Poi confronta i vostri due cieli e vi dice cosa significa per la vostra coppia."
-    ],
-    "astresTitre": "Cosa dice ogni astro",
-    "astres": [
-      {
-        "g": "☉",
-        "n": "Il Sole",
-        "d": "Il vostro carattere, quello che vi muove."
-      },
-      {
-        "g": "☽",
-        "n": "La Luna",
-        "d": "Le vostre emozioni, e quello che vi rassicura."
-      },
-      {
-        "g": "☿",
-        "n": "Mercurio",
-        "d": "Il vostro modo di parlare e di discutere."
-      },
-      {
-        "g": "♀",
-        "n": "Venere",
-        "d": "Il vostro modo di amare, e quello che vi piace."
-      },
-      {
-        "g": "♂",
-        "n": "Marte",
-        "d": "Il vostro desiderio, la vostra energia e la vostra rabbia."
-      }
-    ],
+    "titre": "Cosa contiene il vostro report",
     "apercuTitre": "Ecco com'è il report",
-    "apercuLegende": "Il report di Giulia e Luca, una coppia di esempio. Il vostro si calcola con le vostre date.",
-    "apercus": [
+    "pages": [
       {
-        "id": "couverture",
-        "alt": "La copertina del report: il cielo di Giulia e Luca, le loro due costellazioni unite da un filo d'oro."
+        "id": "domaines",
+        "t": "I vostri sei ambiti",
+        "alt": "Una pagina del report: la tenerezza e il desiderio di Giulia e Luca, con un punteggio su 100 e la spiegazione."
       },
       {
-        "id": "carte",
-        "alt": "La mappa del cielo a due: una ruota dei dodici segni con gli astri di Giulia in rosa e quelli di Luca in viola."
+        "id": "astres",
+        "t": "I vostri dieci astri, uno per uno",
+        "alt": "Una pagina del report: la Luna di Giulia in Scorpione, e cosa dice delle sue emozioni."
       },
       {
         "id": "mois",
-        "alt": "I prossimi dodici mesi della coppia, mese per mese, con il mese migliore in evidenza."
+        "t": "I vostri prossimi 12 mesi",
+        "alt": "Una pagina del report: maggio 2027, il mese migliore di Giulia e Luca, e cosa succede."
+      },
+      {
+        "id": "carte",
+        "t": "La vostra mappa del cielo a due",
+        "alt": "La mappa del cielo a due: una ruota dei dodici segni con gli astri di Giulia in rosa e quelli di Luca in viola."
+      },
+      {
+        "id": "questions",
+        "t": "Le domande da farvi",
+        "alt": "Una pagina del report: domande da farvi, scelte per Giulia e Luca."
       }
     ],
-    "chapitresTitre": "Indice",
-    "chapitres": [
-      {
-        "t": "La vostra mappa del cielo a due",
-        "d": "I vostri due cieli su una sola ruota. Delle linee uniscono gli astri che si intendono, e quelli che si scontrano."
-      },
-      {
-        "t": "Il vostro profilo di coppia",
-        "d": "Tutti questi legami riassunti in due punteggi su 100: la dolcezza e la scintilla. In base ai due, la vostra coppia è la Fiamma, il Rifugio, le Calamite o gli Esploratori."
-      },
-      {
-        "t": "I vostri sei ambiti",
-        "d": "La tenerezza, il desiderio, il dialogo, la complicità, la quotidianità e la durata, ognuno con un punteggio su 100."
-      },
-      {
-        "t": "I vostri dieci astri, uno per uno",
-        "d": "Il Sole, la Luna, Venere, Marte e Mercurio di ognuno. Cosa dicono di voi, e poi cosa nasce dal loro incontro."
-      },
-      {
-        "t": "Quello che vi spinge, e quello che si inceppa",
-        "d": "I vostri legami più belli, e quelli che chiedono un po' di attenzione."
-      },
-      {
-        "t": "I vostri segni cinesi e i vostri cammini di vita",
-        "d": "L'animale del vostro anno di nascita, e il numero che dà la vostra data in numerologia."
-      },
-      {
-        "t": "I vostri prossimi 12 mesi",
-        "d": "I vostri mesi più teneri, i vostri mesi di fuoco, e quelli in cui è meglio parlarsi con dolcezza."
-      },
-      {
-        "t": "Le domande da farvi",
-        "d": "Scelte dove i vostri cieli si capiscono meno, per parlarne stasera."
-      }
+    "apercuLegende": "Il report di Giulia e Luca, una coppia di esempio. Il vostro si calcola con le vostre date.",
+    "aussi": "E anche",
+    "autres": [
+      "Il vostro profilo di coppia",
+      "Quello che vi spinge, e quello che si inceppa",
+      "I vostri segni cinesi e i vostri cammini di vita"
     ],
     "bouton": "Calcola gratis il nostro cielo",
     "sous": "Anteprima gratis · report completo {{prix}}"
@@ -262,7 +214,7 @@
   "dates": {
     "kicker": "Passo 1 di 2 · gratis",
     "titre": "Ci mancano le vostre date di nascita",
-    "texte": "Con il giorno esatto collochiamo i vostri dieci astri. L'ora, se la sapete, rende la Luna più precisa.",
+    "texte": "Con il giorno esatto collochiamo i vostri dieci astri.",
     "prenom": "Nome",
     "prenomA": "Il tuo nome",
     "prenomB": "Il nome del tuo partner",
@@ -299,12 +251,13 @@
     "genreA": "Sei",
     "genreB": "Il tuo partner è",
     "jourVide": "GG",
-    "anneeVide": "AAAA"
+    "anneeVide": "AAAA",
+    "titrePret": "Le vostre date sono già inserite",
+    "textePret": "Aggiungete i vostri nomi e vedrete il vostro cielo."
   },
   "ciel": {
     "kicker": "Passo 2 di 2 · la vostra anteprima gratis",
     "titre": "Il vostro cielo a due",
-    "texte": "Ecco il cielo del giorno della vostra nascita, riunito su una sola ruota. Gli astri di {{a}} sono in rosa, quelli di {{b}} in viola. Al centro, una linea unisce due astri che si parlano: dorata quando si intendono, corallo quando si scontrano.",
     "profilKicker": "Il vostro profilo",
     "archetypes": {
       "flamme": {
@@ -333,15 +286,9 @@
       "venus": "Venere",
       "mars": "Marte"
     },
-    "doute": "{{x}} o {{y}}, a seconda dell'ora",
     "modifier": "Cambia le date",
     "placementsTitre": "Dov'erano i vostri astri",
-    "profilTitre": "Il vostro profilo di coppia",
-    "profilTexte": "Il report riassume tutti i legami tra i vostri due cieli in due punteggi su 100. La dolcezza è quello che si intende da solo tra voi. La scintilla è quello che vi attrae e vi smuove. Insieme danno uno di questi quattro profili:",
-    "suiteKicker": "Nel vostro report",
     "suiteTitre": "Cosa vi spiega il vostro report",
-    "suiteTexte": "Tutto quello che segue è già calcolato con le vostre due date. L'anteprima vi mostra i risultati, il report vi dice cosa significano.",
-    "dansLeRapport": "Spiegato nel report",
     "domaines": {
       "tendresse": "la tenerezza",
       "desir": "il desiderio",
@@ -358,46 +305,17 @@
       "quotidien": "Quotidianità",
       "duree": "Durata"
     },
-    "astresDe": {
-      "soleil": "il Sole",
-      "lune": "la Luna",
-      "mercure": "il Mercurio",
-      "venus": "la Venere",
-      "mars": "il Marte"
-    },
-    "astresMeme": {
-      "soleil": "i vostri due Soli",
-      "lune": "le vostre due Lune",
-      "mercure": "i vostri due Mercurio",
-      "venus": "le vostre due Venere",
-      "mars": "i vostri due Marte"
-    },
     "teasers": {
+      "astres": {
+        "suites": [
+          "Di cosa ha bisogno ognuno per sentirsi amato.",
+          "Cosa vi attrae dell'altro, e come litigate."
+        ]
+      },
       "domaines": {
         "titre": "I vostri sei ambiti",
         "fait": "Il vostro punto forte: {{d}}, {{n}} su 100.",
         "suite": "Gli altri cinque punteggi, e cosa significano per voi."
-      },
-      "lunes": {
-        "titre": "Le vostre Lune",
-        "fait": "La Luna di {{a}} è {{sa}}, quella di {{b}} {{sb}}.",
-        "suite": "Di cosa ha bisogno ognuno per sentirsi amato."
-      },
-      "venusMars": {
-        "titre": "Venere e Marte",
-        "fait": "La Venere di {{a}} è {{va}}, il Marte di {{b}} {{mb}}.",
-        "suite": "Cosa vi attrae dell'altro, e come litigate."
-      },
-      "liens": {
-        "titre": "Il vostro legame più bello",
-        "fait": "{{lien}}.",
-        "faitSans": "La vostra intesa si costruisce giorno dopo giorno, più che cadere dal cielo.",
-        "suite": "Quello che vi spinge, quello che si inceppa, e cosa farne."
-      },
-      "chinois": {
-        "titre": "I vostri segni cinesi",
-        "fait": "{{a}}: {{ca}}. {{b}}: {{cb}}.",
-        "suite": "Cosa dice l'astrologia cinese della vostra coppia."
       },
       "annee": {
         "titre": "I vostri prossimi 12 mesi",
@@ -405,11 +323,6 @@
         "suite": "Perché proprio quei mesi, e cosa vi riservano gli altri."
       }
     },
-    "lienDe": "{{x}} di {{p}}",
-    "lienEt": "{{x}} e {{y}}",
-    "en": "in {{s}}",
-    "enOu": "{{s1}} o {{s2}}",
-    "animalDe": "{{animal}} di {{element}}",
     "moisNoms": [
       "gennaio",
       "febbraio",
@@ -423,30 +336,31 @@
       "ottobre",
       "novembre",
       "dicembre"
-    ]
+    ],
+    "douceurAide": "quello che si intende da solo tra voi",
+    "etincelleAide": "quello che vi attrae e vi smuove"
   },
   "prix": {
     "titre": "Il vostro report completo",
     "pourDeux": "un solo pagamento, per la vostra coppia",
     "liste": [
       "{{chapitres}} capitoli sulla vostra coppia",
-      "I vostri dieci astri letti uno per uno",
-      "I vostri sei ambiti con un punteggio su 100",
-      "I vostri prossimi 12 mesi, mese per mese",
-      "I vostri segni cinesi e i vostri cammini di vita",
-      "Il report online, e il suo link per email"
+      "Quello che vi spinge, quello che si inceppa, e cosa farne",
+      "I vostri segni cinesi e i vostri cammini di vita"
     ],
     "majeur": "Ho 18 anni o più.",
     "renonciation": "Voglio ricevere subito il mio report e rinuncio al mio diritto di recesso di 14 giorni, che termina quando il report appare.",
     "bouton": "Sblocca il nostro report",
     "securise": "Pagamento sicuro con Stripe",
     "note": "Un report di astrologia, da leggere come un gioco a due: non predice niente.",
-    "erreurCases": "Spunta le due caselle per continuare.",
     "erreurServeur": "Il pagamento non si apre per ora. Riprova tra un momento.",
     "region": "Prezzo per l'America Latina",
     "cgv": "Condizioni generali di vendita",
     "grand": "Sbloccate il vostro tema natale di coppia",
-    "chacun": "cioè {{moitie}} a testa"
+    "chacun": "cioè {{moitie}} a testa",
+    "livraison": "Il report online, e il suo link per email",
+    "erreurCase": "Spunta la casella per continuare.",
+    "colle": "Sblocca"
   },
   "faq": {
     "titre": "Domande frequenti",

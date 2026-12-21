@@ -13,8 +13,10 @@
  * - La scène (js/astro-scene.js) avance avec le défilement ; ce fichier fait
  *   apparaître ses légendes au bon moment.
  * - Les dates de naissance donnent tout de suite le ciel du couple
- *   (js/astro-ciel.js, le même calcul que la fonction serveur) : la roue, les
- *   planètes de chacun et le profil. Le reste du rapport est payant.
+ *   (js/astro-ciel.js, le même calcul que la fonction serveur) : la roue, le
+ *   profil, puis trois blocs (les astres de chacun, les six domaines, les
+ *   douze mois) qui montrent un résultat et disent ce que le rapport en
+ *   explique. Le reste du rapport est payant.
  * - Le paiement : action `creer` puis `payer` de la fonction `astro`, page de
  *   Stripe ; au retour (?paiement=…&r=…), `verifier`, puis le rapport.
  * - Le rapport s'ouvre aussi par son lien (#r=<id>&t=<jeton>), celui de
@@ -294,8 +296,21 @@
       champ('mois-' + qui).value = String(Number(d[1]));
       champ('jour-' + qui).value = String(Number(d[2]));
     }
-    if (s.heure) champ('heure-' + qui).value = s.heure;
+    // L'heure, facultative, se déplie d'un geste ; elle reste ouverte quand on
+    // l'a déjà donnée.
+    var plus = form.querySelector('[data-heure="' + qui + '"]'), bloc = document.getElementById('as-heure-' + qui);
+    function deplier() { plus.hidden = true; plus.setAttribute('aria-expanded', 'true'); bloc.hidden = false; }
+    plus.addEventListener('click', function () { deplier(); champ('heure-' + qui).focus(); });
+    if (s.heure) { champ('heure-' + qui).value = s.heure; deplier(); }
   });
+  // Six visites sur dix arrivent d'un outil à dates, leurs dates déjà posées :
+  // le titre le dit au lieu de les réclamer.
+  if (lirePersonne('a').date && lirePersonne('b').date) {
+    var titreDates = document.getElementById('as-dates-titre'), texteDates = document.getElementById('as-dates-texte');
+    if (lireT('dates.titrePret', '')) titreDates.textContent = lireT('dates.titrePret', '');
+    if (champ('prenom-a').value && champ('prenom-b').value) texteDates.hidden = true;
+    else if (lireT('dates.textePret', '')) texteDates.textContent = lireT('dates.textePret', '');
+  }
 
   function lirePersonne(qui) {
     var prenom = prenomPropre(champ('prenom-' + qui).value);
@@ -332,7 +347,7 @@
   })();
   var PRIX = ZONE && CFG.prixRegions && CFG.prixRegions[ZONE] ? CFG.prixRegions[ZONE] : CFG.prix;
 
-  var personnes = null, ciel = null;
+  var personnes = null, ciel = null, versLePrix = false;
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var a = lirePersonne('a'), b = lirePersonne('b');
@@ -350,92 +365,99 @@
       { date: a.date, heure: a.heure, fuseau: FUSEAU },
       { date: b.date, heure: b.heure, fuseau: FUSEAU }
     ], new Date(), { anneeCivile: CFG.lang === 'ja' });
-    afficherCiel();
+    afficherCiel(versLePrix);
+    versLePrix = false;
   });
 
   // ── L'aperçu du ciel ────────────────────────────────────────
   var PLANETES = ['soleil', 'lune', 'mercure', 'venus', 'mars'];
   var GLYPHES_P = { soleil: '☉', lune: '☽', mercure: '☿', venus: '♀', mars: '♂' };
   function nomSigne(i) { return lireT('signes.' + SIGNES[i] + '.nom', SIGNES[i]); }
-  // Le nom traditionnel d'une année (十干十二支) et sa lecture, quand la langue
-  // les donne (rapport.chinois.tronc et .branche, les tables des pages 干支 du
-  // site) : 1966 → 丙午, ひのえうま. 1924 est l'année 甲子.
-  function kanshi(an) {
-    var t = lireT('rapport.chinois.tronc', null), b = lireT('rapport.chinois.branche', null);
-    var i = ((an - 1924) % 10 + 10) % 10, j = ((an - 1924) % 12 + 12) % 12;
-    if (!Array.isArray(t) || !Array.isArray(b) || !t[i] || !b[j]) return { k: '', y: '' };
-    return { k: t[i].k + b[j].k, y: t[i].y + b[j].y };
+
+  // Un cadenas et ce que le rapport explique de ce qu'on vient de lire.
+  var CADENAS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+  function verrou(texte) { return '<p class="as-verrou">' + CADENAS + '<span>' + esc(texte) + '</span></p>'; }
+  function nomsHtml(noms) {
+    return '<span class="est-a">' + esc(noms.a) + '</span> <span class="as-et" aria-hidden="true">&amp;</span><span class="as-lecteur">' + esc(lireT('scene.et', 'et')) + '</span> <span class="est-b">' + esc(noms.b) + '</span>';
   }
 
-  function afficherCiel() {
+  function afficherCiel(versLePrix) {
     var sCiel = document.getElementById('as-ciel'), sPrix = document.getElementById('as-prix');
     var noms = { a: personnes[0].prenom, b: personnes[1].prenom };
-    document.getElementById('as-ciel-texte').textContent = tpl(lireT('ciel.texte', ''), noms);
-    var roue = document.getElementById('as-roue');
-    roue.innerHTML = window.QCAstroRoue ? window.QCAstroRoue.svg(ciel, { lecteur: lireT('ciel.titre', '') }) : '';
-    var pl = document.getElementById('as-placements');
-    pl.innerHTML = ['a', 'b'].map(function (qui, k) {
-      var th = ciel.themes[k], p = personnes[k];
-      return '<div class="as-placement est-' + qui + '"><h4>' + esc(p.prenom) + '</h4><ul>' + PLANETES.map(function (n) {
-        var x = th.planetes[n];
-        var doute = x.doute && x.doute.length > 1;
-        var signe = doute ? tpl(lireT('ciel.doute', ''), { x: nomSigne(x.doute[0]), y: nomSigne(x.doute[1]) }) : nomSigne(x.signe);
-        return '<li' + (doute ? ' class="est-doute"' : '') + '><b>' + GLYPHES_P[n] + '︎</b>' + esc(lireT('ciel.planetes.' + n, n)) + ' <span>' + esc(signe) + '</span></li>';
-      }).join('') + '</ul></div>';
-    }).join('');
+    var elNoms = document.getElementById('as-noms');
+    elNoms.innerHTML = nomsHtml(noms);
+    elNoms.classList.toggle('est-long', (noms.a + noms.b).length > 18);
+    document.getElementById('as-roue').innerHTML = window.QCAstroRoue ? window.QCAstroRoue.svg(ciel, { lecteur: lireT('ciel.titre', '') }) : '';
 
-    // Le profil : le sien en grand, et les quatre possibles, le sien allumé.
-    var arch = ciel.profil.archetype;
-    var A = lireT('ciel.archetypes.' + arch, {});
-    var quatre = ['flamme', 'havre', 'aimants', 'explorateurs'].map(function (k) {
-      return '<li' + (k === arch ? ' class="est-le-votre" aria-current="true"' : '') + '>' + esc(lireT('ciel.archetypes.' + k + '.nom', k)) + '</li>';
-    }).join('');
+    // Le profil : le nom, une phrase, les deux notes et ce que chacune mesure.
+    var A = lireT('ciel.archetypes.' + ciel.profil.archetype, {});
     document.getElementById('as-profil').innerHTML =
-      '<ul class="as-profils">' + quatre + '</ul>' +
       '<p class="as-kicker">' + esc(lireT('ciel.profilKicker', '')) + '</p>' +
       '<p class="as-profil-nom">' + esc(A.nom || '') + '</p>' +
       '<p class="as-profil-ligne">' + esc(A.ligne || '') + '</p>' +
       '<div class="as-jauges">' +
-      jauge(lireT('ciel.douceur', ''), ciel.profil.douceur, '') +
-      jauge(lireT('ciel.etincelle', ''), ciel.profil.etincelle, ' as-jauge--etincelle') + '</div>';
+      jauge(lireT('ciel.douceur', ''), ciel.profil.douceur, '', lireT('ciel.douceurAide', '')) +
+      jauge(lireT('ciel.etincelle', ''), ciel.profil.etincelle, ' as-jauge--etincelle', lireT('ciel.etincelleAide', '')) + '</div>';
 
-    // Ce que le rapport explique : pour chaque partie, un résultat déjà
-    // calculé avec leurs dates (pas de texte flou), et ce que le rapport en dit.
-    document.getElementById('as-teasers').innerHTML = teasers(noms).map(function (t) {
-      return '<li class="as-teaser as-teaser--' + t.cle + '">' +
-        '<span class="as-teaser-icone" aria-hidden="true">' + t.icone + '</span>' +
-        '<div class="as-teaser-corps"><h4>' + esc(t.titre) + '</h4>' +
-        '<p class="as-teaser-fait">' + t.fait + '</p>' +
-        (t.extra || '') +
-        '<p class="as-teaser-suite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>' +
-        '<span>' + esc(t.suite) + '</span></p></div></li>';
-    }).join('');
+    document.getElementById('as-blocs').innerHTML = blocAstres(noms) + blocDomaines() + blocAnnee();
+    document.getElementById('as-livret').innerHTML = '<span class="as-livret-ciel"></span><span class="as-livret-titre">' + esc(lireT('scene.intro.kicker', '')) + '</span>' +
+      '<span class="as-livret-noms"><span class="est-a">' + esc(noms.a) + '</span><i>&amp;</i><span class="est-b">' + esc(noms.b) + '</span></span>';
 
     sCiel.hidden = false; sPrix.hidden = false;
     var montant = prixTexte(PRIX);
-    document.getElementById('as-prix-montant').textContent = montant;
-    document.getElementById('as-payer-prix').textContent = montant;
+    ['as-prix-montant', 'as-payer-prix', 'as-colle-prix'].forEach(function (id) { document.getElementById(id).textContent = montant; });
     document.getElementById('as-prix-chacun').textContent = tpl(lireT('prix.chacun', ''), { moitie: prixTexte(Math.round(PRIX / 2)) });
     document.getElementById('as-prix-region').hidden = !(ZONE && PRIX !== CFG.prix);
-    sCiel.scrollIntoView({ behavior: reduit ? 'auto' : 'smooth', block: 'start' });
+    if (versLePrix) document.getElementById('as-prix-carte').scrollIntoView({ block: 'center' });
+    else sCiel.scrollIntoView({ behavior: reduit ? 'auto' : 'smooth', block: 'start' });
+    surveiller();
     compter('ciel_vu');
   }
 
-  // Les six résultats montrés avant de payer : des faits (un signe, une note,
-  // un mois), jamais l'explication, qui reste dans le rapport.
-  // Dans l'ordre de ciel.mjs (ANIMAUX, ELEMENTS_CHINOIS).
-  var ANIMAUX = ['rat', 'buffle', 'tigre', 'lapin', 'dragon', 'serpent', 'cheval', 'chevre', 'singe', 'coq', 'chien', 'cochon'];
-  var ELEMENTS_CH = ['bois', 'feu', 'terre', 'metal', 'eau'];
-  var ICONES = { domaines: '◔', lunes: '☽︎', venusMars: '♀︎', liens: '✦', chinois: '☯︎', annee: '☉︎' };
-  // « en Bélier », « in Aries », « im Widder », « in den Zwillingen » : la
-  // forme de chaque signe dans la langue (signes.<s>.en).
-  function dansSigne(i) {
-    var s = SIGNES[i];
-    return lireT('signes.' + s + '.en', '') || tpl(lireT('ciel.en', ''), { s: nomSigne(i) });
+  // Les trois blocs de l'aperçu (21 décembre 2026, à la place de deux cartes
+  // de placements et de six cartes de texte) : des faits calculés avec leurs
+  // dates, et sous le cadenas ce que le rapport en dit.
+  function blocAstres(noms) {
+    var signe = function (x) {
+      return x.doute && x.doute.length > 1 ? esc(nomSigne(x.doute[0])) + ' / ' + esc(nomSigne(x.doute[1])) : esc(nomSigne(x.signe));
+    };
+    var lignes = PLANETES.map(function (n) {
+      return '<tr><th scope="row"><i aria-hidden="true">' + GLYPHES_P[n] + '\uFE0E</i>' + esc(lireT('ciel.planetes.' + n, n)) + '</th>' +
+        '<td>' + signe(ciel.themes[0].planetes[n]) + '</td><td>' + signe(ciel.themes[1].planetes[n]) + '</td></tr>';
+    }).join('');
+    return '<section class="as-bloc as-bloc--astres"><h4>' + esc(lireT('ciel.placementsTitre', '')) + '</h4>' +
+      '<table class="as-table"><thead><tr><td></td><th scope="col" class="est-a">' + esc(noms.a) + '</th><th scope="col" class="est-b">' + esc(noms.b) + '</th></tr></thead><tbody>' + lignes + '</tbody></table>' +
+      '<div class="as-verrous">' + lireT('ciel.teasers.astres.suites', []).map(verrou).join('') + '</div></section>';
   }
-  function enSigne(x) {
-    if (x.doute && x.doute.length > 1) return tpl(lireT('ciel.enOu', ''), { s1: dansSigne(x.doute[0]), s2: dansSigne(x.doute[1]) });
-    return dansSigne(x.signe);
+  // Le domaine le plus fort et sa note ; les cinq autres restent fermés, dans
+  // l'ordre du rapport (jamais celui des notes, qui les dirait).
+  function blocDomaines() {
+    var cles = Object.keys(lireT('ciel.domainesNoms', {})).filter(function (k) { return ciel.domaines[k] != null; });
+    var fort = cles.slice().sort(function (x, y) { return ciel.domaines[y] - ciel.domaines[x]; })[0];
+    var b = function (t) { return '<b>' + esc(t) + '</b>'; };
+    return '<section class="as-bloc as-bloc--domaines"><h4>' + esc(lireT('ciel.teasers.domaines.titre', '')) + '</h4>' +
+      '<p class="as-fait">' + tplHtml(lireT('ciel.teasers.domaines.fait', ''), { d: b(lireT('ciel.domaines.' + fort, fort)), n: b(String(ciel.domaines[fort])) }) + '</p>' +
+      '<ul class="as-domaines">' + cles.map(function (k) {
+        var ouvert = k === fort;
+        return '<li' + (ouvert ? ' class="est-revele"' : '') + '><span>' + esc(lireT('ciel.domainesNoms.' + k, k)) + '</span><i aria-hidden="true">' +
+          (ouvert ? '<u style="width:' + ciel.domaines[k] + '%"></u>' : '') + '</i><b>' + (ouvert ? ciel.domaines[k] : CADENAS) + '</b></li>';
+      }).join('') + '</ul><div class="as-verrous">' + verrou(lireT('ciel.teasers.domaines.suite', '')) + '</div></section>';
+  }
+  // L'année en douze colonnes : le plus beau mois en or, celui où il faudra se
+  // parler en corail. La hauteur suit le même compte que ciel.mjs.
+  function blocAnnee() {
+    var mois = ciel.annee.mois || [];
+    var notes = mois.map(function (m) { return m.tendresse + 0.8 * m.desir + 0.5 * m.chance - (m.mercureRetro ? m.mercureRetro.jours / 12 : 0); });
+    var bas = Math.min.apply(null, notes), haut = Math.max.apply(null, notes);
+    var b = function (t) { return '<b>' + esc(t) + '</b>'; };
+    var colonnes = mois.map(function (m, i) {
+      var nom = lireT('ciel.moisNoms', [])[Number(m.mois.split('-')[1]) - 1] || '';
+      var cl = m.mois === ciel.annee.meilleur ? ' class="est-beau"' : m.mois === ciel.annee.prudence ? ' class="est-prudent"' : '';
+      return '<li' + cl + '><i style="height:' + Math.round(24 + 76 * (haut > bas ? (notes[i] - bas) / (haut - bas) : 0.5)) + '%"></i><span>' + esc((nom.match(/\d+/) || [nom.charAt(0).toUpperCase()])[0]) + '</span></li>';
+    }).join('');
+    return '<section class="as-bloc as-bloc--annee"><h4>' + esc(lireT('ciel.teasers.annee.titre', '')) + '</h4>' +
+      '<p class="as-fait">' + tplHtml(lireT('ciel.teasers.annee.fait', ''), { m1: b(nomMois(ciel.annee.meilleur)), m2: '<b class="est-prudent">' + esc(nomMois(ciel.annee.prudence)) + '</b>' }) + '</p>' +
+      '<ol class="as-mois" aria-hidden="true">' + colonnes + '</ol><div class="as-verrous">' + verrou(lireT('ciel.teasers.annee.suite', '')) + '</div></section>';
   }
   // « mars 2027 », ou la forme de la langue quand elle en a une
   // (ciel.moisDe : « {{a}}年{{m}} », 2027年3月).
@@ -445,74 +467,31 @@
     var modele = lireT('ciel.moisDe', '');
     return modele ? tpl(modele, { m: nom, a: p[0] }) : nom + ' ' + p[0];
   }
-  function teasers(noms) {
-    var TA = ciel.themes[0].planetes, TB = ciel.themes[1].planetes;
-    var b = function (s) { return '<b>' + esc(s) + '</b>'; };
-    var out = [];
-    // Les six domaines : le plus fort, avec sa note ; les cinq autres cachés.
-    var doms = Object.keys(ciel.domaines).map(function (k) { return { k: k, n: ciel.domaines[k] }; })
-      .sort(function (x, y) { return y.n - x.n; });
-    var fort = doms[0];
-    out.push({
-      cle: 'domaines', titre: lireT('ciel.teasers.domaines.titre', ''),
-      fait: tplHtml(lireT('ciel.teasers.domaines.fait', ''), { d: b(lireT('ciel.domaines.' + fort.k, fort.k)), n: b(String(fort.n)) }),
-      extra: '<ul class="as-domaines">' + doms.map(function (d, i) {
-        return '<li' + (i === 0 ? ' class="est-revele"' : '') + '><span>' + esc(lireT('ciel.domainesNoms.' + d.k, d.k)) + '</span><b>' + (i === 0 ? d.n : '?') + '</b></li>';
-      }).join('') + '</ul>',
-      suite: lireT('ciel.teasers.domaines.suite', '')
-    });
-    out.push({
-      cle: 'lunes', titre: lireT('ciel.teasers.lunes.titre', ''),
-      fait: tplHtml(lireT('ciel.teasers.lunes.fait', ''), { a: b(noms.a), b: b(noms.b), sa: esc(enSigne(TA.lune)), sb: esc(enSigne(TB.lune)) }),
-      suite: lireT('ciel.teasers.lunes.suite', '')
-    });
-    out.push({
-      cle: 'venusMars', titre: lireT('ciel.teasers.venusMars.titre', ''),
-      fait: tplHtml(lireT('ciel.teasers.venusMars.fait', ''), { a: b(noms.a), b: b(noms.b), va: esc(enSigne(TA.venus)), mb: esc(enSigne(TB.mars)) }),
-      suite: lireT('ciel.teasers.venusMars.suite', '')
-    });
-    var atout = ciel.atouts && ciel.atouts[0];
-    var lien = '';
-    if (atout) {
-      var pA = atout.sens === 'ba' ? noms.b : noms.a, pB = atout.sens === 'ba' ? noms.a : noms.b;
-      lien = atout.a === atout.b ? esc(majuscule(lireT('ciel.astresMeme.' + atout.a, atout.a)))
-        : tplHtml(lireT('ciel.lienEt', ''), {
-          x: tplHtml(lireT('ciel.lienDe', ''), { x: esc(majuscule(lireT('ciel.astresDe.' + atout.a, atout.a))), p: b(pA) }),
-          y: tplHtml(lireT('ciel.lienDe', ''), { x: esc(lireT('ciel.astresDe.' + atout.b, atout.b)), p: b(pB) })
-        });
-    }
-    out.push({
-      cle: 'liens', titre: lireT('ciel.teasers.liens.titre', ''),
-      fait: lien ? tplHtml(lireT('ciel.teasers.liens.fait', ''), { lien: lien }) : esc(lireT('ciel.teasers.liens.faitSans', '')),
-      suite: lireT('ciel.teasers.liens.suite', '')
-    });
-    var ch = ciel.chinois;
-    // « Rat de Bois », « Cochon d'Eau » (tpl élide en français), « Wood
-    // Rat », « うま年（丙午・ひのえうま） » : la forme de ciel.animalDe dans
-    // chaque langue.
-    var animalDe = function (c) {
-      var el = lireT('rapport.chinois.elements.' + ELEMENTS_CH[c.element], '');
-      var an = lireT('rapport.chinois.animaux.' + ANIMAUX[c.animal], '');
-      var k = kanshi(c.an);
-      return tpl(lireT('ciel.animalDe', '{{animal}} ({{element}})'), { animal: an, element: el, kanshi: k.k, lecture: k.y });
-    };
-    out.push({
-      cle: 'chinois', titre: lireT('ciel.teasers.chinois.titre', ''),
-      fait: tplHtml(lireT('ciel.teasers.chinois.fait', ''), { a: b(noms.a), b: b(noms.b), ca: esc(animalDe(ch.a)), cb: esc(animalDe(ch.b)) }),
-      suite: lireT('ciel.teasers.chinois.suite', '')
-    });
-    out.push({
-      cle: 'annee', titre: lireT('ciel.teasers.annee.titre', ''),
-      fait: tplHtml(lireT('ciel.teasers.annee.fait', ''), { m1: b(nomMois(ciel.annee.meilleur)), m2: b(nomMois(ciel.annee.prudence)) }),
-      suite: lireT('ciel.teasers.annee.suite', '')
-    });
-    out.forEach(function (t) { t.icone = ICONES[t.cle] || '✦'; });
-    return out;
-  }
   // Un modèle dont les valeurs sont déjà du HTML échappé.
   function tplHtml(s, v) { return remplace(esc(s), v, false); }
-  function jauge(nom, v, cl) {
-    return '<div><div class="as-jauge-tete"><span>' + esc(nom) + '</span><b>' + v + '</b></div><div class="as-jauge' + cl + '"><span style="width:' + v + '%"></span></div></div>';
+  function jauge(nom, v, cl, aide) {
+    return '<div><div class="as-jauge-tete"><span>' + esc(nom) + '</span><b>' + v + '<small>/100</small></b></div><div class="as-jauge' + cl + '"><span style="width:' + v + '%"></span></div>' +
+      (aide ? '<p class="as-jauge-aide">' + esc(aide) + '</p>' : '') + '</div>';
+  }
+
+  // La barre du bas : de l'aperçu jusqu'à ce que le bouton de paiement soit à
+  // l'écran. Elle descend au prix, où se coche la case.
+  var barreBas = document.getElementById('as-colle'), surveille = false;
+  function surveiller() {
+    if (surveille || !('IntersectionObserver' in window)) return;
+    surveille = true;
+    var dansCiel = false, boutonVu = false;
+    var regler = function () {
+      var ouverte = dansCiel && !boutonVu;
+      barreBas.classList.toggle('est-la', ouverte);
+      barreBas.inert = !ouverte;
+    };
+    new IntersectionObserver(function (e) { dansCiel = e[e.length - 1].isIntersecting; regler(); }, { rootMargin: '0px 0px -45% 0px' }).observe(document.getElementById('as-ciel'));
+    new IntersectionObserver(function (e) { boutonVu = e[e.length - 1].isIntersecting; if (boutonVu) compter('prix_vu'); regler(); }).observe(document.getElementById('as-payer'));
+    document.getElementById('as-colle-btn').addEventListener('click', function () {
+      compter('colle_clic');
+      document.getElementById('as-prix-carte').scrollIntoView({ behavior: reduit ? 'auto' : 'smooth', block: 'center' });
+    });
   }
   document.getElementById('as-modifier').addEventListener('click', function () {
     document.getElementById('as-dates').scrollIntoView({ behavior: reduit ? 'auto' : 'smooth', block: 'start' });
@@ -543,10 +522,11 @@
   var bouton = document.getElementById('as-payer');
   var errPrix = document.getElementById('as-erreur-prix');
   bouton.addEventListener('click', function () {
-    var majeur = document.getElementById('as-majeur'), ren = document.getElementById('as-renonciation');
+    // Une seule case, qui porte les deux phrases (18 ans, et la renonciation).
+    var accord = document.getElementById('as-accord');
     errPrix.hidden = true;
-    [majeur, ren].forEach(function (c) { c.closest('.as-case').classList.toggle('as-manque', !c.checked); });
-    if (!majeur.checked || !ren.checked) { errPrix.textContent = lireT('prix.erreurCases', ''); errPrix.hidden = false; return; }
+    accord.closest('.as-case').classList.toggle('as-manque', !accord.checked);
+    if (!accord.checked) { errPrix.textContent = lireT('prix.erreurCase', ''); errPrix.hidden = false; compter('case_manquante'); accord.focus(); return; }
     if (!personnes) return;
     bouton.disabled = true;
     compter('paiement_clic');
@@ -649,10 +629,11 @@
       return;
     }
     if (id && jeton) { ouvrirRapport(id, jeton, false); return; }
-    // Retour de Stripe sans payer : on retrouve l'aperçu et le prix.
+    // Retour de Stripe sans payer : on retrouve l'aperçu, et l'écran au prix.
     if (arrivee.annule) {
       history.replaceState(null, '', location.pathname);
       if (saisie.a && saisie.b) setTimeout(function () {
+        versLePrix = true;
         if (form.requestSubmit) form.requestSubmit(); else form.dispatchEvent(new Event('submit', { cancelable: true }));
       }, 0);
     }
