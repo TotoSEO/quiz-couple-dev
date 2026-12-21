@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-21T03:20:59.685Z",
+  "genere_le": "2026-12-21T10:32:11.472Z",
   "langue": "fr",
   "compte": {
     "nom": "mipaps_stories",
@@ -660,7 +660,7 @@
       "creneau": "matin",
       "gabarit": "mipaps-reel",
       "categorie": "mipaps-anime",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": null,
       "erreur": null
     },
@@ -678,7 +678,7 @@
       "creneau": "matin",
       "gabarit": "mipaps-reel",
       "categorie": "mipaps-anime",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": null,
       "erreur": null
     },
