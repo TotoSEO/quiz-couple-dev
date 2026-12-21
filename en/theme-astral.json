@@ -172,89 +172,41 @@
   },
   "contenu": {
     "kicker": "The report",
-    "titre": "What's in the report you can get",
-    "intro": [
-      "Your sign is only where the Sun was on the day you were born. That day, the Moon, Mercury, Venus and Mars were somewhere in the sky too. In astrology, each of them speaks about a part of you.",
-      "The report places these five for each of you. Then it compares your two skies and tells you what that means for your relationship."
-    ],
-    "astresTitre": "What each one says",
-    "astres": [
-      {
-        "g": "☉",
-        "n": "The Sun",
-        "d": "Your character, what drives you."
-      },
-      {
-        "g": "☽",
-        "n": "The Moon",
-        "d": "Your emotions, and what reassures you."
-      },
-      {
-        "g": "☿",
-        "n": "Mercury",
-        "d": "How you talk, and how you argue."
-      },
-      {
-        "g": "♀",
-        "n": "Venus",
-        "d": "How you love, and what you like."
-      },
-      {
-        "g": "♂",
-        "n": "Mars",
-        "d": "Your desire, your energy and your anger."
-      }
-    ],
+    "titre": "What's in your report",
     "apercuTitre": "What the report looks like",
-    "apercuLegende": "The report of Emma and Jake, an example couple. Yours is calculated from your dates.",
-    "apercus": [
+    "pages": [
       {
-        "id": "couverture",
-        "alt": "The report cover: Emma and Jake's sky, their two constellations joined by a golden thread."
+        "id": "domaines",
+        "t": "Your six areas",
+        "alt": "A page of the report: Emma and Jake's tenderness and desire, scored out of 100 and explained."
       },
       {
-        "id": "carte",
-        "alt": "The shared sky map: a wheel of the twelve signs with Emma's planets in pink and Jake's in purple."
+        "id": "astres",
+        "t": "Your ten placements, one by one",
+        "alt": "A page of the report: Emma's Moon in Scorpio, and what it says about her emotions."
       },
       {
         "id": "mois",
-        "alt": "The couple's next twelve months, month by month, with the best month highlighted."
+        "t": "Your next 12 months",
+        "alt": "A page of the report: May 2027, Emma and Jake's best month, and what happens in it."
+      },
+      {
+        "id": "carte",
+        "t": "Your shared sky map",
+        "alt": "The shared sky map: a wheel of the twelve signs with Emma's planets in pink and Jake's in purple."
+      },
+      {
+        "id": "questions",
+        "t": "Questions to ask each other",
+        "alt": "A page of the report: questions to ask each other, chosen for Emma and Jake."
       }
     ],
-    "chapitresTitre": "Inside",
-    "chapitres": [
-      {
-        "t": "Your shared sky map",
-        "d": "Your two skies on a single wheel. Lines connect the planets that get along, and the ones that rub."
-      },
-      {
-        "t": "Your couple profile",
-        "d": "All those links summed up in two scores out of 100: harmony and spark. Depending on both, your couple is the Flame, the Haven, the Magnets or the Explorers."
-      },
-      {
-        "t": "Your six areas",
-        "d": "Tenderness, desire, communication, closeness, everyday life and staying power, each scored out of 100."
-      },
-      {
-        "t": "Your ten placements, one by one",
-        "d": "Each of your Sun, Moon, Venus, Mars and Mercury. What they say about you, then what happens when they meet."
-      },
-      {
-        "t": "What carries you, and what gets stuck",
-        "d": "Your best links, and the ones that need a little attention."
-      },
-      {
-        "t": "Your Chinese signs and your life paths",
-        "d": "The animal of your birth year, and the number your birth date gives in numerology."
-      },
-      {
-        "t": "Your next 12 months",
-        "d": "Your most tender months, your fiery months, and the ones when you'd better talk gently."
-      },
-      {
-        "t": "Questions to ask each other",
-        "d": "Picked where your skies get along the least, to talk about tonight."
-      }
+    "apercuLegende": "The report of Emma and Jake, an example couple. Yours is calculated from your dates.",
+    "aussi": "And also",
+    "autres": [
+      "Your couple profile",
+      "What carries you, and what gets stuck",
+      "Your Chinese signs and your life paths"
     ],
     "bouton": "Calculate our sky for free",
     "sous": "Free preview · full report {{prix}}"
@@ -262,7 +214,7 @@
   "dates": {
     "kicker": "Step 1 of 2 · free",
     "titre": "We just need your birth dates",
-    "texte": "With the exact day, we place your ten planets. The time, if you know it, makes the Moon more precise.",
+    "texte": "With the exact day, we place your ten planets.",
     "prenom": "First name",
     "prenomA": "Your first name",
     "prenomB": "Their first name",
@@ -299,12 +251,13 @@
     "genreA": "You are",
     "genreB": "Your partner is",
     "jourVide": "DD",
-    "anneeVide": "YYYY"
+    "anneeVide": "YYYY",
+    "titrePret": "Your dates are already filled in",
+    "textePret": "Add your first names to see your sky."
   },
   "ciel": {
     "kicker": "Step 2 of 2 · your free preview",
     "titre": "Your shared sky",
-    "texte": "Here is the sky on the days you were born, brought together on a single wheel. {{a}}'s planets are in pink, {{b}}'s in purple. In the middle, a line connects two planets that talk to each other: gold when they get along, coral when they rub.",
     "profilKicker": "Your profile",
     "archetypes": {
       "flamme": {
@@ -333,15 +286,9 @@
       "venus": "Venus",
       "mars": "Mars"
     },
-    "doute": "{{x}} or {{y}}, depending on the time",
     "modifier": "Change the dates",
     "placementsTitre": "Where your planets were",
-    "profilTitre": "Your couple profile",
-    "profilTexte": "The report sums up all the links between your two skies in two scores out of 100. Harmony is what fits naturally between you. Spark is what attracts you and gets you moving. Together, they give one of these four profiles:",
-    "suiteKicker": "In your report",
     "suiteTitre": "What your report explains",
-    "suiteTexte": "Everything below is already calculated from your two dates. The preview shows you the results, the report tells you what they mean.",
-    "dansLeRapport": "Explained in the report",
     "domaines": {
       "tendresse": "tenderness",
       "desir": "desire",
@@ -358,46 +305,17 @@
       "quotidien": "Everyday life",
       "duree": "Staying power"
     },
-    "astresDe": {
-      "soleil": "Sun",
-      "lune": "Moon",
-      "mercure": "Mercury",
-      "venus": "Venus",
-      "mars": "Mars"
-    },
-    "astresMeme": {
-      "soleil": "your two Suns",
-      "lune": "your two Moons",
-      "mercure": "your two Mercurys",
-      "venus": "your two Venuses",
-      "mars": "your two Mars"
-    },
     "teasers": {
+      "astres": {
+        "suites": [
+          "What each of you needs to feel loved.",
+          "What attracts you to each other, and how you argue."
+        ]
+      },
       "domaines": {
         "titre": "Your six areas",
         "fait": "Your strong point: {{d}}, {{n}} out of 100.",
         "suite": "The other five scores, and what they mean for you."
-      },
-      "lunes": {
-        "titre": "Your Moons",
-        "fait": "{{a}}'s Moon is {{sa}}, {{b}}'s {{sb}}.",
-        "suite": "What each of you needs to feel loved."
-      },
-      "venusMars": {
-        "titre": "Venus and Mars",
-        "fait": "{{a}}'s Venus is {{va}}, {{b}}'s Mars {{mb}}.",
-        "suite": "What attracts you to each other, and how you argue."
-      },
-      "liens": {
-        "titre": "Your best link",
-        "fait": "{{lien}}.",
-        "faitSans": "Your bond is built day by day, more than it falls from the sky.",
-        "suite": "What carries you, what gets stuck, and what to do about it."
-      },
-      "chinois": {
-        "titre": "Your Chinese signs",
-        "fait": "{{a}}: {{ca}}. {{b}}: {{cb}}.",
-        "suite": "What Chinese astrology says about your pair."
       },
       "annee": {
         "titre": "Your next 12 months",
@@ -405,11 +323,6 @@
         "suite": "Why those months, and what the others have in store."
       }
     },
-    "lienDe": "{{p}}'s {{x}}",
-    "lienEt": "{{x}} and {{y}}",
-    "en": "in {{s}}",
-    "enOu": "{{s1}} or {{s2}}",
-    "animalDe": "{{element}} {{animal}}",
     "moisNoms": [
       "January",
       "February",
@@ -423,30 +336,31 @@
       "October",
       "November",
       "December"
-    ]
+    ],
+    "douceurAide": "what fits naturally between you",
+    "etincelleAide": "what attracts you and gets you moving"
   },
   "prix": {
     "titre": "Your full report",
     "pourDeux": "one payment, for your couple",
     "liste": [
       "{{chapitres}} chapters about your relationship",
-      "Your ten placements read one by one",
-      "Your six areas scored out of 100",
-      "Your next 12 months, month by month",
-      "Your Chinese signs and your life paths",
-      "The report online, and its link by email"
+      "What carries you, what gets stuck, and what to do about it",
+      "Your Chinese signs and your life paths"
     ],
     "majeur": "I am 18 or older.",
     "renonciation": "I want my report right away, and I waive my 14-day right of withdrawal, which ends when the report appears.",
     "bouton": "Unlock our report",
     "securise": "Secure payment by Stripe",
     "note": "An astrology report, to read as a game for two: it doesn't predict anything.",
-    "erreurCases": "Check both boxes to continue.",
     "erreurServeur": "Payment isn't opening right now. Try again in a moment.",
     "region": "Price for Latin America",
     "cgv": "Terms of sale",
     "grand": "Unlock your couple's birth chart",
-    "chacun": "that's {{moitie}} each"
+    "chacun": "that's {{moitie}} each",
+    "livraison": "The report online, and its link by email",
+    "erreurCase": "Check the box to continue.",
+    "colle": "Unlock"
   },
   "faq": {
     "titre": "Frequently asked questions",

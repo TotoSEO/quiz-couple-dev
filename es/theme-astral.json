@@ -172,89 +172,41 @@
   },
   "contenu": {
     "kicker": "El informe",
-    "titre": "Lo que contiene el informe que podéis conseguir",
-    "intro": [
-      "Vuestro signo es solo la posición del Sol el día en que nacisteis. Ese día, la Luna, Mercurio, Venus y Marte también estaban en algún lugar del cielo. En astrología, cada uno de ellos habla de una parte de vosotros.",
-      "El informe sitúa estos cinco astros para cada uno. Después compara vuestros dos cielos y os dice lo que eso significa para vuestra pareja."
-    ],
-    "astresTitre": "Lo que dice cada astro",
-    "astres": [
-      {
-        "g": "☉",
-        "n": "El Sol",
-        "d": "Vuestro carácter, lo que os mueve."
-      },
-      {
-        "g": "☽",
-        "n": "La Luna",
-        "d": "Vuestras emociones, y lo que os tranquiliza."
-      },
-      {
-        "g": "☿",
-        "n": "Mercurio",
-        "d": "Vuestra forma de hablar y de discutir."
-      },
-      {
-        "g": "♀",
-        "n": "Venus",
-        "d": "Vuestra forma de querer, y lo que os gusta."
-      },
-      {
-        "g": "♂",
-        "n": "Marte",
-        "d": "Vuestro deseo, vuestra energía y vuestros enfados."
-      }
-    ],
+    "titre": "Lo que contiene vuestro informe",
     "apercuTitre": "Así es el informe",
-    "apercuLegende": "El informe de Lucía y Pablo, una pareja de ejemplo. El vuestro se calcula con vuestras fechas.",
-    "apercus": [
+    "pages": [
       {
-        "id": "couverture",
-        "alt": "La portada del informe: el cielo de Lucía y Pablo, sus dos constelaciones unidas por un hilo dorado."
+        "id": "domaines",
+        "t": "Vuestros seis ámbitos",
+        "alt": "Una página del informe: la ternura y el deseo de Lucía y Pablo, con nota sobre 100 y explicación."
       },
       {
-        "id": "carte",
-        "alt": "El mapa del cielo a dos: una rueda de los doce signos con los astros de Lucía en rosa y los de Pablo en violeta."
+        "id": "astres",
+        "t": "Vuestros diez astros, uno por uno",
+        "alt": "Una página del informe: la Luna de Lucía en Escorpio, y lo que dice de sus emociones."
       },
       {
         "id": "mois",
-        "alt": "Los doce próximos meses de la pareja, mes a mes, con el mejor mes destacado."
+        "t": "Vuestros próximos 12 meses",
+        "alt": "Una página del informe: mayo de 2027, el mejor mes de Lucía y Pablo, y lo que pasa en él."
+      },
+      {
+        "id": "carte",
+        "t": "Vuestro mapa del cielo a dos",
+        "alt": "El mapa del cielo a dos: una rueda de los doce signos con los astros de Lucía en rosa y los de Pablo en violeta."
+      },
+      {
+        "id": "questions",
+        "t": "Las preguntas que haceros",
+        "alt": "Una página del informe: preguntas para haceros, elegidas para Lucía y Pablo."
       }
     ],
-    "chapitresTitre": "Índice",
-    "chapitres": [
-      {
-        "t": "Vuestro mapa del cielo a dos",
-        "d": "Vuestros dos cielos en una sola rueda. Unas líneas unen los astros que se entienden, y los que se rozan."
-      },
-      {
-        "t": "Vuestro perfil de pareja",
-        "d": "Todos esos lazos resumidos en dos notas sobre 100: la dulzura y la chispa. Según las dos, vuestra pareja es la Llama, el Refugio, los Imanes o los Exploradores."
-      },
-      {
-        "t": "Vuestros seis ámbitos",
-        "d": "La ternura, el deseo, el diálogo, la complicidad, el día a día y la duración, cada uno con nota sobre 100."
-      },
-      {
-        "t": "Vuestros diez astros, uno por uno",
-        "d": "El Sol, la Luna, Venus, Marte y Mercurio de cada uno. Lo que dicen de vosotros, y luego lo que da su encuentro."
-      },
-      {
-        "t": "Lo que os impulsa, y lo que se atasca",
-        "d": "Vuestros lazos más bonitos, y los que piden un poco de atención."
-      },
-      {
-        "t": "Vuestros signos chinos y vuestros caminos de vida",
-        "d": "El animal de vuestro año de nacimiento, y el número que da vuestra fecha en numerología."
-      },
-      {
-        "t": "Vuestros próximos 12 meses",
-        "d": "Vuestros meses más tiernos, vuestros meses de fuego, y aquellos en los que más vale hablarse con suavidad."
-      },
-      {
-        "t": "Las preguntas que haceros",
-        "d": "Elegidas allí donde vuestros cielos se entienden menos, para hablarlo esta noche."
-      }
+    "apercuLegende": "El informe de Lucía y Pablo, una pareja de ejemplo. El vuestro se calcula con vuestras fechas.",
+    "aussi": "Y además",
+    "autres": [
+      "Vuestro perfil de pareja",
+      "Lo que os impulsa, y lo que se atasca",
+      "Vuestros signos chinos y vuestros caminos de vida"
     ],
     "bouton": "Calcular nuestro cielo gratis",
     "sous": "Vista previa gratis · informe completo {{prix}}"
@@ -262,7 +214,7 @@
   "dates": {
     "kicker": "Paso 1 de 2 · gratis",
     "titre": "Nos faltan vuestras fechas de nacimiento",
-    "texte": "Con el día exacto, situamos vuestros diez astros. La hora, si la sabéis, hace la Luna más precisa.",
+    "texte": "Con el día exacto, situamos vuestros diez astros.",
     "prenom": "Nombre",
     "prenomA": "Tu nombre",
     "prenomB": "Su nombre",
@@ -299,12 +251,13 @@
     "genreA": "Eres",
     "genreB": "Tu pareja es",
     "jourVide": "DD",
-    "anneeVide": "AAAA"
+    "anneeVide": "AAAA",
+    "titrePret": "Vuestras fechas ya están puestas",
+    "textePret": "Añadid vuestros nombres y veréis vuestro cielo."
   },
   "ciel": {
     "kicker": "Paso 2 de 2 · vuestra vista previa gratis",
     "titre": "Vuestro cielo a dos",
-    "texte": "Aquí está el cielo del día en que nacisteis, reunido en una sola rueda. Los astros de {{a}} están en rosa, los de {{b}} en violeta. En el centro, una línea une dos astros que se hablan: dorada cuando se entienden, coral cuando se rozan.",
     "profilKicker": "Vuestro perfil",
     "archetypes": {
       "flamme": {
@@ -333,15 +286,9 @@
       "venus": "Venus",
       "mars": "Marte"
     },
-    "doute": "{{x}} o {{y}}, según la hora",
     "modifier": "Cambiar las fechas",
     "placementsTitre": "Dónde estaban vuestros astros",
-    "profilTitre": "Vuestro perfil de pareja",
-    "profilTexte": "El informe resume todos los lazos entre vuestros dos cielos en dos notas sobre 100. La dulzura es lo que encaja solo entre vosotros. La chispa es lo que os atrae y os mueve. Las dos juntas dan uno de estos cuatro perfiles:",
-    "suiteKicker": "En vuestro informe",
     "suiteTitre": "Lo que os explica vuestro informe",
-    "suiteTexte": "Todo lo que sigue ya está calculado con vuestras dos fechas. La vista previa os enseña los resultados; el informe os dice lo que significan.",
-    "dansLeRapport": "Explicado en el informe",
     "domaines": {
       "tendresse": "la ternura",
       "desir": "el deseo",
@@ -358,46 +305,17 @@
       "quotidien": "Día a día",
       "duree": "Duración"
     },
-    "astresDe": {
-      "soleil": "el Sol",
-      "lune": "la Luna",
-      "mercure": "el Mercurio",
-      "venus": "la Venus",
-      "mars": "el Marte"
-    },
-    "astresMeme": {
-      "soleil": "vuestros dos Soles",
-      "lune": "vuestras dos Lunas",
-      "mercure": "vuestros dos Mercurio",
-      "venus": "vuestras dos Venus",
-      "mars": "vuestros dos Marte"
-    },
     "teasers": {
+      "astres": {
+        "suites": [
+          "Lo que necesita cada uno para sentirse querido.",
+          "Lo que os atrae del otro, y cómo discutís."
+        ]
+      },
       "domaines": {
         "titre": "Vuestros seis ámbitos",
         "fait": "Vuestro punto fuerte: {{d}}, {{n}} sobre 100.",
         "suite": "Las otras cinco notas, y lo que significan para vosotros."
-      },
-      "lunes": {
-        "titre": "Vuestras Lunas",
-        "fait": "La Luna de {{a}} está {{sa}}, la de {{b}} {{sb}}.",
-        "suite": "Lo que necesita cada uno para sentirse querido."
-      },
-      "venusMars": {
-        "titre": "Venus y Marte",
-        "fait": "La Venus de {{a}} está {{va}}, el Marte de {{b}} {{mb}}.",
-        "suite": "Lo que os atrae del otro, y cómo discutís."
-      },
-      "liens": {
-        "titre": "Vuestro lazo más bonito",
-        "fait": "{{lien}}.",
-        "faitSans": "Vuestro entendimiento se construye día a día, más que caer del cielo.",
-        "suite": "Lo que os impulsa, lo que se atasca, y qué hacer con ello."
-      },
-      "chinois": {
-        "titre": "Vuestros signos chinos",
-        "fait": "{{a}}: {{ca}}. {{b}}: {{cb}}.",
-        "suite": "Lo que dice la astrología china de vuestra pareja."
       },
       "annee": {
         "titre": "Vuestros próximos 12 meses",
@@ -405,11 +323,6 @@
         "suite": "Por qué esos meses, y lo que os reservan los demás."
       }
     },
-    "lienDe": "{{x}} de {{p}}",
-    "lienEt": "{{x}} y {{y}}",
-    "en": "en {{s}}",
-    "enOu": "{{s1}} o {{s2}}",
-    "animalDe": "{{animal}} de {{element}}",
     "moisNoms": [
       "enero",
       "febrero",
@@ -423,30 +336,31 @@
       "octubre",
       "noviembre",
       "diciembre"
-    ]
+    ],
+    "douceurAide": "lo que encaja solo entre vosotros",
+    "etincelleAide": "lo que os atrae y os mueve"
   },
   "prix": {
     "titre": "Vuestro informe completo",
     "pourDeux": "un solo pago, para vuestra pareja",
     "liste": [
       "{{chapitres}} capítulos sobre vuestra pareja",
-      "Vuestros diez astros leídos uno por uno",
-      "Vuestros seis ámbitos con nota sobre 100",
-      "Vuestros próximos 12 meses, mes a mes",
-      "Vuestros signos chinos y vuestros caminos de vida",
-      "El informe en línea, y su enlace por correo"
+      "Lo que os impulsa, lo que se atasca, y qué hacer con ello",
+      "Vuestros signos chinos y vuestros caminos de vida"
     ],
     "majeur": "Tengo 18 años o más.",
     "renonciation": "Quiero recibir mi informe ya, y renuncio a mi derecho de desistimiento de 14 días, que termina cuando el informe aparece.",
     "bouton": "Desbloquear nuestro informe",
     "securise": "Pago seguro con Stripe",
     "note": "Un informe de astrología, para leer como un juego a dos: no predice nada.",
-    "erreurCases": "Marca las dos casillas para continuar.",
     "erreurServeur": "El pago no se abre por ahora. Vuelve a intentarlo dentro de un momento.",
     "region": "Precio para América Latina",
     "cgv": "Condiciones generales de venta",
     "grand": "Desbloquead vuestra carta astral de pareja",
-    "chacun": "o sea, {{moitie}} cada uno"
+    "chacun": "o sea, {{moitie}} cada uno",
+    "livraison": "El informe en línea, y su enlace por correo",
+    "erreurCase": "Marca la casilla para continuar.",
+    "colle": "Desbloquear"
   },
   "faq": {
     "titre": "Preguntas frecuentes",

@@ -45,7 +45,6 @@
       page: getLocalizedPath('themeAstral', lang),
     },
   };
-  const chapitres = P('contenu.chapitres', []);
   const faq = P('faq.items', []);
   // Les couples qui ont débloqué leur thème astral (28 novembre 2026, Thomas :
   // « sur les pages de vente il faut de la réassurance ») : get_preuves_achats,
@@ -104,48 +103,40 @@
     </div>
   </section>
 
+  <%# Refait le 21 décembre 2026 (Thomas : « pas du tout assez bien mis en page
+      sur ce qu'il y a dans le rapport payant, y'a trop de texte, trop de
+      choses, c'est pas assez concis, sur mobile c'est vraiment pas top »).
+      Un écran par partie sur téléphone : cinq vraies pages du rapport
+      d'exemple à la place des trois listes de texte, le formulaire, l'aperçu
+      en trois blocs, puis le prix avec une seule case. %>
   <section class="as-section as-contenu" id="as-contenu">
-    <p class="as-kicker"><%= P('contenu.kicker', '') %></p>
-    <h2 class="as-h2"><%= P('contenu.titre', '') %></h2>
-    <% P('contenu.intro', []).forEach(function (t) { %><p class="as-intro"><%= t %></p><% }) %>
-    <h3 class="as-h3"><%= P('contenu.astresTitre', '') %></h3>
-    <ul class="as-astres">
-      <% P('contenu.astres', []).forEach(function (x) { %>
-      <li class="as-astre"><span class="as-astre-glyphe" aria-hidden="true"><%= x.g %>&#xFE0E;</span><span><b><%= x.n %></b> <%= x.d %></span></li>
+    <div class="as-tete">
+      <p class="as-kicker"><%= P('contenu.kicker', '') %></p>
+      <h2 class="as-h2"><%= P('contenu.titre', '') %></h2>
+    </div>
+    <ul class="as-pages" tabindex="0" aria-label="<%= P('contenu.apercuTitre', '') %>">
+      <% P('contenu.pages', []).forEach(function (x) { %>
+      <li class="as-feuille"><figure>
+        <img src="/astro/page-<%= x.id %>-<%= lang %>.webp" srcset="/astro/page-<%= x.id %>-<%= lang %>-360.webp 360w, /astro/page-<%= x.id %>-<%= lang %>.webp 720w" sizes="(min-width: 1000px) 13rem, (min-width: 640px) 16rem, 66vw" width="720" height="1008" alt="<%= x.alt %>" loading="lazy" decoding="async" draggable="false">
+        <figcaption><%= x.t %></figcaption>
+      </figure></li>
       <% }) %>
     </ul>
-    <h3 class="as-h3"><%= P('contenu.apercuTitre', '') %></h3>
-    <div class="as-apercus">
-      <% P('contenu.apercus', []).forEach(function (x) { %>
-      <figure class="as-apercu as-apercu--<%= x.id %>">
-        <img src="/astro/apercu-<%= x.id %>-<%= lang %>.webp" srcset="/astro/apercu-<%= x.id %>-<%= lang %>-360.webp 360w, /astro/apercu-<%= x.id %>-<%= lang %>.webp 720w" sizes="(min-width: 900px) 18rem, 72vw" width="720" height="1170" alt="<%= x.alt %>" loading="lazy" decoding="async" draggable="false">
-      </figure>
-      <% }) %>
-    </div>
-    <p class="as-apercu-legende"><%= P('contenu.apercuLegende', '') %></p>
-    <h3 class="as-h3"><%= P('contenu.chapitresTitre', '') %></h3>
-    <ol class="as-chapitres">
-      <% chapitres.forEach(function (c, i) { %>
-      <li class="as-chapitre">
-        <span class="as-chapitre-num"><%= String(i + 1).padStart(2, '0') %></span>
-        <div>
-          <h4 class="as-chapitre-titre"><%= c.t %></h4>
-          <p class="as-chapitre-texte"><%= c.d %></p>
-        </div>
-      </li>
-      <% }) %>
-    </ol>
+    <p class="as-aussi"><span class="as-aussi-mot"><%= P('contenu.aussi', '') %></span><% P('contenu.autres', []).forEach(function (t) { %> <span class="as-aussi-item"><%= t %></span><% }) %></p>
     <div class="as-appel">
       <a class="as-bouton" href="#as-dates" data-vers="as-dates"><%= P('contenu.bouton', '') %>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <p class="as-sous"><%= remplir(P('contenu.sous', ''), VALEURS) %></p>
+      <p class="as-pages-legende"><%= P('contenu.apercuLegende', '') %></p>
     </div>
   </section>
 
   <section class="as-section as-dates" id="as-dates">
-    <p class="as-kicker"><%= P('dates.kicker', '') %></p>
-    <h2 class="as-h2"><%= P('dates.titre', '') %></h2>
-    <p class="as-intro"><%= P('dates.texte', '') %></p>
+    <div class="as-tete">
+      <p class="as-kicker"><%= P('dates.kicker', '') %></p>
+      <h2 class="as-h2" id="as-dates-titre"><%= P('dates.titre', '') %></h2>
+      <p class="as-intro" id="as-dates-texte"><%= P('dates.texte', '') %></p>
+    </div>
     <form class="as-formulaire" id="as-formulaire" novalidate>
       <div class="as-personnes">
         <% ['a', 'b'].forEach(function (qui) { %>
@@ -163,19 +154,23 @@
               <button type="button" class="as-genre-btn" data-genre="m" aria-pressed="false"><%= P('dates.il', '') %></button>
             </div>
           </div>
+          <%# « JJ », « Mois » et « AAAA » se lisent dans les listes : les libellés
+              ne restent que pour les lecteurs d'écran (sauf en japonais, dont
+              les listes vides disent « -- »). %>
           <div class="as-date<%= ORDRE_DATE[0] === 'annee' ? ' as-date--amj' : '' %>">
-            <% ORDRE_DATE.forEach(function (k) { if (k === 'jour') { %>
-            <label class="as-champ as-champ--jour"><span class="as-etiquette-champ"><%= P('dates.jour', '') %></span>
+            <% const clEt = lang === 'ja' ? 'as-etiquette-champ' : 'as-lecteur'; ORDRE_DATE.forEach(function (k) { if (k === 'jour') { %>
+            <label class="as-champ as-champ--jour"><span class="<%= clEt %>"><%= P('dates.jour', '') %></span>
               <select name="jour-<%= qui %>" required><option value=""><%= P('dates.jourVide', '') %></option><% for (let j = 1; j <= 31; j++) { %><option value="<%= j %>"><%= j %></option><% } %></select></label>
             <% } else if (k === 'mois') { %>
-            <label class="as-champ as-champ--mois"><span class="as-etiquette-champ"><%= P('dates.mois', '') %></span>
+            <label class="as-champ as-champ--mois"><span class="<%= clEt %>"><%= P('dates.mois', '') %></span>
               <select name="mois-<%= qui %>" required><option value=""><%= P('dates.moisVide', P('dates.mois', '')) %></option><% P('dates.moisNoms', []).forEach(function (m, i) { %><option value="<%= i + 1 %>"><%= m %></option><% }) %></select></label>
             <% } else if (k === 'annee') { %>
-            <label class="as-champ as-champ--annee"><span class="as-etiquette-champ"><%= P('dates.annee', '') %></span>
+            <label class="as-champ as-champ--annee"><span class="<%= clEt %>"><%= P('dates.annee', '') %></span>
               <select name="annee-<%= qui %>" required><option value=""><%= P('dates.anneeVide', '') %></option><% for (let a = 2012; a >= 1930; a--) { %><option value="<%= a %>"><%= a %></option><% } %></select></label>
             <% } }) %>
           </div>
-          <label class="as-champ as-champ--heure">
+          <button type="button" class="as-plus" data-heure="<%= qui %>" aria-expanded="false" aria-controls="as-heure-<%= qui %>"><span class="as-plus-signe" aria-hidden="true">+</span><span><%= P('dates.heure', '') %> <em><%= P('dates.heureAide', '') %></em></span></button>
+          <label class="as-champ as-champ--heure" id="as-heure-<%= qui %>" hidden>
             <span class="as-etiquette-champ"><%= P('dates.heure', '') %> <em><%= P('dates.heureAide', '') %></em></span>
             <input class="as-saisie" type="time" name="heure-<%= qui %>" step="60">
           </label>
@@ -183,48 +178,71 @@
         </fieldset>
         <% }) %>
       </div>
-      <button type="submit" class="as-bouton"><%= P('dates.bouton', '') %></button>
+      <div class="as-appel as-appel--formulaire">
+        <button type="submit" class="as-bouton"><%= P('dates.bouton', '') %></button>
+        <p class="as-sous"><%= remplir(P('contenu.sous', ''), VALEURS) %></p>
+      </div>
     </form>
   </section>
 
   <section class="as-section as-ciel" id="as-ciel" hidden>
-    <p class="as-kicker"><%= P('ciel.kicker', '') %></p>
-    <h2 class="as-h2"><%= P('ciel.titre', '') %></h2>
-    <p class="as-intro" id="as-ciel-texte"></p>
-    <div class="as-roue" id="as-roue"></div>
-    <h3 class="as-h3"><%= P('ciel.placementsTitre', '') %></h3>
-    <div class="as-placements" id="as-placements"></div>
-    <h3 class="as-h3"><%= P('ciel.profilTitre', '') %></h3>
-    <p class="as-intro"><%= P('ciel.profilTexte', '') %></p>
-    <div class="as-profil" id="as-profil"></div>
-    <div class="as-suite">
-      <p class="as-kicker"><%= P('ciel.suiteKicker', '') %></p>
-      <h3 class="as-h2 as-h2--petit"><%= P('ciel.suiteTitre', '') %></h3>
-      <p class="as-intro"><%= P('ciel.suiteTexte', '') %></p>
-      <ul class="as-teasers" id="as-teasers"></ul>
+    <div class="as-tete">
+      <p class="as-kicker"><%= P('ciel.kicker', '') %></p>
+      <h2 class="as-h2 as-noms" id="as-noms"></h2>
     </div>
+    <div class="as-resultat">
+      <div class="as-resultat-ciel">
+        <div class="as-roue" id="as-roue"></div>
+        <ul class="as-legende">
+          <li class="est-doux"><%= P('rapport.legende.doux', '') %></li>
+          <li class="est-tendu"><%= P('rapport.legende.tendu', '') %></li>
+        </ul>
+      </div>
+      <div class="as-profil" id="as-profil"></div>
+    </div>
+    <h3 class="as-h3"><%= P('ciel.suiteTitre', '') %></h3>
+    <div class="as-blocs" id="as-blocs"></div>
     <button type="button" class="as-lien" id="as-modifier"><%= P('ciel.modifier', '') %></button>
   </section>
 
   <section class="as-section as-prix" id="as-prix" hidden>
-    <div class="as-prix-carte">
-      <p class="as-kicker"><%= P('prix.titre', '') %></p>
-      <h2 class="as-prix-grand"><%= P('prix.grand', '') %></h2>
-      <p class="as-prix-montant" id="as-prix-montant"><%= prixTexte(PRIX) %></p>
-      <p class="as-prix-pour"><%= P('prix.pourDeux', '') %><br><span id="as-prix-chacun"><%= remplir(P('prix.chacun', ''), VALEURS) %></span></p>
-      <p class="as-prix-region" id="as-prix-region" hidden><%= P('prix.region', '') %></p>
+    <div class="as-prix-carte" id="as-prix-carte">
+      <div class="as-prix-haut">
+        <%# La couverture de leur rapport, à leurs prénoms (js/astro.js). %>
+        <div class="as-livret" id="as-livret" aria-hidden="true"></div>
+        <div>
+          <p class="as-kicker"><%= P('prix.titre', '') %></p>
+          <h2 class="as-prix-grand"><%= P('prix.grand', '') %></h2>
+        </div>
+      </div>
       <ul class="as-prix-liste">
         <% P('prix.liste', []).forEach(function (l) { %><li><%= remplir(l, VALEURS) %></li><% }) %>
       </ul>
-      <label class="as-case"><input type="checkbox" id="as-majeur"><span><%= P('prix.majeur', '') %></span></label>
-      <label class="as-case"><input type="checkbox" id="as-renonciation"><span><%= P('prix.renonciation', '') %></span></label>
-      <p class="as-erreur" id="as-erreur-prix" hidden></p>
+      <div class="as-prix-ligne">
+        <p class="as-prix-montant" id="as-prix-montant"><%= prixTexte(PRIX) %></p>
+        <p class="as-prix-pour"><%= P('prix.pourDeux', '') %><br><span id="as-prix-chacun"><%= remplir(P('prix.chacun', ''), VALEURS) %></span></p>
+      </div>
+      <p class="as-prix-region" id="as-prix-region" hidden><%= P('prix.region', '') %></p>
+      <%# Une seule case : l'âge et la renonciation, mot pour mot les deux
+          phrases que les deux cases portaient jusqu'au 21 décembre 2026. %>
+      <label class="as-case"><input type="checkbox" id="as-accord"><span><%= P('prix.majeur', '') %><%= lang === 'ja' ? '' : ' ' %><%= P('prix.renonciation', '') %></span></label>
+      <p class="as-erreur" id="as-erreur-prix" role="alert" hidden></p>
       <button type="button" class="as-bouton as-bouton--payer" id="as-payer"><span><%= P('prix.bouton', '') %></span> <b id="as-payer-prix"><%= prixTexte(PRIX) %></b></button>
+      <ul class="as-rassure">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><%= P('prix.securise', '') %></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><%= P('prix.livraison', '') %></li>
+      </ul>
       <%- achats %>
-      <p class="as-securise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><%= P('prix.securise', '') %></p>
       <p class="as-prix-note"><%= P('prix.note', '') %> <a href="<%= astroConfig.chemins.cgv %>"><%= P('prix.cgv', '') %></a></p>
     </div>
   </section>
+
+  <%# La barre du bas, de l'aperçu jusqu'au bouton de paiement : elle mène au
+      prix, sans payer (js/astro.js). %>
+  <div class="as-colle" id="as-colle" inert>
+    <p><b id="as-colle-prix"><%= prixTexte(PRIX) %></b><span><%= P('prix.titre', '') %></span></p>
+    <button type="button" class="as-bouton" id="as-colle-btn"><%= P('prix.colle', '') %></button>
+  </div>
 
   <section class="as-section as-faq">
     <h2 class="as-h2"><%= P('faq.titre', '') %></h2>

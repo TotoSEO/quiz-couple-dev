@@ -172,89 +172,41 @@
   },
   "contenu": {
     "kicker": "Der Bericht",
-    "titre": "Was in dem Bericht steht, den ihr bekommen könnt",
-    "intro": [
-      "Euer Sternzeichen ist nur der Stand der Sonne am Tag eurer Geburt. An diesem Tag standen auch der Mond, Merkur, Venus und Mars irgendwo am Himmel. In der Astrologie erzählt jeder von ihnen etwas über einen Teil von euch.",
-      "Der Bericht bestimmt den Stand dieser fünf Himmelskörper für jeden von euch. Dann vergleicht er eure beiden Himmel und sagt euch, was das für eure Beziehung bedeutet."
-    ],
-    "astresTitre": "Was jeder Himmelskörper sagt",
-    "astres": [
-      {
-        "g": "☉",
-        "n": "Die Sonne",
-        "d": "Euer Charakter, das, was euch antreibt."
-      },
-      {
-        "g": "☽",
-        "n": "Der Mond",
-        "d": "Eure Gefühle, und das, was euch beruhigt."
-      },
-      {
-        "g": "☿",
-        "n": "Merkur",
-        "d": "Eure Art zu reden und zu streiten."
-      },
-      {
-        "g": "♀",
-        "n": "Venus",
-        "d": "Eure Art zu lieben, und das, was euch gefällt."
-      },
-      {
-        "g": "♂",
-        "n": "Mars",
-        "d": "Euer Verlangen, eure Energie und eure Wut."
-      }
-    ],
+    "titre": "Was in eurem Bericht steht",
     "apercuTitre": "So sieht der Bericht aus",
-    "apercuLegende": "Der Bericht von Lena und Jonas, einem Beispielpaar. Eurer wird mit euren Daten berechnet.",
-    "apercus": [
+    "pages": [
       {
-        "id": "couverture",
-        "alt": "Das Deckblatt des Berichts: der Himmel von Lena und Jonas, ihre beiden Sternbilder durch einen goldenen Faden verbunden."
+        "id": "domaines",
+        "t": "Eure sechs Bereiche",
+        "alt": "Eine Seite aus dem Bericht: Zärtlichkeit und Verlangen von Lena und Jonas, mit Werten von 0 bis 100 und Erklärung."
       },
       {
-        "id": "carte",
-        "alt": "Die gemeinsame Himmelskarte: ein Rad der zwölf Zeichen mit den Himmelskörpern von Lena in Rosa und denen von Jonas in Violett."
+        "id": "astres",
+        "t": "Eure zehn Himmelskörper, einer nach dem anderen",
+        "alt": "Eine Seite aus dem Bericht: Lenas Mond im Skorpion, und was er über ihre Gefühle sagt."
       },
       {
         "id": "mois",
-        "alt": "Die zwölf kommenden Monate des Paares, Monat für Monat, mit dem besten Monat hervorgehoben."
+        "t": "Eure nächsten 12 Monate",
+        "alt": "Eine Seite aus dem Bericht: Mai 2027, der beste Monat von Lena und Jonas, und was dann passiert."
+      },
+      {
+        "id": "carte",
+        "t": "Eure gemeinsame Himmelskarte",
+        "alt": "Die gemeinsame Himmelskarte: ein Rad der zwölf Zeichen mit den Himmelskörpern von Lena in Rosa und denen von Jonas in Violett."
+      },
+      {
+        "id": "questions",
+        "t": "Die Fragen, die ihr euch stellen könnt",
+        "alt": "Eine Seite aus dem Bericht: Fragen, die ihr euch stellen könnt, ausgewählt für Lena und Jonas."
       }
     ],
-    "chapitresTitre": "Inhalt",
-    "chapitres": [
-      {
-        "t": "Eure gemeinsame Himmelskarte",
-        "d": "Eure beiden Himmel in einem einzigen Rad. Linien verbinden die Himmelskörper, die sich verstehen, und die, die sich reiben."
-      },
-      {
-        "t": "Euer Paarprofil",
-        "d": "All diese Verbindungen in zwei Werten von 0 bis 100 zusammengefasst: die Sanftheit und der Funke. Je nach beiden ist eure Beziehung die Flamme, der sichere Hafen, die Magnete oder die Entdecker."
-      },
-      {
-        "t": "Eure sechs Bereiche",
-        "d": "Zärtlichkeit, Verlangen, Gespräche, Vertrautheit, Alltag und Beständigkeit, jeder Bereich mit einem Wert von 0 bis 100."
-      },
-      {
-        "t": "Eure zehn Himmelskörper, einer nach dem anderen",
-        "d": "Sonne, Mond, Venus, Mars und Merkur von jedem von euch. Was sie über euch sagen, und dann, was ihr Zusammentreffen ergibt."
-      },
-      {
-        "t": "Was euch beflügelt, und was hakt",
-        "d": "Eure schönsten Verbindungen, und die, die ein bisschen Aufmerksamkeit brauchen."
-      },
-      {
-        "t": "Eure chinesischen Tierzeichen und eure Lebenszahlen",
-        "d": "Das Tier eures Geburtsjahres, und die Zahl, die euer Datum in der Numerologie ergibt."
-      },
-      {
-        "t": "Eure nächsten 12 Monate",
-        "d": "Eure zärtlichsten Monate, eure feurigen Monate und die, in denen ihr besser sanft miteinander redet."
-      },
-      {
-        "t": "Die Fragen, die ihr euch stellen könnt",
-        "d": "Ausgewählt dort, wo sich eure Himmel am wenigsten verstehen, um heute Abend darüber zu reden."
-      }
+    "apercuLegende": "Der Bericht von Lena und Jonas, einem Beispielpaar. Eurer wird mit euren Daten berechnet.",
+    "aussi": "Und außerdem",
+    "autres": [
+      "Euer Paarprofil",
+      "Was euch beflügelt, und was hakt",
+      "Eure chinesischen Tierzeichen und eure Lebenszahlen"
     ],
     "bouton": "Unseren Himmel kostenlos berechnen",
     "sous": "Kostenlose Vorschau · ganzer Bericht {{prix}}"
@@ -262,7 +214,7 @@
   "dates": {
     "kicker": "Schritt 1 von 2 · kostenlos",
     "titre": "Uns fehlen eure Geburtsdaten",
-    "texte": "Mit dem genauen Tag bestimmen wir den Stand eurer zehn Himmelskörper. Die Uhrzeit, falls ihr sie kennt, macht den Mond genauer.",
+    "texte": "Mit dem genauen Tag bestimmen wir den Stand eurer zehn Himmelskörper.",
     "prenom": "Vorname",
     "prenomA": "Dein Vorname",
     "prenomB": "Vorname deines Partners",
@@ -299,12 +251,13 @@
     "genreA": "Du bist",
     "genreB": "Dein Partner ist",
     "jourVide": "TT",
-    "anneeVide": "JJJJ"
+    "anneeVide": "JJJJ",
+    "titrePret": "Eure Geburtsdaten stehen schon da",
+    "textePret": "Tragt noch eure Vornamen ein, dann seht ihr euren Himmel."
   },
   "ciel": {
     "kicker": "Schritt 2 von 2 · eure kostenlose Vorschau",
     "titre": "Euer gemeinsamer Himmel",
-    "texte": "Hier ist der Himmel am Tag eurer Geburt, in einem einzigen Rad vereint. Die Himmelskörper von {{a}} sind rosa, die von {{b}} violett. In der Mitte verbindet eine Linie zwei Himmelskörper, die miteinander sprechen: golden, wenn sie sich verstehen, korallenrot, wenn sie sich reiben.",
     "profilKicker": "Euer Profil",
     "archetypes": {
       "flamme": {
@@ -333,15 +286,9 @@
       "venus": "Venus",
       "mars": "Mars"
     },
-    "doute": "{{x}} oder {{y}}, je nach Uhrzeit",
     "modifier": "Daten ändern",
     "placementsTitre": "Wo eure Himmelskörper standen",
-    "profilTitre": "Euer Paarprofil",
-    "profilTexte": "Der Bericht fasst alle Verbindungen zwischen euren beiden Himmeln in zwei Werten von 0 bis 100 zusammen. Die Sanftheit ist das, was zwischen euch ganz von allein passt. Der Funke ist das, was euch anzieht und bewegt. Beide zusammen ergeben eines dieser vier Profile:",
-    "suiteKicker": "In eurem Bericht",
     "suiteTitre": "Was euch euer Bericht erklärt",
-    "suiteTexte": "Alles, was folgt, ist schon mit euren beiden Daten berechnet. Die Vorschau zeigt euch die Ergebnisse, der Bericht sagt euch, was sie bedeuten.",
-    "dansLeRapport": "Im Bericht erklärt",
     "domaines": {
       "tendresse": "Zärtlichkeit",
       "desir": "Verlangen",
@@ -358,46 +305,17 @@
       "quotidien": "Alltag",
       "duree": "Beständigkeit"
     },
-    "astresDe": {
-      "soleil": "die Sonne",
-      "lune": "der Mond",
-      "mercure": "der Merkur",
-      "venus": "die Venus",
-      "mars": "der Mars"
-    },
-    "astresMeme": {
-      "soleil": "eure beiden Sonnen",
-      "lune": "eure beiden Monde",
-      "mercure": "eure beiden Merkur",
-      "venus": "eure beiden Venus",
-      "mars": "eure beiden Mars"
-    },
     "teasers": {
+      "astres": {
+        "suites": [
+          "Was jeder von euch braucht, um sich geliebt zu fühlen.",
+          "Was euch am anderen anzieht, und wie ihr streitet."
+        ]
+      },
       "domaines": {
         "titre": "Eure sechs Bereiche",
         "fait": "Eure Stärke: {{d}}, {{n}} von 100.",
         "suite": "Die fünf anderen Werte, und was sie für euch bedeuten."
-      },
-      "lunes": {
-        "titre": "Eure Monde",
-        "fait": "Der Mond von {{a}} steht {{sa}}, der von {{b}} {{sb}}.",
-        "suite": "Was jeder von euch braucht, um sich geliebt zu fühlen."
-      },
-      "venusMars": {
-        "titre": "Venus und Mars",
-        "fait": "Die Venus von {{a}} steht {{va}}, der Mars von {{b}} {{mb}}.",
-        "suite": "Was euch am anderen anzieht, und wie ihr streitet."
-      },
-      "liens": {
-        "titre": "Eure schönste Verbindung",
-        "fait": "{{lien}}.",
-        "faitSans": "Euer Verständnis entsteht eher Tag für Tag, als dass es vom Himmel fällt.",
-        "suite": "Was euch beflügelt, was hakt, und was ihr damit macht."
-      },
-      "chinois": {
-        "titre": "Eure chinesischen Tierzeichen",
-        "fait": "{{a}}: {{ca}}. {{b}}: {{cb}}.",
-        "suite": "Was die chinesische Astrologie über eure Beziehung sagt."
       },
       "annee": {
         "titre": "Eure nächsten 12 Monate",
@@ -405,11 +323,6 @@
         "suite": "Warum genau diese Monate, und was die anderen für euch bereithalten."
       }
     },
-    "lienDe": "{{x}} von {{p}}",
-    "lienEt": "{{x}} und {{y}}",
-    "en": "in {{s}}",
-    "enOu": "{{s1}} oder {{s2}}",
-    "animalDe": "{{element}}-{{animal}}",
     "moisNoms": [
       "Januar",
       "Februar",
@@ -423,30 +336,31 @@
       "Oktober",
       "November",
       "Dezember"
-    ]
+    ],
+    "douceurAide": "was zwischen euch ganz von allein passt",
+    "etincelleAide": "was euch anzieht und bewegt"
   },
   "prix": {
     "titre": "Euer vollständiger Bericht",
     "pourDeux": "eine einzige Zahlung, für euch als Paar",
     "liste": [
       "{{chapitres}} Kapitel über eure Beziehung",
-      "Eure zehn Himmelskörper, einer nach dem anderen gelesen",
-      "Eure sechs Bereiche mit Werten von 0 bis 100",
-      "Eure nächsten 12 Monate, Monat für Monat",
-      "Eure chinesischen Tierzeichen und eure Lebenszahlen",
-      "Der Bericht online, und sein Link per E-Mail"
+      "Was euch beflügelt, was hakt, und was ihr damit macht",
+      "Eure chinesischen Tierzeichen und eure Lebenszahlen"
     ],
     "majeur": "Ich bin 18 Jahre oder älter.",
     "renonciation": "Ich möchte meinen Bericht sofort erhalten und verzichte auf mein 14-tägiges Widerrufsrecht, das endet, sobald der Bericht erscheint.",
     "bouton": "Unseren Bericht freischalten",
     "securise": "Sichere Zahlung über Stripe",
     "note": "Ein Astrologie-Bericht, als Spiel zu zweit zu lesen: Er sagt nichts voraus.",
-    "erreurCases": "Kreuze beide Kästchen an, um fortzufahren.",
     "erreurServeur": "Die Zahlung lässt sich gerade nicht öffnen. Versuch es in einem Moment noch einmal.",
     "region": "Preis für Lateinamerika",
     "cgv": "Allgemeine Geschäftsbedingungen",
     "grand": "Schaltet euer Partnerhoroskop frei",
-    "chacun": "also {{moitie}} pro Person"
+    "chacun": "also {{moitie}} pro Person",
+    "livraison": "Der Bericht online, und sein Link per E-Mail",
+    "erreurCase": "Kreuze das Kästchen an, um fortzufahren.",
+    "colle": "Freischalten"
   },
   "faq": {
     "titre": "Häufige Fragen",
