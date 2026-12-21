@@ -454,20 +454,20 @@
     "bands": [
       {
         "min": 0,
-        "max": 19,
+        "max": 24,
         "tag": "Zum Reden",
         "title": "Viel, worüber ihr reden solltet",
         "desc": "Bei den meisten Fragen gehen eure Antworten in dieselbe Richtung: Das Vertrauen hat einiges abbekommen, und Streit geht bei euch nicht gut zu Ende. Ein Test weiß nicht, was ihr gerade lebt, also sagt er euch auch nicht, was eure Beziehung wert ist. Was er sagen kann: Diese Themen verdienen ein echtes Gespräch, in Ruhe, an einem Tag, an dem es gut läuft. Und wenn ihr das zu zweit nicht hinbekommt, hilft es oft, mit jemand Neutralem zu reden."
       },
       {
-        "min": 20,
-        "max": 34,
+        "min": 25,
+        "max": 39,
         "tag": "Zum Aufarbeiten",
         "title": "Ein paar Fundamente zum Aufarbeiten",
         "desc": "Mehrere Antworten zeigen, dass es an derselben Stelle hakt: daran, wie ihr miteinander redet, oder daran, was nach einem Streit übrig bleibt. Nichts Unumkehrbares, viele Paare kommen da durch. Am meisten bringt es, das Thema zu wählen, das am schwersten wiegt, und es in Ruhe anzusprechen, nicht mitten im Streit."
       },
       {
-        "min": 35,
+        "min": 40,
         "max": 49,
         "tag": "Im Umbau",
         "title": "Ein Paar auf der Suche nach seinem Gleichgewicht",
@@ -475,13 +475,20 @@
       },
       {
         "min": 50,
-        "max": 62,
+        "max": 59,
         "tag": "Zu festigen",
         "title": "Eine echte Basis, bekannte Baustellen",
         "desc": "Eure Beziehung steht auf echten Fundamenten, mit Reibungszonen, die ihr vermutlich schon kennt. Der Unterschied zwischen Paaren, die vorankommen, und den anderen: Erstere sprechen darüber, bevor es klemmt, nicht danach."
       },
       {
-        "min": 63,
+        "min": 60,
+        "max": 67,
+        "tag": "Auf gutem Weg",
+        "title": "Eine Beziehung, die sich in die richtige Richtung bewegt",
+        "desc": "Die Grundlagen sind da: Im Wesentlichen vertraut ihr einander, und eure Streits lösen sich am Ende. Ein oder zwei Themen ziehen die Punktzahl nach unten, und die Aufschlüsselung direkt darunter zeigt euch, welche. Genau dort gewinnt ein Paar oft am meisten in kurzer Zeit."
+      },
+      {
+        "min": 68,
         "max": 74,
         "tag": "Solide",
         "title": "Eine solide Beziehung",
@@ -489,15 +496,22 @@
       },
       {
         "min": 75,
-        "max": 84,
+        "max": 81,
         "tag": "Sehr solide",
         "title": "Eine sehr solide Beziehung",
         "desc": "Ihr habt etwas Stabiles und Ausgewogenes gebaut, das Stürme übersteht, ohne Wasser zu ziehen. Pflegt, was funktioniert, und behaltet die Routine im Blick: Sie ist die einzige echte Bedrohung auf diesem Niveau."
       },
       {
-        "min": 85,
-        "max": 94,
+        "min": 82,
+        "max": 88,
         "tag": "Eingespielt",
+        "title": "Ein sehr vertrautes Paar",
+        "desc": "Ihr vertraut einander, ihr seht eine gemeinsame Zukunft, und eure Streits gehen gut aus. Es fehlt nicht mehr viel, um noch höher zu kommen, und dieses Wenige seht ihr in der Aufschlüsselung der Säulen. Behaltet die kleinen Rituale, die euch bis hierher gebracht haben."
+      },
+      {
+        "min": 89,
+        "max": 94,
+        "tag": "Selten",
         "title": "Ein seltenes Paar",
         "desc": "Vertrauen, Vertrautheit, Pläne, Versöhnung: Fast alles ist da, und eure Antworten treffen sich dort, wo es zählt. Dieses Gleichgewicht verdankt sich keinem Zufall; es zeigt die Arbeit, die ihr täglich füreinander leistet."
       },
@@ -861,5 +875,48 @@
     "quoi_dilemmes": "Dilemmas",
     "quoi_propositions": "Aussagen",
     "quoi_gages": "Strafen"
+  },
+  "coupleDetail": {
+    "titre": "Die Aufschlüsselung, Säule für Säule",
+    "fortTitre": "Eure Stärke:",
+    "faibleTitre": "Was euch am meisten schwächt:",
+    "entretenirTitre": "Was ihr zuerst pflegen solltet:",
+    "equilibreTitre": "Säulen, die zusammenhalten",
+    "equilibreTexte": "Keine Säule zieht eure Punktzahl nach unten: Sie liegen nur wenige Punkte auseinander. Das ist oft das Zeichen eines Paares, das Dinge klärt, sobald sie auftauchen.",
+    "lien": "Um hier tiefer zu gehen:",
+    "ecartsTitre": "Wo ihr nicht dasselbe geantwortet habt",
+    "ecartsSous": "Das sind oft die besten Fragen, um heute Abend darüber zu reden.",
+    "piliers": {
+      "confiance": {
+        "nom": "Vertrauen",
+        "fort": "Ihr wisst, auf wen ihr zählen könnt: Versprechen werden gehalten, und niemand lebt in der Angst, dass der andere geht. Das ist die Basis, mit der man den Rest übersteht.",
+        "faible": "Hier hakt es am meisten: ein gebrochenes Versprechen, etwas Unklares oder die Angst, dass der andere geht. Solange das Vertrauen nicht repariert ist, hält der Rest nur schwer.",
+        "entretenir": "Es ist noch gut, aber es ist eure schwächste Säule. Ein gehaltenes Versprechen oder eine ehrlich gestellte Frage reicht oft, damit es so bleibt."
+      },
+      "disputes": {
+        "nom": "Streit",
+        "fort": "Eure Streits lösen sich: Ihr redet schnell wieder miteinander, und eine Trennung wird nie als Waffe benutzt. Das ist eines der besten Zeichen für eine stabile Beziehung.",
+        "faible": "Eure Streits hinterlassen Spuren: Sie drehen sich immer um dieselben Themen, oder es dauert Tage, bis ihr wieder redet. Es kommt nicht darauf an, wie oft ihr streitet, sondern wie ihr euch versöhnt.",
+        "entretenir": "Eure Streits lösen sich ziemlich gut, aber es ist eure schwächste Säule. Wenn ein Thema zum dritten Mal hochkommt, ist es Zeit, in Ruhe darüber zu reden."
+      },
+      "avenir": {
+        "nom": "Eure gemeinsame Zukunft",
+        "fort": "Ihr seht euch in fünf Jahren, und eure Pläne gehen in dieselbe Richtung. Große Entscheidungen trefft ihr zu zweit.",
+        "faible": "Eure Pläne gehen noch nicht in dieselbe Richtung, oder es fällt euch schwer, euch die Zukunft vorzustellen. Besser jetzt darüber reden, als in zwei Jahren zu merken, dass ihr nicht dasselbe Leben wolltet.",
+        "entretenir": "Ihr könnt euch die Zukunft gut vorstellen, aber es ist eure schwächste Säule. Ein gemeinsames Projekt, auch ein kleines, hält die Zukunft lebendig."
+      },
+      "engagement": {
+        "nom": "Der Platz im Leben des anderen",
+        "fort": "Ihr gehört zum Leben des anderen: Familie, Freunde, Alltag. Eure Beziehung ist bekannt und wird in eurem Umfeld unterstützt.",
+        "faible": "Eure Beziehung steht noch etwas für sich: Freunde, Familien oder konkrete Verpflichtungen sind noch nicht da. Manchmal ist es nur eine Frage der Zeit, manchmal eine Frage, die man stellen sollte.",
+        "entretenir": "Ihr habt euren Platz im Leben des anderen, aber es ist eure schwächste Säule. Ein Abendessen mit seinen oder ihren Freunden oder ein Wochenende bei der Familie zählt mehr, als man denkt."
+      },
+      "equilibre": {
+        "nom": "Krisen und Gleichgewicht",
+        "fort": "Ihr habt gemeinsam einiges durchgestanden, und jeder behält ein eigenes Leben. Die Beziehung trägt euch, ohne euch einzusperren.",
+        "faible": "Es fehlt das Gleichgewicht: eine Krise, die Spuren hinterlassen hat, oder ein Leben, das sich zu sehr um den anderen dreht. Freunde und Zeit für sich zu behalten, schützt auch die Beziehung.",
+        "entretenir": "Ihr seid ziemlich ausgeglichen, aber es ist eure schwächste Säule. Ab und zu Zeit für sich tut auch der Beziehung gut."
+      }
+    }
   }
 }

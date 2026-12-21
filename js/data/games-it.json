@@ -454,20 +454,20 @@
     "bands": [
       {
         "min": 0,
-        "max": 19,
+        "max": 24,
         "tag": "Da parlarne",
         "title": "Molte cose da dirvi",
         "desc": "Nella maggior parte delle domande, le vostre risposte vanno nella stessa direzione: la fiducia ha preso dei colpi, e i litigi non si chiudono bene. Un test non sa cosa state vivendo, quindi non vi dirà quanto vale la vostra coppia. Quello che può dire è che questi argomenti meritano una vera conversazione, con calma, in un giorno in cui le cose vanno bene. E se da soli non ci riuscite, parlarne con qualcuno di neutrale spesso aiuta."
       },
       {
-        "min": 20,
-        "max": 34,
+        "min": 25,
+        "max": 39,
         "tag": "Da riprendere",
         "title": "Qualche fondamento da riprendere",
         "desc": "Diverse risposte mostrano che si inceppa nello stesso punto: il modo di parlarvi, o quello che resta dopo un litigio. Niente di irreversibile, molte coppie ci passano. La cosa più utile è scegliere l'argomento che pesa di più e aprirlo con calma, non nel mezzo di una discussione."
       },
       {
-        "min": 35,
+        "min": 40,
         "max": 49,
         "tag": "In cantiere",
         "title": "Una coppia in cerca del suo equilibrio",
@@ -475,13 +475,20 @@
       },
       {
         "min": 50,
-        "max": 62,
+        "max": 59,
         "tag": "Da consolidare",
         "title": "Una base vera, cantieri noti",
         "desc": "La vostra coppia poggia su fondamenta reali, con zone di attrito che probabilmente conoscete già. La differenza tra le coppie che progrediscono e le altre: le prime ne parlano prima che si inceppi, non dopo."
       },
       {
-        "min": 63,
+        "min": 60,
+        "max": 67,
+        "tag": "Sulla buona strada",
+        "title": "Una coppia che va nella direzione giusta",
+        "desc": "Le basi ci sono: vi fidate l'uno dell'altra sull'essenziale, e le discussioni finiscono per risolversi. Restano uno o due temi che abbassano il punteggio, e il dettaglio qui sotto vi dice quali. Spesso è lì che una coppia guadagna di più in poco tempo."
+      },
+      {
+        "min": 68,
         "max": 74,
         "tag": "Solida",
         "title": "Una coppia solida",
@@ -489,15 +496,22 @@
       },
       {
         "min": 75,
-        "max": 84,
+        "max": 81,
         "tag": "Molto solida",
         "title": "Una coppia molto solida",
         "desc": "Avete costruito qualcosa di stabile ed equilibrato, che attraversa le tempeste senza imbarcare acqua. Curate ciò che funziona e tenete d'occhio la routine: è l'unica vera minaccia a questo livello."
       },
       {
-        "min": 85,
-        "max": 94,
+        "min": 82,
+        "max": 88,
         "tag": "Affiatata",
+        "title": "Una coppia molto affiatata",
+        "desc": "Vi fidate l'uno dell'altra, vi vedete nel futuro insieme e le vostre discussioni si chiudono bene. Manca poco per salire ancora, e quel poco si vede nel dettaglio dei pilastri. Non lasciate i piccoli rituali che vi hanno portato fin qui."
+      },
+      {
+        "min": 89,
+        "max": 94,
+        "tag": "Rara",
         "title": "Una coppia rara",
         "desc": "Fiducia, complicità, progetti, riparazione: c'è quasi tutto, e le vostre risposte si incontrano dove conta. Questo equilibrio non deve nulla al caso; racconta il lavoro che fate l'uno per l'altro ogni giorno."
       },
@@ -861,5 +875,48 @@
     "quoi_dilemmes": "dilemmi",
     "quoi_propositions": "proposte",
     "quoi_gages": "penitenze"
+  },
+  "coupleDetail": {
+    "titre": "Il dettaglio, pilastro per pilastro",
+    "fortTitre": "Il vostro punto di forza:",
+    "faibleTitre": "Ciò che vi indebolisce di più:",
+    "entretenirTitre": "Da curare per primo:",
+    "equilibreTitre": "Pilastri che si reggono",
+    "equilibreTexte": "Nessun pilastro abbassa il vostro punteggio: sono a pochi punti l'uno dall'altro. Spesso è il segno di una coppia che risolve le cose man mano.",
+    "lien": "Per approfondire:",
+    "ecartsTitre": "Dove non avete risposto allo stesso modo",
+    "ecartsSous": "Spesso sono le domande migliori per parlarne stasera.",
+    "piliers": {
+      "confiance": {
+        "nom": "La fiducia",
+        "fort": "Sapete su chi contare: le promesse vengono mantenute, e nessuno vive con la paura che l'altro se ne vada. È la base che permette di superare il resto.",
+        "faible": "È qui che si inceppa di più: una promessa non mantenuta, qualcosa di poco chiaro, o la paura che l'altro se ne vada. Finché la fiducia non è riparata, il resto fa fatica a reggere.",
+        "entretenir": "Resta buona, ma è il vostro pilastro più basso. Una promessa mantenuta o una domanda fatta con franchezza spesso basta a tenerla dov'è."
+      },
+      "disputes": {
+        "nom": "I litigi",
+        "fort": "I vostri litigi si risolvono: tornate a parlarvi presto, e la rottura non è mai un'arma. È uno dei migliori segni di solidità che esistano.",
+        "faible": "I vostri litigi lasciano il segno: tornano sugli stessi temi, o ci vogliono giorni per riparlarsi. Non conta quanto litigate, conta come fate pace.",
+        "entretenir": "I vostri litigi si risolvono abbastanza bene, ma è il vostro pilastro più basso. Il giorno in cui un tema torna per la terza volta, è il momento di parlarne con calma."
+      },
+      "avenir": {
+        "nom": "Il futuro insieme",
+        "fort": "Vi vedete tra cinque anni, e i vostri progetti vanno nella stessa direzione. Le grandi decisioni si prendono in due.",
+        "faible": "I vostri progetti non vanno ancora nella stessa direzione, o fate fatica a immaginare il futuro. Meglio parlarne ora che scoprire tra due anni di non volere la stessa vita.",
+        "entretenir": "Vi immaginate bene il futuro, ma è il vostro pilastro più basso. Un progetto in comune, anche piccolo, tiene vivo il futuro."
+      },
+      "engagement": {
+        "nom": "Il posto nella vita dell'altro",
+        "fort": "Fate parte della vita dell'altro: la sua famiglia, i suoi amici, la sua quotidianità. La vostra coppia è conosciuta e sostenuta intorno a voi.",
+        "faible": "La vostra coppia resta ancora un po' in disparte: amici, famiglie o impegni concreti non ci sono ancora. A volte è solo questione di tempo, a volte è una domanda da fare.",
+        "entretenir": "Ognuno ha il suo posto nella vita dell'altro, ma è il vostro pilastro più basso. Una cena con i suoi amici o un weekend dalla sua famiglia conta più di quanto si pensi."
+      },
+      "equilibre": {
+        "nom": "Prove ed equilibrio",
+        "fort": "Avete attraversato delle cose insieme, e ognuno conserva una vita sua. La coppia vi sostiene senza chiudervi.",
+        "faible": "È l'equilibrio che manca: una prova che ha lasciato il segno, o una vita che gira troppo intorno all'altro. Tenersi amici e momenti per sé protegge anche la coppia.",
+        "entretenir": "Siete piuttosto equilibrati, ma è il vostro pilastro più basso. Un po' di tempo per sé ogni tanto fa bene anche alla coppia."
+      }
+    }
   }
 }

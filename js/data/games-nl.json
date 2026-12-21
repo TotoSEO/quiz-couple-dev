@@ -454,20 +454,20 @@
     "bands": [
       {
         "min": 0,
-        "max": 19,
+        "max": 24,
         "tag": "Eerst praten",
         "title": "Veel om over te praten",
         "desc": "Bij de meeste vragen wijzen jullie antwoorden dezelfde kant op: het vertrouwen heeft klappen gekregen, en ruzies worden niet goed afgesloten. Een test weet niet wat jullie meemaken, dus hij gaat je niet vertellen wat jullie relatie waard is. Wat hij wel kan zeggen: deze onderwerpen verdienen een echt gesprek, rustig, op een dag dat het goed gaat. En lukt dat niet met z'n tweeën, dan helpt het vaak om met iemand neutraals te praten."
       },
       {
-        "min": 20,
-        "max": 34,
+        "min": 25,
+        "max": 39,
         "tag": "Opnieuw opbouwen",
         "title": "Een paar fundamenten om opnieuw te leggen",
         "desc": "Meerdere antwoorden laten zien dat het op hetzelfde punt vastloopt: hoe jullie met elkaar praten, of wat er na een ruzie blijft hangen. Niets onherstelbaars, veel koppels maken dit mee. Het nuttigste is om het onderwerp te kiezen dat het zwaarst weegt en dat rustig aan te snijden, niet midden in een ruzie."
       },
       {
-        "min": 35,
+        "min": 40,
         "max": 49,
         "tag": "In opbouw",
         "title": "Een koppel dat zijn evenwicht zoekt",
@@ -475,13 +475,20 @@
       },
       {
         "min": 50,
-        "max": 62,
+        "max": 59,
         "tag": "Te versterken",
         "title": "Een echte basis, met bekende werkpunten",
         "desc": "Jullie relatie staat op een echt fundament, met wrijvingen die jullie waarschijnlijk al kennen. Het verschil tussen koppels die vooruitgaan en de rest: de eersten praten erover voordat het vastloopt, niet erna."
       },
       {
-        "min": 63,
+        "min": 60,
+        "max": 67,
+        "tag": "Op de goede weg",
+        "title": "Een relatie die de goede kant op gaat",
+        "desc": "De basis is er: jullie vertrouwen elkaar in het belangrijkste, en ruzies raken uiteindelijk opgelost. Er zijn nog een of twee onderwerpen die de score omlaag trekken, en de uitsplitsing hieronder laat zien welke. Juist daar wint een koppel vaak het meest in korte tijd."
+      },
+      {
+        "min": 68,
         "max": 74,
         "tag": "Stevig",
         "title": "Een stevige relatie",
@@ -489,15 +496,22 @@
       },
       {
         "min": 75,
-        "max": 84,
+        "max": 81,
         "tag": "Heel stevig",
         "title": "Een heel stevige relatie",
         "desc": "Jullie hebben iets stabiels en evenwichtigs opgebouwd, dat stormen doorstaat zonder water te maken. Houd vast aan wat werkt, en let op de sleur: op dit niveau is dat het enige echte gevaar."
       },
       {
-        "min": 85,
-        "max": 94,
+        "min": 82,
+        "max": 88,
         "tag": "Hecht",
+        "title": "Een heel hecht koppel",
+        "desc": "Jullie vertrouwen elkaar, zien samen een toekomst en jullie ruzies lopen goed af. Er ontbreekt weinig om nog hoger te komen, en dat beetje zie je in de uitsplitsing per pijler. Houd vast aan de kleine rituelen die jullie zo ver hebben gebracht."
+      },
+      {
+        "min": 89,
+        "max": 94,
+        "tag": "Zeldzaam",
         "title": "Een zeldzaam koppel",
         "desc": "Vertrouwen, verbondenheid, plannen, het weer goedmaken: bijna alles klopt, en jullie antwoorden komen overeen waar het telt. Zo'n evenwicht is geen toeval: het zegt iets over wat jullie elke dag voor elkaar doen."
       },
@@ -861,5 +875,48 @@
     "quoi_dilemmes": "dilemma's",
     "quoi_propositions": "stellingen",
     "quoi_gages": "opdrachten"
+  },
+  "coupleDetail": {
+    "titre": "De uitsplitsing, pijler voor pijler",
+    "fortTitre": "Jullie sterke punt:",
+    "faibleTitre": "Wat jullie het meest verzwakt:",
+    "entretenirTitre": "Waar je eerst zorg voor draagt:",
+    "equilibreTitre": "Pijlers die samen staan",
+    "equilibreTexte": "Geen enkele pijler trekt jullie score omlaag: ze liggen maar een paar punten uit elkaar. Dat is vaak het teken van een koppel dat dingen oplost zodra ze opkomen.",
+    "lien": "Om hier dieper op in te gaan:",
+    "ecartsTitre": "Waar jullie niet hetzelfde antwoordden",
+    "ecartsSous": "Dat zijn vaak de beste vragen om het er vanavond over te hebben.",
+    "piliers": {
+      "confiance": {
+        "nom": "Vertrouwen",
+        "fort": "Jullie weten op wie je kunt rekenen: beloftes worden nagekomen, en niemand leeft in de angst dat de ander weggaat. Dat is de basis om de rest te doorstaan.",
+        "faible": "Hier wringt het het meest: een gebroken belofte, iets wat onduidelijk is, of de angst dat de ander weggaat. Zolang het vertrouwen niet hersteld is, houdt de rest moeilijk stand.",
+        "entretenir": "Het is nog goed, maar het is jullie laagste pijler. Een nagekomen belofte of een eerlijk gestelde vraag is vaak genoeg om het zo te houden."
+      },
+      "disputes": {
+        "nom": "Ruzies",
+        "fort": "Jullie ruzies worden opgelost: jullie praten snel weer met elkaar, en uit elkaar gaan wordt nooit als wapen gebruikt. Dat is een van de beste tekenen van een stevige relatie.",
+        "faible": "Jullie ruzies laten sporen na: ze gaan steeds over dezelfde onderwerpen, of het duurt dagen voor jullie weer praten. Het gaat er niet om hoe vaak je ruzie maakt, maar hoe je het weer goedmaakt.",
+        "entretenir": "Jullie ruzies worden vrij goed opgelost, maar het is jullie laagste pijler. Komt een onderwerp voor de derde keer terug, dan is het tijd om er rustig over te praten."
+      },
+      "avenir": {
+        "nom": "Jullie toekomst samen",
+        "fort": "Jullie zien jezelf over vijf jaar, en jullie plannen gaan dezelfde kant op. Grote beslissingen nemen jullie samen.",
+        "faible": "Jullie plannen gaan nog niet dezelfde kant op, of het is moeilijk om je de toekomst voor te stellen. Beter er nu over praten dan over twee jaar ontdekken dat jullie niet hetzelfde leven wilden.",
+        "entretenir": "Jullie zien de toekomst goed voor je, maar het is jullie laagste pijler. Een gezamenlijk plan, ook een klein, houdt de toekomst levend."
+      },
+      "engagement": {
+        "nom": "De plek in elkaars leven",
+        "fort": "Jullie horen bij elkaars leven: familie, vrienden, het dagelijks leven. Jullie relatie is bekend en wordt gesteund door de mensen om jullie heen.",
+        "faible": "Jullie relatie staat nog een beetje apart: vrienden, families of concrete verplichtingen zijn er nog niet. Soms is het gewoon een kwestie van tijd, soms is het een vraag die je moet stellen.",
+        "entretenir": "Jullie hebben een plek in elkaars leven, maar het is jullie laagste pijler. Een etentje met zijn of haar vrienden of een weekend bij de familie telt meer dan je denkt."
+      },
+      "equilibre": {
+        "nom": "Moeilijke tijden en balans",
+        "fort": "Jullie hebben samen dingen doorstaan, en ieder houdt een eigen leven. De relatie draagt jullie zonder jullie op te sluiten.",
+        "faible": "Het is de balans die ontbreekt: een moeilijke tijd die sporen heeft nagelaten, of een leven dat te veel om de ander draait. Vrienden en tijd voor jezelf houden beschermt ook de relatie.",
+        "entretenir": "Jullie zijn vrij goed in balans, maar het is jullie laagste pijler. Af en toe tijd voor jezelf doet ook de relatie goed."
+      }
+    }
   }
 }

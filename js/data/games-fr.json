@@ -455,20 +455,20 @@
     "bands": [
       {
         "min": 0,
-        "max": 19,
+        "max": 24,
         "tag": "À en parler",
         "title": "Beaucoup de choses à se dire",
         "desc": "Sur la plupart des questions, vos réponses vont dans le même sens : la confiance a pris des coups, et les disputes ne se referment pas bien. Un test ne sait pas ce que vous vivez, alors il ne va pas vous dire ce que vaut votre couple. Ce qu'il peut dire, c'est que ces sujets méritent une vraie conversation, au calme, un jour où ça va. Et si vous n'y arrivez pas à deux, en parler avec quelqu'un de neutre aide souvent."
       },
       {
-        "min": 20,
-        "max": 34,
+        "min": 25,
+        "max": 39,
         "tag": "À reprendre",
         "title": "Quelques fondations à reprendre",
         "desc": "Plusieurs réponses montrent que ça coince au même endroit : la façon de se parler, ou ce qui reste après une dispute. Rien d'irréversible, beaucoup de couples passent par là. Le plus utile, c'est de choisir le sujet qui pèse le plus et de l'ouvrir calmement, pas au milieu d'une dispute."
       },
       {
-        "min": 35,
+        "min": 40,
         "max": 49,
         "tag": "En chantier",
         "title": "Un couple qui cherche son équilibre",
@@ -476,13 +476,20 @@
       },
       {
         "min": 50,
-        "max": 62,
+        "max": 59,
         "tag": "À consolider",
         "title": "Une vraie base, des chantiers connus",
         "desc": "Votre couple tient sur de vraies fondations, avec des zones de friction que vous connaissez probablement déjà. La différence entre les couples qui progressent et les autres : les premiers en parlent avant que ça coince, pas après."
       },
       {
-        "min": 63,
+        "min": 60,
+        "max": 67,
+        "tag": "Sur la bonne voie",
+        "title": "Un couple qui avance dans le bon sens",
+        "desc": "Les bases sont là : vous vous faites confiance pour l'essentiel, et les disputes finissent par se régler. Il reste un ou deux sujets qui tirent le score vers le bas, et le détail juste en dessous vous dit lesquels. C'est souvent là qu'un couple gagne le plus en peu de temps."
+      },
+      {
+        "min": 68,
         "max": 74,
         "tag": "Solide",
         "title": "Un couple solide",
@@ -490,15 +497,22 @@
       },
       {
         "min": 75,
-        "max": 84,
+        "max": 81,
         "tag": "Très solide",
         "title": "Un couple très solide",
         "desc": "Vous avez construit quelque chose de stable et d'équilibré, qui traverse les tempêtes sans prendre l'eau. Entretenez ce qui marche, et gardez un œil sur la routine : c'est la seule vraie menace à ce niveau."
       },
       {
-        "min": 85,
-        "max": 94,
+        "min": 82,
+        "max": 88,
         "tag": "Complice",
+        "title": "Un couple très complice",
+        "desc": "Vous vous faites confiance, vous vous projetez ensemble et vos disputes se referment bien. Il manque peu de chose pour aller encore plus haut, et ce peu de chose se voit dans le détail des piliers. Ne lâchez pas les petits rituels qui vous ont menés jusque-là."
+      },
+      {
+        "min": 89,
+        "max": 94,
+        "tag": "Rare",
         "title": "Un couple rare",
         "desc": "Confiance, complicité, projets, réparation : presque tout y est, et vos réponses se rejoignent là où ça compte. Ce genre d'équilibre ne doit rien au hasard, il dit le travail que vous faites l'un pour l'autre au quotidien."
       },
@@ -862,5 +876,48 @@
     "quoi_dilemmes": "dilemmes",
     "quoi_propositions": "propositions",
     "quoi_gages": "gages"
+  },
+  "coupleDetail": {
+    "titre": "Le détail, pilier par pilier",
+    "fortTitre": "Votre point fort :",
+    "faibleTitre": "Ce qui fragilise le plus :",
+    "entretenirTitre": "À entretenir en priorité :",
+    "equilibreTitre": "Des piliers qui se tiennent",
+    "equilibreTexte": "Aucun pilier ne tire votre score vers le bas : ils se tiennent à quelques points près. C'est souvent le signe d'un couple où les choses se règlent au fur et à mesure.",
+    "lien": "Pour creuser ce point :",
+    "ecartsTitre": "Là où vous n'avez pas répondu pareil",
+    "ecartsSous": "Ce sont souvent les meilleures questions pour en parler ce soir.",
+    "piliers": {
+      "confiance": {
+        "nom": "La confiance",
+        "fort": "Vous savez sur qui compter : les promesses sont tenues, et personne ne vit dans la peur que l'autre parte. C'est la base qui permet de traverser le reste.",
+        "faible": "C'est là que ça coince le plus : une promesse pas tenue, un flou, ou la peur que l'autre parte. Tant que la confiance n'est pas réparée, le reste a du mal à tenir.",
+        "entretenir": "Elle reste bonne, mais c'est votre pilier le plus bas. Une promesse tenue ou une question posée franchement suffit souvent à la garder là où elle est."
+      },
+      "disputes": {
+        "nom": "Les disputes",
+        "fort": "Vos disputes se règlent : on se reparle vite, et la rupture n'est pas une arme chez vous. C'est un des meilleurs signes de solidité qui existent.",
+        "faible": "Vos disputes laissent des traces : elles reviennent sur les mêmes sujets, ou il faut des jours pour se reparler. Ce n'est pas le nombre de disputes qui compte, c'est la façon de se réconcilier.",
+        "entretenir": "Vos disputes se règlent plutôt bien, mais c'est votre pilier le plus bas. Le jour où un sujet revient pour la troisième fois, c'est le moment d'en parler au calme."
+      },
+      "avenir": {
+        "nom": "L'avenir à deux",
+        "fort": "Vous vous voyez dans cinq ans, et vos projets vont dans le même sens. Les grandes décisions se prennent à deux.",
+        "faible": "Vos projets ne vont pas encore dans le même sens, ou vous avez du mal à vous projeter. Mieux vaut en parler maintenant que découvrir dans deux ans que vous ne vouliez pas la même vie.",
+        "entretenir": "Vous vous projetez bien, mais c'est votre pilier le plus bas. Un projet à deux, même petit, garde l'avenir bien vivant."
+      },
+      "engagement": {
+        "nom": "La place dans la vie de l'autre",
+        "fort": "Vous faites partie de la vie de l'autre : sa famille, ses amis, son quotidien. Votre couple est connu et soutenu autour de vous.",
+        "faible": "Votre couple reste encore un peu à part : les proches, les familles ou les engagements concrets ne sont pas encore là. Parfois c'est juste une question de temps, parfois c'est une question à poser.",
+        "entretenir": "Vous avez votre place l'un chez l'autre, mais c'est votre pilier le plus bas. Un repas avec ses amis ou un week-end dans sa famille compte plus qu'on ne le croit."
+      },
+      "equilibre": {
+        "nom": "Épreuves et équilibre",
+        "fort": "Vous avez traversé des choses ensemble, et chacun garde une vie à soi. Le couple vous porte sans vous enfermer.",
+        "faible": "C'est l'équilibre qui manque : une épreuve qui a laissé des traces, ou une vie qui tourne trop autour de l'autre. Garder des amis et des moments à soi, ça protège le couple aussi.",
+        "entretenir": "Vous êtes plutôt bien équilibrés, mais c'est votre pilier le plus bas. Un moment à soi de temps en temps fait du bien au couple aussi."
+      }
+    }
   }
 }
