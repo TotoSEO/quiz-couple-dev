@@ -210,8 +210,16 @@ export const REPRISES_ACTIVES = false;
 // réserve du jour comme la reprise : le lien d'un rapport payé passe
 // d'abord. creerServeur prend les deux en option (`offres`, `retour`), pour
 // les tests.
-export const OFFRES_ACTIVES = true;
-export const OFFRE_AU_RETOUR = true;
+// Arrêtée le 21 décembre 2026 (Thomas : « Arrêter l'offre ») : 15 offres
+// ouvertes du 7 au 20 décembre, aucune payée (docs/bilan/CONCEPTION.md,
+// « Le bilan du 21 décembre »). Plus aucune offre ne s'ouvre ni ne part par
+// e-mail ; une offre déjà ouverte (offre_le, offre_fin) garde son prix
+// jusqu'à sa fin. bilan_relances_dues() rend 0 depuis
+// 20261221100000_bilan_sans_offre.sql. Pour la remettre : les deux valeurs,
+// le corps de bilan_relances_dues() dans une nouvelle migration, les CGV
+// (section 2) et privacy.bilanItems.
+export const OFFRES_ACTIVES = false;
+export const OFFRE_AU_RETOUR = false;
 export const OFFRES_PAR_JOUR = 30;
 // Ce que l'évaluation envoie par Resend, compté jour par jour dans
 // bilan_compteurs.

@@ -25,7 +25,10 @@ name: Évaluation de couple · base Supabase
 # puis 20261130120000_bilan_offre.sql (l'offre personnelle : colonnes de
 # l'accord et de l'offre, bilan_relances_dues() qui compte les offres dues,
 # la vente avec l'offre comptée par la base, get_bilan_offres pour l'admin ;
-# en dernier, après celle d'avant, dont elle remplace le corps)
+# après celle d'avant, dont elle remplace le corps) puis
+# 20261221100000_bilan_sans_offre.sql (l'offre arrêtée le 21 décembre 2026 :
+# bilan_relances_dues() ne compte plus rien ; en dernier, après celle d'avant,
+# dont elle remplace le corps)
 # par l'API de gestion de Supabase, comme
 # avis-base.yml, avec les secrets déjà là pour les fonctions
 # (SUPABASE_ACCESS_TOKEN et SUPABASE_PROJECT_REF). Rien à faire à la main.
@@ -57,6 +60,7 @@ on:
       - 'supabase/migrations/20261119120000_bilan_personnes.sql'
       - 'supabase/migrations/20261122130000_bilan_sans_rappel.sql'
       - 'supabase/migrations/20261130120000_bilan_offre.sql'
+      - 'supabase/migrations/20261221100000_bilan_sans_offre.sql'
       - '.github/workflows/bilan-base.yml'
   workflow_dispatch:
 
@@ -89,7 +93,8 @@ jobs:
                    supabase/migrations/20261104120000_evaluation_point.sql \
                    supabase/migrations/20261119120000_bilan_personnes.sql \
                    supabase/migrations/20261122130000_bilan_sans_rappel.sql \
-                   supabase/migrations/20261130120000_bilan_offre.sql; do
+                   supabase/migrations/20261130120000_bilan_offre.sql \
+                   supabase/migrations/20261221100000_bilan_sans_offre.sql; do
             jq -Rs '{query: .}' "$f" > requete.json
             code=$(curl -sS -o reponse.json -w '%{http_code}' -X POST \
               "https://api.supabase.com/v1/projects/$SUPABASE_PROJECT_REF/database/query" \

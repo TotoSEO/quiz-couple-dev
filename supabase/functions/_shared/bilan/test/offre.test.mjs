@@ -55,7 +55,7 @@ function monter(options = {}) {
   const stripe = fauxStripe(options.promo || null);
   const courriel = fausseBoite();
   const horloge = { t: new Date() };
-  const serveur = creerServeur({ stockage, stripe, courriel, sel: 'sel', maintenant: () => horloge.t, ...(options.promo ? { promo: options.promo } : {}), ...(options.offres !== undefined ? { offres: options.offres } : {}), ...(options.retour !== undefined ? { retour: options.retour } : {}) });
+  const serveur = creerServeur({ stockage, stripe, courriel, sel: 'sel', maintenant: () => horloge.t, ...(options.promo ? { promo: options.promo } : {}), offres: options.offres ?? true, retour: options.retour ?? true });
   const appel = (corps, ip = '1.2.3.4', ctx = {}) => serveur.traiter(corps, { ip, ...ctx });
   const relancer = async () => (await appel({ action: 'relancer' }, '1.2.3.4', { interne: true })).json;
   return { stockage, stripe, courriel, appel, serveur, relancer, horloge, avancer: (h) => { horloge.t = new Date(horloge.t.getTime() + h * H); } };
@@ -101,8 +101,9 @@ function cinquante() {
 }
 
 test('les règles de l\'offre et ses prix', () => {
-  assert.equal(OFFRES_ACTIVES, true);
-  assert.equal(OFFRE_AU_RETOUR, true);
+  // Arrêtée le 21 décembre 2026 : les tests du mécanisme l'allument (monter).
+  assert.equal(OFFRES_ACTIVES, false);
+  assert.equal(OFFRE_AU_RETOUR, false);
   assert.equal(C.OFFRE_POURCENT, 25);
   assert.equal(C.OFFRE_HEURES, 48);
   // Au retour sur la page : une heure (7 décembre 2026). Par e-mail, pour les
@@ -422,7 +423,7 @@ test('une offre déjà partie quand une réduction pour tous commence : la moins
     // sur la même base, comme au déploiement qui la déclare (et un Stripe qui
     // connaît son code).
     const stripe = fauxStripe(PROMO);
-    const s2 = creerServeur({ stockage, stripe, courriel, sel: 'sel', maintenant: () => m.horloge.t, promo: PROMO });
+    const s2 = creerServeur({ stockage, stripe, courriel, sel: 'sel', maintenant: () => m.horloge.t, promo: PROMO, offres: true, retour: true });
     const appel2 = (corps) => s2.traiter(corps, { ip: '1.2.3.4' });
     const e = (await appel2({ action: 'resultat', ...c.A })).json;
     if (gagne === 'offre') {
@@ -555,6 +556,34 @@ test('l\'e-mail de l\'offre : sept langues, trois formules, sujet qui dit l\'off
 // Plus de case : l'offre s'ouvre quand on revient sur l'écran du rapport
 // (action `resultat`), une heure au moins après qu'il est prêt (six jusqu'au
 // 7 décembre 2026), sans e-mail.
+
+test('l\'offre arrêtée le 21 décembre 2026 : le serveur tel qu\'il est déployé n\'ouvre plus rien, une offre déjà ouverte garde son prix', async () => {
+  const m = monter();
+  const { appel, stockage, stripe, courriel, horloge } = m;
+  const c = await couple(m, { oa: true, ob: null });
+  m.avancer(1.5);
+  // Ouverte avant l'arrêt, par le serveur d'avant.
+  assert.equal((await appel({ action: 'resultat', ...c.A })).json.prix, 592);
+  // Le serveur déployé, sans les options des tests, sur la même base.
+  const s2 = creerServeur({ stockage, stripe, courriel, sel: 'sel', maintenant: () => horloge.t });
+  const appel2 = (corps, ctx = {}) => s2.traiter(corps, { ip: '1.2.3.4', ...ctx });
+  m.avancer(1);
+  assert.equal((await appel2({ action: 'resultat', ...c.B })).json.prix, 592, 'l\'offre ouverte reste valable');
+  const p = await appel2({ action: 'payer', ...c.A, renonciation: true });
+  assert.equal(p.json.total, 592);
+  // Une autre évaluation, prête après l'arrêt : aucune offre, au retour ni par e-mail.
+  const d = await couple({ ...m, appel: appel2 }, { ea: 'zoe@exemple.fr', eb: 'max@exemple.fr', oa: true, ob: true });
+  m.avancer(7);
+  const r = await appel2({ action: 'resultat', ...d.A });
+  assert.equal(r.json.offre, null);
+  assert.equal(r.json.prix, 790);
+  assert.equal(stockage.lignes.get(d.id).offre_le ?? null, null);
+  const avant = courriel.envoyes.length;
+  const rel = (await appel2({ action: 'relancer' }, { interne: true })).json;
+  assert.equal(rel.offres, 0);
+  assert.equal(rel.offresArretees, true);
+  assert.equal(courriel.envoyes.length, avant, 'aucun e-mail d\'offre');
+});
 
 test('l\'offre au retour : rien avant une heure, puis -25 % pendant 48 heures, une seule fois, pour les deux, sans e-mail', async () => {
   const m = monter();
