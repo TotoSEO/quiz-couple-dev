@@ -3363,3 +3363,29 @@ comptes seulement et sans la sonde. Les montants se lisent dans l'admin.
   pas non plus ramené d'acheteur. Huit offres ne suffisent pas pour trancher,
   et les semaines de Noël ne ressemblent pas aux autres : on la relit avec
   trois semaines de chiffres.
+
+### Le bilan du 21 décembre
+
+Lu dans `bilan_compteurs` par le connecteur de Supabase, en comptes
+seulement et sans la sonde, du 7 au 20 décembre (deux semaines d'offre à une
+heure).
+
+- **15 offres ouvertes, aucune payée.** 8 du 7 au 13 décembre, 7 du 14 au
+  20, toutes à deux, et une de plus le 21 au matin. `offre_payee` reste à 0
+  depuis le 30 novembre, e-mails des anciens accords compris. Les écrans
+  « prêt » vus pendant l'offre (`offre_perso_vue`) : 15.
+- **L'offre ne fait pas attendre.** Elle n'est annoncée nulle part avant de
+  s'ouvrir : un couple ne peut pas savoir qu'elle viendra s'il revient plus
+  tard. Les ventes qui baissent ne viennent donc pas d'elle.
+- **Les ventes, semaine par semaine** (toutes formules) : 11, 5, 10, 5 puis
+  2 du 14 au 20 décembre, les deux à deux. La semaine du 14, les couples
+  allés au bout sont aussi nombreux (95 secondes séries finies, 97 la
+  semaine d'avant), mais 11 pages de paiement seulement ont été ouvertes,
+  dont 8 au prix de l'Amérique latine : 3 en Europe ou ailleurs, 7 la
+  semaine d'avant. Le reste de l'entonnoir recule moins (2 393 visites de la
+  page, -7 % ; 671 évaluations à deux créées, -14 %), la semaine où la mise à
+  jour de Google de décembre a retiré environ 15 % des visites du site.
+- **La suite proposée à Thomas :** arrêter l'offre au retour
+  (`OFFRE_AU_RETOUR` à faux), qui n'a amené aucune vente en trois semaines,
+  la garder dans le code pour un autre essai, et regarder les pages de
+  paiement ouvertes hors Amérique latine dans les semaines qui suivent Noël.
