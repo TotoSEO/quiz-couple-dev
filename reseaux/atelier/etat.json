@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-20T09:24:09.053Z",
+  "genere_le": "2026-12-21T03:20:53.909Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-20",
+  "aujourdhui": "2026-12-21",
   "melange": {
     "midi": {
       "1": "choisirait",
@@ -28,39 +28,12 @@
     },
     "matin": "choisirait"
   },
-  "reserve_jours": 102,
+  "reserve_jours": 101,
   "a_remplir": [],
   "a_corriger": [],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-11-20",
-      "creneau": "matin",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-20",
-      "creneau": "midi",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-20",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "publie",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
     {
       "jour": "2026-11-21",
       "creneau": "matin",
@@ -858,7 +831,7 @@
       "creneau": "midi",
       "gabarit": "choisirait",
       "categorie": "choisirait",
-      "statut": "conteneur",
+      "statut": "publie",
       "texte": "What would he choose?",
       "erreur": null
     },
@@ -867,7 +840,7 @@
       "creneau": "soir",
       "gabarit": "tu-preferes",
       "categorie": "tu-preferes",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": "Would you rather: couple edition",
       "erreur": null
     },
@@ -912,7 +885,7 @@
       "creneau": "midi",
       "gabarit": "choisirait",
       "categorie": "choisirait",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": "What would he choose?",
       "erreur": null
     },
@@ -921,7 +894,7 @@
       "creneau": "soir",
       "gabarit": "connais-tu",
       "categorie": "connais-tu",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": "How well do you know your partner?",
       "erreur": null
     },
@@ -6615,17 +6588,53 @@
       "jour": "2026-12-13",
       "creneau": "matin",
       "theme": null
+    },
+    {
+      "variante_id": "1b21d283-deb1-4601-b47e-7713b5140db4",
+      "releve": "j7",
+      "vues": 1262,
+      "portee": 1122,
+      "likes": 4,
+      "commentaires": 0,
+      "partages": 15,
+      "enregistrements": 0,
+      "releve_le": "2026-12-21T03:20:51.223966+00:00",
+      "publie_le": "2026-12-13T10:50:09.397+00:00",
+      "categorie": "choisirait",
+      "format": "reel",
+      "gabarit": "choisirait",
+      "jour": "2026-12-13",
+      "creneau": "midi",
+      "theme": null
+    },
+    {
+      "variante_id": "819987ba-c8fe-4880-809e-f228230bcc0c",
+      "releve": "j7",
+      "vues": 234,
+      "portee": 207,
+      "likes": 0,
+      "commentaires": 0,
+      "partages": 3,
+      "enregistrements": 3,
+      "releve_le": "2026-12-21T03:20:52.080465+00:00",
+      "publie_le": "2026-12-13T15:20:10.949+00:00",
+      "categorie": "tu-preferes",
+      "format": "reel",
+      "gabarit": "tu-preferes",
+      "jour": "2026-12-13",
+      "creneau": "soir",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
     {
       "categorie": "tu-preferes",
-      "posts": 45,
-      "vues_mediane": 1622,
-      "vues_moyenne": 7680,
+      "posts": 46,
+      "vues_mediane": 1590,
+      "vues_moyenne": 7519,
       "vues_max": 107713,
-      "partages": 11607,
-      "enregistrements": 4367,
+      "partages": 11610,
+      "enregistrements": 4370,
       "likes": 4482,
       "commentaires": 8
     },
@@ -6697,13 +6706,13 @@
     },
     {
       "categorie": "choisirait",
-      "posts": 38,
+      "posts": 39,
       "vues_mediane": 196,
-      "vues_moyenne": 384,
+      "vues_moyenne": 406,
       "vues_max": 2580,
-      "partages": 234,
+      "partages": 249,
       "enregistrements": 48,
-      "likes": 109,
+      "likes": 113,
       "commentaires": 0
     },
     {
