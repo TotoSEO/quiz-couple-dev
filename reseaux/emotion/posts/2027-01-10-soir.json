@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r38",
+  "sujet": "r40",
   "publier_a": "2027-01-10T21:19:00+01:00",
   "variantes": {
     "en": {
@@ -14,29 +14,29 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r38",
-        "version": "9a02f6aa356a",
+        "video": "r40",
+        "version": "204d05d44b95",
         "son": {
-          "id": "597883069132315",
-          "titre": "On the Nature of Daylight",
-          "artiste": "Max Richter",
-          "volume": 30,
+          "id": "1213780303052681",
+          "titre": "Runaway",
+          "artiste": "AURORA",
+          "volume": 24,
           "impose": true,
           "secours": [
             {
+              "id": "632717521776245",
+              "titre": "Runaway",
+              "artiste": "AURORA",
+              "volume": 24
+            },
+            {
+              "id": "527055403750017",
+              "titre": "Runaway",
+              "artiste": "AURORA",
+              "volume": 24
+            },
+            {
               "id": "317987770868481",
-              "titre": "On the Nature of Daylight",
-              "artiste": "Max Richter",
-              "volume": 30
-            },
-            {
-              "id": "662609233469295",
-              "titre": "On the Nature of Daylight",
-              "artiste": "Max Richter",
-              "volume": 30
-            },
-            {
-              "id": "478334471407915",
               "titre": "On the Nature of Daylight",
               "artiste": "Max Richter",
               "volume": 30
@@ -44,12 +44,12 @@
           ]
         }
       },
-      "legende": "Ask any dog. They understood this a long time ago.\n\nSend this to the one who comes home tonight.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "For everyone who knows the arrivals hall by heart.\n\nTag the one on the other side.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#relationships",
+        "#longdistance",
         "#love",
-        "#couple",
-        "#relationshipadvice"
+        "#relationships",
+        "#couple"
       ]
     }
   }

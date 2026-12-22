@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r02",
+  "sujet": "r06",
   "publier_a": "2026-12-23T21:26:00+01:00",
   "variantes": {
     "en": {
@@ -14,42 +14,36 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r02",
-        "version": "526a2cbe0e27",
+        "video": "r06",
+        "version": "2cab1898eb68",
         "son": {
-          "id": "533512836228415",
-          "titre": "Sailor Song",
-          "artiste": "Gigi Perez",
+          "id": "460498890087610",
+          "titre": "Young and Beautiful",
+          "artiste": "Lana Del Rey",
           "volume": 24,
           "impose": true,
           "secours": [
             {
-              "id": "708509865587914",
-              "titre": "Sailor Song",
-              "artiste": "Gigi Perez",
+              "id": "263308143463612",
+              "titre": "Young and Beautiful",
+              "artiste": "Lana Del Rey",
               "volume": 24
             },
             {
-              "id": "1688822195160073",
-              "titre": "Sailor Song",
-              "artiste": "Gigi Perez",
-              "volume": 24
-            },
-            {
-              "id": "676212628527425",
-              "titre": "Sailor Song",
-              "artiste": "Gigi Perez",
-              "volume": 24
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
             }
           ]
         }
       },
-      "legende": "Not a glance. A real look. Try it tonight, for ten seconds.\n\nSend this to the person you stopped looking at.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Bad dancers welcome. The kitchen floor does not judge.\n\nSend this to your dance partner.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
         "#relationships",
+        "#marriage",
         "#love",
-        "#couple",
-        "#marriage"
+        "#couplegoals"
       ]
     }
   }

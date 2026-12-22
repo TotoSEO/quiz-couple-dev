@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r35",
+  "sujet": "r37",
   "publier_a": "2027-01-09T12:57:00+01:00",
   "variantes": {
     "en": {
@@ -14,36 +14,42 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r35",
-        "version": "87fc3f125e15",
+        "video": "r37",
+        "version": "7f9f7ff54656",
         "son": {
-          "id": "640461101646671",
-          "titre": "Fourth of July",
-          "artiste": "Sufjan Stevens",
-          "volume": 28,
+          "id": "1688822195160073",
+          "titre": "Sailor Song",
+          "artiste": "Gigi Perez",
+          "volume": 24,
           "impose": true,
           "secours": [
             {
-              "id": "739808792374303",
-              "titre": "Fourth of July",
-              "artiste": "Sufjan Stevens",
-              "volume": 28
+              "id": "533512836228415",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
             },
             {
-              "id": "317987770868481",
-              "titre": "On the Nature of Daylight",
-              "artiste": "Max Richter",
-              "volume": 30
+              "id": "708509865587914",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            },
+            {
+              "id": "676212628527425",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
             }
           ]
         }
       },
-      "legende": "Pride is a terrible postman.\n\nSay it today, out loud.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Some weeks you are the arms. Some weeks you are the weight.\n\nTag the one who carried you last time.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
         "#relationships",
-        "#marriage",
         "#love",
-        "#couplegoals"
+        "#couple",
+        "#relationshipadvice"
       ]
     }
   }

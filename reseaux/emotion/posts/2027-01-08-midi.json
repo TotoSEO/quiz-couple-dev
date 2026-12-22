@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r33",
+  "sujet": "r35",
   "publier_a": "2027-01-08T13:10:00+01:00",
   "variantes": {
     "en": {
@@ -14,37 +14,31 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r33",
-        "version": "c816c19f209e",
+        "video": "r35",
+        "version": "87fc3f125e15",
         "son": {
-          "id": "3135442196728779",
-          "titre": "Myth",
-          "artiste": "Beach House",
-          "volume": 24,
+          "id": "640461101646671",
+          "titre": "Fourth of July",
+          "artiste": "Sufjan Stevens",
+          "volume": 28,
           "impose": true,
           "secours": [
             {
-              "id": "1479834513051092",
-              "titre": "Myth",
-              "artiste": "Beach House",
-              "volume": 24
+              "id": "739808792374303",
+              "titre": "Fourth of July",
+              "artiste": "Sufjan Stevens",
+              "volume": 28
             },
             {
-              "id": "27031907703140563",
-              "titre": "Myth",
-              "artiste": "Beach House",
-              "volume": 24
-            },
-            {
-              "id": "28279037058359830",
-              "titre": "Myth",
-              "artiste": "Beach House",
-              "volume": 24
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
             }
           ]
         }
       },
-      "legende": "The person you met is gone. The one in front of you is still worth meeting.\n\nAsk them tonight: what do you love now.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Pride is a terrible postman.\n\nSay it today, out loud.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
         "#relationships",
         "#marriage",

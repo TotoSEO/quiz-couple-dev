@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r58",
+  "sujet": "r60",
   "publier_a": "2027-01-20T21:26:00+01:00",
   "variantes": {
     "en": {
@@ -14,37 +14,37 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r58",
-        "version": "21ae49bcfe04",
+        "video": "r60",
+        "version": "6c28100b90e1",
         "son": {
-          "id": "676212628527425",
-          "titre": "Sailor Song",
-          "artiste": "Gigi Perez",
+          "id": "527055403750017",
+          "titre": "Runaway",
+          "artiste": "AURORA",
           "volume": 24,
           "impose": true,
           "secours": [
             {
-              "id": "533512836228415",
-              "titre": "Sailor Song",
-              "artiste": "Gigi Perez",
+              "id": "632717521776245",
+              "titre": "Runaway",
+              "artiste": "AURORA",
               "volume": 24
             },
             {
-              "id": "708509865587914",
-              "titre": "Sailor Song",
-              "artiste": "Gigi Perez",
+              "id": "1213780303052681",
+              "titre": "Runaway",
+              "artiste": "AURORA",
               "volume": 24
             },
             {
-              "id": "1688822195160073",
-              "titre": "Sailor Song",
-              "artiste": "Gigi Perez",
-              "volume": 24
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
             }
           ]
         }
       },
-      "legende": "For the ones watching this alone tonight. You are in good company.\n\nSend this to a friend who needs it.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Roots are stubborn. So are some people.\n\nSend this to someone you never stopped thinking about.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
         "#breakup",
         "#healing",

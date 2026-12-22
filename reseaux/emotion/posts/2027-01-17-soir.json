@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r52",
+  "sujet": "r54",
   "publier_a": "2027-01-17T21:34:00+01:00",
   "variantes": {
     "en": {
@@ -14,37 +14,31 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r52",
-        "version": "c05a03b0b566",
+        "video": "r54",
+        "version": "34be43363636",
         "son": {
-          "id": "27031907703140563",
-          "titre": "Myth",
-          "artiste": "Beach House",
-          "volume": 24,
+          "id": "739808792374303",
+          "titre": "Fourth of July",
+          "artiste": "Sufjan Stevens",
+          "volume": 28,
           "impose": true,
           "secours": [
             {
-              "id": "1479834513051092",
-              "titre": "Myth",
-              "artiste": "Beach House",
-              "volume": 24
+              "id": "640461101646671",
+              "titre": "Fourth of July",
+              "artiste": "Sufjan Stevens",
+              "volume": 28
             },
             {
-              "id": "3135442196728779",
-              "titre": "Myth",
-              "artiste": "Beach House",
-              "volume": 24
-            },
-            {
-              "id": "28279037058359830",
-              "titre": "Myth",
-              "artiste": "Beach House",
-              "volume": 24
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
             }
           ]
         }
       },
-      "legende": "When did you last print a photo of the two of you.\n\nSend them the worst picture you have of you both.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Fifty years is mostly laundry, soup and laughing at the same joke.\n\nTag the one who makes you laugh.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
         "#relationships",
         "#marriage",

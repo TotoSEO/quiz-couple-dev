@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r32",
+  "sujet": "r34",
   "publier_a": "2027-01-07T21:19:00+01:00",
   "variantes": {
     "en": {
@@ -14,42 +14,30 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r32",
-        "version": "55c89020d1d7",
+        "video": "r34",
+        "version": "00fe09757d37",
         "son": {
-          "id": "25161213113528652",
-          "titre": "Anchor",
-          "artiste": "Novo Amor",
-          "volume": 28,
+          "id": "25772823982344542",
+          "titre": "Youth",
+          "artiste": "Daughter",
+          "volume": 26,
           "impose": true,
           "secours": [
             {
-              "id": "4124400137820465",
-              "titre": "Anchor",
-              "artiste": "Novo Amor",
-              "volume": 28
-            },
-            {
-              "id": "36124220127221210",
-              "titre": "Anchor",
-              "artiste": "Novo Amor",
-              "volume": 28
-            },
-            {
-              "id": "27000389969636467",
-              "titre": "Anchor",
-              "artiste": "Novo Amor",
-              "volume": 28
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
             }
           ]
         }
       },
-      "legende": "You do not need to say why. Just say thank you.\n\nText that person now.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "It sounds polite. It is a door closing very quietly.\n\nSend this to someone you want to hear.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#family",
-        "#love",
         "#relationships",
-        "#marriage"
+        "#love",
+        "#couple",
+        "#relationshipadvice"
       ]
     }
   }

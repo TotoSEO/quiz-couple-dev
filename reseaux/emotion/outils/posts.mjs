@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { versionVideo } from '../../automates/lib/emotion.mjs';
 import { controlerPost } from '../../automates/lib/controle.mjs';
 import { ajouterJours } from '../../automates/lib/calendrier.mjs';
-import { DEBUT, REELS, SIGNATURE } from '../atelier/publication.mjs';
+import { DEBUT, HEURES_IMPOSEES, REELS, SIGNATURE } from '../atelier/publication.mjs';
 
 process.chdir(path.join(path.dirname(fileURLToPath(import.meta.url)), '..'));
 const SONS = JSON.parse(fs.readFileSync('atelier/sons.json', 'utf8'));
@@ -41,7 +41,7 @@ for (const { r: [id, cle, texte, demande, tags], place } of plan) {
   const choisi = longs[n % longs.length], voisin = cle === 'daylight' ? 'space' : 'daylight';
   const secours = [...longs.filter((x) => x[0] !== choisi[0]).map((x) => son(x)), son(SONS[voisin].ids[0], SONS[voisin])].slice(0, 3);
   const [base0, ecart] = HEURES[creneau], g = [...`${jour}${creneau}`].reduce((a, c) => Math.imul(a ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261), m = base0 + (g % ecart);
-  const heure = `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+  const heure = HEURES_IMPOSEES[place] ?? `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
   const post = {
     langue: 'en', jour, creneau, format: 'reel', gabarit: 'emotion', categorie: 'emotion', theme: 'dark', sujet: id, publier_a: `${jour}T${heure}:00+01:00`,
     variantes: { en: { recette: { gabarit: 'emotion', langue: 'en', theme: 'dark', video: id, version: versionVideo(id), son: { ...son(choisi), impose: true, secours } }, legende: `${texte}\n\n${demande}\n\n${SIGNATURE}`, hashtags: tags.split(' ') } },

@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r46",
+  "sujet": "r48",
   "publier_a": "2027-01-14T21:27:00+01:00",
   "variantes": {
     "en": {
@@ -14,42 +14,42 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r46",
-        "version": "cb1e382445e5",
+        "video": "r48",
+        "version": "7a1bf9e11bb3",
         "son": {
-          "id": "236192665613785",
-          "titre": "Jacob and the Stone",
-          "artiste": "Emile Mosseri",
-          "volume": 30,
+          "id": "1185198418876569",
+          "titre": "Holocene",
+          "artiste": "Bon Iver",
+          "volume": 28,
           "impose": true,
           "secours": [
             {
-              "id": "797155522726500",
-              "titre": "Jacob and the Stone",
-              "artiste": "Emile Mosseri",
-              "volume": 30
+              "id": "219687547133561",
+              "titre": "Holocene",
+              "artiste": "Bon Iver",
+              "volume": 28
             },
             {
-              "id": "785302540137138",
-              "titre": "Jacob and the Stone",
-              "artiste": "Emile Mosseri",
-              "volume": 30
+              "id": "35886345254297031",
+              "titre": "Holocene",
+              "artiste": "Bon Iver",
+              "volume": 28
             },
             {
-              "id": "576915105506476",
-              "titre": "Jacob and the Stone",
-              "artiste": "Emile Mosseri",
-              "volume": 30
+              "id": "34234651236183145",
+              "titre": "Holocene",
+              "artiste": "Bon Iver",
+              "volume": 28
             }
           ]
         }
       },
-      "legende": "Everyone has one. You hear two seconds and you are back there.\n\nComment the song you still skip.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Some people never say it. They just make sure your battery is full.\n\nComment one small thing they do for you.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#breakup",
-        "#healing",
-        "#movingon",
-        "#relationships"
+        "#love",
+        "#relationships",
+        "#lovequotes",
+        "#couple"
       ]
     }
   }

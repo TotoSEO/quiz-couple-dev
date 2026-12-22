@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r49",
+  "sujet": "r51",
   "publier_a": "2027-01-16T12:57:00+01:00",
   "variantes": {
     "en": {
@@ -14,20 +14,20 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r49",
-        "version": "cc335b2c4537",
+        "video": "r51",
+        "version": "3e02319d5fc9",
         "son": {
-          "id": "509715561638968",
-          "titre": "Where's My Love",
-          "artiste": "SYML",
-          "volume": 26,
+          "id": "460498890087610",
+          "titre": "Young and Beautiful",
+          "artiste": "Lana Del Rey",
+          "volume": 24,
           "impose": true,
           "secours": [
             {
-              "id": "536136222623627",
-              "titre": "Where's My Love",
-              "artiste": "SYML",
-              "volume": 26
+              "id": "263308143463612",
+              "titre": "Young and Beautiful",
+              "artiste": "Lana Del Rey",
+              "volume": 24
             },
             {
               "id": "317987770868481",
@@ -38,12 +38,12 @@
           ]
         }
       },
-      "legende": "Good times need holding too.\n\nTake their hand, then send them this.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "The second time, you know the price. And you still say yes.\n\nSend this to someone who dared again.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#relationships",
-        "#marriage",
-        "#love",
-        "#couplegoals"
+        "#breakup",
+        "#healing",
+        "#movingon",
+        "#relationships"
       ]
     }
   }

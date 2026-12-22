@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r27",
+  "sujet": "r29",
   "publier_a": "2027-01-05T13:01:00+01:00",
   "variantes": {
     "en": {
@@ -14,37 +14,37 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r27",
-        "version": "6058420fa654",
+        "video": "r29",
+        "version": "84c4faf9bdc6",
         "son": {
-          "id": "4034754023477094",
-          "titre": "Atlantis",
-          "artiste": "Seafret",
-          "volume": 26,
+          "id": "35886345254297031",
+          "titre": "Holocene",
+          "artiste": "Bon Iver",
+          "volume": 28,
           "impose": true,
           "secours": [
             {
-              "id": "1498332255044335",
-              "titre": "Atlantis",
-              "artiste": "Seafret",
-              "volume": 26
+              "id": "219687547133561",
+              "titre": "Holocene",
+              "artiste": "Bon Iver",
+              "volume": 28
             },
             {
-              "id": "5477713592318875",
-              "titre": "Atlantis",
-              "artiste": "Seafret",
-              "volume": 26
+              "id": "1185198418876569",
+              "titre": "Holocene",
+              "artiste": "Bon Iver",
+              "volume": 28
             },
             {
-              "id": "26414691401457571",
-              "titre": "Atlantis",
-              "artiste": "Seafret",
-              "volume": 26
+              "id": "34234651236183145",
+              "titre": "Holocene",
+              "artiste": "Bon Iver",
+              "volume": 28
             }
           ]
         }
       },
-      "legende": "Missing a feeling and missing a person are two different things.\n\nSave this for Sunday night.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "You are allowed to take up space in your own relationship.\n\nSend this to someone who apologizes too much.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
         "#breakup",
         "#healing",

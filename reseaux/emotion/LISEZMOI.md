@@ -1,6 +1,6 @@
 # Les reels émotionnels de Quiz Couple
 
-Le compte Instagram anglais ne publie plus que ça depuis le 23 décembre 2026, deux reels par jour, vers 13 h et vers 21 h 30 (heure
+Le compte Instagram anglais ne publie plus que ça depuis le 22 décembre 2026, deux reels par jour, vers 13 h et vers 21 h 30 (heure
 de Paris). La première version (60 vidéos en 3D, une voix qui chuchote) a été refusée par Thomas le 22 décembre 2026 au soir et
 annulée avant d'être publiée ; elle est dans l'historique de git.
 

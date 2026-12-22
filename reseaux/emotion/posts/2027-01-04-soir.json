@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r26",
+  "sujet": "r28",
   "publier_a": "2027-01-04T21:40:00+01:00",
   "variantes": {
     "en": {
@@ -14,42 +14,36 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r26",
-        "version": "f1e6521b3703",
+        "video": "r28",
+        "version": "ffcd6259dc5d",
         "son": {
-          "id": "785302540137138",
-          "titre": "Jacob and the Stone",
-          "artiste": "Emile Mosseri",
-          "volume": 30,
+          "id": "536136222623627",
+          "titre": "Where's My Love",
+          "artiste": "SYML",
+          "volume": 26,
           "impose": true,
           "secours": [
             {
-              "id": "797155522726500",
-              "titre": "Jacob and the Stone",
-              "artiste": "Emile Mosseri",
-              "volume": 30
+              "id": "509715561638968",
+              "titre": "Where's My Love",
+              "artiste": "SYML",
+              "volume": 26
             },
             {
-              "id": "236192665613785",
-              "titre": "Jacob and the Stone",
-              "artiste": "Emile Mosseri",
-              "volume": 30
-            },
-            {
-              "id": "576915105506476",
-              "titre": "Jacob and the Stone",
-              "artiste": "Emile Mosseri",
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
               "volume": 30
             }
           ]
         }
       },
-      "legende": "You can learn a lot about someone from the way they hold an umbrella.\n\nTag the one with the wet shoulder.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Nobody remembers who knocked first. Everybody remembers who never did.\n\nSend this to the other side of the door.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#love",
         "#relationships",
-        "#lovequotes",
-        "#couple"
+        "#love",
+        "#couple",
+        "#relationshipadvice"
       ]
     }
   }

@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r25",
+  "sujet": "r27",
   "publier_a": "2027-01-04T12:54:00+01:00",
   "variantes": {
     "en": {
@@ -14,42 +14,42 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r25",
-        "version": "cdc556c6ef38",
+        "video": "r27",
+        "version": "6058420fa654",
         "son": {
-          "id": "449414664797162",
-          "titre": "Space Song",
-          "artiste": "Beach House",
-          "volume": 24,
+          "id": "4034754023477094",
+          "titre": "Atlantis",
+          "artiste": "Seafret",
+          "volume": 26,
           "impose": true,
           "secours": [
             {
-              "id": "519130047292864",
-              "titre": "Space Song",
-              "artiste": "Beach House",
-              "volume": 24
+              "id": "1498332255044335",
+              "titre": "Atlantis",
+              "artiste": "Seafret",
+              "volume": 26
             },
             {
-              "id": "542152350409085",
-              "titre": "Space Song",
-              "artiste": "Beach House",
-              "volume": 24
+              "id": "5477713592318875",
+              "titre": "Atlantis",
+              "artiste": "Seafret",
+              "volume": 26
             },
             {
-              "id": "543217734964999",
-              "titre": "Space Song",
-              "artiste": "Beach House",
-              "volume": 24
+              "id": "26414691401457571",
+              "titre": "Atlantis",
+              "artiste": "Seafret",
+              "volume": 26
             }
           ]
         }
       },
-      "legende": "Being right is a very quiet room.\n\nSend this instead of an apology.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Missing a feeling and missing a person are two different things.\n\nSave this for Sunday night.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#relationships",
-        "#love",
-        "#couple",
-        "#relationshipadvice"
+        "#breakup",
+        "#healing",
+        "#movingon",
+        "#relationships"
       ]
     }
   }

@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r51",
+  "sujet": "r53",
   "publier_a": "2027-01-17T12:54:00+01:00",
   "variantes": {
     "en": {
@@ -14,36 +14,42 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r51",
-        "version": "3e02319d5fc9",
+        "video": "r53",
+        "version": "ed0e82e41882",
         "son": {
-          "id": "460498890087610",
-          "titre": "Young and Beautiful",
-          "artiste": "Lana Del Rey",
-          "volume": 24,
+          "id": "36124220127221210",
+          "titre": "Anchor",
+          "artiste": "Novo Amor",
+          "volume": 28,
           "impose": true,
           "secours": [
             {
-              "id": "263308143463612",
-              "titre": "Young and Beautiful",
-              "artiste": "Lana Del Rey",
-              "volume": 24
+              "id": "4124400137820465",
+              "titre": "Anchor",
+              "artiste": "Novo Amor",
+              "volume": 28
             },
             {
-              "id": "317987770868481",
-              "titre": "On the Nature of Daylight",
-              "artiste": "Max Richter",
-              "volume": 30
+              "id": "25161213113528652",
+              "titre": "Anchor",
+              "artiste": "Novo Amor",
+              "volume": 28
+            },
+            {
+              "id": "27000389969636467",
+              "titre": "Anchor",
+              "artiste": "Novo Amor",
+              "volume": 28
             }
           ]
         }
       },
-      "legende": "The second time, you know the price. And you still say yes.\n\nSend this to someone who dared again.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Ask twice. The first answer is a habit.\n\nSend this to someone who always says they are fine.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#breakup",
-        "#healing",
-        "#movingon",
-        "#relationships"
+        "#relationships",
+        "#love",
+        "#couple",
+        "#relationshipadvice"
       ]
     }
   }

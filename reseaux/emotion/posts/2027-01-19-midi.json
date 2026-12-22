@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r55",
+  "sujet": "r57",
   "publier_a": "2027-01-19T12:52:00+01:00",
   "variantes": {
     "en": {
@@ -14,29 +14,29 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r55",
-        "version": "347029127d14",
+        "video": "r57",
+        "version": "7a0d9a1cbc72",
         "son": {
-          "id": "254341097117171",
-          "titre": "Je te laisserai des mots",
-          "artiste": "Patrick Watson",
-          "volume": 28,
+          "id": "662609233469295",
+          "titre": "On the Nature of Daylight",
+          "artiste": "Max Richter",
+          "volume": 30,
           "impose": true,
           "secours": [
             {
-              "id": "476720185422255",
-              "titre": "Je te laisserai des mots",
-              "artiste": "Patrick Watson",
-              "volume": 28
-            },
-            {
-              "id": "160804033758092",
-              "titre": "Je te laisserai des mots",
-              "artiste": "Patrick Watson",
-              "volume": 28
-            },
-            {
               "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            },
+            {
+              "id": "597883069132315",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            },
+            {
+              "id": "478334471407915",
               "titre": "On the Nature of Daylight",
               "artiste": "Max Richter",
               "volume": 30
@@ -44,12 +44,12 @@
           ]
         }
       },
-      "legende": "You can be missed by someone who sleeps in the same bed.\n\nSend this to the person across the table.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "You can look now. They are still there.\n\nSave this for a night when you forget.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#relationships",
         "#love",
-        "#couple",
-        "#relationshipadvice"
+        "#relationships",
+        "#lovequotes",
+        "#couple"
       ]
     }
   }

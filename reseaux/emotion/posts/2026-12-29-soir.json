@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r14",
+  "sujet": "r16",
   "publier_a": "2026-12-29T21:32:00+01:00",
   "variantes": {
     "en": {
@@ -14,42 +14,36 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r14",
-        "version": "64a93f457eec",
+        "video": "r16",
+        "version": "29ebbccf3776",
         "son": {
-          "id": "1479834513051092",
-          "titre": "Myth",
-          "artiste": "Beach House",
-          "volume": 24,
+          "id": "739808792374303",
+          "titre": "Fourth of July",
+          "artiste": "Sufjan Stevens",
+          "volume": 28,
           "impose": true,
           "secours": [
             {
-              "id": "3135442196728779",
-              "titre": "Myth",
-              "artiste": "Beach House",
-              "volume": 24
+              "id": "640461101646671",
+              "titre": "Fourth of July",
+              "artiste": "Sufjan Stevens",
+              "volume": 28
             },
             {
-              "id": "27031907703140563",
-              "titre": "Myth",
-              "artiste": "Beach House",
-              "volume": 24
-            },
-            {
-              "id": "28279037058359830",
-              "titre": "Myth",
-              "artiste": "Beach House",
-              "volume": 24
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
             }
           ]
         }
       },
-      "legende": "Fair warning. You will blush, and so will they.\n\nSend them a screenshot of your first message.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Some habits are just love with nowhere to go.\n\nCall them today. Then come back and tell us.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#love",
         "#relationships",
-        "#lovequotes",
-        "#couple"
+        "#marriage",
+        "#love",
+        "#couplegoals"
       ]
     }
   }

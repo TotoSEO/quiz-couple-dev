@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r06",
+  "sujet": "r08",
   "publier_a": "2026-12-25T21:28:00+01:00",
   "variantes": {
     "en": {
@@ -14,36 +14,42 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r06",
-        "version": "2cab1898eb68",
+        "video": "r08",
+        "version": "447397249e00",
         "son": {
-          "id": "460498890087610",
-          "titre": "Young and Beautiful",
-          "artiste": "Lana Del Rey",
+          "id": "519130047292864",
+          "titre": "Space Song",
+          "artiste": "Beach House",
           "volume": 24,
           "impose": true,
           "secours": [
             {
-              "id": "263308143463612",
-              "titre": "Young and Beautiful",
-              "artiste": "Lana Del Rey",
+              "id": "449414664797162",
+              "titre": "Space Song",
+              "artiste": "Beach House",
               "volume": 24
             },
             {
-              "id": "317987770868481",
-              "titre": "On the Nature of Daylight",
-              "artiste": "Max Richter",
-              "volume": 30
+              "id": "542152350409085",
+              "titre": "Space Song",
+              "artiste": "Beach House",
+              "volume": 24
+            },
+            {
+              "id": "543217734964999",
+              "titre": "Space Song",
+              "artiste": "Beach House",
+              "volume": 24
             }
           ]
         }
       },
-      "legende": "Bad dancers welcome. The kitchen floor does not judge.\n\nSend this to your dance partner.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Two phones, one couch. Most of us know that evening.\n\nSend this to the other side of your couch.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
         "#relationships",
-        "#marriage",
         "#love",
-        "#couplegoals"
+        "#couple",
+        "#relationshipadvice"
       ]
     }
   }

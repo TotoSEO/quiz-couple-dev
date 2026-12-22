@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r16",
+  "sujet": "r21",
   "publier_a": "2026-12-30T21:40:00+01:00",
   "variantes": {
     "en": {
@@ -14,21 +14,15 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r16",
-        "version": "29ebbccf3776",
+        "video": "r21",
+        "version": "3851ede4ed91",
         "son": {
-          "id": "739808792374303",
-          "titre": "Fourth of July",
-          "artiste": "Sufjan Stevens",
-          "volume": 28,
+          "id": "721401410782992",
+          "titre": "Keep the Rain",
+          "artiste": "Searows",
+          "volume": 26,
           "impose": true,
           "secours": [
-            {
-              "id": "640461101646671",
-              "titre": "Fourth of July",
-              "artiste": "Sufjan Stevens",
-              "volume": 28
-            },
             {
               "id": "317987770868481",
               "titre": "On the Nature of Daylight",
@@ -38,7 +32,7 @@
           ]
         }
       },
-      "legende": "Some habits are just love with nowhere to go.\n\nCall them today. Then come back and tell us.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "What the heart keeps when everything else goes.\n\nSend this to someone who stays.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
         "#relationships",
         "#marriage",

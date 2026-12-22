@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r29",
+  "sujet": "r31",
   "publier_a": "2027-01-06T13:00:00+01:00",
   "variantes": {
     "en": {
@@ -14,42 +14,42 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r29",
-        "version": "84c4faf9bdc6",
+        "video": "r31",
+        "version": "d2dc074e4c73",
         "son": {
-          "id": "35886345254297031",
-          "titre": "Holocene",
-          "artiste": "Bon Iver",
+          "id": "27153572284268539",
+          "titre": "Saturn",
+          "artiste": "Sleeping At Last",
           "volume": 28,
           "impose": true,
           "secours": [
             {
-              "id": "219687547133561",
-              "titre": "Holocene",
-              "artiste": "Bon Iver",
+              "id": "26286635827680937",
+              "titre": "Saturn",
+              "artiste": "Sleeping At Last",
               "volume": 28
             },
             {
-              "id": "1185198418876569",
-              "titre": "Holocene",
-              "artiste": "Bon Iver",
+              "id": "26995612440076187",
+              "titre": "Saturn",
+              "artiste": "Sleeping At Last",
               "volume": 28
             },
             {
-              "id": "34234651236183145",
-              "titre": "Holocene",
-              "artiste": "Bon Iver",
+              "id": "38109698712009580",
+              "titre": "Saturn",
+              "artiste": "Sleeping At Last",
               "volume": 28
             }
           ]
         }
       },
-      "legende": "You are allowed to take up space in your own relationship.\n\nSend this to someone who apologizes too much.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "It is never the plate, the towel or the socks.\n\nSend this to whoever is on dish duty tonight.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#breakup",
-        "#healing",
-        "#movingon",
-        "#relationships"
+        "#relationships",
+        "#love",
+        "#couple",
+        "#relationshipadvice"
       ]
     }
   }

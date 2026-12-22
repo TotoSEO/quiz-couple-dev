@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r15",
+  "sujet": "r20",
   "publier_a": "2026-12-30T12:58:00+01:00",
   "variantes": {
     "en": {
@@ -14,25 +14,37 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r15",
-        "version": "e2a33c18a6dc",
+        "video": "r20",
+        "version": "0adbcc3151a8",
         "son": {
-          "id": "25772823982344542",
-          "titre": "Youth",
-          "artiste": "Daughter",
-          "volume": 26,
+          "id": "708509865587914",
+          "titre": "Sailor Song",
+          "artiste": "Gigi Perez",
+          "volume": 24,
           "impose": true,
           "secours": [
             {
-              "id": "317987770868481",
-              "titre": "On the Nature of Daylight",
-              "artiste": "Max Richter",
-              "volume": 30
+              "id": "533512836228415",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            },
+            {
+              "id": "1688822195160073",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            },
+            {
+              "id": "676212628527425",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
             }
           ]
         }
       },
-      "legende": "Count yours if you dare. Then plan the next one.\n\nSend this to the person you want for Saturday.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Try this one: what did you use to dream about that you never told me.\n\nSend this to the person you used to talk to until three.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
         "#relationships",
         "#love",
