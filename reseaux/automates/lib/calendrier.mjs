@@ -24,7 +24,10 @@ export const jourDeSemaine = (jour) => ((new Date(`${jour}T12:00:00Z`).getUTCDay
 // post (`publier_a`), les créneaux du compte allant de 11 h à 13 h et de 16 h
 // à 18 h.
 const FERME = { 1: null, 2: null, 3: null, 4: null, 5: null, 6: null, 7: null };
-export const MELANGE_DEFAUT = { matin: { ...FERME }, midi: 'emotion', soir: 'emotion' };
+// Le 22 décembre 2026 au soir, Thomas a refusé les 60 premiers reels « émotion »
+// (« tu vas devoir tout refaire ») : la grille est fermée partout (migration
+// 20261222200000) jusqu'aux nouveaux.
+export const MELANGE_DEFAUT = { matin: { ...FERME }, midi: { ...FERME }, soir: { ...FERME } };
 
 // Les catégories retirées de la grille : les animations des mascottes
 // (gabarit pov) le 16 octobre 2026 au soir, puis, le 26 octobre 2026, tout

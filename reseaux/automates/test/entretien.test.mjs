@@ -19,7 +19,10 @@ const posts = (jours) =>
 
 test('la réserve compte les jours complets consécutifs', async () => {
   const b = new BaseMemoire({ social_posts: posts(['2026-10-12', '2026-10-13', '2026-10-15']) });
-  assert.equal(await reserve(b, { maintenant: T0 }), 2);
+  const grille = { matin: { 1: null, 2: null, 3: null, 4: null, 5: null, 6: null, 7: null }, midi: 'emotion', soir: 'emotion' };
+  assert.equal(await reserve(b, { maintenant: T0, melange: grille }), 2);
+  // une grille fermée partout (Quiz Couple depuis le 22 décembre 2026 au soir) n'alerte pas : rien à écrire
+  assert.ok(await reserve(b, { maintenant: T0, melange: { matin: grille.matin, midi: grille.matin, soir: grille.matin } }) >= 100);
 });
 
 test('l\'état liste les créneaux à remplir avec leur catégorie', async () => {

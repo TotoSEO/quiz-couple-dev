@@ -13,6 +13,9 @@ import { categorieAttendue, MELANGE_DEFAUT } from '../lib/calendrier.mjs';
 import { publier } from '../publication.mjs';
 import { synchroniser } from '../synchro.mjs';
 
+// la grille ouverte de ces essais, celle du dépôt étant fermée depuis le 22
+// décembre 2026 au soir
+const GRILLE = { matin: { 1: null, 2: null, 3: null, 4: null, 5: null, 6: null, 7: null }, midi: 'emotion', soir: 'emotion' };
 const son = { id: '533512836228415', titre: 'Sailor Song', artiste: 'Gigi Perez', volume: 24, impose: true, secours: [{ id: '708509865587914', titre: 'Sailor Song', volume: 24 }] };
 const recette = (plus = {}) => ({ gabarit: 'emotion', langue: 'en', theme: 'dark', video: 'e01', version: versionVideo('e01'), son, ...plus });
 const post = (plus = {}, r = {}) => ({ langue: 'en', jour: '2026-12-23', creneau: 'midi', format: 'reel', gabarit: 'emotion', categorie: 'emotion', sujet: 'e01', publier_a: '2026-12-23T13:02:00+01:00', variantes: { en: { recette: recette(r), legende: 'A line.\n\nSend this to someone.\n\nTest your relationship on quiz-couple.com (link in bio)', hashtags: ['#love'] } }, ...plus });
@@ -52,7 +55,7 @@ test('le rendu passe par le projet émotion, dans l’ordre, et rend le reel et 
 const base = (r = recette()) => new BaseMemoire({
   social_comptes: [{ id: 'c1', langue: 'en', ig_user_id: '178', actif: true, facebook: true, page_id: 'p1', fuseau: 'Europe/Paris' }],
   social_jetons: [{ compte_id: 'c1', jeton: 'J' }],
-  social_reglages: [{ cle: 'melange', valeur: MELANGE_DEFAUT }],
+  social_reglages: [{ cle: 'melange', valeur: GRILLE }],
   social_posts: [{ id: 'p', langue: 'en', format: 'reel', categorie: 'emotion', statut: 'valide', jour: '2026-12-23', creneau: 'midi' }],
   social_variantes: [{ id: 'v', post_id: 'p', langue: 'en', statut: 'rendu', publier_a: '2026-12-23T12:02:00Z', fichiers: { reel: 'a/reel.mp4', couverture: 'a/couverture.jpg', duree: 33.1 }, legende: 'x', hashtags: ['#love'], essais: 0, recette: r }],
 });
@@ -92,7 +95,7 @@ test('tous les sons refusés : le reel part avec sa voix seule plutôt que de ma
 });
 
 test('la synchro : une autre chanson ou un autre volume se pose sans refaire le rendu, une vidéo retouchée le refait', async () => {
-  const b = new BaseMemoire({ social_comptes: [{ id: 'c1', langue: 'en', actif: true, fuseau: 'Europe/Paris' }], social_reglages: [{ cle: 'melange', valeur: MELANGE_DEFAUT }], social_posts: [], social_variantes: [] });
+  const b = new BaseMemoire({ social_comptes: [{ id: 'c1', langue: 'en', actif: true, fuseau: 'Europe/Paris' }], social_reglages: [{ cle: 'melange', valeur: GRILLE }], social_posts: [], social_variantes: [] });
   const quand = { maintenant: new Date('2026-12-22T08:00:00Z') };
   await synchroniser(b, [{ fichier: '2026-12-23-midi.json', post: post() }], quand);
   const v = () => b.tables.social_variantes[0];
