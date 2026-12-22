@@ -1,0 +1,10 @@
+{
+ "pauses": [],
+ "affiche": [],
+ "prises": [
+  {
+   "audio": "assets/voix/e41/a.mp3",
+   "temps": "assets/voix/e41/a.json"
+  }
+ ]
+}
