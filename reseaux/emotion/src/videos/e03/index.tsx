@@ -31,8 +31,8 @@ export const Video: React.FC<PropsCadre> = (p) => (
       return (
         <>
           <Lieu cam={cam} x={X.lit} sol={<Flaque x={-200} r={620} o={0.2} c="#8FA9E6" />}>
-            <Piece id="c3" papier="panneaux" c="#1E2344" lum="#7F9BE0" lx={330} ly={-760} k={0.5} r={760} motif={0.1} />
-            <Ob x={330} y={-560} z={-440}><Fenetre id="f3" w={360} h={500} ciel={['#141F4C', '#4A64B0']} rideau={0.7} cr="#2C3566"><circle cx={40} cy={-380} r={44} fill="#F3EBD8" /></Fenetre></Ob>
+            <Piece id="c3" papier="panneaux" c="#1E2344" lum="#7F9BE0" lx={90} ly={-760} k={0.5} r={760} motif={0.1} />
+            <Ob x={90} y={-560} z={-440}><Fenetre id="f3" w={360} h={500} ciel={['#141F4C', '#4A64B0']} rideau={0.7} cr="#2C3566"><circle cx={40} cy={-380} r={44} fill="#F3EBD8" /></Fenetre></Ob>
             <Lueur x={-250} y={-420} z={40} r={420} c="#BFD6FF" o={0.5 * ecran} />
             <Ob><Chambre f={f} ecran={ecran} couche={prog(f, T.bas + 4, 30, ease.std)} /></Ob>
             <Ob x={-690} z={40}><Table w={170} h={230} l={LUNE} /></Ob><Ob x={-690} y={-240} z={50} s={0.42}><Lampe pied={false} k={0} l={LUNE} /></Ob>

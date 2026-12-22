@@ -216,7 +216,7 @@ export const POSES: Record<string, Pose> = {
   leveTete: { torse: -4, cou: -8, tete: -22, bd: [-4, 10], bg: [-10, 12], jd: [2, 0], jg: [-3, 2] },
   assis: { h: 190, torse: 4, bd: [32, 52], bg: [28, 56], jd: [86, 86], jg: [82, 84] },
   assisPenche: { h: 190, torse: 34, cou: 14, tete: 20, bd: [36, 78], bg: [32, 82], jd: [86, 88], jg: [80, 82] },
-  assisSol: { h: 40, torse: 16, cou: 10, tete: 14, bd: [40, 16], bg: [36, 22], jd: [138, 132], jg: [130, 124] },
+  assisSol: { h: 40, torse: 16, cou: 10, tete: 14, bd: [-12, 104], bg: [-4, 100], jd: [138, 132], jg: [130, 124] },
   telephone: { torse: 8, cou: 20, tete: 24, bd: [26, 96], bg: [20, 100], jd: [2, 2], jg: [-3, 4] },
   assisTelephone: { h: 190, torse: 14, cou: 18, tete: 22, bd: [22, 92], bg: [18, 96], jd: [86, 86], jg: [82, 84] },
   mainVisage: { torse: 14, cou: 22, tete: 24, bd: [46, 128], bg: [6, 20], jd: [2, 2], jg: [-3, 4] },
