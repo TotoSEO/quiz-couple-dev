@@ -1,0 +1,44 @@
+{
+  "langue": "en",
+  "jour": "2027-01-12",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e42",
+  "publier_a": "2027-01-12T21:41:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e42",
+        "version": "63a6e68cf44b",
+        "son": {
+          "id": "721401410782992",
+          "titre": "Keep the Rain",
+          "artiste": "Searows",
+          "volume": 26,
+          "impose": true,
+          "secours": [
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Boring promises. Kept.\n\nSend this to someone who always calls at six.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#trust",
+        "#relationshipadvice",
+        "#love",
+        "#marriage"
+      ]
+    }
+  }
+}

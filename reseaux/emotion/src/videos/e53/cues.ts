@@ -5,7 +5,7 @@ import data from './mots.json';
 export const FORMAT = '9:16' as const;
 export const { V, M, E, MOTS, PLAN, T_FIN, IMAGES } = tourner(data, "for years|wedding speech|Sixty-nine percent|never gets solved|In all of them|this morning|without breaking anything|never fight with|the same stupid fight|for fifty years", { max: 52 });
 export const X = { labo: 0, discours: 2700, chiffre: 5000, maisons: 7600, avant: 10600, apres: 11700, verres: 14600, vieux: 17000 };
-export const T = { discours: M('And they found'), chiffre: M('Sixty-nine'), jamais: M('never gets'), pas: M('Not in the bad'), tous: M('In all'), serviette: M('The same towel'), matin: M('and this morning'), heureux: M('The happy'), appris: M('They just learned'), alors: M("So don't"), cherche: M('Look for someone you'), ans: M('for fifty') };
+export const T = { discours: M('And they found'), chiffre: M('Sixty-nine'), jamais: M('never gets'), pas: M('Not in the bad'), tous: M('In all'), serviette: M('The same towel'), matin: M('and this morning'), heureux: M('The happy'), appris: M('They just learned'), alors: M("So don't"), cherche: M("Look for someone you wouldn't"), ans: M('for fifty') };
 export const CAM = voyage([
   { t: 0, a: { x: X.labo, y: -430, ry: -6, zoom: 1.0 }, vers: { ry: 3, zoom: 1.14 } },
   { t: T.discours, a: { x: X.discours, y: -440, ry: 5, zoom: 1.04 }, vers: { ry: -2, zoom: 1.16 } },

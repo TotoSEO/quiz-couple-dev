@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-13",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e43",
+  "publier_a": "2027-01-13T12:54:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e43",
+        "version": "8aa96686e0e1",
+        "son": {
+          "id": "1688822195160073",
+          "titre": "Sailor Song",
+          "artiste": "Gigi Perez",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "533512836228415",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            },
+            {
+              "id": "708509865587914",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Two opposites, one blanket, zero agreement on the heating.\n\nTag the one with the freezing feet.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#opposites",
+        "#couple",
+        "#love",
+        "#relationships"
+      ]
+    }
+  }
+}

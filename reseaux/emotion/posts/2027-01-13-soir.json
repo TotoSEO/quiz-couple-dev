@@ -1,0 +1,50 @@
+{
+  "langue": "en",
+  "jour": "2027-01-13",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e44",
+  "publier_a": "2027-01-13T21:42:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e44",
+        "version": "e7f40a2596a6",
+        "son": {
+          "id": "776700315015834",
+          "titre": "To Build a Home",
+          "artiste": "The Cinematic Orchestra",
+          "volume": 28,
+          "impose": true,
+          "secours": [
+            {
+              "id": "737229601073252",
+              "titre": "To Build a Home",
+              "artiste": "The Cinematic Orchestra",
+              "volume": 28
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Year eight is in the album too.\n\nSend this to someone you've grown around.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#marriage",
+        "#oldlove",
+        "#love",
+        "#relationships"
+      ]
+    }
+  }
+}
