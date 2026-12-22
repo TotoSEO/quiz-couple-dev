@@ -2,8 +2,8 @@
 // Monte un reel : une prise de voix, ses mots et une liste de scènes -> reels/<id>.json (plans, textes, écrans noirs, son).
 //   node outils/monter.mjs r03 [r04 ...]
 // Lit atelier/scenes/<id>.mjs, voix/<id>.mp3, voix/<id>.mots.json ([[mot, début, fin], ...], les temps d'ElevenLabs) et le
-// catalogue des clips (CATALOGUE=<fichier visages.json>, hors du dépôt), qui dit où sont les visages à chaque demi-seconde :
-// chaque plan est cadré dessus tout seul.
+// catalogue outils/clips.json.gz : 586 clips Mixkit avec leur titre (t), leur durée (d), leur lumière, leur mouvement et la place
+// des visages à chaque demi-seconde. Chaque plan est cadré dessus tout seul.
 //
 // Une scène : { k, t, p }
 //   k  'accroche' (la première), 'plan', 'noir', 'eclats' (une rafale au milieu), 'saut' (des mots dits qu'on ne garde pas)
@@ -15,10 +15,11 @@ import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { gunzipSync } from 'node:zlib';
 
 process.chdir(path.join(path.dirname(fileURLToPath(import.meta.url)), '..'));
 const CHASSES = JSON.parse(fs.readFileSync('outils/chasses.json', 'utf8'));
-const CATALOGUE = JSON.parse(fs.readFileSync(process.env.CATALOGUE || '.travail/visages.json', 'utf8'));
+const CATALOGUE = JSON.parse(gunzipSync(fs.readFileSync('outils/clips.json.gz')));
 const r2 = (x) => Math.round(x * 100) / 100;
 const r3 = (x) => Math.round(x * 1000) / 1000;
 const largeur = (police, s) => [...s].reduce((n, c) => n + (CHASSES[police][c] ?? 0.55), 0);

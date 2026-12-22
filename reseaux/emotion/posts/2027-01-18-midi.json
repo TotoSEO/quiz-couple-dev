@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-18",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r53",
+  "publier_a": "2027-01-18T12:59:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r53",
+        "version": "ed0e82e41882",
+        "son": {
+          "id": "36124220127221210",
+          "titre": "Anchor",
+          "artiste": "Novo Amor",
+          "volume": 28,
+          "impose": true,
+          "secours": [
+            {
+              "id": "4124400137820465",
+              "titre": "Anchor",
+              "artiste": "Novo Amor",
+              "volume": 28
+            },
+            {
+              "id": "25161213113528652",
+              "titre": "Anchor",
+              "artiste": "Novo Amor",
+              "volume": 28
+            },
+            {
+              "id": "27000389969636467",
+              "titre": "Anchor",
+              "artiste": "Novo Amor",
+              "volume": 28
+            }
+          ]
+        }
+      },
+      "legende": "Ask twice. The first answer is a habit.\n\nSend this to someone who always says they are fine.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#relationships",
+        "#love",
+        "#couple",
+        "#relationshipadvice"
+      ]
+    }
+  }
+}

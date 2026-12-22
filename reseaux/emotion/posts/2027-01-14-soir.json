@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-14",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r46",
+  "publier_a": "2027-01-14T21:27:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r46",
+        "version": "cb1e382445e5",
+        "son": {
+          "id": "236192665613785",
+          "titre": "Jacob and the Stone",
+          "artiste": "Emile Mosseri",
+          "volume": 30,
+          "impose": true,
+          "secours": [
+            {
+              "id": "797155522726500",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            },
+            {
+              "id": "785302540137138",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            },
+            {
+              "id": "576915105506476",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Everyone has one. You hear two seconds and you are back there.\n\nComment the song you still skip.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#breakup",
+        "#healing",
+        "#movingon",
+        "#relationships"
+      ]
+    }
+  }
+}

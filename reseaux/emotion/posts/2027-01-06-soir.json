@@ -1,0 +1,50 @@
+{
+  "langue": "en",
+  "jour": "2027-01-06",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r30",
+  "publier_a": "2027-01-06T21:24:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r30",
+        "version": "12e752d1542d",
+        "son": {
+          "id": "263308143463612",
+          "titre": "Young and Beautiful",
+          "artiste": "Lana Del Rey",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "460498890087610",
+              "titre": "Young and Beautiful",
+              "artiste": "Lana Del Rey",
+              "volume": 24
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Rule three: never tell them you were right all evening.\n\nTag the one who is always right.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#relationships",
+        "#marriage",
+        "#love",
+        "#couplegoals"
+      ]
+    }
+  }
+}

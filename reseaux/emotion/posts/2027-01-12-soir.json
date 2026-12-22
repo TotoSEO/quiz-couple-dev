@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-12",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r42",
+  "publier_a": "2027-01-12T21:41:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r42",
+        "version": "f97ed621912e",
+        "son": {
+          "id": "377979287892647",
+          "titre": "Past Lives",
+          "artiste": "sapientdream",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "554611620527685",
+              "titre": "Past Lives",
+              "artiste": "sapientdream",
+              "volume": 24
+            },
+            {
+              "id": "377081444659054",
+              "titre": "Past Lives",
+              "artiste": "sapientdream",
+              "volume": 24
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Big words are free. Seven in the morning is not.\n\nTag someone who always shows up.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#relationships",
+        "#love",
+        "#couple",
+        "#relationshipadvice"
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-19",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r55",
+  "publier_a": "2027-01-19T12:52:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r55",
+        "version": "347029127d14",
+        "son": {
+          "id": "254341097117171",
+          "titre": "Je te laisserai des mots",
+          "artiste": "Patrick Watson",
+          "volume": 28,
+          "impose": true,
+          "secours": [
+            {
+              "id": "476720185422255",
+              "titre": "Je te laisserai des mots",
+              "artiste": "Patrick Watson",
+              "volume": 28
+            },
+            {
+              "id": "160804033758092",
+              "titre": "Je te laisserai des mots",
+              "artiste": "Patrick Watson",
+              "volume": 28
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "You can be missed by someone who sleeps in the same bed.\n\nSend this to the person across the table.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#relationships",
+        "#love",
+        "#couple",
+        "#relationshipadvice"
+      ]
+    }
+  }
+}

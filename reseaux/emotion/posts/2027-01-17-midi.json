@@ -1,0 +1,50 @@
+{
+  "langue": "en",
+  "jour": "2027-01-17",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r51",
+  "publier_a": "2027-01-17T12:54:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r51",
+        "version": "3e02319d5fc9",
+        "son": {
+          "id": "460498890087610",
+          "titre": "Young and Beautiful",
+          "artiste": "Lana Del Rey",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "263308143463612",
+              "titre": "Young and Beautiful",
+              "artiste": "Lana Del Rey",
+              "volume": 24
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "The second time, you know the price. And you still say yes.\n\nSend this to someone who dared again.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#breakup",
+        "#healing",
+        "#movingon",
+        "#relationships"
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-20",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r58",
+  "publier_a": "2027-01-20T21:26:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r58",
+        "version": "21ae49bcfe04",
+        "son": {
+          "id": "676212628527425",
+          "titre": "Sailor Song",
+          "artiste": "Gigi Perez",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "533512836228415",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            },
+            {
+              "id": "708509865587914",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            },
+            {
+              "id": "1688822195160073",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            }
+          ]
+        }
+      },
+      "legende": "For the ones watching this alone tonight. You are in good company.\n\nSend this to a friend who needs it.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#breakup",
+        "#healing",
+        "#movingon",
+        "#relationships"
+      ]
+    }
+  }
+}

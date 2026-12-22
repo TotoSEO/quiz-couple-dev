@@ -1,0 +1,50 @@
+{
+  "langue": "en",
+  "jour": "2027-01-12",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r41",
+  "publier_a": "2027-01-12T12:53:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r41",
+        "version": "915febfc5021",
+        "son": {
+          "id": "323240847404726",
+          "titre": "Another Love",
+          "artiste": "Tom Odell",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "312471381571651",
+              "titre": "Another Love",
+              "artiste": "Tom Odell",
+              "volume": 24
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "If you could keep one ordinary night, which one would it be.\n\nSend this to the person you will hold tonight.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#love",
+        "#relationships",
+        "#lovequotes",
+        "#couple"
+      ]
+    }
+  }
+}

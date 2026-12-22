@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-21",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r60",
+  "publier_a": "2027-01-21T21:35:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r60",
+        "version": "6c28100b90e1",
+        "son": {
+          "id": "527055403750017",
+          "titre": "Runaway",
+          "artiste": "AURORA",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "632717521776245",
+              "titre": "Runaway",
+              "artiste": "AURORA",
+              "volume": 24
+            },
+            {
+              "id": "1213780303052681",
+              "titre": "Runaway",
+              "artiste": "AURORA",
+              "volume": 24
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Roots are stubborn. So are some people.\n\nSend this to someone you never stopped thinking about.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#breakup",
+        "#healing",
+        "#movingon",
+        "#relationships"
+      ]
+    }
+  }
+}

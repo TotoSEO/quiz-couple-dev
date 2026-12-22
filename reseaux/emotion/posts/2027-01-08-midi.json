@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-08",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r33",
+  "publier_a": "2027-01-08T13:10:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r33",
+        "version": "c816c19f209e",
+        "son": {
+          "id": "3135442196728779",
+          "titre": "Myth",
+          "artiste": "Beach House",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "1479834513051092",
+              "titre": "Myth",
+              "artiste": "Beach House",
+              "volume": 24
+            },
+            {
+              "id": "27031907703140563",
+              "titre": "Myth",
+              "artiste": "Beach House",
+              "volume": 24
+            },
+            {
+              "id": "28279037058359830",
+              "titre": "Myth",
+              "artiste": "Beach House",
+              "volume": 24
+            }
+          ]
+        }
+      },
+      "legende": "The person you met is gone. The one in front of you is still worth meeting.\n\nAsk them tonight: what do you love now.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#relationships",
+        "#marriage",
+        "#love",
+        "#couplegoals"
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-05",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r27",
+  "publier_a": "2027-01-05T13:01:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r27",
+        "version": "6058420fa654",
+        "son": {
+          "id": "4034754023477094",
+          "titre": "Atlantis",
+          "artiste": "Seafret",
+          "volume": 26,
+          "impose": true,
+          "secours": [
+            {
+              "id": "1498332255044335",
+              "titre": "Atlantis",
+              "artiste": "Seafret",
+              "volume": 26
+            },
+            {
+              "id": "5477713592318875",
+              "titre": "Atlantis",
+              "artiste": "Seafret",
+              "volume": 26
+            },
+            {
+              "id": "26414691401457571",
+              "titre": "Atlantis",
+              "artiste": "Seafret",
+              "volume": 26
+            }
+          ]
+        }
+      },
+      "legende": "Missing a feeling and missing a person are two different things.\n\nSave this for Sunday night.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#breakup",
+        "#healing",
+        "#movingon",
+        "#relationships"
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "langue": "en",
+  "jour": "2027-01-13",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r44",
+  "publier_a": "2027-01-13T21:42:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r44",
+        "version": "5c8613f2f998",
+        "son": {
+          "id": "721401410782992",
+          "titre": "Keep the Rain",
+          "artiste": "Searows",
+          "volume": 26,
+          "impose": true,
+          "secours": [
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Nobody can tell you the date. It comes on an ordinary morning.\n\nSend this to someone who needs to hear it.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#breakup",
+        "#healing",
+        "#movingon",
+        "#relationships"
+      ]
+    }
+  }
+}

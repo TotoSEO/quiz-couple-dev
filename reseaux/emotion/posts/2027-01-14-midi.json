@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-14",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r45",
+  "publier_a": "2027-01-14T12:55:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r45",
+        "version": "aa0d30703fb3",
+        "son": {
+          "id": "542152350409085",
+          "titre": "Space Song",
+          "artiste": "Beach House",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "519130047292864",
+              "titre": "Space Song",
+              "artiste": "Beach House",
+              "volume": 24
+            },
+            {
+              "id": "449414664797162",
+              "titre": "Space Song",
+              "artiste": "Beach House",
+              "volume": 24
+            },
+            {
+              "id": "543217734964999",
+              "titre": "Space Song",
+              "artiste": "Beach House",
+              "volume": 24
+            }
+          ]
+        }
+      },
+      "legende": "They learn love the way they learned to talk. By listening to you.\n\nSend this to the other parent.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#family",
+        "#love",
+        "#relationships",
+        "#marriage"
+      ]
+    }
+  }
+}
