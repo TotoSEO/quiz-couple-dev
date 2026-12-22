@@ -8,8 +8,49 @@ import { melange } from '../lib/theme';
 export const FIN_IMAGES = 58; // carte de fin : moins de deux secondes, jamais dite à l'oral
 export type Texte = string | [string, string?, Partial<Ligne>?];
 
-export const tourner = (data: Parameters<typeof voix>[0], textes: Texte[], { silence = 12 }: { silence?: number } = {}) => {
-  const V = voix(data), PLAN = planLignes(V.MOTS, lignes(V, textes));
+/**
+ * Coupe la voix en lignes toute seule : aux phrases, aux virgules, aux respirations, jamais après un petit mot, et
+ * jamais au milieu d'un accent. accents : les mots en couleur, dans l'ordre, séparés par « | ». avant : coupes imposées.
+ */
+const PETITS = new Set("a an the of to in on at and or but for with my your his her their our its is are was were be that who when if as so not never isn't don't you're they're it's he's she's i'll i'm from into by you i he she they we it's".split(' '));
+export const couper = (V: ReturnType<typeof voix>, accents: string, avant: string[] = []): Ligne[] => {
+  const W = V.MOTS, n = W.length, nu = (s: string) => s.toLowerCase().replace(/[^a-z0-9']/g, '');
+  const acc: [number, number][] = [];
+  let i0 = 0;
+  for (const p of accents.split('|').map((x) => x.trim()).filter(Boolean)) {
+    const c = p.split(/\s+/).map(nu);
+    let i = i0;
+    while (i + c.length <= n && !c.every((w, j) => nu(W[i + j].t) === w)) i++;
+    if (i + c.length > n) throw new Error(`Accent introuvable après « ${W[i0]?.t} » : « ${p} »`);
+    acc.push([i, i + c.length - 1]); i0 = i + c.length;
+  }
+  const force = new Set(avant.map((p) => V.at(p)));
+  const lien = (i: number) => { // coût d'une coupe après le mot i
+    const t = W[i].t, trou = W[i + 1].s - W[i].e;
+    if (/[.?!…]["”]?$/.test(t)) return 0;
+    if (acc.some(([a, b]) => i >= a && i < b)) return 60;
+    if (/[,;:]$/.test(t)) return 1.5;
+    return (PETITS.has(nu(t)) ? 22 : /^(and|but|because|who|that|when|if|on|in|at|to|with|for|from|of|so|than|the|a|you|they)$/.test(nu(W[i + 1].t)) ? 5 : 9) - Math.min(5, trou * 12);
+  };
+  const C = [0, ...Array(n).fill(Infinity)], P = Array(n + 1).fill(0);
+  for (let b = 0; b < n; b++) for (let a = b; a >= 0 && b - a < 11; a--) {
+    if (Array.from({ length: b - a }, (_, k) => a + 1 + k).some((k) => force.has(k))) break;
+    const t = W.slice(a, b + 1).map((m) => m.t).join(' '), nc = t.length, fin = b + 1 < n ? W[b + 1].s - 0.33 : W[b].e + 0.5, d = Math.max(fin, W[b].s + 0.53) - Math.max(W[a].s - 0.1, a ? W[a - 1].s + 0.77 : 0);
+    if (nc > 50) break;
+    let c = nc > 26 * d ? 40 : 0;
+    c += d < 0.8 ? 14 : d < 1.05 ? 4 : 0;
+    c += nc > 38 ? (nc - 38) * 1.4 : nc < 9 ? 3 : 0;
+    for (let k = a; k < b; k++) { if (/[.?!…]["”]?$/.test(W[k].t)) c += 9; if (W[k + 1].s - W[k].e > 0.55) c += 8; }
+    c += 2 + (b + 1 < n ? lien(b) : 0);
+    if (C[a] + c < C[b + 1]) { C[b + 1] = C[a] + c; P[b + 1] = a; }
+  }
+  const out: Ligne[] = [];
+  for (let b = n; b > 0; b = P[b]) out.unshift({ de: P[b], a: b - 1, accent: acc.flatMap(([a, z]) => (a >= P[b] && a < b ? Array.from({ length: z - a + 1 }, (_, k) => a + k) : [])) });
+  return out;
+};
+
+export const tourner = (data: Parameters<typeof voix>[0], textes: Texte[] | string, { silence = 12, avant }: { silence?: number; avant?: string[] } = {}) => {
+  const V = voix(data), PLAN = planLignes(V.MOTS, typeof textes === 'string' ? couper(V, textes, avant) : lignes(V, textes));
   const T_FIN = V.FIN + silence, der = PLAN[PLAN.length - 1];
   der.fin = Math.min(der.fin, T_FIN - SORTIE + 2);
   if (der.a !== V.MOTS.length - 1) throw new Error(`Il manque des mots à l'écran après « ${V.MOTS[der.a].t} »`);

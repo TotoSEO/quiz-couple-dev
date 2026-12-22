@@ -121,11 +121,21 @@ const cheveux = (vue: 'profil' | 'dos', st: Style, tete: Rep, vent: number, t: n
     : { avant: L_('longP') + pend([-54, -4], [-4, 26], 150, 6, on) };
 };
 
-export type PropsPerso = Style & { pose?: Pose; vue?: 'profil' | 'dos'; miroir?: boolean; l?: Lum; vent?: number; temps?: number; ombre?: number; s?: number; x?: number; y?: number; tient?: React.ReactNode; sansJambes?: boolean };
+/** De face : la masse des cheveux derrière la tête, une frange devant. */
+const chevFace = (st: Style, tete: Rep, t: number): { arriere?: string; avant: string } => {
+  const k = st.cheveux ?? (st.sexe === 'h' ? 'court' : 'long'), on = Math.sin(t * 0.05) * 3, L_ = (p: P[]) => lisse(p.map(tete));
+  const frange = L_(k === 'court' ? [[0, -64], [32, -54], [47, -24], [43, 2], [36, -8], [32, -30], [8, -38], [-20, -34], [-34, -26], [-37, -8], [-43, 2], [-47, -24], [-32, -54]] : [[0, -64], [36, -54], [51, -20], [47, 14], [39, -2], [26, -32], [4, -44], [-20, -34], [-38, -2], [-47, 14], [-51, -20], [-36, -54]]);
+  if (k === 'court') return { avant: frange };
+  if (k === 'chignon' || k === 'queue') return { arriere: L_(k === 'chignon' ? [[0, -104], [24, -94], [28, -72], [0, -58], [-28, -72], [-24, -94]] : [[0, -84], [22, -78], [22, -60], [0, -54], [-22, -60], [-22, -78]]), avant: frange };
+  const bas = k === 'carre' ? 66 : 130;
+  return { arriere: lisse([[0, -60], [44, -46], [57, 0], [k === 'carre' ? 58 : 60 + on, bas * 0.6], [48 + on, bas], [0, bas - 14], [-48 + on, bas], [k === 'carre' ? -58 : -60 + on, bas * 0.6], [-57, 0], [-44, -46]].map((q) => tete(q as P))), avant: frange };
+};
+export type PropsPerso = Style & { pose?: Pose; vue?: 'profil' | 'dos' | 'face'; miroir?: boolean; l?: Lum; vent?: number; temps?: number; ombre?: number; s?: number; x?: number; y?: number; tient?: React.ReactNode; sansJambes?: boolean };
 
 /** Le personnage, à placer dans un Svg ou un groupe : (x, y) = le point au sol entre ses pieds. */
-export const Perso: React.FC<PropsPerso> = ({ pose = {}, vue = 'profil', miroir, l = { c: '#FFC58A', f: '#5D78B8' }, vent = 0, temps = 0, ombre = 0, s = 1, x = 0, y = 0, tient, sansJambes, ...st }) => {
+export const Perso: React.FC<PropsPerso> = ({ pose = {}, vue: vue0 = 'profil', miroir, l = { c: '#FFC58A', f: '#5D78B8' }, vent = 0, temps = 0, ombre = 0, s = 1, x = 0, y = 0, tient, sansJambes, ...st }) => {
   const sexe = st.sexe ?? 'f', f = sexe === 'f', T = { ...TEINTES[sexe], ...Object.fromEntries(Object.entries({ haut: st.haut, bas: st.bas, peau: st.peau, poil: st.poil ?? (st.age ? '#6E7287' : undefined) }).filter(([, v]) => v)) } as Required<Pick<Style, 'haut' | 'bas' | 'peau' | 'poil'>>;
+  const face = vue0 === 'face', vue: 'profil' | 'dos' = face ? 'dos' : vue0; // de face : la carrure du dos, et une tête sans traits
   const q = squelette(pose, vue, st);
   // miroir : la lumière reste du même côté de l'image quand le personnage se retourne
   const lu: Lum = miroir ? { ...l, dx: -(l.dx ?? 4) } : l;
@@ -170,7 +180,7 @@ export const Perso: React.FC<PropsPerso> = ({ pose = {}, vue = 'profil', miroir,
   const e = st.enfant ? 0.62 : 1, tt = st.enfant ? 1.22 : 1;
   const kt = (f ? 0.96 : 1) * tt, ia = q.inclTete * R;
   const rep: Rep = ([a, b]) => [q.tete[0] + (a * Math.cos(ia) - b * Math.sin(ia)) * kt, q.tete[1] + (a * Math.sin(ia) + b * Math.cos(ia)) * kt];
-  const ch = cheveux(vue, { ...st, sexe }, rep, vent, temps);
+  const ch = face ? chevFace({ ...st, sexe }, rep, temps) : cheveux(vue, { ...st, sexe }, rep, vent, temps);
   const Tete = (
     <>
       {ch.arriere && P_(ch.arriere, T.poil)}
@@ -206,7 +216,7 @@ export const POSES: Record<string, Pose> = {
   leveTete: { torse: -4, cou: -8, tete: -22, bd: [-4, 10], bg: [-10, 12], jd: [2, 0], jg: [-3, 2] },
   assis: { h: 190, torse: 4, bd: [32, 52], bg: [28, 56], jd: [86, 86], jg: [82, 84] },
   assisPenche: { h: 190, torse: 34, cou: 14, tete: 20, bd: [36, 78], bg: [32, 82], jd: [86, 88], jg: [80, 82] },
-  assisSol: { h: 40, torse: 16, cou: 10, tete: 14, bd: [58, 32], bg: [54, 36], jd: [138, 132], jg: [130, 124] },
+  assisSol: { h: 40, torse: 16, cou: 10, tete: 14, bd: [40, 16], bg: [36, 22], jd: [138, 132], jg: [130, 124] },
   telephone: { torse: 8, cou: 20, tete: 24, bd: [26, 96], bg: [20, 100], jd: [2, 2], jg: [-3, 4] },
   assisTelephone: { h: 190, torse: 14, cou: 18, tete: 22, bd: [22, 92], bg: [18, 96], jd: [86, 86], jg: [82, 84] },
   mainVisage: { torse: 14, cou: 22, tete: 24, bd: [46, 128], bg: [6, 20], jd: [2, 2], jg: [-3, 4] },

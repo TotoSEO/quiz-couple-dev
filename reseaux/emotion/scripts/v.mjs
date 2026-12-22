@@ -63,7 +63,7 @@ const exporter = async (id) => {
   if (!(q.IMAGES > 0)) fini('cues.ts : IMAGES (durée en images) manque.');
   const n = Math.round(q.IMAGES);
   const d = {
-    id, L: F.L, H: F.H, fps: FPS, images: n, sfx: q.SFX ?? [], coupes: q.CAM?.coupes ?? [],
+    id, L: F.L, H: F.H, fps: FPS, images: n, sfx: q.SFX ?? [], amb: q.AMB ?? [], coupes: q.CAM?.coupes ?? [],
     vitesses: q.CAM ? Array.from({ length: n }, (_, f) => { const v = q.CAM.vitesse(f, true); return [v.vx, v.vy, v.vz, v.vr]; }) : null,
     mots: q.MOTS ?? null,
     plan: q.PLAN?.map((l) => ({ debut: l.debut, fin: Number.isFinite(l.fin) ? l.fin : null, t: q.MOTS.slice(l.de, l.a + 1).map((m) => m.t).join(' ') })) ?? null,
@@ -171,7 +171,7 @@ const commandes = {
     if (!fs.existsSync(`public/audio/${id}.mp3`)) console.log(`(pas de son : « v son ${id} »)`);
     fs.mkdirSync('out', { recursive: true });
     const s = brouillon ? `out/${id}-brouillon.mp4` : `out/${id}.mp4`;
-    rendre(id, s, brouillon ? ['--scale=0.5', '--crf=28'] : ['--crf=18', ...reste.slice(1)]);
+    rendre(id, s, brouillon ? ['--scale=0.5', '--crf=28'] : ['--crf=20', ...reste.slice(1)]);
     console.log(s);
   },
   async refaire() {
@@ -191,7 +191,7 @@ const commandes = {
     for (const [a, b] of zones) {
       const k = String(bornes.indexOf(a)).padStart(2, '0');
       console.log(`images ${a} à ${b - 1}…`);
-      rendre(id, `${T}/n${k}.mp4`, ['--crf=18', `--frames=${a}-${b - 1}`]);
+      rendre(id, `${T}/n${k}.mp4`, ['--crf=20', `--frames=${a}-${b - 1}`]);
       ff('-i', `${T}/n${k}.mp4`, '-map', '0:v', '-c', 'copy', `${T}/p${k}.mp4`);
     }
     const parts = bornes.slice(0, -1).map((_, i) => {

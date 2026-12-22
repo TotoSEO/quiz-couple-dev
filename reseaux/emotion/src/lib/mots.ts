@@ -13,7 +13,7 @@ export const voix = (data: Data) => {
   const at = (phrase: string, n = 1): number => {
     const veut = phrase.split(/\s+/).map(norme).filter(Boolean);
     let k = 0;
-    for (let i = 0; i + veut.length <= MOTS.length; i++) if (veut.every((w, j) => norme(MOTS[i + j].t) === w) && ++k === n) return i;
+    for (let i = 0; i + veut.length <= MOTS.length; i++) if (veut.every((w, j) => norme(MOTS[i + j].t) === w || (j === veut.length - 1 && norme(MOTS[i + j].t).startsWith(w + "'"))) && ++k === n) return i;
     throw new Error(`Repère introuvable dans la voix : « ${phrase} » n° ${n}`);
   };
   return {

@@ -6,6 +6,9 @@
  * 0 dB = aussi fort que la voix. Ancrage : 'debut' (clic, pop), 'pic' (whoosh calé sur la vitesse maximale), 'fin' (montée). */
 export type Bruit = [image: number, son: string, gain: number, pan?: number, ancre?: 'debut' | 'pic' | 'fin'];
 
+/** Fond sonore synthétisé (scripts/ambiances.py) : [nom, de, a (images), gain dB sous la voix]. */
+export type Ambiance = [nom: string, de: number, a: number, gain: number];
+
 /** Fichier dans assets/musiques. role 'fond' : baissée sous la voix. 'premier' : la musique mène, les bruitages dessous. */
 export type Musique = { fichier: string; debut?: number; role: 'fond' | 'premier' };
 

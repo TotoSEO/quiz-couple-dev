@@ -18,8 +18,8 @@ export { Plan, Scene, Svg, Bloc } from '../lib/moteur';
 export type { Cam } from '../lib/camera';
 export type { PropsCadre } from '../lib/Cadre';
 
-/** Un lieu du monde, dessiné seulement quand la caméra en est proche. */
-export const Lieu: React.FC<{ cam: Cam; x?: number; y?: number; z?: number; portee?: number; sol?: React.ReactNode; children: React.ReactNode }> = ({ cam, x = 0, y = 0, z = 0, portee = 1750, sol, children }) =>
+/** Un lieu du monde, dessiné seulement quand la caméra en est proche. sol : ce qui a sa propre couche, derrière (flaques de lumière, halos qui croiseraient des plans tournés). */
+export const Lieu: React.FC<{ cam: Cam; x?: number; y?: number; z?: number; portee?: number; sol?: React.ReactNode; children: React.ReactNode }> = ({ cam, x = 0, y = 0, z = 0, portee = 1400, sol, children }) =>
   Math.abs(cam.x - x) > portee || Math.abs(cam.y + 430 - y) > portee * 1.3 || z - cam.z > 1100 || cam.z - z > 5200 ? null : (
     <>
       {/* les flaques de lumière ont leur couche : un plan couché qui croise un personnage debout le ferait disparaître */}
@@ -78,7 +78,7 @@ const Fin: React.FC<{ f: number; t: number }> = ({ f, t }) => {
 };
 
 export type Cues = { CAM: Camera; MOTS: Mot[]; PLAN: LignePlan[]; T_FIN: number };
-export const Film: React.FC<PropsCadre & { q: Cues; ciel: (f: number) => Ciel; horizon?: number; derriere?: (f: number, cam: Cam) => React.ReactNode; bords?: number; children: (f: number, cam: Cam) => React.ReactNode; devant?: (f: number, cam: Cam) => React.ReactNode }> = ({ q, ciel, horizon, derriere, bords = 1, children, devant, ...p }) => {
+export const Film: React.FC<PropsCadre & { q: Cues; ciel: (f: number) => Ciel; horizon?: number; derriere?: (f: number, cam: Cam) => React.ReactNode; bords?: number; voile?: number; children: (f: number, cam: Cam) => React.ReactNode; devant?: (f: number, cam: Cam) => React.ReactNode }> = ({ q, ciel, horizon, derriere, bords = 1, voile = 1, children, devant, ...p }) => {
   const f = useCurrentFrame(), cam = q.CAM.a(f), [haut, bas, sol] = ciel(f), flou = 1 - borne((f - q.T_FIN + 2) / 4);
   return (
     <Cadre {...p}>
@@ -91,6 +91,8 @@ export const Film: React.FC<PropsCadre & { q: Cues; ciel: (f: number) => Ciel; h
       )}
       {devant?.(f, cam)}
       <Bords k={bords} />
+      {/* voile derrière la phrase : aucun objet du décor ne la rend difficile à lire */}
+      <AbsoluteFill style={{ background: 'radial-gradient(ellipse 78% 17% at 50% 21.5%, rgba(6,8,18,0.72), rgba(6,8,18,0.5) 45%, rgba(6,8,18,0) 100%)', opacity: voile }} />
       <Dit f={f} MOTS={q.MOTS} plan={q.PLAN} retard={retardTexte(q.CAM, f, 0.1)} />
       <Fin f={f} t={q.T_FIN} />
       <Grain f={f} o={0.07} />

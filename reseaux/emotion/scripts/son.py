@@ -20,6 +20,7 @@ import sys
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ambiances  # noqa: E402
 import sonlib as S  # noqa: E402
 
 FORTS = ['w_swipe', 'w_swing', 'w_whoosh1']
@@ -150,6 +151,10 @@ def main():
         u = np.arange(n) / S.SR - fin / fps
         avant.x *= np.where(u < 0.03, 1.0, np.exp(-np.maximum(u - 0.03, 0) / 0.1))[:, None]
     fx = avant.x + coup.x
+    for nom, de, a, gain in q.get('amb') or []:  # fonds sonores : fondus d'une demi-seconde, jamais au-dessus de la voix
+        x, o = ambiances.fond(nom, (a - de) / fps, int(de)) * S.db(S.REF + gain), int(de / fps * S.SR)
+        x = x[:max(0, n - o)]
+        fx[o:o + len(x)] += x
 
     pv = os.path.join(S.ROOT, 'public', 'voix', vid + '.wav')
     voix = S.load(pv) if q['mots'] and os.path.exists(pv) else None
