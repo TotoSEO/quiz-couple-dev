@@ -235,17 +235,24 @@ qu'aucun cookie n'est posé avant la réponse.
 
 - **Le message de Google** n'apparaît que s'il est **publié** dans AdSense
   (Confidentialité et messages → Récupération sur le blocage des annonces).
-  Le 22 décembre 2026, la balise détectait le bloqueur et ne recevait aucun
-  message à afficher. Son texte, ses langues, sa forme (fenêtre au centre ou
-  barre en bas, refermable ou non) se règlent là, jamais dans le code. Une
-  forme refermable, « Autoriser ou ignorer », garde les visiteurs qui
-  achètent l'évaluation ou le livre avec leur bloqueur.
+  Son texte, ses langues, sa forme se règlent là, jamais dans le code. Thomas
+  l'a publié le 22 décembre 2026 : une fenêtre au centre, refermable, en
+  français seulement ce jour-là (les six autres langues du site existent dans
+  la liste de Google et s'ajoutent par « Modifier » → « Langues
+  supplémentaires » → « Publier » ; Google choisit d'après la langue de
+  l'appareil). Pour la voir : `?fc=alwaysshow&fctype=ab` à la fin d'une
+  adresse, avec un bloqueur.
+- **Sur téléphone, Google n'affiche rien** : il voit le bloqueur (statut
+  « extension ») et ne montre pas son message (essayé sous Android, Firefox
+  Android et iPhone). Un filtre réseau (DNS) non plus.
+- **Une fois fermé, il revenait à chaque page.** `soutien.js` note la
+  fermeture et ne charge plus la balise pendant sept jours.
 - **Notre barre** remplace le second code, le « message de protection contre
   les erreurs » : celui de Google est toujours en anglais, sans bouton pour le
   fermer, 168 px de haut sur un téléphone, et s'affiche même sans message
   publié. La nôtre parle la langue de la page (`soutien` de common.json, sept
-  langues), se ferme pour sept jours, et ne sort que si le bloqueur arrête
-  aussi Google. uBlock Origin est dans ce cas partout
+  langues), se ferme pour sept jours, et ne sort que si Google n'affiche rien
+  six secondes après sa balise : bloqueur qui l'arrête, ou téléphone. uBlock Origin est dans ce cas partout
   (`||fundingchoicesmessages.google.com^$3p` dans ses filtres par défaut) ;
   Adblock Plus et AdGuard laissent passer Google.
 - **Ni dans pub.js ni sous un nom publicitaire** : la Liste FR des bloqueurs
@@ -263,7 +270,7 @@ qu'aucun cookie n'est posé avant la réponse.
   besoin de sa balise chez tout le monde : c'est AdSense qui la charge alors,
   `soutien.js` ne doit pas être le seul à le faire.
 - Vérification : `scratchpad/adb/final.mjs <L> <H> <clair|sombre> <langue>` de
-  la session (sept situations, Google et AdSense doublés, fermeture, retour
+  la session (neuf situations, Google et AdSense doublés, fermeture, retour
   des annonces) et `essai.mjs` (la vraie balise de Google, sans annonce).
 
 ### Ce qui attend
