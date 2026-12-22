@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r57",
+  "sujet": "r59",
   "publier_a": "2027-01-20T13:00:00+01:00",
   "variantes": {
     "en": {
@@ -14,29 +14,29 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r57",
-        "version": "7a0d9a1cbc72",
+        "video": "r59",
+        "version": "1c4d6659bfdf",
         "son": {
-          "id": "662609233469295",
-          "titre": "On the Nature of Daylight",
-          "artiste": "Max Richter",
-          "volume": 30,
+          "id": "1200199135205667",
+          "titre": "Wait",
+          "artiste": "M83",
+          "volume": 26,
           "impose": true,
           "secours": [
             {
+              "id": "719012620389276",
+              "titre": "Wait",
+              "artiste": "M83",
+              "volume": 26
+            },
+            {
+              "id": "612156453778869",
+              "titre": "Wait",
+              "artiste": "M83",
+              "volume": 26
+            },
+            {
               "id": "317987770868481",
-              "titre": "On the Nature of Daylight",
-              "artiste": "Max Richter",
-              "volume": 30
-            },
-            {
-              "id": "597883069132315",
-              "titre": "On the Nature of Daylight",
-              "artiste": "Max Richter",
-              "volume": 30
-            },
-            {
-              "id": "478334471407915",
               "titre": "On the Nature of Daylight",
               "artiste": "Max Richter",
               "volume": 30
@@ -44,12 +44,12 @@
           ]
         }
       },
-      "legende": "You can look now. They are still there.\n\nSave this for a night when you forget.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "A kiss goodbye, a real question, a phone left in another room. That is the water.\n\nSend this to the one you want to water.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#love",
         "#relationships",
-        "#lovequotes",
-        "#couple"
+        "#love",
+        "#couple",
+        "#relationshipadvice"
       ]
     }
   }

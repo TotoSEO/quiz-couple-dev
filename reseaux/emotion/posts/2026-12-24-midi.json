@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r03",
+  "sujet": "r07",
   "publier_a": "2026-12-24T13:03:00+01:00",
   "variantes": {
     "en": {
@@ -14,37 +14,37 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r03",
-        "version": "9db68d95c9eb",
+        "video": "r07",
+        "version": "c1e944e44179",
         "son": {
-          "id": "554611620527685",
-          "titre": "Past Lives",
-          "artiste": "sapientdream",
-          "volume": 24,
+          "id": "219687547133561",
+          "titre": "Holocene",
+          "artiste": "Bon Iver",
+          "volume": 28,
           "impose": true,
           "secours": [
             {
-              "id": "377081444659054",
-              "titre": "Past Lives",
-              "artiste": "sapientdream",
-              "volume": 24
+              "id": "35886345254297031",
+              "titre": "Holocene",
+              "artiste": "Bon Iver",
+              "volume": 28
             },
             {
-              "id": "377979287892647",
-              "titre": "Past Lives",
-              "artiste": "sapientdream",
-              "volume": 24
+              "id": "1185198418876569",
+              "titre": "Holocene",
+              "artiste": "Bon Iver",
+              "volume": 28
             },
             {
-              "id": "317987770868481",
-              "titre": "On the Nature of Daylight",
-              "artiste": "Max Richter",
-              "volume": 30
+              "id": "34234651236183145",
+              "titre": "Holocene",
+              "artiste": "Bon Iver",
+              "volume": 28
             }
           ]
         }
       },
-      "legende": "Nobody means to. It happens because home is the one place we stop trying.\n\nSend this to the person who waits for you.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "If calm feels strange, it may only mean it is new.\n\nSend this to someone who finally found it.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
         "#relationships",
         "#love",

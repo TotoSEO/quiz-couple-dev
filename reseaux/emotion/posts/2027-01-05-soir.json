@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r28",
+  "sujet": "r30",
   "publier_a": "2027-01-05T21:33:00+01:00",
   "variantes": {
     "en": {
@@ -14,20 +14,20 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r28",
-        "version": "ffcd6259dc5d",
+        "video": "r30",
+        "version": "12e752d1542d",
         "son": {
-          "id": "536136222623627",
-          "titre": "Where's My Love",
-          "artiste": "SYML",
-          "volume": 26,
+          "id": "263308143463612",
+          "titre": "Young and Beautiful",
+          "artiste": "Lana Del Rey",
+          "volume": 24,
           "impose": true,
           "secours": [
             {
-              "id": "509715561638968",
-              "titre": "Where's My Love",
-              "artiste": "SYML",
-              "volume": 26
+              "id": "460498890087610",
+              "titre": "Young and Beautiful",
+              "artiste": "Lana Del Rey",
+              "volume": 24
             },
             {
               "id": "317987770868481",
@@ -38,12 +38,12 @@
           ]
         }
       },
-      "legende": "Nobody remembers who knocked first. Everybody remembers who never did.\n\nSend this to the other side of the door.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Rule three: never tell them you were right all evening.\n\nTag the one who is always right.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
         "#relationships",
+        "#marriage",
         "#love",
-        "#couple",
-        "#relationshipadvice"
+        "#couplegoals"
       ]
     }
   }

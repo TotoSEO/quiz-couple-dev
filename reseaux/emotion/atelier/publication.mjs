@@ -2,14 +2,16 @@
 // [reel, chanson (atelier/sons.json), la légende, la demande, hashtags, place imposée]
 // La légende prolonge la vidéo sans la répéter ; la demande est un seul geste (envoyer, écrire, garder).
 // Les reels sans place imposée prennent les créneaux libres dans l'ordre de cette liste, deux par jour à partir de DEBUT.
-export const DEBUT = '2026-12-23';
+export const DEBUT = '2026-12-22';
+// une heure voulue par Thomas, à la place de la minute calculée par outils/posts.mjs
+export const HEURES_IMPOSEES = { '2026-12-22 midi': '11:00' };
 export const SIGNATURE = 'Test your relationship on quiz-couple.com (link in bio)';
 export const REELS = [
   ['r01', 'another', 'The fight was never the problem. The three days after it were.', 'Send this to the person on the other side of that door.', '#relationships #love #couple #relationshipadvice'],
   ['r02', 'sailor', 'Not a glance. A real look. Try it tonight, for ten seconds.', 'Send this to the person you stopped looking at.', '#relationships #love #couple #marriage'],
   ['r03', 'past', 'Nobody means to. It happens because home is the one place we stop trying.', 'Send this to the person who waits for you.', '#relationships #love #couple #relationshipadvice'],
-  ['r04', 'home', 'Burned food and too many people talking. One day you would pay for this noise.', 'Send this to someone who will be there tonight.', '#christmas #love #relationships #couple'],
-  ['r05', 'jacob', 'From a very old story, The Gift of the Magi. It still works every December.', 'Save this for the next time you look for the perfect gift.', '#christmas #love #relationships #couple'],
+  ['r04', 'home', 'Burned food and too many people talking. One day you would pay for this noise.', 'Send this to someone who will be there tonight.', '#christmas #love #relationships #couple', '2026-12-24 soir'],
+  ['r05', 'jacob', 'From a very old story, The Gift of the Magi. It still works every December.', 'Save this for the next time you look for the perfect gift.', '#christmas #love #relationships #couple', '2026-12-25 midi'],
   ['r06', 'young', 'Bad dancers welcome. The kitchen floor does not judge.', 'Send this to your dance partner.', '#relationships #marriage #love #couplegoals'],
   ['r07', 'holocene', 'If calm feels strange, it may only mean it is new.', 'Send this to someone who finally found it.', '#relationships #love #couple #relationshipadvice'],
   ['r08', 'space', 'Two phones, one couch. Most of us know that evening.', 'Send this to the other side of your couch.', '#relationships #love #couple #relationshipadvice'],
@@ -21,9 +23,9 @@ export const REELS = [
   ['r14', 'myth', 'Fair warning. You will blush, and so will they.', 'Send them a screenshot of your first message.', '#love #relationships #lovequotes #couple'],
   ['r15', 'youth', 'Count yours if you dare. Then plan the next one.', 'Send this to the person you want for Saturday.', '#relationships #love #couple #relationshipadvice'],
   ['r16', 'fourth', 'Some habits are just love with nowhere to go.', 'Call them today. Then come back and tell us.', '#relationships #marriage #love #couplegoals'],
-  ['r17', 'anchor', 'A list of who stayed says more than a list of what went wrong.', 'Tag the one who made the coffee.', '#newyear #love #relationships #couple'],
-  ['r18', 'wait', 'You already know who it is. You knew before the video ended.', 'Send this to them before midnight.', '#newyear #love #relationships #couple'],
-  ['r19', 'runaway', 'No app, no gym, no plan. One question and a bit of silence.', 'Comment the question you will ask tonight.', '#newyear #love #relationships #couple'],
+  ['r17', 'anchor', 'A list of who stayed says more than a list of what went wrong.', 'Tag the one who made the coffee.', '#newyear #love #relationships #couple', '2026-12-31 midi'],
+  ['r18', 'wait', 'You already know who it is. You knew before the video ended.', 'Send this to them before midnight.', '#newyear #love #relationships #couple', '2026-12-31 soir'],
+  ['r19', 'runaway', 'No app, no gym, no plan. One question and a bit of silence.', 'Comment the question you will ask tonight.', '#newyear #love #relationships #couple', '2027-01-01 midi'],
   ['r20', 'sailor', 'Try this one: what did you use to dream about that you never told me.', 'Send this to the person you used to talk to until three.', '#relationships #love #couple #relationshipadvice'],
   ['r21', 'rain', 'What the heart keeps when everything else goes.', 'Send this to someone who stays.', '#relationships #marriage #love #couplegoals'],
   ['r22', 'another', 'Researchers call it a bid for connection. It looks like nothing. It is almost everything.', 'Tag the person who always shows you birds.', '#relationships #love #couple #relationshipadvice'],

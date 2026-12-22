@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r07",
+  "sujet": "r09",
   "publier_a": "2026-12-26T13:09:00+01:00",
   "variantes": {
     "en": {
@@ -14,42 +14,42 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r07",
-        "version": "c1e944e44179",
+        "video": "r09",
+        "version": "ea160fac0637",
         "son": {
-          "id": "219687547133561",
-          "titre": "Holocene",
-          "artiste": "Bon Iver",
-          "volume": 28,
+          "id": "317987770868481",
+          "titre": "On the Nature of Daylight",
+          "artiste": "Max Richter",
+          "volume": 30,
           "impose": true,
           "secours": [
             {
-              "id": "35886345254297031",
-              "titre": "Holocene",
-              "artiste": "Bon Iver",
-              "volume": 28
+              "id": "597883069132315",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
             },
             {
-              "id": "1185198418876569",
-              "titre": "Holocene",
-              "artiste": "Bon Iver",
-              "volume": 28
+              "id": "662609233469295",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
             },
             {
-              "id": "34234651236183145",
-              "titre": "Holocene",
-              "artiste": "Bon Iver",
-              "volume": 28
+              "id": "478334471407915",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
             }
           ]
         }
       },
-      "legende": "If calm feels strange, it may only mean it is new.\n\nSend this to someone who finally found it.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Watch the old couples in the street. They have a rhythm of their own.\n\nTag the person you want to walk slowly with.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
         "#relationships",
+        "#marriage",
         "#love",
-        "#couple",
-        "#relationshipadvice"
+        "#couplegoals"
       ]
     }
   }

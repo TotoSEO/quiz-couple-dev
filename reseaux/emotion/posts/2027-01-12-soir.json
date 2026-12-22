@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r42",
+  "sujet": "r44",
   "publier_a": "2027-01-12T21:41:00+01:00",
   "variantes": {
     "en": {
@@ -14,27 +14,15 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r42",
-        "version": "f97ed621912e",
+        "video": "r44",
+        "version": "5c8613f2f998",
         "son": {
-          "id": "377979287892647",
-          "titre": "Past Lives",
-          "artiste": "sapientdream",
-          "volume": 24,
+          "id": "721401410782992",
+          "titre": "Keep the Rain",
+          "artiste": "Searows",
+          "volume": 26,
           "impose": true,
           "secours": [
-            {
-              "id": "554611620527685",
-              "titre": "Past Lives",
-              "artiste": "sapientdream",
-              "volume": 24
-            },
-            {
-              "id": "377081444659054",
-              "titre": "Past Lives",
-              "artiste": "sapientdream",
-              "volume": 24
-            },
             {
               "id": "317987770868481",
               "titre": "On the Nature of Daylight",
@@ -44,12 +32,12 @@
           ]
         }
       },
-      "legende": "Big words are free. Seven in the morning is not.\n\nTag someone who always shows up.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Nobody can tell you the date. It comes on an ordinary morning.\n\nSend this to someone who needs to hear it.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#relationships",
-        "#love",
-        "#couple",
-        "#relationshipadvice"
+        "#breakup",
+        "#healing",
+        "#movingon",
+        "#relationships"
       ]
     }
   }

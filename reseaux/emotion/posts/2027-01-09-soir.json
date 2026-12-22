@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r36",
+  "sujet": "r38",
   "publier_a": "2027-01-09T21:25:00+01:00",
   "variantes": {
     "en": {
@@ -14,29 +14,29 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r36",
-        "version": "f67cac98afd7",
+        "video": "r38",
+        "version": "9a02f6aa356a",
         "son": {
-          "id": "160804033758092",
-          "titre": "Je te laisserai des mots",
-          "artiste": "Patrick Watson",
-          "volume": 28,
+          "id": "597883069132315",
+          "titre": "On the Nature of Daylight",
+          "artiste": "Max Richter",
+          "volume": 30,
           "impose": true,
           "secours": [
             {
-              "id": "476720185422255",
-              "titre": "Je te laisserai des mots",
-              "artiste": "Patrick Watson",
-              "volume": 28
-            },
-            {
-              "id": "254341097117171",
-              "titre": "Je te laisserai des mots",
-              "artiste": "Patrick Watson",
-              "volume": 28
-            },
-            {
               "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            },
+            {
+              "id": "662609233469295",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            },
+            {
+              "id": "478334471407915",
               "titre": "On the Nature of Daylight",
               "artiste": "Max Richter",
               "volume": 30
@@ -44,12 +44,12 @@
           ]
         }
       },
-      "legende": "It is called kintsugi. The gold is there to be seen.\n\nSend this to someone who was patient with you.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Ask any dog. They understood this a long time ago.\n\nSend this to the one who comes home tonight.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#breakup",
-        "#healing",
-        "#movingon",
-        "#relationships"
+        "#relationships",
+        "#love",
+        "#couple",
+        "#relationshipadvice"
       ]
     }
   }

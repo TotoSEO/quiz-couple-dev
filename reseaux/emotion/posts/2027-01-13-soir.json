@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r44",
+  "sujet": "r46",
   "publier_a": "2027-01-13T21:42:00+01:00",
   "variantes": {
     "en": {
@@ -14,25 +14,37 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r44",
-        "version": "5c8613f2f998",
+        "video": "r46",
+        "version": "cb1e382445e5",
         "son": {
-          "id": "721401410782992",
-          "titre": "Keep the Rain",
-          "artiste": "Searows",
-          "volume": 26,
+          "id": "236192665613785",
+          "titre": "Jacob and the Stone",
+          "artiste": "Emile Mosseri",
+          "volume": 30,
           "impose": true,
           "secours": [
             {
-              "id": "317987770868481",
-              "titre": "On the Nature of Daylight",
-              "artiste": "Max Richter",
+              "id": "797155522726500",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            },
+            {
+              "id": "785302540137138",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            },
+            {
+              "id": "576915105506476",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
               "volume": 30
             }
           ]
         }
       },
-      "legende": "Nobody can tell you the date. It comes on an ordinary morning.\n\nSend this to someone who needs to hear it.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Everyone has one. You hear two seconds and you are back there.\n\nComment the song you still skip.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
         "#breakup",
         "#healing",

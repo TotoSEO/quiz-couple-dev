@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r50",
+  "sujet": "r52",
   "publier_a": "2027-01-16T21:27:00+01:00",
   "variantes": {
     "en": {
@@ -14,42 +14,42 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r50",
-        "version": "65759ff880ff",
+        "video": "r52",
+        "version": "c05a03b0b566",
         "son": {
-          "id": "26995612440076187",
-          "titre": "Saturn",
-          "artiste": "Sleeping At Last",
-          "volume": 28,
+          "id": "27031907703140563",
+          "titre": "Myth",
+          "artiste": "Beach House",
+          "volume": 24,
           "impose": true,
           "secours": [
             {
-              "id": "26286635827680937",
-              "titre": "Saturn",
-              "artiste": "Sleeping At Last",
-              "volume": 28
+              "id": "1479834513051092",
+              "titre": "Myth",
+              "artiste": "Beach House",
+              "volume": 24
             },
             {
-              "id": "27153572284268539",
-              "titre": "Saturn",
-              "artiste": "Sleeping At Last",
-              "volume": 28
+              "id": "3135442196728779",
+              "titre": "Myth",
+              "artiste": "Beach House",
+              "volume": 24
             },
             {
-              "id": "38109698712009580",
-              "titre": "Saturn",
-              "artiste": "Sleeping At Last",
-              "volume": 28
+              "id": "28279037058359830",
+              "titre": "Myth",
+              "artiste": "Beach House",
+              "volume": 24
             }
           ]
         }
       },
-      "legende": "Being chosen once is luck. Being chosen every morning is something else.\n\nTag the one you choose again today.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "When did you last print a photo of the two of you.\n\nSend them the worst picture you have of you both.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#love",
         "#relationships",
-        "#lovequotes",
-        "#couple"
+        "#marriage",
+        "#love",
+        "#couplegoals"
       ]
     }
   }

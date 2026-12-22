@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r30",
+  "sujet": "r32",
   "publier_a": "2027-01-06T21:24:00+01:00",
   "variantes": {
     "en": {
@@ -14,36 +14,42 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r30",
-        "version": "12e752d1542d",
+        "video": "r32",
+        "version": "55c89020d1d7",
         "son": {
-          "id": "263308143463612",
-          "titre": "Young and Beautiful",
-          "artiste": "Lana Del Rey",
-          "volume": 24,
+          "id": "25161213113528652",
+          "titre": "Anchor",
+          "artiste": "Novo Amor",
+          "volume": 28,
           "impose": true,
           "secours": [
             {
-              "id": "460498890087610",
-              "titre": "Young and Beautiful",
-              "artiste": "Lana Del Rey",
-              "volume": 24
+              "id": "4124400137820465",
+              "titre": "Anchor",
+              "artiste": "Novo Amor",
+              "volume": 28
             },
             {
-              "id": "317987770868481",
-              "titre": "On the Nature of Daylight",
-              "artiste": "Max Richter",
-              "volume": 30
+              "id": "36124220127221210",
+              "titre": "Anchor",
+              "artiste": "Novo Amor",
+              "volume": 28
+            },
+            {
+              "id": "27000389969636467",
+              "titre": "Anchor",
+              "artiste": "Novo Amor",
+              "volume": 28
             }
           ]
         }
       },
-      "legende": "Rule three: never tell them you were right all evening.\n\nTag the one who is always right.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "You do not need to say why. Just say thank you.\n\nText that person now.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#relationships",
-        "#marriage",
+        "#family",
         "#love",
-        "#couplegoals"
+        "#relationships",
+        "#marriage"
       ]
     }
   }

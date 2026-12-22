@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r24",
+  "sujet": "r26",
   "publier_a": "2027-01-03T21:27:00+01:00",
   "variantes": {
     "en": {
@@ -14,31 +14,37 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r24",
-        "version": "855778b8c93d",
+        "video": "r26",
+        "version": "f1e6521b3703",
         "son": {
-          "id": "737229601073252",
-          "titre": "To Build a Home",
-          "artiste": "The Cinematic Orchestra",
-          "volume": 28,
+          "id": "785302540137138",
+          "titre": "Jacob and the Stone",
+          "artiste": "Emile Mosseri",
+          "volume": 30,
           "impose": true,
           "secours": [
             {
-              "id": "776700315015834",
-              "titre": "To Build a Home",
-              "artiste": "The Cinematic Orchestra",
-              "volume": 28
+              "id": "797155522726500",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
             },
             {
-              "id": "317987770868481",
-              "titre": "On the Nature of Daylight",
-              "artiste": "Max Richter",
+              "id": "236192665613785",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            },
+            {
+              "id": "576915105506476",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
               "volume": 30
             }
           ]
         }
       },
-      "legende": "Hello is easy to love. Goodbye shows you who is who.\n\nSend this to the one who waits until you are out of sight.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "You can learn a lot about someone from the way they hold an umbrella.\n\nTag the one with the wet shoulder.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
         "#love",
         "#relationships",

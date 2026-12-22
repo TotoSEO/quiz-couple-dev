@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r34",
+  "sujet": "r36",
   "publier_a": "2027-01-08T21:32:00+01:00",
   "variantes": {
     "en": {
@@ -14,15 +14,27 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r34",
-        "version": "00fe09757d37",
+        "video": "r36",
+        "version": "f67cac98afd7",
         "son": {
-          "id": "25772823982344542",
-          "titre": "Youth",
-          "artiste": "Daughter",
-          "volume": 26,
+          "id": "160804033758092",
+          "titre": "Je te laisserai des mots",
+          "artiste": "Patrick Watson",
+          "volume": 28,
           "impose": true,
           "secours": [
+            {
+              "id": "476720185422255",
+              "titre": "Je te laisserai des mots",
+              "artiste": "Patrick Watson",
+              "volume": 28
+            },
+            {
+              "id": "254341097117171",
+              "titre": "Je te laisserai des mots",
+              "artiste": "Patrick Watson",
+              "volume": 28
+            },
             {
               "id": "317987770868481",
               "titre": "On the Nature of Daylight",
@@ -32,12 +44,12 @@
           ]
         }
       },
-      "legende": "It sounds polite. It is a door closing very quietly.\n\nSend this to someone you want to hear.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "It is called kintsugi. The gold is there to be seen.\n\nSend this to someone who was patient with you.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#relationships",
-        "#love",
-        "#couple",
-        "#relationshipadvice"
+        "#breakup",
+        "#healing",
+        "#movingon",
+        "#relationships"
       ]
     }
   }

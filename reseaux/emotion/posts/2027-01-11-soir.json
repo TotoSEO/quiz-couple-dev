@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r40",
+  "sujet": "r42",
   "publier_a": "2027-01-11T21:36:00+01:00",
   "variantes": {
     "en": {
@@ -14,25 +14,25 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r40",
-        "version": "204d05d44b95",
+        "video": "r42",
+        "version": "f97ed621912e",
         "son": {
-          "id": "1213780303052681",
-          "titre": "Runaway",
-          "artiste": "AURORA",
+          "id": "377979287892647",
+          "titre": "Past Lives",
+          "artiste": "sapientdream",
           "volume": 24,
           "impose": true,
           "secours": [
             {
-              "id": "632717521776245",
-              "titre": "Runaway",
-              "artiste": "AURORA",
+              "id": "554611620527685",
+              "titre": "Past Lives",
+              "artiste": "sapientdream",
               "volume": 24
             },
             {
-              "id": "527055403750017",
-              "titre": "Runaway",
-              "artiste": "AURORA",
+              "id": "377081444659054",
+              "titre": "Past Lives",
+              "artiste": "sapientdream",
               "volume": 24
             },
             {
@@ -44,12 +44,12 @@
           ]
         }
       },
-      "legende": "For everyone who knows the arrivals hall by heart.\n\nTag the one on the other side.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Big words are free. Seven in the morning is not.\n\nTag someone who always shows up.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#longdistance",
-        "#love",
         "#relationships",
-        "#couple"
+        "#love",
+        "#couple",
+        "#relationshipadvice"
       ]
     }
   }

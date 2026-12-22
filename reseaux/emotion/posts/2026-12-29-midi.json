@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r13",
+  "sujet": "r15",
   "publier_a": "2026-12-29T13:00:00+01:00",
   "variantes": {
     "en": {
@@ -14,42 +14,30 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r13",
-        "version": "45385339e35d",
+        "video": "r15",
+        "version": "e2a33c18a6dc",
         "son": {
-          "id": "26286635827680937",
-          "titre": "Saturn",
-          "artiste": "Sleeping At Last",
-          "volume": 28,
+          "id": "25772823982344542",
+          "titre": "Youth",
+          "artiste": "Daughter",
+          "volume": 26,
           "impose": true,
           "secours": [
             {
-              "id": "27153572284268539",
-              "titre": "Saturn",
-              "artiste": "Sleeping At Last",
-              "volume": 28
-            },
-            {
-              "id": "26995612440076187",
-              "titre": "Saturn",
-              "artiste": "Sleeping At Last",
-              "volume": 28
-            },
-            {
-              "id": "38109698712009580",
-              "titre": "Saturn",
-              "artiste": "Sleeping At Last",
-              "volume": 28
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
             }
           ]
         }
       },
-      "legende": "Make a list of what annoys you. In forty years it will be your best story.\n\nTag the one who snores.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Count yours if you dare. Then plan the next one.\n\nSend this to the person you want for Saturday.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
         "#relationships",
-        "#marriage",
         "#love",
-        "#couplegoals"
+        "#couple",
+        "#relationshipadvice"
       ]
     }
   }

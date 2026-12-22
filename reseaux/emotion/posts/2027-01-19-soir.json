@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r56",
+  "sujet": "r58",
   "publier_a": "2027-01-19T21:30:00+01:00",
   "variantes": {
     "en": {
@@ -14,30 +14,42 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r56",
-        "version": "5b0003e313f6",
+        "video": "r58",
+        "version": "21ae49bcfe04",
         "son": {
-          "id": "25772823982344542",
-          "titre": "Youth",
-          "artiste": "Daughter",
-          "volume": 26,
+          "id": "676212628527425",
+          "titre": "Sailor Song",
+          "artiste": "Gigi Perez",
+          "volume": 24,
           "impose": true,
           "secours": [
             {
-              "id": "317987770868481",
-              "titre": "On the Nature of Daylight",
-              "artiste": "Max Richter",
-              "volume": 30
+              "id": "533512836228415",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            },
+            {
+              "id": "708509865587914",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            },
+            {
+              "id": "1688822195160073",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
             }
           ]
         }
       },
-      "legende": "Researchers call it a repair attempt. It can be a joke, a look, a silly voice.\n\nTag the one who makes you laugh in the middle of a fight.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "For the ones watching this alone tonight. You are in good company.\n\nSend this to a friend who needs it.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#relationships",
-        "#love",
-        "#couple",
-        "#relationshipadvice"
+        "#breakup",
+        "#healing",
+        "#movingon",
+        "#relationships"
       ]
     }
   }

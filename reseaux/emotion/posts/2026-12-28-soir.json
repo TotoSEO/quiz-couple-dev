@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r12",
+  "sujet": "r14",
   "publier_a": "2026-12-28T21:25:00+01:00",
   "variantes": {
     "en": {
@@ -14,37 +14,37 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r12",
-        "version": "1b33d8bbcf91",
+        "video": "r14",
+        "version": "64a93f457eec",
         "son": {
-          "id": "476720185422255",
-          "titre": "Je te laisserai des mots",
-          "artiste": "Patrick Watson",
-          "volume": 28,
+          "id": "1479834513051092",
+          "titre": "Myth",
+          "artiste": "Beach House",
+          "volume": 24,
           "impose": true,
           "secours": [
             {
-              "id": "160804033758092",
-              "titre": "Je te laisserai des mots",
-              "artiste": "Patrick Watson",
-              "volume": 28
+              "id": "3135442196728779",
+              "titre": "Myth",
+              "artiste": "Beach House",
+              "volume": 24
             },
             {
-              "id": "254341097117171",
-              "titre": "Je te laisserai des mots",
-              "artiste": "Patrick Watson",
-              "volume": 28
+              "id": "27031907703140563",
+              "titre": "Myth",
+              "artiste": "Beach House",
+              "volume": 24
             },
             {
-              "id": "317987770868481",
-              "titre": "On the Nature of Daylight",
-              "artiste": "Max Richter",
-              "volume": 30
+              "id": "28279037058359830",
+              "titre": "Myth",
+              "artiste": "Beach House",
+              "volume": 24
             }
           ]
         }
       },
-      "legende": "My favorite one is still: text me when you get home.\n\nComment the sentence they always say.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "Fair warning. You will blush, and so will they.\n\nSend them a screenshot of your first message.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
         "#love",
         "#relationships",

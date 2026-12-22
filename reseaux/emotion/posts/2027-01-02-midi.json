@@ -6,7 +6,7 @@
   "gabarit": "emotion",
   "categorie": "emotion",
   "theme": "dark",
-  "sujet": "r21",
+  "sujet": "r23",
   "publier_a": "2027-01-02T12:52:00+01:00",
   "variantes": {
     "en": {
@@ -14,15 +14,27 @@
         "gabarit": "emotion",
         "langue": "en",
         "theme": "dark",
-        "video": "r21",
-        "version": "3851ede4ed91",
+        "video": "r23",
+        "version": "44a54fabb8eb",
         "son": {
-          "id": "721401410782992",
-          "titre": "Keep the Rain",
-          "artiste": "Searows",
-          "volume": 26,
+          "id": "377081444659054",
+          "titre": "Past Lives",
+          "artiste": "sapientdream",
+          "volume": 24,
           "impose": true,
           "secours": [
+            {
+              "id": "554611620527685",
+              "titre": "Past Lives",
+              "artiste": "sapientdream",
+              "volume": 24
+            },
+            {
+              "id": "377979287892647",
+              "titre": "Past Lives",
+              "artiste": "sapientdream",
+              "volume": 24
+            },
             {
               "id": "317987770868481",
               "titre": "On the Nature of Daylight",
@@ -32,12 +44,12 @@
           ]
         }
       },
-      "legende": "What the heart keeps when everything else goes.\n\nSend this to someone who stays.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "legende": "A light, a plate, an unlocked door. That is how some people say it.\n\nTag the one who leaves the light on.\n\nTest your relationship on quiz-couple.com (link in bio)",
       "hashtags": [
-        "#relationships",
-        "#marriage",
         "#love",
-        "#couplegoals"
+        "#relationships",
+        "#lovequotes",
+        "#couple"
       ]
     }
   }
