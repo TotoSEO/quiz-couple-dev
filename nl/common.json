@@ -317,5 +317,11 @@
   "preuves": {
     "rapport": "[[{{n}} mensen]] hebben hun rapport al ontgrendeld",
     "theme": "[[{{n}} koppels]] hebben hun relatiehoroscoop al ontgrendeld"
+  },
+  "soutien": {
+    "titre": "Je gebruikt een adblocker",
+    "texte": "Onze quizzen en spelletjes zijn gratis dankzij advertenties. Wil je ons helpen? Sta ze toe op deze site en laad de pagina opnieuw. Bedankt!",
+    "recharger": "Pagina opnieuw laden",
+    "fermer": "Sluiten"
   }
 }

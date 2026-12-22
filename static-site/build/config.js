@@ -1154,6 +1154,12 @@ export const ADSENSE = {
   },
 };
 
+// La balise « Récupération sur le blocage des annonces » d'AdSense (22 décembre
+// 2026, Thomas). js/soutien.js ne la charge que chez ceux qui ont un bloqueur ;
+// le message lui-même se règle et se publie dans AdSense (Confidentialité et
+// messages). `null` retire tout : la balise, notre barre et la détection.
+export const BALISE_BLOQUEUR = 'https://fundingchoicesmessages.google.com/i/pub-3699606544344200?ers=1';
+
 // Pages qui gardent la régie quel que soit le groupe. Vide depuis la
 // relecture du 5 décembre 2026 : le quiz coquin, l'action ou vérité coquine,
 // la compatibilité sexuelle et le test de pureté sont suggestifs (strip-tease,

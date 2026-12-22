@@ -154,6 +154,7 @@ du site. Pas de délégué à la protection des données (non obligatoire).
 - **Finalité** : mesure d'audience de Google, et publicité, personnalisée ou non.
 - **Base légale** : le consentement, recueilli par la plateforme InMobi Choice (TCF v2.3 de l'IAB Europe), qui le transmet à chaque partenaire, Google compris (AdSense depuis le 5 décembre 2026). Les signaux de Google partent refusés tant qu'il n'y a pas de réponse.
 - **Durée** : celle des partenaires, réglable depuis « Gérer mes cookies ».
+- **Le message aux bloqueurs de publicités** (depuis le 22 décembre 2026) : chez qui a un bloqueur, et chez eux seuls, le site charge le message de Google « Récupération sur le blocage des annonces ». Google dépose alors les cookies FCCDCF (390 jours) et FCNEC (365 jours). Le site garde sur l'appareil deux dates, sans identifiant : un bloqueur a été vu (`qc-bloqueur`, trente jours) et notre barre a été fermée (`qc-soutien`, sept jours).
 
 ### 11. La sécurité du site
 

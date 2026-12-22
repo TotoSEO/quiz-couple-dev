@@ -318,5 +318,11 @@
   "preuves": {
     "rapport": "[[{{n}} personnes]] ont déjà débloqué leur rapport",
     "theme": "[[{{n}} couples]] ont déjà débloqué leur thème astral"
+  },
+  "soutien": {
+    "titre": "Vous avez un bloqueur de publicités",
+    "texte": "Les quiz et les jeux sont gratuits grâce à la publicité. Pour nous aider, autorisez-la sur ce site puis rechargez la page. Merci !",
+    "recharger": "Recharger la page",
+    "fermer": "Fermer"
   }
 }

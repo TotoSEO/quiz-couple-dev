@@ -222,6 +222,50 @@ Annonces → crayon à côté de quiz-couple.com :
   (Administration → Associations de produits → AdSense), pour lire le revenu
   par page et par source.
 
+### Le message à ceux qui ont un bloqueur (22 décembre 2026)
+
+Thomas a donné les deux codes « Récupération sur le blocage des annonces »
+d'AdSense, avec sa question : « on est d'accord que c'est uniquement quand un
+bloqueur a été détecté hein ? » Oui, et le site en fait un peu plus que
+Google : `js/soutien.js` cherche d'abord un bloqueur, et ne charge la balise
+de Google (`BALISE_BLOQUEUR` de config.js, 71 Ko compressés) que s'il en voit
+un. Essayée telle quelle, elle déposait les cookies FCCDCF et FCNEC chez tout
+le monde, sans bloqueur, alors que la politique de confidentialité promet
+qu'aucun cookie n'est posé avant la réponse.
+
+- **Le message de Google** n'apparaît que s'il est **publié** dans AdSense
+  (Confidentialité et messages → Récupération sur le blocage des annonces).
+  Le 22 décembre 2026, la balise détectait le bloqueur et ne recevait aucun
+  message à afficher. Son texte, ses langues, sa forme (fenêtre au centre ou
+  barre en bas, refermable ou non) se règlent là, jamais dans le code. Une
+  forme refermable, « Autoriser ou ignorer », garde les visiteurs qui
+  achètent l'évaluation ou le livre avec leur bloqueur.
+- **Notre barre** remplace le second code, le « message de protection contre
+  les erreurs » : celui de Google est toujours en anglais, sans bouton pour le
+  fermer, 168 px de haut sur un téléphone, et s'affiche même sans message
+  publié. La nôtre parle la langue de la page (`soutien` de common.json, sept
+  langues), se ferme pour sept jours, et ne sort que si le bloqueur arrête
+  aussi Google. uBlock Origin est dans ce cas partout
+  (`||fundingchoicesmessages.google.com^$3p` dans ses filtres par défaut) ;
+  Adblock Plus et AdGuard laissent passer Google.
+- **Ni dans pub.js ni sous un nom publicitaire** : la Liste FR des bloqueurs
+  arrête tout fichier `/js/pub.js`. L'absence de son témoin (`window.__qcPub`)
+  est d'ailleurs l'un des trois signes d'un bloqueur, avec un appât masqué et
+  adsbygoogle.js arrêté. L'appât ne porte jamais la classe `adsbygoogle` :
+  AdSense remplirait cette boîte invisible.
+- **Où** : les pages à publicité seulement ; jamais l'évaluation, le livre, le
+  thème astral ni les pages légales.
+- **Les chiffres d'AdSense** (page des messages) : le « taux de blocage » n'y
+  veut rien dire, la balise n'étant chargée que chez les bloqueurs. Les
+  annonces réautorisées sont comptées : un appareil où un bloqueur a été vu
+  charge la balise pendant trente jours.
+- **À la bascule de janvier**, le message de consentement de Google aura
+  besoin de sa balise chez tout le monde : c'est AdSense qui la charge alors,
+  `soutien.js` ne doit pas être le seul à le faire.
+- Vérification : `scratchpad/adb/final.mjs <L> <H> <clair|sombre> <langue>` de
+  la session (sept situations, Google et AdSense doublés, fermeture, retour
+  des annonces) et `essai.mjs` (la vraie balise de Google, sans annonce).
+
 ### Ce qui attend
 
 - **La fin du préavis (vers le 6 janvier 2027)** : la part passe à 1, les

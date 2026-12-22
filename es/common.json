@@ -317,5 +317,11 @@
   "preuves": {
     "rapport": "[[{{n}} personas]] ya han desbloqueado su informe",
     "theme": "[[{{n}} parejas]] ya han desbloqueado su carta astral"
+  },
+  "soutien": {
+    "titre": "Tienes un bloqueador de anuncios",
+    "texte": "Los quiz y los juegos son gratis gracias a la publicidad. Si quieres ayudarnos, permítela en esta web y recarga la página. ¡Gracias!",
+    "recharger": "Recargar la página",
+    "fermer": "Cerrar"
   }
 }

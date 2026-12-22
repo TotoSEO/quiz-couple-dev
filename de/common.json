@@ -317,5 +317,11 @@
   "preuves": {
     "rapport": "[[{{n}} Menschen]] haben ihren Bericht schon freigeschaltet",
     "theme": "[[{{n}} Paare]] haben ihr Partnerhoroskop schon freigeschaltet"
+  },
+  "soutien": {
+    "titre": "Du nutzt einen Werbeblocker",
+    "texte": "Unsere Quiz und Spiele sind dank Werbung kostenlos. Wenn du uns helfen möchtest, erlaube sie auf dieser Seite und lade neu. Danke!",
+    "recharger": "Seite neu laden",
+    "fermer": "Schließen"
   }
 }

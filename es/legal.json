@@ -54,6 +54,7 @@
     "s3Item2": "Si rechazas, no se recoge ningún dato de navegación y los anuncios mostrados no son personalizados. Nuestra propia medición de audiencia, descrita en el punto 2.4, sigue funcionando: no utiliza ni cookies ni datos personales",
     "s3Item3": "Los datos de medición de audiencia están anonimizados y no permiten identificarle personalmente",
     "s3Item4": "Si aceptas, Google y los demás socios usan estas cookies publicitarias para mostrarte anuncios basados en tus visitas a este sitio y a otros sitios. Puedes desactivar la publicidad personalizada de Google en la <a href='https://adssettings.google.com/' target='_blank' rel='noopener'>configuración de anuncios</a>, y la de otros proveedores en <a href='https://www.youronlinechoices.eu/' target='_blank' rel='noopener'>Your Online Choices</a>",
+    "s3Item5": "Si usas un bloqueador de anuncios, el sitio carga un mensaje de Google que te propone volver a permitir los anuncios. Google instala entonces dos cookies vinculadas a ese mensaje (FCCDCF y FCNEC), que se conservan trece meses como máximo. Sin bloqueador, ese mensaje no se carga",
     "s3Outro": "Puedes cambiar de opinión en cualquier momento con el enlace «Gestionar las cookies» al pie de cada página. Para más información sobre la gestión de cookies por parte de Google, consulta la <a href='https://policies.google.com/privacy' target='_blank' rel='noopener'>política de privacidad de Google</a>.",
     "s4Title": "4. Seguridad",
     "s4Intro": "Implementamos las siguientes medidas de seguridad para proteger su navegación:",
