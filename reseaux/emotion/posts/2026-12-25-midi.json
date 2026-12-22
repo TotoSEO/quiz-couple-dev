@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2026-12-25",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r05",
+  "publier_a": "2026-12-25T13:08:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r05",
+        "version": "590d1d460bf0",
+        "son": {
+          "id": "797155522726500",
+          "titre": "Jacob and the Stone",
+          "artiste": "Emile Mosseri",
+          "volume": 30,
+          "impose": true,
+          "secours": [
+            {
+              "id": "785302540137138",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            },
+            {
+              "id": "236192665613785",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            },
+            {
+              "id": "576915105506476",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "From a very old story, The Gift of the Magi. It still works every December.\n\nSave this for the next time you look for the perfect gift.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#christmas",
+        "#love",
+        "#relationships",
+        "#couple"
+      ]
+    }
+  }
+}

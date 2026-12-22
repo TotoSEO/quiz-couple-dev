@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2026-12-29",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r14",
+  "publier_a": "2026-12-29T21:32:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r14",
+        "version": "64a93f457eec",
+        "son": {
+          "id": "1479834513051092",
+          "titre": "Myth",
+          "artiste": "Beach House",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "3135442196728779",
+              "titre": "Myth",
+              "artiste": "Beach House",
+              "volume": 24
+            },
+            {
+              "id": "27031907703140563",
+              "titre": "Myth",
+              "artiste": "Beach House",
+              "volume": 24
+            },
+            {
+              "id": "28279037058359830",
+              "titre": "Myth",
+              "artiste": "Beach House",
+              "volume": 24
+            }
+          ]
+        }
+      },
+      "legende": "Fair warning. You will blush, and so will they.\n\nSend them a screenshot of your first message.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#love",
+        "#relationships",
+        "#lovequotes",
+        "#couple"
+      ]
+    }
+  }
+}

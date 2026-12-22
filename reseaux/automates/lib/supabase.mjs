@@ -48,10 +48,21 @@ export class Base {
 
   // Un échec réseau de fetch ne dit que « fetch failed » : on remonte la
   // cause (ECONNRESET, ETIMEDOUT, UND_ERR_...) pour que le journal serve.
-  async brut(chemin, options = {}) {
+  // Un rendu occupe le processus plusieurs minutes : la connexion gardée
+  // ouverte a été coupée entre-temps, et la première requête d'après tombe
+  // dans le vide (EPIPE, 22 décembre 2026 : le reel était fabriqué, puis
+  // perdu). Une requête à la base repart alors sur une connexion neuve ;
+  // une création (POST) seulement quand rien n'est parti.
+  async brut(chemin, options = {}, essai = 1) {
     try {
       return await fetch(this.url + chemin, { ...options, headers: this.entetes(options.headers) });
     } catch (e) {
+      const code = e.cause?.code;
+      const sansRisque = code === 'EPIPE' || (options.method !== 'POST' && ['ECONNRESET', 'UND_ERR_SOCKET', 'ETIMEDOUT'].includes(code));
+      if (sansRisque && essai < 4 && chemin.startsWith('/rest/v1/')) {
+        await new Promise((ok) => setTimeout(ok, 200 * essai));
+        return this.brut(chemin, options, essai + 1);
+      }
       const cause = e.cause ? ` (${e.cause.code || e.cause.message || e.cause})` : '';
       const err = new Error(`Supabase ${options.method || 'GET'} ${chemin.split('?')[0]} : ${e.message}${cause}`);
       err.reseau = true;

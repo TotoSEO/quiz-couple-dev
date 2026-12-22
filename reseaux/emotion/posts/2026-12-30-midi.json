@@ -1,0 +1,44 @@
+{
+  "langue": "en",
+  "jour": "2026-12-30",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r15",
+  "publier_a": "2026-12-30T12:58:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r15",
+        "version": "e2a33c18a6dc",
+        "son": {
+          "id": "25772823982344542",
+          "titre": "Youth",
+          "artiste": "Daughter",
+          "volume": 26,
+          "impose": true,
+          "secours": [
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Count yours if you dare. Then plan the next one.\n\nSend this to the person you want for Saturday.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#relationships",
+        "#love",
+        "#couple",
+        "#relationshipadvice"
+      ]
+    }
+  }
+}
