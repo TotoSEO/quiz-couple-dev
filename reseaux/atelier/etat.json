@@ -1,66 +1,870 @@
 {
-  "genere_le": "2026-12-21T10:32:06.656Z",
+  "genere_le": "2026-12-22T03:21:04.076Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-21",
+  "aujourdhui": "2026-12-22",
   "melange": {
-    "midi": {
-      "1": "choisirait",
-      "2": "choisirait",
-      "3": "choisirait",
-      "4": "choisirait",
-      "5": "choisirait",
-      "6": "tu-preferes",
-      "7": "choisirait"
-    },
-    "soir": {
-      "1": "tu-preferes",
-      "2": "connais-tu",
-      "3": "tu-preferes",
-      "4": "tu-preferes",
-      "5": "connais-tu",
-      "6": "baton",
-      "7": "tu-preferes"
-    },
-    "matin": "choisirait"
+    "midi": "emotion",
+    "soir": "emotion",
+    "matin": {
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null,
+      "6": null,
+      "7": null
+    }
   },
-  "reserve_jours": 101,
-  "a_remplir": [],
-  "a_corriger": [],
+  "reserve_jours": 0,
+  "a_remplir": [
+    {
+      "jour": "2026-12-22",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2026-12-22",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-12",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-12",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-13",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-13",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-14",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-14",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-15",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-15",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-16",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-16",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-17",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-17",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-18",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-18",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-19",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-19",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-20",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-20",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-21",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-21",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-22",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-22",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-23",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-23",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-24",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-24",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-25",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-25",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-26",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-26",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-27",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-27",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-28",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-28",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-29",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-29",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-30",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-30",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-31",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-01-31",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-01",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-01",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-02",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-02",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-03",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-03",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-04",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-04",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-05",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-05",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-06",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-06",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-07",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-07",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-08",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-08",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-09",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-09",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-10",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-10",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-11",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-11",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-12",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-12",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-13",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-13",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-14",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-14",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-15",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-15",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-16",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-16",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-17",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-17",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-18",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-18",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-19",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-19",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-20",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-20",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-21",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-21",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-22",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-22",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-23",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-23",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-24",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-24",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-25",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-25",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-26",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-26",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-27",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-27",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-28",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-02-28",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-01",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-01",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-02",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-02",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-03",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-03",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-04",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-04",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-05",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-05",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-06",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-06",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-07",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-07",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-08",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-08",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-09",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-09",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-10",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-10",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-11",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-11",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-12",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-12",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-13",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-13",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-14",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-14",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-15",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-15",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-16",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-16",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-17",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-17",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-18",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-18",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-19",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-19",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-20",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-20",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-21",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-21",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-22",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-22",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-23",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-23",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-24",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-24",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-25",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-25",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-26",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-26",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-27",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-27",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-28",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-28",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-29",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-29",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-30",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-30",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-31",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-03-31",
+      "creneau": "soir",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-04-01",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-04-01",
+      "creneau": "soir",
+      "categorie": "emotion"
+    }
+  ],
+  "a_corriger": [
+    {
+      "jour": "2026-12-22",
+      "creneau": "midi",
+      "gabarit": "choisirait",
+      "categorie": "choisirait",
+      "statut": "echec",
+      "texte": "What would he choose?",
+      "erreur": "ancien format retiré le 22 décembre 2026"
+    },
+    {
+      "jour": "2026-12-22",
+      "creneau": "soir",
+      "gabarit": "connais-tu",
+      "categorie": "connais-tu",
+      "statut": "echec",
+      "texte": "How well do you know your partner?",
+      "erreur": "ancien format retiré le 22 décembre 2026"
+    },
+    {
+      "jour": "2026-12-23",
+      "creneau": "matin",
+      "gabarit": "choisirait",
+      "categorie": "choisirait",
+      "statut": "echec",
+      "texte": "What would she choose?",
+      "erreur": "ancien format retiré le 22 décembre 2026"
+    }
+  ],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-11-21",
-      "creneau": "matin",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-21",
-      "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "publie",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-21",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "publie",
-      "texte": null,
-      "erreur": null
-    },
     {
       "jour": "2026-11-22",
       "creneau": "matin",
@@ -867,7 +1671,7 @@
       "creneau": "soir",
       "gabarit": "tu-preferes",
       "categorie": "tu-preferes",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": "Would you rather: couple edition",
       "erreur": null
     },
@@ -876,2994 +1680,393 @@
       "creneau": "matin",
       "gabarit": "choisirait",
       "categorie": "choisirait",
-      "statut": "rendu",
+      "statut": "echec",
       "texte": "What would she choose?",
-      "erreur": null
+      "erreur": "ancien format retiré le 22 décembre 2026"
     },
     {
       "jour": "2026-12-22",
       "creneau": "midi",
       "gabarit": "choisirait",
       "categorie": "choisirait",
-      "statut": "rendu",
+      "statut": "echec",
       "texte": "What would he choose?",
-      "erreur": null
+      "erreur": "ancien format retiré le 22 décembre 2026"
     },
     {
       "jour": "2026-12-22",
       "creneau": "soir",
       "gabarit": "connais-tu",
       "categorie": "connais-tu",
+      "statut": "echec",
+      "texte": "How well do you know your partner?",
+      "erreur": "ancien format retiré le 22 décembre 2026"
+    },
+    {
+      "jour": "2026-12-23",
+      "creneau": "matin",
+      "gabarit": "choisirait",
+      "categorie": "choisirait",
+      "statut": "echec",
+      "texte": "What would she choose?",
+      "erreur": "ancien format retiré le 22 décembre 2026"
+    },
+    {
+      "jour": "2026-12-23",
+      "creneau": "midi",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "rendu",
-      "texte": "How well do you know your partner?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2026-12-23",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
+      "creneau": "soir",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "rendu",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-12-23",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-12-23",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2026-12-24",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2026-12-24",
       "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "What would he choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2026-12-24",
       "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
       "texte": null,
       "erreur": null
     },
     {
       "jour": "2026-12-25",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-12-25",
       "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "What would he choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2026-12-25",
       "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
       "texte": null,
       "erreur": null
     },
     {
       "jour": "2026-12-26",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-12-26",
       "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2026-12-26",
       "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
       "texte": null,
       "erreur": null
     },
     {
       "jour": "2026-12-27",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-12-27",
       "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "What would she choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2026-12-27",
       "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2026-12-28",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2026-12-28",
       "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "What would she choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2026-12-28",
       "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2026-12-29",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2026-12-29",
       "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "What would she choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2026-12-29",
       "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-12-30",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2026-12-30",
       "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "What would she choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2026-12-30",
       "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2026-12-31",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2026-12-31",
       "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "What would she choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2026-12-31",
       "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
       "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-01",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-01",
       "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "What would she choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-01",
       "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
       "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-02",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-02",
       "creneau": "midi",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-02",
       "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
       "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-03",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-03",
       "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "What would he choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-03",
       "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-04",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-04",
       "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "What would he choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-04",
       "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-05",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-05",
       "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "What would he choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-05",
       "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-06",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-06",
       "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "What would he choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-06",
       "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-07",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-07",
       "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "What would he choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-07",
       "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-08",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-08",
       "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "What would he choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-08",
       "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-09",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-09",
       "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-09",
       "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
       "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-10",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-10",
       "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "What would she choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-10",
       "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-11",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-11",
       "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
-      "texte": "What would she choose?",
+      "texte": null,
       "erreur": null
     },
     {
       "jour": "2027-01-11",
       "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-12",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-12",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-12",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-13",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-13",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-13",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-14",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-14",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-14",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-15",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-15",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-15",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-16",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-16",
-      "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-16",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-17",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-17",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-17",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-18",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-18",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-18",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-19",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-19",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-19",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-20",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-20",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-20",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-21",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-21",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-21",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-22",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-22",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-22",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-23",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-23",
-      "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-23",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-24",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-24",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-24",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-25",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-25",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-25",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-26",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-26",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-26",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-27",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-27",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-27",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-28",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-28",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-28",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-29",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-29",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-29",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-30",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-30",
-      "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-30",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-31",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-31",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-01-31",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-01",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-01",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-01",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-02",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-02",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-02",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-03",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-03",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-03",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-04",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-04",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-04",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-05",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-05",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-05",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-06",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-06",
-      "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-06",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-07",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-07",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-07",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-08",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-08",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-08",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-09",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-09",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-09",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-10",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-10",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-10",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-11",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-11",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-11",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-12",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-12",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-12",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-13",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-13",
-      "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-13",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-14",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-14",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-14",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-15",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-15",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-15",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-16",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-16",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-16",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-17",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-17",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-17",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-18",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-18",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-18",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-19",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-19",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-19",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-20",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-20",
-      "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-20",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-21",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-21",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-21",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-22",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-22",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-22",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-23",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-23",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-23",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "Who's more likely to...?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-24",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-24",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-24",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-25",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-25",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-25",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-26",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-26",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-26",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "Who's more likely to...?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-27",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-27",
-      "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-27",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-28",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-28",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-02-28",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-01",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-01",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-01",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-02",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-02",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-02",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "Who's more likely to...?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-03",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-03",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-03",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-04",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-04",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-04",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-05",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-05",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-05",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "Who's more likely to...?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-06",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-06",
-      "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-06",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-07",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-07",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-07",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-08",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-08",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-08",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-09",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-09",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-09",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "Who's more likely to...?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-10",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-10",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-10",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-11",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-11",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-11",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-12",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-12",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-12",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "Who's more likely to...?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-13",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-13",
-      "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-13",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-14",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-14",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-14",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-15",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-15",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-15",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-16",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-16",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-16",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "Who's more likely to...?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-17",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-17",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-17",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-18",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-18",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-18",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-19",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-19",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-19",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "Who's more likely to...?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-20",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-20",
-      "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-20",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-21",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-21",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-21",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-22",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-22",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-22",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-23",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-23",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-23",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-24",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-24",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-24",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-25",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-25",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-25",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-26",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-26",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-26",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-27",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-27",
-      "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-27",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-28",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-28",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-28",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-29",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-29",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-29",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-30",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-30",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-30",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "a_rendre",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-31",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-31",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "a_rendre",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-03-31",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "a_rendre",
-      "texte": "Would you rather: powers?",
-      "erreur": null
-    },
-    {
-      "jour": "2027-04-03",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-04-10",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-04-17",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-04-24",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-05-01",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-05-08",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-05-15",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-05-22",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-05-29",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-06-05",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-06-12",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-06-19",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-06-26",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-07-03",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-07-10",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-07-17",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-07-24",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-07-31",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-08-07",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-08-14",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-08-21",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-08-28",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-09-04",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-09-11",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-09-18",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-09-25",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-10-02",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-10-09",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-10-16",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-10-23",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-10-30",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-11-06",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "a_rendre",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2027-11-13",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
+      "gabarit": "emotion",
+      "categorie": "emotion",
       "statut": "a_rendre",
       "texte": null,
       "erreur": null
@@ -3871,22 +2074,17 @@
   ],
   "idees": [],
   "prochain_creneau": {
-    "connais-tu": {
-      "jour": "2027-01-05",
-      "creneau": "soir"
+    "emotion": {
+      "jour": "2026-12-23",
+      "creneau": "midi"
     },
-    "tu-preferes": {
-      "jour": "2026-12-27",
-      "creneau": "soir"
-    },
+    "connais-tu": null,
+    "tu-preferes": null,
     "phrase": null,
     "carrousel": null,
     "bd": null,
     "dix-mais": null,
-    "baton": {
-      "jour": "2026-12-26",
-      "creneau": "soir"
-    }
+    "baton": null
   },
   "statistiques_j7": [
     {
@@ -6624,17 +4822,53 @@
       "jour": "2026-12-13",
       "creneau": "soir",
       "theme": null
+    },
+    {
+      "variante_id": "6988253c-ec48-4c5f-a5a6-4ccf39b3b1a8",
+      "releve": "j7",
+      "vues": 180,
+      "portee": 156,
+      "likes": 0,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 3,
+      "releve_le": "2026-12-22T03:21:01.177532+00:00",
+      "publie_le": "2026-12-14T16:10:18.965+00:00",
+      "categorie": "tu-preferes",
+      "format": "reel",
+      "gabarit": "tu-preferes",
+      "jour": "2026-12-14",
+      "creneau": "soir",
+      "theme": null
+    },
+    {
+      "variante_id": "644c7e4a-6095-4063-be88-a41dd8345800",
+      "releve": "j7",
+      "vues": 176,
+      "portee": 154,
+      "likes": 1,
+      "commentaires": 0,
+      "partages": 1,
+      "enregistrements": 1,
+      "releve_le": "2026-12-22T03:21:02.381206+00:00",
+      "publie_le": "2026-12-14T10:40:10.437+00:00",
+      "categorie": "choisirait",
+      "format": "reel",
+      "gabarit": "choisirait",
+      "jour": "2026-12-14",
+      "creneau": "midi",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
     {
       "categorie": "tu-preferes",
-      "posts": 46,
-      "vues_mediane": 1590,
-      "vues_moyenne": 7519,
+      "posts": 47,
+      "vues_mediane": 1557,
+      "vues_moyenne": 7362,
       "vues_max": 107713,
       "partages": 11610,
-      "enregistrements": 4370,
+      "enregistrements": 4373,
       "likes": 4482,
       "commentaires": 8
     },
@@ -6706,13 +4940,13 @@
     },
     {
       "categorie": "choisirait",
-      "posts": 39,
+      "posts": 40,
       "vues_mediane": 196,
-      "vues_moyenne": 406,
+      "vues_moyenne": 400,
       "vues_max": 2580,
-      "partages": 249,
-      "enregistrements": 48,
-      "likes": 113,
+      "partages": 250,
+      "enregistrements": 49,
+      "likes": 114,
       "commentaires": 0
     },
     {
