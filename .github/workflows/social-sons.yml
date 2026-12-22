@@ -2,7 +2,9 @@ name: Réseaux · chercher des chansons
 
 # À la main : dit, titre par titre, si la bibliothèque d'Instagram laisse notre
 # application poser une chanson sur un reel (reseaux/automates/chercher-sons.mjs).
-# Lecture seule : rien n'est publié, et le journal n'écrit que des titres.
+# Rien n'est publié, et le journal n'écrit que des titres. « essai » va plus
+# loin : Instagram prépare un reel avec chaque chanson de la liste
+# (essai-sons.mjs), sans le publier ; ces préparations expirent en 24 heures.
 
 on:
   workflow_dispatch:
@@ -16,6 +18,13 @@ on:
         type: choice
         options: [music, original_sound]
         default: music
+      essai:
+        description: "Faire préparer un reel par Instagram avec chaque chanson de la liste (rien n'est publié)"
+        type: boolean
+        default: false
+      chansons:
+        description: "Pour l'essai : des clés de sons.json séparées par des virgules (vide : toutes)"
+        default: ''
 
 jobs:
   chercher:
@@ -29,9 +38,17 @@ jobs:
         with:
           node-version: '22'
       - name: Chercher
+        if: ${{ !inputs.essai }}
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
           SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
           TITRES: ${{ inputs.titres }}
           TYPE: ${{ inputs.type }}
         run: node reseaux/automates/chercher-sons.mjs "$TITRES" "$TYPE"
+      - name: Essayer les chansons
+        if: ${{ inputs.essai }}
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
+          CHANSONS: ${{ inputs.chansons }}
+        run: node reseaux/automates/essai-sons.mjs "$CHANSONS"
