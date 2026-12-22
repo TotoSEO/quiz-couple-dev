@@ -1,5 +1,9 @@
 # Les reels émotionnels de Quiz Couple
 
+> **Version refusée par Thomas le 22 décembre 2026 au soir, à refaire** (« la police fait trop IA », « la colorimétrie est pas
+> belle », « j'aime pas du tout le style 3D », personnages de travers, voix qui chuchote). Rien n'est parti : les posts sont
+> retirés, la grille est fermée (migration `20261222200000`). Ce qui suit décrit cette première version.
+
 Depuis le 22 décembre 2026, le compte Instagram anglais ne publie plus que ça (Thomas : « des réels inspiration/emotionnel [...]
 Des vidéos animées, des musiques émotionnelles »). Soixante vidéos de 27 à 39 s, `e01` à `e60`, deux par jour du 23 décembre
 2026 au 21 janvier 2027, vers 13 h et vers 21 h 30 (heure de Paris).
