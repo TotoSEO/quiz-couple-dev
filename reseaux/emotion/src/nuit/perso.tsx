@@ -14,6 +14,8 @@ export type Pose = {
   bg?: [number, number]; bd?: [number, number]; jg?: [number, number]; jd?: [number, number];
   /** Pointe du pied, en degrés. */
   pg?: number; pd?: number;
+  /** Raccourci des avant-bras (1 = pleine longueur) : bras croisés, mains devant soi, vus de profil. */
+  av?: number;
 };
 type P = [number, number];
 const R = Math.PI / 180;
@@ -77,7 +79,7 @@ export const squelette = (p: Pose, vue: 'profil' | 'dos', st: Style = {}) => {
   const brasDe = (s: 1 | -1) => {
     const b = s > 0 ? p.bd ?? [6, 8] : p.bg ?? [6, 8], sg = vue === 'dos' ? s : 1;
     const a: P = vue === 'dos' ? [e0[0] + s * larg * Math.cos(t * R), e0[1] + 18 + s * larg * Math.sin(t * R)] : [e0[0], e0[1] + 16];
-    const k = va(a, sg * b[0], L.bras), m = va(k, sg * (b[0] + b[1]), L.avant), main = va(m, sg * (b[0] + b[1]), 16);
+    const k = va(a, sg * b[0], L.bras), m = va(k, sg * (b[0] + b[1]), L.avant * (p.av ?? 1)), main = va(m, sg * (b[0] + b[1]), 16);
     return { a, k, m, main };
   };
   const cou = va(e0, 180 - t - (p.cou ?? 0), L.cou), tete = va(cou, 180 - t - (p.cou ?? 0) - (p.tete ?? 0) * 0.3, 44);
@@ -220,7 +222,7 @@ export const POSES: Record<string, Pose> = {
   telephone: { torse: 8, cou: 20, tete: 24, bd: [26, 96], bg: [20, 100], jd: [2, 2], jg: [-3, 4] },
   assisTelephone: { h: 190, torse: 14, cou: 18, tete: 22, bd: [22, 92], bg: [18, 96], jd: [86, 86], jg: [82, 84] },
   mainVisage: { torse: 14, cou: 22, tete: 24, bd: [46, 128], bg: [6, 20], jd: [2, 2], jg: [-3, 4] },
-  brasCroises: { torse: -2, bd: [18, 92], bg: [24, 88], jd: [2, 0], jg: [-6, 4] },
+  brasCroises: { torse: -2, bd: [-4, 104], bg: [16, 84], av: 0.52, jd: [2, 0], jg: [-6, 4] },
   genou: { h: 200, torse: 4, bd: [54, 40], bg: [4, 22], jd: [88, 88], jg: [-6, 84], pg: 60 },
   etreint: { torse: 7, cou: 6, tete: 12, bd: [-2, 112], bg: [0, 118], jd: [6, 4], jg: [-6, 6] },
   porte: { torse: 4, bd: [4, 6], bg: [30, 60], jd: [10, 6], jg: [-12, 10] },
@@ -233,6 +235,7 @@ export const melangePose = (a: Pose, b: Pose, t: number): Pose => {
   const n = (k: 'x' | 'torse' | 'cou' | 'tete' | 'pg' | 'pd') => (a[k] ?? 0) + ((b[k] ?? 0) - (a[k] ?? 0)) * t;
   const ha = a.h ?? squelette({ ...a, h: undefined }, 'profil').hip[1] * -1, hb = b.h ?? squelette({ ...b, h: undefined }, 'profil').hip[1] * -1;
   return {
+    av: a.av === undefined && b.av === undefined ? undefined : (a.av ?? 1) + ((b.av ?? 1) - (a.av ?? 1)) * t,
     x: n('x'), torse: n('torse'), cou: n('cou'), tete: n('tete'), pg: n('pg'), pd: n('pd'), h: a.h === undefined && b.h === undefined ? undefined : ha + (hb - ha) * t,
     bg: m2(a.bg, b.bg, t, [6, 8]), bd: m2(a.bd, b.bd, t, [6, 8]), jg: m2(a.jg, b.jg, t, [0, 0]), jd: m2(a.jd, b.jd, t, [0, 0]),
   };

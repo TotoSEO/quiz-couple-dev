@@ -1,5 +1,10 @@
 {
- "pauses": [],
+ "pauses": [
+  {
+   "apres": "high school.",
+   "duree": 0.35
+  }
+ ],
  "affiche": [],
  "prises": [
   {
