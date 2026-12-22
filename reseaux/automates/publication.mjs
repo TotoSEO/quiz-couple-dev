@@ -75,6 +75,35 @@ async function sonDuReel(ig, base, v, tendances, categorie) {
   return choisi;
 }
 
+// Le conteneur d'un reel avec son son. Un son imposé (reels « émotion ») a ses
+// remplaçants, `secours` : le même morceau sous un autre identifiant, ou un
+// morceau voisin, essayés dans l'ordre si Instagram refuse le premier. Quand
+// plus aucun son ne passe (retiré, plus autorisé, API en panne), le reel part
+// avec sa voix et ses bruitages plutôt que de manquer son créneau.
+async function conteneurAvecSon(ig, base, v, params, son) {
+  let refus = null;
+  for (const s of son ? [son, ...(son.secours ?? [])] : []) {
+    try {
+      const conteneur = await ig.conteneurReel({ ...params, son: { id: s.id, volume: s.volume ?? VOLUME_MUSIQUE, volumeVideo: VOLUME_VIDEO, boucle: s.boucle } });
+      if (s !== son) {
+        await base.journal('alerte', 'publication', `son « ${son.titre} » refusé, « ${s.titre} » à la place : ${refus.message}`, null, v.id);
+        v.recette = { ...v.recette, son: { ...son, boucle: undefined, ...s, demande: son.demande ?? son.id } };
+        await base.update('social_variantes', `id=eq.${v.id}`, { recette: v.recette });
+      }
+      return conteneur;
+    } catch (e) {
+      if (e.spam) throw e;
+      refus ??= e;
+    }
+  }
+  if (son) {
+    await base.journal('alerte', 'publication', `son « ${son.titre} » refusé, reel envoyé avec ses bruitages : ${refus.message}`, null, v.id);
+    v.recette = { ...v.recette, son: son.recherche ? { recherche: son.recherche } : undefined };
+    await base.update('social_variantes', `id=eq.${v.id}`, { recette: v.recette });
+  }
+  return ig.conteneurReel(son ? params : { ...params, son: null });
+}
+
 // Le nom du son original d'un reel sans musique, selon le compte.
 const NOM_DU_SON = { fr: 'Les mipaps' };
 
@@ -146,17 +175,7 @@ export async function publier(base, { maintenant = new Date(), aBlanc = false, i
             legende,
             nomDuSon: v.recette?.nomDuSon || NOM_DU_SON[v.langue] || 'Quiz Couple',
           };
-          try {
-            conteneur = await ig.conteneurReel({ ...params, son: son && { id: son.id, volume: VOLUME_MUSIQUE, volumeVideo: VOLUME_VIDEO, boucle: son.boucle } });
-          } catch (e) {
-            if (!son) throw e;
-            // le son n'est plus autorisé, ou l'API le refuse : le reel part
-            // avec ses bruitages plutôt que de manquer son créneau
-            await base.journal('alerte', 'publication', `son « ${son.titre} » refusé, reel envoyé avec ses bruitages : ${e.message}`, null, v.id);
-            v.recette = { ...v.recette, son: son.recherche ? { recherche: son.recherche } : undefined };
-            await base.update('social_variantes', `id=eq.${v.id}`, { recette: v.recette });
-            conteneur = await ig.conteneurReel(params);
-          }
+          conteneur = await conteneurAvecSon(ig, base, v, params, son);
         } else if (post.format === 'image') {
           if (!due) {
             await base.update('social_variantes', `id=eq.${v.id}`, { statut: 'rendu' });
@@ -197,8 +216,10 @@ export async function publier(base, { maintenant = new Date(), aBlanc = false, i
           // le premier reel de la journée est repris en story : celui du
           // premier créneau que la grille ouvre (le matin jusqu'au 26 octobre
           // 2026 ; le soir pour Quiz Couple depuis, huit reels par semaine),
-          // le matin quand aucune grille n'est posée
-          story_statut: post.format === 'reel' && post.creneau === creneauStory(compte, melangeGlobal, post.jour) ? 'a_faire' : null,
+          // le matin quand aucune grille n'est posée ; jamais un reel
+          // « émotion » : l'API ne pose pas de musique sur une story, et ces
+          // reels ne vont pas sans la leur
+          story_statut: post.format === 'reel' && post.categorie !== 'emotion' && post.creneau === creneauStory(compte, melangeGlobal, post.jour) ? 'a_faire' : null,
           // et tout part aussi sur la Page Facebook reliée, si le compte le demande
           fb_statut: compte.facebook && compte.page_id ? 'a_faire' : null,
           fb_erreur: null,

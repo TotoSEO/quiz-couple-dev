@@ -11,6 +11,11 @@ on:
         description: "Titre et artiste, séparés par des barres verticales"
         required: true
         default: 'sailor song gigi perez|space song beach house'
+      type:
+        description: "La bibliothèque (music) ou les extraits réutilisés (original_sound)"
+        type: choice
+        options: [music, original_sound]
+        default: music
 
 jobs:
   chercher:
@@ -28,4 +33,5 @@ jobs:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
           SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
           TITRES: ${{ inputs.titres }}
-        run: node reseaux/automates/chercher-sons.mjs "$TITRES"
+          TYPE: ${{ inputs.type }}
+        run: node reseaux/automates/chercher-sons.mjs "$TITRES" "$TYPE"

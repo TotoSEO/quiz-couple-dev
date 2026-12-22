@@ -27,22 +27,23 @@
   var ORDRE = ['matin', 'midi', 'soir'];
   var FORMATS = { reel: 'Reel', image: 'Image', carrousel: 'Carrousel' };
   var GABARITS = {
-    citation: 'Citation', 'quiz-chrono': 'Quiz chrono', 'connais-tu': 'Connais-tu ton partenaire', 'tu-preferes': 'Tu préfères', choisirait: 'Il / elle choisirait ?', pov: 'Animation', baton: 'Bonhomme bâton', image: 'Image', carrousel: 'Carrousel', bd: 'BD',
+    citation: 'Citation', 'quiz-chrono': 'Quiz chrono', 'connais-tu': 'Connais-tu ton partenaire', 'tu-preferes': 'Tu préfères', choisirait: 'Il / elle choisirait ?', emotion: 'Reel émotion', pov: 'Animation', baton: 'Bonhomme bâton', image: 'Image', carrousel: 'Carrousel', bd: 'BD',
     'mipaps-reel': 'Reel animé', 'mipaps-statique': 'Reel statique', 'mipaps-carrousel': 'Carrousel-histoire', 'mipaps-post': 'Post'
   };
   // les catégories de la ligne éditoriale, plus parlantes que le gabarit
   var CATEGORIES = {
+    emotion: 'Reel émotion',
     pov: 'Animation POV', coquin: 'Animation coquine', statique: 'Reel statique', 'connais-tu': 'Connais-tu ton partenaire', 'tu-preferes': 'Tu préfères', choisirait: 'Il / elle choisirait ? (What would he choose?)', phrase: 'Phrase tendre', post: 'Post', carrousel: 'Carrousel', bd: 'BD', 'dix-mais': "He's a 10 but...", baton: 'Bonhomme bâton',
     'mipaps-anime': 'Reel animé', 'mipaps-statique': 'Reel statique', 'mipaps-histoire': 'Carrousel-histoire', 'mipaps-post': 'Post'
   };
   // les catégories qu'une idée peut viser, par compte, avec le créneau de la
-  // grille : huit reels par semaine sur chaque compte depuis le 26 octobre
+  // grille : deux reels « émotion » par jour sur Quiz Couple depuis le
+  // 22 décembre 2026, huit reels par semaine sur Les mipaps depuis le 26 octobre
   // 2026 (les animations des mascottes sont parties le 16 octobre au soir, les
   // formats image et les carrousels le 26 octobre)
   var CATEGORIES_IDEE = {
     en: [
-      ['tu-preferes', 'Tu préfères, une édition de dilemmes (soir du lundi, du mercredi, du jeudi et du dimanche, midi du samedi)'], ['connais-tu', 'Connais-tu ton partenaire ? (soir du mardi et du vendredi)'],
-      ['baton', 'Bonhomme bâton, « me in my dreams with u » (samedi soir)']
+      ['emotion', 'Reel émotion, une voix et une musique (tous les midis et tous les soirs)']
     ],
     fr: [
       ['mipaps-anime', 'Reel animé (tous les matins et le samedi soir)']

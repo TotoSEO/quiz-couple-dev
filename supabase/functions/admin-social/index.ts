@@ -51,7 +51,7 @@ const jourIso = (d: Date) => d.toISOString().slice(0, 10);
 const CATEGORIES_IDEE: Record<string, string[]> = {
   // sans pov, statique ni coquin (animations des mascottes) depuis le
   // 16 octobre 2026 au soir : retirées de la grille
-  en: ['connais-tu', 'tu-preferes', 'phrase', 'carrousel', 'bd', 'dix-mais', 'baton'],
+  en: ['emotion', 'connais-tu', 'tu-preferes', 'phrase', 'carrousel', 'bd', 'dix-mais', 'baton'],
   fr: ['mipaps-anime', 'mipaps-statique', 'mipaps-histoire', 'mipaps-post'],
 };
 const CRENEAUX = ['matin', 'midi', 'soir'];

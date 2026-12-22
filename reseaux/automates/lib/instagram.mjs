@@ -58,13 +58,15 @@ export class Instagram {
   // Les sons de la bibliothèque Instagram qu'une appli a le droit de poser
   // sur un reel (« autorisés pour les tiers ») : sans recherche, les
   // tendances du moment. La réponse arrive sous la clé `audio`.
-  async sons({ recherche } = {}) {
-    const p = { audio_type: 'music', user_id: this.id };
+  // type : `music` (la bibliothèque) ou `original_sound` (les extraits que
+  // les gens réutilisent d'un reel à l'autre).
+  async sons({ recherche, type = 'music' } = {}) {
+    const p = { audio_type: type, user_id: this.id };
     if (recherche) p.search_query = recherche;
     const r = await this.appel('GET', '/ig_audio', p);
     return (r.audio || r.data || [])
       .filter((s) => s.audio_id)
-      .map((s) => ({ id: String(s.audio_id), titre: s.title || '', artiste: s.display_artist || '', dureeMs: Number(s.duration_in_ms) || 0 }));
+      .map((s) => ({ id: String(s.audio_id), titre: s.title || '', artiste: s.display_artist || s.ig_username || '', dureeMs: Number(s.duration_in_ms) || 0, ...(s.download_url || s.on_platform_audio_preview_link ? { extrait: s.download_url || s.on_platform_audio_preview_link } : {}) }));
   }
 
   // Conteneurs : un reel, une image, un élément de carrousel, un carrousel.

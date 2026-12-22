@@ -2,7 +2,14 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { BaseMemoire } from './memoire.mjs';
 import { etat, menage, reserve, verifierJetons } from '../entretien.mjs';
-import { MOTIF_RETRAIT, MELANGE_DEFAUT } from '../lib/calendrier.mjs';
+import { MOTIF_RETRAIT } from '../lib/calendrier.mjs';
+
+// la grille des jeux et du bonhomme bâton, celle d'avant le 22 décembre 2026
+const GRILLE_JEUX = {
+  matin: 'choisirait',
+  midi: { 1: 'choisirait', 2: 'choisirait', 3: 'choisirait', 4: 'choisirait', 5: 'choisirait', 6: 'tu-preferes', 7: 'choisirait' },
+  soir: { 1: 'tu-preferes', 2: 'connais-tu', 3: 'tu-preferes', 4: 'tu-preferes', 5: 'connais-tu', 6: 'baton', 7: 'tu-preferes' },
+};
 
 const T0 = new Date('2026-10-12T15:00:00Z');
 const melange = { matin: 'pov', midi: { 1: 'connais-tu', 2: 'tu-preferes', 3: 'connais-tu', 4: 'statique', 5: 'connais-tu', 6: 'tu-preferes', 7: 'statique' }, soir: { 1: 'pov', 2: 'pov', 3: 'pov', 4: 'pov', 5: 'coquin', 6: 'phrase', 7: 'phrase' } };
@@ -44,7 +51,7 @@ test('l\'état liste les créneaux à remplir avec leur catégorie', async () =>
 test('un sujet daté à « exception » (l\'histoire de bâton de la veille de Noël) n\'est pas hors grille, un bâton sur un autre soir de dilemmes l\'est', async () => {
   const b = new BaseMemoire({
     social_comptes: [{ id: 'c', langue: 'en', fuseau: 'Europe/Paris' }],
-    social_reglages: [{ cle: 'melange', valeur: MELANGE_DEFAUT }],
+    social_reglages: [{ cle: 'melange', valeur: GRILLE_JEUX }],
     social_posts: [
       // jeudi 24 décembre au soir : la grille attend des dilemmes, la banque y date une histoire de bâton (noel-06, exception)
       { id: 'noel', jour: '2026-12-24', creneau: 'soir', statut: 'valide', format: 'reel', gabarit: 'baton', categorie: 'baton' },

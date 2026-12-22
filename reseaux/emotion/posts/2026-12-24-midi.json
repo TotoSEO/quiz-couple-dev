@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2026-12-24",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e03",
+  "publier_a": "2026-12-24T13:03:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e03",
+        "version": "c9c61d5e76fe",
+        "son": {
+          "id": "519130047292864",
+          "titre": "Space Song",
+          "artiste": "Beach House",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "449414664797162",
+              "titre": "Space Song",
+              "artiste": "Beach House",
+              "volume": 24
+            },
+            {
+              "id": "542152350409085",
+              "titre": "Space Song",
+              "artiste": "Beach House",
+              "volume": 24
+            },
+            {
+              "id": "543217734964999",
+              "titre": "Space Song",
+              "artiste": "Beach House",
+              "volume": 24
+            }
+          ]
+        }
+      },
+      "legende": "You can come back to your phone later.\n\nSend this to the person who should be looking at you right now.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#relationships",
+        "#love",
+        "#couple",
+        "#presence"
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "langue": "en",
+  "jour": "2026-12-24",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e14",
+  "publier_a": "2026-12-24T21:23:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e14",
+        "version": "0279dc12d9d6",
+        "son": {
+          "id": "776700315015834",
+          "titre": "To Build a Home",
+          "artiste": "The Cinematic Orchestra",
+          "volume": 28,
+          "impose": true,
+          "secours": [
+            {
+              "id": "737229601073252",
+              "titre": "To Build a Home",
+              "artiste": "The Cinematic Orchestra",
+              "volume": 28
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "For the full tables, and for the ones with a chair missing.\n\nTell me who you're raising a glass to tonight.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#christmaseve",
+        "#family",
+        "#love",
+        "#christmas"
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2026-12-31",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e16",
+  "publier_a": "2026-12-31T21:19:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e16",
+        "version": "99d02ba9856b",
+        "son": {
+          "id": "632717521776245",
+          "titre": "Runaway",
+          "artiste": "AURORA",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "1213780303052681",
+              "titre": "Runaway",
+              "artiste": "AURORA",
+              "volume": 24
+            },
+            {
+              "id": "527055403750017",
+              "titre": "Runaway",
+              "artiste": "AURORA",
+              "volume": 24
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "You already know the name.\n\nSend this to them before midnight.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#newyearseve",
+        "#love",
+        "#newyear",
+        "#relationships"
+      ]
+    }
+  }
+}

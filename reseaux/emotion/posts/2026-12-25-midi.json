@@ -1,0 +1,50 @@
+{
+  "langue": "en",
+  "jour": "2026-12-25",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e15",
+  "publier_a": "2026-12-25T13:08:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e15",
+        "version": "19eda196f571",
+        "son": {
+          "id": "476720185422255",
+          "titre": "Je te laisserai des mots",
+          "artiste": "Patrick Watson",
+          "volume": 28,
+          "impose": true,
+          "secours": [
+            {
+              "id": "160804033758092",
+              "titre": "Je te laisserai des mots",
+              "artiste": "Patrick Watson",
+              "volume": 28
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "O. Henry wrote it in 1905. It still wins every Christmas.\n\nSend this to someone you'd sell your watch for.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#christmas",
+        "#love",
+        "#relationships",
+        "#lovestory"
+      ]
+    }
+  }
+}
