@@ -236,11 +236,12 @@ qu'aucun cookie n'est posé avant la réponse.
 - **Le message de Google** n'apparaît que s'il est **publié** dans AdSense
   (Confidentialité et messages → Récupération sur le blocage des annonces).
   Son texte, ses langues, sa forme se règlent là, jamais dans le code. Thomas
-  l'a publié le 22 décembre 2026 : une fenêtre au centre, refermable, en
-  français seulement ce jour-là (les six autres langues du site existent dans
-  la liste de Google et s'ajoutent par « Modifier » → « Langues
-  supplémentaires » → « Publier » ; Google choisit d'après la langue de
-  l'appareil). Pour la voir : `?fc=alwaysshow&fctype=ab` à la fin d'une
+  l'a publié le 22 décembre 2026 : une fenêtre au centre, refermable, dans
+  les sept langues du site, vérifiées une à une. Google choisit d'après la
+  langue de l'appareil, pas celle de la page, et prend la langue par défaut
+  (le français) pour toutes les autres. Une langue s'ajoute par « Modifier »
+  → « Langues supplémentaires » → « Publier », et arrive en quelques minutes.
+  Pour la voir : `?fc=alwaysshow&fctype=ab` à la fin d'une
   adresse, avec un bloqueur.
 - **Sur téléphone, Google n'affiche rien** : il voit le bloqueur (statut
   « extension ») et ne montre pas son message (essayé sous Android, Firefox
