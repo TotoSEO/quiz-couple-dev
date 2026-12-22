@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/ja/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>恋愛、カップルの悩み、心理学、ラブストーリーについてのQuiz Coupleの記事です。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:18:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:24:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · ブログ</title>
       <link>https://quiz-couple.com/ja/blog/</link>
     </image>
+    <item>
+      <title>どこからが浮気？「何もしてない」のグレーゾーンと、境界線の見分け方</title>
+      <link>https://quiz-couple.com/ja/blog/uwaki-no-kyokaisen/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/uwaki-no-kyokaisen/</guid>
+      <pubDate>Tue, 22 Dec 2026 09:24:00 GMT</pubDate>
+      <category>恋愛心理</category>
+      <description>同じ人のインスタに毎回いいね、元恋人と夜中のLINE、「消し忘れた」マッチングアプリ。体の関係がなくても引っかかる浮気のグレーゾーンと、ふつうの人づきあいとの境目、ふたりの境界線の決め方。</description>
+      <media:content url="https://quiz-couple.com/blog/micro-tromperie.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>恋人が浮気してるサインは？気をつけたい6つの兆候と、証拠にならないこと</title>
       <link>https://quiz-couple.com/ja/blog/uwaki-sign/</link>
@@ -272,15 +281,6 @@
       <category>恋愛・カップル</category>
       <description>結婚前に話し合うことを60の質問にまとめました。同棲を始める前、結婚を決める前、子ども、お金（家計管理・貯金・奨学金）、将来の夢まで。名字や夫婦の財産についての民法の決まりもあわせて確認できます。</description>
       <media:content url="https://quiz-couple.com/blog/questions-avenir-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>ダメンズの特徴は6タイプ｜付き合うと消耗する男は、変われるのか</title>
-      <link>https://quiz-couple.com/ja/blog/dameo-tokucho/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/dameo-tokucho/</guid>
-      <pubDate>Sat, 24 Oct 2026 11:37:00 GMT</pubDate>
-      <category>恋愛心理</category>
-      <description>ダメ男といっても、未熟なだけで変われる男と、何年待っても変わらない男がいます。子どものままの男、気分で態度が変わる男、嫉妬して監視する男など、6タイプの特徴と、変われるかどうかの見分け方。</description>
-      <media:content url="https://quiz-couple.com/blog/homme-toxique-en-amour.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

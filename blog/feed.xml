@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Les articles de Quiz Couple sur la vie de couple, la psychologie et les histoires d&#39;amour.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:18:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:24:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Le blog</title>
       <link>https://quiz-couple.com/blog/</link>
     </image>
+    <item>
+      <title>La micro-tromperie : ces petites infidélités qui n&#39;en sont pas (ou si ?)</title>
+      <link>https://quiz-couple.com/blog/micro-tromperie/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/blog/micro-tromperie/</guid>
+      <pubDate>Tue, 22 Dec 2026 09:24:00 GMT</pubDate>
+      <category>Psychologie</category>
+      <description>Liker les photos d&#39;une ex, garder un match Tinder « pour rire », des DM ambigus... La micro-tromperie décodée : ce qui est grave, ce qui ne l&#39;est pas, et comment en parler.</description>
+      <media:content url="https://quiz-couple.com/blog/micro-tromperie.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Les signes d&#39;infidélité : ce qui doit alerter, ce qui ne prouve rien</title>
       <link>https://quiz-couple.com/blog/signes-infidelite/</link>
@@ -272,15 +281,6 @@
       <category>Psychologie</category>
       <description>L&#39;emprise ne se quitte pas, elle se démonte. Le lien traumatique expliqué, les 4 étapes de la libération mentale, et pourquoi retourner ne veut pas dire échouer.</description>
       <media:content url="https://quiz-couple.com/blog/sortir-emprise-pervers-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Je suis dépendante affective d&#39;un manipulateur : Que faire ?</title>
-      <link>https://quiz-couple.com/blog/dependant-affectif-et-manipulateur/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/blog/dependant-affectif-et-manipulateur/</guid>
-      <pubDate>Sat, 07 Nov 2026 11:21:00 GMT</pubDate>
-      <category>Psychologie</category>
-      <description>Le manipulateur détecte le dépendant affectif comme un radar. Pourquoi ces deux profils s&#39;attirent, ce que ce couple fait vivre, et comment casser le duo.</description>
-      <media:content url="https://quiz-couple.com/blog/dependant-affectif-et-manipulateur.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

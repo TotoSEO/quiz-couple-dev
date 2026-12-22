@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/nl/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>De artikelen van Quiz Couple over relaties, psychologie en liefdesverhalen.</description>
     <language>nl</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:18:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:24:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/nl/blog/</link>
     </image>
+    <item>
+      <title>Micro-cheating: kleine vormen van ontrouw die het niet zijn (of toch wel?)</title>
+      <link>https://quiz-couple.com/nl/blog/micro-cheating/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/micro-cheating/</guid>
+      <pubDate>Tue, 22 Dec 2026 09:24:00 GMT</pubDate>
+      <category>Psychologie</category>
+      <description>Likes voor een ex, een Tinder-match ‘voor de lol’, dubbelzinnige DM’s... Micro-cheating uitgelegd: wat ernstig is, wat niet, en hoe je erover praat.</description>
+      <media:content url="https://quiz-couple.com/blog/micro-tromperie.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Tekenen van vreemdgaan: wat je alert moet maken, en wat niets bewijst</title>
       <link>https://quiz-couple.com/nl/blog/tekenen-van-vreemdgaan/</link>
@@ -272,15 +281,6 @@
       <category>Relatie</category>
       <description>Samenwonen, trouwen, een kind... Het gaat zelden mis door te weinig liefde, wel doordat je er nooit over praatte. 60 vragen over de toekomst als koppel.</description>
       <media:content url="https://quiz-couple.com/blog/questions-avenir-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
-    </item>
-    <item>
-      <title>Een toxische man in de liefde: de 6 profielen die je beschadigen (en hoe je ze herkent)</title>
-      <link>https://quiz-couple.com/nl/blog/toxische-man-in-een-relatie/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/nl/blog/toxische-man-in-een-relatie/</guid>
-      <pubDate>Sat, 24 Oct 2026 11:37:00 GMT</pubDate>
-      <category>Psychologie</category>
-      <description>Niet elke toxische man is een narcist. De 6 profielen van een toxische man in een relatie, wat ze met je doen, en welke van hen kunnen veranderen.</description>
-      <media:content url="https://quiz-couple.com/blog/homme-toxique-en-amour.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>
