@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-03",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e24",
+  "publier_a": "2027-01-03T21:27:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e24",
+        "version": "2c8dfd755dfa",
+        "son": {
+          "id": "708509865587914",
+          "titre": "Sailor Song",
+          "artiste": "Gigi Perez",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "533512836228415",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            },
+            {
+              "id": "1688822195160073",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            },
+            {
+              "id": "676212628527425",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            }
+          ]
+        }
+      },
+      "legende": "He said eight. He called at eight.\n\nSend this to someone who thinks calm means boring.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#healthyrelationship",
+        "#love",
+        "#healing",
+        "#relationships"
+      ]
+    }
+  }
+}

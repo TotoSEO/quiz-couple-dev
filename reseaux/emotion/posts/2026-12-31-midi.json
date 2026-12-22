@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2026-12-31",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e19",
+  "publier_a": "2026-12-31T13:01:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e19",
+        "version": "a08e450a7de5",
+        "son": {
+          "id": "719012620389276",
+          "titre": "Wait",
+          "artiste": "M83",
+          "volume": 26,
+          "impose": true,
+          "secours": [
+            {
+              "id": "612156453778869",
+              "titre": "Wait",
+              "artiste": "M83",
+              "volume": 26
+            },
+            {
+              "id": "1200199135205667",
+              "titre": "Wait",
+              "artiste": "M83",
+              "volume": 26
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Four steps. That's all it ever was.\n\nSend this to the person behind the door.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#relationshipadvice",
+        "#love",
+        "#marriage",
+        "#couple"
+      ]
+    }
+  }
+}

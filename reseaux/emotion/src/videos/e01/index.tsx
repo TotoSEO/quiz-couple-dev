@@ -1,15 +1,16 @@
 import React from 'react';
 import * as q from './cues';
 import { T, X } from './cues';
-import { borne, C, ease, Film, Lieu, mix, Ob, prog, type PropsCadre } from '../../nuit/film';
+import { ease, Film, Lieu, mix, Ob, prog, type PropsCadre } from '../../nuit/film';
 import { ciel, CIELS } from '../../nuit/tournage';
-import { Etoiles, Flaque, Lueur, Poussieres, vacille } from '../../nuit/ambiance';
+import { Flaque, Lueur, Pluie, Poussieres, vacille } from '../../nuit/ambiance';
 import { Ampoule, Assiette, Bougie, Canape, Chaise, Etagere, Fenetre, Gouttes, Horloge, Lampe, LitDessus, Photo, Plante, Porte, Table, Valise } from '../../nuit/interieur';
+import { Trace, COEUR, Cle } from '../../nuit/symboles';
 import { melangePose, Perso, POSES, souffle } from '../../nuit/perso';
-import { LUM, LUMG, LUNE } from '../../nuit/trait';
+import { Forme, LUM, LUMG, LUNE, rect } from '../../nuit/trait';
 
 export const Video: React.FC<PropsCadre> = (p) => (
-  <Film {...p} q={q} ciel={(f) => ciel(f, [[0, CIELS.chaud], [T.nuit, CIELS.chambre], [T.vieux, CIELS.or], [T.porte, CIELS.chaud]])}>
+  <Film {...p} q={q} ciel={(f) => ciel(f, [[0, CIELS.chaud], [T.oubli, CIELS.orage], [T.faux, CIELS.braise], [T.nuit, CIELS.chambre], [T.vieux, CIELS.or], [T.porte, CIELS.chaud]])}>
     {(f, cam) => {
       const v = vacille(f), part = prog(f, T.porte + 20, 40), reste = prog(f, T.humain, 30, ease.std);
       return (
@@ -27,6 +28,22 @@ export const Video: React.FC<PropsCadre> = (p) => (
             <Ob z={70}><Table w={400} h={262} /></Ob>
             <Ob x={-90} y={-276} z={90}><Assiette /></Ob><Ob x={90} y={-276} z={90}><Assiette /></Ob>
             <Ob y={-276} z={80} s={0.8}><Bougie f={f} h={90} /></Ob><Lueur y={-400} z={100} r={150} o={0.5 * v} c="#FFC36B" />
+          </Lieu>
+          {/* celui qui oublie : les clés sont dedans */}
+          <Lieu cam={cam} x={X.dehors} sol={<Flaque x={60} r={620} o={0.3} />}>
+            <Ob z={-330}><Forme d={rect(-900, -1300, 1800, 1300)} c="#28305A" l={LUNE} />{Array.from({ length: 13 }, (_, i) => <path key={i} d={`M-900 ${-90 - i * 98}H900`} stroke="#3A4478" strokeWidth={5} opacity={0.6} />)}</Ob>
+            <Ob x={-210} z={-318}><Porte ouv={0} w={330} h={760} c="#7A3A44" /></Ob>
+            <Ob x={-210} y={-850} z={-300}><Forme d="M-60 0L0 -60L60 0Z" c="#4A3B52" l={LUM} /><circle cy={14} r={20} fill="#FFE3BF" /></Ob><Lueur x={-210} y={-830} z={-280} r={420} o={0.5} />
+            <Ob x={250} y={-330} z={-318}><Fenetre id="d1" w={330} h={420} ciel={['#6A4630', '#E0A060']} carreaux={[1, 1]} l={LUM}><path d="M-110 -330H110" stroke="#4A2F2A" strokeWidth={16} strokeLinecap="round" /><g transform={`translate(0 -318) rotate(${84 + 5 * Math.sin(f * 0.07)})`}><Cle s={1.15} /></g><g transform={`translate(74 -318) rotate(${96 + 4 * Math.sin(f * 0.07 + 1)})`}><Cle s={0.7} c="#8E97B8" /></g></Fenetre></Ob><Lueur x={250} y={-540} z={-290} r={420} o={0.4} />
+            <Ob x={-60} z={40}><Perso sexe="h" manteau miroir haut="#34588E" pose={souffle(melangePose({ ...POSES.debout, cou: 10, tete: 20, bd: [18 + 16 * Math.sin(f * 0.5), 60 + 20 * Math.sin(f * 0.5)], bg: [10, 60 - 20 * Math.sin(f * 0.5)], av: 0.6 }, { ...POSES.mainVisage, tete: 14 }, prog(f, T.cles, 16, ease.std)), f, 1)} l={LUMG} /></Ob>
+          </Lieu>
+          {/* celui qui dit de travers : ce qu'il pense, ce qui sort */}
+          <Lieu cam={cam} x={X.faux} sol={<Flaque r={520} o={0.36} />}>
+            <Lueur y={-500} z={-160} r={760} o={0.32} />
+            <Ob x={-180}><Perso sexe="h" haut="#34588E" pose={souffle({ ...POSES.tendMain, bd: [50, 40], tete: 0 }, f, 1)} l={LUM} /></Ob>
+            <Ob x={200}><Perso sexe="f" cheveux="long" miroir haut="#A8485E" temps={f} pose={souffle({ ...POSES.debout, torse: -5, tete: -4, bd: [10, 40] }, f, 2)} l={LUMG} /></Ob>
+            <Ob x={-250} y={-800} z={10} s={prog(f, T.faux - 10, 12, ease.back)}><circle r={74} fill="#FFE3BF" opacity={0.14} /><circle cx={34} cy={92} r={14} fill="#FFE3BF" opacity={0.2} /><g transform="translate(0 14) scale(0.72)"><path d={COEUR} fill="#E4637C" /></g></Ob>
+            <Ob x={70} y={-770} z={20} s={prog(f, T.faux - 4, 12, ease.back)}><path d="M-150 -96H150Q176 -96 176 -70V50Q176 76 150 76H-70L-120 130L-112 76H-150Q-176 76 -176 50V-70Q-176 -96 -150 -96Z" fill="#1B2348" stroke="#8E97B8" strokeWidth={5} /><Trace d="M-120 -10C-90 -80 -60 50 -30 -20C0 -90 -20 60 20 10C60 -50 10 -70 50 20C80 60 70 -70 120 -20" p={prog(f, T.faux - 2, 26, ease.std)} c="#FFB36B" e={8} /></Ob>
           </Lieu>
           {/* la nuit, dos à dos */}
           <Lieu cam={cam} x={X.lit}>
@@ -52,7 +69,7 @@ export const Video: React.FC<PropsCadre> = (p) => (
             {reste > 0.5 && <Ob x={190} z={60} s={0.8}><Valise /></Ob>}
             <Ob x={-330} z={20}><Perso sexe="f" cheveux="long" temps={f} pose={souffle(melangePose(POSES.brasCroises, POSES.tendMain, reste), f, 4)} l={LUM} /></Ob>
           </Lieu>
-          <Poussieres cam={cam} f={f} x={cam.x} />
+          {Math.abs(cam.x - X.dehors) < 700 ? <Pluie cam={cam} f={f} x={cam.x} n={90} o={0.5} /> : <Poussieres cam={cam} f={f} x={cam.x} />}
         </>
       );
     }}

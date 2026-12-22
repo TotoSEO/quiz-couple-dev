@@ -1,5 +1,14 @@
 {
- "pauses": [],
+ "pauses": [
+  {
+   "apres": "marriage advice.",
+   "duree": 0.4
+  },
+  {
+   "apres": "He stood up.",
+   "duree": 0.3
+  }
+ ],
  "affiche": [],
  "prises": [
   {

@@ -1,0 +1,50 @@
+{
+  "langue": "en",
+  "jour": "2027-01-02",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e22",
+  "publier_a": "2027-01-02T21:42:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e22",
+        "version": "34460ca12263",
+        "son": {
+          "id": "160804033758092",
+          "titre": "Je te laisserai des mots",
+          "artiste": "Patrick Watson",
+          "volume": 28,
+          "impose": true,
+          "secours": [
+            {
+              "id": "476720185422255",
+              "titre": "Je te laisserai des mots",
+              "artiste": "Patrick Watson",
+              "volume": 28
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Sixty years later, he was still checking if she laughed.\n\nTag the couple you want to be when you're old.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#wedding",
+        "#oldlove",
+        "#marriage",
+        "#love"
+      ]
+    }
+  }
+}
