@@ -1,0 +1,44 @@
+{
+  "langue": "en",
+  "jour": "2027-01-10",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e37",
+  "publier_a": "2027-01-10T12:59:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e37",
+        "version": "61462f9c4204",
+        "son": {
+          "id": "25772823982344542",
+          "titre": "Youth",
+          "artiste": "Daughter",
+          "volume": 26,
+          "impose": true,
+          "secours": [
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Five to one, during the fight. That's John Gottman's number.\n\nSend five kind words to someone. Start in the comments.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#relationshipadvice",
+        "#gottman",
+        "#marriage",
+        "#couple"
+      ]
+    }
+  }
+}

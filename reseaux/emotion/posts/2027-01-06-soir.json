@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-06",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e30",
+  "publier_a": "2027-01-06T21:24:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e30",
+        "version": "dc776c188400",
+        "son": {
+          "id": "612156453778869",
+          "titre": "Wait",
+          "artiste": "M83",
+          "volume": 26,
+          "impose": true,
+          "secours": [
+            {
+              "id": "719012620389276",
+              "titre": "Wait",
+              "artiste": "M83",
+              "volume": 26
+            },
+            {
+              "id": "1200199135205667",
+              "titre": "Wait",
+              "artiste": "M83",
+              "volume": 26
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Nobody warns you about the easy years.\n\nAsk them tonight, then tell me what they said.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#marriage",
+        "#relationshipadvice",
+        "#love",
+        "#couple"
+      ]
+    }
+  }
+}

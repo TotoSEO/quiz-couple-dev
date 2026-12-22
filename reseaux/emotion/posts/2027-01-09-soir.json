@@ -1,0 +1,50 @@
+{
+  "langue": "en",
+  "jour": "2027-01-09",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e36",
+  "publier_a": "2027-01-09T21:25:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e36",
+        "version": "11f35ec64304",
+        "son": {
+          "id": "1213780303052681",
+          "titre": "Runaway",
+          "artiste": "AURORA",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "632717521776245",
+              "titre": "Runaway",
+              "artiste": "AURORA",
+              "volume": 24
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "It won't feel like a big day. That's how you'll know.\n\nSave this for a hard morning.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#healing",
+        "#breakup",
+        "#movingon",
+        "#selflove"
+      ]
+    }
+  }
+}

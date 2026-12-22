@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-09",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e35",
+  "publier_a": "2027-01-09T12:57:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e35",
+        "version": "b7997a74e0bc",
+        "son": {
+          "id": "25161213113528652",
+          "titre": "Anchor",
+          "artiste": "Novo Amor",
+          "volume": 28,
+          "impose": true,
+          "secours": [
+            {
+              "id": "4124400137820465",
+              "titre": "Anchor",
+              "artiste": "Novo Amor",
+              "volume": 28
+            },
+            {
+              "id": "36124220127221210",
+              "titre": "Anchor",
+              "artiste": "Novo Amor",
+              "volume": 28
+            },
+            {
+              "id": "27000389969636467",
+              "titre": "Anchor",
+              "artiste": "Novo Amor",
+              "volume": 28
+            }
+          ]
+        }
+      },
+      "legende": "Text me when you're home. It was always that sentence.\n\nCall them. Or write in the comments how they say it.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#love",
+        "#family",
+        "#parents",
+        "#relationships"
+      ]
+    }
+  }
+}

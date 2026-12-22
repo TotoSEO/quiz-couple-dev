@@ -1,0 +1,50 @@
+{
+  "langue": "en",
+  "jour": "2027-01-11",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e39",
+  "publier_a": "2027-01-11T12:52:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e39",
+        "version": "eeec440b7c68",
+        "son": {
+          "id": "476720185422255",
+          "titre": "Je te laisserai des mots",
+          "artiste": "Patrick Watson",
+          "volume": 28,
+          "impose": true,
+          "secours": [
+            {
+              "id": "160804033758092",
+              "titre": "Je te laisserai des mots",
+              "artiste": "Patrick Watson",
+              "volume": 28
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Third floor. Four in the morning. That's the vow.\n\nSend this to the person who slept in the chair.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#love",
+        "#marriage",
+        "#hospital",
+        "#family"
+      ]
+    }
+  }
+}

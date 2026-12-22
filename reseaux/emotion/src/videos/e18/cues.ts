@@ -3,7 +3,7 @@ import { tourner, voyage } from '../../nuit/tournage';
 import data from './mots.json';
 
 export const FORMAT = '9:16' as const;
-export const { V, M, E, MOTS, PLAN, T_FIN, IMAGES } = tourner(data, "don't miss them|who you were|in that car|Singing badly|sure of everything|empty seat|old places|Look again|laughing|wasn't scared|passenger seat|You were driving", { avant: ['in that car', 'the one you', 'So you keep', 'You keep driving'] });
+export const { V, M, E, MOTS, PLAN, T_FIN, IMAGES } = tourner(data, "don't miss them|who you were|in that car|Singing badly|sure of everything|empty seat|old places|Look again|laughing|wasn't scared|passenger seat|You were driving", { avant: ['in that car', 'the one you', 'with them when', 'So you keep', 'You keep driving'] });
 export const X = { dedans: 0, route: 2300, lieux: 4800, face: 8600 };
 export const T = { vous: M('You miss who'), auto: M('in that car'), vitres: M('Windows down'), chante: M('Singing'), sur: M('So sure'), emporte: M('You think'), vide: M('So you keep'), lieux: M('You keep driving'), nuit: M('But go back'), encore: M('Look again'), rit: M('The one who was laughing'), peur: M("the one who wasn't"), manque: M('the one you miss'), siege: M("wasn't in the"), conduit: M('You were driving') };
 export const CAM = voyage([
