@@ -5,6 +5,8 @@
 #   crepuscule  ombres prune, lumières orangées
 #   petrole     ombres bleu pétrole, lumières jaune pâle
 #   rouille     brun et rouge délavés
+import os
+
 import numpy as np
 
 
@@ -40,5 +42,6 @@ def ecrire(dossier, n=33):
     B, G, R = np.meshgrid(a, a, a, indexing='ij')
     for nom, f in GRADES.items():
         o = np.clip(f(np.stack([R, G, B], -1)), 0, 1).reshape(-1, 3)
-        with open(f'{dossier}/{nom}.cube', 'w') as s:
+        with open(f'{dossier}/{nom}.cube.{os.getpid()}', 'w') as s:
             s.write(f'LUT_3D_SIZE {n}\n' + '\n'.join('%.5f %.5f %.5f' % tuple(x) for x in o) + '\n')
+        os.replace(f'{dossier}/{nom}.cube.{os.getpid()}', f'{dossier}/{nom}.cube')  # deux fabrications peuvent tourner ensemble

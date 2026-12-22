@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2026-12-31",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r18",
+  "publier_a": "2026-12-31T21:19:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r18",
+        "version": "f397d4a8b3a0",
+        "son": {
+          "id": "719012620389276",
+          "titre": "Wait",
+          "artiste": "M83",
+          "volume": 26,
+          "impose": true,
+          "secours": [
+            {
+              "id": "612156453778869",
+              "titre": "Wait",
+              "artiste": "M83",
+              "volume": 26
+            },
+            {
+              "id": "1200199135205667",
+              "titre": "Wait",
+              "artiste": "M83",
+              "volume": 26
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "You already know who it is. You knew before the video ended.\n\nSend this to them before midnight.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#newyear",
+        "#love",
+        "#relationships",
+        "#couple"
+      ]
+    }
+  }
+}

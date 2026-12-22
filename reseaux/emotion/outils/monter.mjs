@@ -140,6 +140,7 @@ export async function monter(id) {
       // autant de plans que de légendes : chacun commence avec la sienne ; sinon la scène se partage
       const debuts = specs.length === blocs.length ? blocs.map((l, i) => (i ? r2(quand(l.rangs[0][0]) - 0.12) : de)) : specs.map((_, i) => r2(de + ((a - de) * i) / specs.length));
       specs.forEach((p, i) => { zoom++; poser(p, debuts[i], debuts[i + 1] ?? a, { z: zoom % 2 ? [1, 1.06] : [1.05, 1], s: 0.16 }); if (i || (avant.k === 'plan')) fx.push(zoom % 2 ? ['1492', debuts[i], 0.08, { avant: 0.5 }] : ['490', debuts[i], 0.24]); });
+      for (const l of blocs) for (const r of l.rangs) if (largeur(police, r.map((m) => m.m).join(' ')) * film.taille > 890) throw new Error(`${id} : ligne trop longue « ${r.map((m) => m.m).join(' ')} »`);
       blocs.forEach((l, i) => { const suite = blocs[i + 1]; film.textes.push({ t: [r2(quand(l.rangs[0][0]) - 0.04), r2(suite ? quand(suite.rangs[0][0]) - 0.05 : a - 0.04)], l: l.rangs.map((r) => r.map((m) => m.m).join(' ')), ...(s.y ? { y: s.y } : {}), ...(s.c ? { c: s.c } : {}) }); });
       if (avant.k === 'noir' || avant.k === 'eclats') { film.fuites.push(de); fx.push(['1492', de, 0.19, { avant: 0.8 }]); }
     }

@@ -71,3 +71,24 @@ test('une erreur réseau est réessayée et remonte sa cause', async () => {
     await assert.rejects(b.televerser('a/c.jpg', Buffer.alloc(10), 'image/jpeg'), /fetch failed \(ECONNRESET\)/);
   } finally { globalThis.fetch = ancien; }
 });
+
+// 22 décembre 2026 : après onze minutes de fabrication, la première requête
+// tombait sur une connexion coupée (EPIPE) et le reel était perdu
+test('une requête à la base tombée sur une connexion morte repart', async () => {
+  const vrai = globalThis.fetch;
+  const coupe = (code) => Object.assign(new TypeError('fetch failed'), { cause: { code } });
+  const jouer = async (codes, action) => {
+    let n = 0;
+    globalThis.fetch = async () => { if (n < codes.length) throw coupe(codes[n++]); n++; return new Response('[]', { status: 200 }); };
+    try { return { r: await action(new Base('https://base.test', 'cle')), n }; } catch (e) { return { e: e.message, n }; }
+  };
+  try {
+    assert.equal((await jouer(['EPIPE'], (b) => b.update('t', 'id=eq.1', { a: 1 }))).n, 2);
+    assert.equal((await jouer(['ECONNRESET', 'UND_ERR_SOCKET'], (b) => b.select('t'))).n, 3);
+    assert.equal((await jouer(['EPIPE'], (b) => b.insert('t', [{ a: 1 }]))).n, 2, 'une création repart quand rien n’est parti');
+    const doute = await jouer(['ECONNRESET'], (b) => b.insert('t', [{ a: 1 }]));
+    assert.match(doute.e, /ECONNRESET/, 'mais pas quand elle a pu arriver');
+    assert.equal(doute.n, 1);
+    assert.match((await jouer(Array(9).fill('EPIPE'), (b) => b.select('t'))).e, /EPIPE/);
+  } finally { globalThis.fetch = vrai; }
+});

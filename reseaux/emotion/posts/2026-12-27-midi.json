@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2026-12-27",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r09",
+  "publier_a": "2026-12-27T13:06:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r09",
+        "version": "ea160fac0637",
+        "son": {
+          "id": "317987770868481",
+          "titre": "On the Nature of Daylight",
+          "artiste": "Max Richter",
+          "volume": 30,
+          "impose": true,
+          "secours": [
+            {
+              "id": "597883069132315",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            },
+            {
+              "id": "662609233469295",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            },
+            {
+              "id": "478334471407915",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Watch the old couples in the street. They have a rhythm of their own.\n\nTag the person you want to walk slowly with.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#relationships",
+        "#marriage",
+        "#love",
+        "#couplegoals"
+      ]
+    }
+  }
+}

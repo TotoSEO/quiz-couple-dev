@@ -1,0 +1,50 @@
+{
+  "langue": "en",
+  "jour": "2026-12-25",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r06",
+  "publier_a": "2026-12-25T21:28:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r06",
+        "version": "2cab1898eb68",
+        "son": {
+          "id": "460498890087610",
+          "titre": "Young and Beautiful",
+          "artiste": "Lana Del Rey",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "263308143463612",
+              "titre": "Young and Beautiful",
+              "artiste": "Lana Del Rey",
+              "volume": 24
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Bad dancers welcome. The kitchen floor does not judge.\n\nSend this to your dance partner.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#relationships",
+        "#marriage",
+        "#love",
+        "#couplegoals"
+      ]
+    }
+  }
+}

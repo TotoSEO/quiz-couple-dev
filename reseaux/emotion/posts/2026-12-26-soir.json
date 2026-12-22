@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2026-12-26",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r08",
+  "publier_a": "2026-12-26T21:37:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r08",
+        "version": "447397249e00",
+        "son": {
+          "id": "519130047292864",
+          "titre": "Space Song",
+          "artiste": "Beach House",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "449414664797162",
+              "titre": "Space Song",
+              "artiste": "Beach House",
+              "volume": 24
+            },
+            {
+              "id": "542152350409085",
+              "titre": "Space Song",
+              "artiste": "Beach House",
+              "volume": 24
+            },
+            {
+              "id": "543217734964999",
+              "titre": "Space Song",
+              "artiste": "Beach House",
+              "volume": 24
+            }
+          ]
+        }
+      },
+      "legende": "Two phones, one couch. Most of us know that evening.\n\nSend this to the other side of your couch.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#relationships",
+        "#love",
+        "#couple",
+        "#relationshipadvice"
+      ]
+    }
+  }
+}
