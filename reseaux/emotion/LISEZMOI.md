@@ -1,4 +1,47 @@
-# Projet de vidéos courtes
+# Les reels émotionnels de Quiz Couple
+
+Depuis le 22 décembre 2026, le compte Instagram anglais ne publie plus que ça (Thomas : « des réels inspiration/emotionnel [...]
+Des vidéos animées, des musiques émotionnelles »). Soixante vidéos de 32 à 40 s, `e01` à `e60`, deux par jour du 23 décembre
+2026 au 21 janvier 2027, vers 13 h et vers 21 h 30 (heure de Paris).
+
+**La forme**, la même pour toutes : thème sombre, voix d'homme calme, le texte écrit mot à mot avec la voix, puis une carte de
+fin de deux secondes sans voix, « Test your relationship / quiz-couple.com ». **Le décor, jamais le même** : chaque scène est
+dessinée pour la phrase qu'elle accompagne, et un décor ne se recopie pas d'une vidéo à l'autre.
+
+**D'où vient quoi**
+
+| Dossier | Contenu |
+|---|---|
+| `atelier/scripts-1.txt` à `-3.txt` | les 60 scripts, avec les indications de jeu entre crochets |
+| `atelier/publication.mjs` | l'ordre des 60 reels, la chanson, la légende, la demande et les hashtags de chacun |
+| `atelier/sons.json` | les chansons, trouvées dans Instagram sous forme de « sons originaux », avec leur volume sous la voix |
+| `assets/voix/<id>/` | la prise ElevenLabs (voix `z6zqEwo6ZfPIjLgH6K2P`, modèle `eleven_v4`) et le minutage de ses mots |
+| `src/nuit/` | la bibliothèque : personnages (`perso`), mains en gros plan (`mains`), pièces, objets (`objets` à `objets10`), dehors, ambiances |
+| `src/videos/<id>/` | la vidéo : `cues.ts` (les instants, la caméra, les sons), `index.tsx` (l'image) |
+| `posts/` | un fichier par post, écrit par `outils/posts.mjs`, lu par la synchro (`reseaux/automates`) |
+
+**Ajouter ou reprendre une vidéo**
+
+```bash
+node outils/lignes.mjs e61 "mot accentué|autre accent"   # comment la voix se découpe à l'écran
+bash outils/lot.sh e61                                    # types, lignes lisibles, repères dans l'ordre, planche de 24 images
+node scripts/v.mjs images e61 0,45,90                     # quelques images précises
+echo e61 >> .travail/file.txt && bash outils/ouvrier.sh & # le rendu de contrôle, en arrière-plan
+node outils/posts.mjs                                     # réécrit les posts (à refaire après chaque changement d'une vidéo)
+```
+
+Ce qui a coûté des reprises : une phrase dite deux fois dans un script donne à `M('...')` l'image de la première (`M('...', 2)`
+pour la seconde ; `outils/ordre.mjs` le signale) ; un plan couché dans la même scène qu'un personnage le fait disparaître (les
+sols vont dans `sol` de `Lieu`) ; rien ne passe derrière le texte (au-dessus de y = -700 environ, à un zoom de 1,1) ; une bulle se
+pose entre les têtes, jamais dessus.
+
+**La chaîne** : `social-rendu.yml` range les posts en base toutes les heures et fabrique la vidéo 48 h avant sa publication
+(`rendreEmotion` : voix, son, image, contrôle, planches gardées dans le workflow) ; `publication.mjs` la publie sur Instagram avec
+sa chanson (un identifiant refusé fait essayer les `secours`) et sur la Page Facebook, sans musique. Pas de story pour ces reels.
+
+---
+
+# Le projet Remotion (celui du skill)
 
 Motion design en Remotion : monde 3D en CSS, texte mot à mot, bruitages, mixage et contrôles. Une seule commande :
 
