@@ -10,11 +10,14 @@
       message, avec le texte, la langue et la forme regles dans AdSense
       (Confidentialite et messages) ; il doit y etre publie. Google refait sa
       propre detection avant de l'afficher.
-   3. Quand le bloqueur arrete aussi Google (uBlock Origin le fait sur tous
-      les sites), notre barre prend sa place. Elle remplace le « message de
-      protection contre les erreurs » de Google, qui est toujours en anglais
-      et ne se ferme pas : la notre est dans la langue de la page, et fermee
-      elle se tait sept jours.
+   3. Quand Google n'affiche rien, notre barre prend sa place : le bloqueur
+      l'arrete aussi (uBlock Origin le fait sur tous les sites), ou l'on est
+      sur un telephone, ou il voit le bloqueur mais ne montre pas son message
+      (vu le 22 decembre 2026 sur Android et iPhone). Elle remplace le
+      « message de protection contre les erreurs » de Google, qui est toujours
+      en anglais et ne se ferme pas.
+   4. Ferme, l'un ou l'autre se tait sept jours. Celui de Google revenait
+      sinon a chaque page : on ne charge plus sa balise pendant ce temps.
 
    Ce fichier ne passe pas par pub.js et son nom ne parle pas de publicite,
    expres : la Liste FR des bloqueurs arrete tout fichier « /js/pub.js », et
@@ -35,8 +38,10 @@
 
   var JOUR = 24 * 60 * 60 * 1000;
   var CLE_VU = 'qc-bloqueur';    // un bloqueur a ete vu sur cet appareil
-  var CLE_FERME = 'qc-soutien';  // notre barre a ete fermee
+  var CLE_FERME = 'qc-soutien';  // le message ou notre barre a ete ferme
+  var SILENCE = 7;               // jours sans rien montrer apres la fermeture
   var ATTENTE = 3000;            // le temps que le bloqueur masque les appats
+  var DELAI_GOOGLE = 6000;       // au-dela, Google n'affichera pas son message
 
   function lisDate(cle) {
     try { return Number(localStorage.getItem(cle)) || 0; } catch (e) { return 0; }
@@ -81,11 +86,31 @@
     s.async = true;
     s.src = BALISE;
     s.onerror = siRate;
-    // Chargee mais videe par le bloqueur (un script vide a sa place).
     s.onload = function () {
-      if (!window.__googlefc || !window.__googlefc.fcKernelManager) siRate();
+      // Videe par le bloqueur : un script vide a sa place.
+      if (!window.__googlefc || !window.__googlefc.fcKernelManager) { siRate(); return; }
+      setTimeout(function () { if (!messageGoogle()) siRate(); }, DELAI_GOOGLE);
     };
     document.head.appendChild(s);
+  }
+
+  // Le message de Google, pose directement dans le body.
+  function messageGoogle() { return document.querySelector('.fc-ab-root'); }
+
+  // Note le moment ou il est ferme, et retire notre barre s'il arrive apres.
+  function surveilleGoogle() {
+    if (!window.MutationObserver) return;
+    var vu = false;
+    var o = new MutationObserver(function () {
+      if (messageGoogle()) {
+        vu = true;
+        retireBarre();
+      } else if (vu) {
+        ecrisDate(CLE_FERME);
+        o.disconnect();
+      }
+    });
+    o.observe(document.body, { childList: true });
   }
 
   /* ── Notre barre, quand Google est arrete lui aussi ─────────────── */
@@ -114,8 +139,23 @@
     return b;
   }
 
+  // Le bas de la page est degage de la hauteur de la barre, pour qu'aucun de
+  // nos boutons ne reste cache derriere.
+  function degage() {
+    var barre = document.querySelector('.qc-soutien');
+    document.body.style.paddingBottom = barre
+      ? 'calc(var(--pub-footer, 0px) + ' + barre.offsetHeight + 'px)' : '';
+  }
+  function retireBarre() {
+    var barre = document.querySelector('.qc-soutien');
+    if (!barre) return;
+    barre.remove();
+    window.removeEventListener('resize', degage);
+    degage();
+  }
+
   function montreBarre() {
-    if (document.querySelector('.qc-soutien') || !TEXTES.titre || recent(CLE_FERME, 7)) return;
+    if (document.querySelector('.qc-soutien') || !TEXTES.titre) return;
     var style = document.createElement('style');
     style.textContent = STYLE;
     document.head.appendChild(style);
@@ -135,20 +175,13 @@
     boite.appendChild(bouton('qc-soutien-ok', TEXTES.recharger || '', function () { location.reload(); }));
     var croix = bouton('qc-soutien-x', '\u00d7', function () {
       ecrisDate(CLE_FERME);
-      barre.remove();
-      document.body.style.paddingBottom = '';
-      window.removeEventListener('resize', degage);
+      retireBarre();
     });
     croix.setAttribute('aria-label', TEXTES.fermer || '');
     boite.appendChild(croix);
     barre.appendChild(boite);
     document.body.appendChild(barre);
 
-    // Le bas de la page est degage de la hauteur de la barre, pour qu'aucun
-    // de nos boutons ne reste cache derriere.
-    function degage() {
-      document.body.style.paddingBottom = 'calc(var(--pub-footer, 0px) + ' + barre.offsetHeight + 'px)';
-    }
     degage();
     window.addEventListener('resize', degage);
   }
@@ -162,8 +195,11 @@
       appat.remove();
       // Sur le reseau (un filtre DNS) : AdSense n'a pas pu se charger.
       var bloqueur = surAppareil || window.__qcPub === 'bloque';
-      if (bloqueur) ecrisDate(CLE_VU);
-      else if (!recent(CLE_VU, 30)) return;
+      if (bloqueur) {
+        ecrisDate(CLE_VU);
+        if (recent(CLE_FERME, SILENCE)) return;
+        surveilleGoogle();
+      } else if (!recent(CLE_VU, 30)) return;
       chargeGoogle(function () {
         if (surAppareil && navigator.onLine !== false) montreBarre();
       });
