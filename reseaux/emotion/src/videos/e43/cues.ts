@@ -18,6 +18,6 @@ export const CAM = voyage([
   { t: T.moitie, a: { x: X.valises, y: -330, ry: -5, zoom: 0.96 }, vers: { ry: 1, zoom: 1.06 } },
   { t: T.oui, a: { x: X.pieds, y: -330, ry: 5, zoom: 1.04 }, vers: { ry: 0, zoom: 1.2 } },
 ], T_FIN);
-export const SFX: Bruit[] = [[T.parle + 6, 'p_pop01', -29], [T.douche - 2, 'vibrate', -24], [T.dessous + 2, 's_sparkle', -31], [T.jamais, 'tampon', -20], [T.mere + 6, 'tic', -24], [T.auto + 6, 'p_pop01', -30], [T.valise + 14, 'thump_lo', -23], [T.oui + 14, 'w_little3', -26]];
+export const SFX: Bruit[] = [[T.parle + 6, 'p_pop01', -29], [T.douche - 2, 'v_vibrate', -24], [T.dessous + 2, 's_sparkle', -31], [T.jamais, 'tampon', -20], [T.mere + 6, 'tic', -24], [T.auto + 6, 'p_pop01', -30], [T.valise + 14, 'thump_lo', -23], [T.oui + 14, 'w_little3', -26]];
 export const AMB: Ambiance[] = [['vent', 0, T.parle, -27], ['horloge', T.parle - 4, T.tot, -25], ['foule', T.tot - 4, T.douche + 20, -25], ['eau', T.douche + 10, T.gens, -23], ['foule', T.gens - 4, T.appris, -24], ['pluie', T.appris - 4, T.souffle, -22], ['mer', T.souffle - 4, T.mere, -22], ['piece', T.mere - 4, T.auto, -28], ['route', T.auto - 4, T.moitie, -23], ['piece', T.moitie - 4, IMAGES - 40, -28]];
 export const COUVERTURE = 60;

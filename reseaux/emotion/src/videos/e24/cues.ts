@@ -17,6 +17,6 @@ export const CAM = voyage([
   { t: T.piege, a: { x: X.sous - 40, y: -360, ry: 8, zoom: 1.2 }, d: 24, via: [[T.dispute, { x: X.sous + 20, y: -430, ry: 0, zoom: 1.16 }]], vers: { x: X.sous + 30, y: -450, ry: -3, zoom: 1.3 } },
   { t: T.temps, a: { x: X.sacs, y: -430, ry: 6, zoom: 1.26 }, vers: { ry: -2, y: -430, zoom: 0.96 } },
 ], T_FIN);
-export const SFX: Bruit[] = [[T.appelle - 2, 'vibrate', -22], [T.appelle + 12, 'vibrate', -24], [T.orage + 8, 'i_impact', -20], [T.orage + 11, 'subdrop', -18], [T.dispute + 14, 'souffle', -26], ...[0, 1, 2, 3].map((i): Bruit => [T.corps - 4 + i * 17, 'thump_lo', -21])];
+export const SFX: Bruit[] = [[T.appelle - 2, 'v_vibrate', -22], [T.appelle + 12, 'v_vibrate', -24], [T.orage + 8, 'i_impact', -20], [T.orage + 11, 'subdrop', -18], [T.dispute + 14, 'souffle', -26], ...[0, 1, 2, 3].map((i): Bruit => [T.corps - 4 + i * 17, 'thump_lo', -21])];
 export const AMB: Ambiance[] = [['piece', 0, T.tel, -27], ['horloge', 0, T.tel, -27], ['piece', T.tel - 4, T.huit, -29], ['piece', T.huit - 4, T.orage, -27], ['pluie', T.orage - 4, T.calme + 2, -17], ['grillons', T.calme, T.piege + 4, -27], ['piece', T.piege, T.temps, -27], ['mer', T.temps - 6, IMAGES - 40, -24]];
 export const COUVERTURE = 40;

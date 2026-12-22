@@ -15,6 +15,6 @@ export const CAM = voyage([
   { t: T.jours, a: { x: X.jours, y: -430, ry: -4, zoom: 1.5 }, vers: { ry: 0, zoom: 0.72 } },
   { t: T.an, a: { x: X.colline, y: -430, ry: 0, zoom: 1.24 }, vers: { y: -450, zoom: 1.06 } },
 ], T_FIN);
-export const SFX: Bruit[] = [[T.corps + 2, 'p_pop01', -24, -0.2], [T.argent + 2, 'p_pop2', -24], [T.metier + 2, 'p_pop01', -24, 0.2], ...[0, 1, 2, 3].map((i): Bruit => [T.avant + i * 9, 'vibrate', -30, 0.5]), [T.infos + 14, 'i_soft', -24, 0.4], [T.mails + 12, 'i_soft', -24, -0.4], [T.monde + 26, 'i_soft', -22, 0.2], ...[0, 1, 2, 3, 4, 5].map((i): Bruit => [T.jours + 8 + i * 6, 'y_card', -27])];
+export const SFX: Bruit[] = [[T.corps + 2, 'p_pop01', -24, -0.2], [T.argent + 2, 'p_pop2', -24], [T.metier + 2, 'p_pop01', -24, 0.2], ...[0, 1, 2, 3].map((i): Bruit => [T.avant + i * 9, 'v_vibrate', -30, 0.5]), [T.infos + 14, 'i_soft', -24, 0.4], [T.mails + 12, 'i_soft', -24, -0.4], [T.monde + 26, 'i_soft', -22, 0.2], ...[0, 1, 2, 3, 4, 5].map((i): Bruit => [T.jours + 8 + i * 6, 'y_card', -27])];
 export const AMB: Ambiance[] = [['piece', 0, T.nul + 4, -29], ['piece', T.nul, T.demain, -30], ['oiseaux', T.demain - 6, T.joie, -25], ['vinyle', T.joie - 4, T.colere, -27], ['horloge', T.colere - 4, T.jours, -28], ['vent', T.jours - 4, IMAGES - 40, -27]];
 export const COUVERTURE = 60;
