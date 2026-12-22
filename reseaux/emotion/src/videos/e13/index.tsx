@@ -30,12 +30,12 @@ export const Video: React.FC<PropsCadre> = (p) => (
             <Ob x={86} z={40}><Perso sexe="h" manteau haut="#34588E" pose={{ ...marche(f + 9, 0.8), bg: [-34, 118], bd: [m.bd![0] * 0.4, 20], tete: 2 }} l={LUNE} /></Ob>
             {/* le parapluie penche du côté de l'autre */}
             <Ob x={6} y={-486 + 6 * Math.sin(f * 0.17)} z={30} rz={-15}><Parapluie r={236} manche={300} /></Ob>
-            <Ob x={104} y={-556} z={60}><Eclats f={f} /></Ob>
+            <Ob x={74} y={-532} z={60}><Eclats f={f} w={46} /></Ob>
             <Ob x={112} y={-420} z={58}><path d="M-22 -128C10 -150 26 -110 22 -40C20 20 -14 30 -20 -20Z" fill="#101A34" opacity={0.55} />{[0, 1, 2, 3].map((i) => { const u = (f * 0.018 + i * 0.27) % 1; return <ellipse key={i} cx={-6 + i * 9} cy={-110 + 250 * u} rx={3.6} ry={8} fill="#CFE0FF" opacity={0.85 * (1 - u)} />; })}</Ob>
           </Lieu>
           <Lieu cam={cam} x={X.disque}>
             <Lueur y={-420} z={-160} r={760} o={0.42} c="#E07A5A" />
-            <Ob y={-330} z={-20} s={1.25}><Forme d={rect(-330, -250, 660, 520, 26)} c="#4A2C36" l={LUM} /><g transform="translate(-50 10) scale(1.3)"><Disque f={f} /></g><path d={`M250 -190L236 40L${60 + 12 * Math.sin(f * 0.02)} 96`} stroke="#C9B8A8" strokeWidth={13} fill="none" strokeLinecap="round" strokeLinejoin="round" /><circle cx={250} cy={-190} r={26} fill="#C9A878" /></Ob>
+            <Ob y={-300} z={-20} s={1.9}><Disque f={f} /></Ob>
           </Lieu>
           <Lieu cam={cam} x={X.gateau} sol={<Flaque r={620} o={0.4} />}>
             <Piece id="g13" papier="panneaux" c="#3A2230" ly={-620} k={0.8} lum="#FFB870" />
@@ -69,7 +69,7 @@ export const Video: React.FC<PropsCadre> = (p) => (
             <Ob y={60} z={10} rx={90}><Reflets f={f} /></Ob>
             <Ob z={-va} y={Math.abs(Math.sin(f * 0.13)) * -7} s={0.94}>
               <Perso x={-58} sexe="f" vue="dos" cheveux="long" manteau haut="#A8485E" temps={f} pose={{ ...POSES.dosDroit, tete: 10, torse: 3, jd: [2 + 3 * Math.sin(f * 0.13), 0], jg: [2 - 3 * Math.sin(f * 0.13), 0] }} l={LUM} />
-              <Perso x={72} sexe="h" vue="dos" manteau haut="#34588E" pose={{ ...POSES.dosDroit, tete: -7, bg: [34, 96], jd: [2 - 3 * Math.sin(f * 0.13), 0], jg: [2 + 3 * Math.sin(f * 0.13), 0] }} l={LUNE} />
+              <Perso x={72} sexe="h" vue="dos" manteau haut="#34588E" pose={{ ...POSES.dosDroit, tete: -7, bg: [22, 122], jd: [2 - 3 * Math.sin(f * 0.13), 0], jg: [2 + 3 * Math.sin(f * 0.13), 0] }} l={LUNE} />
               <g transform="translate(-46 -500) rotate(-13)"><Parapluie r={226} manche={250} /></g><g transform="translate(140 -540)"><Eclats f={f} w={54} /></g>
             </Ob>
           </Lieu>

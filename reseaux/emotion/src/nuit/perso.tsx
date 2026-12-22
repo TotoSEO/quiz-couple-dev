@@ -222,7 +222,7 @@ export const POSES: Record<string, Pose> = {
   mainVisage: { torse: 14, cou: 22, tete: 24, bd: [46, 128], bg: [6, 20], jd: [2, 2], jg: [-3, 4] },
   brasCroises: { torse: -2, bd: [18, 92], bg: [24, 88], jd: [2, 0], jg: [-6, 4] },
   genou: { h: 200, torse: 4, bd: [54, 40], bg: [4, 22], jd: [88, 88], jg: [-6, 84], pg: 60 },
-  etreint: { torse: 8, cou: 6, tete: 10, bd: [58, 26], bg: [70, 12], jd: [6, 4], jg: [-6, 6] },
+  etreint: { torse: 7, cou: 6, tete: 12, bd: [-2, 112], bg: [0, 118], jd: [6, 4], jg: [-6, 6] },
   porte: { torse: 4, bd: [4, 6], bg: [30, 60], jd: [10, 6], jg: [-12, 10] },
 };
 const m2 = (a: [number, number] | undefined, b: [number, number] | undefined, t: number, d: [number, number]): [number, number] => {
