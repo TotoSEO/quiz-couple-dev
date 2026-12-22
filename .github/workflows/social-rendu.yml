@@ -54,9 +54,14 @@ jobs:
       # (reseaux/emotion) : ses dépendances, ffmpeg, et un Python à part pour le
       # ralenti et le son (versions et empreintes figées). Les clips, les
       # bruitages et le modèle se téléchargent au rendu, gardés en cache.
+      # Python 3.13 : le module du ralenti n'existe pas pour une version plus
+      # récente, et la machine de GitHub est passée à la 3.14
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
       - name: Studio émotion
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-venv
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libvulkan1 libgomp1
           python3 -m venv "$RUNNER_TEMP/emotion" && "$RUNNER_TEMP/emotion/bin/pip" install -q --require-hashes --no-deps -r reseaux/emotion/fabrique/requirements.txt
           echo "PYTHON=$RUNNER_TEMP/emotion/bin/python" >> "$GITHUB_ENV"
           cd reseaux/emotion && npm ci && npx remotion browser ensure

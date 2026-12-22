@@ -6,7 +6,7 @@
 // chaque plan est cadré dessus tout seul.
 //
 // Une scène : { k, t, p }
-//   k  'accroche' (la première), 'plan', 'noir', 'eclats' (une rafale au milieu)
+//   k  'accroche' (la première), 'plan', 'noir', 'eclats' (une rafale au milieu), 'saut' (des mots dits qu'on ne garde pas)
 //   t  le texte dit, mot pour mot. « / » passe à la ligne ; « | » passe à la légende suivante (dans un plan) ou à la ligne d'après
 //      (accroche, noir, eclats), qui apparaît à son premier mot. « * » devant une ligne l'écrit plus grand (noir).
 //   p  les clips : 'numéro@instant', puis au besoin :g ou :d (le visage de gauche ou de droite), :x0.4 :y0.5 :z1.3 (cadrage à la
@@ -78,20 +78,25 @@ export async function monter(id) {
   const mots = JSON.parse(fs.readFileSync(`voix/${id}.mots.json`, 'utf8')).filter(([m]) => !/^\[|\]$/.test(m) && nu(m));
   let n = 0;
   // 1. chaque scène prend ses mots, dans l'ordre de la voix
-  const scenes = S.scenes.map((s) => {
+  const toutes = S.scenes.map((s) => {
     const lignes = s.t.split('|').map((l) => ({ grand: l.trim().startsWith('*'), rangs: l.trim().replace(/^\*/, '').split('/').map((r) => r.trim().split(/\s+/).map((m) => ({ m }))) }));
     for (const l of lignes) for (const r of l.rangs) for (const m of r) {
-      const dit = mots[n++];
-      if (!dit || nu(dit[0]) !== nu(m.m)) throw new Error(`${id} : le texte dit « ${m.m} », la voix dit « ${dit?.[0]} » (mot ${n})`);
-      m.s = dit[1]; m.e = dit[2]; m.n = n - 1;
+      const [ecrit, dits = ecrit] = m.m.split('='); // « 69%=Sixty-nine_percent. » : un écrit, plusieurs mots dits
+      m.m = ecrit.replace(/'/g, '’'); if (!/^[“"]?I\b/.test(m.m)) m.m = m.m.toLowerCase(); m.n = n;
+      for (const d of dits.split('_')) {
+        const dit = mots[n++];
+        if (!dit || nu(dit[0]) !== nu(d)) throw new Error(`${id} : le texte dit « ${d} », la voix dit « ${dit?.[0]} » (mot ${n})`);
+        m.s ??= dit[1]; m.e = dit[2]; m.f = n - 1;
+      }
     }
-    const tous = lignes.flatMap((l) => l.rangs.flat()), premier = tous[0], dernier = tous.at(-1), avant = mots[premier.n - 1], apres = mots[dernier.n + 1];
+    const tous = lignes.flatMap((l) => l.rangs.flat()), premier = tous[0], dernier = tous.at(-1), avant = mots[premier.n - 1], apres = mots[dernier.f + 1];
     // le vrai début et la vraie fin, au centième
     const actif = env.parle(avant ? Math.max(premier.s - 0.2, (avant[2] + premier.s) / 2 - 0.05) : 0, apres ? apres[1] - 0.02 : env.duree);
     if (!actif.length) throw new Error(`${id} : silence sur « ${premier.m} »`);
     return { ...s, lignes, tous, s: actif[0], e: actif.at(-1) + 0.01, borne: apres ? apres[1] - 0.03 : env.duree };
   });
   if (n !== mots.length) throw new Error(`${id} : ${mots.length - n} mots dits ne sont dans aucune scène (à partir de « ${mots[n][0]} »)`);
+  const scenes = toutes.filter((s) => s.k !== 'saut');
   if (scenes[0].k !== 'accroche') throw new Error(`${id} : la première scène est l'accroche`);
   if (scenes.at(-1).k === 'noir' && !S.fin) throw new Error(`${id} : après un dernier écran noir, « fin » donne le plan de la carte de fin`);
 
@@ -103,7 +108,7 @@ export async function monter(id) {
   let t = 0, zoom = 0;
   scenes.forEach((s, k) => {
     const avant = scenes[k - 1], fin = k === scenes.length - 1, de = r2(t);
-    const pre = s.pre ?? (k === 0 ? 0.03 : s.k === 'noir' ? 0.42 : avant.k === 'accroche' ? 0.45 : 0.14);
+    const pre = s.pre ?? (k === 0 ? 0.06 : s.k === 'noir' ? 0.42 : avant.k === 'accroche' ? 0.45 : 0.14);
     const d = de + pre - s.s; // de la prise au reel
     groupes.push([r2(Math.max(0, s.s - 0.05)), r2(Math.min(s.borne, s.e + 0.4)), r2(de + pre - Math.min(0.05, s.s))]);
     const parle = s.e + d, post = s.post ?? (k === 0 || s.k === 'eclats' ? 0.2 : s.k === 'noir' ? 0.75 : fin ? 0.4 : 0.3);
