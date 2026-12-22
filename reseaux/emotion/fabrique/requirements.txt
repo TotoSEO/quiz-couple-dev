@@ -1,0 +1,13 @@
+# Le vrai ralenti (RIFE, licence MIT) et le calcul du son. Versions et empreintes figées : pip install --require-hashes
+numpy==2.5.5 \
+    --hash=sha256:704d819265e5d1064d932968e9ee85fff2103ccc78c05b878c06943ba27b8507 \
+    --hash=sha256:824025655df929268bfe6b47ed91a00d14209a6f760847cf150be446829e1ce4
+pillow==13.0.0 \
+    --hash=sha256:42d63be3af4f9b951b199b0a9d23365d37ab14687e6d77b74940432c8515c4ca \
+    --hash=sha256:5f56499c1a74d2b862beb0c33b8016f99d095858455df9d21583bbbc1c15b582
+opencv-python-headless==5.1.0.95 \
+    --hash=sha256:93cc83677f07791a9d3284bb6b9bbf7c2ffcca05aabcee239e68ca4abaf50aa1 \
+    --hash=sha256:7d387d4a64abe0c737440d38b5a90822f9bbcc10c8ce06a35904d6ecf7a2fb30
+rife-ncnn-vulkan-python-tntwise==1.4.5 \
+    --hash=sha256:60806dc96dee7921448cb28c9fda35967a3f18923f86e5cc41050faea23e3b2f \
+    --hash=sha256:624435dce97bfd4a84c5aa63e8bd0d6c8cb4927c53fc85f5afe60cf003c2b45b

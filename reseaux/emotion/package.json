@@ -1,25 +1,20 @@
 {
-  "name": "videos",
+  "name": "reels-emotion",
   "private": true,
-  "description": "Vidéos courtes en motion design (Remotion)",
+  "description": "Les reels émotionnels de Quiz Couple : montage de vraies images (Remotion)",
   "scripts": {
-    "v": "node scripts/v.mjs",
-    "studio": "node scripts/v.mjs studio",
     "check": "tsc --noEmit"
   },
   "dependencies": {
-    "@remotion/bundler": "^4.0.550",
-    "@remotion/cli": "^4.0.550",
-    "@remotion/fonts": "^4.0.550",
-    "@remotion/renderer": "^4.0.550",
-    "flubber": "^0.4.2",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1",
-    "remotion": "^4.0.550"
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
   },
   "devDependencies": {
     "@types/react": "^19.3.4",
-    "esbuild": "^0.28.0",
     "typescript": "^7.0.2"
   }
 }

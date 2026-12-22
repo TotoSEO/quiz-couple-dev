@@ -78,8 +78,11 @@ async function sonDuReel(ig, base, v, tendances, categorie) {
 // Le conteneur d'un reel avec son son. Un son imposé (reels « émotion ») a ses
 // remplaçants, `secours` : le même morceau sous un autre identifiant, ou un
 // morceau voisin, essayés dans l'ordre si Instagram refuse le premier. Quand
-// plus aucun son ne passe (retiré, plus autorisé, API en panne), le reel part
-// avec sa voix et ses bruitages plutôt que de manquer son créneau.
+// plus aucun son ne passe (retiré, plus autorisé, API en panne), un reel
+// ordinaire part avec ses bruitages plutôt que de manquer son créneau ; un
+// reel à son imposé, lui, ne part pas (Thomas, 22 décembre 2026 : « il faut
+// absolument des sons de la plateforme ») : trois essais, puis l'échec et
+// l'alerte.
 async function conteneurAvecSon(ig, base, v, params, son) {
   let refus = null;
   for (const s of son ? [son, ...(son.secours ?? [])] : []) {
@@ -96,6 +99,7 @@ async function conteneurAvecSon(ig, base, v, params, son) {
       refus ??= e;
     }
   }
+  if (son?.impose) throw new Error(`aucune version de « ${son.titre} » acceptée, le reel ne part pas sans sa chanson : ${refus.message}`);
   if (son) {
     await base.journal('alerte', 'publication', `son « ${son.titre} » refusé, reel envoyé avec ses bruitages : ${refus.message}`, null, v.id);
     v.recette = { ...v.recette, son: son.recherche ? { recherche: son.recherche } : undefined };
@@ -220,8 +224,10 @@ export async function publier(base, { maintenant = new Date(), aBlanc = false, i
           // « émotion » : l'API ne pose pas de musique sur une story, et ces
           // reels ne vont pas sans la leur
           story_statut: post.format === 'reel' && post.categorie !== 'emotion' && post.creneau === creneauStory(compte, melangeGlobal, post.jour) ? 'a_faire' : null,
-          // et tout part aussi sur la Page Facebook reliée, si le compte le demande
-          fb_statut: compte.facebook && compte.page_id ? 'a_faire' : null,
+          // et tout part aussi sur la Page Facebook reliée, si le compte le
+          // demande ; sauf un reel « émotion », pour la même raison : l'API de
+          // Facebook ne pose pas de chanson
+          fb_statut: compte.facebook && compte.page_id && post.categorie !== 'emotion' ? 'a_faire' : null,
           fb_erreur: null,
           fb_essais: 0,
         });

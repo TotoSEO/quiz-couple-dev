@@ -51,13 +51,21 @@ jobs:
       - name: Studio
         run: cd reseaux/studio && npm ci && npx remotion browser ensure
       # les reels « émotion » de Quiz Couple ont leur propre projet Remotion
-      # (reseaux/emotion) : ses dépendances, ffmpeg, numpy et Pillow pour le
-      # mixage et les planches (paquets du système : les scripts tournent en
-      # python3 -I, qui ne lit pas les paquets installés par pip)
+      # (reseaux/emotion) : ses dépendances, ffmpeg, et un Python à part pour le
+      # ralenti et le son (versions et empreintes figées). Les clips, les
+      # bruitages et le modèle se téléchargent au rendu, gardés en cache.
       - name: Studio émotion
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-numpy python3-pil
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-venv
+          python3 -m venv "$RUNNER_TEMP/emotion" && "$RUNNER_TEMP/emotion/bin/pip" install -q --require-hashes --no-deps -r reseaux/emotion/fabrique/requirements.txt
+          echo "PYTHON=$RUNNER_TEMP/emotion/bin/python" >> "$GITHUB_ENV"
           cd reseaux/emotion && npm ci && npx remotion browser ensure
+      - uses: actions/cache@v4
+        with:
+          path: |
+            reseaux/emotion/.travail/rife-v4.6
+            reseaux/emotion/.travail/sfx
+          key: emotion-modele-1
       # morceaux Mixkit : téléchargés une fois, gardés en cache tant que la
       # bibliothèque ne change pas ; le script ne refait que ce qui manque
       - uses: actions/cache@v4
@@ -81,14 +89,13 @@ jobs:
         run: node reseaux/automates/synchro.mjs mipaps/reseaux/mipaps/atelier/posts reseaux/emotion/posts
       - name: Rendu
         run: node reseaux/automates/rendu.mjs --heures 48
-      # les planches des reels « émotion » rendus par ce passage (deux images
-      # par seconde), pour relire ce que cette machine a fabriqué
-      - name: Planches des reels émotion
+      # les reels « émotion » rendus par ce passage, pour relire ce que cette
+      # machine a fabriqué
+      - name: Reels émotion rendus
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: planches-emotion
-          path: reseaux/emotion/.travail/revue-*/*.png
-          include-hidden-files: true
+          name: reels-emotion
+          path: reseaux/emotion/out/*
           if-no-files-found: ignore
-          retention-days: 7
+          retention-days: 3
