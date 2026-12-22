@@ -1,5 +1,10 @@
 # Quiz Couple sur Instagram : architecture technique
 
+> **Depuis le 22 décembre 2026**, le compte de Quiz Couple ne publie plus que les reels émotionnels de `reseaux/emotion/`
+> (deux par jour, posts sur `main`, leur propre projet Remotion, chanson imposée par son identifiant). La chaîne décrite ici,
+> synchro, rendu, publication, entretien, reste la leur ; les gabarits du studio et la routine « atelier » ne servent plus à ce
+> compte. Le détail est dans `reseaux/emotion/LISEZMOI.md`.
+
 Document de référence du projet « réseaux sociaux ». Il décrit comment les
 posts sont conçus, fabriqués, stockés, publiés, mesurés et suivis depuis
 l'admin. Rédigé le 6 octobre 2026, avant toute ligne de code, et validé le

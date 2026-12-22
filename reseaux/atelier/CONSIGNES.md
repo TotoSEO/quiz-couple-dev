@@ -1,5 +1,8 @@
 # Consignes de la routine « atelier »
 
+> **Arrêté le 21 décembre 2026.** Le compte Instagram anglais ne publie plus que les reels émotionnels de `reseaux/emotion/`
+> (voir son `LISEZMOI.md`). Ce document décrit les formats d'avant, gardés pour mémoire ; plus rien n'en part.
+
 Cette routine Claude tourne une fois par jour, à 5 h 44, heure de Paris.
 Elle écrit les posts Instagram des prochains jours, les vérifie, et les
 pousse sur la branche `reseaux-atelier`. Elle ne touche à rien d'autre : ni `main`, ni Supabase,

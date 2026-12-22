@@ -1,5 +1,8 @@
 # Ligne éditoriale du compte Instagram anglais
 
+> **Arrêté le 21 décembre 2026.** Le compte Instagram anglais ne publie plus que les reels émotionnels de `reseaux/emotion/`
+> (voir son `LISEZMOI.md`). Ce document décrit les formats d'avant, gardés pour mémoire ; plus rien n'en part.
+
 Ce document dit de quoi parle le compte, pour qui, et ce que chaque type de
 post doit faire. Il reprend les choix de Thomas (octobre 2026) ; la routine
 « atelier » le relit avant d'écrire.
