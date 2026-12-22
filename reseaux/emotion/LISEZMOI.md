@@ -19,7 +19,10 @@ annulée avant d'être publiée ; elle est dans l'historique de git.
 
 **La musique** est une chanson d'Instagram, attachée à la publication (`atelier/sons.json` : des extraits mis en ligne par d'autres
 comptes, que l'API accepte ; `reseaux/automates/essai-sons.mjs` le vérifie sans rien publier). Elle commence au début de l'extrait.
-Jamais de musique dans le fichier, jamais de piano à la place : si aucune version de la chanson ne passe, le reel ne part pas. Ni
+**Sur le reel publié, Instagram écrit « Original audio · quiz_couple_official » et pas le nom de la chanson** : l'extrait mêlé à notre
+voix devient un son à nous (relevé sur le premier reel, le 22 décembre 2026 ; un morceau de la bibliothèque ouverte aux applis, lui,
+garde son nom, mais ces chansons n'y sont pas). La chanson s'entend bien : dans la vidéo diffusée, ce qui s'ajoute à notre fichier est
+le chant de Tom Odell, 9 à 12 dB sous la voix au volume 24. Jamais de musique dans le fichier, jamais de piano à la place : si aucune version de la chanson ne passe, le reel ne part pas. Ni
 story ni Facebook, dont les API ne posent pas de chanson. L'API d'Instagram n'a pas de brouillon.
 
 | Dossier | Contenu |
