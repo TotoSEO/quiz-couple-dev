@@ -11,6 +11,9 @@ import couleur
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(RACINE)
 W, H = 1184, 2112      # 10 % de marge pour les mouvements ; multiples de 32 pour RIFE
+BROUILLON = os.environ.get('BROUILLON') == '1'   # relire un montage vite : petites images, ralenti sans images créées
+if BROUILLON:
+    W, H = 296, 528
 FPS = 24
 nom = sys.argv[1]
 montage = json.load(open(f'reels/{nom}.json'))
@@ -40,7 +43,7 @@ def modele():
 
 for i in choix:
     p = montage['clips'][i]
-    f = f".travail/clips/{p['id']}.mp4"
+    f = f".travail/clips{'-360' if BROUILLON else ''}/{p['id']}.mp4"
     sonde = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=width,height,r_frame_rate', '-of', 'csv=p=0', f], capture_output=True, text=True, check=True).stdout.strip().split(',')
     sw, sh, cadence = int(sonde[0]), int(sonde[1]), (lambda a, b='1': int(a) / int(b))(*sonde[2].split('/'))
     h = int(sh / p.get('z', 1)) // 2 * 2
@@ -64,7 +67,7 @@ for i in choix:
     gam = np.clip(np.log(max(m, .02)) / np.log(p.get('lum', .38)), .7, 2.3)
     ex = '65535*pow(clip((val/65535-%.4f)/%.4f,0,1),%.4f)' % (n, max(b - n, .02), 1 / gam)
     vf = (f"[0:v]{brut},{crop},scale={W}:{H}:flags=lanczos,format=yuv444p16,hqdn3d=2:2:4:4,format=gbrp16,lutrgb=r='{ex}':g='{ex}':b='{ex}',lut3d=.travail/lut/{montage['couleur']}.cube,split[a][b];"
-          f"[b]format=gbrp,curves=all='0/0 0.55/0 1/1',scale=iw/4:ih/4,gblur=sigma=11,scale={W}:{H}[h];[a]format=gbrp[a2];[a2][h]blend=all_mode=screen:all_opacity=0.42,format=rgb24")
+          f"[b]format=gbrp,curves=all='0/0 0.55/0 1/1',scale=iw/4:ih/4,gblur=sigma={W / 1184 * 11:.2f},scale={W}:{H}[h];[a]format=gbrp[a2];[a2][h]blend=all_mode=screen:all_opacity=0.42,format=rgb24")
     dec = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', str(p['in']), '-i', f, '-filter_complex', vf, '-frames:v', str(src), '-f', 'rawvideo', '-'], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '11', '-g', '8', '-pix_fmt', 'yuv420p',
                             '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-vf', 'scale=out_color_matrix=bt709:out_range=tv', f'public/plans/{nom}-{i}.mp4'], stdin=subprocess.PIPE)
@@ -89,7 +92,7 @@ for i in choix:
                 break
             B = Image.frombytes('RGB', (W, H), suite)
             if k < nb:
-                enc.stdin.write(modele().process(A, B, .5).tobytes())
+                enc.stdin.write(A.tobytes() if BROUILLON else modele().process(A, B, .5).tobytes())
                 k += 1
             A = B
     dec.stdout.close()

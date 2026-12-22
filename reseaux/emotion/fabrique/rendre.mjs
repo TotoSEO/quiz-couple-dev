@@ -20,7 +20,9 @@ if (!/^r\d{2,3}$/.test(id || '')) throw new Error('usage : node fabrique/rendre.
 const reel = JSON.parse(fs.readFileSync(`reels/${id}.json`, 'utf8'));
 const { film } = reel;
 const PYTHON = process.env.PYTHON || 'python3';
-const etapes = (process.env.ETAPES || 'telecharger,plans,son,image,assembler,controler').split(',');
+// BROUILLON=1 : relire un montage en une minute (clips en 360p, ralenti sans images créées, image au tiers) ; out/<id>-planche.jpg
+const BROUILLON = process.env.BROUILLON === '1';
+const etapes = (process.env.ETAPES || (BROUILLON ? 'telecharger,plans,son,image,assembler,planche' : 'telecharger,plans,son,image,assembler,controler')).split(',');
 
 const lancer = (bin, args, plus = {}) => {
   const r = spawnSync(bin, args, { encoding: 'utf8', maxBuffer: 1 << 28, ...plus });
@@ -54,8 +56,9 @@ async function telecharger(urls, fichier, { empreinte, min = 1000 } = {}) {
 const fait = {
   async telecharger() {
     const clips = [...new Set(reel.clips.map((c) => c.id))];
-    for (const c of clips) await telecharger([2160, 1080, 720].map((h) => `https://assets.mixkit.co/videos/${c}/${c}-${h}.mp4`), `.travail/clips/${c}.mp4`, { min: 100000 });
+    for (const c of clips) await telecharger((BROUILLON ? [360] : [2160, 1080, 720]).map((h) => `https://assets.mixkit.co/videos/${c}/${c}-${h}.mp4`), `.travail/clips${BROUILLON ? '-360' : ''}/${c}.mp4`, { min: 50000 });
     for (const s of new Set(reel.audio.fx.map((f) => f[0]))) if (s !== 'tic') await telecharger([`https://assets.mixkit.co/active_storage/sfx/${s}/${s}-preview.mp3`], `.travail/sfx/${s}.mp3`);
+    if (BROUILLON) return `${clips.length} clips en 360p`;
     const M = 'https://raw.githubusercontent.com/nihui/rife-ncnn-vulkan/20221029/models/rife-v4.6';
     await telecharger([`${M}/flownet.param`], '.travail/rife-v4.6/flownet.param', { empreinte: '724569596bcd1e7b9fa50455c604777ebed99746d2ef40aa86e31b5725f1053c' });
     await telecharger([`${M}/flownet.bin`], '.travail/rife-v4.6/flownet.bin', { empreinte: 'f334ed2260149ce0188a6dcf049844e8b0cdd912e01cbcfb63553157d2508958' });
@@ -69,7 +72,7 @@ const fait = {
     const serveUrl = await bundle({ entryPoint: './src/index.tsx', publicDir: './public' });
     const inputProps = { ...film, nom: id };
     const composition = await selectComposition({ serveUrl, id: 'film', inputProps, ...navigateur });
-    await renderMedia({ composition, serveUrl, inputProps, codec: 'h264', outputLocation: `out/${id}-brut.mp4`, muted: true, crf: 17, concurrency: 4, imageFormat: 'jpeg', jpegQuality: 95, x264Preset: 'medium', pixelFormat: 'yuv420p', colorSpace: 'bt709', ...navigateur });
+    await renderMedia({ composition, serveUrl, inputProps, codec: 'h264', outputLocation: `out/${id}-brut.mp4`, muted: true, crf: BROUILLON ? 26 : 17, scale: BROUILLON ? 1 / 3 : 1, concurrency: 4, imageFormat: 'jpeg', jpegQuality: 95, x264Preset: 'medium', pixelFormat: 'yuv420p', colorSpace: 'bt709', ...navigateur });
     await renderStill({ composition, serveUrl, inputProps, frame: Math.round(reel.couverture * 24), output: `out/${id}.jpg`, imageFormat: 'jpeg', jpegQuality: 92, ...navigateur });
     return `${composition.durationInFrames} images`;
   },
@@ -77,6 +80,12 @@ const fait = {
     lancer('ffmpeg', ['-v', 'error', '-y', '-i', `out/${id}-brut.mp4`, '-i', `.travail/${id}.wav`, '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-tune', 'film', '-crf', '22', '-maxrate', '9M', '-bufsize', '18M', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', '-shortest', `out/${id}.mp4`]);
     fs.rmSync(`out/${id}-brut.mp4`);
     return `${(fs.statSync(`out/${id}.mp4`).size / 1e6).toFixed(1)} Mo`;
+  },
+  // quatre images par seconde, pour relire tout le reel d'un coup d'œil
+  planche() {
+    const n = Math.ceil(film.duree * 4), l = 16;
+    lancer('ffmpeg', ['-v', 'error', '-y', '-i', `out/${id}.mp4`, '-vf', `fps=4,scale=156:-1,tile=${l}x${Math.ceil(n / l)}`, '-frames:v', '1', '-q:v', '4', `out/${id}-planche.jpg`]);
+    return `${n} images`;
   },
   // les défauts qu'on ne veut plus jamais voir partir : une image figée, un noir qui n'est pas voulu, un son absent ou trop bas
   controler() {
