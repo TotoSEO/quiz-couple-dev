@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-01",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e20",
+  "publier_a": "2027-01-01T21:37:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e20",
+        "version": "6528579645dc",
+        "son": {
+          "id": "797155522726500",
+          "titre": "Jacob and the Stone",
+          "artiste": "Emile Mosseri",
+          "volume": 30,
+          "impose": true,
+          "secours": [
+            {
+              "id": "785302540137138",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            },
+            {
+              "id": "236192665613785",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            },
+            {
+              "id": "576915105506476",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "The toast. Remember the toast.\n\nSend this to someone who has seen you at your worst.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#love",
+        "#relationships",
+        "#couple",
+        "#marriage"
+      ]
+    }
+  }
+}
