@@ -12,6 +12,10 @@ export const DESTINATAIRE_DEFAUT = 'infoquizcouple@gmail.com';
 export const EXPEDITEUR = { name: 'Quiz Couple · automates', email: 'bonjour@mail.quiz-couple.com' };
 // la réserve en dessous de laquelle on prévient, en jours ouverts de la grille
 export const RESERVE_ALERTE_JOURS = 14;
+// Quiz Couple tourne par lots d'un mois depuis le 22 décembre 2026 (Thomas :
+// « Dans 1 mois on regardera les résultats ») : à deux semaines de la fin, il
+// n'y a rien à faire, on prévient trois jours avant.
+export const seuilReserve = (compte) => (compte === 'en' ? 3 : RESERVE_ALERTE_JOURS);
 // Le journal garde la trace de chaque alerte partie : c'est elle qui dit, au
 // passage suivant, ce qui a déjà été signalé. Jusqu'au 27 octobre 2026, chaque
 // passage reprenait toutes les erreurs des dernières 24 heures, et l'entretien
@@ -47,7 +51,7 @@ export function lignesAlerte({ erreurs = [], etats = [], dernier = null, mainten
   const lignes = [];
   const rappel = !dernier || maintenant - dernier >= RAPPEL_ETAT_H * 3600 * 1000;
   for (const e of rappel ? etats : []) {
-    if (typeof e.reserve_jours === 'number' && e.reserve_jours < RESERVE_ALERTE_JOURS) {
+    if (typeof e.reserve_jours === 'number' && e.reserve_jours < seuilReserve(e.compte)) {
       lignes.push(`Compte ${e.compte} : la réserve de posts ne couvre plus que ${e.reserve_jours} jour${e.reserve_jours > 1 ? 's' : ''}. Au-delà, plus rien ne part : il faut écrire un nouveau lot (voir CONSIGNES.md de l'atelier).`);
     }
     if (e.a_corriger) lignes.push(`Compte ${e.compte} : ${e.a_corriger} post${e.a_corriger > 1 ? 's' : ''} en échec de rendu ou de publication, à corriger.`);

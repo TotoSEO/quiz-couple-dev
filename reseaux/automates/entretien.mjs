@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { connexion } from './lib/supabase.mjs';
 import { Instagram, verifierJeton } from './lib/instagram.mjs';
-import { derniereAlerte, envoyerAlerte, lignesAlerte } from './lib/alerte-mail.mjs';
+import { derniereAlerte, envoyerAlerte, lignesAlerte, seuilReserve } from './lib/alerte-mail.mjs';
 import { ajouterJours, aujourdhui, categorieAttendue, creneauFerme, creneauxOuverts, CRENEAUX, melangeDuCompte, MOTIF_FERME, MOTIF_RETRAIT } from './lib/calendrier.mjs';
 import { categoriesIdee, viserCreneaux } from './lib/idees.mjs';
 
@@ -340,7 +340,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const etats = [];
   for (const { langue } of comptes.length ? comptes : [{ langue: 'en' }]) {
     const e = await etat(base, { langue });
-    if (e.reserve_jours < 7) await base.journal('alerte', 'entretien', `réserve ${langue} de ${e.reserve_jours} jours seulement`);
+    if (e.reserve_jours < Math.min(7, seuilReserve(langue))) await base.journal('alerte', 'entretien', `réserve ${langue} de ${e.reserve_jours} jours seulement`);
     const i = process.argv.indexOf(langue === 'en' ? '--etat' : `--etat-${langue}`);
     if (i > 0) fs.writeFileSync(process.argv[i + 1], JSON.stringify(e, null, 2) + '\n');
     console.log(`${langue} : réserve de ${e.reserve_jours} jours, ${e.a_remplir.length} créneaux à remplir, ${e.a_corriger.length} à corriger, ${e.hors_grille.length} hors grille, ${e.refuses.length} fichiers refusés, ${e.idees.length} idées de Thomas`);

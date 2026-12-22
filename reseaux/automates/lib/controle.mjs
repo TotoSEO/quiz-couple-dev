@@ -8,11 +8,12 @@ import { AMBIANCES_SON } from './son.mjs';
 import { CATEGORIES_MIPAPS, controlerMipaps, GABARITS_MIPAPS } from './mipaps.mjs';
 import { controlerBaton } from './baton.mjs';
 import { controlerChoisirait } from './choisirait.mjs';
+import { controlerEmotion } from './emotion.mjs';
 
 const CRENEAUX = ['matin', 'midi', 'soir'];
 // « baton » : le bonhomme bâton (« me in my dreams with u », octobre 2026),
 // un reel ; il n'a pas encore de catégorie dans la grille.
-const FORMAT_DU_GABARIT = { citation: 'reel', 'quiz-chrono': 'reel', 'connais-tu': 'reel', 'tu-preferes': 'reel', choisirait: 'reel', pov: 'reel', baton: 'reel', image: 'image', carrousel: 'carrousel', bd: 'image', ...GABARITS_MIPAPS };
+const FORMAT_DU_GABARIT = { citation: 'reel', 'quiz-chrono': 'reel', 'connais-tu': 'reel', 'tu-preferes': 'reel', choisirait: 'reel', emotion: 'reel', pov: 'reel', baton: 'reel', image: 'image', carrousel: 'carrousel', bd: 'image', ...GABARITS_MIPAPS };
 // Le format que donne un gabarit : une image, sauf la BD rendue en carrousel
 // (une case par page) quand sa recette le demande.
 export const formatDuGabarit = (gabarit, recette) => (gabarit === 'bd' && recette?.sortie === 'carrousel' ? 'carrousel' : FORMAT_DU_GABARIT[gabarit]);
@@ -27,6 +28,9 @@ export const CATEGORIES = {
   // « What would he/she choose? » (23 novembre 2026) : trois questions à
   // trois photos, les matins et les midis
   choisirait: 'choisirait',
+  // les reels « émotion » (22 décembre 2026), le seul format de Quiz Couple :
+  // une vidéo de reseaux/emotion, deux par jour
+  emotion: 'emotion',
   phrase: 'citation',
   post: 'image',
   carrousel: 'carrousel',
@@ -122,6 +126,7 @@ export function controlerRecette(r, langue) {
     });
   }
   if (r.gabarit === 'choisirait') f.push(...controlerChoisirait(r));
+  if (r.gabarit === 'emotion') f.push(...controlerEmotion(r));
   if (r.gabarit === 'pov') f.push(...controlerPov(r));
   if (r.gabarit === 'baton') f.push(...controlerBaton(r));
   if (String(r.gabarit).startsWith('mipaps-')) f.push(...controlerMipaps(r));

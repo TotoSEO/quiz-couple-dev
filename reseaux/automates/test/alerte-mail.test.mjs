@@ -3,11 +3,11 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { BaseMemoire } from './memoire.mjs';
-import { derniereAlerte, envoyerAlerte, lignesAlerte, texteAlerte, MESSAGE_ENVOI, RESERVE_ALERTE_JOURS } from '../lib/alerte-mail.mjs';
+import { derniereAlerte, envoyerAlerte, lignesAlerte, texteAlerte, MESSAGE_ENVOI, RESERVE_ALERTE_JOURS, seuilReserve } from '../lib/alerte-mail.mjs';
 
 test('une ligne par chose qui demande une main humaine, jamais deux fois la même erreur', () => {
   const lignes = lignesAlerte({
-    etats: [{ compte: 'en', reserve_jours: 9, a_corriger: 0 }, { compte: 'fr', reserve_jours: 120, a_corriger: 2 }],
+    etats: [{ compte: 'en', reserve_jours: 2, a_corriger: 0 }, { compte: 'fr', reserve_jours: 120, a_corriger: 2 }],
     erreurs: [
       { source: 'entretien', message: 'jeton en : 8 jours restants, à reconnecter dans l\'admin' },
       { source: 'publication', message: 'reel refusé par Meta' },
@@ -15,14 +15,17 @@ test('une ligne par chose qui demande une main humaine, jamais deux fois la mêm
     ],
   });
   assert.equal(lignes.length, 4);
-  assert.match(lignes[0], /Compte en : la réserve .* 9 jours/);
+  assert.match(lignes[0], /Compte en : la réserve .* 2 jours/);
   assert.match(lignes[1], /Compte fr : 2 posts en échec/);
   assert.match(lignes[2], /jeton en : 8 jours restants/);
   assert.match(lignes[3], /publication : reel refusé/);
 });
 
 test('rien à dire quand la réserve est pleine et le journal propre', () => {
-  assert.deepEqual(lignesAlerte({ etats: [{ compte: 'en', reserve_jours: RESERVE_ALERTE_JOURS, a_corriger: 0 }], erreurs: [] }), []);
+  assert.deepEqual(lignesAlerte({ etats: [{ compte: 'fr', reserve_jours: RESERVE_ALERTE_JOURS, a_corriger: 0 }], erreurs: [] }), []);
+  // Quiz Couple tourne par lots d'un mois : prévenu trois jours avant la fin
+  assert.deepEqual(lignesAlerte({ etats: [{ compte: 'en', reserve_jours: seuilReserve('en'), a_corriger: 0 }], erreurs: [] }), []);
+  assert.equal(lignesAlerte({ etats: [{ compte: 'en', reserve_jours: 2, a_corriger: 0 }], erreurs: [] }).length, 1);
 });
 
 test("une erreur déjà envoyée ne revient pas, l'état n'est rappelé qu'une fois par jour", () => {

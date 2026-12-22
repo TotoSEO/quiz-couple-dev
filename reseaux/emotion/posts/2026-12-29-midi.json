@@ -1,0 +1,44 @@
+{
+  "langue": "en",
+  "jour": "2026-12-29",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e11",
+  "publier_a": "2026-12-29T13:00:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e11",
+        "version": "a5d6792a1f52",
+        "son": {
+          "id": "460498890087610",
+          "titre": "Young and Beautiful",
+          "artiste": "Lana Del Rey",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Fifty years, fifty-two Saturdays each. Do the math, then do something with this one.\n\nSend this to the person you're spending Saturday with.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#relationships",
+        "#love",
+        "#time",
+        "#couple"
+      ]
+    }
+  }
+}

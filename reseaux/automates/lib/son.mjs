@@ -60,6 +60,9 @@ export const AMBIANCE_PAR_CATEGORIE = {
   choisirait: 'jeu',
   // le bonhomme bâton : de l'action et de l'aventure, sauf mention contraire
   baton: 'epique',
+  // les reels « émotion » ont un son imposé dans leur fichier ; ceci ne sert
+  // que si aucun de leurs sons n'est accepté
+  emotion: 'triste',
   // Les mipaps : les animations font rire, les dessins qui respirent attendrissent
   'mipaps-anime': 'drole',
   'mipaps-statique': 'tendre',

@@ -3,7 +3,7 @@ import { tourner, voyage } from '../../nuit/tournage';
 import data from './mots.json';
 
 export const FORMAT = '9:16' as const;
-export const { V, M, E, MOTS, PLAN, T_FIN, IMAGES } = tourner(data, "Congratulations|won|the dates|screenshots|You were right|right|alone|cry|a hundred|the last one|nobody left|right with", { avant: ['So now', 'alone', 'And they', "so you won't"] });
+export const { V, M, E, MOTS, PLAN, T_FIN, IMAGES } = tourner(data, "Congratulations|won|the dates|screenshots|You were right|right|alone|cry|a hundred|the last one|nobody left|right with", { avant: ['So now', 'alone', 'And they', "so you won't"], max: 52 });
 export const X = { salon: 0, bain: 1900, etagere: 3700 };
 export const T = { gagne: M('You won'), dates: M('You had the dates'), captures: M('You had the screenshots'), raison: M('You were right'), seul: M('So now'), tele: M('alone'), bain: M('And they'), pleure: M('so you won'), cent: M('You can win'), dernier: M('But one day'), vide: M('And there'), avec: M('to be right') };
 export const CAM = voyage([

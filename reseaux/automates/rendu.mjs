@@ -11,12 +11,15 @@ import { BUCKET_PUBLIC, connexion } from './lib/supabase.mjs';
 import { affiche, controlerImage, controlerReel, dureeVideo, vignette } from './lib/fichier.mjs';
 import { AVEC_MUSIQUE, ambianceDe, choisirMusique, present } from './lib/musique.mjs';
 import { estRetiree, MOTIF_RETRAIT } from './lib/calendrier.mjs';
+import { rendreEmotion } from './lib/emotion.mjs';
 
 const ici = path.dirname(fileURLToPath(import.meta.url));
 const studio = path.join(ici, '..', 'studio');
 
 // Lance le studio sur une recette ; renvoie les fichiers produits.
 export function rendreRecette(recette, dossier) {
+  // les reels « émotion » ont leur propre projet (reseaux/emotion)
+  if (recette.gabarit === 'emotion') return rendreEmotion(recette, dossier);
   fs.mkdirSync(dossier, { recursive: true });
   const fichierRecette = path.join(dossier, 'recette.json');
   fs.writeFileSync(fichierRecette, JSON.stringify(recette));

@@ -13,7 +13,7 @@ export type Texte = string | [string, string?, Partial<Ligne>?];
  * jamais au milieu d'un accent. accents : les mots en couleur, dans l'ordre, séparés par « | ». avant : coupes imposées.
  */
 const PETITS = new Set("a an the of to in on at and or but for with my your his her their our its is are was were be that who when if as so not never isn't don't you're they're it's he's she's i'll i'm from into by you i he she they we it's".split(' '));
-export const couper = (V: ReturnType<typeof voix>, accents: string, avant: string[] = []): Ligne[] => {
+export const couper = (V: ReturnType<typeof voix>, accents: string, avant: string[] = [], max = 50): Ligne[] => {
   const W = V.MOTS, n = W.length, nu = (s: string) => s.toLowerCase().replace(/[^a-z0-9']/g, '');
   const acc: [number, number][] = [];
   let i0 = 0;
@@ -36,7 +36,7 @@ export const couper = (V: ReturnType<typeof voix>, accents: string, avant: strin
   for (let b = 0; b < n; b++) for (let a = b; a >= 0 && b - a < 11; a--) {
     if (Array.from({ length: b - a }, (_, k) => a + 1 + k).some((k) => force.has(k))) break;
     const t = W.slice(a, b + 1).map((m) => m.t).join(' '), nc = t.length, fin = b + 1 < n ? W[b + 1].s - 0.33 : W[b].e + 0.5, d = Math.max(fin, W[b].s + 0.53) - Math.max(W[a].s - 0.1, a ? W[a - 1].s + 0.77 : 0);
-    if (nc > 50) break;
+    if (nc > max) break;
     let c = nc > 26 * d ? 40 : 0;
     c += d < 0.8 ? 14 : d < 1.05 ? 4 : 0;
     c += nc > 38 ? (nc - 38) * 1.4 : nc < 9 ? 3 : 0;
@@ -49,8 +49,8 @@ export const couper = (V: ReturnType<typeof voix>, accents: string, avant: strin
   return out;
 };
 
-export const tourner = (data: Parameters<typeof voix>[0], textes: Texte[] | string, { silence = 12, avant }: { silence?: number; avant?: string[] } = {}) => {
-  const V = voix(data), PLAN = planLignes(V.MOTS, typeof textes === 'string' ? couper(V, textes, avant) : lignes(V, textes));
+export const tourner = (data: Parameters<typeof voix>[0], textes: Texte[] | string, { silence = 12, avant, max }: { silence?: number; avant?: string[]; max?: number } = {}) => {
+  const V = voix(data), PLAN = planLignes(V.MOTS, typeof textes === 'string' ? couper(V, textes, avant, max) : lignes(V, textes));
   const T_FIN = V.FIN + silence, der = PLAN[PLAN.length - 1];
   der.fin = Math.min(der.fin, T_FIN - SORTIE + 2);
   if (der.a !== V.MOTS.length - 1) throw new Error(`Il manque des mots à l'écran après « ${V.MOTS[der.a].t} »`);

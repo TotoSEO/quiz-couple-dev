@@ -29,7 +29,9 @@ const sansSon = (r) => {
   const { son, ...reste } = r;
   return reste;
 };
-const demandeSon = (r) => ({ ambiance: r?.son?.ambiance ?? null, recherche: r?.son?.recherche ?? null });
+// Un son imposé (les reels « émotion » : le morceau est choisi d'avance dans
+// le fichier) compte par son identifiant, son volume et ses secours.
+const demandeSon = (r) => ({ ambiance: r?.son?.ambiance ?? null, recherche: r?.son?.recherche ?? null, impose: r?.son?.impose ? { id: r.son.demande ?? r.son.id, volume: r.son.volume ?? null, secours: r.son.secours ?? [] } : null });
 const memeContenu = (a, b) =>
   canon(sansSon(a.recette)) === canon(sansSon(b.recette)) && (a.legende || '') === (b.legende || '') && canon(a.hashtags || []) === canon(b.hashtags || []);
 const memeInstant = (a, b) => Date.parse(a) === Date.parse(b);
@@ -210,11 +212,11 @@ export async function synchroniser(base, posts, { maintenant = new Date() } = {}
   // routine sur la branche de l'atelier. Comptés ensemble, une branche vide
   // (checkout raté) passerait le seuil grâce aux posts de main, et toute la
   // réserve du soir serait annulée.
-  const source = (categorie) => (categorie === 'choisirait' ? 'choisirait' : 'atelier');
+  const source = (categorie) => (['choisirait', 'emotion'].includes(categorie) ? categorie : 'atelier');
   for (const compte of comptes) {
     const duCompte = posts.filter(({ post }) => (post.langue || Object.keys(post.variantes || {})[0]) === compte.langue);
     const cles = new Set(duCompte.map(({ post }) => `${compte.langue}|${post.jour}|${post.creneau}`));
-    const sources = new Set(['atelier', 'choisirait'].filter((src) => duCompte.filter(({ post }) => source(post.categorie) === src).length >= 10));
+    const sources = new Set(['atelier', 'choisirait', 'emotion'].filter((src) => duCompte.filter(({ post }) => source(post.categorie) === src).length >= 10));
     if (!sources.size) continue;
     const demain = ajouterJours(aujourdhui(compte.fuseau || 'Europe/Paris', maintenant), 1);
     for (const [cle, p] of existant.posts) {

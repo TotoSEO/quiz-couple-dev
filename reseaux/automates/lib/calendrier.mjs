@@ -12,34 +12,19 @@ export const ajouterJours = (jour, n) => {
 // 1 = lundi ... 7 = dimanche
 export const jourDeSemaine = (jour) => ((new Date(`${jour}T12:00:00Z`).getUTCDay() + 6) % 7) + 1;
 
-// La semaine type de la ligne éditoriale (reseaux/atelier/LIGNE-EDITORIALE.md),
-// la même que le réglage « melange » posé par la migration.
-export const MELANGE_DEFAUT = {
-  // Huit reels par semaine depuis le 26 octobre 2026 (Thomas ne reprend sans
-  // doute pas l'abonnement Claude : « il faut préparer une grande quantité de
-  // posts... publier un peu moins... à raison de 8 posts par semaine »), et
-  // rien que des reels. Aux vues à sept jours du 7 au 19 octobre, les
-  // dilemmes « Tu préfères » font 1 462 vues médianes (52 186 pour « Date
-  // night edition », 1 483 envois), les « Connais-tu » 357 (2 694 le
-  // 19 octobre, 115 envois), le bonhomme bâton 1 221 ; tout ce qui n'est pas
-  // un reel (phrase tendre 192, « He's a 10 but » 170, carrousel 126, BD 64)
-  // n'est pas distribué. Cinq « Tu préfères » (lundi, mercredi, jeudi et
-  // dimanche soir, samedi midi), deux « Connais-tu » (mardi et vendredi
-  // soir), un bâton (samedi soir). Un créneau à `null` est fermé : la synchro
-  // y retient tout post (MOTIF_FERME), l'entretien ne le compte ni à remplir
-  // ni dans la réserve, et la story du jour reprend le premier reel ouvert.
-  //
-  // Depuis le 23 novembre 2026, les matins et les midis fermés reçoivent
-  // « What would he/she choose? » (catégorie `choisirait`, gabarit du même
-  // nom), Thomas : « faire un max de réels en plus de ceux programmés [...]
-  // on spam ça ». Treize reels de plus par semaine, écrits d'avance jusqu'au
-  // 31 mars 2027 par la fabrique (reseaux/atelier/choisirait/fabrique.mjs),
-  // sans routine Claude ; les soirs et le samedi midi ne changent pas. La
-  // story du jour passe au reel du matin, le premier créneau ouvert.
-  matin: 'choisirait',
-  midi: { 1: 'choisirait', 2: 'choisirait', 3: 'choisirait', 4: 'choisirait', 5: 'choisirait', 6: 'tu-preferes', 7: 'choisirait' },
-  soir: { 1: 'tu-preferes', 2: 'connais-tu', 3: 'tu-preferes', 4: 'tu-preferes', 5: 'connais-tu', 6: 'baton', 7: 'tu-preferes' },
-};
+// La grille de Quiz Couple, la même que le réglage « melange » posé par la
+// migration 20261222090000. Depuis le 22 décembre 2026 (Thomas : « On va
+// entièrement revoir le style de publication [...] uniquement des réels
+// inspiration / émotionnel [...] à raison de 2 par jours »), deux reels
+// « émotion » par jour, le midi et le soir ; le matin est fermé. Les jeux
+// (tu-preferes, connais-tu, choisirait) et le bonhomme bâton ne partent plus.
+// Un créneau à `null` est fermé : la synchro y retient tout post
+// (MOTIF_FERME), l'entretien ne le compte ni à remplir ni dans la réserve.
+// L'heure exacte (vers 13 h et vers 21 h 30 à Paris) est écrite dans chaque
+// post (`publier_a`), les créneaux du compte allant de 11 h à 13 h et de 16 h
+// à 18 h.
+const FERME = { 1: null, 2: null, 3: null, 4: null, 5: null, 6: null, 7: null };
+export const MELANGE_DEFAUT = { matin: { ...FERME }, midi: 'emotion', soir: 'emotion' };
 
 // Les catégories retirées de la grille : les animations des mascottes
 // (gabarit pov) le 16 octobre 2026 au soir, puis, le 26 octobre 2026, tout

@@ -14,6 +14,13 @@ import { TRAMES } from '../../studio/src/baton/realisateur.mjs';
 import { CATEGORIES } from '../lib/controle.mjs';
 import { controlerFin } from '../lib/style.mjs';
 
+// la grille des jeux et du bonhomme bâton, celle d'avant le 22 décembre 2026 :
+// leur banque reste dans le dépôt, elle ne sert plus
+const GRILLE_JEUX = {
+  matin: 'choisirait',
+  midi: { 1: 'choisirait', 2: 'choisirait', 3: 'choisirait', 4: 'choisirait', 5: 'choisirait', 6: 'tu-preferes', 7: 'choisirait' },
+  soir: { 1: 'tu-preferes', 2: 'connais-tu', 3: 'tu-preferes', 4: 'tu-preferes', 5: 'connais-tu', 6: 'baton', 7: 'tu-preferes' },
+};
 const ici = path.dirname(fileURLToPath(import.meta.url));
 const SUJETS = JSON.parse(fs.readFileSync(path.join(ici, '..', '..', 'atelier', 'sujets.json'), 'utf8'));
 
@@ -22,7 +29,7 @@ test('chaque sujet daté encore en vigueur tombe sur un créneau ouvert, de sa c
     if (s.retire) continue;
     assert.ok(CATEGORIES[s.categorie], `${s.id} : catégorie inconnue ${s.categorie}`);
     assert.ok(!estRetiree(s.categorie), `${s.id} : catégorie retirée ${s.categorie}`);
-    const attendue = categorieAttendue(MELANGE_DEFAUT, s.jour, s.creneau);
+    const attendue = categorieAttendue(GRILLE_JEUX, s.jour, s.creneau);
     assert.notEqual(attendue, null, `${s.id} (${s.jour} ${s.creneau}) : créneau fermé`);
     if (s.exception) assert.ok(typeof s.exception === 'string' && s.exception.length > 10, `${s.id} : l'exception se justifie`);
     else assert.equal(attendue, s.categorie, `${s.id} (${s.jour} ${s.creneau})`);
@@ -36,20 +43,18 @@ test('chaque sujet daté encore en vigueur tombe sur un créneau ouvert, de sa c
   }
 });
 
-test('la grille du 23 novembre 2026 : « What would he/she choose? » les matins et les midis (sauf le samedi), les huit reels du 26 octobre 2026 le soir et le samedi midi, plus aucun format image', () => {
-  // la semaine du lundi 30 novembre 2026
-  const semaine = ['2026-11-30', '2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-05', '2026-12-06'];
-  for (const jour of semaine) assert.equal(categorieAttendue(MELANGE_DEFAUT, jour, 'matin'), 'choisirait', jour);
-  assert.deepEqual(semaine.map((j) => categorieAttendue(MELANGE_DEFAUT, j, 'midi')), ['choisirait', 'choisirait', 'choisirait', 'choisirait', 'choisirait', 'tu-preferes', 'choisirait']);
-  assert.deepEqual(semaine.map((j) => categorieAttendue(MELANGE_DEFAUT, j, 'soir')), ['tu-preferes', 'connais-tu', 'tu-preferes', 'tu-preferes', 'connais-tu', 'baton', 'tu-preferes']);
+test('la grille du 22 décembre 2026 : deux reels « émotion » par jour, le midi et le soir, et plus rien d\'autre', () => {
+  const semaine = ['2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31', '2027-01-01', '2027-01-02', '2027-01-03'];
+  for (const jour of semaine) assert.deepEqual(['matin', 'midi', 'soir'].map((c) => categorieAttendue(MELANGE_DEFAUT, jour, c)), [null, 'emotion', 'emotion'], jour);
   const ouverts = semaine.flatMap((j) => creneauxOuverts(MELANGE_DEFAUT, j).map((c) => categorieAttendue(MELANGE_DEFAUT, j, c)));
-  assert.equal(ouverts.length, 21);
-  assert.equal(ouverts.filter((c) => c === 'choisirait').length, 13);
-  assert.deepEqual(ouverts.filter((c) => c !== 'choisirait').sort(), ['baton', 'connais-tu', 'connais-tu', 'tu-preferes', 'tu-preferes', 'tu-preferes', 'tu-preferes', 'tu-preferes']);
+  assert.equal(ouverts.length, 14);
+  // la même grille que la migration qui la pose en base
+  const sql = fs.readFileSync(path.join(ici, '..', '..', '..', 'supabase', 'migrations', '20261222090000_reels_emotion.sql'), 'utf8');
+  assert.deepEqual(JSON.parse(sql.match(/set valeur = '(\{.*\})'::jsonb/)[1]), JSON.parse(JSON.stringify(MELANGE_DEFAUT)));
   // les animations des mascottes (16 octobre 2026) et les formats image (26 octobre 2026) ne partent plus
   assert.deepEqual(CATEGORIES_RETIREES, ['pov', 'coquin', 'statique', 'bd', 'carrousel', 'dix-mais', 'phrase']);
   for (const c of ouverts) assert.ok(!estRetiree(c), c);
-  assert.equal(CATEGORIES.choisirait, 'choisirait');
+  assert.equal(CATEGORIES.emotion, 'emotion');
   // une grille absente ne ferme rien
   assert.equal(categorieAttendue(null, '2026-11-02', 'matin'), undefined);
   assert.deepEqual(creneauxOuverts(null, '2026-11-02'), ['matin', 'midi', 'soir']);

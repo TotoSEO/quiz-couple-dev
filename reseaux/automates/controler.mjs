@@ -46,6 +46,21 @@ for (const fichier of process.argv.slice(2)) {
   try {
     const post = JSON.parse(fs.readFileSync(fichier, 'utf8'));
     fautes = controlerPost(post);
+    // les reels « émotion » (reseaux/emotion/posts) sont écrits par leur propre
+    // outil (outils/posts.mjs) : le sujet est la vidéo, une seule fois chacune,
+    // et leur légende n'est pas une légende de jeu
+    if (post.categorie === 'emotion') {
+      const nom = `${post.jour}-${post.creneau}.json`;
+      if (path.basename(fichier) !== nom) fautes.push(`le fichier doit s'appeler ${nom}`);
+      const attendu = categorieAttendue(MELANGE_DEFAUT, post.jour, post.creneau);
+      if (attendu !== 'emotion') fautes.push(`le créneau attend ${attendu === null ? 'rien (fermé)' : attendu}`);
+      if (post.sujet !== post.variantes?.en?.recette?.video) fautes.push('le sujet est la vidéo de la recette');
+      const deja = prisAilleurs(fichier).get(post.sujet);
+      if (deja) fautes.push(`vidéo ${post.sujet} déjà prise par ${deja}`);
+      fautesTotales += fautes.length;
+      console.log(fautes.length ? `KO ${fichier}\n  - ${fautes.join('\n  - ')}` : `OK ${fichier}`);
+      continue;
+    }
     // le style des textes (chutes qui commentent, légende qui répète l'image,
     // appels inventés...) : la porte de l'atelier, pas celle de la synchro
     fautes.push(...controlerStylePost(post));
