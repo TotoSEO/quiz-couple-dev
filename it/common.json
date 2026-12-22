@@ -317,5 +317,11 @@
   "preuves": {
     "rapport": "[[{{n}} persone]] hanno già sbloccato il loro report",
     "theme": "[[{{n}} coppie]] hanno già sbloccato il loro tema natale"
+  },
+  "soutien": {
+    "titre": "Hai un ad blocker attivo",
+    "texte": "I quiz e i giochi sono gratis grazie alla pubblicità. Se vuoi aiutarci, consentila su questo sito e ricarica la pagina. Grazie!",
+    "recharger": "Ricarica la pagina",
+    "fermer": "Chiudi"
   }
 }

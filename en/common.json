@@ -317,5 +317,11 @@
   "preuves": {
     "rapport": "[[{{n}} people]] have already unlocked their report",
     "theme": "[[{{n}} couples]] have already unlocked their birth chart"
+  },
+  "soutien": {
+    "titre": "You’re using an ad blocker",
+    "texte": "Our quizzes and games are free because of ads. If you’d like to help, allow them on this site, then reload the page. Thank you!",
+    "recharger": "Reload the page",
+    "fermer": "Close"
   }
 }

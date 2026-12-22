@@ -576,6 +576,12 @@
   })();
   </script>
   <% } %>
+  <%# L'incitation à réautoriser les annonces, pour ceux qui ont un bloqueur
+      et pour eux seuls (js/soutien.js, BALISE_BLOQUEUR dans config.js).
+      Après pub.js, dont il lit le témoin. %>
+  <% if (typeof baliseBloqueur !== 'undefined' && baliseBloqueur) { %>
+  <script src="/js/soutien.js" defer data-balise="<%= baliseBloqueur %>" data-textes="<%= JSON.stringify(t('common:soutien', {})) %>"></script>
+  <% } %>
   <% } %>
   <%# Le compteur de lectures a besoin de window.QCAudience, donc il doit
       partir APRES audience.js. Les scripts differes s'executent dans l'ordre

@@ -54,6 +54,7 @@
     "s3Item2": "If you decline, no browsing data is collected and the ads shown are not personalised. Our own audience measurement, described in section 2.4, keeps working: it uses neither cookies nor personal data",
     "s3Item3": "Analytics data is anonymised and cannot be used to identify you personally",
     "s3Item4": "If you accept, Google and the other partners use these advertising cookies to show you ads based on your visits to this site and to other sites. You can opt out of personalised advertising from Google in <a href='https://adssettings.google.com/' target='_blank' rel='noopener'>Ads Settings</a>, and from other vendors at <a href='https://www.youronlinechoices.eu/' target='_blank' rel='noopener'>Your Online Choices</a> (Europe) or <a href='https://optout.aboutads.info/' target='_blank' rel='noopener'>aboutads.info</a> (United States)",
+    "s3Item5": "If you use an ad blocker, the site loads a message from Google that asks you to allow ads again. Google then sets two cookies linked to that message (FCCDCF and FCNEC), kept for thirteen months at most. Without an ad blocker, this message is not loaded",
     "s3Outro": "You can change your mind at any time using the “Manage cookies” link at the bottom of every page. For more on how Google handles cookies, see <a href='https://policies.google.com/privacy' target='_blank' rel='noopener'>Google's privacy policy</a>.",
     "s4Title": "4. Security",
     "s4Intro": "We implement the following security measures to protect your browsing:",

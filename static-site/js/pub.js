@@ -106,6 +106,10 @@
 (function () {
   'use strict';
 
+  // Ce fichier s'est execute : la Liste FR des bloqueurs l'arrete, et
+  // soutien.js reconnait un bloqueur a l'absence de ce temoin.
+  window.__qcPub = 'ok';
+
   // ── Le garde-fou contre les annonces qui emmenent la page ailleurs ─────
   // Le 4 novembre 2026, une annonce servie par la regie executait du code
   // dans la page meme (tva.js, charge depuis un sous-domaine azurefd.net) :
@@ -230,6 +234,8 @@
     s.async = true;
     s.crossOrigin = 'anonymous';
     s.src = ADSENSE_SRC + encodeURIComponent(ADS.c);
+    // Arretee par un bloqueur ou un filtre : soutien.js le lit.
+    s.onerror = function () { window.__qcPub = 'bloque'; };
     document.head.appendChild(s);
   }
 

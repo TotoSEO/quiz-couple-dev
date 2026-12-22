@@ -54,6 +54,7 @@
     "s3Item2": "同意しなかった場合、閲覧データは取得されず、パーソナライズされていない広告が表示されます。2.4で説明した本サイト独自のアクセス解析は、そのまま動きます（Cookieも個人情報も使いません）",
     "s3Item3": "アクセス解析のデータは匿名化されていて、あなた個人を特定することはできません",
     "s3Item4": "Cookieが使われる場合、Googleやほかのパートナーは、本サイトやほかのサイトでの閲覧にもとづいて広告を表示するために、これらの広告用Cookieを使います。Googleのパーソナライズ広告は<a href='https://adssettings.google.com/' target='_blank' rel='noopener'>広告設定</a>で、ほかの事業者のパーソナライズ広告は<a href='https://www.youronlinechoices.eu/' target='_blank' rel='noopener'>Your Online Choices</a>で無効にできます",
+    "s3Item5": "広告ブロッカーをお使いの場合、広告の許可をお願いする Google のメッセージを読み込みます。その際、Google はこのメッセージに関する2つの Cookie（FCCDCF と FCNEC）を保存し、保存期間は最長13か月です。広告ブロッカーをお使いでない場合、このメッセージは読み込まれません",
     "s3Outro": "選択は、各ページの下にある「Cookieの設定」からいつでも変えられます。GoogleによるCookieの取り扱いについては、<a href='https://policies.google.com/privacy?hl=ja' target='_blank' rel='noopener'>Googleのプライバシーポリシー</a>をご覧ください。",
     "s4Title": "4. セキュリティ",
     "s4Intro": "閲覧の安全を守るため、次の対策をとっています。",

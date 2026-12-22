@@ -18,7 +18,7 @@ import {
   SUPABASE_URL, SUPABASE_ANON_KEY, BLOG_ARTICLES, BLOG_CATEGORIES, AUTHORS,
   QUIZ_RELATED_ARTICLES, ARTICLES_QUESTIONS, QUIZ_FEATURED, IMAGE_PARTAGE, FAMILLES_NAV, SECTIONS_NAV, SAISON_DES_QUIZ, getLocalizedPath, getLocalizedUrl, getRouteAlternates, escapeHtml,
   getArticlePath, getArticleUrl, getArticleAlternates,
-  estPageJouable, genrePageJouable, pagePublicitaire, adsensePour, BILAN_OUVERT, bilanOuvertPour, BILAN_ENTREES, CAPTURE_PAGES, PORTE_EMAIL, PREUVES_MIN, VENDEUR, moyensPaiementPour, ROUTES_JEUX,
+  estPageJouable, genrePageJouable, pagePublicitaire, adsensePour, BALISE_BLOQUEUR, BILAN_OUVERT, bilanOuvertPour, BILAN_ENTREES, CAPTURE_PAGES, PORTE_EMAIL, PREUVES_MIN, VENDEUR, moyensPaiementPour, ROUTES_JEUX,
 } from './config.js';
 import { saisonActive, saisonQuizActive, LIVRE, livreNoelActif, LIVRE_APRES_RESULTAT } from './config.js';
 import { createT, createTgd, loadTranslations } from './i18n.js';
@@ -2232,6 +2232,7 @@ async function generatePage(routeKey, lang) {
     pageJouable: estPageJouable(routeKey),
     pagePublicitaire: pagePublicitaire(routeKey),
     adsenseJson: adsensePour(routeKey, lang),
+    baliseBloqueur: BALISE_BLOQUEUR,
     cssCritique: cssCritiqueDe(routeKey, lang),
     cssPage: cssPagePour(routeKey),
     genrePage: genrePageJouable(routeKey),
@@ -3486,6 +3487,7 @@ async function generateBlogArticle(articleMeta, lang) {
     routeKey: 'blog',
     pagePublicitaire: true,
     adsenseJson: adsensePour('blog', lang, 'article'),
+    baliseBloqueur: BALISE_BLOQUEUR,
     cssCritique: cssCritiqueDe('blog-article', lang),
     pagePath,
     routeSlugs: ROUTE_SLUGS_PUBLIES,
