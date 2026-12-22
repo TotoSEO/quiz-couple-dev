@@ -19,6 +19,6 @@ export const CAM = voyage([
   { t: T.crie, a: { x: X.gamelle, y: -330, ry: 6, zoom: 1.12 }, vers: { ry: -1, zoom: 1.36 } },
   { t: T.appelle, a: { x: X.appel, y: -430, ry: -5, zoom: 0.92 }, vers: { ry: 1, zoom: 1.04 } },
 ], T_FIN);
-export const SFX: Bruit[] = [[T.mange + 6, 'g_glass5', -31], [T.ecris + 12, 'notif', -27], [T.essence + 6, 'm_click', -25], [T.crie + 8, 'm_click', -25], [T.appelle + 4, 'vibrate', -27], [T.rien + 18, 'm_click', -25]];
+export const SFX: Bruit[] = [[T.mange + 6, 'g_glass5', -31], [T.ecris + 12, 'notif', -27], [T.essence + 6, 'm_click', -25], [T.crie + 8, 'm_click', -25], [T.appelle + 4, 'v_vibrate', -27], [T.rien + 18, 'm_click', -25]];
 export const AMB: Ambiance[] = [['grillons', 0, T.ecoute, -25], ['vent', T.ecoute - 4, T.mange, -27], ['piece', T.mange - 4, T.essence, -27], ['ville', T.essence - 4, T.doux, -24], ['vent', T.doux - 4, T.dix, -21], ['piece', T.dix - 4, T.attend, -28], ['foule', T.attend - 4, T.crie, -26], ['piece', T.crie - 4, IMAGES - 40, -27]];
 export const COUVERTURE = 60;
