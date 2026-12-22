@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2026-12-23",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r02",
+  "publier_a": "2026-12-23T21:26:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r02",
+        "version": "526a2cbe0e27",
+        "son": {
+          "id": "533512836228415",
+          "titre": "Sailor Song",
+          "artiste": "Gigi Perez",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "708509865587914",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            },
+            {
+              "id": "1688822195160073",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            },
+            {
+              "id": "676212628527425",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            }
+          ]
+        }
+      },
+      "legende": "Not a glance. A real look. Try it tonight, for ten seconds.\n\nSend this to the person you stopped looking at.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#relationships",
+        "#love",
+        "#couple",
+        "#marriage"
+      ]
+    }
+  }
+}

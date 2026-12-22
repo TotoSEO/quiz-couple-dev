@@ -13,43 +13,66 @@ import { categorieAttendue, MELANGE_DEFAUT } from '../lib/calendrier.mjs';
 import { publier } from '../publication.mjs';
 import { synchroniser } from '../synchro.mjs';
 
-// la grille ouverte de ces essais, celle du dépôt étant fermée depuis le 22
-// décembre 2026 au soir
 const GRILLE = { matin: { 1: null, 2: null, 3: null, 4: null, 5: null, 6: null, 7: null }, midi: 'emotion', soir: 'emotion' };
 const son = { id: '533512836228415', titre: 'Sailor Song', artiste: 'Gigi Perez', volume: 24, impose: true, secours: [{ id: '708509865587914', titre: 'Sailor Song', volume: 24 }] };
-const recette = (plus = {}) => ({ gabarit: 'emotion', langue: 'en', theme: 'dark', video: 'e01', version: versionVideo('e01'), son, ...plus });
-const post = (plus = {}, r = {}) => ({ langue: 'en', jour: '2026-12-23', creneau: 'midi', format: 'reel', gabarit: 'emotion', categorie: 'emotion', sujet: 'e01', publier_a: '2026-12-23T13:02:00+01:00', variantes: { en: { recette: recette(r), legende: 'A line.\n\nSend this to someone.\n\nTest your relationship on quiz-couple.com (link in bio)', hashtags: ['#love'] } }, ...plus });
+const recette = (plus = {}) => ({ gabarit: 'emotion', langue: 'en', theme: 'dark', video: 'r01', version: versionVideo('r01'), son, ...plus });
+const post = (plus = {}, r = {}) => ({ langue: 'en', jour: '2026-12-23', creneau: 'midi', format: 'reel', gabarit: 'emotion', categorie: 'emotion', sujet: 'r01', publier_a: '2026-12-23T13:02:00+01:00', variantes: { en: { recette: recette(r), legende: 'A line.\n\nSend this to someone.\n\nTest your relationship on quiz-couple.com (link in bio)', hashtags: ['#love'] } }, ...plus });
 
 test('le contrôle : une vidéo qui existe, son empreinte, un son imposé au volume raisonnable', () => {
   assert.deepEqual(controlerPost(post()), []);
-  assert.match(controlerEmotion(recette({ video: 'e99' })).join(' '), /e99 : cues\.ts/);
-  assert.match(controlerEmotion(recette({ video: '../x' })).join(' '), /vidéo invalide/);
+  assert.match(controlerEmotion(recette({ video: 'r999' })).join(' '), /r999 : reels\/r999\.json, voix\/r999\.mp3 absent/);
+  // une vidéo de la première version, refusée par Thomas, ne passe plus
+  assert.match(controlerEmotion(recette({ video: 'e01' })).join(' '), /reel invalide/);
+  assert.match(controlerEmotion(recette({ video: '../x' })).join(' '), /reel invalide/);
   assert.match(controlerEmotion(recette({ version: undefined })).join(' '), /version absente/);
   assert.match(controlerEmotion(recette({ son: { ...son, volume: 100 } })).join(' '), /son imposé/);
   assert.match(controlerEmotion(recette({ son: { ambiance: 'triste' } })).join(' '), /son imposé/);
   assert.match(controlerEmotion(recette({ son: { ...son, secours: [{ id: 'abc' }] } })).join(' '), /secours invalide/);
 });
 
-test('le rendu passe par le projet émotion, dans l’ordre, et rend le reel et sa couverture', () => {
+test('le rendu passe par le projet émotion et rend le reel et sa couverture', () => {
   const faux = fs.mkdtempSync(path.join(os.tmpdir(), 'emotion-'));
-  fs.cpSync(path.join(DOSSIER, 'src', 'videos', 'e01'), path.join(faux, 'src', 'videos', 'e01'), { recursive: true });
-  fs.cpSync(path.join(DOSSIER, 'assets', 'voix', 'e01'), path.join(faux, 'assets', 'voix', 'e01'), { recursive: true });
+  for (const f of ['reels/r01.json', 'voix/r01.mp3']) {
+    fs.mkdirSync(path.join(faux, path.dirname(f)), { recursive: true });
+    fs.copyFileSync(path.join(DOSSIER, f), path.join(faux, f));
+  }
   const sortie = path.join(faux, 'sortie');
   const commandes = [];
-  const lancer = (bin, args) => {
-    commandes.push(args.includes('-i') ? 'ffmpeg' : args.slice(1).join(' '));
+  const lancer = (bin, args, options) => {
+    commandes.push([args.join(' '), options.cwd]);
     fs.mkdirSync(path.join(faux, 'out'), { recursive: true });
-    if (args[1] === 'rendu') fs.writeFileSync(path.join(faux, 'out', 'e01.mp4'), 'mp4');
-    if (args[1] === 'couverture') fs.writeFileSync(path.join(faux, 'out', 'e01-couverture.png'), 'png');
-    if (args.includes('-i')) fs.writeFileSync(args.at(-1), 'jpg');
-    return { status: 0, stdout: '', stderr: '' };
+    fs.writeFileSync(path.join(faux, 'out', 'r01.mp4'), 'mp4');
+    fs.writeFileSync(path.join(faux, 'out', 'r01.jpg'), 'jpg');
+    return { status: 0, stdout: 'r01 controler : bon', stderr: '' };
   };
   assert.deepEqual(rendreEmotion(recette(), sortie, { dossier: faux, lancer }), ['couverture.jpg', 'reel.mp4']);
-  assert.deepEqual(commandes, ['voix monter e01', 'son e01', 'rendu e01', 'controle e01', 'revue e01', 'couverture e01', 'ffmpeg']);
+  assert.deepEqual(commandes, [['fabrique/rendre.mjs r01', faux]]);
   assert.deepEqual(fs.readdirSync(sortie).sort(), ['couverture.jpg', 'reel.mp4']);
-  // un contrôle qui échoue arrête tout, avec ses dernières lignes
-  assert.throws(() => rendreEmotion(recette(), sortie, { dossier: faux, lancer: (b, a) => (a[1] === 'controle' ? { status: 1, stderr: '', stdout: 'ERREUR : son absent' } : lancer(b, a)) }), /v controle e01 : ERREUR : son absent/);
+  // un contrôle qui échoue arrête tout, avec sa raison
+  assert.throws(() => rendreEmotion(recette(), sortie, { dossier: faux, lancer: () => ({ status: 1, stdout: '', stderr: 'x\nError: contrôle : image figée à 3.2 s\n  at y' }) }), /reel r01 : Error: contrôle : image figée à 3\.2 s$/);
   fs.rmSync(faux, { recursive: true, force: true });
+});
+
+test('les montages du dépôt : plans dans l’ordre et sans trou, textes et écrans noirs dans la vidéo, jamais de musique', () => {
+  const dossier = path.join(DOSSIER, 'reels');
+  for (const f of fs.readdirSync(dossier).filter((x) => x.endsWith('.json'))) {
+    const m = JSON.parse(fs.readFileSync(path.join(dossier, f), 'utf8')), { film } = m;
+    assert.equal(f, `${m.id}.json`);
+    assert.ok(film.duree >= 12 && film.duree <= 35, `${f} : ${film.duree} s`);
+    // la carte de fin : deux secondes au plus (Thomas, 21 décembre 2026)
+    assert.ok(film.duree - film.fin <= 2.001 && film.duree - film.fin > 1.5, `${f} : carte de fin`);
+    const morceaux = [...film.plans.map((p) => [p.de, p.a]), ...film.noirs.map((n) => [n.de, n.a])].sort((x, y) => x[0] - y[0]);
+    assert.equal(morceaux[0][0], 0, f);
+    for (let i = 1; i < morceaux.length; i++) assert.ok(Math.abs(morceaux[i][0] - morceaux[i - 1][1]) < 0.02, `${f} : trou à ${morceaux[i - 1][1]} s`);
+    assert.ok(Math.abs(morceaux.at(-1)[1] - film.duree) < 0.02, `${f} : la fin`);
+    for (const p of film.plans) {
+      const c = m.clips[p.i];
+      assert.ok(c && c.dur >= p.a - p.de - 0.001, `${f} : le plan ${p.i} est plus court que sa place`);
+    }
+    for (const t of film.textes) for (const l of t.l) assert.ok(l.length <= 26, `${f} : ligne trop longue « ${l} »`);
+    assert.ok(m.couverture > 0 && m.couverture < film.plans.at(-1).a, f);
+    assert.ok(!JSON.stringify(m.audio).includes('piano'), f);
+  }
 });
 
 const base = (r = recette()) => new BaseMemoire({
@@ -64,16 +87,17 @@ const ig = (refuses = []) => {
   return { demandes, sons: async () => { throw new Error('la bibliothèque ne doit pas être lue'); }, conteneurReel: async (p) => { demandes.push(p.son); if (p.son && refuses.includes(p.son.id)) throw new Error('audio refusé'); return { id: 'k' }; }, etat: async () => ({ code: 'FINISHED' }), publier: async () => ({ id: 'm' }), lien: async () => 'https://instagram.com/reel/x' };
 };
 const maintenant = new Date('2026-12-23T12:03:00Z');
-const facebookPour = () => ({ reel: async () => ({ id: 'f', lien: 'x' }), story: async () => { throw new Error('pas de story'); } });
+const facebookPour = () => ({ reel: async () => { throw new Error('pas de Facebook'); }, story: async () => { throw new Error('pas de story'); } });
 
-test('le son imposé part tel quel, à son volume ; ni story ni bibliothèque', async () => {
+test('le son imposé part tel quel, à son volume ; ni story, ni Facebook, ni bibliothèque', async () => {
   const b = base(), i = ig();
   await publier(b, { maintenant, instagramPour: () => i, facebookPour });
   assert.deepEqual(i.demandes, [{ id: son.id, volume: 24, volumeVideo: 100, boucle: undefined }]);
   const [v] = b.tables.social_variantes;
   assert.equal(v.statut, 'publie');
   assert.equal(v.story_statut, null);
-  assert.equal(v.fb_statut, 'publie');
+  // ni story ni Facebook : ces API ne posent pas de chanson
+  assert.equal(v.fb_statut, null);
 });
 
 test('un son refusé laisse la place à son secours, et la synchro ne le remet pas', async () => {
@@ -86,12 +110,14 @@ test('un son refusé laisse la place à son secours, et la synchro ne le remet p
   assert.ok(b.tables.social_journal.some((j) => /à la place/.test(j.message)));
 });
 
-test('tous les sons refusés : le reel part avec sa voix seule plutôt que de manquer son créneau', async () => {
+test('tous les sons refusés : le reel ne part pas sans sa chanson, trois essais puis l’échec et l’alerte', async () => {
   const b = base(), i = ig([son.id, '708509865587914']);
-  await publier(b, { maintenant, instagramPour: () => i, facebookPour });
-  assert.ok(!i.demandes.at(-1));
-  assert.equal(i.demandes.length, 3);
-  assert.equal(b.tables.social_variantes[0].statut, 'publie');
+  for (let k = 0; k < 3; k++) await publier(b, { maintenant: new Date(maintenant.getTime() + k * 600000), instagramPour: () => i, facebookPour });
+  assert.ok(i.demandes.length && i.demandes.every((s) => s?.id), 'jamais de demande sans son');
+  const [v] = b.tables.social_variantes;
+  assert.equal(v.statut, 'echec');
+  assert.match(v.erreur, /ne part pas sans sa chanson/);
+  assert.ok(b.tables.social_journal.some((j) => j.niveau === 'erreur' && /sans sa chanson/.test(j.message)));
 });
 
 test('la synchro : une autre chanson ou un autre volume se pose sans refaire le rendu, une vidéo retouchée le refait', async () => {

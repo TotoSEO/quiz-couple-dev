@@ -8,9 +8,10 @@
 --    synchro : un nouveau fichier au même créneau fait revivre la place). Les
 --    fichiers déjà fabriqués sont effacés par l'entretien.
 --
--- Bornée aux posts écrits avant cette migration : la rejouer (social-base.yml
--- rejoue tout) n'annulera pas les nouveaux reels. Les mipaps (compte fr) ne
--- sont pas concernés. Appliquée en dernier par social-base.yml.
+-- Bornée aux vidéos de la première version (e01 à e60) : les nouveaux reels
+-- (r01, r02...) reprennent les mêmes lignes, et la rejouer (social-base.yml
+-- rejoue tout) ne doit pas les annuler. Les mipaps (compte fr) ne
+-- sont pas concernés. Suivie de 20261222230000, qui rouvre la grille.
 
 update public.social_reglages
 set valeur = '{"matin": {"1": null, "2": null, "3": null, "4": null, "5": null, "6": null, "7": null}, "midi": {"1": null, "2": null, "3": null, "4": null, "5": null, "6": null, "7": null}, "soir": {"1": null, "2": null, "3": null, "4": null, "5": null, "6": null, "7": null}}'::jsonb,
@@ -23,7 +24,7 @@ from public.social_posts p
 where p.id = v.post_id
   and p.langue = 'en'
   and p.categorie = 'emotion'
-  and p.created_at < '2026-12-23T00:00:00+01:00'
+  and v.recette->>'video' like 'e%'
   and v.publie_le is null
   and v.statut <> 'publie';
 
@@ -32,7 +33,7 @@ set statut = 'annule', notes = coalesce(p.notes, '{}'::jsonb) || '{"annule_par":
 where p.langue = 'en'
   and p.categorie = 'emotion'
   and p.statut = 'valide'
-  and p.created_at < '2026-12-23T00:00:00+01:00'
+  and exists (select 1 from public.social_variantes v where v.post_id = p.id and v.recette->>'video' like 'e%')
   and not exists (select 1 from public.social_variantes v where v.post_id = p.id and (v.publie_le is not null or v.statut = 'publie'));
 
 select 'reels_emotion_annules' as migration,

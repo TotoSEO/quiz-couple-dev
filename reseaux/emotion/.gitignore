@@ -1,10 +1,7 @@
 node_modules/
 out/
-.travail/
-src/entrees/
 __pycache__/
-# Musiques sous droits et mixages qui les contiennent : jamais dans un dépôt
-assets/musiques/
-public/audio/
-# Voix montée, refaite par « v voix <id> » depuis la prise brute (assets/voix/, à garder : elle a coûté des crédits)
-public/voix/
+# Refaits à chaque rendu : clips et bruitages Mixkit (utilisables, pas redistribuables), modèle, plans, grain, mixage
+.travail/
+public/plans/
+public/grain/
