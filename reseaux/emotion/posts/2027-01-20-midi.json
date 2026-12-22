@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-20",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r57",
+  "publier_a": "2027-01-20T13:00:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r57",
+        "version": "7a0d9a1cbc72",
+        "son": {
+          "id": "662609233469295",
+          "titre": "On the Nature of Daylight",
+          "artiste": "Max Richter",
+          "volume": 30,
+          "impose": true,
+          "secours": [
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            },
+            {
+              "id": "597883069132315",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            },
+            {
+              "id": "478334471407915",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "You can look now. They are still there.\n\nSave this for a night when you forget.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#love",
+        "#relationships",
+        "#lovequotes",
+        "#couple"
+      ]
+    }
+  }
+}

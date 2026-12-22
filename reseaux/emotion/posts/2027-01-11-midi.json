@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-11",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r39",
+  "publier_a": "2027-01-11T12:52:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r39",
+        "version": "103e88aed78a",
+        "son": {
+          "id": "612156453778869",
+          "titre": "Wait",
+          "artiste": "M83",
+          "volume": 26,
+          "impose": true,
+          "secours": [
+            {
+              "id": "719012620389276",
+              "titre": "Wait",
+              "artiste": "M83",
+              "volume": 26
+            },
+            {
+              "id": "1200199135205667",
+              "titre": "Wait",
+              "artiste": "M83",
+              "volume": 26
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "The body usually answers before the head does.\n\nSave this. Read it again in a week.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#breakup",
+        "#healing",
+        "#movingon",
+        "#relationships"
+      ]
+    }
+  }
+}

@@ -24,8 +24,9 @@ story ni Facebook, dont les API ne posent pas de chanson. L'API d'Instagram n'a 
 
 | Dossier | Contenu |
 |---|---|
-| `reels/<id>.json` | le montage d'un reel : les clips (numéro Mixkit, instant, cadrage), les plans et les textes à leurs instants, le son |
-| `voix/<id>.mp3` | la prise ElevenLabs |
+| `atelier/scenes/<id>.mjs` | le découpage écrit à la main : la couleur, les phrases telles qu'elles sont dites et les clips de chaque scène |
+| `reels/<id>.json` | le montage que `outils/monter.mjs` en tire : les clips (numéro Mixkit, instant, cadrage), les plans et les textes à leurs instants, le son |
+| `voix/<id>.mp3`, `.mots.json` | la prise ElevenLabs et l'instant de chaque mot |
 | `atelier/publication.mjs` | l'ordre des reels, la chanson, la légende, la demande et les hashtags de chacun |
 | `atelier/sons.json` | les chansons et leur volume sous la voix |
 | `fabrique/` | `rendre.mjs` (tout, dans l'ordre), `plans.py` (cadrage, lumière, couleur, ralenti RIFE), `son.py` (mixage), `couleur.py` |
@@ -36,12 +37,18 @@ story ni Facebook, dont les API ne posent pas de chanson. L'API d'Instagram n'a 
 pip install --require-hashes --no-deps -r fabrique/requirements.txt   # dans un environnement à part, puis PYTHON=<son python>
 npm ci && CHROMIUM=<navigateur> node fabrique/rendre.mjs r01           # out/r01.mp4 et out/r01.jpg, contrôle compris
 ETAPES=son,assembler node fabrique/rendre.mjs r01                      # une partie seulement
+node outils/monter.mjs r19                                            # le montage d'après la scène et les mots (la syntaxe est en tête du fichier)
+CHROMIUM=<navigateur> node outils/apercu.mjs r19 r20                   # out/<id>-apercu.jpg : une image par plan, dix secondes par reel
 node outils/posts.mjs                                                 # réécrit les posts (à refaire après chaque changement)
 ```
 
+**Relire un reel** : chaque plan dit la même chose que sa phrase, aucun visage coupé, aucune ligne qui dépasse, et la voix qui
+descend à la fin de chaque phrase (une prise qui monte se coupe ou se refait). Un mot dont l'instant est faux dans `.mots.json`
+donne un texte trop court : l'énergie de la voix (ffmpeg) dit où il est.
+
 **Les clips et les bruitages Mixkit ne se mettent jamais dans le dépôt** : leur licence permet l'usage commercial et les réseaux
 sociaux, pas de les redistribuer seuls. Ils se téléchargent au rendu. Écartés : les scènes où quelqu'un est frappé ou bousculé
-(42244, 42248, 42253, 42260, 42267 ; dans 42256, de 2 à 3,2 s).
+(42244, 42248, 42253, 42260, 42267 ; dans 42256, de 2 à 3,2 s ; dans 4512, après 7,6 s ; dans 4522, de 1,7 à 5 s).
 
 **La chaîne** : `social-rendu.yml` range les posts en base toutes les heures et fabrique le reel 48 h avant sa publication ;
 `publication.mjs` le publie avec sa chanson, un extrait refusé laissant la place au suivant (`secours`).

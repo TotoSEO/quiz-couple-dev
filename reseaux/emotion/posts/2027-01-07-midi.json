@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-07",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r31",
+  "publier_a": "2027-01-07T12:55:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r31",
+        "version": "d2dc074e4c73",
+        "son": {
+          "id": "27153572284268539",
+          "titre": "Saturn",
+          "artiste": "Sleeping At Last",
+          "volume": 28,
+          "impose": true,
+          "secours": [
+            {
+              "id": "26286635827680937",
+              "titre": "Saturn",
+              "artiste": "Sleeping At Last",
+              "volume": 28
+            },
+            {
+              "id": "26995612440076187",
+              "titre": "Saturn",
+              "artiste": "Sleeping At Last",
+              "volume": 28
+            },
+            {
+              "id": "38109698712009580",
+              "titre": "Saturn",
+              "artiste": "Sleeping At Last",
+              "volume": 28
+            }
+          ]
+        }
+      },
+      "legende": "It is never the plate, the towel or the socks.\n\nSend this to whoever is on dish duty tonight.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#relationships",
+        "#love",
+        "#couple",
+        "#relationshipadvice"
+      ]
+    }
+  }
+}

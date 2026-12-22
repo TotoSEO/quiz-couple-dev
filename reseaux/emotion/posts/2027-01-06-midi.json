@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-06",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r29",
+  "publier_a": "2027-01-06T13:00:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r29",
+        "version": "84c4faf9bdc6",
+        "son": {
+          "id": "35886345254297031",
+          "titre": "Holocene",
+          "artiste": "Bon Iver",
+          "volume": 28,
+          "impose": true,
+          "secours": [
+            {
+              "id": "219687547133561",
+              "titre": "Holocene",
+              "artiste": "Bon Iver",
+              "volume": 28
+            },
+            {
+              "id": "1185198418876569",
+              "titre": "Holocene",
+              "artiste": "Bon Iver",
+              "volume": 28
+            },
+            {
+              "id": "34234651236183145",
+              "titre": "Holocene",
+              "artiste": "Bon Iver",
+              "volume": 28
+            }
+          ]
+        }
+      },
+      "legende": "You are allowed to take up space in your own relationship.\n\nSend this to someone who apologizes too much.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#breakup",
+        "#healing",
+        "#movingon",
+        "#relationships"
+      ]
+    }
+  }
+}

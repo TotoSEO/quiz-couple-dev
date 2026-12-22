@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-01",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r19",
+  "publier_a": "2027-01-01T13:09:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r19",
+        "version": "d84b6feaceb9",
+        "son": {
+          "id": "632717521776245",
+          "titre": "Runaway",
+          "artiste": "AURORA",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "1213780303052681",
+              "titre": "Runaway",
+              "artiste": "AURORA",
+              "volume": 24
+            },
+            {
+              "id": "527055403750017",
+              "titre": "Runaway",
+              "artiste": "AURORA",
+              "volume": 24
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "No app, no gym, no plan. One question and a bit of silence.\n\nComment the question you will ask tonight.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#newyear",
+        "#love",
+        "#relationships",
+        "#couple"
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "langue": "en",
+  "jour": "2027-01-18",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r54",
+  "publier_a": "2027-01-18T21:25:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r54",
+        "version": "34be43363636",
+        "son": {
+          "id": "739808792374303",
+          "titre": "Fourth of July",
+          "artiste": "Sufjan Stevens",
+          "volume": 28,
+          "impose": true,
+          "secours": [
+            {
+              "id": "640461101646671",
+              "titre": "Fourth of July",
+              "artiste": "Sufjan Stevens",
+              "volume": 28
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Fifty years is mostly laundry, soup and laughing at the same joke.\n\nTag the one who makes you laugh.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#relationships",
+        "#marriage",
+        "#love",
+        "#couplegoals"
+      ]
+    }
+  }
+}

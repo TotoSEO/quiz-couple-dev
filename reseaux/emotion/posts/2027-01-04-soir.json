@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-04",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "r26",
+  "publier_a": "2027-01-04T21:40:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "r26",
+        "version": "f1e6521b3703",
+        "son": {
+          "id": "785302540137138",
+          "titre": "Jacob and the Stone",
+          "artiste": "Emile Mosseri",
+          "volume": 30,
+          "impose": true,
+          "secours": [
+            {
+              "id": "797155522726500",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            },
+            {
+              "id": "236192665613785",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            },
+            {
+              "id": "576915105506476",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "You can learn a lot about someone from the way they hold an umbrella.\n\nTag the one with the wet shoulder.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#love",
+        "#relationships",
+        "#lovequotes",
+        "#couple"
+      ]
+    }
+  }
+}
