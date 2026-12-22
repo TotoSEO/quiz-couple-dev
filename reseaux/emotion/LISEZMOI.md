@@ -1,7 +1,7 @@
 # Les reels émotionnels de Quiz Couple
 
 Depuis le 22 décembre 2026, le compte Instagram anglais ne publie plus que ça (Thomas : « des réels inspiration/emotionnel [...]
-Des vidéos animées, des musiques émotionnelles »). Soixante vidéos de 32 à 40 s, `e01` à `e60`, deux par jour du 23 décembre
+Des vidéos animées, des musiques émotionnelles »). Soixante vidéos de 27 à 39 s, `e01` à `e60`, deux par jour du 23 décembre
 2026 au 21 janvier 2027, vers 13 h et vers 21 h 30 (heure de Paris).
 
 **La forme**, la même pour toutes : thème sombre, voix d'homme calme, le texte écrit mot à mot avec la voix, puis une carte de
