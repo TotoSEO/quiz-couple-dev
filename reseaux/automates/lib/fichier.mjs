@@ -20,9 +20,14 @@ const lancer = (binaire, args) => {
 export const sonder = (fichier) =>
   JSON.parse(lancer('ffprobe', ['-v', 'error', '-show_entries', 'stream=codec_type,codec_name,width,height,pix_fmt,r_frame_rate,sample_rate:format=duration,size', '-of', 'json', fichier]));
 
-export function controlerReel(fichier) {
+// 30 images par seconde pour le studio, 24 pour les reels « émotion »
+// (l'allure du cinéma) ; Instagram accepte de 23 à 60.
+const CADENCES = ['24/1', '30/1'];
+
+export const controlerReel = (fichier) => fautesReel(sonder(fichier));
+
+export function fautesReel(s) {
   const fautes = [];
-  const s = sonder(fichier);
   const video = s.streams.find((x) => x.codec_type === 'video');
   const audio = s.streams.find((x) => x.codec_type === 'audio');
   const duree = parseFloat(s.format.duration);
@@ -30,7 +35,7 @@ export function controlerReel(fichier) {
   if (!video || video.codec_name !== 'h264') fautes.push('vidéo H.264 absente');
   if (video && (video.width !== 1080 || video.height !== 1920)) fautes.push(`dimensions ${video.width}x${video.height} au lieu de 1080x1920`);
   if (video && video.pix_fmt !== 'yuv420p') fautes.push(`format de pixels ${video.pix_fmt}`);
-  if (video && video.r_frame_rate !== '30/1') fautes.push(`cadence ${video.r_frame_rate}`);
+  if (video && !CADENCES.includes(video.r_frame_rate)) fautes.push(`cadence ${video.r_frame_rate}`);
   if (!audio || audio.codec_name !== 'aac') fautes.push('son AAC absent');
   if (audio && audio.sample_rate !== '48000') fautes.push(`son à ${audio.sample_rate} Hz`);
   if (!(duree >= 5 && duree <= 90)) fautes.push(`durée ${duree} s hors de 5 à 90 s`);
