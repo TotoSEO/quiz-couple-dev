@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-08",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e33",
+  "publier_a": "2027-01-08T13:10:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e33",
+        "version": "a246cd21dcfb",
+        "son": {
+          "id": "4034754023477094",
+          "titre": "Atlantis",
+          "artiste": "Seafret",
+          "volume": 26,
+          "impose": true,
+          "secours": [
+            {
+              "id": "1498332255044335",
+              "titre": "Atlantis",
+              "artiste": "Seafret",
+              "volume": 26
+            },
+            {
+              "id": "5477713592318875",
+              "titre": "Atlantis",
+              "artiste": "Seafret",
+              "volume": 26
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "They remember the door. Give them the hug too.\n\nSend this to someone raising little people with you.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#parenting",
+        "#marriage",
+        "#family",
+        "#love"
+      ]
+    }
+  }
+}

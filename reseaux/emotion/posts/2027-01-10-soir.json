@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-10",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e38",
+  "publier_a": "2027-01-10T21:19:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e38",
+        "version": "05800a811aa7",
+        "son": {
+          "id": "785302540137138",
+          "titre": "Jacob and the Stone",
+          "artiste": "Emile Mosseri",
+          "volume": 30,
+          "impose": true,
+          "secours": [
+            {
+              "id": "797155522726500",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            },
+            {
+              "id": "236192665613785",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            },
+            {
+              "id": "576915105506476",
+              "titre": "Jacob and the Stone",
+              "artiste": "Emile Mosseri",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "The violin guy is still waiting on that beach.\n\nTell me where it happened to you. The real place.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#engaged",
+        "#proposal",
+        "#love",
+        "#couple"
+      ]
+    }
+  }
+}
