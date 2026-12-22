@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-21",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e60",
+  "publier_a": "2027-01-21T21:35:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e60",
+        "version": "b260c5e7449b",
+        "son": {
+          "id": "676212628527425",
+          "titre": "Sailor Song",
+          "artiste": "Gigi Perez",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "533512836228415",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            },
+            {
+              "id": "708509865587914",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            },
+            {
+              "id": "1688822195160073",
+              "titre": "Sailor Song",
+              "artiste": "Gigi Perez",
+              "volume": 24
+            }
+          ]
+        }
+      },
+      "legende": "They'll never say it. They turned the car around for a scarf.\n\nSend this to your quiet person.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#love",
+        "#relationships",
+        "#family",
+        "#friendship"
+      ]
+    }
+  }
+}

@@ -5,7 +5,7 @@ import data from './mots.json';
 export const FORMAT = '9:16' as const;
 export const { V, M, E, MOTS, PLAN, T_FIN, IMAGES } = tourner(data, "twenty-five hundred|whole life|Twenty-five hundred|already gone|parking spot|sorry first|receipt|how many are left|coming up|to rain|nothing special|waste it|anything|nothing-special Saturday", { avant: ['Nobody tells', "It's probably"] });
 export const X = { lampions: 0, parking: 2300, attente: 4100, pluie: 6000 };
-export const T = { vie: M("That's a whole"), encore: M('Twenty-five hundred', 1), partis: M('Some of them'), auto: M('You spent one last'), pardon: M('You spent one waiting'), recu: M('Nobody sends'), reste: M('Nobody tells'), un: M("There's one"), pluie: M("It's probably going to rain"), rien: M("It's probably going to be"), gache: M("Don't waste"), donne: M("One day you'd") };
+export const T = { vie: M("That's a whole"), encore: M('Twenty-five hundred', 2), partis: M('Some of them'), auto: M('You spent one last'), pardon: M('You spent one waiting'), recu: M('Nobody sends'), reste: M('Nobody tells'), un: M("There's one"), pluie: M("It's probably going to rain"), rien: M("It's probably going to be"), gache: M("Don't waste"), donne: M("One day you'd") };
 export const CAM = voyage([
   { t: 0, a: { x: 0, y: -430, ry: 0, zoom: 1.5 }, via: [[T.vie, { y: -900, zoom: 0.92, ry: -5 }]], vers: { y: -1040, ry: 6, zoom: 0.84 } },
   { t: T.auto, a: { x: X.parking, ry: -10, zoom: 1.02 }, vers: { ry: 2, zoom: 1.14 } },

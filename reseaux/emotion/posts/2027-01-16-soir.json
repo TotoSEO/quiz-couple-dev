@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-16",
+  "creneau": "soir",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e50",
+  "publier_a": "2027-01-16T21:27:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e50",
+        "version": "f85729b8610b",
+        "son": {
+          "id": "27031907703140563",
+          "titre": "Myth",
+          "artiste": "Beach House",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "1479834513051092",
+              "titre": "Myth",
+              "artiste": "Beach House",
+              "volume": 24
+            },
+            {
+              "id": "3135442196728779",
+              "titre": "Myth",
+              "artiste": "Beach House",
+              "volume": 24
+            },
+            {
+              "id": "28279037058359830",
+              "titre": "Myth",
+              "artiste": "Beach House",
+              "volume": 24
+            }
+          ]
+        }
+      },
+      "legende": "One terrible photo. Everyone should have one.\n\nPost yours tonight, or send it to the other person in it.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#marriage",
+        "#love",
+        "#relationships",
+        "#couple"
+      ]
+    }
+  }
+}

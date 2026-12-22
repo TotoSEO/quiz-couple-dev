@@ -1,0 +1,56 @@
+{
+  "langue": "en",
+  "jour": "2027-01-17",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e51",
+  "publier_a": "2027-01-17T12:54:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e51",
+        "version": "b1046762eb80",
+        "son": {
+          "id": "519130047292864",
+          "titre": "Space Song",
+          "artiste": "Beach House",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "449414664797162",
+              "titre": "Space Song",
+              "artiste": "Beach House",
+              "volume": 24
+            },
+            {
+              "id": "542152350409085",
+              "titre": "Space Song",
+              "artiste": "Beach House",
+              "volume": 24
+            },
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Destiny is easy. Being picked again every morning is something else.\n\nSend this to the person you'd pick again.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#love",
+        "#relationships",
+        "#soulmate",
+        "#marriage"
+      ]
+    }
+  }
+}

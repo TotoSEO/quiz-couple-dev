@@ -1,0 +1,44 @@
+{
+  "langue": "en",
+  "jour": "2027-01-15",
+  "creneau": "midi",
+  "format": "reel",
+  "gabarit": "emotion",
+  "categorie": "emotion",
+  "theme": "dark",
+  "sujet": "e47",
+  "publier_a": "2027-01-15T13:04:00+01:00",
+  "variantes": {
+    "en": {
+      "recette": {
+        "gabarit": "emotion",
+        "langue": "en",
+        "theme": "dark",
+        "video": "e47",
+        "version": "5af7ac530ce6",
+        "son": {
+          "id": "460498890087610",
+          "titre": "Young and Beautiful",
+          "artiste": "Lana Del Rey",
+          "volume": 24,
+          "impose": true,
+          "secours": [
+            {
+              "id": "317987770868481",
+              "titre": "On the Nature of Daylight",
+              "artiste": "Max Richter",
+              "volume": 30
+            }
+          ]
+        }
+      },
+      "legende": "Look at their hands tonight. Really look.\n\nSend this to the hands that carried your boxes.\n\nTest your relationship on quiz-couple.com (link in bio)",
+      "hashtags": [
+        "#love",
+        "#marriage",
+        "#oldlove",
+        "#relationships"
+      ]
+    }
+  }
+}
