@@ -17,23 +17,17 @@
         "video": "r28",
         "version": "ffcd6259dc5d",
         "son": {
-          "id": "536136222623627",
+          "id": "509715561638968",
           "titre": "Where's My Love",
           "artiste": "SYML",
-          "volume": 26,
+          "volume": 25,
           "impose": true,
           "secours": [
-            {
-              "id": "509715561638968",
-              "titre": "Where's My Love",
-              "artiste": "SYML",
-              "volume": 26
-            },
             {
               "id": "317987770868481",
               "titre": "On the Nature of Daylight",
               "artiste": "Max Richter",
-              "volume": 30
+              "volume": 25
             }
           ]
         }

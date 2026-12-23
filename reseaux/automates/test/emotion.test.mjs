@@ -7,9 +7,10 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { BaseMemoire } from './memoire.mjs';
-import { controlerEmotion, DOSSIER, rendreEmotion, versionVideo } from '../lib/emotion.mjs';
+import { controlerEmotion, DOSSIER, rendreEmotion, versionVideo, volumeSon } from '../lib/emotion.mjs';
 import { controlerPost } from '../lib/controle.mjs';
 import { categorieAttendue, MELANGE_DEFAUT } from '../lib/calendrier.mjs';
+import { HEURES_IMPOSEES } from '../../emotion/atelier/publication.mjs';
 import { publier } from '../publication.mjs';
 import { synchroniser } from '../synchro.mjs';
 
@@ -25,9 +26,30 @@ test('le contrôle : une vidéo qui existe, son empreinte, un son imposé au vol
   assert.match(controlerEmotion(recette({ video: 'e01' })).join(' '), /reel invalide/);
   assert.match(controlerEmotion(recette({ video: '../x' })).join(' '), /reel invalide/);
   assert.match(controlerEmotion(recette({ version: undefined })).join(' '), /version absente/);
-  assert.match(controlerEmotion(recette({ son: { ...son, volume: 100 } })).join(' '), /son imposé/);
+  assert.match(controlerEmotion(recette({ son: { ...son, volume: 101 } })).join(' '), /son imposé/);
   assert.match(controlerEmotion(recette({ son: { ambiance: 'triste' } })).join(' '), /son imposé/);
   assert.match(controlerEmotion(recette({ son: { ...son, secours: [{ id: 'abc' }] } })).join(' '), /secours invalide/);
+});
+
+test('le volume suit le niveau de l’extrait : la chanson arrive à la même force sur tous les reels', () => {
+  // les deux premiers reels, réglés à 24 et entendus : la mesure redonne ce volume
+  assert.equal(volumeSon(Array(25).fill(-14.5), 23.4).volume, 24);
+  // un extrait plus faible monte, un extrait plus fort descend
+  assert.equal(volumeSon(Array(25).fill(-25), 25).volume, 80);
+  assert.equal(volumeSon(Array(25).fill(-6), 25).volume, 9);
+  // trop faible, ou muet au début : écarté
+  assert.equal(volumeSon(Array(25).fill(-33), 25).bon, false);
+  assert.equal(volumeSon([...Array(8).fill(-45), ...Array(17).fill(-12)], 25).bon, false);
+  assert.equal(volumeSon(undefined, 25), null);
+});
+
+test('chaque post à venir porte un extrait mesuré, au volume que donne son niveau', () => {
+  const niveaux = JSON.parse(fs.readFileSync(path.join(DOSSIER, 'atelier/niveaux.json'), 'utf8'));
+  for (const f of fs.readdirSync(path.join(DOSSIER, 'posts')).filter((x) => x > '2026-12-23-midi.json')) {
+    const r = JSON.parse(fs.readFileSync(path.join(DOSSIER, 'posts', f), 'utf8')).variantes.en.recette;
+    const duree = JSON.parse(fs.readFileSync(path.join(DOSSIER, 'reels', `${r.video}.json`), 'utf8')).film.duree;
+    for (const s of [r.son, ...r.son.secours]) assert.equal(s.volume, volumeSon(niveaux[s.id], duree)?.volume, `${f} : ${s.titre} ${s.id}`);
+  }
 });
 
 test('le rendu passe par le projet émotion et rend le reel et sa couverture', () => {
@@ -146,7 +168,9 @@ test('les posts du dépôt : contrôlés, sur un créneau ouvert, à l’heure d
     assert.equal(categorieAttendue(MELANGE_DEFAUT, p.jour, p.creneau), 'emotion', f);
     assert.ok(p.publier_a.startsWith(p.jour), f);
     const h = Number(p.publier_a.slice(11, 13));
-    assert.ok(p.creneau === 'midi' ? h === 12 || h === 13 : h === 21, `${f} : ${p.publier_a}`);
+    // une heure voulue par Thomas passe devant celle du créneau
+    if (HEURES_IMPOSEES[`${p.jour} ${p.creneau}`]) assert.equal(p.publier_a.slice(11, 16), HEURES_IMPOSEES[`${p.jour} ${p.creneau}`]);
+    else assert.ok(p.creneau === 'midi' ? h === 12 || h === 13 : h === 21, `${f} : ${p.publier_a}`);
     const r = p.variantes.en.recette;
     assert.ok(!videos.has(r.video), `${r.video} deux fois`);
     videos.add(r.video);

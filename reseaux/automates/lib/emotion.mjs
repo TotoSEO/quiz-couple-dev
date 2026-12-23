@@ -26,7 +26,28 @@ export function versionVideo(id, dossier = DOSSIER) {
   return h.digest('hex').slice(0, 12);
 }
 
-const sonValide = (s) => s && typeof s === 'object' && /^\d{6,}$/.test(String(s.id)) && String(s.titre || '').trim() && Number.isInteger(s.volume) && s.volume >= 5 && s.volume <= 60;
+// Le volume d'un extrait. Les extraits sont mis en ligne par d'autres comptes,
+// chacun à sa force : à volume égal (24), « Another Love » s'entendait sous la
+// voix, « Past Lives » du 23 décembre 2026 à midi, 11 dB plus faible, pas du
+// tout, et « Young and Beautiful », 8 dB plus fort, aurait couvert la voix. On
+// vise donc le même niveau pour tous, celui des deux premiers reels : la
+// chanson à -26 dB, la voix vers -14. Instagram ajoute environ 0,9 dB au
+// volume demandé (mesuré en retirant notre fichier de la vidéo diffusée).
+// niveaux : le niveau de l'extrait, seconde par seconde, en dB (niveaux.json).
+const VISE = -26, GAIN_INSTAGRAM = 0.9;
+export function volumeSon(niveaux, duree) {
+  const n = (niveaux || []).slice(0, Math.max(1, Math.round(duree)));
+  if (!n.length) return null;
+  const niveau = 10 * Math.log10(n.reduce((s, x) => s + 10 ** (x / 10), 0) / n.length);
+  const volume = Math.round(100 * 10 ** ((VISE - GAIN_INSTAGRAM - niveau) / 20));
+  const audible = n.filter((x) => x >= niveau - 10).length / n.length;
+  const debut = Math.max(...n.slice(0, 5)) - niveau;
+  // trop faible même au volume le plus haut, plein de trous, ou qui commence
+  // dans le silence : la chanson ne s'entendrait pas
+  return { volume: Math.min(100, Math.max(5, volume)), niveau, bon: volume <= 100 && audible >= 0.75 && debut >= -8 };
+}
+
+const sonValide = (s) => s && typeof s === 'object' && /^\d{6,}$/.test(String(s.id)) && String(s.titre || '').trim() && Number.isInteger(s.volume) && s.volume >= 5 && s.volume <= 100;
 
 export function controlerEmotion(r, dossier = DOSSIER) {
   const f = [];
@@ -35,7 +56,7 @@ export function controlerEmotion(r, dossier = DOSSIER) {
   if (manque.length) f.push(`reel ${r.video} : ${manque.join(', ')} absent de reseaux/emotion`);
   if (!/^[0-9a-f]{12}$/.test(r.version || '')) f.push('version absente (empreinte du montage, posée par outils/posts.mjs)');
   if (r.theme !== 'dark') f.push('un reel « émotion » a le thème dark');
-  if (!sonValide(r.son) || r.son.impose !== true) f.push('son imposé attendu : { id, titre, volume de 5 à 60, impose: true }');
+  if (!sonValide(r.son) || r.son.impose !== true) f.push('son imposé attendu : { id, titre, volume de 5 à 100, impose: true }');
   for (const s of r.son?.secours ?? []) if (!sonValide(s)) f.push(`son de secours invalide : ${JSON.stringify(s)}`);
   return f;
 }
