@@ -633,7 +633,8 @@
     // « ?resultat », ne compterait pas comme page vue et n'appellerait jamais
     // l'interstitiel. Fichier absent ? On remonte simplement sur le resultat.
     function versLeResultat() {
-      if (bloc.scrollIntoView) bloc.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (window.QCOutil && window.QCOutil.montre) window.QCOutil.montre(bloc);
+      else if (bloc.scrollIntoView) bloc.scrollIntoView({ block: 'start' });
     }
     if (window.QCResultat) {
       window.QCResultat.arrivee(bloc, {

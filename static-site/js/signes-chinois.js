@@ -305,8 +305,8 @@
     if (window.QCOutil) window.QCOutil.resultat(sortie.firstChild, sortie.querySelector('.dn-verdict'));
 
     function versLeResultat() {
-      var haut = racine.getBoundingClientRect().top + window.pageYOffset - 80;
-      window.scrollTo({ top: haut, behavior: 'smooth' });
+      if (window.QCOutil && window.QCOutil.montre) window.QCOutil.montre(racine);
+      else racine.scrollIntoView({ block: 'start' });
     }
     // Pas de moteur commun ici : on signale nous-mêmes que le résultat est là,
     // pour que l'écran prenne son adresse comme sur les autres pages.

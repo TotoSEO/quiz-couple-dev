@@ -534,8 +534,8 @@
   else document.addEventListener('DOMContentLoaded', apercu);
 
   function versLOutil() {
-    var haut = outil.getBoundingClientRect().top + window.pageYOffset - 80;
-    window.scrollTo({ top: haut, behavior: 'smooth' });
+    if (window.QCOutil && window.QCOutil.montre) window.QCOutil.montre(outil);
+    else outil.scrollIntoView({ block: 'start' });
   }
 
   function calculer() {

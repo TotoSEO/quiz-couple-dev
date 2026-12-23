@@ -119,5 +119,17 @@
     compte(boite);
   }
 
-  window.QCOutil = { apercu: apercu, pret: pret, compte: compte, fete: fete, deroule: deroule, resultat: resultat, format: format, reduit: reduit };
+  // Amène le haut d'un bloc juste sous l'en-tête collé, barre du livre
+  // comprise. Jamais « au centre » : le résultat de la calculatrice fait trois
+  // écrans de téléphone, et son centre montrait les explications pendant que
+  // le pourcentage restait au-dessus de l'écran (vu le 23 décembre 2026).
+  function montre(el) {
+    if (!el) return;
+    var tete = document.getElementById('site-header');
+    var y = el.getBoundingClientRect().top + window.pageYOffset - ((tete ? tete.offsetHeight : 64) + 10);
+    try { window.scrollTo({ top: Math.max(0, y), behavior: reduit ? 'auto' : 'smooth' }); }
+    catch (e) { window.scrollTo(0, Math.max(0, y)); }
+  }
+
+  window.QCOutil = { montre: montre, apercu: apercu, pret: pret, compte: compte, fete: fete, deroule: deroule, resultat: resultat, format: format, reduit: reduit };
 })();
