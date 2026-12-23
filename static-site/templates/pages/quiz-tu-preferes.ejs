@@ -742,6 +742,9 @@
     // de prolonger, avant le détail des dilemmes.
     var livre = window.QuizEngine && QuizEngine.livreSelonResultat ? QuizEngine.livreSelonResultat(null) : null;
     var detail = this.container.querySelector('.wyr-detail');
+    // La suite mise en avant (QCSuite, related-tests.ejs), avant le livre.
+    var suite = window.QCSuite ? window.QCSuite(null) : null;
+    if (suite && detail) detail.parentNode.insertBefore(suite, detail);
     if (livre && detail) {
       livre.classList.add('wyr-livre');
       detail.parentNode.insertBefore(livre, detail);

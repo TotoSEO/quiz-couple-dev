@@ -2706,37 +2706,6 @@ var QuizEngine = (function() {
     return '/';
   }
 
-  // La suite selon le resultat (14 novembre 2026, pages vues par visite) :
-  // related-tests.ejs (_SELON_RESULTAT) prepare dans <template
-  // id="qc-conseils"> une carte par tranche de score, avec sa phrase ; le
-  // resultat montre celle de son score en premier, sous « Et maintenant ? ».
-  // Rend null sans template ou sans score. La calculatrice, qui ne charge pas
-  // le moteur, en a une copie dans son gabarit.
-  function conseilSelonResultat(score) {
-    var tpl = document.getElementById('qc-conseils');
-    if (!tpl || !tpl.content || typeof score !== 'number' || isNaN(score)) return null;
-    var items = tpl.content.querySelectorAll('[data-raison]');
-    var choix = null;
-    for (var i = 0; i < items.length; i++) {
-      var j = items[i].getAttribute('data-jusqua');
-      if (j === null || score <= +j) { choix = items[i]; break; }
-    }
-    var carte = choix ? choix.querySelector('a.suite-carte') : null;
-    if (!carte) return null;
-    var bloc = el('div', 'result-related-section result-related-section--cartes qc-conseil');
-    bloc.appendChild(el('p', 'text-lg font-bold text-center mb-2', esc(tpl.getAttribute('data-titre') || '')));
-    bloc.appendChild(el('p', 'text-muted-foreground text-center mb-4', esc(choix.getAttribute('data-raison') || '')));
-    var grille = el('div', 'suite-grille suite-grille--resultat');
-    var copie = document.importNode(carte, true);
-    var route = choix.getAttribute('data-route') || '';
-    copie.addEventListener('click', function () {
-      try { if (window.gtag) window.gtag('event', 'suite_resultat_clic', { page: route, score: score }); } catch (e) {}
-    });
-    grille.appendChild(copie);
-    bloc.appendChild(grille);
-    return { el: bloc, href: carte.getAttribute('href'), carte: copie };
-  }
-
   // La carte du livre dans « Et maintenant ? » (19 novembre 2026, Thomas :
   // « oui fais la carte du livre dans les pages qui sont propices à afficher
   // ça » ; LIVRE_APRES_RESULTAT dans config.js). related-tests.ejs prépare le
@@ -2759,38 +2728,18 @@ var QuizEngine = (function() {
   }
 
   function renderRelatedQuizzes(wrap, currentQuizKey, lang, score) {
-    // Les cartes « À faire ensuite » du bas de la page (related-tests.ejs,
-    // masquées pendant le résultat) ont l'image, la famille, le nom et le
-    // verbe de chaque page, dans la langue : on les reprend ici plutôt que les
-    // petites tuiles à emoji (9 novembre 2026, chantier des pages vues par
-    // visite). Leur liste commence par les suggestions de SUGGESTIONS_PAR_QUIZ,
-    // qui ne servent plus que de repli, pour une page sans ces cartes.
-    var grille = document.querySelector('.related-tests-section .suite-grille');
-    var cartes = grille ? grille.querySelectorAll('a.suite-carte') : [];
-    var conseil = conseilSelonResultat(score);
-    // Le livre, là où il a sa place, prend « Et maintenant ? » ; la carte du
-    // conseil selon le score passe alors en tête des autres cartes. Sa
-    // présence dit aussi à dispositionResultat de ne pas le remettre dans
-    // l'encart sous le verdict.
-    var livre = livreSelonResultat(score);
+    // La suite mise en avant (24 décembre 2026) : une grande carte, la page
+    // que les gens ouvrent le plus après ce résultat, puis deux autres en
+    // lignes. related-tests.ejs la prépare dans <template id="qc-suite"> et
+    // écrit QCSuite juste après, qui en rend une copie selon le score. Le
+    // livre, là où il a sa place, vient dessous. SUGGESTIONS_PAR_QUIZ n'est
+    // plus que le repli d'une page sans ce bloc.
+    var bloc = null;
+    try { bloc = window.QCSuite ? window.QCSuite(score) : null; } catch (e) { bloc = null; }
+    var livre = score === -1 ? null : livreSelonResultat(score);
+    if (bloc) wrap.appendChild(bloc);
     if (livre) wrap.appendChild(livre);
-    else if (conseil) wrap.appendChild(conseil.el);
-    if (cartes.length >= 2) {
-      var bloc = el('div', 'result-related-section result-related-section--cartes');
-      bloc.appendChild(el('p', 'text-lg font-bold text-center mb-6', tg('result.relatedTitle', 'Poursuivez avec d\'autres tests / quiz !')));
-      var copie = el('div', 'suite-grille suite-grille--resultat');
-      var mises = 0;
-      if (livre && conseil) { copie.appendChild(conseil.carte); mises++; }
-      for (var ci = 0; ci < cartes.length && mises < 4; ci++) {
-        // La carte du conseil n'est pas montree deux fois.
-        if (conseil && cartes[ci].getAttribute('href') === conseil.href) continue;
-        copie.appendChild(cartes[ci].cloneNode(true));
-        mises++;
-      }
-      bloc.appendChild(copie);
-      wrap.appendChild(bloc);
-      return;
-    }
+    if (bloc) return;
     var courant = null;
     for (var c = 0; c < ALL_QUIZZES_LIST.length; c++) {
       if (ALL_QUIZZES_LIST[c].key === currentQuizKey) { courant = ALL_QUIZZES_LIST[c].route; break; }
@@ -2984,8 +2933,14 @@ var QuizEngine = (function() {
       // environ 12 000 résultats du test de couple vus, et 94 visites de la
       // page de l'évaluation venues d'un encart posé loin sous le score.
       var sousScore = zones.bilan ? carteBilanScore(cleQuiz, langQuiz, zones.bilan, sansLivre) : null;
+      // Depuis le 24 décembre 2026, elle vient après la suite, plus sous le
+      // score : du 23 novembre au 23 décembre, 833 visites de la page de
+      // l'évaluation venaient de là et aucune vente (une seule sur 23 venait
+      // d'un écran de résultat, les autres du menu, de l'accueil et de la
+      // carte sous le moteur), et elle repoussait le premier autre test à
+      // deux écrans de téléphone.
       if (sousScore) {
-        zones.bilan.apres.insertAdjacentElement('afterend', sousScore);
+        zones.produits = sousScore;
       } else {
         var produits = encartBilan(cleQuiz, langQuiz, sansLivre);
         if (produits) zones.produits = produits;
@@ -3469,7 +3424,7 @@ var QuizEngine = (function() {
     var avis = zoneAvis(currentLang);
 
     var suite = el('div', 'qr-right quiz-reveal-enter');
-    // Le score du resultat choisit la carte du conseil (conseilSelonResultat).
+    // Le score du resultat choisit la suite, sur les pages a tranches (QCSuite).
     var score = typeof opts.score === 'number' ? opts.score
       : (opts.bilan && typeof opts.bilan.pct === 'number') ? opts.bilan.pct
       : (opts.share && typeof opts.share.pct === 'number') ? opts.share.pct : null;
@@ -3996,9 +3951,10 @@ var QuizEngine = (function() {
     var suite = el('div', 'qr-right quiz-reveal-enter');
     // Le pourcentage choisit la suite : le livre ne vient qu'avec le meilleur
     // verdict du test « prêts à vous marier » (LIVRE_APRES_RESULTAT).
-    renderRelatedQuizzes(suite, quizEl ? quizEl.dataset.quiz : '', quizEl ? (quizEl.dataset.lang || 'fr') : 'fr', pct);
-
+    // Un verdict qui donne les numéros d'aide a sa propre suite (score -1).
     var sansOffre = !!(this.sansOffreDes && rangVerdict >= this.sansOffreDes);
+    renderRelatedQuizzes(suite, quizEl ? quizEl.dataset.quiz : '', quizEl ? (quizEl.dataset.lang || 'fr') : 'fr', sansOffre ? -1 : pct);
+
     // Ni offre ni porte e-mail (capture.js) sous un verdict qui donne les
     // numéros d'aide : on ne floute pas un numéro d'urgence.
     if (sansOffre) wrap.setAttribute('data-sans-porte', '');

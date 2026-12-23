@@ -324,26 +324,92 @@
       '</a>'].filter(Boolean).join('\n');
   };
 
-  // La suite selon le résultat (14 novembre 2026, pages vues par visite) :
-  // sur les pages les plus jouées, le score du résultat choisit une page, que
-  // l'écran de résultat montre en premier avec une phrase qui dit pourquoi
-  // (« Et maintenant ? », renderRelatedQuizzes de quiz-engine-core.js et
-  // cartesDeLaSuite de la calculatrice). jusqua : le plus haut score (en %)
-  // de la tranche, la dernière n'a pas de borne. La phrase est celle de la
-  // page visée (suiteResultat.<route> de common.json), écrite pour les
-  // tranches où elle est proposée. La page se prépare ici, une fois, dans un
-  // <template> que le navigateur n'affiche pas.
-  const _SELON_RESULTAT = {
-    testCouple:        [{ jusqua: 49, route: 'testToxic' }, { jusqua: 74, route: 'testLangageAmour' }, { route: 'quizCoquin' }],
-    testCompatibilite: [{ jusqua: 49, route: 'testLangageAmour' }, { jusqua: 74, route: 'quizKnowledge' }, { route: 'testMariage' }],
-    testCommonPoints:  [{ jusqua: 49, route: 'testLangageAmour' }, { jusqua: 74, route: 'quizKnowledge' }, { route: 'testCompatibilite' }],
-    calculatriceAmour: [{ route: 'testCouple' }],
+  // La suite mise en avant sous le résultat (24 décembre 2026, Thomas : « il
+  // faut donner envie d'aller faire autre chose, toujours en rapport avec le
+  // test [...], celui qui est le plus susceptible d'intéresser, genre mis en
+  // avant »). Une seule grande carte, puis deux autres pages en lignes, à la
+  // place des quatre petites cartes égales qui arrivaient deux écrans de
+  // téléphone sous le verdict. La page mise en avant est celle que les gens
+  // ouvrent le plus après ce résultat (page_views du 18 novembre au
+  // 23 décembre 2026), corrigée à la main quand elle n'avait pas de rapport
+  // avec le test ; jusqua : le plus haut score (en %) d'une tranche, pour les
+  // rares pages où le score change la suite (jusqua -1 : un verdict qui donne
+  // les numéros d'aide, sansOffreDes du SoloTest). Sa phrase est
+  // suiteResultat.accroches.<route> (common.json), la même d'où qu'on vienne.
+  // Le bloc attend dans <template id="qc-suite"> ; QCSuite(score), écrite
+  // juste après lui, en rend une copie au moteur commun
+  // (renderRelatedQuizzes), à la calculatrice et aux outils
+  // (cartesApresResultat de quiz-extras.js).
+  const _UNE = {
+    testCouple: [{ jusqua: 49, route: 'testToxic' }, { jusqua: 74, route: 'quizKnowledge' }, { route: 'quizCoquin' }],
+    testCompatibilite: [{ jusqua: 49, route: 'testLangageAmour' }, { route: 'testCompatSexuelle' }],
+    testCommonPoints: [{ jusqua: 49, route: 'testLangageAmour' }, { route: 'jeuQuiDeNous' }],
+    calculatriceAmour: 'testCompatibilite', testDateNaissance: 'testAstroPrenoms', testAstroPrenoms: 'testDateNaissance',
+    testSignesChinois: 'testDateNaissance', differenceAge: 'testCompatibilite', compteurCouple: 'testAmourHabitude', nocesMariage: 'compteurCouple',
+    testCompatSexuelle: 'quizCoquin', testPurete: 'quizCoquin', testDistance: 'jeuxParMessage', testCoupleSain: 'testConfiance',
+    testQuiAime: 'testLangageAmour', testLangageAmour: 'testAttachement', testMariage: 'quizMariageNous', testEmmenager: 'testParentalite',
+    testParentalite: 'quizEnfantsNous', testVeuxEnfant: 'testParentalite', testChargeMentale: 'testCoupleSain',
+    testAmeSoeur: 'testKarmique', testKarmique: 'testAmeSoeur', testPersonnalite: 'testLangageAmour', testAttachement: 'testPersonnalite',
+    testJalousie: 'testInfidelite', testInfidelite: 'testCouche', testConfiance: 'testJalousie', testCouche: 'testConfiance', quizTentation: 'testConfiance',
+    testToxic: [{ jusqua: -1, route: 'testEmprise' }, { route: 'testRedFlag' }], testRedFlag: [{ jusqua: -1, route: 'testEmprise' }, { route: 'testToxic' }], testPervers: 'testEmprise', testEmprise: 'testPervers', testLoveBombing: 'testRedFlag', testGaslighting: 'testEmprise',
+    testCavaliers: 'testTherapieCouple', testTherapieCouple: [{ jusqua: -1, route: 'testEmprise' }, { route: 'testCavaliers' }], testDivorce: [{ jusqua: -1, route: 'testEmprise' }, { route: 'testTherapieCouple' }], testFinCouple: 'testToxic',
+    testAimeEncore: 'testJeLaimeEncore', testJeLaimeEncore: 'testAimeEncore', testAmourHabitude: 'testFinCouple', testEstCeLeBon: 'testCompatibilite',
+    testAmourAttachement: 'testDependance', testDependance: 'testJalousie', testDistanceAime: 'testDistance', testOublieSonEx: 'testRedFlag',
+    testCrush: 'testSecret', testSuisJeAmoureux: 'testSecret', testSecret: 'testAmourAmitie', testAmourAmitie: 'testSecret', testAmourAmi: 'testSecret', testSituationship: 'testSecret',
+    testTrouverAmour: 'testCelibataire', testCelibataire: 'testDureeCelibat', testDureeCelibat: 'testCelibataire', testCoupleOuCelibat: 'testPretRelation', testPretRelation: 'testAttachement',
+    testEx: 'testExRevenir', testExRevenir: 'testRemettreEx', testRemettreEx: 'testEncoreAmoureuxEx', testEncoreAmoureuxEx: 'testOublierEx', testOublierEx: 'testPretRelation', testPourquoiQuitte: 'testExRevenir',
+    quizKnowledge: 'jeuQuiDeNous', quizAmoureux: 'quizTypeCouple', quizTypeCouple: 'quizAnimauxNous', quizCoquin: 'jeuActionVeriteHot',
+    quizMost: 'quizMarrant', quizMarrant: 'quizGenant', quizGenant: 'quizMost', quizVraiFaux: 'quizKnowledge', quizRencontre: 'testEstCeLeBon', quizAdo: 'quizMost', zamours: 'quizKnowledge',
+    jeuQuiDeNous: 'quizPorteCulotte', jeuQuiPourrait: 'jeuJamais', jeuJamais: 'quizGenant', jeuDixMais: 'jeuOuiNon', jeuOuiNon: 'jeuDixMais', quizTuPreferes: 'jeuDilemmes', jeuDilemmes: 'quizTuPreferes', pourContre: 'jeuDilemmes',
+    jeuActionVerite: 'jeuActionVeriteHot', jeuActionVeriteHot: 'quizCoquin', jeuGages: 'jeuActionVerite', jeuPlateau: 'jeuQuiDeNous', jeuPhrases: 'jeuQuiDeNous', jeuQuestionsRapides: 'quizKnowledge',
+    jeuxParMessage: 'quizTuPreferes', jeuMarguerite: 'testSecret', jeuNouvelAn: 'jeuQuestionsRapides', jeuSoireeCouples: 'jeuQuiPourrait',
+    quizPorteCulotte: 'quizPartenairesNous', quizPartenairesNous: 'testLangageAmour', quizAnimauxNous: 'quizCoupleLegende', quizCoupleLegende: 'quizAnimauxNous',
+    quizChienNous: 'quizMaisonNous', quizMaisonNous: 'quizOuVivre', quizOuVivre: 'quizEnfantsNous', quizEnfantsNous: 'testParentalite', quizMariageNous: 'quizOuVivre',
+    quizListeNoel: 'quizDuoNoel', quizDuoNoel: 'quizListeNoel',
+    quizSerialKiller: 'quizMortFilmHorreur', quizMortFilmHorreur: 'quizPossession', quizPossession: 'quizMortFilmHorreur', quizSuperVilain: 'quizDuoVilains', quizDuoVilains: 'quizSuperVilain',
   };
-  const _conseils = (typeof suiteRoutes === 'undefined' || !Array.isArray(suiteRoutes)) && _SELON_RESULTAT[routeKey]
-    ? _SELON_RESULTAT[routeKey].filter(function (c) {
-        return c.route !== routeKey && getLocalizedUrl(c.route, lang) && t('common:suiteResultat.' + c.route, '');
-      })
-    : [];
+  const _accroche = function (rk) { return t('common:suiteResultat.accroches.' + rk, ''); };
+  const _possible = function (rk) { return rk && rk !== routeKey && getLocalizedUrl(rk, lang); };
+  const _tailleUne = '(min-width: 1184px) 400px, (min-width: 900px) 34vw, calc(100vw - 32px)';
+  const _imageDe = function (rk) {
+    const f = quizFeatured && quizFeatured[rk];
+    const src = f ? '/quiz/featured/' + f.file + '.webp' : null;
+    return src ? { src: src, srcset: srcsetImage(src) } : null;
+  };
+  const _nomDe = function (rk) { return t('common:nav.' + rk, t('quizzes:' + rk + '.shortTitle', t('quizzes:' + rk + '.title', rk))); };
+  const _verbeDe = function (fam) {
+    return fam === 'outil' ? _tx.essayer : fam === 'jeux' ? t('common:buttons.startGame', 'Jouer')
+      : fam === 'quiz' ? t('common:buttons.startQuiz', 'Faire le quiz') : t('common:buttons.startTest', 'Faire le test');
+  };
+  const _FLECHE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>';
+  const _coupe = function (s) { return typeof coupe === 'function' ? coupe(s, _e) : _e(s); };
+  const _blocSuite = function (une) {
+    const fam = _familleDe(une), im = _imageDe(une);
+    const autres = _relatedKeys.filter(function (k) { return k !== une; }).slice(0, 2);
+    const classe = function (f) { return ' qs--' + (f === 'outil' ? 'tests' : f); };
+    return ['<p class="qs-sur">' + _e(t('common:suiteResultat.titre', 'Et maintenant ?')) + '</p>',
+      '<a class="qs-une' + classe(fam) + '" href="' + _e(getLocalizedUrl(une, lang)) + '" data-qs="' + _e(une) + '" data-place="une">',
+      im ? '<span class="qs-media"><img src="' + _e(im.src) + '"' + (im.srcset ? ' srcset="' + _e(im.srcset) + '" sizes="' + _e(_tailleUne) + '"' : '') + ' alt="" decoding="async" width="1200" height="630"></span>' : '',
+      '<span class="qs-corps">',
+      '<span class="qs-accroche">' + _coupe(_accroche(une) || _nomDe(une)) + '</span>',
+      _accroche(une) ? '<span class="qs-nom">' + _coupe(_nomDe(une)) + '</span>' : '',
+      '<span class="qs-bouton">' + _coupe(_verbeDe(fam)) + _FLECHE + '</span>',
+      '</span></a>',
+      autres.length ? '<ul class="qs-autres" aria-label="' + _e(t('common:suiteResultat.autres', 'Ou bien')) + '">' + autres.map(function (k) {
+        const i2 = _imageDe(k), f2 = _familleDe(k);
+        return '<li><a class="qs-ligne' + classe(f2) + '" href="' + _e(getLocalizedUrl(k, lang)) + '" data-qs="' + _e(k) + '" data-place="ligne">' +
+          (i2 ? '<img src="' + _e(i2.src) + '"' + (i2.srcset ? ' srcset="' + _e(i2.srcset) + '" sizes="72px"' : '') + ' alt="" loading="lazy" decoding="async" width="1200" height="630">' : '') +
+          '<span class="qs-ligne-corps"><span class="qs-ligne-nom">' + _coupe(_nomDe(k)) + '</span>' +
+          (_accroche(k) ? '<span class="qs-ligne-texte">' + _coupe(_accroche(k)) + '</span>' : '') + '</span>' + _FLECHE + '</a></li>';
+      }).join('') + '</ul>' : ''].filter(Boolean).join('\n');
+  };
+  // Une entrée de _UNE est une route, ou des tranches de score ; une page
+  // absente dans la langue laisse sa place à la première carte du bas de page.
+  const _brut = (typeof suiteRoutes === 'undefined' || !Array.isArray(suiteRoutes)) ? _UNE[routeKey] : null;
+  const _tranches = !_relatedKeys.length || (typeof suiteRoutes !== 'undefined' && Array.isArray(suiteRoutes)) ? []
+    : (Array.isArray(_brut) ? _brut : [{ route: _brut }]).map(function (c) {
+        return { jusqua: c.jusqua, route: _possible(c.route) ? c.route : _relatedKeys[0] };
+      });
 %>
 <% if (_relatedKeys.length > 0 || _bilan) { %>
 <section class="related-tests-section suite-section" aria-labelledby="suite-titre">
@@ -362,15 +428,12 @@
       <% }); %>
     </div>
     <% } %>
-    <% if (_conseils.length) { %>
-    <template id="qc-conseils" data-titre="<%= t('common:suiteResultat.titre', 'Et maintenant ?') %>">
-      <% _conseils.forEach(function (c) { %>
-      <div<% if (c.jusqua != null) { %> data-jusqua="<%= c.jusqua %>"<% } %> data-route="<%= c.route %>" data-raison="<%= t('common:suiteResultat.' + c.route, '') %>"><%- _carteHtml(c.route, _familleDe(c.route)) %></div>
-      <% }); %>
-    </template>
-    <% } %>
   </div>
 </section>
+<% } %>
+<% if (_tranches.length) { %>
+<template id="qc-suite"><% _tranches.forEach(function (c) { %><section class="qs"<% if (c.jusqua != null) { %> data-jusqua="<%= c.jusqua %>"<% } %>><%- _blocSuite(c.route) %></section><% }); %></template>
+<script>window.QCSuite=function(s){var t=document.getElementById('qc-suite'),l=t&&t.content?t.content.children:[],c=null,i,j;for(i=0;i<l.length&&!c;i++){j=l[i].getAttribute('data-jusqua');if(j===null||(typeof s==='number'&&s<=+j))c=l[i];}if(!c)return null;c=document.importNode(c,true);c.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-qs]');if(a&&window.gtag)try{window.gtag('event','suite_resultat_clic',{page:a.getAttribute('data-qs'),place:a.getAttribute('data-place')});}catch(x){}});return c;};</script>
 <% } %>
 <% if (_relatedArticles.length > 0) { %>
 <section class="related-articles-section lire-section" aria-labelledby="lire-titre">
@@ -423,8 +486,7 @@
 <% if (_livre && _livreRaison) { %>
 <template id="qc-livre"<% if (_livre.des !== null) { %> data-des="<%= _livre.des %>"<% } %> data-source="<%= _livre.source %>">
   <div class="result-related-section result-related-section--cartes qc-conseil qc-livre">
-    <p class="text-lg font-bold text-center mb-2"><%= t('common:suiteResultat.titre', 'Et maintenant ?') %></p>
-    <p class="text-muted-foreground text-center mb-4"><%= _livreRaison %></p>
+    <p class="qc-livre-raison"><%= _livreRaison %></p>
     <a class="suite-livre" href="<%= _livre.url %>" data-livre-lien="<%= _livre.source %>">
       <span class="suite-livre-media" aria-hidden="true"><img src="<%= _livre.images %>livre-3d-240.webp" srcset="<%= _livre.images %>livre-3d-240.webp 240w, <%= _livre.images %>livre-3d-480.webp 480w" sizes="6rem" alt="" width="480" height="518" loading="lazy" decoding="async" draggable="false"></span>
       <span class="suite-livre-corps">

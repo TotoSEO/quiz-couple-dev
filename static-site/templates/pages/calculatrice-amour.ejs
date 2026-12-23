@@ -131,6 +131,10 @@
           <p id="calc-verdict-texte" class="calc-verdict-texte"></p>
           </div>
 
+          <%# La suite (QCSuite, related-tests.ejs), juste sous le verdict et
+              avant le détail du calcul. %>
+          <div id="calc-suite"></div>
+
           <div class="calc-detail">
             <h3 class="calc-detail-titre"><%= t(ns + ':resultat.detailTitre', '') %></h3>
             <p id="calc-detail-intro" class="calc-detail-intro"></p>
@@ -142,26 +146,6 @@
             <button type="button" id="calc-rejouer" class="btn btn-outline calc-action"><%= t(ns + ':form.retry', '') %></button>
           </div>
           <p id="calc-copie" class="calc-copie" hidden><%= t(ns + ':resultat.copie', '') %></p>
-          <div class="outil-fin"></div>
-
-          <%# Les deux calculatrices voisines, remplacées au résultat par les
-              cartes à image du bas de page (related-tests.ejs) quand elles sont
-              là : le vrai test en vingt questions, la marguerite... %>
-          <div class="result-related-section mt-10" id="calc-suite-cartes" data-titre-cartes="<%= t(ns + ':suite.cartesTitre', '') %>">
-            <p class="text-lg font-bold text-center mb-6"><%= t(ns + ':suite.autresTitre', '') %></p>
-            <div class="result-related-grid result-related-grid--deux">
-              <a class="result-related-card" href="<%= getLocalizedUrl('testAstroPrenoms', lang) %>">
-                <span class="result-related-emoji" aria-hidden="true">&#9800;</span>
-                <span class="result-related-name"><%= t('quizzes:testAstroPrenoms.shortTitle', '') %></span>
-                <span class="result-related-type"><%= t(ns + ':suite.autresEtiquette', '') %></span>
-              </a>
-              <a class="result-related-card" href="<%= getLocalizedUrl('testDateNaissance', lang) %>">
-                <span class="result-related-emoji" aria-hidden="true">&#127874;</span>
-                <span class="result-related-name"><%= t('quizzes:testDateNaissance.shortTitle', '') %></span>
-                <span class="result-related-type"><%= t(ns + ':suite.autresEtiquette', '') %></span>
-              </a>
-            </div>
-          </div>
         </div>
       </div>
     </div>
@@ -486,66 +470,13 @@
   trait.style.strokeDasharray = RAYON;
   trait.style.strokeDashoffset = RAYON;
 
-  // Sous le résultat, les cartes à image du bas de page (related-tests.ejs)
-  // à la place des deux tuiles des calculatrices voisines : quatre pages, dont
-  // le vrai test de compatibilité (9 novembre 2026, pages vues par visite).
-  // Le conseil selon le score (copie de conseilSelonResultat de
-  // quiz-engine-core.js, que cette page ne charge pas) : la carte que
-  // related-tests.ejs prépare dans <template id="qc-conseils"> pour ce score,
-  // sous « Et maintenant ? » et sa phrase, avant les autres cartes.
-  function conseilDuScore(score) {
-    var tpl = document.getElementById('qc-conseils');
-    if (!tpl || !tpl.content) return null;
-    var items = tpl.content.querySelectorAll('[data-raison]');
-    var choix = null;
-    for (var i = 0; i < items.length; i++) {
-      var j = items[i].getAttribute('data-jusqua');
-      if (j === null || score <= +j) { choix = items[i]; break; }
-    }
-    var carte = choix ? choix.querySelector('a.suite-carte') : null;
-    if (!carte) return null;
-    var bloc = document.createElement('div');
-    bloc.className = 'qc-conseil mb-8';
-    var titre = document.createElement('p');
-    titre.className = 'text-lg font-bold text-center mb-2';
-    titre.textContent = tpl.getAttribute('data-titre') || '';
-    var raison = document.createElement('p');
-    raison.className = 'text-muted-foreground text-center mb-4';
-    raison.textContent = choix.getAttribute('data-raison') || '';
-    var grille = document.createElement('div');
-    grille.className = 'suite-grille suite-grille--resultat';
-    var copie = document.importNode(carte, true);
-    var route = choix.getAttribute('data-route') || '';
-    copie.addEventListener('click', function () {
-      try { if (window.gtag) window.gtag('event', 'suite_resultat_clic', { page: route, score: score }); } catch (e) {}
-    });
-    grille.appendChild(copie);
-    bloc.appendChild(titre);
-    bloc.appendChild(raison);
-    bloc.appendChild(grille);
-    return { el: bloc, href: carte.getAttribute('href') };
-  }
-
-  function cartesDeLaSuite(score) {
-    var place = document.getElementById('calc-suite-cartes');
-    if (!place || place.getAttribute('data-cartes')) return;
-    var grille = document.querySelector('.related-tests-section .suite-grille');
-    var cartes = grille ? grille.querySelectorAll('a.suite-carte') : [];
-    if (cartes.length < 2) return;
-    var conseil = conseilDuScore(score);
-    if (conseil) place.insertBefore(conseil.el, place.firstChild);
-    var nouvelle = document.createElement('div');
-    nouvelle.className = 'suite-grille suite-grille--resultat';
-    for (var i = 0, mises = 0; i < cartes.length && mises < 4; i++) {
-      if (conseil && cartes[i].getAttribute('href') === conseil.href) continue;
-      nouvelle.appendChild(cartes[i].cloneNode(true));
-      mises++;
-    }
-    var ancienne = place.querySelector('.result-related-grid');
-    if (ancienne) place.replaceChild(nouvelle, ancienne); else place.appendChild(nouvelle);
-    var titre = place.querySelector(':scope > p');
-    if (titre && place.getAttribute('data-titre-cartes')) titre.textContent = place.getAttribute('data-titre-cartes');
-    place.setAttribute('data-cartes', '1');
+  // La suite mise en avant (QCSuite, écrite par related-tests.ejs).
+  function laSuite(score) {
+    var place = document.getElementById('calc-suite');
+    var bloc = place && window.QCSuite ? window.QCSuite(score) : null;
+    if (!bloc) return;
+    place.innerHTML = '';
+    place.appendChild(bloc);
   }
 
   function esc(s) {
@@ -608,7 +539,7 @@
       window.QCOutil.fete(bloc.querySelector('.calc-verdict'));
       window.QCOutil.deroule(bloc);
     }
-    cartesDeLaSuite(r.score);
+    laSuite(r.score);
 
     // L'anneau et le compteur montent ensemble, puis on s'arrete net sur la valeur.
     var debut = null, duree = 900;
