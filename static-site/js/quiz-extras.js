@@ -458,21 +458,19 @@
       var b = row.querySelectorAll('.qr-star');
       for (var i = 0; i < b.length; i++) b[i].classList.toggle('on', (i + 1) <= n);
     }
-    // « collant » : le raccourci se pose en tete du resultat et suit le
-    // defilement, comme le bloc de notation des ecrans de resultat du moteur
-    // commun. Les pages qui n'ont pas ce moteur (les outils) le demandent par
-    // l'attribut data-quiz-avis, sinon le raccourci reste en bas de la carte.
+    // Les étoiles sont en tête du résultat, sur une seule ligne, et le
+    // suivent pendant toute la lecture (24 décembre 2026, Thomas : « il faut
+    // toujours que les avis soient visibles »), comme le bloc de notation des
+    // écrans du moteur commun. Seules deux places les gardent là où elles
+    // sont : une invitation posée en cours de jeu (.qr-invite) et la place que
+    // le test de pureté leur réserve (data-avis-ici).
     function inject(card, collant) {
+      // Un outil a plusieurs cartes de résultat : les étoiles se posent une
+      // seule fois, en tête de tout son résultat.
+      var outil = card.closest ? card.closest('.outil') : null;
+      var tout = outil ? outil.querySelector('.outil-resultat, #calc-resultat') : null;
+      if (tout && tout.contains(card)) { card = tout; collant = true; }
       if (card.querySelector('.qr-rate')) return;
-      // Les outils refaits le 18 novembre 2026 gardent une place après tout
-      // leur résultat (.outil-fin) : l'avis s'y pose, une seule fois, au
-      // lieu de s'intercaler sous le grand chiffre.
-      var outilFin = card.closest && card.closest('.outil') ? card.closest('.outil').querySelector('.outil-fin') : null;
-      if (outilFin) {
-        if (outilFin.querySelector('.qr-rate')) return;
-        card = outilFin;
-        collant = false;
-      }
       // Les ecrans de resultat portent deja un formulaire d'avis complet, avec
       // ses propres etoiles. Y ajouter le raccourci donnait deux blocs de
       // notation dans la meme carte, a quelques centimetres l'un de l'autre.
@@ -518,7 +516,7 @@
     function injecteTout() {
       var cibles = document.querySelectorAll(SELECTEUR);
       for (var i = 0; i < cibles.length; i++) {
-        if (!cibles[i].querySelector('.qr-rate')) inject(cibles[i], cibles[i].hasAttribute('data-quiz-avis'));
+        if (!cibles[i].querySelector('.qr-rate')) inject(cibles[i], !cibles[i].matches('.qr-invite, [data-avis-ici]'));
       }
     }
     injecteTout();
@@ -557,21 +555,19 @@
     })();
   }
 
-  // ── Les cartes « À faire ensuite » sous le résultat des outils ────────
+  // ── La suite sous le résultat des outils ──────────────────────────────
   // Les outils hors moteur (date de naissance, signes chinois, prénoms et
-  // signes, compteur, noces, différence d'âge, marguerite) n'avaient rien sous
-  // leur résultat : la suite n'était qu'en bas de page, sous tout le texte. On
-  // recopie au bas de la carte de résultat les cartes à image du bas de page
-  // (related-tests.ejs), comme le bloc de renvoi du moteur commun et la
-  // calculatrice (9 novembre 2026, pages vues par visite). Dans la carte, et
-  // pas à côté : une carte de résultat masquée emporte ses cartes avec elle.
+  // signes, compteur, noces, différence d'âge, marguerite) reçoivent la même
+  // suite que les tests : une page mise en avant puis deux autres, préparées
+  // par related-tests.ejs (QCSuite, 24 décembre 2026 ; quatre cartes à image
+  // du 9 novembre au 23 décembre). Dans la carte de résultat, et pas à côté :
+  // une carte masquée emporte sa suite avec elle.
   var OUTILS_A_SUITE = '#astro-tool, #dn-outil, #sc-outil, #cc-outil, #nm-outil, #da-outil, #mg-outil';
-  // La carte du livre de « Et maintenant ? » (19 novembre 2026,
-  // LIVRE_APRES_RESULTAT dans config.js) : sous le résultat du compteur et
-  // des noces, avant les cartes « À faire ensuite ». Le bloc attend dans
-  // <template id="qc-livre"> (related-tests.ejs), seulement sur les pages où
-  // il a sa place ; le moteur commun a la même lecture (livreSelonResultat),
-  // les outils ne le chargent pas.
+  // La carte du livre (19 novembre 2026, LIVRE_APRES_RESULTAT dans
+  // config.js) : sous la suite, sur le compteur et les noces. Le bloc attend
+  // dans <template id="qc-livre"> (related-tests.ejs), seulement sur les
+  // pages où il a sa place ; le moteur commun a la même lecture
+  // (livreSelonResultat), les outils ne le chargent pas.
   function blocLivre() {
     var tpl = document.getElementById('qc-livre');
     if (!tpl || !tpl.content || !tpl.content.firstElementChild || tpl.getAttribute('data-des') !== null) return null;
@@ -584,34 +580,28 @@
   }
   function cartesApresResultat() {
     var outil = document.querySelector(OUTILS_A_SUITE);
-    var grille = document.querySelector('.related-tests-section .suite-grille');
-    var cartes = grille ? grille.querySelectorAll('a.suite-carte') : [];
-    if (!outil || cartes.length < 2) return;
-    var pastille = document.querySelector('.related-tests-section .bloc-pastille');
-    var titre = pastille ? pastille.textContent.trim() : '';
+    if (!outil || !window.QCSuite) return;
+    // Quatre outils finissaient par la suite, sous tout le détail : elle
+    // passe juste sous le verdict (sous les six tuiles du compteur), comme
+    // sur la date de naissance et les signes chinois, qui le font eux-mêmes.
+    // Le résultat se réécrit en entier à chaque calcul : la place est gardée
+    // ici et reposée.
+    var place = /^(cc-outil|nm-outil|da-outil|astro-tool)$/.test(outil.id) ? outil.querySelector('.outil-fin') : null;
     function pose() {
+      var ancre = place && (outil.querySelector('.outil-resultat .cc-tuiles') || outil.querySelector('.outil-resultat > .dn-verdict'));
+      if (ancre && ancre.nextElementSibling !== place) ancre.parentNode.insertBefore(place, ancre.nextSibling);
       var resultats = outil.querySelectorAll('.quiz-result-card');
-      // La place réservée après le résultat (.outil-fin), quand l'outil en a
-      // une : les cartes y vont, une seule fois.
+      // La place réservée après le verdict (.outil-fin), quand l'outil en a
+      // une : la suite y va, une seule fois.
       var fin = outil.querySelector('.outil-fin');
       for (var i = 0; i < resultats.length; i++) {
         var carte = fin || resultats[i];
-        if (carte.querySelector('.suite-resultat')) continue;
+        if (carte.querySelector('.qs')) continue;
+        var bloc = window.QCSuite(null);
+        if (!bloc) return;
+        carte.appendChild(bloc);
         var livre = fin ? blocLivre() : null;
         if (livre) carte.appendChild(livre);
-        var bloc = document.createElement('div');
-        bloc.className = 'suite-resultat';
-        if (titre) {
-          var p = document.createElement('p');
-          p.className = 'suite-resultat-titre';
-          p.textContent = titre;
-          bloc.appendChild(p);
-        }
-        var copie = document.createElement('div');
-        copie.className = 'suite-grille suite-grille--resultat';
-        for (var j = 0; j < cartes.length && j < 4; j++) copie.appendChild(cartes[j].cloneNode(true));
-        bloc.appendChild(copie);
-        carte.appendChild(bloc);
       }
     }
     // Un outil peut rendre son résultat dès le chargement (le compteur, les

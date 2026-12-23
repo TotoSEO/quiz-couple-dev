@@ -500,7 +500,7 @@
        d'autant. */
     @media (max-width: 1023.98px) {
       html { --barre-promo: <%= barreSousMenu.haut %>; scroll-padding-top: var(--barre-promo); }
-      html .qr-zone--avis, html .qr-rate--collant { top: calc(4.5rem + var(--barre-promo)); }
+      html .qr-zone--avis, html .qr-rate--collant { top: calc(4.05rem + var(--barre-promo)); }
       html .qr-zone--avis { max-height: calc(100vh - 6rem - var(--barre-promo)); max-height: calc(100dvh - 6rem - var(--barre-promo)); }
       html .apr-profil-carte { top: calc(5.5rem + var(--barre-promo)); }
     }
@@ -509,7 +509,7 @@
        top le faisait descendre de 134 px sur les boutons « Recommencer » et
        « Partager », qu'il cachait (9 novembre 2026). */
     @media (min-width: 900px) and (max-width: 1023.98px) {
-      html .qr-zone--suite { top: calc(4.5rem + var(--barre-promo)); }
+      html .qr-zone--suite { top: calc(4.05rem + var(--barre-promo)); }
     }
     @media (min-width: <%= barreSousMenu.seuil %>) and (max-width: 1023.98px) { html { --barre-promo: <%= barreSousMenu.large %>; } }
     @media (min-width: 1024px) { .bandeau-promo { display: none; } }
