@@ -27,7 +27,7 @@ export async function essayer(ig, videoUrl, chansons, { attendre = dormir, tours
     while (c.refus.length < c.ids.length) {
       const [id, secondes] = c.ids[c.refus.length];
       try {
-        const r = await ig.conteneurReel({ videoUrl, legende: '', son: { id, volume: c.volume } });
+        const r = await ig.conteneurReel({ videoUrl, legende: '', son: { id, volume: c.volume ?? 24 } });
         c.retenu = { id, secondes };
         enCours.set(c, r.id);
         return;

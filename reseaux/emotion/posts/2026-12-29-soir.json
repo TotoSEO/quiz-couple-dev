@@ -17,23 +17,17 @@
         "video": "r16",
         "version": "29ebbccf3776",
         "son": {
-          "id": "739808792374303",
+          "id": "29020232170939692",
           "titre": "Fourth of July",
           "artiste": "Sufjan Stevens",
-          "volume": 28,
+          "volume": 37,
           "impose": true,
           "secours": [
-            {
-              "id": "640461101646671",
-              "titre": "Fourth of July",
-              "artiste": "Sufjan Stevens",
-              "volume": 28
-            },
             {
               "id": "317987770868481",
               "titre": "On the Nature of Daylight",
               "artiste": "Max Richter",
-              "volume": 30
+              "volume": 25
             }
           ]
         }

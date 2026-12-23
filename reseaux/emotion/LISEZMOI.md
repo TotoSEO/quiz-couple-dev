@@ -22,7 +22,17 @@ comptes, que l'API accepte ; `reseaux/automates/essai-sons.mjs` le vérifie sans
 **Sur le reel publié, Instagram écrit « Original audio · quiz_couple_official » et pas le nom de la chanson** : l'extrait mêlé à notre
 voix devient un son à nous (relevé sur le premier reel, le 22 décembre 2026 ; un morceau de la bibliothèque ouverte aux applis, lui,
 garde son nom, mais ces chansons n'y sont pas). La chanson s'entend bien : dans la vidéo diffusée, ce qui s'ajoute à notre fichier est
-le chant de Tom Odell, 9 à 12 dB sous la voix au volume 24. Jamais de musique dans le fichier, jamais de piano à la place : si aucune version de la chanson ne passe, le reel ne part pas. Ni
+le chant de Tom Odell, 9 à 12 dB sous la voix au volume 24.
+
+**Le volume se règle extrait par extrait** (23 décembre 2026) : chaque compte met le sien en ligne à sa force. À 24 pour tous, « Past
+Lives » (r03) ne s'entendait presque pas sous la voix, son extrait étant 11 dB plus faible que les deux premiers, et « Young and
+Beautiful » l'aurait couverte. `atelier/niveaux.json` garde le niveau de chacun, seconde par seconde, et `outils/posts.mjs` en tire le
+volume qui amène la chanson à -26 dB (`volumeSon`, `reseaux/automates/lib/emotion.mjs`), en écartant un extrait trop faible ou qui
+commence dans le silence. Une chanson ajoutée à `sons.json` se mesure d'abord : « Run workflow » sur « Réseaux · chercher des
+chansons », case « mesure » (et « autres » pour voir les extraits que la liste n'a pas), puis ses niveaux se recopient.
+Contrôler un reel publié, c'est retirer notre fichier de la vidéo diffusée et comparer le reste à ces niveaux.
+
+Jamais de musique dans le fichier, jamais de piano à la place : si aucune version de la chanson ne passe, le reel ne part pas. Ni
 story ni Facebook, dont les API ne posent pas de chanson. L'API d'Instagram n'a pas de brouillon.
 
 | Dossier | Contenu |
@@ -31,7 +41,7 @@ story ni Facebook, dont les API ne posent pas de chanson. L'API d'Instagram n'a 
 | `reels/<id>.json` | le montage que `outils/monter.mjs` en tire : les clips (numéro Mixkit, instant, cadrage), les plans et les textes à leurs instants, le son |
 | `voix/<id>.mp3`, `.mots.json` | la prise ElevenLabs et l'instant de chaque mot |
 | `atelier/publication.mjs` | l'ordre des reels, la chanson, la légende, la demande et les hashtags de chacun |
-| `atelier/sons.json` | les chansons et leur volume sous la voix |
+| `atelier/sons.json`, `atelier/niveaux.json` | les chansons et leurs extraits, et le niveau mesuré de chaque extrait, d'où vient son volume |
 | `fabrique/` | `rendre.mjs` (tout, dans l'ordre), `plans.py` (cadrage, lumière, couleur, ralenti RIFE), `son.py` (mixage), `couleur.py` |
 | `src/Film.tsx` | l'image, en Remotion : accroche, textes, écrans noirs, pellicule, carte de fin |
 | `posts/` | un fichier par post, écrit par `outils/posts.mjs`, lu par la synchro (`reseaux/automates`) |
