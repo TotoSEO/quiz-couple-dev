@@ -329,8 +329,8 @@
     }
 
     function versLeResultat() {
-      var haut = racine.getBoundingClientRect().top + window.pageYOffset - 80;
-      window.scrollTo({ top: haut, behavior: 'smooth' });
+      if (window.QCOutil && window.QCOutil.montre) window.QCOutil.montre(racine);
+      else racine.scrollIntoView({ block: 'start' });
     }
     // Un écart rouvert depuis un favori ou un lien n'est pas un résultat
     // qu'on vient d'obtenir : pas d'adresse de résultat, pas de défilement.
@@ -366,8 +366,8 @@
     el('da-resultat').classList.add('hidden');
     el('da-suite').classList.add('hidden');
     el('da-formulaire').classList.remove('hidden');
-    var haut = racine.getBoundingClientRect().top + window.pageYOffset - 80;
-    window.scrollTo({ top: haut, behavior: 'smooth' });
+    if (window.QCOutil && window.QCOutil.montre) window.QCOutil.montre(racine);
+    else racine.scrollIntoView({ block: 'start' });
   }
 
   function confirmer(texte) {

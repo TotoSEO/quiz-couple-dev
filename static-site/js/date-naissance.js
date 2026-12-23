@@ -426,8 +426,8 @@
     if (window.QCOutil) window.QCOutil.resultat(sortie.firstChild, sortie.querySelector('.dn-verdict'));
 
     function versLeResultat() {
-      var haut = racine.getBoundingClientRect().top + window.pageYOffset - 80;
-      window.scrollTo({ top: haut, behavior: 'smooth' });
+      if (window.QCOutil && window.QCOutil.montre) window.QCOutil.montre(racine);
+      else racine.scrollIntoView({ block: 'start' });
     }
 
     // Ce moteur ne passe pas par le moteur commun : on signale nous-memes que
