@@ -12,7 +12,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://quiz-couple.com/nl/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://quiz-couple.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/"/>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -530,7 +530,21 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://quiz-couple.com/nl/relatiecheck/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://quiz-couple.com/ja/kankei-shindan/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/evaluation-de-couple/"/>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quiz-couple.com/en/singles-check-up/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quiz-couple.com/bilan-celibataire/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quiz-couple.com/en/singles-check-up/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiz-couple.com/es/evaluacion-para-solteros/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quiz-couple.com/de/single-analyse/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://quiz-couple.com/it/valutazione-per-single/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://quiz-couple.com/nl/singlecheck/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quiz-couple.com/ja/single-renai-shindan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/bilan-celibataire/"/>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
