@@ -799,6 +799,7 @@
       bilan_offres: statsRpc('get_bilan_offres', { p_jours: n }),
       livre: statsRpc('get_livre_stats', { p_jours: n }),
       theme_astral: statsRpc('get_astro_tableau', { p_jours: n }),
+      bilan_celibataire: statsRpc('get_bilan_celibataire', { p_jours: n }),
       revenus: statsRpc('get_revenus_globaux')
     };
     var cles = Object.keys(lots);
@@ -1016,7 +1017,8 @@
         lang: document.getElementById('apercu-stripe-lang').value,
         // « point » : le seul(e) depuis le 4 novembre 2026 (formule point).
         mode: document.getElementById('apercu-stripe-mode').value === 'duo' ? 'duo' : 'solo',
-        formule: document.getElementById('apercu-stripe-mode').value === 'point' ? 'point' : undefined,
+        // « celib » : le bilan célibataire (24 décembre 2026).
+        formule: /^(point|celib)$/.test(document.getElementById('apercu-stripe-mode').value) ? document.getElementById('apercu-stripe-mode').value : undefined,
         // Une fonction d'avant le 27 octobre 2026 l'ignore : prix habituel.
         zone: (document.getElementById('apercu-stripe-zone') || {}).value || undefined
       })
@@ -1356,7 +1358,7 @@
   };
   var CELIB_PAGES_ADMIN = (typeof window !== 'undefined' && Array.isArray(window.__QC_CELIB_PAGES)) ? window.__QC_CELIB_PAGES : [];
   function nomPageCelib(cle) {
-    for (var i = 0; i < CELIB_PAGES_ADMIN.length; i++) if (CELIB_PAGES_ADMIN[i].cle === cle) return CELIB_PAGES_ADMIN[i].nom;
+    for (var i = 0; i < CELIB_PAGES_ADMIN.length; i++) if (CELIB_PAGES_ADMIN[i].cle === cle || CELIB_PAGES_ADMIN[i].id === cle) return CELIB_PAGES_ADMIN[i].nom;
     return cle;
   }
   // Une répartition (les clés d'un événement du point) : chaque barre en part
@@ -1986,6 +1988,134 @@
     });
   }
 
+  // Le bilan célibataire (24 décembre 2026) : get_bilan_celibataire par
+  // admin-stats (migration 20261224120000, bilan-base.yml). Que des comptes.
+  var celibJours = 30;
+  var celibCouchesVues = { vues: true, crees: true, finis: true, payes: true };
+  var _celibCouches = null;
+  function dessineCelib() {
+    if (!_celibCouches) return;
+    _celibCouches.forEach(function (c) { c.visible = celibCouchesVues[c.cle]; c.couleur = teinte(c.teinte, c.couleur); });
+    var el = document.getElementById('admin-celib-legende');
+    if (el) el.innerHTML = _celibCouches.map(function (c) {
+      return '<button type="button" class="stats-leg' + (c.visible ? '' : ' est-eteinte') + '" style="--leg:' + c.couleur + '" data-celib-courbe="' + c.cle + '" aria-pressed="' + (c.visible ? 'true' : 'false') + '">'
+        + '<span class="stats-leg-nom"><span class="stats-leg-puce"></span>' + esc(c.nom) + '</span><span class="stats-leg-val">' + esc(c.legende) + '</span></button>';
+    }).join('');
+    drawChart(document.getElementById('admin-celib-chart'), _celibCouches, { marqueurs: false });
+  }
+  // Les noms des réponses comptées : les mêmes clés que coeur.mjs.
+  var CELIB_NOMS = {
+    celib_age: ['Âge', { a18: '18 à 24 ans', a25: '25 à 34 ans', a35: '35 à 49 ans', a50: '50 ans ou plus' }],
+    celib_situation: ['Situation', { jamais: 'Jamais en couple', rupture: 'Rupture de moins d\'un an', repete: 'Histoires qui se répètent', bien: 'Célibataire et bien', pese: 'Célibataire, et ça pèse' }],
+    celib_priorite: ['Ce qu\'on veut savoir en premier', { profil: 'Le genre de personne', blocages: 'Ce qui bloque', rencontres: 'Comment rencontrer', point: 'Où j\'en suis' }],
+    celib_profil: ['Profil obtenu', { ailleurs: 'Un cœur encore ailleurs', serein: 'Bien comme ça', prudent: 'Un cœur prudent', discret: 'Un cœur discret', entier: 'Un cœur entier', exigeant: 'Un cœur exigeant', occasions: 'Prêt, sans occasions', pret: 'Prêt à aimer' }],
+    celib_frein: ['Le frein le plus lourd', { aucun: 'Aucun vrai frein', occasions: 'Pas assez d\'occasions', timidite: 'Timidité', signaux: 'Signaux ratés', exigence: 'Exigence', passe: 'Le passé', engagement: 'Peur de s\'engager', choix: 'Mauvais choix', disponibilite: 'Manque de temps', applis: 'Fatigue des applis', confiance: 'Manque de confiance', solitude: 'Peur d\'être seul(e)' }]
+  };
+  var CELIB_PARTIES = [['depart', 'Pour commencer'], ['envies', 'Ce que vous voulez'], ['caractere', 'Votre caractère'], ['attachement', 'Votre façon d\'aimer'], ['freins', 'Ce qui vous freine'], ['confiance', 'La confiance en vous'], ['rencontres', 'Vos rencontres']];
+  function nomSourceCelib(src) {
+    var fixes = { menu: 'Menu', 'menu-mobile': 'Menu du téléphone', accueil: 'Accueil', pied: 'Pied de page', direct: 'Ailleurs', '': 'Ailleurs', 'evaluation-seul': 'Évaluation de couple (« célibataire »)', 'email-sortie': 'E-mail de la sortie', suite: 'Et maintenant ?' };
+    if (Object.prototype.hasOwnProperty.call(fixes, src || '')) return fixes[src || ''];
+    var m = /^(resultat|bas|article)-(.+)$/.exec(src);
+    if (!m) return src;
+    if (m[1] === 'bas' && m[2] === 'article') return 'Bas des articles';
+    return (m[1] === 'resultat' ? 'Résultat · ' : m[1] === 'bas' ? 'Bas de page · ' : 'Article · ') + nomPageCelib(m[2]);
+  }
+  function loadCelib() {
+    var ids = ['admin-celib-entonnoir', 'admin-celib-sources', 'admin-celib-reponses', 'admin-celib-arrets', 'admin-celib-langues'];
+    var ecrit = function (id, texte) { var e = document.getElementById(id); if (e) e.textContent = texte; };
+    var place = function (id, html) { var e = document.getElementById(id); if (e) e.innerHTML = html; };
+    ids.forEach(function (id) { place(id, '<p class="text-center text-muted-foreground py-6">Chargement...</p>'); });
+    document.querySelectorAll('#admin-celib-periode [data-celib-jours]').forEach(function (b) {
+      b.classList.toggle('active', Number(b.dataset.celibJours) === celibJours);
+    });
+    ecrit('admin-celib-note', '');
+    drawChart(document.getElementById('admin-celib-chart'), [], { loading: true });
+    statsRpc('get_bilan_celibataire', { p_jours: celibJours }).then(function (d) {
+      if (!d || typeof d !== 'object' || !Array.isArray(d.serie)) throw new Error((d && (d.message || d.erreur)) || 'réponse inattendue');
+      var t = {};
+      ['vues', 'ctas', 'crees', 'commences', 'emails_vus', 'finis', 'offres_vues', 'paiements_ouverts', 'payes', 'revenu'].forEach(function (k) {
+        t[k] = d.serie.reduce(function (s, j) { return s + (Number(j[k]) || 0); }, 0);
+      });
+      var vide = '<p class="bil-vide">Rien sur la période.</p>';
+      ecrit('admin-celib-visites', nombreBilan(t.vues));
+      ecrit('admin-celib-visites-sub', t.vues ? partBilan(t.ctas, t.vues) + ' touchent «\u00a0Commencer\u00a0»' : '\u00a0');
+      ecrit('admin-celib-crees', nombreBilan(t.crees));
+      ecrit('admin-celib-crees-sub', t.vues ? partBilan(t.crees, t.vues) + ' des visites' : '\u00a0');
+      ecrit('admin-celib-finis', nombreBilan(t.finis));
+      ecrit('admin-celib-finis-sub', t.crees ? partBilan(t.finis, t.crees) + ' des commencés' : '\u00a0');
+      ecrit('admin-celib-ventes', nombreBilan(t.payes));
+      ecrit('admin-celib-ventes-sub', t.finis ? partBilan(t.payes, t.finis) + ' de ceux au bout' : '\u00a0');
+      ecrit('admin-celib-revenu', eurosBilan(t.revenu));
+      ecrit('admin-celib-revenu-sub', nombreBilan(d.total_payes) + ' vente' + (Number(d.total_payes) > 1 ? 's' : '') + ' en tout');
+
+      // La courbe commence au premier jour mesuré, sept jours au moins.
+      var serie = d.serie;
+      var premier = serie.findIndex(function (j) { return (Number(j.vues) || 0) + (Number(j.crees) || 0) > 0; });
+      if (premier > 0) serie = serie.slice(Math.min(premier, Math.max(0, serie.length - 7)));
+      _celibCouches = [
+        { cle: 'vues', teinte: 'visites', nom: 'Visites de la page', couleur: '#2563EB' },
+        { cle: 'crees', teinte: 'vues', nom: 'Commencés', couleur: '#71717A' },
+        { cle: 'finis', teinte: 'taux', nom: 'Allés au bout', couleur: '#D97706' },
+        { cle: 'payes', teinte: 'ventes', nom: 'Ventes', couleur: '#18181B' }
+      ].map(function (c) {
+        c.legende = nombreBilan(t[c.cle]); c.axe = 'gauche'; c.unite = ''; c.total = null;
+        c.points = serie.map(function (j) {
+          var dt = new Date(String(j.jour).slice(0, 10) + 'T12:00:00');
+          return { date: dt, label: dt.getDate() + '/' + (dt.getMonth() + 1), total: Number(j[c.cle]) || 0 };
+        });
+        return c;
+      });
+      dessineCelib();
+
+      var etapes = [
+        ['Visites de la page', t.vues], ['« Commencer » touché', t.ctas], ['Bilans commencés', t.crees], ['Première réponse', t.commences],
+        ['Écran de l\'adresse', t.emails_vus], ['Allés au bout', t.finis], ['Écran « prêt » vu', t.offres_vues], ['Pages Stripe ouvertes', t.paiements_ouverts], ['Ventes', t.payes]
+      ];
+      var base = Math.max(1, t.vues);
+      place('admin-celib-entonnoir', t.vues || t.crees
+        ? '<div class="bil-colonne">' + etapes.map(function (e, i) { return ligneEtapeBilan(e[0], '', e[1], base, i ? etapes[i - 1][1] : null, 'var(--adm-s-celib)'); }).join('') + '</div>'
+        : vide);
+
+      var sources = d.sources || [];
+      place('admin-celib-sources', sources.length
+        ? '<div class="adm-table-defile"><table class="adm-table"><thead><tr><th class="bil-gauche">Entrée</th><th>Visites</th><th>Commencés</th><th>Au bout</th><th>Page Stripe</th><th>Ventes</th><th>Encaissé</th></tr></thead><tbody>' +
+          sources.map(function (x) {
+            return '<tr><td class="bil-gauche">' + esc(nomSourceCelib(x.src)) + '</td><td>' + nombreBilan(x.vues) + '</td><td>' + nombreBilan(x.crees) + '</td><td>' + nombreBilan(x.finis) + '</td><td>' + nombreBilan(x.paiements_ouverts) + '</td><td>' + nombreBilan(x.payes) + '</td><td>' + (Number(x.revenu) ? eurosBilan(x.revenu) : '') + '</td></tr>';
+          }).join('') + '</tbody></table></div>'
+        : vide);
+
+      var cles = d.cles || {};
+      var listeCles = function (o, noms) {
+        var ks = Object.keys(o || {}).sort(function (a, b) { return (Number(o[b]) || 0) - (Number(o[a]) || 0); });
+        var max = ks.length ? Number(o[ks[0]]) || 1 : 1;
+        var somme = ks.reduce(function (s, k) { return s + (Number(o[k]) || 0); }, 0);
+        return ks.map(function (k) { return ligneEtapeBilan((noms && noms[k]) || k, '', Number(o[k]) || 0, max, somme, 'var(--adm-s-celib)'); }).join('');
+      };
+      var blocs = Object.keys(CELIB_NOMS).filter(function (k) { return cles[k] && Object.keys(cles[k]).length; }).map(function (k, i) {
+        return '<div class="bil-colonne' + (i ? ' bil-colonne--suite' : '') + '"><p class="bil-colonne-titre">' + esc(CELIB_NOMS[k][0]) + '</p>' + listeCles(cles[k], CELIB_NOMS[k][1]) + '</div>';
+      });
+      place('admin-celib-reponses', blocs.length ? blocs.join('') : vide);
+
+      var ent = cles.celib_partie_entree || {}, fin = cles.celib_partie_finie || {};
+      place('admin-celib-arrets', Object.keys(ent).length
+        ? '<div class="adm-table-defile"><table class="adm-table"><thead><tr><th class="bil-gauche">Partie</th><th>Ouverte</th><th>Finie</th><th>Arrêts</th></tr></thead><tbody>' +
+          CELIB_PARTIES.map(function (p) {
+            var e = Number(ent[p[0]]) || 0, f = Number(fin[p[0]]) || 0;
+            return '<tr><td class="bil-gauche">' + esc(p[1]) + '</td><td>' + nombreBilan(e) + '</td><td>' + nombreBilan(f) + '</td><td>' + (e ? nombreBilan(Math.max(0, e - f)) + ' · ' + partBilan(Math.max(0, e - f), e) : '') + '</td></tr>';
+          }).join('') + '</tbody></table></div>'
+        : vide);
+
+      var NOMS = { fr: 'Français', en: 'Anglais', es: 'Espagnol', de: 'Allemand', it: 'Italien', nl: 'Néerlandais', ja: 'Japonais' };
+      place('admin-celib-langues', Object.keys(d.langues || {}).length ? '<div class="bil-colonne">' + listeCles(d.langues, NOMS) + '</div>' : vide);
+      ecrit('admin-celib-note', nombreBilan(d.prevenus) + ' personne' + (Number(d.prevenus) > 1 ? 's' : '') + ' prévenue' + (Number(d.prevenus) > 1 ? 's' : '') + ' de la sortie par e-mail, ' + nombreBilan(d.attente) + ' en attente.');
+    }).catch(function (e) {
+      var msg = '<p class="text-center text-muted-foreground py-6">Ces chiffres ne répondent pas (' + esc(String((e && e.message) || e)) + '). La migration 20261224120000 est-elle appliquée (bilan-base.yml), et admin-stats déployée ?</p>';
+      ids.forEach(function (id) { place(id, msg); });
+      _celibCouches = null;
+      drawChart(document.getElementById('admin-celib-chart'), [], {});
+    });
+  }
+
   // Le thème astral de couple (24 novembre 2026, Thomas : « une LP ultra
   // design, avec de la 3D, les constellations et tout ») : get_astro_tableau
   // par admin-stats (migration 20261124120000, appliquée par astro-base.yml ;
@@ -2329,12 +2459,13 @@
   // défaut, retire le sélecteur »). Le détail d'un jour finit sur son total.
   var revenusDonnees = null;
   var revenusAdsense = null; // { cle, etat, jours: { 'AAAA-MM-JJ': centimes }, total, pages, impressions, message }
-  var revenusCouchesVues = { duo: true, solo: true, astro: true, adsense: true };
+  var revenusCouchesVues = { duo: true, solo: true, celib: true, astro: true, adsense: true };
   var _revenusCouches = null;
   var _revenusOpts = {};
   var REVENUS_PRODUITS = [
     { cle: 'duo', nom: 'Évaluation à deux', teinte: 'duo', couleur: '#2563EB' },
     { cle: 'solo', nom: 'Évaluation seul(e)', teinte: 'solo', couleur: '#D97706' },
+    { cle: 'celib', nom: 'Bilan célibataire', teinte: 'celib', couleur: '#0D9488' },
     { cle: 'astro', nom: 'Thème astral', teinte: 'astro', couleur: '#18181B' }
   ];
   var REVENUS_ADSENSE = { cle: 'adsense', nom: 'AdSense', teinte: 'adsense', couleur: '#BE185D' };
@@ -2443,8 +2574,8 @@
         tot[p.cle + '_montant'] += Number(j[p.cle + '_montant']) || 0;
       });
     });
-    var ventes = tot.duo + tot.solo + tot.astro;
-    var encaisse = tot.duo_montant + tot.solo_montant + tot.astro_montant;
+    var ventes = REVENUS_PRODUITS.reduce(function (n, p) { return n + tot[p.cle]; }, 0);
+    var encaisse = REVENUS_PRODUITS.reduce(function (n, p) { return n + tot[p.cle + '_montant']; }, 0);
     var adsTotal = ads ? ads.total : 0;
     var ecrit = function (id, texte) { var e = document.getElementById(id); if (e) e.textContent = texte; };
     var nbVentes = nombreBilan(ventes) + ' vente' + (ventes > 1 ? 's' : '');
@@ -5383,6 +5514,7 @@
     adsense: ['AdSense', ''],
     bilan: ['Évaluation', ''],
     livre: ['Livre', ''],
+    celib: ['Bilan célibataire', ''],
     astro: ['Thème astral', ''],
     reviews: ['Avis', ''],
     leads: ['Leads', ''],
@@ -5396,7 +5528,7 @@
     if (sub && t) sub.textContent = t[1];
   }
 
-  var ONGLETS_A_MEMOIRE = ['trafic', 'stats', 'distance', 'revenus', 'adsense', 'bilan', 'livre', 'astro', 'leads'];
+  var ONGLETS_A_MEMOIRE = ['trafic', 'stats', 'distance', 'revenus', 'adsense', 'bilan', 'livre', 'astro', 'celib', 'leads'];
   // « Actualiser » : l'onglet ouvert se relit, lui seul.
   function rechargeOnglet(tab) {
     fraisDepuis[tab] = Date.now();
@@ -5409,6 +5541,7 @@
     else if (tab === 'bilan') loadBilan();
     else if (tab === 'livre') loadLivre();
     else if (tab === 'astro') loadAstro();
+    else if (tab === 'celib') loadCelib();
     else if (tab === 'reviews') { loadReviews(); chargeClassement(); }
     else if (tab === 'leads') { allLeads = []; loadLeads(); }
     else if (tab === 'messages') { allMessages = []; loadMessages(); }
@@ -5463,6 +5596,9 @@
     var asTab = document.getElementById('admin-astro-tab');
     if (asTab) asTab.classList.toggle('hidden', tab !== 'astro');
     if (tab === 'astro') loadAstro();
+    var ceTab = document.getElementById('admin-celib-tab');
+    if (ceTab) ceTab.classList.toggle('hidden', tab !== 'celib');
+    if (tab === 'celib') loadCelib();
     var rsTab = document.getElementById('admin-reseaux-tab');
     if (rsTab) rsTab.classList.toggle('hidden', tab !== 'reseaux');
     if (tab === 'reseaux') ouvrirReseaux();
@@ -6703,6 +6839,23 @@
       livreCouchesVues[cle] = !livreCouchesVues[cle];
       dessineLivre();
     });
+    var perCe = document.getElementById('admin-celib-periode');
+    if (perCe) perCe.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-celib-jours]');
+      if (!b) return;
+      celibJours = Number(b.dataset.celibJours) || 30;
+      loadCelib();
+    });
+    var legCe = document.getElementById('admin-celib-legende');
+    if (legCe) legCe.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-celib-courbe]');
+      if (!b) return;
+      var cle = b.dataset.celibCourbe;
+      var allumees = Object.keys(celibCouchesVues).filter(function (k) { return celibCouchesVues[k]; });
+      if (celibCouchesVues[cle] && allumees.length === 1) return;
+      celibCouchesVues[cle] = !celibCouchesVues[cle];
+      dessineCelib();
+    });
     var perAs = document.getElementById('admin-astro-periode');
     if (perAs) perAs.addEventListener('click', function (e) {
       var b = e.target.closest('[data-astro-jours]');
@@ -6750,6 +6903,7 @@
       if (currentTab === 'bilan') { dessineBilan(); return; }
       if (currentTab === 'livre') { dessineLivre(); return; }
       if (currentTab === 'astro') { dessineAstro(); return; }
+      if (currentTab === 'celib') { dessineCelib(); return; }
       if (currentTab !== 'stats') return;
       if (_lastTotalSeries) renderTotalDaily(_lastTotalSeries);
       if (_lastQuizSeries) drawLineChart(document.getElementById('admin-stats-chart'), _lastQuizSeries, _lastQuizOpts);

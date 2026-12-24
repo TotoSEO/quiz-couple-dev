@@ -514,12 +514,12 @@
   <script>window.__QC_CAPTURE=<%- JSON.stringify({ t: t('common:capture', {}), confidentialite: getLocalizedUrl('privacy', lang) }) %>;</script>
   <script src="/js/capture.js" defer></script>
   <% } %>
-  <%# La carte « le bilan célibataire arrive bientôt » (celib-bientot.js), à
-      l'écran de résultat des tests célibataires : ses textes, la page (source
-      de la réponse, clé des vues et des clics) et l'adresse de la fonction. %>
-  <% if (typeof carteCelib !== 'undefined' && carteCelib) { %>
-  <script>window.__QC_CELIB=<%- JSON.stringify(Object.assign({ fonction: supabaseUrl + '/functions/v1/bilan' }, carteCelib)).replace(/</g, '\\u003c') %>;</script>
-  <script src="/js/celib-bientot.js" defer></script>
+  <%# La carte du bilan célibataire (partials/celib-carte.ejs) sous le résultat
+      des tests célibataires : son HTML est ici, js/celib-carte.js le recopie
+      quand le résultat apparaît. %>
+  <% if (typeof celibProduit !== 'undefined' && celibProduit && celibProduit.test) { %>
+  <template id="qc-celib" data-page="<%= celibProduit.page %>" data-fonction="<%= supabaseUrl %>/functions/v1/bilan" data-graves="<%= JSON.stringify(celibProduit.graves) %>"><%- include('partials/celib-carte', { celibPlace: 'resultat' }) %></template>
+  <script src="/js/celib-carte.js" defer></script>
   <% } %>
   <%# Les emplacements de la regie sont poses en dernier, et leurs scripts ne
       partent qu'une fois le document analyse : la page et le moteur de quiz

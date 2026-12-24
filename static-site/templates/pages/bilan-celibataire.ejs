@@ -1,0 +1,307 @@
+<%
+  // Le bilan célibataire (24 décembre 2026, Thomas : « si on a mis en place un
+  // système qui permettrait d'intéresser les gens, bah, vas-y, développe la
+  // page [...] faut que ça soit vraiment utile, et que ça soit bien réalisé »).
+  // Du 4 novembre au 23 décembre 2026, 1 516 personnes avaient répondu à la
+  // carte « le bilan célibataire arrive bientôt » des tests célibataires :
+  // elles demandaient d'abord leur profil amoureux, le point sur leur
+  // situation et ce qui les bloque. Conception : docs/bilan/CONCEPTION.md.
+  //
+  // La page a la forme de la page de vente de l'évaluation de couple
+  // (bilan-couple.ejs, mêmes classes .blp-*, même feuille puis
+  // css/pages/bilanCelib.css) : promesse, une phrase, un extrait du rapport,
+  // un seul gros bouton, trois réassurances ; puis les chiffres, trois étapes,
+  // le rapport page par page, le prix, la confiance, deux paragraphes de
+  // texte, la FAQ et la barre collée sur téléphone. L'application est
+  // js/bilan.js, avec CFG.produit = 'celib' : quarante questions, le nom du
+  // profil et trois jauges gratuits, le rapport à 4,90 €. Textes `lp` et
+  // `app` de {lang}/bilan-celibataire.json ; les textes communs de
+  // l'application viennent de bilan.json, ceux des questions et du rapport de
+  // bilan-celib.json.
+  const ns = 'bilan-celibataire';
+  const pageTitle = t('quizzes:bilanCelib.title', 'Bilan célibataire');
+  const prix = bilanPrixCelib;
+  const rp = (s) => String(s || '').replace(/\{\{prix(Celib)?\}\}/g, prix);
+  const L = (k, d) => t(ns + ':lp.' + k, d === undefined ? '' : d);
+  const ins = (s) => lang === 'fr' ? String(s || '').replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0').replace(/(\p{L})-t-(\p{L})/gu, '$1\u2011t\u2011$2') : String(s || '');
+  const e = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const tx = (s) => e(ins(rp(s)));
+  const x = (k, d) => tx(L(k, d));
+  const liste = (k) => { const v = L(k, []); return Array.isArray(v) ? v : []; };
+  const masc = (nom, pose, classe) => (typeof mascotteSvg === 'function' ? mascotteSvg(nom, pose, {}, classe) : '');
+  const icone = (chemins, classe) => '<svg class="' + (classe || '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + chemins + '</svg>';
+  const iconesConfiance = [
+    '<circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/><path d="M3 3l18 18"/>',
+    '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><path d="M3 3l18 18"/>',
+    '<path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 13h10l1-13"/>',
+    '<rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>',
+  ];
+  const fleche = '<svg class="blp-fleche" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>';
+  const coche = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  const boussole = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>';
+  const moyens = (typeof moyensPaiement !== 'undefined' && Array.isArray(moyensPaiement) ? moyensPaiement : []).filter((m) => pictosPaiement[m]);
+  const apercu = (nom) => '/bilan/apercu-celib-' + nom + '-' + lang + '.webp';
+
+  const faqItems = liste('faq.items');
+  const baseUrl = 'https://quiz-couple.com';
+  const imagePage = (typeof featuredImage !== 'undefined' && featuredImage) ? baseUrl + featuredImage : baseUrl + '/og-image.webp';
+  const jsonApp = {
+    '@context': 'https://schema.org', '@type': 'WebApplication',
+    name: t(ns + ':jsonLd.name', pageTitle),
+    description: t('quizzes:bilanCelib.metaDescription', ''),
+    applicationCategory: 'LifestyleApplication', operatingSystem: 'All', browserRequirements: 'JavaScript',
+    inLanguage: lang, url: canonical, image: imagePage,
+    about: { '@type': 'Thing', name: t(ns + ':jsonLd.about', '') },
+    offers: { '@type': 'Offer', name: L('badge'), price: (bilanPrixCelibCentimes / 100).toFixed(2), priceCurrency: 'EUR' },
+    author: { '@type': 'Organization', name: 'Quiz Couple', url: baseUrl },
+    publisher: { '@type': 'Organization', name: 'Quiz Couple', url: baseUrl, logo: { '@type': 'ImageObject', url: baseUrl + '/apple-touch-icon.png' } }
+  };
+
+  // Ce que l'application affiche : ses textes à elle l'emportent sur ceux de
+  // l'évaluation (bilan.js, tr).
+  const remplirPrix = (o) => JSON.parse(rp(JSON.stringify(o)));
+  const configApp = {
+    produit: 'celib',
+    lang,
+    fonction: supabaseUrl + '/functions/v1/bilan',
+    cle: supabaseKey,
+    chemin: getLocalizedPath('bilanCelib', lang),
+    pageCouple: getLocalizedPath('bilanCouple', lang),
+    cgv: getLocalizedPath('cgv', lang),
+    contact: getLocalizedPath('contact', lang),
+    confidentialite: getLocalizedPath('privacy', lang),
+    prix, prixCelib: prix, prixCentimes: bilanPrixCelibCentimes,
+    garantie: 0, promo: null,
+    ouvert: !!(typeof bilanOuvert !== 'undefined' && bilanOuvert),
+    textes: remplirPrix(t('bilan:app', {})),
+    celibataire: remplirPrix(t(ns + ':app', {})),
+    preuves: { celib: (typeof preuves !== 'undefined' && preuves && preuves.celib) || null },
+    paiements: moyens.map((m) => ({ nom: pictosPaiement[m].nom, svg: pictosPaiement[m].svg.replace(/blp-cb-grad/g, 'bilan-cb-grad') })),
+  };
+
+  // L'extrait du rapport du haut de page : le profil d'une personne fictive,
+  // ses trois jauges et le frein qui pèse le plus, avec les vrais textes du
+  // rapport (bilan-celib.json).
+  const R = (k) => t('bilan-celib:rapport.' + k, '');
+  const sansGenre = (s) => String(s || '').replace(/\{([^|}]*)\|([^|}]*)(?:\|[^}]*)?\}/g, '$2');
+  const JAUGES = [['place', 82], ['confiance', 58], ['occasions', 31]];
+  const pc = lang === 'nl' || lang === 'ja' ? '%' : '\u00a0%';
+  const carteExemple = '<figure class="blp-ex blc-ex" aria-label="' + x('exemple.legende') + '">' +
+    '<div class="blp-ex-tete"><span class="blp-ex-sur">' + x('exemple.sur') + '</span></div>' +
+    '<p class="blp-ex-q blc-ex-profil">' + tx(sansGenre(R('profils.discret.titre'))) + '</p>' +
+    '<p class="blc-ex-accroche">' + tx(sansGenre(R('profils.discret.accroche'))) + '</p>' +
+    '<div class="blc-jauges">' + JAUGES.map(([k, v]) => '<div class="blc-jauge blc-jauge--' + k + '"><p><span>' + tx(R('essentiel.' + k)) + '</span><strong>' + v + pc + '</strong></p><div class="blc-piste"><span style="width:' + v + '%"></span></div></div>').join('') + '</div>' +
+    '<p class="blp-ex-parler blc-ex-frein">' + icone('<path d="M12 4v9"/><path d="M12 17.5v.5"/><path d="M12 2.5l10 18H2z"/>') + '<span><span class="blp-ex-parler-sur">' + x('exemple.frein') + '</span>' + tx(sansGenre(R('freins.textes.timidite.titre'))) + '</span></p>' +
+    '</figure>';
+
+  const achats = (typeof preuves !== 'undefined' && preuves && preuves.celib && typeof preuveHtml === 'function') ? preuveHtml(preuves.celib, 'blp-achats') : '';
+  const rassure = liste('rassure');
+  const cocheFine = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  const depart = (classeCtas) =>
+    '<div class="blp-ctas' + (classeCtas ? ' ' + classeCtas : '') + '"><button type="button" class="blp-btn blp-btn--grand" data-bilan-commencer="solo">' + x('cta') + fleche + '</button></div>' +
+    (rassure.length ? '<ul class="blp-rassure" role="list">' + rassure.map((r) => '<li>' + cocheFine + '<span>' + tx(r) + '</span></li>').join('') + '</ul>' : '') + achats;
+  const pages = liste('rapport.pages');
+  const definition = L('definition', {}) || {};
+%>
+<script type="application/ld+json"><%- JSON.stringify(jsonApp) %></script>
+<% if (faqItems.length) { %>
+<script type="application/ld+json"><%- JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqItems.map((f) => ({ '@type': 'Question', name: rp(f.q), acceptedAnswer: { '@type': 'Answer', text: rp(f.a) } })) }) %></script>
+<% } %>
+
+<div class="blp blc" data-lang="<%= lang %>">
+
+  <section class="blp-hero">
+    <div class="blp-wrap blp-hero-grille">
+      <div class="blp-hero-texte">
+        <p class="blp-sur"><span class="blp-sur-ico"><%- boussole %></span><%- x('badge') %></p>
+        <h1 class="blp-h1"><%- x('titre') %></h1>
+        <p class="blp-lead"><%- x('sousTitre') %></p>
+        <%- depart() %>
+        <div id="bilan-reprise" class="blp-reprise" hidden></div>
+        <noscript><p class="blp-cta-note"><%- x('sansJs') %></p></noscript>
+      </div>
+      <div class="blp-hero-visuel blc-visuel">
+        <%- masc('rose', 'joie', 'blp-masc blp-masc--rose blc-masc--rose') %>
+        <%- carteExemple %>
+        <%- masc('violet', 'salut', 'blp-masc blp-masc--violet blc-masc--violet') %>
+      </div>
+    </div>
+  </section>
+
+  <section class="blp-chiffres" aria-label="<%- x('badge') %>">
+    <div class="blp-wrap blp-chiffres-grille">
+      <% for (const c of liste('chiffres')) { %>
+      <div class="blp-chiffre"><p class="blp-chiffre-n"><%- tx(c.n) %></p><p class="blp-chiffre-l"><%- tx(c.l) %></p></div>
+      <% } %>
+    </div>
+  </section>
+
+  <!-- Comment ça marche -->
+  <section class="blp-section blp-etapes">
+    <div class="blp-wrap blp-etroit">
+      <h2 class="blp-h2"><%- x('etapes.titre') %></h2>
+      <ol class="blp-tl">
+        <% liste('etapes.liste').forEach((s, i) => { %>
+        <li class="blp-tl-etape animate-on-scroll">
+          <div class="blp-tl-rail" aria-hidden="true"><span class="blp-tl-num"><%= i + 1 %></span></div>
+          <div class="blp-tl-corps">
+            <p class="blp-tl-duree"><%- tx(s.duree) %></p>
+            <h3 class="blp-h3"><%- tx(s.titre) %></h3>
+            <p><%- tx(s.texte) %></p>
+          </div>
+        </li>
+        <% }) %>
+      </ol>
+      <p class="blp-note blp-centre"><%- x('etapes.note') %></p>
+    </div>
+  </section>
+
+  <!-- Le rapport, page par page -->
+  <section class="blp-section blp-rapport" id="rapport">
+    <div class="blp-wrap">
+      <h2 class="blp-h2"><%- x('rapport.titre') %></h2>
+      <p class="blp-intro"><%- x('rapport.intro') %></p>
+    </div>
+    <div class="blp-wrap blp-wrap--large">
+      <div class="quiz-slider blp-slider" data-slider>
+        <button type="button" class="quiz-slider__nav quiz-slider__nav--prev" data-slider-prev aria-label="<%= t('common:buttons.previous', 'Précédent') %>">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="quiz-slider__track blp-slider-piste" data-slider-track>
+          <% pages.forEach((p, i) => { %>
+          <figure class="quiz-slide blp-slide">
+            <div class="blp-slide-image"><img src="<%= apercu(p.img) %>" alt="<%- tx(p.titre) %>" width="240" height="340" loading="lazy" decoding="async" draggable="false"></div>
+            <figcaption class="blp-slide-texte">
+              <p class="blp-slide-num"><%= String(i + 1).padStart(2, '0') %></p>
+              <h3 class="blp-h3"><%- tx(p.titre) %></h3>
+              <p><%- tx(p.texte) %></p>
+            </figcaption>
+          </figure>
+          <% }) %>
+        </div>
+        <button type="button" class="quiz-slider__nav quiz-slider__nav--next" data-slider-next aria-label="<%= t('common:buttons.next', 'Suivant') %>">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+        <div class="quiz-slider__pied" aria-hidden="true">
+          <div class="quiz-slider__barre"><span class="quiz-slider__avance"></span></div>
+          <span class="quiz-slider__compteur" data-slider-compteur></span>
+        </div>
+      </div>
+      <p class="blp-legende"><%- x('rapport.legende') %></p>
+    </div>
+  </section>
+
+  <!-- À quoi ça sert -->
+  <% if (definition.titre) { %>
+  <section class="blp-section blp-savoir">
+    <div class="blp-wrap blp-etroit">
+      <h2 class="blp-h2"><%- tx(definition.titre) %></h2>
+      <% for (const p of (definition.paragraphes || [])) { %><p class="blp-savoir-p"><%- tx(p) %></p><% } %>
+      <p class="blp-savoir-p"><%- tx(definition.momentsTitre) %></p>
+      <ul class="blp-coches blp-savoir-moments">
+        <% for (const m of (definition.moments || [])) { %><li><span class="blp-coche"><%- coche %></span><span><%- tx(m) %></span></li><% } %>
+      </ul>
+    </div>
+  </section>
+  <% } %>
+
+  <!-- Le prix -->
+  <section class="blp-section blp-prix-section" id="prix">
+    <div class="blp-wrap">
+      <blockquote class="blp-citation blp-citation--prix"><p><%- x('prix.accroche') %></p></blockquote>
+      <div class="blp-prix">
+        <div class="blp-prix-tete">
+          <h2 class="blp-h2"><%- x('prix.titre') %></h2>
+          <p class="blp-prix-montant"><%= prix %></p>
+          <p class="blp-prix-unite"><%- x('prix.unite') %></p>
+        </div>
+        <div class="blp-prix-corps">
+          <ul class="blp-coches blp-coches--sombre">
+            <% for (const p of liste('prix.inclus')) { %><li><span class="blp-coche"><%- coche %></span><span><%- tx(p) %></span></li><% } %>
+          </ul>
+          <p class="blp-prix-aide"><%- x('prix.aide') %></p>
+          <%- achats %>
+          <div class="blp-ctas">
+            <button type="button" class="blp-btn" data-bilan-commencer="solo"><%- x('cta') %><%- fleche %></button>
+          </div>
+          <% if (moyens.length) { %>
+          <div class="blp-paiements">
+            <span class="blp-paiements-lib"><%- icone(iconesConfiance[3]) %><%- tx(t('bilan:lp.paiements', '')) %></span>
+            <ul class="blp-paiements-liste" role="list">
+              <% for (const m of moyens) { %><li class="blp-paiement" title="<%= pictosPaiement[m].nom %>"><%- pictosPaiement[m].svg %><span class="sr-only"><%= pictosPaiement[m].nom %></span></li><% } %>
+            </ul>
+          </div>
+          <% } %>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="blp-section blp-confiance">
+    <div class="blp-wrap">
+      <h2 class="blp-h2"><%- x('confiance.titre') %></h2>
+      <div class="blp-confiance-grille">
+        <% liste('confiance.points').forEach((c, i) => { %>
+        <div class="blp-confiance-point">
+          <span class="blp-carte-ico"><%- icone(iconesConfiance[i % iconesConfiance.length]) %></span>
+          <h3 class="blp-h3"><%- tx(c.titre) %></h3>
+          <p><%- tx(c.texte) %></p>
+        </div>
+        <% }) %>
+      </div>
+    </div>
+  </section>
+
+  <section class="blp-section blp-faq">
+    <div class="blp-wrap blp-etroit">
+      <h2 class="blp-h2"><%- x('faq.titre') %></h2>
+      <div class="blp-faq-liste">
+        <% for (const f of faqItems) { %>
+        <details class="blp-faq-item">
+          <summary><%- tx(f.q) %></summary>
+          <p><%- tx(f.a) %></p>
+        </details>
+        <% } %>
+      </div>
+    </div>
+  </section>
+
+  <section class="blp-final">
+    <div class="blp-wrap blp-etroit">
+      <h2 class="blp-h2"><%- x('final.titre') %></h2>
+      <p class="blp-lead"><%- x('final.texte') %></p>
+      <%- depart('blp-ctas--centre') %>
+    </div>
+  </section>
+
+  <p class="blp-avertissement blp-wrap"><%- x('avertissement') %></p>
+
+  <div class="blp-colle" id="blp-colle" hidden>
+    <span class="blp-colle-texte"><%- x('colle.texte') %></span>
+    <button type="button" class="blp-btn blp-btn--petit" data-bilan-commencer="solo"><%- x('colle.bouton') %><%- fleche %></button>
+  </div>
+</div>
+
+<!-- L'application : masquée tant qu'on n'a pas commencé -->
+<section class="bilan-scene bilan-scene--celib" aria-live="polite">
+  <div class="bilan-scene-barre">
+    <button type="button" class="bilan-scene-retour" data-bilan-quitter>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg>
+      <span><%= t('bilan:app.accueil.quitter', 'Retour') %></span>
+    </button>
+    <span class="bilan-scene-titre"><%= L('badge') %></span>
+  </div>
+  <div class="container mx-auto px-4">
+    <div id="bilan-app" class="bilan" data-lang="<%= lang %>">
+      <div class="bilan-carte bilan-chargement"><p><%= t('bilan:app.chargement', 'Chargement...') %></p></div>
+    </div>
+  </div>
+</section>
+
+<script>window.BILAN_CONFIG = <%- JSON.stringify(configApp).replace(/</g, '\\u003c') %>;</script>
+<script src="/js/quiz-slider.js" defer></script>
+<script src="/js/bilan-lp.js" defer></script>
+<script src="/js/mascottes.js" defer></script>
+<script src="/js/bilan-coeur.js" defer></script>
+<script src="/js/bilan-rapport.js" defer></script>
+<script src="/js/bilan.js" defer></script>

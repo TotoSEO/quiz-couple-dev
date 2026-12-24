@@ -616,3 +616,49 @@ ailleurs, aucune source n'est nommée dans le rapport.
   déjà justifiées domaine par domaine plus haut ; ils décrivent des
   préférences, pas une personnalité, et aucun côté n'est présenté comme le
   bon.
+
+## Le bilan célibataire (24 décembre 2026)
+
+Quarante questions pour une personne sans partenaire. Les questions sont de nous,
+écrites à partir de ces travaux ; la page a le droit de dire qu'elles
+« s'appuient sur des études en psychologie des relations », jamais que le bilan est
+validé, ni qu'il prédit une rencontre.
+
+- **Ce qui freine** (partie `freins`, chapitre « Ce qui vous freine ») :
+  Apostolou, M. (2018), « Why Men Stay Single? Evidence from Reddit »,
+  *Evolutionary Psychological Science*, 5(1), 87-97, 6 794 réponses codées. Le
+  manque de confiance, le peu d'efforts, le peu d'intérêt pour une histoire, la
+  timidité et les mauvaises expériences reviennent le plus. L'étude ne porte que
+  sur des hommes : le rapport dit « les célibataires eux-mêmes », sans donner de
+  part ni de rang.
+- **Croire son intérêt visible** (`timidite`) : Vorauer, J. D., Cameron, J. J.,
+  Holmes, J. G., et Pearce, D. G. (2003), « Invisible overtures: Fears of rejection
+  and the signal amplification bias », *Journal of Personality and Social
+  Psychology*, 84(4), 793-812.
+- **Sous-estimer combien on a plu** (`signaux`) : Boothby, E. J., Cooney, G.,
+  Sandstrom, G. M., et Clark, M. S. (2018), « The liking gap in conversations »,
+  *Psychological Science*, 29(11), 1742-1756.
+- **Ce qu'un test ne peut pas dire** (chapitre « La personne qui vous
+  correspond ») : Joel, S., Eastwick, P. W., et Finkel, E. J. (2017), « Is romantic
+  desire predictable? », *Psychological Science*, 28(10), 1478-1489 : plus de cent
+  mesures avant un speed dating, l'attirance pour une personne précise n'a pas pu
+  être prédite. Le portrait décrit donc avec qui la vie serait simple, pas qui
+  plaira.
+- **La peur d'être célibataire** (`solitude`, `pourquoi`) : Spielmann, S. S., et al.
+  (2013), « Settling for less out of fear of being single », *Journal of Personality
+  and Social Psychology*, 105(6), 1049-1073 (Toronto).
+- **La façon d'aimer** (six phrases, deux axes, quatre styles) : Bartholomew et
+  Horowitz (1991), Brennan, Clark et Shaver (1998), déjà cités pour le point ; et
+  Joel, S., et al. (2020), *PNAS*, 117(32), 19061-19071, 11 196 couples, où l'attachement
+  est parmi les traits personnels les plus liés à la qualité d'une relation.
+- **Rebondir sur une réponse** (premier rendez-vous) : Huang, K., Yeomans, M.,
+  Brooks, A. W., Minson, J., et Gino, F. (2017), « It doesn't hurt to ask »,
+  *Journal of Personality and Social Psychology*, 113(3), 430-452. Le rapport écrit
+  « ont observé » : c'est surtout une étude de corrélation.
+- **Écrire quand et où** (le plan) : Gollwitzer, P. M. (1999), « Implementation
+  intentions », *American Psychologist*, 54(7), 493-503.
+- **Suivre un ex** (« Tourner la page ») : Marshall (2012) et Chong et Fraley (2025),
+  cités dans les pages des tests sur l'ex.
+
+Le reste (où rencontrer, quoi écrire, les exercices de confiance) est du conseil
+pratique : le rapport ne lui prête aucune étude.

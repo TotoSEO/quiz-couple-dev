@@ -190,7 +190,7 @@
   const _bilan = (typeof sansBanniere === 'undefined' || !sansBanniere) && (typeof bilanEntree !== 'undefined' && bilanEntree && typeof bilanChemin !== 'undefined' && bilanChemin) ? bilanEntree : null;
   const _cles = (typeof suiteRoutes !== 'undefined' && Array.isArray(suiteRoutes)) ? suiteRoutes : (_relatedMap[routeKey] || []);
   let _relatedKeys = _cles.filter(function(k) {
-    return getLocalizedUrl(k, lang) && k !== 'bilanCouple';
+    return getLocalizedUrl(k, lang) && k !== 'bilanCouple' && k !== 'bilanCelib';
   }).slice(0, 4);
 
   // Famille de chaque page suggérée (FAMILLES_NAV, la liste du menu) : elle
@@ -421,6 +421,8 @@
       <p class="bloc-sous-titre"><%= _sousTitre %></p>
     </div>
     <% if (_bilan) { %><%- include('bilan-banniere') %><% } %>
+    <%# Les tests célibataires : le bilan célibataire (24 décembre 2026). %>
+    <% if (!_bilan && typeof celibProduit !== 'undefined' && celibProduit && celibProduit.test) { %><%- include('celib-carte', { celibPlace: 'bas' }) %><% } %>
     <% if (_relatedKeys.length > 0) { %>
     <div class="suite-grille">
       <% _relatedKeys.forEach(function (rk, i) { %>

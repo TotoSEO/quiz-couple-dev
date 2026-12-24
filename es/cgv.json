@@ -1,12 +1,13 @@
 {
   "title": "Condiciones generales de venta",
-  "majLe": "Última actualización: 21 de diciembre de 2026",
-  "intro": "Estas condiciones se aplican a la compra del informe completo de la {{bilan}} y de la {{theme}} en quiz-couple.com. Los artículos 1 a 10 describen la evaluación de pareja, el artículo 11 la carta astral de pareja. Todo lo demás en el sitio es gratis y no está sujeto a ninguna venta.",
+  "majLe": "Última actualización: 24 de diciembre de 2026",
+  "intro": "Estas condiciones se aplican a la compra del informe completo de la {{bilan}}, de la {{theme}} y de la {{celib}} en quiz-couple.com. Los artículos 1 a 10 describen la evaluación de pareja, el artículo 11 la carta astral de pareja y el artículo 12 la evaluación para solteros. Todo lo demás en el sitio es gratis y no está sujeto a ninguna venta.",
   "liens": {
     "contact": "página de contacto",
     "confidentialite": "política de privacidad",
     "bilan": "evaluación de pareja",
-    "theme": "carta astral de pareja"
+    "theme": "carta astral de pareja",
+    "celib": "evaluación para solteros"
   },
   "vendeur": {
     "titre": "El vendedor",
@@ -108,6 +109,18 @@
         "El informe está cubierto por la garantía legal de conformidad de los contenidos digitales (artículos L224-25-12 y siguientes del Código de consumo francés). Si no aparece, si está incompleto o si no corresponde a lo que describe este artículo, escríbenos desde la {{contact}}: lo corregimos sin coste y, si no es posible, te devolvemos el dinero.",
         "La astrología no es una ciencia, y el informe se lee como un juego a dos: no predice nada y no dice nada cierto sobre vuestra pareja ni sobre su futuro. Las posiciones de los planetas se calculan con precisión, pero lo que se lee en ellas viene de la tradición astrológica. Las decisiones que toméis en vuestra vida a partir del informe son vuestras y solo vuestra responsabilidad.",
         "Los nombres, los géneros y las fechas y horas de nacimiento solo sirven para calcular el informe; la dirección de correo dada a Stripe solo sirve para enviar su enlace. Todo se borra seis meses después del pago, o treinta días después de un pedido que no se ha pagado, y el informe puede borrarse en cualquier momento desde su página. El detalle está en nuestra {{confidentialite}}. Las secciones sobre las reclamaciones y la mediación y sobre la ley aplicable (artículos 9 y 10), así como los datos del vendedor, se aplican también a la carta astral de pareja."
+      ]
+    },
+    {
+      "titre": "12. La evaluación para solteros",
+      "si": "celib",
+      "p": [
+        "Qué se vende: un informe elaborado a partir de las respuestas de una persona sin pareja a cuarenta preguntas. Explica su perfil amoroso, dibuja el retrato de la persona que encajaría con ella, describe su forma de querer y lo que la frena, y propone maneras de conocer a alguien y un plan de treinta días. Responder a las preguntas es gratis, y el nombre del perfil y tres medidores se muestran gratis antes de la compra; el resto solo se muestra después. El informe es un contenido digital: se abre en la página de la evaluación, y un documento PDF se descarga desde el enlace personal enviado por correo. Está reservado a personas mayores de edad.",
+        "El precio es de {{prixCelib}}, impuestos incluidos, en un solo pago y sin suscripción. Para América Latina puede ofrecerse un precio más bajo: se muestra antes de cualquier pago, y vale el que indica la página de pago. No se aplica el IVA (artículo 293 B del Código General de Impuestos francés). El pago se hace con tarjeta, o con otro medio ofrecido, en la página de pago de Stripe; nunca vemos los números de tarjeta.",
+        "Antes de pagar, el comprador marca una casilla en la que pide que el informe se le entregue enseguida, sin esperar al final del plazo de desistimiento de catorce días, y reconoce que su derecho de desistimiento termina cuando se entrega el informe (artículo L221-28 13° del Código de Consumo francés). El informe se entrega cuando aparece en la página después del pago, o cuando sale el correo con su enlace, lo que ocurra primero. A partir de ese momento la compra es definitiva: no se debe ningún reembolso por un resultado que no gusta o que no se parece a la idea que uno tenía de sí mismo.",
+        "El informe cuenta con la garantía legal de conformidad de los contenidos digitales (artículos L224-25-12 y siguientes del Código de Consumo francés). Si no se muestra, si el archivo no se abre, si está incompleto o si no corresponde a lo que describe este artículo, escríbenos desde la {{contact}}: lo corregimos sin coste y, si no es posible, te devolvemos el dinero.",
+        "La evaluación es una herramienta de información. No interviene ningún profesional: no es un diagnóstico, ni una terapia, ni un consejo médico o psicológico, y no promete ni predice ningún encuentro. Las decisiones que tomes en tu vida a partir del informe son tuyas y solo tuya es la responsabilidad.",
+        "Las respuestas, el nombre, el género y la dirección de correo solo sirven para este informe. Todo se borra seis meses después del pago, o sesenta días después de la última respuesta si no se ha pagado nada, y la evaluación puede borrarse en cualquier momento desde su página. Los detalles están en nuestra {{confidentialite}}. Los artículos sobre el vendedor, las reclamaciones y la mediación, y la ley aplicable (artículos 9 y 10) se aplican también a la evaluación para solteros."
       ]
     }
   ]

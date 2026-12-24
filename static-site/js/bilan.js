@@ -24,6 +24,15 @@
    `point.<chemin>` (app.point) l'emportent sur `solo.<chemin>`. Un seul(e)
    commencé avant (sans formule) se finit comme avant.
 
+   Depuis le 24 décembre 2026, le bilan célibataire (formule 'celib') a sa
+   propre page, /bilan-celibataire/, avec cette même application
+   (CFG.produit = 'celib', PRODUIT) : quarante questions sur la personne
+   seule, personne d'autre à nommer, un rapport à elle
+   (window.QCBilanRapportCelib, depuis rapport-celib.mjs), 4,90 €. Les
+   questions du point et du bilan célibataire se posent de la même façon :
+   leur série est C.SERIES[formule], leurs textes QP. Ses textes de
+   l'interface (CFG.celibataire) l'emportent sur `solo.<chemin>`.
+
    Chacun accède au bilan par son lien personnel (#b=<id>&t=<clé>), que la
    page range aussi dans localStorage (qc-bilans) pour reprendre sans lien sur
    le même appareil. La partie # n'est jamais envoyée à un serveur web ; la
@@ -48,8 +57,17 @@
   var S = null;   // la session de réponses en cours
   var P = null;   // la paire : un seul téléphone, la même question chacun son tour (ouvrirPaire)
   var MODE = 'duo';  // 'duo' ou 'solo' : la façon de faire l'évaluation affichée
-  var FORMULE = null;  // 'point' pour le point sur ma relation, sinon null
-  var QP = null;  // les questions et les textes du rapport du point
+  // Le produit de la page : null pour l'évaluation de couple (et le point sur
+  // ma relation, qui y commence), 'celib' pour le bilan célibataire.
+  var PRODUIT = CFG.produit === 'celib' ? 'celib' : null;
+  var FORMULE = PRODUIT;  // 'point' ou 'celib' (C.SERIES), null pour l'évaluation
+  if (PRODUIT) MODE = 'solo';
+  var QP = null;  // les questions et les textes du rapport de la série affichée
+  var TF = { point: T.point, celib: CFG.celibataire || null };
+  function formuleDe(v) { return v === 'point' || v === 'celib' ? v : null; }
+  // La série de la formule affichée : ses parties, l'index et l'ordre de ses
+  // questions, ce qui est valide et où en est la personne.
+  function serie() { return C.SERIES[FORMULE]; }
   var modeDemande = null;  // le mode demandé par le bouton de la page ou le lien suivi (arrivee)
   var pdfDemande = false;  // le lien de l'e-mail du rapport demande le PDF tout de suite
 
@@ -67,8 +85,8 @@
   // un texte écrit sous `point.<chemin>` l'emporte sur les deux.
   function tr(chemin, defaut) {
     var v;
-    if (FORMULE === 'point') {
-      v = lireTexte(T.point, chemin);
+    if (FORMULE) {
+      v = lireTexte(TF[FORMULE], chemin);
       if (v != null) return v;
     }
     if (MODE === 'solo') {
@@ -134,7 +152,7 @@
   var regionOffre = null;
   // Le prix que la page écrit dans ses textes : celui de l'évaluation, ou
   // celui du point (CFG.prixPoint).
-  function prixPage() { return (FORMULE === 'point' ? CFG.prixPoint : CFG.prix) || ''; }
+  function prixPage() { return (FORMULE === 'point' ? CFG.prixPoint : FORMULE === 'celib' ? CFG.prixCelib : CFG.prix) || ''; }
   function prixRegion(etat) {
     if (!etat || !etat.region || !(etat.prix > 0) || etat.paye) return null;
     var ecrit = prixEcrit(etat.prix);
@@ -243,7 +261,8 @@
       .replace(/ width="\d+" height="\d+"/, ' width="' + Math.round(hauteur * b[0] / b[1]) + '" height="' + hauteur + '"');
   }
   function duo(poseA, poseB, hauteur, genreA, genreB) {
-    var html = mascotte(perso(genreA, 0), poseA, hauteur) + mascotte(perso(genreB, 1), poseB, hauteur);
+    // Le bilan célibataire : une seule personne, un seul personnage.
+    var html = mascotte(perso(genreA, 0), poseA, hauteur) + (FORMULE === 'celib' ? '' : mascotte(perso(genreB, 1), poseB, hauteur));
     return html ? '<div class="bilan-duo" aria-hidden="true">' + html + '</div>' : '';
   }
 
@@ -254,6 +273,11 @@
       var l = JSON.parse(localStorage.getItem(CLE_LOCALE) || '[]');
       return Array.isArray(l) ? l.filter(function (e) { return e && e.id && e.jeton && e.role; }) : [];
     } catch (e) { return []; }
+  }
+  // Celles que cette page montre (reprise, accueil de l'application) : les
+  // bilans célibataires sur leur page, les autres sur celle de l'évaluation.
+  function lireMiennes() {
+    return lireListe().filter(function (e) { return (e.formule === 'celib') === (PRODUIT === 'celib'); });
   }
   function ecrireListe(l) {
     try { localStorage.setItem(CLE_LOCALE, JSON.stringify(l.slice(0, 12))); } catch (e) { /* navigation privée */ }
@@ -363,7 +387,7 @@
     if (f) f(cible, e);
   });
   var ACTIONS_COMMUNES = {
-    accueil: function () { nettoyerUrl(); if (lireListe().length) accueil(); else quitterFocus(); },
+    accueil: function () { nettoyerUrl(); if (lireMiennes().length) accueil(); else quitterFocus(); },
     // « Retrouver mon évaluation » : l'adresse seule ; le serveur renvoie des
     // liens neufs par e-mail, qu'il y ait une évaluation ou non (l'e-mail le dit).
     retrouver: function (b) {
@@ -534,23 +558,32 @@
   function preparer() {
     return pret || (pret = charger().catch(function (e) { pret = null; throw e; }));
   }
-  // Le point sur ma relation : ses questions et les textes de son rapport
-  // (près de 50 Ko), chargés seulement quand on en ouvre un.
-  var pretPoint = null;
-  function preparerPoint() {
-    return pretPoint || (pretPoint = preparer().then(function () {
-      return fetch('/js/data/bilan-point-' + LANG + '.json' + (window.__QCV ? '?v=' + window.__QCV : ''));
-    }).then(function (r) {
-      if (!r.ok) throw new Error('point');
-      return r.json();
-    }).then(function (j) { QP = j; }).catch(function (e) { pretPoint = null; throw e; }));
+  // Le point sur ma relation et le bilan célibataire : leurs questions et les
+  // textes de leur rapport (près de 50 Ko), chargés seulement quand on en
+  // ouvre un, puis le gabarit du rapport, seulement pour l'afficher.
+  var pretes = {};
+  function preparerSerie() {
+    var f = FORMULE;
+    if (!pretes[f]) {
+      pretes[f] = preparer().then(function () {
+        return fetch('/js/data/bilan-' + f + '-' + LANG + '.json' + (window.__QCV ? '?v=' + window.__QCV : ''));
+      }).then(function (r) {
+        if (!r.ok) throw new Error(f);
+        return r.json();
+      }).catch(function (e) { pretes[f] = null; throw e; });
+    }
+    return pretes[f].then(function (j) { QP = j; });
   }
-  // Le gabarit de son rapport, seulement pour l'afficher.
-  function scriptRapportPoint() {
-    if (window.QCBilanRapportPoint) return Promise.resolve();
+  function gabaritSerie() {
+    return FORMULE === 'celib' ? { nom: 'QCBilanRapportCelib', src: '/js/bilan-rapport-celib.js', html: 'rapportCelibHtml' }
+      : { nom: 'QCBilanRapportPoint', src: '/js/bilan-rapport-point.js', html: 'rapportPointHtml' };
+  }
+  function scriptRapportSerie() {
+    var g = gabaritSerie();
+    if (window[g.nom]) return Promise.resolve();
     return new Promise(function (ok, ko) {
-      chargerScript('/js/bilan-rapport-point.js', function (err) {
-        if (err || !window.QCBilanRapportPoint) ko(err || new Error('rapport-point')); else ok();
+      chargerScript(g.src, function (err) {
+        if (err || !window[g.nom]) ko(err || new Error(g.nom)); else ok();
       });
     });
   }
@@ -639,11 +672,19 @@
 
   // Où mener quelqu'un selon l'état du bilan.
   function suiteEtat(entree, etat) {
+    // Un bilan célibataire ouvert sur la page de l'évaluation, ou l'inverse
+    // (un lien recopié à la main) : chaque produit a sa page.
+    var saPage = etat.formule === 'celib' ? (PRODUIT !== 'celib' && CFG.pageCelib ? CFG.pageCelib.url : '')
+      : (PRODUIT === 'celib' ? CFG.pageCouple : '');
+    if (saPage) {
+      window.location.replace(saPage + '#b=' + encodeURIComponent(entree.id) + '&t=' + encodeURIComponent(entree.jeton) + (pdfDemande ? '&pdf=1' : ''));
+      return;
+    }
     MODE = etat.mode === 'solo' ? 'solo' : 'duo';
-    FORMULE = etat.formule === 'point' ? 'point' : null;
+    FORMULE = formuleDe(etat.formule);
     entree.mode = MODE;
     entree.formule = FORMULE;
-    var prog = FORMULE === 'point' ? C.progressionPoint(etat.moi.reponses)
+    var prog = FORMULE ? serie().progression(etat.moi.reponses)
       : C.progression(etat.situation, etat.moi.reponses, MODE === 'solo' ? (etat.moi.percu || {}) : undefined);
     majEntree(entree.id, entree.role, {
       mode: MODE, formule: FORMULE, moi: etat.moi.prenom, autre: etat.autre.prenom,
@@ -655,9 +696,9 @@
     // Un seul téléphone, la même question chacun son tour : les deux
     // évaluations avancent ensemble.
     if (MODE === 'duo' && unTelDe(entree) === 'question' && entreeRole(entree.id, roleAutre(entree.role))) return ouvrirPaire(entree.id);
-    if (FORMULE === 'point') {
+    if (FORMULE) {
       chargement();
-      return preparerPoint().then(function () { commencerPoint(entree, etat); })
+      return preparerSerie().then(function () { commencerSerie(entree, etat); })
         .catch(function () { messageErreur('reseau', function () { suiteEtat(entree, etat); }); });
     }
     if (etat.moi.fini) return attente(entree, etat);
@@ -680,13 +721,13 @@
   function accueil() {
     S = null;
     P = null;
-    MODE = 'duo';
-    FORMULE = null;
+    MODE = PRODUIT ? 'solo' : 'duo';
+    FORMULE = PRODUIT;
     if (!C || !Q) {
       chargement();
       return preparer().then(accueil).catch(function () { messageErreur('reseau'); });
     }
-    var liste = lireListe();
+    var liste = lireMiennes();
     if (!liste.length) return creation();
     // Les deux évaluations d'un couple qui répond sur ce téléphone : une
     // seule carte, où en est chacun.
@@ -703,7 +744,7 @@
         : '';
       return '<li class="bilan-reprise">' +
         '<div><strong>' + x('accueil.avec', { autre: e.autre || '' }) + '</strong>' +
-        (e.mode === 'solo' ? ' <span class="bilan-reprise-mode">' + (e.formule === 'point' ? esc(ins(lireTexte(T.point, 'accueil.seul') || '')) : x('accueil.seul')) + '</span>' : '') +
+        (e.mode === 'solo' && !PRODUIT ? ' <span class="bilan-reprise-mode">' + (e.formule === 'point' ? esc(ins(lireTexte(T.point, 'accueil.seul') || '')) : x('accueil.seul')) + '</span>' : '') +
         (statut ? '<span class="bilan-reprise-statut">' + statut + '</span>' : '') + '</div>' +
         '<div class="bilan-reprise-actions">' +
         bouton('reprendre', e.statut === 'resultat' ? x('accueil.voir') : x('accueil.reprendre'), 'btn-cta btn-gradient btn-sm', ' data-id="' + esc(e.id) + '" data-role="' + esc(e.role) + '"') +
@@ -719,7 +760,7 @@
       oublier: function (b) {
         confirmerDeuxFois(b, x('accueil.oublierConfirmer'), function () {
           oublier(b.getAttribute('data-id'), b.getAttribute('data-role'));
-          if (lireListe().length) accueil(); else quitterFocus();
+          if (lireMiennes().length) accueil(); else quitterFocus();
         });
       },
     };
@@ -987,6 +1028,7 @@
     b.genreAutre = genre(p.b);
   }
   function creation() {
+    if (PRODUIT === 'celib') return creationCelib();
     if (!brouillon) {
       brouillon = { mode: modeDemande === 'solo' ? 'solo' : 'duo', statut: null, moi: '', autre: '', genreMoi: null, genreAutre: null, tel: null, consent: false, celib: null };
       prenomsDuTest(brouillon);
@@ -1004,7 +1046,9 @@
     var corps = '<h2 class="bilan-titre">' + x('creation.modeTitre') + '</h2>' + champMode(brouillon.mode) +
       (solo ? '<h3 class="bilan-sous-titre bilan-sous-titre--espace">' + x('creation.statutTitre') + '</h3>' + champStatut(statut) : '');
     if (statut === 'celib') {
-      corps += panneauCelib();
+      // Le bilan célibataire a sa page depuis le 24 décembre 2026 ; dans une
+      // langue où elle n'existe pas encore, le sondage d'avant.
+      corps += CFG.pageCelib ? versPageCelib() : panneauCelib();
     } else if (statut) {
       corps += (solo ? apportSolo() : '') +
         '<h3 class="bilan-sous-titre bilan-sous-titre--espace">' + x('creation.prenomsTitre') + '</h3>' +
@@ -1124,7 +1168,7 @@
       },
       retour: function () {
         lire();
-        if (lireListe().length) accueil();
+        if (lireMiennes().length) accueil();
         else quitterFocus();
       },
       valider: function (b) {
@@ -1242,6 +1286,86 @@
       bouton('retour', x('creation.retour'), 'btn-outline') +
       bouton('envoyerCelib', x('celib.envoyer')) + '</div>' +
       '</div>';
+  }
+
+  function versPageCelib() {
+    var rose = mascotte('rose', 'salut', 72);
+    return '<div class="bilan-celib">' + (rose ? '<div class="bilan-duo" aria-hidden="true">' + rose + '</div>' : '') +
+      '<h3 class="bilan-sous-titre bilan-sous-titre--espace">' + esc(ins(CFG.pageCelib.titre)) + '</h3>' +
+      '<p class="bilan-texte">' + esc(ins(CFG.pageCelib.texte)) + '</p>' +
+      '<div class="bilan-actions"><a class="btn btn-cta btn-gradient btn-lg" href="' + esc(CFG.pageCelib.url) + '" data-bilan-src="evaluation-seul">' + esc(ins(CFG.pageCelib.bouton)) + '</a></div>' +
+      '<div class="bilan-q-bas">' + bouton('retour', x('creation.retour'), 'btn-link') + '</div></div>';
+  }
+
+  // Le départ du bilan célibataire : un prénom, un genre facultatif, la case
+  // de l'accord, et c'est parti. Personne d'autre à nommer.
+  function creationCelib() {
+    FORMULE = 'celib';
+    MODE = 'solo';
+    if (!brouillon) {
+      var g = prenomsGardes();
+      brouillon = { moi: (g && g.a.prenom) || '', genreMoi: (g && g.a.genre) || null, consent: false };
+    }
+    var points = tr('creation.apport', []);
+    afficher(carte(
+      '<h2 class="bilan-titre">' + x('creation.titre') + '</h2>' +
+      (Array.isArray(points) && points.length ? '<div class="bilan-apport"><ul class="bilan-apport-liste">' + points.map(function (p) {
+        return '<li>' + esc(ins(p)) + '</li>';
+      }).join('') + '</ul></div>' : '') +
+      '<div class="bilan-champ"><label for="bilan-moi">' + x('creation.moi') + '</label>' +
+      '<input id="bilan-moi" class="bilan-input" type="text" maxlength="30" autocomplete="given-name" value="' + esc(brouillon.moi) + '"></div>' +
+      '<div class="bilan-champ"><span class="bilan-label">' + x('creation.genre') + '</span>' + champGenre('g-moi', brouillon.genreMoi) + '</div>' +
+      '<p class="bilan-note">' + x('creation.genreAide') + '</p>' +
+      blocAccord('bilan-consent', brouillon.consent, x('creation.accordAide')) +
+      '<p class="bilan-alerte" id="bilan-erreur" hidden></p>' +
+      '<div class="bilan-actions bilan-actions--depart">' + bouton('valider', x('creation.creer'), 'btn-cta btn-gradient btn-lg') + '</div>' +
+      '<p class="bilan-prix-court">' + x('creation.prixRappel') + '</p>' +
+      '<div class="bilan-q-bas">' + bouton('retour', x('creation.retour'), 'btn-link') + '</div>' +
+      blocRetrouver(), 'bilan-creation bilan-creation--solo'));
+    compterVue('depart', { mode: 'solo' });
+    var champ = document.getElementById('bilan-moi');
+    function erreur(cle, cause) {
+      var p = document.getElementById('bilan-erreur');
+      p.textContent = ins(remplir(tr(cle, ''), {}));
+      p.hidden = false;
+      if (cause) compterVue('depart_erreur', { mode: 'solo', cle: cause });
+      if (cause === 'prenoms') champ.focus();
+      if (cause === 'accord') racine.querySelector('.bilan-accord').classList.add('bilan-manque');
+    }
+    document.getElementById('bilan-consent').addEventListener('change', function () {
+      racine.querySelector('.bilan-accord').classList.remove('bilan-manque');
+      if (this.checked) document.getElementById('bilan-erreur').hidden = true;
+    });
+    function lire() {
+      brouillon.moi = prenomSaisi((champ.value || '').trim());
+      brouillon.genreMoi = lireGenre('g-moi');
+      brouillon.consent = document.getElementById('bilan-consent').checked;
+    }
+    ACTIONS = {
+      retour: function () {
+        lire();
+        if (lireMiennes().length) accueil();
+        else quitterFocus();
+      },
+      valider: function (b) {
+        lire();
+        if (!brouillon.moi) return erreur('creation.prenomManque', 'prenoms');
+        if (!brouillon.consent) return erreur('creation.accordManque', 'accord');
+        b.disabled = true;
+        appel('creer', {
+          lang: LANG, mode: 'solo', formule: 'celib', src: source(),
+          moi: { prenom: brouillon.moi, genre: brouillon.genreMoi },
+          consentement: true, majeur: true,
+        }).then(function (r) {
+          b.disabled = false;
+          if (r.statut !== 200) return erreur(r.json.erreur === 'trop' ? 'erreurs.trop' : 'erreurs.serveur');
+          var entree = { id: r.json.id, jeton: r.json.jeton, mode: 'solo', formule: 'celib', role: 'a', moi: brouillon.moi, autre: brouillon.moi, statut: 'encours' };
+          garder(entree);
+          brouillon = null;
+          ouvrir(entree);
+        }).catch(function () { b.disabled = false; erreur('erreurs.reseau'); });
+      },
+    };
   }
 
   function merciCelib(email) {
@@ -2500,7 +2624,9 @@
     }
   }
 
-  // ── Le point sur ma relation : les questions ────────────────────────────
+  // ── Le point sur ma relation et le bilan célibataire : les questions ────
+  // (24 décembre 2026 : la même mécanique, C.SERIES[formule] et QP.)
+  // Le point :
   // Neuf parties (C.POINT_PARTIES), une cinquantaine de questions sur ce que
   // la personne vit, sans perception ni situation : une réponse chacune, des
   // cases à cocher pour « ce qui compte le plus » et « ce qui vous retient »
@@ -2509,19 +2635,19 @@
   // d'aide sont sous chaque question de la partie « sécurité ».
 
   var SECONDES_POINT = 14;
-  function qPoint(id) { return (QP && QP.questions && QP.questions[id]) || {}; }
-  function partiePoint(id) { return (QP && QP.parties && QP.parties[id]) || {}; }
+  function qSerie(id) { return (QP && QP.questions && QP.questions[id]) || {}; }
+  function partieSerie(id) { return (QP && QP.parties && QP.parties[id]) || {}; }
   // Un texte tel que le lit la personne : accordé à son genre, le prénom de
   // l'autre à la place de {autre}.
   function lit(texte) { return C.remplir(C.accorder(String(texte || ''), S.moi.genre), { autre: S.autre.prenom }); }
 
-  function commencerPoint(entree, etat, revoir) {
+  function commencerSerie(entree, etat, revoir) {
     MODE = 'solo';
-    FORMULE = 'point';
+    FORMULE = formuleDe(etat.formule);
     S = {
       entree: entree,
       id: entree.id, jeton: entree.jeton, role: etat.role,
-      mode: 'solo', formule: 'point',
+      mode: 'solo', formule: FORMULE,
       situation: {},
       moi: etat.moi, autre: etat.autre,
       paye: !!etat.paye,
@@ -2534,44 +2660,44 @@
       coches: null,
       envoi: { enCours: false, sale: false, fini: false, attente: [] },
     };
-    S.liste = C.POINT_ORDRE.map(function (id) { return { id: id, domaine: C.POINT_INDEX[id].partie }; });
-    S.index = revoir ? 0 : premierSansReponsePoint();
-    suivantePoint();
+    S.liste = serie().ordre.map(function (id) { return { id: id, domaine: serie().index[id].partie }; });
+    S.index = revoir ? 0 : premierSansReponseSerie();
+    suivanteSerie();
   }
 
-  function premierSansReponsePoint() {
-    for (var i = 0; i < S.liste.length; i++) if (!C.valeurPointValide(S.liste[i].id, S.reponses[S.liste[i].id])) return i;
+  function premierSansReponseSerie() {
+    for (var i = 0; i < S.liste.length; i++) if (!serie().valide(S.liste[i].id, S.reponses[S.liste[i].id])) return i;
     return S.liste.length;
   }
 
-  function suivantePoint() {
+  function suivanteSerie() {
     if (S.index >= S.liste.length) return terminer();
     var item = S.liste[S.index];
     var debut = S.index === 0 || S.liste[S.index - 1].domaine !== item.domaine;
     if (debut && !S.introsVues[item.domaine]) return introPartie(item.domaine);
-    questionPoint();
+    questionSerie();
   }
 
   // Hors relecture, ce qui est déjà répondu se saute (après un retour en
   // arrière).
-  function avancerPoint() {
+  function avancerSerie() {
     S.index++;
     if (!S.revoir) {
-      while (S.index < S.liste.length && C.valeurPointValide(S.liste[S.index].id, S.reponses[S.liste[S.index].id])) S.index++;
+      while (S.index < S.liste.length && serie().valide(S.liste[S.index].id, S.reponses[S.liste[S.index].id])) S.index++;
     }
     S.coches = null;
-    suivantePoint();
+    suivanteSerie();
   }
 
   function introPartie(p) {
-    var parties = C.POINT_PARTIES.map(function (x) { return x.id; });
+    var parties = serie().parties.map(function (x) { return x.id; });
     var n = parties.indexOf(p) + 1;
     var nb = S.liste.filter(function (q) { return q.domaine === p; }).length;
     var min = Math.max(1, Math.round(nb * SECONDES_POINT / 60));
-    var P = partiePoint(p);
+    var P = partieSerie(p);
     var points = parties.map(function (d, i) {
       var cls = i < n - 1 ? ' fait' : i === n - 1 ? ' actuel' : '';
-      return '<span class="bilan-point' + cls + '" title="' + esc(partiePoint(d).titre || d) + '"></span>';
+      return '<span class="bilan-point' + cls + '" title="' + esc(partieSerie(d).titre || d) + '"></span>';
     }).join('');
     afficher(carte(
       '<p class="bilan-etape">' + x('domaine.partie', { n: n, total: parties.length }) + '</p>' +
@@ -2583,16 +2709,16 @@
       '<div class="bilan-actions">' + bouton('go', x('domaine.go')) + bouton('pause', x('domaine.pause'), 'btn-outline') + '</div>',
       'bilan-domaine-intro'));
     ACTIONS = {
-      go: function () { S.introsVues[p] = true; suivantePoint(); },
+      go: function () { S.introsVues[p] = true; suivanteSerie(); },
       pause: function () { pause(); },
     };
   }
 
-  function questionPoint() {
+  function questionSerie() {
     var item = S.liste[S.index];
     var id = item.id;
-    var q = C.POINT_INDEX[id].q;
-    var t = qPoint(id);
+    var q = serie().index[id].q;
+    var t = qSerie(id);
     var multi = q.type === 'plusieurs';
     var v = S.reponses[id];
     var libelles = (q.type === 'qui' ? (QP.qui || []) : (t.o || [])).map(lit);
@@ -2618,9 +2744,9 @@
     }
     var repondu = multi ? nbCoches() > 0 : Number.isInteger(v);
     var avecSuivante = multi || S.revoir || Number.isInteger(v);
-    var secu = C.POINT_INDEX[id].partie === 'securite';
+    var secu = serie().index[id].partie === 'securite';
     afficher(carte(
-      '<div class="bilan-q-tete"><span class="bilan-q-domaine">' + esc(ins(partiePoint(item.domaine).titre || '')) + '</span>' +
+      '<div class="bilan-q-tete"><span class="bilan-q-domaine">' + esc(ins(partieSerie(item.domaine).titre || '')) + '</span>' +
       '<span>' + x('question.progression', { n: S.index + 1, total: total }) + '</span></div>' +
       '<div class="bilan-barre" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '"><span style="width:' + pct + '%"></span></div>' +
       '<h2 class="bilan-q-texte">' + esc(ins(lit(t.q))) + '</h2>' +
@@ -2648,7 +2774,7 @@
         var val = +b.getAttribute('data-v');
         S.reponses[id] = val;
         sauver(false);
-        if (S.revoir) { questionPoint(); return; }
+        if (S.revoir) { questionSerie(); return; }
         racine.querySelectorAll('.bilan-option').forEach(function (o) {
           var oui = o === b;
           o.classList.toggle('choisie', oui);
@@ -2656,7 +2782,7 @@
         });
         var session = S;
         setTimeout(function () {
-          if (S === session && S.liste[S.index] && S.liste[S.index].id === id && racine.querySelector('.bilan-question--point')) avancerPoint();
+          if (S === session && S.liste[S.index] && S.liste[S.index].id === id && racine.querySelector('.bilan-question--point')) avancerSerie();
         }, 220);
       },
       cocher: function (b) {
@@ -2676,20 +2802,20 @@
           if (!nbCoches()) return erreurMulti('question.choixManque');
           S.reponses[id] = S.coches;
           sauver(false);
-          return avancerPoint();
+          return avancerSerie();
         }
-        if (Number.isInteger(S.reponses[id])) avancerPoint();
+        if (Number.isInteger(S.reponses[id])) avancerSerie();
       },
       precedente: function () {
         if (multi && nbCoches()) S.reponses[id] = S.coches;
         S.index = Math.max(0, S.index - 1);
         S.coches = null;
         S.introsVues[S.liste[S.index].domaine] = true;
-        questionPoint();
+        questionSerie();
       },
       pause: function () {
         if (multi && nbCoches()) { S.reponses[id] = S.coches; S.coches = null; }
-        pause(function () { questionPoint(); });
+        pause(function () { questionSerie(); });
       },
     };
   }
@@ -2781,7 +2907,7 @@
   function pause(reprise) {
     var session = S;
     sauver(false);
-    var p = session.formule === 'point' ? C.progressionPoint(session.reponses)
+    var p = session.formule ? C.SERIES[session.formule].progression(session.reponses)
       : C.progression(session.situation, session.reponses, session.percu || undefined);
     afficher(carte(
       bandeauQui(session) +
@@ -2793,7 +2919,7 @@
       bouton('copierMoi', x('invitation.copierMonLien'), 'btn-outline') + '</div>' +
       blocLien(session.moi && session.moi.email), 'bilan-pause'));
     ACTIONS = {
-      reprendre: function () { S = session; if (reprise) reprise(); else if (session.formule === 'point') suivantePoint(); else suivante(); },
+      reprendre: function () { S = session; if (reprise) reprise(); else if (session.formule) suivanteSerie(); else suivante(); },
       copierMoi: function (b) { copier(lienPersonnel(session.id, session.jeton), b); },
       envoyerLien: function (b) { envoyerLien(b, session.id, session.jeton); },
     };
@@ -2801,7 +2927,7 @@
 
   function terminer() {
     var session = S;
-    if (session.formule === 'point') return terminerPoint(session);
+    if (session.formule) return terminerSerie(session);
     // L'adresse où envoyer le rapport, demandée ici du 21 au 25 octobre
     // 2026, obligatoire au départ du 25 au 27 octobre, facultative au départ
     // depuis : sans elle, le serveur ne marque pas fini, et qui ne l'a pas
@@ -2837,8 +2963,9 @@
 
   // Le point : l'adresse si elle manque, puis « fini » ; le rapport attend
   // alors son paiement (ouvrirResultat, l'écran « prêt »).
-  function terminerPoint(session) {
-    if (!session.moi.email || session.moi.rappel === false) return ecranEmail(session);
+  function terminerSerie(session) {
+    // Le bilan célibataire n'envoie que le lien du rapport : rien à annoncer.
+    if (!session.moi.email || (session.formule === 'point' && session.moi.rappel === false)) return ecranEmail(session);
     afficher(carte('<p class="bilan-centre">' + x('chargement') + '</p>', 'bilan-chargement'), true);
     sauver(true, function (r) {
       if (r.statut === 409) return ouvrirResultat(session.entree);
@@ -2847,9 +2974,9 @@
       if (r.json.emailManque) { S = session; session.moi.email = null; return ecranEmail(session); }
       // Il manque une réponse : on la pose.
       S = session;
-      S.index = premierSansReponsePoint();
+      S.index = premierSansReponseSerie();
       S.coches = null;
-      suivantePoint();
+      suivanteSerie();
     });
   }
 
@@ -2897,7 +3024,7 @@
         // case des offres par e-mail (du 30 novembre au 4 décembre 2026)
         // n'est plus proposée : sans `offres`, le serveur garde un accord
         // déjà donné.
-        appel('email', { id: session.id, jeton: session.jeton, email: email, rappel: true, reprise: session.mode !== 'solo' && !unTel }).then(function (r) {
+        appel('email', { id: session.id, jeton: session.jeton, email: email, rappel: session.formule === 'celib' ? undefined : true, reprise: session.mode !== 'solo' && !unTel }).then(function (r) {
           b.disabled = false;
           if (r.statut !== 200) return erreur(r.json.erreur === 'email' ? 'creation.emailFaux' : 'erreurs.serveur');
           session.moi.email = r.json.email || email;
@@ -2909,10 +3036,10 @@
       precedente: function () {
         S = session;
         S.index = Math.max(0, S.liste.length - 1);
-        if (S.formule === 'point') {
+        if (S.formule) {
           S.coches = null;
           S.introsVues[S.liste[S.index].domaine] = true;
-          return questionPoint();
+          return questionSerie();
         }
         S.phase = S.mode === 'solo' && percuDemandee(S.liste[S.index].id) ? 'autre' : 'moi';
         S.introsVues[S.liste[S.index].domaine] = true;
@@ -3073,7 +3200,7 @@
     var r = prixAvecOffre(etat) || prixRegion(etat);
     var c = r ? r.centimes : (CFG.prixCentimes || etat.prix || 0);
     var deux = MODE !== 'solo' && c > 0;
-    var comparaison = FORMULE === 'point' ? tr('paywall.comparaison', '') : '';
+    var comparaison = FORMULE ? tr('paywall.comparaison', '') : '';
     var pastille = r ? (r.offre ? '' : r.badge) : promo ? promo.badge : '';
     var html = '<div class="bilan-prix' + (deux ? ' bilan-prix--deux' : '') + '">' +
       (r && r.offre ? '<p class="bilan-prix-pastille">' + pastilleOffre(r) + '</p>'
@@ -3136,7 +3263,7 @@
   // son seuil : rien alors. La partie entre [[ ]] passe en gras.
   function lignePreuve() {
     var p = CFG.preuves || {};
-    var texte = (FORMULE === 'point' || MODE === 'solo') ? p.seul : p.rapport;
+    var texte = FORMULE === 'celib' ? p.celib : (FORMULE === 'point' || MODE === 'solo') ? p.seul : p.rapport;
     if (!texte || typeof texte !== 'string') return '';
     var phrase = esc(texte).replace(/\[\[(.+?)\]\]/, '<strong class="bilan-achats-n">$1</strong>');
     var pile = [['rose', 'joie'], ['violet', 'salut'], ['rose', 'mignon']].map(function (m, i) {
@@ -3213,7 +3340,7 @@
   // Le sommaire du rapport et sa couverture à leurs prénoms : les chapitres
   // de rapport.mjs (chapitresListe), dans le même ordre.
   function sommaire(etat) {
-    if (FORMULE === 'point') return sommairePoint(etat);
+    if (FORMULE) return sommaireSerie(etat);
     // Le rapport version 5 (29 novembre 2026) : la lettre du début (à deux),
     // les profils, la façon de fonctionner à deux, et le plan.
     var cles = (MODE === 'solo' ? [] : ['lecture']).concat(['synthese', 'carte', 'profils', 'dynamiques', 'conversations', 'bloquants'])
@@ -3457,8 +3584,8 @@
   // Les deux ont fini, rien n'est payé : un seul écran, l'offre.
   function aDebloquer(entree, res, message) {
     MODE = res.mode === 'solo' ? 'solo' : 'duo';
-    FORMULE = res.formule === 'point' ? 'point' : null;
-    if (FORMULE === 'point') return aDebloquerPoint(entree, res, message);
+    FORMULE = formuleDe(res.formule);
+    if (FORMULE) return aDebloquerSerie(entree, res, message);
     var moi = res.role === 'a' ? res.a : res.b;
     var autre = res.role === 'a' ? res.b : res.a;
     var etat = {
@@ -3568,6 +3695,22 @@
         return '<div class="bilan-tuile bilan-tuile--' + t[0] + '"><span class="bilan-tuile-n">' + t[1] + '</span><span class="bilan-tuile-l">' + t[2] + '</span></div>';
       }).join('') + '</div>';
   }
+  // Le bilan célibataire : le profil par son nom, trois jauges et le nombre
+  // de freins (C.apercuCelib). Ce que le profil veut dire, le nom des freins
+  // et le plan sont dans le rapport.
+  function blocApercuCelib(ap, moi) {
+    var titre = lireTexte(QP && QP.rapport, 'profils.' + ap.profil + '.titre');
+    var acc = function (t) { return esc(ins(C.accorder(String(t || ''), moi.genre))); };
+    var pc = LANG === 'nl' || LANG === 'ja' ? '%' : '\u00a0%';
+    var jauge = function (cle, v) {
+      return '<div class="bilan-jauge bilan-jauge--' + cle + '"><p class="bilan-jauge-tete"><span>' + acc(lireTexte(QP && QP.rapport, 'essentiel.' + cle)) + '</span><strong>' + esc(nombre(v)) + pc + '</strong></p>' +
+        '<div class="bilan-jauge-piste" aria-hidden="true"><span style="width:' + Math.max(3, Math.min(100, v)) + '%"></span></div></div>';
+    };
+    return '<div class="bilan-pret-etat bilan-pret-etat--celib"><p class="bilan-pret-etat-lib">' + x('paywall.etat') + '</p>' +
+      '<p class="bilan-pret-etat-titre">' + acc(titre) + '</p></div>' +
+      '<div class="bilan-jauges">' + jauge('place', ap.place) + jauge('confiance', ap.confiance) + jauge('occasions', ap.occasions) + '</div>' +
+      '<p class="bilan-jauges-freins">' + x('paywall.freins' + (ap.freins === 0 ? '0' : ap.freins === 1 ? 'Un' : 'N'), { n: nombre(ap.freins) }) + '</p>';
+  }
   // Ce que le rapport dit en plus, sous un cadenas.
   function blocVerrou(ap, autre) {
     var liste = tr(ap && ap.securite === 'alerte' ? 'paywall.verrouSecurite' : 'paywall.verrou', []);
@@ -3580,9 +3723,10 @@
   // Le sommaire : la couverture à son prénom et les chapitres, dans l'ordre
   // du rapport (C.chapitresPoint).
   var apercuOffre = null;
-  function sommairePoint(etat) {
+  function sommaireSerie(etat) {
     var ap = apercuOffre || {};
-    var cles = C.chapitresPoint(ap.priorite || 'etat', ap.securite === 'alerte');
+    var cles = FORMULE === 'celib' ? C.chapitresCelib(ap.priorite || 'profil', !!ap.histoires)
+      : C.chapitresPoint(ap.priorite || 'etat', ap.securite === 'alerte');
     var titre = function (k) { return esc(ins(C.accorder(String(lireTexte(QP && QP.rapport, 'chapitres.' + k) || k), etat.moi.genre))); };
     var couv = '<div class="bilan-couv bilan-couv--point" aria-hidden="true"><p class="bilan-couv-de">' + esc(ins(lireTexte(QP && QP.rapport, 'surtitre') || '')) + '</p>' +
       '<p class="bilan-couv-noms">' + esc(etat.moi.prenom) + '</p>' +
@@ -3592,11 +3736,11 @@
         return '<li><span class="bilan-sommaire-num">' + (i < 9 ? '0' : '') + (i + 1) + '</span><span>' + titre(k) + '</span></li>';
       }).join('') + '</ol></div>';
   }
-  function aDebloquerPoint(entree, res, message) {
+  function aDebloquerSerie(entree, res, message) {
     chargement();
-    preparerPoint().then(function () {
+    preparerSerie().then(function () {
       var moi = res.a;
-      var autre = res.b;
+      var autre = res.b || res.a;
       var ap = apercuOffre = res.apercu || null;
       var alerte = !!(ap && ap.securite === 'alerte');
       var etat = {
@@ -3612,13 +3756,13 @@
         offre(etat, true,
           '<p class="bilan-pret-sur">' + esc(ins(lireTexte(QP && QP.rapport, 'surtitre') || '')) + '</p>' +
           '<h2 class="bilan-titre bilan-pret-titre">' + x('paywall.pretTitre', { moi: moi.prenom }) + '</h2>' +
-          (ap ? blocApercuPoint(ap, moi, autre) + blocVerrou(ap, autre.prenom) : '')));
-      compterVue('offre_vue', { mode: 'solo', id: entree.id, cle: res.region || '', formule: 'point' });
+          (ap ? (FORMULE === 'celib' ? blocApercuCelib(ap, moi) : blocApercuPoint(ap, moi, autre)) + blocVerrou(ap, autre.prenom) : '')));
+      compterVue('offre_vue', { mode: 'solo', id: entree.id, cle: res.region || '', formule: FORMULE });
       ACTIONS = actionsOffre(entree, 'solo');
       surveillerColle();
       surveillerAchat(entree, 'solo');
       suivreOffre(entree);
-    }).catch(function () { messageErreur('reseau', function () { aDebloquerPoint(entree, res, message); }); });
+    }).catch(function () { messageErreur('reseau', function () { aDebloquerSerie(entree, res, message); }); });
   }
 
   function retourPaiement(id, session) {
@@ -3670,15 +3814,15 @@
 
   function rapport(entree, res, message) {
     MODE = res.mode === 'solo' ? 'solo' : 'duo';
-    FORMULE = res.formule === 'point' ? 'point' : null;
+    FORMULE = formuleDe(res.formule);
     feuilleRapport();
-    if (FORMULE === 'point') {
+    if (FORMULE) {
       // Le gabarit du point et ses textes arrivent à la demande.
       chargement();
-      Promise.all([preparerPoint(), scriptRapportPoint()]).then(function () {
-        var corps;
+      Promise.all([preparerSerie(), scriptRapportSerie()]).then(function () {
+        var corps, g = gabaritSerie();
         try {
-          corps = window.QCBilanRapportPoint.rapportPointHtml(res, QP, optionsRapport()).html;
+          corps = window[g.nom][g.html](res, QP, optionsRapport()).html;
         } catch (e) {
           return messageErreur('serveur', function () { ouvrirResultat(entree, message); });
         }
@@ -3788,6 +3932,7 @@
   // ailleurs (?src=, ?mode=). L'adresse est alors nettoyée tout de suite :
   // l'adresse d'une page ne porte jamais de source (voir audience.js).
   var srcVisite = null;
+  var CLE_SRC = 'qc-bilan-src' + (PRODUIT ? '-' + PRODUIT : '');
   function arrivee(query) {
     var src = query.get('src'), mode = query.get('mode'), clic = null;
     try {
@@ -3801,7 +3946,7 @@
     }
     if (src && /^[a-z0-9-]{1,40}$/.test(src)) {
       srcVisite = src;
-      try { sessionStorage.setItem('qc-bilan-src', src); } catch (e) { /* rien */ }
+      try { sessionStorage.setItem(CLE_SRC, src); } catch (e) { /* rien */ }
     }
     if (mode === 'solo' || mode === 'duo') modeDemande = mode;
     if (query.has('src') || query.has('mode')) {
@@ -3813,7 +3958,7 @@
     }
   }
   function source() {
-    try { return sessionStorage.getItem('qc-bilan-src') || srcVisite || 'direct'; } catch (e) { return srcVisite || 'direct'; }
+    try { return sessionStorage.getItem(CLE_SRC) || srcVisite || 'direct'; } catch (e) { return srcVisite || 'direct'; }
   }
   // La page, le bouton « Commencer » et chaque écran du parcours, comptés une
   // fois par visite (21 octobre 2026 : le bouton l'était à chaque clic, 240
@@ -3821,8 +3966,9 @@
   // `cle` la cause d'une erreur du départ, `id` limite à une évaluation.
   function compterVue(quoi, o) {
     o = o || {};
-    var point = o.formule === 'point';
-    var cle = 'qc-bilan-' + quoi + (point ? '-point' : '') + (o.cle ? '-' + o.cle : '') + (o.id ? '-' + o.id : '');
+    // Sur la page du bilan célibataire, tout se compte sous son nom.
+    var formule = PRODUIT || (o.formule === 'point' ? 'point' : null);
+    var cle = 'qc-bilan-' + quoi + (formule ? '-' + formule : '') + (o.cle ? '-' + o.cle : '') + (o.id ? '-' + o.id : '');
     try {
       if (sessionStorage.getItem(cle)) return;
       sessionStorage.setItem(cle, '1');
@@ -3832,7 +3978,7 @@
     var corps = { quoi: quoi, src: source() };
     if (o.mode === 'solo' || o.mode === 'duo') corps.mode = o.mode;
     if (o.cle) corps.cle = o.cle;
-    if (point) corps.formule = 'point';
+    if (formule) corps.formule = formule;
     appel('vue', corps).catch(function () {});
   }
 
@@ -3841,7 +3987,7 @@
   function repriseSurLaPage() {
     var zone = document.getElementById('bilan-reprise');
     if (!zone) return;
-    var liste = lireListe();
+    var liste = lireMiennes();
     if (!liste.length) { zone.hidden = true; zone.innerHTML = ''; return; }
     var e = liste[0];
     // Un couple sur ce téléphone : leurs deux prénoms.
@@ -3887,7 +4033,7 @@
       preparer().then(function () {
         // Une seule évaluation sur l'appareil (deux entrées pour un couple
         // sur un seul téléphone) : elle s'ouvre tout de suite.
-        var ids = lireListe().map(function (e) { return e.id; }).filter(function (v, i, t) { return t.indexOf(v) === i; });
+        var ids = lireMiennes().map(function (e) { return e.id; }).filter(function (v, i, t) { return t.indexOf(v) === i; });
         if (ids.length === 1) ouvrir(entreeAOuvrir(ids[0])); else accueil();
       }).catch(function () { messageErreur('reseau'); });
       return;

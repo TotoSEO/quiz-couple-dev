@@ -169,6 +169,12 @@ de centimes, ne reviennent pas) : page de vente, cent questions, paiement,
 retour sur la page, e-mail du rapport avec le PDF, vente comptée dans
 l'admin.
 
+Le bilan célibataire (24 décembre 2026) passe par le même compte, la même
+fonction et le même webhook : rien à créer dans Stripe. Son nom et sa description
+sur la page de paiement sont dans `PRODUIT_CELIB` (serveur.mjs), son prix dans
+`PRIX_CELIB_CENTIMES` et `PRIX_CELIB_REGIONS` (coeur.mjs), et « Évaluation de couple
+· santé » joue sa vente jusqu'à la page Stripe.
+
 ## 7. Ensuite
 
 - **Suivre** : onglet Bilan de l'admin. Visites de la page, bilans démarrés,

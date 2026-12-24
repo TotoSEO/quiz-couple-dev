@@ -23,7 +23,10 @@
 // SUPABASE_SERVICE_ROLE_KEY en local. Rien de personnel n'est écrit au journal.
 
 import { createHash } from 'node:crypto';
-import { etapes, partiesPoint, analyserPoint, POINT_MOTIFS, POINT_PRIORITES, POINT_DUREES } from '../supabase/functions/_shared/bilan/coeur.mjs';
+import {
+  etapes, partiesPoint, analyserPoint, POINT_MOTIFS, POINT_PRIORITES, POINT_DUREES,
+  SERIES, analyserCelib, CELIB_AGES, CELIB_SITUATIONS, CELIB_PRIORITES,
+} from '../supabase/functions/_shared/bilan/coeur.mjs';
 
 const BUCKET = 'bilan-rapports';
 const fmt = (options) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', ...options });
@@ -45,6 +48,43 @@ export function retraitsPour(ligne) {
   const ajoute = (liste, quand, evenement, cle = '', montant = 0) => {
     if (quand) liste.push({ jour: jourParis(quand), evenement, cle, n: 1, montant });
   };
+  // Le bilan célibataire (24 décembre 2026) ne compte que ses propres
+  // événements, `_celib` : aucun de ceux de l'évaluation (bilan_compte,
+  // migration 20261104120000).
+  if (ligne.formule === 'celib') {
+    const montantCelib = Number(ligne.paiement_montant) || 0;
+    ajoute(surs, ligne.cree_le, 'cree_celib', s);
+    ajoute(surs, ligne.a_fini, 'fini_celib', s);
+    ajoute(surs, ligne.renonciation_le, 'paiement_ouvert_celib', s);
+    ajoute(surs, ligne.paye_le, 'paye_celib', s, montantCelib);
+    ajoute(surs, ligne.rembourse_le, 'rembourse_celib', s, montantCelib);
+    if (ligne.rapport_statut === 'pret') ajoute(surs, ligne.rapport_maj, 'rapport_pret');
+    for (const e of Array.isArray(ligne.envois) ? ligne.envois : []) ajoute(surs, e && e.le, e && e.ok ? 'envoi_ok' : 'envoi_echec');
+    const memeJour = [];
+    const rep = ligne.a_reponses || {};
+    if (!vide(rep)) {
+      if (ligne.a_fini) {
+        const an = analyserCelib(rep);
+        ajoute(surs, ligne.a_fini, 'celib_profil', an.profil);
+        ajoute(surs, ligne.a_fini, 'celib_frein', an.freins.length ? an.freins[0].id : 'aucun');
+      }
+      memeJour.push({ evenement: 'commence_celib', cle: s });
+      const parties = SERIES.celib.partiesDe(rep);
+      for (const p of parties.entrees) memeJour.push({ evenement: 'celib_partie_entree', cle: p });
+      for (const p of parties.finies) memeJour.push({ evenement: 'celib_partie_finie', cle: p });
+      for (const [id, evenement, liste] of [['cd1', 'celib_age', CELIB_AGES], ['cd2', 'celib_situation', CELIB_SITUATIONS], ['cd4', 'celib_priorite', CELIB_PRIORITES]]) {
+        if (Number.isInteger(rep[id]) && liste[rep[id]]) memeJour.push({ evenement, cle: liste[rep[id]] });
+      }
+    }
+    const jours = [ligne.cree_le, ligne.a_fini].filter(Boolean).map(jourParis);
+    const unJour = jours.length > 1 && jours.every((j) => j === jours[0]);
+    return {
+      surs,
+      unJour,
+      jour: unJour ? jours[0] : null,
+      memeJour: memeJour.map((x) => ({ ...x, jour: unJour ? jours[0] : null, n: 1, montant: 0 })),
+    };
+  }
   ajoute(surs, ligne.cree_le, 'cree', s);
   if (solo) ajoute(surs, ligne.cree_le, 'cree_solo', s);
   if (point) ajoute(surs, ligne.cree_le, 'cree_point', s);
@@ -179,7 +219,7 @@ async function lister(db, empreintes) {
   console.log(`${lignes.length} évaluation(s) payée(s), de la plus ancienne à la plus récente :`);
   for (const l of lignes) {
     const marquee = [l.a_email, l.b_email, l.paiement_email].some((e) => e && empreintes.includes(empreinte(e)));
-    console.log(`  ${l.id.slice(0, 8)} · ${l.formule === 'point' ? 'point' : l.mode} · ${l.lang} · source ${l.src || 'direct'} · créée ${heureParis(l.cree_le)} · payée ${heureParis(l.paye_le)}`
+    console.log(`  ${l.id.slice(0, 8)} · ${l.formule || l.mode} · ${l.lang} · source ${l.src || 'direct'} · créée ${heureParis(l.cree_le)} · payée ${heureParis(l.paye_le)}`
       + ` · PDF ${l.rapport_statut || '-'}${l.rembourse_le ? ' · remboursée' : ''}`
       + (marquee ? ' · ★ adresse donnée' : ''));
   }

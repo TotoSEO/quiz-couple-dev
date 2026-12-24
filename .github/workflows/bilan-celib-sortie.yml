@@ -1,0 +1,45 @@
+name: Bilan célibataire · annonce de la sortie
+
+# Prévient, une seule fois chacun, les gens qui avaient laissé leur adresse
+# sur la carte « le bilan célibataire arrive bientôt » (bilan/celib-sortie.mjs,
+# action interne prevenir_celib de la fonction bilan) : cinquante par jour au
+# plus, pour garder la place du lien d'un rapport payé dans le plan d'envoi.
+# Chaque matin tant qu'il en reste ; à retirer quand le journal dit « plus
+# personne à prévenir ». « Run workflow » avec essai ne fait rien partir.
+
+on:
+  schedule:
+    - cron: '23 9 * * *'
+  workflow_dispatch:
+    inputs:
+      essai:
+        description: "Essai : ne rien envoyer"
+        type: boolean
+        default: true
+
+concurrency:
+  group: bilan-celib-sortie
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  annonce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
+      ESSAI: ${{ inputs.essai && 'essai' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            bilan/celib-sortie.mjs
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Annonce
+        run: node bilan/celib-sortie.mjs $ESSAI

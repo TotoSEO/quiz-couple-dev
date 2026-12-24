@@ -26,6 +26,7 @@ import { createT, createTgd, loadTranslations } from './i18n.js';
 // sa couverture : la page du livre le reprend dans son titre.
 import { cent as centDuLivre } from '../../livre/commun/cent.mjs';
 import { buildGitDateIndex, dateLaPlusRecente } from './git-dates.js';
+import { PICTOS_PAIEMENT } from './pictos-paiement.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const TEMPLATES_DIR = path.resolve(__dirname, '../templates');
@@ -158,8 +159,10 @@ const ROUTE_SLUGS_PUBLIES = Object.fromEntries(Object.entries(ROUTE_SLUGS).map((
 // programmé, et ils reviennent seuls le jour où il ouvre.
 for (const l of LANGUAGES) {
   if (bilanOuvertPour(l)) continue;
-  const p = getLocalizedPath('bilanCouple', l);
-  if (p) FUTURE_BLOG_URLS.add(p);
+  for (const r of ['bilanCouple', 'bilanCelib']) {
+    const p = getLocalizedPath(r, l);
+    if (p) FUTURE_BLOG_URLS.add(p);
+  }
 }
 
 // Le prix du rapport du bilan, lu dans le module partagé avec le serveur
@@ -186,6 +189,8 @@ const BILAN_CONST = (() => {
     // « Le point sur ma relation » (le seul(e) depuis le 4 novembre 2026),
     // sans réduction.
     prixPoint: lis('PRIX_POINT_CENTIMES', 490),
+    // « Le bilan célibataire » (24 décembre 2026), sans réduction non plus.
+    prixCelib: lis('PRIX_CELIB_CENTIMES', 490),
     // Le sondage des célibataires (carte des tests célibataires) : les sujets
     // et les situations que l'action `celib` accepte.
     sujetsCelib: lisListe('SUJETS_CELIB'),
@@ -269,6 +274,7 @@ function prixBilan(lang) { return formatPrix(prixBilanCentimes(), lang); }
 function prixBilanBase(lang) { return formatPrix(BILAN_CONST.prix, lang); }
 // Le prix du point sur ma relation, jamais réduit.
 function prixBilanPoint(lang) { return formatPrix(BILAN_CONST.prixPoint, lang); }
+function prixBilanCelib(lang) { return formatPrix(BILAN_CONST.prixCelib, lang); }
 // La réduction affichée : pastille (« -20 % en ce moment »), prix habituel
 // barré et prix réduit, textes `promoBilan` de common.json. `html` est le
 // prix barré suivi du nouveau, avec ce qu'en lit un lecteur d'écran ;
@@ -314,7 +320,7 @@ function promoBilanPour(lang) {
 // (l'évaluation est réservée aux majeurs) et les pages où l'on ne vend pas
 // l'évaluation : emprise, manipulation, infidélité, et pour les articles la
 // même règle que la bannière du bas (entreeArticle).
-const PAGES_SANS_BANDEAU = new Set(['bilanCouple', 'admin', 'quizAdo', 'testEmprise', 'testPervers', 'testInfidelite', 'testLoveBombing', 'testGaslighting', 'livreQuizCouple', 'themeAstral']);
+const PAGES_SANS_BANDEAU = new Set(['bilanCouple', 'bilanCelib', 'admin', 'quizAdo', 'testEmprise', 'testPervers', 'testInfidelite', 'testLoveBombing', 'testGaslighting', 'livreQuizCouple', 'themeAstral']);
 function bandeauPromoPour(routeKey, articleMeta, lang) {
   if (!bilanOuvertPour(lang) || !BILAN_PROMO) return false;
   if (articleMeta) return !!entreeArticle(articleMeta, lang);
@@ -340,31 +346,36 @@ function bandeauLivrePour(routeKey, articleMeta, lang) {
   return !(entree && (entree.groupe === 'doute' || entree.formule === 'point'));
 }
 
-// La carte « le bilan célibataire arrive bientôt » (celib-bientot.js,
-// 4 novembre 2026) : à l'écran de résultat des tests célibataires
-// (FAMILLES_NAV.celib), elle demande la situation et les sujets qui
-// intéresseraient, et l'adresse si on veut être prévenu. Seulement là où
-// l'évaluation est ouverte : la politique de confidentialité ne décrit le
-// sondage qu'avec elle. Ses textes sont ceux du sondage de l'évaluation
-// (app.celib de {lang}/bilan.json, `carte` pour ce qui lui est propre) ; elle
-// ne se pose pas sous les verdicts de CELIB_SANS_CARTE (le premier verdict de
-// « dois-je me remettre avec mon ex » parle de peur et de violence).
+// La carte du bilan célibataire (partials/celib-carte.ejs, 24 décembre 2026) :
+// du 4 novembre au 23 décembre 2026, une carte « le bilan célibataire arrive
+// bientôt » demandait à la fin des tests célibataires ce qui intéresserait
+// (1 516 réponses, 16 500 cartes vues). Le bilan existe maintenant, et la
+// carte y mène : à l'écran de résultat (js/celib-carte.js, qui compte
+// toujours les cartes vues et touchées page par page), en bas des tests de la
+// famille, sous les articles de ARTICLES_CELIB et sur l'accueil. Rien sous un
+// verdict qui parle de violence (CELIB_SANS_CARTE, le titre du verdict).
 const CELIB_SANS_CARTE = { testRemettreEx: ['gd:remettreEx.r1_t'] };
-const CLES_CARTE_CELIB = ['question', 'sujets', 'autre', 'email', 'consentement', 'emailAide', 'confidentialite',
-  'envoyer', 'choixManque', 'consentManque', 'merciTitre', 'merci', 'merciEmail', 'carte'];
-function carteCelibPour(routeKey, lang, t) {
-  if (!FAMILLES_NAV.celib.includes(routeKey) || !bilanOuvertPour(lang)) return null;
-  const celib = t('bilan:app.celib', null);
-  if (!celib || !celib.carte || !celib.sujets) return null;
-  const textes = {};
-  for (const k of CLES_CARTE_CELIB) if (celib[k] != null) textes[k] = celib[k];
+const ARTICLES_CELIB = new Set(['rester-ami-avec-son-ex', 'mon-ex-etait-il-le-bon', 'les-phases-de-la-rupture-chez-l-homme', 'questions-a-poser-a-son-crush']);
+// Le nom court de la page dans la source (« testEncoreAmoureuxEx » →
+// « encore-amoureux-ex »), le même que dans l'onglet de l'admin.
+const idCelib = (routeKey) => routeKey.replace(/^test/, '').replace(/[A-Z]/g, (c) => '-' + c.toLowerCase()).replace(/^-/, '');
+function celibProduitPour(routeKey, lang, t, articleMeta) {
+  const chemin = bilanOuvertPour(lang) ? getLocalizedPath('bilanCelib', lang) : null;
+  if (!chemin || routeKey === 'bilanCelib') return null;
+  const c = t('bilan-celibataire:carte', null);
+  if (!c || !c.titre) return null;
+  const test = !articleMeta && FAMILLES_NAV.celib.includes(routeKey);
+  const article = !!articleMeta && ARTICLES_CELIB.has(articleMeta.internalSlug);
+  if (!test && !article && !['home', 'bilanCouple'].includes(routeKey)) return null;
   return {
+    chemin, c, test, article,
+    id: article ? 'article' : test ? idCelib(routeKey) : routeKey === 'home' ? 'accueil' : 'evaluation',
+    prix: prixBilanCelib(lang),
+    visuel: `/bilan/apercu-celib-${lang}.webp`,
     page: routeKey,
-    t: textes,
-    sujets: BILAN_CONST.sujetsCelib,
-    situations: BILAN_CONST.situationsCelib,
-    graves: (CELIB_SANS_CARTE[routeKey] || []).map((k) => t(k, '')).filter(Boolean),
-    confidentialite: getLocalizedUrl('privacy', lang),
+    graves: test ? (CELIB_SANS_CARTE[routeKey] || []).map((k) => t(k, '')).filter(Boolean) : [],
+    // Ce que la page de l'évaluation dit au célibataire (bilan.js).
+    evaluation: routeKey === 'bilanCouple' ? t('bilan-celibataire:evaluation', null) : null,
   };
 }
 
@@ -372,7 +383,7 @@ function carteCelibPour(routeKey, lang, t) {
 // une langue : sans l'évaluation là où elle est fermée (bilanOuvertPour).
 function famillesPour(lang) {
   if (bilanOuvertPour(lang)) return FAMILLES_NAV;
-  return { ...FAMILLES_NAV, tests: FAMILLES_NAV.tests.filter((k) => k !== 'bilanCouple') };
+  return { ...FAMILLES_NAV, tests: FAMILLES_NAV.tests.filter((k) => k !== 'bilanCouple'), celib: FAMILLES_NAV.celib.filter((k) => k !== 'bilanCelib') };
 }
 // Les mêmes familles rangées en sections (SECTIONS_NAV), pour le menu et le
 // plan du site : sans l'évaluation là où elle est fermée, sans les pages qui
@@ -381,7 +392,7 @@ function famillesPour(lang) {
 function sectionsPour(lang) {
   const ouvert = bilanOuvertPour(lang);
   return Object.fromEntries(Object.entries(SECTIONS_NAV).map(([famille, sections]) => [famille, sections
-    .map((s) => ({ cle: s.cle, routes: s.routes.filter((k) => (ouvert || k !== 'bilanCouple') && getLocalizedPath(k, lang) !== null) }))
+    .map((s) => ({ cle: s.cle, routes: s.routes.filter((k) => (ouvert || (k !== 'bilanCouple' && k !== 'bilanCelib')) && getLocalizedPath(k, lang) !== null) }))
     .filter((s) => s.routes.length)]));
 }
 
@@ -553,10 +564,13 @@ function cssPagePour(cle) {
   if (cssPageCache.has(cle)) return cssPageCache.get(cle);
   const fichier = path.resolve(__dirname, '../css/pages', `${cle}.css`);
   let css = '';
+  // Le bilan célibataire (24 décembre 2026) prend toute la feuille de
+  // l'évaluation (page de vente et application), puis la sienne.
+  if (cle === 'bilanCelib') css = cssPagePour('bilanCouple');
   if (fs.existsSync(fichier)) {
     const r = new CleanCSS({ level: 1 }).minify(fs.readFileSync(fichier, 'utf-8'));
     if (r.errors && r.errors.length) throw new Error(`[css] pages/${cle}.css : ${r.errors.join(' ; ')}`);
-    css = r.styles;
+    css += r.styles;
   }
   cssPageCache.set(cle, css);
   return css;
@@ -1477,7 +1491,7 @@ async function fetchPersonnesBilan() {
 // réponse de la base, rien n'est écrit. QC_PREUVES=evaluation:50,seul:30,theme:40
 // les force pour un build local. Le journal du build est public : il ne dit
 // le nombre que s'il s'affiche.
-const preuvesAchats = { evaluation: null, seul: null, theme: null };
+const preuvesAchats = { evaluation: null, seul: null, celib: null, theme: null };
 async function fetchPreuvesAchats() {
   const force = String(process.env.QC_PREUVES || '').trim();
   if (force) {
@@ -1517,7 +1531,7 @@ function preuveTexte(cle, lang) {
   return brut.replace('{{n}}', new Intl.NumberFormat(lang).format(n));
 }
 function preuvesPour(lang) {
-  return { evaluation: preuveTexte('evaluation', lang), seul: preuveTexte('seul', lang), theme: preuveTexte('theme', lang) };
+  return { evaluation: preuveTexte('evaluation', lang), seul: preuveTexte('seul', lang), celib: preuveTexte('celib', lang), theme: preuveTexte('theme', lang) };
 }
 // La ligne du compteur : une petite pile des personnages (ou d'étoiles, sur
 // la page du thème astral), puis la phrase, sa partie entre [[ ]] en gras.
@@ -1794,7 +1808,7 @@ async function generatePage(routeKey, lang) {
   // sitemaps (generateSitemaps), et les liens vers elle restent suivis
   // (« noindex, follow »).
   const noindexRoutes = ['legalMentions', 'privacy', 'admin', 'ebookConfirm', 'cgv', 'themeAstral'];
-  const isNoindex = noindexRoutes.includes(routeKey) || (routeKey === 'bilanCouple' && !bilanOuvertPour(lang)) || langueCachee(lang);
+  const isNoindex = noindexRoutes.includes(routeKey) || ((routeKey === 'bilanCouple' || routeKey === 'bilanCelib') && !bilanOuvertPour(lang)) || langueCachee(lang);
   const alternates = isNoindex ? [] : getRouteAlternates(routeKey).filter(alt => alt.href);
   const canonical = getLocalizedUrl(routeKey, lang);
 
@@ -2263,15 +2277,16 @@ async function generatePage(routeKey, lang) {
     // comme source avec l'adresse. Indépendante de l'ouverture de l'évaluation.
     // Éteinte depuis le 18 décembre 2026 (PORTE_EMAIL, config.js).
     captureId: PORTE_EMAIL ? (CAPTURE_PAGES[routeKey] || null) : null,
-    // La carte « le bilan célibataire arrive bientôt » (celib-bientot.js) des
-    // tests célibataires : l'id de la page, ses textes, les verdicts sans carte.
-    carteCelib: carteCelibPour(routeKey, lang, t),
+    // La carte du bilan célibataire (celib-carte.ejs).
+    celibProduit: celibProduitPour(routeKey, lang, t, null),
+    bilanPrixCelib: prixBilanCelib(lang),
+    bilanPrixCelibCentimes: BILAN_CONST.prixCelib,
     // L'admin calcule le taux de capture (onglet Leads) : il lui faut, pour
     // chaque source de la porte, les chemins de la page dans les cinq langues.
     capturePages: routeKey === 'admin' ? CAPTURE_PAGES : null,
     // La carte « bilan célibataire » page par page (onglet Évaluation) : les
     // tests célibataires et leur nom dans le menu.
-    celibPagesAdmin: routeKey === 'admin' ? FAMILLES_NAV.celib.map((cle) => ({ cle, nom: t('common:nav.' + cle, cle) })) : null,
+    celibPagesAdmin: routeKey === 'admin' ? FAMILLES_NAV.celib.filter((cle) => cle !== 'bilanCelib').map((cle) => ({ cle, id: idCelib(cle), nom: t('common:nav.' + cle, cle) })) : null,
     bilanPrix: prixBilan(lang),
     bilanPrixBase: prixBilanBase(lang),
     bilanPromo: promoBilanPour(lang),
@@ -2285,6 +2300,7 @@ async function generatePage(routeKey, lang) {
     bandeauPromo: bandeauPromoPour(routeKey, null, lang),
     bandeauLivre: bandeauLivrePour(routeKey, null, lang),
     moyensPaiement: moyensPaiementPour(lang),
+    pictosPaiement: PICTOS_PAIEMENT,
     bilanPrixCentimes: prixBilanCentimes(),
     bilanPrixPoint: prixBilanPoint(lang),
     bilanPrixPointCentimes: BILAN_CONST.prixPoint,
@@ -2459,12 +2475,12 @@ function generateSitemaps() {
     // Skip noindex pages, admin, and frOnly routes without proper multilang support
     if (['admin', 'legalMentions', 'privacy', 'sitemap', 'ebookConfirm', 'cgv', 'themeAstral'].includes(key)) continue;
     // L'évaluation : seulement ouverte (voir noindexRoutes).
-    if (key === 'bilanCouple' && !BILAN_OUVERT) continue;
+    if ((key === 'bilanCouple' || key === 'bilanCelib') && !BILAN_OUVERT) continue;
 
     // Build URL map for available languages
     const urlsByLang = {};
     for (const lang of LANGUES_PUBLIQUES) {
-      if (key === 'bilanCouple' && !bilanOuvertPour(lang)) continue;
+      if ((key === 'bilanCouple' || key === 'bilanCelib') && !bilanOuvertPour(lang)) continue;
       if (pageEnAttente(key, lang)) continue;
       if (slugs[lang] !== undefined) {
         urlsByLang[lang] = url(lang, slugs[lang]);
@@ -2862,9 +2878,10 @@ function copyTranslationData() {
     }
     // Le point sur ma relation (le seul(e) depuis le 4 novembre 2026) : ses
     // questions et les textes de son rapport, chargés quand on en ouvre un.
-    const bilanPoint = completeParFrancais('bilan-point.json');
-    if (bilanPoint) {
-      fs.writeFileSync(path.join(dataDir, `bilan-point-${lang}.json`), JSON.stringify(bilanPoint), 'utf-8');
+    // Le bilan célibataire (24 décembre 2026) de même.
+    for (const nom of ['bilan-point', 'bilan-celib']) {
+      const textesSerie = completeParFrancais(nom + '.json');
+      if (textesSerie) fs.writeFileSync(path.join(dataDir, `${nom}-${lang}.json`), JSON.stringify(textesSerie), 'utf-8');
     }
 
     // Les 144 duos de signes pesent 70 Ko : le test par date de naissance va
@@ -3009,21 +3026,23 @@ async function copyJs() {
       `(function () {\n'use strict';\n${corps}\nwindow.QCBilanRapport = { ${noms.join(', ')} };\n})();\n`, 'utf-8');
     console.log(`[js] bilan-rapport.js construit (${noms.length} noms exportés)`);
   }
-  // Le gabarit du point sur ma relation : le calcul sur window.QCBilanCoeur,
-  // les outils du rapport sur window.QCBilanRapport (chargés avant lui par la
-  // page), et lui sous window.QCBilanRapportPoint, chargé à la demande.
-  const pointSrc = path.join(path.dirname(BILAN_COEUR_SRC), 'rapport-point.mjs');
-  if (fs.existsSync(pointSrc)) {
-    const src = fs.readFileSync(pointSrc, 'utf-8');
+  // Le gabarit du point sur ma relation et celui du bilan célibataire : le
+  // calcul sur window.QCBilanCoeur, les outils du rapport sur
+  // window.QCBilanRapport (chargés avant eux par la page), et chacun sous son
+  // nom, chargé à la demande.
+  for (const [fichier, nomFenetre] of [['rapport-point', 'QCBilanRapportPoint'], ['rapport-celib', 'QCBilanRapportCelib']]) {
+    const srcSerie = path.join(path.dirname(BILAN_COEUR_SRC), fichier + '.mjs');
+    if (!fs.existsSync(srcSerie)) continue;
+    const src = fs.readFileSync(srcSerie, 'utf-8');
     const noms = [...src.matchAll(/^export (?:const|function) ([A-Za-z_]\w*)/gm)].map(m => m[1]);
     const corps = src
       .replace(/^import \* as C from '\.\/coeur\.mjs';$/m, 'var C = window.QCBilanCoeur;')
       .replace(/^import \* as R from '\.\/rapport\.mjs';$/m, 'var R = window.QCBilanRapport;')
       .replace(/^export (const|function) /gm, '$1 ');
-    if (/^\s*(import|export)\b/m.test(corps)) throw new Error('[bilan] rapport-point.mjs : import ou export inattendu');
-    fs.writeFileSync(path.join(destDir, 'bilan-rapport-point.js'),
-      `(function () {\n'use strict';\n${corps}\nwindow.QCBilanRapportPoint = { ${noms.join(', ')} };\n})();\n`, 'utf-8');
-    console.log(`[js] bilan-rapport-point.js construit (${noms.length} noms exportés)`);
+    if (/^\s*(import|export)\b/m.test(corps)) throw new Error(`[bilan] ${fichier}.mjs : import ou export inattendu`);
+    fs.writeFileSync(path.join(destDir, `bilan-${fichier}.js`),
+      `(function () {\n'use strict';\n${corps}\nwindow.${nomFenetre} = { ${noms.join(', ')} };\n})();\n`, 'utf-8');
+    console.log(`[js] bilan-${fichier}.js construit (${noms.length} noms exportés)`);
   }
 
   // Le ciel du thème astral de couple (supabase/functions/_shared/astro/
@@ -3508,6 +3527,7 @@ async function generateBlogArticle(articleMeta, lang) {
     // la bannière de l'évaluation (astroArticlePour).
     astroArticle: astroArticlePour(articleMeta, lang),
     bilanEntree: astroArticlePour(articleMeta, lang) ? null : entreeArticle(articleMeta, lang),
+    celibProduit: celibProduitPour('article', lang, t, articleMeta),
     bilanPrix: prixBilan(lang),
     bilanPrixBase: prixBilanBase(lang),
     bilanPromo: promoBilanPour(lang),

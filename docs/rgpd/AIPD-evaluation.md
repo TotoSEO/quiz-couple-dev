@@ -19,6 +19,12 @@ La liste de la CNIL des traitements pour lesquels une analyse est
 obligatoire ne la cite pas nommément. L'analyse reste la façon la plus
 simple de montrer que les risques ont été regardés en face.
 
+Le bilan célibataire (24 décembre 2026) suit le même chemin technique que
+l'évaluation seul(e) : même table, mêmes liens personnels gardés en empreinte,
+même effacement, mêmes sous-traitants. Il ne pose aucune question d'une catégorie
+de l'article 9 et ne parle d'aucune autre personne identifiable ; les risques 1, 3
+et 5 et leurs mesures valent pour lui, les risques 2 et 4 ne s'y présentent pas.
+
 ## 1. Le contexte
 
 ### Le traitement

@@ -1,12 +1,13 @@
 {
   "title": "Allgemeine Geschäftsbedingungen",
-  "majLe": "Zuletzt aktualisiert: 21. Dezember 2026",
-  "intro": "Diese Bedingungen gelten für den Kauf des vollständigen Berichts zur {{bilan}} und für das {{theme}} auf quiz-couple.com. Die Artikel 1 bis 10 beschreiben die Beziehungsanalyse, Artikel 11 das Partnerhoroskop. Alles andere auf der Website ist kostenlos und von keinem Verkauf betroffen.",
+  "majLe": "Zuletzt aktualisiert: 24. Dezember 2026",
+  "intro": "Diese Bedingungen gelten für den Kauf des vollständigen Berichts zur {{bilan}}, zur {{celib}} und für das {{theme}} auf quiz-couple.com. Die Artikel 1 bis 10 beschreiben die Beziehungsanalyse, Artikel 11 das Partnerhoroskop und Artikel 12 die Single-Analyse. Alles andere auf der Website ist kostenlos und von keinem Verkauf betroffen.",
   "liens": {
     "contact": "Kontaktseite",
     "confidentialite": "Datenschutzerklärung",
     "bilan": "Beziehungsanalyse",
-    "theme": "Partnerhoroskop"
+    "theme": "Partnerhoroskop",
+    "celib": "Single-Analyse"
   },
   "vendeur": {
     "titre": "Der Verkäufer",
@@ -108,6 +109,18 @@
         "Für den Bericht gilt die gesetzliche Gewährleistung für digitale Inhalte (Artikel L224-25-12 ff. des französischen Verbrauchergesetzbuchs). Erscheint er nicht, ist er unvollständig oder entspricht er nicht dem, was dieser Artikel beschreibt, schreib uns über die {{contact}}: Wir beheben das kostenlos, und wenn das nicht möglich ist, erstatten wir den Preis.",
         "Die Astrologie ist keine Wissenschaft, und der Bericht ist als Spiel zu zweit zu lesen: Er sagt nichts voraus und sagt nichts Sicheres über eure Beziehung oder ihre Zukunft. Die Stellungen der Planeten werden genau berechnet, aber was man aus ihnen liest, stammt aus der astrologischen Tradition. Die Entscheidungen, die ihr in eurem Leben aufgrund des Berichts trefft, liegen allein in eurer Verantwortung.",
         "Die Vornamen, die Geschlechter sowie die Geburtsdaten und Geburtszeiten dienen nur dazu, den Bericht zu berechnen; die bei Stripe angegebene E-Mail-Adresse dient nur dazu, seinen Link zu verschicken. Alles wird sechs Monate nach der Zahlung gelöscht, oder dreißig Tage nach einer Bestellung, die nicht bezahlt wurde, und der Bericht kann jederzeit auf seiner Seite gelöscht werden. Die Einzelheiten stehen in unserer {{confidentialite}}. Die Abschnitte über Beschwerden und Schlichtung und über das anwendbare Recht (Artikel 9 und 10) sowie die Angaben zum Verkäufer gelten auch für das Partnerhoroskop."
+      ]
+    },
+    {
+      "titre": "12. Die Single-Analyse",
+      "si": "celib",
+      "p": [
+        "Was verkauft wird: ein Bericht, der aus den Antworten einer alleinstehenden Person auf vierzig Fragen entsteht. Er erklärt ihr Liebesprofil, zeichnet das Porträt des Menschen, der zu ihr passen würde, beschreibt, wie sie liebt und was sie bremst, und gibt Ideen zum Kennenlernen und einen Plan für dreißig Tage. Das Beantworten der Fragen ist kostenlos, und der Name des Profils und drei Werte werden vor dem Kauf kostenlos gezeigt; alles Weitere erst danach. Der Bericht ist ein digitaler Inhalt: Er öffnet sich auf der Seite der Analyse, und ein PDF-Dokument lässt sich über den persönlichen Link herunterladen, der per E-Mail kommt. Er ist volljährigen Personen vorbehalten.",
+        "Der Preis beträgt {{prixCelib}} inklusive aller Abgaben, einmalig und ohne Abo. Für Lateinamerika kann ein niedrigerer Preis angeboten werden: Er wird vor jeder Zahlung angezeigt, und es gilt der Preis auf der Zahlungsseite. Es fällt keine Mehrwertsteuer an (Artikel 293 B des französischen Steuergesetzbuchs). Bezahlt wird per Karte oder mit einer anderen angebotenen Zahlungsart auf der Zahlungsseite von Stripe; die Kartennummern sehen wir nie.",
+        "Vor der Zahlung kreuzt der Käufer ein Kästchen an, mit dem er verlangt, dass ihm der Bericht sofort geliefert wird, ohne das Ende der vierzehntägigen Widerrufsfrist abzuwarten, und anerkennt, dass sein Widerrufsrecht mit der Lieferung des Berichts endet (Artikel L221-28 13° des französischen Verbrauchergesetzbuchs). Der Bericht ist geliefert, sobald er nach der Zahlung auf der Seite erscheint oder sobald die E-Mail mit dem Link abgeht, je nachdem, was zuerst geschieht. Ab diesem Moment ist der Kauf endgültig: Für ein Ergebnis, das nicht gefällt oder nicht zum eigenen Selbstbild passt, wird nichts erstattet.",
+        "Für den Bericht gilt die gesetzliche Gewährleistung für digitale Inhalte (Artikel L224-25-12 ff. des französischen Verbrauchergesetzbuchs). Wenn er nicht erscheint, die Datei sich nicht öffnen lässt, er unvollständig ist oder nicht dem entspricht, was dieser Artikel beschreibt, schreib uns über die {{contact}}: Wir korrigieren ihn kostenlos und erstatten den Preis, wenn das nicht möglich ist.",
+        "Die Analyse ist ein Informationsangebot. Es sind keine Fachleute beteiligt: Sie ist weder eine Diagnose noch eine Therapie noch ein medizinischer oder psychologischer Rat, und sie verspricht keine Begegnung und sagt keine voraus. Die Entscheidungen, die du aufgrund des Berichts triffst, sind deine eigenen und liegen allein in deiner Verantwortung.",
+        "Antworten, Vorname, Geschlecht und E-Mail-Adresse dienen nur diesem Bericht. Alles wird sechs Monate nach der Zahlung gelöscht oder sechzig Tage nach der letzten Antwort, wenn nichts bezahlt wurde, und die Analyse lässt sich jederzeit auf ihrer Seite löschen. Einzelheiten stehen in unserer {{confidentialite}}. Die Abschnitte über den Verkäufer, Beschwerden und Schlichtung sowie das anwendbare Recht (Artikel 9 und 10) gelten auch für die Single-Analyse."
       ]
     }
   ]

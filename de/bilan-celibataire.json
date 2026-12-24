@@ -1,0 +1,195 @@
+{
+  "jsonLd": {
+    "name": "Single-Analyse",
+    "about": "Singleleben, Kennenlernen und Liebesprofil"
+  },
+  "lp": {
+    "badge": "Die Single-Analyse",
+    "titre": "Single? Finde heraus, was dich in der Liebe bremst und wo du anfangen kannst",
+    "sousTitre": "40 Fragen dazu, wie du Leute kennenlernst, wie viel du dir zutraust und was du suchst. Du bekommst dein Liebesprofil und einen Plan für die nächsten 30 Tage.",
+    "cta": "Meine Analyse starten",
+    "rassure": ["10 Minuten", "Fragen kostenlos", "Bericht: {{prix}}"],
+    "exemple": {
+      "sur": "Ein Beispielbericht",
+      "legende": "Ein Ausschnitt aus dem Beispielbericht einer erfundenen Person: ihr Liebesprofil, ihre drei Werte und die Bremse, die am schwersten wiegt",
+      "frein": "Was am schwersten wiegt"
+    },
+    "chiffres": [
+      { "n": "40", "l": "konkrete Fragen" },
+      { "n": "8", "l": "Liebesprofile" },
+      { "n": "10 Min.", "l": "mit Pausen, wenn du willst" },
+      { "n": "0 €", "l": "für alle Fragen" }
+    ],
+    "etapes": {
+      "titre": "So funktioniert es",
+      "liste": [
+        { "duree": "10 Min.", "titre": "Du beantwortest 40 Fragen", "texte": "Dein letztes Date, deine Sonntage, deine Ex-Beziehung, das letzte Mal, als dir jemand gefiel. Es gibt keine richtige Antwort." },
+        { "duree": "Kostenlos", "titre": "Du siehst dein Profil", "texte": "Sein Name und drei Werte erscheinen sofort: wie viel Platz du für jemanden hast, dein Selbstvertrauen und deine Gelegenheiten, Leute zu treffen." },
+        { "duree": "{{prix}}", "titre": "Du öffnest den Bericht", "texte": "Er öffnet sich auf der Seite, und du bekommst ihn auch als PDF. Du zahlst nur einmal, und nur, wenn er dich interessiert." }
+      ],
+      "note": "Die Fragen stützen sich auf psychologische Studien zu Beziehungen. Der Bericht nennt seine Quellen am Ende."
+    },
+    "rapport": {
+      "titre": "Was steht im Bericht?",
+      "intro": "Rund fünfzehn Seiten, geschrieben aus deinen Antworten. Wisch dich durch.",
+      "legende": "Seiten aus einem Beispielbericht. Hannah ist eine erfundene Person.",
+      "pages": [
+        { "img": "essentiel", "titre": "Dein Liebesprofil", "texte": "Was es bedeutet, was für dich spricht und was dich ausbremst." },
+        { "img": "freins", "titre": "Was dich bremst", "texte": "Deine Bremsen, von der schwersten zur leichtesten, jede mit dem, was hilft." },
+        { "img": "personne", "titre": "Der Mensch, der zu dir passt", "texte": "Sein Charakter, abgeleitet aus deinem, und was du beim ersten Date fragen kannst." },
+        { "img": "amour", "titre": "Wie du liebst", "texte": "Dein Bindungsstil: was dich beruhigt und was dich in die Flucht schlägt." },
+        { "img": "rencontres", "titre": "Jemanden kennenlernen", "texte": "Die Orte, die zu dir passen, und Ideen für den Gesprächsanfang." },
+        { "img": "plan", "titre": "Dein 30-Tage-Plan", "texte": "Eine einzige Sache pro Woche, ausgewählt nach deinen Bremsen." }
+      ]
+    },
+    "prix": {
+      "accroche": "Du wirst oft gefragt, warum du noch Single bist. Bei der Antwort hilft dir selten jemand.",
+      "titre": "Ein Preis, kein Abo",
+      "unite": "einmalig",
+      "aide": "Du antwortest zuerst und zahlst am Ende, nur wenn du den Bericht möchtest.",
+      "inclus": [
+        "Dein Liebesprofil, erklärt",
+        "Deine Bremsen, von der schwersten zur leichtesten",
+        "Das Porträt des Menschen, der zu dir passt",
+        "Ein 30-Tage-Plan, Woche für Woche",
+        "Der Bericht online und als PDF"
+      ]
+    },
+    "confiance": {
+      "titre": "Deine Antworten bleiben bei dir",
+      "points": [
+        { "titre": "Kein Konto", "texte": "Ein persönlicher Link, kein Passwort." },
+        { "titre": "Nichts wird veröffentlicht", "texte": "Nur du siehst deine Antworten und deinen Bericht." },
+        { "titre": "Automatisch gelöscht", "texte": "60 Tage nach der letzten Antwort ohne Zahlung, sechs Monate nach der Zahlung." },
+        { "titre": "Sichere Zahlung", "texte": "Über Stripe: Deine Karte sehen wir nie." }
+      ]
+    },
+    "definition": {
+      "titre": "Wozu dient eine Single-Analyse?",
+      "paragraphes": [
+        "Sie ist ein Moment, um dein Liebesleben ehrlich anzuschauen, ohne dich zu verurteilen. Viele Singles glauben, sie hätten Pech oder seien zu anspruchsvoll. Der Grund ist oft einfacher: Sie sehen immer dieselben Gesichter, sie warten auf den ersten Schritt des anderen, oder eine alte Geschichte nimmt noch Platz ein.",
+        "Die Analyse sagt dir, was bei dir los ist. Sie sagt dir nicht, dass du eine Beziehung brauchst! Wenn dir das Singleleben guttut, steht auch das im Bericht, und er hilft dir, es zu genießen."
+      ],
+      "momentsTitre": "Ein guter Moment dafür, wenn:",
+      "moments": [
+        "du gerade eine Trennung hinter dir hast und nicht weißt, ob es für etwas Neues zu früh ist",
+        "deine Beziehungen immer auf dieselbe Weise enden",
+        "du noch nie in einer Beziehung warst und es dir langsam schwerfällt",
+        "du von Dating-Apps müde bist und einen anderen Weg suchst"
+      ]
+    },
+    "faq": {
+      "titre": "Häufige Fragen",
+      "items": [
+        { "q": "Wie lange dauert es?", "a": "Etwa zehn Minuten. Jede Antwort wird gespeichert, du kannst also aufhören und später weitermachen." },
+        { "q": "Was ist kostenlos?", "a": "Die 40 Fragen, der Name deines Liebesprofils und deine drei Werte. Der ganze Bericht kostet {{prix}}, einmalig." },
+        { "q": "Was ist anders als bei den kostenlosen Tests auf der Website?", "a": "Ein Test beantwortet eine Frage, zum Beispiel, ob du bereit für eine neue Beziehung bist. Die Analyse schaut sich alles zusammen an: was du willst, deinen Charakter, deine Bremsen, dein Selbstvertrauen und wie du Leute kennenlernst. Deshalb kann sie dir einen Plan vorschlagen, der zu dir passt." },
+        { "q": "Ich war noch nie in einer Beziehung, geht das trotzdem?", "a": "Ja. So geht es mehr als der Hälfte der Menschen, die vor dem Start unsere Umfrage beantwortet haben. Wenn eine Frage die Vergangenheit betrifft, antwortest du so, wie du es dir vorstellst." },
+        { "q": "Passt die Analyse, egal ob ich Männer oder Frauen mag?", "a": "Ja. Die Fragen und der Bericht sprechen von „diesem Menschen“ und setzen nicht voraus, wer dir gefällt." },
+        { "q": "Sagt mir der Bericht, wann ich jemanden kennenlerne?", "a": "Nein, das kann niemand wissen. 2017 wollten Forscher aus mehr als hundert Fragen vorhersagen, wer wem gefällt, und es klappte nicht. Der Bericht zeigt dir, was du selbst in der Hand hast." },
+        { "q": "Ersetzt sie eine psychologische Beratung?", "a": "Nein. Sie ist ein Werkzeug zum Nachdenken, keine Diagnose. Wenn du unter der Einsamkeit leidest oder dich etwas Vergangenes nicht loslässt, können ein Arzt oder eine Psychologin viel helfen." },
+        { "q": "Und wenn mir der Bericht nicht gefällt?", "a": "Er entsteht aus deinen Antworten und kann etwas anderes sagen, als du erwartet hast. Sobald er geliefert ist, gibt es keine Erstattung: Vor der Zahlung bittest du darum, ihn sofort zu bekommen. Wenn die Datei ein Problem hat, beheben wir es." }
+      ]
+    },
+    "final": {
+      "titre": "Schauen wir mal nach?",
+      "texte": "Zehn Minuten jetzt, und du weißt, was du mit deiner nächsten Woche anfängst."
+    },
+    "avertissement": "Die Single-Analyse ist für Menschen ab 18 Jahren. Sie ist ein Informationsangebot, das ohne medizinische oder psychologische Fachleute geschrieben wurde, und stellt keine Diagnose.",
+    "colle": { "texte": "Single-Analyse · {{prix}}", "bouton": "Starten" },
+    "sansJs": "Die Analyse braucht JavaScript."
+  },
+  "carte": {
+    "sur": "Die Single-Analyse",
+    "titre": "Und wenn du alles auf einmal anschaust?",
+    "titreSeul": "Single? Schau, was dich bremst und wo du anfangen kannst",
+    "texteSeul": "40 Fragen dazu, wie du Leute kennenlernst, wie viel du dir zutraust und was du suchst. Du bekommst dein Liebesprofil und einen Plan für die nächsten 30 Tage.",
+    "texte": "Dieser Test beantwortet eine Frage. Die Analyse schaut, was du willst, was dich bremst, wie es um dein Selbstvertrauen steht und wie du Leute kennenlernst. Dazu bekommst du einen Plan für die nächsten 30 Tage.",
+    "points": ["Dein Liebesprofil", "Was dich am meisten bremst", "Der Mensch, der zu dir passt"],
+    "bouton": "Zu meiner Analyse",
+    "note": "40 Fragen kostenlos, der Bericht für {{prix}}"
+  },
+  "evaluation": {
+    "titre": "Single? Für dich gibt es eine eigene Analyse",
+    "texte": "Die Beziehungsanalyse vergleicht, was zwei Menschen erleben. Für dich gibt es die Single-Analyse: 40 Fragen dazu, wie du Leute kennenlernst, wie viel du dir zutraust und was du suchst.",
+    "bouton": "Zur Single-Analyse"
+  },
+  "app": {
+    "accueil": {
+      "titre": "Deine Analysen auf diesem Gerät",
+      "avec": "Die Analyse von {{autre}}",
+      "nouveau": "Eine neue Analyse starten",
+      "oublierAide": "Die Analyse wird nicht gelöscht, sie verschwindet nur von diesem Gerät. Bewahr deinen persönlichen Link auf, um sie wiederzufinden.",
+      "reprise": "Du hast eine angefangene Analyse.",
+      "repriseRapport": "Dein Bericht ist da."
+    },
+    "creation": {
+      "titre": "Deine Analyse beginnt hier",
+      "apport": [
+        "40 Fragen, etwa 10 Minuten, mit Pausen, wann du willst",
+        "Dein Profil und deine drei Werte siehst du am Ende kostenlos",
+        "Nur du siehst deine Antworten"
+      ],
+      "accordAide": "Deine Antworten dienen nur deinem Bericht. Sie werden weder gezeigt noch verkauft.",
+      "consentement": "Ich bin 18 oder älter und stimme zu, dass meine Antworten, auch die persönlichen, nur für meinen Bericht verwendet werden.",
+      "conservation": "Ohne Zahlung wird die Analyse 60 Tage nach deiner letzten Antwort gelöscht. Nach der Zahlung bleibt sie sechs Monate gespeichert. Du kannst jederzeit alles löschen. Ein Konto brauchst du nicht.",
+      "prenomManque": "Gib deinen Vornamen an.",
+      "creer": "Meine Analyse starten",
+      "prixRappel": "Die Fragen sind kostenlos. Der Bericht kostet {{prix}}, und du zahlst am Ende, wenn du ihn möchtest.",
+      "emailAide": "Der Link zu deinem Bericht als PDF kommt an diese Adresse. Sie hilft dir auch, deine Analyse wiederzufinden, wenn du die Seite schließt, und dient zu nichts anderem.",
+      "emailManque": "Gib deine E-Mail-Adresse an: Dort kommt der Link zu deinem Bericht an."
+    },
+    "domaine": { "nb": "{{n}} Fragen, etwa {{min}} Min." },
+    "question": {
+      "plusieurs": "Du kannst mehrere Antworten wählen, höchstens {{max}}.",
+      "valider": "Weiter",
+      "choixManque": "Wähl mindestens eine Antwort.",
+      "tropDeChoix": "Höchstens {{max}} Antworten. Nimm eine wieder weg, um zu wechseln."
+    },
+    "paywall": {
+      "pretTitre": "{{moi}}, deine Analyse ist fertig",
+      "etat": "Dein Liebesprofil",
+      "freins0": "In deinen Antworten steckt keine echte Bremse. Der Bericht sagt dir, worauf du bauen kannst.",
+      "freinsUn": "In deinen Antworten fällt eine Bremse auf. Der Bericht sagt dir, welche es ist und wie du sie löst.",
+      "freinsN": "In deinen Antworten fallen {{n}} Bremsen auf. Der Bericht sagt dir, welche es sind und wie du sie löst.",
+      "accroche": "Der Bericht erklärt dir dieses Profil und sagt dir, wo du anfangen kannst.",
+      "verrouTitre": "Was der Bericht dir noch sagt",
+      "verrou": [
+        "Was dein Profil bedeutet und was schon für dich spricht",
+        "Wie deine Bremsen heißen, von der schwersten zur leichtesten, und was bei jeder hilft",
+        "Das Porträt des Menschen, der zu dir passt, nach deinem Charakter",
+        "Wie du liebst: was dich beruhigt und was dich in die Flucht schlägt",
+        "Wo du jemanden kennenlernen kannst, wenn man so ist wie du, und was du sagen kannst",
+        "Dein 30-Tage-Plan, eine einzige Sache pro Woche"
+      ],
+      "prix": "{{prix}}",
+      "prixAide": "Einmalige Zahlung, kein Abo.",
+      "comparaison": "",
+      "conseiller": "",
+      "bouton": "Meinen Bericht öffnen · {{prix}}",
+      "colle": "Dein Bericht",
+      "colleBouton": "Öffnen",
+      "ferme": "Die Online-Zahlung startet sehr bald. Deine Analyse bleibt gespeichert: Schau in ein paar Tagen wieder vorbei.",
+      "immediat": "Der Bericht öffnet sich hier direkt nach der Zahlung, und der Link zum PDF kommt per E-Mail."
+    },
+    "paiement": { "annule": "Die Zahlung wurde abgebrochen. Deine Analyse ist noch da." },
+    "rapport": {
+      "ecran": {
+        "garde": "Dieser Bericht bleibt sechs Monate auf dieser Seite, nur für dich.",
+        "supprimer": "Meine Analyse löschen",
+        "supprimerAide": "Die Analyse wird sofort und endgültig gelöscht, das PDF auch. Speichere das PDF vorher.",
+        "supprime": "Deine Analyse ist gelöscht."
+      }
+    },
+    "erreurs": {
+      "introuvable": "Diese Analyse gibt es nicht mehr, oder der Link stimmt nicht.",
+      "trop": "Von diesem Anschluss wurden zu viele Analysen gestartet. Versuch es in einer Stunde noch einmal."
+    },
+    "lien": { "trop": "Zu viele E-Mails für diese Analyse. Versuch es in einer Stunde noch einmal." },
+    "retrouver": {
+      "titre": "Hast du schon eine Analyse angefangen?",
+      "bouton": "Meine Analyse wiederfinden",
+      "envoye": "Wenn es zu {{email}} eine Analyse gibt, kommt dein Link in einer Minute an. Schau auch in den Spam-Ordner."
+    }
+  }
+}

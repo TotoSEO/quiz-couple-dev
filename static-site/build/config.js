@@ -255,6 +255,9 @@ export const ROUTE_SLUGS = {
   // sont écrites dans CHEMINS de supabase/functions/_shared/bilan/serveur.mjs
   // (le retour de Stripe), un test vérifie qu'elles ne divergent pas.
   bilanCouple: { fr: 'evaluation-de-couple', en: 'relationship-assessment', es: 'evaluacion-de-pareja', de: 'beziehungsanalyse', it: 'valutazione-di-coppia', nl: 'relatiecheck', ja: 'kankei-shindan' },
+  // Le bilan célibataire payant (24 décembre 2026) : les mêmes adresses sont
+  // dans CHEMINS_CELIB de serveur.mjs et PAGES_CELIB de courriel.mjs.
+  bilanCelib: { fr: 'bilan-celibataire', en: 'singles-check-up', es: 'evaluacion-para-solteros', de: 'single-analyse', it: 'valutazione-per-single', nl: 'singlecheck', ja: 'single-renai-shindan' },
   cgv: { fr: 'conditions-generales-de-vente', en: 'terms-of-sale', es: 'condiciones-generales-de-venta', de: 'agb', it: 'condizioni-generali-di-vendita', nl: 'algemene-voorwaarden', ja: 'riyo-kiyaku' },
   testSignesChinois: { fr: 'compatibilite-amoureuse-signes-chinois', en: 'chinese-zodiac-love-compatibility', es: 'compatibilidad-amorosa-signos-chinos', de: 'chinesische-sternzeichen-liebeskompatibilitaet', it: 'compatibilita-amorosa-segni-cinesi', nl: 'chinese-sterrenbeelden-liefde', ja: 'eto-aisho' },
   testDateNaissance: { fr: 'compatibilite-amoureuse-date-de-naissance', en: 'birth-date-love-compatibility', es: 'compatibilidad-amorosa-fecha-de-nacimiento', de: 'liebeskompatibilitaet-geburtsdatum', it: 'compatibilita-amorosa-data-di-nascita', nl: 'compatibiliteit-geboortedatum', ja: 'tanjobi-aisho-uranai' },
@@ -436,6 +439,8 @@ export const QUIZ_FEATURED = {
   testVeuxEnfant:    { file: 'veux-enfant-mobile',        old: null,                  alt: { fr: "Une chambre presque vide et lumineuse, avec un mobile de petits nuages et d'étoiles en feutre près de la fenêtre et un fauteuil vide avec une couverture tricotée, dans la lumière douce du matin", en: "A bright, almost empty room with a mobile of small felt clouds and stars by the window and an empty armchair with a knitted blanket, in soft morning light", es: "Una habitación luminosa y casi vacía, con un móvil de nubecitas y estrellas de fieltro junto a la ventana y un sillón vacío con una manta de punto, en la luz suave de la mañana", de: "Ein helles, fast leeres Zimmer mit einem Mobile aus kleinen Filzwolken und Sternen am Fenster und einem leeren Sessel mit einer Strickdecke, im weichen Morgenlicht", it: "Una stanza luminosa e quasi vuota, con una giostrina di nuvolette e stelle di feltro vicino alla finestra e una poltrona vuota con una coperta a maglia, nella luce morbida del mattino", nl: "Een lichte, bijna lege kamer met een mobiel van vilten wolkjes en sterren bij het raam en een lege fauteuil met een gebreide deken, in zacht ochtendlicht", ja: '朝のやわらかな光が入る、ほとんど何もない明るい部屋。窓辺にはフェルトの雲と星のモビールが下がり、編みもののブランケットをかけた空のひじかけ椅子がある' } },
   testEmmenager:     { file: 'moving-in-boxes',          old: null,                  alt: { fr: 'Cartons de déménagement dans un appartement lumineux et vide', en: 'Moving boxes in a bright empty apartment', es: 'Cajas de mudanza en un apartamento luminoso y vacío', de: 'Umzugskartons in einer hellen leeren Wohnung', it: 'Scatole per il trasloco in un appartamento luminoso e vuoto', nl: 'Verhuisdozen in een licht, leeg appartement', ja: '明るく、がらんとした部屋に積まれた引っ越しの段ボール' } },
   calculatriceAmour: { file: 'love-calculator-hearts', old: null, alt: {"fr": "Petite machine à calculer ancienne sur une nappe de lin, un ruban de papier terminé par un cœur rose", "en": "A small vintage adding machine on a linen tablecloth, its paper ribbon ending in a pink paper heart", "es": "Pequeña máquina de calcular antigua sobre un mantel de lino, con una cinta de papel que termina en un corazón rosa", "de": "Kleine alte Rechenmaschine auf einer Leinendecke, deren Papierstreifen in einem rosa Herz endet", "it": "Piccola macchina da calcolo d'epoca su una tovaglia di lino, con un nastro di carta che termina in un cuore rosa", "nl": "Een kleine ouderwetse rekenmachine op een linnen tafelkleed, met een papierstrook die eindigt in een roze papieren hartje", "ja": "リネンのテーブルクロスの上の、小さなレトロな計算機。紙のテープの先がピンクの紙のハートになっている"} },
+  // Dessinée avec nos personnages (reseaux/charte/mascottes.js), 24 décembre 2026.
+  bilanCelib: { file: 'bilan-celibataire-boussole', old: null, alt: {"fr": "Un petit personnage rose, les bras levés, une boussole à la main au bord d'un chemin qui mène à un panneau à deux flèches : un cœur et une bulle de dialogue", "en": "A small pink character with raised arms, holding a compass beside a path that leads to a signpost with two arrows: a heart and a speech bubble", "es": "Un pequeño personaje rosa con los brazos en alto y una brújula en la mano, junto a un camino que lleva a una señal con dos flechas: un corazón y un bocadillo", "de": "Eine kleine rosa Figur mit erhobenen Armen und einem Kompass in der Hand an einem Weg, der zu einem Wegweiser mit zwei Pfeilen führt: ein Herz und eine Sprechblase", "it": "Un piccolo personaggio rosa con le braccia alzate e una bussola in mano, accanto a un sentiero che porta a un cartello con due frecce: un cuore e un fumetto", "nl": "Een klein roze figuurtje met de armen omhoog en een kompas in de hand, naast een pad naar een wegwijzer met twee pijlen: een hart en een tekstballon", "ja": "両手をあげ、コンパスを持った小さなピンクのキャラクター。道の先には、ハートと吹き出しの2枚の矢印看板がある"} },
   bilanCouple: { file: 'couple-check-up', old: null, alt: {"fr": "Deux petits carnets ouverts côte à côte sur une nappe de lin, l'un rose et l'autre lavande, chacun avec son stylo et une liste de cases vides, deux tasses de thé derrière", "en": "Two small open notebooks side by side on a linen tablecloth, one pink and one lavender, each with its own pen and a list of empty tick boxes, two cups of tea behind", "es": "Dos libretas abiertas una al lado de la otra sobre un mantel de lino, una rosa y otra lavanda, cada una con su bolígrafo y una lista de casillas vacías, dos tazas de té detrás", "de": "Zwei kleine aufgeschlagene Notizbücher nebeneinander auf einer Leinentischdecke, eines rosa und eines lavendelfarben, jedes mit eigenem Stift und einer Liste leerer Kästchen, dahinter zwei Tassen Tee", "it": "Due piccoli quaderni aperti uno accanto all'altro su una tovaglia di lino, uno rosa e uno lavanda, ciascuno con la sua penna e un elenco di caselle vuote, due tazze di tè dietro", "nl": "Twee kleine opengeslagen notitieboekjes naast elkaar op een linnen tafelkleed, een roze en een lavendelkleurig, elk met een eigen pen en een lijst lege vakjes, met twee koppen thee erachter", "ja": "リネンのテーブルクロスの上に並んだ、開いた小さなノート2冊。ピンクとラベンダーで、それぞれにペンと空欄のチェックボックスのリスト。奥にティーカップがふたつ。"} },
   compteurCouple: { file: 'couple-day-counter', old: null, alt: {"fr": "Un grand bocal en verre rempli de centaines de petits cœurs en papier rose et lilas, quelques-uns tombés sur la nappe de lin, deux tasses de café côte à côte", "en": "A tall glass jar filled with hundreds of tiny pink and lilac paper hearts, a few spilled on the linen tablecloth, two coffee cups side by side", "es": "Un gran tarro de cristal lleno de cientos de pequeños corazones de papel rosa y lila, algunos caídos sobre el mantel de lino, dos tazas de café juntas", "de": "Ein hohes Glas voll mit hunderten kleinen Papierherzen in Rosa und Lila, ein paar auf die Leinentischdecke gefallen, zwei Kaffeetassen nebeneinander", "it": "Un grande barattolo di vetro pieno di centinaia di piccoli cuori di carta rosa e lilla, alcuni caduti sulla tovaglia di lino, due tazzine da caffè affiancate", "nl": "Een grote glazen pot vol honderden kleine hartjes van roze en lila papier, een paar ervan gevallen op het linnen tafelkleed, twee koffiekopjes naast elkaar", "ja": "リネンのテーブルクロスの上に、ピンクとライラック色の小さな紙のハートがぎっしり詰まった背の高いガラスびん。こぼれたハートがいくつかと、並んだふたつのコーヒーカップ"} },
   nocesMariage: { file: 'noces-objets', old: null, alt: {"fr": "Sur une nappe de lin, une rangée de petits objets alignés comme les années d'un long mariage : du fil de coton, du cuir, un cœur en bois, une boîte en étain, un cristal, une coupelle en porcelaine, un médaillon en argent, des perles, une bague à rubis, une alliance en or et une bague de diamant posée sur une rose séchée", "en": "On a linen tablecloth, a row of small objects lined up like the years of a long marriage: cotton thread, leather, a wooden heart, a tin box, a crystal, a porcelain dish, a silver locket, pearls, a ruby ring, a gold band and a diamond ring resting on a dried rose", "es": "Sobre un mantel de lino, una fila de pequeños objetos alineados como los años de un largo matrimonio: hilo de algodón, cuero, un corazón de madera, una caja de estaño, un cristal, un platito de porcelana, un medallón de plata, perlas, un anillo de rubí, una alianza de oro y un anillo de diamante sobre una rosa seca", "de": "Auf einer Leinendecke eine Reihe kleiner Gegenstände, aufgereiht wie die Jahre einer langen Ehe: Baumwollgarn, Leder, ein Holzherz, eine Zinndose, ein Kristall, ein Porzellanschälchen, ein Silbermedaillon, Perlen, ein Rubinring, ein goldener Ehering und ein Diamantring auf einer getrockneten Rose", "it": "Su una tovaglia di lino, una fila di piccoli oggetti allineati come gli anni di un lungo matrimonio: filo di cotone, cuoio, un cuore di legno, una scatolina di stagno, un cristallo, un piattino di porcellana, un medaglione d'argento, perle, un anello con rubino, una fede d'oro e un anello con diamante appoggiato su una rosa secca", "nl": "Op een linnen tafelkleed een rij kleine voorwerpen, neergelegd als de jaren van een lang huwelijk: katoenen garen, leer, een houten hartje, een tinnen doosje, een kristal, een porseleinen schaaltje, een zilveren medaillon, parels, een robijnen ring, een gouden trouwring en een diamanten ring op een gedroogde roos", "ja": "リネンのテーブルクロスの上に、長い結婚生活の年月のように並んだ小さなものたち。綿の糸、革、木のハート、錫の小箱、水晶、磁器の小皿、銀のロケット、真珠、ルビーの指輪、金の結婚指輪、そしてドライローズの上に置かれたダイヤモンドの指輪"} },
@@ -573,6 +578,7 @@ export const ROUTE_CONFIG = {
   nocesMariage: { template: 'noces-mariage', namespaces: ['noces-mariage', 'quizzes', 'common'] },
   differenceAge: { template: 'difference-age', namespaces: ['difference-age', 'quizzes', 'common'] },
   bilanCouple: { template: 'bilan-couple', namespaces: ['bilan', 'quizzes', 'common'] },
+  bilanCelib: { template: 'bilan-celibataire', namespaces: ['bilan-celibataire', 'bilan-celib', 'bilan', 'quizzes', 'common'] },
   cgv: { template: 'cgv', namespaces: ['cgv', 'common'] },
   testDateNaissance: { template: 'quiz-date-naissance', namespaces: ['quiz-date-naissance', 'quizzes', 'common'] },
   testSignesChinois: { template: 'quiz-signes-chinois', namespaces: ['quiz-signes-chinois', 'quizzes', 'common'] },
@@ -851,7 +857,7 @@ export const CAPTURE_PAGES = {
 // (encarts du point) ; `theme` : les couples qui ont débloqué leur thème
 // astral. Le 28 novembre 2026 : 50 personnes pour l'évaluation (22 à deux,
 // 6 seules), le point et le thème astral sous leur seuil.
-export const PREUVES_MIN = { evaluation: 30, seul: 30, theme: 30 };
+export const PREUVES_MIN = { evaluation: 30, seul: 30, celib: 30, theme: 30 };
 
 // Les moyens de paiement dessinés sous le prix, dans le hero de la page de
 // vente (20 octobre 2026, Thomas : « le pictogramme carte, apple pay, amazon
@@ -1178,7 +1184,7 @@ const ROUTES_SANS_ADSENSE = [];
 // couple » et la page de l'évaluation, c'est un acheteur qu'on perd pour
 // quelques centimes. pub.js pose data-google-vignette="false" sur ces liens
 // (aide AdSense 17016693, « Prevent a link from triggering vignette ads »).
-const ROUTES_SANS_VIGNETTE = ['bilanCouple', 'themeAstral', 'livreQuizCouple'];
+const ROUTES_SANS_VIGNETTE = ['bilanCouple', 'bilanCelib', 'themeAstral', 'livreQuizCouple'];
 
 // Les hubs, qui reçoivent leurs annonces dans le texte comme un test, sur
 // leur propre bloc (« hub »).
@@ -1251,7 +1257,9 @@ export const SECTIONS_NAV = {
     { cle: 'outils', routes: ['compteurCouple', 'nocesMariage', 'differenceAge'] },
   ],
   celib: [
-    { cle: 'trouverAmour', routes: ['testTrouverAmour', 'testCelibataire', 'testDureeCelibat', 'testCoupleOuCelibat', 'testPretRelation'] },
+    // Le bilan célibataire (24 décembre 2026) en tête de la famille, comme
+    // l'évaluation de couple dans la sienne.
+    { cle: 'trouverAmour', routes: [...(BILAN_OUVERT ? ['bilanCelib'] : []), 'testTrouverAmour', 'testCelibataire', 'testDureeCelibat', 'testCoupleOuCelibat', 'testPretRelation'] },
     { cle: 'crush', routes: ['testSuisJeAmoureux', 'testCrush', 'testSituationship', 'testSecret', 'testAmourAmitie', 'testAmourAmi'] },
     { cle: 'ex', routes: ['testEx', 'testEncoreAmoureuxEx', 'testOublierEx', 'testExRevenir', 'testRemettreEx', 'testPourquoiQuitte'] },
   ],
@@ -1322,7 +1330,7 @@ const ROUTES_SANS_PUB = [
   'admin', 'legalMentions', 'privacy', 'contact', 'ebookConfirm', 'sitemap', '404',
   // Le bilan est un produit payant : une page de publicité à côté le
   // dévaloriserait, et ses écrans se succèdent sans fin de page.
-  'bilanCouple', 'cgv',
+  'bilanCouple', 'bilanCelib', 'cgv',
   // La page du livre vend notre propre livre : une publicité d'un autre
   // annonceur à côté de son bouton d'achat ferait fuir l'acheteur.
   'livreQuizCouple',
@@ -1369,7 +1377,7 @@ export function getLocalizedUrl(routeKey, lang) {
 }
 
 export function getRouteAlternates(routeKey) {
-  const langues = routeKey === 'bilanCouple' ? LANGUES_PUBLIQUES.filter(bilanOuvertPour) : LANGUES_PUBLIQUES;
+  const langues = (routeKey === 'bilanCouple' || routeKey === 'bilanCelib') ? LANGUES_PUBLIQUES.filter(bilanOuvertPour) : LANGUES_PUBLIQUES;
   const alts = langues.map(lang => ({
     hreflang: lang,
     href: getLocalizedUrl(routeKey, lang),

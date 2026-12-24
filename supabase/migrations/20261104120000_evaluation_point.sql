@@ -7,7 +7,9 @@
 -- vit, un rapport neuf, 4,90 €. Conception : docs/bilan/CONCEPTION.md,
 -- section du 4 novembre 2026.
 --
--- bilans.formule : 'point' pour une évaluation du nouveau seul(e), rien pour
+-- bilans.formule : 'point' pour une évaluation du nouveau seul(e), 'celib' pour
+-- un bilan célibataire (24 décembre 2026 : ce fichier se rejoue à chaque
+-- passage de bilan-base.yml, il doit donc l'accepter aussi), rien pour
 -- les autres (à deux, et le seul(e) d'avant, qui se finit comme avant jusqu'à
 -- son effacement). Une contrainte à part (bilans_formule) : bilans_bornes est
 -- recréée par 20261019120000 à chaque passage de bilan-base.yml.
@@ -36,7 +38,7 @@
 ALTER TABLE public.bilans ADD COLUMN IF NOT EXISTS formule text;
 ALTER TABLE public.bilans DROP CONSTRAINT IF EXISTS bilans_formule;
 ALTER TABLE public.bilans ADD CONSTRAINT bilans_formule CHECK (
-  formule IS NULL OR (formule = 'point' AND mode = 'solo')
+  formule IS NULL OR (formule IN ('point', 'celib') AND mode = 'solo')
 );
 
 -- ── Les compteurs ─────────────────────────────────────────────────────────
@@ -51,6 +53,40 @@ DECLARE
   solo boolean := (NEW.mode = 'solo');
   point boolean := (NEW.formule = 'point');
 BEGIN
+  -- Le bilan célibataire (24 décembre 2026) est un autre produit : ses
+  -- comptes ont leur nom à eux et n'entrent dans aucun chiffre de
+  -- l'évaluation de couple (get_bilan_celibataire, 20261224120000).
+  IF NEW.formule = 'celib' THEN
+    IF TG_OP = 'INSERT' THEN
+      PERFORM public.bilan_compte_evenement('cree_celib', s);
+      RETURN NEW;
+    END IF;
+    IF OLD.a_reponses = '{}'::jsonb AND NEW.a_reponses <> '{}'::jsonb THEN
+      PERFORM public.bilan_compte_evenement('commence_celib', s);
+    END IF;
+    IF OLD.a_fini IS NULL AND NEW.a_fini IS NOT NULL THEN
+      PERFORM public.bilan_compte_evenement('fini_celib', s);
+    END IF;
+    IF OLD.renonciation_le IS NULL AND NEW.renonciation_le IS NOT NULL THEN
+      PERFORM public.bilan_compte_evenement('paiement_ouvert_celib', s);
+    END IF;
+    IF OLD.paye_le IS NULL AND NEW.paye_le IS NOT NULL THEN
+      PERFORM public.bilan_compte_evenement('paye_celib', s, NEW.paiement_montant);
+    END IF;
+    IF OLD.rembourse_le IS NULL AND NEW.rembourse_le IS NOT NULL THEN
+      PERFORM public.bilan_compte_evenement('rembourse_celib', s, NEW.paiement_montant);
+    END IF;
+    IF NEW.rapport_statut IS DISTINCT FROM OLD.rapport_statut THEN
+      IF NEW.rapport_statut = 'pret' THEN
+        PERFORM public.bilan_compte_evenement('rapport_pret');
+      ELSIF NEW.rapport_statut = 'erreur' THEN
+        PERFORM public.bilan_compte_evenement('rapport_erreur');
+      ELSIF NEW.rapport_statut = 'a_faire' THEN
+        PERFORM public.bilan_lancer_fabrique();
+      END IF;
+    END IF;
+    RETURN NEW;
+  END IF;
   IF TG_OP = 'INSERT' THEN
     PERFORM public.bilan_compte_evenement('cree', s);
     IF solo THEN PERFORM public.bilan_compte_evenement('cree_solo', s); END IF;

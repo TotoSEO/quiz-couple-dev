@@ -4,7 +4,8 @@
 -- un test a été payé en mode duo, il faut faire x2 sur le nombre de
 -- personnes [...] ça doit se mettre à jour tout seul »).
 --
--- get_preuves_achats() rend trois nombres, et rien d'autre :
+-- get_preuves_achats() rend quatre nombres (le bilan célibataire depuis le
+-- 24 décembre 2026), et rien d'autre :
 --   evaluation : les personnes qui ont débloqué leur rapport d'évaluation. Une
 --     évaluation à deux payée compte deux personnes (le paiement débloque le
 --     rapport des deux), une évaluation seul(e) ou un « point sur ma
@@ -43,9 +44,11 @@ AS $$
     SELECT
       COALESCE(sum(n) FILTER (WHERE evenement = 'paye'), 0) AS payes,
       COALESCE(sum(n) FILTER (WHERE evenement = 'paye_solo'), 0) AS payes_seul,
-      COALESCE(sum(n) FILTER (WHERE evenement = 'rembourse'), 0) AS rembourses
+      COALESCE(sum(n) FILTER (WHERE evenement = 'rembourse'), 0) AS rembourses,
+      COALESCE(sum(n) FILTER (WHERE evenement = 'paye_celib'), 0) AS payes_celib,
+      COALESCE(sum(n) FILTER (WHERE evenement = 'rembourse_celib'), 0) AS rembourses_celib
     FROM public.bilan_compteurs
-    WHERE evenement IN ('paye', 'paye_solo', 'rembourse') AND cle <> 'sonde'
+    WHERE evenement IN ('paye', 'paye_solo', 'rembourse', 'paye_celib', 'rembourse_celib') AND cle <> 'sonde'
   ), t AS (
     SELECT
       COALESCE(sum(n) FILTER (WHERE etape = 'paye'), 0) AS payes,
@@ -56,6 +59,8 @@ AS $$
   SELECT jsonb_build_object(
     'evaluation', greatest(0, 2 * (e.payes - e.payes_seul) + e.payes_seul - 2 * e.rembourses)::integer,
     'seul', greatest(0, e.payes_seul - e.rembourses)::integer,
+    -- Le bilan célibataire (24 décembre 2026) : une personne par vente.
+    'celib', greatest(0, e.payes_celib - e.rembourses_celib)::integer,
     'theme', greatest(0, t.payes - t.rembourses)::integer
   )
   FROM e, t;

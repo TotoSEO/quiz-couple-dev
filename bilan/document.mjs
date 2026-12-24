@@ -15,6 +15,7 @@ import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { rapportHtml, styleDePage } from '../supabase/functions/_shared/bilan/rapport.mjs';
 import { rapportPointHtml, styleDePagePoint } from '../supabase/functions/_shared/bilan/rapport-point.mjs';
+import { rapportCelibHtml, styleDePageCelib } from '../supabase/functions/_shared/bilan/rapport-celib.mjs';
 import { couperPour } from './cesure.mjs';
 
 const ici = path.dirname(fileURLToPath(import.meta.url));
@@ -118,6 +119,13 @@ export function textesPoint(lang) {
   return cachePoint.get(lang);
 }
 
+// Les textes du bilan célibataire (24 décembre 2026).
+const cacheCelib = new Map();
+export function textesCelib(lang) {
+  if (!cacheCelib.has(lang)) cacheCelib.set(lang, JSON.parse(fs.readFileSync(path.join(RACINE, lang, 'bilan-celib.json'), 'utf8')));
+  return cacheCelib.get(lang);
+}
+
 let cssCache = null;
 export function feuilleEnLigne() {
   if (cssCache) return cssCache;
@@ -157,7 +165,8 @@ html, body { margin: 0; padding: 0; background: #faf6f1; }`;
 }
 
 // donnees : ce que rend l'action « resultat » (lang, situation, a, b, finiLe,
-// et `formule: 'point'` pour le point sur ma relation).
+// et `formule` : 'point' pour le point sur ma relation, 'celib' pour le bilan
+// célibataire).
 export function documentPdf(donnees) {
   const lang = donnees.lang || 'fr';
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -169,6 +178,11 @@ export function documentPdf(donnees) {
     r = rapportPointHtml(donnees, TP, { format: 'pdf', couper: couperPour(lang), editeur: EDITEUR, logo: logoEnLigne(), ...personnages() });
     titre = (TP.rapport && TP.rapport.surtitre ? TP.rapport.surtitre + ' · ' : '') + donnees.a.prenom;
     pied = styleDePagePoint(TP);
+  } else if (donnees.formule === 'celib') {
+    const TP = textesCelib(lang);
+    r = rapportCelibHtml(donnees, TP, { format: 'pdf', couper: couperPour(lang), editeur: EDITEUR, logo: logoEnLigne(), ...personnages() });
+    titre = (TP.rapport && TP.rapport.surtitre ? TP.rapport.surtitre + ' · ' : '') + donnees.a.prenom;
+    pied = styleDePageCelib(TP);
   } else {
     const { T, Q } = textes(lang);
     r = rapportHtml(donnees, T, Q, { format: 'pdf', couper: couperPour(lang), editeur: EDITEUR, logo: logoEnLigne(), ...personnages() });

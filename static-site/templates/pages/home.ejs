@@ -53,6 +53,7 @@
     nocesMariage: { icon: '💍', img: 'test-mariage' },
     differenceAge: { icon: '🎂', img: 'test-couple' },
     bilanCouple: { icon: '📋', img: 'test-couple' },
+    bilanCelib: { icon: '🧭', img: 'quiz-amoureux' },
     testAstroPrenoms: { icon: '♈', img: 'test-astro-prenoms' },
     testDateNaissance: { icon: '📅', img: 'test-astro-prenoms' },
     testSignesChinois: { icon: '🐉', img: 'test-astro-prenoms' },
@@ -146,7 +147,7 @@
   // jamais dans l'adresse : une adresse à paramètre est une page de plus pour
   // Google, et le menu la répétait sur chaque page du site.
   const urlNav = (k) => getLocalizedUrl(k, lang);
-  const srcNav = (k) => k === 'bilanCouple' ? ' data-bilan-src="accueil"' : '';
+  const srcNav = (k) => (k === 'bilanCouple' || k === 'bilanCelib') ? ' data-bilan-src="accueil"' : '';
   // L'évaluation de couple sur l'accueil (19 octobre 2026, Thomas : « on ne va
   // pas compter sur le SEO pour vendre ») : le troisième bouton du hero, à la
   // place du test de pureté depuis le 20 octobre 2026 (le lien « Nouveau »
@@ -571,6 +572,7 @@
           <span class="bloc-trait" aria-hidden="true"></span>
           <p class="bloc-sous-titre"><%= t('home:quizGrid.celibDesc', '') %></p>
         </div>
+        <% if (typeof celibProduit !== 'undefined' && celibProduit) { %><%- include('../partials/celib-carte', { celibPlace: 'accueil' }) %><% } %>
         <div class="quiz-slider" data-slider>
           <button type="button" class="quiz-slider__nav quiz-slider__nav--prev" data-slider-prev aria-label="<%= t('common:buttons.previous', 'Précédent') %>">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>

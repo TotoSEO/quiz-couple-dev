@@ -140,8 +140,11 @@ BEGIN
     WHERE evenement IN ('depart_erreur', 'depart_erreur_solo')
     GROUP BY cle
   ),
+  -- Le bilan célibataire (24 décembre 2026, formule 'celib') a son onglet :
+  -- ses lignes ne se mêlent ni aux arrêts, ni aux délais, ni aux façons de
+  -- faire de l'évaluation.
   b AS (
-    SELECT * FROM public.bilans WHERE cree_le >= depuis
+    SELECT * FROM public.bilans WHERE cree_le >= depuis AND formule IS DISTINCT FROM 'celib'
   ),
   -- Ceux qui ont commencé, pas fini, et n'ont rien fait depuis 24 heures :
   -- le domaine où ils se sont arrêtés.
@@ -231,7 +234,7 @@ BEGIN
     'erreurs', (SELECT COALESCE(jsonb_agg(to_jsonb(e)), '[]'::jsonb) FROM erreurs e),
     'attente', (SELECT COALESCE(jsonb_agg(to_jsonb(a)), '[]'::jsonb) FROM attente a),
     'rappels', (SELECT to_jsonb(r) FROM rappels r),
-    'en_cours', (SELECT count(*)::integer FROM public.bilans WHERE a_fini IS NULL OR (mode = 'duo' AND b_fini IS NULL)),
+    'en_cours', (SELECT count(*)::integer FROM public.bilans WHERE formule IS DISTINCT FROM 'celib' AND (a_fini IS NULL OR (mode = 'duo' AND b_fini IS NULL))),
     'total_payes', (SELECT COALESCE(sum(n), 0)::integer FROM public.bilan_compteurs WHERE evenement = 'paye'),
     'total_revenu', (SELECT COALESCE(sum(montant), 0)::integer FROM public.bilan_compteurs WHERE evenement = 'paye')
   ) INTO resultat;

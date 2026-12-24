@@ -1,6 +1,7 @@
 // Le retrait d'une évaluation de test : ce qu'elle a compté, à son jour.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { SERIES } from '../../supabase/functions/_shared/bilan/coeur.mjs';
 import { retraitsPour, regrouper, jourParis, empreinte } from '../retrait-test.mjs';
 
 const ev = (plan) => plan.map((x) => `${x.jour} ${x.evenement}${x.cle ? '[' + x.cle + ']' : ''} ${x.n}${x.montant ? ' ' + x.montant : ''}`);
@@ -97,4 +98,25 @@ test('un point étalé sur deux jours : les comptes sans date restent, ce que di
   assert.ok(plan.includes('2026-11-05 fini_point[direct] 1'));
   assert.ok(plan.some((x) => x.startsWith('2026-11-05 point_etat[')), 'l\'état du rapport, au jour de la fin');
   assert.ok(!plan.some((x) => /commence_point|point_partie|point_motif/.test(x)), 'pas de compte sans date');
+});
+
+test('un bilan célibataire : ses propres compteurs, aucun de ceux de l\'évaluation', () => {
+  const rep = {};
+  for (const id of SERIES.celib.ordre) rep[id] = ['ce2', 'ce3', 'cr1'].includes(id) ? 1 : 0;
+  const ligne = {
+    mode: 'solo', formule: 'celib', src: 'resultat-crush', a_reponses: rep,
+    cree_le: '2026-12-26T08:00:00Z', a_fini: '2026-12-26T08:12:00Z', renonciation_le: '2026-12-26T08:13:00Z',
+    paye_le: '2026-12-26T08:14:00Z', paiement_montant: 490, rapport_statut: 'pret', rapport_maj: '2026-12-26T08:16:00Z',
+    envois: [{ le: '2026-12-26T08:17:00Z', ok: true }],
+  };
+  const r = retraitsPour(ligne);
+  assert.equal(r.unJour, true);
+  const plan = ev(regrouper(r.surs.concat(r.memeJour)));
+  for (const attendu of [
+    '2026-12-26 cree_celib[resultat-crush] 1', '2026-12-26 commence_celib[resultat-crush] 1', '2026-12-26 fini_celib[resultat-crush] 1',
+    '2026-12-26 paiement_ouvert_celib[resultat-crush] 1', '2026-12-26 paye_celib[resultat-crush] 1 490', '2026-12-26 celib_age[a18] 1',
+    '2026-12-26 celib_partie_finie[rencontres] 1', '2026-12-26 rapport_pret 1', '2026-12-26 envoi_ok 1',
+  ]) assert.ok(plan.includes(attendu), attendu + ' dans ' + plan.join(' | '));
+  assert.ok(plan.some((x) => x.startsWith('2026-12-26 celib_profil[')), 'le profil');
+  assert.ok(!plan.some((x) => / (cree|fini_a|paye|paye_solo|deux_finis|commence_a|situation|domaine_entre)\[/.test(x)), plan.join(' | '));
 });

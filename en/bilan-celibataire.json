@@ -1,0 +1,195 @@
+{
+  "jsonLd": {
+    "name": "Singles Check-Up",
+    "about": "Being single, dating and your love profile"
+  },
+  "lp": {
+    "badge": "The Singles Check-Up",
+    "titre": "Single? Find out what holds you back in love, and where to start",
+    "sousTitre": "40 questions about how you meet people, your confidence and what you're looking for. You get your love profile and a plan for the next 30 days.",
+    "cta": "Start my check-up",
+    "rassure": ["10 minutes", "Free questions", "Report: {{prix}}"],
+    "exemple": {
+      "sur": "A sample report",
+      "legende": "An extract from a fictional person's sample report: their love profile, their three gauges and the brake that weighs the most",
+      "frein": "What weighs the most"
+    },
+    "chiffres": [
+      { "n": "40", "l": "down-to-earth questions" },
+      { "n": "8", "l": "love profiles" },
+      { "n": "10 min", "l": "with breaks if you like" },
+      { "n": "€0", "l": "to answer the questions" }
+    ],
+    "etapes": {
+      "titre": "How it works",
+      "liste": [
+        { "duree": "10 min", "titre": "You answer 40 questions", "texte": "Your last date, your Sundays, your ex, the last time you liked someone. There's no right answer." },
+        { "duree": "Free", "titre": "You see your profile", "texte": "Its name and three gauges show up right away: the room you have for someone, your confidence and your chances to meet people." },
+        { "duree": "{{prix}}", "titre": "You open the report", "texte": "It opens on the page and reaches you as a PDF too. You pay once, and only if you want it." }
+      ],
+      "note": "The questions draw on studies in relationship psychology. The report lists its own at the end."
+    },
+    "rapport": {
+      "titre": "What's in the report?",
+      "intro": "About fifteen pages written from your answers. Swipe through.",
+      "legende": "Pages from a sample report. Emma is a fictional person.",
+      "pages": [
+        { "img": "essentiel", "titre": "Your love profile", "texte": "What it means, what works in your favour and what slows you down." },
+        { "img": "freins", "titre": "What holds you back", "texte": "Your brakes from the heaviest to the lightest, each with what helps." },
+        { "img": "personne", "titre": "The person who suits you", "texte": "Their personality, based on yours, and what you can ask them on a first date." },
+        { "img": "amour", "titre": "How you love", "texte": "Your attachment style: what reassures you and what makes you run." },
+        { "img": "rencontres", "titre": "Meeting someone", "texte": "The places that suit you, and ways to start a conversation." },
+        { "img": "plan", "titre": "Your 30-day plan", "texte": "Just one thing to do each week, chosen from your brakes." }
+      ]
+    },
+    "prix": {
+      "accroche": "People often ask you why you're still single. They rarely help you find the answer.",
+      "titre": "One price, no subscription",
+      "unite": "paid once",
+      "aide": "You answer first and pay at the end, only if you want the report.",
+      "inclus": [
+        "Your love profile, explained",
+        "Your brakes, from the heaviest to the lightest",
+        "The portrait of the person who suits you",
+        "A 30-day plan, week by week",
+        "The report online and as a PDF"
+      ]
+    },
+    "confiance": {
+      "titre": "Your answers stay yours",
+      "points": [
+        { "titre": "No account", "texte": "A personal link, no password." },
+        { "titre": "Nothing is published", "texte": "Only you see your answers and your report." },
+        { "titre": "Deleted automatically", "texte": "60 days after your last answer without payment, six months after payment." },
+        { "titre": "Secure payment", "texte": "Through Stripe: we never see your card." }
+      ]
+    },
+    "definition": {
+      "titre": "What is a singles check-up for?",
+      "paragraphes": [
+        "It's a moment to look at your love life honestly, without judging yourself. A lot of single people tell themselves they're unlucky or too picky. The real reason is often simpler: they always see the same faces, they wait for the other person to make the first move, or an old story still takes up space.",
+        "The check-up puts a name on what applies to you. It doesn't say you have to be in a couple! If being single suits you, the report says so too, and helps you enjoy it."
+      ],
+      "momentsTitre": "It's a good time to do it if:",
+      "moments": [
+        "you've just come out of a relationship and don't know if you're ready",
+        "your relationships always end the same way",
+        "you've never been in a relationship and it's starting to weigh on you",
+        "the apps wear you out and you'd like another way of doing things"
+      ]
+    },
+    "faq": {
+      "titre": "Frequently asked questions",
+      "items": [
+        { "q": "How long does it take?", "a": "About ten minutes. Every answer is saved, so you can stop and come back later." },
+        { "q": "What's free?", "a": "The 40 questions, the name of your love profile and your three gauges. The full report costs {{prix}}, paid once." },
+        { "q": "How is it different from the free tests on the site?", "a": "A test answers one question, for example whether you're ready for a new relationship. The check-up looks at everything together: what you want, your personality, your brakes, your confidence and how you meet people. That's how it can suggest a plan that fits you." },
+        { "q": "I've never been in a relationship. Does it still work?", "a": "Yes. More than half of the people who answered our survey before we made this check-up were in that situation. When a question is about the past, you answer the way you imagine it." },
+        { "q": "Does it work if I like men, women or both?", "a": "Yes. The questions and the report say \"this person\", without assuming who you like." },
+        { "q": "Will the report tell me when I'll meet someone?", "a": "No, nobody can know that. In 2017, researchers tried to predict who would like whom from more than a hundred questions, and they couldn't. The report shows you what depends on you." },
+        { "q": "Does it replace a therapist?", "a": "No. It's a tool for thinking, not a diagnosis. If being alone makes you suffer or an old story won't let go, a doctor or a psychologist can really help." },
+        { "q": "What if I don't like the report?", "a": "It's made from your answers, and it may say something other than what you hoped. Once supplied, it isn't refunded: before paying, you ask to receive it right away. And if there's a problem with the file, we sort it out." }
+      ]
+    },
+    "final": {
+      "titre": "Shall we take a look?",
+      "texte": "Ten minutes now, and you'll know what to do with your next week."
+    },
+    "avertissement": "The Singles Check-Up is for people aged 18 or over. It's an information tool, written without a health professional, and it doesn't make any diagnosis.",
+    "colle": { "texte": "Singles Check-Up · {{prix}}", "bouton": "Start" },
+    "sansJs": "The check-up needs JavaScript to work."
+  },
+  "carte": {
+    "sur": "The Singles Check-Up",
+    "titre": "What if you looked at everything at once?",
+    "titreSeul": "Single? See what holds you back, and where to start",
+    "texteSeul": "40 questions about how you meet people, your confidence and what you're looking for. You get your love profile and a plan for the next 30 days.",
+    "texte": "This test answers one question. The check-up looks at what you want, what holds you back, your confidence and how you meet people, then gives you a plan for the next 30 days.",
+    "points": ["Your love profile", "What holds you back the most", "The person who suits you"],
+    "bouton": "Do my check-up",
+    "note": "40 free questions, the report for {{prix}}"
+  },
+  "evaluation": {
+    "titre": "Single? There's a check-up for you",
+    "texte": "The assessment compares what two people in a couple experience. For you, there's the Singles Check-Up: 40 questions about how you meet people, your confidence and what you're looking for.",
+    "bouton": "See the Singles Check-Up"
+  },
+  "app": {
+    "accueil": {
+      "titre": "Your check-ups on this device",
+      "avec": "{{autre}}'s check-up",
+      "nouveau": "Start a new check-up",
+      "oublierAide": "The check-up isn't deleted, it only disappears from this device. Keep your personal link to find it again.",
+      "reprise": "You have a check-up in progress.",
+      "repriseRapport": "Your report is available."
+    },
+    "creation": {
+      "titre": "Your check-up starts here",
+      "apport": [
+        "40 questions, about 10 minutes, with breaks whenever you like",
+        "Your profile and your three gauges show up for free at the end",
+        "Only you will see your answers"
+      ],
+      "accordAide": "Your answers are only used for your report. They're never shown or sold.",
+      "consentement": "I'm 18 or over and I agree that my answers, even intimate ones, are used only for my report.",
+      "conservation": "Without payment, the check-up is deleted 60 days after your last answer. After payment, it's kept for six months. You can delete everything whenever you like. No account needed.",
+      "prenomManque": "Write your first name.",
+      "creer": "Start my check-up",
+      "prixRappel": "The questions are free. The report costs {{prix}}, payable at the end if you want it.",
+      "emailAide": "The link to your PDF report will be sent to this address. It also lets you find your check-up again if you close the page, and nothing else.",
+      "emailManque": "Write your email address: that's where the link to your report will go."
+    },
+    "domaine": { "nb": "{{n}} questions, about {{min}} min" },
+    "question": {
+      "plusieurs": "Several answers possible, {{max}} at most.",
+      "valider": "Confirm",
+      "choixManque": "Choose at least one answer.",
+      "tropDeChoix": "{{max}} answers at most. Untick one to change."
+    },
+    "paywall": {
+      "pretTitre": "{{moi}}, your check-up is ready",
+      "etat": "Your love profile",
+      "freins0": "No real brake in your answers. The report tells you what you can lean on.",
+      "freinsUn": "One brake stands out in your answers. The report tells you which one and how to release it.",
+      "freinsN": "{{n}} brakes stand out in your answers. The report tells you which ones and how to release them.",
+      "accroche": "The report explains this profile and tells you where to start.",
+      "verrouTitre": "What the report adds",
+      "verrou": [
+        "What your profile means, and what already works in your favour",
+        "The names of your brakes, from the heaviest to the lightest, and what helps with each one",
+        "The portrait of the person who suits you, based on your personality",
+        "How you love: what reassures you and what makes you run",
+        "Where to meet someone when you're like you, and what to say",
+        "Your 30-day plan, just one thing a week"
+      ],
+      "prix": "{{prix}}",
+      "prixAide": "A single payment, no subscription.",
+      "comparaison": "",
+      "conseiller": "",
+      "bouton": "Open my report · {{prix}}",
+      "colle": "Your report",
+      "colleBouton": "Open",
+      "ferme": "Online payment opens very soon. Your check-up is saved: come back to this page in a few days.",
+      "immediat": "The report opens here as soon as you've paid, and the PDF link is sent by email."
+    },
+    "paiement": { "annule": "The payment was cancelled. Your check-up is still here." },
+    "rapport": {
+      "ecran": {
+        "garde": "This report stays available on this page for six months, for you only.",
+        "supprimer": "Delete my check-up",
+        "supprimerAide": "The check-up is deleted right away and for good, PDF included. Remember to save the PDF first.",
+        "supprime": "Your check-up has been deleted."
+      }
+    },
+    "erreurs": {
+      "introuvable": "This check-up no longer exists, or this isn't the right link.",
+      "trop": "Too many check-ups have been created from this connection. Try again in an hour."
+    },
+    "lien": { "trop": "Too many emails sent for this check-up. Try again in an hour." },
+    "retrouver": {
+      "titre": "Had you already started a check-up?",
+      "bouton": "Find my check-up",
+      "envoye": "If a check-up is linked to {{email}}, your link will reach your inbox within a minute. Check your spam folder too."
+    }
+  }
+}

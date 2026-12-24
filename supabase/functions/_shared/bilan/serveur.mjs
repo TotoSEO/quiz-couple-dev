@@ -26,7 +26,7 @@
 // Un seul(e) commencé avant (sans formule) se finit et se paie comme avant.
 
 import * as C from './coeur.mjs';
-import { emailPropre, masquerEmail, messageRapport, messageLien, messagePret, messageRelance, messageReprise, messageOffre, nomFichier } from './courriel.mjs';
+import { emailPropre, masquerEmail, messageRapport, messageLien, messagePret, messageRelance, messageReprise, messageOffre, messageCelibSortie, nomFichier } from './courriel.mjs';
 
 export const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'nl', 'ja'];
 export const SITE = 'https://quiz-couple.com';
@@ -40,6 +40,26 @@ export const CHEMINS = {
   it: '/it/valutazione-di-coppia/',
   nl: '/nl/relatiecheck/',
   ja: '/ja/kankei-shindan/',
+};
+// Le bilan célibataire a sa propre page (24 décembre 2026, ROUTES.bilanCelib).
+export const CHEMINS_CELIB = {
+  fr: '/bilan-celibataire/',
+  en: '/en/singles-check-up/',
+  es: '/es/evaluacion-para-solteros/',
+  de: '/de/single-analyse/',
+  it: '/it/valutazione-per-single/',
+  nl: '/nl/singlecheck/',
+  ja: '/ja/single-renai-shindan/',
+};
+// Son nom et sa description sur la page de paiement de Stripe.
+const PRODUIT_CELIB = {
+  fr: { nom: 'Le bilan célibataire : le rapport', description: "Votre rapport personnel, en PDF par e-mail et en ligne : votre profil, la personne qui vous correspond, ce qui vous freine et ce qui aide, des messages prêts à envoyer et un plan sur 30 jours." },
+  en: { nom: 'The Singles Check-Up: the report', description: 'Your personal report, as a PDF by email and online: your profile, the person who suits you, what holds you back and what helps, messages ready to send and a 30-day plan.' },
+  es: { nom: 'La evaluación para solteros: el informe', description: 'Tu informe personal, en PDF por correo y en línea: tu perfil, la persona que va contigo, lo que te frena y lo que ayuda, mensajes listos para enviar y un plan de 30 días.' },
+  de: { nom: 'Die Single-Analyse: der Bericht', description: 'Dein persönlicher Bericht, als PDF per E-Mail und online: dein Profil, der Mensch, der zu dir passt, was dich bremst und was hilft, fertige Nachrichten und ein Plan für 30 Tage.' },
+  it: { nom: 'La valutazione per single: il report', description: 'Il tuo report personale, in PDF via e-mail e online: il tuo profilo, la persona adatta a te, cosa ti frena e cosa aiuta, messaggi pronti da inviare e un piano di 30 giorni.' },
+  nl: { nom: 'De singlecheck: het rapport', description: 'Je persoonlijke rapport, als pdf per e-mail en online: je profiel, de persoon die bij je past, wat je tegenhoudt en wat helpt, berichten die je zo kunt sturen en een plan van 30 dagen.' },
+  ja: { nom: 'シングル恋愛診断：レポート', description: 'あなただけのレポートです。PDFをメールでお届けし、オンラインでも見られます。あなたのタイプ、合う相手、恋を止めているものとその対策、そのまま送れるメッセージ、30日間のプラン。' },
 };
 
 // Ce que Stripe affiche sur sa page de paiement, dans la langue de la page.
@@ -261,6 +281,10 @@ export const ETAPES_PAGE = ['depart', 'depart_erreur', 'invitation_vue', 'situat
 // Les écrans comptés une seconde fois avec `_point` pour le point sur ma
 // relation (la page envoie `formule: 'point'`).
 const ETAPES_POINT = ['depart', 'depart_erreur', 'email_vue', 'offre_vue', 'case_manquante', 'achat_vu', 'colle_clic', 'case_cochee', 'offre_perso_vue'];
+// Le bilan célibataire (24 décembre 2026) est un autre produit : la page
+// envoie `formule: 'celib'`, et chacun de ses écrans ne compte que sous son
+// nom suivi de `_celib`, jamais avec ceux de l'évaluation de couple.
+const ETAPES_CELIB = ['vue', 'cta', 'depart', 'depart_erreur', 'email_vue', 'offre_vue', 'case_manquante', 'achat_vu', 'colle_clic', 'case_cochee'];
 // L'identifiant d'une page du site (routeKey), pour la carte des célibataires.
 const PAGE_SITE = /^[A-Za-z0-9-]{1,40}$/;
 // Les réponses des célibataires (action `celib`) : par adresse IP et par
@@ -268,6 +292,9 @@ const PAGE_SITE = /^[A-Za-z0-9-]{1,40}$/;
 // base (`celib`), pour qu'une boucle ne remplisse pas la table.
 export const CELIB_PAR_HEURE = 10;
 export const CELIB_PAR_JOUR = 400;
+// L'annonce de la sortie du bilan célibataire (prevenirCelib).
+export const CELIB_ANNONCES_PAR_JOUR = 50;
+export const CELIB_ANNONCES_RESERVE = 70;
 // `accord` : la case de l'accord, jusqu'au 22 octobre 2026 (deux cases
 // comptées ensemble) et depuis le 25 octobre 2026 (une seule case, « 18 ans
 // ou plus » et le consentement) ; entre les deux, la case des 18 ans
@@ -309,12 +336,23 @@ function genrePropre(g) {
   return g === 'f' || g === 'h' ? g : null;
 }
 
+// Le prix d'une formule, dans une région (coeur.mjs) ou partout ailleurs.
+function prixFormule(formule, region) {
+  if (formule === 'celib') return C.prixCelib(region);
+  if (formule === 'point') return C.prixPoint(region);
+  return region ? C.PRIX_REGIONS[region] : C.PRIX_CENTIMES;
+}
+
 const ok = (json) => ({ statut: 200, json });
 const estSolo = (ligne) => ligne.mode === 'solo';
 // « Le point sur ma relation » : le seul(e) depuis le 4 novembre 2026.
 const estPoint = (ligne) => ligne.formule === 'point';
+// « Le bilan célibataire » (24 décembre 2026) : une personne, sans partenaire.
+const estCelib = (ligne) => ligne.formule === 'celib';
+// Les deux formules à questions en parties (C.SERIES), sans perception.
+const estSerie = (ligne) => estPoint(ligne) || estCelib(ligne);
 // La clé des compteurs de l'offre : la formule de l'évaluation.
-const formuleCle = (ligne) => (estPoint(ligne) ? 'point' : estSolo(ligne) ? 'solo' : 'duo');
+const formuleCle = (ligne) => (estSerie(ligne) ? ligne.formule : estSolo(ligne) ? 'solo' : 'duo');
 // Le bilan est figé : les deux ont fini, ou la personne seule a fini.
 const estVerrouille = (ligne) => (estSolo(ligne) ? !!ligne.a_fini : !!(ligne.a_fini && ligne.b_fini));
 // La date où tout a été répondu.
@@ -336,11 +374,12 @@ function etapeDe(situation, reponses) {
   return C.situationValide(situation) ? 'fini' : 'situation';
 }
 
-// L'étape d'un point sur ma relation : la première partie pas finie, ou
-// « fini » (a_etape, 20 signes au plus).
-function etapePoint(reponses) {
-  const { finies } = C.partiesPoint(reponses);
-  const p = C.POINT_PARTIES.find((x) => !finies.includes(x.id));
+// L'étape d'un point sur ma relation ou d'un bilan célibataire : la première
+// partie pas finie, ou « fini » (a_etape, 20 signes au plus).
+function etapeSerie(formule, reponses) {
+  const serie = C.SERIES[formule];
+  const { finies } = serie.partiesDe(reponses);
+  const p = serie.parties.find((x) => !finies.includes(x.id));
   return p ? p.id : 'fini';
 }
 
@@ -501,7 +540,7 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
   // avec l'offre quand elle s'est ouverte ; une erreur ne bloque jamais
   // l'écran, qui garde alors le prix habituel.
   async function ouvrirOffre(ligne) {
-    if (!RETOUR || !stockage.reserverOffre) return ligne;
+    if (!RETOUR || !stockage.reserverOffre || estCelib(ligne)) return ligne;
     if (!ligne || ligne.paye_le || ligne.offre_le || !estVerrouille(ligne)) return ligne;
     const t = maintenant().getTime();
     const pret = Date.parse(finiLe(ligne));
@@ -535,9 +574,10 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     const region = paye ? '' : C.zoneValide(zone);
     // Le point se paie sans réduction (PRIX_POINT_CENTIMES), au prix de la
     // région quand il y en a une (PRIX_POINT_REGIONS).
-    const point = estPoint(ligne);
+    // Le bilan célibataire de même (PRIX_CELIB_CENTIMES, PRIX_CELIB_REGIONS).
+    const point = estSerie(ligne);
     const reduction = !region && !point && promoActive();
-    const base = point ? C.prixPoint(region) : region ? C.PRIX_REGIONS[region] : C.PRIX_CENTIMES;
+    const base = prixFormule(ligne.formule, region);
     const o = offreEnCours(ligne);
     // Jamais l'offre et une réduction pour tous ensemble : la moins chère des
     // deux (à égalité, la réduction pour tous).
@@ -546,7 +586,7 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     const promo = reduction && !offre;
     return {
       prix: offre ? C.prixOffre(base) : promo ? C.prixPromo(P.pourcent) : base,
-      prixBase: point ? C.PRIX_POINT_CENTIMES : C.PRIX_CENTIMES,
+      prixBase: prixFormule(ligne.formule, ''),
       promo: promo ? { code: P.code, pourcent: P.pourcent } : null,
       offre,
       region: region || null,
@@ -588,7 +628,7 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
         nn: ligne[role + '_nn'] || [],
         // Dans le seul(e) d'avant seulement : ce que la personne pense que
         // l'autre répondrait.
-        percu: solo && !estPoint(ligne) ? (ligne.a_percu || {}) : undefined,
+        percu: solo && !estSerie(ligne) ? (ligne.a_percu || {}) : undefined,
         fini: !!ligne[role + '_fini'],
         email: ligne[role + '_email'] || null,
         // L'adresse a été donnée sous la phrase qui annonce le « prêt » et le
@@ -641,6 +681,10 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     // Le départ du point : la page a déjà compté le départ (et le départ
     // seul(e)) au premier écran de création ; le formulaire du point, qui
     // s'ouvre après « Où en êtes-vous ? », ne compte que depart_point.
+    if (corps.formule === 'celib') {
+      if (ETAPES_CELIB.includes(quoi)) await compter(quoi + '_celib', cle);
+      return ok({ compte: ETAPES_CELIB.includes(quoi) });
+    }
     if (corps.formule === 'point' && quoi === 'depart') {
       await compter('depart_point', cle);
       return ok({ compte: true });
@@ -669,7 +713,9 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     // l'envoie encore ici.
     if (corps.situation !== undefined && !formule && !C.situationValide(corps.situation)) return non(400, 'situation');
     const pa = prenomPropre(corps.moi?.prenom);
-    const pb = prenomPropre(corps.autre?.prenom);
+    // Un bilan célibataire n'a pas d'autre personne : sa colonne, obligatoire
+    // en base, répète le prénom, et rien ne la lit.
+    const pb = formule === 'celib' ? pa : prenomPropre(corps.autre?.prenom);
     if (!pa || !pb) return non(400, 'prenom');
     if (corps.consentement !== true || corps.majeur !== true) return non(400, 'consentement');
     // L'adresse e-mail reste obligatoire (le rapport y part tout seul) :
@@ -701,7 +747,10 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
       situation,
       src: sourcePropre(corps.src),
       a_prenom: pa, a_genre: genrePropre(corps.moi?.genre),
-      b_prenom: pb, b_genre: genrePropre(corps.autre?.genre),
+      b_prenom: pb, b_genre: formule === 'celib' ? null : genrePropre(corps.autre?.genre),
+      // Aucun rappel ni reprise pour un bilan célibataire : seulement le
+      // rapport payé et les liens demandés.
+      ...(formule === 'celib' ? { rappels_off: true } : {}),
       a_email: ea,
       // La page a montré la phrase qui annonce l'e-mail « rapport prêt » et
       // le rappel, sous le champ de l'adresse, et depuis le 25 octobre 2026
@@ -711,7 +760,7 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
       a_jeton: await empreinte(jetonA),
       b_jeton: await empreinte(jetonB),
       a_consent: quand,
-      a_etape: formule ? etapePoint({}) : etapeDe(situation, {}),
+      a_etape: formule ? etapeSerie(formule, {}) : etapeDe(situation, {}),
       ip_hash: ipHash,
       cree_le: quand,
       maj_le: quand,
@@ -773,7 +822,7 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     if (c.erreur) return c.erreur;
     const { ligne, role } = c;
     if (!ligne[role + '_consent']) return non(403, 'consentement');
-    if (estPoint(ligne)) return non(400, 'formule');
+    if (estSerie(ligne)) return non(400, 'formule');
     if (ligne.a_fini || ligne.b_fini) return non(409, 'fini');
     // La page donne la situation clé par clé, juste avant le domaine qui en a
     // besoin (25 octobre 2026) ; une page d'avant la donne en entier. Les clés
@@ -793,6 +842,7 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     if (!ligne[role + '_consent']) return non(403, 'consentement');
     if (estVerrouille(ligne)) return non(409, 'verrouille');
     if (estPoint(ligne)) return repondrePoint(corps, ligne, role);
+    if (estCelib(ligne)) return repondreCelib(corps, ligne, role);
     // Les réponses arrivent avant que la situation soit complète (elle se
     // donne au fil des domaines depuis le 25 octobre 2026) : seul « fini »
     // l'attend, puisque C.complet exige une situation complète.
@@ -872,7 +922,7 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     const maj = await stockage.maj(ligne.id, {
       a_reponses: reponses,
       a_fini: fini,
-      a_etape: fini ? 'fini' : complet ? 'email' : etapePoint(reponses),
+      a_etape: fini ? 'fini' : complet ? 'email' : etapeSerie('point', reponses),
       maj_le: maintenant().toISOString(),
       ...(sansRappel ? { rappels_off: true } : {}),
     });
@@ -903,6 +953,51 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     });
   }
 
+  // Les réponses d'un bilan célibataire (24 décembre 2026) : les quarante
+  // questions de C.CELIB_PARTIES, la même règle de fin que le point (toutes
+  // les réponses, et une adresse où envoyer le rapport).
+  async function repondreCelib(corps, ligne, role) {
+    const serie = C.SERIES.celib;
+    const reponses = serie.valideReponses(corps.reponses === undefined ? {} : corps.reponses);
+    if (!reponses) return non(400, 'reponses');
+    const complet = serie.complet(reponses);
+    const dejaFini = !!ligne.a_fini;
+    const emailManque = !ligne.a_email;
+    let fini = null;
+    if (complet && (corps.fini === true || dejaFini) && (dejaFini || !emailManque)) {
+      fini = dejaFini ? ligne.a_fini : maintenant().toISOString();
+    }
+    const anciennes = ligne.a_reponses || {};
+    const avant = serie.partiesDe(anciennes);
+    const apres = serie.partiesDe(reponses);
+    const maj = await stockage.maj(ligne.id, {
+      a_reponses: reponses,
+      a_fini: fini,
+      a_etape: fini ? 'fini' : complet ? 'email' : etapeSerie('celib', reponses),
+      maj_le: maintenant().toISOString(),
+    });
+    for (const p of apres.entrees) if (!avant.entrees.includes(p)) await compter('celib_partie_entree', p);
+    for (const p of apres.finies) if (!avant.finies.includes(p)) await compter('celib_partie_finie', p);
+    // L'âge, la situation et ce que la personne veut savoir en premier, à
+    // leur première réponse ; à la fin, le profil et le frein le plus lourd.
+    // Que des comptes : aucune réponse ne quitte la ligne.
+    for (const [id, evenement, liste] of [['cd1', 'celib_age', C.CELIB_AGES], ['cd2', 'celib_situation', C.CELIB_SITUATIONS], ['cd4', 'celib_priorite', C.CELIB_PRIORITES]]) {
+      if (anciennes[id] === undefined && reponses[id] !== undefined) await compter(evenement, liste[reponses[id]]);
+    }
+    if (fini && !dejaFini) {
+      const an = C.analyserCelib(reponses);
+      await compter('celib_profil', an.profil);
+      await compter('celib_frein', an.freins.length ? an.freins[0].id : 'aucun');
+    }
+    return ok({
+      fini: !!fini,
+      complet,
+      emailManque: complet && !fini && emailManque,
+      progression: serie.progression(reponses),
+      etat: etatPour(maj, role, corps.zone),
+    });
+  }
+
   // Le rapport : seulement payé, et seulement quand tout est répondu (les
   // deux en duo, la personne seule en solo).
   async function resultat(corps) {
@@ -913,7 +1008,7 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     // Pas encore payé, prêt depuis une heure : l'offre personnelle s'ouvre.
     const ligne = await ouvrirOffre(c.ligne);
     const solo = estSolo(ligne);
-    const point = estPoint(ligne);
+    const point = estSerie(ligne);
     const base = {
       role,
       mode: solo ? 'solo' : 'duo',
@@ -934,7 +1029,9 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
       // désaccord, jamais lesquels.
       // Le point : l'état, le climat, le nombre de signaux et de besoins en
       // manque, le style d'attachement et l'alerte (C.apercuPoint).
-      const apercu = !estVerrouille(ligne) ? null : point ? C.apercuPoint(ligne.a_reponses || {}) : apercuDe(ligne);
+      // Le bilan célibataire : le profil, trois mesures et le nombre de
+      // freins (C.apercuCelib).
+      const apercu = !estVerrouille(ligne) ? null : estCelib(ligne) ? C.apercuCelib(ligne.a_reponses || {}) : point ? C.apercuPoint(ligne.a_reponses || {}) : apercuDe(ligne);
       return { statut: 402, json: { erreur: 'non_paye', ...base, apercu } };
     }
     if (!estVerrouille(ligne)) return { statut: 409, json: { erreur: 'pas_fini', ...base } };
@@ -964,8 +1061,9 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     if (corps.renonciation !== true) return non(400, 'renonciation');
     const lang = LANGUES.includes(corps.lang) ? corps.lang : ligne.lang;
     const solo = estSolo(ligne);
-    const point = estPoint(ligne);
-    const base = SITE + CHEMINS[lang];
+    const point = estSerie(ligne);
+    const formule = point ? ligne.formule : null;
+    const base = SITE + (estCelib(ligne) ? CHEMINS_CELIB : CHEMINS)[lang];
     const email = emailPropre(corps.email) || ligne[role + '_email'] || null;
     const zone = C.zoneValide(corps.zone);
     // L'offre personnelle en cours : la page de paiement est créée à son prix,
@@ -975,9 +1073,9 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     let ouverte;
     try {
       ouverte = await ouvrirSession((avecPromo, champCodes) => sessionStripe({
-        lang, solo, point, email, avecPromo, champCodes, zone, offre,
+        lang, solo, formule, email, avecPromo, champCodes, zone, offre,
         reference: ligne.id,
-        metadata: { bilan: ligne.id, role, mode: solo ? 'solo' : 'duo', ...(point ? { formule: 'point' } : {}), ...(zone ? { zone } : {}), ...(offre ? { offre: String(C.OFFRE_POURCENT) } : {}) },
+        metadata: { bilan: ligne.id, role, mode: solo ? 'solo' : 'duo', ...(formule ? { formule } : {}), ...(zone ? { zone } : {}), ...(offre ? { offre: String(C.OFFRE_POURCENT) } : {}) },
         succes: base + '?paiement={CHECKOUT_SESSION_ID}&b=' + ligne.id,
         annule: base + '?annule=1&b=' + ligne.id,
       }), !!zone || point || offre);
@@ -1001,10 +1099,11 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
   // l'aperçu de l'admin (apercuPaiement) : prix, réduction, textes.
   // `offre` : l'offre personnelle en cours, qui prend OFFRE_POURCENT % du
   // prix qu'on paierait sans elle (celui de la région compris).
-  function sessionStripe({ lang, solo, point, email, avecPromo, champCodes, zone, offre, reference, metadata, succes, annule }) {
+  function sessionStripe({ lang, solo, formule, email, avecPromo, champCodes, zone, offre, reference, metadata, succes, annule }) {
     const t = PRODUIT[lang];
     const region = C.zoneValide(zone);
-    const prix = point ? C.prixPoint(region) : region ? C.PRIX_REGIONS[region] : C.PRIX_CENTIMES;
+    const point = !!formule;
+    const prix = prixFormule(formule, region);
     return {
       mode: 'payment',
       locale: lang,
@@ -1030,7 +1129,8 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
         price_data: {
           currency: 'eur',
           unit_amount: offre ? C.prixOffre(prix) : prix,
-          product_data: point ? { name: t.nomPoint, description: t.descriptionPoint }
+          product_data: formule === 'celib' ? { name: PRODUIT_CELIB[lang].nom, description: PRODUIT_CELIB[lang].description }
+            : point ? { name: t.nomPoint, description: t.descriptionPoint }
             : { name: t.nom, description: solo ? t.descriptionSolo : t.description },
         },
       }],
@@ -1067,18 +1167,18 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     const lang = LANGUES.includes(corps.lang) ? corps.lang : 'fr';
     // Le point sur ma relation (`formule: 'point'`), ou l'évaluation à deux
     // ou seul(e) d'avant (`mode`).
-    const point = corps.formule === 'point';
-    const solo = point || corps.mode === 'solo';
+    const formule = C.formuleValide(corps.formule);
+    const solo = !!formule || corps.mode === 'solo';
     const zone = C.zoneValide(corps.zone);
     const retour = SITE + '/admin/';
     try {
       const { session, promo } = await ouvrirSession((avecPromo, champCodes) => sessionStripe({
-        lang, solo, point, avecPromo, champCodes, zone,
-        metadata: { apercu: 'admin', mode: solo ? 'solo' : 'duo', ...(point ? { formule: 'point' } : {}), ...(zone ? { zone } : {}) },
+        lang, solo, formule, avecPromo, champCodes, zone,
+        metadata: { apercu: 'admin', mode: solo ? 'solo' : 'duo', ...(formule ? { formule } : {}), ...(zone ? { zone } : {}) },
         succes: retour,
         annule: retour,
-      }), !!zone || point);
-      return ok({ url: session.url, promo, region: zone || null, code: promo ? P.code : null, total: totalSession(session), prixBase: point ? C.PRIX_POINT_CENTIMES : C.PRIX_CENTIMES });
+      }), !!zone || !!formule);
+      return ok({ url: session.url, promo, region: zone || null, code: promo ? P.code : null, total: totalSession(session), prixBase: prixFormule(formule, '') });
     } catch (e) {
       return non(502, 'stripe', { detail: String(e.message || e).slice(0, 200) });
     }
@@ -1710,7 +1810,8 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     return true;
   }
   function lienDe(ligne, jeton) {
-    return SITE + (CHEMINS[ligne.lang] || CHEMINS.fr) + '#b=' + ligne.id + '&t=' + jeton;
+    const pages = estCelib(ligne) ? CHEMINS_CELIB : CHEMINS;
+    return SITE + (pages[ligne.lang] || pages.fr) + '#b=' + ligne.id + '&t=' + jeton;
   }
   function entreeLien(ligne, role) {
     const autre = role === 'a' ? 'b' : 'a';
@@ -1869,7 +1970,7 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
   }
 
   function progressionRole(ligne, r) {
-    if (estPoint(ligne)) return r === 'a' ? C.progressionPoint(ligne.a_reponses || {}) : { repondu: 0, total: 0 };
+    if (estSerie(ligne)) return r === 'a' ? C.SERIES[ligne.formule].progression(ligne.a_reponses || {}) : { repondu: 0, total: 0 };
     if (estSolo(ligne) && r === 'b') return { repondu: 0, total: 0 };
     return C.progression(ligne.situation, ligne[r + '_reponses'] || {}, estSolo(ligne) ? (ligne.a_percu || {}) : undefined);
   }
@@ -2076,10 +2177,51 @@ export function creerServeur({ stockage, stripe = null, stripeTest = false, cour
     return ok({ evaluation: resumeDepannage(maj) });
   }
 
+  // L'annonce de la sortie du bilan célibataire (24 décembre 2026), à celles
+  // et ceux qui avaient laissé leur adresse sur la carte « bientôt », sous une
+  // case qui disait « un e-mail le jour où elle sortira ». Une seule fois par
+  // adresse, et jamais plus de CELIB_ANNONCES_PAR_JOUR par jour ni au-delà de
+  // CELIB_ANNONCES_RESERVE e-mails partis dans la journée tous genres
+  // confondus : le plan d'envoi est de cent par jour, et le lien d'un rapport
+  // payé doit toujours passer. rgpd_menage() efface l'adresse un mois après.
+  // Réservé à la clé de service (bilan/celib-sortie.mjs, workflow
+  // bilan-celib-sortie.yml). Ne rend que des nombres.
+  async function prevenirCelib(corps, ctx) {
+    if (!ctx?.interne) return non(403, 'interne');
+    if (!courriel) return non(503, 'courriel');
+    let faits = 0;
+    let partis = 0;
+    try {
+      faits = await stockage.compteDuJour(['celib_annonce']);
+      partis = await stockage.compteDuJour(ENVOIS_DU_JOUR);
+    } catch (e) {
+      return non(503, 'compteurs');
+    }
+    const place = Math.min(CELIB_ANNONCES_PAR_JOUR - faits, CELIB_ANNONCES_RESERVE - partis - faits, 25);
+    if (corps.essai === true || place <= 0) return ok({ envoyes: 0, echecs: 0, place: Math.max(0, place), attente: (await stockage.celibAPrevenir(500)).length });
+    let envoyes = 0;
+    let echecs = 0;
+    for (const c of await stockage.celibAPrevenir(place)) {
+      if (!(await stockage.celibNotifie(c.id, maintenant().toISOString()))) continue;
+      try {
+        const m = messageCelibSortie({ lang: c.lang, prix: C.PRIX_CELIB_CENTIMES });
+        await courriel.envoyer({ a: c.email, sujet: m.sujet, html: m.html, texte: m.texte, lang: c.lang });
+        envoyes++;
+        await compter('celib_annonce', c.lang);
+      } catch (e) {
+        echecs++;
+        await stockage.celibNotifie(c.id, null);
+        console.error('[bilan] annonce celib', String(e && e.message || e).slice(0, 160));
+        if (echecs >= 3) break;
+      }
+    }
+    return ok({ envoyes, echecs, attente: (await stockage.celibAPrevenir(500)).length });
+  }
+
   const ACTIONS = {
     vue, creer, etat, consentir, situation, repondre, resultat, payer, verifier,
     email, pdf, supprimer, lien, retrouver, rappels, envoyer_rapport: envoyerRapport, relancer, inviter,
-    apercu_paiement: apercuPaiement, celib, code_promo: codePromo,
+    apercu_paiement: apercuPaiement, celib, prevenir_celib: prevenirCelib, code_promo: codePromo,
     depanner_etat: depannerEtat, depanner_rattacher: depannerRattacher,
     depanner_lien: depannerLien, depanner_rapport: depannerRapport,
   };

@@ -4,6 +4,7 @@
 //
 //   node bilan/apercus.mjs [langue...]
 //   node bilan/apercus.mjs --point [langue...]   (le point sur ma relation seul)
+//   node bilan/apercus.mjs --celib [langue...]   (le bilan célibataire seul)
 //
 // Le point sur ma relation (4 novembre 2026) a son aperçu, la page
 // « L'essentiel » d'un point fictif (apercu-point-<langue>.webp), montré par
@@ -17,10 +18,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { lancer } from './navigateur.mjs';
-import { couple, point } from './exemples.mjs';
-import { feuilleEnLigne, policesPour, textes, textesPoint, RACINE, logoEnLigne, personnages } from './document.mjs';
+import { couple, point, celib } from './exemples.mjs';
+import { feuilleEnLigne, policesPour, textes, textesPoint, textesCelib, RACINE, logoEnLigne, personnages } from './document.mjs';
 import { rapportHtml } from '../supabase/functions/_shared/bilan/rapport.mjs';
 import { rapportPointHtml } from '../supabase/functions/_shared/bilan/rapport-point.mjs';
+import { rapportCelibHtml } from '../supabase/functions/_shared/bilan/rapport-celib.mjs';
 import { couperPour } from './cesure.mjs';
 
 const require = createRequire(import.meta.url);
@@ -98,15 +100,56 @@ async function apercuPoint(navigateur, lang) {
   await page.close();
 }
 
+// Le bilan célibataire (24 décembre 2026) : les six pages du curseur de sa page
+// de vente (apercu-celib-<chapitre>-<langue>.webp), et la première sous le nom
+// apercu-celib-<langue>.webp pour la carte des tests célibataires. Camille,
+// personne fictive : beaucoup de place, une confiance moyenne, peu
+// d'occasions et un premier pas qui ne vient pas.
+const PAGES_CELIB = ['essentiel', 'freins', 'personne', 'amour', 'rencontres', 'plan'];
+async function apercusCelib(navigateur, lang) {
+  const d = celib({ lang, graine: 31, biais: 0.25, genre: 'f', prenom: COUPLES[lang][0], autres: { cf1: 3, cf2: 3, cd4: 2 } });
+  const { html } = rapportCelibHtml(d, textesCelib(lang), { format: 'pdf', couper: couperPour(lang), logo: logoEnLigne(), ...personnages() });
+  const page = await navigateur.newPage({ viewport: { width: 794, height: 1123 }, deviceScaleFactor: 1.5 });
+  for (const cle of PAGES_CELIB) {
+    await page.setContent(documentApercu(lang, html), { waitUntil: 'load' });
+    await page.evaluate(() => document.fonts.ready);
+    await page.evaluate((cle) => {
+      const rap = document.querySelector('.rap');
+      const feuille = document.createElement('div');
+      feuille.className = 'feuille feuille--marges';
+      const copie = document.createElement('div');
+      copie.className = rap.className;
+      copie.setAttribute('lang', rap.getAttribute('lang'));
+      // Les chapitres se suivent sans page neuve : le chapitre, puis le
+      // début du suivant, coupé au bas de la feuille.
+      let n = rap.querySelector('.rap-chap--' + cle);
+      for (let i = 0; n && i < 3; i++) { copie.appendChild(n.cloneNode(true)); n = n.nextElementSibling; }
+      feuille.appendChild(copie);
+      document.body.innerHTML = '';
+      document.body.appendChild(feuille);
+    }, cle);
+    const png = await page.locator('.feuille').screenshot({ type: 'png' });
+    for (const nom of cle === 'essentiel' ? [`celib-essentiel-${lang}`, `celib-${lang}`] : [`celib-${cle}-${lang}`]) {
+      const sortie = path.join(SORTIE, `apercu-${nom}.webp`);
+      await sharp(png).resize({ width: LARGEUR }).webp({ quality: 80 }).toFile(sortie);
+      console.log('  ', path.relative(RACINE, sortie), Math.round(fs.statSync(sortie).size / 1024) + ' Ko');
+    }
+  }
+  await page.close();
+}
+
 async function principal() {
   const args = process.argv.slice(2);
   const seulPoint = args.includes('--point');
-  const choisies = args.filter((a) => a !== '--point');
+  const seulCelib = args.includes('--celib');
+  const choisies = args.filter((a) => a !== '--point' && a !== '--celib');
   const langues = choisies.length ? choisies : Object.keys(COUPLES);
   fs.mkdirSync(SORTIE, { recursive: true });
   const navigateur = await lancer();
   try {
     for (const lang of langues) {
+      if (seulCelib || !seulPoint) await apercusCelib(navigateur, lang);
+      if (seulCelib) continue;
       await apercuPoint(navigateur, lang);
       if (seulPoint) continue;
       const d = couple({ lang, graine: 13, pareil: 0.58, voisin: 0.27, climat: 0.82, prenoms: COUPLES[lang], genres: ['f', 'h'] });

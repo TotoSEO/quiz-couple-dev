@@ -101,13 +101,14 @@ async function maj(db, id, champs) {
 
 export function donneesDe(ligne) {
   const solo = ligne.mode === 'solo';
-  // Le point sur ma relation (formule 'point', depuis le 4 novembre 2026) :
+  // Le point sur ma relation (formule 'point', depuis le 4 novembre 2026) et
+  // le bilan célibataire (formule 'celib', depuis le 24 décembre 2026) :
   // ses seules réponses, sans perception.
-  const point = ligne.formule === 'point';
+  const point = ligne.formule === 'point' || ligne.formule === 'celib';
   return {
     lang: ligne.lang,
     mode: solo ? 'solo' : 'duo',
-    ...(point ? { formule: 'point' } : {}),
+    ...(point ? { formule: ligne.formule } : {}),
     situation: ligne.situation,
     finiLe: solo ? ligne.a_fini : (ligne.a_fini > ligne.b_fini ? ligne.a_fini : ligne.b_fini),
     a: { prenom: ligne.a_prenom, genre: ligne.a_genre, reponses: ligne.a_reponses || {}, nn: ligne.a_nn || [], ...(solo && !point ? { percu: ligne.a_percu || {} } : {}) },

@@ -119,45 +119,44 @@ try {
   }
 }
 
-// Le point sur ma relation : la même vente, seul(e), à son prix.
-function reponsesPoint() {
-  const rep = {};
-  for (const qid of C.POINT_ORDRE) {
-    const q = C.POINT_INDEX[qid].q;
-    rep[qid] = q.type === 'plusieurs' ? 1 : q.type === 'qui' ? 1 : 0;
+// Le point sur ma relation et le bilan célibataire (24 décembre 2026) : la
+// même vente, seul(e), chacun à son prix.
+async function venteSerie(formule, nom, prix) {
+  const serie = C.SERIES[formule];
+  let idS = null;
+  let jetonS = null;
+  let rate = 1;
+  try {
+    const c = await appel({ action: 'creer', lang: 'fr', mode: 'solo', formule, src: 'sonde', moi: { prenom: 'Sonde' }, ...(formule === 'point' ? { autre: { prenom: 'Sonde' } } : {}), email: 'sonde@quiz-couple.com', consentement: true, majeur: true });
+    if (c.statut !== 200) throw new Error(nom + ', creer : ' + c.statut + ' ' + JSON.stringify(c.json));
+    idS = c.json.id;
+    jetonS = c.json.jeton;
+    const rep = {};
+    for (const qid of serie.ordre) rep[qid] = ['plusieurs', 'qui'].includes(serie.index[qid].q.type) ? 1 : 0;
+    const r = await appel({ action: 'repondre', id: idS, jeton: jetonS, reponses: rep, fini: true });
+    if (r.statut !== 200) throw new Error(nom + ', repondre : ' + r.statut + ' ' + JSON.stringify(r.json));
+    if (!r.json.fini) throw new Error(nom + ', repondre : pas marqué fini ' + JSON.stringify(r.json).slice(0, 300));
+    console.log(nom + ' : ' + Object.keys(rep).length + ' réponses, fini');
+    const p = await appel({ action: 'payer', id: idS, jeton: jetonS, renonciation: true, lang: 'fr' });
+    if (p.statut === 503) throw new Error(nom + ', payer : 503 paiement_ferme, la fonction n\'a pas de clé Stripe (STRIPE_SECRET_KEY)');
+    if (p.statut !== 200) throw new Error(nom + ', payer : ' + p.statut + ' ' + JSON.stringify(p.json));
+    const lien = String(p.json.url || '');
+    if (!/^https:\/\/checkout\.stripe\.com\//.test(lien)) throw new Error(nom + ', payer : pas d\'adresse Stripe dans la réponse');
+    if (p.json.total != null && p.json.total !== prix) throw new Error(nom + ' : la page de paiement demande ' + p.json.total + ' centimes au lieu de ' + prix);
+    if (p.json.promo === true) throw new Error(nom + ' : une réduction a été appliquée, il n\'en a pas');
+    console.log(nom + ' : page Stripe ouverte' + (p.json.total != null ? ', elle demande ' + (p.json.total / 100).toFixed(2).replace('.', ',') + ' €' : ''));
+    console.log('✓ ' + nom + ' : marche jusqu\'au paiement');
+    rate = 0;
+  } catch (e) {
+    console.error('✗ ' + (e && e.message || e));
+  } finally {
+    if (idS && jetonS) {
+      const s = await appel({ action: 'supprimer', id: idS, jeton: jetonS });
+      console.log(s.statut === 200 ? nom + ' de la sonde supprimé' : nom + ', suppression : ' + s.statut + ' ' + JSON.stringify(s.json));
+    }
   }
-  return rep;
+  return rate;
 }
-let idPoint = null;
-let jetonPoint = null;
-let codePoint = 1;
-try {
-  const c = await appel({ action: 'creer', lang: 'fr', mode: 'solo', formule: 'point', src: 'sonde', moi: { prenom: 'Sonde' }, autre: { prenom: 'Sonde' }, email: 'sonde@quiz-couple.com', consentement: true, majeur: true });
-  if (c.statut !== 200) throw new Error('point, creer : ' + c.statut + ' ' + JSON.stringify(c.json));
-  idPoint = c.json.id;
-  jetonPoint = c.json.jeton;
-  console.log('point créé');
-  const rep = reponsesPoint();
-  const r = await appel({ action: 'repondre', id: idPoint, jeton: jetonPoint, reponses: rep, fini: true });
-  if (r.statut !== 200) throw new Error('point, repondre : ' + r.statut + ' ' + JSON.stringify(r.json));
-  if (!r.json.fini) throw new Error('point, repondre : pas marqué fini ' + JSON.stringify(r.json).slice(0, 300));
-  console.log('point : ' + Object.keys(rep).length + ' réponses, fini');
-  const p = await appel({ action: 'payer', id: idPoint, jeton: jetonPoint, renonciation: true, lang: 'fr' });
-  if (p.statut === 503) throw new Error('point, payer : 503 paiement_ferme, la fonction n\'a pas de clé Stripe (STRIPE_SECRET_KEY)');
-  if (p.statut !== 200) throw new Error('point, payer : ' + p.statut + ' ' + JSON.stringify(p.json));
-  const lien = String(p.json.url || '');
-  if (!/^https:\/\/checkout\.stripe\.com\//.test(lien)) throw new Error('point, payer : pas d\'adresse Stripe dans la réponse ' + JSON.stringify(p.json).slice(0, 300));
-  if (p.json.total != null && p.json.total !== C.PRIX_POINT_CENTIMES) throw new Error('point : la page de paiement demande ' + p.json.total + ' centimes au lieu de ' + C.PRIX_POINT_CENTIMES);
-  if (p.json.promo === true) throw new Error('point : une réduction a été appliquée, le point n\'en a pas');
-  console.log('point : page Stripe ouverte' + (p.json.total != null ? ', elle demande ' + (p.json.total / 100).toFixed(2).replace('.', ',') + ' €' : ''));
-  console.log('✓ le point sur ma relation marche jusqu\'au paiement');
-  codePoint = 0;
-} catch (e) {
-  console.error('✗ ' + (e && e.message || e));
-} finally {
-  if (idPoint && jetonPoint) {
-    const s = await appel({ action: 'supprimer', id: idPoint, jeton: jetonPoint });
-    console.log(s.statut === 200 ? 'point de la sonde supprimé' : 'point, suppression : ' + s.statut + ' ' + JSON.stringify(s.json));
-  }
-}
-process.exit(code || codePoint);
+const codePoint = await venteSerie('point', 'point', C.PRIX_POINT_CENTIMES);
+const codeCelib = await venteSerie('celib', 'bilan célibataire', C.PRIX_CELIB_CENTIMES);
+process.exit(code || codePoint || codeCelib);

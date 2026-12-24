@@ -10,9 +10,9 @@ import * as C from '../../supabase/functions/_shared/bilan/coeur.mjs';
 import { couperPour } from '../cesure.mjs';
 import { jeuxDEssai as tousLesJeux, couple } from '../exemples.mjs';
 
-// Les cas du rapport à deux (le point sur ma relation a son propre gabarit et
-// ses tests, rapport-point.test.mjs).
-const jeuxDEssai = (lang) => tousLesJeux(lang).filter((j) => j.d.formule !== 'point');
+// Les cas du rapport à deux (le point sur ma relation et le bilan célibataire
+// ont chacun leur gabarit et leurs tests).
+const jeuxDEssai = (lang) => tousLesJeux(lang).filter((j) => !j.d.formule);
 
 const RACINE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'nl', 'ja'];

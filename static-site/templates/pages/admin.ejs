@@ -104,6 +104,7 @@
         <button class="admin-tab" data-tab="revenus" type="button"><svg class="adm-nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><span>Revenus globaux</span></button>
         <button class="admin-tab" data-tab="adsense" type="button"><svg class="adm-nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M6.5 15.5l2.5-7 2.5 7M7.4 13h3.2M14.5 8.5v7h1.6a2.5 2.5 0 0 0 2.5-2.5v-2a2.5 2.5 0 0 0-2.5-2.5z"/></svg><span>AdSense</span></button>
         <button class="admin-tab" data-tab="bilan" type="button"><svg class="adm-nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span>Évaluation</span></button>
+        <button class="admin-tab" data-tab="celib" type="button"><svg class="adm-nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><span>Bilan célibataire</span></button>
         <button class="admin-tab" data-tab="astro" type="button"><svg class="adm-nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"/><path d="M19 15v5M16.5 17.5h5"/></svg><span>Thème astral</span></button>
         <button class="admin-tab" data-tab="livre" type="button"><svg class="adm-nav-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Livre</span></button>
       </nav>
@@ -685,7 +686,7 @@
             <div class="stats-details-corps">
             <div class="stats-panel-head">
               <div class="stats-panel-titre">
-                <%- aide(`Depuis le 25 octobre 2026, le départ seul(e) demande « Où en êtes-vous ? » (compté une fois par visite et par réponse). Un célibataire ne crée pas d'évaluation : il coche ce qui l'intéresserait dans une évaluation pour célibataires, et laisse s'il le veut une adresse pour être prévenu le jour où elle sort. Les adresses ne s'affichent pas ici.`) %>
+                <%- aide(`Depuis le 25 octobre 2026, le départ seul(e) demande « Où en êtes-vous ? » (compté une fois par visite et par réponse). Du 25 octobre au 23 décembre 2026, un célibataire répondait à un court sondage sur une évaluation pour célibataires et pouvait laisser une adresse ; depuis le 24 décembre 2026, il est mené à la page du bilan célibataire (onglet Bilan célibataire). Les adresses ne s'affichent pas ici.`) %>
               </div>
             </div>
             <div id="admin-bilan-celib" class="stats-list"><p class="text-center text-muted-foreground py-6">Chargement...</p></div>
@@ -700,7 +701,7 @@
             <div class="stats-details-corps">
             <div class="stats-panel-head">
               <div class="stats-panel-titre">
-                <%- aide(`Depuis le 4 novembre 2026, à l'écran de résultat des seize tests célibataires, une carte annonce l'évaluation pour célibataires, demande la situation (jamais en couple, rupture de moins d'un an, histoires qui se répètent, autre), puis les sujets et, si on veut, l'adresse. Vues : la moitié de la carte à l'écran ; clics : une situation choisie ; une fois par page et par onglet, sans vos passages ni les robots. Réponses et adresses : celles envoyées depuis la carte de cette page, sur la période. Une personne qui a répondu ne revoit plus la carte pendant trente jours.`) %>
+                <%- aide(`À l'écran de résultat des tests célibataires. Du 4 novembre au 23 décembre 2026, la carte annonçait le bilan célibataire et posait un court sondage (colonnes Réponses et Adresses) ; depuis le 24 décembre 2026, elle mène à la page du bilan. Vues : la moitié de la carte à l'écran ; clics : la carte touchée ; une fois par page et par onglet, sans vos passages ni les robots.`) %>
               </div>
             </div>
             <div id="admin-bilan-carte-celib" class="stats-list"><p class="text-center text-muted-foreground py-6">Chargement...</p></div>
@@ -753,11 +754,13 @@
               <option value="de">Allemand</option>
               <option value="it">Italien</option>
               <option value="nl">Néerlandais</option>
+              <option value="ja">Japonais</option>
             </select>
             <%# « point » : le seul(e) depuis le 4 novembre 2026 (formule point, 4,90 €) ; « solo » : l'ancien seul(e), que gardent les évaluations commencées avant. %>
             <select id="apercu-stripe-mode" aria-label="Façon de faire l'évaluation">
               <option value="duo">À deux</option>
               <option value="point">Le point sur ma relation (seul(e))</option>
+              <option value="celib">Le bilan célibataire</option>
               <option value="solo">Seul(e), ancienne formule</option>
             </select>
             <%# Le prix de l'Amérique latine (PRIX_REGIONS de coeur.mjs, 27 octobre 2026). %>
@@ -872,6 +875,107 @@
             </div>
           </div>
           <p class="adm-note" id="admin-livre-note"></p>
+        </div>
+
+        <%# Le bilan célibataire (24 décembre 2026) : get_bilan_celibataire par admin-stats (migration 20261224120000, appliquée par bilan-base.yml), sa page, ses étapes, ses ventes, et ce que disent les réponses, en comptes. Les identifiants sont le contrat de loadCelib (admin.js). %>
+        <div id="admin-celib-tab" class="hidden">
+          <div class="adm-toolbar">
+            <div class="adm-defile">
+              <div class="stats-comp stats-comp--periode" id="admin-celib-periode" role="group" aria-label="Période">
+                <button class="stats-comp-btn" data-celib-jours="7" type="button">7 j</button>
+                <button class="stats-comp-btn active" data-celib-jours="30" type="button">30 j</button>
+                <button class="stats-comp-btn" data-celib-jours="90" type="button">90 j</button>
+                <button class="stats-comp-btn" data-celib-jours="365" type="button">1 an</button>
+              </div>
+            </div>
+            <%- aide(`Le produit pour les célibataires, en vente depuis le 24 décembre 2026 : quarante questions gratuites, un profil et trois jauges gratuits, le rapport à 4,90 € (1,99 € en Amérique latine). Mesuré jour par jour (heure de Paris), une fois par visite et par étape. Vos propres passages, les robots et la sonde ne comptent pas. Rien ici ne permet de retrouver quelqu'un : que des comptes.`) %>
+          </div>
+
+          <div class="stats-tetes stats-tetes--cinq">
+            <div class="stats-tete stats-tete--lances">
+              <p class="stats-tete-titre">Visites de la page</p>
+              <p class="stats-tete-jour" id="admin-celib-visites">-</p>
+              <p class="stats-tete-sub" id="admin-celib-visites-sub">&nbsp;</p>
+            </div>
+            <div class="stats-tete trafic-kpi--vues">
+              <p class="stats-tete-titre">Bilans commencés</p>
+              <p class="stats-tete-jour" id="admin-celib-crees">-</p>
+              <p class="stats-tete-sub" id="admin-celib-crees-sub">&nbsp;</p>
+            </div>
+            <div class="stats-tete stats-tete--ratio">
+              <p class="stats-tete-titre">Allés au bout</p>
+              <p class="stats-tete-jour" id="admin-celib-finis">-</p>
+              <p class="stats-tete-sub" id="admin-celib-finis-sub">&nbsp;</p>
+            </div>
+            <div class="stats-tete stats-tete--ventes">
+              <p class="stats-tete-titre">Ventes</p>
+              <p class="stats-tete-jour" id="admin-celib-ventes">-</p>
+              <p class="stats-tete-sub" id="admin-celib-ventes-sub">&nbsp;</p>
+            </div>
+            <div class="stats-tete stats-tete--ventes">
+              <p class="stats-tete-titre">Revenu</p>
+              <p class="stats-tete-jour" id="admin-celib-revenu">-</p>
+              <p class="stats-tete-sub" id="admin-celib-revenu-sub">&nbsp;</p>
+            </div>
+          </div>
+
+          <div class="stats-panel">
+            <div class="stats-panel-head">
+              <div class="stats-panel-titre">
+                <h2 class="stats-panel-title">Par jour</h2>
+                <%- aide(`Les visites de la page, les bilans commencés, ceux allés au bout et les ventes, jour par jour, sur le même axe. Une courbe s'éteint ou se rallume d'un clic sur sa vignette.`) %>
+              </div>
+            </div>
+            <div class="stats-legende" id="admin-celib-legende" role="group" aria-label="Courbes affichées"></div>
+            <canvas id="admin-celib-chart" class="stats-canvas adm-canvas--hero"></canvas>
+          </div>
+
+          <div class="stats-panel">
+            <div class="stats-panel-head">
+              <div class="stats-panel-titre">
+                <h2 class="stats-panel-title">Le parcours</h2>
+                <%- aide(`De la page ouverte à la vente, sur la période. Le pourcentage de chaque ligne se lit sur la ligne du dessus.`) %>
+              </div>
+            </div>
+            <div id="admin-celib-entonnoir" class="stats-list"><p class="text-center text-muted-foreground py-6">Chargement...</p></div>
+          </div>
+          <div class="stats-panel">
+            <div class="stats-panel-head">
+              <div class="stats-panel-titre">
+                <h2 class="stats-panel-title">D'où ils viennent</h2>
+                <%- aide(`L'endroit du site où l'on a touché le lien : l'écran de résultat d'un test célibataire, la carte en bas d'une page ou d'un article, l'accueil, le menu, le pied de page, l'évaluation de couple quand on y dit être célibataire, ou l'e-mail envoyé à ceux qui avaient demandé à être prévenus. « Ailleurs » : Google, un lien partagé, une adresse tapée.`) %>
+              </div>
+            </div>
+            <div id="admin-celib-sources" class="stats-list"><p class="text-center text-muted-foreground py-6">Chargement...</p></div>
+          </div>
+          <div class="stats-panel">
+            <div class="stats-panel-head">
+              <div class="stats-panel-titre">
+                <h2 class="stats-panel-title">Ce que disent les réponses</h2>
+                <%- aide(`Compté une fois par bilan : l'âge, la situation et ce qu'on veut savoir en premier au départ, puis le profil obtenu et le frein le plus lourd à la fin. Sert à savoir pour qui écrire.`) %>
+              </div>
+            </div>
+            <div id="admin-celib-reponses" class="stats-list"><p class="text-center text-muted-foreground py-6">Chargement...</p></div>
+          </div>
+          <div class="stats-panel">
+            <div class="stats-panel-head">
+              <div class="stats-panel-titre">
+                <h2 class="stats-panel-title">Où ils s'arrêtent</h2>
+                <%- aide(`Les parties ouvertes et finies. L'écart entre les deux dit où l'on abandonne.`) %>
+              </div>
+            </div>
+            <div id="admin-celib-arrets" class="stats-list"><p class="text-center text-muted-foreground py-6">Chargement...</p></div>
+          </div>
+          <div class="stats-panel">
+            <div class="stats-panel-head">
+              <div class="stats-panel-titre">
+                <h2 class="stats-panel-title">Par langue</h2>
+                <%- aide(`Les bilans commencés sur la période, selon la langue de la page.`) %>
+              </div>
+            </div>
+            <div id="admin-celib-langues" class="stats-list"><p class="text-center text-muted-foreground py-6">Chargement...</p></div>
+          </div>
+          <p class="adm-note" id="admin-celib-note"></p>
         </div>
 
         <%# Le thème astral de couple (get_astro_tableau, par admin-stats ; tables astro_rapports et astro_compteurs, migration 20261124120000, appliquée par astro-base.yml) : visites de sa page, aperçus du ciel, clics sur « Payer », ventes et revenu, et la carte sous le test des signes. Les identifiants sont le contrat de loadAstro (admin.js). %>
