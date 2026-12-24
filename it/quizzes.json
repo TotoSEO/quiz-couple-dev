@@ -687,5 +687,11 @@
     "shortTitle": "Valutazione di coppia",
     "description": "Un centinaio di domande precise, in due o da soli, e un report completo che mette le risposte una di fronte all'altra, area per area.",
     "metaDescription": "Bilancio di coppia online: 100 domande, in due o da soli, su dodici aree della vita a due. Risultati immediati, online e in PDF."
+  },
+  "bilanCelib": {
+    "title": "Valutazione per single: il tuo profilo amoroso e cosa ti frena",
+    "shortTitle": "La valutazione per single",
+    "description": "40 domande su appuntamenti, fiducia in te e quello che cerchi, poi un report con i tuoi freni e un piano di 30 giorni.",
+    "metaDescription": "40 domande gratuite per capire la tua vita da single. Scopri il tuo profilo amoroso, cosa ti frena e un piano per i prossimi 30 giorni."
   }
 }

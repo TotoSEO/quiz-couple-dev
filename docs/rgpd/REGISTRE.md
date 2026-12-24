@@ -190,7 +190,15 @@ célibataire ne crée pas d'évaluation : il répond à une petite enquête.
   - l'adresse et la date de l'accord sont effacées 30 jours après l'e-mail de l'annonce ;
   - la réponse entière, adresse comprise, est effacée un an après la dernière réponse (`maj_le`).
 - **Qui la voit** : l'onglet Évaluation de l'admin montre les comptes et les idées, jamais une adresse (`get_bilan_celib`).
-- **La carte des tests célibataires** (4 novembre 2026, `js/celib-bientot.js`) : la même enquête, à l'écran de résultat des seize tests célibataires. La réponse garde en plus la page du test (`source`) et la situation choisie (`situation` : jamais en couple, rupture de moins d'un an, histoires qui se répètent, autre). Les vues et les clics de la carte ne sont que des compteurs par page et par jour (`celib_carte_vue`, `celib_carte_clic`) ; l'appareil garde trente jours la date de sa réponse (`qc-celib-repondu`, localStorage) pour ne plus montrer la carte, et une marque par page dans sessionStorage pour ne compter qu'une vue et un clic. Mêmes durées, même case pour l'adresse (16 ans en néerlandais, 15 ailleurs).
+- **La carte des tests célibataires** (du 4 novembre au 23 décembre 2026, `js/celib-bientot.js`, retirée le 24 décembre) : la même enquête, à l'écran de résultat des seize tests célibataires. La réponse garde en plus la page du test (`source`) et la situation choisie (`situation` : jamais en couple, rupture de moins d'un an, histoires qui se répètent, autre). Les vues et les clics de la carte ne sont que des compteurs par page et par jour (`celib_carte_vue`, `celib_carte_clic`) ; l'appareil garde trente jours la date de sa réponse (`qc-celib-repondu`, localStorage) pour ne plus montrer la carte, et une marque par page dans sessionStorage pour ne compter qu'une vue et un clic. Mêmes durées, même case pour l'adresse (16 ans en néerlandais, 15 ailleurs).
+
+### 14. Le bilan célibataire (24 décembre 2026)
+
+- **Finalité** : établir et fournir un rapport à une personne célibataire qui répond à quarante questions.
+- **Données** (table `bilans`, `formule = 'celib'`) : le prénom, le genre s'il est donné, les quarante réponses (âge par tranche, situation, envies, caractère, attachement, freins, confiance, rencontres), l'adresse e-mail du rapport, ce que Stripe renvoie du paiement. Aucune question sur la sexualité, l'orientation, la santé, la religion ni la politique.
+- **Base légale** : le consentement explicite donné avant la première question (case « J'ai 18 ans ou plus et j'accepte... »), par prudence, les réponses étant intimes ; l'exécution du contrat pour le paiement et l'envoi.
+- **Destinataires** : la personne seule, par son lien personnel. Sous-traitants : ceux de l'évaluation (Supabase, Stripe, Resend).
+- **Durée** : 60 jours après la dernière réponse sans paiement, six mois après le paiement, PDF et adresse compris (le ménage de l'évaluation) ; suppression immédiate depuis la page. Il ne reste que des compteurs anonymes par jour (âge, situation, profil, frein le plus lourd, parties, entrées, ventes).
 
 ### Le thème astral de couple (24 novembre 2026)
 
@@ -215,5 +223,5 @@ célibataire ne crée pas d'évaluation : il répond à une petite enquête.
 - **L'analyse d'impact de l'évaluation de couple** est dans `docs/rgpd/AIPD-evaluation.md`, avec son plan d'action. Thomas la valide en la signant.
 - **Les accords de sous-traitance** de Supabase, Stripe et Resend, à télécharger et à garder avec ce registre.
 - **La région du projet Supabase**, à vérifier dans le tableau de bord (Project Settings, General).
-- **L'e-mail des célibataires** : le jour où l'évaluation pour célibataires sort, les adresses de `bilan_celib` (et celles-là seulement) reçoivent un seul e-mail, puis `notifie_le` est posé pour que `rgpd_menage` les efface trente jours après. Il faut un export de ces adresses, réservé à la clé de service, à écrire ce jour-là.
+- **L'e-mail des célibataires** : le bilan célibataire est sorti le 24 décembre 2026. Les adresses de `bilan_celib` (et celles-là seulement) reçoivent un seul e-mail (`bilan-celib-sortie.yml`, action `prevenir_celib`, cinquante par jour au plus), puis `notifie_le` est posé et `rgpd_menage` les efface trente jours après. Aucune adresse ne sort de la base ni ne s'écrit dans un journal.
 - **Les envois aux abonnés** : Brevo est nommé dans la politique (24 octobre 2026). Garder son accord de sous-traitance avec ce registre, et vérifier dans Brevo que le suivi des ouvertures et des clics est anonymisé pour les contacts sans consentement.

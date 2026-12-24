@@ -29,12 +29,16 @@
     // page existe (section 11 de {lang}/cgv.json).
     theme: getLocalizedPath('themeAstral', lang) ? lien('themeAstral', t('cgv:liens.theme', 'thème astral de couple')) : '',
     prixTheme: (lang === 'en' || lang === 'ja') ? '€4.90' : lang === 'nl' ? '€\u00a04,90' : '4,90\u00a0€',
+    // Le bilan célibataire (24 décembre 2026), section 12 de {lang}/cgv.json.
+    celib: getLocalizedPath('bilanCelib', lang) ? lien('bilanCelib', t('cgv:liens.celib', 'bilan célibataire')) : '',
+    prixCelib: typeof bilanPrixCelib !== 'undefined' ? bilanPrixCelib : '',
     mediateur: med.nom ? escapeHtml(med.nom) + (med.site ? ' (<a class="text-primary hover:underline" href="' + med.site + '" rel="noopener">' + escapeHtml(med.site.replace(/^https?:\/\//, '')) + '</a>)' : '') : '',
   };
   const rp = (s) => String(s || '').replace(/\{\{(\w+)\}\}/g, (m, k) => vars[k] !== undefined ? vars[k] : m);
-  // Une section, une ligne ou un paragraphe marqué `si: "theme"` n'est
-  // écrit que si la page du thème astral existe dans la langue.
-  const garde = (x) => !(x && typeof x === 'object' && x.si === 'theme' && !vars.theme);
+  // Une section, une ligne ou un paragraphe marqué `si: "theme"` (ou
+  // "celib") n'est écrit que si la page du thème astral (ou du bilan
+  // célibataire) existe dans la langue.
+  const garde = (x) => !(x && typeof x === 'object' && x.si && !vars[x.si]);
   const sections = (t('cgv:sections', []) || []).filter(garde);
   const statut = (v.statut && (v.statut[lang] || v.statut.fr)) || '';
   const intro = (!vars.theme && t('cgv:introSansTheme', '')) || t('cgv:intro', '');

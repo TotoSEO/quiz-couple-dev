@@ -1,0 +1,34 @@
+<%
+  // La carte du bilan célibataire (24 décembre 2026) : la même carte que
+  // l'évaluation de couple (.qr-bilan, styles.css), une page de son rapport et
+  // son prix. Écrite une seule fois ici ; `celibProduit` vient de
+  // celibProduitPour (generate.js), textes `carte` de {lang}/bilan-celibataire.json.
+  //   celibPlace : 'resultat' (dans le <template> que js/celib-carte.js recopie
+  //   sous le résultat), 'bas' (bas d'un test ou d'un article), 'accueil'.
+  const _cp = celibProduit;
+  const _cc = _cp.c;
+  const _ci = (s) => lang === 'fr' ? String(s || '').replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0') : String(s || '');
+  const _cPlace = typeof celibPlace !== 'undefined' ? celibPlace : 'bas';
+  const _cSrc = _cPlace === 'accueil' ? 'accueil' : _cPlace + '-' + _cp.id;
+  const _cClasse = _cPlace === 'resultat' ? '' : ' qr-bilan--bas';
+  const _cAchats = (typeof preuves !== 'undefined' && preuves && preuves.celib && typeof preuveHtml === 'function') ? preuveHtml(preuves.celib, 'qr-bilan-achats') : '';
+  // Sur l'accueil et sous un article, il n'y a pas de test qui vient de finir.
+  const _cTitre = _cp.test ? _cc.titre : (_cc.titreSeul || _cc.titre);
+  const _cTexte = _cp.test ? _cc.texte : (_cc.texteSeul || _cc.texte);
+%>
+<aside class="qr-bilan qr-bilan--celib<%= _cClasse %>" aria-label="<%= _cc.sur %>">
+  <div class="qr-bilan-visuel" aria-hidden="true"><img src="<%= _cp.visuel %>" alt="" width="240" height="340" loading="lazy" decoding="async" draggable="false"></div>
+  <div class="qr-bilan-corps">
+    <p class="qr-bilan-sur"><%= _cc.sur %></p>
+    <h3 class="qr-bilan-titre"><%= _ci(_cTitre) %></h3>
+    <p class="qr-bilan-texte"><%= _ci(_cTexte) %></p>
+    <ul class="qr-bilan-points">
+      <% for (const p of (_cc.points || [])) { %><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><%= _ci(p) %></span></li><% } %>
+    </ul>
+    <%- _cAchats %>
+    <div class="qr-bilan-boutons">
+      <a class="qr-bilan-bouton" href="<%= _cp.chemin %>" data-bilan-src="<%= _cSrc %>"><%= _cc.bouton %><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <p class="qr-bilan-prix"><%= _ci(String(_cc.note || '').replace('{{prix}}', _cp.prix)) %></p>
+  </div>
+</aside>

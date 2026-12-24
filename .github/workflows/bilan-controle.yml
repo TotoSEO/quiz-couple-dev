@@ -19,6 +19,7 @@ on:
       - '*/bilan.json'
       - '*/bilan-questions.json'
       - '*/bilan-point.json'
+      - '*/bilan-celib.json'
       - '.github/workflows/bilan-controle.yml'
   push:
     branches: [main]
@@ -31,6 +32,7 @@ on:
       - '*/bilan.json'
       - '*/bilan-questions.json'
       - '*/bilan-point.json'
+      - '*/bilan-celib.json'
   workflow_dispatch:
 
 jobs:

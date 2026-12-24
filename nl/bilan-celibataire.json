@@ -1,0 +1,195 @@
+{
+  "jsonLd": {
+    "name": "Singlecheck",
+    "about": "Single zijn, daten en je liefdesprofiel"
+  },
+  "lp": {
+    "badge": "De singlecheck",
+    "titre": "Single? Ontdek wat je in de liefde afremt en waar je kunt beginnen",
+    "sousTitre": "40 vragen over hoe je mensen ontmoet, over je zelfvertrouwen en over wat je zoekt. Je krijgt je liefdesprofiel en een plan voor de komende 30 dagen.",
+    "cta": "Mijn check beginnen",
+    "rassure": ["10 minuten", "Vragen gratis", "Rapport: {{prix}}"],
+    "exemple": {
+      "sur": "Een voorbeeldrapport",
+      "legende": "Een stukje uit het voorbeeldrapport van een verzonnen persoon: het liefdesprofiel, de drie meters en de rem die het zwaarst weegt",
+      "frein": "Wat het zwaarst weegt"
+    },
+    "chiffres": [
+      { "n": "40", "l": "concrete vragen" },
+      { "n": "8", "l": "liefdesprofielen" },
+      { "n": "10 min", "l": "met pauzes als je wilt" },
+      { "n": "€ 0", "l": "om de vragen te beantwoorden" }
+    ],
+    "etapes": {
+      "titre": "Zo werkt het",
+      "liste": [
+        { "duree": "10 min", "titre": "Je beantwoordt 40 vragen", "texte": "Je laatste date, je zondagen, je ex, de laatste keer dat je iemand leuk vond. Er zijn geen goede antwoorden." },
+        { "duree": "Gratis", "titre": "Je ziet je profiel", "texte": "De naam en drie meters verschijnen meteen: hoeveel ruimte je voor iemand hebt, je zelfvertrouwen en je kansen om mensen te ontmoeten." },
+        { "duree": "{{prix}}", "titre": "Je opent het rapport", "texte": "Het opent op de pagina en je krijgt het ook als pdf. Je betaalt één keer, en alleen als het je interesseert." }
+      ],
+      "note": "De vragen zijn gebaseerd op psychologisch onderzoek naar relaties. Het rapport noemt zijn bronnen op de laatste pagina."
+    },
+    "rapport": {
+      "titre": "Wat staat er in het rapport?",
+      "intro": "Zo'n vijftien pagina's, geschreven op basis van je antwoorden. Swipe erdoorheen.",
+      "legende": "Pagina's uit een voorbeeldrapport. Sanne is een verzonnen persoon.",
+      "pages": [
+        { "img": "essentiel", "titre": "Je liefdesprofiel", "texte": "Wat het betekent, wat in je voordeel werkt en wat je vertraagt." },
+        { "img": "freins", "titre": "Wat je afremt", "texte": "Je remmen op volgorde, van zwaar naar licht, elk met wat helpt." },
+        { "img": "personne", "titre": "De persoon die bij je past", "texte": "Het karakter, op basis van het jouwe, en wat je op de eerste date kunt vragen." },
+        { "img": "amour", "titre": "Hoe je liefhebt", "texte": "Je hechtingsstijl: wat je geruststelt en waarvoor je wegrent." },
+        { "img": "rencontres", "titre": "Iemand ontmoeten", "texte": "De plekken die bij je passen, en ideeën om een gesprek te beginnen." },
+        { "img": "plan", "titre": "Je plan voor 30 dagen", "texte": "Eén ding per week, gekozen op basis van je remmen." }
+      ]
+    },
+    "prix": {
+      "accroche": "Mensen vragen vaak waarom je nog single bent. Zelden helpt iemand je om het antwoord te vinden.",
+      "titre": "Eén prijs, geen abonnement",
+      "unite": "eenmalig",
+      "aide": "Je beantwoordt eerst de vragen en betaalt aan het eind, alleen als je het rapport wilt.",
+      "inclus": [
+        "Je liefdesprofiel, met uitleg",
+        "Je remmen, van zwaar naar licht",
+        "Het portret van de persoon die bij je past",
+        "Een plan voor 30 dagen, week voor week",
+        "Het rapport online en als pdf"
+      ]
+    },
+    "confiance": {
+      "titre": "Je antwoorden blijven van jou",
+      "points": [
+        { "titre": "Geen account", "texte": "Een persoonlijke link, geen wachtwoord." },
+        { "titre": "Niets wordt gepubliceerd", "texte": "Alleen jij ziet je antwoorden en je rapport." },
+        { "titre": "Automatisch gewist", "texte": "60 dagen na het laatste antwoord zonder betaling, zes maanden na de betaling." },
+        { "titre": "Veilig betalen", "texte": "Via Stripe: je kaart zien we nooit." }
+      ]
+    },
+    "definition": {
+      "titre": "Waar is een singlecheck goed voor?",
+      "paragraphes": [
+        "Het is een moment om eerlijk naar je liefdesleven te kijken, zonder jezelf te veroordelen. Veel singles denken dat ze pech hebben of te veel eisen. Meestal is de reden simpeler: ze zien steeds dezelfde gezichten, ze wachten tot de ander de eerste stap zet, of een oude liefde neemt nog ruimte in.",
+        "De check geeft een naam aan wat er bij jou speelt. Hij zegt niet dat je een relatie moet hebben! Als het je bevalt om single te zijn, zegt het rapport dat ook, en helpt het je ervan te genieten."
+      ],
+      "momentsTitre": "Dit is een goed moment als:",
+      "moments": [
+        "je net uit een relatie komt en niet weet of het te vroeg is voor iets nieuws",
+        "je relaties altijd op dezelfde manier eindigen",
+        "je nog nooit een relatie hebt gehad en het zwaar begint te wegen",
+        "je moe bent van de apps en een andere weg zoekt"
+      ]
+    },
+    "faq": {
+      "titre": "Veelgestelde vragen",
+      "items": [
+        { "q": "Hoelang duurt het?", "a": "Een minuut of tien. Elk antwoord wordt bewaard, dus je kunt stoppen en later verdergaan." },
+        { "q": "Wat is gratis?", "a": "De 40 vragen, de naam van je liefdesprofiel en je drie meters. Het volledige rapport kost {{prix}}, eenmalig." },
+        { "q": "Wat is het verschil met de gratis tests op de site?", "a": "Een test beantwoordt één vraag, bijvoorbeeld of je klaar bent voor een nieuwe relatie. De check bekijkt alles samen: wat je wilt, je karakter, je remmen, je zelfvertrouwen en hoe je mensen ontmoet. Daardoor kan hij je een plan geven dat bij je past." },
+        { "q": "Ik heb nog nooit een relatie gehad, werkt het dan ook?", "a": "Ja. Dat geldt voor meer dan de helft van de mensen die onze enquête invulden voordat we de check maakten. Gaat een vraag over vroeger, dan antwoord je zoals je het je voorstelt." },
+        { "q": "Werkt het als ik op mannen, op vrouwen of op allebei val?", "a": "Ja. De vragen en het rapport hebben het over ‘deze persoon’, zonder in te vullen op wie je valt." },
+        { "q": "Zegt het rapport wanneer ik iemand ontmoet?", "a": "Nee, dat kan niemand weten. In 2017 probeerden onderzoekers uit meer dan honderd vragen te voorspellen wie wie leuk zou vinden, en dat lukte niet. Het rapport laat zien wat je zelf in de hand hebt." },
+        { "q": "Vervangt het een psycholoog?", "a": "Nee. Het is een hulpmiddel om na te denken, geen diagnose. Lijd je onder de eenzaamheid of laat iets uit het verleden je niet los, dan kan een arts of een psycholoog veel voor je doen." },
+        { "q": "En als ik het rapport niets vind?", "a": "Het is gemaakt met jouw antwoorden, en het kan iets anders zeggen dan je verwachtte. Als het geleverd is, krijg je je geld niet terug: voor je betaalt vraag je om het meteen te ontvangen. Is er iets mis met het bestand, dan lossen we dat op." }
+      ]
+    },
+    "final": {
+      "titre": "Zullen we eens kijken?",
+      "texte": "Tien minuten nu, en je weet wat je met je volgende week gaat doen."
+    },
+    "avertissement": "De singlecheck is voor mensen van 18 jaar en ouder. Het is een informatief hulpmiddel, geschreven zonder zorgprofessional, en het stelt geen diagnose.",
+    "colle": { "texte": "Singlecheck · {{prix}}", "bouton": "Beginnen" },
+    "sansJs": "De check heeft JavaScript nodig."
+  },
+  "carte": {
+    "sur": "De singlecheck",
+    "titre": "En als je alles in één keer bekijkt?",
+    "titreSeul": "Single? Kijk wat je afremt en waar je kunt beginnen",
+    "texteSeul": "40 vragen over hoe je mensen ontmoet, over je zelfvertrouwen en over wat je zoekt. Je krijgt je liefdesprofiel en een plan voor de komende 30 dagen.",
+    "texte": "Deze test beantwoordt één vraag. De check kijkt naar wat je wilt, wat je afremt, je zelfvertrouwen en hoe je mensen ontmoet, en geeft je een plan voor de komende 30 dagen.",
+    "points": ["Je liefdesprofiel", "Wat je het meest afremt", "De persoon die bij je past"],
+    "bouton": "Mijn check doen",
+    "note": "40 vragen gratis, het rapport voor {{prix}}"
+  },
+  "evaluation": {
+    "titre": "Single? Er is een check voor jou",
+    "texte": "De relatiecheck vergelijkt wat twee mensen beleven. Voor jou is er de singlecheck: 40 vragen over hoe je mensen ontmoet, over je zelfvertrouwen en over wat je zoekt.",
+    "bouton": "Naar de singlecheck"
+  },
+  "app": {
+    "accueil": {
+      "titre": "Je checks op dit apparaat",
+      "avec": "De check van {{autre}}",
+      "nouveau": "Een nieuwe check beginnen",
+      "oublierAide": "De check wordt niet gewist, hij verdwijnt alleen van dit apparaat. Bewaar je persoonlijke link om hem terug te vinden.",
+      "reprise": "Je hebt een check die nog loopt.",
+      "repriseRapport": "Je rapport staat klaar."
+    },
+    "creation": {
+      "titre": "Je check begint hier",
+      "apport": [
+        "40 vragen, ongeveer 10 minuten, met pauzes wanneer je wilt",
+        "Je profiel en je drie meters zie je aan het eind gratis",
+        "Alleen jij ziet je antwoorden"
+      ],
+      "accordAide": "Je antwoorden dienen alleen voor je rapport. We laten ze aan niemand zien en verkopen ze niet.",
+      "consentement": "Ik ben 18 jaar of ouder en ga ermee akkoord dat mijn antwoorden, ook de persoonlijke, alleen voor mijn rapport worden gebruikt.",
+      "conservation": "Zonder betaling wordt de check 60 dagen na je laatste antwoord gewist. Na de betaling bewaren we hem zes maanden. Je kunt op elk moment alles wissen. Je hebt geen account nodig.",
+      "prenomManque": "Vul je voornaam in.",
+      "creer": "Mijn check beginnen",
+      "prixRappel": "De vragen zijn gratis. Het rapport kost {{prix}}, en je betaalt aan het eind als je het wilt.",
+      "emailAide": "De link naar je rapport als pdf komt op dit adres binnen. Je kunt er ook je check mee terugvinden als je de pagina sluit. We gebruiken het nergens anders voor.",
+      "emailManque": "Vul je e-mailadres in: daar komt de link naar je rapport binnen."
+    },
+    "domaine": { "nb": "{{n}} vragen, ongeveer {{min}} min" },
+    "question": {
+      "plusieurs": "Je kunt meerdere antwoorden kiezen, hoogstens {{max}}.",
+      "valider": "Bevestigen",
+      "choixManque": "Kies minstens één antwoord.",
+      "tropDeChoix": "Hoogstens {{max}} antwoorden. Haal er een weg om te wisselen."
+    },
+    "paywall": {
+      "pretTitre": "{{moi}}, je check is klaar",
+      "etat": "Je liefdesprofiel",
+      "freins0": "In je antwoorden zit geen echte rem. Het rapport vertelt waar je op kunt bouwen.",
+      "freinsUn": "In je antwoorden valt één rem op. Het rapport vertelt welke dat is en hoe je hem eraf haalt.",
+      "freinsN": "In je antwoorden vallen {{n}} remmen op. Het rapport vertelt welke dat zijn en hoe je ze eraf haalt.",
+      "accroche": "Het rapport legt dit profiel uit en vertelt waar je kunt beginnen.",
+      "verrouTitre": "Wat het rapport je nog meer vertelt",
+      "verrou": [
+        "Wat je profiel betekent, en wat al in je voordeel werkt",
+        "De naam van je remmen, van zwaar naar licht, en wat bij elke rem helpt",
+        "Het portret van de persoon die bij je past, op basis van je karakter",
+        "Hoe je liefhebt: wat je geruststelt en waarvoor je wegrent",
+        "Waar je iemand ontmoet als je bent zoals jij, en wat je kunt zeggen",
+        "Je plan voor 30 dagen, één ding per week"
+      ],
+      "prix": "{{prix}}",
+      "prixAide": "Eén betaling, geen abonnement.",
+      "comparaison": "",
+      "conseiller": "",
+      "bouton": "Mijn rapport openen · {{prix}}",
+      "colle": "Je rapport",
+      "colleBouton": "Openen",
+      "ferme": "Online betalen kan heel binnenkort. Je check is bewaard: kom over een paar dagen terug op deze pagina.",
+      "immediat": "Het rapport opent hier zodra je betaald hebt, en de link naar de pdf komt per e-mail."
+    },
+    "paiement": { "annule": "De betaling is geannuleerd. Je check staat er nog." },
+    "rapport": {
+      "ecran": {
+        "garde": "Dit rapport blijft zes maanden op deze pagina staan, alleen voor jou.",
+        "supprimer": "Mijn check wissen",
+        "supprimerAide": "De check wordt meteen en voorgoed gewist, ook de pdf. Sla de pdf eerst op.",
+        "supprime": "Je check is gewist."
+      }
+    },
+    "erreurs": {
+      "introuvable": "Deze check bestaat niet meer, of de link klopt niet.",
+      "trop": "Vanaf deze verbinding zijn te veel checks begonnen. Probeer het over een uur opnieuw."
+    },
+    "lien": { "trop": "Te veel e-mails voor deze check. Probeer het over een uur opnieuw." },
+    "retrouver": {
+      "titre": "Was je al een check begonnen?",
+      "bouton": "Mijn check terugvinden",
+      "envoye": "Als er bij {{email}} een check hoort, komt je link binnen een minuut binnen. Kijk ook in je spam."
+    }
+  }
+}

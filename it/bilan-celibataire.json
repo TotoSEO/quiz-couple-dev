@@ -1,0 +1,195 @@
+{
+  "jsonLd": {
+    "name": "Valutazione per single",
+    "about": "Vita da single, incontri e profilo amoroso"
+  },
+  "lp": {
+    "badge": "La valutazione per single",
+    "titre": "Single? Scopri che cosa ti frena in amore e da dove cominciare",
+    "sousTitre": "40 domande su come conosci gente, sulla fiducia in te e su quello che cerchi. Ricevi il tuo profilo amoroso e un piano per i prossimi 30 giorni.",
+    "cta": "Comincia la mia valutazione",
+    "rassure": ["10 minuti", "Domande gratis", "Report: {{prix}}"],
+    "exemple": {
+      "sur": "Un report di esempio",
+      "legende": "Un estratto del report di esempio di una persona di fantasia: il suo profilo amoroso, i suoi tre indicatori e il freno che pesa di più",
+      "frein": "Quello che pesa di più"
+    },
+    "chiffres": [
+      { "n": "40", "l": "domande concrete" },
+      { "n": "8", "l": "profili amorosi" },
+      { "n": "10 min", "l": "con delle pause, se vuoi" },
+      { "n": "0 €", "l": "per rispondere alle domande" }
+    ],
+    "etapes": {
+      "titre": "Come funziona",
+      "liste": [
+        { "duree": "10 min", "titre": "Rispondi a 40 domande", "texte": "Il tuo ultimo appuntamento, le tue domeniche, il tuo ex, l'ultima volta che qualcuno ti è piaciuto. Non ci sono risposte giuste." },
+        { "duree": "Gratis", "titre": "Vedi il tuo profilo", "texte": "Il suo nome e tre indicatori appaiono subito: il posto che hai per qualcuno, la fiducia in te e le occasioni di conoscere gente." },
+        { "duree": "{{prix}}", "titre": "Apri il report", "texte": "Si apre sulla pagina e lo ricevi anche in PDF. Lo paghi una volta sola, e solo se ti interessa." }
+      ],
+      "note": "Le domande si basano su studi di psicologia delle relazioni. Il report cita i suoi alla fine."
+    },
+    "rapport": {
+      "titre": "Che cosa c'è nel report?",
+      "intro": "Una quindicina di pagine scritte a partire dalle tue risposte. Falle scorrere.",
+      "legende": "Pagine di un report di esempio. Giulia è una persona di fantasia.",
+      "pages": [
+        { "img": "essentiel", "titre": "Il tuo profilo amoroso", "texte": "Che cosa vuol dire, che cosa gioca a tuo favore e che cosa ti rallenta." },
+        { "img": "freins", "titre": "Quello che ti frena", "texte": "I tuoi freni in ordine, dal più pesante al più leggero, ognuno con quello che aiuta." },
+        { "img": "personne", "titre": "La persona adatta a te", "texte": "Il suo carattere, in base al tuo, e che cosa chiederle al primo appuntamento." },
+        { "img": "amour", "titre": "Il tuo modo di amare", "texte": "Il tuo stile di attaccamento: quello che ti rassicura e quello che ti fa scappare." },
+        { "img": "rencontres", "titre": "Conoscere qualcuno", "texte": "I posti adatti a te, e idee per cominciare una conversazione." },
+        { "img": "plan", "titre": "Il tuo piano di 30 giorni", "texte": "Una sola cosa a settimana, scelta in base ai tuoi freni." }
+      ]
+    },
+    "prix": {
+      "accroche": "Ti chiedono spesso perché sei ancora single. Di rado ti aiutano a trovare la risposta.",
+      "titre": "Un solo prezzo, nessun abbonamento",
+      "unite": "una volta sola",
+      "aide": "Prima rispondi e alla fine paghi, solo se vuoi il report.",
+      "inclus": [
+        "Il tuo profilo amoroso, spiegato",
+        "I tuoi freni, dal più pesante al più leggero",
+        "Il ritratto della persona adatta a te",
+        "Un piano di 30 giorni, settimana per settimana",
+        "Il report online e in PDF"
+      ]
+    },
+    "confiance": {
+      "titre": "Le tue risposte restano tue",
+      "points": [
+        { "titre": "Nessun account", "texte": "Un link personale, senza password." },
+        { "titre": "Niente viene pubblicato", "texte": "Solo tu vedi le tue risposte e il tuo report." },
+        { "titre": "Cancellazione automatica", "texte": "60 giorni dopo l'ultima risposta senza pagamento, sei mesi dopo il pagamento." },
+        { "titre": "Pagamento sicuro", "texte": "Con Stripe: noi non vediamo mai la tua carta." }
+      ]
+    },
+    "definition": {
+      "titre": "A che cosa serve una valutazione per single?",
+      "paragraphes": [
+        "È un momento per guardare in faccia la tua vita amorosa, senza giudicarti. Tanti single pensano di avere sfortuna o di pretendere troppo. In realtà il motivo è spesso più semplice: vedono sempre le stesse facce, aspettano che l'altra persona faccia il primo passo, o una vecchia storia occupa ancora spazio.",
+        "La valutazione dà un nome a quello che succede a te. Non ti dice che devi avere una relazione! Se essere single ti fa bene, il report lo dice, e ti aiuta a godertela."
+      ],
+      "momentsTitre": "È un buon momento per farla se:",
+      "moments": [
+        "esci da una storia e non sai se è troppo presto per un'altra",
+        "le tue storie finiscono sempre allo stesso modo",
+        "non hai mai avuto una relazione, e comincia a pesarti",
+        "le app ti hanno stancato e cerchi un altro modo"
+      ]
+    },
+    "faq": {
+      "titre": "Domande frequenti",
+      "items": [
+        { "q": "Quanto tempo ci vuole?", "a": "Una decina di minuti. Ogni risposta viene salvata, quindi puoi fermarti e riprendere più tardi." },
+        { "q": "Che cosa è gratis?", "a": "Le 40 domande, il nome del tuo profilo amoroso e i tuoi tre indicatori. Il report completo costa {{prix}}, una volta sola." },
+        { "q": "Che differenza c'è con i test gratuiti del sito?", "a": "Un test risponde a una domanda, per esempio se è il momento per una nuova relazione. La valutazione guarda tutto insieme: quello che vuoi, il tuo carattere, i tuoi freni, la fiducia in te e come conosci gente. Per questo può proporti un piano che ti somiglia." },
+        { "q": "Non ho mai avuto una relazione, funziona lo stesso?", "a": "Sì. È la situazione di più della metà delle persone che hanno risposto al nostro sondaggio prima della creazione della valutazione. Quando una domanda riguarda il passato, rispondi come te la immagini." },
+        { "q": "Va bene sia se mi piacciono gli uomini sia se mi piacciono le donne?", "a": "Sì. Le domande e il report parlano di «questa persona», senza supporre chi ti piace." },
+        { "q": "Il report mi dirà quando conoscerò qualcuno?", "a": "No, nessuno può saperlo. Nel 2017 dei ricercatori hanno provato a prevedere chi sarebbe piaciuto a chi partendo da più di cento domande, e non ci sono riusciti. Il report ti mostra quello che dipende da te." },
+        { "q": "Sostituisce uno psicologo?", "a": "No. È uno strumento per riflettere, non una diagnosi. Se la solitudine ti fa soffrire o se una storia passata non ti lascia in pace, un medico o uno psicologo può aiutarti molto." },
+        { "q": "E se il report non mi piace?", "a": "È fatto con le tue risposte, e può dire qualcosa di diverso da quello che ti aspettavi. Una volta consegnato non viene rimborsato: prima di pagare chiedi di riceverlo subito. Se invece il file ha un problema, lo sistemiamo." }
+      ]
+    },
+    "final": {
+      "titre": "Diamo un'occhiata?",
+      "texte": "Dieci minuti adesso, e saprai che cosa fare della tua prossima settimana."
+    },
+    "avertissement": "La valutazione per single è riservata a chi ha almeno 18 anni. È uno strumento di informazione, scritto senza alcun professionista della salute, e non fa nessuna diagnosi.",
+    "colle": { "texte": "Valutazione per single · {{prix}}", "bouton": "Comincia" },
+    "sansJs": "La valutazione ha bisogno di JavaScript per funzionare."
+  },
+  "carte": {
+    "sur": "La valutazione per single",
+    "titre": "E se guardassi tutto insieme?",
+    "titreSeul": "Single? Guarda che cosa ti frena e da dove cominciare",
+    "texteSeul": "40 domande su come conosci gente, sulla fiducia in te e su quello che cerchi. Ricevi il tuo profilo amoroso e un piano per i prossimi 30 giorni.",
+    "texte": "Questo test risponde a una domanda. La valutazione guarda quello che vuoi, quello che ti frena, la fiducia in te e come conosci gente, e ti dà un piano per i prossimi 30 giorni.",
+    "points": ["Il tuo profilo amoroso", "Quello che ti frena di più", "La persona adatta a te"],
+    "bouton": "Faccio la mia valutazione",
+    "note": "40 domande gratis, il report a {{prix}}"
+  },
+  "evaluation": {
+    "titre": "Single? C'è una valutazione per te",
+    "texte": "La valutazione di coppia confronta quello che vivono due persone. Per te c'è la valutazione per single: 40 domande su come conosci gente, sulla fiducia in te e su quello che cerchi.",
+    "bouton": "Vai alla valutazione per single"
+  },
+  "app": {
+    "accueil": {
+      "titre": "Le tue valutazioni su questo dispositivo",
+      "avec": "La valutazione di {{autre}}",
+      "nouveau": "Comincia un'altra valutazione",
+      "oublierAide": "La valutazione non viene cancellata, sparisce solo da questo dispositivo. Conserva il tuo link personale per ritrovarla.",
+      "reprise": "Hai una valutazione in corso.",
+      "repriseRapport": "Il tuo report è disponibile."
+    },
+    "creation": {
+      "titre": "La tua valutazione comincia qui",
+      "apport": [
+        "40 domande, circa 10 minuti, con delle pause quando vuoi",
+        "Il tuo profilo e i tuoi tre indicatori appaiono gratis alla fine",
+        "Solo tu vedrai le tue risposte"
+      ],
+      "accordAide": "Le tue risposte servono solo al tuo report. Non vengono né mostrate né vendute.",
+      "consentement": "Ho almeno 18 anni e accetto che le mie risposte, anche intime, servano unicamente al mio report.",
+      "conservation": "Senza pagamento la valutazione viene cancellata 60 giorni dopo la tua ultima risposta. Dopo il pagamento viene conservata sei mesi. Puoi cancellare tutto quando vuoi. Non serve nessun account.",
+      "prenomManque": "Scrivi il tuo nome.",
+      "creer": "Comincia la mia valutazione",
+      "prixRappel": "Le domande sono gratis. Il report costa {{prix}}, e lo paghi alla fine se lo vuoi.",
+      "emailAide": "Il link del tuo report in PDF arriverà a questo indirizzo. Serve anche a ritrovare la tua valutazione se chiudi la pagina, e a nient'altro.",
+      "emailManque": "Scrivi la tua e-mail: è lì che arriverà il link del tuo report."
+    },
+    "domaine": { "nb": "{{n}} domande, circa {{min}} min" },
+    "question": {
+      "plusieurs": "Puoi scegliere più risposte, al massimo {{max}}.",
+      "valider": "Conferma",
+      "choixManque": "Scegli almeno una risposta.",
+      "tropDeChoix": "Al massimo {{max}} risposte. Togline una per cambiare."
+    },
+    "paywall": {
+      "pretTitre": "{{moi}}, la tua valutazione è pronta",
+      "etat": "Il tuo profilo amoroso",
+      "freins0": "Nessun vero freno nelle tue risposte. Il report ti dice su che cosa puoi contare.",
+      "freinsUn": "Nelle tue risposte spicca un freno. Il report ti dice qual è e come toglierlo.",
+      "freinsN": "Nelle tue risposte spiccano {{n}} freni. Il report ti dice quali sono e come toglierli.",
+      "accroche": "Il report ti spiega questo profilo e ti dice da dove cominciare.",
+      "verrouTitre": "Quello che il report ti dice in più",
+      "verrou": [
+        "Che cosa vuol dire il tuo profilo, e che cosa gioca già a tuo favore",
+        "Il nome dei tuoi freni, dal più pesante al più leggero, e che cosa aiuta per ognuno",
+        "Il ritratto della persona adatta a te, in base al tuo carattere",
+        "Il tuo modo di amare: quello che ti rassicura e quello che ti fa scappare",
+        "Dove conoscere qualcuno quando si è come te, e che cosa dire",
+        "Il tuo piano di 30 giorni, una sola cosa a settimana"
+      ],
+      "prix": "{{prix}}",
+      "prixAide": "Un solo pagamento, nessun abbonamento.",
+      "comparaison": "",
+      "conseiller": "",
+      "bouton": "Apri il mio report · {{prix}}",
+      "colle": "Il tuo report",
+      "colleBouton": "Apri",
+      "ferme": "Il pagamento online apre a breve. La tua valutazione è salvata: torna su questa pagina tra qualche giorno.",
+      "immediat": "Il report si apre qui appena paghi, e il link del PDF parte via e-mail."
+    },
+    "paiement": { "annule": "Il pagamento è stato annullato. La tua valutazione è ancora qui." },
+    "rapport": {
+      "ecran": {
+        "garde": "Questo report resta disponibile sei mesi su questa pagina, solo per te.",
+        "supprimer": "Cancella la mia valutazione",
+        "supprimerAide": "La valutazione viene cancellata subito e per sempre, PDF compreso. Ricordati di salvare prima il PDF.",
+        "supprime": "La tua valutazione è stata cancellata."
+      }
+    },
+    "erreurs": {
+      "introuvable": "Questa valutazione non esiste più, o questo link non è quello giusto.",
+      "trop": "Da questa connessione sono state create troppe valutazioni. Riprova tra un'ora."
+    },
+    "lien": { "trop": "Troppi invii per questa valutazione. Riprova tra un'ora." },
+    "retrouver": {
+      "titre": "Hai già cominciato una valutazione?",
+      "bouton": "Ritrova la mia valutazione",
+      "envoye": "Se a {{email}} è associata una valutazione, il tuo link arriva tra un minuto. Guarda anche nello spam."
+    }
+  }
+}

@@ -1,12 +1,13 @@
 {
   "title": "Algemene voorwaarden",
-  "majLe": "Laatst bijgewerkt: 21 december 2026",
-  "intro": "Deze voorwaarden gelden voor de aankoop van het volledige rapport van de {{bilan}} en van de {{theme}} op quiz-couple.com. De artikelen 1 tot en met 10 gaan over de relatiecheck, artikel 11 over de relatiehoroscoop. Al het andere op de site is gratis; daar wordt niets verkocht.",
+  "majLe": "Laatst bijgewerkt: 24 december 2026",
+  "intro": "Deze voorwaarden gelden voor de aankoop van het volledige rapport van de {{bilan}}, de {{theme}} en de {{celib}} op quiz-couple.com. De artikelen 1 tot en met 10 gaan over de relatiecheck, artikel 11 over de relatiehoroscoop en artikel 12 over de singlecheck. Al het andere op de site is gratis; daar wordt niets verkocht.",
   "liens": {
     "contact": "contactpagina",
     "confidentialite": "privacybeleid",
     "bilan": "relatiecheck",
-    "theme": "relatiehoroscoop"
+    "theme": "relatiehoroscoop",
+    "celib": "singlecheck"
   },
   "vendeur": {
     "titre": "De verkoper",
@@ -108,6 +109,18 @@
         "Het rapport valt onder de wettelijke conformiteitsgarantie voor digitale inhoud (artikelen L224-25-12 en volgende van de Franse Code de la consommation). Als het niet verschijnt, onvolledig is of niet overeenkomt met wat dit artikel beschrijft, schrijf ons dan via de {{contact}}: we verbeteren het kosteloos, en als dat niet lukt, betalen we u terug.",
         "Astrologie is geen wetenschap, en het rapport is bedoeld als een spel voor twee: het voorspelt niets en zegt niets zekers over uw relatie of over de toekomst ervan. De posities van de planeten worden nauwkeurig berekend, maar wat erin wordt gelezen, komt uit de astrologische traditie. De beslissingen die u in uw leven op basis van het rapport neemt, zijn alleen de uwe en vallen onder uw eigen verantwoordelijkheid.",
         "De voornamen, de geslachten en de geboortedata en -tijden dienen alleen om het rapport te berekenen; het e-mailadres dat bij Stripe wordt opgegeven, dient alleen om de link te versturen. Alles wordt zes maanden na de betaling verwijderd, of dertig dagen na een onbetaalde bestelling, en het rapport kan op elk moment via de eigen pagina worden verwijderd. De details staan in ons {{confidentialite}}. De artikelen over klachten en bemiddeling en over het toepasselijk recht (artikelen 9 en 10), en de gegevens van de verkoper, gelden ook voor de relatiehoroscoop."
+      ]
+    },
+    {
+      "titre": "12. De singlecheck",
+      "si": "celib",
+      "p": [
+        "Wat er verkocht wordt: een rapport op basis van de antwoorden van iemand zonder partner op veertig vragen. Het legt het liefdesprofiel uit, schetst de persoon die bij de invuller zou passen, beschrijft hoe die persoon liefheeft en wat hem of haar afremt, en geeft ideeën om iemand te ontmoeten en een plan voor dertig dagen. De vragen beantwoorden is gratis, en de naam van het profiel en drie meters zijn vóór de aankoop gratis te zien; de rest pas daarna. Het rapport is digitale inhoud: het opent op de pagina van de check, en een pdf-document is te downloaden via de persoonlijke link die per e-mail komt. Het is bedoeld voor meerderjarigen.",
+        "De prijs is {{prixCelib}}, in één betaling, zonder abonnement; er wordt geen btw gerekend (artikel 293 B van de Franse Code général des impôts). Voor Latijns-Amerika kan een lagere prijs gelden: die staat er vóór elke betaling, en het bedrag van de betaalpagina geldt. U betaalt met een bankkaart, of met een andere betaalmethode die wordt aangeboden, op de betaalpagina van Stripe; wij zien nooit de kaartnummers.",
+        "Vóór de betaling vinkt de koper een vakje aan waarmee hij vraagt om het rapport meteen te krijgen, zonder het einde van de herroepingstermijn van veertien dagen af te wachten, en erkent hij dat zijn herroepingsrecht vervalt zodra het rapport geleverd is (artikel L221-28 13° van de Franse Code de la consommation). Het rapport is geleverd zodra het na de betaling op de pagina verschijnt, of zodra de e-mail met de link vertrekt, als dat eerder is. Vanaf dat moment is de aankoop definitief: er is geen terugbetaling verschuldigd voor een uitkomst die tegenvalt of niet past bij het beeld dat iemand van zichzelf had.",
+        "Het rapport valt onder de wettelijke conformiteitsgarantie voor digitale inhoud (artikelen L224-25-12 en volgende van de Franse Code de la consommation). Als het niet verschijnt, als het bestand niet opent, als het onvolledig is of niet overeenkomt met wat dit artikel beschrijft, schrijf ons dan via de {{contact}}: we verbeteren het kosteloos, en als dat niet lukt, betalen we u terug.",
+        "De check is een informatief hulpmiddel. Er komt geen professional aan te pas: het is geen diagnose, geen therapie en geen medisch of psychologisch advies, en de check belooft of voorspelt geen ontmoeting. De beslissingen die u in uw leven neemt op basis van het rapport, zijn van uzelf en vallen onder uw eigen verantwoordelijkheid.",
+        "De antwoorden, de voornaam, het geslacht en het e-mailadres dienen alleen voor dit rapport. Alles wordt zes maanden na de betaling verwijderd, of zestig dagen na het laatste antwoord als er niets betaald is, en de check kan op elk moment via de eigen pagina worden verwijderd. De details staan in ons {{confidentialite}}. De artikelen over klachten en bemiddeling en over het toepasselijk recht (artikelen 9 en 10), en de gegevens van de verkoper, gelden ook voor de singlecheck."
       ]
     }
   ]

@@ -1330,7 +1330,7 @@ export function lireCouple(analyse) {
 //     une réponse cochée, au plus `max`.
 // `refus: true` ajoute « Je préfère ne pas répondre », de valeur n.
 
-export const FORMULES = ['point'];
+export const FORMULES = ['point', 'celib'];
 export function formuleValide(f) { return FORMULES.includes(f) ? f : null; }
 
 // Le prix du point, en centimes : 4,90 €, sans réduction ni prix barré (ce
@@ -1652,5 +1652,232 @@ export function apercuPoint(reponses) {
     securite: a.securite.niveau,
     refus: a.securite.refus > 0,
     priorite: a.priorite,
+  };
+}
+
+// ── « Le bilan célibataire » (24 décembre 2026) ───────────────────────────
+//
+// Thomas : « si on a mis en place un système qui permettrait d'intéresser
+// les gens, bah, vas-y, développe la page [...] faut que ça soit vraiment
+// utile ». La carte « Le bilan célibataire arrive bientôt », posée à la fin
+// des tests célibataires depuis le 4 novembre 2026, avait reçu 1 516
+// réponses ; en tête, « savoir quel genre de personne me correspond »
+// (1 008), puis où j'en suis (832), ce qui me bloque (696), reprendre
+// confiance (672), ce que je veux vraiment (665) et mieux m'y prendre (604).
+// Le rapport répond à ces six demandes, chapitre par chapitre.
+//
+// Une personne seule, quarante questions en sept parties, aucun partenaire :
+// `formule: 'celib'`, en mode solo, dans la même table que le point. Les
+// types de questions sont ceux du point (info, accord, plusieurs, et quatre
+// réponses de la plus favorable à la moins favorable). Textes :
+// {lang}/bilan-celib.json ; rapport : rapport-celib.mjs ; appuis :
+// docs/bilan/RECHERCHE.md ; conception : docs/bilan/CONCEPTION.md.
+
+export const PRIX_CELIB_CENTIMES = 490;
+export const PRIX_CELIB_REGIONS = { latam: 199 };
+export function prixCelib(zone) {
+  return Object.prototype.hasOwnProperty.call(PRIX_CELIB_REGIONS, zone) ? PRIX_CELIB_REGIONS[zone] : PRIX_CELIB_CENTIMES;
+}
+
+export const CELIB_AGES = ['a18', 'a25', 'a35', 'a50'];
+export const CELIB_SITUATIONS = ['jamais', 'rupture', 'repete', 'bien', 'pese'];
+export const CELIB_PRIORITES = ['profil', 'blocages', 'rencontres', 'point'];
+export const CELIB_ENVIES = ['serieux', 'voir', 'leger', 'soi'];
+export const CELIB_BESOINS = ['gentillesse', 'humour', 'conversation', 'tendresse', 'fiabilite', 'ambition', 'valeurs', 'aventure', 'independance', 'attirance'];
+export const CELIB_STOPS = ['mensonge', 'controle', 'absent', 'irrespect', 'ferme', 'projets', 'exces', 'ex'];
+export const CELIB_ENFANTS = ['veut', 'a', 'non', 'nsp'];
+export const CELIB_PREUVES = ['mots', 'gestes', 'actes', 'temps'];
+export const CELIB_HISTOIRES = ['donne', 'distance', 'eteint', 'fuite', 'disputes', 'aucune'];
+export const CELIB_LIEUX = ['amis', 'activite', 'travail', 'appli', 'quotidien', 'evenement'];
+export const CELIB_PROFILS = ['ailleurs', 'serein', 'prudent', 'discret', 'entier', 'exigeant', 'occasions', 'pret'];
+export const CELIB_FREINS = ['occasions', 'timidite', 'signaux', 'exigence', 'passe', 'engagement', 'choix', 'disponibilite', 'applis', 'confiance', 'solitude'];
+
+export const CELIB_PARTIES = [
+  { id: 'depart', questions: [
+    { id: 'cd1', type: 'info', n: 4 }, { id: 'cd2', type: 'info', n: 5 }, { id: 'cd3', type: 'info', n: 4 }, { id: 'cd4', type: 'info', n: 4 },
+  ] },
+  { id: 'envies', questions: [
+    { id: 'ce1', type: 'info', n: 4 },
+    { id: 'ce2', type: 'plusieurs', n: 10, max: 4 },
+    { id: 'ce3', type: 'plusieurs', n: 8, max: 3 },
+    { id: 'ce4', type: 'info', n: 4 },
+    q4('ce5'),
+  ] },
+  { id: 'caractere', questions: ['cc1', 'cc2', 'cc3', 'cc4', 'cc5', 'cc6', 'cc7'].map((id) => ({ id, type: 'info', n: 4 })) },
+  { id: 'attachement', questions: ['ca1', 'ca2', 'ca3', 'ca4', 'ca5', 'ca6'].map((id) => q4(id, { type: 'accord' })) },
+  { id: 'freins', questions: [
+    ...['cf1', 'cf2', 'cf3', 'cf4', 'cf5', 'cf6', 'cf7', 'cf8', 'cf9'].map((id) => q4(id)),
+    { id: 'cf10', type: 'info', n: 6 },
+  ] },
+  { id: 'confiance', questions: ['cg1', 'cg2', 'cg3', 'cg4', 'cg5'].map((id) => q4(id)) },
+  { id: 'rencontres', questions: [{ id: 'cr1', type: 'plusieurs', n: 6, max: 2 }, q4('cr2'), { id: 'cr3', type: 'info', n: 3 }] },
+];
+
+// Une série de questions en parties : le point, le bilan célibataire. La page
+// (bilan.js) et le serveur passent par elle pour ce qui leur est commun.
+function serieDe(parties) {
+  const index = {};
+  for (const p of parties) for (const q of p.questions) index[q.id] = { q, partie: p.id };
+  const ordre = parties.flatMap((p) => p.questions.map((q) => q.id));
+  const valide = (id, v) => {
+    const e = index[id];
+    if (!e || !Number.isInteger(v)) return false;
+    const q = e.q;
+    if (q.type === 'plusieurs') return v >= 1 && v < (1 << q.n) && nbBits(v) <= q.max;
+    return v >= 0 && v <= (q.refus ? q.n : q.n - 1);
+  };
+  return {
+    parties, index, ordre, total: ordre.length, valide,
+    valideReponses(reponses) {
+      if (!reponses || typeof reponses !== 'object' || Array.isArray(reponses)) return null;
+      const propre = {};
+      for (const [id, v] of Object.entries(reponses)) {
+        if (!valide(id, v)) return null;
+        propre[id] = v;
+      }
+      return propre;
+    },
+    progression(reponses) {
+      const r = reponses || {};
+      return { repondu: ordre.filter((id) => valide(id, r[id])).length, total: ordre.length };
+    },
+    complet(reponses) { const r = reponses || {}; return ordre.every((id) => valide(id, r[id])); },
+    partiesDe(reponses) {
+      const r = reponses || {};
+      const entrees = [];
+      const finies = [];
+      for (const p of parties) {
+        const faites = p.questions.filter((q) => valide(q.id, r[q.id])).length;
+        if (faites) entrees.push(p.id);
+        if (faites === p.questions.length) finies.push(p.id);
+      }
+      return { entrees, finies };
+    },
+  };
+}
+export const SERIES = { point: serieDe(POINT_PARTIES), celib: serieDe(CELIB_PARTIES) };
+export const CELIB_TOTAL = SERIES.celib.total;
+
+// Le poids d'un frein dans le classement : ce qui empêche une histoire de
+// commencer pèse plus que ce qui la ralentit.
+const POIDS_FREINS = {
+  confiance: 3, timidite: 2.5, passe: 3, engagement: 3, choix: 3,
+  occasions: 2, solitude: 2, exigence: 2, disponibilite: 2, signaux: 1.5, applis: 1,
+};
+// Les semaines du plan quand il y a moins de trois freins.
+const SEMAINES_LIBRES = ['cercle', 'visible', 'curiosite'];
+
+// Tout le calcul du rapport, à partir des quarante réponses.
+export function analyserCelib(reponses) {
+  const r = reponses || {};
+  const v = (id, defaut = 0) => (Number.isInteger(r[id]) ? r[id] : defaut);
+  const sur100 = (ids) => Math.round(ids.reduce((s, id) => s + (3 - v(id)) / 3, 0) / ids.length * 100);
+
+  const age = CELIB_AGES[v('cd1')] || CELIB_AGES[0];
+  const situation = CELIB_SITUATIONS[v('cd2')] || CELIB_SITUATIONS[0];
+  const priorite = CELIB_PRIORITES[v('cd4')] || CELIB_PRIORITES[0];
+  const envie = CELIB_ENVIES[v('ce1')] || CELIB_ENVIES[0];
+
+  // Trois mesures de 0 à 100 : la place qu'il y a pour quelqu'un, la
+  // confiance en soi en amour, et les occasions de rencontrer.
+  const place = sur100(['ce5', 'cf5', 'cf6', 'cf8', 'cg5']);
+  const confiance = sur100(['cg1', 'cg2', 'cg3', 'cg4', 'cf3']);
+  const occasions = sur100(['cf1', 'cf2', 'cf9', 'cr2']);
+
+  // L'attachement, en deux dimensions coupées à la moitié, comme le point.
+  const anxiete = (v('ca1') + v('ca2') + v('ca3')) / 9;
+  const evitement = (v('ca4') + v('ca5') + (3 - v('ca6'))) / 9;
+  const style = anxiete < 0.5 ? (evitement < 0.5 ? 'secure' : 'evitant') : (evitement < 0.5 ? 'anxieux' : 'craintif');
+  const attachement = { anxiete: Math.round(anxiete * 100), evitement: Math.round(evitement * 100), style };
+
+  // Ce qui freine : de 0 (rien) à 3 (beaucoup) ; un frein compte à partir
+  // de 2, et la confiance à partir d'une moyenne de 1,5.
+  const moyConfiance = (v('cg1') + v('cg2') + v('cg3') + v('cg4')) / 4;
+  const mesures = {
+    occasions: v('cf1'),
+    // Le trac d'un premier rendez-vous ne compte que s'il est fort, ou si
+    // l'approche coûte déjà.
+    timidite: Math.max(v('cf2'), v('cr2') === 3 ? 2 : v('cr2') === 2 && v('cf2') >= 1 ? 2 : 0),
+    signaux: v('cf3'),
+    exigence: v('cf4'),
+    passe: v('cf5'),
+    engagement: Math.max(v('cf6'), evitement >= 0.7 ? 2 : 0),
+    choix: v('cf7'),
+    disponibilite: v('cf8'),
+    applis: v('cf9'),
+    confiance: moyConfiance >= 2.5 ? 3 : moyConfiance >= 1.5 ? 2 : moyConfiance >= 0.75 ? 1 : 0,
+    solitude: Math.max(v('ce5') === 2 ? 2 : 0, v('cg5')),
+  };
+  const freins = CELIB_FREINS.map((id) => ({ id, valeur: mesures[id], score: mesures[id] * POIDS_FREINS[id] }))
+    .filter((f) => f.valeur >= 2)
+    .sort((a, b) => b.score - a.score || CELIB_FREINS.indexOf(a.id) - CELIB_FREINS.indexOf(b.id));
+  const libres = CELIB_FREINS.filter((id) => mesures[id] === 0);
+
+  // Le profil : la première règle qui tient, de ce qui compte le plus.
+  const passeFrais = v('cf5') === 3 || (v('cf5') === 2 && (situation === 'rupture' || v('cd3') === 0));
+  let profil;
+  if (passeFrais) profil = 'ailleurs';
+  else if (envie === 'soi' && v('cg5') <= 1) profil = 'serein';
+  else if (evitement >= 0.6 || v('cf6') === 3 || (v('cf6') === 2 && evitement >= 0.4)) profil = 'prudent';
+  else if (confiance < 45 || mesures.timidite === 3) profil = 'discret';
+  else if (style === 'anxieux') profil = 'entier';
+  else if (v('cf4') >= 2) profil = 'exigeant';
+  else if (v('cf1') >= 2 || v('cf8') >= 2 || occasions < 50) profil = 'occasions';
+  else profil = 'pret';
+
+  // Ce que la personne veut, et ce que disent ses autres réponses.
+  let ecart = null;
+  if (envie === 'serieux') ecart = v('cf5') >= 2 ? 'passe' : v('cf6') >= 2 ? 'engagement' : v('cf7') >= 2 ? 'choix' : v('cf8') >= 2 ? 'temps' : null;
+  else if (envie === 'leger' && anxiete >= 0.5) ecart = 'attache';
+  else if (envie === 'soi' && (v('ce5') >= 2 || v('cg5') >= 2)) ecart = 'pese';
+
+  // La personne qui correspond : le caractère de celui ou celle qui répond
+  // (cc1 à cc7, deux pôles chacun), ce qui compte, ce qui arrête tout.
+  const pole = (id) => (v(id) <= 1 ? 'a' : 'b');
+  const traits = ['cc1', 'cc2', 'cc3', 'cc4', 'cc6', 'cc7'].map((id) => ({ id, pole: pole(id) }));
+  const besoins = bitsDe(v('ce2'), CELIB_BESOINS);
+  const stops = bitsDe(v('ce3'), CELIB_STOPS);
+  const enfants = CELIB_ENFANTS[v('ce4', 3)] || 'nsp';
+  const preuve = CELIB_PREUVES[v('cc5')] || 'mots';
+
+  const histoire = CELIB_HISTOIRES[v('cf10', 5)] || 'aucune';
+  const tournerLaPage = v('cf5') >= 2 || situation === 'rupture';
+  const lieux = bitsDe(v('cr1'), CELIB_LIEUX);
+
+  // Quatre semaines : une par frein, du plus lourd au moins lourd (trois au
+  // plus), complétées par ce qui fait rencontrer du monde, et la dernière
+  // pour un vrai rendez-vous, ou pour soi quand on ne cherche pas.
+  const semaines = freins.slice(0, 3).map((f) => f.id);
+  for (const id of SEMAINES_LIBRES) if (semaines.length < 3) semaines.push(id);
+  semaines.push(envie === 'soi' ? 'pourSoi' : 'rendezvous');
+
+  return {
+    age, situation, priorite, envie, ecart, place, confiance, occasions, attachement, profil,
+    freins, libres, traits, besoins, stops, enfants, preuve, histoire, tournerLaPage, lieux,
+    temps: v('cr3'), semaines,
+    chapitres: chapitresCelib(priorite, histoire !== 'aucune' || tournerLaPage),
+  };
+}
+
+// Les chapitres, dans l'ordre : ce que la personne veut savoir en premier
+// (cd4) juste après l'essentiel ; « Ce qui se répète » seulement quand il y a
+// une histoire à relire. Partagé avec le sommaire de l'écran « prêt ».
+const ORDRES_CELIB = {
+  profil: ['essentiel', 'personne', 'amour', 'envies', 'freins', 'histoires', 'confiance', 'rencontres', 'plan'],
+  blocages: ['essentiel', 'freins', 'histoires', 'confiance', 'amour', 'envies', 'personne', 'rencontres', 'plan'],
+  rencontres: ['essentiel', 'rencontres', 'freins', 'histoires', 'confiance', 'personne', 'envies', 'amour', 'plan'],
+  point: ['essentiel', 'envies', 'freins', 'histoires', 'confiance', 'amour', 'personne', 'rencontres', 'plan'],
+};
+export function chapitresCelib(priorite, histoires) {
+  return (ORDRES_CELIB[priorite] || ORDRES_CELIB.profil).filter((c) => c !== 'histoires' || histoires).concat('methode');
+}
+
+// Avant le paiement : le profil, les trois mesures et le nombre de freins,
+// jamais leur nom, ni une question, ni une réponse.
+export function apercuCelib(reponses) {
+  const a = analyserCelib(reponses);
+  return {
+    profil: a.profil, place: a.place, confiance: a.confiance, occasions: a.occasions,
+    freins: a.freins.length, priorite: a.priorite, histoires: a.chapitres.includes('histoires'),
   };
 }

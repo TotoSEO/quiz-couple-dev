@@ -1036,6 +1036,47 @@
 .rpt-deux { margin-top: .4em; }
 .rpt-lien { margin-top: 1.3em; font-size: 1.02em; }
 
+/* ── Le bilan célibataire (24 décembre 2026) ─────────────────────────────
+   Le système du point, et ce qui lui est propre (rcl-) : le profil en grand,
+   les questions à poser, les messages prêts à envoyer en bulles, et les
+   quatre semaines à cocher. */
+.rcl-profil { break-inside: avoid; padding: 0 0 1.1em; border-bottom: 1px solid var(--encre); margin-bottom: 1.4em; }
+.rcl-profil-titre { font-family: var(--titre); font-weight: 400; font-size: 2em; line-height: 1.15; color: var(--chap); margin-top: .15em; }
+.rcl-profil-texte { font-size: 1.06em; line-height: 1.6; margin-top: .5em; max-width: 40em; }
+.rcl-deux { margin-top: 1.2em; }
+.rcl-deux .rcl-encadre { margin-top: 0; }
+.rcl-encadre { margin-top: 1.4em; break-inside: avoid; }
+.rcl-encadre p + p { margin-top: .6em; }
+.rcl-mesures { margin-top: 1.5em; break-inside: avoid; }
+.rcl-tete { break-inside: avoid; break-after: avoid; margin-bottom: .8em; }
+.rcl-tete .rap-h3 { margin-bottom: .2em; }
+.rcl-traits li { break-inside: avoid; }
+.rcl-texte { font-size: .95em; }
+.rcl-question { font-family: var(--titre); font-style: italic; font-size: 1.02em; line-height: 1.4; margin-top: .5em; }
+.rcl-question-lib { font-family: var(--texte, inherit); font-style: normal; font-weight: 700; font-size: .78em; letter-spacing: .02em; color: var(--chap); margin-right: .25em; }
+.rcl-stops { margin-top: 1.8em; }
+.rcl-stops .rap-etat { break-inside: avoid; }
+.rcl-reponse { font-family: var(--titre); font-style: italic; color: var(--encre-2); margin-top: .5em; }
+.rcl-aide-titre { font-weight: 700; margin: .8em 0 .3em; }
+.rcl-frein .rap-tags { justify-content: flex-start; margin-top: .3em; }
+.rcl-libres { columns: 2; column-gap: 2em; }
+.rcl-libres li { break-inside: avoid; }
+.rcl-messages { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.3em 1.6em; align-items: start; }
+.rcl-message { break-inside: avoid; }
+.rcl-message-titre { font-weight: 700; margin-bottom: .45em; }
+.rcl-bulle { background: var(--violet-fond); border-radius: 1em 1em 1em .2em; padding: .65em .95em; line-height: 1.45; margin-bottom: .5em; }
+.rcl-semaine { break-inside: avoid; padding: 1em 0 1.1em; border-top: 1px solid var(--encre); }
+.rcl-semaine-n { font-family: var(--titre); font-style: italic; font-size: 1.05em; color: var(--chap); }
+.rcl-but { margin-top: .3em; color: var(--encre-2); }
+.rcl-cases { list-style: none; display: grid; gap: .5em; margin-top: .8em; }
+.rcl-cases li { display: grid; grid-template-columns: 1.15em minmax(0, 1fr); gap: .7em; align-items: start; break-inside: avoid; }
+.rcl-case { width: 1.05em; height: 1.05em; margin-top: .22em; border: 1.5px solid var(--chap); border-radius: .22em; }
+@media (max-width: 640px) {
+  .rap--ecran .rcl-messages { grid-template-columns: minmax(0, 1fr); }
+  .rap--ecran .rcl-libres { columns: 1; }
+  .rap--ecran .rcl-profil-titre { font-size: 1.7em; }
+}
+
 /* ── Le PDF : chaque chapitre sur sa page nommée ─────────────────────────
    Le pied de page et l'onglet de chaque page nommée sont écrits par
    styleDePage (rapport.mjs), dans la langue et la couleur du chapitre. Pas
@@ -1084,7 +1125,7 @@
 .rap:lang(ja) :is(.rap-ouv-titre, .rap-chap-titre, .rap-dom-titre, .rap-pacte-titre) { line-height: 1.32; }
 .rap:lang(ja) :is(.rap-h3, .rap-score-titre, .rap-carte-titre, .rap-etat-titre, .rap-fin-socle-lib, .rap-route-sujet,
   .rap-lettre-titre, .rap-lettre-bonjour, .rap-axe-titre, .rap-portrait-nom, .rap-mode-nom, .rap-force-titre, .rap-dyn-titre,
-  .rap-semaine-titre, .rap-semaine-sujet, .rap-barre-nom, .rap-rep-texte, .rpt-couv-etat-titre, .rap-dos-phrase, .rap-couv-de) { line-height: 1.5; }
+  .rap-semaine-titre, .rap-semaine-sujet, .rap-barre-nom, .rap-rep-texte, .rpt-couv-etat-titre, .rcl-profil-titre, .rap-dos-phrase, .rap-couv-de) { line-height: 1.5; }
 .rap:lang(ja) :is(.rap-ouv-accroche, .rap-carte-q, .rap-dom-texte, .rap-lettre-fin, .rap-accord-rep, .rap-guide .rap-puces li,
   .rap-renvoi, .rap-couv-solo, .rap-couv-date) { line-height: 1.75; }
 .rap:lang(ja) .rap-couv-noms { line-height: 1.15; }

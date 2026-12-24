@@ -1,0 +1,195 @@
+{
+  "jsonLd": {
+    "name": "Evaluación para solteros",
+    "about": "Soltería, citas y perfil amoroso"
+  },
+  "lp": {
+    "badge": "La evaluación para solteros",
+    "titre": "¿Sin pareja? Descubre qué te frena en el amor y por dónde empezar",
+    "sousTitre": "40 preguntas sobre cómo conoces gente, tu confianza y lo que buscas. Recibes tu perfil amoroso y un plan para los próximos 30 días.",
+    "cta": "Empezar mi evaluación",
+    "rassure": ["10 minutos", "Preguntas gratis", "Informe: {{prix}}"],
+    "exemple": {
+      "sur": "Un informe de ejemplo",
+      "legende": "Un fragmento del informe de ejemplo de una persona ficticia: su perfil amoroso, sus tres medidores y el freno que más pesa",
+      "frein": "Lo que más pesa"
+    },
+    "chiffres": [
+      { "n": "40", "l": "preguntas concretas" },
+      { "n": "8", "l": "perfiles amorosos" },
+      { "n": "10 min", "l": "con pausas si quieres" },
+      { "n": "0 €", "l": "por responder a las preguntas" }
+    ],
+    "etapes": {
+      "titre": "Cómo funciona",
+      "liste": [
+        { "duree": "10 min", "titre": "Respondes a 40 preguntas", "texte": "Tu última cita, tus domingos, tu ex, la última vez que alguien te gustó. No hay respuestas buenas." },
+        { "duree": "Gratis", "titre": "Ves tu perfil", "texte": "Su nombre y tres medidores aparecen enseguida: el sitio que tienes para alguien, tu confianza y tus ocasiones de conocer gente." },
+        { "duree": "{{prix}}", "titre": "Abres el informe", "texte": "Se abre en la página y también te llega en PDF. Lo pagas una sola vez, y solo si te interesa." }
+      ],
+      "note": "Las preguntas se apoyan en estudios de psicología de las relaciones. El informe cita los suyos al final."
+    },
+    "rapport": {
+      "titre": "¿Qué hay en el informe?",
+      "intro": "Unas quince páginas escritas a partir de tus respuestas. Deslízalas.",
+      "legende": "Páginas de un informe de ejemplo. Lucía es una persona ficticia.",
+      "pages": [
+        { "img": "essentiel", "titre": "Tu perfil amoroso", "texte": "Qué quiere decir, qué juega a tu favor y qué te ralentiza." },
+        { "img": "freins", "titre": "Lo que te frena", "texte": "Tus frenos ordenados del más pesado al más ligero, cada uno con lo que ayuda." },
+        { "img": "personne", "titre": "La persona que encaja contigo", "texte": "Su carácter, según el tuyo, y lo que puedes preguntarle en la primera cita." },
+        { "img": "amour", "titre": "Tu forma de querer", "texte": "Tu estilo de apego: lo que te tranquiliza y lo que te hace huir." },
+        { "img": "rencontres", "titre": "Conocer a alguien", "texte": "Los sitios que van contigo, y formas de empezar una conversación." },
+        { "img": "plan", "titre": "Tu plan de 30 días", "texte": "Una sola cosa por semana, elegida según tus frenos." }
+      ]
+    },
+    "prix": {
+      "accroche": "Muchas veces te preguntan por qué sigues sin pareja. Pocas veces te ayudan a encontrar la respuesta.",
+      "titre": "Un solo precio, sin suscripción",
+      "unite": "en un solo pago",
+      "aide": "Primero respondes y al final pagas, solo si quieres el informe.",
+      "inclus": [
+        "Tu perfil amoroso, explicado",
+        "Tus frenos, del más pesado al más ligero",
+        "El retrato de la persona que encaja contigo",
+        "Un plan de 30 días, semana a semana",
+        "El informe en línea y en PDF"
+      ]
+    },
+    "confiance": {
+      "titre": "Tus respuestas son tuyas",
+      "points": [
+        { "titre": "Sin cuenta", "texte": "Un enlace personal, sin contraseña." },
+        { "titre": "No se publica nada", "texte": "Solo tú ves tus respuestas y tu informe." },
+        { "titre": "Borrado automático", "texte": "60 días después de la última respuesta sin pago, seis meses después del pago." },
+        { "titre": "Pago seguro", "texte": "Con Stripe: nunca vemos tu tarjeta." }
+      ]
+    },
+    "definition": {
+      "titre": "¿Para qué sirve una evaluación para solteros?",
+      "paragraphes": [
+        "Es un momento para mirar tu vida amorosa de frente, sin juzgarte. Mucha gente soltera piensa que tiene mala suerte o que exige demasiado. En realidad, la razón suele ser más sencilla: siempre ve las mismas caras, espera a que la otra persona dé el primer paso, o una historia antigua sigue ocupando sitio.",
+        "La evaluación pone nombre a lo que te pasa a ti. ¡No te dice que haya que tener pareja! Si la soltería te sienta bien, el informe también lo dice, y te ayuda a disfrutarla."
+      ],
+      "momentsTitre": "Es buen momento para hacerla si:",
+      "moments": [
+        "acabas de salir de una historia y no sabes si es pronto para otra",
+        "tus historias acaban siempre de la misma manera",
+        "nunca has tenido pareja y empieza a pesarte",
+        "las aplicaciones te cansan y buscas otra forma de hacerlo"
+      ]
+    },
+    "faq": {
+      "titre": "Preguntas frecuentes",
+      "items": [
+        { "q": "¿Cuánto tiempo hace falta?", "a": "Unos diez minutos. Cada respuesta se guarda, así que puedes parar y seguir más tarde." },
+        { "q": "¿Qué es gratis?", "a": "Las 40 preguntas, el nombre de tu perfil amoroso y tus tres medidores. El informe completo cuesta {{prix}}, en un solo pago." },
+        { "q": "¿En qué se diferencia de los tests gratuitos de la web?", "a": "Un test responde a una pregunta, por ejemplo si ha llegado el momento de una nueva relación. La evaluación lo mira todo a la vez: lo que quieres, tu carácter, tus frenos, tu confianza y cómo conoces gente. Por eso puede proponerte un plan que se parece a ti." },
+        { "q": "Nunca he tenido pareja, ¿funciona igual?", "a": "Sí. Es la situación de más de la mitad de las personas que respondieron a nuestra encuesta antes de crear la evaluación. Cuando una pregunta habla del pasado, respondes como te lo imaginas." },
+        { "q": "¿Funciona si me gustan los hombres, las mujeres o ambos?", "a": "Sí. Las preguntas y el informe hablan de «esa persona», sin suponer quién te gusta." },
+        { "q": "¿El informe me dirá cuándo voy a conocer a alguien?", "a": "No, nadie puede saberlo. En 2017, unos investigadores intentaron predecir quién gustaría a quién a partir de más de cien preguntas, y no lo consiguieron. El informe te muestra lo que depende de ti." },
+        { "q": "¿Sustituye a un psicólogo?", "a": "No. Es una herramienta para pensar, no un diagnóstico. Si la soledad te hace sufrir o una historia pasada te persigue, un médico o un psicólogo puede ayudarte mucho." },
+        { "q": "¿Y si el informe no me gusta?", "a": "Está hecho con tus respuestas, y puede decir algo distinto de lo que esperabas. Una vez entregado, no se reembolsa: antes de pagar, pides recibirlo enseguida. Y si el archivo tiene un problema, lo arreglamos." }
+      ]
+    },
+    "final": {
+      "titre": "¿Le echamos un vistazo?",
+      "texte": "Diez minutos ahora, y sabrás qué hacer con tu semana que viene."
+    },
+    "avertissement": "La evaluación para solteros está reservada a personas de 18 años o más. Es una herramienta de información, escrita sin ningún profesional de la salud, y no hace ningún diagnóstico.",
+    "colle": { "texte": "Evaluación para solteros · {{prix}}", "bouton": "Empezar" },
+    "sansJs": "La evaluación necesita JavaScript para funcionar."
+  },
+  "carte": {
+    "sur": "La evaluación para solteros",
+    "titre": "¿Y si lo miraras todo a la vez?",
+    "titreSeul": "¿Sin pareja? Mira qué te frena y por dónde empezar",
+    "texteSeul": "40 preguntas sobre cómo conoces gente, tu confianza y lo que buscas. Recibes tu perfil amoroso y un plan para los próximos 30 días.",
+    "texte": "Este test responde a una pregunta. La evaluación mira lo que quieres, lo que te frena, tu confianza y cómo conoces gente, y te da un plan para los próximos 30 días.",
+    "points": ["Tu perfil amoroso", "Lo que más te frena", "La persona que encaja contigo"],
+    "bouton": "Hacer mi evaluación",
+    "note": "40 preguntas gratis, el informe por {{prix}}"
+  },
+  "evaluation": {
+    "titre": "¿Sin pareja? Hay una evaluación para ti",
+    "texte": "La evaluación de pareja compara lo que viven dos personas. Para ti está la evaluación para solteros: 40 preguntas sobre cómo conoces gente, tu confianza y lo que buscas.",
+    "bouton": "Ver la evaluación para solteros"
+  },
+  "app": {
+    "accueil": {
+      "titre": "Tus evaluaciones en este dispositivo",
+      "avec": "La evaluación de {{autre}}",
+      "nouveau": "Empezar otra evaluación",
+      "oublierAide": "La evaluación no se borra, solo desaparece de este dispositivo. Guarda tu enlace personal para volver a encontrarla.",
+      "reprise": "Tienes una evaluación en curso.",
+      "repriseRapport": "Tu informe está disponible."
+    },
+    "creation": {
+      "titre": "Tu evaluación empieza aquí",
+      "apport": [
+        "40 preguntas, unos 10 minutos, con pausas cuando quieras",
+        "Tu perfil y tus tres medidores aparecen gratis al final",
+        "Solo tú verás tus respuestas"
+      ],
+      "accordAide": "Tus respuestas solo sirven para tu informe. Ni se enseñan ni se venden.",
+      "consentement": "Tengo 18 años o más y acepto que mis respuestas, aunque sean íntimas, sirvan únicamente para mi informe.",
+      "conservation": "Sin pago, la evaluación se borra 60 días después de tu última respuesta. Después del pago, se guarda seis meses. Puedes borrarlo todo cuando quieras. No hay que crear ninguna cuenta.",
+      "prenomManque": "Escribe tu nombre.",
+      "creer": "Empezar mi evaluación",
+      "prixRappel": "Las preguntas son gratis. El informe cuesta {{prix}}, y lo pagas al final si lo quieres.",
+      "emailAide": "El enlace de tu informe en PDF llegará a esta dirección. También sirve para recuperar tu evaluación si cierras la página, y para nada más.",
+      "emailManque": "Escribe tu correo electrónico: ahí llegará el enlace de tu informe."
+    },
+    "domaine": { "nb": "{{n}} preguntas, unos {{min}} min" },
+    "question": {
+      "plusieurs": "Puedes elegir varias respuestas, {{max}} como máximo.",
+      "valider": "Confirmar",
+      "choixManque": "Elige al menos una respuesta.",
+      "tropDeChoix": "{{max}} respuestas como máximo. Desmarca una para cambiar."
+    },
+    "paywall": {
+      "pretTitre": "{{moi}}, tu evaluación está lista",
+      "etat": "Tu perfil amoroso",
+      "freins0": "Ningún freno de verdad en tus respuestas. El informe te dice en qué puedes apoyarte.",
+      "freinsUn": "En tus respuestas destaca un freno. El informe te dice cuál y cómo quitarlo.",
+      "freinsN": "En tus respuestas destacan {{n}} frenos. El informe te dice cuáles y cómo quitarlos.",
+      "accroche": "El informe te explica este perfil y te dice por dónde empezar.",
+      "verrouTitre": "Lo que el informe te cuenta además",
+      "verrou": [
+        "Qué quiere decir tu perfil, y qué juega ya a tu favor",
+        "El nombre de tus frenos, del más pesado al más ligero, y lo que ayuda con cada uno",
+        "El retrato de la persona que encaja contigo, según tu carácter",
+        "Tu forma de querer: lo que te tranquiliza y lo que te hace huir",
+        "Dónde conocer a alguien siendo como eres, y qué decir",
+        "Tu plan de 30 días, una sola cosa por semana"
+      ],
+      "prix": "{{prix}}",
+      "prixAide": "Un solo pago, sin suscripción.",
+      "comparaison": "",
+      "conseiller": "",
+      "bouton": "Abrir mi informe · {{prix}}",
+      "colle": "Tu informe",
+      "colleBouton": "Abrir",
+      "ferme": "El pago en línea abre muy pronto. Tu evaluación queda guardada: vuelve a esta página en unos días.",
+      "immediat": "El informe se abre aquí en cuanto pagas, y el enlace del PDF sale por correo."
+    },
+    "paiement": { "annule": "El pago se ha cancelado. Tu evaluación sigue aquí." },
+    "rapport": {
+      "ecran": {
+        "garde": "Este informe estará disponible seis meses en esta página, solo para ti.",
+        "supprimer": "Borrar mi evaluación",
+        "supprimerAide": "La evaluación se borra enseguida y para siempre, PDF incluido. Acuérdate de guardar antes el PDF.",
+        "supprime": "Tu evaluación se ha borrado."
+      }
+    },
+    "erreurs": {
+      "introuvable": "Esta evaluación ya no existe, o este enlace no es el correcto.",
+      "trop": "Se han creado demasiadas evaluaciones desde esta conexión. Vuelve a intentarlo dentro de una hora."
+    },
+    "lien": { "trop": "Demasiados envíos para esta evaluación. Vuelve a intentarlo dentro de una hora." },
+    "retrouver": {
+      "titre": "¿Ya habías empezado una evaluación?",
+      "bouton": "Recuperar mi evaluación",
+      "envoye": "Si hay una evaluación asociada a {{email}}, tu enlace llegará a tu bandeja en un minuto. Mira también en el correo no deseado."
+    }
+  }
+}

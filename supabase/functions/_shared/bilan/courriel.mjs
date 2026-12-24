@@ -264,6 +264,194 @@ const TEXTES_POINT = {
 };
 const textesPoint = (lang) => TEXTES_POINT[lang] || TEXTES_POINT.fr;
 
+// Le bilan célibataire (24 décembre 2026) : les mêmes pièces que le point
+// (l'e-mail du rapport et le lien personnel), sans rappel ni reprise, plus
+// l'annonce unique à celles et ceux qui avaient demandé à être prévenus le
+// jour de sa sortie (`annonce`, messageCelibSortie).
+const PAGES_CELIB = {
+  fr: '/bilan-celibataire/',
+  en: '/en/singles-check-up/',
+  es: '/es/evaluacion-para-solteros/',
+  de: '/de/single-analyse/',
+  it: '/it/valutazione-per-single/',
+  nl: '/nl/singlecheck/',
+  ja: '/ja/single-renai-shindan/',
+};
+const TEXTES_CELIB = {
+  fr: {
+    fichier: 'bilan-celibataire',
+    ligne: '{a}, le bilan célibataire',
+    intro: 'Voici le lien pour reprendre votre bilan célibataire, là où vous en étiez.',
+    lienSujet: 'Votre lien pour reprendre votre bilan célibataire',
+    lienBouton: 'Reprendre mes réponses',
+    lienPied: 'Vous recevez ce message parce que cette adresse a été donnée pour un bilan célibataire, sur quiz-couple.com, ou qu\'on a demandé à retrouver ce bilan avec elle.',
+    rapport: {
+      sujet: 'Votre bilan célibataire : votre rapport, {a}',
+      phrase: 'Votre bilan est terminé. Téléchargez le rapport en PDF, ou lisez-le en ligne.',
+      puces: ['**Lisez-le au calme**, à votre rythme', '**Par où commencer ?** Par « L\'essentiel », puis « Votre plan sur 30 jours »', '**Votre lien est personnel** : il marche six mois, sur n\'importe quel appareil'],
+      note: 'Ce rapport contient vos réponses : il n\'est destiné qu\'à vous.',
+    },
+    annonce: {
+      sujet: 'Le bilan célibataire est sorti',
+      avant: 'Vous aviez demandé à être prévenu(e) : le voilà.',
+      titre: 'Le bilan célibataire est sorti',
+      phrase: 'Vous nous aviez laissé votre adresse pour le savoir. On l\'a écrit à partir de vos réponses et de celles de 1 500 autres célibataires.',
+      puces: ['**La personne qui vous correspond**, et comment la reconnaître', '**Ce qui vous freine**, et ce qui aide', '**Des messages** prêts à envoyer', '**Un plan sur 30 jours**, une chose par semaine'],
+      bouton: 'Voir le bilan',
+      note: '40 questions gratuites, environ 8 minutes. Le rapport coûte {prix}, à régler à la fin si vous le voulez.',
+      pied: 'Vous recevez ce message parce que vous aviez demandé à être prévenu(e) de la sortie du bilan célibataire, sur quiz-couple.com. C\'est le seul message : votre adresse sera effacée de cette liste dans un mois.',
+    },
+  },
+  en: {
+    fichier: 'singles-check-up',
+    ligne: '{a}, the Singles Check-Up',
+    intro: 'Here is the link to pick up your Singles Check-Up where you left off.',
+    lienSujet: 'Your link to pick up your Singles Check-Up',
+    lienBouton: 'Back to my answers',
+    lienPied: 'You are getting this message because this address was given for a Singles Check-Up on quiz-couple.com, or was used to find it again.',
+    rapport: {
+      sujet: 'Your Singles Check-Up: your report, {a}',
+      phrase: 'Your check-up is complete. Download the report as a PDF, or read it online.',
+      puces: ['**Read it in a quiet moment**, at your own pace', '**Where to start?** With "The essentials", then "Your 30-day plan"', '**Your link is personal**: it works for six months, on any device'],
+      note: 'This report contains your answers: it is meant for you only.',
+    },
+    annonce: {
+      sujet: 'The Singles Check-Up is out',
+      avant: 'You asked us to let you know: here it is.',
+      titre: 'The Singles Check-Up is out',
+      phrase: 'You left us your address so we could tell you. We wrote it from your answers and those of 1,500 other singles.',
+      puces: ['**The person who suits you**, and how to recognize them', '**What holds you back**, and what helps', '**Messages** ready to send', '**A 30-day plan**, one thing a week'],
+      bouton: 'See the check-up',
+      note: '40 free questions, about 8 minutes. The report costs {prix}, to pay at the end if you want it.',
+      pied: 'You are getting this message because you asked to be told when the Singles Check-Up came out, on quiz-couple.com. This is the only message: your address will be deleted from this list in a month.',
+    },
+  },
+  es: {
+    fichier: 'evaluacion-para-solteros',
+    ligne: '{a}, la evaluación para solteros',
+    intro: 'Aquí tienes el enlace para retomar tu evaluación para solteros donde la dejaste.',
+    lienSujet: 'Tu enlace para retomar tu evaluación para solteros',
+    lienBouton: 'Volver a mis respuestas',
+    lienPied: 'Recibes este mensaje porque se dio esta dirección para una evaluación para solteros en quiz-couple.com, o porque se pidió recuperarla con ella.',
+    rapport: {
+      sujet: 'Tu evaluación para solteros: tu informe, {a}',
+      phrase: 'Tu evaluación está terminada. Descarga el informe en PDF o léelo en línea.',
+      puces: ['**Léelo con calma**, a tu ritmo', '**¿Por dónde empezar?** Por «Lo esencial» y luego «Tu plan de 30 días»', '**Tu enlace es personal**: funciona seis meses, en cualquier dispositivo'],
+      note: 'Este informe contiene tus respuestas: es solo para ti.',
+    },
+    annonce: {
+      sujet: 'Ya está aquí la evaluación para solteros',
+      avant: 'Nos pediste que te avisáramos: aquí está.',
+      titre: 'Ya está aquí la evaluación para solteros',
+      phrase: 'Nos dejaste tu dirección para saberlo. La hemos escrito a partir de tus respuestas y de las de otras 1500 personas sin pareja.',
+      puces: ['**La persona que va contigo**, y cómo reconocerla', '**Lo que te frena**, y lo que ayuda', '**Mensajes** listos para enviar', '**Un plan de 30 días**, una cosa por semana'],
+      bouton: 'Ver la evaluación',
+      note: '40 preguntas gratis, unos 8 minutos. El informe se paga al final, solo si lo quieres.',
+      pied: 'Recibes este mensaje porque pediste que te avisáramos de la salida de la evaluación para solteros en quiz-couple.com. Es el único mensaje: tu dirección se borrará de esta lista dentro de un mes.',
+    },
+  },
+  de: {
+    fichier: 'single-analyse',
+    ligne: '{a}, die Single-Analyse',
+    intro: 'Hier ist der Link, mit dem du deine Single-Analyse dort fortsetzt, wo du aufgehört hast.',
+    lienSujet: 'Dein Link zu deiner Single-Analyse',
+    lienBouton: 'Zurück zu meinen Antworten',
+    lienPied: 'Du bekommst diese Nachricht, weil diese Adresse auf quiz-couple.com für eine Single-Analyse angegeben wurde oder jemand sie damit wiederfinden wollte.',
+    rapport: {
+      sujet: 'Deine Single-Analyse: dein Bericht, {a}',
+      phrase: 'Deine Analyse ist fertig. Lade den Bericht als PDF herunter oder lies ihn online.',
+      puces: ['**Lies ihn in Ruhe**, in deinem Tempo', '**Wo anfangen?** Bei „Das Wichtigste“, dann „Dein Plan für 30 Tage“', '**Dein Link ist persönlich**: Er funktioniert sechs Monate, auf jedem Gerät'],
+      note: 'Dieser Bericht enthält deine Antworten: Er ist nur für dich.',
+    },
+    annonce: {
+      sujet: 'Die Single-Analyse ist da',
+      avant: 'Du wolltest Bescheid bekommen: Hier ist sie.',
+      titre: 'Die Single-Analyse ist da',
+      phrase: 'Du hast uns deine Adresse dafür dagelassen. Wir haben die Analyse aus deinen Antworten und denen von 1.500 anderen Singles geschrieben.',
+      puces: ['**Der Mensch, der zu dir passt**, und woran du ihn erkennst', '**Was dich bremst**, und was hilft', '**Nachrichten**, die du so schicken kannst', '**Ein Plan für 30 Tage**, eine Sache pro Woche'],
+      bouton: 'Zur Analyse',
+      note: '40 kostenlose Fragen, etwa 8 Minuten. Der Bericht kostet {prix} und wird am Ende bezahlt, wenn du ihn möchtest.',
+      pied: 'Du bekommst diese Nachricht, weil du auf quiz-couple.com Bescheid haben wolltest, wenn die Single-Analyse erscheint. Es ist die einzige Nachricht: Deine Adresse wird in einem Monat aus dieser Liste gelöscht.',
+    },
+  },
+  it: {
+    fichier: 'valutazione-per-single',
+    ligne: '{a}, la valutazione per single',
+    intro: 'Ecco il link per riprendere la tua valutazione per single da dove l\'avevi lasciata.',
+    lienSujet: 'Il tuo link per riprendere la valutazione per single',
+    lienBouton: 'Torna alle mie risposte',
+    lienPied: 'Ricevi questo messaggio perché questo indirizzo è stato dato per una valutazione per single su quiz-couple.com, o perché qualcuno ha chiesto di ritrovarla.',
+    rapport: {
+      sujet: 'La tua valutazione per single: il tuo report, {a}',
+      phrase: 'La tua valutazione è finita. Scarica il report in PDF o leggilo online.',
+      puces: ['**Leggilo con calma**, al tuo ritmo', '**Da dove cominciare?** Da «L\'essenziale», poi «Il tuo piano di 30 giorni»', '**Il tuo link è personale**: funziona per sei mesi, su qualsiasi dispositivo'],
+      note: 'Questo report contiene le tue risposte: è solo per te.',
+    },
+    annonce: {
+      sujet: 'La valutazione per single è uscita',
+      avant: 'Ci avevi chiesto di avvisarti: eccola.',
+      titre: 'La valutazione per single è uscita',
+      phrase: 'Ci avevi lasciato il tuo indirizzo per saperlo. L\'abbiamo scritta partendo dalle tue risposte e da quelle di altri 1.500 single.',
+      puces: ['**La persona adatta a te**, e come riconoscerla', '**Cosa ti frena**, e cosa aiuta', '**Messaggi** pronti da inviare', '**Un piano di 30 giorni**, una cosa a settimana'],
+      bouton: 'Vedi la valutazione',
+      note: '40 domande gratuite, circa 8 minuti. Il report costa {prix}, da pagare alla fine se lo vuoi.',
+      pied: 'Ricevi questo messaggio perché avevi chiesto di essere avvisato/a dell\'uscita della valutazione per single su quiz-couple.com. È l\'unico messaggio: il tuo indirizzo sarà cancellato da questa lista tra un mese.',
+    },
+  },
+  nl: {
+    fichier: 'singlecheck',
+    ligne: '{a}, de singlecheck',
+    intro: 'Hier is de link om je singlecheck verder te doen waar je was gebleven.',
+    lienSujet: 'Je link om je singlecheck verder te doen',
+    lienBouton: 'Terug naar mijn antwoorden',
+    lienPied: 'Je krijgt dit bericht omdat dit adres is opgegeven voor een singlecheck op quiz-couple.com, of omdat iemand die ermee wilde terugvinden.',
+    rapport: {
+      sujet: 'Je singlecheck: je rapport, {a}',
+      phrase: 'Je check is klaar. Download het rapport als pdf, of lees het online.',
+      puces: ['**Lees het rustig**, in je eigen tempo', '**Waar begin je?** Bij ‘Het belangrijkste’, daarna ‘Je plan voor 30 dagen’', '**Je link is persoonlijk**: hij werkt zes maanden, op elk apparaat'],
+      note: 'In dit rapport staan je antwoorden: het is alleen voor jou.',
+    },
+    annonce: {
+      sujet: 'De singlecheck is er',
+      avant: 'Je wilde het weten: hier is hij.',
+      titre: 'De singlecheck is er',
+      phrase: 'Je hebt je adres achtergelaten zodat we het je konden laten weten. We schreven hem op basis van jouw antwoorden en die van 1.500 andere singles.',
+      puces: ['**De persoon die bij je past**, en hoe je die herkent', '**Wat je tegenhoudt**, en wat helpt', '**Berichten** die je zo kunt sturen', '**Een plan van 30 dagen**, één ding per week'],
+      bouton: 'Naar de singlecheck',
+      note: '40 gratis vragen, ongeveer 8 minuten. Het rapport kost {prix}, te betalen aan het eind als je het wilt.',
+      pied: 'Je krijgt dit bericht omdat je op quiz-couple.com wilde weten wanneer de singlecheck uitkwam. Dit is het enige bericht: je adres wordt over een maand van deze lijst verwijderd.',
+    },
+  },
+  ja: {
+    fichier: 'single-renai-shindan',
+    ligne: '{a}さんのシングル恋愛診断',
+    intro: 'シングル恋愛診断を途中から再開するためのリンクです。',
+    lienSujet: 'シングル恋愛診断を再開するためのリンク',
+    lienBouton: '回答にもどる',
+    lienPied: 'quiz-couple.comのシングル恋愛診断でこのメールアドレスが入力されたか、このアドレスで診断を探す申し込みがあったため、このメールをお送りしています。',
+    rapport: {
+      sujet: 'シングル恋愛診断：{a}さんのレポート',
+      phrase: '診断が終わりました。レポートをPDFでダウンロードするか、オンラインでお読みください。',
+      puces: ['**落ち着いた時間に**、自分のペースで', '**どこから読む？** まず「まとめ」、次に「30日間のプラン」', '**あなた専用のリンクです**：6か月間、どの端末でも開けます'],
+      note: 'このレポートにはあなたの回答が含まれています。あなただけのものです。',
+    },
+    annonce: {
+      sujet: 'シングル恋愛診断ができました',
+      avant: 'お知らせをご希望いただいていた診断です。',
+      titre: 'シングル恋愛診断ができました',
+      phrase: '公開のお知らせのためにメールアドレスをいただいていました。あなたと、ほかの約1500人のシングルの方の声をもとに作りました。',
+      puces: ['**あなたに合う相手**と、その見分け方', '**恋を止めているもの**と、その対策', '**そのまま送れるメッセージ**', '**30日間のプラン**：1週間にひとつだけ'],
+      bouton: '診断を見る',
+      note: '40問、約8分。質問は無料です。レポートは{prix}で、希望する方だけ最後にお支払いいただきます。',
+      pied: 'quiz-couple.comで、シングル恋愛診断の公開のお知らせを希望されたため、このメールをお送りしています。お知らせはこの1通だけで、メールアドレスは1か月後にこのリストから削除されます。',
+    },
+  },
+};
+const textesCelib = (lang) => TEXTES_CELIB[lang] || TEXTES_CELIB.fr;
+// Les textes d'une formule à part (le point, le bilan célibataire), ou null
+// pour l'évaluation de couple.
+const textesFormule = (formule, lang) => (formule === 'point' ? textesPoint(lang) : formule === 'celib' ? textesCelib(lang) : null);
+
 // Les conditions générales de vente, par langue : le lien part dans l'e-mail du
 // rapport, avec la confirmation de la renonciation à la rétractation.
 export const CGV = {
@@ -623,10 +811,11 @@ export function masquerEmail(e) {
 function nomFichierJa(a, b, mode, formule) {
   const propre = (s) => String(s || '').normalize('NFKC').normalize('NFD').replace(/[̀-ͯ]/g, '')
     .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 20);
-  const seul = mode === 'solo' || formule === 'point';
+  const seul = mode === 'solo' || formule === 'point' || formule === 'celib';
   const noms = seul ? [propre(a)] : [propre(a), propre(b)];
   const parties = noms.every(Boolean) ? (seul ? noms : [noms[0], 'to', noms[1]]) : [];
-  const prefixe = formule === 'point' ? textesPoint('ja').fichier : PREFIXE_FICHIER.ja;
+  const tf = textesFormule(formule, 'ja');
+  const prefixe = tf ? tf.fichier : PREFIXE_FICHIER.ja;
   return [prefixe].concat(parties).join('-') + '.pdf';
 }
 
@@ -634,7 +823,8 @@ export function nomFichier(lang, a, b, mode, formule) {
   if (lang === 'ja') return nomFichierJa(a, b, mode, formule);
   const propre = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '')
     .toLowerCase().replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 20) || 'x';
-  if (formule === 'point') return `${textesPoint(lang).fichier}-${propre(a)}.pdf`;
+  const tf = textesFormule(formule, lang);
+  if (tf) return `${tf.fichier}-${propre(a)}.pdf`;
   const prefixe = PREFIXE_FICHIER[lang] || PREFIXE_FICHIER.fr;
   if (mode === 'solo') return `${prefixe}-${propre(a)}.pdf`;
   const et = { fr: 'et', en: 'and', es: 'y', de: 'und', it: 'e', nl: 'en', ja: 'to' }[lang] || 'et';
@@ -654,12 +844,15 @@ export function nomFichier(lang, a, b, mode, formule) {
 export function messageRapport({ lang, a, b, mode, formule, url, moi }) {
   const t = TEXTES[lang] || TEXTES.fr;
   const c = TEXTES_RAPPEL[lang] || TEXTES_RAPPEL.fr;
-  const solo = mode === 'solo' || formule === 'point';
-  // Le point sur ma relation : ses propres textes, ceux du seul(e) sinon.
-  const tp = formule === 'point' ? textesPoint(lang).rapport : null;
+  const tf = textesFormule(formule, lang);
+  const solo = mode === 'solo' || !!tf;
+  // Le point et le bilan célibataire : leurs propres textes, ceux du seul(e)
+  // sinon.
+  const tp = tf ? tf.rapport : null;
   const pick = (cle) => (tp && tp[cle] !== undefined ? tp[cle] : solo && t[cle + 'Solo'] ? t[cle + 'Solo'] : t[cle]);
   const v = { a, b };
-  const enLigne = url || (SITE + (PAGES[lang] || PAGES.fr));
+  const pages = formule === 'celib' ? PAGES_CELIB : PAGES;
+  const enLigne = url || (SITE + (pages[lang] || pages.fr));
   const lien = url ? url + '&pdf=1' : enLigne;
   const qui = moi || (solo ? a : '');
   // La confirmation, sur support durable, de la demande d'exécution immédiate
@@ -704,7 +897,7 @@ export function messageLien({ lang, liens, rotation }) {
   const t = TEXTES_LIEN[lang] || TEXTES_LIEN.fr;
   const c = TEXTES_RAPPEL[lang] || TEXTES_RAPPEL.fr;
   const l = Array.isArray(liens) ? liens : [];
-  const libelle = (x) => remplir(x.formule === 'point' ? textesPoint(lang).ligne : x.mode === 'solo' ? t.ligneSolo : t.ligne, { a: x.a, b: x.b });
+  const libelle = (x) => remplir(textesFormule(x.formule, lang) ? textesFormule(x.formule, lang).ligne : x.mode === 'solo' ? t.ligneSolo : t.ligne, { a: x.a, b: x.b });
   const prenoms = [...new Set(l.map((x) => x.a).filter(Boolean))];
   const commun = {
     lang,
@@ -720,13 +913,14 @@ export function messageLien({ lang, liens, rotation }) {
       bouton: t.boutonAucun, url: SITE + (PAGES[lang] || PAGES.fr),
     };
   } else if (l.length === 1) {
+    // Un point sur ma relation ou un bilan célibataire : son nom dans le
+    // sujet et le bouton, pas « l'évaluation de couple » (4 novembre 2026).
+    const tf = textesFormule(l[0].formule, lang);
     m = {
-      // Un point sur ma relation : son nom dans le sujet et le bouton, pas
-      // « l'évaluation de couple » (4 novembre 2026).
-      sujet: l[0].formule === 'point' ? textesPoint(lang).lienSujet : t.sujet, avant: t.avant, titre: t.titre,
-      phrase: remplir(l[0].formule === 'point' ? textesPoint(lang).intro : t.intro, { a: l[0].a, b: l[0].b }), puces: t.puces,
-      bouton: l[0].formule === 'point' ? textesPoint(lang).lienBouton : t.bouton, url: l[0].url, brut: true, note: rotation ? t.nouveau : null,
-      ...(l[0].formule === 'point' ? { pied: textesPoint(lang).lienPied } : {}),
+      sujet: tf ? tf.lienSujet : t.sujet, avant: t.avant, titre: t.titre,
+      phrase: remplir(tf ? tf.intro : t.intro, { a: l[0].a, b: l[0].b }), puces: t.puces,
+      bouton: tf ? tf.lienBouton : t.bouton, url: l[0].url, brut: true, note: rotation ? t.nouveau : null,
+      ...(tf ? { pied: tf.lienPied } : {}),
     };
   } else {
     m = {
@@ -736,6 +930,20 @@ export function messageLien({ lang, liens, rotation }) {
   }
   const tout = { ...commun, ...m, sujet: insec(m.sujet, lang) };
   return { sujet: tout.sujet, html: carte(tout), texte: texteCarte(tout) };
+}
+
+// { sujet, html, texte } : l'annonce de la sortie du bilan célibataire,
+// envoyée une fois à celles et ceux qui avaient laissé leur adresse sur la
+// carte « bientôt », sous une case qui disait exactement ça.
+export function messageCelibSortie({ lang, prix }) {
+  const t = textesCelib(lang).annonce;
+  const c = TEXTES_RAPPEL[lang] || TEXTES_RAPPEL.fr;
+  const m = {
+    lang, sujet: insec(t.sujet, lang), avant: t.avant, bonjour: c.bonjourSans, alt: c.alt, titre: t.titre, phrase: t.phrase, puces: t.puces,
+    bouton: t.bouton, url: SITE + (PAGES_CELIB[lang] || PAGES_CELIB.fr) + '?src=email-sortie',
+    note: remplir(t.note, { prix: prixEcrit(prix, lang) }), signature: c.signature, pied: t.pied,
+  };
+  return { sujet: m.sujet, html: carte(m), texte: texteCarte(m) };
 }
 
 // « Votre rapport est prêt » (au premier qui a fini, quand le second finit),

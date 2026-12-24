@@ -1,12 +1,13 @@
 {
   "title": "Condizioni generali di vendita",
-  "majLe": "Ultimo aggiornamento: 21 dicembre 2026",
-  "intro": "Queste condizioni si applicano all'acquisto del report completo della {{bilan}} e del {{theme}} su quiz-couple.com. Gli articoli da 1 a 10 descrivono la valutazione di coppia, l'articolo 11 il tema natale di coppia. Tutto il resto del sito è gratuito e non è interessato da nessuna vendita.",
+  "majLe": "Ultimo aggiornamento: 24 dicembre 2026",
+  "intro": "Queste condizioni si applicano all'acquisto del report completo della {{bilan}}, del {{theme}} e della {{celib}} su quiz-couple.com. Gli articoli da 1 a 10 descrivono la valutazione di coppia, l'articolo 11 il tema natale di coppia e l'articolo 12 la valutazione per single. Tutto il resto del sito è gratuito e non è interessato da nessuna vendita.",
   "liens": {
     "contact": "pagina dei contatti",
     "confidentialite": "informativa sulla privacy",
     "bilan": "valutazione di coppia",
-    "theme": "tema natale di coppia"
+    "theme": "tema natale di coppia",
+    "celib": "valutazione per single"
   },
   "vendeur": {
     "titre": "Il venditore",
@@ -108,6 +109,18 @@
         "Il report è coperto dalla garanzia legale di conformità dei contenuti digitali (articoli L224-25-12 e seguenti del Codice del consumo francese). Se non appare, se è incompleto o se non corrisponde a quanto descritto in questo articolo, scrivici dalla {{contact}}: lo correggiamo senza costi e, se non è possibile, ti rimborsiamo.",
         "L'astrologia non è una scienza, e il report si legge come un gioco a due: non predice niente e non dice niente di certo sulla vostra coppia né sul suo futuro. Le posizioni dei pianeti sono calcolate con precisione, ma quello che ci si legge viene dalla tradizione astrologica. Le decisioni che prendete nella vostra vita a partire dal report sono solo vostre e sotto la vostra sola responsabilità.",
         "I nomi, i generi e le date e ore di nascita servono solo a calcolare il report; l'indirizzo email dato a Stripe serve solo a inviare il suo link. Tutto viene cancellato sei mesi dopo il pagamento, o trenta giorni dopo un ordine non pagato, e il report si può cancellare in qualsiasi momento dalla sua pagina. I dettagli sono nella nostra {{confidentialite}}. Gli articoli sui reclami e sulla mediazione e sulla legge applicabile (articoli 9 e 10), così come i dati del venditore, valgono anche per il tema natale di coppia."
+      ]
+    },
+    {
+      "titre": "12. La valutazione per single",
+      "si": "celib",
+      "p": [
+        "Che cosa si vende: un report costruito a partire dalle risposte di una persona single a quaranta domande. Spiega il suo profilo amoroso, traccia il ritratto della persona che andrebbe bene per lei, descrive il suo modo di amare e quello che la frena, e propone dei modi per conoscere qualcuno e un piano di trenta giorni. Rispondere alle domande è gratis, e il nome del profilo e tre indicatori si vedono gratis prima dell'acquisto; il resto si vede solo dopo. Il report è un contenuto digitale: si apre sulla pagina della valutazione, e un documento PDF si scarica dal link personale inviato via e-mail. È riservato ai maggiorenni.",
+        "Il prezzo è di {{prixCelib}} tasse incluse, in un'unica volta, senza abbonamento. Per l'America Latina può essere proposto un prezzo più basso: viene mostrato prima di qualsiasi pagamento, e fa fede quello della pagina di pagamento. L'IVA non è applicabile (articolo 293 B del Codice generale delle imposte francese). Il pagamento avviene con carta, o con un altro metodo proposto, sulla pagina di pagamento di Stripe; non vediamo mai i numeri della carta.",
+        "Prima di pagare, l'acquirente spunta una casella con cui chiede che il report gli sia fornito subito, senza aspettare la fine del termine di recesso di quattordici giorni, e riconosce che il suo diritto di recesso finisce quando il report viene fornito (articolo L221-28 13° del Codice del consumo francese). Il report è fornito quando appare sulla pagina dopo il pagamento, o quando parte l'e-mail con il suo link, se succede prima. Da quel momento l'acquisto è definitivo: non è dovuto nessun rimborso per un risultato che non piace o che non somiglia all'idea che ci si era fatti di sé.",
+        "Il report è coperto dalla garanzia legale di conformità dei contenuti digitali (articoli L224-25-12 e seguenti del Codice del consumo francese). Se non appare, se il file non si apre, se è incompleto o se non corrisponde a quello che descrive questo articolo, scrivici dalla {{contact}}: lo correggiamo gratis e, se non è possibile, ti rimborsiamo.",
+        "La valutazione è uno strumento di informazione. Nessun professionista interviene: non è una diagnosi, né una terapia, né un parere medico o psicologico, e non promette né prevede nessun incontro. Le decisioni che prendi nella tua vita a partire dal report sono tue e restano sotto la tua sola responsabilità.",
+        "Le risposte, il nome, il genere e l'indirizzo e-mail servono solo a questo report. Tutto viene cancellato sei mesi dopo il pagamento, o sessanta giorni dopo l'ultima risposta se non è stato pagato niente, e la valutazione si può cancellare in qualsiasi momento dalla sua pagina. I dettagli sono nella nostra {{confidentialite}}. Gli articoli sul venditore, sui reclami e sulla mediazione e sulla legge applicabile (articoli 9 e 10) valgono anche per la valutazione per single."
       ]
     }
   ]

@@ -49,9 +49,12 @@ as $$
            coalesce(sum(montant) filter (where evenement = 'paye'), 0) as m_payes,
            coalesce(sum(montant) filter (where evenement = 'paye_solo'), 0) as m_solo,
            coalesce(sum(n) filter (where evenement = 'rembourse'), 0) as remb,
-           coalesce(sum(montant) filter (where evenement = 'rembourse'), 0) as m_remb
+           coalesce(sum(montant) filter (where evenement = 'rembourse'), 0) as m_remb,
+           -- Le bilan célibataire (24 décembre 2026), compté à part.
+           coalesce(sum(n) filter (where evenement = 'paye_celib'), 0) as payes_celib,
+           coalesce(sum(montant) filter (where evenement = 'paye_celib'), 0) as m_celib
     from public.bilan_compteurs
-    where evenement in ('paye', 'paye_solo', 'rembourse') and cle <> 'sonde'
+    where evenement in ('paye', 'paye_solo', 'rembourse', 'paye_celib') and cle <> 'sonde'
     group by jour
   ), a as (
     select jour,
@@ -68,6 +71,8 @@ as $$
            greatest(0, coalesce(b.m_payes, 0) - coalesce(b.m_solo, 0))::integer as duo_montant,
            coalesce(b.payes_solo, 0)::integer as solo,
            coalesce(b.m_solo, 0)::integer as solo_montant,
+           coalesce(b.payes_celib, 0)::integer as celib,
+           coalesce(b.m_celib, 0)::integer as celib_montant,
            coalesce(a.payes, 0)::integer as astro,
            coalesce(a.m_payes, 0)::integer as astro_montant,
            coalesce(b.remb, 0)::integer as bilan_rembourses,
@@ -81,7 +86,7 @@ as $$
     'premiere_vente', (select min(jour) from b where payes > 0),
     'jours', coalesce((
       select jsonb_agg(to_jsonb(j) order by j.jour) from j
-      where j.duo + j.solo + j.astro + j.bilan_rembourses + j.astro_rembourses > 0
+      where j.duo + j.solo + j.celib + j.astro + j.bilan_rembourses + j.astro_rembourses > 0
     ), '[]'::jsonb)
   );
 $$;

@@ -693,5 +693,11 @@
     "shortTitle": "Évaluation de couple",
     "description": "Une centaine de questions précises, à deux ou seul(e), et un rapport complet qui met les réponses face à face, domaine par domaine.",
     "metaDescription": "Faites votre bilan de couple en ligne : 100 questions, à deux ou seul(e), sur douze domaines de la vie à deux. Résultats immédiats, en ligne et en PDF."
+  },
+  "bilanCelib": {
+    "title": "Bilan célibataire : votre profil amoureux et ce qui vous freine",
+    "shortTitle": "Le bilan célibataire",
+    "description": "40 questions sur vos rencontres, votre confiance et ce que vous cherchez, puis un rapport avec vos freins et un plan sur 30 jours.",
+    "metaDescription": "40 questions gratuites pour comprendre votre célibat. Découvrez votre profil amoureux, ce qui vous freine et un plan pour les 30 prochains jours."
   }
 }

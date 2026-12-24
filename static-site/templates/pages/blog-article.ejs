@@ -260,7 +260,13 @@
         <% if (typeof astroArticle !== 'undefined' && astroArticle) { %>
         <%- include('../partials/astro-carte', { astroSource: 'article', astroSigne: astroArticle.signe }) %>
         <% } else { %>
+        <% if (typeof celibProduit !== 'undefined' && celibProduit) { %>
+        <%# Les articles qui parlent à quelqu'un qui vit seul (ARTICLES_CELIB) :
+            le bilan célibataire à la place de l'évaluation de couple. %>
+        <%- include('../partials/celib-carte', { celibPlace: 'bas' }) %>
+        <% } else { %>
         <%- include('../partials/bilan-banniere') %>
+        <% } %>
         <% } %>
 
         <!-- Back to blog link -->

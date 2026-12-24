@@ -184,6 +184,22 @@ export function creerStockageRest({ url, cle, fetch: f = fetch }) {
         body: JSON.stringify(ligne),
       });
     },
+    // La sortie du bilan célibataire (24 décembre 2026) : les adresses qui
+    // attendent encore l'annonce, les plus anciennes d'abord, puis la
+    // réservation avant l'envoi (notifie_le posé seulement s'il est vide :
+    // deux passages en même temps n'écrivent jamais deux fois à quelqu'un),
+    // rendue si l'envoi échoue.
+    async celibAPrevenir(limite) {
+      const r = await appel(racine + '/rest/v1/bilan_celib?select=id,lang,email&email=not.is.null&notifie_le=is.null&order=cree_le.asc&limit=' + (Number(limite) || 1), { headers: entetes() });
+      return r.json();
+    },
+    async celibNotifie(id, quand) {
+      const r = await appel(racine + '/rest/v1/bilan_celib?id=eq.' + encodeURIComponent(id) + (quand ? '&notifie_le=is.null' : ''), {
+        method: 'PATCH', headers: entetes({ Prefer: 'return=representation' }), body: JSON.stringify({ notifie_le: quand }),
+      });
+      const rows = await r.json();
+      return Array.isArray(rows) && rows.length > 0;
+    },
     // La somme des compteurs du jour (heure de Paris, comme bilan_compteurs)
     // pour des événements donnés : le plafond quotidien des e-mails de lien.
     async compteDuJour(evenements) {
@@ -319,7 +335,14 @@ export function creerStockageMemoire() {
     async enregistrerCelib(ligne) {
       const i = ligne.email ? celib.findIndex((x) => x.email === ligne.email) : -1;
       if (i >= 0) celib[i] = { ...celib[i], ...copie(ligne) };
-      else celib.push({ cree_le: ligne.maj_le, ...copie(ligne) });
+      else celib.push({ id: 'c' + (celib.length + 1), cree_le: ligne.maj_le, ...copie(ligne) });
+    },
+    async celibAPrevenir(limite) { return copie(celib.filter((x) => x.email && !x.notifie_le).slice(0, limite)); },
+    async celibNotifie(id, quand) {
+      const x = celib.find((y) => y.id === id);
+      if (!x || (quand && x.notifie_le)) return false;
+      x.notifie_le = quand;
+      return true;
     },
     async compteDuJour(evenements) { return compteurs.filter((c) => evenements.includes(c.evenement)).length; },
     async lireFichier(chemin) {

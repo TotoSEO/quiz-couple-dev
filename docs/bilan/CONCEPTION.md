@@ -3404,3 +3404,94 @@ jusqu'à sa fin, comme la page l'avait promis (test « l'offre arrêtée le
 reste dans le code, avec ses tests, qui l'allument (`monter` d'offre.test.mjs) :
 pour la remettre, les deux valeurs, le corps de `bilan_relances_dues()` dans une
 nouvelle migration, les CGV et la politique de confidentialité.
+
+## 24 décembre 2026 : le bilan célibataire
+
+Thomas, le 23 décembre 2026 : « ce bilan célibataire, il a jamais été créé.
+Est-ce qu'il faut qu'on le fasse ? Est-ce qu'on a eu des retours ? [...] si on a
+mis en place un système qui permettrait d'intéresser les gens, bah, vas-y,
+développe la page et puis la configuration Stripe et tout ce qui va avec [...]
+Mais par contre, faut que ça soit vraiment utile, et que ça soit bien réalisé,
+du bon contenu ».
+
+### Ce que le sondage a dit
+
+Du 25 octobre au 23 décembre 2026, le départ seul(e) de l'évaluation (section du
+25 octobre) puis, depuis le 4 novembre, une carte à l'écran de résultat des tests
+célibataires demandaient ce qui intéresserait dans une évaluation pour
+célibataires. Lu en comptes seulement (les idées en texte libre n'ont pas été
+ouvertes) :
+
+- **1 516 réponses**, 133 adresses laissées pour être prévenu ; la carte a été vue
+  16 582 fois et touchée 4 807 fois (29 %), environ 370 vues par jour.
+- **Les sujets** : quel genre de personne me correspond 1 008, où j'en suis 832,
+  ce qui me bloque 696, reprendre confiance 672, ce que je veux 665, mieux
+  rencontrer 604, les histoires qui se répètent 362, tourner la page 313.
+- **La situation** : jamais en couple 738, rupture de moins d'un an 255, histoires
+  qui se répètent 241, autre 135. La moitié n'a jamais eu d'histoire : aucune
+  question ni aucun texte ne suppose le contraire.
+
+### Le produit
+
+Une page de vente et une application à part (`/bilan-celibataire/`, une adresse
+par langue, route `bilanCelib`), en tête des tests célibataires du menu.
+
+- **Quarante questions** en sept parties (`CELIB_PARTIES` de coeur.mjs) : le
+  départ, ce qu'on veut, le caractère, la façon d'aimer, ce qui freine, la
+  confiance en soi, les rencontres. Trois questions acceptent plusieurs réponses
+  (type `plusieurs`, un masque de bits). Une dizaine de minutes, pauses et reprise
+  comme l'évaluation, le prénom et le genre facultatif au départ, l'adresse à la
+  fin.
+- **Gratuit** : le nom du profil et trois jauges (la place pour quelqu'un, la
+  confiance en soi, les occasions de rencontrer), et le nombre de freins sans
+  leur nom (`apercuCelib`). On donne quelque chose de vrai avant de demander de
+  payer.
+- **Payant, 4,90 €** (1,99 € en Amérique latine, `PRIX_CELIB_CENTIMES`,
+  `PRIX_CELIB_REGIONS`), sans réduction ni offre : le rapport, 13 à 16 pages A4,
+  sur la page et en PDF (`rapport-celib.mjs`). Dans l'ordre de ce que la personne
+  veut savoir en premier (`ORDRES_CELIB`) : l'essentiel, la personne qui lui
+  correspond (six traits tirés de son caractère, ce dont elle a besoin avec la
+  question à poser, ce qui doit l'arrêter), sa façon d'aimer, ce qu'elle veut et ce
+  qui ne colle pas avec, ses freins du plus lourd au plus léger, ce qui se répète,
+  la confiance, où rencontrer et quoi écrire, un plan de quatre semaines.
+- **Les huit profils** (`analyserCelib`, la première règle qui tient) : un cœur
+  encore ailleurs, bien comme ça, prudent, discret, entier, exigeant, prêt sans
+  occasions, prêt à aimer. Un frein compte à partir de la troisième réponse ;
+  `POIDS_FREINS` range ce qui empêche une histoire de commencer avant ce qui la
+  ralentit.
+- **Ce que le rapport ne dit pas** : quand on rencontrera quelqu'un, ni qui. Il
+  cite l'étude de 2017 qui a montré qu'on ne peut pas le prédire. Aucune
+  affirmation sans source, aucun témoignage.
+
+### Dans le code
+
+- Même table `bilans` (`formule = 'celib'`, mode solo), mêmes fonctions, même
+  paiement, même fabrique de PDF que le point : `SERIES.celib` porte ce que la
+  page et le serveur partagent (`serieDe`). `bilan_compte()` ne compte un bilan
+  célibataire que sous ses propres événements (`cree_celib`, `fini_celib`,
+  `paye_celib`...), jamais sous ceux de l'évaluation, si bien que l'onglet
+  Évaluation ne bouge pas.
+- Page : `bilan-celibataire.ejs`, `bilanCelib.css`, `js/bilan.js` (le même script
+  que l'évaluation, `data-bilan-produit="celib"`), textes
+  `{lang}/bilan-celibataire.json` (page et application) et `{lang}/bilan-celib.json`
+  (questions et rapport). Un lien ouvert sur la page de l'autre produit est
+  renvoyé vers la sienne (`suiteEtat`).
+- La carte : `celib-carte.ejs`, recopiée sous le résultat des tests célibataires
+  par `js/celib-carte.js` (sauf sous un verdict de `CELIB_SANS_CARTE`), en bas de
+  ces pages et des articles de `ARTICLES_CELIB`, et sur l'accueil. À la question
+  « Où en êtes-vous ? » de l'évaluation, « célibataire » mène à la page.
+- Admin : onglet Bilan célibataire (`get_bilan_celibataire`, migration
+  `20261224120000_bilan_celibataire.sql`), une ligne dans les Revenus globaux,
+  « Le bilan célibataire » dans l'aperçu Stripe. `bilan-sante.yml` joue aussi une
+  vente du bilan célibataire jusqu'à la page Stripe.
+- L'annonce aux adresses du sondage : `bilan-celib-sortie.yml` (chaque jour, et à
+  la main ; essai par défaut à la main), action `prevenir_celib`, un seul e-mail par
+  adresse, cinquante par jour au plus, et plus aucun dès que soixante-dix e-mails
+  sont partis dans la journée ; `notifie_le` posé, l'adresse est effacée trente
+  jours après.
+
+### À regarder
+
+Visites de la page, part qui commence, part qui finit, part de ceux qui finissent
+et paient, par entrée (onglet Bilan célibataire). Repère : le point sur ma
+relation, au même prix.

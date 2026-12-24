@@ -687,5 +687,11 @@
     "shortTitle": "Relationship assessment",
     "description": "About a hundred specific questions, together or on your own, and a full report that puts the answers side by side, area by area.",
     "metaDescription": "Take a relationship assessment online: 100 questions, together or on your own, across twelve areas of life as a couple. Instant results, online and as a PDF."
+  },
+  "bilanCelib": {
+    "title": "Singles Check-Up: Your Love Profile and What Holds You Back",
+    "shortTitle": "The Singles Check-Up",
+    "description": "40 questions about dating, confidence and what you want, then a report with what holds you back and a 30-day plan.",
+    "metaDescription": "40 free questions to make sense of being single. Get your love profile, see what holds you back and leave with a plan for the next 30 days."
   }
 }

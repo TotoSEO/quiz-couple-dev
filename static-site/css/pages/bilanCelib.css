@@ -1,0 +1,66 @@
+/* Le bilan célibataire (pages/bilan-celibataire.ejs, 24 décembre 2026) : la
+   feuille de l'évaluation (bilanCouple.css, mise devant celle-ci par
+   cssPagePour) aux couleurs de la famille des tests célibataires, l'extrait
+   du rapport du haut de page, et l'écran « votre bilan est prêt ». */
+.blc, .bilan-scene--celib {
+  --blp-nuit: 200 44% 13%;
+  --blp-nuit-2: 214 36% 20%;
+  --blp-rose: 178 58% 34%;
+  --blp-rose-clair: 176 58% 74%;
+  --blp-violet: 200 62% 38%;
+  --blp-violet-clair: 190 60% 80%;
+}
+.blc .blp-sur { background: hsl(var(--celib) / .12); color: hsl(var(--celib-texte)); }
+.blc .blp-sur-ico { background: hsl(var(--blp-rose)); }
+.blc :where(.blp-chiffre-n, .blp-slide-num) { color: hsl(var(--celib-texte)); }
+.blc .blp-tl::before { background: hsl(var(--celib) / .45); }
+.blc .blp-tl-num { border-color: hsl(var(--celib)); color: hsl(var(--celib-texte)); }
+.blc .blp-tl-duree { color: hsl(var(--celib-texte)); background: hsl(var(--celib) / .12); }
+/* Sans maquette à droite, la frise n'a que deux colonnes. */
+.blc .blp-tl-etape { grid-template-columns: 2.75rem minmax(0, 1fr); }
+
+.blc-visuel { position: relative; }
+.blc .blp-hero-visuel .blc-ex { grid-area: 1 / 1; justify-self: center; align-self: center; width: 100%; max-width: 25rem; margin: 0; transform: none; }
+.blc-ex-profil { margin-bottom: .15rem; font-size: 1.45rem; line-height: 1.2; text-align: center; }
+.blc-ex-accroche { margin: 0 0 .8rem; font-size: .9rem; line-height: 1.45; text-align: center; color: #5d5560; }
+.blc-ex .blp-ex-tete { justify-content: center; }
+.blc-jauges { display: grid; gap: .55rem; margin: 0 0 .8rem; }
+.blc-jauge p { display: flex; justify-content: space-between; gap: .75rem; margin: 0 0 .22rem; font-size: .82rem; font-weight: 600; line-height: 1.35; color: #2a1d26; }
+.blc-jauge strong { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.blc-piste { height: .5rem; border-radius: 1rem; background: #ece6ea; overflow: hidden; }
+.blc-piste span { display: block; height: 100%; border-radius: 1rem; background: #2a8e7e; }
+.blc-jauge--confiance .blc-piste span { background: #6e4fa3; }
+.blc-jauge--occasions .blc-piste span { background: #d0705f; }
+.blc-ex .blc-ex-frein svg { color: #b4513f; }
+.blc-ex .blc-ex-frein .blp-ex-parler-sur { color: #b4513f; }
+.blc .blc-masc--rose { left: -.4rem; bottom: -1.4rem; }
+.blc .blc-masc--violet { right: -.4rem; bottom: -1.4rem; }
+@media (max-width: 899.98px) {
+  .blc .blp-hero-visuel .blc-ex { max-width: 23rem; margin: 0 auto 1.15rem; }
+  .blc .blc-masc--rose, .blc .blc-masc--violet { display: none; }
+}
+/* Les teintes du site redites pour la page et son application : tout ce qui
+   les lit (coches, icônes, barres, liens, contours) suit. */
+.blc, .bilan-scene--celib {
+  --primary: 186 62% 34%; --primary-texte: var(--celib-texte);
+  --secondary: 208 52% 40%; --secondary-texte: 208 58% 34%;
+}
+.dark .blc, .dark .bilan-scene--celib { --secondary-texte: 200 60% 72%; }
+.bilan-scene--celib .btn-gradient { background: linear-gradient(135deg, hsl(var(--blp-rose)), hsl(var(--blp-violet))) !important; }
+
+/* L'écran « votre bilan est prêt » : le nom du profil, trois jauges, le
+   nombre de freins. */
+.bilan-scene .bilan-pret-etat--celib { background: hsl(var(--celib) / .1); border-color: hsl(var(--celib) / .4); }
+.bilan-scene .bilan-pret-etat--celib .bilan-pret-etat-titre { font-size: 1.55rem; }
+.bilan-jauges { display: grid; gap: .7rem; max-width: 26rem; margin: 0 auto .9rem; }
+.bilan-jauge-tete { display: flex; justify-content: space-between; gap: 1rem; margin: 0 0 .28rem; font-size: .92rem; font-weight: 600; line-height: 1.35; text-align: left; }
+.bilan-jauge-tete strong { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bilan-jauge-piste { height: .62rem; border-radius: 1rem; background: hsl(var(--foreground) / .1); overflow: hidden; }
+.bilan-jauge-piste span { display: block; height: 100%; border-radius: 1rem; background: hsl(var(--celib)); }
+.bilan-jauge--confiance .bilan-jauge-piste span { background: hsl(268 45% 55%); }
+.bilan-jauge--occasions .bilan-jauge-piste span { background: hsl(9 55% 58%); }
+.bilan-jauges-freins { max-width: 26rem; margin: 0 auto 1rem; font-weight: 600; line-height: 1.45; text-align: center; text-wrap: balance; }
+/* Aucun mot coupé dans l'application ni dans les titres du rapport affiché
+   (bilanCouple.css garde la césure des mots longs en allemand et en
+   néerlandais). */
+.bilan-scene--celib:not(:lang(de), :lang(nl)), .bilan-scene--celib:not(:lang(de), :lang(nl)) :is(h1, h2, h3, h4, li, p) { -webkit-hyphens: manual; hyphens: manual; }

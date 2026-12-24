@@ -1,12 +1,13 @@
 {
   "title": "Terms of sale",
-  "majLe": "Last updated: 21 December 2026",
-  "intro": "These terms apply to the purchase of the full report of the {{bilan}} and of the {{theme}} on quiz-couple.com. Sections 1 to 10 describe the relationship assessment, section 11 the couple's birth chart. Everything else on the site is free and isn't covered by any sale.",
+  "majLe": "Last updated: 24 December 2026",
+  "intro": "These terms apply to the purchase of the full report of the {{bilan}}, of the {{theme}} and of the {{celib}} on quiz-couple.com. Sections 1 to 10 describe the relationship assessment, section 11 the couple's birth chart and section 12 the singles check-up. Everything else on the site is free and isn't covered by any sale.",
   "liens": {
     "contact": "contact page",
     "confidentialite": "privacy policy",
     "bilan": "relationship assessment",
-    "theme": "couple's birth chart"
+    "theme": "couple's birth chart",
+    "celib": "singles check-up"
   },
   "vendeur": {
     "titre": "The seller",
@@ -108,6 +109,18 @@
         "The report is covered by the legal guarantee of conformity for digital content (Articles L224-25-12 and following of the French Consumer Code). If it won't show, if it is incomplete or if it doesn't match what this section describes, write to us from the {{contact}}: we fix it at no cost and, if that isn't possible, we refund you.",
         "Astrology is not a science, and the report is to be read as a game for two: it predicts nothing and says nothing true about your relationship or its future. The positions of the planets are calculated precisely, but what is read in them comes from astrological tradition. The decisions you make in your life based on the report are yours and your sole responsibility.",
         "The first names, genders, birth dates and times are only used to calculate the report; the email address given to Stripe is only used to send its link. Everything is deleted six months after payment, or thirty days after an order that wasn't paid, and the report can be deleted at any time from its page. The details are in our {{confidentialite}}. The sections on complaints and mediation and on applicable law (sections 9 and 10), and the seller's details above, also apply to the couple's birth chart."
+      ]
+    },
+    {
+      "titre": "12. The singles check-up",
+      "si": "celib",
+      "p": [
+        "What is sold: a report based on a single person's answers to forty questions. It explains their love profile, paints a portrait of the person who would suit them, describes how they love and what holds them back, and offers ways to meet someone and a thirty-day plan. Answering the questions is free, and the name of the profile and three gauges are shown free of charge before the purchase; the rest is only shown afterwards. The report is digital content: it opens on the check-up page, and a PDF document can be downloaded from the personal link sent by email. It is for adults only.",
+        "The price is {{prixCelib}} including all taxes, paid once, with no subscription. A lower price may be offered for Latin America: it is shown before any payment, and the price on the payment page is the one that applies. VAT is not applicable (Article 293 B of the French General Tax Code). Payment is made by card, or by another method offered, on Stripe's payment page; we never see card numbers.",
+        "Before paying, the buyer ticks a box asking for the report to be supplied straight away, without waiting for the end of the fourteen-day withdrawal period, and acknowledging that their right of withdrawal ends once the report is supplied (Article L221-28 13° of the French Consumer Code). The report is supplied when it is displayed on the page after payment, or when the email with its link is sent, whichever comes first. From that moment the purchase is final: no refund is due for a result that disappoints or that doesn't match how the buyer saw themselves.",
+        "The report is covered by the legal guarantee of conformity for digital content (Articles L224-25-12 and following of the French Consumer Code). If it doesn't display, if the file doesn't open, if it is incomplete or if it doesn't match what this section describes, write to us from the {{contact}}: we will fix it free of charge and, if that isn't possible, refund you.",
+        "The check-up is an information tool. No professional is involved: it isn't a diagnosis, a therapy, or medical or psychological advice, and it neither promises nor predicts that you will meet someone. The decisions you make in your life based on the report are your own and your sole responsibility.",
+        "The answers, first name, gender and email address are used for this report only. Everything is erased six months after payment, or sixty days after the last answer if nothing was paid, and the check-up can be deleted at any time from its page. The details are in our {{confidentialite}}. The sections on the seller, complaints and mediation, and applicable law (sections 9 and 10) also apply to the singles check-up."
       ]
     }
   ]

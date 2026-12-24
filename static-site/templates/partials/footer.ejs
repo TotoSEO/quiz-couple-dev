@@ -28,7 +28,7 @@
   // jamais dans l'adresse : une adresse à paramètre est une page de plus pour
   // Google, et le menu la répétait sur chaque page du site.
   const urlNav = (k) => getLocalizedUrl(k, lang);
-  const srcNav = (k) => k === 'bilanCouple' ? ' data-bilan-src="pied"' : '';
+  const srcNav = (k) => (k === 'bilanCouple' || k === 'bilanCelib') ? ' data-bilan-src="pied"' : '';
   const currentYear = new Date().getFullYear();
 
   // Filter out links not available in current language

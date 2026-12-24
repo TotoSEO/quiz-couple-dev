@@ -1,0 +1,195 @@
+{
+  "jsonLd": {
+    "name": "Bilan célibataire",
+    "about": "Célibat, rencontres et profil amoureux"
+  },
+  "lp": {
+    "badge": "Le bilan célibataire",
+    "titre": "Célibataire ? Découvrez ce qui vous freine en amour, et par où commencer",
+    "sousTitre": "40 questions sur vos rencontres, votre confiance et ce que vous cherchez. Vous recevez votre profil amoureux et un plan pour les 30 prochains jours.",
+    "cta": "Commencer mon bilan",
+    "rassure": ["10 minutes", "Questions gratuites", "Rapport : {{prix}}"],
+    "exemple": {
+      "sur": "Un exemple de rapport",
+      "legende": "Un extrait du rapport d'exemple d'une personne fictive : son profil amoureux, ses trois jauges et le frein qui pèse le plus",
+      "frein": "Ce qui pèse le plus"
+    },
+    "chiffres": [
+      { "n": "40", "l": "questions concrètes" },
+      { "n": "8", "l": "profils amoureux" },
+      { "n": "10 min", "l": "avec des pauses si vous voulez" },
+      { "n": "0 €", "l": "pour répondre aux questions" }
+    ],
+    "etapes": {
+      "titre": "Comment ça marche",
+      "liste": [
+        { "duree": "10 min", "titre": "Vous répondez à 40 questions", "texte": "Votre dernier rendez-vous, vos dimanches, votre ex, la dernière fois que quelqu'un vous a plu. Il n'y a pas de bonne réponse." },
+        { "duree": "Gratuit", "titre": "Vous voyez votre profil", "texte": "Son nom et trois jauges s'affichent tout de suite : la place que vous avez pour quelqu'un, votre confiance et vos occasions de rencontrer du monde." },
+        { "duree": "{{prix}}", "titre": "Vous ouvrez le rapport", "texte": "Il s'affiche sur la page et vous arrive aussi en PDF. Vous le payez une seule fois, et seulement s'il vous intéresse." }
+      ],
+      "note": "Les questions s'appuient sur des études en psychologie des relations. Le rapport cite les siennes à la fin."
+    },
+    "rapport": {
+      "titre": "Que trouve-t-on dans le rapport ?",
+      "intro": "Une quinzaine de pages écrites à partir de vos réponses. Faites défiler.",
+      "legende": "Pages d'un rapport d'exemple. Camille est une personne fictive.",
+      "pages": [
+        { "img": "essentiel", "titre": "Votre profil amoureux", "texte": "Ce qu'il veut dire, ce qui joue pour vous et ce qui vous ralentit." },
+        { "img": "freins", "titre": "Ce qui vous freine", "texte": "Vos freins classés du plus lourd au plus léger, chacun avec ce qui aide." },
+        { "img": "personne", "titre": "La personne qui vous correspond", "texte": "Son caractère, d'après le vôtre, et ce que vous pouvez lui demander au premier rendez-vous." },
+        { "img": "amour", "titre": "Votre façon d'aimer", "texte": "Votre style d'attachement : ce qui vous rassure et ce qui vous fait fuir." },
+        { "img": "rencontres", "titre": "Rencontrer quelqu'un", "texte": "Les endroits qui vous vont, et trois façons d'engager la conversation." },
+        { "img": "plan", "titre": "Votre plan sur 30 jours", "texte": "Une seule chose à faire par semaine, choisie d'après vos freins." }
+      ]
+    },
+    "prix": {
+      "accroche": "On vous demande souvent pourquoi vous êtes encore célibataire. On vous aide rarement à trouver la réponse.",
+      "titre": "Un seul prix, sans abonnement",
+      "unite": "en une fois",
+      "aide": "Vous répondez d'abord, vous payez à la fin, et seulement si vous voulez le rapport.",
+      "inclus": [
+        "Votre profil amoureux, expliqué",
+        "Vos freins, du plus lourd au plus léger",
+        "Le portrait de la personne qui vous correspond",
+        "Un plan sur 30 jours, semaine par semaine",
+        "Le rapport en ligne et en PDF"
+      ]
+    },
+    "confiance": {
+      "titre": "Vos réponses restent à vous",
+      "points": [
+        { "titre": "Pas de compte", "texte": "Un lien personnel, sans mot de passe." },
+        { "titre": "Rien n'est publié", "texte": "Vous seul(e) voyez vos réponses et votre rapport." },
+        { "titre": "Effacé automatiquement", "texte": "60 jours après la dernière réponse sans paiement, six mois après le paiement." },
+        { "titre": "Paiement sécurisé", "texte": "Par Stripe : nous ne voyons jamais votre carte." }
+      ]
+    },
+    "definition": {
+      "titre": "Un bilan célibataire, à quoi ça sert ?",
+      "paragraphes": [
+        "C'est un moment pour regarder votre vie amoureuse en face, sans vous juger. Beaucoup de célibataires se disent qu'ils n'ont pas de chance ou qu'ils sont trop difficiles. En réalité, la raison est souvent plus simple : on voit toujours les mêmes têtes, on attend que l'autre fasse le premier pas, ou une ancienne histoire prend encore de la place.",
+        "Le bilan met un nom sur ce qui vous concerne, vous. Il ne vous dit pas qu'il faut être en couple ! Si le célibat vous va bien, le rapport le dit aussi, et il vous aide à en profiter."
+      ],
+      "momentsTitre": "C'est le bon moment pour le faire si :",
+      "moments": [
+        "vous sortez d'une histoire et vous ne savez pas si vous êtes prêt(e)",
+        "vos histoires se terminent toujours de la même façon",
+        "vous n'avez jamais été en couple et ça commence à vous peser",
+        "les applications vous fatiguent et vous cherchez une autre façon de faire"
+      ]
+    },
+    "faq": {
+      "titre": "Questions fréquentes",
+      "items": [
+        { "q": "Combien de temps faut-il ?", "a": "Une dizaine de minutes. Chaque réponse est enregistrée, vous pouvez donc vous arrêter et reprendre plus tard." },
+        { "q": "Qu'est-ce qui est gratuit ?", "a": "Les 40 questions, le nom de votre profil amoureux et vos trois jauges. Le rapport complet coûte {{prix}}, à payer une seule fois." },
+        { "q": "Quelle différence avec les tests gratuits du site ?", "a": "Un test répond à une question, par exemple si vous êtes prêt(e) pour une nouvelle relation. Le bilan regarde tout en même temps : vos envies, votre caractère, vos freins, votre confiance et vos rencontres. C'est ce qui permet de vous proposer un plan qui vous ressemble." },
+        { "q": "Je n'ai jamais été en couple, ça marche quand même ?", "a": "Oui. C'est la situation de plus de la moitié des personnes qui ont répondu à notre sondage avant la création du bilan. Quand une question parle du passé, vous répondez comme vous l'imaginez." },
+        { "q": "Est-ce que ça marche si j'aime les hommes, les femmes ou les deux ?", "a": "Oui, les questions et le rapport parlent de « cette personne », sans supposer qui vous plaît." },
+        { "q": "Est-ce que le rapport va me dire quand je rencontrerai quelqu'un ?", "a": "Non, personne ne peut le savoir. En 2017, des chercheurs ont essayé de prédire à partir de plus de cent questions qui plairait à qui, et ils n'y sont pas arrivés. Le rapport vous montre ce qui dépend de vous." },
+        { "q": "Est-ce que ça remplace un psy ?", "a": "Non. C'est un outil pour réfléchir, pas un diagnostic. Si la solitude vous fait souffrir ou si une histoire passée vous poursuit, un médecin ou un psychologue peut vraiment vous aider." },
+        { "q": "Et si le rapport ne me plaît pas ?", "a": "Il est fait de vos réponses, et il peut dire autre chose que ce que vous espériez. Une fois fourni, il n'est pas remboursé : avant de payer, vous demandez à le recevoir tout de suite. Et si le fichier a un problème, on le règle." }
+      ]
+    },
+    "final": {
+      "titre": "On regarde ça ensemble ?",
+      "texte": "Dix minutes maintenant, et vous saurez quoi faire de votre semaine prochaine."
+    },
+    "avertissement": "Le bilan célibataire est réservé aux personnes de 18 ans ou plus. C'est un outil d'information, écrit sans professionnel de santé, et il ne pose aucun diagnostic.",
+    "colle": { "texte": "Bilan célibataire · {{prix}}", "bouton": "Commencer" },
+    "sansJs": "Le bilan a besoin de JavaScript pour fonctionner."
+  },
+  "carte": {
+    "sur": "Le bilan célibataire",
+    "titre": "Et si vous regardiez tout en même temps ?",
+    "titreSeul": "Célibataire ? Voyez ce qui vous freine, et par où commencer",
+    "texteSeul": "40 questions sur vos rencontres, votre confiance et ce que vous cherchez. Vous recevez votre profil amoureux et un plan pour les 30 prochains jours.",
+    "texte": "Ce test répond à une question. Le bilan regarde vos envies, vos freins, votre confiance et vos rencontres, puis vous donne un plan pour les 30 prochains jours.",
+    "points": ["Votre profil amoureux", "Ce qui vous freine le plus", "La personne qui vous correspond"],
+    "bouton": "Faire mon bilan",
+    "note": "40 questions gratuites, le rapport à {{prix}}"
+  },
+  "evaluation": {
+    "titre": "Célibataire ? Vous avez votre bilan",
+    "texte": "L'évaluation compare ce que vivent deux personnes en couple. Pour vous, il y a le bilan célibataire : 40 questions sur vos rencontres, votre confiance et ce que vous cherchez.",
+    "bouton": "Voir le bilan célibataire"
+  },
+  "app": {
+    "accueil": {
+      "titre": "Vos bilans sur cet appareil",
+      "avec": "Le bilan de {{autre}}",
+      "nouveau": "Commencer un nouveau bilan",
+      "oublierAide": "Le bilan n'est pas supprimé, il disparaît seulement de cet appareil. Gardez votre lien personnel pour le retrouver.",
+      "reprise": "Vous avez un bilan en cours.",
+      "repriseRapport": "Votre rapport est disponible."
+    },
+    "creation": {
+      "titre": "Votre bilan commence ici",
+      "apport": [
+        "40 questions, environ 10 minutes, avec des pauses quand vous voulez",
+        "Votre profil et vos trois jauges s'affichent gratuitement à la fin",
+        "Vous seul(e) verrez vos réponses"
+      ],
+      "accordAide": "Vos réponses ne servent qu'à votre rapport. Elles ne sont ni montrées ni revendues.",
+      "consentement": "J'ai 18 ans ou plus et j'accepte que mes réponses, même intimes, servent uniquement à mon rapport.",
+      "conservation": "Sans paiement, le bilan est effacé 60 jours après votre dernière réponse. Après paiement, il est gardé six mois. Vous pouvez tout supprimer quand vous voulez. Pas de compte à créer.",
+      "prenomManque": "Écrivez votre prénom.",
+      "creer": "Commencer mon bilan",
+      "prixRappel": "Les questions sont gratuites. Le rapport coûte {{prix}}, à régler à la fin si vous le voulez.",
+      "emailAide": "Le lien de votre rapport PDF partira à cette adresse. Elle sert aussi à retrouver votre bilan si vous fermez la page, et à rien d'autre.",
+      "emailManque": "Écrivez votre adresse e-mail : c'est là que partira le lien de votre rapport."
+    },
+    "domaine": { "nb": "{{n}} questions, environ {{min}} min" },
+    "question": {
+      "plusieurs": "Plusieurs réponses possibles, {{max}} au maximum.",
+      "valider": "Valider",
+      "choixManque": "Choisissez au moins une réponse.",
+      "tropDeChoix": "{{max}} réponses au maximum. Décochez-en une pour changer."
+    },
+    "paywall": {
+      "pretTitre": "{{moi}}, votre bilan est prêt",
+      "etat": "Votre profil amoureux",
+      "freins0": "Aucun vrai frein dans vos réponses. Le rapport vous dit sur quoi vous appuyer.",
+      "freinsUn": "Un frein ressort de vos réponses. Le rapport vous dit lequel et comment le lever.",
+      "freinsN": "{{n}} freins ressortent de vos réponses. Le rapport vous dit lesquels et comment les lever.",
+      "accroche": "Le rapport vous explique ce profil et vous dit par où commencer.",
+      "verrouTitre": "Ce que le rapport vous dit en plus",
+      "verrou": [
+        "Ce que votre profil veut dire, et ce qui joue déjà pour vous",
+        "Le nom de vos freins, du plus lourd au plus léger, et ce qui aide pour chacun",
+        "Le portrait de la personne qui vous correspond, d'après votre caractère",
+        "Votre façon d'aimer : ce qui vous rassure et ce qui vous fait fuir",
+        "Où rencontrer quelqu'un quand on est comme vous, et quoi dire",
+        "Votre plan sur 30 jours, une seule chose par semaine"
+      ],
+      "prix": "{{prix}}",
+      "prixAide": "Un seul paiement, sans abonnement.",
+      "comparaison": "",
+      "conseiller": "",
+      "bouton": "Ouvrir mon rapport · {{prix}}",
+      "colle": "Votre rapport",
+      "colleBouton": "Ouvrir",
+      "ferme": "Le paiement en ligne ouvre très bientôt. Votre bilan est gardé : revenez sur cette page dans quelques jours.",
+      "immediat": "Le rapport s'ouvre ici dès le paiement, et le lien du PDF part par e-mail."
+    },
+    "paiement": { "annule": "Le paiement a été annulé. Votre bilan est toujours là." },
+    "rapport": {
+      "ecran": {
+        "garde": "Ce rapport reste disponible six mois sur cette page, pour vous seul(e).",
+        "supprimer": "Supprimer mon bilan",
+        "supprimerAide": "Le bilan est effacé tout de suite et pour de bon, PDF compris. Pensez à garder le PDF avant.",
+        "supprime": "Votre bilan est supprimé."
+      }
+    },
+    "erreurs": {
+      "introuvable": "Ce bilan n'existe plus, ou ce lien n'est pas le bon.",
+      "trop": "Trop de bilans ont été créés depuis cette connexion. Réessayez dans une heure."
+    },
+    "lien": { "trop": "Trop d'envois pour ce bilan. Réessayez dans une heure." },
+    "retrouver": {
+      "titre": "Vous aviez déjà commencé un bilan ?",
+      "bouton": "Retrouver mon bilan",
+      "envoye": "Si un bilan est lié à {{email}}, votre lien arrive dans votre boîte d'ici une minute. Pensez aux indésirables."
+    }
+  }
+}

@@ -36,6 +36,8 @@ const FONCTIONS = new Set([
   'get_bilan_tableau',
   'get_bilan_celib',
   'get_bilan_point',
+  // Le bilan célibataire (24 décembre 2026, 20261224120000).
+  'get_bilan_celibataire',
   'get_bilan_offres',
   'get_instagram_clics',
   'get_livre_stats',

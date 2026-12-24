@@ -277,7 +277,8 @@ async function analyse(base, jours) {
     const lignes = [];
     for (let offset = 0; offset < 20000; offset += 1000) {
       const lot = await base.select('bilans', `select=${colonnes}&cree_le=gte.${depuis}&order=cree_le.asc&limit=1000&offset=${offset}`);
-      lignes.push(...lot);
+      // Le bilan célibataire a sa propre lecture (get_bilan_celibataire, plus bas).
+      lignes.push(...lot.filter((l) => l.formule !== 'celib'));
       if (lot.length < 1000) break;
     }
     // le 25 octobre 2026 au soir : l'adresse au départ et le temps à deux en premier domaine
@@ -389,6 +390,18 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     console.log(JSON.stringify(restePoint, null, 1));
   } catch (e) {
     console.log(`\nLe point sur ma relation : ${e.message}`);
+  }
+  // Le bilan célibataire (24 décembre 2026, migration 20261224120000) : son
+  // entonnoir jour par jour, ses sources et ce que disent les réponses, en
+  // comptes, sans montant.
+  try {
+    const celib = sansMontant(await base.rpc('get_bilan_celibataire', { p_jours: jours }));
+    const { serie: serieCelib, ...resteCelib } = celib || {};
+    console.log(`\nLe bilan célibataire, ${jours} derniers jours (get_bilan_celibataire), jour par jour :`);
+    for (const l of serieCompacte(serieCelib)) console.log('  ' + l);
+    console.log(JSON.stringify(resteCelib, null, 1));
+  } catch (e) {
+    console.log(`\nLe bilan célibataire : ${e.message}`);
   }
   // L'offre personnelle (30 novembre 2026, migration 20261130120000) : les
   // cases cochées, les offres et les e-mails partis, les offres ouvertes sur

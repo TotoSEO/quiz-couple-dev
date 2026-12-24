@@ -1,0 +1,265 @@
+{
+"nom":"Die Single-Analyse",
+"parties":{
+"depart":{"titre":"Zum Einstieg","bref":"Start","intro":"Vier Fragen, damit der Bericht bei deiner Situation anfängt."},
+"envies":{"titre":"Was du willst","bref":"Wünsche","intro":"Was du dir von einer Beziehung erhoffst und was du nicht mehr willst."},
+"caractere":{"titre":"Dein Charakter","bref":"Charakter","intro":"Hier gibt es keine richtige Antwort. Daraus beschreiben wir den Menschen, der zu dir passt."},
+"attachement":{"titre":"Wie du liebst","bref":"Liebe","intro":"Sechs Sätze. Sag, wie gut jeder zu dir passt. Wenn du noch nie in einer Beziehung warst, antworte so, wie du es dir vorstellst."},
+"freins":{"titre":"Was dich bremst","bref":"Bremsen","intro":"Zehn Situationen aus dem Alltag. Antworte, was du wirklich tust, nicht was du gern tun würdest!"},
+"confiance":{"titre":"Dein Selbstvertrauen","bref":"Vertrauen","intro":"Was du von dir denkst, wenn es um Liebe geht. Nur du siehst diese Antworten."},
+"rencontres":{"titre":"Leute kennenlernen","bref":"Dates","intro":"Drei letzte Fragen, damit dein Plan in deine Woche passt."}
+},
+"questions":{
+"cd1":{"q":"Wie alt bist du?","court":"Dein Alter","o":["18 bis 24","25 bis 34","35 bis 49","50 oder älter"]},
+"cd2":{"q":"Welcher Satz passt am besten zu dir?","court":"Deine Situation","o":["Ich war noch nie in einer Beziehung","Meine letzte Trennung ist weniger als ein Jahr her","Meine Beziehungen enden oft auf dieselbe Weise","Ich bin schon eine Weile Single, und das ist okay","Ich bin schon eine Weile Single, und es macht mir zu schaffen"]},
+"cd3":{"q":"Wie lange bist du schon Single?","court":"So lange Single","o":["Weniger als 6 Monate","6 Monate bis 2 Jahre","2 bis 5 Jahre","Mehr als 5 Jahre oder schon immer"]},
+"cd4":{"q":"Was möchtest du zuerst wissen?","court":"Zuerst wissen","o":["Was für ein Mensch zu mir passt","Was mich blockiert","Wie ich Leute kennenlerne","Wo ich in meinem Liebesleben stehe"]},
+"ce1":{"q":"In einem Jahr möchtest du…","court":"In einem Jahr","o":["In einer festen Beziehung sein","Jemanden kennengelernt haben und schauen, wohin es führt","Lockere Geschichten erleben","Allein zufrieden sein, ohne zu suchen"]},
+"ce2":{"q":"Was ist dir bei einem Menschen am wichtigsten?","court":"Was am meisten zählt","o":["Freundlichkeit","Humor","Lange Gespräche","Zärtlichkeit und Kuscheln","Verlässlichkeit: jemand, der tut, was er sagt","Ehrgeiz und Pläne","Dieselben Werte wie ich","Abenteuer und Überraschungen","Unabhängigkeit","Körperliche Anziehung"]},
+"ce3":{"q":"Wobei würdest du sofort aufhören?","court":"Was alles beendet","o":["Lügen","Eifersucht, Kontrolle","Jemand, der nie Zeit hat","Respektlosigkeit gegenüber anderen","Jemand, der nie über Gefühle spricht","Gegensätzliche Lebenspläne (Kinder, Stadt, Land)","Alkohol oder Drogen","Jemand, der noch an seiner Ex oder seinem Ex hängt"]},
+"ce4":{"q":"Und Kinder?","court":"Kinder","o":["Ich möchte welche","Ich habe schon welche","Ich möchte keine","Ich weiß es noch nicht"]},
+"ce5":{"q":"Wenn morgen etwas anfinge, dann vor allem, weil…","court":"Warum gerade jetzt","o":["Ich mein Leben mag und es gern teilen würde","Mir die Liebe fehlt","Ich schlecht allein sein kann","Alle um mich herum vergeben sind"]},
+"cc1":{"q":"Dein idealer Samstagabend?","court":"Der Samstagabend","o":["Zu Hause, ganz in Ruhe","Ein Essen mit zwei oder drei Freunden","Eine Bar oder ein Konzert","Eine große Party mit vielen Leuten"]},
+"cc2":{"q":"In einer Beziehung möchtest du dich sehen…","court":"Wie oft ihr euch seht","o":["Jeden Tag","Fast jeden Tag","Zwei- oder dreimal pro Woche","Wenn wir Lust haben: Jeder behält sein eigenes Leben"]},
+"cc3":{"q":"Wie planst du ein Wochenende zu zweit?","court":"Ein Wochenende planen","o":["Alles ist einen Monat vorher gebucht","Zug und Hotel stehen, der Rest ergibt sich","Wir entscheiden am Tag davor","Wir fahren los, ohne zu wissen wohin"]},
+"cc4":{"q":"Jemand, den du liebst, verletzt dich. Was machst du?","court":"Wenn dich jemand verletzt","o":["Ich spreche es sofort an","Ich spreche es am selben Tag an","Ich warte, bis es weniger wehtut","Ich behalte es für mich"]},
+"cc5":{"q":"Wenn dir jemand wichtig ist, merkt man das vor allem…","court":"Zeigen, dass dir jemand wichtig ist","o":["An dem, was ich sage","An Umarmungen und Zärtlichkeit","An dem, was ich für die Person tue","An der Zeit, die ich ihr schenke"]},
+"cc6":{"q":"Wenn etwas anfängt, hängst du dein Herz daran…","court":"Wenn etwas anfängt","o":["Innerhalb weniger Tage","Schnell, aber ich versuche, es nicht zu zeigen","Innerhalb einiger Wochen","Über mehrere Monate"]},
+"cc7":{"q":"Du könntest für sechs Monate im Ausland leben.","court":"Sechs Monate weg","o":["Ich packe meinen Koffer","Ich denke ernsthaft darüber nach","Ich zögere lange und bleibe dann","Ich bleibe: Mein Leben ist hier"]},
+"ca1":{"q":"Wenn mir jemand gefällt, habe ich schnell Angst, weniger gemocht zu werden.","court":"Angst, weniger gemocht zu werden","o":["Gar nicht","Ein bisschen","Ziemlich","Voll und ganz"]},
+"ca2":{"q":"Eine Nachricht, die ein paar Stunden ohne Antwort bleibt, kann mir den Tag verderben.","court":"Eine Nachricht ohne Antwort","o":["Gar nicht","Ein bisschen","Ziemlich","Voll und ganz"]},
+"ca3":{"q":"In einer Beziehung muss ich oft hören, dass ich geliebt werde.","court":"Es hören müssen","o":["Gar nicht","Ein bisschen","Ziemlich","Voll und ganz"]},
+"ca4":{"q":"Wenn eine Beziehung ernst wird, möchte ich wieder auf Abstand gehen.","court":"Lust auf Abstand","o":["Gar nicht","Ein bisschen","Ziemlich","Voll und ganz"]},
+"ca5":{"q":"Es fällt mir schwer zu zeigen, dass ich jemanden brauche.","court":"Zeigen, dass du jemanden brauchst","o":["Gar nicht","Ein bisschen","Ziemlich","Voll und ganz"]},
+"ca6":{"q":"Ich vertraue mich dem Menschen, den ich liebe, leicht an.","court":"Dich anvertrauen","o":["Gar nicht","Ein bisschen","Ziemlich","Voll und ganz"]},
+"cf1":{"q":"Lernst du neue Leute kennen?","court":"Neue Leute kennenlernen","o":["Jede Woche","Ein- oder zweimal im Monat","Ein paar Mal im Jahr","Fast nie"]},
+"cf2":{"q":"Auf einer Party gefällt dir jemand. Was passiert?","court":"Wenn dir jemand gefällt","o":["Ich gehe hin und rede mit der Person","Ich sorge dafür, dass wir ins Gespräch kommen","Ich warte, bis die Person zu mir kommt","Ich mache nichts und denke am nächsten Tag daran"]},
+"cf3":{"q":"Und wenn du jemandem gefällst?","court":"Wenn du jemandem gefällst","o":["Ich merke es","Ich ahne es","Man muss es mir sagen","Ich glaube es nicht, selbst wenn man es mir sagt"]},
+"cf4":{"q":"Beim ersten Date stört dich ein Detail: das Lachen, die Schuhe, ein Tippfehler in einer Nachricht.","court":"Ein Detail, das stört","o":["Ich vergesse es schnell","Ich bemerke es und mache weiter","Es kühlt mich deutlich ab","Ich antworte nicht mehr"]},
+"cf5":{"q":"Denkst du noch an eine frühere Liebe?","court":"An eine frühere Liebe denken","o":["Nie, oder es berührt mich nicht","Ab und zu","Jede Woche","Jeden Tag"]},
+"cf6":{"q":"Ein toller Mensch bietet dir morgen eine echte Beziehung an.","court":"Morgen eine echte Beziehung","o":["Ich mache es","Ich mache es, aber langsam","Ich finde Gründe zu warten","Ich bekomme Angst und verschwinde"]},
+"cf7":{"q":"Sind die Menschen, die dich anziehen, frei und verfügbar?","court":"Die Menschen, die dich anziehen","o":["Fast immer","Oft","Selten: Sie sind distanziert, vergeben oder weit weg","Fast nie"]},
+"cf8":{"q":"Ist in deiner Woche Platz für jemanden?","court":"Platz in deiner Woche","o":["Ja, mehrere Abende","Ja, ein oder zwei Abende","Wenn ich gut suche","Nein, im Moment nicht"]},
+"cf9":{"q":"Und Dating-Apps?","court":"Die Apps","o":["Ich lerne dort nette Leute kennen","Ich nutze keine","Ich verbringe dort Zeit für wenig Ertrag","Sie ziehen mich runter"]},
+"cf10":{"q":"Wenn deine Beziehungen enden, was kommt am häufigsten vor?","court":"Was immer wiederkommt","o":["Ich gebe mehr als der andere und verausgabe mich","Der andere geht auf Abstand","Es schläft langsam ein, ohne Streit","Ich gehe, wenn es ernst wird","Streit oder Lügen","Nichts wiederholt sich, oder ich hatte noch keine Beziehung"]},
+"cg1":{"q":"Kann man dich so lieben, wie du bist?","court":"So geliebt werden, wie du bist","o":["Ja, da bin ich mir sicher","Ich glaube schon","Ich zweifle oft daran","Nein, das glaube ich nicht"]},
+"cg2":{"q":"Du schaust in den Spiegel, bevor du ausgehst.","court":"Vor dem Spiegel","o":["Ich gefalle mir","Das hängt vom Tag ab","Ich sehe vor allem meine Fehler","Ich vermeide es, mich anzusehen"]},
+"cg3":{"q":"Jemand sagt Nein oder antwortet dir nicht mehr.","court":"Nach einem Nein","o":["Am Abend ist es vergessen","Ich denke ein paar Tage daran","Ich suche lange, was mit mir nicht stimmt","Ich traue mich monatelang nichts mehr"]},
+"cg4":{"q":"Ein Freund erzählt dir, dass er jetzt vergeben ist. Du spürst…","court":"Ein Freund ist vergeben","o":["Freude für ihn","Nichts Besonderes","Einen kleinen Stich","Das Gefühl, hinter allen zurückzubleiben"]},
+"cg5":{"q":"Ein Sonntag allein, ohne Pläne?","court":"Ein Sonntag allein","o":["Ich liebe es","Das passt schon","Mir ist langweilig","Das ist der schlimmste Teil meiner Woche"]},
+"cr1":{"q":"Wo würdest du gern jemanden kennenlernen?","court":"Wo kennenlernen","o":["Über Freunde","Bei einem Hobby (Sport, Kurs, Verein)","Bei der Arbeit oder im Studium","In einer App","Im Alltag (Café, Zug, Markt)","Bei einem Single-Abend"]},
+"cr2":{"q":"Wie geht es dir mit einem ersten Date?","court":"Ein erstes Date","o":["Ich freue mich darauf","Ich bin etwas nervös","Ich habe viel Stress","Ich sage oft vorher ab"]},
+"cr3":{"q":"Wie viel Zeit pro Woche kannst du dafür nehmen?","court":"Zeit pro Woche","o":["Eine Stunde","Einen Abend","Zwei Abende oder mehr"]}
+},
+"rapport":{
+"surtitre":"Die Single-Analyse",
+"pied":"Die Single-Analyse · vertraulich",
+"dos":"Lies diesen Bericht in drei Monaten noch einmal. Du wirst sehen, was sich bewegt hat.",
+"couverture":{"profil":"Dein Profil","date":"Bericht vom {{date}}","confidentiel":"Vertraulich, nur für dich"},
+"chapitres":{"essentiel":"Das Wichtigste","personne":"Der Mensch, der zu dir passt","amour":"Wie du liebst","envies":"Was du willst","freins":"Was dich bremst","histoires":"Was sich wiederholt","confiance":"Dein Selbstvertrauen","rencontres":"Jemanden kennenlernen","plan":"Dein 30-Tage-Plan","methode":"Wie dieser Bericht entsteht"},
+"ouvertures":{"essentiel":"Wo du stehst, auf einer Seite.","personne":"Sein Charakter, was du brauchst und woran du ihn erkennst.","amour":"Was in dir vorgeht, wenn dir jemand wichtig wird.","envies":"Und was deine anderen Antworten dazu sagen.","freins":"Vom Schwersten zum Leichtesten, mit dem, was hilft.","histoires":"Damit die nächste Geschichte nicht wie die letzte läuft.","confiance":"Was du von dir denkst, wenn es um Liebe geht.","rencontres":"Wohin du gehen, was du schreiben und was du fragen kannst.","plan":"Eine Sache nach der anderen, Woche für Woche.","methode":"Woher die Fragen und die Werte kommen."},
+"essentiel":{"intro":"Deine 40 Antworten in Kürze. Die Einzelheiten stehen in den nächsten Kapiteln.","profil":"Dein Profil","force":"Deine Stärke","attention":"Darauf achten","place":"Platz für jemanden","confiance":"Dein Selbstvertrauen","occasions":"Gelegenheiten, Leute zu treffen","freinsN":"Bremsen gefunden","freinsUn":"Bremse gefunden","freins0":"Bremsen gefunden","attachement":"Wie du liebst","freinsTitre":"Was dich am meisten bremst","freinsAucun":"Keine deiner Antworten zeigt eine echte Bremse. Dir fehlt vor allem die richtige Begegnung, und dafür ist das Kapitel über das Kennenlernen da.","semainesTitre":"Deine nächsten vier Wochen"},
+"mesures":{"haut":"Hoch","milieu":"Mittel","bas":"Niedrig"},
+"profils":{
+"ailleurs":{"titre":"Ein Herz, das noch woanders ist","accroche":"Eine alte Geschichte nimmt noch Platz ein.","texte":"Du denkst noch oft an jemanden. Das ist normal und sagt nichts über deine Zukunft in der Liebe. Aber ein neuer Mensch würde im Moment ständig mit dem alten verglichen. Diese Geschichte im Kopf zu beenden kommt zuerst, vor den Apps und den Dates.","force":"Du kannst dich wirklich binden. Viele Menschen suchen genau das.","attention":"Etwas Neues anzufangen, um etwas Altes zu vergessen. Warte, bis du Lust auf genau diesen Menschen hast, und nicht nur darauf, nicht mehr an den alten zu denken."},
+"serein":{"titre":"Zufrieden, so wie es ist","accroche":"Du wartest auf niemanden, um dich wohlzufühlen.","texte":"Du suchst nicht, und deine Antworten zeigen, dass das keine Fassade ist: Du magst deine Sonntage, und dein Leben ist voll. Single zu sein ist kein Wartezimmer. Dieser Bericht hilft dir zu wissen, was du möchtest, falls doch jemand kommt.","force":"Du wirst jemanden wählen, weil du es willst, nie aus Angst vor dem Alleinsein.","attention":"Wer sich allein so wohlfühlt, lässt irgendwann niemanden mehr herein. Lass eine Tür offen."},
+"prudent":{"titre":"Ein vorsichtiges Herz","accroche":"Wenn es ernst wird, gehst du einen Schritt zurück.","texte":"Du kommst gut an und lernst Leute kennen, aber etwas geht zu, wenn es weitergeht. Du findest einen Fehler, keine Zeit, einen guten Grund zu warten. Das ist kein Mangel an Gefühlen. Es ist ein Schutz, und er hat dir sicher einmal geholfen.","force":"Du verlierst dich nicht in einer Beziehung. Deine Freunde und deine Pläne bleiben.","attention":"Der Moment, in dem du gehen willst. Er kommt oft gleich nach einer sehr schönen Zeit, und genau dann solltest du eine Woche länger bleiben."},
+"discret":{"titre":"Ein leises Herz","accroche":"Du hast viel zu geben, und kaum jemand weiß es.","texte":"Wenn dir jemand gefällt, wartest du, und die Person ahnt nichts. Du glaubst, dass man dein Interesse sieht. Meistens sieht man es überhaupt nicht! Du musst dafür kein anderer Mensch werden. Es geht darum, etwas früher zu zeigen, wen deine Freunde längst kennen.","force":"Du hörst zu und beobachtest. Beim zweiten Date ist das ein riesiger Vorteil.","attention":"Zu glauben, dass dich niemand mag, obwohl dich nur niemand hat kommen sehen."},
+"entier":{"titre":"Ein ganzes Herz","accroche":"Du liebst schnell und stark, und man merkt es.","texte":"Wenn dir jemand gefällt, nimmt die Person den ganzen Platz ein. Du wartest auf ihre Nachrichten, du malst dir aus, wie es weitergeht, und Schweigen beunruhigt dich. Es ist schön, so zu fühlen. Das Risiko ist, dein Herz zu verschenken, bevor du weißt, ob jemand zu dir passt.","force":"Du traust dich zu lieben. Bei dir fragt sich niemand lange, was du fühlst.","attention":"Menschen, die mal heiß und mal kalt sind. Sie fesseln dich mehr als andere, und sie beruhigen dich weniger."},
+"exigeant":{"titre":"Ein anspruchsvolles Herz","accroche":"Du weißt, was du willst. Manchmal etwas zu schnell.","texte":"Du bleibst nicht aus Bequemlichkeit bei jemandem, und das ist gut so. Aber du sortierst auch Leute wegen eines Details aus, nach einer Stunde. Ein erstes Date zeigt vor allem, wie nervös jemand ist. Humor, Freundlichkeit und Verlässlichkeit sieht man später.","force":"Du gibst dich nicht mit wenig zufrieden. Wenn du dich für jemanden entscheidest, dann aus guten Gründen.","attention":"Zu verwechseln, was dich stört und was zählt. Das Kapitel über den Menschen, der zu dir passt, trennt beides."},
+"occasions":{"titre":"Bereit, aber ohne Gelegenheiten","accroche":"Mit dir stimmt alles. Du triffst nur zu wenige Leute.","texte":"Du hast Platz, Lust und genug Selbstvertrauen. Was fehlt, sind Begegnungen: derselbe Weg, dieselben Kollegen, dieselben Freunde seit Jahren. Niemand verliebt sich in einer Woche, in der er keinen neuen Menschen sieht. Diese Bremse löst man am leichtesten.","force":"Du bist verfügbar, im Kopf und im Herzen. Das ist das Schwerste, und es ist schon geschafft.","attention":"Zu glauben, dass es an dir liegt. Ändere zuerst deine Gewohnheiten, nicht deine Persönlichkeit."},
+"pret":{"titre":"Bereit zu lieben","accroche":"Du hast alles, was es für eine schöne Beziehung braucht.","texte":"Die Vergangenheit ist aufgeräumt, dir gefällt dein Leben und du traust dich, auf andere zuzugehen. Dir fehlt nur noch der richtige Mensch, und den kann niemand bestellen. Du kannst aber die Chancen erhöhen, ihm zu begegnen, und ihn erkennen, wenn er vor dir steht.","force":"Du gehst mit leichtem Gepäck in ein Date: Du musst nichts beweisen und nichts reparieren.","attention":"Müdigkeit. Wenn ein paar Monate lang nichts passiert, wird man unvorsichtig oder schraubt seine Wünsche herunter. Mach weder das eine noch das andere."}
+},
+"personne":{
+"intro":"Das ist das Porträt des Menschen, mit dem du am ehesten glücklich wirst, nach deinem Charakter und dem, was du erwartest. Es ist keine Liste zum Abhaken: Such den Geist, nicht die exakte Kopie.",
+"caractere":"Der Charakter","besoinsTitre":"Was du brauchst","question":"Frag mal","preuve":"Sag es früh","stopsTitre":"Was dich stoppen sollte","stopsIntro":"Du hast es selbst gesagt. So erkennst du es in den ersten Wochen.","enfantsTitre":"Und Kinder?",
+"veriteTitre":"Was ein Test nicht sagen kann","verite":"2017 stellten Forscher Menschen vor einem Speeddating mehr als hundert Fragen und ließen dann einen Computer raten, wer wem gefallen würde. Er scheiterte. Die Anziehung zu einem bestimmten Menschen lässt sich nicht vorher berechnen. Dieses Porträt sagt dir also, mit wem das Leben leicht wäre. Für alles andere muss man sich treffen!",
+"traits":{
+"cc1a":"Jemand, der gern nach Hause kommt. Dir ist ein ruhiges Essen lieber als eine Party, und ein Mensch, der vier Abende pro Woche ausgeht, würde dich in einem Monat erschöpfen.",
+"cc1b":"Jemand, der gern ausgeht oder dich ohne Schmollen ausgehen lässt. Du brauchst Leute um dich, und darauf wirst du nicht verzichten.",
+"cc2a":"Jemand, der den Alltag zu zweit mag. Du willst den anderen oft sehen. Zwei Abende im Monat wären dir viel zu wenig.",
+"cc2b":"Jemand mit eigenem Leben, eigenen Freunden und eigenen Abenden. Du brauchst Luft, und ein Mensch, der alles teilen will, würde dir irgendwann zu viel.",
+"cc3a":"Jemand, der pünktlich ist und Versprechen hält. Ständige Überraschungen machen dich müde. Etwas Spontaneität täte dir gut, aber nicht jedes Wochenende.",
+"cc3b":"Jemand, der leicht Ja sagt. Du entscheidest gern im Moment, und ein Mensch, der den Urlaub ein Jahr vorher bucht, würde dich in die Flucht schlagen.",
+"cc4a":"Jemand, der offene Worte verträgt. Du sprichst Dinge schnell an. Bei einem Menschen, der zumacht, hättest du das Gefühl, mit einer Wand zu reden.",
+"cc4b":"Jemand mit Geduld, der fragt, wie es dir geht. Du behältst Dinge für dich, und du brauchst einen Menschen, der es merkt, ohne dich zu drängen.",
+"cc6a":"Jemand, der keine Angst hat weiterzugehen. Du hängst dein Herz schnell an jemanden. Wer sechs Monate zögert, täte dir mehr weh als gut.",
+"cc6b":"Jemand, der sich Zeit lässt. Du brauchst Wochen, bis dir jemand wirklich wichtig wird, und eine Liebeserklärung beim dritten Date würde dich zurückweichen lassen.",
+"cc7a":"Jemand, den Veränderung nicht bremst. Ein Umzug oder ein neuer Job macht dir keine Angst, und du hättest gern jemanden, der mitzieht.",
+"cc7b":"Jemand, der seine Stadt und seine Leute liebt. Deine Wurzeln zählen, und ein Mensch, der vom Leben am anderen Ende der Welt träumt, würde dich vor eine schwere Wahl stellen."
+},
+"besoins":{
+"gentillesse":{"nom":"Freundlichkeit","texte":"Schau, wie dieser Mensch mit dem Kellner, mit seiner Mutter und über seine Ex-Beziehungen spricht. So wird er in zwei Jahren mit dir reden.","question":"Welcher Mensch hat dir am meisten geholfen, und wie?"},
+"humour":{"nom":"Humor","texte":"Es geht nicht darum, witzig zu sein. Ihr müsst über dieselben Dinge lachen. Wenn ihr beim ersten Date zusammen lacht, merk es dir: Das ist ein sehr gutes Zeichen.","question":"Worüber hast du zuletzt Tränen gelacht?"},
+"conversation":{"nom":"Lange Gespräche","texte":"Du suchst jemanden, der auch zurückfragt. Wer dich in einer Stunde nichts gefragt hat, tut es später auch nicht.","question":"Worüber kannst du stundenlang reden?"},
+"tendresse":{"nom":"Zärtlichkeit","texte":"Eine Hand auf der Schulter, eine Umarmung zur Begrüßung: Das sieht man ziemlich früh. Sag auch, dass es dir wichtig ist, denn nicht jeder ist damit aufgewachsen.","question":"Kuschelst du gern, oder eher nicht so?"},
+"fiabilite":{"nom":"Verlässlichkeit","texte":"Jemand, der zurückruft, wenn er es gesagt hat, und pünktlich kommt. Drei Absagen hintereinander beantworten die Frage.","question":"Kommt es vor, dass du in letzter Minute absagst?"},
+"ambition":{"nom":"Pläne","texte":"Du möchtest den anderen bewundern. Der Beruf ist egal: Hör zu, ob es etwas gibt, für das er gern aufsteht.","question":"Was möchtest du in fünf Jahren machen?"},
+"valeurs":{"nom":"Dieselben Werte","texte":"Geld, Familie, Politik, Religion: Am Anfang meidet man diese Themen, und genau sie trennen später. Sprecht vor dem zweiten Monat darüber.","question":"Was haben dir deine Eltern beigebracht, das du weitergeben möchtest?"},
+"aventure":{"nom":"Überraschungen","texte":"Schlag ein Date vor, das kein Getränk in einer Bar ist. Die Reaktion sagt dir alles.","question":"Was hast du zuletzt zum ersten Mal gemacht?"},
+"independance":{"nom":"Unabhängigkeit","texte":"Du möchtest einen Menschen, der neben dir ein eigenes Leben hat. Frag, was er macht, wenn er allein ist: Da sieht man es.","question":"Was machst du mit einem Wochenende ohne Pläne?"},
+"attirance":{"nom":"Anziehung","texte":"Sie zählt, und es ist gut, das zu sagen. Sie kann auch wachsen: Wenn das Gespräch gut war und der Funke klein, trefft euch ein zweites Mal.","question":"Was gefällt dir an jemandem zuerst?"}
+},
+"preuves":{
+"mots":"Du zeigst Liebe mit Worten. Nicht jeder fühlt sich damit wohl. Sag früh, dass du selbst auch welche brauchst.",
+"gestes":"Du zeigst Liebe mit Zärtlichkeit. Wer wenig Berührung gewohnt ist, könnte dir kalt vorkommen, obwohl du ihm wichtig bist. Sprich darüber, bevor es wehtut.",
+"actes":"Du zeigst Liebe, indem du hilfst. Das ist leise, und der andere sieht es vielleicht nicht. Sag es: „Wenn ich dich zum Bahnhof fahre, ist das meine Art zu sagen, dass du mir wichtig bist.“",
+"temps":"Du zeigst Liebe, indem du Zeit schenkst. Wer immer in Eile ist, wird dich verletzen, auch wenn er dich liebt. Schau auf den Kalender genauso wie auf die Worte."
+},
+"stops":{
+"mensonge":{"nom":"Lügen","texte":"Die kleinen Lügen kommen zuerst: eine Version, die sich ändert, ein Detail, das nicht passt. Beim zweiten Mal frag nach."},
+"controle":{"nom":"Eifersucht, Kontrolle","texte":"„Mit wem warst du unterwegs?“, „Schick mir ein Foto“: Am Anfang sieht das nach Interesse aus. Wenn du dich schon rechtfertigst, ist es keins mehr."},
+"absent":{"nom":"Jemand, der nie Zeit hat","texte":"Ein sehr beschäftigter Mensch, dem du wichtig bist, schlägt einen anderen Termin vor. Wer nur sagt „Gerade ist es schwierig“, hat dir geantwortet."},
+"irrespect":{"nom":"Fehlender Respekt","texte":"Hör zu, wie dieser Mensch über Kollegen und frühere Beziehungen spricht. Wenn alle unfähig oder verrückt sind, bist du als Nächstes dran."},
+"ferme":{"nom":"Jemand, der nie sagt, was er fühlt","texte":"Erzähl etwas Persönliches und schau, was zurückkommt. Einen Monat lang nichts ist eine Antwort."},
+"projets":{"nom":"Gegensätzliche Lebenspläne","texte":"Über Kinder und das Land, in dem man lebt, lässt sich fast nie verhandeln. Frag, bevor du dich verliebst, nicht danach."},
+"exces":{"nom":"Alkohol oder Drogen","texte":"Zähl die Dates ohne Alkohol und ohne Joint. Wenn es keines gab, kennst du diesen Menschen noch nicht."},
+"ex":{"nom":"Jemand, der noch an der alten Liebe hängt","texte":"Eine alte Liebe, die bei jedem Date vorkommt, im Guten oder im Schlechten, ist noch Teil der Geschichte. Gib ihm Zeit, aber nicht deine."}
+},
+"enfants":{
+"veut":"Du möchtest Kinder. Sag es in den ersten Wochen, ganz einfach: „Ich sehe mich mit Kindern, und du?“ Wer bei diesem Satz wegläuft, hätte dich zwei Jahre gekostet.",
+"a":"Du hast schon Kinder. Schreib es in dein Profil und sag es vor dem ersten Date. Wer bleibt, ist richtig, und du musst später nichts beichten.",
+"non":"Du möchtest keine Kinder. Sag es früh und ohne dich zu entschuldigen. Viele glauben, dass der andere seine Meinung noch ändert, und genau da enden Beziehungen schlecht.",
+"nsp":"Du weißt es noch nicht, und das ist eine Antwort. Sag es genau so. Sei nur vorsichtig bei jemandem, für den die Antwort ganz klar ist, in die eine oder andere Richtung."
+}
+},
+"amour":{
+"intro":"Wenn uns jemand wichtig wird, spielen zwei Dinge mit: das Bedürfnis nach Sicherheit und das Bedürfnis nach Abstand. Ihre Mischung erklärt viele deiner Reaktionen am Anfang einer Beziehung.",
+"axes":{"anxiete":"Bedürfnis nach Sicherheit","evitement":"Bedürfnis nach Abstand"},
+"quadrants":{"secure":"Sicher","anxieux":"Ängstlich","evitant":"Vermeidend","craintif":"Ängstlich-vermeidend"},
+"avec":"Mit wem es dir gut ginge","piege":"Die Falle, die du vermeiden solltest",
+"pasEtiquette":"Das ist kein Etikett fürs Leben. Bindung ändert sich mit den Beziehungen und mit der Zeit, und man kann daran arbeiten, allein oder mit psychologischer Hilfe.",
+"source":"Diese vier Stile stammen aus den Arbeiten von Kim Bartholomew und Leonard Horowitz (1991). Laut einer Studie von 2020 mit 11.196 Paaren gehören sie zu den persönlichen Merkmalen, die am engsten mit der Qualität einer Beziehung zusammenhängen."
+},
+"styles":{
+"secure":{"titre":"Sicherer Bindungsstil","texte":"Du lässt dich ohne Angst auf jemanden ein, und es ist okay für dich, gebraucht zu werden. Eine späte Antwort raubt dir nicht den Schlaf. Am Anfang, wenn viele sich Sorgen machen, ist das ein echter Vorteil.","avec":"Mit fast jedem, unter einer Bedingung: Der andere sagt, was er fühlt. Du kannst einen besorgten Menschen beruhigen, aber du musst nicht für ihn raten.","piege":"Zu denken, dass alle so sind wie du. Wenn der andere sich sorgt oder zurückzieht, frag nach, bevor du deine Schlüsse ziehst."},
+"anxieux":{"titre":"Ängstlicher Bindungsstil","texte":"Du brauchst Zeichen. Wenn sie fehlen, liest du die Nachrichten noch einmal, suchst deinen Fehler und schreibst manchmal einmal zu viel. Du liebst nicht zu sehr: Dein Alarm geht nur schneller los als bei anderen.","avec":"Mit jemandem, der beständig ist, antwortet, Bescheid gibt und Dinge ausspricht. Am Anfang wirkt dieser Mensch vielleicht etwas zu ruhig. Gib ihm drei Dates.","piege":"Unruhe für Liebe zu halten. Wer auftaucht und verschwindet, besetzt alle deine Gedanken, aber er macht dich nicht glücklich."},
+"evitant":{"titre":"Vermeidender Bindungsstil","texte":"Deine Freiheit ist dir sehr wichtig, und Nähe fühlt sich etwas eng an. Wenn jemand sein Herz an dich hängt, springen dir plötzlich seine Fehler ins Auge. Trotzdem brauchst du andere. Dir ist nur lieber, wenn man es nicht merkt.","avec":"Mit jemandem, der sein eigenes Leben hat, aus einem Abend ohne Nachricht kein Drama macht und sich traut, dir zu sagen, wenn du zu weit weg bist.","piege":"Den Menschen zu vermissen, sobald er weg ist. Wenn du deine Ex-Beziehungen erst nach der Trennung liebst, hat dich der Abstand beruhigt."},
+"craintif":{"titre":"Ängstlich-vermeidender Bindungsstil","texte":"Du möchtest eine Beziehung, und sie macht dir Angst. Du gehst vor, dann zurück, und der andere versteht es nicht immer. Das passiert oft, wenn man von jemandem verletzt wurde, dem man vertraut hat.","avec":"Mit jemandem, der geduldig und beständig ist und dem du sagen kannst: „Wenn ich mich zurückziehe, liegt es nicht an dir, gib mir zwei Tage.“","piege":"Den anderen zu testen, um zu sehen, ob er bleibt. Sag lieber, wovor du Angst hast. Das ist kürzer und klappt besser."}
+},
+"envies":{
+"intro":"Viele sagen, dass sie etwas wollen, und leben etwas anderes. Wir haben verglichen, was du in einem Jahr willst und was du heute tust.",
+"veut":"In einem Jahr möchtest du","pourquoiTitre":"Warum gerade jetzt","ecartTitre":"Was noch nicht zusammenpasst","accordTitre":"Das passt zusammen","accord":"Deine anderen Antworten gehen in dieselbe Richtung: Nichts, was du tust, widerspricht dem, was du willst.","questionsTitre":"Drei Fragen an dich",
+"textes":{
+"serieux":{"titre":"Eine echte Beziehung","texte":"Sag es früh. Viele verstecken, dass sie etwas Festes suchen, aus Angst, jemanden zu verschrecken. Du verschreckst damit nur die, die nicht dasselbe wollen wie du!"},
+"voir":{"titre":"Jemanden kennenlernen und schauen, wohin es führt","texte":"Du lässt Platz für etwas, ohne es zu erzwingen. So lernt man gut Leute kennen, solange du ab und zu prüfst, ob ihr beide von derselben Sache redet."},
+"leger":{"titre":"Etwas Lockeres","texte":"Das ist eine Entscheidung, und du musst sie nicht rechtfertigen. Du solltest nur von Anfang an klar sein, damit niemand sein Herz an ein Missverständnis hängt. Du auch nicht."},
+"soi":{"titre":"Zufrieden sein, ohne zu suchen","texte":"Du wartest nicht. Nutze die Zeit, um zu sehen, was du behalten willst, wenn jemand kommt: deine Freunde, deine Sonntage, deine Pläne."}
+},
+"pourquoi":["Du möchtest ein Leben teilen, das dir schon gefällt. Einen besseren Grund gibt es nicht.","Dir fehlt die Liebe. Das ist ein guter Grund, solange du einen Menschen suchst und nicht nur Gesellschaft.","Das Alleinsein fällt dir schwer. Vorsicht: 2013 zeigte ein Team der Universität Toronto, dass die Angst vor dem Singlesein dazu führt, sich für Menschen zu interessieren, die weniger gut passen.","Du schaust auf die Paare um dich herum. Ihr Kalender ist nicht deiner, und eine Beziehung, die nur anfängt, um aufzuholen, hält selten."],
+"ecarts":{
+"passe":"Du möchtest etwas Ernstes und denkst noch an eine alte Geschichte. Beides verträgt sich schlecht. Räum zuerst die Vergangenheit auf: Das Kapitel „Was sich wiederholt“ nennt dir die Schritte.",
+"engagement":"Du möchtest etwas Ernstes und gehst zurück, wenn es kommt. Das ist kein böser Wille: Wunsch und Angst wohnen sehr gut im selben Menschen. Wenn du verschwinden willst, warte eine Woche, bevor du entscheidest.",
+"choix":"Du möchtest etwas Ernstes, und dich ziehen Menschen an, die nicht verfügbar sind. Solange der andere weit weg oder vergeben ist, kann nichts anfangen. Frag schon in den ersten Nachrichten nach seiner Situation.",
+"temps":"Du möchtest etwas Ernstes, und deine Woche ist voll. Eine Beziehung braucht mindestens einen Abend pro Woche. Halte ihn jetzt schon frei, auch wenn er erst einmal leer bleibt.",
+"attache":"Du möchtest etwas Lockeres und hängst dein Herz schnell an jemanden. Da tut es oft weh. Frag dich, ob du wirklich etwas Lockeres willst oder ob du es sagst, um nicht enttäuscht zu werden.",
+"pese":"Du sagst, dass du nicht suchst, und das Alleinsein fällt dir schwer. Vielleicht brauchst du vor allem eine Pause nach Enttäuschungen. Eine Pause hat ein Ende: Such dir ein Datum aus."
+},
+"questions":["Wenn ich morgen den richtigen Menschen träfe, was würde sich in meiner Woche ändern?","Was will ich nicht mehr hinnehmen, und wie sage ich es?","Woran merke ich in sechs Monaten, dass mir diese Beziehung guttut?"]
+},
+"freins":{
+"intro":"Jeder hat Bremsen. Deine sind nach deinen Antworten sortiert, von der schwersten zur leichtesten.",
+"aucun":"Keine deiner Antworten zeigt eine echte Bremse. Mach weiter so und kümmere dich um Gelegenheiten, Leute zu treffen.",
+"aide":"Was hilft","reponse":"Deine Antwort","autresTitre":"Auch da, aber leichter","libresTitre":"Was dich nicht bremst",
+"forces":["","","Daran arbeiten","Wiegt schwer"],
+"textes":{
+"occasions":{"titre":"Du triffst zu wenige Leute","court":"Zu wenige Gelegenheiten","texte":"Deine Woche zeigt dir immer dieselben Gesichter. Der Zufall macht vieles gut, aber er braucht Menschen! Das ist die häufigste Bremse und die, die man am leichtesten löst.","aide":["Such dir etwas, das jede Woche mit denselben Leuten stattfindet: ein Chor, eine Wandergruppe, ein Kurs. Man mag sich, weil man sich immer wieder sieht, selten an einem Abend.","Sag einen Monat lang Ja zu lauwarmen Einladungen: der Geburtstag einer Kollegin, die Party von Freunden von Freunden."]},
+"timidite":{"titre":"Du wartest, bis der andere den ersten Schritt macht","court":"Schüchternheit","texte":"Du bist sicher überzeugt, dass man dein Interesse sieht. Forscher haben 2003 das Gegenteil gemessen: Wer Angst vor einem Nein hat, glaubt, ein klares Zeichen gegeben zu haben, während der andere nichts bemerkt hat.","aide":["Mach einen winzigen, aber sichtbaren Schritt: eine Frage, nach dem Namen fragen, ein „Sehen wir uns am Samstag?“. Zehn Sekunden Mut reichen.","Übe, wenn nichts auf dem Spiel steht. Sag beim Bäcker oder zum Nachbarn einen Satz mehr als sonst."]},
+"signaux":{"titre":"Du merkst nicht, wenn du jemandem gefällst","court":"Übersehene Zeichen","texte":"Man lächelt dich an, man schreibt dir, und du suchst eine andere Erklärung. Eine Studie von 2018 hat gezeigt, dass wir nach einem Gespräch fast immer unterschätzen, wie sehr uns der andere mochte.","aide":["Gewöhn dir an, den Tatsachen zu glauben: Wer dir ohne Grund wieder schreibt, hat einen Grund.","Bitte einen Freund, dir zu sagen, was er auf einer Party sieht. Du wirst überrascht sein."]},
+"exigence":{"titre":"Du sortierst Leute wegen eines Details aus","court":"Hohe Ansprüche","texte":"Ein Lachen, Schuhe, ein Tippfehler, und schon ist es vorbei. Ansprüche zu haben ist kein Problem. Schwierig wird es bei Dingen, die nicht zählen, und so früh, dass du noch nicht weißt, was zählt.","aide":["Behalte drei Kriterien, die aus dem Porträt des Menschen, der zu dir passt. Alles andere bekommt ein zweites Date.","Schreib nach jedem Date erst auf, was dir gefallen hat, und dann, was dich gestört hat."]},
+"passe":{"titre":"Eine alte Geschichte nimmt Platz ein","court":"Die Vergangenheit","texte":"Du denkst oft an jemanden von früher. Solange dieser Platz besetzt ist, verlieren neue Menschen jeden Vergleich: Das Gedächtnis behält vor allem die schönen Momente.","aide":["Schneide ab, was die Geschichte füttert: das Profil, die alten Fotos, die Nachrichten, die du abends liest.","Schreib auf, was nicht gut lief, und lies die Liste, wenn du die Person vermisst."]},
+"engagement":{"titre":"Du gehst zurück, wenn es ernst wird","court":"Angst vor Bindung","texte":"Am Anfang ist alles gut, dann wird etwas eng. Du findest Fehler, du antwortest langsamer. Angst verkleidet sich sehr gut als guter Grund.","aide":["Wenn du weglaufen willst, warte sieben Tage, bevor du entscheidest. Wenn das Problem echt ist, ist es dann noch da.","Sag es laut: „Du wirst mir wichtig, und das macht mir ein bisschen Angst.“ Dieser Satz verändert am meisten."]},
+"choix":{"titre":"Dich ziehen Menschen an, die nicht verfügbar sind","court":"Die falsche Wahl","texte":"Distanziert, vergeben, 800 Kilometer weit weg. Solche Geschichten lassen träumen, weil sie nie anfangen müssen. Man verliert dabei Monate, manchmal Jahre.","aide":["Frag nach der Situation des anderen, bevor du dein Herz an ihn hängst, schon in den ersten Nachrichten.","Gib einem verfügbaren Menschen eine echte Chance, auch wenn dein Herz nicht sofort schneller schlägt."]},
+"disponibilite":{"titre":"In deiner Woche ist kein Platz","court":"Zu wenig Zeit","texte":"Arbeit, Familie, Sport: Alles ist belegt. Du hättest gern jemanden, aber er müsste sich zwischen 21:40 und 22:15 Uhr hineinquetschen.","aide":["Halte einen festen Abend pro Woche frei, wie einen Termin beim Zahnarzt. Er ist dafür da, Leute zu sehen.","Schau, was du abends aus Gewohnheit tust. Eine Stunde Handy am Tag ist ein Abend pro Woche."]},
+"applis":{"titre":"Dating-Apps ziehen dich runter","court":"App-Müdigkeit","texte":"Du verbringst dort Zeit mit Gesprächen, die nach drei Tagen einschlafen. Das liegt nicht an dir: So werden diese Apps meistens benutzt.","aide":["Fünfzehn Minuten am Tag, drei Gespräche gleichzeitig und ein Treffen, das du vor Ende der ersten Woche vorschlägst.","Wenn sie dich traurig machen, lösch sie für einen Monat. Man lernt sich auch noch anderswo kennen."]},
+"confiance":{"titre":"Du zweifelst daran, dass du gefallen kannst","court":"Zu wenig Selbstvertrauen","texte":"Du gehst davon aus, dass du nicht genügst: nicht hübsch genug, nicht witzig genug, nicht interessant genug. Also ziehst du dich zurück, bevor dir überhaupt jemand geantwortet hat.","aide":["Schreib jeden Abend eine Sache auf, die du mit jemandem gut gemacht hast. Nur eine, einen Monat lang.","Sprich mit dir wie mit einem Freund. Du würdest ihm nicht die Hälfte von dem sagen, was du dir sagst."]},
+"solitude":{"titre":"Die Einsamkeit treibt dich","court":"Angst vor dem Alleinsein","texte":"Die Sonntage sind lang, und du würdest viel hinnehmen, damit sie kürzer werden. Das ist menschlich. So bleibt man aber auch bei jemandem, der nicht zu einem passt.","aide":["Füll die leeren Stunden, bevor du jemanden suchst: ein fester Brunch am Sonntag, ein Ausflug mit einer Freundin.","Frag dich vor einem zweiten Date: Will ich diesen Menschen wiedersehen, oder will ich nur nicht allein sein?"]}
+}
+},
+"histoires":{
+"intro":"Wenn sich dasselbe Ende wiederholt, ist das kein Pech. Oft spielen wir ein Drehbuch nach, ohne es zu merken.",
+"sortir":"So kommst du heraus",
+"textes":{
+"donne":{"titre":"Du gibst mehr als der andere","texte":"Du organisierst, du schreibst, du verzeihst. Der andere nimmt und gewöhnt sich daran. Eines Tages kannst du nicht mehr, und er versteht nicht, warum du gehst.","sortir":"Gib im ersten Monat nicht mehr, als du bekommst. Wenn du aufhörst zu schreiben und niemand mehr schreibt, hast du deine Antwort."},
+"distance":{"titre":"Der andere geht auf Abstand","texte":"Alles fängt gut an, dann werden die Nachrichten seltener. Du tust mehr, um ihn zu halten, und er rückt noch weiter weg. Es ist ein Tanz zu zweit: Je mehr einer vorgeht, desto mehr weicht der andere zurück.","sortir":"Mach beim ersten Rückzug eine Pause, statt zu drängen, und frag nur einmal, was los ist. Und such dir von Anfang an beständige Menschen."},
+"eteint":{"titre":"Es schläft leise ein","texte":"Kein Streit, keine knallende Tür. Die Beziehung wird langsam leer, und man trennt sich im Guten. Oft wurde nie gesagt, was gestört hat.","sortir":"Sag jede Woche eine kleine wahre Sache, auch eine schöne. Und schlag Neues vor: Zwei Menschen, die nichts mehr zum ersten Mal tun, langweilen sich."},
+"fuite":{"titre":"Du gehst, wenn es ernst wird","texte":"Die ersten Monate gefallen dir. Dann kommt ein Wochenende bei den Eltern oder eine Zahnbürste in deinem Bad, und du suchst den Ausgang.","sortir":"Geh in kleinen Schritten voran und sag es dem anderen. Eine Beziehung kann ernst sein und langsam gehen."},
+"disputes":{"titre":"Streit oder Lügen kommen immer wieder","texte":"Deine Beziehungen enden in Wut oder Verrat. Manchmal bleibst du zu lange, weil du hoffst, dass es sich ändert.","sortir":"Schau ehrlich auf die ersten zwei Monate: Die Zeichen waren fast immer schon da. Entscheide vorher, was dich gehen lässt, und erzähl es einem Freund, der dich daran erinnert."},
+"aucune":{"titre":"Nichts wiederholt sich","texte":"Bei dir gibt es kein Drehbuch, das immer wiederkommt, oder du hattest noch keine Beziehung. Du bist nicht zu spät dran, und du musst dir nichts Schlechtes abgewöhnen.","sortir":"Behalte diese Freiheit: Sieh jeden Menschen so, wie er ist."}
+},
+"pageTitre":"Mit der Vergangenheit abschließen","pageIntro":"Eine alte Geschichte zählt noch. Hier sind fünf Schritte, der Reihe nach.",
+"page":["Brich den Kontakt 30 Tage lang ab, auch in den sozialen Medien. Wer das Leben der alten Liebe verfolgt, vergisst langsamer: Das haben mehrere Studien gezeigt.","Pack in eine Kiste, was dich an die Person erinnert, und gib die Kiste jemandem.","Schreib ihr einen Brief, in dem du alles sagst. Schick ihn nicht ab.","Schreib auf, was nicht gut lief. Lies die Liste an den Abenden, an denen du dich nur an das Schöne erinnerst.","Fang wieder mit etwas an, das du für diese Beziehung aufgegeben hattest. Oft geht es genau dort weiter."]
+},
+"confiance":{
+"intro":"Selbstvertrauen in der Liebe fällt nicht vom Himmel. Es kommt nach dem Versuch, nicht davor.",
+"bandes":{"haut":{"titre":"Du magst dich","texte":"Du weißt, was du wert bist, und ein Nein wirft dich nicht um. Deshalb traust du dich etwas."},"milieu":{"titre":"Es hängt vom Tag ab","texte":"Dein Selbstvertrauen hält, wenn alles gut läuft, und es bröckelt nach einem Nein oder vor dem Spiegel. So geht es den meisten Menschen!"},"bas":{"titre":"Du bist streng mit dir","texte":"Du urteilst härter über dich, als es irgendjemand sonst tun würde. Fang mit diesem Kapitel an: Der Rest fällt danach leichter. Wenn diese Gedanken allen Platz einnehmen, kann psychologische Hilfe viel bewirken."}},
+"exercicesTitre":"Drei Übungen, die funktionieren",
+"exercices":[
+{"titre":"Der Beweis am Abend","texte":"Schreib jeden Abend auf, was jemand an diesem Tag an dir geschätzt hat. Ein Danke oder ein Lachen zählt. Lies nach drei Wochen alles auf einmal."},
+{"titre":"Das harmlose Nein","texte":"Bitte jede Woche um eine Kleinigkeit, die man dir abschlagen kann: einen Rabatt, einen Tisch am Fenster. Du wirst sehen, dass ein Nein gar nicht so wehtut."},
+{"titre":"Der Blick eines Freundes","texte":"Frag drei Menschen, die dich mögen: „Was würdest du jemandem über mich sagen, der mich nicht kennt?“ Bewahr ihre Antworten auf. Du kannst sie auch für dein Profil brauchen."}
+]
+},
+"rencontres":{
+"intro":"Hier steht, wo du nach deinen Antworten suchen kannst, und wie du ein Gespräch anfängst und am Laufen hältst.",
+"lieuxTitre":"Deine zwei besten Wege","lieuTitre":"Dein bester Weg","messagesTitre":"Nachrichten zum Abschicken","messagesIntro":"Ändere ein Wort, damit sie nach dir klingen, und schick sie ab!","rdvTitre":"Das erste Date","tempsTitre":"Dein Tempo",
+"lieux":{
+"amis":{"titre":"Über Freunde","texte":"Deine Freunde kennen dich, und sie stellen dir nicht irgendwen vor. Aber vielleicht wissen sie nicht, dass du suchst. Sag es diese Woche drei von ihnen, mit diesem Satz: „Wenn du jemanden kennst, der nett und Single ist, lade uns zum Essen ein.“"},
+"activite":{"titre":"Bei einem Hobby","texte":"Dieser Weg braucht am wenigsten Mut. Man macht etwas zusammen und redet dabei, ohne nachzudenken. Such dir etwas, bei dem man spricht (Wandern, Theater, Ehrenamt, Tanzen), lieber als ein Fitnessstudio, und geh mindestens sechsmal hin."},
+"travail":{"titre":"Bei der Arbeit oder im Studium","texte":"Man sieht sich jeden Tag, und die Anziehung hat Zeit zu wachsen. Geh es langsam an: Schlag erst ein Mittagessen zu mehreren vor, dann einen Kaffee zu zweit. Lass Menschen aus, denen du etwas zu sagen hast oder die dir etwas zu sagen haben."},
+"appli":{"titre":"In einer App","texte":"Nimm drei aktuelle Fotos, auf denen man dein Gesicht sieht, und auf einem davon tust du etwas, das du liebst. Schreib einen Satz, auf den man antworten kann. Und schlag vor, euch noch in derselben Woche zu sehen: Aus einem Chat, der einen Monat dauert, wird selten ein Date."},
+"quotidien":{"titre":"Im Alltag","texte":"Werde irgendwo Stammgast: dasselbe Café, derselbe Markt, dieselbe Uhrzeit. Nach drei Wochen grüßt man dich. Dann reicht eine einfache Frage: „Wie ist das Buch?“"},
+"evenement":{"titre":"Bei einem Single-Abend","texte":"Der Vorteil ist klar: Alle sind dafür da. Geh mit einem Freund hin, komm am Anfang, wenn noch wenig los ist, und nimm dir nur eines vor: mit drei Leuten zu reden."}
+},
+"ages":{
+"a18":"In deinem Alter machen Seminare, WGs und Freunde von Freunden die halbe Arbeit. Geh auf Partys, auf denen du nur zwei Leute kennst.",
+"a25":"Um dich herum finden sich Paare und gehen seltener aus. Dein Kreis wird kleiner, ohne dass du etwas dafür kannst: ein guter Moment, einen neuen aufzumachen.",
+"a35":"Viele in deinem Alter haben sich getrennt und fangen neu an, vielleicht wie du. Sie haben weniger Zeit und wissen besser, was sie wollen. Sei direkt, das kommt gut an.",
+"a50":"Vereine, Gruppenreisen und Ehrenämter sind voller Menschen, die frei sind. Und mit 60 lernt man sich sehr gut kennen: Man muss weniger beweisen und hat mehr zu erzählen."
+},
+"temps":["Du hast eine Stunde pro Woche. Steck sie in einen einzigen Weg und bleib einen Monat dabei. Zwei halbe Wege bringen nichts.","Du hast einen Abend pro Woche. Nimm immer denselben: Nach einem Monat ist er eine Gewohnheit.","Du hast zwei Abende oder mehr. Behalte einen für Leute und einen zum Ausruhen. Bei drei Dates pro Woche hast du bald auf niemanden mehr Lust!"],
+"messages":[
+{"titre":"Die erste Nachricht in einer App","textes":["Ich habe eine wichtige Frage zu Foto Nr. 2: Wo war das? Da will man sofort hin.","Du schreibst, dass du kochst. Was gibt es, wenn du jemanden beeindrucken willst?"]},
+{"titre":"Ein Treffen vorschlagen","textes":["Ich rede gern mit dir, und in echt kann ich es besser. Kaffee am Samstag gegen 15 Uhr?","Bei dir in der Nähe gibt es eine Ausstellung (oder ein Spielecafé). Kommst du am Donnerstag mit?"]},
+{"titre":"Nach einem Date, das dir gefallen hat","textes":["Es war ein richtig schöner Abend. Ich würde dich gern wiedersehen, hast du nächste Woche Zeit?","Ich musste in der Bahn wieder an deine Fahrradgeschichte denken und habe gelacht. Machen wir das noch mal?"]},
+{"titre":"Freundlich Nein sagen","textes":["Danke für gestern, es war nett. Bei mir hat es nicht gefunkt, und das sage ich dir lieber. Ich wünsche dir, dass du jemand Tolles kennenlernst."]},
+{"titre":"Nachhaken, nur einmal","textes":["Hey! Ich frage einmal nach, nicht zweimal. Wenn du noch Lust hast: Am Mittwoch hätte ich Zeit. Wenn nicht, mach's gut!"]}
+],
+"rdv":[
+"Halte es kurz und leicht: ein Kaffee, ein Spaziergang, eine Stunde. Länger bleiben könnt ihr immer.",
+"Stell eine Frage und dann noch eine zur Antwort. Forscher aus Harvard haben 2017 beobachtet, dass Menschen, die so nachfragen, besser ankommen. Erzähl auch etwas von dir.",
+"Steck dein Handy in die Tasche, mit ausgeschaltetem Bildschirm.",
+"Frag dich auf dem Heimweg: War ich entspannt? Hätte ich diesem Menschen gern von meinem Tag erzählt?"
+]
+},
+"plan":{
+"intro":"Eine einzige Sache pro Woche, ausgewählt nach deinen Bremsen. Hake sie nach und nach ab.",
+"semaine":"Woche {{n}}","but":"Das Ziel",
+"siAlorsTitre":"Der Trick, damit es klappt","siAlors":"Schreib auf, wann und wo du es tust: „Am Dienstag um 18 Uhr, nach der Arbeit, schicke ich die Nachricht.“ Der Psychologe Peter Gollwitzer hat es gezeigt: Ein Vorhaben mit Uhrzeit und Ort wird viel öfter umgesetzt als ein guter Vorsatz.",
+"semaines":{
+"occasions":{"titre":"Neue Gesichter sehen","but":"Mit drei Menschen reden, die du am Montag noch nicht kanntest.","actions":["Dich für etwas anmelden, das jede Woche stattfindet","Eine Einladung annehmen, die du sonst abgelehnt hättest","Einem Freund sagen, dass du gern Leute kennenlernen möchtest"]},
+"timidite":{"titre":"Den ersten Schritt machen","but":"Einem Menschen dein Interesse so zeigen, dass er es sieht.","actions":["Jeden Tag mit jemand Fremdem reden, auch nur zehn Sekunden","Jemandem schreiben, bei dem du dich nicht mehr getraut hast","Einen Kaffee vorschlagen, mit Tag und Uhrzeit"]},
+"signaux":{"titre":"Den guten Zeichen glauben","but":"Drei Zeichen von Interesse entdecken und auf eines antworten.","actions":["Jedes Lächeln, jede Frage und jede Nachricht ohne Grund aufschreiben","Einen Freund fragen, was er sieht, wenn du mit jemandem redest","Auf ein Zeichen mit einer Frage antworten, statt es zu übergehen"]},
+"exigence":{"titre":"Eine zweite Chance geben","but":"Einen Menschen wiedersehen, den du sonst aussortiert hättest.","actions":["Deine drei wichtigsten Kriterien aufschreiben, keines mehr","Deine letzten abgebrochenen Gespräche noch einmal lesen","Ein zweites Date mit jemandem annehmen, der „ganz nett“ war"]},
+"passe":{"titre":"Die alte Geschichte wegräumen","but":"Sieben Tage lang nicht auf das Profil schauen.","actions":["Die Konten stummschalten oder blockieren, mindestens einen Monat","Sachen und gemeinsame Fotos in eine Kiste packen","Den Brief schreiben, den du nicht abschickst"]},
+"engagement":{"titre":"Etwas länger bleiben","but":"Jemandem etwas Persönliches erzählen.","actions":["In drei Zeilen aufschreiben, was dir an einer Beziehung Angst macht","Einem Freund erzählen, wie du das letzte Mal gegangen bist","Sieben Tage warten, bevor du etwas beendest"]},
+"choix":{"titre":"Woanders hinschauen als sonst","but":"Einem freien, verfügbaren Menschen Zeit geben.","actions":["Die letzten drei Menschen aufschreiben, die dich angezogen haben, und was sie gemeinsam hatten","Ein Gespräch mit jemandem beenden, der nicht frei ist","Jemanden treffen, der schnell antwortet und Termine vorschlägt"]},
+"disponibilite":{"titre":"Platz schaffen","but":"Ein freier Abend, fest im Kalender.","actions":["Deinen festen Abend aussuchen und für einen Monat eintragen","Eine Verpflichtung absagen, die dir nichts bringt","An diesem Abend rausgehen, auch allein, auch nur eine Stunde"]},
+"applis":{"titre":"Die Apps wieder in den Griff bekommen","but":"Drei Gespräche, nicht mehr, und ein vorgeschlagenes Treffen.","actions":["Dein Profil mit drei aktuellen Fotos und einer Frage neu machen","Einen Timer auf fünfzehn Minuten am Tag stellen","Vor dem siebten Tag ein Treffen vorschlagen"]},
+"confiance":{"titre":"Auf deiner eigenen Seite stehen","but":"Sieben Beweise, dass du anderen wichtig bist.","actions":["Jeden Abend aufschreiben, was jemand an dir geschätzt hat","Drei Freunde fragen, was sie an dir mögen","Die Kleidung tragen, in der du dich am wohlsten fühlst"]},
+"solitude":{"titre":"Die leeren Stunden füllen","but":"Ein Sonntag, auf den du dich freust.","actions":["Einen festen Sonntagsbrunch einführen, für alle, die Lust haben","Allein etwas planen, worauf du Lust hast","Jemanden anrufen, den du lange nicht gesehen hast"]},
+"cercle":{"titre":"Den Kreis vergrößern","but":"Die Freunde deiner Freunde kennenlernen.","actions":["Drei Leute einladen und jeden bitten, jemanden mitzubringen","Herumerzählen, dass du offen für jemand Neues bist","Dich bei jemandem melden, den du früher gern mochtest"]},
+"visible":{"titre":"Dich zeigen","but":"Dort gesehen werden, wo du gern bist.","actions":["Mit einem Freund neue Fotos machen, draußen","Immer an denselben Ort gehen, zur selben Zeit","Selbst etwas vorschlagen, statt auf eine Einladung zu warten"]},
+"curiosite":{"titre":"Neugierig auf andere sein","but":"Nach einem Gespräch drei neue Dinge wissen.","actions":["Zwei Fragen hintereinander zum selben Thema stellen","Etwas zum ersten Mal ausprobieren","Noch einmal mit jemandem reden, den du letzte Woche getroffen hast"]},
+"rendezvous":{"titre":"Ein echtes Date","but":"Jemanden in echt treffen, für eine Stunde.","actions":["Einen Kaffee vorschlagen, mit Tag, Uhrzeit und Ort","Zwei Fragen aus dem Kapitel „Der Mensch, der zu dir passt“ vorbereiten","Zu Hause erst aufschreiben, was dir gefallen hat, dann, was dich gestört hat"]},
+"pourSoi":{"titre":"Eine Woche für dich","but":"Etwas tun, das du seit Monaten aufschiebst.","actions":["Ein Projekt aussuchen, das von niemandem abhängt","Einen Abend mit Menschen verbringen, die dir guttun","Aufschreiben, was du behalten möchtest, wenn jemand kommt"]}
+}
+},
+"methode":{
+"intro":"Die Fragen stützen sich auf veröffentlichte Arbeiten aus der Psychologie, mit unseren Worten neu geschrieben. Die Berechnung ist einfach: Jede Antwort hat einen Wert, und jedes Kapitel fasst die zusammen, die vom selben Thema handeln.",
+"sources":["Menelaos Apostolou (2018): die Gründe, die Singles selbst nennen, aus 6.794 Antworten. Schüchternheit, wenig Selbstvertrauen, wenig Einsatz und schlechte Erfahrungen kommen oft vor.","Kim Bartholomew und Leonard Horowitz (1991), Kelly Brennan, Catherine Clark und Phillip Shaver (1998): Bindung in zwei Dimensionen.","Samantha Joel und Kollegen (2017, 2020): was sich vor dem Kennenlernen nicht vorhersagen lässt, und was bei 11.196 Paaren zählt.","Stephanie Spielmann und Kollegen (2013): die Angst vor dem Singlesein und was sie einen hinnehmen lässt.","Jacquie Vorauer und Kollegen (2003), Erica Boothby und Kollegen (2018): die Zeichen, die wir zu geben glauben, und wie wir auf andere wirken.","Karen Huang und Kollegen (2017): Fragen, die nachhaken. Peter Gollwitzer (1999): aufschreiben, wann und wo man etwas tut."],
+"avertissement":"Dieser Bericht hilft dir, klarer zu sehen, er ist keine Diagnose. Er ersetzt keine psychologische Beratung und sagt weder eine Begegnung noch einen Zeitpunkt voraus: Er sagt, was deine Antworten heute sagen.",
+"confidentialite":"Deine Antworten dienen nur diesem Bericht. Niemand außer dir sieht ihn."
+}
+}
+}
