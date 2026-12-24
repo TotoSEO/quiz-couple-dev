@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-23T10:02:57.675Z",
+  "genere_le": "2026-12-24T10:19:15.155Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-23",
+  "aujourdhui": "2026-12-24",
   "melange": {
     "midi": "emotion",
     "soir": "emotion",
@@ -20,7 +20,7 @@
       "7": null
     }
   },
-  "reserve_jours": 29,
+  "reserve_jours": 28,
   "a_remplir": [
     {
       "jour": "2027-01-21",
@@ -741,39 +741,22 @@
       "jour": "2027-04-02",
       "creneau": "soir",
       "categorie": "emotion"
+    },
+    {
+      "jour": "2027-04-03",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-04-03",
+      "creneau": "soir",
+      "categorie": "emotion"
     }
   ],
   "a_corriger": [],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-11-23",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "publie",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-23",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "publie",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-23",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "publie",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
     {
       "jour": "2026-11-24",
       "creneau": "matin",
@@ -1571,7 +1554,7 @@
       "creneau": "midi",
       "gabarit": "emotion",
       "categorie": "emotion",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": null,
       "erreur": null
     },
@@ -1580,7 +1563,7 @@
       "creneau": "soir",
       "gabarit": "emotion",
       "categorie": "emotion",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": null,
       "erreur": null
     },
@@ -1607,7 +1590,7 @@
       "creneau": "midi",
       "gabarit": "emotion",
       "categorie": "emotion",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": null,
       "erreur": null
     },
@@ -1616,7 +1599,7 @@
       "creneau": "soir",
       "gabarit": "emotion",
       "categorie": "emotion",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": null,
       "erreur": null
     },
@@ -2110,7 +2093,7 @@
   "idees": [],
   "prochain_creneau": {
     "emotion": {
-      "jour": "2026-12-24",
+      "jour": "2026-12-25",
       "creneau": "midi"
     },
     "connais-tu": null,
@@ -4965,18 +4948,72 @@
       "jour": "2026-12-16",
       "creneau": "matin",
       "theme": null
+    },
+    {
+      "variante_id": "b91a7a9e-7a08-4cf6-ba91-ce12b19cf95a",
+      "releve": "j7",
+      "vues": 158,
+      "portee": 148,
+      "likes": 0,
+      "commentaires": 0,
+      "partages": 1,
+      "enregistrements": 0,
+      "releve_le": "2026-12-24T03:31:14.190165+00:00",
+      "publie_le": "2026-12-16T10:10:21.141+00:00",
+      "categorie": "choisirait",
+      "format": "reel",
+      "gabarit": "choisirait",
+      "jour": "2026-12-16",
+      "creneau": "midi",
+      "theme": null
+    },
+    {
+      "variante_id": "e1fbc239-a492-46d3-a61d-30915fd56abd",
+      "releve": "j7",
+      "vues": 208,
+      "portee": 161,
+      "likes": 1,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 1,
+      "releve_le": "2026-12-24T03:31:15.637865+00:00",
+      "publie_le": "2026-12-16T16:40:10.469+00:00",
+      "categorie": "tu-preferes",
+      "format": "reel",
+      "gabarit": "tu-preferes",
+      "jour": "2026-12-16",
+      "creneau": "soir",
+      "theme": null
+    },
+    {
+      "variante_id": "f6dfc877-86bd-49f5-9ee4-da26eb554f78",
+      "releve": "j7",
+      "vues": 194,
+      "portee": 166,
+      "likes": 1,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 1,
+      "releve_le": "2026-12-24T10:19:14.935278+00:00",
+      "publie_le": "2026-12-17T06:00:11.73+00:00",
+      "categorie": "choisirait",
+      "format": "reel",
+      "gabarit": "choisirait",
+      "jour": "2026-12-17",
+      "creneau": "matin",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
     {
       "categorie": "tu-preferes",
-      "posts": 47,
-      "vues_mediane": 1557,
-      "vues_moyenne": 7362,
+      "posts": 48,
+      "vues_mediane": 1556,
+      "vues_moyenne": 7213,
       "vues_max": 107713,
       "partages": 11610,
-      "enregistrements": 4373,
-      "likes": 4482,
+      "enregistrements": 4374,
+      "likes": 4483,
       "commentaires": 8
     },
     {
@@ -5047,13 +5084,13 @@
     },
     {
       "categorie": "choisirait",
-      "posts": 43,
-      "vues_mediane": 195,
-      "vues_moyenne": 385,
+      "posts": 45,
+      "vues_mediane": 194,
+      "vues_moyenne": 376,
       "vues_max": 2580,
-      "partages": 256,
-      "enregistrements": 50,
-      "likes": 117,
+      "partages": 257,
+      "enregistrements": 51,
+      "likes": 118,
       "commentaires": 0
     },
     {
