@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "badge": "A quiz to send by link",
+    "title": "How well do you know me? Make your quiz and send it",
+    "titleHighlight": "How well do you know me",
+    "description": "You answer 10 questions about yourself, which takes a minute. You send the link to your partner or your friends, and they find out how well they know you!",
+    "subtitle": "10 questions • 1 minute • free, no sign-up",
+    "jumpBtn": "Create my quiz"
+  },
+  "section1": {
+    "title": "How do you make your quiz?",
+    "intro": "It's very simple. You get 10 questions about yourself, with four answers each time. For “Facing a problem”, for example, you pick between talking about it right away, thinking it over quietly, having a good cry or acting like nothing happened.",
+    "p1": "You get a link at the end. <strong>You send it to anyone you like</strong>, on WhatsApp, by text or on Instagram. They open it on their phone and try to guess your answers.",
+    "p2": "They see right away whether they're right and their score out of 10 shows up at the end. Then they can send you their answers in one tap, or make their own quiz to test you back!"
+  },
+  "section2": {
+    "title": "Who should you send it to?",
+    "intro": "Your boyfriend or girlfriend, of course. After a few months together, you think you <a href=\"/en/who-knows-partner-best-quiz/\">know everything about each other</a>. Then you find out they dreamed of being an astronaut or that waking up is the worst part of their day.",
+    "p1": "Your friends too. The same link works as many times as you want, so you can send it to a whole group chat and compare scores. The best friend usually wins, and everyone else pretends not to mind.",
+    "p2": "And your family, just for laughs. You'll soon see if your mom knows what you do right before sleep..."
+  },
+  "section3": {
+    "title": "What does the score mean?",
+    "intro": "Between 0 and 3, you barely know each other yet. Between 4 and 6, you've got the big picture. From 7 up, that person pays close attention to you, because these small details aren't easy to guess: answering at random gets you two or three out of ten.",
+    "p1": "Psychologist John Gottman has a name for everything you know about your partner's life, their tastes, their worries, their dreams. He calls it a “love map”, and he tells couples to update it often. People change, and what someone would have answered five years ago may not be true anymore.",
+    "p2": "So a low score is no big deal. It's even a good excuse to <a href=\"/en/couple-questions/\">finally ask each other the right questions</a> tonight!"
+  },
+  "section4": {
+    "title": "What questions are in the quiz?",
+    "intro": "There are 38 in total and the quiz picks 10 at random. They're about your tastes (the Friday night movie, your favorite drink), your little habits (how long you take to get ready, your bedtime) and bigger things (what you do on a bad day, marriage, kids).",
+    "p1": "If a question doesn't speak to you, tap “Another question” and it changes. <strong>Go with the first answer that comes to mind</strong>. It's almost always the right one, and people close to you will pick it too.",
+    "p2": "Nobody asks for your email, and your answers aren't saved anywhere: they travel inside the link, that's all."
+  },
+  "seo": {
+    "faqTitle": "Frequently asked questions",
+    "faq1Q": "Can several people take the same quiz?",
+    "faq1A": "Yes. The link works as many times as you want. You can send it to your partner, your friends and your family.",
+    "faq2Q": "How do I see their answers?",
+    "faq2A": "At the end, they tap “Send on WhatsApp” or “Copy the link”. You get their score with every answer, one by one.",
+    "faq3Q": "Are my answers saved?",
+    "faq3A": "No. They're inside the link you send and nowhere else. There's no account to create.",
+    "faq4Q": "Can I write my own questions?",
+    "faq4A": "Not in this quiz: the questions are ready, so it only takes a minute. You can swap as many as you like with “Another question”.",
+    "faq5Q": "Does it work on Instagram?",
+    "faq5A": "Yes. Copy the link and paste it in a message, in your bio or in a story."
+  },
+  "jsonLd": {
+    "about": "Getting to know each other as a couple and as friends"
+  }
+}

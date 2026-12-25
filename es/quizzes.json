@@ -83,6 +83,12 @@
     "description": "Por turnos, adivinad los gustos y los sueños del otro: 20 preguntas elegidas entre 100 y una puntuación para saber quién conoce mejor a quién.",
     "metaDescription": "¿Cuánto conoces a tu pareja? Por turnos, adivinad sus gustos, sus manías y sus sueños: 20 preguntas entre 100 para saber quién conoce mejor a quién."
   },
+  "quizMeConnais": {
+    "title": "Test para mi novio o novia: créalo y envíalo por WhatsApp",
+    "shortTitle": "Test para mi novio/a",
+    "metaDescription": "Responde a 10 preguntas sobre ti, envía el enlace por WhatsApp y mira si tu novio, tu novia o tus amigos te conocen de verdad. Gratis y sin registro.",
+    "description": "Responde a 10 preguntas sobre ti, envía el enlace y mira si te conocen de verdad."
+  },
   "quizMost": {
     "title": "¿Quién es más...? Juego de preguntas para parejas y amigos",
     "shortTitle": "¿Quién es más...?",
@@ -108,7 +114,7 @@
     "metaDescription": "Test de matrimonio gratis: 20 preguntas sobre finanzas, hijos, valores y comunicación. ¡Sin registro!"
   },
   "testDivorce": {
-    "title": "¿Debo divorciarme? 15 preguntas precisas y resultado inmediato",
+    "title": "Test de divorcio gratis: ¿debo divorciarme? 15 preguntas",
     "shortTitle": "Test Divorcio",
     "h1": "Test gratis: ¿debo divorciarme?",
     "heroSubtitle": "Una herramienta de autoevaluación compasiva para ayudarte a ver las cosas con más claridad",
@@ -203,7 +209,7 @@
     "metaDescription": "Quiz de La Isla de las Tentaciones online y gratis: 12 días en la isla, tentaciones cada día y una hoguera final. ¿Sobreviviría tu relación?"
   },
   "testAttachement": {
-    "title": "Test de estilo de apego: ¿cuál es el tuyo?",
+    "title": "Test de apego gratis: ¿ansioso, evitativo o seguro?",
     "shortTitle": "Test Apego",
     "description": "20 preguntas para descubrir tu estilo de apego amoroso: seguro, ansioso, evitativo o desorganizado. Resultado inmediato.",
     "metaDescription": "¿Seguro, ansioso, evitativo o desorganizado? Descubre tu estilo de apego amoroso en 20 preguntas. Basado en la teoría de Bowlby."
@@ -317,7 +323,7 @@
     "description": "Veinte preguntas ponderadas y un veredicto en seis niveles, para ponerle por fin nombre a lo que sientes."
   },
   "testDependance": {
-    "title": "Test de dependencia emocional | Resultados inmediatos gratis",
+    "title": "Test de dependencia emocional en la pareja, gratis",
     "shortTitle": "Test Dependencia emocional",
     "description": "20 preguntas sinceras para saber si amas a tu pareja o te aferras a ella. Resultado inmediato y pasos concretos.",
     "metaDescription": "¿Apego sano o dependencia emocional? 20 preguntas sinceras, resultado inmediato y pasos concretos para recuperar tu equilibrio. Gratis, sin registro."
@@ -365,7 +371,7 @@
     "metaDescription": "¿Por qué me dejó mi ex? 20 preguntas sobre los últimos meses de vuestra relación para encontrar la causa que más pesó en la ruptura. Gratis."
   },
   "testChargeMentale": {
-    "title": "Test de carga mental en pareja: ¿quién lleva qué?",
+    "title": "Test de carga mental en la pareja: ¿quién lleva qué? Gratis",
     "shortTitle": "¿Quién lleva la carga mental?",
     "description": "20 tareas, dos respuestas y la diferencia entre ambas. Se hace solo o en pareja, resultado inmediato.",
     "metaDescription": "¿Quién lleva de verdad la carga mental en tu pareja? 20 tareas sobre pensar en ello, no sobre hacerlo. En pareja, la diferencia es el resultado."
@@ -448,7 +454,7 @@
     "metaDescription": "¿Te sigue queriendo? Veinte preguntas sobre el día a día para distinguir la rutina de un alejamiento de verdad. Gratis, resultado inmediato y pistas para hablarlo."
   },
   "testEmprise": {
-    "title": "Test de manipulación psicológica en pareja: ¿estoy bajo control?",
+    "title": "Test de manipulación emocional en la pareja, gratis",
     "shortTitle": "Test manipulación psicológica",
     "description": "Veinte preguntas sobre tu libertad en la pareja: amigos, dinero, decisiones, voz. Para poner palabras a lo que vives.",
     "metaDescription": "¿Estoy bajo manipulación psicológica en mi pareja? Veinte preguntas sobre tus amigos, tu dinero, tus decisiones y tu voz. Un test gratuito y confidencial, con pistas y números de ayuda."
@@ -521,7 +527,7 @@
     "metaDescription": "Crítica, desprecio, actitud defensiva o cerrarse en banda: ¿qué jinete del apocalipsis aparece en vuestras discusiones? El test en 20 preguntas, con su antídoto."
   },
   "testTherapieCouple": {
-    "title": "Test: ¿necesitamos terapia de pareja? (20 preguntas)",
+    "title": "Test de terapia de pareja gratis: ¿la necesitamos?",
     "shortTitle": "Test de terapia de pareja",
     "description": "Veinte preguntas sobre vuestras discusiones, vuestra complicidad y vuestra confianza, para saber si ha llegado el momento de ir a un terapeuta de pareja.",
     "metaDescription": "¿Vuelven siempre las mismas discusiones y crece la distancia? Haz el test: 20 preguntas para saber si necesitáis terapia de pareja o basta con un empujón. Gratis."
@@ -538,8 +544,14 @@
     "description": "Escribid la fecha en que empezó todo y el contador os dice cuántos días lleváis juntos, la duración exacta y las próximas fechas que celebrar.",
     "metaDescription": "Contador de tiempo en pareja gratis: calcula cuántos días lleváis juntos, la duración exacta en años, meses y días, y las próximas fechas que celebrar."
   },
+  "bonsAmour": {
+    "title": "Vales de amor para imprimir: 28 vales gratis para regalar",
+    "shortTitle": "Vales de amor",
+    "metaDescription": "Vales de amor para imprimir o enviar por WhatsApp: masaje, desayuno en la cama, escapada... 28 ideas para tu novio o tu novia, con vuestros nombres. Gratis.",
+    "description": "Elige tus vales de amor, pon vuestros nombres e imprímelos o envía uno por mensaje."
+  },
   "nocesMariage": {
-    "title": "Aniversarios de boda: el nombre de cada año, de 1 a 80",
+    "title": "Bodas de plata, de oro, de papel...: aniversarios por año",
     "shortTitle": "Aniversarios de boda",
     "description": "Poned la fecha de vuestra boda y la herramienta os dice qué bodas celebráis, cuándo caen las siguientes y la lista completa de 1 a 80 años.",
     "metaDescription": "Aniversarios de boda año por año: la lista completa de 1 a 80 años (papel, algodón, plata, oro...) y un cálculo gratis para saber qué bodas celebráis."

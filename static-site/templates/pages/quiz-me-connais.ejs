@@ -1,0 +1,7 @@
+<%
+  // Me connais-tu vraiment ? (25 décembre 2026) : on répond à dix questions sur
+  // soi, on envoie le lien, l'autre devine (DefiGame, préfixe meConnais). Les
+  // réponses voyagent dans le fragment de l'adresse, rien ne part au serveur.
+  var quizType = 'me-connais'; var ns = 'quiz-me-connais'; var totalQ = 10; var sectionCount = 4;
+%>
+<%- include('quiz-generic', { quizType, ns, totalQ, sectionCount, t, lang, routeKey, getLocalizedUrl, canonical, JSON }) %>

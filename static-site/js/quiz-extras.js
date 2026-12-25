@@ -191,7 +191,7 @@
   // mais quatre moteurs autonomes ont leur propre racine. On les nomme ici
   // plutot que d'ecouter le document entier, sinon un clic sur le bandeau
   // cookies ou sur la FAQ passerait pour un lancement.
-  var RACINES_MOTEUR = '#quiz-engine, [data-quiz], #astro-tool, #dn-outil, #sc-outil, #cc-outil, #nm-outil, #da-outil, #pm-outil, #mg-outil, #calc-carte, #soiree-app';
+  var RACINES_MOTEUR = '#quiz-engine, [data-quiz], #astro-tool, #dn-outil, #sc-outil, #cc-outil, #nm-outil, #ba-outil, #da-outil, #pm-outil, #mg-outil, #calc-carte, #soiree-app';
 
   function watchStart(slug) {
     var cle = 'qc-start-' + slug;
@@ -548,7 +548,7 @@
     try { history.scrollRestoration = 'auto'; } catch (e) {}
     var debut = Date.now();
     (function attends() {
-      var m = document.querySelector('#quiz-engine, [data-quiz], #astro-tool, #dn-outil, #sc-outil, #cc-outil, #nm-outil, #da-outil, #pm-outil, #mg-outil');
+      var m = document.querySelector('#quiz-engine, [data-quiz], #astro-tool, #dn-outil, #sc-outil, #cc-outil, #nm-outil, #ba-outil, #da-outil, #pm-outil, #mg-outil');
       if (m && (m.textContent || '').trim().length > 20) {
         m.scrollIntoView({ block: 'start' });
         return;
@@ -564,7 +564,7 @@
   // par related-tests.ejs (QCSuite, 24 décembre 2026 ; quatre cartes à image
   // du 9 novembre au 23 décembre). Dans la carte de résultat, et pas à côté :
   // une carte masquée emporte sa suite avec elle.
-  var OUTILS_A_SUITE = '#astro-tool, #dn-outil, #sc-outil, #cc-outil, #nm-outil, #da-outil, #mg-outil';
+  var OUTILS_A_SUITE = '#astro-tool, #dn-outil, #sc-outil, #cc-outil, #nm-outil, #ba-outil, #da-outil, #mg-outil';
   // La carte du livre (19 novembre 2026, LIVRE_APRES_RESULTAT dans
   // config.js) : sous la suite, sur le compteur et les noces. Le bloc attend
   // dans <template id="qc-livre"> (related-tests.ejs), seulement sur les

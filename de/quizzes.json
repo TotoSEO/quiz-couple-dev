@@ -36,7 +36,7 @@
     "metaDescription": "Toxische Beziehung Test: 25 Fragen zu Streit, Kontrolle, Angst und Selbstwert zeigen, ob dir deine Beziehung schadet. Kostenlos, ohne Anmeldung, Ergebnis sofort."
   },
   "testPervers": {
-    "title": "Ist mein Partner ein Narzisst? Der Test mit 20 Fragen",
+    "title": "Narzisst-Test für den Partner: 20 Fragen, kostenlos",
     "shortTitle": "Narzissten-Test",
     "description": "20 Fragen, um die Anzeichen eines narzisstischen Partners zu erkennen und den Zweifel zu beenden.",
     "metaDescription": "Bin ich mit einem Narzissten zusammen? 20 Fragen zu Manipulation, Kontrolle und Gaslighting zeigen die Warnzeichen. Kostenlos, vertraulich, sofort."
@@ -83,6 +83,12 @@
     "description": "Abwechselnd ratet ihr, was der andere mag und wovon er träumt: 20 Fragen aus 100 und ein Punktestand, der zeigt, wer wen besser kennt.",
     "metaDescription": "Wie gut kennst du deinen Partner? Abwechselnd ratet ihr Vorlieben, Macken und Träume des anderen: 20 Fragen aus 100, kostenlos und ohne Anmeldung."
   },
+  "quizMeConnais": {
+    "title": "Wie gut kennst du mich? Quiz erstellen und per Link senden",
+    "shortTitle": "Kennst du mich?",
+    "metaDescription": "Beantworte 10 Fragen über dich, schick den Link per WhatsApp und sieh, wer dich wirklich kennt: dein Freund, deine Freundin oder deine Clique. Kostenlos.",
+    "description": "Beantworte 10 Fragen über dich, schick den Link los und sieh, wer dich wirklich kennt."
+  },
   "quizMost": {
     "title": "Wer von euch ist …? Quiz mit 240 Fragen zum Abstimmen",
     "shortTitle": "Wer von euch ist …?",
@@ -108,7 +114,7 @@
     "metaDescription": "Kostenloser Ehe-Kompatibilitätstest: 20 Fragen zu Finanzen, Kindern, Werten und Kommunikation. Ohne Anmeldung!"
   },
   "testDivorce": {
-    "title": "Scheidung ja oder nein? Test mit 15 Fragen, kostenlos",
+    "title": "Scheidung oder nicht? Der Test mit 15 Fragen, kostenlos",
     "shortTitle": "Scheidungstest",
     "h1": "Kostenloser Test: Soll ich mich scheiden lassen?",
     "heroSubtitle": "Ein einfühlsames Selbstbewertungstool, um klarer zu sehen",
@@ -203,10 +209,10 @@
     "metaDescription": "Kostenloses Temptation Island Quiz online: 12 Tage auf der Insel, jeden Tag eine Versuchung und ein letztes Lagerfeuer. Würde deine Beziehung bestehen?"
   },
   "testAttachement": {
-    "title": "Bindungstyp Test: Welcher Bindungsstil bist du?",
+    "title": "Bindungstyp Test ohne E-Mail: Welcher Bindungstyp bist du?",
     "shortTitle": "Bindungstest",
     "description": "20 Fragen, um deinen Bindungsstil in der Liebe herauszufinden: sicher, ängstlich, vermeidend oder desorganisiert. Ergebnis sofort.",
-    "metaDescription": "Sicher, ängstlich, vermeidend oder desorganisiert? Finde deinen Bindungstyp in 20 Fragen heraus, nach der Bindungstheorie von Bowlby. Kostenlos."
+    "metaDescription": "Bindungstyp Test kostenlos und ohne E-Mail: sicher, ängstlich, vermeidend oder desorganisiert? 20 Fragen nach der Bindungstheorie von Bowlby."
   },
   "testConfiance": {
     "title": "Vertrauenstest Paar: wie stabil ist euer Vertrauen? Gratis",
@@ -317,7 +323,7 @@
     "description": "Zwanzig gewichtete Fragen und ein Urteil in sechs Stufen, um endlich einen Namen für dein Gefühl zu finden."
   },
   "testDependance": {
-    "title": "Emotionale Abhängigkeit Test: Bin ich emotional abhängig?",
+    "title": "Emotionale Abhängigkeit Test, kostenlos und ohne E-Mail",
     "shortTitle": "Test Emotionale Abhängigkeit",
     "description": "20 ehrliche Fragen, um herauszufinden, ob du deinen Partner liebst oder dich an ihn klammerst. Sofortiges Ergebnis und konkrete Schritte.",
     "metaDescription": "Gesunde Bindung oder emotionale Abhängigkeit? 20 ehrliche Fragen, sofortiges Ergebnis und konkrete Schritte zurück ins Gleichgewicht. Kostenlos."
@@ -365,13 +371,13 @@
     "metaDescription": "Warum hat mein Ex Schluss gemacht? 20 Fragen zu den letzten Monaten eurer Beziehung, um die Ursache zu finden, die am schwersten gewogen hat. Kostenlos."
   },
   "testChargeMentale": {
-    "title": "Mental-Load-Test für Paare: Wer trägt was?",
+    "title": "Mental-Load-Test für Paare: Wer trägt was? Kostenlos",
     "shortTitle": "Wer trägt die Mental Load?",
     "description": "20 Aufgaben, zwei Antwortreihen und der Abstand dazwischen. Allein oder zu zweit, sofortiges Ergebnis.",
     "metaDescription": "Wer trägt in eurer Beziehung wirklich die Mental Load? 20 Aufgaben zum Daran-Denken, nicht zum Tun. Zu zweit wird der Abstand zwischen euren Antworten zum Ergebnis."
   },
   "quizRencontre": {
-    "title": "Fragen fürs erste Date: das Spiel in 3 Leveln",
+    "title": "Erstes Date: Fragen als Spiel in 3 Leveln zum Kennenlernen",
     "shortTitle": "Fragen fürs erste Date",
     "description": "15 Fragen füreinander, in drei zunehmend persönlichen Leveln. Nichts zu installieren, nichts zu zählen.",
     "metaDescription": "Das Fragenspiel fürs erste Date, in drei Leveln wachsender Nähe. 60 Fragen, 15 pro Runde, zu zweit auf einem Handy, ohne Anmeldung und ohne Punkte."
@@ -479,7 +485,7 @@
     "metaDescription": "Bist du fürs Alleinleben oder fürs Leben zu zweit gemacht? Zwanzig gewichtete Fragen und ein Ergebnis in zwei Prozentwerten, die zusammen hundert ergeben. Kostenloser Test, ohne Anmeldung."
   },
   "testPretRelation": {
-    "title": "Neue Beziehung nach der Trennung: bist du bereit? Test",
+    "title": "Bin ich bereit für eine neue Beziehung? Test nach Trennung",
     "shortTitle": "Bereit für eine neue Beziehung?",
     "description": "Zwanzig Fragen zu deinem Ex, zu deinem Single-Leben und zu dem, was du von jemandem erwartest. Das Ergebnis sagt, ob es der Moment ist, oder ob du besser noch etwas wartest.",
     "metaDescription": "Zwanzig Fragen zu deinem Ex, deinen Abenden und dem, was du von jemandem erwartest. Sofortiges Ergebnis auf fünf Stufen, kostenlos und anonym."
@@ -521,7 +527,7 @@
     "metaDescription": "Kritik, Verachtung, Rechtfertigung oder Mauern: Welcher apokalyptische Reiter taucht in euren Streits auf? Der Test in 20 Fragen, mit Gegenmittel. Kostenlos."
   },
   "testTherapieCouple": {
-    "title": "Paartherapie-Test: Brauchen wir Hilfe? (20 Fragen)",
+    "title": "Paartherapie-Test: Ist sie für uns sinnvoll? Kostenlos",
     "shortTitle": "Paartherapie-Test",
     "description": "Zwanzig Fragen zu euren Streits, eurer Nähe und eurem Vertrauen, um herauszufinden, ob es Zeit für eine Paartherapie ist.",
     "metaDescription": "Immer dieselben Streits, wachsende Distanz? Der Paartherapie-Test: 20 Fragen, ob ihr Hilfe braucht oder ob ein kleiner Anstoß reicht. Kostenlos."
@@ -538,6 +544,12 @@
     "description": "Gebt den Tag ein, an dem alles begann, und der Zähler sagt euch, wie viele Tage ihr zusammen seid, die genaue Dauer und die nächsten Daten zum Feiern.",
     "metaDescription": "Beziehungsdauer-Zähler: Wie lange sind wir zusammen? Startdatum eingeben und eure Tage zusammen sehen, die genaue Dauer und die nächsten Jahrestage."
   },
+  "bonsAmour": {
+    "title": "Liebesgutscheine zum Ausdrucken: 28 Ideen, kostenlos",
+    "shortTitle": "Liebesgutscheine",
+    "metaDescription": "Liebesgutscheine zum Ausdrucken oder Verschicken: Massage, Frühstück im Bett, Wochenende zu zweit... 28 Ideen für ihn oder sie, mit euren Namen. Kostenlos.",
+    "description": "Such deine Liebesgutscheine aus, trag eure Namen ein und druck sie aus oder verschick einen."
+  },
   "nocesMariage": {
     "title": "Hochzeitstage: alle Namen von 1 bis 80 Jahren, mit Rechner",
     "shortTitle": "Hochzeitstage",
@@ -545,7 +557,7 @@
     "metaDescription": "Hochzeitstage im Überblick: alle Namen von 1 bis 80 Jahren (Papierhochzeit, Silberne, Goldene...) und ein kostenloser Rechner für euren Hochzeitstag."
   },
   "differenceAge": {
-    "title": "Altersunterschied berechnen: euer Abstand auf den Tag genau",
+    "title": "Altersunterschied in der Beziehung: Rechner auf den Tag",
     "shortTitle": "Altersunterschied in der Beziehung",
     "description": "Gebt eure beiden Geburtsdaten ein: Das Tool zeigt euren genauen Altersunterschied, die Regel Hälfte plus sieben und wann ihr zusammen 100 werdet.",
     "metaDescription": "Den Altersunterschied in der Beziehung auf den Tag genau berechnen, dazu die Regel Hälfte plus sieben und wann ihr zusammen 100 Jahre alt seid."

@@ -361,7 +361,7 @@ var QuizEngine = (function() {
     var wrap = el('div', 'quiz-engine quiz-setup-screen qd' + arriveeAffiche());
     wrap.appendChild(badgeDepart(o.iconeSvg, o.icone || '📝', 'mb-6', o.poses));
     var zone = el('div', 'qd-corps');
-    zone.appendChild(titreSurligne(promesse(o.titre)));
+    zone.appendChild(titreSurligne(o.sansPromesse ? o.titre : promesse(o.titre)));
     var metaEl = null;
     if (o.meta) { metaEl = el('div', 'quiz-setup-meta', o.meta); zone.appendChild(metaEl); }
     corps.forEach(function(n) { zone.appendChild(n); });
@@ -2585,7 +2585,7 @@ var QuizEngine = (function() {
   function progresQuestion(moteur, o) {
     var m = mancheDe(moteur, o.rang, o.total);
     var reste = m.fin - o.rang;
-    var droite = reste <= 1 ? tg('qz.derniere', 'Dernière question !')
+    var droite = o.sansResultat ? (o.rang + 1) + '/' + o.total : reste <= 1 ? tg('qz.derniere', 'Dernière question !')
       : tg('qz.reste', 'Encore {{n}} avant le résultat').replace('{{n}}', reste);
     return { fait: o.rang - m.debut, sur: m.fin - m.debut, label: tg('question.question', 'Question') + espMots() + (o.rang + 1), droite: droite };
   }
@@ -3003,6 +3003,7 @@ var QuizEngine = (function() {
     { type: 'test', key: 'date-naissance', icon: '📅', route: 'testDateNaissance' },
     { type: 'test', key: 'signes-chinois', icon: '🐉', route: 'testSignesChinois' },
     { type: 'test', key: 'compteur-couple', icon: '📆', route: 'compteurCouple' },
+    { type: 'test', key: 'bons-amour', icon: '🎟️', route: 'bonsAmour' },
     { type: 'test', key: 'noces-mariage', icon: '💍', route: 'nocesMariage' },
     { type: 'test', key: 'difference-age', icon: '🎂', route: 'differenceAge' },
     { type: 'test', key: 'dependance', icon: '⚓', route: 'testDependance' },
@@ -3042,6 +3043,7 @@ var QuizEngine = (function() {
     { type: 'quiz', key: 'maison-nous', icon: '🏡', route: 'quizMaisonNous' },
     { type: 'quiz', key: 'ou-vivre', icon: '🗺️', route: 'quizOuVivre' },
     { type: 'quiz', key: 'mariage-nous', icon: '💍', route: 'quizMariageNous' },
+    { type: 'quiz', key: 'me-connais', icon: '💌', route: 'quizMeConnais' },
     { type: 'quiz', key: 'porte-culotte', icon: '👖', route: 'quizPorteCulotte' },
     { type: 'quiz', key: 'couple-legende', icon: '🌹', route: 'quizCoupleLegende' },
     { type: 'quiz', key: 'enfants-nous', icon: '🧸', route: 'quizEnfantsNous' },
@@ -3240,6 +3242,7 @@ var QuizEngine = (function() {
     'mariage-nous':     ['testMariage', 'quizOuVivre', 'quizMaisonNous'],
     // Qui porte la culotte : qui pense a tout, qui aime le plus, puis un quiz leger
     'porte-culotte':    ['testChargeMentale', 'testQuiAime', 'quizTypeCouple'],
+    'me-connais':       ['quizKnowledge', 'jeuQuestionsRapides', 'jeuxParMessage'],
     'couple-legende': ['quizAnimauxNous', 'quizTypeCouple', 'quizPartenairesNous'],
     'enfants-nous': ['testVeuxEnfant', 'testParentalite', 'quizOuVivre'],
     'partenaires-nous': ['testLangageAmour', 'quizTypeCouple', 'quizAnimauxNous'],
@@ -13367,6 +13370,343 @@ var QuizEngine = (function() {
   };
 
   // ═══════════════════════════════════════════════════════════
+  // ME CONNAIS-TU VRAIMENT ? (25 décembre 2026) : le quiz à envoyer par lien.
+  // On répond à dix questions sur soi, on reçoit un lien, l'autre devine sur son
+  // téléphone, voit son score et peut renvoyer ses réponses, ou créer le sien.
+  // Rien ne part au serveur : les dix réponses et le prénom sont dans le
+  // fragment de l'adresse (#defi=, #score=), que le navigateur garde pour lui et
+  // que la page retire dès qu'elle l'a lu.
+  //   defi  : r|v (le personnage), dix fois deux signes (question et réponse),
+  //           un point, le prénom
+  //   score : le même, un tilde, puis les dix réponses devinées (a à d)
+  // ═══════════════════════════════════════════════════════════
+  function DefiGame(config) {
+    this.container = config.container;
+    this.prefix = config.prefix || 'meConnais';
+    this.lang = config.lang || 'fr';
+    this.pool = config.questions || [];
+    this.total = 10;
+    this.moi = { nom: '', genre: null };
+    this.quiz = null;
+    this.reps = [];
+    this.rang = 0;
+    var recu = this.lireAdresse();
+    if (recu) { this.quiz = recu.quiz; this.reps = recu.reps || []; }
+    this.phase = recu ? (recu.reps ? 'retour' : 'accueil') : 'depart';
+    if (recu && window.gtag) try { window.gtag('event', recu.reps ? 'defi_score_ouvert' : 'defi_ouvert'); } catch (e) {}
+    nouvellePartie(this);
+    this.render();
+  }
+  DefiGame.prototype.t = function(cle, defaut, vars) {
+    var s = tg('mc.' + cle, defaut);
+    var v = vars || {};
+    Object.keys(v).forEach(function (k) { s = s.split('{{' + k + '}}').join(v[k]); });
+    return s;
+  };
+  DefiGame.prototype.ga = function(nom, infos) { try { if (window.gtag) window.gtag('event', nom, infos || {}); } catch (e) {} };
+
+  // ── L'adresse ──
+  DefiGame.prototype.nomSur = function(brut) {
+    return String(brut || '').replace(/[\u0000-\u001f\u007f<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, 20);
+  };
+  DefiGame.prototype.code = function(quiz) {
+    var corps = quiz.q.map(function (id, i) {
+      var n = (id - 1) * 4 + 'abcd'.indexOf(quiz.r[i]);
+      return ('0' + n.toString(36)).slice(-2);
+    }).join('');
+    return (quiz.perso === 'violet' ? 'v' : 'r') + corps + '.' +
+      encodeURIComponent(quiz.nom).replace(/~/g, '%7E').replace(/\./g, '%2E').replace(/[!'()*]/g, function (c) { return '%' + c.charCodeAt(0).toString(16).toUpperCase(); });
+  };
+  DefiGame.prototype.lien = function(quiz, reps) {
+    return location.origin + location.pathname + '#' + (reps ? 'score=' + this.code(quiz) + '~' + reps.join('') : 'defi=' + this.code(quiz));
+  };
+  DefiGame.prototype.decode = function(brut) {
+    var m = /^(defi|score)=([rv])([0-9a-z]{20})\.([^~]*)(?:~([a-d]{10}))?$/.exec(brut);
+    if (!m || (m[1] === 'score') !== !!m[5]) return null;
+    var connues = {}, vues = {}, q = [], r = [];
+    this.pool.forEach(function (x) { connues[x.id] = true; });
+    for (var i = 0; i < 20; i += 2) {
+      var n = parseInt(m[3].slice(i, i + 2), 36), id = Math.floor(n / 4) + 1;
+      if (!connues[id] || vues[id]) return null;
+      vues[id] = true; q.push(id); r.push('abcd'.charAt(n % 4));
+    }
+    var nom = '';
+    try { nom = this.nomSur(decodeURIComponent(m[4])); } catch (e) { return null; }
+    if (!nom) return null;
+    return { quiz: { nom: nom, perso: m[2] === 'v' ? 'violet' : 'rose', q: q, r: r }, reps: m[5] ? m[5].split('') : null };
+  };
+  DefiGame.prototype.lireAdresse = function() {
+    var brut = String(location.hash || '').replace(/^#/, '');
+    var garde = null;
+    try { garde = sessionStorage.getItem('qc-defi'); } catch (e) {}
+    if (/^(defi|score)=/.test(brut)) {
+      // Une application de messagerie encode parfois le tilde ou le point.
+      brut = brut.replace(/%7E(?=[a-d]{10}$)/i, '~');
+      try { sessionStorage.setItem('qc-defi', brut); history.replaceState(history.state, '', location.pathname + location.search); } catch (e) {}
+    } else if (garde) brut = garde;
+    else return null;
+    var lu = this.decode(brut);
+    if (!lu) { this.casse = true; this.oublier(); }
+    return lu;
+  };
+  DefiGame.prototype.oublier = function() { try { sessionStorage.removeItem('qc-defi'); } catch (e) {} };
+
+  // ── Les textes d'une question ──
+  DefiGame.prototype.sujet = function(id) { return tgd(this.prefix + '.q' + id, ''); };
+  DefiGame.prototype.reponse = function(id, l) { return tgd(this.prefix + '.q' + id + l, ''); };
+  DefiGame.prototype.options = function(id) {
+    var self = this;
+    var signes = {};
+    this.pool.forEach(function (x) { if (x.id === id) signes = x.signes; });
+    return ['a', 'b', 'c', 'd'].map(function (l, i) { return { id: l, texte: self.reponse(id, l), signe: signes[i] || '' }; });
+  };
+
+  DefiGame.prototype.render = function() {
+    this.container.innerHTML = '';
+    if (this.phase === 'depart') this.renderDepart();
+    else if (this.phase === 'creer') this.renderCreer();
+    else if (this.phase === 'pret') this.renderPret();
+    else if (this.phase === 'accueil') this.renderAccueil();
+    else if (this.phase === 'deviner') this.renderDeviner();
+    else if (this.phase === 'score') this.renderScore();
+    else this.renderRetour();
+  };
+  DefiGame.prototype.va = function(phase) { this.phase = phase; this.render(); smoothScroll(this.container, 'start'); };
+
+  // ── Créer son quiz ──
+  DefiGame.prototype.renderDepart = function() {
+    var self = this;
+    var carte = carteMoi(true, this.moi);
+    var grille = el('div', 'quiz-setup-grid quiz-setup-grid--seul mc-prenom');
+    grille.appendChild(carte.el);
+    var ecran = ecranDepart({
+      titre: this.t('titre', 'Répondez à 10 questions sur vous, puis envoyez le lien'),
+      meta: pastilleMeta(this.total, null, 1, this),
+      corps: [grille],
+      bouton: this.t('creer', 'Créer mon quiz'),
+      note: this.casse ? this.t('casse', 'Ce lien est incomplet. Redemandez-le, ou créez votre quiz.') : '',
+      onStart: function () {
+        var m = carte.lire();
+        var nom = self.nomSur(m.nom);
+        if (!nom) { carte.champ.focus(); carte.champ.setAttribute('aria-invalid', 'true'); return; }
+        self.moi = { nom: nom, genre: m.genre };
+        self.nouveau();
+      }
+    });
+    this.container.appendChild(ecran.wrap);
+  };
+  DefiGame.prototype.nouveau = function() {
+    this.oublier();
+    this.reserve = shuffleArray(this.pool.map(function (x) { return x.id; }));
+    this.quiz = { nom: this.moi.nom, perso: this.moi.genre === 'homme' ? 'violet' : 'rose', q: this.reserve.splice(0, this.total), r: [] };
+    this.reps = [];
+    this.rang = 0;
+    nouvellePartie(this);
+    this.va('creer');
+  };
+  DefiGame.prototype.renderCreer = function() {
+    var self = this, rang = this.rang, id = this.quiz.q[rang];
+    var wrap = ecranQuestion(this, {
+      rang: rang, total: this.total, sansResultat: true,
+      sur: this.t('vous', 'Pour vous, c\'est plutôt…'),
+      texte: this.sujet(id), forme: 'cartes', options: this.options(id),
+      choisi: this.quiz.r[rang],
+      persos: [this.quiz.perso, this.quiz.perso === 'rose' ? 'violet' : 'rose'],
+      surReponse: function (l) {
+        self.quiz.r[rang] = l;
+        if (rang + 1 < self.total) { self.rang = rang + 1; self.render(); return; }
+        self.ga('defi_cree');
+        self.va('pret');
+      },
+      surPrecedent: rang > 0 ? function () { self.rang = rang - 1; self.render(); } : null
+    });
+    // Une question qui ne parle pas se change, tant qu'il en reste.
+    if (this.reserve.length) {
+      var nav = wrap.querySelector('.qz-nav');
+      if (!nav) { nav = el('div', 'qz-nav'); nav.appendChild(el('span')); wrap.appendChild(nav); }
+      var autre = el('button', 'qz-nav-btn', '<span aria-hidden="true">🔀</span> ' + esc(this.t('autre', 'Une autre question')));
+      autre.type = 'button';
+      autre.addEventListener('click', function () { self.quiz.q[rang] = self.reserve.shift(); self.quiz.r[rang] = undefined; self.render(); });
+      nav.appendChild(autre);
+    }
+  };
+
+  // Les boutons d'envoi : la messagerie du pays, copier, et le partage du téléphone.
+  DefiGame.prototype.envois = function(texte, lien, ev) {
+    var self = this;
+    var ligne = this.lang === 'ja';
+    var zone = el('div', 'mc-envois');
+    var complet = texte + '\n' + lien;
+    var a = el('a', 'btn mc-envoi mc-envoi--' + (ligne ? 'line' : 'wa'), esc(this.t('envoyer', 'Envoyer sur {{app}}', { app: ligne ? 'LINE' : 'WhatsApp' })));
+    a.href = (ligne ? 'https://line.me/R/share?text=' : 'https://wa.me/?text=') + encodeURIComponent(complet);
+    a.target = '_blank'; a.rel = 'noopener';
+    a.addEventListener('click', function () { self.ga(ev, { par: ligne ? 'line' : 'whatsapp' }); });
+    zone.appendChild(a);
+    var copier = el('button', 'btn btn-outline mc-envoi', esc(this.t('copier', 'Copier le lien')));
+    copier.type = 'button';
+    copier.addEventListener('click', function () {
+      var fait = function () {
+        copier.textContent = self.t('copie', 'Lien copié !');
+        setTimeout(function () { copier.textContent = self.t('copier', 'Copier le lien'); }, 2400);
+      };
+      self.ga(ev, { par: 'copie' });
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(complet).then(fait, secours); else secours();
+      function secours() {
+        try {
+          var z = document.createElement('textarea'); z.value = complet; z.style.position = 'fixed'; z.style.opacity = '0';
+          document.body.appendChild(z); z.select(); document.execCommand('copy'); document.body.removeChild(z); fait();
+        } catch (e) {}
+      }
+    });
+    zone.appendChild(copier);
+    if (navigator.share) {
+      var p = el('button', 'btn btn-outline mc-envoi', esc(this.t('partager', 'Partager autrement')));
+      p.type = 'button';
+      p.addEventListener('click', function () { self.ga(ev, { par: 'partage' }); navigator.share({ text: texte, url: lien }).catch(function () {}); });
+      zone.appendChild(p);
+    }
+    return zone;
+  };
+  DefiGame.prototype.bouton = function(texte, action, classe) {
+    var b = el('button', 'btn ' + (classe || 'btn-cta btn-gradient') + ' mc-suite', esc(insecables(texte)));
+    b.type = 'button';
+    b.addEventListener('click', action);
+    return b;
+  };
+  DefiGame.prototype.perso = function(expression) {
+    var d = el('div', 'mc-perso', mascotteSvg(this.quiz.perso, expression, 104) || '');
+    d.setAttribute('aria-hidden', 'true');
+    return d;
+  };
+
+  DefiGame.prototype.renderPret = function() {
+    var self = this;
+    var wrap = el('div', 'quiz-engine quiz-result-card text-center mc');
+    wrap.appendChild(this.perso('joie'));
+    wrap.appendChild(el('h2', 'text-2xl font-bold mb-3', esc(insecables(this.t('pretTitre', '{{nom}}, votre quiz est prêt !', { nom: this.quiz.nom })))));
+    wrap.appendChild(el('p', 'text-muted-foreground mb-4 max-w-lg mx-auto', esc(insecables(this.t('pretTexte', 'Envoyez ce lien : on va voir qui vous connaît vraiment.')))));
+    wrap.appendChild(this.envois(this.t('message', '10 questions sur moi. Tu me connais vraiment ?'), this.lien(this.quiz), 'defi_envoye'));
+    renderActionButtons(wrap, { share: { type: 'fun' }, restart: function () { self.va('depart'); } });
+    this.container.appendChild(wrap);
+    eclats(wrap.querySelector('.mc-perso'), ['💗', '✨', '💜'], 10);
+  };
+
+  // ── Deviner ──
+  DefiGame.prototype.renderAccueil = function() {
+    var self = this;
+    var ecran = ecranDepart({
+      titre: this.t('accueilTitre', 'Connaissez-vous vraiment {{nom}} ?', { nom: this.quiz.nom }),
+      sansPromesse: true,
+      meta: pastilleMeta(this.total, null, 1, this),
+      bouton: this.t('commencer', 'Je devine'),
+      onStart: function () { self.reps = []; self.rang = 0; nouvellePartie(self); self.va('deviner'); }
+    });
+    this.container.appendChild(ecran.wrap);
+  };
+  DefiGame.prototype.justes = function() {
+    var self = this;
+    return this.reps.filter(function (l, i) { return l === self.quiz.r[i]; }).length;
+  };
+  DefiGame.prototype.renderDeviner = function() {
+    var self = this, rang = this.rang, id = this.quiz.q[rang], vraie = this.quiz.r[rang];
+    var opts = this.options(id);
+    var autre = this.quiz.perso === 'rose' ? 'violet' : 'rose';
+    var wrap = ecranQuestion(this, {
+      rang: rang, total: this.total,
+      sur: this.t('lui', 'Pour {{nom}}, c\'est plutôt…', { nom: this.quiz.nom }),
+      texte: this.sujet(id), forme: 'cartes', options: opts, signes: ['✨'],
+      persos: [autre, this.quiz.perso],
+      surReponse: function (l) {
+        self.reps[rang] = l;
+        var bien = l === vraie;
+        wrap.querySelectorAll('.qz-reponses .quiz-option').forEach(function (b, i) {
+          b.disabled = true;
+          b.classList.toggle('est-juste', opts[i].id === vraie);
+          b.classList.toggle('est-faux', opts[i].id === l && !bien);
+          if (opts[i].id === vraie) eclats(b.querySelector('.quiz-option-letter'), bien ? ['💞', '✨', '💗'] : [], 8);
+        });
+        var serie = 0;
+        for (var k = rang; k >= 0 && self.reps[k] === self.quiz.r[k]; k--) serie++;
+        var mot = bien ? (serie >= 3 ? self.t('serie', '{{n}} d\'affilée !', { n: serie }) : self.t('juste', 'Bien vu !')) : self.t('faux', 'Raté !');
+        var pied = el('div', 'qz-verdict');
+        pied.setAttribute('aria-live', 'polite');
+        pied.innerHTML = '<span class="qz-mot-verdict ' + (bien ? 'est-pareil' : 'est-different') + '">' + (bien ? '<span aria-hidden="true">' + (serie >= 3 ? '🔥' : '💞') + '</span> ' : '') + esc(insecables(mot)) + '</span>';
+        wrap.appendChild(pied);
+        var parti = false;
+        function suite() {
+          if (parti) return;
+          parti = true;
+          if (rang + 1 < self.total) { self.rang = rang + 1; self.render(); return; }
+          self.ga('defi_fini', { score: self.justes() });
+          self.va('score');
+        }
+        var b = el('button', 'qz-suivante', esc(tg('qz.suivante', 'Suivante')) + ' <span aria-hidden="true">→</span>');
+        b.type = 'button';
+        b.addEventListener('click', suite);
+        pied.appendChild(b);
+        setTimeout(suite, bien ? 1200 : 1900);
+      }
+    });
+  };
+  // Les questions, la vraie réponse et celle qui a été devinée.
+  DefiGame.prototype.liste = function(titre, garde, ligne) {
+    var self = this;
+    var lignes = this.quiz.q.map(function (id, i) { return { id: id, vraie: self.quiz.r[i], dite: self.reps[i] }; }).filter(garde);
+    if (!lignes.length) return null;
+    var bloc = el('div', 'pf-liste mc-liste');
+    bloc.appendChild(el('h3', 'kq-demander-titre', esc(insecables(titre))));
+    lignes.forEach(function (x) {
+      var l = el('div', 'mc-ligne' + (x.vraie === x.dite ? ' est-juste' : ''));
+      l.innerHTML = '<span class="mc-ligne-sujet">' + esc(insecables(self.sujet(x.id))) + '</span>' + ligne(x);
+      bloc.appendChild(l);
+    });
+    return bloc;
+  };
+  DefiGame.prototype.anneau = function(wrap, n) {
+    var a = el('div');
+    var autre = this.quiz.perso === 'rose' ? 'violet' : 'rose';
+    a.innerHTML = renderScoreRing(n * 10, null, n >= 6, [this.quiz.perso, autre]);
+    wrap.appendChild(a);
+    wrap.appendChild(el('p', 'qz-legende', esc(this.t('surTotal', '{{n}} bonnes réponses sur {{total}}', { n: n, total: this.total }))));
+  };
+  DefiGame.prototype.renderScore = function() {
+    var self = this, n = this.justes(), nom = this.quiz.nom;
+    var v = n >= 9 ? 4 : n >= 7 ? 3 : n >= 4 ? 2 : 1;
+    var wrap = el('div', 'quiz-engine quiz-result-card text-center mc');
+    this.anneau(wrap, n);
+    wrap.appendChild(el('h2', 'text-2xl font-bold mb-3', esc(insecables(this.t('v' + v + '_t', '', { nom: nom })))));
+    wrap.appendChild(el('p', 'text-muted-foreground mb-4 max-w-lg mx-auto', esc(insecables(this.t('v' + v + '_d', '', { nom: nom })))));
+    wrap.appendChild(this.bouton(this.t('aMoi', 'À mon tour : créer mon quiz'), function () { self.va('depart'); }));
+    var envoi = el('div', 'mc-bloc');
+    envoi.appendChild(el('p', 'mc-bloc-titre', esc(insecables(this.t('envoyerScore', 'Envoyez votre score à {{nom}}', { nom: nom })))));
+    envoi.appendChild(this.envois(this.t('messageScore', 'J\'ai eu {{n}}/{{total}} à ton quiz ! Regarde mes réponses :', { n: n, total: this.total }), this.lien(this.quiz, this.reps), 'defi_score_envoye'));
+    wrap.appendChild(envoi);
+    var rates = this.liste(this.t('rates', 'Ce que vous ne saviez pas'), function (x) { return x.vraie !== x.dite; }, function (x) {
+      return '<strong class="mc-vraie">' + esc(insecables(self.reponse(x.id, x.vraie))) + '</strong><span class="mc-dite">' + esc(insecables(self.t('vousDisiez', 'Vous disiez : {{r}}', { r: self.reponse(x.id, x.dite) }))) + '</span>';
+    });
+    if (rates) wrap.appendChild(rates);
+    renderActionButtons(wrap, { share: { type: 'fun', pct: n * 10, verdict: this.t('v' + v + '_t', '', { nom: nom }) }, score: n * 10 });
+    this.container.appendChild(wrap);
+  };
+
+  // ── Le score revenu à celui qui a créé le quiz ──
+  DefiGame.prototype.renderRetour = function() {
+    var self = this, n = this.justes();
+    var wrap = el('div', 'quiz-engine quiz-result-card text-center mc');
+    this.anneau(wrap, n);
+    wrap.appendChild(el('h2', 'text-2xl font-bold mb-3', esc(insecables(this.t(n >= 7 ? 'retourHaut' : n >= 4 ? 'retourMoyen' : 'retourBas', 'On vous connaît à {{pct}} %', { nom: this.quiz.nom, pct: n * 10 })))));
+    wrap.appendChild(this.bouton(this.t('refaire', 'Créer un autre quiz'), function () { self.moi = { nom: self.quiz.nom, genre: self.quiz.perso === 'violet' ? 'homme' : 'femme' }; self.oublier(); self.va('depart'); }));
+    var tout = this.liste(this.t('retourListe', 'Les réponses, une par une'), function () { return true; }, function (x) {
+      var bien = x.vraie === x.dite;
+      return '<strong class="mc-vraie">' + (bien ? '✅ ' : '❌ ') + esc(insecables(self.reponse(x.id, x.dite))) + '</strong>' +
+        (bien ? '' : '<span class="mc-dite">' + esc(insecables(self.t('cEtait', 'C\'était : {{r}}', { r: self.reponse(x.id, x.vraie) }))) + '</span>');
+    });
+    if (tout) wrap.appendChild(tout);
+    renderActionButtons(wrap, { share: { type: 'fun' }, score: n * 10 });
+    this.container.appendChild(wrap);
+  };
+
+  // ═══════════════════════════════════════════════════════════
   // C'EST UN 10 MAIS... : une personne parfaite, un defaut
   // Chacun redonne une note, de 0 (redhibitoire) a 10 (ca ne change rien),
   // puis on compare. Trois facons de jouer :
@@ -15492,6 +15832,7 @@ var QuizEngine = (function() {
     OuiNonGame: OuiNonGame,
     PhrasesGame: PhrasesGame,
     PreferesGame: PreferesGame,
+    DefiGame: DefiGame,
     DixMaisGame: DixMaisGame,
     EchelleQuiz: EchelleQuiz,
     QuiAimeQuiz: QuiAimeQuiz,

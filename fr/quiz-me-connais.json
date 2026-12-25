@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "badge": "Quiz à envoyer par lien",
+    "title": "Me connais-tu vraiment ? Créez votre quiz et envoyez-le",
+    "titleHighlight": "Me connais-tu vraiment",
+    "description": "Vous répondez à 10 questions sur vous, ça prend une minute. Vous envoyez le lien à votre moitié ou à vos amis, et chacun découvre à quel point il vous connaît !",
+    "subtitle": "10 questions • 1 minute • gratuit et sans inscription",
+    "jumpBtn": "Créer mon quiz"
+  },
+  "section1": {
+    "title": "Comment créer votre quiz ?",
+    "intro": "Le principe est très simple. On vous pose 10 questions sur vous, avec quatre réponses à chaque fois. Par exemple : « Face à un problème », vous choisissez entre en parler tout de suite, réfléchir au calme, pleurer un bon coup ou faire comme si de rien n'était.",
+    "p1": "À la fin, vous recevez un lien. <strong>Vous l'envoyez à qui vous voulez</strong>, par WhatsApp, par SMS ou sur Instagram. La personne l'ouvre sur son téléphone et elle essaie de deviner vos réponses.",
+    "p2": "Elle voit tout de suite si elle a raison et son score sur 10 s'affiche à la fin. Elle peut ensuite vous renvoyer ses réponses d'un geste, ou créer son propre quiz pour vous tester à son tour !"
+  },
+  "section2": {
+    "title": "À qui envoyer le quiz ?",
+    "intro": "À votre copain ou à votre copine, évidemment. Après quelques mois ensemble, on croit <a href=\"/quiz-qui-connait-mieux-partenaire/\">tout savoir de l'autre</a>. Et puis on découvre qu'il ou elle rêvait d'être astronaute ou que le réveil est le pire moment de sa journée.",
+    "p1": "À vos amis aussi. Le même lien marche autant de fois que vous voulez, donc vous pouvez l'envoyer à tout un groupe et comparer les scores. En général, la meilleure amie gagne et tout le monde fait semblant de ne pas être vexé.",
+    "p2": "Et à la famille, pour rire. Vous verrez vite si votre mère sait ce que vous faites avant de dormir..."
+  },
+  "section3": {
+    "title": "Que veut dire le score ?",
+    "intro": "Entre 0 et 3, vous vous connaissez encore très peu. Entre 4 et 6, les grandes lignes sont là. À partir de 7, la personne fait vraiment attention à vous, parce que ces petits détails ne se devinent pas par hasard : en répondant n'importe comment, on tombe juste deux ou trois fois sur dix.",
+    "p1": "Le psychologue John Gottman a donné un nom à tout ce qu'on sait de la vie de l'autre, ses goûts, ses soucis, ses rêves. Il appelle ça une « carte de l'amour », et il conseille aux couples de la mettre à jour souvent. Une personne change, et ce qu'elle répondait il y a cinq ans n'est peut-être plus vrai.",
+    "p2": "Alors un mauvais score n'est pas grave du tout. C'est même une bonne excuse pour <a href=\"/questions-couple/\">se poser enfin les bonnes questions</a> ce soir !"
+  },
+  "section4": {
+    "title": "Quelles questions sont dans le quiz ?",
+    "intro": "Il y en a 38 en tout, et le quiz en tire 10 au hasard. Elles parlent de vos goûts (le film du vendredi soir, la boisson préférée), de vos petites manies (le temps pour se préparer, l'heure du coucher) et de ce qui compte plus (la façon de réagir quand ça ne va pas, le mariage, les enfants).",
+    "p1": "Si une question ne vous parle pas, touchez « Une autre question » et elle change. <strong>Prenez la réponse qui vous vient en premier</strong>. C'est presque toujours la bonne et c'est celle que vos proches choisiront.",
+    "p2": "Personne ne vous demande votre adresse e-mail, et vos réponses ne sont enregistrées nulle part : elles voyagent dans le lien, tout simplement."
+  },
+  "seo": {
+    "faqTitle": "Questions fréquentes",
+    "faq1Q": "Est-ce que plusieurs personnes peuvent répondre au même quiz ?",
+    "faq1A": "Oui. Le lien marche autant de fois que vous voulez. Vous pouvez l'envoyer à votre moitié, à vos amis et à votre famille.",
+    "faq2Q": "Comment voir les réponses de l'autre ?",
+    "faq2A": "À la fin, la personne touche « Envoyer sur WhatsApp » ou « Copier le lien ». Vous recevez son score avec toutes ses réponses, une par une.",
+    "faq3Q": "Mes réponses sont-elles enregistrées ?",
+    "faq3A": "Non. Elles sont contenues dans le lien que vous envoyez, et nulle part ailleurs. Il n'y a pas de compte à créer.",
+    "faq4Q": "Est-ce que je peux écrire mes propres questions ?",
+    "faq4A": "Dans ce quiz, non : les questions sont prêtes, pour que ça prenne une minute. Vous pouvez en changer autant que vous voulez avec « Une autre question ».",
+    "faq5Q": "Est-ce que ça marche sur Instagram ?",
+    "faq5A": "Oui. Copiez le lien et collez-le dans un message, dans votre bio ou dans une story."
+  },
+  "jsonLd": {
+    "about": "Se connaître en couple et entre amis"
+  }
+}

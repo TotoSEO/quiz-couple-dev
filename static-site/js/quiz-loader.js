@@ -231,6 +231,9 @@
       { id: 'jalAutre', emoji: '👀', prefix: 'jalousie2', engine: 'solo', calmeDes: 3, totalQ: 20, pool: 20, quizType: 'jalousie2', ascending: true }
     ] },
     'tu-preferes':    { prefix: 'wyr', engine: 'preferes', totalQ: 0, pool: 0, textOnly: true },
+    // Le quiz à envoyer par lien : 38 questions sur soi, dix par partie, quatre
+    // réponses avec chacune son dessin (le même dans toutes les langues).
+    'me-connais':     { prefix: 'meConnais', engine: 'defi', totalQ: 0, pool: 0, textOnly: true, signes: ["🍕|🍣|🍝|🍔", "🛋️|🥾|🎉|😴", "🍽️|👕|🧹|🛒", "👻|🦅|🧠|⏳", "🏖️|🏔️|🏙️|🏕️", "😴|🍟|⏰|📵", "🌍|🏡|🐷|🎁", "🕷️|🌊|🧗|🌑", "☀️|🤐|📱|🔁", "😂|😱|💕|💥", "🎤|😴|🗺️|🚗", "🍫|📺|🎮|🛍️", "🌸|🌞|🍂|❄️", "🗣️|🤔|😭|🙈", "✈️|💌|🎧|💍", "🐶|🐱|🐰|🚫", "💃|🍕|💬|🏠", "📸|🎵|💬|▶️", "☕|🍵|🥤|💧", "😂|❤️|💪|🧠", "🐌|😤|🙉|🤯", "🎤|🍳|🎨|🕺", "📱|📖|📺|💤", "🎸|🎧|🎹|💿", "😌|🔍|📞|😡", "🚀|🐾|⭐|🏫", "⚡|🤷|👀|📸", "⚡|🕐|🕑|♾️", "🐷|💸|📊|🙈", "🤗|🍫|🎧|🚪", "🍽️|🎬|🌅|🎳", "🌙|🕚|🦉|🎲", "📱|📚|🔪|🧴", "😎|🏃|✋|🍔", "😍|😂|🧠|🫶", "👑|🤡|👂|🕵️", "🎊|🤫|🤔|🙅", "👶|👫|👨‍👩‍👧‍👦|🚫"] },
 
     // ── Quiz gênant : la page répond à deux intentions ──
     // « Sommes-nous un couple gênant ? » est un test à score, et c'est le seul
@@ -1244,6 +1247,21 @@
         return;
       }
       new QuizEngine.PreferesGame({ container: container, prefix: config.prefix, lang: lang, questions: dilemmesPf });
+      return;
+    }
+    // Me connais-tu vraiment ? Quatre réponses par question (q1a à q1d).
+    if (config.engine === 'defi') {
+      var questionsDf = [];
+      config.signes.forEach(function (signes, i) {
+        if (['', 'a', 'b', 'c', 'd'].every(function (x) { var v = QuizEngine.tgd(config.prefix + '.q' + (i + 1) + x, ''); return v && v.indexOf(config.prefix + '.') !== 0; })) questionsDf.push({ id: i + 1, signes: signes.split('|') });
+      });
+      if (questionsDf.length < 10) {
+        if (!_repliComplet) { _repliComplet = true; QuizEngine.loadAllTranslations(lang, initFromData); return; }
+        if (_dataAttempt < 3) { _dataAttempt++; setTimeout(function() { QuizEngine.loadAllTranslations(lang, initFromData); }, 700 * _dataAttempt); return; }
+        showUnavailable(config);
+        return;
+      }
+      new QuizEngine.DefiGame({ container: container, prefix: config.prefix, lang: lang, questions: questionsDf });
       return;
     }
     // Qui pourrait : même chargement que le je n'ai jamais, un réservoir

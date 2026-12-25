@@ -127,7 +127,7 @@
     "plus": [
       {
         "titre": "Et un quiz « qui me connaît le mieux » sur vous seul(e) ?",
-        "texte": "<p>Les questions de ce quiz sont les mêmes pour tout le monde. Pour des questions sur vous seul(e), il faut <a href=\"/creation-quiz-personnalise/\">écrire vos propres questions</a> : vous les envoyez par un lien à votre partenaire ou à vos amis, et vous voyez qui vous connaît le mieux. Le quiz reste privé et disparaît au bout d'une semaine.</p>"
+        "texte": "<p>Les questions de ce quiz sont les mêmes pour tout le monde. Pour des questions sur vous seul(e), il faut <a href=\"/creation-quiz-personnalise/\">écrire vos propres questions</a> : vous les envoyez par un lien à votre partenaire ou à vos amis, et vous voyez <a href=\"/me-connais-tu-vraiment/\">qui vous connaît le mieux</a>. Le quiz reste privé et disparaît au bout d'une semaine.</p>"
       }
     ]
   },

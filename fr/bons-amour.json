@@ -1,0 +1,202 @@
+{
+  "hero": {
+    "title": "Bons pour amoureux à imprimer ou à envoyer",
+    "highlight": "Bons pour amoureux"
+  },
+  "intro": "Choisissez vos bons, écrivez vos deux prénoms et imprimez la feuille : il ne reste qu'à découper. Vous pouvez aussi en envoyer un tout de suite par message, il s'ouvre comme une enveloppe !",
+  "bons": [
+    {
+      "e": "💆",
+      "t": "Un massage de 20 minutes"
+    },
+    {
+      "e": "🥐",
+      "t": "Un petit-déjeuner au lit"
+    },
+    {
+      "e": "🍝",
+      "t": "Un dîner fait maison"
+    },
+    {
+      "e": "🧽",
+      "t": "Une semaine sans vaisselle"
+    },
+    {
+      "e": "🎬",
+      "t": "Le film de ton choix, sans râler"
+    },
+    {
+      "e": "🛌",
+      "t": "Une grasse matinée"
+    },
+    {
+      "e": "🍽️",
+      "t": "Un resto en tête-à-tête"
+    },
+    {
+      "e": "🚶",
+      "t": "Une balade main dans la main"
+    },
+    {
+      "e": "🛁",
+      "t": "Un bain préparé rien que pour toi"
+    },
+    {
+      "e": "🤗",
+      "t": "Un câlin sans limite de temps"
+    },
+    {
+      "e": "💃",
+      "t": "Une danse dans le salon"
+    },
+    {
+      "e": "📵",
+      "t": "Une soirée sans téléphone"
+    },
+    {
+      "e": "🎁",
+      "t": "Une surprise"
+    },
+    {
+      "e": "🧺",
+      "t": "Un pique-nique"
+    },
+    {
+      "e": "🧳",
+      "t": "Un week-end à deux"
+    },
+    {
+      "e": "🍰",
+      "t": "Ton dessert préféré"
+    },
+    {
+      "e": "😇",
+      "t": "Un « tu as raison », même quand c'est faux"
+    },
+    {
+      "e": "🎮",
+      "t": "Une partie de ton jeu préféré"
+    },
+    {
+      "e": "💌",
+      "t": "Une lettre d'amour"
+    },
+    {
+      "e": "🧹",
+      "t": "Une corvée faite à ta place"
+    },
+    {
+      "e": "💋",
+      "t": "Dix bisous, quand tu veux"
+    },
+    {
+      "e": "🌅",
+      "t": "Un coucher de soleil à deux"
+    },
+    {
+      "e": "🎤",
+      "t": "Une chanson chantée pour toi"
+    },
+    {
+      "e": "📸",
+      "t": "Une séance photo à deux"
+    },
+    {
+      "e": "☕",
+      "t": "Ton café apporté au lit"
+    },
+    {
+      "e": "🛍️",
+      "t": "Un après-midi shopping, sans soupirer"
+    },
+    {
+      "e": "🤫",
+      "t": "Un secret"
+    },
+    {
+      "e": "⭐",
+      "t": "Un vœu, dans la limite du raisonnable"
+    }
+  ],
+  "outil": {
+    "bonPour": "Bon pour",
+    "de": "De",
+    "pour": "Pour",
+    "dePlace": "Votre prénom",
+    "pourPlace": "Son prénom",
+    "couleur": "Couleur des bons",
+    "c_rose": "Rose",
+    "c_violet": "Violet",
+    "c_menthe": "Menthe",
+    "compte1": "{{n}} bon choisi",
+    "compteN": "{{n}} bons choisis",
+    "imprimer": "Imprimer mes bons",
+    "envoyer": "En envoyer un",
+    "choisir": "Choisissez vos bons",
+    "libre": "Votre bon à vous",
+    "librePlace": "Votre idée : bon pour…",
+    "ajouter": "Ajouter",
+    "lequel": "Quel bon voulez-vous envoyer ?",
+    "fermer": "Fermer",
+    "message": "J'ai un bon pour toi. Ouvre-le !",
+    "messageNom": "{{pour}}, j'ai un bon pour toi. Ouvre-le !",
+    "sur": "Envoyer sur {{app}}",
+    "copier": "Copier le lien",
+    "copie": "Lien copié !",
+    "partager": "Partager autrement",
+    "recu": "Vous avez reçu un bon !",
+    "recuNom": "{{de}} vous offre un bon !",
+    "ouvrir": "Ouvrir",
+    "mien": "Offrir un bon à mon tour",
+    "mienNom": "Offrir un bon à {{de}}",
+    "valable": "Gardez ce lien : le bon reste valable tant que l'amour dure."
+  },
+  "sections": [
+    {
+      "titre": "Comment faire un carnet de bons pour amoureux ?",
+      "p": [
+        "C'est un cadeau tout simple qui consiste à offrir des moments à la place d'un objet. Vous donnez un petit carnet, et l'autre vous rend un bon quand il ou elle veut en profiter. Par exemple, un soir de grosse fatigue, le bon pour un massage de 20 minutes tombe très bien.",
+        "Au-dessus, touchez les bons qui vous plaisent. Ils s'impriment par huit sur une feuille A4, avec vos prénoms et des pointillés pour découper. Prenez du papier un peu épais si vous en avez, puis agrafez-les ou glissez-les dans une enveloppe.",
+        "Vous avez une idée qui n'est pas dans la liste ? Écrivez-la dans la case « Votre idée », elle devient un vrai bon."
+      ]
+    },
+    {
+      "titre": "Quels bons choisir ?",
+      "p": [
+        "Mélangez les petites choses et les grandes. Un café apporté au lit ne coûte rien et se réclame tous les dimanches, alors qu'un week-end à deux se prépare. Huit à douze bons, c'est bien : au-delà, on en oublie la moitié dans un tiroir.",
+        "Pensez surtout à <a href=\"/test-langage-amour-couple/\">ce qui fait vraiment plaisir à l'autre</a>. Quelqu'un qui adore les câlins sera ravi du bon sans limite de temps, et quelqu'un qui court partout préférera la semaine sans vaisselle.",
+        "Et tenez parole ! Un bon refusé trois fois de suite, c'est pire que pas de bon du tout."
+      ]
+    },
+    {
+      "titre": "Quand offrir des bons ?",
+      "p": [
+        "La Saint-Valentin est le moment classique, et ça marche aussi pour un anniversaire, pour vos mois ensemble ou sans aucune raison. Un seul bon glissé dans une poche de manteau un mardi matin fait souvent plus d'effet qu'un gros cadeau.",
+        "Si vous ne vous voyez pas tous les jours, envoyez-le par message : l'enveloppe s'ouvre sur son téléphone, avec votre prénom dessus. <strong>C'est une jolie attention quand on est <a href=\"/quiz-couple-distance/\">loin l'un de l'autre</a></strong>, et le bon se garde pour les retrouvailles."
+      ]
+    }
+  ],
+  "faqTitre": "Questions fréquentes",
+  "faq": [
+    {
+      "q": "Les bons sont-ils gratuits ?",
+      "a": "Oui, vous pouvez en imprimer et en envoyer autant que vous voulez, sans créer de compte."
+    },
+    {
+      "q": "Comment enregistrer les bons en PDF ?",
+      "a": "Touchez « Imprimer mes bons », puis choisissez « Enregistrer au format PDF » à la place de l'imprimante."
+    },
+    {
+      "q": "Combien de bons y a-t-il par page ?",
+      "a": "Huit par feuille A4, avec des pointillés pour découper."
+    },
+    {
+      "q": "Est-ce que je peux écrire mon propre bon ?",
+      "a": "Oui. Écrivez-le dans la case « Votre idée », il s'ajoute à votre sélection."
+    },
+    {
+      "q": "Mes prénoms sont-ils enregistrés ?",
+      "a": "Non. Ils restent sur votre téléphone, et dans le lien si vous envoyez un bon par message."
+    }
+  ]
+}

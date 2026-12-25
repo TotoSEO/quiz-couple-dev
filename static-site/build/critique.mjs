@@ -186,6 +186,7 @@ const GARDER_PAR_CLE = {
   // lien) : le cadre du résultat des outils (.outil-resultat, .outil-fete...,
   // 18 novembre 2026) est gardé avec le reste.
   compteurCouple: /\.(cc-[a-z]|dn-verdict|dn-bloc|outil-)/,
+  bonsAmour: /\.(ba-|outil-)/,
   nocesMariage: /\.(nm-[a-z]|cc-actions|cc-copie|dn-verdict|dn-bloc|outil-)/,
   differenceAge: /\.(da-[a-z]|cc-actions|cc-copie|dn-verdict|dn-bloc|outil-)/,
   jeuxParMessage: /\.(pm-[a-z]|cc-copie)/,

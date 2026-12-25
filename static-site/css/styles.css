@@ -6601,6 +6601,8 @@ body.quiz-has-result .related-tests-section { display: none !important; }
   box-shadow: 0 10px 26px -18px hsl(var(--primary) / .6);
   text-align: left;
 }
+/* Une page toute neuve n'a encore ni partie ni avis : pas de pastille vide. */
+.preuve:not(:has(> :not([hidden]))) { display: none; }
 .preuve[hidden], .preuve [hidden] { display: none; }
 .preuve-bloc {
   display: flex; align-items: center; gap: .6rem; min-width: 0;
@@ -14341,6 +14343,106 @@ html.en-partie .quiz-modes-retour { display: none !important; }
 @media (prefers-reduced-motion: reduce) {
   .qz-joueur-perso, .qz-mot-verdict, .qz-reponses .quiz-option.selected .quiz-option-letter { animation: none !important; }
   .qz-mot { animation: none; }
+}
+
+/* ── Me connais-tu vraiment ? (25 décembre 2026) ─────────────────────────
+   Quatre cartes à dessin, deux par rangée ; vert la bonne, estompée la
+   mauvaise ; les boutons d'envoi aux couleurs de la messagerie. */
+.qz-reponses--cartes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.65rem; max-width: 30rem; margin: 0 auto; }
+.qz-reponses--cartes .quiz-option { flex-direction: column; justify-content: center; gap: 0.3rem; min-height: 7.2rem; height: 100%; margin: 0 !important; padding: 0.75rem 0.5rem !important; text-align: center; font-weight: 700; font-size: 0.975rem; line-height: 1.25; }
+.qz-reponses--cartes .quiz-option::after { display: none; }
+.quiz-engine .qz-reponses--cartes .quiz-option .quiz-option-letter { width: auto; height: auto; border: 0 !important; background: none !important; box-shadow: none !important; font-size: 2.3rem; line-height: 1.1; }
+.qz-reponses--cartes .quiz-option > span:last-child { width: 100%; text-align: center; overflow-wrap: break-word; hyphens: manual; }
+:is(:lang(de), :lang(nl)) .qz-reponses--cartes .quiz-option > span:last-child { hyphens: auto; hyphenate-limit-chars: 12 5 4; }
+.qz-reponses--cartes .quiz-option:disabled { opacity: .5; cursor: default; }
+.qz-reponses--cartes .quiz-option.est-juste { opacity: 1; border-color: hsl(150 50% 36%); background: hsl(150 50% 42% / .16); animation: qzPop .32s cubic-bezier(.3, 1.6, .5, 1); }
+.qz-reponses--cartes .quiz-option.est-faux { opacity: 1; border-color: hsl(8 65% 52%); background: hsl(8 75% 58% / .14); }
+.dark .qz-reponses--cartes .quiz-option.est-juste { border-color: hsl(150 45% 55%); background: hsl(150 45% 45% / .24); }
+.mc-prenom { max-width: 18rem; margin-inline: auto; }
+.mc-perso { width: 104px; height: 104px; margin: 0 auto 0.5rem; }
+.mc-perso svg { width: 100%; height: 100%; }
+.mc-envois { display: grid; gap: 0.55rem; max-width: 21rem; margin: 1.1rem auto 1rem; }
+.mc-bloc .mc-envois { margin-top: 0; }
+.mc-envoi { width: 100%; min-height: 3rem; justify-content: center; }
+.mc-envoi--wa, .mc-envoi--line { color: #fff; border: 2.5px solid hsl(var(--ink)); box-shadow: 3px 3px 0 hsl(var(--ink)); font-weight: 800; text-decoration: none; }
+.mc-envoi--wa { background: #128c4b; }
+.mc-envoi--line { background: #06863c; }
+.mc-suite { min-height: 3.1rem; margin: 1.1rem auto 1.4rem; }
+.mc-bloc { max-width: 25rem; margin: 0 auto 1rem; padding: 1rem 1rem 0.1rem; border-radius: 1.1rem; background: hsl(var(--secondary) / .1); }
+.mc-bloc-titre { margin: 0 0 0.7rem; font-weight: 800; }
+.mc-ligne { display: grid; gap: 0.1rem; padding: 0.65rem 0.9rem; border-radius: 0.9rem; background: hsl(var(--muted) / .6); text-align: left; }
+.mc-ligne + .mc-ligne { margin-top: 0.5rem; }
+.mc-ligne-sujet { font-size: 0.8125rem; color: hsl(var(--muted-foreground)); }
+.mc-vraie { font-size: 1rem; line-height: 1.3; }
+.mc-dite { font-size: 0.875rem; color: hsl(var(--muted-foreground)); }
+@media (min-width: 640px) { .qz-reponses--cartes .quiz-option { min-height: 8.2rem; } }
+
+/* ── Bons pour amoureux (25 décembre 2026) ───────────────────────────────
+   Le bon : un talon à dessin, une ligne de points à découper, le texte, les
+   deux prénoms. La même forme à l'écran, dans l'enveloppe et sur la feuille
+   imprimée (huit par A4). */
+.ba-outil { --ba: 340 65% 60%; --ba-fond: 340 80% 95%; --ba-encre: 340 55% 34%; position: relative; margin: 1.25rem auto 2rem; padding: 1.15rem; border-radius: 1.5rem; border: 2.5px solid hsl(var(--ink, 268 45% 27%)); background: hsl(var(--card)); box-shadow: 5px 5px 0 hsl(var(--ink, 268 45% 27%)); text-align: left; min-height: 30rem; }
+.dark .ba-outil { --ink: 270 30% 62%; }
+.ba-outil--violet, .ba-bon--violet { --ba: 270 45% 58%; --ba-fond: 268 65% 95%; --ba-encre: 268 45% 32%; }
+.ba-outil--menthe, .ba-bon--menthe { --ba: 160 45% 42%; --ba-fond: 155 50% 92%; --ba-encre: 160 55% 22%; }
+.ba-bon--rose { --ba: 340 65% 60%; --ba-fond: 340 80% 95%; --ba-encre: 340 55% 34%; }
+.ba-reglages { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+.ba-champ span { display: block; margin-bottom: 0.25rem; font-size: 0.8125rem; font-weight: 700; color: hsl(var(--muted-foreground)); }
+.ba-champ input, .ba-libre input { width: 100%; min-height: 2.9rem; padding: 0.5rem 0.8rem; border-radius: 0.85rem; border: 2px solid hsl(var(--border)); background: hsl(var(--background)); color: hsl(var(--foreground)); font: inherit; font-size: 16px; }
+.ba-champ input:focus, .ba-libre input:focus { outline: 2px solid hsl(var(--primary)); outline-offset: 1px; }
+.ba-couleurs { grid-column: 1 / -1; display: flex; justify-content: center; gap: 0.75rem; }
+.ba-couleur { width: 2.75rem; height: 2.75rem; border-radius: 50%; border: 3px solid hsl(var(--card)); box-shadow: 0 0 0 2px hsl(var(--border)); }
+.ba-couleur[aria-pressed="true"] { box-shadow: 0 0 0 3px hsl(var(--foreground)); }
+.ba-couleur--rose { background: hsl(340 65% 60%); } .ba-couleur--violet { background: hsl(270 45% 58%); } .ba-couleur--menthe { background: hsl(160 45% 45%); }
+.ba-apercu { max-width: 27rem; margin: 1rem auto 0.5rem; }
+.ba-bon { display: grid; grid-template-columns: 5.2rem 1fr; min-height: 8.2rem; border-radius: 1rem; overflow: hidden; background: hsl(var(--ba-fond)); color: hsl(var(--ba-encre)); border: 2px solid hsl(var(--ba)); text-align: left; }
+.ba-bon-talon { display: grid; place-items: center; font-size: 2.6rem; background: hsl(var(--ba) / .24); border-right: 2px dashed hsl(var(--ba)); }
+.ba-bon-corps { display: flex; flex-direction: column; padding: 0.7rem 0.9rem; min-width: 0; }
+.ba-bon p { margin: 0; color: inherit; }
+.ba-bon-sur { font-size: 0.75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.ba-bon-texte { flex: 1; padding: 0.15rem 0 0.4rem; font-family: 'Poppins', 'Inter', sans-serif; font-size: 1.15rem; font-weight: 800; line-height: 1.22; overflow-wrap: anywhere; }
+.ba-bon-noms { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; font-size: 0.8125rem; }
+.ba-bon-noms span { border-top: 1.5px solid hsl(var(--ba) / .55); padding-top: 0.2rem; overflow-wrap: anywhere; }
+.ba-compte { text-align: center; font-size: 0.875rem; font-weight: 700; color: hsl(var(--muted-foreground)); margin: 0 0 0.75rem; }
+.ba-actions { display: grid; gap: 0.6rem; max-width: 27rem; margin: 0 auto 1.25rem; }
+.ba-actions .btn { width: 100%; min-height: 3.2rem; justify-content: center; }
+.ba-actions .btn:disabled { opacity: .5; }
+.ba-titre { font-size: 1.2rem; font-weight: 800; text-align: center; margin: 0 0 0.75rem; }
+.ba-grille { display: grid; grid-template-columns: 1fr; gap: 0.5rem; }
+.ba-choix, .ba-lequel button { position: relative; display: flex; align-items: center; gap: 0.65rem; min-height: 3.1rem; padding: 0.5rem 2.5rem 0.5rem 0.75rem; border-radius: 0.95rem; border: 2px solid hsl(var(--border)); background: hsl(var(--background)); color: hsl(var(--foreground)); font: inherit; font-size: 0.975rem; font-weight: 600; line-height: 1.25; text-align: left; transition: transform .14s ease, border-color .14s ease; }
+.ba-choix > span, .ba-lequel button > span { font-size: 1.45rem; line-height: 1; }
+.ba-choix::after { content: '+'; position: absolute; right: 0.8rem; font-size: 1.25rem; font-weight: 800; color: hsl(var(--muted-foreground)); }
+.ba-choix[aria-pressed="true"], .ba-lequel button[aria-pressed="true"] { border-color: hsl(var(--primary)); background: hsl(var(--primary) / .1); }
+.ba-choix[aria-pressed="true"]::after { content: '✓'; color: hsl(var(--primary-texte)); }
+.ba-choix:active { transform: scale(.98); }
+.ba-libre { display: grid; grid-template-columns: 1fr auto; gap: 0.5rem; margin-top: 0.75rem; }
+.ba-dialogue { width: min(30rem, calc(100vw - 1.5rem)); max-height: 88vh; margin: auto; padding: 1.25rem; border: 2.5px solid hsl(var(--border)); border-radius: 1.4rem; background: hsl(var(--card)); color: hsl(var(--foreground)); }
+.ba-dialogue::backdrop { background: hsl(280 40% 10% / .6); }
+.ba-dialogue h2 { margin: 0 2.5rem 0.8rem 0; font-size: 1.2rem; font-weight: 800; }
+.ba-lequel { display: grid; gap: 0.45rem; max-height: 38vh; overflow-y: auto; margin-bottom: 1rem; }
+.ba-lequel button { padding-right: 0.75rem; }
+.ba-envois { display: grid; gap: 0.5rem; }
+.ba-fermer { position: absolute; top: 0.6rem; right: 0.7rem; width: 2.75rem; height: 2.75rem; border-radius: 50%; font-size: 1.6rem; line-height: 1; color: hsl(var(--foreground)); background: hsl(var(--muted)); }
+.ba-recu { text-align: center; min-height: 0; }
+.ba-recu-titre { margin: 0.5rem 0 1rem; font-size: 1.45rem; font-weight: 800; line-height: 1.2; }
+.ba-enveloppe { position: relative; display: block; width: min(20rem, 100%); aspect-ratio: 3 / 2; margin: 1rem auto 1.5rem; border-radius: 1rem; border: 3px solid hsl(var(--ba-encre)); background: hsl(var(--ba-fond)); animation: baBerce 2.6s ease-in-out infinite; }
+.ba-rabat { position: absolute; inset: 0 0 45% 0; background: hsl(var(--ba)); clip-path: polygon(0 0, 100% 0, 50% 100%); transform-origin: top; transition: transform .5s ease; border-radius: .8rem .8rem 0 0; }
+.ba-coeur { position: absolute; left: 50%; top: 46%; transform: translate(-50%, -50%); font-size: 2.6rem; transition: transform .4s ease, opacity .4s ease; }
+.ba-ouvrir { position: absolute; left: 50%; bottom: 0.9rem; transform: translateX(-50%); padding: 0.5rem 1.3rem; border-radius: 999px; background: hsl(var(--ba-encre)); color: #fff; font-weight: 800; }
+.ba-enveloppe.est-ouverte { animation: none; } .ba-enveloppe.est-ouverte .ba-rabat { transform: scaleY(-.75); } .ba-enveloppe.est-ouverte .ba-coeur { transform: translate(-50%, -160%) scale(1.8); opacity: 0; }
+.ba-apercu--recu .ba-bon { animation: qzPop .5s cubic-bezier(.3, 1.6, .5, 1); }
+.ba-note { text-align: center; font-size: 0.875rem; color: hsl(var(--muted-foreground)); }
+@keyframes baBerce { 0%, 60%, 100% { transform: rotate(0); } 70% { transform: rotate(-2.5deg); } 80% { transform: rotate(2.5deg); } 90% { transform: rotate(-1.5deg); } }
+@media (min-width: 640px) { .ba-outil { padding: 1.75rem; } .ba-grille { grid-template-columns: 1fr 1fr; } .ba-actions { grid-template-columns: 1fr 1fr; max-width: 34rem; } .ba-reglages { grid-template-columns: 1fr 1fr auto; align-items: end; } .ba-couleurs { grid-column: auto; padding-bottom: 0.1rem; } }
+@media (prefers-reduced-motion: reduce) { .ba-enveloppe, .ba-apercu--recu .ba-bon { animation: none; } .ba-rabat, .ba-coeur { transition: none; } }
+#ba-feuilles { display: none; }
+@media print {
+  body:has(#ba-feuilles) > *:not(#ba-feuilles) { display: none !important; }
+  #ba-feuilles { display: block; }
+  .ba-page { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 64mm; gap: 4mm; break-after: page; }
+  .ba-page:last-child { break-after: auto; }
+  .ba-page .ba-bon { min-height: 0; border: 1px dashed #777; border-radius: 0; grid-template-columns: 24mm 1fr; print-color-adjust: exact; -webkit-print-color-adjust: exact; break-inside: avoid; }
+  .ba-page .ba-bon-talon { font-size: 34pt; } .ba-page .ba-bon-texte { font-size: 17pt; } .ba-page .ba-bon-corps { padding: 5mm; } .ba-page .ba-bon-noms { font-size: 11pt; }
 }
 
 /* ═══════════════════════════════════════════════════════════════════

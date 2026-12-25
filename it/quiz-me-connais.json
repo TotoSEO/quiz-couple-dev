@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "badge": "Test da mandare via link",
+    "title": "Test per il mio ragazzo o la mia ragazza: mi conosce bene?",
+    "titleHighlight": "Test per il mio ragazzo",
+    "description": "Rispondi a 10 domande su di te, ci vuole un minuto. Mandi il link alla tua metà o ai tuoi amici, e ognuno scopre quanto ti conosce!",
+    "subtitle": "10 domande • 1 minuto • gratis, senza registrazione",
+    "jumpBtn": "Creare il mio quiz"
+  },
+  "section1": {
+    "title": "Come si crea il test?",
+    "intro": "È semplicissimo. Ti facciamo 10 domande su di te, con quattro risposte ogni volta. Per esempio, in «Davanti a un problema» scegli tra parlarne subito, rifletterci con calma, farsi un bel pianto o fare finta di niente.",
+    "p1": "Alla fine ricevi un link. <strong>Lo mandi a chi vuoi</strong>, su WhatsApp, per SMS o su Instagram. L'altra persona lo apre sul suo telefono e prova a indovinare le tue risposte.",
+    "p2": "Vede subito se ha ragione, e alla fine appare il suo punteggio su 10. Poi può mandarti le sue risposte con un tocco, oppure creare il suo test per mettere alla prova te!"
+  },
+  "section2": {
+    "title": "A chi mandare il test?",
+    "intro": "Al tuo ragazzo o alla tua ragazza, ovviamente. Dopo qualche mese insieme si crede di <a href=\"/it/quiz-chi-conosce-meglio-partner/\">sapere tutto dell'altro</a>. Poi si scopre che da piccolo sognava di fare l'astronauta, o che la sveglia è il momento peggiore della sua giornata.",
+    "p1": "Anche ai tuoi amici. Lo stesso link funziona tutte le volte che vuoi, quindi puoi mandarlo a un gruppo intero e confrontare i punteggi. Di solito vince la migliore amica, e gli altri fanno finta di non prendersela.",
+    "p2": "E alla famiglia, per ridere. Vedrai presto se tua madre sa cosa fai prima di dormire..."
+  },
+  "section3": {
+    "title": "Che cosa vuol dire il punteggio?",
+    "intro": "Tra 0 e 3 vi conoscete ancora pochissimo. Tra 4 e 6 ci sono le cose principali. Da 7 in su quella persona ti presta molta attenzione, perché certi dettagli non si indovinano per caso: rispondendo a caso se ne azzeccano due o tre su dieci.",
+    "p1": "Lo psicologo John Gottman ha dato un nome a tutto quello che sappiamo della vita dell'altro, i gusti, le preoccupazioni, i sogni. La chiama «mappa dell'amore», e consiglia alle coppie di aggiornarla spesso. Le persone cambiano, e quello che uno rispondeva cinque anni fa forse non è più vero.",
+    "p2": "Quindi un punteggio basso non è grave. È anzi una buona scusa per <a href=\"/it/domande-coppia/\">farvi finalmente le domande giuste</a> stasera!"
+  },
+  "section4": {
+    "title": "Quali domande ci sono nel test?",
+    "intro": "Sono 38 in tutto e il test ne sceglie 10 a caso. Parlano dei tuoi gusti (il film del venerdì sera, la bevanda preferita), delle tue piccole abitudini (il tempo per prepararti, l'ora di andare a letto) e di cose più importanti (cosa fai quando va male, il matrimonio, i figli).",
+    "p1": "Se una domanda non ti dice niente, tocca «Un'altra domanda» e cambia. <strong>Scegli la prima risposta che ti viene in mente</strong>: è quasi sempre quella giusta, ed è quella che sceglierà chi ti vuole bene.",
+    "p2": "Nessuno ti chiede l'email, e le tue risposte non vengono salvate da nessuna parte: viaggiano dentro il link, tutto qui."
+  },
+  "seo": {
+    "faqTitle": "Domande frequenti",
+    "faq1Q": "Più persone possono rispondere allo stesso test?",
+    "faq1A": "Sì. Il link funziona tutte le volte che vuoi. Puoi mandarlo alla tua metà, ai tuoi amici e alla tua famiglia.",
+    "faq2Q": "Come vedo le risposte dell'altro?",
+    "faq2A": "Alla fine la persona tocca «Manda su WhatsApp» o «Copia il link». Ricevi il suo punteggio con tutte le risposte, una per una.",
+    "faq3Q": "Le mie risposte vengono salvate?",
+    "faq3A": "No. Sono dentro il link che mandi e da nessun'altra parte. Non serve creare un account.",
+    "faq4Q": "Posso scrivere le mie domande?",
+    "faq4A": "In questo test no: le domande sono già pronte, così ci vuole solo un minuto. Puoi cambiarne quante ne vuoi con «Un'altra domanda».",
+    "faq5Q": "Funziona su Instagram?",
+    "faq5A": "Sì. Copia il link e incollalo in un messaggio, nella bio o in una storia."
+  },
+  "jsonLd": {
+    "about": "Conoscersi in coppia e tra amici"
+  }
+}
