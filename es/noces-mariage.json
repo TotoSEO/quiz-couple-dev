@@ -9,7 +9,7 @@
   "form": {
     "titre": "Vuestras bodas",
     "dateTitre": "El día de vuestra boda",
-    "dateAide": "La fecha del juzgado o la de la ceremonia, si es la que celebráis. ¿No estáis casados? Poned el día en que empezó vuestra historia: muchas parejas cuentan así sus aniversarios.",
+    "dateAide": "¿No estáis casados? Poned el día en que empezó vuestra historia.",
     "jour": "Día",
     "moisLabel": "Mes",
     "annee": "Año",
@@ -53,7 +53,7 @@
     "dateAffichee": "{{j}} de {{mois}} de {{a}}",
     "dateAvecJour": "{{js}} {{date}}",
     "lancer": "Ver nuestras bodas",
-    "aide": "La fecha se guarda en este navegador: al volver a la página, vuestras bodas aparecen solas.",
+    "aide": "La fecha se queda en este navegador para la próxima vez.",
     "erreurVide": "Elegid el día, el mes y el año de vuestra boda.",
     "erreur": "Esta fecha no existe. Revisad el día y el mes."
   },

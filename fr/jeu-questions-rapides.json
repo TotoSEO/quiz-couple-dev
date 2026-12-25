@@ -13,11 +13,11 @@
     "intro": "Les questions rapides, c'est un jeu qu'on fait à deux, sur un seul téléphone posé entre vous. Une question s'affiche, par exemple « Où s'est passé notre premier rendez-vous ? », et un compte à rebours démarre : 3, 2, 1... Répondez !",
     "intro2": "À ce moment-là, vous criez votre réponse tous les deux. Celui ou celle qui donne la bonne réponse en premier marque le point. Si vous répondez en même temps, c'est égalité et chacun prend un point. Et si personne ne sait, personne ne marque, on passe à la suivante.",
     "etape1Titre": "Entrez vos deux prénoms",
-    "etape1Texte": "Ils servent pour le score et pour les boutons de fin de question. Choisissez ensuite une partie de 10, 20 ou 30 questions.",
+    "etape1Texte": "Ils servent pour le score et pour les boutons de fin de question. Le jeu fait un point toutes les dix questions, et vous pouvez aller jusqu'à 30.",
     "etape2Titre": "Lisez la question pendant le compte à rebours",
-    "etape2Texte": "Vous avez trois secondes pour la lire tous les deux. Pas le droit de répondre avant « Répondez ! », sinon le point ne compte pas.",
+    "etape2Texte": "Vous avez le temps du 3, 2, 1 pour la lire tous les deux. Pas le droit de répondre avant « Répondez ! », sinon le point ne compte pas.",
     "etape3Titre": "Dites qui a gagné",
-    "etape3Texte": "Deux secondes plus tard, l'écran demande qui a été le plus rapide : l'un, l'autre, égalité ou personne. C'est vous qui jugez, et c'est souvent là que le débat commence...",
+    "etape3Texte": "Juste après, l'écran demande qui a été le plus rapide : l'un, l'autre, égalité ou personne. C'est vous qui jugez, et c'est souvent là que le débat commence...",
     "apres": "Le score reste affiché en haut de l'écran pendant toute la partie. À la fin, vous voyez qui a gagné, combien de fois vous avez répondu en même temps et combien de questions sont restées sans réponse. Et le bouton de la revanche relance une partie avec des questions que vous n'avez pas encore eues !"
   },
   "section2": {

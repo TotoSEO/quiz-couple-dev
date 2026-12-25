@@ -44,7 +44,7 @@
     "dateAffichee": "{{j}} de {{mois}} de {{a}}",
     "lancer": "Calcular nuestra compatibilidad",
     "erreur": "Una de las dos fechas no existe. Comprobad el día y el mes elegidos.",
-    "aide": "El día y el mes dan el signo astrológico, el año da el signo chino, y los tres juntos dan el camino de vida."
+    "aide": "De ahí salen vuestros signos, los signos chinos y el camino de vida."
   },
   "signes": {
     "belier": "Aries ♈",

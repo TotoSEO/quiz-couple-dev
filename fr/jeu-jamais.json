@@ -6,19 +6,19 @@
     "badge": "Jeu pour couple",
     "title": "Je n'ai jamais | 100 questions à jouer en couple",
     "titleHighlight": "Je n'ai jamais",
-    "description": "Le grand classique des soirées, adapté pour les couples : 100 questions, chacun répond à son tour, et à la fin vous découvrez qui de vous deux a le plus de choses à avouer !"
+    "description": "Le grand classique des soirées, adapté pour les couples : 100 questions, chacun répond de son côté, et à la fin vous découvrez qui de vous deux a le plus de choses à avouer !"
   },
   "section1": {
     "title": "Explications du jeu « Je n'ai jamais »",
     "intro": "Le « Je n'ai jamais » est un jeu qu'on peut faire entre amis ou en couple. C'est un jeu très simple qui consiste à être confronté à des situations, et à simplement dire si « <strong>j'ai déjà</strong> » ou si « <strong>je n'ai jamais</strong> », justement. Par exemple : « Je n'ai jamais été à un mariage ».",
     "intro2": "Si vous répondez « j'ai déjà », c'est que vous avez déjà été à un mariage. Si vous répondez « je n'ai jamais », c'est que vous n'y avez jamais été. C'est tout simple, mais la plupart du temps ça ouvre au débat, ça rappelle des souvenirs et ça permet de passer un très bon moment à deux !",
     "intro3": "Voici comment fonctionne notre moteur de jeu ci-dessus :",
-    "etape1Titre": "Entrez vos prénoms et choisissez la longueur de la partie",
-    "etape1Texte": "Vous pouvez jouer en 15, 30 ou 100 questions. Si vous hésitez, prenez 15 : le jeu vous proposera de toute façon de continuer une fois arrivés au bout.",
+    "etape1Titre": "Entrez vos deux prénoms",
+    "etape1Texte": "Le jeu avance par paquets de dix questions. Au bout de dix, il vous dit qui a le plus avoué, et vous continuez ou vous vous arrêtez là. Il y en a 100 en tout.",
     "etape2Titre": "Lisez la question à voix haute",
     "etape2Texte": "Chaque question commence par « Je n'ai jamais ». Le mieux, c'est de la lire à voix haute, comme si vous jouiez avec de vraies cartes.",
-    "etape3Titre": "Répondez chacun votre tour",
-    "etape3Texte": "Le jeu indique à qui c'est le tour de répondre, puis demande « Et toi ? » à l'autre. Quand vous avez répondu tous les deux, on passe à la question suivante, et c'est l'autre qui commence.",
+    "etape3Titre": "Touchez votre réponse",
+    "etape3Texte": "Chacun touche sa bulle de son côté de l'écran. La première réponse reste cachée jusqu'à ce que l'autre ait répondu, puis les deux s'affichent en même temps. Celui qui commence change à chaque question.",
     "etape4Titre": "Regardez qui a le plus avoué",
     "etape4Texte": "À la fin de la partie, vous obtenez un graphique chacun, avec votre nombre de « j'ai déjà » et de « je n'ai jamais ». De quoi savoir une bonne fois pour toutes <a href=\"/test-liste-des-enfants-sages/\">qui de vous deux est le plus sage</a> !",
     "apres": "Vous l'avez compris, il n'y a <strong>ni gage ni alcool</strong> dans notre version : on répond, on en discute, et on passe à la suivante. Si vous préférez les parties où celui qui avoue doit payer, vous pouvez enchaîner en allant <a href=\"/gage-couple/\">faire tourner la roue et tirer un gage</a>, c'est le complément parfait."

@@ -14,8 +14,8 @@
   "testCommonPoints": {
     "title": "Test de puntos comunes en pareja: 153 preguntas, gratis",
     "shortTitle": "Test Puntos Comunes",
-    "description": "¡Mide tus puntos comunes con 153 preguntas! Respondan por turnos y descubran su nivel de compatibilidad.",
-    "metaDescription": "Test de puntos comunes para parejas con 153 preguntas para medir vuestra compatibilidad. Respondan por turnos. ¡Gratis y sin registro!"
+    "description": "¡Medid vuestros puntos en común con 153 preguntas! Responded los dos en la misma pantalla y descubrid vuestro nivel de compatibilidad.",
+    "metaDescription": "Test de puntos comunes para parejas con 153 preguntas para medir vuestra compatibilidad. Los dos en la misma pantalla. ¡Gratis y sin registro!"
   },
   "testCompatibilite": {
     "title": "Test de compatibilidad amorosa: ¿hechos el uno para el otro?",
@@ -188,7 +188,7 @@
     "title": "¿Qué preferirías? en pareja: 100 preguntas para jugar",
     "shortTitle": "¿Qué preferirías?",
     "description": "100 preguntas \"¿qué preferirías?\" para jugar en pareja. Elecciones imposibles que hacen reír, debatir y a veces dudar mucho.",
-    "metaDescription": "El juego de ¿qué preferirías? versión pareja: 100 dilemas imposibles, 15 o 30 por partida, en un solo móvil. Gratis y sin registro."
+    "metaDescription": "El juego de ¿qué preferirías? versión pareja: 100 dilemas imposibles, los dos en un solo móvil o a solas para retar al otro. Gratis y sin registro."
   },
   "quizVraiFaux": {
     "title": "Quiz verdadero o falso especial parejas | 100 preguntas",
@@ -379,8 +379,8 @@
   "jeuJamais": {
     "title": "Yo nunca: Juego interactivo y gratuito para parejas",
     "shortTitle": "Yo nunca",
-    "metaDescription": "100 preguntas de «yo nunca» pensadas para parejas. Respondéis por turnos, el juego cuenta las confesiones y revela quién de los dos ha vivido más. Gratis y sin registro.",
-    "description": "El gran clásico de las noches con amigos, reescrito para dos: respondéis por turnos y el resultado muestra quién tiene más que confesar."
+    "metaDescription": "100 preguntas de «yo nunca» pensadas para parejas. Cada uno responde en su lado, el juego cuenta las confesiones y revela quién de los dos ha vivido más. Gratis y sin registro.",
+    "description": "El gran clásico de las noches con amigos, reescrito para dos: cada uno responde en su lado y el resultado muestra quién tiene más que confesar."
   },
   "testCrush": {
     "title": "¿Amor o crush? Test online de 35 preguntas",
@@ -406,7 +406,7 @@
     "title": "Preguntas rápidas para parejas: el juego del 3, 2, 1, ¡ya!",
     "shortTitle": "Preguntas rápidas",
     "metaTitle": "Preguntas rápidas para parejas: el juego del 3, 2, 1, ¡ya!",
-    "metaDescription": "Una pregunta, una cuenta atrás y la respuesta correcta más rápida se lleva el punto. 75 preguntas rápidas para parejas, en 10, 20 o 30. Gratis, sin registro.",
+    "metaDescription": "Una pregunta, una cuenta atrás y la respuesta correcta más rápida se lleva el punto. 75 preguntas rápidas para parejas, hasta 30 por partida. Gratis.",
     "description": "Una pregunta, 3, 2, 1, ¡ya! La respuesta correcta más rápida se lleva el punto."
   },
   "jeuxParMessage": {
@@ -559,7 +559,7 @@
   "jeuDixMais": {
     "title": "Es un 10, pero... | El juego para parejas (60 cartas)",
     "shortTitle": "Es un 10, pero...",
-    "metaDescription": "El juego «Es un 10, pero...» en pareja: una persona perfecta, un defecto, y cada uno da su nueva nota del 0 al 10. 60 cartas, en secreto o a distancia. Gratis.",
+    "metaDescription": "El juego «Es un 10, pero...» en pareja: una persona perfecta, un defecto, y cada uno da su nueva nota del 0 al 10. 60 cartas, en un móvil o a distancia. Gratis.",
     "description": "Una persona perfecta y un defecto: cada uno da su nueva nota del 0 al 10 y luego comparáis."
   },
   "jeuSoireeCouples": {

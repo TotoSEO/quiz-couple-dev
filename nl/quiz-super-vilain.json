@@ -11,7 +11,7 @@
     "title": "Hoe de quiz werkt",
     "intro": "Het is een persoonlijkheidstest, maar dan met capes. De vragen zetten je in de schoenen van de slechterik op een halloweenavond: hoe je het feest binnenkomt, wie je handlangers zijn, hoe je lach klinkt, wat je doet als je verliest.",
     "p1": "Bijvoorbeeld: ‘Iemand verraadt je.’ of ‘Er belt een kind aan: “Snoep of een streek!”’ Elk antwoord telt mee voor een of twee van de acht schurken van de quiz. Aan het eind wint de schurk met de meeste punten, en de drie trekken die het sterkst uit je antwoorden naar voren komen, zie je als meters.",
-    "p2": "Speel je alleen, dan beantwoord je de vijftien vragen en ontdek je je schurk. Met z’n tweeën beantwoordt de eerste de hele reeks en geeft de telefoon door, waarna de tweede antwoordt zonder de antwoorden van de eerste te zien. De twee portretten staan dan naast elkaar, met het aantal gelijke antwoorden.",
+    "p2": "Speel je alleen, dan beantwoord je de vijftien vragen en ontdek je je schurk. Met zijn tweeën zien jullie dezelfde vraag en tikt ieder een antwoord aan op zijn eigen kant van het scherm. De twee portretten staan dan naast elkaar, met het aantal gelijke antwoorden.",
     "p3": "Met de afstandsmodus speel je ieder op je eigen telefoon: de een maakt het spel aan, de ander doet mee met de code, en na elke vraag zien jullie allebei de twee antwoorden."
   },
   "section2": {
@@ -50,7 +50,7 @@
     "faq2Q": "Hoe wordt de uitslag berekend?",
     "faq2A": "Elk antwoord geeft een of twee punten aan een of twee schurken. Aan het eind wordt elke schurk afgezet tegen het maximum dat hij kon krijgen, en de schurk met het hoogste percentage wint. De drie trekken die het vaakst terugkomen, zie je onder de uitslag.",
     "faq3Q": "Kun je hem met z’n tweeën doen?",
-    "faq3A": "Ja, om de beurt op dezelfde telefoon, of ieder op een eigen telefoon met de afstandsmodus. Aan het eind staan de twee portretten naast elkaar.",
+    "faq3A": "Ja, op dezelfde telefoon, ieder aan zijn eigen kant van het scherm, of ieder op een eigen telefoon met de afstandsmodus. Aan het eind staan de twee portretten naast elkaar.",
     "faq4Q": "Wat is het verschil met de quiz over het superschurkenduo?",
     "faq4A": "Hier krijgt ieder zijn eigen schurk. De duoquiz geeft ieder een rol (het brein, de chaosmaker, de krachtpatser, de charmeur, de schaduw, het hart) en het beroemde duo dat die twee rollen samen vormen. Die speel je alleen met z’n tweeën.",
     "faq5Q": "Worden mijn antwoorden opgeslagen?",

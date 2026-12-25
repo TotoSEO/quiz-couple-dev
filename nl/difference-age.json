@@ -58,7 +58,7 @@
     "jourMois": "{{j}} {{mois}}",
     "premier": "1",
     "lancer": "Bereken ons leeftijdsverschil",
-    "aide": "De data worden in deze browser bewaard: kom je terug op de pagina, dan staat je resultaat er meteen.",
+    "aide": "De data blijven in deze browser staan voor de volgende keer.",
     "erreurVide": "Kies de dag, de maand en het jaar van beide geboortedata.",
     "erreur": "Een van de data bestaat niet. Kijk de dag en de maand nog even na.",
     "erreurFutur": "Een van de data ligt in de toekomst. Kijk het jaar nog even na."

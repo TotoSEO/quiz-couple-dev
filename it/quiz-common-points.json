@@ -28,8 +28,8 @@
           "desc": "Il gioco si rivolge a ciascuno per nome per tutta la partita."
         },
         {
-          "title": "Rispondete a turno",
-          "desc": "Uno risponde alle 20 domande, passa il telefono, e l'altro risponde alle stesse, senza vedere le prime risposte."
+          "title": "Rispondete alla stessa domanda",
+          "desc": "Compare una volta sola per tutti e due: uno tocca la risposta a sinistra, l'altro a destra. Sapete subito se è un punto in comune."
         },
         {
           "title": "Confrontate",
@@ -93,7 +93,7 @@
     "faq": [
       {
         "q": "Come funziona il test dei punti in comune?",
-        "a": "Inserite i vostri due nomi, poi ognuno risponde alle stesse 20 domande, uno dopo l'altro, senza vedere le risposte dell'altro. Il gioco conta le risposte identiche e vi dà il punteggio. Le 20 domande sono pescate a caso tra 153, quindi ogni partita cambia."
+        "a": "Inserite i vostri due nomi, poi ogni domanda compare una volta sola per tutti e due: ognuno tocca la sua risposta dal suo lato dello schermo. Il gioco conta le risposte identiche e vi dà un primo punteggio dopo dieci domande, poi quello completo dopo venti. Le domande sono pescate a caso tra 153, quindi ogni partita cambia."
       },
       {
         "q": "Servono tante cose in comune per essere compatibili?",

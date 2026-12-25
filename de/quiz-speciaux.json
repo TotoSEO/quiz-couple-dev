@@ -64,7 +64,7 @@
   },
   "section3": {
     "title": "So wird gespielt",
-    "p1": "Alle diese Quiz spielt man auf dieselbe Art. Zu zweit beantwortet der Erste alle Fragen und gibt dann das Handy weiter. Der Zweite antwortet, ohne die Antworten des Ersten zu sehen. Ihr könnt auch allein spielen.",
+    "p1": "Alle diese Quiz funktionieren gleich. Zu zweit erscheint die Frage nur einmal, und jeder tippt seine Antwort auf seiner Seite des Bildschirms an. Ihr könnt auch allein spielen.",
     "p2": "Bei den Quiz zu eurer Zukunft zu zweit und bei den Weihnachts-Quiz bekommt ihr ein einziges Ergebnis als Paar. Das Quiz zeigt euch auch die Liste der Fragen, bei denen ihr euch nicht einig seid. Bei den Halloween-Quiz hat jeder sein eigenes Ergebnis. Sie haben auch einen Fernmodus, in dem jeder am eigenen Handy spielt.",
     "p3": "Ihr müsst kein Konto anlegen und nichts installieren. Eure Antworten werden nicht gespeichert, sie bleiben auf eurem Handy."
   },
@@ -79,7 +79,7 @@
     "q4": "Gibt es Weihnachts-Quiz?",
     "a4": "Ja, es gibt zwei. „Artig oder unartig?“ sagt euch, auf welcher Liste des Weihnachtsmanns ihr als Paar steht und wer artiger war. Das Quiz zu den Weihnachtsfiguren zeigt euch euer Duo, zum Beispiel den Weihnachtsmann und die Weihnachtsfrau. Von Mitte November bis Ende Dezember stehen sie am Anfang dieser Seite.",
     "q5": "Kann man aus der Ferne spielen?",
-    "a5": "Ja, bei den Halloween-Quiz. Einer von euch erstellt die Partie und der andere tritt mit einem Code bei. Dann antwortet jeder auf dem eigenen Handy. Die anderen Quiz spielt man an einem einzigen Handy, das ihr weitergebt."
+    "a5": "Ja, bei den Halloween-Quiz. Einer von euch erstellt die Partie und der andere tritt mit einem Code bei. Dann antwortet jeder auf dem eigenen Handy. Die anderen Quiz spielt ihr an einem einzigen Handy, jeder auf seiner Seite des Bildschirms."
   },
   "jsonLd": {
     "name": "Spaß-Quiz für Paare"
@@ -92,7 +92,7 @@
     },
     "vous": {
       "titre": "Eure Beziehung",
-      "intro": "In diesen Quiz geht es um eure Beziehung, so wie sie heute ist, zum Beispiel darum, wer bei euch entscheidet. Ihr könnt sie allein machen oder abwechselnd auf demselben Handy."
+      "intro": "Diese Quiz drehen sich um eure Beziehung, wie sie heute ist, zum Beispiel darum, wer bei euch entscheidet. Ihr könnt sie allein oder zu zweit auf demselben Bildschirm machen."
     }
   }
 }

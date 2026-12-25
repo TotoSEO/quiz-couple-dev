@@ -196,18 +196,12 @@
   },
   "moteur": {
     "noscript": "Dieser Test braucht JavaScript. Aktiviert es und ladet die Seite neu.",
-    "etape1": "Schritt 1 von 2",
-    "etape2": "Schritt 2 von 2",
-    "modes_titre": "Wählt euren Modus für den Reinheitstest: als Paar oder allein?",
-    "modes_sous": "50 Fragen in beiden Fällen. Der Modus ändert, was bewertet wird.",
-    "mode_action": "Diesen Modus wählen",
     "mode_solo_nom": "Jeder für sich",
     "mode_solo_desc": "Über dich: deine Vergangenheit, deine Leichen im Keller.",
     "mode_couple_nom": "Zu zweit als Paar",
     "mode_couple_desc": "Über euch beide: was ihr zusammen gemacht habt.",
     "age_titre_solo": "Bist du über 16?",
     "age_titre_couple": "Seid ihr über 16?",
-    "age_sous": "Die Antwort ändert nur, welche Fragen gestellt werden. Die Version für alle lässt alles rund um expliziten Sex und Drogen weg und behält Lügen, Familie, Partys und Geheimnisse.",
     "age_oui": "Ja, 16 oder älter",
     "age_oui_sous": "Vollständige Version, ungefiltert",
     "age_non": "Nein, unter 16",
@@ -263,7 +257,11 @@
     "changer_mode": "← Modus wechseln",
     "erreur_titre": "Die Fragen wurden nicht geladen",
     "numero": "Nr. {n}",
-    "cat_detail": "{pts} von {max} Punkten"
+    "cat_detail": "{pts} von {max} Punkten",
+    "modes_court": "50 Fragen, eine Punktzahl. Wo stehst du?",
+    "mitemps": "Schon die Hälfte!",
+    "mitemps_texte": "Punkte bis jetzt. Noch {n} Fragen bis zum Urteil!",
+    "mitemps_suite": "Weiter"
   },
   "meta": {
     "titre": "Reinheitstest: 50 Fragen, allein oder als Paar | Kostenlos",

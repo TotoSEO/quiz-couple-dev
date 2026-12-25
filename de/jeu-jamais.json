@@ -6,19 +6,19 @@
     "badge": "Spiel für Paare",
     "title": "Ich hab noch nie: 100 Fragen für Paare",
     "titleHighlight": "Ich hab noch nie",
-    "description": "Der große Partyklassiker, angepasst für Paare: 100 Fragen, ihr antwortet abwechselnd, und am Ende seht ihr, wer von euch am meisten zu gestehen hat!"
+    "description": "Der große Partyklassiker, angepasst für Paare: 100 Fragen, jeder antwortet auf seiner Seite, und am Ende seht ihr, wer von euch am meisten zu gestehen hat!"
   },
   "section1": {
     "title": "So funktioniert das Spiel „Ich hab noch nie“",
     "intro": "„Ich hab noch nie“ ist ein Spiel, das man mit Freunden oder als Paar spielen kann. Es ist ein sehr einfaches Spiel: man bekommt Situationen vorgelegt und sagt einfach, ob „<strong>hab ich schon</strong>“ oder eben „<strong>hab ich noch nie</strong>“. Zum Beispiel: „Ich hab noch nie eine Hochzeit besucht“.",
     "intro2": "Wenn ihr „hab ich schon“ antwortet, wart ihr also schon mal auf einer Hochzeit. Antwortet ihr „hab ich noch nie“, dann eben nicht. Klingt banal, aber meistens entsteht genau daraus eine Diskussion, alte Erinnerungen kommen hoch, und man verbringt einen richtig schönen Abend zu zweit!",
     "intro3": "So funktioniert unser Spiel hier oben:",
-    "etape1Titre": "Namen eingeben und Länge der Runde wählen",
-    "etape1Texte": "Ihr könnt mit 15, 30 oder 100 Fragen spielen. Wenn ihr unsicher seid, nehmt 15: das Spiel bietet euch am Ende sowieso an, weiterzumachen.",
+    "etape1Titre": "Gebt eure beiden Vornamen ein",
+    "etape1Texte": "Das Spiel geht in Zehnerschritten voran. Nach zehn Fragen sagt es euch, wer am meisten gestanden hat, und ihr macht weiter oder hört auf. Insgesamt gibt es 100.",
     "etape2Titre": "Die Frage laut vorlesen",
     "etape2Texte": "Jede Frage beginnt mit „ich hab noch nie“. Am besten liest man sie laut vor, so als würdet ihr mit echten Karten spielen.",
-    "etape3Titre": "Abwechselnd antworten",
-    "etape3Texte": "Das Spiel zeigt an, wer mit Antworten dran ist, und fragt dann den anderen „und du?“. Wenn beide geantwortet haben, geht es zur nächsten Frage, und der andere fängt an.",
+    "etape3Titre": "Tippt eure Antwort an",
+    "etape3Texte": "Jeder tippt seine Blase auf seiner Seite des Bildschirms an. Die erste Antwort bleibt verdeckt, bis der andere geantwortet hat, dann erscheinen beide gleichzeitig. Wer anfängt, wechselt bei jeder Frage.",
     "etape4Titre": "Schauen, wer mehr gestanden hat",
     "etape4Texte": "Am Ende bekommt jeder von euch ein Diagramm mit seiner Zahl an „hab ich schon“ und „hab ich noch nie“. Damit ist ein für alle Mal geklärt, <a href=\"/de/artig-oder-unartig-test/\">wer von euch beiden artiger war</a>!",
     "apres": "Ihr merkt schon: in unserer Version gibt es <strong>weder Alkohol noch Pfänder</strong>. Man antwortet, redet kurz darüber, und weiter geht's. Wenn ihr lieber Runden mögt, in denen ein Geständnis etwas kostet, könnt ihr danach <a href=\"/de/pfaender-fuer-paare/\">das Rad drehen und ein Pfand ziehen</a>, das passt perfekt dazu."

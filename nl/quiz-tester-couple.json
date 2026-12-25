@@ -2,7 +2,7 @@
   "hero": {
     "badge": "Gratis • Zonder account • 5 min",
     "title": "Relatietest: hoe stevig is jullie relatie?",
-    "description": "20 vragen om te zien hoe stevig jullie relatie is. Samen op één telefoon of om de beurt: jullie kiezen zelf hoe je speelt.",
+    "description": "20 vragen om te zien hoe stevig jullie relatie is, alleen of samen op hetzelfde scherm. Na tien krijg je een eerste uitslag.",
     "duration": "5 minuten",
     "players": "2 spelers",
     "questions": "20 vragen",
@@ -17,7 +17,7 @@
     "plus": [
       {
         "titre": "Een relatietest om samen te doen, ook op afstand",
-        "texte": "<p>De test doe je met z'n tweeën, maar niet per se op dezelfde plek. Op één telefoon kunnen jullie samen met één stem antwoorden, of om de beurt zodat ieder een eigen score krijgt. En zitten jullie ver uit elkaar, dan laat de afstandsmodus jullie allebei op de eigen telefoon antwoorden: een van jullie maakt het spel aan, de ander doet mee met een code, en jullie twee antwoorden verschijnen bij elke vraag naast elkaar.</p>"
+        "texte": "<p>Je kunt de test alleen doen, of samen met ieder een eigen score. Samen verschijnt elke vraag maar één keer: de een tikt links op het scherm een antwoord aan, de ander rechts. En zijn jullie ver van elkaar, dan antwoordt met de afstandsmodus ieder op een eigen telefoon: de een maakt het spel aan, de ander doet mee met een code, en jullie antwoorden staan bij elke vraag naast elkaar.</p>"
       }
     ]
   },
@@ -157,16 +157,16 @@
     "card4Text": "Los van de score is het gewoon een leuk moment met z'n tweeën.",
     "howTitle": "Hoe werkt onze relatietest?",
     "step1Title": "Kies hoe jullie spelen",
-    "step1Text": "ALLEEN OF SAMEN op één telefoon, of OM DE BEURT",
-    "step2Title": "Beantwoord de vragen",
+    "step1Text": "Alleen, of samen met jullie namen en ieder een eigen score",
+    "step2Title": "Antwoord, op hetzelfde scherm als jullie met z'n tweeën zijn",
     "step2Text": "Beantwoord de 20 vragen, verdeeld over de vijf pijlers",
     "step3Title": "Bekijk jullie score",
-    "step3Text": "Jullie niveau op tien treden, de uitsplitsing in vijf pijlers, en in de modus om de beurt ook een score per persoon",
+    "step3Text": "Jullie niveau op tien treden, de uitsplitsing in vijf pijlers, en samen ook een score per persoon",
     "faqTitle": "Veelgestelde vragen over de relatietest",
     "faq1Q": "Is de relatietest gratis?",
     "faq1A": "Ja, onze relatietest is 100% gratis en je hebt geen account nodig. Je kunt hem zo vaak doen als je wilt, om te zien hoe jullie relatie verandert.",
     "faq2Q": "Hoe lang duurt de relatietest?",
-    "faq2A": "Ongeveer 5 minuten. Er zijn 20 vragen, die jullie in één keer samen beantwoorden (alleen of samen) of om de beurt.",
+    "faq2A": "Alleen duurt de test ongeveer drie minuten, samen iets langer. Er zijn 20 vragen en na tien krijg je een eerste uitslag: je kunt daar stoppen, of doorgaan voor een preciezere score.",
     "faq3Q": "Hoe wordt de score berekend?",
     "faq3A": "Elke vraag heeft een gewicht dat past bij hoe belangrijk ze is voor een stevige relatie, en elk antwoord een waarde die past bij wat het zegt. De score is wat jullie antwoorden opleveren ten opzichte van het maximum, als percentage, en dat percentage valt in een van tien niveaus.",
     "faq4Q": "Onze score is laag, moeten we ons zorgen maken?",

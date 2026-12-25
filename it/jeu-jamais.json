@@ -6,19 +6,19 @@
     "badge": "Gioco per coppie",
     "title": "Non ho mai | 100 domande da giocare in coppia",
     "titleHighlight": "Non ho mai",
-    "description": "Il grande classico delle serate, adattato per le coppie: 100 domande, rispondete a turno, e alla fine scoprite chi di voi due ha più cose da confessare!"
+    "description": "Il grande classico delle serate, adattato per le coppie: 100 domande, ognuno risponde dal suo lato, e alla fine scoprite chi di voi due ha più cose da confessare!"
   },
   "section1": {
     "title": "Come funziona il gioco «Non ho mai»",
     "intro": "Il «Non ho mai» è un gioco che si può fare tra amici o in coppia. È un gioco molto semplice: ti trovi davanti a delle situazioni e devi solo dire se «<strong>l'ho fatto</strong>» o se «<strong>non l'ho mai fatto</strong>», appunto. Per esempio: «Non ho mai partecipato a un matrimonio».",
     "intro2": "Se rispondi «l'ho fatto», vuol dire che a un matrimonio hai già partecipato. Se rispondi «non l'ho mai fatto», vuol dire che non ti è mai capitato. È semplicissimo, ma il più delle volte apre un dibattito, fa tornare in mente dei ricordi e fa passare un bellissimo momento in due!",
     "intro3": "Ecco come funziona il nostro motore di gioco qui sopra:",
-    "etape1Titre": "Inserite i nomi e scegliete la lunghezza della partita",
-    "etape1Texte": "Potete giocare in 15, 30 o 100 domande. Se siete indecisi, partite da 15: il gioco vi proporrà comunque di continuare una volta arrivati in fondo.",
+    "etape1Titre": "Inserite i vostri due nomi",
+    "etape1Texte": "Il gioco va avanti a gruppi di dieci domande. Dopo dieci vi dice chi ha confessato di più, e continuate o vi fermate lì. In tutto sono 100.",
     "etape2Titre": "Leggete la domanda ad alta voce",
     "etape2Texte": "Ogni domanda comincia con «non ho mai». La cosa migliore è leggerla ad alta voce, come se giocaste con delle carte vere.",
-    "etape3Titre": "Rispondete uno alla volta",
-    "etape3Texte": "Il gioco indica a chi tocca rispondere, poi chiede «e tu?» all'altro. Quando avete risposto entrambi, si passa alla domanda successiva, e comincia l'altro.",
+    "etape3Titre": "Toccate la vostra risposta",
+    "etape3Texte": "Ognuno tocca la sua bolla dal suo lato dello schermo. La prima risposta resta nascosta finché l'altro non ha risposto, poi compaiono tutte e due insieme. Chi inizia cambia a ogni domanda.",
     "etape4Titre": "Guardate chi ha confessato di più",
     "etape4Texte": "Alla fine della partita, ognuno riceve un grafico con il suo numero di «l'ho fatto» e di «non l'ho mai fatto». Così scoprirete una volta per tutte <a href=\"/it/test-lista-dei-buoni-e-cattivi/\">chi di voi due è stato più buono</a>!",
     "apres": "Come avrete capito, nella nostra versione non ci sono <strong>né alcol né penitenze</strong>: si risponde, se ne parla, e si passa alla successiva. Se preferite le partite in cui chi confessa deve pagare, potete continuare andando a <a href=\"/it/penitenze-di-coppia/\">girare la ruota e pescare una penitenza</a>, è il seguito perfetto."

@@ -288,23 +288,95 @@ var QuizEngine = (function() {
     return g ? g.replace(/\{\{a\}\}/g, a).replace(/\{\{b\}\}/g, b) : '';
   }
 
+  // ─── L'écran de départ, refait le 24 décembre 2026 ─────────
+  // Thomas : « Améliorer visuellement sur chaque page l'encart de démarrage
+  // [...] que ça donne envie de cliquer ». Le test arrive désormais juste sous
+  // le titre de la page (testEnTete, generate.js) et son écran de départ est
+  // une affiche : la photo de la page en tête, les deux personnages posés
+  // dessus, le titre, deux pastilles qui disent la vraie longueur, et le
+  // bouton, dans le premier écran d'un téléphone. Les mises en garde et le
+  // mode à distance passent sous le bouton. Voir docs/jouabilite/REFONTE.md.
+  function racineMoteur() { return document.getElementById('quiz-engine') || document.querySelector('[data-quiz]'); }
+
+  // La photo de la page et les deux personnages (badgeDepart). Le conteneur
+  // du moteur porte l'adresse de la photo (data-photo, data-photo-set) ; sans
+  // elle, un fond de couleur. La même photo est déjà dans la page avant le
+  // moteur (partials/quiz-loading.ejs) : elle ne clignote pas.
+  // La première affiche prend la place de celle que la page porte déjà
+  // (quiz-loading.ejs) : aucun fondu, sinon elle disparaît puis revient.
+  var affichesVues = 0;
+  function arriveeAffiche() { return affichesVues++ ? ' animate-fade-in' : ''; }
+  function promesse(repli) {
+    return ((racineMoteur() || {}).dataset || {}).promesse || repli || '';
+  }
+  function sceneDepart(poses) {
+    var d = (racineMoteur() || {}).dataset || {};
+    var scene = el('div', 'qd-scene' + (d.photo ? '' : ' qd-scene--unie') + (d.dessin ? ' qd-scene--dessin' : ''));
+    scene.setAttribute('aria-hidden', 'true');
+    if (d.photo) {
+      var img = document.createElement('img');
+      img.className = 'qd-photo';
+      if (d.photoSet) { img.sizes = QD_TAILLES; img.srcset = d.photoSet; }
+      img.src = d.photo;
+      img.alt = '';
+      img.width = 1200; img.height = 630;
+      img.decoding = 'async';
+      scene.appendChild(img);
+    }
+    // Une image déjà dessinée avec les deux personnages n'en reçoit pas deux de plus.
+    if (mascottesDispo() && !d.dessin) {
+      var p = poses || ['salut', 'mignon'];
+      var duo = el('div', 'qd-duo');
+      duo.innerHTML = mascotteSvg('rose', p[0], 76) + mascotteSvg('violet', p[1], 84);
+      scene.appendChild(duo);
+    }
+    return scene;
+  }
+  // La largeur affichée de la photo, la même que dans le préchargement de
+  // base.ejs : elle change là-bas et ici en même temps.
+  var QD_TAILLES = '(min-width: 768px) 340px, calc(100vw - 36px)';
+
+  // Très peu de texte (Thomas, le même jour : « y'a beaucoup de texte au
+  // lancement, beaucoup trop ») : une phrase, ce que la page promet
+  // (data-promesse, common.json), les pastilles, le bouton, et au plus une
+  // ligne en petit dessous. Une explication ne va jamais ici : le premier
+  // écran du jeu montre comment on joue.
+  //   o.titre  : le titre quand la page n'a pas de promesse
+  //   o.bouton, o.onStart
+  //   o.meta   : les pastilles (pastilleMeta)
+  //   o.corps  : ce qu'il faut remplir ou choisir avant de commencer
+  //   o.note   : une ligne en petit sous le bouton
+  // ajoute(noeud) pose un bloc de plus sous le bouton (le mode à distance).
+  // Après un choix de mode, un écran sans rien à remplir ne servirait qu'à
+  // faire toucher « Commencer » une seconde fois : le test part tout de suite.
   function ecranDepart(o) {
-    var wrap = el('div', 'quiz-engine quiz-setup-screen animate-fade-in');
+    var corps = (o.corps || []).filter(Boolean);
+    if (departDirect && !corps.length && !o.aRemplir) {
+      departDirect = false;
+      if (o.onStart) setTimeout(o.onStart, 0);
+      var vide = el('div', 'quiz-engine qd-direct');
+      return { wrap: vide, bouton: el('button'), meta: null, ajoute: function () {} };
+    }
+    departDirect = false;
+    var wrap = el('div', 'quiz-engine quiz-setup-screen qd' + arriveeAffiche());
     wrap.appendChild(badgeDepart(o.iconeSvg, o.icone || '📝', 'mb-6', o.poses));
-    wrap.appendChild(titreSurligne(o.titre));
-    if (o.desc) wrap.appendChild(el('p', 'text-muted-foreground mb-6 text-center', esc(insecables(o.desc))));
-    // La pastille « N questions, M min » se lit avec la description : sous
-    // elle, le formulaire mene droit au bouton de depart.
+    var zone = el('div', 'qd-corps');
+    zone.appendChild(titreSurligne(promesse(o.titre)));
     var metaEl = null;
-    if (o.meta) { metaEl = el('div', 'quiz-setup-meta', o.meta); wrap.appendChild(metaEl); }
-    (o.corps || []).forEach(function(n) { if (n) wrap.appendChild(n); });
+    if (o.meta) { metaEl = el('div', 'quiz-setup-meta', o.meta); zone.appendChild(metaEl); }
+    corps.forEach(function(n) { zone.appendChild(n); });
     var btn = el('button', 'btn btn-cta btn-gradient quiz-setup-start-btn', esc(o.bouton || ''));
     btn.type = 'button';
     if (o.onStart) btn.addEventListener('click', o.onStart);
-    wrap.appendChild(btn);
+    zone.appendChild(btn);
+    if (o.note) zone.appendChild(el('p', 'qd-note', esc(insecables(o.note))));
+    wrap.appendChild(zone);
     brancherEntree(wrap, btn);
-    return { wrap: wrap, bouton: btn, meta: metaEl };
+    return { wrap: wrap, bouton: btn, meta: metaEl, ajoute: function (n) { if (n) zone.appendChild(n); } };
   }
+  // Posé par le choix d'un mode (ecranModes) : l'écran de départ qui suit est
+  // sauté s'il n'a rien à demander.
+  var departDirect = false;
 
   // Les jeux saisissaient leurs prenoms dans un <form> : la touche Entree
   // lancait la partie. Les ecrans de depart n'ont pas de formulaire, on
@@ -317,13 +389,30 @@ var QuizEngine = (function() {
     });
   }
 
-  // Pastille « N questions • 5 min », commune a tous les ecrans de depart.
-  // La duree par defaut vaut pour les tests courts. Les jeux qui durent
-  // vraiment plus longtemps passent la leur, pour ne pas annoncer cinq minutes
-  // sur une page qui en promet dix juste en dessous.
-  function pastilleMeta(n, mot, duree) {
-    return '📝 ' + n + espMots() + esc(mot || tg('meta.questionsWord', 'questions')) +
-      ' &bull; ⏱ ' + esc(duree || tg('meta.duration', '5 min'));
+  // Les pastilles de l'écran de départ : le nombre de questions et la durée.
+  // Jusqu'au 24 décembre 2026, chaque page annonçait « 5 min », pour des
+  // médianes de 2 à 16 minutes : un test plus long qu'annoncé fait partir les
+  // gens. La durée vient de la page quand elle est mesurée (data-duree, en
+  // minutes, DUREES de config.js), sinon du nombre de questions.
+  function dureeEstimee(n, secondes) { return Math.max(1, Math.round(n * (secondes || 12) / 60)); }
+  function pastilleMeta(n, mot, duree, moteur) {
+    var t = longueurDe(n, duree, etapesDe(moteur, +n)[0]);
+    return '<span class="qd-puce"><span aria-hidden="true">📝</span> ' + esc(t.n) + espMots() + esc(mot || tg('meta.questionsWord', 'questions')) + '</span>' +
+      '<span class="qd-puce"><span aria-hidden="true">⏱</span> ' + esc(t.min) + '</span>';
+  }
+  // Un jeu sans fin : ce qu'il contient, et on s'arrête quand on veut.
+  function pastilleLibre(n, mot) {
+    return '<span class="qd-puce"><span aria-hidden="true">📝</span> ' + n + espMots() + esc(mot) + '</span>' +
+      '<span class="qd-puce"><span aria-hidden="true">⏱</span> ' + esc(tg('qd.libre', 'à votre rythme')) + '</span>';
+  }
+  // Un test qui donne un premier résultat en route l'annonce : « 10 à 20
+  // questions », « 2 à 4 min ». On sait à quoi l'on s'engage.
+  function longueurDe(n, duree, etape, secondes) {
+    var d = (racineMoteur() || {}).dataset || {};
+    var min = typeof duree === 'number' && duree > 0 ? duree : (!duree && +d.duree) || dureeEstimee(+n || 20, secondes);
+    function entre(a, b) { return a === b ? String(b) : tg('qd.entre', '{{a}} à {{b}}').replace('{{a}}', a).replace('{{b}}', b); }
+    if (!etape) return { n: String(n), min: typeof duree === 'string' ? duree : minutesTexte(min) };
+    return { n: entre(etape, n), min: minutesTexte(entre(Math.max(1, Math.round(min * etape / n)), min)) };
   }
 
   // ─── Prenom injecte dans le texte d'une question ──────────
@@ -351,52 +440,52 @@ var QuizEngine = (function() {
   //   titre / desc : l'accroche commune
   //   modes        : [{ id, emoji, titre, desc, meta }]
   //   onChoix      : recoit l'identifiant du mode retenu
+  // Un mode s'écrit en deux mots et une ligne : « Seul(e) », « 20 questions ·
+  // 4 min ». Les textes sont communs à toutes les pages (qd.* de
+  // quizGames.json) ; un mode qui n'y figure pas garde les siens.
+  var GENRE_DU_MODE = { homme: 'violet', femme: 'rose', garcon: 'violet', fille: 'rose' };
+  function ligneDuMode(m) {
+    var id = m.id, titre = tg('qd.' + id, ''), ligne = tg('qd.' + id + 'Desc', '');
+    if (titre.indexOf('qd.') === 0) titre = '';
+    if (ligne.indexOf('qd.') === 0) ligne = '';
+    if (!ligne && m.nb) {
+      var t = longueurDe(m.nb, id === 'duo' ? Math.max(dureeEstimee(m.nb, SECONDES_A_DEUX), +((racineMoteur() || {}).dataset || {}).duree || 0) : 0, m.sansEtape ? 0 : (m.etape || rythme(m.nb)[0]));
+      ligne = tg('qd.longueur', '{{n}} questions · {{m}}').replace('{{n}}', t.n).replace('{{m}}', t.min);
+    }
+    return { titre: titre || m.titre || '', ligne: GENRE_DU_MODE[id] ? '' : ligne };
+  }
+  // Le choix d'un mode : la même affiche, et une grande touche par mode. Un
+  // mode qui n'a rien d'autre à demander lance la première question.
   function ecranModes(o) {
-    var wrap = el('div', 'quiz-engine quiz-setup-screen quiz-modes animate-fade-in');
-    wrap.appendChild(badgeDepart(null, o.icone || '🎲', 'mb-6'));
-    wrap.appendChild(titreSurligne(o.titre));
-    if (o.desc) wrap.appendChild(el('p', 'text-muted-foreground mb-6 text-center', esc(o.desc)));
-
-    // Deux presentations : la liste horizontale, quand les formats ont des noms
-    // longs a expliquer, et les grandes cartes, quand le nom du mode tient en un
-    // mot et merite d'etre lu en premier.
-    var grand = !!o.grand;
-    // Trois formats tiennent sur une ligne au-dessus de la coupure mobile ;
-    // en dessous, la grille repasse a une colonne comme pour deux.
-    var trois = (o.modes || []).length > 2;
-    // Certains tests nomment leurs formats par une phrase et non par un mot :
-    // la taille geante calibree pour SOLO et DUO coupait alors les mots en
-    // deux sur mobile. Au-dela de quatorze caracteres on passe en noms longs.
-    var longs = (o.modes || []).some(function (m) { return (m.titre || '').length > 14; });
-    var liste = el('div', grand
-      ? ('choix-modes' + (trois ? ' choix-modes--trois' : '') + (longs ? ' choix-modes--longs' : ''))
-      : 'quiz-modes-liste');
-    (o.modes || []).forEach(function(m) {
-      var carte = el('button', grand
-        ? 'choix-mode choix-mode--' + m.id
-        : 'quiz-mode-carte quiz-mode-carte--' + m.id);
+    var wrap = el('div', 'quiz-engine quiz-setup-screen quiz-modes qd' + arriveeAffiche());
+    wrap.appendChild(badgeDepart(null, o.icone || '🎲', 'mb-6', o.poses));
+    var zone = el('div', 'qd-corps');
+    zone.appendChild(titreSurligne(promesse(o.titre)));
+    var modes = o.modes || [];
+    // Homme ou femme : la question se lit au-dessus des deux touches. Seul(e)
+    // ou à deux : les touches se suffisent.
+    var genres = modes.some(function (m) { return GENRE_DU_MODE[m.id]; });
+    if (genres && o.titre && promesse('')) zone.appendChild(el('p', 'qd-question', esc(insecables(o.titre))));
+    var liste = el('div', 'qd-modes' + (genres ? ' qd-modes--genre' : ''));
+    modes.forEach(function(m, i) {
+      var t = ligneDuMode(m);
+      var carte = el('button', 'qd-mode qd-mode--' + (i + 1) + ' qd-mode--' + m.id);
       carte.type = 'button';
-      if (grand) {
-        carte.setAttribute('aria-label',
-          (m.titre || '') + deuxPoints() + (m.desc || '') + (m.meta ? '. ' + m.meta : ''));
-        carte.innerHTML =
-          '<span class="choix-mode-nom">' + esc(m.titre || '') + '</span>' +
-          '<span class="choix-mode-desc">' + esc(m.desc || '') + '</span>' +
-          (m.meta ? '<span class="choix-mode-score">' + esc(m.meta) + '</span>' : '');
-      } else {
-        carte.innerHTML =
-          '<span class="quiz-mode-emoji" aria-hidden="true">' + esc(m.emoji || '▶') + '</span>' +
-          '<span class="quiz-mode-corps">' +
-            '<span class="quiz-mode-titre">' + esc(m.titre || '') + '</span>' +
-            '<span class="quiz-mode-desc">' + esc(m.desc || '') + '</span>' +
-            (m.meta ? '<span class="quiz-mode-meta">' + esc(m.meta) + '</span>' : '') +
-          '</span>' +
-          '<span class="quiz-mode-fleche" aria-hidden="true">→</span>';
-      }
-      carte.addEventListener('click', function() { if (o.onChoix) o.onChoix(m.id); });
+      var perso = GENRE_DU_MODE[m.id];
+      var dessin = perso ? mascotteSvg(perso, perso === 'rose' ? 'salut' : 'mignon', 54)
+        : m.id === 'solo' ? mascotteSvg('rose', 'salut', 44)
+        : m.id === 'duo' ? mascotteSvg('rose', 'salut', 38) + mascotteSvg('violet', 'mignon', 42) : '';
+      carte.innerHTML =
+        '<span class="qd-mode-picto" aria-hidden="true">' + (dessin || esc(m.emoji || '▶')) + '</span>' +
+        '<span class="qd-mode-corps"><span class="qd-mode-titre">' + esc(insecables(t.titre)) + '</span>' +
+          (t.ligne ? '<span class="qd-mode-ligne">' + esc(insecables(t.ligne)) + '</span>' : '') + '</span>' +
+        (genres ? '' : '<span class="qd-mode-fleche" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></span>');
+      carte.addEventListener('click', function() { departDirect = true; if (o.onChoix) o.onChoix(m.id); });
       liste.appendChild(carte);
     });
-    wrap.appendChild(liste);
+    if (genres && o.nb) zone.insertBefore(el('div', 'quiz-setup-meta', pastilleMeta(o.nb, null, null, { apercu: 1, arrete: 1, sansEtape: o.sansEtape })), zone.querySelector('.qd-question') || liste);
+    zone.appendChild(liste);
+    wrap.appendChild(zone);
     return wrap;
   }
 
@@ -470,76 +559,72 @@ var QuizEngine = (function() {
     if (memoire !== 0 && memoire !== 1) memoire = null;
     // Une valeur donnee par le moteur (un retour en arriere, la carte « moi »
     // deja remplie) l'emporte sur les prenoms gardes.
+    // Le quiz des ados ne garde aucun prénom et n'en reprend aucun.
+    if ((racineMoteur() || { dataset: {} }).dataset.quiz === 'ado') memoire = null;
     var garde = memoire !== null && !o.valeur ? prenomsGardes()[memoire] : null;
+    var nomRang = o.libelle || tg('playerSetup.player' + ((o.rang || 0) + 1), 'Joueur ' + ((o.rang || 0) + 1));
     var carte = el('div', 'quiz-player-card' +
       (numero ? ' quiz-player-card--j' + (o.rang + 1) : '') +
       (o.genre ? ' quiz-player-card--genre' : '') +
       (o.classe ? ' ' + o.classe : ''));
-    var tete = el('div', 'quiz-player-tete');
-    if (numero) {
-      var pastille = el('span', 'quiz-player-number', String(o.rang + 1));
-      pastille.setAttribute('aria-hidden', 'true');
-      tete.appendChild(pastille);
-    }
-    var libelle = el('label', 'quiz-player-libelle',
-      esc(o.libelle || tg('playerSetup.player' + ((o.rang || 0) + 1), 'Joueur ' + ((o.rang || 0) + 1))));
-    libelle.setAttribute('for', o.id);
-    tete.appendChild(libelle);
-    carte.appendChild(tete);
-
-    var ligne = el('div', 'quiz-player-ligne');
     var champ = el('input', 'input quiz-player-champ');
     champ.type = 'text';
     champ.id = o.id;
     champ.maxLength = o.maxLength || 20;
     champ.autocomplete = o.autocomplete || 'off';
-    champ.placeholder = o.placeholder || tg('playerSetup.firstName', 'Prénom');
+    champ.placeholder = o.placeholder || (tg('playerSetup.firstName', 'Prénom') + (numero ? espMots() + (o.rang + 1) : ''));
     if (o.valeur) champ.value = o.valeur;
     else if (garde && garde.nom) champ.value = garde.nom.slice(0, champ.maxLength);
-    // Le genre affiche sur la carte part avec le prenom (sans boutons de
-    // genre, le prenom part seul).
+    // Le genre affiche sur la carte part avec le prenom (sans choix du
+    // personnage, le prenom part seul).
     var genreActuel = null;
     if (memoire !== null) {
       champ.addEventListener('input', function () {
         garderPrenom(memoire, o.genre ? { nom: champ.value, genre: genreActuel } : { nom: champ.value });
       });
     }
-    ligne.appendChild(champ);
+    var libelle = el('label', numero ? 'sr-only' : 'quiz-player-libelle', esc(nomRang));
+    libelle.setAttribute('for', o.id);
+    carte.appendChild(libelle);
 
-    if (o.genre) {
-      var groupe = el('div', 'quiz-player-genre');
-      groupe.setAttribute('role', 'group');
-      groupe.setAttribute('aria-label', tg('playerSetup.gender', 'Genre'));
-      var boutons = {};
-      var choisir = function (genre) {
-        genreActuel = genre || null;
-        ['homme', 'femme'].forEach(function (k) {
-          var oui = k === genre;
-          boutons[k].className = 'gender-btn' + (oui ? ' gender-btn-selected gender-btn-' + (k === 'homme' ? 'male' : 'female') : '');
-          boutons[k].setAttribute('aria-pressed', oui ? 'true' : 'false');
+    // Le personnage du joueur (24 decembre 2026, a la place de la pastille du
+    // numero et des deux boutons 👨 👩) : rose pour le premier, violet pour le
+    // second. Quand le test se sert du genre, on touche le personnage pour le
+    // changer (rose : une femme, violet : un homme) ; ne rien toucher ne dit
+    // rien (genre null), comme avant.
+    var avatar = null;
+    function dessine() {
+      if (!avatar) return;
+      var qui = genreActuel === 'homme' ? 'violet' : genreActuel === 'femme' ? 'rose' : (o.rang === 1 ? 'violet' : 'rose');
+      avatar.innerHTML = (mascotteSvg(qui, 'salut', 44) || esc(String((o.rang || 0) + 1))) +
+        (o.genre ? '<span class="qd-avatar-change" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h14l-3.5-3.5M20 15H6l3.5 3.5"/></svg></span>' : '');
+      if (o.genre) avatar.setAttribute('aria-label', nomRang + deuxPoints() + tg(qui === 'violet' ? 'playerSetup.male' : 'playerSetup.female', qui === 'violet' ? 'Homme' : 'Femme') + '. ' + tg('playerSetup.changePerso', 'Changer de personnage'));
+    }
+    if (numero || o.genre) {
+      avatar = el(o.genre ? 'button' : 'span', 'qd-avatar');
+      if (o.genre) {
+        avatar.type = 'button';
+        avatar.addEventListener('click', function () {
+          var montre = genreActuel || (o.rang === 1 ? 'homme' : 'femme');
+          genreActuel = montre === 'homme' ? 'femme' : 'homme';
+          dessine();
+          avatar.classList.remove('qd-avatar--saute'); void avatar.offsetWidth; avatar.classList.add('qd-avatar--saute');
+          if (o.surGenre) o.surGenre(genreActuel);
+          if (memoire !== null) garderPrenom(memoire, { genre: genreActuel });
         });
-      };
-      [['homme', '👨', 'playerSetup.male', 'Homme'], ['femme', '👩', 'playerSetup.female', 'Femme']].forEach(function (g) {
-        var b = el('button', 'gender-btn', g[1]);
-        var nom = tg(g[2], g[3]);
-        b.type = 'button';
-        b.setAttribute('aria-label', nom);
-        b.title = nom;
-        b.addEventListener('click', function () {
-          choisir(g[0]);
-          if (o.surGenre) o.surGenre(g[0]);
-          if (memoire !== null) garderPrenom(memoire, { genre: g[0] });
-        });
-        boutons[g[0]] = b;
-        groupe.appendChild(b);
-      });
+      } else avatar.setAttribute('aria-hidden', 'true');
       // Le genre garde ne revient qu'avec son prenom : seul, il ne dirait pas
       // a qui il appartient.
       var genreGarde = !o.genreChoisi && garde && garde.nom ? garde.genre : null;
-      choisir(o.genreChoisi || genreGarde || null);
-      if (genreGarde && o.surGenre) o.surGenre(genreGarde);
-      ligne.appendChild(groupe);
+      if (o.genre) {
+        genreActuel = o.genreChoisi || genreGarde || null;
+        if (genreGarde && o.surGenre) o.surGenre(genreGarde);
+      }
+      dessine();
     }
+    var ligne = el('div', 'quiz-player-ligne');
+    if (avatar) ligne.appendChild(avatar);
+    ligne.appendChild(champ);
     carte.appendChild(ligne);
     return { el: carte, champ: champ };
   }
@@ -548,18 +633,54 @@ var QuizEngine = (function() {
   //   options.genre : deux boutons de genre a cote de chaque prenom, aucun
   //   choisi d'avance et rien d'obligatoire ; grille.lireGenres() les rend. Le
   //   plateau s'en sert pour choisir la figurine de chacun.
+  //   options.depart : le premier numero des identifiants (1 par defaut)
+  //   grille.lireJoueurs() : [{ name, gender }, { name, gender }], « Joueur 1 »
+  //   et « Joueur 2 » pour un prenom laisse vide.
   function cartesDeuxJoueurs(idPrefixe, options) {
     var o = options || {};
     var genres = [null, null];
+    var depart = o.depart === undefined ? 1 : o.depart;
     var grille = el('div', 'quiz-setup-grid');
-    [0, 1].forEach(function(i) {
-      grille.appendChild(cartePrenom({
-        rang: i, id: idPrefixe + (i + 1), genre: !!o.genre,
+    var champs = [0, 1].map(function(i) {
+      var c = cartePrenom({
+        rang: i, id: idPrefixe + (i + depart), genre: !!o.genre, maxLength: o.maxLength,
         surGenre: function (g) { genres[i] = g; }
-      }).el);
+      });
+      grille.appendChild(c.el);
+      return c.champ;
     });
     grille.lireGenres = function () { return genres.slice(); };
+    grille.lireJoueurs = function () {
+      return [0, 1].map(function (i) {
+        return { name: champs[i].value.trim() || tg('playerSetup.player' + (i + 1), 'Joueur ' + (i + 1)), gender: genres[i] || null };
+      });
+    };
     return grille;
+  }
+
+  // Les secondes que prend une question a laquelle les deux repondent sur le
+  // meme ecran, et le choix d'une longueur (coquin, je n'ai jamais...) : des
+  // touches cote a cote, la premiere retenue d'avance.
+  var SECONDES_A_DEUX = 16;
+  function choixLongueur(longueurs, courant, surChoix, titre) {
+    var bloc = el('div', 'qd-longueur');
+    if (titre) bloc.appendChild(el('p', 'qd-longueur-titre', esc(titre)));
+    var rang = el('div', 'qd-longueur-choix');
+    longueurs.forEach(function (o) {
+      var b = el('button', 'qd-longueur-btn' + (o.n === courant ? ' est-choisi' : ''));
+      b.type = 'button';
+      b.setAttribute('aria-pressed', o.n === courant ? 'true' : 'false');
+      b.innerHTML = '<strong>' + esc(String(o.montre || o.n)) + '</strong> ' + esc(o.unite || tg('meta.questionsWord', 'questions')) +
+        (o.libelle ? '<span class="qd-longueur-nom">' + esc(o.libelle) + '</span>' : '');
+      b.addEventListener('click', function () {
+        rang.querySelectorAll('.qd-longueur-btn').forEach(function (x) { x.classList.remove('est-choisi'); x.setAttribute('aria-pressed', 'false'); });
+        b.classList.add('est-choisi'); b.setAttribute('aria-pressed', 'true');
+        surChoix(o.n);
+      });
+      rang.appendChild(b);
+    });
+    bloc.appendChild(rang);
+    return bloc;
   }
 
   // Badge de tour partage par les jeux a deux. L'ancien libelle etait une
@@ -631,7 +752,7 @@ var QuizEngine = (function() {
     interrupteur.setAttribute('role', 'switch'); interrupteur.setAttribute('aria-checked', 'false');
     label.appendChild(interrupteur);
     label.appendChild(el('span', 'salon-glissiere'));
-    label.appendChild(el('span', 'salon-libelle', '<span class="salon-picto" aria-hidden="true">📲</span> ' + esc(tg('salon.activer', 'Activer le mode à distance'))));
+    label.appendChild(el('span', 'salon-libelle', '<span class="salon-picto" aria-hidden="true">📲</span> ' + esc(tg('qd.distance', 'Chacun sur son téléphone'))));
     ligne.appendChild(label);
     var aideBtn = el('button', 'salon-aide-btn', '?');
     aideBtn.type = 'button';
@@ -2221,13 +2342,7 @@ var QuizEngine = (function() {
   // Le badge d'un ecran de depart : le duo quand les mascottes sont la, sinon
   // l'icone ou l'emoji d'avant dans son carre en degrade.
   function badgeDepart(iconeSvg, icone, marge, poses, classeBadge) {
-    var m = marge || 'mb-6';
-    var duo = duoDepart(poses, 'mx-auto ' + m);
-    if (duo) return duo;
-    var badge = el('div', 'quiz-setup-icon' + (iconeSvg ? '' : ' quiz-setup-icon--emoji') +
-      (classeBadge ? ' ' + classeBadge : '') + ' mx-auto ' + m);
-    badge.innerHTML = iconeSvg || esc(icone || '📝');
-    return badge;
+    return sceneDepart(poses);
   }
   // Les deux mascottes de part et d'autre d'un compteur de resultat (anneau,
   // cercle, trophee), qui sautillent a l'arrivee puis restent la.
@@ -2328,11 +2443,13 @@ var QuizEngine = (function() {
 
   // persos : { marche, attend }, les mascottes de celui qui joue et de
   // l'autre (voir persosBarre). Sans lui, la rose marche et le violet attend.
-  function renderProgressBar(wrap, current, total, label, persos) {
+  // droite : le mot a droite de la barre (« Encore 7 avant le résultat »), le
+  // pourcentage sinon.
+  function renderProgressBar(wrap, current, total, label, persos, droite) {
     var progress = Math.round((current / total) * 100);
     var progressWrap = el('div', 'quiz-progress-wrapper');
     var header = el('div', 'quiz-progress-header');
-    header.innerHTML = '<span class="quiz-progress-label">' + esc(label || (tg('question.question', 'Question') + ' ' + (current + 1) + '/' + total)) + '</span><span class="quiz-progress-pct">' + progress + '%</span>';
+    header.innerHTML = '<span class="quiz-progress-label">' + esc(label || (tg('question.question', 'Question') + ' ' + (current + 1) + '/' + total)) + '</span><span class="quiz-progress-pct">' + (droite ? esc(insecables(droite)) : progress + '%') + '</span>';
     var barOuter = el('div', 'quiz-progress-bar');
     barOuter.setAttribute('role', 'progressbar');
     barOuter.setAttribute('aria-valuenow', String(progress));
@@ -2347,6 +2464,459 @@ var QuizEngine = (function() {
     mascottesSurLaBarre(progressWrap, header, progress, current, persos);
     wrap.appendChild(progressWrap);
     return progressWrap;
+  }
+
+  // ─── L'écran de question, commun à tous les tests (24 décembre 2026) ─────
+  // Une seule écriture pour la vingtaine de moteurs qui posent une question et
+  // des réponses. docs/jouabilite/REFONTE.md dit pourquoi : quarante écrans
+  // pour vingt questions à deux, rien qui réponde quand on répond, aucune
+  // sortie quand aucune réponse ne va, et une fin qu'on ne voit pas venir.
+  //   o.rang, o.total : la question en cours (0 pour la première) et le nombre
+  //   o.texte   : la question ; o.sur : une ligne au-dessus ; o.remarque : dessous
+  //   o.options : [{ id, texte }]
+  //   o.duo     : les deux joueurs [{ name, gender }], pour répondre à deux
+  //   o.cache   : à deux, la première réponse reste cachée jusqu'à la seconde
+  //   o.choisi  : ce qui est déjà répondu (un id, ou [idA, idB]) au retour
+  //   o.passer  : « Je ne sais pas » : la réponse NSP, que le moteur met à part
+  //   o.pareil  : (idA, idB) → les deux disent la même chose
+  //   o.ordre   : à deux, qui répond en premier ([0, 1] par défaut)
+  //   o.etats   : à deux, ce qui se lit pendant le tour de chacun
+  //   o.mots    : à deux, { pareil, different } à la place des mots communs
+  //   o.points  : à deux, le score affiché à côté de chaque prénom
+  //   o.surReponse : (id) seul, (idA, idB) à deux
+  //   o.surPrecedent : revient à la question d'avant
+  var NSP = 'nsp';
+  var LETTRES = ['A', 'B', 'C', 'D', 'E', 'F'];
+  function pioche(cle, repli, rang) {
+    var l = tg(cle, null);
+    if (!l || typeof l === 'string' || !l.length) l = repli;
+    return l[(rang || 0) % l.length];
+  }
+
+  // Les questions d'un test à plusieurs sujets, un sujet après l'autre : la
+  // première moitié les touche tous, et le premier résultat aussi.
+  function alterne(questions, sujetDe) {
+    var tas = {}, ordre = [];
+    shuffleArray(questions).forEach(function (q) {
+      var k = sujetDe(q) || '';
+      if (!tas[k]) { tas[k] = []; ordre.push(k); }
+      tas[k].push(q);
+    });
+    var out = [];
+    while (out.length < questions.length) ordre.forEach(function (k) { if (tas[k].length) out.push(tas[k].shift()); });
+    return out;
+  }
+  // Les réponses mélangées à l'affichage gardent leur ordre tant que dure la
+  // partie : revenir en arrière ne les rebat pas.
+  function reponsesMelangees(moteur, q) {
+    moteur.__ordres = moteur.__ordres || {};
+    if (!moteur.__ordres[q.id]) moteur.__ordres[q.id] = shuffleArray(q.options);
+    return moteur.__ordres[q.id];
+  }
+  // La réponse NSP (« je ne sais pas ») se range en null : elle ne compte ni
+  // pour ni contre, ni dans le maximum.
+  function sansNsp(id) { return id === NSP ? null : id; }
+  function dejaDit(moteur, rang, serie) {
+    return moteur.__nsp && moteur.__nsp[rang + '|' + serie] ? NSP : undefined;
+  }
+  // L'ordre d'un test à étape : la première moitié prend les questions qui
+  // pèsent le plus (et celles de `dAbord`, comme les questions de sécurité),
+  // pour que le premier résultat soit déjà juste ; elle s'ouvre sur la moins
+  // lourde d'entre elles. À poids égal, le hasard.
+  function poidsParPoints(q) {
+    return (q.options || []).reduce(function (m, o) { return Math.max(m, o.points || 0); }, 0);
+  }
+  function lourdesDAbord(questions, poidsDe, dAbord) {
+    var moitie = rythme(questions.length)[0];
+    if (!moitie) return questions;
+    var tri = shuffleArray(questions).map(function (q) {
+      return { q: q, p: ((dAbord || []).indexOf(q.id) >= 0 ? 1000 : 0) + (poidsDe(q) || 0) };
+    });
+    tri.sort(function (a, b) { return b.p - a.p; });
+    var une = tri.slice(0, moitie), deux = tri.slice(moitie);
+    var ouvre = une.reduce(function (m, x) { return x.p < m.p ? x : m; }, une[0]);
+    une = [ouvre].concat(shuffleArray(une.filter(function (x) { return x !== ouvre; })));
+    return une.concat(shuffleArray(deux)).map(function (x) { return x.q; });
+  }
+  // Le résultat d'étape : un test de dix-huit questions ou plus donne un
+  // premier résultat à la moitié, et un test plus long toutes les douze
+  // questions. Le moteur sait le faire s'il a apercu(n) (ce que disent les n
+  // premières réponses) et arrete(n) (s'en tenir là).
+  function etapesDe(moteur, total) {
+    if (!moteur || moteur.sansEtape || !moteur.apercu || !moteur.arrete) return [];
+    if (moteur.etapes) return moteur.etapes;
+    return rythme(total, moteur.etapeA);
+  }
+  function rythme(total, pas) {
+    if (total < 18) return [];
+    pas = pas || (total <= 24 ? Math.round(total / 2) : 12);
+    var out = [];
+    for (var n = pas; n <= total - 6; n += pas) out.push(n);
+    return out;
+  }
+  // Où s'arrête la manche en cours : la prochaine étape pas encore vue, ou la fin.
+  function mancheDe(moteur, rang, total) {
+    var debut = 0, fin = total;
+    etapesDe(moteur, total).forEach(function (e) {
+      if (rang >= e) debut = e;
+      else if (fin === total && e > (moteur.__etapeVue || 0)) fin = e;
+    });
+    return { debut: debut, fin: fin };
+  }
+  // Après une réponse : la question suivante, l'étape ou le résultat.
+  function questionSuivante(moteur, rang, total, suivant, finir) {
+    var fait = rang + 1;
+    if (fait >= total) { finir(); return; }
+    if (etapesDe(moteur, total).indexOf(fait) >= 0 && fait > (moteur.__etapeVue || 0)) {
+      moteur.__etapeVue = fait;
+      ecranEtape(moteur, fait, mancheDe(moteur, fait, total).fin - fait, suivant, function () { moteur.arrete(fait); finir(); });
+      return;
+    }
+    suivant();
+  }
+  // Une nouvelle partie repart de zéro.
+  function nouvellePartie(moteur) {
+    moteur.__etapeVue = 0; moteur.__etapes = 0; moteur.__pareils = []; moteur.__nsp = {}; moteur.__serieMax = 0; moteur.__ordres = {}; moteur.__mot = null;
+    _marcheurPct = null;
+  }
+
+  // La barre va jusqu'à la prochaine étape, puis repart : chaque réponse la fait
+  // avancer d'un bon pas, du début à la fin.
+  function progresQuestion(moteur, o) {
+    var m = mancheDe(moteur, o.rang, o.total);
+    var reste = m.fin - o.rang;
+    var droite = reste <= 1 ? tg('qz.derniere', 'Dernière question !')
+      : tg('qz.reste', 'Encore {{n}} avant le résultat').replace('{{n}}', reste);
+    return { fait: o.rang - m.debut, sur: m.fin - m.debut, label: tg('question.question', 'Question') + espMots() + (o.rang + 1), droite: droite };
+  }
+  // Un mot du personnage qui marche, au quart, à la moitié et aux trois quarts.
+  function motDuMarcheur(moteur, fait, sur, barre) {
+    if (sur < 6 || moteur.__mot === fait + '/' + sur) return;
+    var cle = fait === Math.round(sur / 4) ? 0 : fait === Math.round(sur / 2) ? 1 : fait === Math.round(sur * 3 / 4) ? 2 : -1;
+    if (cle < 0) return;
+    moteur.__mot = fait + '/' + sur;
+    var marcheur = barre.querySelector('.qc-masc-marcheur');
+    if (!marcheur) return;
+    var b = el('span', 'qz-mot', esc(insecables(pioche('qz.mots', ['Bien parti !', 'Déjà la moitié !', 'Presque fini !'], cle))));
+    if (fait / sur > 0.55) b.classList.add('qz-mot--gauche');
+    marcheur.appendChild(b);
+  }
+
+  // Quelques cœurs qui sautent de la réponse choisie, et une petite vibration
+  // sur les téléphones qui savent le faire. transform et opacity seulement.
+  function eclats(noeud, signes, combien) {
+    try { if (navigator.vibrate) navigator.vibrate(8); } catch (e) {}
+    if (prefersReducedMotion() || !noeud || !noeud.animate) return;
+    var r = noeud.getBoundingClientRect();
+    var zone = el('div', 'qz-eclats');
+    zone.setAttribute('aria-hidden', 'true');
+    zone.style.left = (r.left + r.width / 2) + 'px';
+    zone.style.top = (r.top + r.height / 2) + 'px';
+    var n = combien || 7;
+    for (var i = 0; i < n; i++) {
+      var s = el('span', null, esc(signes[i % signes.length]));
+      zone.appendChild(s);
+    }
+    document.body.appendChild(zone);
+    Array.prototype.forEach.call(zone.children, function (s, i) {
+      var angle = (Math.PI * 2 * i) / n - Math.PI / 2 + (i % 2 ? 0.3 : -0.2);
+      var d = 34 + (i % 3) * 16;
+      var x = Math.cos(angle) * d, y = Math.sin(angle) * d - 12;
+      s.animate([
+        { transform: 'translate(-50%, -50%) scale(.3)', opacity: 1 },
+        { transform: 'translate(calc(-50% + ' + x + 'px), calc(-50% + ' + y + 'px)) scale(1)', opacity: 1, offset: 0.6 },
+        { transform: 'translate(calc(-50% + ' + (x * 1.15) + 'px), calc(-50% + ' + (y + 22) + 'px)) scale(.8)', opacity: 0 }
+      ], { duration: 620, easing: 'cubic-bezier(.2,.7,.3,1)', fill: 'forwards' });
+    });
+    setTimeout(function () { zone.remove(); }, 680);
+  }
+
+  function ecranQuestion(moteur, o) {
+    if (!moteur.__nsp) nouvellePartie(moteur);
+    var wrap = el('div', 'quiz-engine quiz-question-enter qz' + (o.duo ? ' qz--duo' : ''));
+    var p = progresQuestion(moteur, o);
+    var barre = renderProgressBar(wrap, p.fait, p.sur, p.label, o.persos || (o.duo ? persosBarre(o.duo, 0) : null), p.droite);
+    motDuMarcheur(moteur, p.fait, p.sur, barre);
+    if (o.badge) wrap.appendChild(el('p', 'qz-badge', esc(o.badge)));
+    if (o.sur) wrap.appendChild(el('p', 'qz-sur', esc(o.sur)));
+    wrap.appendChild(el('h3', 'qz-question', esc(insecables(o.texte))));
+    if (o.remarque) wrap.appendChild(el('p', 'qz-remarque', '💡 ' + esc(o.remarque)));
+    var corps = o.duo ? reponsesADeux(moteur, o) : reponsesSeul(moteur, o);
+    wrap.appendChild(corps);
+    if (o.aide) wrap.appendChild(el('p', 'qz-aide qz-aide--seule', esc(insecables(o.aide))));
+    // Revenir en arrière, et passer : le tiers des questions au plus, sans quoi
+    // le résultat ne voudrait plus rien dire.
+    var nav = el('div', 'qz-nav');
+    if (o.surPrecedent) {
+      var avant = el('button', 'qz-nav-btn', '<span aria-hidden="true">←</span> ' + esc(tg('qz.precedent', 'Précédente')));
+      avant.type = 'button';
+      avant.addEventListener('click', function () { if (corps.__stop) corps.__stop(); o.surPrecedent(); });
+      nav.appendChild(avant);
+    } else nav.appendChild(el('span'));
+    if (o.passer && !o.duo) {
+      var passes = Object.keys(moteur.__nsp).filter(function (k) { return +k !== o.rang; }).length;
+      if (passes < Math.floor(o.total / (o.nsp ? 2 : 3))) {
+        var passe = el('button', 'qz-nav-btn', esc(o.nsp || tg('qz.nsp', 'Je ne sais pas')) + ' <span aria-hidden="true">→</span>');
+        passe.type = 'button';
+        passe.addEventListener('click', function () {
+          if (!answerLock(moteur)) return;
+          moteur.__nsp[o.rang] = 1;
+          o.surReponse(NSP);
+        });
+        nav.appendChild(passe);
+      }
+    }
+    if (nav.querySelector('button')) wrap.appendChild(nav);
+    moteur.container.innerHTML = '';
+    moteur.container.appendChild(wrap);
+    return wrap;
+  }
+
+  function reponsesSeul(moteur, o) {
+    // o.forme : « reactions » (trois visages côte à côte), « joueurs » (des
+    // prénoms en grille) ; sinon la liste des réponses.
+    var liste = el('div', 'qz-reponses' + (o.forme ? ' qz-reponses--' + o.forme : ''));
+    o.options.forEach(function (opt, i) {
+      var b = el('button', 'quiz-option' + (o.choisi === opt.id ? ' est-deja' : ''));
+      b.type = 'button';
+      b.innerHTML = (opt.dessin ? '<span class="quiz-option-letter quiz-option-perso" aria-hidden="true">' + opt.dessin + '</span>'
+        : '<span class="quiz-option-letter">' + (opt.signe ? esc(opt.signe) : (LETTRES[i] || '')) + '</span>') + '<span>' + esc(insecables(opt.texte)) + '</span>';
+      b.style.animationDelay = (i * 45) + 'ms';
+      b.addEventListener('click', function () {
+        // Sourd le temps de la transition, pas plus : un joueur rapide ne perd
+        // pas sa réponse, et un double appui ne répond pas deux fois.
+        if (!answerLock(moteur, DELAI_REPONSE + 180)) return;
+        delete moteur.__nsp[o.rang];
+        b.classList.add('selected');
+        liste.classList.add('est-repondu');
+        eclats(b.querySelector('.quiz-option-letter'), o.signes || ['💗', '✨', '💜'], 6);
+        setTimeout(function () { o.surReponse(opt.id); }, DELAI_REPONSE + 60);
+      });
+      liste.appendChild(b);
+    });
+    return liste;
+  }
+
+  // À deux sur la même question (Thomas, 24 décembre 2026 : « les réponses sont
+  // au milieu, et à gauche y'a les cases du joueur 1 [...] et à droite les cases
+  // du joueur 2 [...] pour modifier la réponse faut juste recliquer sur la
+  // bulle ») : une rangée par réponse, la bulle du premier à gauche, celle du
+  // second à droite, à la couleur de leur personnage. Toucher le texte répond
+  // pour celui dont c'est le tour. Quand les deux ont répondu, un mot dit si
+  // c'est pareil et la question suivante arrive toute seule.
+  function reponsesADeux(moteur, o) {
+    var persos = persosDe(o.duo);
+    var rep = [undefined, undefined];
+    if (o.choisi) rep = [o.choisi[0], o.choisi[1]];
+    var pareil = o.pareil || function (a, b) { return a === b; };
+    var minuteur = null, fini = false, garde = 0;
+    var ordre = o.ordre || [0, 1];
+    // Celui dont c'est le tour, ou -1 quand les deux ont répondu.
+    function auTour() { return rep[ordre[0]] === undefined ? ordre[0] : rep[ordre[1]] === undefined ? ordre[1] : -1; }
+    var bloc = el('div', 'qz-deux' + (o.cache ? ' qz-deux--cache' : '') + (o.forme ? ' qz-deux--' + o.forme : ''));
+    var noms = o.duo.map(function (j, i) { return (j && j.name) || tg('playerSetup.player' + (i + 1), 'Joueur ' + (i + 1)); });
+    function teinte(i) { return persos[i] + (i === 1 && persos[0] === persos[1] ? ' est-fonce' : ''); }
+
+    var tete = el('div', 'qz-tete' + (o.points ? ' qz-tete--points' : ''));
+    var joueurs = [0, 1].map(function (i) {
+      var j = el('div', 'qz-joueur qz-joueur--' + (i ? 'd' : 'g') + ' qz-t--' + teinte(i));
+      j.innerHTML = '<span class="qz-joueur-perso" aria-hidden="true">' + (mascotteSvg(persos[i], i ? 'mignon' : 'salut', 40) || (i + 1)) + '</span>' +
+        '<span class="qz-joueur-nom">' + esc(noms[i]) + '</span>' +
+        (o.points ? '<span class="qz-joueur-pts">' + o.points[i] + '</span>' : '');
+      return j;
+    });
+    var etat = el('div', 'qz-etat');
+    etat.setAttribute('aria-live', 'polite');
+    tete.appendChild(joueurs[0]); tete.appendChild(etat); tete.appendChild(joueurs[1]);
+    bloc.appendChild(tete);
+
+    var lignes = [];
+    var options = o.options.slice();
+    if (o.passer) options.push({ id: NSP, texte: tg('qz.nsp', 'Je ne sais pas'), nsp: true });
+    options.forEach(function (opt, k) {
+      var ligne = el('div', 'qz-ligne' + (opt.nsp ? ' qz-ligne--nsp' : ''));
+      ligne.style.animationDelay = (k * 45) + 'ms';
+      var bulles = [0, 1].map(function (i) {
+        var b = el('button', 'qz-bulle qz-bulle--' + (i ? 'd' : 'g') + ' qz-t--' + teinte(i));
+        b.type = 'button';
+        b.setAttribute('aria-label', noms[i] + deuxPoints() + opt.texte);
+        b.innerHTML = '<span aria-hidden="true">' + (mascotteSvg(persos[i], 'joie', 27) || '✓') + '</span>';
+        b.addEventListener('click', function () { touche(i, opt.id, b); });
+        return b;
+      });
+      var texte = el('button', 'quiz-option qz-texte', '<span>' + esc(insecables(opt.texte)) + '</span>');
+      texte.type = 'button';
+      texte.addEventListener('click', function () {
+        // Le texte répond pour celui dont c'est le tour ; un double appui ne
+        // répond pas pour les deux.
+        if (Date.now() < garde) return;
+        var i = auTour();
+        if (i >= 0) touche(i, opt.id, bulles[i]);
+      });
+      ligne.appendChild(bulles[0]); ligne.appendChild(texte); ligne.appendChild(bulles[1]);
+      bloc.appendChild(ligne);
+      lignes.push({ id: opt.id, bulles: bulles, el: ligne });
+    });
+    var pied = el('div', 'qz-verdict');
+    bloc.appendChild(pied);
+
+    function touche(i, id, bulle) {
+      if (fini) return;
+      clearTimeout(minuteur);
+      if (rep[i] === id) { rep[i] = undefined; dessine(); return; }
+      rep[i] = id;
+      garde = Date.now() + 320;
+      eclats(bulle, persos[i] === 'rose' ? ['💗', '✨'] : ['💜', '✨'], 5);
+      dessine();
+      if (rep[0] !== undefined && rep[1] !== undefined) {
+        var memes = verdict();
+        minuteur = setTimeout(envoie, (o.cache ? 700 : 0) + (memes ? 1250 : 1100));
+      }
+    }
+    function envoie() {
+      if (fini) return;
+      fini = true;
+      clearTimeout(minuteur);
+      o.surReponse(rep[0], rep[1]);
+    }
+    function dessine() {
+      var tour = auTour();
+      var complet = tour < 0;
+      joueurs.forEach(function (j, i) {
+        j.classList.toggle('est-au-tour', !complet && rep[i] === undefined);
+        j.classList.toggle('a-repondu', rep[i] !== undefined);
+      });
+      bloc.classList.toggle('est-complet', complet);
+      lignes.forEach(function (l) {
+        [0, 1].forEach(function (i) {
+          var choisi = rep[i] === l.id;
+          var montre = choisi && (!o.cache || complet);
+          l.bulles[i].classList.toggle('est-choisie', montre);
+          l.bulles[i].classList.toggle('est-eteinte', rep[i] !== undefined && !montre);
+          l.bulles[i].setAttribute('aria-pressed', montre ? 'true' : 'false');
+        });
+        l.el.classList.toggle('est-commune', complet && rep[0] === l.id && rep[1] === l.id);
+      });
+      etat.innerHTML = complet ? '' : '<span>' + esc(insecables((o.etats && o.etats[tour]) || tg('qz.aToi', 'À {{nom}}'))).replace('{{nom}}', function () { return '<strong>' + esc(noms[tour]) + '</strong>'; }) + '</span>';
+      if (o.texteDe && !complet) {
+        var enonce = moteur.container.querySelector('.qz-question');
+        if (enonce) enonce.textContent = insecables(o.texteDe(tour));
+        o.options.forEach(function (opt, k) {
+          if (opt.texteDe) lignes[k].el.querySelector('.qz-texte span').textContent = insecables(opt.texteDe(tour));
+        });
+      }
+      if (!complet) pied.innerHTML = (o.rang === 0 || o.cache)
+        ? '<span class="qz-aide">' + esc(insecables(o.cache && rep[ordre[0]] !== undefined ? tg('qz.cachee', 'Réponse cachée ! À l\'autre maintenant.') : o.cache ? tg('qz.aideCache', 'Répondez l\'un après l\'autre : tout se dévoile quand vous avez fini.') : tg('qz.aide', 'Chacun touche une bulle de son côté. Retouchez-la pour changer d\'avis.'))) + '</span>' : '';
+    }
+    function verdict() {
+      var passe = rep[0] === NSP || rep[1] === NSP;
+      var memes = !passe && pareil(rep[0], rep[1]);
+      moteur.__pareils = moteur.__pareils || [];
+      moteur.__pareils[o.rang] = memes;
+      var serie = 0;
+      for (var k = o.rang; k >= 0 && moteur.__pareils[k]; k--) serie++;
+      moteur.__serieMax = Math.max(moteur.__serieMax || 0, serie);
+      var mot = passe ? tg('qz.passe', 'On passe !')
+        : o.mots ? (memes ? o.mots.pareil : o.mots.different)
+        : memes ? (serie >= 3 ? tg('qz.serie', '{{n}} fois de suite !').replace('{{n}}', serie) : pioche('qz.pareil', ['Pareil !', 'Même réponse !', 'Vous êtes raccord !'], o.rang))
+        : pioche('qz.different', ['Pas pareil !', 'Tiens, tiens...', 'À vous d\'en parler !'], o.rang);
+      pied.innerHTML = '<span class="qz-mot-verdict ' + (memes ? 'est-pareil' : 'est-different') + '">' +
+        (memes ? '<span aria-hidden="true">' + (serie >= 3 ? '🔥' : '💞') + '</span> ' : '') + esc(insecables(mot)) + '</span>';
+      var suite = el('button', 'qz-suivante', esc(tg('qz.suivante', 'Suivante')) + ' <span aria-hidden="true">→</span>');
+      suite.type = 'button';
+      suite.addEventListener('click', envoie);
+      pied.appendChild(suite);
+      joueurs.forEach(function (j, i) {
+        var perso = j.querySelector('.qz-joueur-perso');
+        if (perso && mascottesDispo()) perso.innerHTML = mascotteSvg(persos[i], memes ? 'joie' : passe ? 'repos' : 'sceptique', 40) || perso.innerHTML;
+        j.classList.toggle('est-content', memes);
+      });
+      if (memes) eclats(etat, serie >= 3 ? ['🔥', '💞', '✨'] : ['💞', '💗', '💜'], 9);
+      return memes;
+    }
+    dessine();
+    if (rep[0] !== undefined && rep[1] !== undefined) verdict();
+    bloc.__stop = function () { fini = true; clearTimeout(minuteur); };
+    return bloc;
+  }
+
+  // « Léa mène 6 à 4 », ou l'égalité.
+  function quiMene(noms, p) {
+    if (p[0] === p[1]) return tg('kq.egalite', 'Égalité, {{n}} partout !').replace('{{n}}', p[0]);
+    var t = p[0] > p[1] ? 0 : 1;
+    return tg('kq.mene', '{{nom}} mène {{x}} à {{y}}').replace('{{nom}}', noms[t]).replace('{{x}}', p[t]).replace('{{y}}', p[1 - t]);
+  }
+  // Le score de deux joueurs, face à face : celui qui a le plus de points saute.
+  function duelDePoints(joueurs, pts) {
+    var persos = persosDe(joueurs);
+    var d = el('div', 'qz-duel');
+    d.innerHTML = [0, 1].map(function (i) {
+      var gagne = pts[i] > pts[1 - i];
+      return '<div class="qz-duel-joueur' + (gagne ? ' est-gagnant' : '') + '"><span class="qz-duel-perso" aria-hidden="true">' +
+        mascotteSvg(persos[i], gagne || pts[0] === pts[1] ? 'joie' : 'triste', 78) + '</span>' +
+        '<strong class="qz-duel-pts">' + pts[i] + '</strong><span class="qz-duel-nom">' + esc(joueurs[i].name) + '</span></div>';
+    }).join('');
+    return d;
+  }
+
+  // Sous un résultat demandé à mi-parcours : il ne vaut que ce qui a été répondu.
+  function noteCourte(n) {
+    return el('p', 'qz-note-courte', esc(insecables(tg('qz.noteCourte', 'Résultat calculé sur vos {{n}} premières réponses.').replace('{{n}}', n))));
+  }
+
+  // Le premier résultat, à mi-parcours : ce que disent les réponses données,
+  // continuer pour un résultat plus précis, s'arrêter là avec le résultat
+  // complet, ou passer à l'un des deux tests les plus proches. Un test qui
+  // n'a pas encore posé ses questions de sécurité (apercu().muet) ne donne
+  // aucun avis provisoire : il rassurerait à tort.
+  //   n : les questions faites ; reste : celles de la manche suivante
+  function ecranEtape(moteur, n, reste, continuer, finir) {
+    var a = moteur.apercu(n) || {};
+    var wrap = el('div', 'quiz-engine qz-etape animate-fade-in');
+    wrap.setAttribute('data-en-partie', '');
+    var ga = function (nom) { try { if (window.gtag) window.gtag('event', nom, { questions: n }); } catch (e) {} };
+    if (a.muet) {
+      var duo = duoDepart(['joie', 'joie'], 'mx-auto');
+      if (duo) wrap.appendChild(duo);
+      wrap.appendChild(el('h2', 'qz-etape-titre', esc(insecables(tg('qz.mitemps', 'Déjà la moitié !')))));
+      wrap.appendChild(el('p', 'qz-etape-texte', esc(insecables(tg('qz.mitempsTexte', 'Il reste {{n}} questions, dont les plus importantes. Votre résultat arrive juste après.').replace('{{n}}', reste)))));
+    } else {
+      wrap.appendChild(el('p', 'qz-etape-sur', esc(insecables((a.sur ? a.sur : !moteur.__etapes ? tg('qz.etapeSur', 'Premier résultat, après {{n}} questions') : tg('qz.etapeSuite', 'Votre résultat après {{n}} questions')).replace('{{n}}', n)))));
+      if (typeof a.pct === 'number') {
+        var anneau = el('div', 'qz-etape-score');
+        anneau.innerHTML = renderScoreRing(a.pct, 132, false, a.persos, a.calme ? ['repos', 'repos'] : ['salut', 'mignon']);
+        wrap.appendChild(anneau);
+      } else {
+        var d2 = duoDepart(['salut', 'mignon'], 'mx-auto');
+        if (d2) wrap.appendChild(d2);
+      }
+      if (a.titre) wrap.appendChild(el('h2', 'qz-etape-titre', esc(insecables(a.titre.charAt(0).toUpperCase() + a.titre.slice(1)))));
+      wrap.appendChild(el('p', 'qz-etape-texte', esc(insecables(a.texte || tg('qz.etapeTexte', 'Ça peut encore changer : les {{n}} questions qui restent rendent le résultat plus précis.').replace('{{n}}', reste)))));
+    }
+    var b = el('button', 'btn btn-cta btn-gradient quiz-setup-start-btn qz-etape-continuer',
+      esc(insecables(tg('qz.continuer', 'Continuer ({{n}} questions)').replace('{{n}}', reste))));
+    b.type = 'button';
+    b.addEventListener('click', function () { ga('etape_continuer'); continuer(); });
+    wrap.appendChild(b);
+    if (!a.muet) {
+      var fin = el('button', 'qz-etape-finir', esc(insecables(tg('qz.finir', 'Voir mon résultat complet maintenant'))));
+      fin.type = 'button';
+      fin.addEventListener('click', function () { ga('etape_finir'); finir(); });
+      wrap.appendChild(fin);
+      var cartes = cartesDePause();
+      if (cartes.length) {
+        wrap.appendChild(el('p', 'qz-etape-ailleurs', esc(insecables(tg('qz.ailleurs', 'Ou passez tout de suite à un autre test')))));
+        var grille = el('div', 'suite-grille suite-grille--resultat qc-pause-cartes');
+        cartes.forEach(function (c) { grille.appendChild(c.cloneNode(true)); });
+        grille.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a')) ga('etape_autre_test'); });
+        wrap.appendChild(grille);
+      }
+    }
+    moteur.container.innerHTML = '';
+    moteur.container.appendChild(wrap);
+    if (!a.muet && typeof a.pct === 'number') eclats(wrap.querySelector('.qz-etape-score'), ['✨', '💗', '💜'], 10);
+    ga('etape_vue');
+    moteur.__etapes = (moteur.__etapes || 0) + 1;
   }
 
   // SVG gradient definition (injected once for score rings)
@@ -2834,7 +3404,8 @@ var QuizEngine = (function() {
   function ecranPause(moteur, n, quoi, continuer) {
     moteur.__pauseVue = n;
     var wrap = el('div', 'quiz-engine jnj-palier qc-pause animate-fade-in text-center');
-    wrap.appendChild(badgeDepart(null, '🔥', 'mb-3', ['salut', 'mignon']));
+    var duoPause = duoDepart(['salut', 'mignon'], 'mx-auto mb-3');
+    if (duoPause) wrap.appendChild(duoPause);
     wrap.appendChild(el('h2', 'jnj-palier-titre', esc(tg('pause.titre', 'Déjà {{n}} {{quoi}} !')
       .replace('{{n}}', n).replace('{{quoi}}', tg('pause.quoi_' + quoi, quoi)))));
     wrap.appendChild(el('p', 'jnj-palier-texte', esc(tg('pause.texte', 'Envie de changer un peu ? Essayez l\'un de ces deux‑là. Sinon, on continue !'))));
@@ -3497,15 +4068,14 @@ var QuizEngine = (function() {
   function saisonRenderModes() {
     var self = this;
     var modes = [
-      { id: 'solo', emoji: '🙋', titre: this.etg('modeSolo', 'Seul(e)'), desc: this.etg('modeSoloDesc', ''), meta: this.etg('modeSoloMeta', '') },
-      { id: 'duo', emoji: '👫', titre: this.etg('modeDuo', 'À deux'), desc: this.etg('modeDuoDesc', ''), meta: this.etg('modeDuoMeta', '') }
+      { id: 'solo', nb: this.questions.length },
+      { id: 'duo', nb: this.questions.length }
     ];
     // Les quiz « pour nous » se jouent d'abord à deux : ce mode passe en tête.
     if (this.duoDabord) modes.reverse();
     this.container.appendChild(ecranModes({
       icone: this.icone,
       titre: this.etg('modesTitre', 'Seul(e) ou à deux ?'),
-      desc: this.etg('modesDesc', ''),
       modes: modes,
       onChoix: function(id) { self.mode = id; self.phase = 'setup'; self.render(); smoothScroll(self.container, 'start'); }
     }));
@@ -3517,26 +4087,6 @@ var QuizEngine = (function() {
     b.type = 'button';
     b.addEventListener('click', function() { self.mode = null; self.phase = 'modes'; self.render(); smoothScroll(self.container, 'start'); });
     return b;
-  }
-  // Le bandeau du tour, a deux : chacun repond a toute la serie, puis passe
-  // le telephone. A la premiere question de chacun, la consigne de la serie
-  // (relaisDebut) ou le passage de main (relaisSuite) s'ecrit dessous.
-  function saisonBandeau(moteur) {
-    var j = moteur.joueurCourant === 1 ? 1 : 0;
-    return bandeauTour(moteur, {
-      nom: moteur.players[j].name, rang: j, joueurs: moteur.players,
-      note: noteDeSerie(moteur.currentQ, j, moteur.players[0].name,
-        moteur.etg('relaisDebut', ''), moteur.etg('relaisSuite', ''))
-    });
-  }
-  // La ligne sous le bandeau d'un test ou chacun repond a toute sa serie :
-  // rien en cours de serie, la consigne a la premiere question du premier,
-  // « Lea a fini » a la premiere question du second. Sans texte propre au
-  // test, les deux phrases communes (question.tourDebut, question.tourFini).
-  function noteDeSerie(rangQuestion, j, nomPremier, debut, suite) {
-    if (rangQuestion !== 0) return '';
-    if (j === 0) return debut || tg('question.tourDebut', '');
-    return (suite || tg('question.tourFini', '')).replace(/\{\{(?:nom|name)\}\}/g, function () { return nomPremier; });
   }
   // Le profil obtenu part dans profil_resultats, une fois par test et par
   // navigateur ; ProfileQuiz et les quiz de saison passent tous par ici.
@@ -3591,6 +4141,9 @@ var QuizEngine = (function() {
     // de se remettre avec un ex, une nouvelle histoire serieuse quand on se
     // demande s'il va revenir). Meme forme : { q: 8, o: 'c', palier: 1 }.
     this.plafonds = config.plafonds || [];
+    // Le mot du bouton « Je ne sais pas » quand il doit dire autre chose : au
+    // test d'une nouvelle relation, « Je n'ai pas d'ex ».
+    this.nsp = config.nsp || '';
     // A partir de ce palier (1 pour le premier), aucune offre sous le verdict :
     // un resultat qui parle de violence ou de peur ne se fait pas suivre
     // d'une evaluation a faire a deux. 0 : l'offre a chaque palier.
@@ -3608,6 +4161,15 @@ var QuizEngine = (function() {
     this.totalScore = 0;
     this.skippedCount = 0;
     this.playerName = '';
+    // Toute la série, telle qu'elle a été tirée : les bornes des verdicts sont
+    // écrites pour elle. Un résultat demandé à mi-parcours, ou avec des
+    // questions passées, y est ramené (ramene()).
+    this.serie = this.questions;
+    // Un récit qui se lit dans l'ordre et qui garde ses questions de sécurité
+    // pour la fin ne donne pas de premier résultat : il rassurerait à tort.
+    var garde = this.planchers.concat(this.plafonds).map(function (x) { return x.q; });
+    if (config.dansLOrdre) { if (garde.length || this.sansOffreDes) this.sansEtape = true; }
+    else this.questions = this.serie = lourdesDAbord(this.questions, poidsParPoints, garde.concat(config.dAbord || []));
     // Restore from localStorage if applicable
     if (this.hasLocalStorage) {
       try {
@@ -3649,43 +4211,10 @@ var QuizEngine = (function() {
   SoloTest.prototype.renderIntro = function() {
     var self = this;
     var corps = [];
-
-    // Encart de mise en garde : trois tests touchent des sujets sensibles et
-    // doivent poser le cadre avant la premiere question.
-    function encart(html) {
-      var b = el('div', 'quiz-setup-note');
-      b.innerHTML = html;
-      return b;
-    }
-    if (this.quizType === 'toxic') {
-      corps.push(encart('<p class="quiz-setup-note-intro">' + esc(tg('toxic.introQuestion', 'Vous vous posez la question :')) + '</p>' +
-        '<p class="quiz-setup-note-cite">' + esc(tg('toxic.introQuote', '« Est-ce que mon couple est toxique… ou est-ce que je dramatise ? »')) + '</p>' +
-        '<p class="quiz-setup-note-fin">' + esc(tg('toxic.disclaimer', 'Ce test n\'est ni un diagnostic médical, ni un jugement.')) + '</p>'));
-    }
-    if (this.quizType === 'pervers') {
-      corps.push(encart('<p class="quiz-setup-note-intro">' + esc(tg('pervers.introQuestion', 'Vous vous posez la question :')) + '</p>' +
-        '<p class="quiz-setup-note-cite">' + esc(tg('pervers.introQuote', '« Est-ce que je vis avec un pervers narcissique… ou est-ce que j\'exagère ? »')) + '</p>' +
-        '<p class="quiz-setup-note-fin">' + esc(tg('pervers.disclaimer', 'Ce test n\'est ni un diagnostic, ni un jugement. C\'est un outil de réflexion pour mettre des mots sur ce que vous vivez.')) + '</p>'));
-    }
-    if (this.quizType === 'divorce') {
-      corps.push(encart('<p class="quiz-setup-note-fin">💡 ' + esc(tg('divorce.disclaimer', 'Ce test est un outil de réflexion personnel. Il ne remplace en aucun cas l\'avis d\'un professionnel.')) + '</p>'));
-    }
-    // Les tests ajoutés depuis n'ont plus besoin de leur propre branche : il
-    // leur suffit de déclarer leurs textes sous une clé portant le nom de leur
-    // quizType, comme les trois du dessus.
-    if (['toxic', 'pervers', 'divorce'].indexOf(this.quizType) === -1) {
-      var lu = function (champ) {
-        var v = tg(self.quizType + '.' + champ, '');
-        return (v && v.indexOf(self.quizType + '.') !== 0) ? v : '';
-      };
-      var nQ = lu('introQuestion'), nC = lu('introQuote'), nD = lu('disclaimer');
-      if (nQ || nC || nD) {
-        corps.push(encart(
-          (nQ ? '<p class="quiz-setup-note-intro">' + esc(nQ) + '</p>' : '') +
-          (nC ? '<p class="quiz-setup-note-cite">' + esc(nC) + '</p>' : '') +
-          (nD ? '<p class="quiz-setup-note-fin">' + esc(nD) + '</p>' : '')));
-      }
-    }
+    // Un sujet sensible pose son cadre, en une ligne sous le bouton : les
+    // tests qui déclarent un `disclaimer` sous leur quizType.
+    var cadre = tg(this.quizType + '.disclaimer', '');
+    var note = cadre && cadre.indexOf(this.quizType + '.') !== 0 ? tg('qd.note', '') : '';
 
     // Le test ado demande le prenom du/de la partenaire avant de commencer.
     var nameInput = null;
@@ -3708,7 +4237,8 @@ var QuizEngine = (function() {
       icone: this.labels.icon || '📝',
       titre: tg('playerSetup.readyForTest', 'Prêt pour le test ?'),
       corps: corps,
-      meta: pastilleMeta(this.questions.length),
+      note: note,
+      meta: pastilleMeta(this.questions.length, null, null, this),
       bouton: this.labels.start || tg('playerSetup.startTest', 'Commencer le test'),
       onStart: function() {
         if (self.needsName && nameInput) {
@@ -3722,9 +4252,11 @@ var QuizEngine = (function() {
         }
         self.phase = 'playing';
         self.currentQ = 0;
-        self.answers = [];
+        self.questions = self.serie;
+        self.answers = []; self.choix = [];
         self.totalScore = 0;
         self.skippedCount = 0;
+        nouvellePartie(self);
         self.render();
       }
     });
@@ -3735,157 +4267,99 @@ var QuizEngine = (function() {
     var self = this;
     var q = this.questions[this.currentQ];
     var total = this.questions.length;
-
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-
-    // Progress bar
-    renderProgressBar(wrap, this.currentQ, total);
-
-    // Question text
+    var rang = this.currentQ;
     var qText = tgd(this.prefix + '.q' + q.id, q.text);
-    // Replace {{name}} placeholder
-    if (this.playerName) qText = qText.replace(/\{\{name\}\}/g, this.playerName);
-    var qEl = el('h3', 'text-xl font-semibold mb-6 text-center', esc(qText));
-    wrap.appendChild(qEl);
-
-    // Remark/reassurance (divorce quiz)
-    var remarkKey = this.prefix + '.q' + q.id + '_r';
-    var remarkText = tgd(remarkKey, null);
-    if (remarkText && remarkText !== remarkKey) {
-      var remark = el('div', 'text-sm text-muted-foreground bg-secondary/10 border border-secondary/20 rounded-lg p-4 mb-6');
-      remark.innerHTML = '💡 ' + esc(remarkText);
-      wrap.appendChild(remark);
-    }
-
-    // Options
-    var optionsWrap = el('div', 'space-y-2');
-    q.options.forEach(function(opt, idx) {
-      var optText = tgd(self.prefix + '.q' + q.id + opt.id, opt.text);
-      var optBtn = el('button', 'quiz-option');
-      var optLetters = ['A','B','C','D','E'];
-      optBtn.innerHTML = '<span class="quiz-option-letter">' + (optLetters[idx] || '') + '</span><span>' + esc(optText) + '</span>';
-      optBtn.style.animationDelay = (idx * 60) + 'ms';
-      optBtn.addEventListener('mousemove', function(e) {
-        var rect = optBtn.getBoundingClientRect();
-        optBtn.style.setProperty('--ripple-x', ((e.clientX - rect.left) / rect.width * 100) + '%');
-        optBtn.style.setProperty('--ripple-y', ((e.clientY - rect.top) / rect.height * 100) + '%');
-      });
-      optBtn.addEventListener('click', function() {
-        if (!answerLock(self)) return;
-        optBtn.classList.add('selected');
-        var siblings = optionsWrap.querySelectorAll('.quiz-option');
-        for (var s = 0; s < siblings.length; s++) {
-          if (siblings[s] !== optBtn) siblings[s].style.opacity = '0.5';
-          siblings[s].style.pointerEvents = 'none';
-        }
-
-        self.answers[self.currentQ] = opt.points || 0;
-        self.choix[self.currentQ] = opt.id;
-        self.totalScore = self.answers.reduce(function(s, v) { return s + (typeof v === 'number' ? v : 0); }, 0);
-        // Divorce: check conditional Q11 (Q10 answer 'b' = has children)
-        if (self.quizType === 'divorce' && q.id === 10) {
-          self.hasChildren = (opt.id === 'b');
-        }
+    if (this.playerName) qText = qText.replace(/\{\{name\}\}/g, function () { return self.playerName; });
+    var cleRemarque = this.prefix + '.q' + q.id + '_r';
+    var remarque = tgd(cleRemarque, null);
+    ecranQuestion(this, {
+      rang: rang, total: total,
+      texte: qText,
+      remarque: remarque && remarque !== cleRemarque ? remarque : '',
+      options: q.options.map(function (opt) { return { id: opt.id, texte: tgd(self.prefix + '.q' + q.id + opt.id, opt.text) }; }),
+      choisi: this.choix[rang],
+      passer: true, nsp: this.nsp,
+      surReponse: function (id) {
+        var opt = q.options.filter(function (x) { return x.id === id; })[0];
+        self.answers[rang] = opt ? (opt.points || 0) : 'skip';
+        self.choix[rang] = opt ? id : 'skip';
+        self.recompte();
+        // Divorce : la question 10 dit s'il y a des enfants.
+        if (self.quizType === 'divorce' && q.id === 10) self.hasChildren = (id === 'b');
         // Fin de couple : la premiere question situe la relation et ne rapporte
-        // aucun point. Sa reponse decide seulement des pistes proposees a la
-        // fin, un couple qui vit a distance n'ayant pas les memes questions a
-        // se poser qu'un couple qui vit sous le meme toit.
-        if (self.quizType === 'fin-couple' && q.id === 1) {
-          self.aDistance = (opt.id === 'c');
-        }
-        self.saveState();
-        setTimeout(function() {
-          if (self.currentQ < total - 1) { self.currentQ++; self.render(); }
-          else { self.phase = 'results'; self.saveState(); self.render(); }
-        }, DELAI_REPONSE);
-      });
-      optionsWrap.appendChild(optBtn);
+        // aucun point, elle decide seulement des pistes proposees a la fin.
+        if (self.quizType === 'fin-couple' && q.id === 1) self.aDistance = (id === 'c');
+        questionSuivante(self, rang, total,
+          function () { self.currentQ = rang + 1; self.saveState(); self.render(); },
+          function () { self.phase = 'results'; self.saveState(); self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null
     });
-    wrap.appendChild(optionsWrap);
+  };
 
-    // Navigation: Back + Skip buttons
-    var navWrap = el('div', 'flex justify-between items-center mt-6');
-    if (this.currentQ > 0) {
-      var backBtn = el('button', 'btn btn-ghost text-sm', '&larr; ' + tg('question.previousQuestion', 'Précédent'));
-      backBtn.addEventListener('click', function() {
-        self.currentQ--;
-        var prevAnswer = self.answers[self.currentQ];
-        if (prevAnswer === 'skip') self.skippedCount--;
-        if (typeof prevAnswer === 'number') self.totalScore -= prevAnswer;
-        delete self.answers[self.currentQ];
-        delete self.choix[self.currentQ];
-        self.saveState();
-        self.render();
-      });
-      navWrap.appendChild(backBtn);
-    } else {
-      navWrap.appendChild(el('div'));
+  SoloTest.prototype.recompte = function() {
+    this.totalScore = this.answers.reduce(function (t, v) { return t + (typeof v === 'number' ? v : 0); }, 0);
+    this.skippedCount = this.answers.filter(function (v) { return v === 'skip'; }).length;
+  };
+  // S'arrêter après n questions : les suivantes n'ont pas été posées.
+  SoloTest.prototype.arrete = function(n) {
+    this.questions = this.questions.slice(0, n);
+    this.answers.length = n; this.choix.length = n;
+    this.recompte();
+  };
+  // Les points ramenés à la série entière : ce qui a été répondu, rapporté au
+  // maximum de ce qui a été répondu. Sans question passée ni arrêt à
+  // mi-parcours, c'est le total tel quel.
+  SoloTest.prototype.ramene = function(n) {
+    var self = this, recu = 0, possible = 0;
+    var tout = this.serie.reduce(function (t, q) { return t + poidsParPoints(q); }, 0);
+    for (var i = 0; i < n; i++) {
+      if (typeof self.answers[i] !== 'number') continue;
+      recu += self.answers[i]; possible += poidsParPoints(self.questions[i]);
     }
-
-    if (this.hasSkip) {
-      var skipBtn = el('button', 'btn btn-ghost text-sm text-muted-foreground', tg('question.skipQuestion', 'Passer cette question') + ' →');
-      skipBtn.addEventListener('click', function() {
-        self.answers[self.currentQ] = 'skip';
-        self.choix[self.currentQ] = 'skip';
-        self.skippedCount++;
-        self.saveState();
-        if (self.currentQ < total - 1) { self.currentQ++; self.render(); }
-        else { self.phase = 'results'; self.saveState(); self.render(); }
+    if (!possible) return 0;
+    return possible >= tout ? recu : Math.round(recu / possible * tout);
+  };
+  // Le verdict d'un total : le palier, puis les planchers et les plafonds.
+  // Les planchers : si une des reponses donnees en declenche un, le score est
+  // porte au seuil du palier minimum et le verdict suit. Le score est releve
+  // plutot que le seul verdict, pour que l'anneau, les points et le titre
+  // disent la meme chose. Bouder de temps en temps et lever la main ne peuvent
+  // pas peser pareil, meme noyes dans dix-neuf autres reponses. Les plafonds
+  // passent apres : quand les deux jouent, la prudence l'emporte, et le score
+  // est ramene a la borne haute du palier le plus bas qui est declenche.
+  SoloTest.prototype.verdictDe = function(score) {
+    var self = this, R = this.results;
+    var result = R.filter(function (r) { return score >= r.min && score <= r.max; })[0] || R[R.length - 1] || null;
+    function declenche(liste, mieux) {
+      var palier = 0;
+      liste.forEach(function (x) {
+        self.questions.forEach(function (q, i) {
+          if (q.id === x.q && self.choix[i] === x.o && (!palier || mieux(x.palier, palier))) palier = x.palier;
+        });
       });
-      navWrap.appendChild(skipBtn);
+      return palier > 0 && palier <= R.length ? R[palier - 1] : null;
     }
-
-    wrap.appendChild(navWrap);
-    this.container.appendChild(wrap);
+    var bas = declenche(this.planchers, function (a, b) { return a > b; });
+    if (bas && score < bas.min) { score = bas.min; result = bas; }
+    var haut = declenche(this.plafonds, function (a, b) { return a < b; });
+    if (haut && score > haut.max) { score = haut.max; result = haut; }
+    var max = R.length ? R[R.length - 1].max : 100;
+    var rang = result ? R.indexOf(result) + 1 : 0;
+    return { score: score, max: max, pct: Math.round(score / max * 100), result: result, rang: rang,
+      calme: rang > 0 && ((this.calmeDes > 0 && rang >= this.calmeDes) || (this.calmeJusqua > 0 && rang <= this.calmeJusqua)) };
+  };
+  SoloTest.prototype.apercu = function(n) {
+    var v = this.verdictDe(this.ramene(n));
+    return { pct: v.pct, titre: v.result ? v.result.title : '', calme: v.calme };
   };
 
   SoloTest.prototype.renderResults = function() {
     var self = this;
     var wrap = el('div', 'quiz-engine quiz-result-card');
-    var result = null;
-    for (var i = 0; i < this.results.length; i++) {
-      var r = this.results[i];
-      if (this.totalScore >= r.min && this.totalScore <= r.max) { result = r; break; }
-    }
-    if (!result && this.results.length > 0) result = this.results[this.results.length - 1];
-
-    // Les planchers : si une des reponses donnees en declenche un, le score
-    // est porte au seuil du palier minimum et le verdict suit. Le score est
-    // releve plutot que le seul verdict, pour que l'anneau, les points et le
-    // titre disent la meme chose. Bouder de temps en temps et lever la main
-    // ne peuvent pas peser pareil, meme noyes dans dix-neuf autres reponses.
-    if (this.planchers.length && this.results.length) {
-      var palierMin = 0;
-      for (var p = 0; p < this.planchers.length; p++) {
-        var pl = this.planchers[p];
-        for (var qi = 0; qi < this.questions.length; qi++) {
-          if (this.questions[qi].id === pl.q && this.choix[qi] === pl.o && pl.palier > palierMin) palierMin = pl.palier;
-        }
-      }
-      if (palierMin > 0 && palierMin <= this.results.length) {
-        var plancher = this.results[palierMin - 1];
-        if (this.totalScore < plancher.min) { this.totalScore = plancher.min; result = plancher; }
-      }
-    }
-    // Les plafonds passent apres les planchers : quand les deux jouent, la
-    // prudence l'emporte. Le score est ramene a la borne haute du palier le
-    // plus bas qui est declenche, pour la meme raison que plus haut.
-    if (this.plafonds.length && this.results.length) {
-      var palierMax = 0;
-      for (var pf = 0; pf < this.plafonds.length; pf++) {
-        var pa = this.plafonds[pf];
-        for (var qj = 0; qj < this.questions.length; qj++) {
-          if (this.questions[qj].id === pa.q && this.choix[qj] === pa.o && (!palierMax || pa.palier < palierMax)) palierMax = pa.palier;
-        }
-      }
-      if (palierMax > 0 && palierMax <= this.results.length) {
-        var plafond = this.results[palierMax - 1];
-        if (this.totalScore > plafond.max) { this.totalScore = plafond.max; result = plafond; }
-      }
-    }
-
-    var maxScore = this.results.length > 0 ? this.results[this.results.length - 1].max : 100;
-    var pct = Math.round((this.totalScore / maxScore) * 100);
+    var verdict = this.verdictDe(this.ramene(this.questions.length));
+    var result = verdict.result, pct = verdict.pct, maxScore = verdict.max;
+    this.totalScore = verdict.score;
 
     var quizEl = document.getElementById('quiz-engine') || document.querySelector('[data-quiz]');
 
@@ -3896,13 +4370,13 @@ var QuizEngine = (function() {
     var resultat = el('div', 'quiz-reveal-enter');
     var entete = el('div', 'qr-entete');
     var scoreDiv = el('div', 'qr-score');
-    var rangVerdict = result ? this.results.indexOf(result) + 1 : 0;
-    var calme = rangVerdict > 0 && ((this.calmeDes > 0 && rangVerdict >= this.calmeDes) ||
-      (this.calmeJusqua > 0 && rangVerdict <= this.calmeJusqua));
+    var rangVerdict = verdict.rang;
+    var calme = verdict.calme;
     scoreDiv.innerHTML = calme ? renderScoreRing(pct, undefined, false, undefined, ['repos', 'repos']) : renderScoreRing(pct);
     entete.appendChild(scoreDiv);
     entete.appendChild(el('p', 'qr-score-label', this.totalScore + '/' + maxScore + espMots() + esc(tg('meta.pointsWord', 'points'))));
     resultat.appendChild(entete);
+    if (this.questions.length < this.serie.length) resultat.appendChild(noteCourte(this.questions.length));
     if (result) {
       resultat.appendChild(el('h3', 'qr-title', esc(result.title)));
       resultat.appendChild(el('p', 'qr-desc', result.description));
@@ -4049,6 +4523,49 @@ var QuizEngine = (function() {
   // reste un bon signe, « plutot non » en est un mauvais.
   var TESTER_VALEURS = [1, 0.75, 0.4, 0];
 
+  // Le test de compatibilite (25 decembre 2026, Thomas : « chaque question [...]
+  // un poids propre en fonction de l'importance »). Deux reponses ne sont pas
+  // seulement pareilles ou differentes : « oui, mais plus tard » est tout pres
+  // de « oui », pas de « non ». Chaque question porte un poids de 1 a 5 (les
+  // enfants et la fidelite valent cinq fois les animaux ou les vacances), un
+  // theme, et la proximite de chaque paire de reponses differentes, dans
+  // l'ordre 1-2, 1-3, 2-3 (trois reponses) ou 1-2, 1-3, 1-4, 2-3, 2-4, 3-4.
+  // Le taux est la moyenne ponderee des proximites. Calage : deux inconnus
+  // font 60 %, un couple qui se repond pareil deux fois sur trois 80 %.
+  var COMPAT_BAREME = {
+    compatibilite: {
+      1:  { w: 3, p: 'lien',      m: [.6, 0, .6] },
+      2:  { w: 4, p: 'projets',   m: [.5, 0, .3, .6, .8, .6] },
+      3:  { w: 5, p: 'projets',   m: [.75, .3, 0, .5, 0, .35] },
+      4:  { w: 3, p: 'quotidien', m: [.6, 0, .6] },
+      5:  { w: 1, p: 'quotidien', m: [.5, .2, .2, .7, .6, .4] },
+      6:  { w: 2, p: 'quotidien', m: [.5, 0, .5] },
+      7:  { w: 3, p: 'lien',      m: [.6, 0, .4] },
+      8:  { w: 3, p: 'valeurs',   m: [.5, 0, .6] },
+      9:  { w: 5, p: 'valeurs',   m: [.5, 0, .3] },
+      10: { w: 3, p: 'projets',   m: [.6, 0, .3, .6, .2, .2] },
+      11: { w: 3, p: 'lien',      m: [.5, 0, .5] },
+      12: { w: 4, p: 'lien',      m: [.5, 0, .5] },
+      13: { w: 3, p: 'lien',      m: [.5, 0, .5] },
+      14: { w: 2, p: 'valeurs',   m: [.5, 0, .5] },
+      15: { w: 1, p: 'quotidien', m: [.3, .2, .5, .4, .5, .5] },
+      16: { w: 2, p: 'quotidien', m: [.6, .3, .5] },
+      17: { w: 1, p: 'quotidien', m: [.6, 0, .5] },
+      18: { w: 3, p: 'valeurs',   m: [.5, 0, .6] },
+      19: { w: 1, p: 'quotidien', m: [.6, 0, .6] },
+      20: { w: 4, p: 'projets',   m: [.1, .6, .3, .4, .5, .5] }
+    }
+  };
+  var THEMES_COMPAT = ['projets', 'valeurs', 'lien', 'quotidien'];
+  var SUITE_THEME = { projets: 'testMariage', valeurs: 'testConfiance', lien: 'testLangageAmour', quotidien: 'testEmmenager' };
+  function procheDe(m, a, b) {
+    if (a === b) return 1;
+    var x = Math.min(a, b), y = Math.max(a, b), rang;
+    if (m.length === 3) rang = x === 0 ? y - 1 : 2;
+    else rang = x === 0 ? y - 1 : x === 1 ? y + 1 : 5;
+    return m[rang] || 0;
+  }
+
   function DuoMatchQuiz(config) {
     this.container = config.container;
     this.questions = config.questions;
@@ -4078,6 +4595,13 @@ var QuizEngine = (function() {
     this.currentQ = 0;
     this.currentPlayer = 0;
     this.answers = { p1: [], p2: [] };
+    // Toute la série : les bornes des verdicts des points communs sont écrites
+    // pour elle, un résultat à mi-parcours y est ramené.
+    var table = TESTER_BAREME[this.prefix];
+    if (this.useScoring) this.questions = lourdesDAbord(this.questions, function (q) { return table ? ((table[q.id] || {}).w || 1) : poidsParPoints(q); });
+    this.compat = COMPAT_BAREME[this.prefix] || null;
+    if (this.compat) { var compat = this.compat; this.questions = lourdesDAbord(this.questions, function (q) { return (compat[q.id] || {}).w || 1; }); }
+    this.serie = this.questions;
     // Partie rejointe par un lien : le chargeur a deja connecte le salon.
     if (reprendrePartieRejointe(this, config)) return;
     this.render();
@@ -4093,75 +4617,44 @@ var QuizEngine = (function() {
   // Ecran de depart du mode solo : rien a saisir, le couple est devant l'ecran.
   DuoMatchQuiz.prototype.renderSetupSolo = function() {
     var self = this;
-    var wrap = el('div', 'quiz-engine quiz-setup-screen animate-fade-in');
-
-    wrap.appendChild(badgeDepart(ICONS.users, null, 'mb-6'));
-
-    wrap.appendChild(el('h2', 'text-2xl font-bold mb-3 text-center',
-      esc(tg('playerSetup.soloReady', 'Prêts, tous les deux ?'))));
-    wrap.appendChild(el('p', 'text-muted-foreground mb-8 text-center',
-      esc(tg('playerSetup.soloIntro', 'Répondez ensemble, à voix haute, et tranchez à deux quand vous hésitez.'))));
-    wrap.appendChild(el('div', 'quiz-setup-meta', pastilleMeta(this.questions.length)));
-
-    var startBtn = el('button', 'btn btn-cta btn-gradient quiz-setup-start-btn',
-      tg('playerSetup.startTest', 'Commencer le test'));
-    startBtn.addEventListener('click', function() {
-      self.players = [{ name: '', gender: '' }, { name: '', gender: '' }];
-      self.currentQ = 0; self.currentPlayer = 0;
-      self.answers = { p1: [], p2: [] };
-      self.phase = 'playing'; self.render();
-    });
-    wrap.appendChild(startBtn);
-    this.container.appendChild(wrap);
+    this.container.appendChild(ecranDepart({
+      titre: tg('playerSetup.soloReady', 'Prêts, tous les deux ?'),
+      meta: pastilleMeta(this.questions.length, null, null, this),
+      bouton: tg('playerSetup.startTest', 'Commencer le test'),
+      onStart: function() {
+        self.players = [{ name: '', gender: '' }, { name: '', gender: '' }];
+        self.currentQ = 0; self.currentPlayer = 0;
+        self.questions = self.serie;
+        self.answers = { p1: [], p2: [] };
+        nouvellePartie(self);
+        self.phase = 'playing'; self.render();
+      }
+    }).wrap);
   };
 
   DuoMatchQuiz.prototype.renderSetup = function() {
     var self = this;
     if (this.modeSolo) return this.renderSetupSolo();
-    var wrap = el('div', 'quiz-engine quiz-setup-screen animate-fade-in');
-
-    // Icon in gradient circle
-    wrap.appendChild(badgeDepart(ICONS.users, null, 'mb-6'));
-
-    var title = titreSurligne(this.setupTitle || tg('playerSetup.readyToPlay', 'Prêts à jouer ensemble ?'));
-    var desc = el('p', 'text-muted-foreground mb-6 text-center', esc(this.setupDesc || tg('playerSetup.enterNames', 'Entrez vos prénoms et commencez le quiz à deux !')));
-
-    var form = el('div', 'quiz-setup-grid');
-    var genders = ['', ''];
-    [0, 1].forEach(function(idx) {
-      form.appendChild(cartePrenom({
-        rang: idx, id: 'player-input-' + idx, genre: !!self.needsGender,
-        surGenre: function (g) { genders[idx] = g; }
-      }).el);
+    var form = cartesDeuxJoueurs('player-input-', { genre: !!this.needsGender, depart: 0 });
+    var ecran = ecranDepart({
+      titre: this.setupTitle || tg('playerSetup.readyToPlay', 'Prêts à jouer ensemble ?'),
+      meta: pastilleMeta(this.questions.length, null, dureeEstimee(this.questions.length, SECONDES_A_DEUX), this),
+      corps: [form],
+      bouton: tg('playerSetup.startTest', 'Commencer le test'),
+      onStart: function() {
+        self.players = form.lireJoueurs();
+        self._moiDistance = null;
+        self.phase = 'playing';
+        self.currentQ = 0;
+        self.currentPlayer = 0;
+        self.questions = self.serie;
+        self.answers = { p1: [], p2: [] };
+        nouvellePartie(self);
+        self.render();
+      }
     });
-
-    var info = el('div', 'quiz-setup-meta', pastilleMeta(this.questions.length));
-
-    var startBtn = el('button', 'btn btn-cta btn-gradient quiz-setup-start-btn', tg('playerSetup.startQuiz', 'Commencer le quiz'));
-    startBtn.addEventListener('click', function() {
-      var n1 = document.getElementById('player-input-0').value.trim() || tg('playerSetup.player1', 'Joueur 1');
-      var n2 = document.getElementById('player-input-1').value.trim() || tg('playerSetup.player2', 'Joueur 2');
-      self.players = [
-        { name: n1, gender: genders[0] || null },
-        { name: n2, gender: genders[1] || null }
-      ];
-      self._moiDistance = null;
-      self.phase = 'playing';
-      self.currentQ = 0;
-      self.currentPlayer = 0;
-      var total = self.questions.length;
-      self.answers = { p1: new Array(total).fill(null), p2: new Array(total).fill(null) };
-      self.render();
-    });
-
-    wrap.appendChild(title);
-    wrap.appendChild(desc);
-    wrap.appendChild(info);
-    wrap.appendChild(form);
-    if (this.distance) wrap.appendChild(zoneDistancePour(this, { formulaire: form, bouton: startBtn, meta: info, needsGender: this.needsGender }));
-    wrap.appendChild(startBtn);
-    brancherEntree(wrap, startBtn);
-    this.container.appendChild(wrap);
+    if (this.distance) ecran.ajoute(zoneDistancePour(this, { formulaire: form, bouton: ecran.bouton, meta: ecran.meta, needsGender: this.needsGender }));
+    this.container.appendChild(ecran.wrap);
   };
 
   // ── Le mode a distance de DuoMatch ─────────────────────────
@@ -4184,9 +4677,9 @@ var QuizEngine = (function() {
       question: function (idx) {
         var q = self.questions[idx];
         return {
-          texte: tgd(self.prefix + '.q' + q.id, q.text),
+          texte: self.nomme(tgd(self.prefix + '.q' + q.id, q.text)),
           options: q.options.map(function (opt) {
-            return { id: opt.id, texte: tgd(self.prefix + '.q' + q.id + opt.id, opt.text) };
+            return { id: opt.id, texte: self.nomme(tgd(self.prefix + '.q' + q.id + opt.id, opt.text)) };
           })
         };
       },
@@ -4199,79 +4692,119 @@ var QuizEngine = (function() {
     });
   };
 
+  // Une question qui nomme l'autre ({{name}}) : son prénom sur chaque téléphone,
+  // les deux prénoms sur un seul écran (chacun y lit celui de l'autre).
+  DuoMatchQuiz.prototype.nomme = function(texte) {
+    var j = this.players || [], moi = this._moiDistance;
+    var nom = moi === 0 || moi === 1 ? (j[1 - moi] || {}).name : ((j[0] || {}).name || '') + '/' + ((j[1] || {}).name || '');
+    return injecterPrenom(texte, nom);
+  };
   DuoMatchQuiz.prototype.renderQuestion = function() {
     var self = this;
-    var q = this.questions[this.currentQ];
+    var rang = this.currentQ;
+    var q = this.questions[rang];
     var total = this.questions.length;
-    // En solo il n'y a qu'une serie de reponses : la barre compte 20 pas, pas 40.
-    var totalNeeded = this.modeSolo ? total : total * 2;
-    var answered = this.modeSolo
-      ? this.answers.p1.filter(function(a) { return a !== null; }).length
-      : this.answers.p1.filter(function(a) { return a !== null; }).length + this.answers.p2.filter(function(a) { return a !== null; }).length;
-    var player = this.players[this.currentPlayer];
-
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-
-    renderProgressBar(wrap, answered, totalNeeded, tg('question.question', 'Question') + ' ' + (this.currentQ + 1) + '/' + total,
-      persosBarre(this.players, this.modeSolo ? 0 : this.currentPlayer));
-
-    // Chacun son tour, a chaque question : le bandeau dit a qui c'est. En solo
-    // personne n'a de tour, pas de bandeau.
-    if (!this.modeSolo) {
-      wrap.appendChild(bandeauTour(this, { nom: player.name, rang: this.currentPlayer, joueurs: this.players }));
+    var A = this.answers;
+    function enregistre(a, b) {
+      A.p1[rang] = a;
+      if (!self.modeSolo) A.p2[rang] = b;
+      questionSuivante(self, rang, total,
+        function () { self.currentQ = rang + 1; self.render(); },
+        function () { self.phase = 'results'; self.render(); });
     }
-
-    // Question
-    var qText = tgd(this.prefix + '.q' + q.id, q.text);
-    wrap.appendChild(el('h3', 'text-xl font-semibold mb-6 text-center', esc(qText)));
-
-    // Options
-    var optionsWrap = el('div', 'space-y-2');
-    q.options.forEach(function(opt, idx) {
-      var optText = tgd(self.prefix + '.q' + q.id + opt.id, opt.text);
-      var optBtn = el('button', 'quiz-option');
-      var optLetters = ['A','B','C','D','E'];
-      optBtn.innerHTML = '<span class="quiz-option-letter">' + (optLetters[idx] || '') + '</span><span>' + esc(optText) + '</span>';
-      optBtn.style.animationDelay = (idx * 60) + 'ms';
-      optBtn.addEventListener('mousemove', function(e) {
-        var rect = optBtn.getBoundingClientRect();
-        optBtn.style.setProperty('--ripple-x', ((e.clientX - rect.left) / rect.width * 100) + '%');
-        optBtn.style.setProperty('--ripple-y', ((e.clientY - rect.top) / rect.height * 100) + '%');
-      });
-      optBtn.addEventListener('click', function() {
-        if (!answerLock(self)) return;
-        optBtn.classList.add('selected');
-        var siblings = optionsWrap.querySelectorAll('.quiz-option');
-        for (var s = 0; s < siblings.length; s++) {
-          if (siblings[s] !== optBtn) siblings[s].style.opacity = '0.5';
-          siblings[s].style.pointerEvents = 'none';
-        }
-        setTimeout(function() {
-          if (self.modeSolo) {
-            self.answers.p1[self.currentQ] = opt.id;
-            if (self.currentQ < total - 1) { self.currentQ++; self.phase = 'playing'; }
-            else { self.phase = 'results'; }
-          } else if (self.currentPlayer === 0) {
-            self.answers.p1[self.currentQ] = opt.id;
-            self.currentPlayer = 1;
-            self.phase = 'playing';
-          } else {
-            self.answers.p2[self.currentQ] = opt.id;
-            if (self.currentQ < total - 1) {
-              self.currentQ++;
-              self.currentPlayer = 0;
-              self.phase = 'playing';
-            } else {
-              self.phase = 'results';
-            }
-          }
-          self.render();
-        }, DELAI_REPONSE);
-      });
-      optionsWrap.appendChild(optBtn);
+    ecranQuestion(this, {
+      rang: rang, total: total,
+      texte: this.nomme(tgd(this.prefix + '.q' + q.id, q.text)),
+      options: q.options.map(function (opt) { return { id: opt.id, texte: self.nomme(tgd(self.prefix + '.q' + q.id + opt.id, opt.text)) }; }),
+      duo: this.modeSolo ? null : this.players,
+      choisi: this.modeSolo ? A.p1[rang] : (A.p1[rang] !== undefined ? [A.p1[rang], A.p2[rang]] : null),
+      passer: true,
+      surReponse: enregistre,
+      surPrecedent: rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null
     });
-    wrap.appendChild(optionsWrap);
-    this.container.appendChild(wrap);
+  };
+  DuoMatchQuiz.prototype.arrete = function(n) {
+    this.questions = this.questions.slice(0, n);
+    this.answers.p1.length = n;
+    if (!this.modeSolo) this.answers.p2.length = n;
+  };
+  // Les réponses identiques, sur les questions où les deux ont tranché,
+  // ramenées à la série entière pour lire le bon verdict.
+  DuoMatchQuiz.prototype.accords = function(n) {
+    var pareils = 0, comptees = 0, score = 0, max = 0;
+    for (var i = 0; i < n; i++) {
+      var a = this.answers.p1[i], b = this.answers.p2[i];
+      if (!a || !b || a === NSP || b === NSP) continue;
+      comptees++;
+      if (a === b) pareils++;
+      if (this.compat) {
+        var fiche = this.compat[this.questions[i].id];
+        if (fiche) { max += fiche.w; score += fiche.w * procheDe(fiche.m, this.rangDe(i, a), this.rangDe(i, b)); }
+      }
+    }
+    var pct = comptees ? Math.round(pareils / comptees * 100) : 0;
+    var rapporte = comptees ? Math.round(pareils / comptees * this.serie.length) : 0;
+    // La compatibilite : un taux pondere, et des verdicts en pourcentage.
+    if (this.compat) { pct = max ? Math.round(score / max * 100) : 0; rapporte = pct; }
+    var result = null;
+    for (var j = 0; j < this.results.length && !result; j++) {
+      var r = this.results[j];
+      if (rapporte >= (r.minScore || r.min || 0) && rapporte <= (r.maxScore || r.max || 999)) result = r;
+    }
+    // Un verdict qui s'adresse aux deux par leur prénom (le quiz des ados).
+    var j2 = this.players || [];
+    function noms(t) {
+      return t && String(t).replace(/\{\{name1\}\}/g, (j2[0] || {}).name || '').replace(/\{\{name2\}\}/g, (j2[1] || {}).name || '');
+    }
+    if (result) result = { title: noms(result.title), description: noms(result.description), advice: noms(result.advice) };
+    return { pareils: pareils, comptees: comptees, pct: pct, result: result };
+  };
+  // La note de chacun et celle du couple sur les n premières questions.
+  // Bareme pondere : la contribution d'une reponse vaut poids x valeur, et la
+  // note est le rapport au total des poids reellement poses. Elle reste donc
+  // juste quel que soit le tirage. Sans table de bareme, on retombe sur les
+  // points portes par les options. Chaque joueur a son propre total : une
+  // reponse neutre (voir TESTER_BAREME) ou « je ne sais pas » ne compte ni pour
+  // ni contre celui qui l'a donnee.
+  DuoMatchQuiz.prototype.rangDe = function(i, optId) {
+    var opts = this.questions[i].options || [];
+    for (var k = 0; k < opts.length; k++) if (opts[k].id === optId) return k;
+    return -1;
+  };
+  DuoMatchQuiz.prototype.notes = function(n) {
+    var self = this, bareme = TESTER_BAREME[this.prefix] || null;
+    function note(serie) {
+      var score = 0, max = 0;
+      for (var i = 0; i < n; i++) {
+        var q = self.questions[i], r = self.rangDe(i, serie[i]);
+        if (r < 0) continue;
+        if (bareme) {
+          var fiche = bareme[q.id] || {}, w = fiche.w || 1;
+          if ((fiche.n || []).indexOf(r) >= 0) continue;
+          max += w; score += w * (TESTER_VALEURS[r] || 0);
+        } else {
+          max += poidsParPoints(q); score += q.options[r].points || 0;
+        }
+      }
+      return Math.round(score / (max || 1) * 100);
+    }
+    var a = note(this.answers.p1), b = this.modeSolo ? a : note(this.answers.p2);
+    var cl = tg('coupleLevel', null);
+    if (!cl || !cl.bands || !cl.bands.length) cl = COUPLE_LEVEL_FALLBACK;
+    if (this.verdicts) cl = { heading: this.verdictsTitre || cl.heading, bands: this.verdicts };
+    function bande(pct) {
+      for (var j = 0; j < cl.bands.length; j++) if (pct >= cl.bands[j].min && pct <= cl.bands[j].max) return cl.bands[j];
+      return cl.bands[cl.bands.length - 1];
+    }
+    return { a: a, b: b, couple: Math.round((a + b) / 2), niveaux: cl, bande: bande };
+  };
+  DuoMatchQuiz.prototype.apercu = function(n) {
+    if (this.useScoring) {
+      var r = this.notes(n);
+      return { pct: r.couple, titre: r.bande(r.couple).title || '', persos: persosDe(this.players) };
+    }
+    var m = this.accords(n);
+    return { pct: m.pct, titre: m.result ? m.result.title || '' : '', persos: persosDe(this.players) };
   };
 
   // Bandes de niveau de couple (fallback FR ; surcharge via games-*.json → result.coupleLevel)
@@ -4295,18 +4828,9 @@ var QuizEngine = (function() {
     if (this.useScoring) { return this.renderScoringResults(); }
     var self = this;
     var wrap = el('div', 'quiz-engine quiz-result-card text-center');
-    var total = this.questions.length;
-    var matchCount = 0;
-    for (var i = 0; i < total; i++) {
-      if (this.answers.p1[i] && this.answers.p2[i] && this.answers.p1[i] === this.answers.p2[i]) matchCount++;
-    }
-    var pct = Math.round((matchCount / total) * 100);
-
-    var result = null;
-    for (var j = 0; j < this.results.length; j++) {
-      var r = this.results[j];
-      if (matchCount >= (r.minScore || r.min || 0) && matchCount <= (r.maxScore || r.max || 999)) { result = r; break; }
-    }
+    var bilan = this.accords(this.questions.length);
+    var total = bilan.comptees || this.questions.length;
+    var matchCount = bilan.pareils, pct = bilan.pct, result = bilan.result;
 
     // Self-contained, centered "hero" so the result stays centered and styled
     // once renderActionButtons moves it into the 2-column results layout.
@@ -4328,6 +4852,9 @@ var QuizEngine = (function() {
       if (result.description) hero.appendChild(el('p', 'duo-result-desc', result.description));
     }
     wrap.appendChild(hero);
+    if (this.questions.length < this.serie.length) hero.appendChild(noteCourte(this.questions.length));
+    var detail = this.blocThemes();
+    if (detail) wrap.appendChild(detail);
     if (result && result.advice) {
       var advice = el('div', 'duo-result-advice');
       advice.innerHTML = '<strong>' + esc(tg('result.ourAdvice', 'Notre conseil')) + '</strong>' + escRiche(result.advice);
@@ -4336,7 +4863,7 @@ var QuizEngine = (function() {
 
     renderActionButtons(wrap, {
       share: { noms: nomsPartage(this), type: 'duo', pct: pct, verdict: result ? result.title : '' },
-      bilan: { pct: pct, n: total, joueurs: this.players, moi: this._moiDistance, apres: hero },
+      bilan: { pct: pct, n: total, joueurs: this.players, moi: this._moiDistance, apres: detail || hero },
       restart: function() { self.phase = 'setup'; self.render(); }
     });
 
@@ -4354,6 +4881,27 @@ var QuizEngine = (function() {
   // quizGames.json.
   var PILIERS_COUPLE = ['confiance', 'disputes', 'avenir', 'engagement', 'equilibre'];
   var SUITE_PILIER = { confiance: 'testConfiance', disputes: 'testCavaliers', avenir: 'testCompatibilite', engagement: 'testEstCeLeBon', equilibre: 'testDependance' };
+  // Le detail de la compatibilite : une jauge par theme, l'accord le plus fort
+  // et le theme a discuter, puis les desaccords qui comptent le plus.
+  DuoMatchQuiz.prototype.blocThemes = function() {
+    var self = this, T = tg('compatDetail', null);
+    if (!this.compat || !T || !T.piliers) return null;
+    var acc = {}, ecarts = [];
+    THEMES_COMPAT.forEach(function (t) { acc[t] = { s: 0, m: 0, n: 0 }; });
+    this.questions.forEach(function (q, i) {
+      var f = self.compat[q.id], a = self.answers.p1[i], b = self.answers.p2[i];
+      if (!f || !a || !b || a === NSP || b === NSP) return;
+      var c = procheDe(f.m, self.rangDe(i, a), self.rangDe(i, b)), t = acc[f.p];
+      t.s += f.w * c; t.m += f.w; t.n++;
+      if (c < 0.5) ecarts.push({ i: i, d: f.w * (1 - c), w: f.w, a: a, b: b });
+    });
+    var liste = THEMES_COMPAT.filter(function (t) { return acc[t].n >= 2 && T.piliers[t]; })
+      .map(function (t) { return { id: t, pct: Math.round(acc[t].s / acc[t].m * 100), t: T.piliers[t] }; });
+    if (liste.length < 2) return null;
+    // Chacun a la couleur de son personnage.
+    var teintes = persosDe(this.players).map(function (g) { return { bg: 'hsl(var(--' + (g === 'violet' ? 'secondary' : 'primary') + '-texte))' }; });
+    return this.rendPiliers(T, liste, ecarts, SUITE_THEME, this.players[0].name, this.players[1].name, teintes[0], teintes[1]);
+  };
   DuoMatchQuiz.prototype.blocPiliers = function(bareme, rangDe, valeurDe, nameA, nameB, colorA, colorB) {
     var self = this;
     var T = tg('coupleDetail', null);
@@ -4385,7 +4933,10 @@ var QuizEngine = (function() {
       liste.push({ id: pi, pct: Math.round(moy * 100), t: T.piliers[pi] });
     });
     if (liste.length < 3) return null;
-
+    return this.rendPiliers(T, liste, ecarts, SUITE_PILIER, nameA, nameB, colorA, colorB);
+  };
+  DuoMatchQuiz.prototype.rendPiliers = function(T, liste, ecarts, suites, nameA, nameB, colorA, colorB) {
+    var self = this;
     var bloc = el('div', 'tc-detail');
     bloc.appendChild(el('p', 'tc-titre', esc(T.titre || '')));
     var jauges = el('div', 'tc-jauges');
@@ -4425,7 +4976,7 @@ var QuizEngine = (function() {
     var titreFaible = faible.pct >= 75 ? (T.entretenirTitre || '') : (T.faibleTitre || '');
     c2.appendChild(el('p', 'tc-carte-titre', esc(titreFaible) + ' <strong>' + esc(faible.t.nom) + '</strong>'));
     c2.appendChild(el('p', 'tc-carte-texte', esc(faible.pct >= 75 ? (faible.t.entretenir || faible.t.faible || '') : (faible.t.faible || ''))));
-    var route = SUITE_PILIER[faible.id];
+    var route = suites[faible.id];
     var nomTest = route ? tg('quizNames.' + route, '') : '';
     if (route && nomTest && nomTest.indexOf('quizNames.') !== 0) {
       var lien = document.createElement('a');
@@ -4474,61 +5025,14 @@ var QuizEngine = (function() {
     var self = this;
     var total = this.questions.length;
 
-    // Bareme pondere : la contribution d'une reponse vaut poids x valeur, et la
-    // note est le rapport au total des poids reellement poses. Elle reste donc
-    // juste quel que soit le tirage. Sans table de bareme, on retombe sur les
-    // points portes par les options.
     var bareme = TESTER_BAREME[this.prefix] || null;
-    function rangDe(qi, optId) {
-      var opts = self.questions[qi].options || [];
-      for (var k = 0; k < opts.length; k++) { if (opts[k].id === optId) return k; }
-      return -1;
-    }
+    function rangDe(qi, optId) { return self.rangDe(qi, optId); }
     function valeurDe(rang) {
       if (rang < 0) return 0;
       return TESTER_VALEURS[rang] !== undefined ? TESTER_VALEURS[rang] : 0;
     }
-    function ptsFor(qi, optId) {
-      var opts = self.questions[qi].options || [];
-      for (var k = 0; k < opts.length; k++) { if (opts[k].id === optId) return (opts[k].points || 0); }
-      return 0;
-    }
-    // Chaque joueur a son propre total de poids : une reponse neutre (voir
-    // TESTER_BAREME) ne compte ni pour ni contre celui qui l'a donnee, et
-    // l'autre peut tres bien avoir repondu autrement a la meme question.
-    var scoreA = 0, scoreB = 0, maxA = 0, maxB = 0;
-    for (var i = 0; i < total; i++) {
-      if (bareme) {
-        var fiche = bareme[this.questions[i].id];
-        var poids = fiche && fiche.w ? fiche.w : 1;
-        var neutres = (fiche && fiche.n) || [];
-        var rA = rangDe(i, this.answers.p1[i]), rB = rangDe(i, this.answers.p2[i]);
-        if (neutres.indexOf(rA) === -1) { maxA += poids; scoreA += poids * valeurDe(rA); }
-        if (neutres.indexOf(rB) === -1) { maxB += poids; scoreB += poids * valeurDe(rB); }
-      } else {
-        var opts = this.questions[i].options || [];
-        var qMax = 0;
-        for (var k = 0; k < opts.length; k++) { if ((opts[k].points || 0) > qMax) qMax = opts[k].points || 0; }
-        maxA += qMax; maxB += qMax;
-        scoreA += ptsFor(i, this.answers.p1[i]);
-        scoreB += ptsFor(i, this.answers.p2[i]);
-      }
-    }
-    if (maxA <= 0) maxA = 1;
-    if (maxB <= 0) maxB = 1;
-    // En solo, une seule serie de reponses : la note du couple est celle-la,
-    // sans moyenne avec une seconde grille qui n'existe pas.
-    var pctA = Math.round(scoreA / maxA * 100);
-    var pctB = Math.round(scoreB / maxB * 100);
-    var pctG = this.modeSolo ? pctA : Math.round((pctA + pctB) / 2);
-
-    var cl = tg('coupleLevel', null);
-    if (!cl || !cl.bands || !cl.bands.length) cl = COUPLE_LEVEL_FALLBACK;
-    if (this.verdicts) cl = { heading: this.verdictsTitre || cl.heading, bands: this.verdicts };
-    function bandFor(pct) {
-      for (var j = 0; j < cl.bands.length; j++) { if (pct >= cl.bands[j].min && pct <= cl.bands[j].max) return cl.bands[j]; }
-      return cl.bands[cl.bands.length - 1];
-    }
+    var notes = this.notes(total);
+    var pctA = notes.a, pctB = notes.b, pctG = notes.couple, cl = notes.niveaux, bandFor = notes.bande;
     var bG = bandFor(pctG), bA = bandFor(pctA), bB = bandFor(pctB);
     var nameA = (this.players[0] && this.players[0].name) || tg('playerSetup.player1', 'Joueur 1');
     var nameB = (this.players[1] && this.players[1].name) || tg('playerSetup.player2', 'Joueur 2');
@@ -4548,6 +5052,7 @@ var QuizEngine = (function() {
     verdict.appendChild(el('h3', 'duo-verdict-title', esc(bG.title || '')));
     verdict.appendChild(el('p', 'duo-verdict-desc', bG.desc || ''));
     box.appendChild(verdict);
+    if (total < this.serie.length) verdict.appendChild(noteCourte(total));
     // Le conseil du verdict, quand le test en ecrit un (le test a distance) :
     // juste sous le verdict, comme dans son mode solo.
     if (bG.advice) {
@@ -4624,20 +5129,12 @@ var QuizEngine = (function() {
     // left half the rounds with an undefined question and crashed).
     this.questionsPerPlayer = Math.max(1, Math.min(15, Math.floor((this.questions.length || 0) / 2)));
     this.totalRounds = this.questionsPerPlayer * 2;
-    // Trente questions décourageaient : beaucoup arrivaient sur la page sans
-    // aller au bout. On joue donc la moitié par défaut, et on propose de
-    // prolonger une fois qu'on y a pris goût. `limite` est le nombre de
-    // manches réellement à jouer ; `rounds` en contient toujours le maximum,
-    // ce qui garantit qu'une question déjà posée ne revient pas à la rallonge.
-    this.limite = Math.min(this.demiPartie(), this.totalRounds);
+    // Trente questions, avec un premier résultat toutes les dix (etapesDe) : on
+    // s'arrête quand on veut, et une question posée ne revient jamais.
+    this.limite = this.totalRounds;
+    this.etapeA = 10;
     this.render();
   }
-
-  // La moitié de la partie, arrondie au supérieur : sur trente manches, la
-  // version courte en fait quinze.
-  CoquinQuiz.prototype.demiPartie = function() {
-    return Math.max(1, Math.ceil(this.totalRounds / 2));
-  };
 
   // Manches effectivement jouées. Sert de dénominateur au score : celui qui
   // s'arrête à quinze doit lire « sur 15 », pas « sur 30 ».
@@ -4661,90 +5158,31 @@ var QuizEngine = (function() {
     return tg(cle, repli).replace('{{bonnes}}', bonnes).replace('{{total}}', total);
   };
 
-  // Pastille de l'écran de départ, accordée au nombre de manches choisi.
-  // Une manche demande deux réponses et un passage de téléphone : compter
-  // vingt secondes est plus honnête que d'annoncer cinq minutes pour trente.
-  CoquinQuiz.prototype.metaLongueur = function() {
-    var minutes = Math.max(3, Math.round(this.limite * 20 / 60));
-    return pastilleMeta(this.limite, null, minutesTexte(minutes));
-  };
-
   CoquinQuiz.prototype.render = function() {
     this.container.innerHTML = '';
     if (this.phase === 'setup') this.renderSetup();
-    else if (this.phase === 'guessing') this.renderGuessing();
-    else if (this.phase === 'revealing') this.renderRevealing();
-    else if (this.phase === 'feedback') this.renderFeedback();
-    else if (this.phase === 'palier') this.renderPalier();
+    else if (this.phase === 'playing') this.renderManche();
     else if (this.phase === 'results') this.renderResults();
   };
 
   CoquinQuiz.prototype.renderSetup = function() {
     var self = this;
-    var wrap = el('div', 'quiz-engine quiz-setup-screen animate-fade-in');
-
-    wrap.appendChild(badgeDepart(ICONS.flame, null, 'mb-4', ['amoureux', 'amoureux'], 'quiz-setup-icon-coquin'));
-
-    wrap.appendChild(titreSurligne(tg('coquin.readyToSpice', 'Prêts à pimenter ?')));
-    wrap.appendChild(el('p', 'text-muted-foreground mb-6 text-center', esc(tg('coquin.enterNamesSpicy', 'Entrez vos prénoms'))));
-
-    var form = el('div', 'quiz-setup-grid');
-    [0, 1].forEach(function(idx) {
-      form.appendChild(cartePrenom({
-        rang: idx, id: 'coquin-player-' + idx,
-        libelle: idx === 0 ? tg('coquin.firstName1', 'Premier prénom') : tg('coquin.firstName2', 'Deuxième prénom'),
-        placeholder: idx === 0 ? tg('coquin.yourFirstName', 'Votre prénom...') : tg('coquin.theirFirstName', 'Son prénom...')
-      }).el);
-    });
-
-    // La pastille annonçait les trente questions du réservoir alors qu'on en
-    // joue quinze par défaut. Elle suit maintenant le choix.
-    var metaEl = el('div', 'quiz-setup-meta');
-    metaEl.innerHTML = this.metaLongueur();
-
-    // Choix de la longueur. La version courte est présélectionnée : c'est
-    // l'engagement le plus facile à prendre, et on peut prolonger à la fin.
-    var court = this.demiPartie();
-    var longueurs = [
-      { n: court, libelle: tg('coquin.longueurCourt', 'Version rapide') },
-      { n: this.totalRounds, libelle: tg('coquin.longueurLong', 'Version complète') }
-    ];
-    var choixWrap = el('div', 'coquin-longueur');
-    choixWrap.appendChild(el('p', 'coquin-longueur-titre', tg('coquin.longueurTitre', 'Vous jouez en combien de questions ?')));
-    var boutonsWrap = el('div', 'coquin-longueur-choix');
-    longueurs.forEach(function(o) {
-      var b = el('button', 'coquin-longueur-btn' + (o.n === self.limite ? ' active' : ''));
-      b.type = 'button';
-      b.setAttribute('aria-pressed', o.n === self.limite ? 'true' : 'false');
-      b.innerHTML = '<span class="coquin-longueur-nb">' + o.n + '</span>' +
-        '<span class="coquin-longueur-unite">' + esc(tg('coquin.longueurUnite', 'questions')) + '</span>' +
-        '<span class="coquin-longueur-libelle">' + esc(o.libelle) + '</span>';
-      b.addEventListener('click', function() {
-        self.limite = o.n;
-        boutonsWrap.querySelectorAll('.coquin-longueur-btn').forEach(function(x) {
-          x.classList.remove('active'); x.setAttribute('aria-pressed', 'false');
-        });
-        b.classList.add('active'); b.setAttribute('aria-pressed', 'true');
-        if (metaEl) metaEl.innerHTML = self.metaLongueur();
-      });
-      boutonsWrap.appendChild(b);
-    });
-    choixWrap.appendChild(boutonsWrap);
-
-    var startBtn = el('button', 'btn btn-cta btn-gradient quiz-setup-start-btn', '🔥 ' + tg('coquin.lightTheFlame', 'Allumer la flamme'));
-    startBtn.addEventListener('click', function() {
-      var n1 = document.getElementById('coquin-player-0').value.trim() || tg('playerSetup.player1', 'Joueur 1');
-      var n2 = document.getElementById('coquin-player-1').value.trim() || tg('playerSetup.player2', 'Joueur 2');
-      self.players = [{ name: n1 }, { name: n2 }];
-      self.initRounds();
-      self.phase = 'guessing'; self.render();
-    });
-    wrap.appendChild(metaEl);
-    wrap.appendChild(form);
-    wrap.appendChild(choixWrap);
-    wrap.appendChild(startBtn);
-    brancherEntree(wrap, startBtn);
-    this.container.appendChild(wrap);
+    var form = cartesDeuxJoueurs('coquin-player-', { depart: 0 });
+    this.container.appendChild(ecranDepart({
+      poses: ['amoureux', 'amoureux'],
+      titre: tg('coquin.readyToSpice', 'Prêts à pimenter ?'),
+      meta: pastilleMeta(this.totalRounds, null, dureeEstimee(this.totalRounds, SECONDES_A_DEUX), this),
+      corps: [form],
+      note: tg('qd.adultes', ''),
+      bouton: '🔥 ' + tg('coquin.lightTheFlame', 'Allumer la flamme'),
+      onStart: function() {
+        self.players = form.lireJoueurs();
+        self.limite = self.totalRounds;
+        self.initRounds();
+        nouvellePartie(self);
+        self.phase = 'playing'; self.render();
+      }
+    }).wrap);
   };
 
   CoquinQuiz.prototype.initRounds = function() {
@@ -4762,220 +5200,55 @@ var QuizEngine = (function() {
     this.currentRound = 0;
   };
 
-  CoquinQuiz.prototype.renderGuessing = function() {
+  // Une manche tient sur un seul écran depuis le 24 décembre 2026 : l'un devine
+  // la réponse de l'autre, sa réponse reste cachée, l'autre dit la vérité, et
+  // les deux bulles se dévoilent ensemble. Il fallait trois écrans et deux
+  // passages de téléphone par question, et 13 % des visites allaient au bout.
+  CoquinQuiz.prototype.renderManche = function() {
     var self = this;
-    var round = this.rounds[this.currentRound];
+    var rang = this.currentRound;
+    var round = this.rounds[rang];
     var q = this.questions[round.qIdx];
-    var guesser = this.players[round.guesser];
-    var target = this.players[round.target];
-
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-    renderProgressBar(wrap, this.currentRound, this.limite, tg('question.roundXofY', 'Manche {{current}} sur {{total}}').replace('{{current}}', this.currentRound + 1).replace('{{total}}', this.limite),
-      persosBarre(this.players, round.guesser));
-
-    wrap.appendChild(bandeauTour(this, {
-      nom: guesser.name, rang: round.guesser,
-      phrase: tg('coquin.tourDevine', '{{name}}, c\'est à toi de deviner !'),
-      note: avecNoms('coquin.guessForNoms', guesser.name, target.name) ||
-        (guesser.name + ' ' + tg('coquin.guessFor', 'devine pour') + ' ' + target.name)
-    }));
-
-    var qText = tgd(this.prefix + '.q' + q.id, q.text);
-    // Replace NAME/{{name}} with target player's name
-    qText = injecterPrenom(qText, target.name);
-    wrap.appendChild(el('h3', 'text-xl font-semibold mb-6 text-center', esc(qText)));
-
-    var optionsWrap = el('div', 'space-y-2');
-    q.options.forEach(function(opt, idx) {
-      var optText = tgd(self.prefix + '.q' + q.id + opt.id, opt.text);
-      var optBtn = el('button', 'quiz-option');
-      var optLetters = ['A','B','C','D','E'];
-      optBtn.innerHTML = '<span class="quiz-option-letter">' + (optLetters[idx] || '') + '</span><span>' + esc(optText) + '</span>';
-      optBtn.style.animationDelay = (idx * 60) + 'ms';
-      optBtn.addEventListener('mousemove', function(e) {
-        var rect = optBtn.getBoundingClientRect();
-        optBtn.style.setProperty('--ripple-x', ((e.clientX - rect.left) / rect.width * 100) + '%');
-        optBtn.style.setProperty('--ripple-y', ((e.clientY - rect.top) / rect.height * 100) + '%');
-      });
-      optBtn.addEventListener('click', function() {
-        if (!answerLock(self)) return;
-        optBtn.classList.add('selected');
-        var siblings = optionsWrap.querySelectorAll('.quiz-option');
-        for (var s = 0; s < siblings.length; s++) {
-          if (siblings[s] !== optBtn) siblings[s].style.opacity = '0.5';
-          siblings[s].style.pointerEvents = 'none';
-        }
-        round.guess = opt.id;
-        setTimeout(function() { self.phase = 'revealing'; self.render(); }, DELAI_REPONSE);
-      });
-      optionsWrap.appendChild(optBtn);
+    var guesser = this.players[round.guesser], target = this.players[round.target];
+    var etats = [];
+    etats[round.guesser] = tg('qz.devine', '{{nom}} devine');
+    etats[round.target] = tg('qz.verite', '{{nom}} dit la vérité');
+    var choisi = [];
+    choisi[round.guesser] = round.guess || undefined;
+    choisi[round.target] = round.actual || undefined;
+    ecranQuestion(this, {
+      rang: rang, total: this.limite,
+      sur: avecNoms('coquin.guessForNoms', guesser.name, target.name) ||
+        (guesser.name + ' ' + tg('coquin.guessFor', 'devine pour') + ' ' + target.name),
+      texte: injecterPrenom(tgd(this.prefix + '.q' + q.id, q.text), target.name),
+      options: q.options.map(function (opt) { return { id: opt.id, texte: tgd(self.prefix + '.q' + q.id + opt.id, opt.text) }; }),
+      duo: this.players,
+      cache: true,
+      ordre: [round.guesser, round.target],
+      etats: etats,
+      mots: { pareil: tg('coquin.correctGuess', 'Bien deviné !'), different: tg('coquin.wrongGuess', 'Raté !') },
+      points: this.points(),
+      choisi: choisi,
+      surReponse: function (a, b) {
+        var reps = [a, b];
+        round.guess = reps[round.guesser]; round.actual = reps[round.target];
+        round.correct = round.guess === round.actual;
+        questionSuivante(self, rang, self.limite,
+          function () { self.currentRound = rang + 1; self.render(); },
+          function () { self.phase = 'results'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.currentRound = rang - 1; self.render(); } : null
     });
-    wrap.appendChild(optionsWrap);
-    this.container.appendChild(wrap);
   };
-
-  CoquinQuiz.prototype.renderRevealing = function() {
-    var self = this;
-    var round = this.rounds[this.currentRound];
-    var q = this.questions[round.qIdx];
-    var target = this.players[round.target];
-
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-    renderProgressBar(wrap, this.currentRound, this.limite, tg('question.roundXofY', 'Manche {{current}} sur {{total}}').replace('{{current}}', this.currentRound + 1).replace('{{total}}', this.limite),
-      persosBarre(this.players, round.guesser));
-
-    wrap.appendChild(bandeauTour(this, {
-      nom: target.name, rang: round.target,
-      phrase: tg('coquin.tourRevele', '{{name}}, révèle ta vraie réponse !'),
-      note: '📱 ' + (avecNoms('coquin.passPhoneNoms', target.name, '') ||
-        (tg('coquin.passPhone', 'Passez le téléphone à') + ' ' + target.name))
-    }));
-
-    var qText = tgd(this.prefix + '.q' + q.id, q.text);
-    qText = injecterPrenom(qText, target.name);
-    wrap.appendChild(el('h3', 'text-xl font-semibold mb-4 text-center', esc(qText)));
-    wrap.appendChild(el('p', 'text-sm text-muted-foreground text-center mb-4', tg('coquin.beHonest', 'Soyez honnête, c\'est plus fun !')));
-
-    var optionsWrap = el('div', 'space-y-2');
-    q.options.forEach(function(opt, idx) {
-      var optText = tgd(self.prefix + '.q' + q.id + opt.id, opt.text);
-      var optBtn = el('button', 'quiz-option');
-      var optLetters = ['A','B','C','D','E'];
-      optBtn.innerHTML = '<span class="quiz-option-letter">' + (optLetters[idx] || '') + '</span><span>' + esc(optText) + '</span>';
-      optBtn.style.animationDelay = (idx * 60) + 'ms';
-      optBtn.addEventListener('mousemove', function(e) {
-        var rect = optBtn.getBoundingClientRect();
-        optBtn.style.setProperty('--ripple-x', ((e.clientX - rect.left) / rect.width * 100) + '%');
-        optBtn.style.setProperty('--ripple-y', ((e.clientY - rect.top) / rect.height * 100) + '%');
-      });
-      optBtn.addEventListener('click', function() {
-        if (!answerLock(self)) return;
-        optBtn.classList.add('selected');
-        var siblings = optionsWrap.querySelectorAll('.quiz-option');
-        for (var s = 0; s < siblings.length; s++) {
-          if (siblings[s] !== optBtn) siblings[s].style.opacity = '0.5';
-          siblings[s].style.pointerEvents = 'none';
-        }
-        round.actual = opt.id;
-        round.correct = (round.guess === opt.id);
-        setTimeout(function() { self.phase = 'feedback'; self.render(); }, DELAI_REPONSE);
-      });
-      optionsWrap.appendChild(optBtn);
-    });
-    wrap.appendChild(optionsWrap);
-    this.container.appendChild(wrap);
+  CoquinQuiz.prototype.points = function() {
+    var p = [0, 0];
+    this.rounds.forEach(function (r) { if (r.correct) p[r.guesser]++; });
+    return p;
   };
-
-  CoquinQuiz.prototype.renderFeedback = function() {
-    var self = this;
-    var round = this.rounds[this.currentRound];
-    var q = this.questions[round.qIdx];
-    var guesser = this.players[round.guesser];
-    var target = this.players[round.target];
-    var bonnes = this.rounds.filter(function(r) { return r.correct === true; }).length;
-    var jouees = this.jouees();
-
-    var wrap = el('div', 'quiz-engine coquin-verdict animate-fade-in text-center'
-      + (round.correct ? ' est-juste' : ' est-rate'));
-
-    // Le verdict tenait en un emoji et une ligne de texte gris. Il porte
-    // maintenant la couleur de l'ecran : c'est le moment fort de la manche.
-    var halo = el('div', 'coquin-verdict-halo');
-    halo.innerHTML = '<span>' + (round.correct ? '🔥' : '🙈') + '</span>';
-    wrap.appendChild(halo);
-    wrap.appendChild(el('h2', 'coquin-verdict-titre', round.correct
-      ? tg('coquin.correctGuess', 'Bien devine !')
-      : tg('coquin.wrongGuess', 'Rate !')));
-
-    var guessOpt = q.options.find(function(o) { return o.id === round.guess; });
-    var actualOpt = q.options.find(function(o) { return o.id === round.actual; });
-    var texteDevine = guessOpt ? tgd(self.prefix + '.q' + q.id + guessOpt.id, guessOpt.text) : '';
-    var texteVrai = actualOpt ? tgd(self.prefix + '.q' + q.id + actualOpt.id, actualOpt.text) : '';
-
-    if (round.correct) {
-      // Les deux reponses sont identiques : les afficher deux fois n'apprend
-      // rien. Une seule carte, qui dit ce qu'ils ont en commun.
-      var accord = el('div', 'coquin-carte coquin-carte--accord');
-      accord.innerHTML =
-        '<span class="coquin-carte-etiquette">' + esc(tg('coquin.verdictAccord', 'Vous avez dit la meme chose')) + '</span>' +
-        '<span class="coquin-carte-reponse">' + esc(texteVrai || texteDevine) + '</span>';
-      wrap.appendChild(accord);
-    } else {
-      // Rate : c'est l'ecart entre les deux qui est interessant, on les met
-      // face a face plutot qu'en deux lignes grises l'une sous l'autre.
-      var duel = el('div', 'coquin-duel');
-      var carteD = el('div', 'coquin-carte coquin-carte--devine');
-      carteD.innerHTML =
-        '<span class="coquin-carte-etiquette">' + (tgSi('coquin.verdictDevineNom')
-          ? esc(tgSi('coquin.verdictDevineNom').replace('{{nom}}', guesser.name))
-          : esc(guesser.name) + ' ' + esc(tg('coquin.verdictDevine', 'a devine'))) + '</span>' +
-        '<span class="coquin-carte-reponse">' + esc(texteDevine) + '</span>';
-      var carteV = el('div', 'coquin-carte coquin-carte--vraie');
-      carteV.innerHTML =
-        '<span class="coquin-carte-etiquette">' + esc(tg('coquin.verdictVraie', 'La vraie reponse de {{nom}}').replace('{{nom}}', target.name)) + '</span>' +
-        '<span class="coquin-carte-reponse">' + esc(texteVrai) + '</span>';
-      duel.appendChild(carteD);
-      duel.appendChild(el('div', 'coquin-duel-vs', 'vs'));
-      duel.appendChild(carteV);
-      wrap.appendChild(duel);
-    }
-
-    // Le score devient une pastille, avec le total reellement joue.
-    var pastille = el('div', 'coquin-score-pastille');
-    pastille.innerHTML = '<span class="coquin-score-nb">' + bonnes + '</span>' +
-      '<span class="coquin-score-texte">' + esc(this.texteScore(bonnes, jouees, false)) + '</span>';
-    wrap.appendChild(pastille);
-
-    var suivant = this.currentRound + 1;
-    var nextBtn = el('button', 'btn btn-cta btn-lg coquin-suivant', tg('coquin.nextRound', 'Manche suivante'));
-    nextBtn.addEventListener('click', function() {
-      if (suivant >= self.limite) {
-        // Palier atteint. On ne propose la rallonge que s'il reste vraiment
-        // des questions non posees, sinon on va droit aux resultats.
-        self.phase = (self.limite < self.totalRounds) ? 'palier' : 'results';
-      } else {
-        self.currentRound = suivant; self.phase = 'guessing';
-      }
-      self.render();
-    });
-    wrap.appendChild(nextBtn);
-    this.container.appendChild(wrap);
-  };
-
-  // Palier : la version courte est finie, on continue ou on s'arrete.
-  // Celui qui vient de jouer quinze manches a montre qu'il accrochait. Lui
-  // proposer la suite ici convertit mieux que de l'annoncer au depart, ou
-  // trente questions faisaient reculer.
-  CoquinQuiz.prototype.renderPalier = function() {
-    var self = this;
-    var restant = this.totalRounds - this.limite;
-    var bonnes = this.rounds.filter(function(r) { return r.correct === true; }).length;
-
-    var wrap = el('div', 'quiz-engine coquin-palier animate-fade-in text-center');
-    wrap.appendChild(el('div', 'coquin-palier-icone', '🔥'));
-    wrap.appendChild(el('h2', 'coquin-palier-titre',
-      tg('coquin.palierTitre', 'Vous avez repondu aux {{n}} questions !').replace('{{n}}', this.limite)));
-    wrap.appendChild(el('p', 'coquin-palier-score', esc(this.texteScore(bonnes, this.jouees(), true))));
-    wrap.appendChild(el('p', 'coquin-palier-texte',
-      tg('coquin.palierTexte', 'Vous pouvez vous arreter la ou enchainer.')));
-
-    var choix = el('div', 'coquin-palier-choix');
-    var continuer = el('button', 'btn btn-cta btn-lg',
-      tg('coquin.palierContinuer', 'Jouer {{n}} questions de plus').replace('{{n}}', restant));
-    continuer.addEventListener('click', function() {
-      self.limite = self.totalRounds;
-      self.currentRound = self.currentRound + 1;
-      self.phase = 'guessing';
-      self.render();
-      smoothScroll(self.container, 'start');
-    });
-    var arreter = el('button', 'btn btn-outline', tg('coquin.palierResultats', 'Voir nos resultats'));
-    arreter.addEventListener('click', function() { self.phase = 'results'; self.render(); });
-    choix.appendChild(continuer);
-    choix.appendChild(arreter);
-    wrap.appendChild(choix);
-    this.container.appendChild(wrap);
-    smoothScroll(wrap, 'center');
+  CoquinQuiz.prototype.arrete = function(n) { this.limite = n; };
+  CoquinQuiz.prototype.apercu = function(n) {
+    var p = this.points();
+    return { pct: Math.round((p[0] + p[1]) / n * 100), titre: this.texteScore(p[0] + p[1], n, true), persos: persosDe(this.players) };
   };
 
   CoquinQuiz.prototype.renderResults = function() {
@@ -4994,7 +5267,7 @@ var QuizEngine = (function() {
     cercle.innerHTML = feteAutour('<div class="quiz-score-circle">' + pct + '%</div>', persosDe(this.players));
     wrap.appendChild(cercle);
     wrap.appendChild(el('p', 'text-muted-foreground mb-6', score + '/' + jouees + espMots() + tg('coquin.goodGuesses', 'bonnes devinettes')));
-
+    wrap.appendChild(duelDePoints(this.players, this.points()));
 
     renderActionButtons(wrap, {
       share: { noms: nomsPartage(this), type: 'duo', pct: pct },
@@ -5005,219 +5278,200 @@ var QuizEngine = (function() {
   };
 
   // ═══════════════════════════════════════════════════════════
-  // KNOWLEDGE QUIZ - Oral validation with ✅/❌ buttons
-  // Player A says answer out loud, Player B validates
-  // 20 questions, alternating guesser
+  // QUI CONNAÎT LE MIEUX L'AUTRE
+  // À deux : l'un devine à voix haute, l'autre valide, chacun son tour, et le
+  // score monte à côté des prénoms. Seul(e) (24 décembre 2026) : on dit si l'on
+  // connaît la réponse, et le résultat donne la liste des questions à poser à
+  // l'autre. Une personne seule devant son téléphone n'avait rien à faire ici.
   // ═══════════════════════════════════════════════════════════
   function KnowledgeQuiz(config) {
     this.container = config.container;
     this.questions = config.questions;
+    this.serie = config.questions;
     this.prefix = config.prefix;
     this.lang = config.lang || 'fr';
-    this.phase = 'setup';
+    this.phase = 'modes';
+    this.mode = 'duo';
     this.players = [null, null];
     this.currentQ = 0;
-    this.scores = [0, 0];
+    // À deux : vrai ou faux par question ; seul(e) : 1, 0.5 ou 0.
+    this.reponses = [];
     this.render();
   }
 
   KnowledgeQuiz.prototype.render = function() {
     this.container.innerHTML = '';
-    if (this.phase === 'setup') this.renderSetup();
+    if (this.phase === 'modes') this.renderModes();
+    else if (this.phase === 'setup') this.renderSetup();
     else if (this.phase === 'question') this.renderQuestion();
     else if (this.phase === 'results') this.renderResults();
   };
 
-  KnowledgeQuiz.prototype.renderSetup = function() {
+  KnowledgeQuiz.prototype.renderModes = function() {
     var self = this;
-    var wrap = el('div', 'quiz-engine quiz-setup-screen animate-fade-in');
-
-    wrap.appendChild(badgeDepart(ICONS.users, null, 'mb-4'));
-
-    wrap.appendChild(titreSurligne(tg('playerSetup.whoKnowsBest', 'Qui connait l\'autre par cœur ?')));
-    wrap.appendChild(el('p', 'text-muted-foreground mb-6 text-center', esc(tg('playerSetup.discoverWhoKnows', 'Découvrez qui connait mieux l\'autre !'))));
-
-    var form = el('div', 'quiz-setup-grid');
-    [0, 1].forEach(function(idx) {
-      form.appendChild(cartePrenom({ rang: idx, id: 'knowledge-player-' + idx }).el);
-    });
-
-    var info = el('p', 'quiz-setup-aide', esc(tg('playerSetup.questionsCount', '20 questions • Répondez chacun votre tour • Résultats individuels')));
-
-    var startBtn = el('button', 'btn btn-cta btn-gradient quiz-setup-start-btn', tg('playerSetup.startQuiz', 'Commencer le quiz'));
-    startBtn.addEventListener('click', function() {
-      var n1 = document.getElementById('knowledge-player-0').value.trim() || tg('playerSetup.player1', 'Joueur 1');
-      var n2 = document.getElementById('knowledge-player-1').value.trim() || tg('playerSetup.player2', 'Joueur 2');
-      self.players = [{ name: n1 }, { name: n2 }];
-      self.currentQ = 0; self.scores = [0, 0];
-      self.phase = 'question'; self.render();
-    });
-    wrap.appendChild(el('div', 'quiz-setup-meta', pastilleMeta(this.questions.length)));
-    wrap.appendChild(info);
-    wrap.appendChild(form);
-    wrap.appendChild(startBtn);
-    brancherEntree(wrap, startBtn);
-    this.container.appendChild(wrap);
+    this.container.appendChild(ecranModes({
+      titre: tg('playerSetup.whoKnowsBest', 'Qui connait l\'autre par cœur ?'),
+      modes: [{ id: 'duo', nb: this.serie.length }, { id: 'solo', nb: this.serie.length }],
+      onChoix: function (id) { self.mode = id; self.phase = 'setup'; self.render(); }
+    }));
   };
 
-  KnowledgeQuiz.prototype.getGuesser = function() { return this.currentQ % 2; };
-  KnowledgeQuiz.prototype.getTarget = function() { return (this.currentQ + 1) % 2; };
+  KnowledgeQuiz.prototype.renderSetup = function() {
+    var self = this;
+    var duo = this.mode === 'duo';
+    var form = duo ? cartesDeuxJoueurs('knowledge-player-', { depart: 0 }) : el('div', 'quiz-setup-grid quiz-setup-grid--seul');
+    var autre = null;
+    if (!duo) {
+      autre = cartePrenom({ rang: 1, id: 'knowledge-player-0', libelle: tg('kq.sonPrenom', 'Son prénom'), placeholder: tg('kq.sonPrenom', 'Son prénom') });
+      form.appendChild(autre.el);
+    }
+    this.container.appendChild(ecranDepart({
+      titre: tg('playerSetup.whoKnowsBest', 'Qui connait l\'autre par cœur ?'),
+      meta: pastilleMeta(this.serie.length, null, duo ? dureeEstimee(this.serie.length, 25) : dureeEstimee(this.serie.length, 9), this),
+      corps: [form],
+      bouton: tg('playerSetup.startQuiz', 'Commencer le quiz'),
+      onStart: function() {
+        self.players = duo ? form.lireJoueurs() : [{ name: '' }, { name: autre.champ.value.trim() || tg('kq.autre', 'l\'autre') }];
+        self.questions = self.serie;
+        self.currentQ = 0; self.reponses = [];
+        nouvellePartie(self);
+        self.phase = 'question'; self.render();
+      }
+    }).wrap);
+  };
+
+  // Celui qui devine : une question sur deux.
+  KnowledgeQuiz.prototype.devine = function(i) { return (i === undefined ? this.currentQ : i) % 2; };
+  KnowledgeQuiz.prototype.points = function() {
+    var p = [0, 0], self = this;
+    this.reponses.forEach(function (r, i) { if (r) p[self.devine(i)]++; });
+    return p;
+  };
+  KnowledgeQuiz.prototype.texteQ = function(q, nom) { return injecterPrenom(tgd(this.prefix + '.q' + q.id, q.text), nom); };
 
   KnowledgeQuiz.prototype.renderQuestion = function() {
     var self = this;
-    var q = this.questions[this.currentQ];
+    var rang = this.currentQ;
+    var q = this.questions[rang];
     var total = this.questions.length;
-    var guesserIdx = this.getGuesser();
-    var targetIdx = this.getTarget();
-    var guesser = this.players[guesserIdx];
-    var target = this.players[targetIdx];
-
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-    renderProgressBar(wrap, this.currentQ, total, null, persosBarre(this.players, guesserIdx));
-
-    // Qui fait quoi. Deux lignes de petit texte gris ne suffisaient pas : on
-    // ne savait pas qui devait parler, et la question elle-meme ne disait pas
-    // de qui elle parlait. Les deux roles sont maintenant nommes et separes.
-    var roles = el('div', 'kq-roles');
-    function carteRole(cls, libelle, nom) {
-      var c = el('div', 'kq-role kq-role--' + cls);
-      c.appendChild(el('span', 'kq-role-label', esc(libelle)));
-      c.appendChild(el('span', 'kq-role-nom', esc(nom)));
-      return c;
+    function repond(v) {
+      self.reponses[rang] = v;
+      questionSuivante(self, rang, total,
+        function () { self.currentQ = rang + 1; self.render(); },
+        function () { self.phase = 'results'; self.render(); });
     }
-    roles.appendChild(carteRole('devine', tg('question.roleGuess', 'Doit deviner'), guesser.name));
-    roles.appendChild(el('span', 'kq-roles-sep', '→'));
-    roles.appendChild(carteRole('valide', tg('question.roleValidate', 'Valide'), target.name));
-    // Les roles s'echangent a chaque question, sans ecran entre les deux :
-    // le bloc arrive en sautant pour qu'on voie que la main a change.
-    if (this.currentQ > 0) roles.classList.add('kq-roles--arrive');
-    wrap.appendChild(roles);
-
-    // La consigne est une phrase entiere a jetons plutot que des morceaux
-    // recolles : chaque langue garde sa ponctuation, et l'espagnol peut poser
-    // son « ¡ » devant le sujet au lieu de le recevoir derriere.
-    wrap.appendChild(el('p', 'kq-consigne',
-      tg('question.roleInstruction', '{{guesser}}, dis ta réponse à voix haute, {{target}} valide !')
-        .replace('{{guesser}}', esc(guesser.name))
-        .replace('{{target}}', esc(target.name))));
-    // Le score du moment, que montrait l'ecran de transition entre deux
-    // questions.
-    if (this.currentQ > 0) {
-      wrap.appendChild(el('p', 'kq-score', esc(tg('coquin.currentScore', 'Score') + deuxPoints() +
-        this.players[0].name + ' ' + this.scores[0] + ' – ' + this.scores[1] + ' ' + this.players[1].name)));
-    }
-
-    var qText = tgd(this.prefix + '.q' + q.id, q.text);
-    // Le prenom de la personne visee est injecte dans le texte : sans lui, une
-    // question comme « quel est son plat prefere » ne dit pas de qui on parle.
-    qText = injecterPrenom(qText, target.name);
-    var carte = el('div', 'kq-question');
-    carte.appendChild(el('span', 'kq-question-sur', esc(tg('question.aboutPerson', 'Question sur') + espMots() + target.name)));
-    carte.appendChild(el('h3', 'kq-question-texte', esc(qText)));
-    wrap.appendChild(carte);
-
-    // Show options as reference (read-only display)
-    if (q.options && q.options.length > 0) {
-      var optionsRef = el('div', 'space-y-1 mb-6');
-      q.options.forEach(function(opt) {
-        var optText = tgd(self.prefix + '.q' + q.id + opt.id, opt.text);
-        optionsRef.appendChild(el('div', 'text-sm text-muted-foreground text-center py-1', esc(optText)));
+    var precedent = rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null;
+    if (this.mode === 'solo') {
+      var ids = { sait: 1, hesite: 0.5, ignore: 0 };
+      ecranQuestion(this, {
+        rang: rang, total: total,
+        texte: this.texteQ(q, this.players[1].name),
+        options: [
+          { id: 'sait', signe: '✓', texte: tg('kq.sait', 'Je sais') },
+          { id: 'hesite', signe: '~', texte: tg('kq.hesite', 'J\'hésite') },
+          { id: 'ignore', signe: '?', texte: tg('kq.ignore', 'Aucune idée') }
+        ],
+        choisi: this.reponses[rang] === undefined ? undefined : this.reponses[rang] === 1 ? 'sait' : this.reponses[rang] ? 'hesite' : 'ignore',
+        surReponse: function (id) { repond(ids[id]); },
+        surPrecedent: precedent
       });
-      wrap.appendChild(optionsRef);
+      return;
     }
-
-    // ✅ / ❌ validation buttons
-    // Deux colonnes sur large, deux lignes en dessous de 30rem : avec le prenom
-    // dessus les libelles sont trop longs pour tenir cote a cote sur mobile.
-    var validationWrap = el('div', 'kq-actions');
-
-    // Les boutons disaient « a trouvé ! » sans sujet : on ne savait pas de qui
-    // on parlait au moment de valider. Le prénom est désormais dessus.
-    var correctBtn = el('button', 'quiz-validate-btn quiz-validate-correct');
-    correctBtn.innerHTML = ICONS.check + ' <span>' +
-      tg('question.guesserFound', '{{name}} a trouvé !').replace('{{name}}', esc(guesser.name)) + '</span>';
-    // La question suivante arrive tout de suite : sans verrou, un double
-    // appui validait aussi la question d'apres.
-    correctBtn.addEventListener('click', function() {
-      if (!answerLock(self)) return;
-      self.scores[guesserIdx]++;
-      self.advance();
+    var g = this.devine(), t = 1 - g;
+    var persos = persosDe(this.players);
+    var pts = this.points();
+    var wrap = ecranQuestion(this, {
+      rang: rang, total: total,
+      persos: persosBarre(this.players, g),
+      texte: this.texteQ(q, this.players[t].name),
+      options: [
+        { id: 'oui', signe: '✓', texte: tg('question.guesserFound', '{{name}} a trouvé !').replace('{{name}}', this.players[g].name) },
+        { id: 'non', signe: '✗', texte: tg('question.guesserMissed', '{{name}} s\'est trompé(e) !').replace('{{name}}', this.players[g].name) }
+      ],
+      signes: ['⭐', '💗', '✨'],
+      surReponse: function (id) { repond(id === 'oui'); },
+      surPrecedent: precedent
     });
-
-    var wrongBtn = el('button', 'quiz-validate-btn quiz-validate-wrong');
-    wrongBtn.innerHTML = ICONS.cross + ' <span>' +
-      tg('question.guesserMissed', '{{name}} s\'est trompé(e) !').replace('{{name}}', esc(guesser.name)) + '</span>';
-    wrongBtn.addEventListener('click', function() {
-      if (!answerLock(self)) return;
-      self.advance();
+    // Les deux joueurs de part et d'autre, avec leur score, et une ligne qui
+    // dit qui parle et qui juge.
+    var tete = el('div', 'qz-tete kq-tete');
+    [0, 1].forEach(function (i) {
+      var j = el('div', 'qz-joueur qz-joueur--' + (i ? 'd' : 'g') + (i === g ? ' est-au-tour' : ''));
+      j.innerHTML = '<span class="qz-joueur-perso" aria-hidden="true">' + (mascotteSvg(persos[i], i === g ? 'salut' : 'mignon', 44) || (i + 1)) + '</span>' +
+        '<span class="qz-joueur-nom">' + esc(self.players[i].name) + '</span><span class="qz-joueur-pts">' + pts[i] + '</span>';
+      tete.appendChild(j);
+      if (!i) tete.appendChild(el('span', 'qz-etat'));
     });
-
-    validationWrap.appendChild(correctBtn);
-    validationWrap.appendChild(wrongBtn);
-    wrap.appendChild(validationWrap);
-
-    this.container.appendChild(wrap);
+    var question = wrap.querySelector('.qz-question');
+    wrap.insertBefore(tete, question);
+    wrap.insertBefore(el('p', 'qz-sur', esc(insecables(tg('kq.consigne', '{{a}} devine à voix haute, {{b}} valide').replace('{{a}}', this.players[g].name).replace('{{b}}', this.players[t].name)))), question);
+    wrap.classList.add('kq');
   };
-
-  KnowledgeQuiz.prototype.advance = function() {
-    if (this.currentQ >= this.questions.length - 1) {
-      this.phase = 'results';
-    } else {
-      this.currentQ++;
-      this.phase = 'question';
-    }
-    this.render();
+  KnowledgeQuiz.prototype.arrete = function(n) { this.questions = this.questions.slice(0, n); this.reponses.length = n; };
+  // Seul(e), la part de ce que l'on sait ; à deux, celle des bonnes réponses.
+  KnowledgeQuiz.prototype.part = function() {
+    var n = this.reponses.length || 1;
+    return Math.round(this.reponses.reduce(function (t, r) { return t + (+r || 0); }, 0) / n * 100);
+  };
+  KnowledgeQuiz.prototype.verdictSolo = function(pct) {
+    var r = pct >= 85 ? 4 : pct >= 60 ? 3 : pct >= 35 ? 2 : 1, nom = this.players[1].name;
+    return { titre: tg('kq.r' + r + '_t', '').replace(/\{\{nom\}\}/g, nom), texte: tg('kq.r' + r + '_d', '').replace(/\{\{nom\}\}/g, nom) };
+  };
+  KnowledgeQuiz.prototype.quiMene = function() {
+    return quiMene([this.players[0].name, this.players[1].name], this.points());
+  };
+  KnowledgeQuiz.prototype.apercu = function() {
+    if (this.mode === 'solo') { var pct = this.part(); return { pct: pct, titre: this.verdictSolo(pct).titre, persos: ['rose', 'violet'] }; }
+    return { titre: this.quiMene() };
   };
 
   KnowledgeQuiz.prototype.renderResults = function() {
     var self = this;
     var wrap = el('div', 'quiz-engine quiz-result-card text-center');
-
-    wrap.appendChild(el('h2', 'text-2xl font-bold mb-6', tg('result.quizResults', 'Résultats du quiz')));
-
-    var scoresGrid = el('div', 'grid grid-cols-2 gap-4 mb-6');
-    for (var i = 0; i < 2; i++) {
-      var total = this.questions.length;
-      var score = this.scores[i];
-      var pct = Math.round((score / (total / 2)) * 100);
-      var card = el('div', 'glass-card rounded-xl p-4 text-center');
-      card.appendChild(el('p', 'font-semibold mb-2', esc(this.players[i].name)));
-      card.appendChild(el('div', 'quiz-score-circle quiz-score-sm mx-auto mb-2', pct + '%'));
-      card.appendChild(el('p', 'text-xs text-muted-foreground', score + '/' + Math.floor(total / 2) + espMots() + tg('coquin.correctAnswers', 'bonnes réponses')));
-      scoresGrid.appendChild(card);
+    var pct = this.part();
+    var titre = '';
+    if (this.mode === 'solo') {
+      var v = this.verdictSolo(pct);
+      titre = v.titre;
+      var anneau = el('div');
+      anneau.innerHTML = renderScoreRing(pct, null, pct >= 60);
+      wrap.appendChild(anneau);
+      wrap.appendChild(el('h2', 'text-2xl font-bold mb-3', esc(insecables(v.titre))));
+      wrap.appendChild(el('p', 'text-muted-foreground mb-4 max-w-lg mx-auto', esc(insecables(v.texte))));
+      var aDemander = this.questions.filter(function (q, i) { return self.reponses[i] !== 1; }).slice(0, 8);
+      if (aDemander.length) {
+        var bloc = el('div', 'kq-demander');
+        bloc.appendChild(el('h3', 'kq-demander-titre', esc(insecables(tg('kq.demander', 'À lui demander ce soir')))));
+        var ul = el('ul');
+        aDemander.forEach(function (q) { ul.appendChild(el('li', null, esc(insecables(self.texteQ(q, self.players[1].name))))); });
+        bloc.appendChild(ul);
+        wrap.appendChild(bloc);
+      }
+    } else {
+      var p = this.points(), diff = p[0] - p[1];
+      if (diff === 0) titre = tg('result.perfectTie', 'Égalité parfaite !');
+      else {
+        var nomA = this.players[diff > 0 ? 0 : 1].name, nomB = this.players[diff > 0 ? 1 : 0].name;
+        titre = avecNoms(Math.abs(diff) >= 5 ? 'result.knowsMuchBetterNoms' : Math.abs(diff) >= 3 ? 'result.knowsSlightlyBetterNoms' : 'result.knowsLittleBetterNoms', nomA, nomB) || nomA;
+      }
+      wrap.appendChild(duelDePoints(this.players, p));
+      wrap.appendChild(el('h2', 'text-2xl font-bold mb-3', esc(insecables(titre))));
+      wrap.appendChild(el('p', 'text-muted-foreground mb-4', (p[0] + p[1]) + '/' + this.reponses.length + espMots() + esc(tg('coquin.correctAnswers', 'bonnes réponses'))));
     }
-    wrap.appendChild(scoresGrid);
-
-    // Winner message
-    var diff = this.scores[0] - this.scores[1];
-    var msg = '';
-    if (diff === 0) msg = tg('result.perfectTie', 'Égalité parfaite !');
-    else {
-      var nomA = esc(this.players[diff > 0 ? 0 : 1].name), nomB = esc(this.players[diff > 0 ? 1 : 0].name);
-      if (Math.abs(diff) >= 5) msg = avecNoms('result.knowsMuchBetterNoms', nomA, nomB) || (nomA + ' ' + tg('result.knowsMuchBetter', 'connait beaucoup mieux') + ' ' + nomB + avantPonct() + '!');
-      else if (Math.abs(diff) >= 3) msg = avecNoms('result.knowsSlightlyBetterNoms', nomA, nomB) || (nomA + ' ' + tg('result.knowsSlightlyBetter', 'connait légèrement mieux') + ' ' + nomB);
-      else msg = avecNoms('result.knowsLittleBetterNoms', nomA, nomB) || (nomA + ' ' + tg('result.knowsLittleBetter', 'connait un peu mieux') + ' ' + nomB);
-    }
-
-    wrap.appendChild(el('p', 'text-lg font-medium mb-4', msg));
-
     renderActionButtons(wrap, {
-      share: { noms: nomsPartage(this), type: 'duo', pct: Math.round(((this.scores[0] + this.scores[1]) / this.questions.length) * 100) },
-      restart: function() { self.phase = 'setup'; self.render(); }
+      share: { noms: nomsPartage(this), type: 'duo', pct: pct, verdict: titre },
+      restart: function() { self.phase = 'modes'; self.render(); }
     });
     this.container.appendChild(wrap);
     smoothScroll(wrap, 'center');
   };
 
   // ═══════════════════════════════════════════════════════════
-  // FUNNY QUIZ - marrant : des questions qu'on se pose l'un a
-  // l'autre, a voix haute. Rien a compter, rien a deviner.
-  //
-  // Le moteur demandait deux prenoms qu'il n'utilisait ensuite
-  // nulle part, puis affichait la question seule au milieu de
-  // l'ecran. Il tire maintenant ses questions lui-meme, autant
-  // dans chacune des six familles, et les presente sur une carte
-  // qui annonce de quoi on parle.
+  // FUNNY QUIZ : des questions qu'on se pose l'un à l'autre, à voix haute.
+  // Depuis le 24 décembre 2026, on note chaque question d'un geste (fou rire,
+  // sourire, bof) et le résultat donne le taux de fou rire et les questions qui
+  // ont le mieux marché : on ne faisait que « question suivante » vingt fois de
+  // suite pour lire « bravo » à la fin, et 18 % des visites allaient au bout.
   // ═══════════════════════════════════════════════════════════
   // Les familles ne sont pas ecrites ici : chaque page qui utilise ce moteur
   // apporte les siennes. Le quiz marrant en a six, le second format du quiz
@@ -5247,6 +5501,8 @@ var QuizEngine = (function() {
     this.phase = 'setup';
     this.currentQ = 0;
     this.questions = [];
+    // La note de chaque question : 2, 1 ou 0.
+    this.notes = [];
     this.tirer();
     this.render();
   }
@@ -5274,7 +5530,16 @@ var QuizEngine = (function() {
     // En mode ordonne on garde l'ordre des familles et on ne melange qu'a
     // l'interieur de chacune : deux parties posent des questions differentes,
     // mais toujours dans le meme sens de progression.
-    this.questions = this.ordonne ? lot.slice(0, this.total) : shuffleArray(lot).slice(0, this.total);
+    this.questions = this.ordonne ? lot.slice(0, this.total) : alterne(lot, function (q) { return q.famille; }).slice(0, this.total);
+    this.serie = this.questions;
+    this.notes = [];
+    // Par paliers, le jeu s'arrête à la fin de chaque niveau.
+    if (this.ordonne) {
+      this.etapes = [];
+      for (var i = 1; i < this.questions.length; i++) {
+        if (this.questions[i].famille !== this.questions[i - 1].famille) this.etapes.push(i);
+      }
+    }
   };
 
   // Rang du palier (1, 2, 3...) de la question en cours.
@@ -5295,122 +5560,89 @@ var QuizEngine = (function() {
   FunnyQuiz.prototype.render = function() {
     this.container.innerHTML = '';
     if (this.phase === 'setup') this.renderSetup();
-    else if (this.phase === 'palier') this.renderPalier();
     else if (this.phase === 'playing') this.renderQuestion();
     else if (this.phase === 'results') this.renderResults();
   };
 
-  // Annonce du palier. Elle sert autant a rythmer la partie qu'a prevenir :
-  // le troisieme niveau se refuse, et il vaut mieux le dire avant.
-  FunnyQuiz.prototype.renderPalier = function() {
-    var self = this;
-    var q = this.questions[this.currentQ];
-    var rang = this.rangFamille(q.famille);
-    var wrap = el('div', 'quiz-engine funny-palier animate-fade-in');
-    wrap.appendChild(el('div', 'funny-palier-emoji', this.emojiFamille(q.famille)));
-    wrap.appendChild(el('div', 'funny-palier-rang',
-      String(tgd(this.prefix + '.paliersTitre', 'Niveau {{n}}')).replace('{{n}}', rang)));
-    wrap.appendChild(el('h2', 'funny-palier-titre',
-      esc(tgd(this.prefix + '.theme_' + q.famille, ''))));
-    var desc = tgd(this.prefix + '.desc_' + q.famille, '');
-    if (desc) wrap.appendChild(el('p', 'funny-palier-desc', esc(desc)));
-    var btn = el('button', 'btn btn-cta btn-gradient funny-palier-btn',
-      tgd(this.prefix + '.paliersBouton', 'Continuer'));
-    btn.type = 'button';
-    btn.addEventListener('click', function() { self.phase = 'playing'; self.render(); });
-    wrap.appendChild(btn);
-    this.container.appendChild(wrap);
-    smoothScroll(wrap, 'center');
-  };
-
   FunnyQuiz.prototype.renderSetup = function() {
     var self = this;
-    // Les six familles annoncees des l'accueil : on sait a quoi s'attendre
-    // avant de commencer.
-    var familles = el('div', 'funny-familles');
-    this.familles.forEach(function(f) {
-      var puce = el('span', 'funny-famille');
-      puce.innerHTML = '<span class="funny-famille-emoji" aria-hidden="true">' + f.emoji + '</span>' +
-        '<span>' + esc(tgd(self.prefix + '.theme_' + f.id, f.id)) + '</span>';
-      familles.appendChild(puce);
-    });
-
-    var ecran = ecranDepart({
-      // le marrant rit, le gênant grimace : chaque page apporte son emoji
-      icone: tgd(this.prefix + '.icone', '😂'),
+    this.container.appendChild(ecranDepart({
       titre: tgd(this.prefix + '.setupTitre', tg('playerSetup.readyToLaugh', 'Prêts à rire ensemble ?')),
-      desc: tgd(this.prefix + '.setupDesc', ''),
-      corps: [familles],
-      meta: pastilleMeta(this.questions.length,
-        tgd(this.prefix + '.questionsMot', tg('meta.questionsWord', 'questions')),
-        tgd(this.prefix + '.duree', null)),
+      meta: pastilleMeta(this.questions.length, null, dureeEstimee(this.questions.length, this.ordonne ? 75 : 30), this),
       bouton: tgd(this.prefix + '.setupBouton', tg('playerSetup.startQuiz', 'Commencer')),
-      onStart: function() { self.currentQ = 0; self.phase = self.ordonne ? 'palier' : 'playing'; self.render(); }
-    });
-    this.container.appendChild(ecran.wrap);
+      onStart: function() {
+        self.questions = self.serie; self.notes = []; self.currentQ = 0;
+        nouvellePartie(self);
+        self.phase = 'playing'; self.render();
+      }
+    }).wrap);
   };
 
   FunnyQuiz.prototype.renderQuestion = function() {
     var self = this;
-    var q = this.questions[this.currentQ];
-    var total = this.questions.length;
-
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-    renderProgressBar(wrap, this.currentQ, total);
-
-    var carte = el('div', 'funny-carte funny-carte--' + q.famille);
-    var etiquette = el('div', 'funny-carte-etiquette');
-    etiquette.innerHTML = '<span aria-hidden="true">' + this.emojiFamille(q.famille) + '</span>' +
-      '<span>' + esc(tgd(this.prefix + '.theme_' + q.famille, '')) + '</span>';
-    carte.appendChild(etiquette);
-    carte.appendChild(el('h3', 'funny-carte-question', esc(q.text)));
-    carte.appendChild(el('p', 'funny-carte-consigne',
-      esc(tgd(this.prefix + '.consigne', tg('question.discussTogether', 'Discutez de vos réponses ensemble !')))));
-    wrap.appendChild(carte);
-
-    var navWrap = el('div', 'funny-nav');
-    if (this.currentQ > 0) {
-      var backBtn = el('button', 'btn btn-ghost funny-nav-retour');
-      backBtn.type = 'button';
-      backBtn.innerHTML = '&larr; ' + esc(tgd(this.prefix + '.precedente', tg('question.previousQuestion', 'Précédent')));
-      backBtn.addEventListener('click', function() { self.currentQ--; self.render(); });
-      navWrap.appendChild(backBtn);
-    } else {
-      navWrap.appendChild(el('div'));
-    }
-
-    var nextBtn = el('button', 'btn btn-cta funny-nav-suivante');
-    nextBtn.type = 'button';
-    var dernier = this.currentQ === total - 1;
-    nextBtn.innerHTML = esc(dernier
-      ? tgd(this.prefix + '.derniere', tg('result.seeResults', 'Voir le résultat'))
-      : tgd(this.prefix + '.suivante', tg('question.nextQuestionBtn', 'Question suivante'))) + ' &rarr;';
-    nextBtn.addEventListener('click', function() {
-      if (dernier) { self.phase = 'results'; self.render(); return; }
-      var avant = self.questions[self.currentQ].famille;
-      self.currentQ++;
-      // Changement de famille en mode ordonne : on annonce le palier suivant.
-      if (self.ordonne && self.questions[self.currentQ].famille !== avant) self.phase = 'palier';
-      self.render();
+    var rang = this.currentQ;
+    var q = this.questions[rang];
+    var serieux = this.ordonne;
+    var wrap = ecranQuestion(this, {
+      rang: rang, total: this.questions.length,
+      sur: this.emojiFamille(q.famille) + ' ' + tgd(this.prefix + '.theme_' + q.famille, ''),
+      texte: q.text,
+      forme: 'reactions',
+      options: serieux ? [
+        { id: '2', signe: '😍', texte: tg('fy.passionnant', 'Passionnant') },
+        { id: '1', signe: '🙂', texte: tg('fy.sympa', 'Sympa') },
+        { id: '0', signe: '⏭️', texte: tg('fy.passe', 'On passe') }
+      ] : [
+        { id: '2', signe: '😂', texte: tg('fy.fou', 'Fou rire') },
+        { id: '1', signe: '😄', texte: tg('fy.sourire', 'Sourire') },
+        { id: '0', signe: '😐', texte: tg('fy.bof', 'Bof') }
+      ],
+      choisi: this.notes[rang] === undefined ? undefined : String(this.notes[rang]),
+      signes: serieux ? ['💗', '✨', '💜'] : ['😂', '🤣', '✨'],
+      aide: tg('fy.consigne', 'Répondez chacun votre tour à voix haute, puis notez la question.'),
+      surReponse: function (id) {
+        self.notes[rang] = +id;
+        questionSuivante(self, rang, self.questions.length,
+          function () { self.currentQ = rang + 1; self.render(); },
+          function () { self.phase = 'results'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null
     });
-    navWrap.appendChild(nextBtn);
-    wrap.appendChild(navWrap);
-
-    this.container.appendChild(wrap);
+    wrap.classList.add('qz--carte', 'qz--' + q.famille);
+  };
+  FunnyQuiz.prototype.arrete = function(n) { this.questions = this.questions.slice(0, n); this.notes.length = n; };
+  FunnyQuiz.prototype.taux = function() {
+    return Math.round(this.notes.reduce(function (t, n) { return t + n; }, 0) / (2 * (this.notes.length || 1)) * 100);
+  };
+  FunnyQuiz.prototype.apercu = function(n) {
+    if (this.ordonne) {
+      var f = this.questions[n].famille, niveau = tgd(this.prefix + '.paliersTitre', 'Niveau {{n}}');
+      return { sur: niveau.replace('{{n}}', this.rangFamille(f)), titre: tgd(this.prefix + '.theme_' + f, ''), texte: tgd(this.prefix + '.desc_' + f, '') };
+    }
+    return { pct: this.taux(), titre: tg('fy.taux', 'Votre taux de fou rire'), persos: ['rose', 'violet'] };
   };
 
   FunnyQuiz.prototype.renderResults = function() {
     var self = this;
+    var pct = this.taux();
     var wrap = el('div', 'quiz-engine quiz-result-card text-center');
-    wrap.appendChild(el('div', 'text-5xl mb-4', '🎉'));
-    wrap.appendChild(el('h2', 'text-2xl font-bold mb-3',
-      esc(tgd(this.prefix + '.finTitre', tg('result.bravo', 'Bravo') + exclam()))));
-    wrap.appendChild(el('p', 'text-muted-foreground mb-6',
-      esc(tgd(this.prefix + '.finTexte', tg('result.sharedMoment', 'Vous avez partagé un super moment ensemble !')))));
-
+    var anneau = el('div');
+    anneau.innerHTML = renderScoreRing(pct, null, pct >= 45, ['rose', 'violet']);
+    wrap.appendChild(anneau);
+    wrap.appendChild(el('p', 'qz-legende', esc(this.ordonne ? tg('fy.legendeDate', 'de questions qui vous ont fait parler') : tg('fy.legende', 'de fou rire'))));
+    wrap.appendChild(el('h2', 'text-2xl font-bold mb-3', esc(insecables(tgd(this.prefix + '.finTitre', tg('result.bravo', 'Bravo') + exclam())))));
+    var tops = this.questions.filter(function (q, i) { return self.notes[i] === 2; }).slice(0, 5);
+    if (tops.length) {
+      var bloc = el('div', 'kq-demander');
+      bloc.appendChild(el('h3', 'kq-demander-titre', esc(insecables(tg(this.ordonne ? 'fy.meilleuresDate' : 'fy.meilleures', 'Vos meilleures questions')))));
+      var ul = el('ul');
+      tops.forEach(function (q) { ul.appendChild(el('li', null, esc(insecables(q.text)))); });
+      bloc.appendChild(ul);
+      wrap.appendChild(bloc);
+    }
     renderActionButtons(wrap, {
-      share: { noms: nomsPartage(this), type: 'fun' },
-      restart: function() { self.phase = 'setup'; self.render(); }
+      share: { noms: nomsPartage(this), type: 'fun', pct: pct },
+      restart: function() { self.tirer(); self.phase = 'setup'; self.render(); }
     });
     this.container.appendChild(wrap);
     smoothScroll(wrap, 'center');
@@ -5425,10 +5657,12 @@ var QuizEngine = (function() {
     this.questions = config.questions;
     this.prefix = config.prefix;
     this.lang = config.lang || 'fr';
+    this.serie = config.questions;
     this.phase = 'setup';
     this.players = [];
     this.currentQ = 0;
-    this.designations = {};
+    // La lettre du joueur désigné à chaque question, « - » pour personne.
+    this.votes = [];
     this.render();
   }
 
@@ -5442,14 +5676,6 @@ var QuizEngine = (function() {
   MostQuiz.prototype.renderSetup = function() {
     var self = this;
     this.players = [{ name: '', letter: 'A' }, { name: '', letter: 'B' }];
-    var wrap = el('div', 'quiz-engine quiz-setup-screen animate-fade-in');
-
-    wrap.appendChild(badgeDepart(ICONS.users, null, 'mb-4'));
-
-    wrap.appendChild(titreSurligne(tg('playerSetup.whoParticipates', 'Qui participe au quiz ?')));
-    wrap.appendChild(el('p', 'text-muted-foreground mb-6 text-center', esc(tg('playerSetup.addPlayers', 'Ajoutez entre 2 et 8 joueurs'))));
-    wrap.appendChild(el('div', 'quiz-setup-meta', pastilleMeta(this.questions.length)));
-
     // Une ligne par joueur, dans le meme aplat que les cartes de prenoms des
     // tests a deux : la lettre, le champ, et la corbeille au-dela de deux.
     var playersContainer = el('div', 'most-joueurs');
@@ -5501,102 +5727,59 @@ var QuizEngine = (function() {
 
     renderPlayersList();
 
-    var startBtn = el('button', 'btn btn-cta btn-gradient quiz-setup-start-btn');
-    startBtn.id = 'most-start-btn';
-    startBtn.textContent = tg('playerSetup.startQuiz', 'Commencer le quiz');
-    startBtn.addEventListener('click', function() {
-      // Validate all names filled
-      var allFilled = self.players.every(function(p) { return p.name.trim().length > 0; });
-      if (!allFilled) {
-        var warn = document.getElementById('most-warning');
-        if (!warn) {
-          warn = el('p', 'text-sm text-red-500 text-center mt-2');
-          warn.id = 'most-warning';
-          warn.textContent = tg('playerSetup.fillAllNames', 'Remplissez tous les prénoms');
-          startBtn.parentElement.insertBefore(warn, startBtn.nextSibling);
-        }
-        return;
+    var ecran = ecranDepart({
+      titre: tg('playerSetup.whoParticipates', 'Qui participe au quiz ?'),
+      meta: pastilleMeta(this.questions.length, null, null, this),
+      corps: [playersContainer],
+      bouton: tg('playerSetup.startQuiz', 'Commencer le quiz'),
+      onStart: function() {
+        // Un prénom laissé vide devient « Joueur N » : l'oubli ne bloque plus.
+        self.players.forEach(function(p, i) {
+          p.letter = String.fromCharCode(65 + i);
+          p.name = p.name.trim() || (tg('playerSetup.player1', 'Joueur 1').replace('1', String(i + 1)));
+        });
+        self.questions = self.serie; self.votes = [];
+        self.currentQ = 0;
+        nouvellePartie(self);
+        self.phase = 'question'; self.render();
       }
-      self.players.forEach(function(p, i) {
-        p.letter = String.fromCharCode(65 + i);
-        p.name = p.name.trim();
-      });
-      self.designations = {};
-      self.players.forEach(function(p) { self.designations[p.letter] = 0; });
-      self.currentQ = 0;
-      self.phase = 'question'; self.render();
     });
-
-    wrap.appendChild(playersContainer);
-    wrap.appendChild(startBtn);
-    this.container.appendChild(wrap);
+    this.container.appendChild(ecran.wrap);
   };
 
   MostQuiz.prototype.renderQuestion = function() {
     var self = this;
-    var q = this.questions[this.currentQ];
-    var total = this.questions.length;
-
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-    renderProgressBar(wrap, this.currentQ, total);
-
-    var qText = tgd(this.prefix + '.q' + q.id, q.text);
-    wrap.appendChild(el('h3', 'text-xl font-semibold mb-2 text-center', esc(qText)));
-    wrap.appendChild(el('p', 'text-sm text-muted-foreground mb-6 text-center', tg('question.voteInstruction', 'Votez ensemble ! Qui correspond le mieux ?')));
-
-    // Player buttons - dynamic based on actual players
-    var playersWrap = el('div', 'quiz-most-players-grid');
-    this.players.forEach(function(p) {
-      var playerBtn = el('button', 'quiz-most-player-btn');
-      playerBtn.innerHTML = '<span class="quiz-player-letter-sm">' + esc(p.letter) + '</span><span>' + esc(p.name) + '</span>';
-      playerBtn.addEventListener('click', function() {
-        if (!answerLock(self)) return;
-        playerBtn.classList.add('selected');
-        var siblings = playersWrap.querySelectorAll('.quiz-most-player-btn');
-        for (var s = 0; s < siblings.length; s++) {
-          if (siblings[s] !== playerBtn) { siblings[s].style.opacity = '0.5'; siblings[s].style.pointerEvents = 'none'; }
-        }
-        var nobodyBtn = playersWrap.querySelector('.quiz-most-nobody-btn');
-        if (nobodyBtn) { nobodyBtn.style.opacity = '0.5'; nobodyBtn.style.pointerEvents = 'none'; }
-        self.designations[p.letter] = (self.designations[p.letter] || 0) + 1;
-        setTimeout(function() { self.advanceQuestion(); }, 400);
-      });
-      playersWrap.appendChild(playerBtn);
+    var rang = this.currentQ;
+    var q = this.questions[rang];
+    ecranQuestion(this, {
+      rang: rang, total: this.questions.length,
+      texte: tgd(this.prefix + '.q' + q.id, q.text),
+      forme: 'joueurs',
+      options: this.players.map(function (p) { return { id: p.letter, signe: p.letter, texte: p.name }; })
+        .concat([{ id: '-', signe: '🤷', texte: tg('question.nobody', 'Personne') }]),
+      choisi: this.votes[rang],
+      signes: ['🏆', '✨', '🎉'],
+      aide: rang === 0 ? tg('question.voteInstruction', 'Votez ensemble ! Qui correspond le mieux ?') : '',
+      surReponse: function (id) {
+        self.votes[rang] = id;
+        questionSuivante(self, rang, self.questions.length,
+          function () { self.currentQ = rang + 1; self.render(); },
+          function () { self.phase = 'results'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null
     });
-
-    // "Personne" button
-    var nobodyBtn = el('button', 'quiz-most-player-btn quiz-most-nobody-btn');
-    nobodyBtn.innerHTML = '<span>🤷</span><span>' + tg('question.nobody', 'Personne') + '</span>';
-    nobodyBtn.addEventListener('click', function() {
-      // Ce bouton n'est jamais neutralisé par pointer-events : deux appuis
-      // rapprochés planifiaient deux advanceQuestion() et faisaient sauter
-      // une question entière du quiz.
-      if (!answerLock(self)) return;
-      nobodyBtn.classList.add('selected');
-      var siblings = playersWrap.querySelectorAll('.quiz-most-player-btn');
-      for (var s = 0; s < siblings.length; s++) {
-        if (siblings[s] !== nobodyBtn) { siblings[s].style.opacity = '0.5'; siblings[s].style.pointerEvents = 'none'; }
-      }
-      setTimeout(function() { self.advanceQuestion(); }, 400);
-    });
-    playersWrap.appendChild(nobodyBtn);
-
-    wrap.appendChild(playersWrap);
-    this.container.appendChild(wrap);
   };
-
-  // La question suivante arrive tout de suite, sans l'ecran « Préparez-vous
-  // à voter ! » de deux secondes : un appui tardif sur le meme bouton ne doit
-  // pas voter aussi pour elle.
-  MostQuiz.prototype.advanceQuestion = function() {
-    if (this.currentQ >= this.questions.length - 1) {
-      this.phase = 'results';
-    } else {
-      this.currentQ++;
-      this.phase = 'question';
-      this.__answerLockUntil = Math.max(this.__answerLockUntil || 0, Date.now() + 350);
-    }
-    this.render();
+  MostQuiz.prototype.compte = function(lettre) { return this.votes.filter(function (v) { return v === lettre; }).length; };
+  MostQuiz.prototype.classement = function() {
+    var self = this;
+    return this.players.slice().sort(function (a, b) { return self.compte(b.letter) - self.compte(a.letter); });
+  };
+  MostQuiz.prototype.arrete = function(n) { this.questions = this.questions.slice(0, n); this.votes.length = n; };
+  MostQuiz.prototype.apercu = function() {
+    var c = this.classement(), n = this.compte(c[0].letter);
+    return { titre: n > this.compte(c[1].letter)
+      ? tg('fy.tete', '{{nom}} est en tête avec {{n}} votes').replace('{{nom}}', c[0].name).replace('{{n}}', n)
+      : tg('kq.egalite', 'Égalité, {{n}} partout !').replace('{{n}}', n) };
   };
 
   MostQuiz.prototype.renderResults = function() {
@@ -5606,19 +5789,17 @@ var QuizEngine = (function() {
     wrap.appendChild(el('h2', 'text-2xl font-bold mb-6', tg('result.quizResults', 'Résultats du quiz')));
 
     // Sort players by designation count
-    var sorted = this.players.slice().sort(function(a, b) {
-      return (self.designations[b.letter] || 0) - (self.designations[a.letter] || 0);
-    });
+    var sorted = this.classement();
 
     // Ranking
     var ranking = el('div', 'space-y-3 max-w-md mx-auto mb-6');
     sorted.forEach(function(p, idx) {
-      var count = self.designations[p.letter] || 0;
+      var count = self.compte(p.letter);
       var podiumClass = idx === 0 ? 'quiz-podium-gold' : idx === 1 ? 'quiz-podium-silver' : idx === 2 ? 'quiz-podium-bronze' : '';
       var card = el('div', 'glass-card rounded-xl p-4 flex items-center gap-3 quiz-reveal-enter ' + podiumClass);
       card.style.animationDelay = (idx * 100) + 'ms';
       var medal = idx === 0 ? '🥇' : idx === 1 ? '🥈' : idx === 2 ? '🥉' : (idx + 1) + '.';
-      var barPct = sorted[0] && self.designations[sorted[0].letter] ? Math.round((count / self.designations[sorted[0].letter]) * 100) : 0;
+      var barPct = Math.round((count / (self.compte(sorted[0].letter) || 1)) * 100);
       card.innerHTML = '<span class="text-2xl">' + medal + '</span>' +
         '<span class="quiz-player-letter-sm">' + esc(p.letter) + '</span>' +
         '<div class="flex-1"><span class="font-medium block">' + esc(p.name) + '</span>' +
@@ -5629,8 +5810,8 @@ var QuizEngine = (function() {
     wrap.appendChild(ranking);
 
     // Winner message
-    var topCount = self.designations[sorted[0].letter] || 0;
-    var secondCount = sorted.length > 1 ? (self.designations[sorted[1].letter] || 0) : 0;
+    var topCount = self.compte(sorted[0].letter);
+    var secondCount = sorted.length > 1 ? self.compte(sorted[1].letter) : 0;
     var msg = '';
     if (topCount === 0) msg = tg('result.nobodyDominated', 'Personne n\'a vraiment dominé ce quiz !');
     else if (topCount - secondCount >= 5) msg = esc(sorted[0].name) + espMots() + tg('result.clearlyTheStar', 'est clairement la star !');
@@ -5645,8 +5826,9 @@ var QuizEngine = (function() {
     renderActionButtons(wrap, {
       share: { noms: nomsPartage(this), type: 'fun' },
       restart: function() {
+        self.questions = self.serie; self.votes = [];
         self.currentQ = 0;
-        self.designations = {};
+        nouvellePartie(self);
         self.phase = 'question';
         self.render();
         smoothScroll(self.container, 'start');
@@ -5891,6 +6073,12 @@ var QuizEngine = (function() {
     this.currentQ = 0;
     this.currentPlayer = 0;
     this.reponses = [[], []];   // en solo, seul l'indice 0 sert
+    var soi = this;
+    // Les questions de sécurité (la peur, le mépris) sont dans la première
+    // moitié : le premier résultat en tient compte.
+    this.questions = lourdesDAbord(this.questions, function (q) { return soi.poidsDe(q); },
+      this.questions.filter(function (q) { return soi.estSecurite(q); }).map(function (q) { return q.id; }));
+    this.serie = this.questions;
     // Le mode a distance : le reservoir sert a rejouer le tirage du createur.
     this.quizType = config.quizType || '';
     this.modeId = config.modeId || null;
@@ -5925,6 +6113,7 @@ var QuizEngine = (function() {
     var poidsTotal = 0, obtenu = 0, alerte = false;
     for (var i = 0; i < reponses.length; i++) {
       var r = reponses[i];
+      if (!r) continue;               // « je ne sais pas »
       poidsTotal += r.poids;
       obtenu += r.poids * r.valeur;
       if (r.securite && r.valeur === 0) alerte = true;
@@ -5958,175 +6147,80 @@ var QuizEngine = (function() {
   // ── Choix du mode ─────────────────────────────────────────
   HealthyQuiz.prototype.renderMode = function() {
     var self = this;
-    var wrap = el('div', 'quiz-engine quiz-setup-screen animate-fade-in');
-
-    wrap.appendChild(badgeDepart(ICONS.users, null, 'mb-6'));
-
-    wrap.appendChild(el('h2', 'text-2xl font-bold mb-3 text-center',
-      tg('sainMode.titre', 'Comment voulez-vous passer le test ?')));
-    wrap.appendChild(el('p', 'text-muted-foreground mb-8 text-center',
-      tg('sainMode.sousTitre', 'Choisissez votre formule, le questionnaire est le même dans les deux cas.')));
-
-    var modes = [
-      {
-        id: 'solo',
-        nom: tg('sainMode.soloNom', 'SOLO'),
-        desc: tg('sainMode.soloDesc', 'Vous répondez à deux aux questions'),
-        score: tg('sainMode.soloScore', 'Score unique')
-      },
-      {
-        id: 'duo',
-        nom: tg('sainMode.duoNom', 'DUO'),
-        desc: tg('sainMode.duoDesc', 'Vous répondez aux mêmes questions à tour de rôle'),
-        score: tg('sainMode.duoScore', 'Scores individuels + moyenne')
-      }
-    ];
-
-    var liste = el('div', 'choix-modes');
-    modes.forEach(function(m) {
-      var carte = el('button', 'choix-mode choix-mode--' + m.id);
-      carte.type = 'button';
-      carte.setAttribute('aria-label', m.nom + deuxPoints() + m.desc + '. ' + m.score);
-      carte.innerHTML =
-        '<span class="choix-mode-nom">' + esc(m.nom) + '</span>' +
-        '<span class="choix-mode-desc">' + esc(m.desc) + '</span>' +
-        '<span class="choix-mode-score">' + esc(m.score) + '</span>';
-      carte.addEventListener('click', function() {
-        self.mode = m.id;
-        self.currentQ = 0;
-        self.currentPlayer = 0;
-        self.reponses = [[], []];
-        if (m.id === 'solo') {
-          self.players = [null, null];
-          self.phase = 'playing';
-        } else {
-          self.phase = 'setup';
-        }
+    this.container.appendChild(ecranModes({
+      titre: tg('sainMode.titre', 'Comment voulez-vous passer le test ?'),
+      modes: [{ id: 'solo', nb: this.questions.length }, { id: 'duo', nb: this.questions.length }],
+      onChoix: function(id) {
+        self.mode = id;
+        self.currentQ = 0; self.currentPlayer = 0; self.reponses = [[], []];
+        self.questions = self.serie; nouvellePartie(self);
+        if (id === 'solo') { self.players = [null, null]; self.phase = 'playing'; }
+        else self.phase = 'setup';
         self.render();
-      });
-      liste.appendChild(carte);
-    });
-    wrap.appendChild(liste);
-    wrap.appendChild(el('div', 'quiz-setup-meta', pastilleMeta(this.questions.length)));
-    this.container.appendChild(wrap);
+      }
+    }));
   };
 
   // ── Prénoms et genres (mode DUO uniquement) ───────────────
   HealthyQuiz.prototype.renderSetup = function() {
     var self = this;
-    var wrap = el('div', 'quiz-engine quiz-setup-screen animate-fade-in');
-
-    wrap.appendChild(badgeDepart(ICONS.users, null, 'mb-6'));
-
-    wrap.appendChild(titreSurligne(tg('playerSetup.readyForTest', 'Prêts pour le test ?')));
-    wrap.appendChild(el('p', 'text-muted-foreground mb-6 text-center', esc(tg('playerSetup.enterNames', 'Entrez vos prénoms et commencez le test à deux !'))));
-    var meta = el('div', 'quiz-setup-meta', pastilleMeta(this.questions.length));
-    wrap.appendChild(meta);
-
-    var form = el('div', 'quiz-setup-grid');
-    var genders = ['', ''];
-    [0, 1].forEach(function(idx) {
-      form.appendChild(cartePrenom({
-        rang: idx, id: 'healthy-player-' + idx, genre: true,
-        surGenre: function (g) { genders[idx] = g; }
-      }).el);
+    var form = cartesDeuxJoueurs('healthy-player-', { genre: true, depart: 0 });
+    var ecran = ecranDepart({
+      titre: tg('playerSetup.readyForTest', 'Prêts pour le test ?'),
+      meta: pastilleMeta(this.questions.length, null, dureeEstimee(this.questions.length, SECONDES_A_DEUX), this),
+      corps: [form],
+      bouton: tg('playerSetup.startTest', 'Commencer le test'),
+      onStart: function() {
+        self.players = form.lireJoueurs();
+        self.currentQ = 0; self.currentPlayer = 0; self.reponses = [[], []];
+        self.questions = self.serie; nouvellePartie(self);
+        self.phase = 'playing'; self.render();
+      }
     });
-
-    var startBtn = el('button', 'btn btn-cta btn-gradient quiz-setup-start-btn', tg('playerSetup.startTest', 'Commencer le test'));
-    startBtn.addEventListener('click', function() {
-      var n1 = document.getElementById('healthy-player-0').value.trim() || tg('playerSetup.player1', 'Joueur 1');
-      var n2 = document.getElementById('healthy-player-1').value.trim() || tg('playerSetup.player2', 'Joueur 2');
-      self.players = [
-        { name: n1, gender: genders[0] || 'homme' },
-        { name: n2, gender: genders[1] || 'femme' }
-      ];
-      self.currentQ = 0; self.currentPlayer = 0; self.reponses = [[], []];
-      self.phase = 'playing'; self.render();
-    });
-
-    wrap.appendChild(form);
-    if (this.distance) wrap.appendChild(zoneDistancePour(this, { formulaire: form, bouton: startBtn, meta: meta, needsGender: true }));
-    wrap.appendChild(startBtn);
-    brancherEntree(wrap, startBtn);
-
+    if (this.distance) ecran.ajoute(zoneDistancePour(this, { formulaire: form, bouton: ecran.bouton, meta: ecran.meta, needsGender: true }));
     var retour = el('button', 'quiz-modes-retour', '← ' + tg('sainMode.retour', 'Changer de mode'));
     retour.type = 'button';
     retour.addEventListener('click', function() { self.phase = 'mode'; self.render(); });
-    wrap.appendChild(retour);
-
-    this.container.appendChild(wrap);
+    ecran.ajoute(retour);
+    this.container.appendChild(ecran.wrap);
   };
 
   HealthyQuiz.prototype.renderQuestion = function() {
     var self = this;
     var solo = this.mode === 'solo';
-    var q = this.questions[this.currentQ];
+    var rang = this.currentQ;
+    var q = this.questions[rang];
     var total = this.questions.length;
-    var totalAnswers = solo ? total : total * 2;
-    var answeredCount = solo ? this.reponses[0].length : (this.reponses[0].length + this.reponses[1].length);
-
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-    renderProgressBar(wrap, answeredCount, totalAnswers, tg('question.question', 'Question') + ' ' + (this.currentQ + 1) + '/' + total,
-      persosBarre(this.players, this.currentPlayer));
-
-    if (solo) {
-      var badgeSolo = el('div', 'text-center mb-4');
-      badgeSolo.innerHTML = '<span class="badge sain-badge-solo">' + esc(tg('sainMode.soloBadge', 'Votre réponse commune')) + '</span>';
-      wrap.appendChild(badgeSolo);
-    } else {
-      wrap.appendChild(bandeauTour(this, { nom: this.players[this.currentPlayer].name, rang: this.currentPlayer, joueurs: this.players }));
+    function fiche(id) {
+      return id === NSP ? null : { poids: self.poidsDe(q), valeur: self.valeurReponse(id), securite: self.estSecurite(q), id: id };
     }
-
-    var qText = tgd(this.prefix + '.q' + q.id, q.text);
-    wrap.appendChild(el('h3', 'text-xl font-semibold mb-6 text-center', esc(qText)));
-
-    var optionsWrap = el('div', 'space-y-2');
-    q.options.forEach(function(opt, idx) {
-      var optText = tgd(self.prefix + '.q' + q.id + opt.id, opt.text);
-      var optBtn = el('button', 'quiz-option');
-      var optLetters = ['A','B','C','D','E'];
-      optBtn.innerHTML = '<span class="quiz-option-letter">' + (optLetters[idx] || '') + '</span><span>' + esc(optText) + '</span>';
-      optBtn.style.animationDelay = (idx * 60) + 'ms';
-      optBtn.addEventListener('mousemove', function(e) {
-        var rect = optBtn.getBoundingClientRect();
-        optBtn.style.setProperty('--ripple-x', ((e.clientX - rect.left) / rect.width * 100) + '%');
-        optBtn.style.setProperty('--ripple-y', ((e.clientY - rect.top) / rect.height * 100) + '%');
-      });
-      optBtn.addEventListener('click', function() {
-        if (!answerLock(self)) return;
-        optBtn.classList.add('selected');
-        var siblings = optionsWrap.querySelectorAll('.quiz-option');
-        for (var s = 0; s < siblings.length; s++) {
-          if (siblings[s] !== optBtn) siblings[s].style.opacity = '0.5';
-          siblings[s].style.pointerEvents = 'none';
-        }
-        self.reponses[solo ? 0 : self.currentPlayer].push({
-          poids: self.poidsDe(q),
-          valeur: self.valeurReponse(opt.id),
-          securite: self.estSecurite(q)
-        });
-
-        setTimeout(function() {
-          if (solo) {
-            if (self.currentQ < total - 1) { self.currentQ++; self.phase = 'playing'; }
-            else { self.phase = 'results'; }
-          } else if (self.currentPlayer === 0) {
-            self.currentPlayer = 1;
-            self.phase = 'playing';
-          } else if (self.currentQ < total - 1) {
-            self.currentQ++;
-            self.currentPlayer = 0;
-            self.phase = 'playing';
-          } else {
-            self.phase = 'results';
-          }
-          self.render();
-        }, DELAI_REPONSE);
-      });
-      optionsWrap.appendChild(optBtn);
+    function choix(j) { var r = self.reponses[j][rang]; return r === undefined ? undefined : r === null ? NSP : r.id; }
+    ecranQuestion(this, {
+      rang: rang, total: total,
+      texte: tgd(this.prefix + '.q' + q.id, q.text),
+      options: q.options.map(function (opt) { return { id: opt.id, texte: tgd(self.prefix + '.q' + q.id + opt.id, opt.text) }; }),
+      duo: solo ? null : this.players,
+      choisi: solo ? choix(0) : [choix(0), choix(1)],
+      passer: true,
+      surReponse: function (a, b) {
+        self.reponses[0][rang] = fiche(a);
+        if (!solo) self.reponses[1][rang] = fiche(b);
+        questionSuivante(self, rang, total,
+          function () { self.currentQ = rang + 1; self.render(); },
+          function () { self.phase = 'results'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null
     });
-    wrap.appendChild(optionsWrap);
-    this.container.appendChild(wrap);
+  };
+  HealthyQuiz.prototype.arrete = function(n) {
+    this.questions = this.questions.slice(0, n);
+    this.reponses.forEach(function (r) { r.length = Math.min(r.length, n); });
+  };
+  HealthyQuiz.prototype.apercu = function() {
+    var a = this.calculer(this.reponses[0]), b = this.mode === 'solo' ? a : this.calculer(this.reponses[1]);
+    var pct = Math.round((a.pct + b.pct) / 2);
+    var r = this.palierPour(pct, a.alerte || b.alerte);
+    return { pct: pct, titre: r ? r.title : '', calme: a.alerte || b.alerte || pct < 50, persos: persosDe(this.players) };
   };
 
   // A distance : le mode DUO, chacun sur son telephone. Les reponses arrivent
@@ -6240,7 +6334,9 @@ var QuizEngine = (function() {
   // ═══════════════════════════════════════════════════════════
   function ParentaliteQuiz(config) {
     this.container = config.container;
-    this.questions = config.questions;
+    // La parentalité range ses questions à la main (ordre, quiz-loader.js) ;
+    // emménager met d'abord celles qui valent le plus de points.
+    this.questions = config.limite ? config.questions : lourdesDAbord(config.questions, poidsParPoints);
     this.results = config.results || [];
     this.prefix = config.prefix;
     this.lang = config.lang || 'fr';
@@ -6263,64 +6359,59 @@ var QuizEngine = (function() {
   // Total de points atteignable par personne sur les questions effectivement
   // posees. Le calculer sur tout le lot diviserait le score de la version
   // courte par deux et la ferait tomber systematiquement dans le verdict bas.
-  ParentaliteQuiz.prototype.maxParPersonne = function() {
-    var maxPts = 0;
-    var n = Math.min(this.limite, this.questions.length);
-    for (var i = 0; i < n; i++) {
-      var qMax = 0;
-      var opts = this.questions[i].options || [];
-      for (var j = 0; j < opts.length; j++) {
-        if (opts[j].points > qMax) qMax = opts[j].points;
-      }
-      maxPts += qMax;
+  ParentaliteQuiz.prototype.maxParPersonne = function(j) {
+    var max = 0;
+    for (var i = 0; i < Math.min(this.limite, this.questions.length); i++) {
+      if (j !== undefined && typeof this.scores[j][i] !== 'number') continue;
+      max += poidsParPoints(this.questions[i]);
     }
-    return maxPts || 60;
+    return max || 60;
   };
+  // La part de chacun, en pourcentage de ce qu'il a répondu, et celle du couple.
+  ParentaliteQuiz.prototype.notes = function() {
+    var self = this;
+    var s = [0, 1].map(function (j) {
+      var pts = self.scores[j].reduce(function (t, v) { return t + (typeof v === 'number' ? v : 0); }, 0);
+      var max = self.maxParPersonne(j);
+      return { pts: pts, max: max, pct: Math.round(pts / max * 100) };
+    });
+    var pct = Math.round((s[0].pts + s[1].pts) / (s[0].max + s[1].max) * 100);
+    var result = this.results.filter(function (r) {
+      return pct >= (r.minPct !== undefined ? r.minPct : 0) && pct <= (r.maxPct !== undefined ? r.maxPct : 100);
+    })[0] || null;
+    return { chacun: s, pct: pct, result: result };
+  };
+  ParentaliteQuiz.prototype.apercu = function() {
+    var n = this.notes();
+    return { pct: n.pct, titre: n.result ? n.result.title : '', persos: persosDe(this.players) };
+  };
+  ParentaliteQuiz.prototype.arrete = function(n) { this.limite = n; };
 
   ParentaliteQuiz.prototype.render = function() {
     this.container.innerHTML = '';
     if (this.phase === 'setup') this.renderSetup();
     else if (this.phase === 'playing') this.renderQuestion();
-    else if (this.phase === 'palier') this.renderPalier();
     else if (this.phase === 'results') this.renderResults();
   };
 
   ParentaliteQuiz.prototype.renderSetup = function() {
     var self = this;
-    var wrap = el('div', 'quiz-engine quiz-setup-screen animate-fade-in');
-
-    wrap.appendChild(badgeDepart('<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>', null, 'mb-4'));
-
-    wrap.appendChild(titreSurligne(tg('playerSetup.readyForTest', 'Prêts pour le test ?')));
-    // La description disait « 20 questions » pour les trois formats (douze,
-    // vingt-quatre, vingt) : elle prend maintenant le nombre de la partie.
-    wrap.appendChild(el('p', 'text-muted-foreground mb-6 text-center',
-      esc(tg('parentalite.setupDesc', 'Répondez chacun de votre côté aux mêmes {{n}} questions.').replace('{{n}}', this.limiteInitiale))));
-    var minutes = Math.max(3, Math.round(this.limiteInitiale * 25 / 60));
-    var meta = el('div', 'quiz-setup-meta',
-      '📝 ' + this.limiteInitiale + espMots() + esc(tg('meta.questionsWord', 'questions')) + ' &bull; ⏱ ' +
-      minutesTexte(minutes));
-    wrap.appendChild(meta);
-
-    var form = el('div', 'quiz-setup-grid');
-    [0, 1].forEach(function(idx) {
-      form.appendChild(cartePrenom({ rang: idx, id: 'parentalite-player-' + idx }).el);
+    var form = cartesDeuxJoueurs('parentalite-player-', { depart: 0 });
+    var ecran = ecranDepart({
+      titre: tg('playerSetup.readyForTest', 'Prêts pour le test ?'),
+      meta: pastilleMeta(this.questions.length, null, dureeEstimee(this.questions.length, SECONDES_A_DEUX), this),
+      corps: [form],
+      bouton: tg('playerSetup.startTest', 'Commencer le test'),
+      onStart: function() {
+        self.players = form.lireJoueurs();
+        self.currentQ = 0; self.currentPlayer = 0; self.scores = [[], []]; self.choix = [[], []];
+        self.limite = self.questions.length;
+        nouvellePartie(self);
+        self.phase = 'playing'; self.render();
+      }
     });
-
-    var startBtn = el('button', 'btn btn-cta btn-gradient quiz-setup-start-btn', tg('playerSetup.startTest', 'Commencer le test'));
-    startBtn.addEventListener('click', function() {
-      var n1 = document.getElementById('parentalite-player-0').value.trim() || tg('playerSetup.player1', 'Joueur 1');
-      var n2 = document.getElementById('parentalite-player-1').value.trim() || tg('playerSetup.player2', 'Joueur 2');
-      self.players = [{ name: n1 }, { name: n2 }];
-      self.currentQ = 0; self.currentPlayer = 0; self.scores = [[], []];
-      self.phase = 'playing'; self.render();
-    });
-
-    wrap.appendChild(form);
-    if (this.distance) wrap.appendChild(zoneDistancePour(this, { formulaire: form, bouton: startBtn, meta: meta }));
-    wrap.appendChild(startBtn);
-    brancherEntree(wrap, startBtn);
-    this.container.appendChild(wrap);
+    if (this.distance) ecran.ajoute(zoneDistancePour(this, { formulaire: form, bouton: ecran.bouton, meta: ecran.meta }));
+    this.container.appendChild(ecran.wrap);
   };
 
   // A distance on joue la longueur du format choisi par le createur (la
@@ -6367,65 +6458,27 @@ var QuizEngine = (function() {
 
   ParentaliteQuiz.prototype.renderQuestion = function() {
     var self = this;
-    var q = this.questions[this.currentQ];
+    var rang = this.currentQ;
+    var q = this.questions[rang];
     var total = this.limite;
-    var totalAnswers = total * 2;
-    var answeredCount = this.scores[0].length + this.scores[1].length;
-    var player = this.players[this.currentPlayer];
-
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-    renderProgressBar(wrap, answeredCount, totalAnswers, tg('question.question', 'Question') + ' ' + (this.currentQ + 1) + '/' + total,
-      persosBarre(this.players, this.currentPlayer));
-
-    wrap.appendChild(bandeauTour(this, { nom: player.name, rang: this.currentPlayer, joueurs: this.players }));
-
-    var qText = tgd(this.prefix + '.q' + q.id, q.text);
-    wrap.appendChild(el('h3', 'text-xl font-semibold mb-6 text-center', esc(qText)));
-
-    var optionsWrap = el('div', 'space-y-2');
-    q.options.forEach(function(opt, idx) {
-      var optText = tgd(self.prefix + '.q' + q.id + opt.id, opt.text);
-      var optBtn = el('button', 'quiz-option');
-      var optLetters = ['A','B','C','D','E'];
-      optBtn.innerHTML = '<span class="quiz-option-letter">' + (optLetters[idx] || '') + '</span><span>' + esc(optText) + '</span>';
-      optBtn.style.animationDelay = (idx * 60) + 'ms';
-      optBtn.addEventListener('mousemove', function(e) {
-        var rect = optBtn.getBoundingClientRect();
-        optBtn.style.setProperty('--ripple-x', ((e.clientX - rect.left) / rect.width * 100) + '%');
-        optBtn.style.setProperty('--ripple-y', ((e.clientY - rect.top) / rect.height * 100) + '%');
-      });
-      optBtn.addEventListener('click', function() {
-        if (!answerLock(self)) return;
-        optBtn.classList.add('selected');
-        var siblings = optionsWrap.querySelectorAll('.quiz-option');
-        for (var s = 0; s < siblings.length; s++) {
-          if (siblings[s] !== optBtn) siblings[s].style.opacity = '0.5';
-          siblings[s].style.pointerEvents = 'none';
-        }
-        self.scores[self.currentPlayer].push(opt.points);
-
-        setTimeout(function() {
-          if (self.currentPlayer === 0) {
-            self.currentPlayer = 1;
-            self.phase = 'playing';
-          } else if (self.currentQ < total - 1) {
-            self.currentQ++;
-            self.currentPlayer = 0;
-            self.phase = 'playing';
-          } else if (self.limite < self.questions.length) {
-            // Fin de la version courte : le resultat est pret, on laisse le
-            // choix entre s'arreter la et enchainer sur le reste du lot.
-            self.phase = 'palier';
-          } else {
-            self.phase = 'results';
-          }
-          self.render();
-        }, DELAI_REPONSE);
-      });
-      optionsWrap.appendChild(optBtn);
+    this.choix = this.choix || [[], []];
+    function points(id) { return id === NSP ? null : pointsOption(q, id); }
+    ecranQuestion(this, {
+      rang: rang, total: total,
+      texte: tgd(this.prefix + '.q' + q.id, q.text),
+      options: q.options.map(function (opt) { return { id: opt.id, texte: tgd(self.prefix + '.q' + q.id + opt.id, opt.text) }; }),
+      duo: this.players,
+      choisi: [this.choix[0][rang], this.choix[1][rang]],
+      passer: true,
+      surReponse: function (a, b) {
+        self.choix[0][rang] = a; self.choix[1][rang] = b;
+        self.scores[0][rang] = points(a); self.scores[1][rang] = points(b);
+        questionSuivante(self, rang, total,
+          function () { self.currentQ = rang + 1; self.render(); },
+          function () { self.phase = 'results'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null
     });
-    wrap.appendChild(optionsWrap);
-    this.container.appendChild(wrap);
   };
 
   // Palier : la version courte est finie, on continue ou on s'arrete ici.
@@ -6433,51 +6486,14 @@ var QuizEngine = (function() {
   // accrochait ; c'est la que la proposition d'aller plus loin porte, pas au
   // depart ou vingt-quatre questions font reculer. Le resultat reste le bouton
   // principal : ils sont venus pour lui.
-  ParentaliteQuiz.prototype.renderPalier = function() {
-    var self = this;
-    var restant = this.questions.length - this.limite;
-    function lu(cle, repli) {
-      var plein = self.prefix + '.' + cle;
-      var v = tgd(plein, null);
-      return (v && v !== plein) ? v : repli;
-    }
-
-    var wrap = el('div', 'quiz-engine quiz-palier animate-fade-in text-center');
-    wrap.appendChild(el('div', 'quiz-palier-icone', lu('palierIcone', '🍼')));
-    wrap.appendChild(el('h2', 'quiz-palier-titre',
-      esc(lu('palierTitre', 'Vos {{n}} questions sont faites !').replace('{{n}}', this.limite))));
-    wrap.appendChild(el('p', 'quiz-palier-texte',
-      esc(lu('palierTexte', 'Vos resultats sont prets.').replace('{{n}}', restant))));
-
-    var choix = el('div', 'quiz-palier-choix');
-    var voir = el('button', 'btn btn-cta btn-lg', esc(lu('palierResultats', 'Voir nos resultats')));
-    voir.addEventListener('click', function() { self.phase = 'results'; self.render(); });
-    var continuer = el('button', 'btn btn-outline',
-      esc(lu('palierContinuer', 'Continuer avec {{n}} questions de plus').replace('{{n}}', restant)));
-    continuer.addEventListener('click', function() {
-      self.limite = self.questions.length;
-      self.currentQ = self.currentQ + 1;
-      self.currentPlayer = 0;
-      self.phase = 'playing';
-      self.render();
-    });
-    choix.appendChild(voir);
-    choix.appendChild(continuer);
-    wrap.appendChild(choix);
-    this.container.appendChild(wrap);
-    smoothScroll(wrap, 'center');
-  };
-
   ParentaliteQuiz.prototype.renderResults = function() {
     var self = this;
     var wrap = el('div', 'quiz-engine quiz-result-card text-center');
 
-    var s1 = this.scores[0].reduce(function(s, v) { return s + v; }, 0);
-    var s2 = this.scores[1].reduce(function(s, v) { return s + v; }, 0);
-    var totalScore = s1 + s2;
-    var maxParPersonne = this.maxParPersonne();
-    var maxTotal = maxParPersonne * 2;
-    var pct = Math.round((totalScore / maxTotal) * 100);
+    var notes = this.notes();
+    var s1 = notes.chacun[0].pts, s2 = notes.chacun[1].pts;
+    var totalScore = s1 + s2, maxTotal = notes.chacun[0].max + notes.chacun[1].max;
+    var pct = notes.pct;
 
     // Combined score header
     wrap.appendChild(el('h2', 'text-2xl font-bold mb-2', tg('parentalite.combinedScore', 'Score global du couple')));
@@ -6492,32 +6508,26 @@ var QuizEngine = (function() {
     for (var i = 0; i < 2; i++) {
       var score = i === 0 ? s1 : s2;
       var card = el('div', 'glass-card rounded-xl p-4 text-center');
-      var iPctP = Math.round((score / maxParPersonne) * 100);
+      var iPctP = notes.chacun[i].pct;
       card.innerHTML = '<p class="font-semibold mb-2" style="color:' + colors[i].bg + '">' + esc(this.players[i].name) + '</p>' +
         renderScoreRing(iPctP, 'sm') +
-        '<p class="text-xs text-muted-foreground">' + score + '/' + maxParPersonne + '</p>';
+        '<p class="text-xs text-muted-foreground">' + score + '/' + notes.chacun[i].max + '</p>';
       scoresGrid.appendChild(card);
     }
     wrap.appendChild(scoresGrid);
 
     // Alert if big gap between scores. Le seuil suit le format joue : quinze
     // points d'ecart sur trente-six n'ont pas le meme sens que sur soixante-douze.
-    if (Math.abs(s1 - s2) > Math.round(maxParPersonne * 0.21)) {
+    if (Math.abs(notes.chacun[0].pct - notes.chacun[1].pct) > 21) {
       var gapAlert = el('div', 'glass-card rounded-xl p-4 mb-6 border-l-4 border-orange-400');
       gapAlert.innerHTML = '<p class="text-sm">' + esc(tg('parentalite.gapWarning', 'Il y a un écart significatif entre vos deux scores. C\'est souvent dans ces écarts que se trouvent les discussions les plus importantes à avoir.')) + '</p>';
       wrap.appendChild(gapAlert);
     }
 
-    // Find matching result based on combined score
     // Le verdict se lit en pourcentage du maximum atteignable : le meme couple
     // tombe sur le meme palier qu'il ait joue douze questions ou vingt-quatre.
-    var result = null;
-    for (var j = 0; j < this.results.length; j++) {
-      var r = this.results[j];
-      var bas = (r.minPct !== undefined) ? r.minPct : 0;
-      var haut = (r.maxPct !== undefined) ? r.maxPct : 100;
-      if (pct >= bas && pct <= haut) { result = r; break; }
-    }
+    var result = notes.result;
+    if (this.limite < this.questions.length) wrap.appendChild(noteCourte(this.limite));
     if (result) {
       var resultCard = el('div', 'glass-card rounded-xl p-6 mb-6 text-left max-w-lg mx-auto');
       resultCard.innerHTML = '<h3 class="text-xl font-bold mb-3 text-center">' + esc(result.title) + '</h3>' +
@@ -6544,6 +6554,8 @@ var QuizEngine = (function() {
   function TruefalseQuiz(config) {
     this.container = config.container;
     this.questions = config.questions;
+    this.serie = config.questions;
+    this.etapeA = 10;
     this.results = config.results;
     this.prefix = config.prefix;
     this.lang = config.lang || 'fr';
@@ -6558,174 +6570,92 @@ var QuizEngine = (function() {
     this.container.innerHTML = '';
     if (this.phase === 'intro') this.renderIntro();
     else if (this.phase === 'playing') this.renderQuestion();
-    else if (this.phase === 'reveal') this.renderReveal();
     else if (this.phase === 'results') this.renderResults();
   };
 
   TruefalseQuiz.prototype.renderIntro = function() {
     var self = this;
-    // Ce quiz avait son propre habillage d'introduction, un troisieme apres
-    // celui des tests et celui des jeux. Il reprend l'ecran commun ; son
-    // encadre « comment ca marche » reste, c'est lui qui pose la regle.
-    var comment = el('div', 'quiz-setup-note');
-    comment.innerHTML = '<p class="quiz-setup-note-intro">' + esc(tg('truefalse.howTitle', 'Comment ça marche ?')) + '</p>' +
-      '<p class="quiz-setup-note-fin">' + esc(tg('truefalse.howDesc', 'Pour chaque affirmation, choisissez Vrai ou Faux. La bonne réponse et une explication s\'affichent après chaque question.')) + '</p>';
-
-    var ecran = ecranDepart({
-      icone: '✅',
+    this.container.appendChild(ecranDepart({
       titre: tg('truefalse.ready', 'Prêt pour le vrai ou faux ?'),
-      corps: [comment],
-      meta: pastilleMeta(this.questions.length, tg('truefalse.statements', 'affirmations')),
+      meta: pastilleMeta(this.serie.length, tg('truefalse.statements', 'affirmations'), null, this),
       bouton: tg('playerSetup.startQuiz', 'Commencer le quiz'),
       onStart: function() {
+        self.questions = self.serie;
         self.phase = 'playing';
-        self.currentQ = 0;
-        self.score = 0;
-        self.answers = [];
+        self.currentQ = 0; self.score = 0; self.answers = [];
+        nouvellePartie(self);
         self.render();
       }
-    });
-    this.container.appendChild(ecran.wrap);
+    }).wrap);
   };
 
+  // La réponse s'affiche sur la carte même : le bon bouton passe au vert,
+  // l'explication se déplie dessous, et la série de bonnes réponses s'allonge.
   TruefalseQuiz.prototype.renderQuestion = function() {
     var self = this;
-    var q = this.questions[this.currentQ];
+    var rang = this.currentQ;
+    var q = this.questions[rang];
     var total = this.questions.length;
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
+    var deja = this.answers[rang];
+    var wrap = ecranQuestion(this, {
+      rang: rang, total: total, texte: tgd(this.prefix + '.q' + q.id, q.text), options: [],
+      surPrecedent: rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null
+    });
+    var paire = el('div', 'qz-vf');
+    var boutons = {};
+    ['true', 'false'].forEach(function (v) {
+      var b = el('button', 'quiz-tf-btn quiz-tf-btn--' + v);
+      b.type = 'button';
+      b.innerHTML = '<span class="quiz-tf-icon">' + iconeVraiFaux(v === 'true') + '</span><span class="quiz-tf-label">' +
+        esc(v === 'true' ? tg('truefalse.true', 'Vrai') : tg('truefalse.false', 'Faux')) + '</span>';
+      b.addEventListener('click', function () { if (!self.answers[rang]) repond(v, true); });
+      boutons[v] = b;
+      paire.appendChild(b);
+    });
+    var liste = wrap.querySelector('.qz-reponses');
+    liste.parentNode.replaceChild(paire, liste);
+    var suite = el('div', 'qz-vf-suite');
+    paire.parentNode.insertBefore(suite, paire.nextSibling);
 
-    renderProgressBar(wrap, this.currentQ, total);
-
-    // Score display
-    var scoreDisp = el('div', 'text-center mb-4');
-    scoreDisp.innerHTML = '<span class="inline-flex items-center gap-2 text-sm font-medium text-primary bg-primary/10 rounded-full px-3 py-1">' +
-      esc(tg('truefalse.score', 'Score')) + deuxPoints() + this.score + '/' + this.currentQ + '</span>';
-    wrap.appendChild(scoreDisp);
-
-    // Statement
-    var qText = tgd(this.prefix + '.q' + q.id, q.text);
-    var qEl = el('h3', 'text-xl font-semibold mb-8 text-center leading-relaxed', esc(qText));
-    wrap.appendChild(qEl);
-
-    // True / False buttons
-    var btnWrap = el('div', 'grid grid-cols-2 gap-4 max-w-md mx-auto');
-
-    var trueBtn = el('button', 'quiz-tf-btn quiz-tf-btn--true');
-    trueBtn.innerHTML = '<span class="quiz-tf-icon">' + iconeVraiFaux(true) + '</span><span class="quiz-tf-label">' + esc(tg('truefalse.true', 'Vrai')) + '</span>';
-    trueBtn.addEventListener('click', function() { self.handleAnswer('true'); });
-
-    var falseBtn = el('button', 'quiz-tf-btn quiz-tf-btn--false');
-    falseBtn.innerHTML = '<span class="quiz-tf-icon">' + iconeVraiFaux(false) + '</span><span class="quiz-tf-label">' + esc(tg('truefalse.false', 'Faux')) + '</span>';
-    falseBtn.addEventListener('click', function() { self.handleAnswer('false'); });
-
-    btnWrap.appendChild(trueBtn);
-    btnWrap.appendChild(falseBtn);
-    wrap.appendChild(btnWrap);
-
-    // Back button
-    if (this.currentQ > 0) {
-      var navWrap = el('div', 'flex justify-center mt-6');
-      var backBtn = el('button', 'btn btn-ghost text-sm', '&larr; ' + tg('question.previousQuestion', 'Précédent'));
-      backBtn.addEventListener('click', function() {
-        var prev = self.answers[self.currentQ - 1];
-        if (prev && prev.correct) self.score--;
-        self.answers.splice(self.currentQ - 1, 1);
-        self.currentQ--;
-        self.render();
+    function repond(v, neuf) {
+      var juste = tgd(self.prefix + '.q' + q.id + 'answer', q.answer || 'true').trim().toLowerCase();
+      var ok = v === juste;
+      if (neuf) self.answers[rang] = { qId: q.id, userAnswer: v, correctAnswer: juste, correct: ok };
+      self.score = self.answers.filter(function (x) { return x && x.correct; }).length;
+      ['true', 'false'].forEach(function (x) {
+        boutons[x].classList.add(x === juste ? 'quiz-tf-btn--bonne' : x === v ? 'quiz-tf-btn--mauvaise' : 'quiz-tf-btn--eteint');
       });
-      navWrap.appendChild(backBtn);
-      wrap.appendChild(navWrap);
+      if (neuf && ok) eclats(boutons[v], ['⭐', '✨', '💗'], 9);
+      var serie = 0;
+      for (var i = rang; i >= 0 && self.answers[i] && self.answers[i].correct; i--) serie++;
+      suite.innerHTML = '';
+      suite.appendChild(el('p', 'qz-vf-verdict ' + (ok ? 'est-juste' : 'est-faux'), esc(insecables(
+        (ok ? tg('truefalse.correct', 'Bonne réponse !') : tg('truefalse.wrong', 'Mauvaise réponse')) +
+        (serie >= 3 ? ' 🔥 ' + tg('qz.serie', '{{n}} de suite !').replace('{{n}}', serie) : '')))));
+      var exp = tgd(self.prefix + '.q' + q.id + 'exp', '');
+      if (exp) suite.appendChild(el('p', 'qz-vf-exp', esc(insecables(exp))));
+      var b = el('button', 'qz-suivante qz-suivante--grande', esc(tg('qz.suivante', 'Suivante')) + ' <span aria-hidden="true">→</span>');
+      b.type = 'button';
+      b.addEventListener('click', function () {
+        questionSuivante(self, rang, total,
+          function () { self.currentQ = rang + 1; self.render(); },
+          function () { self.phase = 'results'; self.render(); });
+      });
+      suite.appendChild(b);
+      suite.classList.add('est-ouverte');
     }
-
-    this.container.appendChild(wrap);
+    if (deja) repond(deja.userAnswer, false);
   };
-
-  TruefalseQuiz.prototype.handleAnswer = function(userAnswer) {
-    var q = this.questions[this.currentQ];
-    var correctAnswer = tgd(this.prefix + '.q' + q.id + 'answer', q.answer || 'true').trim().toLowerCase();
-    var isCorrect = userAnswer === correctAnswer;
-    if (isCorrect) this.score++;
-    this.answers.push({ qId: q.id, userAnswer: userAnswer, correctAnswer: correctAnswer, correct: isCorrect });
-    this.phase = 'reveal';
-    this.render();
+  TruefalseQuiz.prototype.arrete = function(n) { this.questions = this.questions.slice(0, n); this.answers.length = n; };
+  // Les paliers sont écrits pour la partie entière : on y ramène le score.
+  TruefalseQuiz.prototype.verdict = function() {
+    var n = this.answers.length || 1, ramene = Math.round(this.score / n * this.serie.length);
+    for (var i = 0; i < this.results.length; i++) if (ramene >= this.results[i].min && ramene <= this.results[i].max) return this.results[i];
+    return this.results[this.results.length - 1] || null;
   };
-
-  TruefalseQuiz.prototype.renderReveal = function() {
-    var self = this;
-    var q = this.questions[this.currentQ];
-    var total = this.questions.length;
-    var lastAnswer = this.answers[this.answers.length - 1];
-    var isCorrect = lastAnswer.correct;
-    var correctAnswer = lastAnswer.correctAnswer;
-    var wrap = el('div', 'quiz-engine animate-fade-in');
-
-    renderProgressBar(wrap, this.currentQ, total);
-
-    // Result badge with revealSlide animation
-    var badge = el('div', 'text-center mb-4 quiz-reveal-enter');
-    badge.innerHTML = '<span class="quiz-verdict quiz-verdict--' + (isCorrect ? 'juste' : 'faux') + '">' +
-      (isCorrect
-        ? (tgSi('truefalse.iconeVrai')
-          ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="7.5"/></svg>'
-          : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>')
-        : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>') +
-      esc(isCorrect ? tg('truefalse.correct', 'Bonne réponse !') : tg('truefalse.wrong', 'Mauvaise réponse')) + '</span>';
-    wrap.appendChild(badge);
-
-    // Statement
-    var qText = tgd(this.prefix + '.q' + q.id, q.text);
-    var qEl = el('h3', 'text-lg font-semibold mb-4 text-center', esc(qText));
-    wrap.appendChild(qEl);
-
-    // Les deux boutons rejoues, marques : on retrouve le sien et le bon au
-    // meme endroit qu'au moment du choix, plutot qu'une ligne de texte.
-    var rappel = el('div', 'grid grid-cols-2 gap-4 max-w-md mx-auto mb-5');
-    ['true', 'false'].forEach(function(valeur) {
-      var etat = valeur === correctAnswer ? ' quiz-tf-btn--bonne'
-        : (valeur === lastAnswer.userAnswer ? ' quiz-tf-btn--mauvaise' : ' quiz-tf-btn--eteint');
-      var b = el('div', 'quiz-tf-btn quiz-tf-btn--' + (valeur === 'true' ? 'true' : 'false') + etat);
-      b.innerHTML = '<span class="quiz-tf-icon">' + iconeVraiFaux(valeur === 'true') + '</span>' +
-        '<span class="quiz-tf-label">' + esc(valeur === 'true' ? tg('truefalse.true', 'Vrai') : tg('truefalse.false', 'Faux')) + '</span>' +
-        (valeur === lastAnswer.userAnswer ? '<span class="quiz-tf-vous">' + esc(tg('truefalse.yourAnswer', 'votre réponse')) + '</span>' : '');
-      rappel.appendChild(b);
-    });
-    wrap.appendChild(rappel);
-
-    // Explanation
-    var expText = tgd(this.prefix + '.q' + q.id + 'exp', '');
-    if (expText) {
-      var expBox = el('div', 'glass-card rounded-xl p-5 mb-6 max-w-lg mx-auto text-left quiz-reveal-enter');
-      expBox.style.animationDelay = '200ms';
-      expBox.innerHTML = '<p class="text-sm text-muted-foreground leading-relaxed">' +
-        '<strong class="text-foreground">' + esc(tg('truefalse.explanation', 'Explication')) + deuxPoints().replace(/ $/, '') + '</strong>' + espMots() + esc(expText) + '</p>';
-      wrap.appendChild(expBox);
-    }
-
-    // Score tracker with pulse
-    var scoreDisp = el('div', 'text-center mb-6 quiz-score-tracker');
-    scoreDisp.innerHTML = '<span class="text-sm font-medium text-muted-foreground">' +
-      esc(tg('truefalse.score', 'Score')) + deuxPoints() + '<span class="text-primary font-bold quiz-score-pulse">' + this.score + '</span>/' + (this.currentQ + 1) + '</span>';
-    wrap.appendChild(scoreDisp);
-
-    // Next button
-    var isLast = this.currentQ >= total - 1;
-    var nextLabel = isLast ? tg('truefalse.seeResults', 'Voir les résultats') : tg('truefalse.next', 'Question suivante');
-    var nextBtn = el('button', 'btn btn-cta btn-lg', esc(nextLabel) + ' &rarr;');
-    nextBtn.addEventListener('click', function() {
-      if (isLast) {
-        self.phase = 'results';
-      } else {
-        self.currentQ++;
-        self.phase = 'playing';
-      }
-      self.render();
-    });
-    var btnWrap = el('div', 'text-center');
-    btnWrap.appendChild(nextBtn);
-    wrap.appendChild(btnWrap);
-
-    this.container.appendChild(wrap);
-    smoothScroll(this.container, 'start');
+  TruefalseQuiz.prototype.apercu = function(n) {
+    var v = this.verdict();
+    return { pct: Math.round(this.score / n * 100), titre: v ? v.title : '', persos: ['rose', 'violet'] };
   };
 
   TruefalseQuiz.prototype.renderResults = function() {
@@ -6740,14 +6670,7 @@ var QuizEngine = (function() {
     wrap.appendChild(scoreRingTf);
     wrap.appendChild(el('p', 'text-sm text-muted-foreground mb-6 quiz-reveal-enter', this.score + '/' + total + espMots() + tg('truefalse.correctAnswers', 'bonnes réponses')));
 
-    // Find matching result
-    var result = null;
-    for (var i = 0; i < this.results.length; i++) {
-      var r = this.results[i];
-      if (this.score >= r.min && this.score <= r.max) { result = r; break; }
-    }
-    if (!result && this.results.length > 0) result = this.results[this.results.length - 1];
-
+    var result = this.verdict();
     if (result) {
       wrap.appendChild(el('h3', 'text-2xl font-bold mb-3', esc(result.title)));
       wrap.appendChild(el('p', 'text-muted-foreground leading-relaxed mb-4 max-w-lg mx-auto', result.description));
@@ -6822,12 +6745,11 @@ var QuizEngine = (function() {
     this.phase = 'intro';
     this.currentQ = 0;
     this.answers = [];
-    // Nombre de questions posees avant de proposer le resultat une premiere
-    // fois. Sans limite c'est tout le lot, et les typologies existantes ne
-    // changent pas d'un iota. Avec une limite, le moteur s'arrete a ce rang
-    // et laisse le choix entre s'arreter la ou continuer.
-    this.limiteInitiale = Math.min(config.limite || this.questions.length, this.questions.length);
-    this.limite = this.limiteInitiale;
+    this.choix = [];
+    this.etapeA = config.etapeA || 0;
+    // Le nombre de questions de la partie : toutes, ou celles d'une étape
+    // quand on s'arrête au premier résultat (arrete).
+    this.limite = this.questions.length;
     this.tally = this.tallyVierge();
     this.render();
   }
@@ -6836,7 +6758,9 @@ var QuizEngine = (function() {
   // pourcentages : compter sur trente alors que quinze ont ete posees
   // diviserait chaque axe par deux.
   ProfileQuiz.prototype.nbPosees = function() {
-    return this.limite || this.questions.length || 1;
+    var n = 0;
+    for (var i = 0; i < this.limite; i++) if (this.answers[i]) n++;
+    return n || 1;
   };
 
   ProfileQuiz.prototype.tallyVierge = function() {
@@ -6851,8 +6775,7 @@ var QuizEngine = (function() {
   // questions qu'elle juge décisives.
   ProfileQuiz.prototype.contexte = function() {
     var reponses = [];
-    var n = Math.min(this.nbPosees(), this.questions.length);
-    for (var i = 0; i < n; i++) {
+    for (var i = 0; i < this.limite; i++) {
       reponses.push({ q: this.questions[i].id, axe: this.answers[i] || null });
     }
     return { reponses: reponses };
@@ -6872,7 +6795,6 @@ var QuizEngine = (function() {
     this.container.innerHTML = '';
     if (this.phase === 'intro') this.renderIntro();
     else if (this.phase === 'playing') this.renderQuestion();
-    else if (this.phase === 'palier') this.renderPalier();
     else if (this.phase === 'results') this.renderResults();
   };
 
@@ -6881,13 +6803,12 @@ var QuizEngine = (function() {
     var ecran = ecranDepart({
       icone: this.labels.icon || '🔗',
       titre: this.introTitle,
-      meta: pastilleMeta(this.limiteInitiale, null, this.dureeMeta),
+      meta: pastilleMeta(this.questions.length, null, null, this),
       bouton: tg('playerSetup.startTest', 'Commencer le test'),
       onStart: function() {
-        self.phase = 'playing'; self.currentQ = 0; self.answers = [];
-        // Refaire le test repart de la version courte, sinon celui qui est
-        // alle au bout la premiere fois n'aurait plus jamais le choix.
-        self.limite = self.limiteInitiale;
+        self.phase = 'playing'; self.currentQ = 0; self.answers = []; self.choix = [];
+        self.limite = self.questions.length;
+        nouvellePartie(self);
         self.tally = self.tallyVierge();
         self.render();
       }
@@ -6897,107 +6818,41 @@ var QuizEngine = (function() {
 
   ProfileQuiz.prototype.renderQuestion = function() {
     var self = this;
-    var q = this.questions[this.currentQ];
-    // La barre de progression compte jusqu'a la limite en cours, pas jusqu'au
-    // lot entier : annoncer « 3/30 » a quelqu'un qui a demande la version
-    // courte lui ferait croire qu'il s'est trompe de format.
+    var rang = this.currentQ;
+    var q = this.questions[rang];
     var total = this.limite;
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-    renderProgressBar(wrap, this.currentQ, total);
-
-    var qText = tgd(this.prefix + '.q' + q.id, q.text);
-    wrap.appendChild(el('h3', 'text-xl font-semibold mb-6 text-center', esc(qText)));
-
-    var optionsWrap = el('div', 'space-y-2');
-    // Shuffle display order so users can't pattern-pick a fixed letter; the
-    // category mapping keys off the option id, so order never affects scoring.
-    var shown = shuffleArray(q.options);
-    var letters = ['A', 'B', 'C', 'D', 'E', 'F'];
-    shown.forEach(function(opt, idx) {
-      var optText = tgd(self.prefix + '.q' + q.id + opt.id, opt.text);
-      var optBtn = el('button', 'quiz-option');
-      optBtn.innerHTML = '<span class="quiz-option-letter">' + (letters[idx] || '') + '</span><span>' + esc(optText) + '</span>';
-      optBtn.style.animationDelay = (idx * 60) + 'ms';
-      optBtn.addEventListener('mousemove', function(e) {
-        var rect = optBtn.getBoundingClientRect();
-        optBtn.style.setProperty('--ripple-x', ((e.clientX - rect.left) / rect.width * 100) + '%');
-        optBtn.style.setProperty('--ripple-y', ((e.clientY - rect.top) / rect.height * 100) + '%');
-      });
-      optBtn.addEventListener('click', function() {
-        if (!answerLock(self)) return;
-        optBtn.classList.add('selected');
-        var sibs = optionsWrap.querySelectorAll('.quiz-option');
-        for (var s = 0; s < sibs.length; s++) { if (sibs[s] !== optBtn) sibs[s].style.opacity = '0.5'; sibs[s].style.pointerEvents = 'none'; }
-        var cat = self.axePour(opt.id, q.id);
-        self.answers[self.currentQ] = cat;
-        if (cat && self.tally[cat] !== undefined) self.tally[cat]++;
-        setTimeout(function() {
-          if (self.currentQ < total - 1) { self.currentQ++; self.render(); }
-          else if (self.limite < self.questions.length) { self.phase = 'palier'; self.render(); }
-          else { self.phase = 'results'; self.render(); }
-        }, DELAI_REPONSE);
-      });
-      optionsWrap.appendChild(optBtn);
+    // L'ordre des réponses est mélangé : personne ne coche toujours la même
+    // lettre, et l'axe se lit sur l'identifiant, jamais sur la place.
+    ecranQuestion(this, {
+      rang: rang, total: total,
+      texte: tgd(this.prefix + '.q' + q.id, q.text),
+      options: reponsesMelangees(this, q).map(function (opt) { return { id: opt.id, texte: tgd(self.prefix + '.q' + q.id + opt.id, opt.text) }; }),
+      choisi: this.choix[rang],
+      passer: true,
+      surReponse: function (id) {
+        self.choix[rang] = id;
+        self.answers[rang] = id === NSP ? null : self.axePour(id, q.id);
+        self.recompte();
+        questionSuivante(self, rang, total,
+          function () { self.currentQ = rang + 1; self.render(); },
+          function () { self.phase = 'results'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null
     });
-    wrap.appendChild(optionsWrap);
-
-    if (this.currentQ > 0) {
-      var navWrap = el('div', 'mt-6');
-      var backBtn = el('button', 'btn btn-ghost text-sm', '&larr; ' + tg('question.previousQuestion', 'Précédent'));
-      backBtn.addEventListener('click', function() {
-        self.currentQ--;
-        var prev = self.answers[self.currentQ];
-        if (prev && self.tally[prev] !== undefined && self.tally[prev] > 0) self.tally[prev]--;
-        self.answers[self.currentQ] = undefined;
-        self.render();
-      });
-      navWrap.appendChild(backBtn);
-      wrap.appendChild(navWrap);
-    }
-
-    this.container.appendChild(wrap);
   };
+  ProfileQuiz.prototype.recompte = function() {
+    var t = this.tallyVierge();
+    for (var i = 0; i < this.limite; i++) if (this.answers[i] && t[this.answers[i]] !== undefined) t[this.answers[i]]++;
+    this.tally = t;
+  };
+  ProfileQuiz.prototype.arrete = function(n) { this.limite = n; this.recompte(); };
+  ProfileQuiz.prototype.apercu = function() { return { titre: (this.profiles[this.classify()] || {}).title || '' }; };
 
   // Palier : la version courte est finie, on continue ou on s'arrete ici.
   // Celui qui vient de repondre a quinze questions a montre qu'il accrochait,
   // et c'est la que la proposition d'aller plus loin porte, pas au depart ou
   // trente questions font reculer. Le resultat reste le bouton principal :
   // la personne est venue pour lui, on ne le lui dispute pas.
-  ProfileQuiz.prototype.renderPalier = function() {
-    var self = this;
-    var restant = this.questions.length - this.limite;
-    function lu(cle, repli) {
-      var plein = self.prefix + '.' + cle;
-      var v = tgd(plein, null);
-      return (v && v !== plein) ? v : repli;
-    }
-
-    var wrap = el('div', 'quiz-engine quiz-palier animate-fade-in text-center');
-    wrap.appendChild(el('div', 'quiz-palier-icone', lu('palierIcone', '💗')));
-    wrap.appendChild(el('h2', 'quiz-palier-titre',
-      esc(lu('palierTitre', 'Vous avez repondu aux {{n}} questions !').replace('{{n}}', this.limite))));
-    wrap.appendChild(el('p', 'quiz-palier-texte',
-      esc(lu('palierTexte', 'Vos resultats sont prets.').replace('{{n}}', restant))));
-
-    var choix = el('div', 'quiz-palier-choix');
-    var voir = el('button', 'btn btn-cta btn-lg', esc(lu('palierResultats', 'Voir mes resultats')));
-    voir.addEventListener('click', function() { self.phase = 'results'; self.render(); });
-    var continuer = el('button', 'btn btn-outline',
-      esc(lu('palierContinuer', 'Continuer avec {{n}} questions de plus').replace('{{n}}', restant)));
-    continuer.addEventListener('click', function() {
-      self.limite = self.questions.length;
-      self.currentQ = self.currentQ + 1;
-      self.phase = 'playing';
-      self.render();
-      smoothScroll(self.container, 'start');
-    });
-    choix.appendChild(voir);
-    choix.appendChild(continuer);
-    wrap.appendChild(choix);
-    this.container.appendChild(wrap);
-    smoothScroll(wrap, 'center');
-  };
-
   ProfileQuiz.prototype.classify = function() {
     var n = this.nbPosees();
     if (this.classifier) return this.classifier(this.tally, n, this.contexte());
@@ -7163,12 +7018,12 @@ var QuizEngine = (function() {
     var ecran = ecranDepart({
       icone: this.labels.icon || '🔍',
       titre: this.labels.introTitle || '',
-      desc: this.labels.introDesc || '',
-      meta: pastilleMeta(this.totalQ, null, this.labels.duree || null),
+      meta: pastilleMeta(this.totalQ, null, null, this),
       bouton: this.labels.start || tg('playerSetup.startTest', 'Commencer le test'),
       onStart: function() {
         self.reponses = {};
         self.pile = [];
+        nouvellePartie(self);
         self.courant = self.prochaine(-1);
         self.phase = 'playing';
         self.render();
@@ -7181,53 +7036,32 @@ var QuizEngine = (function() {
   DiagnosticQuiz.prototype.renderQuestion = function() {
     var self = this;
     var q = this.questions[this.courant];
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-    renderProgressBar(wrap, this.pile.length, this.totalQ);
-    wrap.appendChild(el('h3', 'text-xl font-semibold mb-6 text-center', esc(q.text)));
-
-    // Les reponses gardent l'ordre du fichier : elles decrivent des
-    // situations differentes, pas une echelle, et chacune pese sur ses
-    // propres causes. Il n'y a donc rien a gagner a repondre « toujours a ».
-    var optionsWrap = el('div', 'space-y-2');
-    var letters = ['A', 'B', 'C', 'D', 'E'];
-    q.options.forEach(function(opt, idx) {
-      var optBtn = el('button', 'quiz-option');
-      optBtn.type = 'button';
-      optBtn.innerHTML = '<span class="quiz-option-letter">' + (letters[idx] || '') + '</span><span>' + esc(opt.text) + '</span>';
-      optBtn.style.animationDelay = (idx * 60) + 'ms';
-      optBtn.addEventListener('click', function() {
-        if (!answerLock(self)) return;
-        optBtn.classList.add('selected');
-        var sibs = optionsWrap.querySelectorAll('.quiz-option');
-        for (var s = 0; s < sibs.length; s++) { if (sibs[s] !== optBtn) sibs[s].style.opacity = '0.5'; sibs[s].style.pointerEvents = 'none'; }
-        self.reponses[q.id] = opt.id;
+    var rang = this.pile.length;
+    // Les réponses gardent l'ordre du fichier : elles décrivent des situations
+    // différentes, pas une échelle, et chacune pèse sur ses propres causes.
+    ecranQuestion(this, {
+      rang: rang, total: this.totalQ,
+      texte: q.text,
+      options: q.options.map(function (opt) { return { id: opt.id, texte: opt.text }; }),
+      choisi: this.reponses[q.id],
+      passer: true,
+      surReponse: function (id) {
+        self.reponses[q.id] = id;
         self.pile.push(self.courant);
-        setTimeout(function() {
-          var suivante = self.prochaine(self.courant);
-          if (suivante === -1 || self.pile.length >= self.totalQ) { self.phase = 'results'; }
-          else { self.courant = suivante; }
-          self.render();
-        }, DELAI_REPONSE);
-      });
-      optionsWrap.appendChild(optBtn);
+        var suivante = self.prochaine(self.courant);
+        function finir() { self.phase = 'results'; self.render(); }
+        if (suivante === -1) { finir(); return; }
+        questionSuivante(self, rang, self.totalQ, function () { self.courant = suivante; self.render(); }, finir);
+      },
+      // On revient d'une question : sa réponse reste affichée, et changer
+      // d'avis refait l'embranchement qu'elle ouvrait.
+      surPrecedent: rang > 0 ? function () { self.courant = self.pile.pop(); self.render(); } : null
     });
-    wrap.appendChild(optionsWrap);
-
-    if (this.pile.length > 0) {
-      var navWrap = el('div', 'mt-6');
-      var backBtn = el('button', 'btn btn-ghost text-sm', '&larr; ' + tg('question.previousQuestion', 'Précédent'));
-      backBtn.type = 'button';
-      backBtn.addEventListener('click', function() {
-        // On revient d'une question : sa reponse est oubliee, et avec elle
-        // l'embranchement qu'elle avait pu ouvrir.
-        self.courant = self.pile.pop();
-        delete self.reponses[self.questions[self.courant].id];
-        self.render();
-      });
-      navWrap.appendChild(backBtn);
-      wrap.appendChild(navWrap);
-    }
-    this.container.appendChild(wrap);
+  };
+  // La pile ne contient que les questions posées : le bilan s'arrête avec elle.
+  DiagnosticQuiz.prototype.arrete = function() {};
+  DiagnosticQuiz.prototype.apercu = function() {
+    return { titre: (this.profils[this.bilan().principal] || {}).title || '' };
   };
 
   // Le poids de chaque cause, rapporte a ce qu'elle pouvait recevoir sur les
@@ -7240,6 +7074,7 @@ var QuizEngine = (function() {
     for (var i = 0; i < this.pile.length; i++) {
       var q = this.questions[this.pile[i]];
       var choisi = this.reponses[q.id];
+      if (choisi === NSP) continue;
       var maxQ = {};
       q.options.forEach(function(opt) {
         var ax = opt.axes || {};
@@ -7358,6 +7193,7 @@ var QuizEngine = (function() {
     this.labels = config.labels || {};
     this.verdicts = config.verdicts || [];
     this.paliers = config.paliers || [];
+    this.serie = this.questions;
     this.phase = 'intro';
     this.currentQ = 0;
     this.reponses = [];
@@ -7377,11 +7213,12 @@ var QuizEngine = (function() {
     var ecran = ecranDepart({
       icone: this.labels.icon || '⚖️',
       titre: this.labels.introTitle || '',
-      desc: this.labels.introDesc || '',
-      meta: pastilleMeta(this.questions.length, null, this.labels.duree || null),
+      meta: pastilleMeta(this.questions.length, null, null, this),
       bouton: this.labels.start || tg('playerSetup.startTest', 'Commencer le test'),
       onStart: function() {
+        self.questions = self.serie;
         self.reponses = [];
+        nouvellePartie(self);
         self.currentQ = 0;
         self.phase = 'playing';
         self.render();
@@ -7393,51 +7230,29 @@ var QuizEngine = (function() {
 
   BalanceQuiz.prototype.renderQuestion = function() {
     var self = this;
-    var q = this.questions[this.currentQ];
+    var rang = this.currentQ;
+    var q = this.questions[rang];
     var total = this.questions.length;
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-    renderProgressBar(wrap, this.currentQ, total);
-    wrap.appendChild(el('h3', 'text-xl font-semibold mb-6 text-center', esc(q.text)));
-
-    // Les reponses gardent l'ordre du fichier : elles vont du cote « a deux »
-    // vers le cote « seul », et cette progression aide a se situer. Les
-    // melanger ferait relire quatre fois la meme echelle en desordre.
-    var optionsWrap = el('div', 'space-y-2');
-    var letters = ['A', 'B', 'C', 'D', 'E'];
-    q.options.forEach(function(opt, idx) {
-      var optBtn = el('button', 'quiz-option');
-      optBtn.type = 'button';
-      optBtn.innerHTML = '<span class="quiz-option-letter">' + (letters[idx] || '') + '</span><span>' + esc(opt.text) + '</span>';
-      optBtn.style.animationDelay = (idx * 60) + 'ms';
-      optBtn.addEventListener('click', function() {
-        if (!answerLock(self)) return;
-        optBtn.classList.add('selected');
-        var sibs = optionsWrap.querySelectorAll('.quiz-option');
-        for (var s = 0; s < sibs.length; s++) { if (sibs[s] !== optBtn) sibs[s].style.opacity = '0.5'; sibs[s].style.pointerEvents = 'none'; }
-        self.reponses[self.currentQ] = opt;
-        setTimeout(function() {
-          if (self.currentQ < total - 1) { self.currentQ++; self.phase = 'playing'; }
-          else { self.phase = 'results'; }
-          self.render();
-        }, DELAI_REPONSE);
-      });
-      optionsWrap.appendChild(optBtn);
+    // Les réponses gardent l'ordre du fichier : elles vont d'un bout à l'autre
+    // d'une échelle, et cette progression aide à se situer.
+    ecranQuestion(this, {
+      rang: rang, total: total,
+      texte: q.text,
+      options: q.options.map(function (opt) { return { id: opt.id, texte: opt.text }; }),
+      choisi: this.reponses[rang] ? this.reponses[rang].id : undefined,
+      passer: true,
+      surReponse: function (id) {
+        self.reponses[rang] = q.options.filter(function (x) { return x.id === id; })[0] || null;
+        questionSuivante(self, rang, total,
+          function () { self.currentQ = rang + 1; self.render(); },
+          function () { self.phase = 'results'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null
     });
-    wrap.appendChild(optionsWrap);
-
-    if (this.currentQ > 0) {
-      var navWrap = el('div', 'mt-6');
-      var backBtn = el('button', 'btn btn-ghost text-sm', '&larr; ' + tg('question.previousQuestion', 'Précédent'));
-      backBtn.type = 'button';
-      backBtn.addEventListener('click', function() {
-        self.currentQ--;
-        self.reponses[self.currentQ] = undefined;
-        self.render();
-      });
-      navWrap.appendChild(backBtn);
-      wrap.appendChild(navWrap);
-    }
-    this.container.appendChild(wrap);
+  };
+  BalanceQuiz.prototype.arrete = function(n) { this.questions = this.questions.slice(0, n); this.reponses.length = n; };
+  BalanceQuiz.prototype.apercu = function() {
+    return { titre: this.verdictPour(this.partCouple()).title || '' };
   };
 
   // La part « a deux », en pourcentage des poids des questions repondues.
@@ -7445,6 +7260,7 @@ var QuizEngine = (function() {
     var pris = 0, total = 0;
     for (var i = 0; i < this.questions.length; i++) {
       var q = this.questions[i];
+      if (!this.reponses[i]) continue;   // « je ne sais pas »
       var max = 0;
       for (var j = 0; j < q.options.length; j++) {
         if ((q.options[j].points || 0) > max) max = q.options[j].points || 0;
@@ -7559,6 +7375,7 @@ var QuizEngine = (function() {
     this.base = config.base || 0.0445;
     this.pente = config.pente || 0.45;
     this.plafond = config.plafond || 120;
+    this.serie = this.questions;
     this.phase = 'intro';
     this.currentQ = 0;
     this.reponses = [];
@@ -7578,11 +7395,12 @@ var QuizEngine = (function() {
     var ecran = ecranDepart({
       icone: this.labels.icon || '⏳',
       titre: this.labels.introTitle || '',
-      desc: this.labels.introDesc || '',
-      meta: pastilleMeta(this.questions.length, null, this.labels.duree || null),
+      meta: pastilleMeta(this.questions.length, null, null, this),
       bouton: this.labels.start || tg('playerSetup.startTest', 'Commencer le test'),
       onStart: function() {
+        self.questions = self.serie;
         self.reponses = [];
+        nouvellePartie(self);
         self.currentQ = 0;
         self.phase = 'playing';
         self.render();
@@ -7594,50 +7412,31 @@ var QuizEngine = (function() {
 
   DureeQuiz.prototype.renderQuestion = function() {
     var self = this;
-    var q = this.questions[this.currentQ];
+    var rang = this.currentQ;
+    var q = this.questions[rang];
     var total = this.questions.length;
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-    renderProgressBar(wrap, this.currentQ, total);
-    wrap.appendChild(el('h3', 'text-xl font-semibold mb-6 text-center', esc(q.text)));
-
-    // Les reponses gardent l'ordre du fichier : ce sont des echelles (l'age,
-    // le nombre de sorties par mois), les melanger les rendrait illisibles.
-    var optionsWrap = el('div', 'space-y-2');
-    var letters = ['A', 'B', 'C', 'D', 'E'];
-    q.options.forEach(function(opt, idx) {
-      var optBtn = el('button', 'quiz-option');
-      optBtn.type = 'button';
-      optBtn.innerHTML = '<span class="quiz-option-letter">' + (letters[idx] || '') + '</span><span>' + esc(opt.text) + '</span>';
-      optBtn.style.animationDelay = (idx * 60) + 'ms';
-      optBtn.addEventListener('click', function() {
-        if (!answerLock(self)) return;
-        optBtn.classList.add('selected');
-        var sibs = optionsWrap.querySelectorAll('.quiz-option');
-        for (var s = 0; s < sibs.length; s++) { if (sibs[s] !== optBtn) sibs[s].style.opacity = '0.5'; sibs[s].style.pointerEvents = 'none'; }
-        self.reponses[self.currentQ] = opt;
-        setTimeout(function() {
-          if (self.currentQ < total - 1) { self.currentQ++; self.phase = 'playing'; }
-          else { self.phase = 'results'; }
-          self.render();
-        }, DELAI_REPONSE);
-      });
-      optionsWrap.appendChild(optBtn);
+    // Les réponses gardent l'ordre du fichier : elles vont d'un bout à l'autre
+    // d'une échelle, et cette progression aide à se situer.
+    ecranQuestion(this, {
+      rang: rang, total: total,
+      texte: q.text,
+      options: q.options.map(function (opt) { return { id: opt.id, texte: opt.text }; }),
+      choisi: this.reponses[rang] ? this.reponses[rang].id : undefined,
+      passer: true,
+      surReponse: function (id) {
+        self.reponses[rang] = q.options.filter(function (x) { return x.id === id; })[0] || null;
+        questionSuivante(self, rang, total,
+          function () { self.currentQ = rang + 1; self.render(); },
+          function () { self.phase = 'results'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null
     });
-    wrap.appendChild(optionsWrap);
-
-    if (this.currentQ > 0) {
-      var navWrap = el('div', 'mt-6');
-      var backBtn = el('button', 'btn btn-ghost text-sm', '&larr; ' + tg('question.previousQuestion', 'Précédent'));
-      backBtn.type = 'button';
-      backBtn.addEventListener('click', function() {
-        self.currentQ--;
-        self.reponses[self.currentQ] = undefined;
-        self.render();
-      });
-      navWrap.appendChild(backBtn);
-      wrap.appendChild(navWrap);
-    }
-    this.container.appendChild(wrap);
+  };
+  DureeQuiz.prototype.arrete = function(n) { this.questions = this.questions.slice(0, n); this.reponses.length = n; };
+  // Le premier résultat est une durée : elle bouge encore, et c'est le jeu.
+  DureeQuiz.prototype.apercu = function() {
+    var L = this.labels, mois = this.moisPour(this.reponses), trop = mois > this.plafond;
+    return { titre: (trop ? (L.plusDe || '{{duree}}') : (L.environ || '{{duree}}')).replace('{{duree}}', this.texteDuree(trop ? this.plafond : mois)) };
   };
 
   // La duree mediane, en mois, pour une serie de reponses.
@@ -7874,6 +7673,7 @@ var QuizEngine = (function() {
     this.labels = config.labels || {};
     this.profils = config.profils || {};
     this.seuils = config.seuils || { bas: 40, haut: 60, ecart: 15 };
+    this.serie = this.questions;
     this.phase = 'intro';
     this.currentQ = 0;
     this.reponses = [];
@@ -7893,11 +7693,12 @@ var QuizEngine = (function() {
     var ecran = ecranDepart({
       icone: this.labels.icon || '🌹',
       titre: this.labels.introTitle || '',
-      desc: this.labels.introDesc || '',
-      meta: pastilleMeta(this.questions.length, null, this.labels.duree || null),
+      meta: pastilleMeta(this.questions.length, null, null, this),
       bouton: this.labels.start || tg('playerSetup.startTest', 'Commencer le test'),
       onStart: function() {
+        self.questions = self.serie;
         self.reponses = [];
+        nouvellePartie(self);
         self.currentQ = 0;
         self.phase = 'playing';
         self.render();
@@ -7909,50 +7710,30 @@ var QuizEngine = (function() {
 
   AxesQuiz.prototype.renderQuestion = function() {
     var self = this;
-    var q = this.questions[this.currentQ];
+    var rang = this.currentQ;
+    var q = this.questions[rang];
     var total = this.questions.length;
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-    renderProgressBar(wrap, this.currentQ, total);
-    wrap.appendChild(el('h3', 'text-xl font-semibold mb-6 text-center', esc(q.text)));
-
-    // Les reponses gardent l'ordre du fichier : elles vont du plus au moins,
-    // et cette progression aide a se situer d'une question a l'autre.
-    var optionsWrap = el('div', 'space-y-2');
-    var letters = ['A', 'B', 'C', 'D', 'E'];
-    q.options.forEach(function(opt, idx) {
-      var optBtn = el('button', 'quiz-option');
-      optBtn.type = 'button';
-      optBtn.innerHTML = '<span class="quiz-option-letter">' + (letters[idx] || '') + '</span><span>' + esc(opt.text) + '</span>';
-      optBtn.style.animationDelay = (idx * 60) + 'ms';
-      optBtn.addEventListener('click', function() {
-        if (!answerLock(self)) return;
-        optBtn.classList.add('selected');
-        var sibs = optionsWrap.querySelectorAll('.quiz-option');
-        for (var s = 0; s < sibs.length; s++) { if (sibs[s] !== optBtn) sibs[s].style.opacity = '0.5'; sibs[s].style.pointerEvents = 'none'; }
-        self.reponses[self.currentQ] = opt;
-        setTimeout(function() {
-          if (self.currentQ < total - 1) { self.currentQ++; self.phase = 'playing'; }
-          else { self.phase = 'results'; }
-          self.render();
-        }, DELAI_REPONSE);
-      });
-      optionsWrap.appendChild(optBtn);
+    // Les réponses gardent l'ordre du fichier : elles vont d'un bout à l'autre
+    // d'une échelle, et cette progression aide à se situer.
+    ecranQuestion(this, {
+      rang: rang, total: total,
+      texte: q.text,
+      options: q.options.map(function (opt) { return { id: opt.id, texte: opt.text }; }),
+      choisi: this.reponses[rang] ? this.reponses[rang].id : undefined,
+      passer: true,
+      surReponse: function (id) {
+        self.reponses[rang] = q.options.filter(function (x) { return x.id === id; })[0] || null;
+        questionSuivante(self, rang, total,
+          function () { self.currentQ = rang + 1; self.render(); },
+          function () { self.phase = 'results'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null
     });
-    wrap.appendChild(optionsWrap);
-
-    if (this.currentQ > 0) {
-      var navWrap = el('div', 'mt-6');
-      var backBtn = el('button', 'btn btn-ghost text-sm', '&larr; ' + tg('question.previousQuestion', 'Précédent'));
-      backBtn.type = 'button';
-      backBtn.addEventListener('click', function() {
-        self.currentQ--;
-        self.reponses[self.currentQ] = undefined;
-        self.render();
-      });
-      navWrap.appendChild(backBtn);
-      wrap.appendChild(navWrap);
-    }
-    this.container.appendChild(wrap);
+  };
+  AxesQuiz.prototype.arrete = function(n) { this.questions = this.questions.slice(0, n); this.reponses.length = n; };
+  AxesQuiz.prototype.apercu = function() {
+    var p = this.parts();
+    return { titre: (this.profils[this.classe(p.a, p.b)] || {}).title || '' };
   };
 
   // Chaque axe est ramene a son propre maximum : les deux pourcentages sont
@@ -7962,6 +7743,7 @@ var QuizEngine = (function() {
     var pris = {}, max = {};
     for (var i = 0; i < this.questions.length; i++) {
       var q = this.questions[i], axe = q.axe || 'a', m = 0;
+      if (!this.reponses[i]) continue;   // « je ne sais pas »
       for (var j = 0; j < q.options.length; j++) {
         if ((q.options[j].points || 0) > m) m = q.options[j].points || 0;
       }
@@ -8086,6 +7868,8 @@ var QuizEngine = (function() {
     this.modeId = config.modeId || null;
     this.distance = !!config.distance && this.duo;
     this.pool = config.pool || null;
+    var fiches = this.fiches;
+    this.questions = this.serie = alterne(this.questions, function (q) { return (fiches[q.id] || {}).d; });
     if (reprendrePartieRejointe(this, config)) return;
     this.render();
   }
@@ -8143,7 +7927,7 @@ var QuizEngine = (function() {
       icone: this.labels.icon || '💫',
       titre: this.labels.introTitle || tg('playerSetup.readyForTest', 'Prêt pour le test ?'),
       corps: corps,
-      meta: pastilleMeta(this.questions.length),
+      meta: pastilleMeta(this.questions.length, null, null, this),
       bouton: tg('playerSetup.startTest', 'Commencer le test'),
       onStart: function() {
         for (var k = 0; k < champs.length; k++) {
@@ -8153,13 +7937,15 @@ var QuizEngine = (function() {
         }
         self.currentQ = 0;
         self.courant = 0;
+        self.questions = self.serie;
         self.reponses = [[], []];
+        nouvellePartie(self);
         self.phase = 'playing';
         self.render();
       }
     });
     if (this.distance) {
-      ecran.wrap.insertBefore(zoneDistancePour(this, { formulaire: corps, bouton: ecran.bouton, meta: ecran.meta }), ecran.bouton);
+      ecran.ajoute(zoneDistancePour(this, { formulaire: corps, bouton: ecran.bouton, meta: ecran.meta }));
     }
     this.container.appendChild(ecran.wrap);
   };
@@ -8199,60 +7985,47 @@ var QuizEngine = (function() {
 
   PiliersQuiz.prototype.renderQuestion = function() {
     var self = this;
-    var q = this.questions[this.currentQ];
+    var rang = this.currentQ;
+    var q = this.questions[rang];
     var total = this.questions.length;
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-
-    renderProgressBar(wrap, this.currentQ, total, null, persosBarre(null, this.duo ? this.courant : 0));
-    // A deux, chacun repond a toute la serie puis passe le telephone.
-    if (this.duo) {
-      wrap.appendChild(bandeauTour(this, {
-        nom: this.joueurs[this.courant], rang: this.courant,
-        note: noteDeSerie(this.currentQ, this.courant, this.joueurs[0])
-      }));
+    // La question cite l'autre par son prénom : à deux, elle change de prénom
+    // avec celui dont c'est le tour.
+    function texteDe(j) { return self.prenom(tgd(self.prefix + '.q' + q.id, q.text), j); }
+    function optionDe(opt, j) { return self.prenom(tgd(self.prefix + '.q' + q.id + opt.id, opt.text), j); }
+    function range(id) {
+      if (id === NSP) return null;
+      return { id: q.id, points: pointsOption(q, id) || 0, choix: id };
     }
-
-    var texte = this.prenom(tgd(this.prefix + '.q' + q.id, q.text));
-    wrap.appendChild(el('h3', 'text-xl font-semibold mb-6 text-center', esc(texte)));
-
-    var liste = el('div', 'space-y-2');
-    var lettres = ['A', 'B', 'C', 'D', 'E'];
-    q.options.forEach(function(opt, idx) {
-      var libelle = self.prenom(tgd(self.prefix + '.q' + q.id + opt.id, opt.text));
-      var bouton = el('button', 'quiz-option');
-      bouton.innerHTML = '<span class="quiz-option-letter">' + (lettres[idx] || '') + '</span><span>' + esc(libelle) + '</span>';
-      bouton.style.animationDelay = (idx * 60) + 'ms';
-      bouton.addEventListener('click', function() {
-        if (!answerLock(self)) return;
-        bouton.classList.add('selected');
-        var voisins = liste.querySelectorAll('.quiz-option');
-        for (var s = 0; s < voisins.length; s++) {
-          if (voisins[s] !== bouton) voisins[s].style.opacity = '0.5';
-          voisins[s].style.pointerEvents = 'none';
-        }
-        self.reponses[self.courant].push({ id: q.id, points: opt.points || 0 });
-        setTimeout(function() { self.avance(); }, 300);
-      });
-      liste.appendChild(bouton);
+    function choix(j) { var r = self.reponses[j][rang]; return r === undefined ? undefined : r === null ? NSP : r.choix; }
+    ecranQuestion(this, {
+      rang: rang, total: total,
+      texte: texteDe(0),
+      texteDe: this.duo ? texteDe : null,
+      options: q.options.map(function (opt) {
+        return { id: opt.id, texte: optionDe(opt, 0), texteDe: self.duo ? function (j) { return optionDe(opt, j); } : null };
+      }),
+      duo: this.duo ? this.joueurs.map(function (n) { return { name: n }; }) : null,
+      choisi: this.duo ? [choix(0), choix(1)] : choix(0),
+      passer: true,
+      surReponse: function (a, b) {
+        self.reponses[0][rang] = range(a);
+        if (self.duo) self.reponses[1][rang] = range(b);
+        questionSuivante(self, rang, total,
+          function () { self.currentQ = rang + 1; self.render(); },
+          function () { self.phase = 'results'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null
     });
-    wrap.appendChild(liste);
-    this.container.appendChild(wrap);
   };
-
-  PiliersQuiz.prototype.avance = function() {
-    if (this.currentQ < this.questions.length - 1) {
-      this.currentQ++;
-      this.render();
-      return;
-    }
-    if (this.duo && this.courant === 0) {
-      this.courant = 1;
-      this.currentQ = 0;
-      this.render();
-      return;
-    }
-    this.phase = 'results';
-    this.render();
+  PiliersQuiz.prototype.arrete = function(n) {
+    this.questions = this.questions.slice(0, n);
+    this.reponses.forEach(function (r) { r.length = Math.min(r.length, n); });
+  };
+  PiliersQuiz.prototype.apercu = function() {
+    var a = this.verdictDe(0);
+    if (!this.duo) return { pct: a.indice, titre: a.titre };
+    var b = this.verdictDe(1);
+    return { pct: Math.round((a.indice + b.indice) / 2), titre: a.cle === b.cle ? a.titre : '' };
   };
 
   // Pourcentage par pilier, puis indice global. Le maximum se recalcule a
@@ -8265,11 +8038,13 @@ var QuizEngine = (function() {
     for (i = 0; i < this.questions.length; i++) parId[this.questions[i].id] = this.questions[i];
     var reponses = this.reponses[joueur] || [];
     for (i = 0; i < reponses.length; i++) {
+      if (!reponses[i]) continue;     // « je ne sais pas »
       var q = parId[reponses[i].id];
       if (!q) continue;
       var fiche = this.fiches[q.id];
       var pilier = fiche && fiche.d;
       if (!pilier || obtenu[pilier] === undefined) continue;
+      if (fiche.n === reponses[i].points) continue;   // « trop recente » ne compte pas
       var meilleur = 0;
       for (var o = 0; o < q.options.length; o++) if ((q.options[o].points || 0) > meilleur) meilleur = q.options[o].points;
       obtenu[pilier] += reponses[i].points;
@@ -8279,6 +8054,7 @@ var QuizEngine = (function() {
     for (i = 0; i < this.piliers.length; i++) {
       p = this.piliers[i].id;
       pct[p] = maxi[p] ? Math.round(obtenu[p] / maxi[p] * 100) : 0;
+      if (!maxi[p]) continue;         // aucun des quatre sujets n'a de réponse
       somme += pct[p]; nb++;
       if (mini === null || pct[p] < mini) mini = pct[p];
     }
@@ -8415,6 +8191,7 @@ var QuizEngine = (function() {
     this.quizType = config.quizType || '';
     this.modeId = config.modeId || null;
     this.distance = !!config.distance && this.duo;
+    this.questions = this.serie = alterne(this.questions, function (q) { return q.dom; });
     if (reprendrePartieRejointe(this, config)) return;
     this.render();
   }
@@ -8495,7 +8272,7 @@ var QuizEngine = (function() {
       icone: '🧠',
       titre: this.labels.introTitle || tg('playerSetup.readyForTest', 'Prêt pour le test ?'),
       corps: corps,
-      meta: pastilleMeta(this.questions.length),
+      meta: pastilleMeta(this.questions.length, null, null, this),
       bouton: tg('playerSetup.startTest', 'Commencer le test'),
       onStart: function() {
         for (var k = 0; k < champs.length; k++) {
@@ -8507,13 +8284,15 @@ var QuizEngine = (function() {
         if (!self.duo) { self.joueurs[1] = self.joueurs[0]; self.joueurs[0] = ''; }
         self.currentQ = 0;
         self.courant = 0;
+        self.questions = self.serie;
         self.reponses = [[], []];
+        nouvellePartie(self);
         self.phase = 'playing';
         self.render();
       }
     });
     if (this.distance) {
-      ecran.wrap.insertBefore(zoneDistancePour(this, { formulaire: corps, bouton: ecran.bouton, meta: ecran.meta }), ecran.bouton);
+      ecran.ajoute(zoneDistancePour(this, { formulaire: corps, bouton: ecran.bouton, meta: ecran.meta }));
     }
     this.container.appendChild(ecran.wrap);
   };
@@ -8551,53 +8330,40 @@ var QuizEngine = (function() {
 
   ChargeMentaleQuiz.prototype.renderQuestion = function() {
     var self = this;
-    var q = this.questions[this.currentQ];
+    var rang = this.currentQ;
+    var q = this.questions[rang];
     var total = this.questions.length;
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-
-    // En duo chacun repond aux vingt taches : la barre compte quarante pas.
-    var faits = this.duo ? (this.courant * total + this.currentQ) : this.currentQ;
-    renderProgressBar(wrap, faits, this.duo ? total * 2 : total,
-      tg('question.question', 'Question') + ' ' + (this.currentQ + 1) + '/' + total,
-      persosBarre(null, this.duo ? this.courant : 0));
-    // A deux, chacun repond aux vingt taches puis passe le telephone.
-    if (this.duo) {
-      wrap.appendChild(bandeauTour(this, {
-        nom: this.joueurs[this.courant], rang: this.courant,
-        note: noteDeSerie(this.currentQ, this.courant, this.joueurs[0])
-      }));
+    function cran(id) { return id === NSP ? null : ChargeMentaleQuiz.CRANS[+id]; }
+    function choix(j) {
+      var v = self.reponses[j][rang];
+      return v === undefined ? undefined : v === null ? NSP : String(ChargeMentaleQuiz.CRANS.indexOf(v));
     }
-
-    wrap.appendChild(el('h3', 'text-xl font-semibold mb-6 text-center',
-      esc(this.txt('q' + q.id, ''))));
-
-    var liste = el('div', 'space-y-2');
-    var lettres = ['A', 'B', 'C', 'D', 'E'];
-    this.options().forEach(function(libelle, idx) {
-      var bouton = el('button', 'quiz-option');
-      bouton.innerHTML = '<span class="quiz-option-letter">' + lettres[idx] + '</span><span>' + esc(libelle) + '</span>';
-      bouton.style.animationDelay = (idx * 60) + 'ms';
-      bouton.addEventListener('click', function() {
-        // Un double appui repondait aussi a la question suivante, et au
-        // changement de main, a la place de l'autre.
-        if (!answerLock(self)) return;
-        self.reponses[self.courant][self.currentQ] = ChargeMentaleQuiz.CRANS[idx];
-        self.avance();
-      });
-      liste.appendChild(bouton);
+    ecranQuestion(this, {
+      rang: rang, total: total,
+      texte: this.txt('q' + q.id, ''),
+      options: this.options().map(function (libelle, i) { return { id: String(i), texte: libelle }; }),
+      duo: this.duo ? this.joueurs.map(function (n) { return { name: n }; }) : null,
+      choisi: this.duo ? [choix(0), choix(1)] : choix(0),
+      passer: true,
+      surReponse: function (a, b) {
+        self.reponses[0][rang] = cran(a);
+        if (self.duo) self.reponses[1][rang] = cran(b);
+        questionSuivante(self, rang, total,
+          function () { self.currentQ = rang + 1; self.render(); },
+          function () { self.phase = 'results'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null
     });
-    wrap.appendChild(liste);
-    this.container.appendChild(wrap);
-    smoothScroll(wrap, 'start');
   };
-
-  ChargeMentaleQuiz.prototype.avance = function() {
-    if (this.currentQ < this.questions.length - 1) { this.currentQ++; this.render(); return; }
-    if (this.duo && this.courant === 0) {
-      this.courant = 1; this.currentQ = 0; this.render(); return;
-    }
-    this.phase = 'results';
-    this.render();
+  ChargeMentaleQuiz.prototype.arrete = function(n) {
+    this.questions = this.questions.slice(0, n);
+    this.reponses.forEach(function (r) { r.length = Math.min(r.length, n); });
+  };
+  ChargeMentaleQuiz.prototype.apercu = function() {
+    var r = this.calcul();
+    var moi = this.duo ? this.joueurs[0] : this.txt('partMoi', '');
+    var v = this.verdicts[this.cleVerdict(r)] || {};
+    return { pct: r.partA, titre: v.title || v.titre || moi || '' };
   };
 
   // ── Le calcul ────────────────────────────────────────────────────────
@@ -8610,16 +8376,18 @@ var QuizEngine = (function() {
     var series = this.duo ? [this.reponses[0], this.reponses[1]] : [this.reponses[0]];
     var somme = 0, compte = 0;
     series.forEach(function(s) {
-      for (var i = 0; i < n; i++) { somme += (s[i] || 0); compte++; }
+      for (var i = 0; i < n; i++) { if (typeof s[i] === 'number') { somme += s[i]; compte++; } }
     });
     var moyenne = compte ? somme / compte : 0;
     // -2 => le joueur 1 porte tout (100 %), +2 => il n'en porte rien (0 %).
     var partA = Math.round((1 - (moyenne + 2) / 4) * 100);
 
-    var desaccords = 0, distance = 0, parTache = [];
+    var desaccords = 0, distance = 0, communes = 0, parTache = [];
     if (this.duo) {
       for (var i = 0; i < n; i++) {
-        var d = Math.abs((this.reponses[0][i] || 0) - (this.reponses[1][i] || 0));
+        if (typeof this.reponses[0][i] !== 'number' || typeof this.reponses[1][i] !== 'number') continue;
+        var d = Math.abs(this.reponses[0][i] - this.reponses[1][i]);
+        communes++;
         if (d > 0) desaccords++;
         distance += d;
         parTache.push({ id: this.questions[i].id, d: d });
@@ -8632,7 +8400,7 @@ var QuizEngine = (function() {
       var s = 0, c = 0;
       self.questions.forEach(function(q, i) {
         if (q.dom !== dom.id) return;
-        series.forEach(function(serie) { s += (serie[i] || 0); c++; });
+        series.forEach(function(serie) { if (typeof serie[i] === 'number') { s += serie[i]; c++; } });
       });
       var m = c ? s / c : 0;
       return { id: dom.id, cle: dom.cle, color: dom.color,
@@ -8643,7 +8411,7 @@ var QuizEngine = (function() {
       partA: partA, partB: 100 - partA,
       desaccords: desaccords,
       // 0 = ils voient exactement la meme chose, 100 = ils sont a l'oppose.
-      indiceEcart: this.duo ? Math.round((distance / (n * 4)) * 100) : null,
+      indiceEcart: this.duo ? Math.round((distance / ((communes || 1) * 4)) * 100) : null,
       top: parTache.slice(0, 3).filter(function(t) { return t.d > 0; }),
       domaines: domaines
     };
@@ -8849,7 +8617,7 @@ var QuizEngine = (function() {
     stage.classList.add('zamours-stage--intro');
     var wrap = el('div', 'zamours-panel animate-fade-in');
     wrap.innerHTML = this._marquee()
-      + '<p class="zamours-tagline">Le jeu culte de l’émission, version couple : en ligne, gratuit et sans inscription.</p>';
+      + '<p class="zamours-tagline">L’un devine, l’autre révèle, le buzzer tranche&nbsp;!</p>';
 
     var form = el('div', 'zamours-setup-form');
     for (var i = 0; i < 2; i++) {
@@ -8863,13 +8631,6 @@ var QuizEngine = (function() {
       form.appendChild(pc);
     }
     wrap.appendChild(form);
-
-    var howto = el('div', 'zamours-howto');
-    howto.innerHTML = '<span class="zamours-howto-step">1. L’un devine</span>'
-      + '<span class="zamours-howto-step">2. L’autre révèle</span>'
-      + '<span class="zamours-howto-step">3. Le buzzer tranche 🔔</span>'
-      + '<span class="zamours-howto-step">4. Finale &amp; jackpot 🏆</span>';
-    wrap.appendChild(howto);
 
     var btn = el('button', 'zamours-btn zamours-btn--go', '🎬 Lancer la partie');
     btn.addEventListener('click', function () {
@@ -9271,14 +9032,6 @@ var QuizEngine = (function() {
     });
     wrap.appendChild(form);
 
-    var rules = el('div', 'tentation-rules');
-    rules.innerHTML =
-      '<div class="tentation-rule"><span class="tentation-rule-ico">🏝️</span><span>' + esc(this.tt('rule1', 'Vous partez seul·e, séparé·e de votre partenaire')) + '</span></div>'
-      + '<div class="tentation-rule"><span class="tentation-rule-ico">😈</span><span>' + esc(this.tt('rule2', 'Chaque jour, une tentation vous met à l\'épreuve')) + '</span></div>'
-      + '<div class="tentation-rule"><span class="tentation-rule-ico">🔥</span><span>' + esc(this.tt('rule3', 'Tous les 4 jours, le feu de camp révèle tout')) + '</span></div>'
-      + '<div class="tentation-rule"><span class="tentation-rule-ico">💔</span><span>' + esc(this.tt('rule4', 'Au dernier feu de camp, le verdict tombe')) + '</span></div>';
-    wrap.appendChild(rules);
-
     var btn = el('button', 'tentation-btn tentation-btn--go', '🏝️ ' + esc(this.tt('start', 'Partir sur l\'île')));
     btn.addEventListener('click', function () {
       var you = (document.getElementById('tentation-you').value || '').trim();
@@ -9489,9 +9242,8 @@ var QuizEngine = (function() {
     var ecran = ecranDepart({
       icone: '🎲',
       titre: tg('jeu.setupTitre', 'Qui joue ce soir ?'),
-      desc: tg('jeu.setupDesc', 'Entrez vos deux prénoms : le jeu annonce à qui c\'est le tour.'),
       corps: [grille],
-      meta: pastilleMeta(this.cartes('q').length + this.cartes('d').length + this.cartes('g').length,
+      meta: pastilleLibre(this.cartes('q').length + this.cartes('d').length + this.cartes('g').length,
         tg('jeu.cartesMot', 'cartes')),
       bouton: tg('jeu.commencer', 'Commencer la partie'),
       onStart: function() {
@@ -9765,16 +9517,11 @@ var QuizEngine = (function() {
       '<div class="roue-plateau">' + this.svg() + '</div>';
     wrap.appendChild(scene);
 
-    // Un secteur est une famille, pas un gage : sans cette ligne on compte huit
-    // secteurs et on croit que la roue ne contient que huit gages.
+    // Un secteur est une famille, pas un gage : le nombre de gages le dit.
     var reelles = this.secteurs.filter(function(s) { return !s.joker; });
     var parFamille = reelles.length ? this.lireFamille(reelles[0].id).length : 0;
-    if (parFamille > 1) {
-      wrap.appendChild(el('p', 'roue-legende', esc(
-        tg('roue.legende', 'Chaque secteur est une famille de {{parFamille}} gages : {{familles}} familles plus une case surprise, soit {{total}} gages en tout.')
-          .replace('{{parFamille}}', parFamille)
-          .replace('{{familles}}', reelles.length)
-          .replace('{{total}}', reelles.length * parFamille))));
+    if (parFamille > 1 && !this.tours) {
+      wrap.appendChild(el('p', 'quiz-setup-meta roue-meta', pastilleLibre(reelles.length * parFamille, tg('pause.quoi_gages', 'gages'))));
     }
 
     var bouton = el('button', 'btn btn-cta btn-lg roue-bouton',
@@ -9996,7 +9743,6 @@ var QuizEngine = (function() {
     var ecran = ecranDepart({
       icone: '🎲',
       titre: tg('plateau.setupTitre', 'Qui prend le départ ?'),
-      desc: tg('plateau.setupDesc', 'Entrez vos prénoms : quarante cases vous séparent de l\'arrivée.'),
       corps: [grille],
       meta: pastilleMeta(this.cases.length, tg('plateau.casesMot', 'cases')),
       bouton: tg('plateau.commencer', 'Prendre le départ'),
@@ -10468,7 +10214,8 @@ var QuizEngine = (function() {
     { id: 'caractere', emoji: '🎭' },
     { id: 'drole',     emoji: '😄' }
   ];
-  var QDN_MANCHES = 12;
+  // Vingt questions, cinq par thème, avec un premier résultat à dix.
+  var QDN_MANCHES = 20;
 
   // Un vote vaut 0 ou 1 (le joueur designe), NSP quand on ne sait pas, et null
   // tant que personne n'a repondu.
@@ -10542,7 +10289,7 @@ var QuizEngine = (function() {
     QDN_THEMES.forEach(function(th) {
       lot = lot.concat(shuffleArray(this.lireTheme(th.id)).slice(0, parTheme));
     }, this);
-    this.manches = shuffleArray(lot).slice(0, QDN_MANCHES);
+    this.manches = alterne(lot, function (m) { return m.theme; }).slice(0, QDN_MANCHES);
   };
 
   DuoVoteGame.prototype.joueur = function(i) {
@@ -10557,36 +10304,8 @@ var QuizEngine = (function() {
   DuoVoteGame.prototype.render = function() {
     this.container.innerHTML = '';
     if (this.phase === 'setup') this.renderSetup();
-    else if (this.phase === 'mode') this.renderMode();
-    else if (this.phase === 'decompte') this.renderDecompte();
-    else if (this.phase === 'reveal') this.renderReveal();
-    else if (this.phase === 'debat') this.renderDebat();
     else if (this.phase === 'fin') this.renderFin();
     else this.renderVote();
-  };
-
-  // Le vote secret puis le debat est un bon principe, mais il oblige a se
-  // cacher l'ecran et a se passer le telephone douze fois. Certains veulent
-  // juste designer quelqu'un a voix haute. On demande, apres les prenoms.
-  DuoVoteGame.prototype.renderMode = function() {
-    var self = this;
-    this.container.appendChild(ecranModes({
-      icone: '🎲',
-      titre: tg('quiDeNous.modeTitre', 'Comment voulez-vous jouer ?'),
-      desc: tg('quiDeNous.modeDesc', 'Les deux façons donnent une partie différente. Vous pourrez changer entre deux parties.'),
-      modes: [
-        { id: 'secret', emoji: '🤫',
-          titre: tg('quiDeNous.modeSecretTitre', 'Chacun vote en cachette, puis on débat'),
-          desc: tg('quiDeNous.modeSecretDesc', 'On se passe le téléphone, on révèle les deux votes en même temps, et on discute quand ils ne collent pas.'),
-          meta: tg('quiDeNous.modeSecretMeta', 'Le format d\'origine') },
-        { id: 'ensemble', emoji: '🗣️',
-          titre: tg('quiDeNous.modeEnsembleTitre', 'On choisit l\'un des deux ensemble'),
-          desc: tg('quiDeNous.modeEnsembleDesc', 'Pas de cachotteries : on lit la question à voix haute et on désigne quelqu\'un d\'un commun accord.'),
-          meta: tg('quiDeNous.modeEnsembleMeta', 'Plus rapide, sans passer le téléphone') }
-      ],
-      onChoix: function(id) { self.mode = id; self.nouvellePartie(); }
-    }));
-    smoothScroll(this.container, 'start');
   };
 
   DuoVoteGame.prototype.renderSetup = function() {
@@ -10595,20 +10314,18 @@ var QuizEngine = (function() {
     var ecran = ecranDepart({
       icone: '👀',
       titre: tg('quiDeNous.setupTitre', 'Qui de nous deux ?'),
-      desc: tg('quiDeNous.setupDesc', 'Chacun vote en secret, on révèle les deux réponses en même temps.'),
       corps: [grille],
-      meta: pastilleMeta(QDN_MANCHES, tg('quiDeNous.manchesMot', 'manches')),
+      meta: pastilleMeta(QDN_MANCHES, null, dureeEstimee(QDN_MANCHES, 9), this),
       bouton: tg('quiDeNous.commencer', 'On commence !'),
       onStart: function() {
         self.noms = [
           grille.querySelector('#qdn-nom1').value.trim() || tg('playerSetup.player1', 'Joueur 1'),
           grille.querySelector('#qdn-nom2').value.trim() || tg('playerSetup.player2', 'Joueur 2')
         ];
-        self.phase = 'mode';
-        self.render();
+        self.nouvellePartie();
       }
     });
-    if (this.distance) ecran.wrap.insertBefore(zoneDistancePour(this, { formulaire: grille, bouton: ecran.bouton, meta: ecran.meta }), ecran.bouton);
+    if (this.distance) ecran.ajoute(zoneDistancePour(this, { formulaire: grille, bouton: ecran.bouton, meta: ecran.meta }));
     this.container.appendChild(ecran.wrap);
   };
 
@@ -10687,302 +10404,57 @@ var QuizEngine = (function() {
     this.accords = 0; this.serie = 0; this.meilleureSerie = 0;
     this.designations = [0, 0]; this.debatsGagnes = 0;
     this.historique = [];
-    this.tour = 0;
+    nouvellePartie(this);
     this.phase = 'vote';
     this.render();
     smoothScroll(this.container, 'start');
   };
 
-  // Bandeau commun a tous les ecrans de jeu : avancement, accords, serie.
-  DuoVoteGame.prototype.barre = function() {
-    var bloc = el('div', 'qdn-entete');
-    var pct = Math.round((this.idx / this.manches.length) * 100);
-    bloc.innerHTML =
-      '<div class="qdn-barre"><span style="width:' + pct + '%"></span></div>' +
-      '<div class="qdn-compteurs">' +
-        '<span class="qdn-manche">' + esc(tg('quiDeNous.manche', 'Manche {{n}} / {{total}}')
-          .replace('{{n}}', this.idx + 1).replace('{{total}}', this.manches.length)) + '</span>' +
-        '<span class="qdn-accords">✅ ' + this.accords + '</span>' +
-        (this.serie >= 2 ? '<span class="qdn-serie">🔥 ' + this.serie + '</span>' : '') +
-      '</div>';
-    return bloc;
-  };
-
+  // Les deux votent sur le même écran (24 décembre 2026) : le premier vote
+  // reste caché, le second le découvre en votant. Le compte à rebours, l'écran
+  // de révélation, celui du débat et le passage du téléphone sont partis.
   DuoVoteGame.prototype.renderVote = function() {
     var self = this;
-    var m = this.manches[this.idx];
-    var j = this.tour;
-    var wrap = el('div', 'quiz-engine qdn-jeu');
-    wrap.appendChild(this.barre());
-
-    var carte = el('div', 'qdn-carte animate-fade-in');
-    carte.innerHTML =
-      '<span class="qdn-theme">' + this.emojiTheme(m.theme) + ' ' +
-        esc(tgd(this.prefix + '.theme_' + m.theme, m.theme)) + '</span>' +
-      '<p class="qdn-amorce">' + esc(tg('quiDeNous.amorce', 'Qui de vous deux…')) + '</p>' +
-      '<p class="qdn-question">' + esc(m.texte) + '</p>';
-    wrap.appendChild(carte);
-
-    var ensemble = this.mode === 'ensemble';
-    if (ensemble) {
-      wrap.appendChild(el('p', 'qdn-secret', '🗣️ ' + esc(tg('quiDeNous.voteEnsemble', 'Décidez ensemble, à voix haute.'))));
-    } else {
-      // En secret, chacun vote a son tour sur le meme ecran : le bandeau dit
-      // qui tient le telephone. A la premiere manche, le second lit aussi que
-      // le premier vote reste cache.
-      wrap.appendChild(bandeauTour(this, {
-        nom: this.joueur(j), rang: j,
-        phrase: tg('quiDeNous.voteSecret', '{{nom}} vote en secret'),
-        note: (j === 1 && this.idx === 0) ? tg('quiDeNous.passeDesc', '') : ''
-      }));
-    }
-
-    var choix = el('div', 'qdn-choix');
-    // Un vote enregistre puis, selon le mode, on passe le telephone ou on
-    // enchaine directement sur la revelation.
-    function poser(valeur, bouton) {
-      // La main vient de changer (bandeauTour) : sans ce délai, le doigt du
-      // premier qui retombe sur un nom voterait à la place du second.
-      if (self.__answerLockUntil && Date.now() < self.__answerLockUntil) return;
-      if (self.votes[j] !== null) return;
-      self.votes[j] = valeur;
-      if (bouton) bouton.classList.add('qdn-choix-btn--pris');
-      choix.classList.add('qdn-choix--verrouille');
-      self.attendre(420, function() {
-        if (ensemble) { self.votes[1] = valeur; self.phase = 'reveal'; }
-        else if (j === 0) { self.tour = 1; self.phase = 'vote'; }
-        else { self.phase = 'decompte'; }
-        self.render();
-      });
-    }
-
-    [0, 1].forEach(function(cible) {
-      var b = el('button', 'qdn-choix-btn qdn-choix-btn--' + (cible + 1));
-      b.type = 'button';
-      b.innerHTML = '<span class="qdn-choix-pastille">' + esc(self.joueur(cible).charAt(0).toUpperCase()) + '</span>' +
-        '<span class="qdn-choix-nom">' + esc(self.joueur(cible)) + '</span>';
-      b.addEventListener('click', function() { poser(cible, b); });
-      choix.appendChild(b);
+    var rang = this.idx;
+    var m = this.manches[rang];
+    var h = this.historique[rang];
+    function choix(j) { return h ? (h.votes[j] === QDN_NSP ? NSP : String(h.votes[j])) : undefined; }
+    ecranQuestion(this, {
+      rang: rang, total: this.manches.length,
+      sur: this.emojiTheme(m.theme) + ' ' + tg('quiDeNous.amorce', 'Qui de vous deux…'),
+      texte: m.texte,
+      options: [{ id: '0', texte: this.joueur(0) }, { id: '1', texte: this.joueur(1) }],
+      duo: [{ name: this.joueur(0) }, { name: this.joueur(1) }],
+      cache: true, passer: true,
+      choisi: [choix(0), choix(1)],
+      surReponse: function (a, b) {
+        var votes = [a, b].map(function (v) { return v === NSP ? QDN_NSP : +v; });
+        var passe = votes[0] === QDN_NSP || votes[1] === QDN_NSP;
+        self.historique[rang] = { texte: m.texte, theme: m.theme, votes: votes, passe: passe, accord: !passe && votes[0] === votes[1], tranche: false };
+        questionSuivante(self, rang, self.manches.length,
+          function () { self.idx = rang + 1; self.render(); },
+          function () { self.compteTout(); self.phase = 'fin'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.idx = rang - 1; self.render(); } : null
     });
-    wrap.appendChild(choix);
-
-    // Personne n'est oblige de trancher : certaines questions ne s'appliquent
-    // tout simplement pas au couple qui joue.
-    var nsp = el('button', 'qdn-nsp', esc(tg('quiDeNous.nsp', 'On ne sait pas')));
-    nsp.type = 'button';
-    nsp.addEventListener('click', function() { poser(QDN_NSP, null); });
-    wrap.appendChild(nsp);
-
-    wrap.appendChild(this.boutonArret());
-    this.container.appendChild(wrap);
   };
-
-  DuoVoteGame.prototype.renderDecompte = function() {
+  DuoVoteGame.prototype.compteTout = function() {
     var self = this;
-    var wrap = el('div', 'quiz-engine qdn-jeu text-center');
-    wrap.appendChild(this.barre());
-    var bloc = el('div', 'qdn-decompte');
-    var nb = el('div', 'qdn-decompte-nb', '3');
-    bloc.appendChild(nb);
-    bloc.appendChild(el('p', 'qdn-decompte-txt', esc(tg('quiDeNous.decompte', 'Révélation dans…'))));
-    wrap.appendChild(bloc);
-    this.container.appendChild(wrap);
-
-    var suite = ['2', '1'];
-    var etape = 0;
-    var tic = function() {
-      if (etape < suite.length) {
-        nb.textContent = suite[etape++];
-        nb.classList.remove('qdn-decompte-nb--pop');
-        void nb.offsetWidth;
-        nb.classList.add('qdn-decompte-nb--pop');
-        self.attendre(650, tic);
-      } else {
-        self.phase = 'reveal';
-        self.render();
-      }
-    };
-    this.attendre(650, tic);
-  };
-
-  DuoVoteGame.prototype.renderReveal = function() {
-    var self = this;
-    var m = this.manches[this.idx];
-    var ensemble = this.mode === 'ensemble';
-    // « On ne sait pas » des deux cotes n'est pas un accord : c'est une manche
-    // qu'on met de cote, sans point ni debat.
-    var passe = this.votes[0] === QDN_NSP || this.votes[1] === QDN_NSP;
-    var accord = !passe && this.votes[0] === this.votes[1];
-
-    // Le score n'est comptabilise qu'une fois, meme si l'ecran est redessine.
-    if (!this.historique[this.idx]) {
-      this.historique[this.idx] = { texte: m.texte, theme: m.theme, votes: this.votes.slice(),
-                                    accord: accord, passe: passe, tranche: null };
-      if (accord) {
-        this.accords++;
-        this.serie++;
-        if (this.serie > this.meilleureSerie) this.meilleureSerie = this.serie;
-        if (this.votes[0] >= 0) this.designations[this.votes[0]]++;
-      } else if (!passe) this.serie = 0;
-    }
-
-    var wrap = el('div', 'quiz-engine qdn-jeu text-center');
-    wrap.appendChild(this.barre());
-    // Le rappel reprend l'amorce : sans elle la question se lit comme un
-    // fragment (« change d'avis toutes les cinq minutes ? »).
-    wrap.appendChild(el('p', 'qdn-rappel', esc(tg('quiDeNous.amorce', 'Qui de vous deux…') + espMots() + m.texte)));
-
-    var duo = el('div', 'qdn-reveal' + (ensemble ? ' qdn-reveal--seul' : ''));
-    (ensemble ? [0] : [0, 1]).forEach(function(j) {
-      var v = self.votes[j];
-      var c = el('div', 'qdn-reveal-carte');
-      c.style.animationDelay = (j * 0.18) + 's';
-      var entete = ensemble
-        ? tg('quiDeNous.vousAvezDit', 'Vous avez désigné')
-        : tg('quiDeNous.aDit', '{{nom}} a dit').replace('{{nom}}', self.joueur(j));
-      c.innerHTML =
-        '<span class="qdn-reveal-qui">' + esc(entete) + '</span>' +
-        (v === QDN_NSP
-          ? '<span class="qdn-reveal-pastille qdn-reveal-pastille--nsp">?</span>' +
-            '<span class="qdn-reveal-nom">' + esc(tg('quiDeNous.nsp', 'On ne sait pas')) + '</span>'
-          : '<span class="qdn-reveal-pastille qdn-reveal-pastille--' + (v + 1) + '">' +
-              esc(self.joueur(v).charAt(0).toUpperCase()) + '</span>' +
-            '<span class="qdn-reveal-nom">' + esc(self.joueur(v)) + '</span>');
-      duo.appendChild(c);
+    this.accords = 0; this.serie = 0; this.meilleureSerie = 0; this.designations = [0, 0];
+    this.historique.forEach(function (h) {
+      if (!h) return;
+      if (h.accord) {
+        self.accords++; self.serie++;
+        self.meilleureSerie = Math.max(self.meilleureSerie, self.serie);
+        self.designations[h.votes[0]]++;
+      } else if (!h.passe) self.serie = 0;
     });
-    wrap.appendChild(duo);
-
-    var etat = passe ? 'passe' : (accord ? 'accord' : 'clash');
-    var verdict = el('div', 'qdn-verdict qdn-verdict--' + etat);
-    var titres = { accord: '✅ ' + tg('quiDeNous.accordTitre', 'D\'accord !'),
-                   clash: '⚡ ' + tg('quiDeNous.clashTitre', 'Débat !'),
-                   passe: '🤷 ' + tg('quiDeNous.passeVerdictTitre', 'Manche mise de côté') };
-    var textes = { accord: ensemble
-                     ? tg('quiDeNous.ensembleTexte', 'Un nom de plus au compteur.')
-                     : tg('quiDeNous.accordTexte', 'Vous avez désigné la même personne. Un point de plus.'),
-                   clash: tg('quiDeNous.clashTexte', 'Vous ne vous voyez pas pareil sur ce coup-là. Expliquez-vous !'),
-                   passe: tg('quiDeNous.passeVerdictTexte', 'Personne n\'a voulu trancher, et c\'est très bien. On passe à la suivante.') };
-    verdict.innerHTML =
-      '<span class="qdn-verdict-titre">' + esc(titres[etat]) + '</span>' +
-      '<p class="qdn-verdict-texte">' + esc(textes[etat]) + '</p>';
-    if (accord && !ensemble && this.serie >= 3) {
-      verdict.innerHTML += '<p class="qdn-combo">🔥 ' +
-        esc(tg('quiDeNous.combo', '{{n}} d\'affilée !').replace('{{n}}', this.serie)) + '</p>';
-    }
-    wrap.appendChild(verdict);
-
-    if (accord && !ensemble && !this.doux()) wrap.appendChild(this.confettis());
-
-    // Un desaccord ne se contentait pas d'un « expliquez-vous » : la manche se
-    // terminait sans qu'on sache si le debat avait mene quelque part. On le
-    // demande, et s'il a abouti on note qui l'a emporte.
-    var h = this.historique[this.idx];
-    if (!accord && !passe && h.tranche === null) {
-      var demande = el('div', 'qdn-debat');
-      demande.innerHTML = '<p class="qdn-debat-question">' +
-        esc(tg('quiDeNous.debatQuestion', 'Débat réussi ?')) + '</p>';
-      var reponses = el('div', 'qdn-debat-choix');
-      var oui = el('button', 'btn btn-cta qdn-debat-oui', esc(tg('quiDeNous.debatOui', 'Oui, on s\'est mis d\'accord')));
-      oui.type = 'button';
-      oui.addEventListener('click', function() { self.phase = 'debat'; self.render(); });
-      var non = el('button', 'btn btn-outline qdn-debat-non', esc(tg('quiDeNous.debatNon', 'Non, chacun campe sur ses positions')));
-      non.type = 'button';
-      non.addEventListener('click', function() { h.tranche = false; self.render(); });
-      reponses.appendChild(oui); reponses.appendChild(non);
-      demande.appendChild(reponses);
-      wrap.appendChild(demande);
-    } else if (!accord && !passe) {
-      var issue = el('div', 'qdn-debat qdn-debat--fait');
-      issue.innerHTML = h.tranche === false
-        ? '<p class="qdn-debat-issue">🤝 ' + esc(tg('quiDeNous.debatEchecTexte', 'Chacun reste sur sa position. Ça arrive, et ça fera une histoire à raconter.')) + '</p>'
-        : '<p class="qdn-debat-issue">🏆 ' + esc(tg('quiDeNous.debatReussiTexte', 'Débat tranché : {{nom}}.').replace('{{nom}}', this.joueur(h.tranche))) + '</p>';
-      wrap.appendChild(issue);
-    }
-
-    // Tant que le débat n'a pas d'issue, on ne propose pas la manche suivante.
-    if (accord || passe || h.tranche !== null) {
-      var suivant = el('button', 'btn btn-cta btn-lg mt-6', esc(
-        this.idx + 1 >= this.manches.length ? tg('quiDeNous.voirResultat', 'Voir notre score') : tg('quiDeNous.suivant', 'Manche suivante')));
-      suivant.type = 'button';
-      suivant.addEventListener('click', function() {
-        self.idx++;
-        self.votes = [null, null];
-        self.tour = 0;
-        self.phase = self.idx >= self.manches.length ? 'fin' : 'vote';
-        self.render();
-        smoothScroll(self.container, 'start');
-      });
-      wrap.appendChild(suivant);
-    }
-    wrap.appendChild(this.boutonArret());
-    this.container.appendChild(wrap);
   };
-
-  DuoVoteGame.prototype.confettis = function() {
-    var box = el('div', 'qdn-confettis');
-    box.setAttribute('aria-hidden', 'true');
-    var teintes = ['var(--qdn-c1)', 'var(--qdn-c2)', 'var(--qdn-c3)', 'var(--qdn-c4)'];
-    var html = '';
-    for (var i = 0; i < 22; i++) {
-      html += '<span style="left:' + (4 + Math.random() * 92).toFixed(1) + '%;' +
-        'background:' + teintes[i % teintes.length] + ';' +
-        'animation-delay:' + (Math.random() * 0.35).toFixed(2) + 's;' +
-        'transform:rotate(' + Math.floor(Math.random() * 360) + 'deg)"></span>';
-    }
-    box.innerHTML = html;
-    return box;
-  };
-
-  // Le debat a abouti : reste a savoir sur quel nom. Ce choix-la compte, il
-  // alimente le decompte final au meme titre qu'un accord immediat.
-  DuoVoteGame.prototype.renderDebat = function() {
-    var self = this;
-    var m = this.manches[this.idx];
-    var wrap = el('div', 'quiz-engine qdn-jeu text-center');
-    wrap.appendChild(this.barre());
-    wrap.appendChild(el('p', 'qdn-rappel', esc(tg('quiDeNous.amorce', 'Qui de vous deux…') + espMots() + m.texte)));
-
-    var bloc = el('div', 'qdn-debat qdn-debat--tranche');
-    bloc.innerHTML = '<p class="qdn-debat-question">' +
-      esc(tg('quiDeNous.debatQui', 'Alors, c\'est qui au final ?')) + '</p>';
-    var choix = el('div', 'qdn-choix');
-    [0, 1].forEach(function(cible) {
-      var b = el('button', 'qdn-choix-btn qdn-choix-btn--' + (cible + 1));
-      b.type = 'button';
-      b.innerHTML = '<span class="qdn-choix-pastille">' + esc(self.joueur(cible).charAt(0).toUpperCase()) + '</span>' +
-        '<span class="qdn-choix-nom">' + esc(self.joueur(cible)) + '</span>';
-      b.addEventListener('click', function() {
-        var h = self.historique[self.idx];
-        if (h.tranche !== null) return;
-        h.tranche = cible;
-        self.designations[cible]++;
-        self.debatsGagnes++;
-        self.phase = 'reveal';
-        self.render();
-      });
-      choix.appendChild(b);
-    });
-    bloc.appendChild(choix);
-    wrap.appendChild(bloc);
-
-    var retour = el('button', 'btn btn-ghost mt-4', esc(tg('quiDeNous.debatRetour', 'Finalement non, on n\'est pas d\'accord')));
-    retour.type = 'button';
-    retour.addEventListener('click', function() {
-      self.historique[self.idx].tranche = false;
-      self.phase = 'reveal';
-      self.render();
-    });
-    wrap.appendChild(retour);
-    wrap.appendChild(this.boutonArret());
-    this.container.appendChild(wrap);
-  };
-
-  DuoVoteGame.prototype.boutonArret = function() {
-    var self = this;
-    var b = el('button', 'qdn-arret', esc(tg('quiDeNous.arreter', 'Arrêter la partie')));
-    b.type = 'button';
-    b.addEventListener('click', function() { self.stopper(); self.phase = 'setup'; self.render(); });
-    return b;
+  DuoVoteGame.prototype.arrete = function(n) { this.manches = this.manches.slice(0, n); this.historique.length = n; };
+  DuoVoteGame.prototype.apercu = function() {
+    this.compteTout();
+    var jouees = this.historique.filter(function (h) { return h && !h.passe; }).length;
+    return { pct: jouees ? Math.round(this.accords / jouees * 100) : 0, titre: tg('quiDeNous.finTitre', 'Votre score d\'harmonie') };
   };
 
   DuoVoteGame.prototype.renderFin = function() {
@@ -11263,8 +10735,7 @@ var QuizEngine = (function() {
     var ecran = ecranDepart({
       icone: '⚖️',
       titre: this.tg('introTitre', 'Prêts à trancher ?'),
-      desc: this.tg('introTexte', 'Cent situations à prendre ou à laisser, à deux. Répondez ensemble, puis découvrez ce que les autres couples ont choisi.'),
-      meta: '⚖️ ' + this.dilemmes.length + ' ' + this.tg('metaDilemmes', 'dilemmes') + ' &bull; ⏱ ' + this.tg('metaDuree', 'sans limite'),
+      meta: pastilleLibre(this.dilemmes.length, this.tg('metaDilemmes', 'dilemmes')),
       bouton: this.tg('commencer', 'Premier dilemme'),
       onStart: function () { self.phase = 'vote'; self.render(); }
     });
@@ -11598,9 +11069,7 @@ var QuizEngine = (function() {
     var ecran = ecranDepart({
       icone: '👍',
       titre: this.tg('introTitre', 'Pour ou contre ?'),
-      desc: this.tg('introTexte', 'Une proposition à la fois. Répondez ensemble, puis voyez ce que les autres couples en pensent.'),
-      meta: '🗳️ ' + this.questions.length + ' ' + this.tg('metaQuestions', 'propositions') +
-        ' &bull; ⏱ ' + this.tg('metaDuree', 'sans limite'),
+      meta: pastilleLibre(this.questions.length, this.tg('metaQuestions', 'propositions')),
       bouton: this.tg('commencer', 'Première proposition'),
       onStart: function () { self.phase = 'vote'; self.render(); }
     });
@@ -11890,11 +11359,12 @@ var QuizEngine = (function() {
     this.pool = config.questions || [];
     this.phase = 'setup';
     this.noms = ['', ''];
-    this.limite = 15;
+    this.limite = this.pool.length;
+    this.etapeA = 10;
     this.questions = [];
     this.idx = 0;
-    this.premier = 0;
-    this.tour = 0;
+    // Les deux réponses de chaque carte, « jai » ou « jamais ».
+    this.reps = [];
     this.compte = [{ jai: 0, jamais: 0 }, { jai: 0, jamais: 0 }];
     this.dejaVues = {};
     this.quizType = config.quizType || '';
@@ -11926,67 +11396,42 @@ var QuizEngine = (function() {
   JamaisGame.prototype.render = function() {
     this.container.innerHTML = '';
     if (this.phase === 'setup') this.renderSetup();
-    else if (this.phase === 'palier') this.renderPalier();
     else if (this.phase === 'resultats') this.renderResultats();
     else this.renderJeu();
   };
 
   JamaisGame.prototype.renderSetup = function() {
     var self = this;
-    var grille = cartesDeuxJoueurs('jnj-nom');
-
-    // Le choix de la longueur, avant de commencer : la page promet cent
-    // questions, mais personne n'est obligé de s'engager sur les cent.
-    var longueurs = [15, 30, 100];
-    var choixWrap = el('div', 'jnj-longueur');
-    choixWrap.appendChild(el('p', 'jnj-longueur-titre', this.jtg('longueurTitre', 'Vous jouez en combien de questions ?')));
-    var boutonsWrap = el('div', 'jnj-longueur-choix');
-    longueurs.forEach(function(n) {
-      var b = el('button', 'jnj-longueur-btn' + (n === self.limite ? ' active' : ''));
-      b.type = 'button';
-      b.setAttribute('aria-pressed', n === self.limite ? 'true' : 'false');
-      b.innerHTML = '<span class="jnj-longueur-nb">' + n + '</span>' +
-        '<span class="jnj-longueur-unite">' + esc(self.jtg('longueurMot', 'questions')) + '</span>' +
-        '<span class="jnj-longueur-libelle">' + esc(self.jtg('longueur' + n, '')) + '</span>';
-      b.addEventListener('click', function() {
-        self.limite = n;
-        boutonsWrap.querySelectorAll('.jnj-longueur-btn').forEach(function(x) {
-          x.classList.remove('active'); x.setAttribute('aria-pressed', 'false');
-        });
-        b.classList.add('active'); b.setAttribute('aria-pressed', 'true');
-      });
-      boutonsWrap.appendChild(b);
-    });
-    choixWrap.appendChild(boutonsWrap);
-
+    var grille = cartesDeuxJoueurs('jnj-nom', { genre: true });
     var ecran = ecranDepart({
-      icone: '🙊',
       titre: this.jtg('setupTitre', 'Je n\'ai jamais, version couple'),
-      desc: this.jtg('setupDesc', ''),
-      corps: [grille, choixWrap],
+      meta: pastilleMeta(this.pool.length, null, dureeEstimee(this.pool.length, 10), this),
+      corps: [grille],
       bouton: this.jtg('commencer', 'On commence !'),
       onStart: function() {
-        self.noms = [
-          grille.querySelector('#jnj-nom1').value.trim() || tg('playerSetup.player1', 'Joueur 1'),
-          grille.querySelector('#jnj-nom2').value.trim() || tg('playerSetup.player2', 'Joueur 2')
-        ];
-        self.tirer();
-        self.idx = 0; self.premier = 0; self.tour = 0;
-        self.compte = [{ jai: 0, jamais: 0 }, { jai: 0, jamais: 0 }];
-        self.phase = 'jeu';
-        self.render();
-        smoothScroll(self.container, 'start');
+        self.joueurs = grille.lireJoueurs();
+        self.noms = [self.joueurs[0].name, self.joueurs[1].name];
+        self.nouvelle();
       }
     });
-    // Le choix de la longueur reste visible : c'est le createur qui la fixe.
-    if (this.distance) ecran.wrap.insertBefore(zoneDistancePour(this, { formulaire: grille, bouton: ecran.bouton }), ecran.bouton);
+    if (this.distance) ecran.ajoute(zoneDistancePour(this, { formulaire: grille, bouton: ecran.bouton, meta: ecran.meta }));
     this.container.appendChild(ecran.wrap);
+  };
+  JamaisGame.prototype.nouvelle = function() {
+    this.tirer();
+    this.limite = this.questions.length;
+    this.idx = 0; this.reps = [];
+    nouvellePartie(this);
+    this.phase = 'jeu';
+    this.render();
+    smoothScroll(this.container, 'start');
   };
 
   // A distance : le createur tire la sequence et n'envoie que les cartes de
   // la longueur choisie ; chacun repond sur son telephone, les deux reponses
   // s'affichent, et le camembert final se calcule pareil des deux cotes.
   JamaisGame.prototype.idsDepart = function () {
+    this.limite = 15;
     this.tirer();
     return this.questions.slice(0, this.limite).map(function (q) { return q.id; });
   };
@@ -12032,93 +11477,41 @@ var QuizEngine = (function() {
 
   JamaisGame.prototype.renderJeu = function() {
     var self = this;
-    var q = this.questions[this.idx];
-    var repondant = this.tour === 0 ? this.premier : 1 - this.premier;
-
-    var wrap = el('div', 'quiz-engine jnj-jeu quiz-question-enter');
-    renderProgressBar(wrap, this.idx, this.limite,
-      this.jtg('questionSur', 'Question {{n}} / {{total}}')
-        .replace('{{n}}', this.idx + 1).replace('{{total}}', this.limite),
-      persosBarre(null, repondant));
-
-    var carte = el('div', 'jnj-carte');
-    carte.innerHTML = '<p class="jnj-enonce">' + esc(q.texte) + '</p>';
-    wrap.appendChild(carte);
-
-    // Le second tour garde la carte : seul le bandeau change, et il porte
-    // l'initiale de celui qui doit répondre pour qu'on sache où en est le
-    // téléphone posé entre les deux.
-    var phrase = this.tour === 0
-      ? this.jtg('tourDe', '{{nom}}, à toi de répondre !').replace('{{nom}}', this.joueur(repondant))
-      : this.jtg('etToi', 'Et toi, {{nom}} ?').replace('{{nom}}', this.joueur(repondant));
-    var bandeau = el('div', 'jnj-bandeau' + (this.tour === 1 ? ' jnj-bandeau--second' : ''));
-    bandeau.innerHTML = badgeDeTour(this.joueur(repondant), phrase, repondant);
-    wrap.appendChild(bandeau);
-
-    var choix = el('div', 'jnj-choix');
-    [['jai', this.jtg('btnJai', 'J\'ai déjà'), '🙋'],
-     ['jamais', this.jtg('btnJamais', 'Je n\'ai jamais'), '😇']].forEach(function(o) {
-      var b = el('button', 'jnj-btn jnj-btn--' + o[0]);
-      b.type = 'button';
-      b.innerHTML = '<span class="jnj-btn-emoji" aria-hidden="true">' + o[2] + '</span>' +
-        '<span class="jnj-btn-texte">' + esc(o[1]) + '</span>';
-      b.addEventListener('click', function() {
-        if (!answerLock(self, 450)) return;
-        self.compte[repondant][o[0]]++;
-        b.classList.add('jnj-btn--pris');
-        choix.classList.add('jnj-choix--verrouille');
-        setTimeout(function() {
-          if (self.tour === 0) {
-            self.tour = 1;
-            self.render();
-          } else {
-            self.idx++;
-            self.premier = 1 - self.premier;
-            self.tour = 0;
-            if (self.idx >= self.limite) {
-              // Palier atteint. La rallonge n'a de sens que s'il reste
-              // vraiment des cartes derrière.
-              self.phase = (self.limite < self.questions.length) ? 'palier' : 'resultats';
-            }
-            self.render();
-          }
-        }, 380);
-      });
-      choix.appendChild(b);
+    var rang = this.idx;
+    ecranQuestion(this, {
+      rang: rang, total: this.limite,
+      texte: this.questions[rang].texte,
+      duo: this.joueurs, cache: true, forme: 'duel',
+      ordre: rang % 2 ? [1, 0] : [0, 1],
+      options: [
+        { id: 'jai', texte: '🙋 ' + this.jtg('btnJai', 'J\'ai déjà') },
+        { id: 'jamais', texte: '😇 ' + this.jtg('btnJamais', 'Je n\'ai jamais') }
+      ],
+      mots: { pareil: tg('jm.pareil', 'Vous deux, pareil !'), different: tg('jm.different', 'Ah, ça se raconte !') },
+      choisi: this.reps[rang],
+      surReponse: function (a, b) {
+        self.reps[rang] = [a, b];
+        questionSuivante(self, rang, self.limite,
+          function () { self.idx = rang + 1; self.render(); },
+          function () { self.compteTout(); self.idx = self.limite; self.phase = 'resultats'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.idx = rang - 1; self.render(); } : null
     });
-    wrap.appendChild(choix);
-    this.container.appendChild(wrap);
   };
-
-  // Palier : la longueur choisie est jouée, on continue ou on s'arrête.
-  // « Voir les résultats » porte la couleur : c'est la sortie naturelle,
-  // la rallonge est l'option de ceux qui ne veulent pas lâcher.
-  JamaisGame.prototype.renderPalier = function() {
+  JamaisGame.prototype.compteTout = function() {
     var self = this;
-    var wrap = el('div', 'quiz-engine jnj-palier animate-fade-in text-center');
-    wrap.appendChild(el('div', 'jnj-palier-icone', '🙊'));
-    wrap.appendChild(el('h2', 'jnj-palier-titre',
-      this.jtg('palierTitre', 'Déjà {{n}} questions !').replace('{{n}}', this.limite)));
-    wrap.appendChild(el('p', 'jnj-palier-texte', this.jtg('palierTexte', '')));
-
-    var choix = el('div', 'jnj-palier-choix');
-    var voir = el('button', 'btn btn-cta btn-lg', this.jtg('palierResultats', 'Voir les résultats'));
-    voir.type = 'button';
-    voir.addEventListener('click', function() { self.phase = 'resultats'; self.render(); });
-    var continuer = el('button', 'btn btn-outline',
-      this.jtg('palierContinuer', 'Continuer avec 15 questions de plus'));
-    continuer.type = 'button';
-    continuer.addEventListener('click', function() {
-      self.limite = Math.min(self.limite + 15, self.questions.length);
-      self.phase = 'jeu';
-      self.render();
-      smoothScroll(self.container, 'start');
+    this.compte = [0, 1].map(function (j) {
+      var c = { jai: 0, jamais: 0 };
+      self.reps.forEach(function (r) { c[r[j]]++; });
+      return c;
     });
-    choix.appendChild(voir);
-    choix.appendChild(continuer);
-    wrap.appendChild(choix);
-    this.container.appendChild(wrap);
-    smoothScroll(wrap, 'center');
+  };
+  JamaisGame.prototype.arrete = function(n) { this.limite = n; this.reps.length = n; };
+  JamaisGame.prototype.apercu = function() {
+    this.compteTout();
+    var a = this.compte[0].jai, b = this.compte[1].jai;
+    return { titre: a === b ? tg('kq.egalite', 'Égalité, {{n}} partout !').replace('{{n}}', a)
+      : tg('jm.avoue', '{{nom}} a avoué {{x}} fois, {{autre}} {{y}} fois').replace('{{nom}}', this.joueur(a > b ? 0 : 1)).replace('{{autre}}', this.joueur(a > b ? 1 : 0)).replace('{{x}}', Math.max(a, b)).replace('{{y}}', Math.min(a, b)) };
   };
 
   // Un camembert par joueur. Tout est dessiné en SVG : l'anneau de fond porte
@@ -12187,12 +11580,7 @@ var QuizEngine = (function() {
       // Les cartes qui viennent d'être posées sortent du chapeau : la
       // partie suivante pioche dans ce qui n'a pas encore servi.
       for (var i = 0; i < self.idx; i++) self.dejaVues[self.questions[i].id] = true;
-      self.tirer();
-      self.idx = 0; self.premier = 0; self.tour = 0;
-      self.compte = [{ jai: 0, jamais: 0 }, { jai: 0, jamais: 0 }];
-      self.phase = 'jeu';
-      self.render();
-      smoothScroll(self.container, 'start');
+      self.nouvelle();
     });
     wrap.appendChild(rejouer);
 
@@ -12210,12 +11598,6 @@ var QuizEngine = (function() {
   // se mettent d'accord (ou pas) avant de taper. Le résultat compte qui a
   // été désigné le plus souvent.
   //
-  // Ce moteur inaugure le rendu sans reconstruction : l'écran de jeu est
-  // bâti une seule fois, et passer à la question suivante ne remplace que
-  // le texte de la question, avec un petit fondu. Les autres moteurs
-  // reconstruisent tout leur écran à chaque réponse, et ça se voit : la
-  // page saute un dixième de seconde à chaque clic. Ici les cartes des
-  // prénoms ne bougent jamais, seule la question circule.
   function QuiPourraitGame(config) {
     this.container = config.container;
     this.prefix = config.prefix || 'quiPourrait';
@@ -12223,12 +11605,13 @@ var QuizEngine = (function() {
     this.pool = config.questions || [];
     this.phase = 'setup';
     this.noms = ['', ''];
-    this.limite = 20;
+    this.limite = Math.min(60, this.pool.length);
+    this.etapeA = 10;
     this.questions = [];
     this.idx = 0;
+    this.votes = [];              // 0, 1 ou 2 (personne), par question
     this.compte = [0, 0, 0];      // joueur 1, joueur 2, personne
     this.dejaVues = {};
-    this.ui = null;               // références de l'écran de jeu monté
     this.quizType = config.quizType || '';
     this.distance = !!config.distance;
     if (reprendrePartieRejointe(this, config)) return;
@@ -12254,67 +11637,42 @@ var QuizEngine = (function() {
 
   QuiPourraitGame.prototype.render = function() {
     this.container.innerHTML = '';
-    this.ui = null;
     if (this.phase === 'setup') this.renderSetup();
-    else if (this.phase === 'palier') this.renderPalier();
     else if (this.phase === 'resultats') this.renderResultats();
     else this.renderJeu();
   };
 
   QuiPourraitGame.prototype.renderSetup = function() {
     var self = this;
-    var grille = cartesDeuxJoueurs('qp-nom');
-
-    // Le choix de la longueur reprend le composant du je n'ai jamais tel
-    // quel : même bloc, mêmes classes, rien à redessiner.
-    var longueurs = [20, 40, 60];
-    var choixWrap = el('div', 'jnj-longueur');
-    choixWrap.appendChild(el('p', 'jnj-longueur-titre', this.qtg('longueurTitre', 'Vous jouez en combien de questions ?')));
-    var boutonsWrap = el('div', 'jnj-longueur-choix');
-    longueurs.forEach(function(n) {
-      var b = el('button', 'jnj-longueur-btn' + (n === self.limite ? ' active' : ''));
-      b.type = 'button';
-      b.setAttribute('aria-pressed', n === self.limite ? 'true' : 'false');
-      b.innerHTML = '<span class="jnj-longueur-nb">' + n + '</span>' +
-        '<span class="jnj-longueur-unite">' + esc(self.qtg('longueurMot', 'questions')) + '</span>' +
-        '<span class="jnj-longueur-libelle">' + esc(self.qtg('longueur' + n, '')) + '</span>';
-      b.addEventListener('click', function() {
-        self.limite = n;
-        boutonsWrap.querySelectorAll('.jnj-longueur-btn').forEach(function(x) {
-          x.classList.remove('active'); x.setAttribute('aria-pressed', 'false');
-        });
-        b.classList.add('active'); b.setAttribute('aria-pressed', 'true');
-      });
-      boutonsWrap.appendChild(b);
-    });
-    choixWrap.appendChild(boutonsWrap);
-
+    var grille = cartesDeuxJoueurs('qp-nom', { genre: true });
     var ecran = ecranDepart({
-      icone: '🏆',
       titre: this.qtg('setupTitre', 'Qui pourrait ?'),
-      desc: this.qtg('setupDesc', ''),
-      corps: [grille, choixWrap],
+      meta: pastilleMeta(this.limite, null, dureeEstimee(this.limite, 7), this),
+      corps: [grille],
       bouton: this.qtg('commencer', 'On commence !'),
       onStart: function() {
-        self.noms = [
-          grille.querySelector('#qp-nom1').value.trim() || tg('playerSetup.player1', 'Joueur 1'),
-          grille.querySelector('#qp-nom2').value.trim() || tg('playerSetup.player2', 'Joueur 2')
-        ];
-        self.tirer();
-        self.idx = 0;
-        self.compte = [0, 0, 0];
-        self.phase = 'jeu';
-        self.render();
-        smoothScroll(self.container, 'start');
+        self.joueurs = grille.lireJoueurs();
+        self.noms = [self.joueurs[0].name, self.joueurs[1].name];
+        self.nouvelle();
       }
     });
-    if (this.distance) ecran.wrap.insertBefore(zoneDistancePour(this, { formulaire: grille, bouton: ecran.bouton }), ecran.bouton);
+    if (this.distance) ecran.ajoute(zoneDistancePour(this, { formulaire: grille, bouton: ecran.bouton, meta: ecran.meta }));
     this.container.appendChild(ecran.wrap);
+  };
+  QuiPourraitGame.prototype.nouvelle = function() {
+    this.tirer();
+    this.limite = Math.min(60, this.questions.length);
+    this.idx = 0; this.votes = []; this.compte = [0, 0, 0];
+    nouvellePartie(this);
+    this.phase = 'jeu';
+    this.render();
+    smoothScroll(this.container, 'start');
   };
 
   // A distance chacun designe de son cote : les deux designations comptent,
   // et le total affiche reste le nombre de questions.
   QuiPourraitGame.prototype.idsDepart = function () {
+    this.limite = 20;
     this.tirer();
     return this.questions.slice(0, this.limite).map(function (q) { return q.id; });
   };
@@ -12360,136 +11718,37 @@ var QuizEngine = (function() {
     });
   };
 
-  // L'écran de jeu, monté une seule fois. Tout ce qui change d'une question
-  // à l'autre est gardé sous this.ui et mis à jour sur place.
   QuiPourraitGame.prototype.renderJeu = function() {
     var self = this;
-    var wrap = el('div', 'quiz-engine qp-jeu quiz-question-enter');
-
-    var barre = el('div', 'quiz-progress-wrapper');
-    barre.innerHTML =
-      '<div class="quiz-progress-header">' +
-        '<span class="quiz-progress-label"></span>' +
-        '<span class="quiz-progress-pct"></span>' +
-      '</div>' +
-      '<div class="quiz-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100">' +
-        '<div class="quiz-progress-fill"></div>' +
-      '</div>';
-    wrap.appendChild(barre);
-
-    var carte = el('div', 'qp-carte');
-    carte.innerHTML =
-      '<p class="qp-titre" aria-hidden="true">' + esc(this.qtg('grandTitre', 'Qui pourrait')) + '</p>' +
-      '<p class="qp-question" aria-live="polite"></p>';
-    wrap.appendChild(carte);
-
-    var choix = el('div', 'qp-choix');
-    var b1 = el('button', 'qp-btn qp-btn--vert');
-    b1.type = 'button';
-    b1.innerHTML = '<span class="qp-btn-nom">' + esc(this.joueur(0)) + '</span>';
-    var b2 = el('button', 'qp-btn qp-btn--jaune');
-    b2.type = 'button';
-    b2.innerHTML = '<span class="qp-btn-nom">' + esc(this.joueur(1)) + '</span>';
-    choix.appendChild(b1);
-    choix.appendChild(b2);
-    wrap.appendChild(choix);
-
-    var personne = el('button', 'qp-personne', esc(this.qtg('personne', 'Personne')));
-    personne.type = 'button';
-    wrap.appendChild(personne);
-
-    this.ui = {
-      label: barre.querySelector('.quiz-progress-label'),
-      pct: barre.querySelector('.quiz-progress-pct'),
-      barreRole: barre.querySelector('.quiz-progress-bar'),
-      fill: barre.querySelector('.quiz-progress-fill'),
-      question: carte.querySelector('.qp-question'),
-      boutons: [b1, b2, personne]
-    };
-
-    [[b1, 0], [b2, 1], [personne, 2]].forEach(function(paire) {
-      paire[0].addEventListener('click', function() {
-        self.repondre(paire[1], paire[0]);
-      });
+    var rang = this.idx;
+    var persos = persosDe(this.joueurs || null);
+    ecranQuestion(this, {
+      rang: rang, total: this.limite,
+      sur: this.qtg('grandTitre', 'Qui pourrait'),
+      texte: this.questions[rang].texte,
+      forme: 'joueurs',
+      options: [0, 1].map(function (j) { return { id: j, texte: self.joueur(j), dessin: mascotteSvg(persos[j], j ? 'mignon' : 'salut', 46) }; })
+        .concat([{ id: 2, signe: '🤷', texte: this.qtg('personne', 'Personne') }]),
+      choisi: this.votes[rang],
+      signes: ['🏆', '✨', '🎉'],
+      surReponse: function (v) {
+        self.votes[rang] = v;
+        questionSuivante(self, rang, self.limite,
+          function () { self.idx = rang + 1; self.render(); },
+          function () { self.compteTout(); self.idx = self.limite; self.phase = 'resultats'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.idx = rang - 1; self.render(); } : null
     });
-
-    this.majQuestion(false);
-    this.container.appendChild(wrap);
   };
-
-  // Le passage à la question suivante : le texte sort en fondu, change,
-  // revient. C'est le seul morceau de l'écran qui bouge.
-  QuiPourraitGame.prototype.majQuestion = function(anime) {
-    var self = this;
-    var q = this.questions[this.idx];
-    var pct = Math.round((this.idx / this.limite) * 100);
-    this.ui.label.textContent = this.qtg('questionSur', 'Question {{n}} / {{total}}')
-      .replace('{{n}}', this.idx + 1).replace('{{total}}', this.limite);
-    this.ui.pct.textContent = pct + '%';
-    this.ui.fill.style.width = pct + '%';
-    this.ui.barreRole.setAttribute('aria-valuenow', String(pct));
-
-    if (!anime) {
-      this.ui.question.textContent = q.texte;
-      return;
-    }
-    this.ui.question.classList.add('qp-question--sortie');
-    setTimeout(function() {
-      self.ui.question.textContent = q.texte;
-      self.ui.question.classList.remove('qp-question--sortie');
-      self.ui.question.classList.add('qp-question--entree');
-      setTimeout(function() {
-        self.ui.question.classList.remove('qp-question--entree');
-      }, 220);
-    }, 160);
+  QuiPourraitGame.prototype.compteTout = function() {
+    var c = [0, 0, 0];
+    this.votes.forEach(function (v) { c[v]++; });
+    this.compte = c;
   };
-
-  QuiPourraitGame.prototype.repondre = function(cible, bouton) {
-    var self = this;
-    if (!answerLock(this, 480)) return;
-    this.compte[cible]++;
-    bouton.classList.add('qp-btn--pris');
-    setTimeout(function() {
-      bouton.classList.remove('qp-btn--pris');
-      self.idx++;
-      if (self.idx >= self.limite) {
-        // La rallonge n'a de sens que s'il reste des questions derrière.
-        self.phase = (self.limite < self.questions.length) ? 'palier' : 'resultats';
-        self.render();
-        return;
-      }
-      self.majQuestion(true);
-    }, 260);
-  };
-
-  // « Voir les résultats » porte la couleur : la sortie naturelle reste la
-  // sortie, la rallonge est là pour ceux qui ne veulent pas lâcher.
-  QuiPourraitGame.prototype.renderPalier = function() {
-    var self = this;
-    var wrap = el('div', 'quiz-engine jnj-palier animate-fade-in text-center');
-    wrap.appendChild(el('div', 'jnj-palier-icone', '🏆'));
-    wrap.appendChild(el('h2', 'jnj-palier-titre',
-      this.qtg('palierTitre', 'Déjà {{n}} questions !').replace('{{n}}', this.limite)));
-    wrap.appendChild(el('p', 'jnj-palier-texte', this.qtg('palierTexte', '')));
-
-    var choix = el('div', 'jnj-palier-choix');
-    var voir = el('button', 'btn btn-cta btn-lg', this.qtg('palierResultats', 'Voir les résultats'));
-    voir.type = 'button';
-    voir.addEventListener('click', function() { self.phase = 'resultats'; self.render(); });
-    var continuer = el('button', 'btn btn-outline',
-      this.qtg('palierContinuer', 'Continuer avec 20 questions de plus'));
-    continuer.type = 'button';
-    continuer.addEventListener('click', function() {
-      self.limite = Math.min(self.limite + 20, self.questions.length);
-      self.phase = 'jeu';
-      self.render();
-      smoothScroll(self.container, 'start');
-    });
-    choix.appendChild(voir);
-    choix.appendChild(continuer);
-    wrap.appendChild(choix);
-    this.container.appendChild(wrap);
-    smoothScroll(wrap, 'center');
+  QuiPourraitGame.prototype.arrete = function(n) { this.limite = n; this.votes.length = n; };
+  QuiPourraitGame.prototype.apercu = function() {
+    this.compteTout();
+    return { titre: quiMene([this.joueur(0), this.joueur(1)], this.compte) };
   };
 
   QuiPourraitGame.prototype.renderResultats = function() {
@@ -12535,12 +11794,7 @@ var QuizEngine = (function() {
     rejouer.addEventListener('click', function() {
       if (self.aDistance) { location.reload(); return; }
       for (var i = 0; i < self.idx; i++) self.dejaVues[self.questions[i].id] = true;
-      self.tirer();
-      self.idx = 0;
-      self.compte = [0, 0, 0];
-      self.phase = 'jeu';
-      self.render();
-      smoothScroll(self.container, 'start');
+      self.nouvelle();
     });
     wrap.appendChild(rejouer);
 
@@ -12572,8 +11826,8 @@ var QuizEngine = (function() {
     this.pool = config.questions || [];   // { id, texte, cat }
     this.phase = 'setup';
     this.noms = ['', ''];
-    this.choix = 10;                      // la longueur choisie au départ
-    this.limite = 10;                     // celle de la partie en cours
+    this.limite = 30;                     // un résultat toutes les dix questions
+    this.etapeA = 10;
     this.questions = [];
     this.idx = 0;
     this.points = [0, 0];
@@ -12582,9 +11836,9 @@ var QuizEngine = (function() {
     this.dejaVues = {};
     this.ui = null;
     this.jeton = 0;
-    // Une seconde par chiffre, puis deux secondes pour crier sa réponse
-    // avant que l'écran demande qui a gagné.
-    this.tempo = { chiffre: 1000, reponse: 2000 };
+    // Le temps de lire la question pendant le décompte, celui de crier sa
+    // réponse, puis l'écran demande qui a gagné.
+    this.tempo = { chiffre: 800, reponse: 1000 };
     this.quizType = config.quizType || '';
     this.render();
   }
@@ -12632,7 +11886,6 @@ var QuizEngine = (function() {
     this.container.innerHTML = '';
     this.ui = null;
     if (this.phase === 'setup') this.renderSetup();
-    else if (this.phase === 'palier') this.renderPalier();
     else if (this.phase === 'resultats') this.renderResultats();
     else this.renderJeu();
   };
@@ -12640,50 +11893,24 @@ var QuizEngine = (function() {
   RapiditeGame.prototype.renderSetup = function() {
     var self = this;
     var grille = cartesDeuxJoueurs('rq-nom');
-
-    // Le choix de la longueur reprend le composant du je n'ai jamais.
-    var choixWrap = el('div', 'jnj-longueur');
-    choixWrap.appendChild(el('p', 'jnj-longueur-titre', esc(insecables(this.qtg('longueurTitre', 'Vous jouez en combien de questions ?')))));
-    var boutonsWrap = el('div', 'jnj-longueur-choix');
-    [10, 20, 30].forEach(function(n) {
-      var b = el('button', 'jnj-longueur-btn' + (n === self.choix ? ' active' : ''));
-      b.type = 'button';
-      b.setAttribute('aria-pressed', n === self.choix ? 'true' : 'false');
-      b.innerHTML = '<span class="jnj-longueur-nb">' + n + '</span>' +
-        '<span class="jnj-longueur-unite">' + esc(self.qtg('longueurMot', 'questions')) + '</span>' +
-        '<span class="jnj-longueur-libelle">' + esc(self.qtg('longueur' + n, '')) + '</span>';
-      b.addEventListener('click', function() {
-        self.choix = n;
-        boutonsWrap.querySelectorAll('.jnj-longueur-btn').forEach(function(x) {
-          x.classList.remove('active'); x.setAttribute('aria-pressed', 'false');
-        });
-        b.classList.add('active'); b.setAttribute('aria-pressed', 'true');
-      });
-      boutonsWrap.appendChild(b);
-    });
-    choixWrap.appendChild(boutonsWrap);
-
-    var ecran = ecranDepart({
-      icone: '⚡',
+    this.container.appendChild(ecranDepart({
       titre: this.qtg('setupTitre', 'Questions rapides'),
-      desc: this.qtg('setupDesc', ''),
-      corps: [grille, choixWrap],
+      meta: pastilleMeta(this.limite, null, dureeEstimee(this.limite, 9), this),
+      corps: [grille],
       bouton: this.qtg('commencer', 'C\'est parti !'),
       onStart: function() {
-        self.noms = [
-          grille.querySelector('#rq-nom1').value.trim() || tg('playerSetup.player1', 'Joueur 1'),
-          grille.querySelector('#rq-nom2').value.trim() || tg('playerSetup.player2', 'Joueur 2')
-        ];
+        var j = grille.lireJoueurs();
+        self.noms = [j[0].name, j[1].name];
         self.tirer();
         self.nouvellePartie();
         smoothScroll(self.container, 'start');
       }
-    });
-    this.container.appendChild(ecran.wrap);
+    }).wrap);
   };
 
   RapiditeGame.prototype.nouvellePartie = function() {
-    this.limite = Math.min(this.choix, this.questions.length);
+    this.limite = Math.min(30, this.questions.length);
+    nouvellePartie(this);
     this.idx = 0;
     this.points = [0, 0];
     this.egalites = 0;
@@ -12778,11 +12005,11 @@ var QuizEngine = (function() {
   // question, qui entre avec un petit fondu.
   RapiditeGame.prototype.majQuestion = function(anime) {
     var q = this.questions[this.idx];
-    var pct = Math.round((this.idx / this.limite) * 100);
-    this.ui.label.textContent = this.qtg('questionSur', 'Question {{n}} / {{total}}')
-      .replace('{{n}}', this.idx + 1).replace('{{total}}', this.limite);
-    this.ui.pct.textContent = pct + '%';
-    this.ui.fill.style.width = pct + '%';
+    var p = progresQuestion(this, { rang: this.idx, total: this.limite });
+    var pct = Math.round((p.fait / p.sur) * 100);
+    this.ui.label.textContent = p.label;
+    this.ui.pct.textContent = p.droite;
+    this.ui.fill.style.width = Math.max(4, pct) + '%';
     this.ui.barreRole.setAttribute('aria-valuenow', String(pct));
     var icones = { souvenir: '📍', autre: '👀', reflexe: '⚡' };
     var cat = this.qtg('cat_' + q.cat, '');
@@ -12864,15 +12091,18 @@ var QuizEngine = (function() {
     setTimeout(function() {
       if (jeton !== self.jeton) return;
       bouton.classList.remove('rq-btn--pris');
-      self.idx++;
-      if (self.idx >= self.limite) {
-        // La rallonge n'a de sens que s'il reste des questions derrière.
-        self.phase = (self.limite < self.questions.length) ? 'palier' : 'resultats';
+      var etape = false;
+      questionSuivante(self, self.idx, self.limite, function() {
+        self.idx++;
+        if (etape) { self.render(); return; }
+        self.majQuestion(true);
+        self.lancer();
+      }, function() {
+        self.idx++;
+        self.phase = 'resultats';
         self.render();
-        return;
-      }
-      self.majQuestion(true);
-      self.lancer();
+      });
+      etape = true;
     }, 450);
   };
 
@@ -12882,33 +12112,8 @@ var QuizEngine = (function() {
       .replace('{{b}}', this.joueur(1)).replace('{{pb}}', this.points[1]);
   };
 
-  RapiditeGame.prototype.renderPalier = function() {
-    var self = this;
-    var wrap = el('div', 'quiz-engine jnj-palier animate-fade-in text-center');
-    wrap.appendChild(el('div', 'jnj-palier-icone', '⚡'));
-    wrap.appendChild(el('h2', 'jnj-palier-titre',
-      esc(insecables(this.qtg('palierTitre', 'Déjà {{n}} questions !').replace('{{n}}', this.limite)))));
-    wrap.appendChild(el('p', 'jnj-palier-texte', esc(insecables(this.scoreTexte('palierScore', '')))));
-    wrap.appendChild(el('p', 'jnj-palier-texte', esc(insecables(this.qtg('palierTexte', '')))));
-
-    var choix = el('div', 'jnj-palier-choix');
-    var voir = el('button', 'btn btn-cta btn-lg', esc(this.qtg('palierResultats', 'Voir les résultats')));
-    voir.type = 'button';
-    voir.addEventListener('click', function() { self.phase = 'resultats'; self.render(); });
-    var continuer = el('button', 'btn btn-outline', esc(this.qtg('palierContinuer', 'Continuer avec 10 questions de plus')));
-    continuer.type = 'button';
-    continuer.addEventListener('click', function() {
-      self.limite = Math.min(self.limite + 10, self.questions.length);
-      self.phase = 'jeu';
-      self.render();
-      smoothScroll(self.container, 'start');
-    });
-    choix.appendChild(voir);
-    choix.appendChild(continuer);
-    wrap.appendChild(choix);
-    this.container.appendChild(wrap);
-    smoothScroll(wrap, 'center');
-  };
+  RapiditeGame.prototype.arrete = function(n) { this.limite = n; };
+  RapiditeGame.prototype.apercu = function() { return { titre: quiMene([this.joueur(0), this.joueur(1)], this.points) }; };
 
   RapiditeGame.prototype.renderResultats = function() {
     var self = this;
@@ -13129,40 +12334,23 @@ var QuizEngine = (function() {
     var self = this;
     var grille = cartesDeuxJoueurs('nan-nom', { genre: true });
 
-    // Deux longueurs, le composant du je n'ai jamais : trois cartes par
-    // manche, ou six.
-    var choixWrap = el('div', 'jnj-longueur');
-    choixWrap.appendChild(el('p', 'jnj-longueur-titre', esc(insecables(this.qtg('longueurTitre', 'Vous avez combien de temps ?')))));
-    var boutonsWrap = el('div', 'jnj-longueur-choix nan-longueur-choix');
-    [3, 6].forEach(function(n) {
-      var b = el('button', 'jnj-longueur-btn' + (n === self.parManche ? ' active' : ''));
-      b.type = 'button';
-      b.setAttribute('aria-pressed', n === self.parManche ? 'true' : 'false');
-      b.innerHTML = '<span class="jnj-longueur-nb">' + (n * self.manches.length) + '</span>' +
-        '<span class="jnj-longueur-unite">' + esc(self.qtg('longueurMot', 'cartes')) + '</span>' +
-        '<span class="jnj-longueur-libelle">' + esc(self.qtg('longueur' + n, '')) + '</span>';
-      b.addEventListener('click', function() {
-        self.parManche = n;
-        boutonsWrap.querySelectorAll('.jnj-longueur-btn').forEach(function(x) {
-          x.classList.remove('active'); x.setAttribute('aria-pressed', 'false');
-        });
-        b.classList.add('active'); b.setAttribute('aria-pressed', 'true');
-      });
-      boutonsWrap.appendChild(b);
-    });
-    choixWrap.appendChild(boutonsWrap);
+    var ecran;
+    function meta() {
+      var n = self.parManche * self.manches.length;
+      return pastilleMeta(n, self.qtg('longueurMot', 'cartes'), dureeEstimee(n, 75));
+    }
+    var choixWrap = choixLongueur([3, 6].map(function (n) { return { n: n, montre: n * self.manches.length, unite: self.qtg('longueurMot', 'cartes') }; }),
+      this.parManche, function (n) { self.parManche = n; ecran.meta.innerHTML = meta(); });
 
     var corps = [];
     var ancien = this.lireBilan();
     if (ancien) corps.push(this.carteSouvenir(ancien));
     corps.push(grille, choixWrap);
 
-    var ecran = ecranDepart({
-      icone: '🥂',
+    ecran = ecranDepart({
       poses: ['joie', 'amoureux'],
       titre: this.avecAnnee(this.qtg('setupTitre', 'Le bilan de l\'année à deux')),
-      desc: this.avecAnnee(this.qtg('setupDesc', '')),
-      meta: '🗓️ ' + esc(this.qtg('metaManches', '4 manches')) + ' &bull; ⏱ ' + esc(this.qtg('metaDuree', '20 à 60 min')),
+      meta: meta(),
       corps: corps,
       bouton: this.qtg('commencer', 'On commence !'),
       onStart: function() {
@@ -13500,9 +12688,7 @@ var QuizEngine = (function() {
     var ecran = ecranDepart({
       icone: '✅',
       titre: this.qtg('introTitre', 'Oui ou non ?'),
-      desc: this.qtg('introTexte', ''),
-      meta: '💬 ' + this.pool.length + espMots() + esc(this.qtg('metaQuestions', 'situations')) +
-        ' &bull; ⏱ ' + esc(this.qtg('metaDuree', 'vous arrêtez quand vous voulez')),
+      meta: pastilleLibre(this.pool.length, this.qtg('metaQuestions', 'situations')),
       bouton: this.qtg('commencer', 'Première situation'),
       onStart: function () { self.phase = 'jeu'; self.render(); smoothScroll(self.container, 'start'); }
     });
@@ -13825,6 +13011,8 @@ var QuizEngine = (function() {
   PhrasesGame.prototype.nouvellePartie = function(mode) {
     this.mode = mode;
     this.tirer();
+    this.serie = this.questions;
+    nouvellePartie(this);
     this.idx = 0;
     this.pareil = 0;
     this.jouees = 0;
@@ -13836,18 +13024,10 @@ var QuizEngine = (function() {
   PhrasesGame.prototype.renderMode = function() {
     var self = this;
     this.container.appendChild(ecranModes({
-      icone: '💬',
       titre: this.ptg('modeTitre', 'Vous jouez comment ?'),
-      desc: this.ptg('modeDesc', ''),
       modes: [
-        { id: 'lecture', emoji: '💬',
-          titre: this.ptg('modeLectureTitre', ''),
-          desc: this.ptg('modeLectureDesc', ''),
-          meta: this.ptg('modeLectureMeta', '') },
-        { id: 'chrono', emoji: '⏱️',
-          titre: this.ptg('modeChronoTitre', ''),
-          desc: this.ptg('modeChronoDesc', ''),
-          meta: this.ptg('modeChronoMeta', '') }
+        { id: 'lecture', emoji: '💬' },
+        { id: 'chrono', emoji: '⏱️' }
       ],
       onChoix: function(id) { self.nouvellePartie(id); }
     }));
@@ -13857,9 +13037,8 @@ var QuizEngine = (function() {
   PhrasesGame.prototype.renderJeu = function() {
     var q = this.questions[this.idx];
     var wrap = el('div', 'quiz-engine phr-jeu quiz-question-enter');
-    renderProgressBar(wrap, this.idx, this.total(),
-      this.ptg('phraseSur', 'Phrase {{n}} / {{total}}')
-        .replace('{{n}}', this.idx + 1).replace('{{total}}', this.total()));
+    var p = progresQuestion(this, { rang: this.idx, total: this.total() });
+    renderProgressBar(wrap, p.fait, p.sur, p.label, null, p.droite);
 
     var carte = el('div', 'phr-carte');
     carte.innerHTML = '<p class="phr-enonce">' + esc(q.texte) + '</p>';
@@ -13896,16 +13075,14 @@ var QuizEngine = (function() {
   PhrasesGame.prototype.renderActions = function() {
     var self = this;
     this.etape.innerHTML = '';
+    if (this.mode !== 'chrono') { this.demanderPareil(); return; }
+    // Le chrono se lance d'un geste la première fois, tout seul ensuite.
+    if (this.idx > 0) { this.lancerChrono(); return; }
     var barre = el('div', 'phr-actions');
-    if (this.mode === 'chrono') {
-      var chrono = el('button', 'btn btn-cta btn-gradient phr-btn-chrono',
-        esc(this.ptg('btnChrono', 'Lancer le chrono')));
-      chrono.type = 'button';
-      chrono.addEventListener('click', function() { self.lancerChrono(); });
-      barre.appendChild(chrono);
-    } else {
-      barre.appendChild(this.boutonSuivant('btn btn-cta btn-gradient phr-btn-seul'));
-    }
+    var chrono = el('button', 'btn btn-cta btn-gradient phr-btn-chrono', esc(this.ptg('btnChrono', 'Lancer le chrono')));
+    chrono.type = 'button';
+    chrono.addEventListener('click', function() { self.lancerChrono(); });
+    barre.appendChild(chrono);
     this.etape.appendChild(barre);
   };
 
@@ -13956,7 +13133,7 @@ var QuizEngine = (function() {
       b.addEventListener('click', function() {
         if (!answerLock(self, 400)) return;
         self.jouees++;
-        if (o[0] === 'pareil') self.pareil++;
+        if (o[0] === 'pareil') { self.pareil++; eclats(b, ['💞', '✨', '💜'], 8); }
         b.classList.add('phr-btn--pris');
         choix.classList.add('phr-choix--verrouille');
         self.plusTard(320, function() { self.suivant(); });
@@ -13968,12 +13145,26 @@ var QuizEngine = (function() {
   };
 
   PhrasesGame.prototype.suivant = function() {
+    var self = this;
     this.stopMinuteurs();
-    this.idx++;
-    if (this.idx >= this.total()) this.phase = 'fin';
-    this.render();
-    if (this.phase === 'fin') return;
-    smoothScroll(this.container, 'start');
+    questionSuivante(this, this.idx, this.total(), function() {
+      self.idx++;
+      self.render();
+      smoothScroll(self.container, 'start');
+    }, function() {
+      self.phase = 'fin';
+      self.render();
+    });
+  };
+  PhrasesGame.prototype.arrete = function(n) { this.questions = this.questions.slice(0, n); };
+  PhrasesGame.prototype.apercu = function() {
+    return { pct: this.jouees ? Math.round(this.pareil / this.jouees * 100) : 0, titre: this.titreFin(), persos: ['rose', 'violet'] };
+  };
+  PhrasesGame.prototype.titreFin = function() {
+    // Une seule réponse en commun a sa propre phrase : « 1 réponses », c'est
+    // la faute d'accord qu'on lit en premier sur un écran de résultat.
+    return this.ptg(this.pareil === 1 ? 'finTitreChronoUn' : 'finTitreChrono', '{{n}} / {{total}}')
+      .replace('{{n}}', this.pareil).replace('{{total}}', this.jouees);
   };
 
   // Quatre paliers réguliers sur les phrases réellement passées au chrono :
@@ -13986,23 +13177,16 @@ var QuizEngine = (function() {
 
   PhrasesGame.prototype.renderFin = function() {
     var self = this;
-    var chrono = this.mode === 'chrono' && this.jouees > 0;
     var wrap = el('div', 'quiz-engine quiz-result-card text-center');
-    wrap.appendChild(el('div', 'text-5xl mb-3', chrono ? '⏱️' : '💬'));
-
-    if (chrono) {
-      // Une seule réponse en commun a sa propre phrase : « 1 réponses », c'est
-      // la faute d'accord qu'on lit en premier sur un écran de résultat.
-      var cleTitre = this.pareil === 1 ? 'finTitreChronoUn' : 'finTitreChrono';
-      wrap.appendChild(el('h2', 'text-2xl font-bold mb-2',
-        esc(this.ptg(cleTitre, '{{n}} / {{total}}')
-          .replace('{{n}}', this.pareil).replace('{{total}}', this.jouees))));
-      wrap.appendChild(el('p', 'text-muted-foreground mb-4', esc(this.ptg('finSousChrono', ''))));
-      wrap.appendChild(el('p', 'phr-fin-verdict', esc(this.verdict())));
+    if (this.jouees > 0) {
+      var anneau = el('div'), pct = Math.round(this.pareil / this.jouees * 100);
+      anneau.innerHTML = renderScoreRing(pct, null, pct >= 50, ['rose', 'violet']);
+      wrap.appendChild(anneau);
+      wrap.appendChild(el('h2', 'text-2xl font-bold mb-2', esc(insecables(this.titreFin()))));
+      wrap.appendChild(el('p', 'phr-fin-verdict', esc(insecables(this.verdict()))));
     } else {
       wrap.appendChild(el('h2', 'text-2xl font-bold mb-2',
         esc(this.ptg('finTitreLecture', '').replace('{{total}}', this.total()))));
-      wrap.appendChild(el('p', 'text-muted-foreground mb-4', esc(this.ptg('finSousLecture', ''))));
     }
 
     var rejouer = el('button', 'btn btn-cta btn-lg mt-2 mb-2', esc(this.ptg('recommencer', 'Rejouer')));
@@ -14021,6 +13205,162 @@ var QuizEngine = (function() {
     renderActionButtons(wrap, {
       share: { type: 'fun' },
       restart: function() { self.phase = 'mode'; self.render(); smoothScroll(self.container, 'start'); }
+    });
+    this.container.appendChild(wrap);
+    smoothScroll(wrap, 'center');
+  };
+
+  // ═══════════════════════════════════════════════════════════
+  // TU PRÉFÈRES (24 décembre 2026 : le jeu vivait dans son gabarit, avec son
+  // propre habillage). Deux cartes face à face, sans répéter la question que
+  // les deux réponses disent déjà. À deux, chacun choisit sans voir l'autre ;
+  // seul(e), on choisit pour soi, et on défie l'autre à la fin.
+  // ═══════════════════════════════════════════════════════════
+  function PreferesGame(config) {
+    this.container = config.container;
+    this.prefix = config.prefix || 'wyr';
+    this.lang = config.lang || 'fr';
+    this.pool = config.questions || [];
+    this.phase = 'modes';
+    this.mode = 'duo';
+    this.joueurs = null;
+    this.limite = Math.min(30, this.pool.length);
+    this.etapeA = 10;
+    this.questions = [];
+    this.idx = 0;
+    this.reps = [];
+    this.vues = {};
+    this.render();
+  }
+  PreferesGame.prototype.render = function() {
+    this.container.innerHTML = '';
+    if (this.phase === 'modes') this.renderModes();
+    else if (this.phase === 'setup') this.renderSetup();
+    else if (this.phase === 'jeu') this.renderJeu();
+    else this.renderResultats();
+  };
+  PreferesGame.prototype.renderModes = function() {
+    var self = this;
+    this.container.appendChild(ecranModes({
+      titre: tg('pf.amorce', 'Tu préfères…'),
+      modes: [{ id: 'duo', nb: this.limite, etape: 10 }, { id: 'solo', nb: this.limite, etape: 10 }],
+      onChoix: function (id) {
+        self.mode = id;
+        if (id === 'solo') { self.joueurs = null; self.nouvelle(); return; }
+        self.phase = 'setup'; self.render();
+      }
+    }));
+  };
+  PreferesGame.prototype.renderSetup = function() {
+    var self = this;
+    var form = cartesDeuxJoueurs('pf-nom', { genre: true, depart: 0 });
+    this.container.appendChild(ecranDepart({
+      titre: tg('pf.amorce', 'Tu préfères…'),
+      meta: pastilleMeta(this.limite, null, dureeEstimee(this.limite, 10), this),
+      corps: [form],
+      bouton: tg('playerSetup.startQuiz', 'Commencer'),
+      onStart: function() { self.joueurs = form.lireJoueurs(); self.nouvelle(); }
+    }).wrap);
+  };
+  // Les dilemmes pas encore vus d'abord : une revanche en pose d'autres.
+  PreferesGame.prototype.nouvelle = function() {
+    var self = this;
+    var neufs = this.pool.filter(function (q) { return !self.vues[q.id]; });
+    var vus = this.pool.filter(function (q) { return self.vues[q.id]; });
+    this.limite = Math.min(30, this.pool.length);
+    this.questions = shuffleArray(neufs).concat(shuffleArray(vus)).slice(0, this.limite);
+    this.idx = 0; this.reps = [];
+    nouvellePartie(this);
+    this.phase = 'jeu';
+    this.render();
+    smoothScroll(this.container, 'start');
+  };
+  PreferesGame.prototype.texteDe = function(q, id) {
+    return tgd(this.prefix + '.q' + q.id + id, '');
+  };
+  PreferesGame.prototype.renderJeu = function() {
+    var self = this;
+    var rang = this.idx, q = this.questions[rang];
+    function garde(v) {
+      self.reps[rang] = v;
+      self.vues[q.id] = true;
+      questionSuivante(self, rang, self.limite,
+        function () { self.idx = rang + 1; self.render(); },
+        function () { self.phase = 'resultats'; self.render(); });
+    }
+    var duo = this.mode === 'duo';
+    ecranQuestion(this, {
+      rang: rang, total: this.limite,
+      texte: tg('pf.amorce', 'Tu préfères…'),
+      forme: 'duel',
+      options: ['a', 'b'].map(function (id) { return { id: id, texte: self.texteDe(q, id) }; }),
+      duo: duo ? this.joueurs : null,
+      cache: duo, ordre: rang % 2 ? [1, 0] : [0, 1],
+      choisi: this.reps[rang],
+      surReponse: duo ? function (a, b) { garde([a, b]); } : garde,
+      surPrecedent: rang > 0 ? function () { self.idx = rang - 1; self.render(); } : null
+    }).classList.add('qz--preferes');
+  };
+  PreferesGame.prototype.arrete = function(n) { this.limite = n; this.reps.length = n; this.questions = this.questions.slice(0, n); };
+  PreferesGame.prototype.accord = function() {
+    var n = this.reps.filter(function (r) { return r[0] === r[1]; }).length;
+    return { n: n, pct: Math.round(n / (this.reps.length || 1) * 100) };
+  };
+  PreferesGame.prototype.verdict = function(pct) {
+    var r = pct >= 75 ? 4 : pct >= 55 ? 3 : pct >= 35 ? 2 : 1;
+    return { titre: tg('pf.r' + r + '_t', ''), texte: tg('pf.r' + r + '_d', '') };
+  };
+  PreferesGame.prototype.apercu = function(n) {
+    if (this.mode === 'solo') return { titre: tg('pf.soloEtape', 'Et votre moitié, elle aurait choisi quoi ?') };
+    var a = this.accord();
+    return { pct: a.pct, titre: this.verdict(a.pct).titre, persos: persosDe(this.joueurs) };
+  };
+  PreferesGame.prototype.renderResultats = function() {
+    var self = this;
+    var duo = this.mode === 'duo';
+    var wrap = el('div', 'quiz-engine quiz-result-card text-center');
+    var titre;
+    function liste(t, questions, ligne) {
+      if (!questions.length) return;
+      var bloc = el('div', 'pf-liste');
+      bloc.appendChild(el('h3', 'kq-demander-titre', esc(insecables(t))));
+      questions.forEach(function (x) { bloc.appendChild(ligne(x)); });
+      wrap.appendChild(bloc);
+    }
+    var tout = this.questions.map(function (q, i) { return { q: q, r: self.reps[i] }; });
+    if (duo) {
+      var a = this.accord(), v = this.verdict(a.pct);
+      titre = v.titre;
+      var anneau = el('div');
+      anneau.innerHTML = renderScoreRing(a.pct, null, a.pct >= 60, persosDe(this.joueurs));
+      wrap.appendChild(anneau);
+      wrap.appendChild(el('p', 'qz-legende', esc(tg('pf.communs', '{{n}} choix en commun sur {{total}}').replace('{{n}}', a.n).replace('{{total}}', this.reps.length))));
+      wrap.appendChild(el('h2', 'text-2xl font-bold mb-3', esc(insecables(v.titre))));
+      wrap.appendChild(el('p', 'text-muted-foreground mb-4 max-w-lg mx-auto', esc(insecables(v.texte))));
+      var persos = persosDe(this.joueurs);
+      liste(tg('pf.desaccords', 'Là où vous n\'avez pas choisi pareil'), tout.filter(function (x) { return x.r[0] !== x.r[1]; }).slice(0, 6), function (x) {
+        var l = el('div', 'pf-duel');
+        l.innerHTML = [0, 1].map(function (j) {
+          return '<div class="pf-cote qz-t--' + persos[j] + (j && persos[0] === persos[1] ? ' est-fonce' : '') + '"><b>' + esc(self.joueurs[j].name) + '</b>' +
+            esc(insecables(self.texteDe(x.q, x.r[j]))) + '</div>';
+        }).join('');
+        return l;
+      });
+    } else {
+      titre = tg('pf.soloTitre', 'À votre moitié maintenant : saura-t-elle deviner vos choix ?');
+      var persosSolo = el('div');
+      persosSolo.appendChild(duoDepart(['joie', 'mignon'], 'mx-auto'));
+      wrap.appendChild(persosSolo);
+      wrap.appendChild(el('h2', 'text-2xl font-bold mb-3', esc(insecables(titre))));
+      var b = el('button', 'btn btn-cta btn-gradient quiz-setup-start-btn', esc(insecables(tg('pf.aDeux', 'Jouer à deux'))));
+      b.type = 'button';
+      b.addEventListener('click', function () { self.mode = 'duo'; self.phase = 'setup'; self.render(); smoothScroll(self.container, 'start'); });
+      wrap.appendChild(b);
+      liste(tg('pf.vosChoix', 'Vos choix'), tout, function (x) { return el('p', 'pf-choix', esc(insecables(self.texteDe(x.q, x.r)))); });
+    }
+    renderActionButtons(wrap, {
+      share: { noms: duo ? [this.joueurs[0].name, this.joueurs[1].name] : null, type: 'duo', pct: duo ? this.accord().pct : undefined, verdict: titre },
+      restart: function() { self.phase = 'modes'; self.render(); }
     });
     this.container.appendChild(wrap);
     smoothScroll(wrap, 'center');
@@ -14048,16 +13388,14 @@ var QuizEngine = (function() {
     this.distance = !!config.distance;
     this.phase = 'setup';
     this.noms = ['', ''];
-    this.mode = 'secret';
     this.qui = 'hasard';
-    this.limite = 15;
+    this.limite = 30;
+    this.etapeA = 10;
     this.questions = [];
     this.idx = 0;
-    this.tour = 0;
     this.notes = [[], []];
     this.dejaVues = {};
     this.aDistance = false;
-    this.carteRendue = -1;
     if (reprendrePartieRejointe(this, config)) return;
     this.render();
   }
@@ -14201,171 +13539,128 @@ var QuizEngine = (function() {
 
   DixMaisGame.prototype.renderSetup = function() {
     var self = this;
-    var grille = cartesDeuxJoueurs('dixm-nom');
+    var grille = cartesDeuxJoueurs('dixm-nom', { genre: true });
     var qui = this.choix('qui', this.dtg('quiTitre', 'Le 10, c\'est...'), [
-      { valeur: 'il', emoji: '👨', nom: this.dtg('quiIl', 'Un homme') },
-      { valeur: 'elle', emoji: '👩', nom: this.dtg('quiElle', 'Une femme') },
-      { valeur: 'hasard', emoji: '🎲', nom: this.dtg('quiHasard', 'Au hasard') }
+      { valeur: 'il', nom: this.dtg('quiIl', 'Un homme') },
+      { valeur: 'elle', nom: this.dtg('quiElle', 'Une femme') },
+      { valeur: 'hasard', nom: this.dtg('quiHasard', 'Au hasard') }
     ], this.qui, function(v) { self.qui = v; });
-
-    // Les longueurs proposees : 15, 30, puis tout le paquet.
-    var tout = this.pool.length;
-    var longueurs = [15, 30].filter(function(n) { return n < tout; }).concat([tout]);
-    if (longueurs.indexOf(this.limite) < 0) this.limite = longueurs[0];
-    var longueur = this.choix('longueur', this.dtg('longueurTitre', 'Combien de cartes ?'), longueurs.map(function(n, i) {
-      return {
-        valeur: n, nb: n,
-        nom: self.dtg('longueurMot', 'cartes'),
-        sous: self.dtg(i === longueurs.length - 1 ? 'longueurTout' : 'longueur' + n, '')
-      };
-    }), this.limite, function(v) { self.limite = v; });
-
-    var mode = this.choix('mode', this.dtg('modeTitre', 'Comment vous jouez ?'), [
-      { valeur: 'secret', emoji: '🤫', nom: this.dtg('modeSecret', 'En secret'), sous: this.dtg('modeSecretSous', '') },
-      { valeur: 'face', emoji: '👀', nom: this.dtg('modeFace', 'Face à face'), sous: this.dtg('modeFaceSous', '') }
-    ], this.mode, function(v) { self.mode = v; });
-
     var ecran = ecranDepart({
-      icone: '🔟',
       titre: this.dtg('setupTitre', 'C\'est un 10 mais...'),
-      desc: this.dtg('setupDesc', ''),
-      corps: [grille, qui, longueur, mode],
+      meta: pastilleMeta(this.limite, this.dtg('longueurMot', 'cartes'), dureeEstimee(this.limite, SECONDES_A_DEUX), this),
+      corps: [grille, qui],
       bouton: this.dtg('commencer', 'On commence !'),
       onStart: function() {
-        self.noms = [
-          grille.querySelector('#dixm-nom1').value.trim() || tg('playerSetup.player1', 'Joueur 1'),
-          grille.querySelector('#dixm-nom2').value.trim() || tg('playerSetup.player2', 'Joueur 2')
-        ];
+        self.joueurs = grille.lireJoueurs();
+        self.noms = [self.joueurs[0].name, self.joueurs[1].name];
         self.nouvellePartie();
       }
     });
-    // A distance, chacun note sur son telephone : la facon de jouer a un
-    // seul ecran n'a plus de sens, elle s'efface avec les prenoms.
-    if (this.distance) ecran.wrap.insertBefore(zoneDistancePour(this, { formulaire: [grille, mode], bouton: ecran.bouton }), ecran.bouton);
+    if (this.distance) ecran.ajoute(zoneDistancePour(this, { formulaire: grille, bouton: ecran.bouton, meta: ecran.meta }));
     this.container.appendChild(ecran.wrap);
   };
 
   DixMaisGame.prototype.nouvellePartie = function() {
+    this.limite = 30;
     this.tirer();
     this.idx = 0;
-    this.tour = 0;
     this.notes = [[], []];
-    this.carteRendue = -1;
+    nouvellePartie(this);
     this.phase = 'jeu';
     this.render();
     smoothScroll(this.container, 'start');
   };
 
-  // En secret, celui qui note en premier change a chaque carte : personne ne
-  // donne toujours sa note avant l'autre.
-  DixMaisGame.prototype.repondant = function() {
-    var premier = this.idx % 2;
-    return this.tour === 0 ? premier : 1 - premier;
-  };
-
-  DixMaisGame.prototype.libelleCarte = function() {
-    return this.dtg('carteSur', 'Carte {{n}} / {{total}}')
-      .replace('{{n}}', this.idx + 1).replace('{{total}}', this.total());
-  };
-
-  DixMaisGame.prototype.carteEl = function(q) {
-    var carte = el('div', 'dixm-carte');
-    carte.innerHTML = '<p class="dixm-accroche">' + esc(this.accroche(q.g)) + '</p>' +
-      '<p class="dixm-defaut">' + esc(this.forme(q.texte, q.g)) + '</p>';
-    return carte;
-  };
-
-  // Les onze notes. choisie : la note deja donnee (face a face), classe :
-  // la couleur du joueur, onNote : ce qu'on fait d'une note.
-  DixMaisGame.prototype.grilleNotes = function(o) {
-    var grille = el('div', 'notes-grille' + (o.classe ? ' ' + o.classe : ''));
-    grille.setAttribute('role', 'group');
-    if (o.titre) grille.setAttribute('aria-label', o.titre);
-    for (var n = 0; n <= 10; n++) {
-      (function(n) {
-        var b = el('button', 'notes-btn' + (o.choisie === n ? ' notes-btn--choisie' : ''), String(n));
-        b.type = 'button';
-        b.setAttribute('aria-pressed', o.choisie === n ? 'true' : 'false');
-        if (o.fige) b.disabled = true;
-        else b.addEventListener('click', function() { o.onNote(n, b, grille); });
-        grille.appendChild(b);
-      })(n);
+  // Chacun fait glisser son personnage de 0 à 10 : sa tête change avec la note.
+  // Le curseur est un vrai champ (range), au doigt, à la souris ou au clavier.
+  DixMaisGame.prototype.curseur = function(k, valeur, surNote) {
+    var self = this;
+    var perso = persosDe(this.joueurs || null)[k];
+    var fonce = k === 1 && persosDe(this.joueurs || null)[0] === perso;
+    var bloc = el('div', 'dixm-curseur qz-t--' + perso + (fonce ? ' est-fonce' : '') + (valeur === undefined ? '' : ' est-note'));
+    bloc.innerHTML = '<span class="dixm-curseur-nom">' + esc(this.joueur(k)) + '</span>' +
+      '<span class="dixm-curseur-note" aria-hidden="true"></span>' +
+      '<span class="dixm-piste"><span class="dixm-piste-plein"></span><span class="dixm-tete" aria-hidden="true"></span></span>';
+    var champ = el('input', 'dixm-champ');
+    champ.type = 'range'; champ.min = 0; champ.max = 10; champ.step = 1; champ.value = valeur === undefined ? 5 : valeur;
+    champ.setAttribute('aria-label', this.dtg('taNote', '{{nom}}, ta note ?').replace('{{nom}}', this.joueur(k)));
+    bloc.querySelector('.dixm-piste').appendChild(champ);
+    var pose = '';
+    function peins(touche) {
+      var n = +champ.value;
+      bloc.style.setProperty('--n', n);
+      var p = touche ? self.poseDeNote(n) : 'salut';
+      if (p !== pose) { pose = p; bloc.querySelector('.dixm-tete').innerHTML = mascotteSvg(perso, p, 46); }
+      bloc.querySelector('.dixm-curseur-note').textContent = touche ? n : '?';
     }
-    return grille;
+    peins(valeur !== undefined);
+    var note = function () { peins(true); bloc.classList.add('est-note'); surNote(k, +champ.value); };
+    champ.addEventListener('input', function () { peins(true); });
+    champ.addEventListener('change', note);
+    // Un appui sur le 5 de départ ne change pas la valeur : il compte aussi.
+    champ.addEventListener('click', note);
+    return bloc;
   };
 
+  DixMaisGame.prototype.renderJeu = function() {
+    var self = this;
+    var rang = this.idx, total = this.total();
+    var q = this.questions[rang];
+    var wrap = ecranQuestion(this, {
+      rang: rang, total: total, persos: persosBarre(this.joueurs || null, rang % 2),
+      sur: this.accroche(q.g), texte: this.forme(q.texte, q.g), options: [],
+      surPrecedent: rang > 0 ? function () { self.idx = rang - 1; self.render(); } : null
+    });
+    wrap.classList.add('dixm-jeu');
+    var liste = wrap.querySelector('.qz-reponses');
+    var zone = el('div', 'dixm-curseurs');
+    [0, 1].forEach(function (k) { zone.appendChild(self.curseur(k, self.notes[k][rang], note)); });
+    zone.appendChild(this.bornes());
+    var pied = el('div', 'qz-verdict');
+    zone.appendChild(pied);
+    liste.parentNode.replaceChild(zone, liste);
+    var fait = false;
+    function suivante() {
+      if (fait) return;
+      fait = true;
+      self.dejaVues[q.id] = true;
+      questionSuivante(self, rang, total,
+        function () { self.idx = rang + 1; self.render(); },
+        function () { self.phase = 'resultats'; self.render(); });
+    }
+    function note(k, n) {
+      self.notes[k][rang] = n;
+      if (self.notes[0][rang] !== undefined && self.notes[1][rang] !== undefined) dit(k);
+    }
+    function dit(k) {
+      var a = self.notes[0][rang], b = self.notes[1][rang];
+      var pres = Math.abs(a - b) <= 1;
+      pied.innerHTML = '';
+      pied.appendChild(el('strong', 'qz-verdict-mot' + (pres ? ' est-pareil' : ''), esc(insecables(self.verdictCarte(a, b)))));
+      var bouton = el('button', 'qz-suivante', esc(tg('qz.suivante', 'Suivante')) + ' <span aria-hidden="true">→</span>');
+      bouton.type = 'button';
+      bouton.addEventListener('click', suivante);
+      pied.appendChild(bouton);
+      if (pres && k !== undefined) eclats(zone.children[k].querySelector('.dixm-tete'), ['💞', '✨', '💜'], 8);
+    }
+    if (this.notes[0][rang] !== undefined && this.notes[1][rang] !== undefined) dit();
+    else if (rang === 0) pied.appendChild(el('span', 'qz-aide', esc(insecables(this.dtg('glisse', 'Faites glisser chacun votre personnage jusqu\'à votre note.')))));
+  };
   DixMaisGame.prototype.bornes = function() {
     var p = el('p', 'notes-bornes');
     p.innerHTML = '<span>' + esc(this.dtg('borne0', '0 : rédhibitoire')) + '</span>' +
       '<span>' + esc(this.dtg('borne10', '10 : toujours un 10')) + '</span>';
     return p;
   };
-
-  DixMaisGame.prototype.renderJeu = function() {
-    var self = this;
-    var q = this.questions[this.idx];
-    var nouvelle = this.carteRendue !== this.idx;
-    this.carteRendue = this.idx;
-    var wrap = el('div', 'quiz-engine dixm-jeu' + (nouvelle ? ' quiz-question-enter' : ''));
-    var enSecret = this.mode === 'secret';
-    var j = enSecret && this.tour < 2 ? this.repondant() : 0;
-    renderProgressBar(wrap, this.idx, this.total(), this.libelleCarte(), persosBarre(null, j));
-    wrap.appendChild(this.carteEl(q));
-
-    if (enSecret) {
-      if (this.tour < 2) {
-        // Les deux notent la meme carte l'un apres l'autre : seul le bandeau
-        // change de main. Sur la premiere carte, il rappelle de se passer le
-        // telephone sans montrer sa note.
-        wrap.appendChild(bandeauTour(this, {
-          nom: this.joueur(j), rang: j,
-          phrase: this.dtg('taNote', '{{nom}}, ta note ?'),
-          note: this.idx === 0 ? this.dtg('relaisNote', '') : ''
-        }));
-        wrap.appendChild(this.grilleNotes({
-          titre: this.dtg('taNote', '{{nom}}, ta note ?').replace('{{nom}}', this.joueur(j)),
-          classe: 'notes-grille--j' + (j + 1),
-          onNote: function(n, b, grille) {
-            if (!answerLock(self, 450)) return;
-            self.notes[j][self.idx] = n;
-            b.classList.add('notes-btn--choisie');
-            grille.classList.add('notes-grille--verrouillee');
-            setTimeout(function() {
-              self.tour++;
-              // Apres la premiere note, le telephone change de main ; apres
-              // la seconde, les deux regardent la revelation ensemble.
-              self.phase = 'jeu';
-              self.render();
-            }, 380);
-          }
-        }));
-        wrap.appendChild(this.bornes());
-      } else {
-        wrap.appendChild(this.revelation());
-      }
-    } else {
-      var a = this.notes[0][this.idx], b = this.notes[1][this.idx];
-      var deux = a != null && b != null;
-      [0, 1].forEach(function(k) {
-        var rangee = el('div', 'dixm-rangee dixm-rangee--j' + (k + 1));
-        rangee.innerHTML = badgeDeTour(self.joueur(k), self.joueur(k), k);
-        rangee.appendChild(self.grilleNotes({
-          titre: self.dtg('taNote', '{{nom}}, ta note ?').replace('{{nom}}', self.joueur(k)),
-          classe: 'notes-grille--j' + (k + 1),
-          choisie: self.notes[k][self.idx],
-          fige: deux,
-          onNote: function(n) {
-            self.notes[k][self.idx] = n;
-            self.render();
-          }
-        }));
-        wrap.appendChild(rangee);
-      });
-      wrap.appendChild(this.bornes());
-      if (deux) wrap.appendChild(this.revelation());
-    }
-    this.container.appendChild(wrap);
-    if (nouvelle && this.idx > 0) smoothScroll(wrap, 'start');
+  DixMaisGame.prototype.proches = function(n) {
+    var ok = 0;
+    for (var i = 0; i < n; i++) if (Math.abs(this.notes[0][i] - this.notes[1][i]) <= 1) ok++;
+    return Math.round(ok / (n || 1) * 100);
+  };
+  DixMaisGame.prototype.arrete = function(n) { this.limite = n; this.notes[0].length = n; this.notes[1].length = n; };
+  DixMaisGame.prototype.apercu = function(n) {
+    var pct = this.proches(n);
+    return { pct: pct, titre: this.dtg('res_' + (pct >= 70 ? 'haut' : pct >= 45 ? 'milieu' : 'bas') + '_t', ''), persos: persosDe(this.joueurs || null) };
   };
 
   // Ce que dit l'ecart entre les deux notes d'une carte.
@@ -14383,39 +13678,6 @@ var QuizEngine = (function() {
   // genee jusqu'a 5, mignonne jusqu'a 8, amoureuse au-dela.
   DixMaisGame.prototype.poseDeNote = function(n) {
     return n <= 2 ? 'boude' : (n <= 5 ? 'gene' : (n <= 8 ? 'mignon' : 'amoureux'));
-  };
-
-  DixMaisGame.prototype.revelation = function() {
-    var self = this;
-    var a = this.notes[0][this.idx], b = this.notes[1][this.idx];
-    var bloc = el('div', 'dixm-revele');
-    var duo = el('div', 'dixm-duo');
-    [0, 1].forEach(function(k) {
-      var v = k ? b : a;
-      var perso = mascotteDe(null, k);
-      var d = el('div', 'dixm-note dixm-note--j' + (k + 1));
-      d.innerHTML = '<span class="dixm-note-perso" aria-hidden="true">' + mascotteSvg(perso, self.poseDeNote(v), 56) + '</span>' +
-        '<span class="dixm-note-nom">' + esc(self.joueur(k)) + '</span>' +
-        '<span class="dixm-note-val">' + v + '<small>/10</small></span>';
-      duo.appendChild(d);
-    });
-    bloc.appendChild(duo);
-    bloc.appendChild(el('p', 'dixm-verdict' + (Math.abs(a - b) <= 1 ? ' est-pareil' : ''), esc(this.verdictCarte(a, b))));
-    var dernier = this.idx >= this.total() - 1;
-    var suivant = el('button', 'btn btn-cta btn-gradient dixm-suivant',
-      esc(dernier ? this.dtg('voirResultats', 'Voir les résultats') : this.dtg('suivante', 'Carte suivante')));
-    suivant.type = 'button';
-    suivant.addEventListener('click', function() {
-      if (!answerLock(self, 450)) return;
-      self.dejaVues[self.questions[self.idx].id] = true;
-      if (dernier) { self.phase = 'resultats'; self.render(); return; }
-      self.idx++;
-      self.tour = 0;
-      self.phase = 'jeu';
-      self.render();
-    });
-    bloc.appendChild(suivant);
-    return bloc;
   };
 
   // Un nombre a une decimale, ecrit comme dans la langue de la page.
@@ -14541,6 +13803,7 @@ var QuizEngine = (function() {
     this.paliers = config.paliers || [55, 70, 80, 90];
     this.distance = !!config.distance;
     this.phase = 'setup';
+    this.serie = this.questions;
     this.players = [{ name: '', gender: null }, { name: '', gender: null }];
     this.joueurCourant = 0;
     this.currentQ = 0;
@@ -14584,14 +13847,13 @@ var QuizEngine = (function() {
   EchelleQuiz.prototype.renderSetup = function() {
     var self = this;
     var grille = cartesDeuxJoueurs('ech-nom', { genre: true });
-    var avert = el('p', 'ech-avert', esc(this.etg('avertissement', '')));
     var ecran = ecranDepart({
       icone: '🔥',
       poses: ['amoureux', 'amoureux'],
       titre: this.etg('setupTitre', 'Êtes-vous compatibles ?'),
-      desc: this.etg('setupDesc', ''),
-      corps: [avert, grille],
-      meta: pastilleMeta(this.questions.length, null, this.etg('duree', '10 min')),
+      corps: [grille],
+      note: tg('qd.adultes', ''),
+      meta: pastilleMeta(this.questions.length, null, dureeEstimee(this.questions.length, SECONDES_A_DEUX), this),
       bouton: this.etg('commencer', 'Commencer le test'),
       onStart: function() {
         var genres = grille.lireGenres();
@@ -14604,61 +13866,51 @@ var QuizEngine = (function() {
         var total = self.questions.length;
         self.answers = { p1: new Array(total).fill(null), p2: new Array(total).fill(null) };
         self.joueurCourant = 0;
+        if (self.serie) self.questions = self.serie;
+        nouvellePartie(self);
         self.currentQ = 0;
         self.phase = 'playing';
         self.render();
         smoothScroll(self.container, 'start');
       }
     });
-    if (this.distance) ecran.wrap.insertBefore(zoneDistancePour(this, { formulaire: grille, bouton: ecran.bouton, meta: ecran.meta, needsGender: true }), ecran.bouton);
+    if (this.distance) ecran.ajoute(zoneDistancePour(this, { formulaire: grille, bouton: ecran.bouton, meta: ecran.meta, needsGender: true }));
     this.container.appendChild(ecran.wrap);
   };
 
   EchelleQuiz.prototype.renderQuestion = function() {
     var self = this;
-    var q = this.questions[this.currentQ];
+    var rang = this.currentQ;
+    var q = this.questions[rang];
     var total = this.questions.length;
-    var j = this.joueurCourant;
-    var cle = j === 0 ? 'p1' : 'p2';
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-    renderProgressBar(wrap, this.currentQ, total,
-      tg('question.question', 'Question') + ' ' + (this.currentQ + 1) + '/' + total,
-      persosBarre(this.players, j));
-
-    // Chacun repond a toute sa serie, le telephone ne change de main qu'une
-    // fois : la consigne, puis « Lea a fini », sous le bandeau du tour.
-    wrap.appendChild(bandeauTour(this, {
-      nom: this.players[j].name, rang: j, joueurs: this.players,
-      note: noteDeSerie(this.currentQ, j, this.players[0].name, this.etg('relaisDebut', ''), this.etg('relaisSuite', ''))
-    }));
-    wrap.appendChild(el('h3', 'text-xl font-semibold mb-6 text-center', esc(this.texteQuestion(q))));
-
-    var liste = el('div', 'space-y-2');
-    var lettres = ['A', 'B', 'C', 'D', 'E'];
-    q.options.forEach(function(opt, k) {
-      var b = el('button', 'quiz-option');
-      b.type = 'button';
-      b.innerHTML = '<span class="quiz-option-letter">' + (lettres[k] || '') + '</span><span>' + esc(self.texteOption(q, opt)) + '</span>';
-      b.style.animationDelay = (k * 60) + 'ms';
-      b.addEventListener('click', function() {
-        if (!answerLock(self)) return;
-        b.classList.add('selected');
-        liste.querySelectorAll('.quiz-option').forEach(function(x) {
-          if (x !== b) x.style.opacity = '0.5';
-          x.style.pointerEvents = 'none';
-        });
-        setTimeout(function() {
-          self.answers[cle][self.currentQ] = opt.id;
-          if (self.currentQ < total - 1) { self.currentQ++; self.phase = 'playing'; }
-          else if (j === 0) { self.joueurCourant = 1; self.currentQ = 0; self.phase = 'playing'; }
-          else { self.phase = 'results'; }
-          self.render();
-        }, DELAI_REPONSE);
-      });
-      liste.appendChild(b);
+    var A = this.answers;
+    function choix(k) { var v = A[k][rang]; return v === null || v === undefined ? undefined : v; }
+    ecranQuestion(this, {
+      rang: rang, total: total,
+      texte: this.texteQuestion(q),
+      options: q.options.map(function (opt) { return { id: opt.id, texte: self.texteOption(q, opt) }; }),
+      duo: this.players,
+      // La première réponse reste cachée : personne ne s'aligne sur l'autre.
+      cache: true,
+      choisi: [choix('p1'), choix('p2')],
+      passer: true,
+      pareil: function (a, b) { return self.proximite(q, a, b) === 1; },
+      surReponse: function (a, b) {
+        A.p1[rang] = a; A.p2[rang] = b;
+        questionSuivante(self, rang, total,
+          function () { self.currentQ = rang + 1; self.render(); },
+          function () { self.phase = 'results'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null
     });
-    wrap.appendChild(liste);
-    this.container.appendChild(wrap);
+  };
+  EchelleQuiz.prototype.arrete = function(n) {
+    this.questions = this.questions.slice(0, n);
+    this.answers.p1.length = this.answers.p2.length = n;
+  };
+  EchelleQuiz.prototype.apercu = function() {
+    var r = this.calcul();
+    return { pct: r.pct, titre: this.etg('r' + this.niveau(r.pct) + '_t', ''), persos: persosDe(this.players) };
   };
 
   // A distance : le tour par tour commun pose chaque question aux deux, et
@@ -14710,8 +13962,9 @@ var QuizEngine = (function() {
       var p = self.proximite(q, a, b);
       details.push({ q: q, a: a, b: b, p: p });
       if (p === null) return;
-      somme += p; n++;
-      if (parAxe[q.axe]) { parAxe[q.axe].somme += p; parAxe[q.axe].n++; }
+      var w = q.poids || 1;
+      somme += p * w; n += w;
+      if (parAxe[q.axe]) { parAxe[q.axe].somme += p * w; parAxe[q.axe].n += w; }
     });
     var axes = this.axes.filter(function(a) { return parAxe[a].n; }).map(function(a) {
       return { id: a, pct: Math.round(parAxe[a].somme / parAxe[a].n * 100) };
@@ -14768,7 +14021,7 @@ var QuizEngine = (function() {
 
     // Les plus grands ecarts, en clair, puis toutes les reponses repliees.
     var ecarts = res.details.filter(function(d) { return d.p !== null && d.p < 0.6; })
-      .sort(function(x, y) { return x.p - y.p; }).slice(0, 4);
+      .sort(function(x, y) { return (1 - y.p) * (y.q.poids || 1) - (1 - x.p) * (x.q.poids || 1); }).slice(0, 4);
     if (ecarts.length) {
       var be = el('div', 'ech-ecarts');
       be.appendChild(el('h3', 'ech-bloc-titre', esc(this.etg('ecartsTitre', 'Vos plus grands écarts'))));
@@ -14797,9 +14050,10 @@ var QuizEngine = (function() {
     details.forEach(function(d) {
       var opt = function(id) {
         for (var i = 0; i < d.q.options.length; i++) if (d.q.options[i].id === id) return self.texteOption(d.q, d.q.options[i]);
-        return '';
+        return tg('qz.nsp', 'Je ne sais pas');
       };
       var classe = d.p === null ? '' : (d.p === 1 ? 'pareil' : (d.p >= 0.6 ? 'proche' : 'loin'));
+      if (d.a === undefined || d.b === undefined || d.a === null || d.b === null) return;
       var li = el('li', 'ech-liste-item' + (classe ? ' ech-liste-item--' + classe : ''));
       // Le prenom prend la couleur du personnage de chacun : rose ou violet
       // selon le genre donne, comme sur l'anneau et la barre.
@@ -14847,6 +14101,7 @@ var QuizEngine = (function() {
     this.modes = { solo: true, duo: true };
     this.mode = null;
     this.phase = 'modes';
+    this.serie = this.questions;
     this.players = [{ name: '', gender: null }, { name: '', gender: null }];
     this.joueurCourant = 0;
     this.currentQ = 0;
@@ -14883,21 +14138,20 @@ var QuizEngine = (function() {
       }).el);
     });
     var corps = [];
-    var avert = this.etg('avertissement', '');
-    if (avert) corps.push(el('p', 'qa-avert', esc(avert)));
     corps.push(grille);
     var ecran = ecranDepart({
       icone: this.icone,
       poses: this.poses.depart || ['amoureux', 'amoureux'],
       titre: duo ? this.etg('setupTitreDuo', '') : this.etg('setupTitreSolo', ''),
-      desc: duo ? this.etg('setupDescDuo', '') : this.etg('setupDescSolo', ''),
       corps: corps,
-      meta: pastilleMeta(this.questions.length, null, duo ? this.etg('dureeDuo', '8 min') : this.etg('dureeSolo', '4 min')),
+      meta: pastilleMeta(this.questions.length, null, duo ? dureeEstimee(this.questions.length, SECONDES_A_DEUX) : null, this),
       bouton: this.etg('commencer', 'Commencer le test'),
       onStart: function() {
         var total = self.questions.length;
         self.answers = { p1: new Array(total).fill(null), p2: new Array(total).fill(null) };
         self.joueurCourant = 0;
+        if (self.serie) self.questions = self.serie;
+        nouvellePartie(self);
         self.currentQ = 0;
         self.players = [0, 1].map(function(i) {
           var v = grille.querySelector('#qa-nom' + (i + 1)).value.trim();
@@ -14911,7 +14165,7 @@ var QuizEngine = (function() {
       }
     });
     var retour = this.boutonRetourModes();
-    if (retour) ecran.wrap.appendChild(retour);
+    if (retour) ecran.ajoute(retour);
     this.container.appendChild(ecran.wrap);
   };
 
@@ -14927,44 +14181,42 @@ var QuizEngine = (function() {
 
   QuiAimeQuiz.prototype.renderQuestion = function() {
     var self = this;
-    var q = this.questions[this.currentQ];
+    var rang = this.currentQ;
+    var q = this.questions[rang];
     var total = this.questions.length;
     var duo = this.mode === 'duo';
-    var j = this.joueurCourant;
-    var cle = j === 0 ? 'p1' : 'p2';
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-    renderProgressBar(wrap, this.currentQ, total,
-      tg('question.question', 'Question') + ' ' + (this.currentQ + 1) + '/' + total,
-      persosBarre(this.players, j));
-    if (duo) wrap.appendChild(saisonBandeau(this));
-    wrap.appendChild(el('h3', 'text-xl font-semibold mb-6 text-center', esc(this.texteQuestion(q))));
-
-    var liste = el('div', 'space-y-2');
-    var lettres = ['A', 'B', 'C'];
-    this.reponses(j).forEach(function(opt, k) {
-      var b = el('button', 'quiz-option');
-      b.type = 'button';
-      b.innerHTML = '<span class="quiz-option-letter">' + lettres[k] + '</span><span>' + esc(opt.texte) + '</span>';
-      b.style.animationDelay = (k * 60) + 'ms';
-      b.addEventListener('click', function() {
-        if (!answerLock(self)) return;
-        b.classList.add('selected');
-        liste.querySelectorAll('.quiz-option').forEach(function(x) {
-          if (x !== b) x.style.opacity = '0.5';
-          x.style.pointerEvents = 'none';
-        });
-        setTimeout(function() {
-          self.answers[cle][self.currentQ] = opt.id;
-          if (self.currentQ < total - 1) { self.currentQ++; self.phase = 'playing'; }
-          else if (duo && j === 0) { self.joueurCourant = 1; self.currentQ = 0; self.phase = 'playing'; }
-          else { self.phase = 'results'; }
-          self.render();
-        }, DELAI_REPONSE);
-      });
-      liste.appendChild(b);
+    var A = this.answers;
+    // À deux, les réponses sont les mêmes pour les deux : le prénom de l'un, le
+    // prénom de l'autre, ou autant. Chacun garde la sienne de son point de vue.
+    var noms = ['0', '1'];
+    function versCible(rep, j) { var c = self.cible(rep, j); return c === null ? (rep === NSP ? NSP : undefined) : c === -1 ? 'autant' : String(c); }
+    function deCible(id, j) { return id === 'autant' || id === NSP ? id : +id === j ? 'moi' : 'autre'; }
+    ecranQuestion(this, {
+      rang: rang, total: total,
+      texte: this.texteQuestion(q),
+      options: duo ? noms.map(function (k) { return { id: k, texte: self.players[+k].name }; }).concat([{ id: 'autant', texte: this.etg('optAutant', "Autant l'un que l'autre") }])
+        : this.reponses(0),
+      duo: duo ? this.players : null,
+      persos: duo ? null : persosBarre(this.players, 0),
+      choisi: duo ? [versCible(A.p1[rang], 0), versCible(A.p2[rang], 1)] : A.p1[rang],
+      passer: true,
+      surReponse: function (a, b) {
+        A.p1[rang] = duo ? deCible(a, 0) : a;
+        if (duo) A.p2[rang] = deCible(b, 1);
+        questionSuivante(self, rang, total,
+          function () { self.currentQ = rang + 1; self.render(); },
+          function () { self.phase = 'results'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null
     });
-    wrap.appendChild(liste);
-    this.container.appendChild(wrap);
+  };
+  QuiAimeQuiz.prototype.arrete = function(n) {
+    this.questions = this.questions.slice(0, n);
+    this.answers.p1.length = this.answers.p2.length = n;
+  };
+  QuiAimeQuiz.prototype.apercu = function() {
+    var res = this.calcul();
+    return { titre: this.verdict(res).titre };
   };
 
   // Qui une reponse designe, pour celui qui repond (j) : 0 ou 1, -1 pour
@@ -15193,6 +14445,7 @@ var QuizEngine = (function() {
     this.contraste = config.contraste || null;
     this.mode = this.modes.solo && this.modes.duo ? null : (this.modes.duo ? 'duo' : 'solo');
     this.phase = this.mode ? 'setup' : 'modes';
+    this.serie = this.questions;
     this.players = [{ name: '', gender: null }, { name: '', gender: null }];
     this.joueurCourant = 0;
     this.currentQ = 0;
@@ -15266,22 +14519,21 @@ var QuizEngine = (function() {
     var self = this;
     var duo = this.mode === 'duo';
     var grille = duo ? cartesDeuxJoueurs('port-nom', { genre: true }) : null;
-    var avert = this.etg('avertissement', '');
     var corps = [];
-    if (avert) corps.push(el('p', 'port-avert', esc(avert)));
     if (grille) corps.push(grille);
     var ecran = ecranDepart({
       icone: this.icone,
       poses: ['surprise', 'surprise'],
       titre: duo ? this.etg('setupTitreDuo', this.etg('setupTitre', '')) : this.etg('setupTitreSolo', this.etg('setupTitre', '')),
-      desc: duo ? this.etg('setupDescDuo', this.etg('setupDesc', '')) : this.etg('setupDescSolo', this.etg('setupDesc', '')),
       corps: corps,
-      meta: pastilleMeta(this.questions.length, null, this.etg('duree', '5 min')),
+      meta: pastilleMeta(this.questions.length, null, duo ? dureeEstimee(this.questions.length, SECONDES_A_DEUX) : null),
       bouton: this.etg('commencer', 'Commencer'),
       onStart: function() {
         var total = self.questions.length;
         self.answers = { p1: new Array(total).fill(null), p2: new Array(total).fill(null) };
         self.joueurCourant = 0;
+        if (self.serie) self.questions = self.serie;
+        nouvellePartie(self);
         self.currentQ = 0;
         if (duo) {
           var genres = grille.lireGenres();
@@ -15300,58 +14552,40 @@ var QuizEngine = (function() {
         smoothScroll(self.container, 'start');
       }
     });
-    if (duo && this.distance) ecran.wrap.insertBefore(zoneDistancePour(this, { formulaire: grille, bouton: ecran.bouton, meta: ecran.meta, needsGender: true }), ecran.bouton);
+    if (duo && this.distance) ecran.ajoute(zoneDistancePour(this, { formulaire: grille, bouton: ecran.bouton, meta: ecran.meta, needsGender: true }));
     var retour = this.boutonRetourModes();
-    if (retour) ecran.wrap.appendChild(retour);
+    if (retour) ecran.ajoute(retour);
     this.container.appendChild(ecran.wrap);
   };
 
 
   PortraitQuiz.prototype.renderQuestion = function() {
     var self = this;
-    var q = this.questions[this.currentQ];
+    var rang = this.currentQ;
+    var q = this.questions[rang];
     var total = this.questions.length;
     var duo = this.mode === 'duo';
-    var j = this.joueurCourant;
-    var cle = j === 0 ? 'p1' : 'p2';
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-    renderProgressBar(wrap, this.currentQ, total,
-      tg('question.question', 'Question') + ' ' + (this.currentQ + 1) + '/' + total,
-      duo ? persosBarre(this.players, j) : { marche: 'rose', attend: null });
-
-    if (duo) wrap.appendChild(saisonBandeau(this));
-    var sur = this.etg('q' + q.id + '_sur', '');
-    if (sur) wrap.appendChild(el('p', 'port-question-sur', esc(sur)));
-    wrap.appendChild(el('h3', 'text-xl font-semibold mb-6 text-center', esc(this.texteQuestion(q))));
-
-    var liste = el('div', 'space-y-2');
-    var lettres = ['A', 'B', 'C', 'D', 'E'];
-    // L'ordre des reponses est melange a l'affichage : la lettre ne dit rien
-    // du portrait, et personne ne peut repondre « toujours a » sans lire.
-    (this.sansMelange ? q.options : shuffleArray(q.options)).forEach(function(opt, k) {
-      var b = el('button', 'quiz-option');
-      b.type = 'button';
-      b.innerHTML = '<span class="quiz-option-letter">' + (lettres[k] || '') + '</span><span>' + esc(self.texteOption(q, opt)) + '</span>';
-      b.style.animationDelay = (k * 60) + 'ms';
-      b.addEventListener('click', function() {
-        if (!answerLock(self)) return;
-        b.classList.add('selected');
-        liste.querySelectorAll('.quiz-option').forEach(function(x) {
-          if (x !== b) x.style.opacity = '0.5';
-          x.style.pointerEvents = 'none';
-        });
-        setTimeout(function() {
-          self.answers[cle][self.currentQ] = opt.id;
-          if (self.currentQ < total - 1) { self.currentQ++; self.phase = 'playing'; }
-          else if (duo && j === 0) { self.joueurCourant = 1; self.currentQ = 0; self.phase = 'playing'; }
-          else { self.phase = 'results'; }
-          self.render();
-        }, DELAI_REPONSE);
-      });
-      liste.appendChild(b);
+    var A = this.answers;
+    function choix(k) { var v = A[k][rang]; return v === null || v === undefined ? undefined : v; }
+    // L'ordre des réponses est mélangé à l'affichage (sauf une échelle) : la
+    // lettre ne dit rien du résultat.
+    var options = this.sansMelange ? q.options : reponsesMelangees(this, q);
+    ecranQuestion(this, {
+      rang: rang, total: total,
+      sur: this.etg('q' + q.id + '_sur', ''),
+      texte: this.texteQuestion(q),
+      options: options.map(function (opt) { return { id: opt.id, texte: self.texteOption(q, opt) }; }),
+      duo: duo ? this.players : null,
+      choisi: duo ? [choix('p1'), choix('p2')] : choix('p1'),
+      surReponse: function (a, b) {
+        A.p1[rang] = a;
+        if (duo) A.p2[rang] = b;
+        questionSuivante(self, rang, total,
+          function () { self.currentQ = rang + 1; self.render(); },
+          function () { self.phase = 'results'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null
     });
-    wrap.appendChild(liste);
-    this.container.appendChild(wrap);
   };
 
   PortraitQuiz.prototype.demarrerADistance = function(salon, moi, moiInfo, partenaireInfo) {
@@ -15702,6 +14936,7 @@ var QuizEngine = (function() {
     this.imagesPaliers = config.imagesPaliers || {};
     this.mode = this.modes.solo && this.modes.duo ? null : (this.modes.duo ? 'duo' : 'solo');
     this.phase = this.mode ? 'setup' : 'modes';
+    this.serie = this.questions;
     this.players = [{ name: '', gender: null }, { name: '', gender: null }];
     this.joueurCourant = 0;
     this.currentQ = 0;
@@ -15728,21 +14963,20 @@ var QuizEngine = (function() {
     var duo = this.mode === 'duo';
     var grille = duo ? cartesDeuxJoueurs('surv-nom', { genre: true }) : null;
     var corps = [];
-    var avert = this.etg('avertissement', '');
-    if (avert) corps.push(el('p', 'port-avert', esc(avert)));
     if (grille) corps.push(grille);
     var ecran = ecranDepart({
       icone: this.icone,
       poses: ['surprise', 'surprise'],
       titre: duo ? this.etg('setupTitreDuo', this.etg('setupTitre', '')) : this.etg('setupTitreSolo', this.etg('setupTitre', '')),
-      desc: duo ? this.etg('setupDescDuo', this.etg('setupDesc', '')) : this.etg('setupDescSolo', this.etg('setupDesc', '')),
       corps: corps,
-      meta: pastilleMeta(this.questions.length, this.etg('questionsMot', null), this.etg('duree', '5 min')),
+      meta: pastilleMeta(this.questions.length, this.etg('questionsMot', null), duo ? dureeEstimee(this.questions.length, SECONDES_A_DEUX) : null),
       bouton: this.etg('commencer', 'Commencer'),
       onStart: function() {
         var total = self.questions.length;
         self.answers = { p1: new Array(total).fill(null), p2: new Array(total).fill(null) };
         self.joueurCourant = 0;
+        if (self.serie) self.questions = self.serie;
+        nouvellePartie(self);
         self.currentQ = 0;
         if (duo) {
           var genres = grille.lireGenres();
@@ -15761,55 +14995,39 @@ var QuizEngine = (function() {
         smoothScroll(self.container, 'start');
       }
     });
-    if (duo && this.distance) ecran.wrap.insertBefore(zoneDistancePour(this, { formulaire: grille, bouton: ecran.bouton, meta: ecran.meta, needsGender: true }), ecran.bouton);
+    if (duo && this.distance) ecran.ajoute(zoneDistancePour(this, { formulaire: grille, bouton: ecran.bouton, meta: ecran.meta, needsGender: true }));
     var retour = this.boutonRetourModes();
-    if (retour) ecran.wrap.appendChild(retour);
+    if (retour) ecran.ajoute(retour);
     this.container.appendChild(ecran.wrap);
   };
 
   SurvieQuiz.prototype.renderQuestion = function() {
     var self = this;
-    var q = this.questions[this.currentQ];
+    var rang = this.currentQ;
+    var q = this.questions[rang];
     var total = this.questions.length;
     var duo = this.mode === 'duo';
-    var j = this.joueurCourant;
-    var cle = j === 0 ? 'p1' : 'p2';
-    var wrap = el('div', 'quiz-engine quiz-question-enter');
-    renderProgressBar(wrap, this.currentQ, total,
-      tg('question.question', 'Question') + ' ' + (this.currentQ + 1) + '/' + total,
-      duo ? persosBarre(this.players, j) : { marche: 'rose', attend: null });
-    if (duo) wrap.appendChild(saisonBandeau(this));
-    // La situation : une ligne au-dessus de la question (« Il est 23 h, la
-    // maison craque. »), quand la page en ecrit une.
-    var sur = this.etg('q' + q.id + '_sur', '');
-    if (sur) wrap.appendChild(el('p', 'surv-situation', esc(sur)));
-    wrap.appendChild(el('h3', 'text-xl font-semibold mb-6 text-center', esc(this.texteQuestion(q))));
-    var liste = el('div', 'space-y-2');
-    var lettres = ['A', 'B', 'C', 'D', 'E'];
-    shuffleArray(q.options).forEach(function(opt, k) {
-      var b = el('button', 'quiz-option');
-      b.type = 'button';
-      b.innerHTML = '<span class="quiz-option-letter">' + (lettres[k] || '') + '</span><span>' + esc(self.texteOption(q, opt)) + '</span>';
-      b.style.animationDelay = (k * 60) + 'ms';
-      b.addEventListener('click', function() {
-        if (!answerLock(self)) return;
-        b.classList.add('selected');
-        liste.querySelectorAll('.quiz-option').forEach(function(x) {
-          if (x !== b) x.style.opacity = '0.5';
-          x.style.pointerEvents = 'none';
-        });
-        setTimeout(function() {
-          self.answers[cle][self.currentQ] = opt.id;
-          if (self.currentQ < total - 1) { self.currentQ++; self.phase = 'playing'; }
-          else if (duo && j === 0) { self.joueurCourant = 1; self.currentQ = 0; self.phase = 'playing'; }
-          else { self.phase = 'results'; }
-          self.render();
-        }, DELAI_REPONSE);
-      });
-      liste.appendChild(b);
+    var A = this.answers;
+    function choix(k) { var v = A[k][rang]; return v === null || v === undefined ? undefined : v; }
+    // L'ordre des réponses est mélangé à l'affichage (sauf une échelle) : la
+    // lettre ne dit rien du résultat.
+    var options = reponsesMelangees(this, q);
+    ecranQuestion(this, {
+      rang: rang, total: total,
+      sur: this.etg('q' + q.id + '_sur', ''),
+      texte: this.texteQuestion(q),
+      options: options.map(function (opt) { return { id: opt.id, texte: self.texteOption(q, opt) }; }),
+      duo: duo ? this.players : null,
+      choisi: duo ? [choix('p1'), choix('p2')] : choix('p1'),
+      surReponse: function (a, b) {
+        A.p1[rang] = a;
+        if (duo) A.p2[rang] = b;
+        questionSuivante(self, rang, total,
+          function () { self.currentQ = rang + 1; self.render(); },
+          function () { self.phase = 'results'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function () { self.currentQ = rang - 1; self.render(); } : null
     });
-    wrap.appendChild(liste);
-    this.container.appendChild(wrap);
   };
 
   SurvieQuiz.prototype.demarrerADistance = function(salon, moi, moiInfo, partenaireInfo) {
@@ -16273,6 +15491,7 @@ var QuizEngine = (function() {
     NouvelAnGame: NouvelAnGame,
     OuiNonGame: OuiNonGame,
     PhrasesGame: PhrasesGame,
+    PreferesGame: PreferesGame,
     DixMaisGame: DixMaisGame,
     EchelleQuiz: EchelleQuiz,
     QuiAimeQuiz: QuiAimeQuiz,

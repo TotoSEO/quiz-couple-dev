@@ -58,7 +58,7 @@
     "jourMois": "{{j}} {{mois}}",
     "premier": "1er",
     "lancer": "Calculer notre écart",
-    "aide": "Les dates sont gardées dans ce navigateur : en revenant sur la page, votre résultat s'affiche tout seul.",
+    "aide": "Les dates restent dans ce navigateur, pour la prochaine fois.",
     "erreurVide": "Choisissez le jour, le mois et l'année des deux dates de naissance.",
     "erreur": "Une des dates n'existe pas. Vérifiez le jour et le mois.",
     "erreurFutur": "Une des dates est dans le futur. Vérifiez l'année."

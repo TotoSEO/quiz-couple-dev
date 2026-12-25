@@ -14,7 +14,7 @@
   "testCommonPoints": {
     "title": "Hoeveel hebben we gemeen? Test het samen met 153 vragen",
     "shortTitle": "Wat hebben we gemeen?",
-    "description": "153 vragen om te zien wat jullie delen. Jullie antwoorden om de beurt en zien aan het eind waar jullie hetzelfde dachten!",
+    "description": "153 vragen om te zien wat jullie delen. Jullie antwoorden samen op hetzelfde scherm en zien meteen waar jullie hetzelfde denken!",
     "metaDescription": "Hoeveel hebben we gemeen? Beantwoord allebei dezelfde 20 vragen, getrokken uit 153, en zie meteen waar jullie antwoorden overeenkomen. Gratis."
   },
   "testCompatibilite": {
@@ -188,7 +188,7 @@
     "title": "Zou je liever vragen: 100 lastige keuzes voor jullie relatie",
     "shortTitle": "Zou je liever?",
     "description": "100 grappige en lastige keuzes om samen te spelen. Ontdek of jullie dezelfde dingen kiezen!",
-    "metaDescription": "Zou je liever vragen voor koppels: 100 dilemma's, 15 of 30 per spel, om de beurt of samen. Lach, praat en zie hoe vaak jullie het eens zijn!"
+    "metaDescription": "Zou je liever vragen voor koppels: 100 dilemma's, samen op één telefoon of alleen om de ander uit te dagen. Lach, praat en zie hoe vaak jullie het eens zijn!"
   },
   "quizVraiFaux": {
     "title": "Waar of niet waar quiz: 100 verrassende vragen over relaties",
@@ -379,8 +379,8 @@
   "jeuJamais": {
     "title": "Ik heb nog nooit vragen als koppel: speel ze samen online",
     "shortTitle": "Ik heb nog nooit",
-    "metaDescription": "100 ik heb nog nooit vragen voor koppels. Jullie antwoorden om de beurt, het spel telt de bekentenissen en laat zien wie het meest heeft beleefd. Gratis.",
-    "description": "De grote klassieker van elk feestje, herschreven voor twee: jullie antwoorden om de beurt, en de uitslag laat zien wie het meest op te biechten heeft."
+    "metaDescription": "100 ik heb nog nooit vragen voor koppels. Ieder antwoordt voor zich, het spel telt de bekentenissen en laat zien wie het meest heeft beleefd. Gratis.",
+    "description": "De grote klassieker van elk feestje, herschreven voor twee: ieder antwoordt aan zijn kant, en de uitslag laat zien wie het meest op te biechten heeft."
   },
   "testCrush": {
     "title": "Crush test: is het liefde of een crush? (35 vragen)",
@@ -406,7 +406,7 @@
     "title": "Snelle vragen voor koppels: het spel van 3, 2, 1, nu!",
     "shortTitle": "Snelle vragen",
     "metaTitle": "Snelle vragen voor koppels: het spel van 3, 2, 1, nu!",
-    "metaDescription": "Een vraag, een aftelling, en het snelste goede antwoord pakt het punt. 75 snelle vragen voor koppels, in rondes van 10, 20 of 30. Gratis en zonder account.",
+    "metaDescription": "Een vraag, een aftelling, en het snelste goede antwoord pakt het punt. 75 snelle vragen voor koppels, tot 30 per spel. Gratis en zonder account.",
     "description": "Een vraag, 3, 2, 1, nu! Het snelste goede antwoord pakt het punt."
   },
   "jeuxParMessage": {

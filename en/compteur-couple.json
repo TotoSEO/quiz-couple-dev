@@ -9,7 +9,7 @@
   "form": {
     "titre": "Your counter",
     "dateTitre": "The day it all started",
-    "dateAide": "First kiss, first date or the day you said \"we're together\": take the date you already celebrate, or the one that matters to the two of you.",
+    "dateAide": "First kiss, first date... the day you celebrate.",
     "jour": "Day",
     "moisLabel": "Month",
     "annee": "Year",
@@ -58,7 +58,7 @@
     "prenom1Ex": "E.g. Thomas",
     "prenom2Ex": "E.g. Emma",
     "lancer": "Count our days together",
-    "aide": "The counter updates itself every day. Bookmark the page or copy the link to find it again.",
+    "aide": "The counter updates itself every day.",
     "erreurVide": "Pick the day, month and year you started.",
     "erreur": "That date does not exist. Check the day and month.",
     "erreurFutur": "That date is still ahead of you. The counter counts the days you have already spent together."

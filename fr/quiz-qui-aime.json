@@ -11,7 +11,7 @@
     "title": "Comment marche le test « qui aime le plus l'autre » ?",
     "intro": "Ce test pose vingt questions toutes simples sur votre vie à deux. Pour chacune, vous répondez « Moi », le prénom de votre partenaire, ou « Autant l'un que l'autre ».",
     "p1": "Par exemple : « Qui fait le premier pas pour se réconcilier après une dispute ? » Si c'est presque toujours vous, vous répondez « Moi ». Si c'est votre partenaire, vous choisissez son prénom. Et si ça dépend des fois, c'est « Autant l'un que l'autre ».",
-    "p2": "Toutes les questions ne pèsent pas pareil. Envoyer le premier message du matin compte moins que faire des compromis sur les vacances, ou changer de ville pour l'autre. À la fin, le test additionne tout et montre la part de chacun, comme une balance. Seul(e), c'est votre vision du couple. À deux, chacun répond sans voir l'écran de l'autre, et le test compare aussi vos réponses.",
+    "p2": "Toutes les questions ne pèsent pas pareil. Envoyer le premier message du matin compte moins que faire des compromis sur les vacances, ou changer de ville pour l'autre. À la fin, le test additionne tout et montre la part de chacun, comme une balance. Seul(e), c'est votre vision du couple. À deux, chacun touche sa réponse de son côté de l'écran, et le test compare aussi vos réponses.",
     "p3": "Un point important : le test regarde qui <strong>montre</strong> le plus son amour, pas qui en ressent le plus. Il y a des gens très amoureux qui oublient tous les anniversaires ! C'est souvent là que tout se joue, d'ailleurs, parce que <a href=\"/test-langage-amour-couple/\">chacun montre son amour à sa façon</a>, et pas forcément de la façon que l'autre attend."
   },
   "section2": {
@@ -49,7 +49,7 @@
     "faq4Q": "Peut-on faire le test seul(e) ?",
     "faq4A": "Oui. Seul(e), vous répondez pour vous deux, d'après ce que vous vivez, et vous voyez de quel côté penche la balance selon vous. À deux, c'est encore plus parlant : chacun répond de son côté, et le test montre si vous êtes d'accord.",
     "faq5Q": "Comment se passe le test à deux ?",
-    "faq5A": "Vous entrez vos deux prénoms, puis le premier répond aux vingt questions. Il passe le téléphone, et le second répond à son tour, sans voir les réponses de l'autre. Au résultat, les deux séries s'affichent côte à côte.",
+    "faq5A": "Vous entrez vos deux prénoms, puis chaque question s'affiche une fois pour vous deux. L'un touche sa réponse à gauche, l'autre à droite. Le résultat additionne vos deux séries et montre où vous n'êtes pas d'accord.",
     "faq6Q": "Que faire si c'est toujours moi qui fais tout ?",
     "faq6A": "D'abord, en parler sans reproche : l'autre ne voit peut-être pas tout ce que vous faites, ou montre son amour autrement. Dites ce qui vous ferait plaisir, avec des exemples concrets. Si rien ne bouge pendant des mois et que vous vous sentez seul(e) à porter le couple, c'est un signal à prendre au sérieux."
   },

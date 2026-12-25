@@ -58,7 +58,7 @@
     "jourMois": "{{j}} {{mois}}",
     "premier": "1°",
     "lancer": "Calcola la nostra differenza",
-    "aide": "Le date restano salvate in questo browser: tornando sulla pagina, il risultato compare da solo.",
+    "aide": "Le date restano in questo browser per la prossima volta.",
     "erreurVide": "Scegliete giorno, mese e anno delle due date di nascita.",
     "erreur": "Una delle date non esiste. Controllate il giorno e il mese.",
     "erreurFutur": "Una delle date è nel futuro. Controllate l'anno."

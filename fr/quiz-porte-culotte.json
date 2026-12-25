@@ -12,7 +12,7 @@
     "intro": "Ce test est un jeu à faire en couple. Il pose 20 questions sur les décisions de tous les jours. À chaque question, vous avez trois réponses possibles : « Moi », le prénom de votre partenaire ou « Autant l'un que l'autre ».",
     "p1": "Par exemple : « Qui choisit la destination des vacances ? » Si c'est presque toujours vous, vous répondez « Moi ». Si c'est votre partenaire, vous choisissez son prénom. Et si vous en discutez à chaque fois, vous répondez « Autant l'un que l'autre ».",
     "p2": "Toutes les questions ne comptent pas pareil. Par exemple, choisir la musique en voiture compte moins que tenir les comptes ou avoir le dernier mot pendant une dispute. À la fin, le test additionne tout et il vous montre la part de chacun sur une balance.",
-    "p3": "À deux, le premier répond aux 20 questions puis il passe le téléphone à l'autre. Le second répond sans voir ce que le premier a choisi. Le test additionne vos réponses et il vous dit aussi sur combien de questions vous êtes d'accord. C'est souvent le plus drôle, parce qu'il y a des couples où chacun est persuadé que c'est lui qui décide !"
+    "p3": "À deux, chaque question s'affiche une seule fois. <strong>Chacun touche sa réponse de son côté de l'écran.</strong> Le test additionne vos réponses et il vous dit aussi sur combien de questions vous êtes d'accord. C'est souvent le plus drôle, parce qu'il y a des couples où chacun est persuadé que c'est lui qui décide !"
   },
   "section2": {
     "title": "D'où vient l'expression « porter la culotte » ?",

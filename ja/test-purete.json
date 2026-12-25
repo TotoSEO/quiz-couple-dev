@@ -200,18 +200,12 @@
   },
   "moteur": {
     "noscript": "この診断を使うにはJavaScriptが必要です。JavaScriptを有効にして、ページを再読み込みしてください。",
-    "etape1": "ステップ1／2",
-    "etape2": "ステップ2／2",
-    "modes_titre": "どちらのモードで診断しますか？ひとりで？それともカップルで？",
-    "modes_sous": "どちらも50問。モードによって、点数にする内容が変わります。",
-    "mode_action": "このモードにする",
     "mode_solo_nom": "ひとりで",
     "mode_solo_desc": "あなたのこれまでや、やらかしてきたことを聞きます。",
     "mode_couple_nom": "カップルで",
     "mode_couple_desc": "ふたりでしてきたことを聞きます。",
     "age_titre_solo": "18歳以上ですか？",
     "age_titre_couple": "どちらも18歳以上ですか？",
-    "age_sous": "答えによって変わるのは、出てくる質問だけです。全年齢バージョンでは露骨なエッチの話とドラッグの質問を外し、ウソや家族、遊びや秘密の質問が残ります。",
     "age_oui": "はい、18歳以上",
     "age_oui_sous": "フルバージョン、フィルターなし",
     "age_non": "いいえ、18歳未満",
@@ -267,7 +261,11 @@
     "changer_mode": "← モードを変える",
     "erreur_titre": "質問を読み込めませんでした",
     "numero": "第{n}問",
-    "cat_detail": "{max}点中{pts}点"
+    "cat_detail": "{max}点中{pts}点",
+    "modes_court": "50問でスコアが出る。あなたはどこまで？",
+    "mitemps": "もう半分！",
+    "mitemps_texte": "点（ここまで）。あと{n}問で判定が出ます！",
+    "mitemps_suite": "つづける"
   },
   "jsonLd": {
     "about": "ピュア度診断"

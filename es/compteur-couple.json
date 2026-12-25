@@ -9,7 +9,7 @@
   "form": {
     "titre": "Vuestro contador",
     "dateTitre": "El día en que empezó todo",
-    "dateAide": "El primer beso, la primera cita o el día en que dijisteis «estamos juntos»: tomad la fecha que ya celebráis, o la que cuenta para los dos.",
+    "dateAide": "Primer beso, primera cita... la fecha que celebráis.",
     "jour": "Día",
     "moisLabel": "Mes",
     "annee": "Año",
@@ -58,7 +58,7 @@
     "prenom1Ex": "Ej.: Tomás",
     "prenom2Ex": "Ej.: Elisa",
     "lancer": "Contar nuestros días juntos",
-    "aide": "El contador se actualiza solo cada día. Añadid la página a favoritos o copiad el enlace para volver a encontrarlo.",
+    "aide": "El contador se actualiza solo cada día.",
     "erreurVide": "Elegid el día, el mes y el año en que empezasteis.",
     "erreur": "Esa fecha no existe. Comprobad el día y el mes.",
     "erreurFutur": "Esa fecha aún está por llegar. El contador cuenta los días que ya habéis pasado juntos."

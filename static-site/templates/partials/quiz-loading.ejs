@@ -14,4 +14,11 @@
     ja: _qlIsTest ? '診断を読み込んでいます…' : 'クイズを読み込んでいます…'
   };
   var _qlLabel = _qlLabels[lang] || _qlLabels.fr;
-%><div class="quiz-engine-loading" role="status" aria-live="polite"><span class="quiz-engine-spinner" aria-hidden="true"></span><span class="quiz-engine-loading-text"><%= _qlLabel %></span></div>
+  // Depuis le 24 décembre 2026 (docs/jouabilite/REFONTE.md), l'affiche de
+  // l'écran de départ est là avant le moteur : la photo de la page, à la même
+  // place et à la même taille (ecranDepart, quiz-engine-core.js), pour que rien
+  // ne bouge quand il arrive. C'est elle que base.ejs précharge.
+  var _qlImg = (typeof featuredImage !== 'undefined') ? featuredImage : null;
+  var _qlSet = (typeof featuredImageSrcset !== 'undefined' && featuredImageSrcset) ? featuredImageSrcset : '';
+  var _qlAlt = (typeof featuredImageAlt !== 'undefined' && featuredImageAlt) ? featuredImageAlt : '';
+%><div class="quiz-engine quiz-setup-screen qd qd--attente"><div class="qd-scene<%= _qlImg ? '' : ' qd-scene--unie' %><%= typeof dessin !== 'undefined' && dessin ? ' qd-scene--dessin' : '' %>"><% if (_qlImg) { %><img class="qd-photo" src="<%= _qlImg %>"<% if (_qlSet) { %> srcset="<%= _qlSet %>" sizes="(min-width: 768px) 340px, calc(100vw - 36px)"<% } %> alt="<%= _qlAlt %>" width="1200" height="630" loading="eager" fetchpriority="high" decoding="async"><% } %></div><div class="qd-corps"><% if (typeof promesse !== 'undefined' && promesse) { %><h2><%= promesse %></h2><% } %><div class="quiz-engine-loading" role="status" aria-live="polite"><span class="quiz-engine-spinner" aria-hidden="true"></span><span class="quiz-engine-loading-text"><%= _qlLabel %></span></div></div></div>

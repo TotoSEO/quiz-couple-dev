@@ -11,7 +11,7 @@
   "app": {
     "accueil": {
       "titre": "Who's hosting tonight?",
-      "texte": "One person creates the game: that's the host. The others join with the code, each on their own phone, then the host pairs everyone up into couples.",
+      "texte": "One person creates the game, the others enter the code.",
       "creer": "Create a game",
       "creerAide": "I'm the host",
       "rejoindre": "I have a code",

@@ -11,7 +11,7 @@
   "app": {
     "accueil": {
       "titre": "Chi organizza la serata?",
-      "texte": "Una sola persona crea la partita: è il maestro di gioco. Gli altri entrano con il codice, ognuno sul proprio telefono, poi il maestro di gioco forma le coppie.",
+      "texte": "Una persona crea la partita, gli altri inseriscono il codice.",
       "creer": "Crea una partita",
       "creerAide": "Sono io il maestro di gioco",
       "rejoindre": "Ho un codice",

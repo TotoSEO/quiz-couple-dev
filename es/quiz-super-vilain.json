@@ -11,7 +11,7 @@
     "title": "Cómo funciona el quiz",
     "intro": "Es un test de personalidad, pero con capas. Las preguntas te ponen en la piel del malo una noche de Halloween: cómo entras en la fiesta, quiénes son tus secuaces, cómo suena tu risa, qué haces cuando pierdes.",
     "p1": "Por ejemplo: «Alguien te traiciona.» o «Un niño llama al timbre: truco o trato.». Cada respuesta pesa sobre uno o dos de los ocho villanos del quiz. Al final, gana el villano que ha recibido más puntos, y los tres rasgos que más destacan en tus respuestas aparecen en forma de barras.",
-    "p2": "Solo/a, respondes a las quince preguntas y descubres tu villano. En pareja, el primero responde a toda la serie, pasa el móvil, y el segundo responde sin ver sus respuestas. Los dos retratos aparecen uno al lado del otro, con el número de respuestas idénticas.",
+    "p2": "Solo/a, respondes a las quince preguntas y descubres tu villano. En pareja, os sale la misma pregunta a los dos y cada uno toca su respuesta en su lado de la pantalla. Los dos retratos aparecen uno al lado del otro, con el número de respuestas idénticas.",
     "p3": "El modo a distancia permite jugar cada uno en su móvil: una persona crea la partida, la otra se une con el código, y veis vuestras dos respuestas después de cada pregunta."
   },
   "section2": {
@@ -50,7 +50,7 @@
     "faq2Q": "¿Cómo se calcula el resultado?",
     "faq2A": "Cada respuesta da uno o dos puntos a uno o dos villanos. Al final, cada villano se compara con el máximo que podía recibir, y el que tiene el porcentaje más alto gana. Los tres rasgos más presentes aparecen debajo del resultado.",
     "faq3Q": "¿Se puede hacer en pareja?",
-    "faq3A": "Sí, por turnos con el mismo móvil, o cada uno con el suyo con el modo a distancia. Los dos retratos aparecen uno al lado del otro al final.",
+    "faq3A": "Sí, con el mismo móvil, cada uno en su lado de la pantalla, o cada uno con el suyo con el modo a distancia. Los dos retratos aparecen uno al lado del otro al final.",
     "faq4Q": "¿Cuál es la diferencia con el quiz del dúo de supervillanos?",
     "faq4A": "Aquí, cada uno obtiene su propio villano. El quiz del dúo, en cambio, da un papel a cada uno (el cerebro, el caos, la fuerza, el encanto, la sombra, el corazón) y el dúo célebre que esos dos papeles forman juntos. Se juega únicamente en pareja.",
     "faq5Q": "¿Se guardan mis respuestas?",

@@ -14,8 +14,8 @@
   "testCommonPoints": {
     "title": "Gemeinsamkeiten-Test für Paare - 153 Fragen | Kostenlos",
     "shortTitle": "Gemeinsamkeiten-Test",
-    "description": "Miss deine Gemeinsamkeiten mit 153 Fragen! Antwortet abwechselnd und entdeckt euren Kompatibilitätsgrad.",
-    "metaDescription": "Kostenloser Gemeinsamkeiten-Test für Paare mit 153 Fragen. Antwortet abwechselnd und entdeckt eure Kompatibilität. Ohne Anmeldung!"
+    "description": "Messt eure Gemeinsamkeiten mit 153 Fragen! Antwortet zu zweit auf demselben Bildschirm und entdeckt euren Kompatibilitätsgrad.",
+    "metaDescription": "Kostenloser Gemeinsamkeiten-Test für Paare mit 153 Fragen. Antwortet zu zweit am selben Handy und entdeckt eure Kompatibilität. Ohne Anmeldung!"
   },
   "testCompatibilite": {
     "title": "Passen wir zusammen? Kompatibilitätstest in 20 Fragen",
@@ -188,7 +188,7 @@
     "title": "Würdest du eher Fragen für Paare: 100 Dilemmas zu zweit",
     "shortTitle": "Würdest du eher?",
     "description": "100 „Würdest du eher“-Fragen für Paare. Unmögliche Entscheidungen, die zum Lachen, Diskutieren und manchmal langen Zögern bringen.",
-    "metaDescription": "Würdest du eher oder würdest du lieber? 100 Fragen für Paare, 15 oder 30 pro Runde, auf einem einzigen Handy. Kostenlos, ohne Anmeldung."
+    "metaDescription": "Würdest du eher oder würdest du lieber? 100 Fragen für Paare, zu zweit an einem Handy oder allein als Herausforderung. Kostenlos, ohne Anmeldung."
   },
   "quizVraiFaux": {
     "title": "Wahr oder falsch Quiz speziell für Paare | 100 Fragen",
@@ -379,8 +379,8 @@
   "jeuJamais": {
     "title": "Ich hab noch nie Fragen für Paare: das Spiel zu zweit",
     "shortTitle": "Ich hab noch nie",
-    "metaDescription": "100 Ich-hab-noch-nie-Fragen, geschrieben für Paare. Ihr antwortet abwechselnd, das Spiel zählt die Geständnisse und zeigt, wer von euch mehr erlebt hat. Kostenlos, ohne Anmeldung.",
-    "description": "Der große Partyklassiker, neu geschrieben für zwei: ihr antwortet abwechselnd, und das Ergebnis zeigt, wer am meisten zu gestehen hat."
+    "metaDescription": "100 Ich-hab-noch-nie-Fragen, geschrieben für Paare. Jeder antwortet für sich, das Spiel zählt die Geständnisse und zeigt, wer von euch mehr erlebt hat. Kostenlos, ohne Anmeldung.",
+    "description": "Der große Partyklassiker, neu geschrieben für zwei: Jeder antwortet auf seiner Seite, und das Ergebnis zeigt, wer am meisten zu gestehen hat."
   },
   "testCrush": {
     "title": "Liebe oder nur ein Crush? Online-Test mit 35 Fragen",
@@ -406,7 +406,7 @@
     "title": "Schnelle Fragen für Paare: das Spiel mit 3, 2, 1, los!",
     "shortTitle": "Schnelle Fragen",
     "metaTitle": "Schnelle Fragen für Paare: das Spiel mit 3, 2, 1, los!",
-    "metaDescription": "Eine Frage, ein Countdown, und die schnellste richtige Antwort holt den Punkt. 75 schnelle Fragen für Paare, mit 10, 20 oder 30. Kostenlos, ohne Anmeldung.",
+    "metaDescription": "Eine Frage, ein Countdown, und die schnellste richtige Antwort holt den Punkt. 75 schnelle Fragen für Paare, bis zu 30 pro Runde. Kostenlos.",
     "description": "Eine Frage, 3, 2, 1, los! Die schnellste richtige Antwort holt den Punkt."
   },
   "jeuxParMessage": {

@@ -9,7 +9,7 @@
   "form": {
     "titre": "Euer Zähler",
     "dateTitre": "Der Tag, an dem alles begann",
-    "dateAide": "Der erste Kuss, das erste Date oder der Tag, an dem ihr gesagt habt: „Wir sind zusammen“. Nehmt das Datum, das ihr schon feiert, oder das, das für euch beide zählt.",
+    "dateAide": "Erster Kuss, erstes Date ... das Datum, das ihr feiert.",
     "jour": "Tag",
     "moisLabel": "Monat",
     "annee": "Jahr",
@@ -58,7 +58,7 @@
     "prenom1Ex": "z. B. Thomas",
     "prenom2Ex": "z. B. Lena",
     "lancer": "Unsere Tage zusammen zählen",
-    "aide": "Der Zähler aktualisiert sich jeden Tag von selbst. Speichert die Seite als Lesezeichen oder kopiert den Link, um sie wiederzufinden.",
+    "aide": "Der Zähler aktualisiert sich jeden Tag von selbst.",
     "erreurVide": "Wählt Tag, Monat und Jahr eures Anfangs.",
     "erreur": "Dieses Datum gibt es nicht. Prüft Tag und Monat.",
     "erreurFutur": "Dieses Datum liegt noch vor euch. Der Zähler zählt die Tage, die ihr schon zusammen verbracht habt."

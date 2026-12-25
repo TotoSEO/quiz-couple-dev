@@ -11,7 +11,7 @@
     "title": "Comment se passe le test",
     "intro": "Le test de compatibilité sexuelle se fait à deux. Chacun répond aux vingt mêmes questions sans voir les réponses de l'autre, et le résultat compare vos deux séries de réponses.",
     "p1": "Les questions parlent de ce qui compte dans la vie intime d'un couple : à quel rythme vous aimeriez faire l'amour, la place de la tendresse, si vous arrivez à dire ce que vous aimez, l'envie de nouveauté, ou encore le meilleur moment de la journée. Par exemple : « Dans l'idéal, vous aimeriez faire l'amour... presque tous les jours, deux ou trois fois par semaine, une fois par semaine, ou quelques fois par mois ? »",
-    "p2": "Sur un seul téléphone, le premier répond à toute la série, puis il passe le téléphone et l'autre répond à son tour. Les réponses du premier restent cachées jusqu'au résultat. Si vous préférez, le mode à distance permet de répondre chacun sur son téléphone, et vous voyez alors vos deux réponses après chaque question.",
+    "p2": "Sur un seul téléphone, la même question s'affiche pour vous deux. L'un répond à gauche, l'autre à droite, et la première réponse reste cachée tant que l'autre n'a pas répondu. Si vous préférez, le mode à distance permet de répondre chacun sur son téléphone.",
     "p3": "Les questions ne sont pas explicites, et il n'y a pas de bonne réponse. Le test ne juge pas votre sexualité, il regarde seulement si vos envies vont dans le même sens."
   },
   "section2": {
@@ -32,7 +32,7 @@
     "title": "Comment le score est calculé",
     "p1": "Chaque question propose quatre réponses rangées d'un bout à l'autre, par exemple de « presque tous les jours » à « quelques fois par mois ». Si vous avez donné la même réponse, la question compte en entier. À une case d'écart, elle compte encore pour les deux tiers, à deux cases pour un tiers, et à trois cases pour rien.",
     "p2": "Une question se lit à l'envers : « Dans l'idéal, qui fait le premier pas ? ». Si l'un répond « moi » et l'autre « l'autre », vous êtes parfaitement d'accord, puisque vous vous complétez. Si vous répondez « moi » tous les deux, c'est là qu'il y a un écart.",
-    "p3": "Le score général est la moyenne des vingt questions, et chaque dimension a son propre pourcentage. Le résultat se lit sur cinq paliers, de « deux rythmes différents » à « sur la même longueur d'onde »."
+    "p3": "Toutes les questions ne pèsent pas pareil : la fréquence, la place du désir et oser dire non comptent trois fois plus que le moment de la journée ou le lieu. Chaque dimension a aussi son propre pourcentage. Le résultat se lit sur cinq paliers, de « deux rythmes différents » à « sur la même longueur d'onde »."
   },
   "section4": {
     "title": "Quand vos envies ne sont pas les mêmes",

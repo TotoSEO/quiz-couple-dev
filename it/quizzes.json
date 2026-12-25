@@ -14,8 +14,8 @@
   "testCommonPoints": {
     "title": "Test punti in comune per coppie: 153 domande, gratis",
     "shortTitle": "Test Punti Comuni",
-    "description": "Misura i tuoi punti comuni con 153 domande! Rispondete a turno e scoprite il vostro livello di compatibilità.",
-    "metaDescription": "Test di punti comuni per coppie con 153 domande per misurare la vostra compatibilità. Rispondete a turno. Gratis e senza registrazione!"
+    "description": "Misurate i vostri punti in comune con 153 domande! Rispondete in due sullo stesso schermo e scoprite il vostro livello di compatibilità.",
+    "metaDescription": "Test di punti comuni per coppie con 153 domande per misurare la vostra compatibilità. In due sullo stesso schermo. Gratis e senza registrazione!"
   },
   "testCompatibilite": {
     "title": "Test di compatibilità amorosa: siete fatti l'uno per l'altra?",
@@ -188,7 +188,7 @@
     "title": "Preferiresti di coppia: 100 domande da giocare in due",
     "shortTitle": "Preferiresti?",
     "description": "100 domande \"preferiresti\" per giocare in coppia. Scelte impossibili che fanno ridere, discutere e a volte esitare parecchio.",
-    "metaDescription": "Il gioco del preferiresti versione coppia: 100 dilemmi impossibili, 15 o 30 a partita, su un solo telefono. Gratis e senza registrazione."
+    "metaDescription": "Il gioco del preferiresti versione coppia: 100 dilemmi impossibili, in due su un solo telefono o da soli per sfidare l'altro. Gratis, senza registrazione."
   },
   "quizVraiFaux": {
     "title": "Quiz vero o falso speciale coppie | 100 domande",
@@ -379,8 +379,8 @@
   "jeuJamais": {
     "title": "Non ho mai: Gioco interattivo e gratuito per coppie",
     "shortTitle": "Non ho mai",
-    "metaDescription": "100 domande di «non ho mai» pensate per le coppie. Rispondete a turno, il gioco conta le confessioni e rivela chi di voi due ha vissuto di più. Gratis, senza registrazione.",
-    "description": "Il grande classico delle serate, riscritto per due: rispondete a turno e il risultato mostra chi ha più cose da confessare."
+    "metaDescription": "100 domande di «non ho mai» pensate per le coppie. Ognuno risponde dal suo lato, il gioco conta le confessioni e rivela chi di voi due ha vissuto di più. Gratis, senza registrazione.",
+    "description": "Il grande classico delle serate, riscritto per due: ognuno risponde dal suo lato e il risultato mostra chi ha più cose da confessare."
   },
   "testCrush": {
     "title": "Amore o cotta? Test online di 35 domande",
@@ -406,7 +406,7 @@
     "title": "Domande veloci di coppia: il gioco del 3, 2, 1, via!",
     "shortTitle": "Domande veloci",
     "metaTitle": "Domande veloci di coppia: il gioco del 3, 2, 1, via!",
-    "metaDescription": "Una domanda, un conto alla rovescia, e la risposta giusta più veloce si prende il punto. 75 domande veloci di coppia, da 10, 20 o 30. Gratis.",
+    "metaDescription": "Una domanda, un conto alla rovescia, e la risposta giusta più veloce si prende il punto. 75 domande veloci di coppia, fino a 30 a partita. Gratis.",
     "description": "Una domanda, 3, 2, 1, via! La risposta giusta più veloce si prende il punto."
   },
   "jeuxParMessage": {
@@ -559,7 +559,7 @@
   "jeuDixMais": {
     "title": "È un 10, ma... | Il gioco di coppia (60 carte)",
     "shortTitle": "È un 10, ma...",
-    "metaDescription": "Il gioco «È un 10, ma...» in coppia: una persona perfetta, un difetto, e ognuno dà il suo nuovo voto da 0 a 10. 60 carte, in segreto o a distanza. Gratis.",
+    "metaDescription": "Il gioco «È un 10, ma...» in coppia: una persona perfetta, un difetto, e ognuno dà il suo nuovo voto da 0 a 10. 60 carte, su un telefono o a distanza. Gratis.",
     "description": "Una persona perfetta e un difetto: ognuno dà il suo nuovo voto da 0 a 10, poi confrontate."
   },
   "jeuSoireeCouples": {

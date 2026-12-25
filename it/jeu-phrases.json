@@ -18,12 +18,12 @@
     "title": "I due modi di giocare",
     "intro": "Ecco come funziona il nostro motore di gioco qui sopra. Prima di cominciare vi chiede come volete giocare. Le venti frasi sono le stesse nei due casi, quello che cambia è il modo di rispondere.",
     "modeLectureEmoji": "💬",
-    "modeLectureTitre": "Ognuno completa, poi si passa",
-    "modeLectureTexte": "Compare la frase, la completate a voce alta tutti e due, e ci restate sopra quanto volete. Quando avete finito di parlarne, toccate «Avanti». È la versione tranquilla, senza timer e senza punti.",
+    "modeLectureTitre": "Ad alta voce, senza conto alla rovescia",
+    "modeLectureTexte": "Compare la frase, la completate tutti e due ad alta voce e ci restate quanto volete. Poi dite al gioco se era uguale oppure no, e arriva la frase dopo. È la versione tranquilla, senza conto alla rovescia.",
     "modeChronoEmoji": "⏱️",
     "modeChronoTitre": "Rispondete nello stesso momento",
     "modeChronoTexte": "Toccate «Avvia il conto alla rovescia» e parte: 3, 2, 1, GO. Al «GO» dite la vostra risposta tutti e due insieme, senza pensarci. Poi il gioco vi chiede se era la stessa, e conta le vostre risposte in comune fino alla fine. E se il conto alla rovescia vi piace, la stessa idea va più a fondo con <a href=\"/it/quiz-chi-conosce-meglio-partner/\">domande in cui uno risponde al posto dell'altro</a>.",
-    "apres": "La frase resta sullo schermo per tutto il turno, conto alla rovescia compreso: nessuno deve tenerla a mente. E il pulsante «Avanti» c'è sempre, anche accanto al timer. Se una frase non vi dice niente, passate alla successiva."
+    "apres": "La frase resta sullo schermo per tutto il turno, conto alla rovescia compreso: nessuno deve ricordarla. Dopo dieci frasi il gioco vi dice quante risposte avevate in comune, e potete continuare con le altre dieci."
   },
   "section3": {
     "title": "Le 20 frasi del gioco",
@@ -41,7 +41,7 @@
     "q1": "In quanti si può giocare?",
     "a1": "In due, è fatto per questo. Niente vieta di giocare in quattro a cena: ogni coppia completa la frase a turno, e vedrete subito che nessuno risponde la stessa cosa.",
     "q2": "Quanto dura una partita?",
-    "a2": "Una decina di minuti per le venti frasi se andate avanti spediti. Molto di più se vi mettete a raccontare, che è piuttosto un buon segno. Con il conto alla rovescia calcolate un po' di più: tre secondi a ogni frase, più il tempo di dire se avete risposto uguale.",
+    "a2": "Tre o quattro minuti per le prime dieci frasi, molto di più se cominciate a raccontare. Ed è un buon segno!",
     "q3": "Si può saltare una frase?",
     "a3": "Sì. Il pulsante «Avanti» è sempre sullo schermo, anche durante il conto alla rovescia. Una frase che non vi dice niente la saltate, e non cambia nulla per il resto della partita.",
     "q4": "Le frasi tornano nello stesso ordine?",

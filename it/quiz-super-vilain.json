@@ -11,7 +11,7 @@
     "title": "Come funziona il quiz",
     "intro": "È un test della personalità, ma con i mantelli. Le domande ti mettono nei panni del cattivo una sera di Halloween: come entri alla festa, chi sono i tuoi scagnozzi, com'è la tua risata, cosa fai quando perdi.",
     "p1": "Per esempio: «Qualcuno ti tradisce.» oppure «Un bambino suona: dolcetto o scherzetto.». Ogni risposta pesa su uno o due degli otto cattivi del quiz. Alla fine, vince il cattivo che ha ricevuto più punti, e i tre tratti che emergono di più dalle tue risposte compaiono sotto forma di barre.",
-    "p2": "Da solo/a, rispondi alle quindici domande e scopri il tuo cattivo. In due, il primo risponde a tutta la serie, passa il telefono, e il secondo risponde senza vedere le sue risposte. I due ritratti compaiono uno accanto all'altro, con il numero di risposte identiche.",
+    "p2": "Da solo/a, rispondi alle quindici domande e scopri il tuo cattivo. In due, vedete la stessa domanda e ognuno tocca la sua risposta dal suo lato dello schermo. I due ritratti compaiono uno accanto all'altro, con il numero di risposte identiche.",
     "p3": "La modalità a distanza permette di giocare ognuno sul proprio telefono: una persona crea la partita, l'altra si unisce con il codice, e vedete le vostre due risposte dopo ogni domanda."
   },
   "section2": {
@@ -50,7 +50,7 @@
     "faq2Q": "Come viene calcolato il risultato?",
     "faq2A": "Ogni risposta dà uno o due punti a uno o due cattivi. Alla fine, ogni cattivo viene rapportato al massimo che poteva ricevere, e quello con la percentuale più alta vince. I tre tratti più presenti compaiono sotto il risultato.",
     "faq3Q": "Si può fare in due?",
-    "faq3A": "Sì, a turno sullo stesso telefono, o ognuno sul proprio con la modalità a distanza. I due ritratti compaiono uno accanto all'altro alla fine.",
+    "faq3A": "Sì, sullo stesso telefono, ognuno dal suo lato dello schermo, o ognuno sul proprio con la modalità a distanza. I due ritratti compaiono uno accanto all'altro alla fine.",
     "faq4Q": "Qual è la differenza con il quiz del duo di supercattivi?",
     "faq4A": "Qui, ognuno ottiene il proprio cattivo. Il quiz del duo, invece, dà un ruolo a ciascuno (il cervello, il caos, la forza, il fascino, l'ombra, il cuore) e il duo celebre che questi due ruoli formano insieme. Si gioca solo in due.",
     "faq5Q": "Le mie risposte vengono salvate?",

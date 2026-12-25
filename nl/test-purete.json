@@ -200,18 +200,12 @@
   },
   "moteur": {
     "noscript": "Deze test heeft JavaScript nodig. Zet het aan en laad de pagina opnieuw.",
-    "etape1": "Stap 1 van 2",
-    "etape2": "Stap 2 van 2",
-    "modes_titre": "Kies je modus voor de puriteitstest: als koppel of alleen?",
-    "modes_sous": "50 vragen in allebei de gevallen. De modus verandert wat er gescoord wordt.",
-    "mode_action": "Kies deze modus",
     "mode_solo_nom": "Ieder voor zich",
     "mode_solo_desc": "Over jou: je verleden, je lijken in de kast.",
     "mode_couple_nom": "Met z'n tweeën, als koppel",
     "mode_couple_desc": "Over jullie samen: wat jullie samen hebben gedaan.",
     "age_titre_solo": "Ben je 16 of ouder?",
     "age_titre_couple": "Zijn jullie 16 of ouder?",
-    "age_sous": "Het antwoord verandert alleen welke vragen je krijgt. De versie voor iedereen laat alles over expliciete seks en drugs weg, en houdt leugens, familie, feestjes en geheimen.",
     "age_oui": "Ja, 16 of ouder",
     "age_oui_sous": "Volledige versie, zonder filter",
     "age_non": "Nee, jonger dan 16",
@@ -267,7 +261,11 @@
     "changer_mode": "← Andere modus kiezen",
     "erreur_titre": "De vragen wilden niet laden",
     "numero": "Nr. {n}",
-    "cat_detail": "{pts} van de {max} punten"
+    "cat_detail": "{pts} van de {max} punten",
+    "modes_court": "50 vragen, één score. Waar sta jij?",
+    "mitemps": "Al op de helft!",
+    "mitemps_texte": "punten tot nu toe. Nog {n} vragen tot het oordeel!",
+    "mitemps_suite": "Verder"
   },
   "jsonLd": {
     "about": "puriteitstest"

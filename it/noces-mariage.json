@@ -9,7 +9,7 @@
   "form": {
     "titre": "Le vostre nozze",
     "dateTitre": "Il giorno del vostro matrimonio",
-    "dateAide": "La data del comune o quella della cerimonia, se è quella che festeggiate. Non siete sposati? Mettete il giorno in cui è cominciata la vostra storia: molte coppie contano così i loro anniversari.",
+    "dateAide": "Non siete sposati? Mettete il giorno in cui è iniziata la vostra storia.",
     "jour": "Giorno",
     "moisLabel": "Mese",
     "annee": "Anno",
@@ -53,7 +53,7 @@
     "dateAffichee": "{{j}} {{mois}} {{a}}",
     "dateAvecJour": "{{js}} {{date}}",
     "lancer": "Vedere le nostre nozze",
-    "aide": "La data resta salvata in questo browser: tornando sulla pagina, le vostre nozze compaiono da sole.",
+    "aide": "La data resta in questo browser per la prossima volta.",
     "erreurVide": "Scegliete il giorno, il mese e l'anno del vostro matrimonio.",
     "erreur": "Questa data non esiste. Controllate il giorno e il mese."
   },

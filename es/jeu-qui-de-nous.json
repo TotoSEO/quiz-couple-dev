@@ -6,7 +6,7 @@
     "badge": "Dos jugadores, un solo móvil",
     "title": "¿Quién de los dos? El juego del voto secreto",
     "titleHighlight": "voto secreto",
-    "description": "Dos formas de jugar: cada uno vota a escondidas y se revela a la vez, o señaláis a alguien juntos en voz alta. En ambos casos descubrís hasta qué punto os veis igual."
+    "description": "Una pregunta, dos votos, y la primera respuesta queda oculta hasta la segunda. Descubrís hasta qué punto os veis igual."
   },
   "section1": {
     "title": "Un juego tonto y, sin embargo",
@@ -20,13 +20,13 @@
     "intro": "Nada complicado, pero los cuatro puntos de abajo marcan la diferencia.",
     "etape1Titre": "Primero, vuestros nombres",
     "etape1Texte": "El juego los usa en todas partes: en los botones, en la revelación, en el resultado final. Es mucho más vivo que «jugador 1» y «jugador 2».",
-    "etape2Titre": "Luego vuestra forma de jugar",
-    "etape2Texte": "Cada uno vota a escondidas y luego debatís, o señaláis a alguien juntos en voz alta. El primer modo dura más y provoca más discusiones; el segundo va el doble de rápido.",
-    "etape3Titre": "El voto",
-    "etape3Texte": "Aparece la pregunta y elegís a quién de los dos describe mejor. En modo secreto os pasáis el móvil y el otro no debe mirar. Y si la pregunta no os encaja, «no lo sabemos» siempre está ahí.",
-    "etape4Titre": "Revelación y final del debate",
-    "etape4Texte": "Las dos cartas se giran a la vez. Misma respuesta: un punto. Respuestas distintas: el juego pregunta si el debate ha servido y, en tal caso, con qué nombre.",
-    "apres": "Al final recibís un porcentaje de armonía, vuestra mejor racha de acuerdos, los debates que habéis zanjado y la lista de preguntas que quedaron en el aire. Esa lista, sinceramente, es lo mejor del juego."
+    "etape2Titre": "El voto, en la misma pantalla",
+    "etape2Texte": "La pregunta sale una sola vez y cada uno tiene sus burbujas: uno a la izquierda y el otro a la derecha. Tocáis el nombre de la persona a la que mejor describe.",
+    "etape3Titre": "El primer voto queda oculto",
+    "etape3Texte": "Quien vota primero ve un corazón en lugar de su respuesta: el otro no sabe qué ha puesto. Y si la pregunta no os dice nada, «No lo sé» siempre está ahí.",
+    "etape4Titre": "La revelación",
+    "etape4Texte": "En cuanto el otro ha votado, las dos respuestas aparecen a la vez. Mismo nombre: un punto de armonía. Nombres distintos: ¡os toca explicaros!",
+    "apres": "Al llegar a diez preguntas ya tenéis un porcentaje de armonía, y podéis seguir hasta veinte. El resultado guarda también vuestra mejor racha de acuerdos y la lista de preguntas en las que no coincidisteis. Esa lista es lo mejor del juego."
   },
   "section3": {
     "title": "Las preguntas del quién de los dos, en cuatro familias",
@@ -50,13 +50,13 @@
   "faq": {
     "title": "Lo que nos preguntáis",
     "q1": "¿Cuántos hacen falta para jugar?",
-    "a1": "Dos, y un solo móvil. El juego está pensado para ir pasándose la pantalla, no para jugar cada uno por su cuenta.",
+    "a1": "Dos. Con un solo móvil, cada uno tiene sus burbujas en su lado de la pantalla. Y si no estáis juntos, activad la opción de jugar cada uno en su móvil antes de empezar.",
     "q2": "¿Cuánto dura una partida?",
     "a2": "De cuatro a cinco minutos las doce rondas… si no os paráis a discutir en cada desacuerdo. Cosa que pasa bastante.",
     "q3": "¿Es gratis? ¿Hay que registrarse?",
     "a3": "Gratis y sin registro. Abrís la página, escribís vuestros nombres y jugáis. No se guarda nada.",
     "q4": "¿Se puede jugar varias veces?",
-    "a4": "Sí. Las doce rondas se sacan al azar de ochenta preguntas, así que dos partidas seguidas no se parecen. Y podéis cambiar de forma de jugar entre partidas.",
+    "a4": "Sí. Las preguntas se sacan al azar de ochenta, veinte por partida como mucho, así que dos partidas seguidas no se parecen.",
     "q5": "¿Y si no coincidimos en nada?",
     "a5": "Es el mejor escenario, de verdad. El juego os devuelve al final la lista de preguntas conflictivas, y es justo el tipo de conversación que nadie arranca por su cuenta.",
     "q6": "¿Sirve para una pareja que acaba de empezar?",

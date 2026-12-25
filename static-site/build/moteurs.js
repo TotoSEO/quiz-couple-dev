@@ -48,6 +48,7 @@ export const TABLE_MOTEURS = {
   'piliers':       'PiliersQuiz',
   'plateau':       'BoardGame',
   'portrait':      'PortraitQuiz',
+  'preferes':      'PreferesGame',
   'phrases':       'PhrasesGame',
   'pour-contre':   'PourContreGame',
   'profile':       'ProfileQuiz',

@@ -44,7 +44,7 @@
     "dateAffichee": "{{j}} {{mois}} {{a}}",
     "lancer": "Calcola la nostra compatibilità",
     "erreur": "Una delle due date non esiste. Controllate il giorno e il mese scelti.",
-    "aide": "Il giorno e il mese danno il segno zodiacale, l'anno dà il segno cinese, e tutti e tre insieme danno il cammino di vita."
+    "aide": "Ne ricaviamo i vostri segni, i segni cinesi e il cammino di vita."
   },
   "signes": {
     "belier": "Ariete ♈",

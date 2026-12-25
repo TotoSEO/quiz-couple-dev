@@ -165,6 +165,19 @@
     // servent enfin, dans le moteur à deux qui compare vos choix.
     'amoureux':       { prefix: 'amoureux', engine: 'duo-match', totalQ: 20, pool: 30, distance: true },
 
+    // ── Quiz des ados ── (sur le moteur commun depuis le 24 décembre 2026)
+    // Quatre-vingts questions en sept thèmes, un quota par thème : chaque
+    // partie les couvre tous. Les verdicts sont ceux de la page.
+    'ado':            { prefix: 'ado', engine: 'duo-match', totalQ: 20, pool: 80, distance: true, resultSet: 'propres', themes: {
+      projection: [1, 2, 3, 6, 7, 9, 11, 12, 13, 14, 79],
+      engagement: [4, 5, 15, 42, 43, 45, 46, 55, 56, 58],
+      communication: [17, 21, 23, 24, 28, 30, 34, 35, 36],
+      confiance: [22, 29, 32, 37, 39, 40, 59, 65],
+      complicite: [18, 25, 33, 38, 41, 44, 47, 48, 49, 50, 51, 53, 54, 57, 69, 70, 73, 76],
+      soutien: [8, 16, 26, 31, 60, 75],
+      ressenti: [10, 19, 20, 27, 52, 61, 62, 63, 64, 66, 67, 68, 71, 72, 74, 77, 78, 80]
+    } },
+
     // ── Quiz marrant : des questions qu'on se pose l'un à l'autre ──
     // Six familles de vingt-cinq questions. Le moteur pioche lui-même, à parts
     // égales dans chaque famille : les prénoms qu'on demandait avant ne
@@ -196,25 +209,28 @@
     // sante du couple, conflits, organisation, argent, nuits, valeurs, travail,
     // nombre d'enfants, reaction a chaud, vie sociale), les douze suivantes
     // affinent. La version courte s'arrete au douzieme et propose de continuer.
-    'parentalite':    { modesGrand: true,
-      // Les questions rangees de la plus decisive a la moins decisive. Les
-      // douze premieres composent la version courte ; l'ordre est porte par la
-      // page et recopie sur le format choisi.
-      ordre: [20, 1, 8, 4, 6, 3, 2, 5, 13, 16, 15, 9,
-              19, 7, 10, 12, 21, 14, 11, 18, 17, 22, 23, 24],
-      modes: [
-      { id: 'court',   emoji: '🍼', prefix: 'parentalite', engine: 'parentalite',
-        totalQ: 24, pool: 24, limite: 12, distance: true },
-      { id: 'complet', emoji: '👶', prefix: 'parentalite', engine: 'parentalite',
-        totalQ: 24, pool: 24, distance: true }
-    ] },
+    'parentalite':    { prefix: 'parentalite', engine: 'parentalite', totalQ: 24, pool: 24, distance: true,
+      // Ce que chaque question pese : l'envie partagee, le moral et la solidite
+      // du couple valent trois fois le logement ou l'habitude des bebes.
+      poids: { 1: 3, 2: 2, 3: 2, 4: 3, 5: 2, 6: 2, 7: 2, 8: 3, 9: 2, 10: 2, 11: 1, 12: 2, 13: 2, 14: 2, 15: 3, 16: 2, 17: 1, 18: 2, 19: 2, 20: 3, 21: 3, 22: 1, 23: 1, 24: 2 },
+      // Les questions rangees de la plus decisive a la moins decisive : les
+      // douze premieres font le premier resultat (etapeDe, quiz-engine-core.js).
+      ordre: [20, 1, 8, 4, 6, 3, 2, 5, 13, 16, 15, 21,
+              19, 7, 10, 12, 9, 14, 11, 18, 17, 22, 23, 24], limite: 12 },
 
     // ── Emmenager quiz (same engine as parentalite) ──
-    'emmenager':      { prefix: 'emmenager', engine: 'parentalite', totalQ: 20, pool: 20, distance: true },
+    'emmenager':      { prefix: 'emmenager', engine: 'parentalite', totalQ: 20, pool: 20, distance: true,
+      // La vie deja partagee, l'argent, les taches et la raison d'emmenager
+      // pesent trois fois la deco, la cuisine ou le bruit.
+      poids: { 1: 3, 2: 3, 3: 2, 4: 3, 5: 3, 6: 1, 7: 2, 8: 1, 9: 2, 10: 1, 11: 1, 12: 3, 13: 1, 14: 3, 15: 1, 16: 3, 17: 2, 18: 2, 19: 2, 20: 3 } },
 
     // ── Jalousie quizzes (solo scoring, two sub-tests on same page) ──
-    'jalousie1':      { prefix: 'jalousie1', engine: 'solo', calmeDes: 3, totalQ: 20, pool: 20, quizType: 'jalousie1', ascending: true },
-    'jalousie2':      { prefix: 'jalousie2', engine: 'solo', calmeDes: 3, totalQ: 20, pool: 20, quizType: 'jalousie2', ascending: true },
+    // La page propose les deux : sa propre jalousie, ou celle de l'autre.
+    'jalousie':       { modes: [
+      { id: 'jalMoi', emoji: '🫣', prefix: 'jalousie1', engine: 'solo', calmeDes: 3, totalQ: 20, pool: 20, quizType: 'jalousie1', ascending: true },
+      { id: 'jalAutre', emoji: '👀', prefix: 'jalousie2', engine: 'solo', calmeDes: 3, totalQ: 20, pool: 20, quizType: 'jalousie2', ascending: true }
+    ] },
+    'tu-preferes':    { prefix: 'wyr', engine: 'preferes', totalQ: 0, pool: 0, textOnly: true },
 
     // ── Quiz gênant : la page répond à deux intentions ──
     // « Sommes-nous un couple gênant ? » est un test à score, et c'est le seul
@@ -317,12 +333,9 @@
     // douze occasions) et construit pour alterner les formats, situation,
     // duel, ce qui blesse. La version courte pose le premier bloc entier,
     // jamais quinze questions tirees au hasard dans les trente.
-    'langage-amour':  { modesGrand: true, modes: [
-      { id: 'court',   emoji: '💗', prefix: 'loveLanguage', engine: 'profile', totalQ: 30, pool: 30, limite: 15,
-        quizType: 'langage-amour', typologie: 'langageAmour', dansLOrdre: true },
-      { id: 'complet', emoji: '💞', prefix: 'loveLanguage', engine: 'profile', totalQ: 30, pool: 30,
-        quizType: 'langage-amour', typologie: 'langageAmour', dansLOrdre: true }
-    ] },
+    'langage-amour':  { prefix: 'loveLanguage', engine: 'profile', totalQ: 30, pool: 30,
+      // Deux blocs de quinze, chacun équilibré entre les cinq langages.
+      quizType: 'langage-amour', typologie: 'langageAmour', dansLOrdre: true, etapeA: 15 },
 
     // ── Personnalite amoureuse (typologie a quatre axes) ──
     // Quinze questions, quatre reponses, une par facon d'aimer. Le sens des
@@ -428,6 +441,9 @@
     // au plus intime) ; `prefix.q{N}_axe` dit la dimension, `_miroir` une
     // question qui se lit à l'envers chez l'autre (qui fait le premier pas).
     'compatibilite-sexuelle': { prefix: 'compatSex', engine: 'echelle', totalQ: 20, pool: 20, quizType: 'compatibilite-sexuelle',
+      // La frequence, la place du desir et oser dire non pesent trois fois
+      // le moment de la journee, le lieu ou les messages coquins.
+      poids: { 1: 2, 2: 1, 3: 3, 4: 2, 5: 2, 6: 2, 7: 1, 8: 3, 9: 2, 10: 1, 11: 2, 12: 2, 13: 2, 14: 3, 15: 1, 16: 2, 17: 2, 18: 3, 19: 1, 20: 2 },
                                 needsGender: true, distance: true,
                                 axes: ['envie', 'tendresse', 'parole', 'audace', 'rythme'], paliers: [55, 70, 80, 90] },
     // Qui aime le plus l'autre ? (6 novembre 2026) : vingt questions « qui
@@ -935,6 +951,12 @@
     return (v && v !== cle) ? v : repli;
   }
 
+  // Un récit qui garde ses questions de sécurité pour la fin ne donne pas de
+  // premier résultat (SoloTest, quiz-engine-core.js) : il ne l'annonce pas.
+  function sansEtape(m) {
+    return !!(m.dansLOrdre && ((m.planchers || []).length || (m.plafonds || []).length || m.sansOffreDes));
+  }
+
   function afficherChoixDeMode(racine) {
     var base = racine.modes[0].prefix;
     var lu = function(champ, repli) {
@@ -946,15 +968,10 @@
     container.appendChild(QuizEngine.ecranModes({
       icone: lu('modesIcone', '😳'),
       titre: lu('modesTitre', ''),
-      desc: lu('modesDesc', ''),
-      grand: !!racine.modesGrand,
+      nb: racine.modes[0].totalQ,
+      sansEtape: sansEtape(racine.modes[0]),
       modes: racine.modes.map(function(m) {
-        return {
-          id: m.id, emoji: m.emoji,
-          titre: texteMode(racine.modes[0], m.id, 'Titre', m.id),
-          desc: texteMode(racine.modes[0], m.id, 'Desc', ''),
-          meta: texteMode(racine.modes[0], m.id, 'Meta', '')
-        };
+        return { id: m.id, emoji: m.emoji, titre: texteMode(racine.modes[0], m.id, 'Titre', m.id), nb: m.totalQ, sansEtape: sansEtape(m) };
       }),
       onChoix: function(id) {
         for (var i = 0; i < racine.modes.length; i++) {
@@ -1211,6 +1228,22 @@
         return;
       }
       new QuizEngine.DixMaisGame(etendre({ container: container, prefix: config.prefix, lang: lang, cartes: cartesDM }, optionsDistance(config)));
+      return;
+    }
+    // Tu préfères : les cent dilemmes, deux réponses chacun (q1a, q1b).
+    if (config.engine === 'preferes') {
+      var dilemmesPf = [];
+      for (var pfi = 1; pfi <= 160; pfi++) {
+        var oa = QuizEngine.tgd(config.prefix + '.q' + pfi + 'a', ''), ob = QuizEngine.tgd(config.prefix + '.q' + pfi + 'b', '');
+        if (oa && ob && oa.indexOf(config.prefix + '.') !== 0) dilemmesPf.push({ id: pfi });
+      }
+      if (dilemmesPf.length === 0) {
+        if (!_repliComplet) { _repliComplet = true; QuizEngine.loadAllTranslations(lang, initFromData); return; }
+        if (_dataAttempt < 3) { _dataAttempt++; setTimeout(function() { QuizEngine.loadAllTranslations(lang, initFromData); }, 700 * _dataAttempt); return; }
+        showUnavailable(config);
+        return;
+      }
+      new QuizEngine.PreferesGame({ container: container, prefix: config.prefix, lang: lang, questions: dilemmesPf });
       return;
     }
     // Qui pourrait : même chargement que le je n'ai jamais, un réservoir
@@ -1732,15 +1765,15 @@
       3:  { d: 'verification', w: 3 },
       4:  { d: 'reaction',     w: 1 },
       5:  { d: 'fiabilite',    w: 2 },
-      6:  { d: 'limites',      w: 2 },
+      6:  { d: 'limites',      w: 2, v: [5, 5, 1, 0] },
       7:  { d: 'reaction',     w: 2 },
-      8:  { d: 'reparation',   w: 3 },
+      8:  { d: 'reparation',   w: 1 },
       9:  { d: 'reassurance',  w: 3 },
       10: { d: 'reaction',     w: 1 },
       11: { d: 'intimite',     w: 3 },
-      12: { d: 'reaction',     w: 2 },
+      12: { d: 'reaction',     w: 1 },
       13: { d: 'hypothese',    w: 1 },
-      14: { d: 'tolerance',    w: 2 },
+      14: { d: 'tolerance',    w: 1 },
       15: { d: 'transparence', w: 2 },
       16: { d: 'reparation',   w: 2 },
       17: { d: 'honnetete',    w: 3 },
@@ -1759,7 +1792,7 @@
       6:  { d: 'imagination',  w: 1 },
       7:  { d: 'attente',      w: 2 },
       8:  { d: 'imagination',  w: 2 },
-      9:  { d: 'verification', w: 3 },
+      9:  { d: 'verification', w: 3, v: [0, 0, 1, 5] },
       10: { d: 'attente',      w: 2 },
       11: { d: 'soupcon',      w: 2 },
       12: { d: 'soupcon',      w: 2 },
@@ -1826,29 +1859,26 @@
     divorce: {
       1:  { d: 'doute',         w: 2 },
       2:  { d: 'projection',    w: 3 },
-      3:  { d: 'tentatives',    w: 2 },
+      3:  { d: 'tentatives',    w: 2, v: [3, 1, 1, 5] },
       4:  { d: 'climat',        w: 2 },
       5:  { d: 'securite',      w: 3, s: true },
       6:  { d: 'securite',      w: 3, s: true },
       7:  { d: 'complicite',    w: 2 },
       8:  { d: 'intimite',      w: 1 },
       9:  { d: 'respect',       w: 3 },
-      10: { d: 'contexte',      w: 1 },
-      11: { d: 'contexte',      w: 1 },
       12: { d: 'passe',         w: 1 },
       13: { d: 'projection',    w: 2 },
       14: { d: 'communication', w: 2 },
       15: { d: 'charge',        w: 2 },
       16: { d: 'ailleurs',      w: 2 },
       17: { d: 'etat',          w: 3 },
-      18: { d: 'contexte',      w: 1 },
       19: { d: 'entourage',     w: 2 },
       20: { d: 'projets',       w: 2 },
       21: { d: 'liberte',       w: 3 },
       22: { d: 'depart',        w: 3 },
       23: { d: 'reciprocite',   w: 2 },
       24: { d: 'projection',    w: 2 },
-      25: { d: 'decision',      w: 3 }
+      25: { d: 'decision',      w: 3, v: [2, 0, 3, 5] }
     },
     // M'aime-t-il encore : les projets, la tendresse, l'ecoute et la reponse
     // a « il faut qu'on parle » disent plus qu'un telephone en main.
@@ -1904,7 +1934,7 @@
     trouverAmour: {
       1:  { d: 'occasions',     w: 2 },
       2:  { d: 'ouverture',     w: 2 },
-      3:  { d: 'criteres',      w: 3 },
+      3:  { d: 'criteres',      w: 2 },
       4:  { d: 'passe',         w: 3 },
       5:  { d: 'engagement',    w: 3 },
       6:  { d: 'estime',        w: 3 },
@@ -2048,25 +2078,25 @@
     // Mariage : vouloir des enfants, la fidelite et le lieu de vie sont des
     // sujets de rupture. Les standards de proprete n'en sont pas.
     marriage: {
-      1:  { d: 'argent',     w: 2 },
-      2:  { d: 'argent',     w: 2 },
+      1:  { d: 'argent',     w: 2, v: [5, 5, 1, 0] },
+      2:  { d: 'argent',     w: 2, v: [5, 5, 1, 0] },
       3:  { d: 'argent',     w: 1 },
       4:  { d: 'argent',     w: 2 },
-      5:  { d: 'enfants',    w: 3 },
+      5:  { d: 'enfants',    w: 3, v: [5, 5, 1, 0] },
       6:  { d: 'enfants',    w: 2 },
       7:  { d: 'enfants',    w: 3 },
       8:  { d: 'famille',    w: 1 },
-      9:  { d: 'quotidien',  w: 1 },
+      9:  { d: 'quotidien',  w: 1, v: [5, 5, 2, 0] },
       10: { d: 'quotidien',  w: 1 },
       11: { d: 'quotidien',  w: 2 },
-      12: { d: 'valeurs',    w: 2 },
+      12: { d: 'valeurs',    w: 2, v: [5, 4, 0] },
       13: { d: 'valeurs',    w: 3 },
       14: { d: 'valeurs',    w: 1 },
       15: { d: 'social',     w: 1 },
       16: { d: 'social',     w: 2 },
       17: { d: 'autonomie',  w: 2 },
       18: { d: 'intimite',   w: 2 },
-      19: { d: 'fidelite',   w: 3 },
+      19: { d: 'fidelite',   w: 3, v: [5, 4, 0] },
       20: { d: 'intimite',   w: 2 },
       21: { d: 'lieu',       w: 3 },
       22: { d: 'carriere',   w: 2 },
@@ -2210,7 +2240,7 @@
       7:  { d: 'accord',    w: 3 },  8:  { d: 'accord',    w: 2 },
       9:  { d: 'accord',    w: 3 },  10: { d: 'accord',    w: 3 },
       11: { d: 'accord',    w: 2 },  12: { d: 'accord',    w: 1 },
-      13: { d: 'epreuve',   w: 2 },  14: { d: 'epreuve',   w: 3 },
+      13: { d: 'epreuve',   w: 2, n: 0 },  14: { d: 'epreuve',   w: 3 },
       15: { d: 'epreuve',   w: 3 },  16: { d: 'epreuve',   w: 2 },
       17: { d: 'epreuve',   w: 3 },  18: { d: 'epreuve',   w: 3 },
       19: { d: 'autonomie', w: 2 },  20: { d: 'autonomie', w: 2 },
@@ -2266,8 +2296,13 @@
       for (var j = 0; j < n; j++) {
         // Les options sont rangées de la plus saine à la pire dans un test
         // ascendant, l'inverse sinon.
+        // `v` donne la valeur de chaque reponse, dans l'ordre du fichier,
+        // quand elles ne se rangent pas de la meilleure a la pire : garder un
+        // compte a soi, ou ne pas vouloir d'enfant tous les deux, est aussi bien
+        // que l'autre choix (25 decembre 2026).
         var rang = ascendant ? j : (n - 1 - j);
-        q.options[j].points = Math.round(poids * valeurAuRang(rang, n));
+        var valeur = fiche && fiche.v ? fiche.v[j] : valeurAuRang(rang, n);
+        q.options[j].points = Math.round(poids * valeur);
       }
     }
     return true;
@@ -2337,6 +2372,9 @@
       needsName: cfg.needsName || false,
       planchers: cfg.planchers || [],
       plafonds: cfg.plafonds || [],
+      nsp: QuizEngine.tgd(cfg.prefix + '.nsp', '') || '',
+      dansLOrdre: !!cfg.dansLOrdre,
+      dAbord: cfg.dAbord || [],
       sansOffreDes: cfg.sansOffreDes || 0,
       calmeDes: cfg.calmeDes || 0,
       calmeJusqua: cfg.calmeJusqua || 0
@@ -2358,8 +2396,14 @@
         questions = QuizEngine.tirageStratifie(reservoir, tableBareme, cfg.totalQ);
       }
     }
+    if (cfg.themes && pool && pool.length > cfg.totalQ && QuizEngine.tirageStratifie) {
+      var themes = {};
+      Object.keys(cfg.themes).forEach(function (th) { cfg.themes[th].forEach(function (id) { themes[id] = { d: th }; }); });
+      questions = QuizEngine.tirageStratifie(pool, themes, cfg.totalQ);
+    }
     var total = questions.length;
-    var results = cfg.resultSet === 'compat' ? buildCompatResults(total) : buildDuoResults(total);
+    var results = cfg.resultSet === 'compat' ? buildCompatResults()
+      : cfg.resultSet === 'propres' ? parseGdResults(cfg.prefix, total) : buildDuoResults(total);
     var options = {
       container: container,
       questions: questions,
@@ -2537,6 +2581,9 @@
     // Parentalite quiz: each answer has explicit point values stored in gd.json
     // Format: parentalite.q{N}a_pts, parentalite.q{N}b_pts etc.
     appliquePointsExplicites(cfg.prefix, questions);
+    if (cfg.poids) questions.forEach(function (q) {
+      q.options.forEach(function (o) { o.points = (o.points || 0) * (cfg.poids[q.id] || 1); });
+    });
 
     // Parse results from gd.json
     var results = [];
@@ -3069,6 +3116,7 @@
       var cleMiroir = cfg.prefix + '.q' + q.id + '_miroir';
       var miroir = QuizEngine.tgd(cleMiroir, null);
       q.miroir = !!(miroir && miroir !== cleMiroir && miroir !== '0');
+      q.poids = (cfg.poids || {})[q.id] || 1;
     });
     if (!questions.length) { showUnavailable(cfg); return; }
     new QuizEngine.EchelleQuiz(etendre({
@@ -3413,7 +3461,7 @@
       categoryMap: cfg.categoryMap || typo.carte,
       // Rang auquel le moteur propose le resultat une premiere fois. Absent
       // pour les typologies qui posent toutes leurs questions d'un trait.
-      limite: cfg.limite,
+      etapeA: cfg.etapeA || 0,
       // Duree annoncee sur l'ecran de depart. Sans elle, une page a deux
       // formats affiche la meme estimation pour quinze et pour trente
       // questions, et la version courte ne parait pas plus courte.
@@ -3476,26 +3524,18 @@
   // sa propre grille de lecture en pourcentage (80+, 60-79, 40-59, <40).
   // On construit donc les bornes directement depuis cette grille pour que le
   // verdict affiche corresponde a ce que la page explique juste en dessous.
-  function buildCompatResults(total) {
-    var at = function(pct) { return Math.ceil(total * pct / 100); };
-    var b40 = at(40), b60 = at(60), b80 = at(80);
-    var fb = [
-      'Des chemins différents', 'Une compatibilité à cultiver',
-      'Une belle compatibilité', 'Âmes sœurs'
-    ];
-    function tier(n, min, max) {
+  // Les verdicts de la compatibilite, en pourcentage : le taux est pondere
+  // (COMPAT_BAREME, quiz-engine-core.js).
+  var PALIERS_COMPAT = [49, 61, 72, 82, 91, 100];
+  function buildCompatResults() {
+    return PALIERS_COMPAT.map(function (max, i) {
+      var min = i ? PALIERS_COMPAT[i - 1] + 1 : 0;
       return {
         minScore: min, maxScore: max, min: min, max: max,
-        title: QuizEngine.tg('result.compat.t' + n, fb[n - 1]),
-        description: QuizEngine.tg('result.compat.t' + n + 'd', '')
+        title: QuizEngine.tg('result.compat.v' + (i + 1), ''),
+        description: QuizEngine.tg('result.compat.v' + (i + 1) + 'd', '')
       };
-    }
-    return [
-      tier(1, 0, b40 - 1),
-      tier(2, b40, b60 - 1),
-      tier(3, b60, b80 - 1),
-      tier(4, b80, total)
-    ];
+    });
   }
 
   function showUnavailable(cfg) {

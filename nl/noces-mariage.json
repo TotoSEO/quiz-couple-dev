@@ -9,7 +9,7 @@
   "form": {
     "titre": "Jullie trouwdagen",
     "dateTitre": "De dag van jullie bruiloft",
-    "dateAide": "De datum van het gemeentehuis, of die van de ceremonie als jullie die vieren. Niet getrouwd? Neem de dag waarop jullie verhaal begon: veel stellen tellen hun jubilea zo.",
+    "dateAide": "Niet getrouwd? Neem de dag waarop jullie verhaal begon.",
     "jour": "Dag",
     "moisLabel": "Maand",
     "annee": "Jaar",
@@ -53,7 +53,7 @@
     "dateAffichee": "{{j}} {{mois}} {{a}}",
     "dateAvecJour": "{{js}} {{date}}",
     "lancer": "Laat onze trouwdagen zien",
-    "aide": "De datum wordt in deze browser bewaard: kom je terug op de pagina, dan staan jullie trouwdagen er meteen.",
+    "aide": "De datum blijft in deze browser staan voor de volgende keer.",
     "erreurVide": "Kies de dag, de maand en het jaar van jullie bruiloft.",
     "erreur": "Deze datum bestaat niet. Kijk de dag en de maand nog even na."
   },

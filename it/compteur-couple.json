@@ -9,7 +9,7 @@
   "form": {
     "titre": "Il vostro contatore",
     "dateTitre": "Il giorno in cui è iniziato tutto",
-    "dateAide": "Il primo bacio, il primo appuntamento o il giorno in cui vi siete detti «stiamo insieme»: prendete la data che festeggiate già, o quella che conta per voi due.",
+    "dateAide": "Primo bacio, primo appuntamento... la data che festeggiate.",
     "jour": "Giorno",
     "moisLabel": "Mese",
     "annee": "Anno",
@@ -58,7 +58,7 @@
     "prenom1Ex": "Es.: Tommaso",
     "prenom2Ex": "Es.: Elisa",
     "lancer": "Contare i nostri giorni insieme",
-    "aide": "Il contatore si aggiorna da solo ogni giorno. Aggiungete la pagina ai preferiti o copiate il link per ritrovarlo.",
+    "aide": "Il contatore si aggiorna da solo ogni giorno.",
     "erreurVide": "Scegliete il giorno, il mese e l'anno del vostro inizio.",
     "erreur": "Questa data non esiste. Controllate il giorno e il mese.",
     "erreurFutur": "Questa data è ancora davanti a voi. Il contatore conta i giorni già passati insieme."

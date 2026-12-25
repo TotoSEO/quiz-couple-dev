@@ -11,7 +11,7 @@
     "title": "Cómo funciona el test",
     "intro": "El test de compatibilidad sexual se hace en pareja. Cada uno responde a las mismas veinte preguntas sin ver las respuestas del otro, y el resultado compara vuestras dos series de respuestas.",
     "p1": "Las preguntas tratan de lo que importa en la vida íntima de una pareja: con qué frecuencia os gustaría hacer el amor, el lugar de la ternura, si conseguís decir lo que os gusta, las ganas de novedades o incluso el mejor momento del día. Por ejemplo: «Lo ideal para ti sería hacer el amor... casi todos los días, dos o tres veces por semana, una vez por semana o unas pocas veces al mes».",
-    "p2": "En un solo móvil, el primero responde a toda la serie, luego pasa el móvil y el otro responde después. Las respuestas del primero quedan ocultas hasta el resultado. Si lo preferís, el modo a distancia permite que cada uno responda en su móvil, y entonces veis vuestras dos respuestas después de cada pregunta.",
+    "p2": "Con un solo móvil, sale la misma pregunta para los dos. Uno responde a la izquierda, el otro a la derecha, y la primera respuesta queda oculta hasta que responde el otro. Si lo preferís, el modo a distancia permite responder cada uno en su móvil.",
     "p3": "Las preguntas no son explícitas y no hay respuestas buenas ni malas. El test no juzga vuestra sexualidad, solo mira si vuestros deseos van en la misma dirección."
   },
   "section2": {
@@ -32,7 +32,7 @@
     "title": "Cómo se calcula la puntuación",
     "p1": "Cada pregunta propone cuatro respuestas ordenadas de un extremo a otro, por ejemplo de «casi todos los días» a «unas pocas veces al mes». Si habéis dado la misma respuesta, la pregunta cuenta entera. Con una casilla de diferencia sigue contando dos tercios, con dos casillas un tercio, y con tres casillas nada.",
     "p2": "Hay una pregunta que se lee al revés: «Lo ideal, ¿quién da el primer paso?». Si uno responde «yo» y el otro «mi pareja», estáis totalmente de acuerdo, porque os complementáis. Si los dos respondéis «yo», ahí está la diferencia.",
-    "p3": "La puntuación general es la media de las veinte preguntas, y cada dimensión tiene su propio porcentaje. El resultado se lee en cinco niveles, de «dos ritmos diferentes» a «en la misma onda»."
+    "p3": "No todas las preguntas pesan igual: la frecuencia, el lugar del deseo y atreverse a decir que no cuentan tres veces más que el momento del día o el sitio. Cada dimensión tiene además su propio porcentaje. El resultado se lee en cinco niveles, de «dos ritmos diferentes» a «en la misma onda»."
   },
   "section4": {
     "title": "Cuando vuestros deseos no son los mismos",

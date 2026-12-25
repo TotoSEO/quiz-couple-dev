@@ -3641,14 +3641,6 @@ a.blog-cta-btn:hover::after { transform: translateX(4px); }
 
 /* ── Quiz ado : la pastille d'icone des deux cartes de mode ──
    Les cartes elles-memes sont les .choix-mode communs a tous les tests. */
-.ado-mode-icon {
-  width: 60px; height: 60px; border-radius: 18px; display: flex; align-items: center; justify-content: center;
-  margin-bottom: .35rem;
-  background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)));
-  color: #fff; box-shadow: 0 10px 22px -8px hsl(var(--primary) / 0.55);
-}
-.ado-mode-icon--alt { background: linear-gradient(135deg, #f59e0b, #ec4899); box-shadow: 0 10px 22px -8px rgba(236,72,153,0.55); }
-.ado-mode-icon svg { width: 28px; height: 28px; }
 
 /* Gradient CTA button */
 .btn-gradient { background: linear-gradient(135deg, #ec4899, hsl(var(--secondary))) !important; color: #fff !important; border: none; }
@@ -3838,6 +3830,9 @@ a.blog-cta-btn:hover::after { transform: translateX(4px); }
 .astro-hero-section .breadcrumb a { color: hsl(280 25% 82%); }
 .astro-hero-section .breadcrumb a:hover { color: #fff; }
 .astro-hero-section .breadcrumb-current { color: #fff; }
+.astro-hero-section .breadcrumb { max-width: 100%; background: hsl(0 0% 100% / .1); }
+.astro-hero-section .breadcrumb ol { flex-wrap: nowrap; min-width: 0; background: none; }
+.astro-hero-section .breadcrumb-current { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .astro-hero-section .hero-badge {
   background: hsl(280 60% 70% / 0.15);
   border-color: hsl(280 60% 70% / 0.3);
@@ -6394,7 +6389,7 @@ h1, h2, h3, h4, h5, h6,
 .outil-fin > .qc-livre { margin-bottom: 1.5rem; }
 /* La carte écrite à la main au bas de l'outil fait double emploi avec elle. */
 .outil:has(.qs) .dn-suite-carte { display: none; }
-.qs:has(+ .wyr-detail), .qs:has(+ .wyr-livre) { margin: 1.5rem 0; }
+.qs:has(+ .wyr-detail){ margin: 1.5rem 0; }
 .qr-right { gap: 1.5rem; }
 @media (prefers-reduced-motion: reduce) {
   .qs .qs-une, .qs-media img, .qs-bouton svg { transition: none; }
@@ -6461,7 +6456,6 @@ h1, h2, h3, h4, h5, h6,
 .outil-fin .qc-livre { margin-top: 1.75rem; padding-top: 1.35rem; border-top: 1px solid hsl(var(--border)); }
 .outil-fin .qc-livre + .suite-resultat { margin-top: 1.5rem; }
 /* Dans le résultat du tu préfères, entre la prolongation et le détail. */
-.wyr-livre { margin: 1.5rem 0 .5rem; text-align: left; }
 /* Sur la pause des jeux sans fin, sous les deux cartes. */
 .qc-pause-livre { width: 100%; max-width: 30rem; margin: 0 auto 1.5rem; }
 @media (prefers-reduced-motion: reduce) {
@@ -7441,9 +7435,6 @@ body.quiz-has-result .related-tests-section { display: none !important; }
 .zamours-input { width: 100%; background: transparent; border: none; outline: none; color: #fff;
   font-size: 1.05rem; font-weight: 600; font-family: inherit; }
 .zamours-input::placeholder { color: rgba(255,242,251,.4); }
-.zamours-howto { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin-top: .2rem; }
-.zamours-howto-step { font-size: .74rem; font-weight: 600; color: rgba(255,242,251,.85);
-  background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.1); border-radius: 999px; padding: .28rem .7rem; }
 
 /* Buttons */
 .zamours-btn { margin-top: .4rem; cursor: pointer; border: none; border-radius: 999px;
@@ -7678,10 +7669,6 @@ body.quiz-has-result .related-tests-section { display: none !important; }
 .tentation-input { width: 100%; background: transparent; border: 0; outline: none; color: var(--ti-ink);
   font: 600 1.05rem 'Poppins','Inter',sans-serif; }
 .tentation-input::placeholder { color: rgba(234,247,255,.38); font-weight: 400; }
-.tentation-rules { display: grid; gap: .5rem; max-width: 26rem; margin: 0 auto 1.5rem; text-align: left; }
-.tentation-rule { display: flex; align-items: center; gap: .6rem; font-size: .88rem; color: rgba(234,247,255,.8); }
-.tentation-rule-ico { flex: none; width: 1.9rem; height: 1.9rem; display: grid; place-items: center;
-  border-radius: .6rem; background: rgba(255,255,255,.08); font-size: 1rem; }
 
 .tentation-btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
   border: 0; cursor: pointer; border-radius: 999px; padding: .95rem 2rem;
@@ -8243,6 +8230,7 @@ html:lang(ja) *, html:lang(ja) *::before, html:lang(ja) *::after { font-style: n
 
 .roue-resultat { min-height: 6.5rem; margin-top: 1.5rem; }
 .roue-invite { color: hsl(var(--muted-foreground)); }
+.quiz-engine .roue-meta { display: flex; justify-content: center; gap: 0.4rem; margin: 0.5rem 0 0.9rem !important; padding: 0 !important; background: none !important; border: 0 !important; box-shadow: none !important; }
 .roue-resultat-famille {
   display: inline-block; margin-bottom: 0.75rem;
   padding: 0.25rem 0.85rem; border-radius: 999px;
@@ -10694,10 +10682,6 @@ body { padding-bottom: var(--pub-footer, 0px); }
 /* ── Le quiz ado a son propre moteur, pas ses propres couleurs ──
    Ses ecrans reprennent les classes du moteur commun ; il ne reste a
    raccrocher que les champs et le bouton plein. */
-.quiz-engine .ado-mode-icon {
-  border: 2px solid hsl(var(--ink));
-  box-shadow: var(--qe-ombre-p) hsl(var(--ink));
-}
 .quiz-engine input[type="text"],
 .quiz-engine input[type="number"] {
   border: var(--qe-trait-p) solid hsl(var(--ink) / .8);
@@ -10926,76 +10910,16 @@ body { padding-bottom: var(--pub-footer, 0px); }
    comparaison des reponses.
    ═══════════════════════════════════════════════════════════ */
 .quiz-engine .quiz-modes .choix-mode { padding-top: 1.35rem; }
-.ado-role-titre { width: 100%; text-align: center; font-weight: 700; font-size: .95rem; margin: 0 0 .8rem; color: hsl(var(--foreground)); }
-.ado-roles { margin-bottom: 1.4rem; }
 .quiz-mode-carte.est-choisi {
   background: linear-gradient(135deg, hsl(var(--primary) / .16), hsl(var(--secondary) / .12));
   border-color: hsl(var(--primary));
   box-shadow: 5px 5px 0 hsl(var(--primary));
 }
-.ado-code-saisie { text-align: center; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: .3em; text-transform: uppercase; font-weight: 700; }
-.ado-erreur { width: 100%; text-align: center; color: hsl(var(--destructive, 0 72% 51%)); font-size: .9rem; font-weight: 600; margin: .9rem 0 0; }
-.ado-code {
-  margin: 0 auto .4rem; padding: 1rem 1.6rem;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  font-size: clamp(1.8rem, 6vw, 2.6rem); font-weight: 800; letter-spacing: .35em; text-indent: .35em;
-  color: hsl(var(--primary));
-  border: var(--qe-trait-i, 3px) dashed hsl(var(--ink, 268 45% 27%));
-  border-radius: var(--qe-rayon-i, 1.2rem);
-  background: hsl(var(--primary) / .07);
-  user-select: all;
-}
-.ado-attente { display: flex; flex-direction: column; align-items: center; gap: .8rem; padding: 1.2rem 0 .4rem; }
-.ado-attente--texte { padding: 1.6rem 0 .6rem; }
-.ado-attente .spinner { width: 2rem; height: 2rem; border-width: 3px; }
-.ado-attente-titre { margin: 0; font-weight: 700; color: hsl(var(--foreground)); }
-.ado-attente-note { margin: 0; font-size: .88rem; color: hsl(var(--muted-foreground)); }
-.ado-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 1.2rem; }
-.ado-retour { margin-top: 1rem; font-size: .9rem; display: inline-flex; align-items: center; gap: .3rem; }
-.ado-retour svg { width: 1rem; height: 1rem; }
 /* A distance : une barre par joueur, la sienne en rose, celle du partenaire
    en violet. */
-.ado-duo-progression { display: grid; gap: .55rem; margin-bottom: .6rem; }
-.ado-duo-ligne { display: grid; grid-template-columns: 5.5rem 1fr 3.2rem; align-items: center; gap: .6rem; font-size: .8rem; font-weight: 700; }
-.ado-duo-nom { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; }
-.ado-duo-nom.ado-duo--moi { color: hsl(var(--primary)); }
-.ado-duo-nom.ado-duo--lui { color: hsl(var(--secondary)); }
-.ado-duo-compte { text-align: right; color: hsl(var(--muted-foreground)); font-variant-numeric: tabular-nums; }
-.quiz-progress-fill.ado-duo--lui { background: linear-gradient(to right, hsl(var(--secondary)), hsl(var(--secondary) / .7)); }
-.ado-question-numero { display: inline-block; margin: 0 0 1.2rem; }
 /* Le tableau des reponses, replie sous le verdict. */
-.ado-comparaison {
-  text-align: left;
-  border: var(--qe-trait-p, 2px) solid hsl(var(--ink, 268 45% 27%));
-  border-radius: var(--qe-rayon-i, 1.2rem);
-  background: hsl(var(--card));
-  overflow: hidden;
-}
-.ado-comparaison > summary {
-  list-style: none; cursor: pointer; padding: .9rem 1.1rem;
-  font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: .5rem;
-}
-.ado-comparaison > summary::-webkit-details-marker { display: none; }
-.ado-comparaison > summary::after { content: '+'; font-size: 1.3rem; line-height: 1; font-weight: 800; color: hsl(var(--primary)); }
-.ado-comparaison[open] > summary::after { content: '−'; }
-.ado-comparaison[open] > summary { border-bottom: var(--qe-trait-p, 2px) solid hsl(var(--ink, 268 45% 27%) / .35); }
-.ado-comparaison-corps { overflow-x: auto; }
-.ado-tableau { width: 100%; border-collapse: collapse; font-size: .85rem; }
-.ado-tableau th, .ado-tableau td { padding: .55rem .7rem; vertical-align: top; }
-.ado-tableau th { font-size: .72rem; letter-spacing: .05em; text-transform: uppercase; color: hsl(var(--muted-foreground)); background: hsl(var(--muted) / .5); text-align: left; }
-.ado-tableau tbody tr + tr td { border-top: 1px solid hsl(var(--border)); }
-.ado-tableau .ado-ligne--pareil td { background: hsl(var(--mint) / .1); }
-.ado-col-num { width: 2.2rem; color: hsl(var(--muted-foreground)); font-variant-numeric: tabular-nums; }
-.ado-col-verdict { width: 2.4rem; text-align: center; }
-.ado-pareil { color: hsl(var(--mint)); font-weight: 800; }
-.ado-different { color: hsl(var(--muted-foreground)); }
 /* Le retour a l'accueil est un lien qui porte la classe du bouton d'action. */
 .result-action-btn { text-decoration: none; }
-@media (max-width: 640px) {
-  .ado-duo-ligne { grid-template-columns: 4.2rem 1fr 2.8rem; font-size: .75rem; }
-  .ado-tableau { font-size: .8rem; }
-  .ado-tableau th, .ado-tableau td { padding: .45rem .5rem; }
-}
 
 /* ═══════════════════════════════════════════════════════════
    CARROUSELS DE L'ACCUEIL : LA COULEUR DE CHAQUE FAMILLE
@@ -13459,8 +13383,14 @@ img[src^="/bilan/apercu-"] { pointer-events: none; user-select: none; -webkit-us
    transform et opacity, depuis le script (Web Animations) ; la carte ne
    déborde pas, ce qui tombe hors d'elle est coupé. */
 .mg-outil { overflow: hidden; }
-.mg-titre { margin: 0 0 1.25rem; text-align: center; font-size: 1.3rem; font-weight: 700; }
-.mg-reglages { display: grid; gap: 1rem; margin-bottom: 1.25rem; }
+#mg-outil.mg-outil { --ink: 268 45% 27%; padding: 1rem 1rem 1.25rem; border: 3px solid hsl(var(--ink)); border-radius: 1.5rem; box-shadow: 5px 5px 0 hsl(var(--ink)); }
+.dark #mg-outil.mg-outil { --ink: 270 30% 62%; }
+.mg-titre { margin: 0 0 0.75rem; text-align: center; font-size: 1.25rem; font-weight: 800; }
+.mg-reglages { display: grid; grid-template-columns: 1fr auto; gap: 0.6rem; margin-bottom: 0.4rem; }
+.mg-reglages > :last-child { grid-column: 1 / -1; }
+.mg-reglages .mg-libelle { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.mg-reglages .mg-choix { flex-wrap: nowrap; gap: 0.35rem; }
+.mg-reglages .mg-option { padding: 0.45rem 0.7rem; font-size: 0.8125rem; }
 .mg-champ, .mg-groupe { display: grid; gap: 0.4rem; }
 .mg-libelle { font-size: 0.85rem; font-weight: 600; color: hsl(var(--muted-foreground)); }
 .mg-saisie { width: 100%; min-height: 2.75rem; padding: 0.55rem 0.85rem; font-size: 16px; border-radius: var(--radius); border: 1px solid hsl(var(--border)); background: hsl(var(--background)); color: hsl(var(--foreground)); }
@@ -14037,6 +13967,380 @@ img[src^="/bilan/apercu-"] { pointer-events: none; user-select: none; -webkit-us
 @media (prefers-reduced-motion: reduce) {
   .outil-fete svg,
   .outil .dn-anneau-trait { animation: none; }
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   L'écran de départ en affiche (24 décembre 2026, refonte de la
+   jouabilité : docs/jouabilite/REFONTE.md). Le test est juste sous le
+   titre de la page ; son écran de départ porte la photo de la page, les
+   deux personnages posés dessus, le titre, deux pastilles et le bouton,
+   le tout dans le premier écran d'un téléphone. Le texte et la photo qui
+   venaient avant passent après (.apres-test).
+   ═══════════════════════════════════════════════════════════════════ */
+.tete-test { padding: 0.85rem 0 1rem !important; min-height: 0 !important; }
+.tete-test .breadcrumb { margin-bottom: 0.5rem !important; }
+.tete-test h1 {
+  margin: 0 auto !important; max-width: 44rem;
+  font-size: clamp(1.4rem, 5.9vw, 2.5rem) !important; line-height: 1.16 !important;
+  text-wrap: balance;
+}
+.tete-test .preuve { margin: 0.55rem auto 0; }
+@media (min-width: 768px) {
+  .tete-test { padding: 1.5rem 0 1.35rem !important; }
+  .tete-test .breadcrumb { margin-bottom: 0.75rem !important; }
+  .tete-test .preuve { margin-top: 0.8rem; }
+}
+/* La preuve sociale, sur une seule ligne basse sous le titre. */
+.tete-test .preuve { padding: 0; gap: 0.6rem; background: none; border: 0; box-shadow: none; }
+.tete-test .preuve-bloc { gap: 0.35rem; }
+.tete-test .preuve-icone { width: 1.15rem; height: 1.15rem; }
+.tete-test .preuve-texte { flex-direction: row; align-items: baseline; gap: 0.3rem; }
+.tete-test .preuve-chiffre { font-size: 0.875rem; }
+.tete-test .preuve-legende { font-size: 0.8125rem; }
+.moteur-tete { padding-top: 0.35rem !important; margin-top: 0 !important; }
+/* Le fil d'Ariane tient sur une ligne : le nom de la page se coupe. */
+.tete-test .breadcrumb ol { flex-wrap: nowrap; max-width: 100%; }
+.tete-test .breadcrumb li { white-space: nowrap; }
+.tete-test .breadcrumb { overflow: hidden; max-width: 100%; }
+.tete-test .breadcrumb li:last-child { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.apres-test { padding: 1.5rem 0 2.25rem; }
+.apres-test p { text-align: left; }
+.apres-test .text-center { text-align: left; }
+@media (min-width: 768px) { .apres-test { padding: 2rem 0 2.75rem; } }
+
+.quiz-setup-screen.qd {
+  display: block; padding: 0 !important; overflow: hidden; max-width: 48rem;
+}
+.qd-scene { position: relative; height: 8.75rem; background: hsl(var(--primary) / .16); }
+.qd-scene--unie {
+  background: radial-gradient(circle at 22% 30%, hsl(var(--primary) / .42) 0, transparent 55%),
+    radial-gradient(circle at 80% 70%, hsl(var(--secondary) / .4) 0, transparent 58%), hsl(var(--primary) / .12);
+}
+.qd-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 42%; }
+/* La photo se fond dans la carte : le bas porte les deux personnages. */
+.qd-scene::after {
+  content: ''; position: absolute; inset: auto 0 0 0; height: 55%;
+  background: linear-gradient(to top, hsl(var(--card)) 6%, hsl(var(--card) / 0));
+}
+.qd-duo {
+  position: absolute; z-index: 1; left: 50%; bottom: -0.35rem; transform: translateX(-50%);
+  display: flex; align-items: flex-end; gap: 0.15rem;
+}
+.qd-duo .qc-masc { display: block; transform-origin: 50% 100%; animation: qdRespire 2.6s ease-in-out infinite; }
+.qd-duo .qc-masc--violet { animation-delay: -1.1s; }
+@keyframes qdRespire { 0%, 100% { transform: none; } 50% { transform: translateY(-3px) scale(1.02, .985); } }
+
+.qd-corps { display: flex; flex-direction: column; align-items: center; padding: 0.75rem 1.1rem 1.35rem; text-align: center; }
+.qd-corps > h2 {
+  width: auto !important; max-width: 30rem; margin: 0 0 0.35rem !important;
+  font-size: 1.3125rem !important; line-height: 1.25 !important; font-weight: 800; letter-spacing: -.01em; text-wrap: balance;
+}
+.qd-corps > h2 .quiz-setup-h2-txt { background: none !important; padding: 0; }
+.qd-corps > .qd-desc { width: auto !important; max-width: 27rem; margin: 0 0 0.75rem !important; font-size: 0.975rem; line-height: 1.45; color: hsl(var(--muted-foreground)); text-wrap: balance; }
+.qd .quiz-setup-meta { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; margin: 0 0 0.95rem !important; padding: 0 !important; background: none !important; border: 0 !important; }
+.qd-puce {
+  display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.32rem 0.7rem; border-radius: 999px;
+  background: hsl(var(--primary) / .12); color: hsl(var(--primary-texte)); font-size: 0.875rem; font-weight: 700; line-height: 1.2;
+}
+.quiz-setup-screen.qd .quiz-setup-start-btn {
+  width: 100%; max-width: 24rem !important; min-height: 3.5rem; margin: 0.35rem auto 0 !important;
+  font-size: 1.125rem !important; font-weight: 800;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .quiz-setup-screen.qd .quiz-setup-start-btn { animation: qdAppel 2.8s ease-in-out 1.2s infinite; }
+}
+@keyframes qdAppel { 0%, 72%, 100% { transform: none; } 80% { transform: scale(1.035) rotate(-.6deg); } 88% { transform: scale(1.02) rotate(.5deg); } }
+
+/* Les prénoms : une rangée, chacun derrière son personnage. */
+.qd .quiz-setup-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; width: 100%; max-width: 30rem; margin: 0 auto 0.85rem; padding: 0; }
+.qd .quiz-setup-grid--seul { grid-template-columns: 1fr; max-width: 20rem; }
+.qd .quiz-player-card { padding: 0.45rem !important; border-radius: 1rem; min-width: 0; }
+.qd .quiz-player-ligne { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; }
+.qd-avatar {
+  position: relative; display: grid; place-items: end center; width: 3.35rem; height: 3.1rem; flex: none;
+}
+.qd-avatar .qc-masc { display: block; }
+.qd-avatar-change {
+  position: absolute; right: -0.55rem; bottom: -0.1rem; display: grid; place-items: center; width: 1.35rem; height: 1.35rem; border-radius: 50%;
+  background: hsl(var(--card)); border: 1.5px solid hsl(var(--border)); color: hsl(var(--muted-foreground));
+}
+.qd-avatar-change svg { width: 0.8rem; height: 0.8rem; }
+.qd-avatar--saute .qc-masc { animation: qdSaute .38s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes qdSaute { 0% { transform: scale(.6) translateY(8px); } 60% { transform: translateY(-7px) scale(1.06); } 100% { transform: none; } }
+.quiz-engine.qd input.quiz-player-champ { width: 100%; min-width: 0; height: 2.85rem; padding: 0 0.6rem; text-align: center; font-weight: 700; }
+
+/* Un mode par touche : elle lance le test. */
+.qd-modes { display: grid; gap: 0.65rem; width: 100%; max-width: 26rem; margin: 0.15rem auto 0; }
+.qd-mode {
+  --qm: var(--primary);
+  display: grid; grid-template-columns: 3.1rem 1fr 1.5rem; align-items: center; gap: 0.7rem; width: 100%; padding: 0.7rem 0.85rem; text-align: left;
+  border: var(--qe-trait-i) solid hsl(var(--ink)); border-radius: 1.15rem; background: hsl(var(--qm) / .13); box-shadow: var(--qe-ombre-i) hsl(var(--ink));
+  transition: transform .14s ease, box-shadow .14s ease;
+}
+.qd-mode--2 { --qm: var(--secondary); }
+.qd-mode--3 { --qm: var(--celib); }
+.qd-mode--homme { --qm: var(--secondary); }
+.qd-mode--femme { --qm: var(--primary); }
+.qd-mode:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 hsl(var(--ink)); }
+@media (hover: hover) and (pointer: fine) { .qd-mode:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 hsl(var(--ink)); } }
+.qd-mode-picto { display: grid; place-items: center; min-height: 2.9rem; font-size: 1.75rem; line-height: 1; }
+.qd-mode-picto .qc-masc { display: block; }
+.qd-mode-corps { display: grid; gap: 0.1rem; min-width: 0; }
+.qd-mode-titre { font-family: 'Poppins', 'Inter', sans-serif; font-size: 1.0625rem; font-weight: 800; line-height: 1.2; }
+.qd-mode-desc { font-size: 0.875rem; line-height: 1.35; color: hsl(var(--muted-foreground)); }
+.qd-mode-meta { font-size: 0.8125rem; font-weight: 700; color: hsl(var(--primary-texte)); }
+.qd-mode-fleche { color: hsl(var(--foreground)); }
+.qd-mode-fleche svg { width: 1.4rem; height: 1.4rem; }
+
+/* La longueur : des touches côte à côte. */
+.qd-longueur { width: 100%; max-width: 30rem; margin: 0 auto 0.9rem; }
+.qd-longueur-titre { margin: 0 0 0.4rem; font-size: 0.9rem; font-weight: 700; }
+.qd-longueur-choix { display: flex; justify-content: center; gap: 0.5rem; }
+.qd-longueur-btn {
+  flex: 1 1 0; max-width: 11rem; padding: 0.5rem 0.4rem; border-radius: 0.9rem; border: 2px solid hsl(var(--border)); background: hsl(var(--card));
+  font-size: 0.9rem; line-height: 1.25; color: hsl(var(--muted-foreground));
+}
+.qd-longueur-btn strong { font-size: 1.05rem; color: hsl(var(--foreground)); }
+.qd-longueur-nom { display: block; font-size: 0.78rem; }
+.qd-longueur-btn.est-choisi { border-color: hsl(var(--primary)); background: hsl(var(--primary) / .12); color: hsl(var(--primary-texte)); font-weight: 700; }
+.qd-longueur-btn.est-choisi strong { color: hsl(var(--primary-texte)); }
+
+/* Sous le bouton : la mise en garde et le mode à distance, en petit. */
+.qd .quiz-setup-note { max-width: 27rem; margin: 0.95rem auto 0 !important; padding: 0 !important; background: none !important; border: 0 !important; box-shadow: none !important; text-align: center; }
+.qd .quiz-setup-note p { margin: 0 0 0.2rem; font-size: 0.8125rem !important; line-height: 1.45; font-weight: 400; font-style: normal; color: hsl(var(--muted-foreground)); }
+.qd .salon-zone { width: 100%; max-width: 26rem; margin: 0.9rem auto 0 !important; padding: 0 !important; background: none !important; border: 0 !important; box-shadow: none !important; }
+.qd .salon-interrupteur-ligne { justify-content: center; gap: 0.5rem; }
+.qd .salon-interrupteur { flex: 0 1 auto; }
+.qd .salon-libelle { flex: 0 1 auto; font-size: 0.9rem; font-weight: 600; }
+.qd .quiz-modes-retour { margin-top: 0.9rem; }
+.qd-direct { min-height: 22rem; }
+
+/* L'affiche posée par la page avant que le moteur arrive (quiz-loading.ejs) :
+   la même place et la même photo, pour que rien ne bouge. */
+.qd--attente .qd-corps { min-height: 14.5rem; justify-content: center; }
+
+@media (min-width: 768px) {
+  .quiz-setup-screen.qd { display: grid; grid-template-columns: 340px 1fr; min-height: 25rem; text-align: center; }
+  .qd-scene { height: auto; min-height: 25rem; }
+  .qd-scene::after { inset: 0 0 0 auto; width: 34%; height: 100%; background: linear-gradient(to left, hsl(var(--card)) 2%, hsl(var(--card) / 0)); }
+  .qd-photo { object-position: center; }
+  .qd-duo { bottom: 0.75rem; }
+  .qd-duo .qc-masc { height: auto; width: 6.1rem; }
+  .qd-corps { justify-content: center; padding: 1.75rem 1.75rem 1.75rem 0.85rem; }
+  .qd-corps > h2 { font-size: 1.625rem !important; }
+  .qd-corps > .qd-desc { font-size: 1.03rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .qd-duo .qc-masc, .qd-avatar--saute .qc-masc { animation: none; }
+}
+
+/* ── L'écran de question, commun à tous les tests (ecranQuestion) ── */
+.qd--attente h2 { font-family: 'Poppins', 'Inter', sans-serif; }
+.qd-scene--dessin .qd-photo { object-position: center 30%; }
+.qd-scene--dessin::after { height: 26%; }
+.qd-question { margin: 0 0 0.6rem; font-size: 1rem; font-weight: 700; color: hsl(var(--muted-foreground)); }
+.qd-note { max-width: 25rem; margin: 0.8rem auto 0 !important; font-size: 0.8125rem; line-height: 1.4; color: hsl(var(--muted-foreground)); }
+.qd-modes--genre { grid-template-columns: 1fr 1fr; max-width: 24rem; margin-bottom: 0.9rem; }
+.qd-modes--genre .qd-mode { grid-template-columns: 1fr; justify-items: center; gap: 0.15rem; padding: 0.7rem 0.5rem 0.8rem; text-align: center; }
+.qd-modes--genre + .quiz-setup-meta { margin-bottom: 0 !important; }
+.qd-mode { grid-template-columns: 5rem 1fr 1.5rem; min-height: 4.6rem; }
+.qd-mode-picto { display: flex; align-items: flex-end; justify-content: center; gap: 0; min-height: 2.9rem; }
+.qd-mode-ligne { font-size: 0.9rem; line-height: 1.3; color: hsl(var(--muted-foreground)); }
+@media (max-width: 479.98px) {
+  .qd-modes:not(.qd-modes--genre) .qd-mode { grid-template-columns: 4.4rem 1fr 1.1rem; gap: 0.55rem; padding: 0.65rem 0.6rem; }
+  .qd-mode-fleche svg { width: 1.1rem; height: 1.1rem; }
+  .qd-mode-ligne { font-size: 0.8125rem; }
+}
+
+.quiz-engine.qz { padding-bottom: 1.1rem; }
+.qz .quiz-progress-wrapper { margin-bottom: 0.9rem; }
+.qz-question { max-width: 34rem; margin: 0 auto 1.1rem !important; text-align: center; }
+.qz-sur, .qz-badge { margin: 0 auto 0.4rem; text-align: center; font-size: 0.875rem; font-weight: 700; color: hsl(var(--primary-texte)); }
+.qz-remarque { max-width: 32rem; margin: -0.4rem auto 1rem; text-align: center; font-size: 0.875rem; color: hsl(var(--muted-foreground)); }
+.qz-reponses { display: grid; gap: 0.55rem; }
+.qz .quiz-option { margin-bottom: 0; }
+/* Un long mot allemand se coupe au lieu de sortir de sa carte (360 px). */
+.qz-reponses .quiz-option > span:last-child { overflow-wrap: anywhere; hyphens: auto; }
+.qz-reponses .quiz-option.est-deja { border-color: hsl(var(--primary)); background: hsl(var(--primary) / .08); }
+.qz-reponses.est-repondu { pointer-events: none; }
+.qz-reponses.est-repondu .quiz-option:not(.selected) { opacity: 0.45; }
+.qz-reponses .quiz-option.selected .quiz-option-letter { animation: qzPop .3s cubic-bezier(.3, 1.7, .5, 1); }
+@keyframes qzPop { 0% { transform: scale(.7); } 60% { transform: scale(1.25); } 100% { transform: none; } }
+.qz-nav { display: flex; justify-content: space-between; gap: 0.75rem; margin-top: 0.85rem; }
+.qz-nav-btn {
+  min-height: 2.6rem; padding: 0.35rem 0.75rem; border-radius: 999px; font-size: 0.9rem; font-weight: 600; color: hsl(var(--muted-foreground));
+}
+.qz-nav-btn:hover { color: hsl(var(--foreground)); background: hsl(var(--muted) / .6); }
+
+/* Le mot du personnage sur la barre. */
+.qc-masc-marcheur { overflow: visible; }
+.qz-mot {
+  position: absolute; left: calc(100% + 2px); bottom: 14px; padding: 0.22rem 0.6rem; border-radius: 0.8rem 0.8rem 0.8rem 0.15rem; white-space: nowrap;
+  background: hsl(var(--primary-texte)); color: #fff; font-size: 0.8125rem; font-weight: 700; line-height: 1.25; transform-origin: 0 100%;
+  animation: qzMot 2.4s ease both;
+}
+.qz-mot--gauche { left: auto; right: calc(100% + 2px); border-radius: 0.8rem 0.8rem 0.15rem 0.8rem; transform-origin: 100% 100%; }
+@keyframes qzMot { 0% { opacity: 0; transform: scale(.4); } 12% { opacity: 1; transform: scale(1.06); } 18%, 86% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+.dark .qz-mot { color: hsl(var(--background)); }
+
+.qz-eclats { position: fixed; z-index: 60; width: 0; height: 0; pointer-events: none; }
+.qz-eclats span { position: absolute; font-size: 1.1rem; line-height: 1; will-change: transform, opacity; }
+
+/* À deux : la bulle du premier à gauche, celle du second à droite. */
+.qz-t--rose { --qzc: var(--primary); }
+.qz-t--violet { --qzc: var(--secondary); }
+.qz-t--est-fonce, .qz-t--rose.est-fonce { --qzc: 335 60% 42%; }
+.qz-t--violet.est-fonce { --qzc: 268 45% 34%; }
+.dark .qz-t--rose.est-fonce { --qzc: 335 70% 78%; }
+.dark .qz-t--violet.est-fonce { --qzc: 268 60% 80%; }
+.qz-tete { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: end; gap: 0.4rem; margin-bottom: 0.55rem; }
+.qz-joueur { display: flex; align-items: center; gap: 0.35rem; min-width: 0; opacity: 0.62; transition: opacity .2s ease; }
+.qz-joueur--d { flex-direction: row-reverse; text-align: right; }
+.qz-joueur.est-au-tour, .est-complet .qz-joueur { opacity: 1; }
+.qz-joueur-perso { flex: none; display: block; }
+.qz-joueur-perso .qc-masc { display: block; }
+.qz-joueur.est-au-tour .qz-joueur-perso { animation: qzTour 1.1s ease-in-out infinite; }
+.qz-joueur.est-content .qz-joueur-perso { animation: qdSaute .45s cubic-bezier(.3, 1.6, .5, 1) 2; }
+@keyframes qzTour { 0%, 100% { transform: none; } 50% { transform: translateY(-4px); } }
+.qz-joueur-nom { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 800; font-size: 0.95rem; color: hsl(var(--qzc-texte, var(--foreground))); }
+.qz-etat { min-width: 0; padding-bottom: 0.35rem; font-size: 0.875rem; line-height: 1.25; text-align: center; color: hsl(var(--muted-foreground)); }
+.qz-etat strong { color: hsl(var(--foreground)); }
+/* Avec un score à côté des prénoms, la consigne passe dessous : au milieu, elle
+   coupait les prénoms (« Spi... »). */
+.qz-tete--points { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.qz-tete--points .qz-etat { grid-column: 1 / -1; order: 3; padding: 0; min-height: 1.2rem; }
+.qz-ligne { display: grid; grid-template-columns: 2.9rem minmax(0, 1fr) 2.9rem; align-items: center; gap: 0.45rem; margin-bottom: 0.5rem; }
+.qz-ligne .quiz-option.qz-texte { justify-content: center; min-height: 3.1rem; padding: 0.6rem 0.75rem !important; text-align: center; font-size: 0.975rem; line-height: 1.32; }
+.qz-ligne .quiz-option.qz-texte > span { width: 100%; text-align: center; overflow-wrap: anywhere; hyphens: auto; }
+/* Changer de mode en pleine partie la ferait perdre. */
+html.en-partie .quiz-modes-retour { display: none !important; }
+.qz-ligne .quiz-option.qz-texte::after, .qz-ligne .quiz-option.qz-texte::before { display: none; }
+.qz-bulle {
+  position: relative; display: grid; place-items: center; width: 2.9rem; height: 2.9rem; border-radius: 50%;
+  border: 2.5px dashed hsl(var(--qzc) / .55); background: hsl(var(--qzc) / .07);
+  transition: transform .16s cubic-bezier(.3, 1.6, .5, 1), background-color .16s ease, opacity .16s ease;
+}
+.qz-bulle > span { display: grid; place-items: center; opacity: 0; transform: scale(.3); transition: transform .22s cubic-bezier(.3, 1.7, .5, 1), opacity .12s ease; }
+.qz-bulle .qc-masc { display: block; }
+.qz-bulle:active { transform: scale(.88); }
+.qz-bulle.est-choisie { border-style: solid; border-color: hsl(var(--qzc)); background: hsl(var(--qzc) / .24); }
+.qz-bulle.est-choisie > span { opacity: 1; transform: none; }
+.qz-bulle.est-eteinte { opacity: 0.38; }
+.qz-ligne.est-commune .qz-texte { border-color: hsl(var(--primary)); background: hsl(var(--primary) / .12); }
+.qz-ligne--nsp { margin-top: 0.15rem; }
+.qz-ligne--nsp .quiz-option.qz-texte { min-height: 2.5rem; padding: 0.35rem 0.75rem !important; border-style: dashed; font-size: 0.9rem; color: hsl(var(--muted-foreground)); background: transparent; }
+.qz-ligne--nsp .qz-bulle { width: 2.4rem; height: 2.4rem; justify-self: center; }
+/* Le mot qui suit les deux réponses ; sa place est gardée, rien ne bouge. */
+.qz-verdict { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.6rem; min-height: 2.75rem; margin-top: 0.35rem; text-align: center; }
+.qz-aide { max-width: 24rem; font-size: 0.8125rem; line-height: 1.35; color: hsl(var(--muted-foreground)); }
+.qz-mot-verdict { font-family: 'Poppins', 'Inter', sans-serif; font-size: 1.1rem; font-weight: 800; animation: qzPop .32s cubic-bezier(.3, 1.6, .5, 1); }
+.qz-mot-verdict.est-pareil { color: hsl(var(--primary-texte)); }
+.qz-mot-verdict.est-different { color: hsl(var(--secondary-texte)); }
+.qz-suivante { padding: 0.45rem 0.95rem; border-radius: 999px; background: hsl(var(--foreground)); color: hsl(var(--background)); font-size: 0.9rem; font-weight: 700; }
+@media (min-width: 640px) {
+  .qz-ligne { grid-template-columns: 3.3rem minmax(0, 1fr) 3.3rem; gap: 0.75rem; }
+  .qz-bulle { width: 3.3rem; height: 3.3rem; }
+  .qz-joueur-nom { font-size: 1.05rem; }
+}
+
+/* Trois réactions côte à côte ; des prénoms en grille ; vrai ou faux. */
+.qz-reponses--reactions { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; max-width: 30rem; margin: 0 auto; }
+.qz-reponses--reactions .quiz-option { flex-direction: column; justify-content: center; gap: 0.3rem; padding: 0.9rem 0.3rem; text-align: center; font-weight: 700; }
+.qz-reponses--reactions .quiz-option::after { display: none; }
+.qz-reponses--reactions .quiz-option-letter { width: auto; height: auto; border: 0; background: none; box-shadow: none; font-size: 2.3rem; line-height: 1.15; }
+.qz-reponses--joueurs { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 34rem; margin: 0 auto; }
+.qz-reponses--joueurs .quiz-option { justify-content: flex-start; font-weight: 700; }
+.qz-reponses--joueurs .quiz-option::after { display: none; }
+.qz-reponses--joueurs .quiz-option > span:last-child { overflow: hidden; text-overflow: ellipsis; }
+.qz-reponses--joueurs .quiz-option:last-child:nth-child(odd) { grid-column: 1 / -1; justify-content: center; }
+.qz-reponses--reactions .quiz-option, .qz-reponses--joueurs .quiz-option { margin: 0 !important; height: 100%; }
+.qz-aide--seule { margin: 0.8rem auto 0; text-align: center; }
+.qz-legende { margin: 0.15rem 0 0.9rem; font-weight: 600; color: hsl(var(--muted-foreground)); }
+.qz--carte .qz-question { min-height: 5.2rem; display: grid; place-content: center; font-size: clamp(1.25rem, 5.2vw, 1.65rem); }
+.qz-vf { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; max-width: 28rem; margin: 0 auto; }
+.qz-vf .quiz-tf-btn { padding: 1.1rem 0.75rem; }
+.qz-vf-suite { text-align: center; }
+.qz-vf-suite.est-ouverte { animation: qzMonte .28s ease-out; }
+@keyframes qzMonte { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.qz-vf-verdict { margin: 0.9rem 0 0.35rem; font-size: 1.1rem; font-weight: 800; }
+.qz-vf-verdict.est-juste { color: hsl(150 60% 30%); }
+.qz-vf-verdict.est-faux { color: hsl(var(--primary-texte)); }
+.dark .qz-vf-verdict.est-juste { color: hsl(150 55% 65%); }
+.qz-vf-exp { max-width: 34rem; margin: 0 auto 0.9rem; font-size: 0.975rem; line-height: 1.5; }
+.qz-suivante--grande { padding: 0.75rem 1.6rem; font-size: 1.05rem; }
+
+/* Deux cartes face à face : tu préfères, je n'ai jamais. */
+.quiz-option-perso { width: auto !important; height: auto !important; border: 0 !important; background: none !important; box-shadow: none !important; }
+.quiz-option-perso .qc-masc { display: block; }
+.qz-deux.qz-deux--duel .qz-ligne .quiz-option.qz-texte { min-height: 5.4rem; font-size: 1.08rem; font-weight: 700; }
+.qz-deux--duel .qz-ligne:nth-of-type(2) .qz-texte { background: hsl(var(--primary) / .1); }
+.qz-deux--duel .qz-ligne:nth-of-type(3) .qz-texte { background: hsl(var(--secondary) / .1); }
+.qz-reponses--duel { gap: 0.8rem; max-width: 34rem; margin: 0 auto; }
+.qz-reponses--duel .quiz-option { min-height: 6.4rem; justify-content: center; text-align: center; font-size: 1.15rem; font-weight: 700; }
+.qz-reponses--duel .quiz-option .quiz-option-letter, .qz-reponses--duel .quiz-option::after { display: none; }
+.qz-reponses--duel .quiz-option { margin: 0 !important; }
+.qz-reponses--duel .quiz-option > span:last-child { flex: 1; width: 100%; }
+.qz-reponses--duel .quiz-option:first-child { background: hsl(var(--primary) / .12); }
+.qz-reponses--duel .quiz-option:last-child { background: hsl(var(--secondary) / .12); }
+.qz--preferes .qz-question { color: hsl(var(--primary-texte)); font-size: clamp(1.5rem, 6.4vw, 1.9rem); }
+.pf-liste { max-width: 34rem; margin: 0 auto 1rem; text-align: left; }
+.pf-liste { margin-top: 1.1rem; }
+.pf-duel { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.6rem; }
+.pf-cote { padding: 0.6rem 0.75rem; border-radius: 0.9rem; background: hsl(var(--qzc) / .1); font-size: 0.95rem; line-height: 1.35; }
+.pf-cote b { display: block; color: hsl(var(--qzc)); font-size: 0.8125rem; }
+.pf-choix { margin: 0; padding: 0.5rem 0; border-top: 1px solid hsl(var(--border)); }
+@media (min-width: 640px) { .qz-reponses--duel { grid-template-columns: 1fr 1fr; } .qz-reponses--duel .quiz-option { min-height: 9rem; } }
+
+/* C'est un 10 mais : chacun fait glisser son personnage. */
+.qd .dixm-choix { margin: 0.25rem auto 0.9rem; }
+.dixm-moyennes { margin-top: 1rem; }
+.dixm-curseurs { display: grid; gap: 0.85rem; max-width: 34rem; margin: 0 auto; }
+.dixm-curseur { --n: 5; display: grid; grid-template-columns: 1fr auto; align-items: end; row-gap: 0.1rem; padding: 0.6rem 0.9rem 0.75rem; border-radius: 1.1rem; background: hsl(var(--qzc) / .1); }
+.dixm-curseur-nom { align-self: start; text-align: left; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dixm-curseur-note { position: relative; z-index: 1; min-width: 2.6rem; font-family: 'Poppins', 'Inter', sans-serif; font-size: 1.7rem; font-weight: 800; line-height: 1; text-align: right; color: hsl(var(--qzc)); }
+.dixm-piste { position: relative; grid-column: 1 / -1; height: 3.35rem; margin: -0.35rem 1.35rem 0; }
+.dixm-piste::before, .dixm-piste-plein { content: ''; position: absolute; left: -1.35rem; right: -1.35rem; bottom: 0.3rem; height: 0.6rem; border-radius: 999px; background: hsl(var(--foreground) / .13); }
+.dixm-piste-plein { right: auto; width: calc(1.35rem + (100%) * var(--n) / 10); background: hsl(var(--qzc)); opacity: .85; }
+.dixm-curseur:not(.est-note) .dixm-piste-plein { opacity: .3; }
+.dixm-tete { position: absolute; bottom: 0.15rem; left: calc(100% * var(--n) / 10); width: 2.9rem; margin-left: -1.45rem; pointer-events: none; filter: drop-shadow(0 3px 5px hsl(280 40% 20% / .25)); }
+.dixm-tete .qc-masc { display: block; width: 100%; height: auto; }
+.dixm-curseur:not(.est-note) .dixm-tete { animation: dixmHesite 1.7s ease-in-out infinite; }
+.dixm-champ { position: absolute; inset: 0 -1.35rem; width: calc(100% + 2.7rem); height: 100%; margin: 0; opacity: 0; cursor: pointer; touch-action: pan-y; }
+.dixm-piste:focus-within::before { box-shadow: 0 0 0 3px hsl(var(--ring)); }
+@keyframes dixmHesite { 0%, 100% { transform: translateX(-6px); } 50% { transform: translateX(6px); } }
+@media (prefers-reduced-motion: reduce) { .dixm-curseur:not(.est-note) .dixm-tete, .qz-vf-suite.est-ouverte { animation: none; } }
+
+/* Les jeux de devinettes : le score à côté du prénom, le duel de la fin. */
+.qz-joueur-pts { flex: none; min-width: 1.65rem; padding: 0.1rem 0.4rem; border-radius: 999px; background: hsl(var(--foreground)); color: hsl(var(--background)); font-size: 0.875rem; font-weight: 800; text-align: center; }
+.kq .qz-question { font-size: clamp(1.3rem, 5.4vw, 1.75rem); margin: 0.35rem auto 1.4rem !important; }
+.kq .qz-sur { margin-top: 0.5rem; }
+.qz-duel { display: flex; justify-content: center; align-items: flex-end; gap: 1.75rem; margin: 0.25rem auto 1rem; }
+.qz-duel-joueur { display: grid; justify-items: center; gap: 0.1rem; min-width: 6.5rem; }
+.qz-duel-perso .qc-masc { display: block; }
+.qz-duel-joueur.est-gagnant .qz-duel-perso { animation: qdSaute .55s cubic-bezier(.3, 1.6, .5, 1) 4; }
+.qz-duel-pts { font-family: 'Poppins', 'Inter', sans-serif; font-size: 2.4rem; line-height: 1.1; }
+.qz-duel-nom { max-width: 9rem; overflow: hidden; text-overflow: ellipsis; font-weight: 700; }
+.kq-demander { max-width: 32rem; margin: 0 auto 1rem; padding: 1rem 1.1rem; border-radius: 1.1rem; background: hsl(var(--primary) / .09); text-align: left; }
+.kq-demander-titre { margin: 0 0 0.5rem; font-size: 1.1rem; font-weight: 800; }
+.kq-demander ul { display: grid; gap: 0.45rem; margin: 0; padding: 0; list-style: none; }
+.kq-demander li { position: relative; padding-left: 1.5rem; line-height: 1.4; }
+.kq-demander li::before { content: '💬'; position: absolute; left: 0; font-size: 0.95rem; }
+
+/* Le premier résultat, à mi-parcours. */
+.qz-etape { padding: 1.15rem 1.1rem 1.4rem; text-align: center; }
+.qz-etape-sur { display: inline-block; margin: 0 auto 0.65rem; padding: 0.3rem 0.8rem; border-radius: 999px; background: hsl(var(--primary) / .12); color: hsl(var(--primary-texte)); font-size: 0.875rem; font-weight: 700; }
+.qz-etape-score { margin: 0 auto 0.35rem; }
+.qz-etape-score .score-ring-wrap { margin-bottom: 0.25rem; }
+.qz-etape-titre { max-width: 28rem; margin: 0 auto 0.4rem; font-family: 'Poppins', 'Inter', sans-serif; font-size: 1.35rem; font-weight: 800; line-height: 1.25; text-wrap: balance; }
+.qz-etape-texte { max-width: 26rem; margin: 0 auto 0.9rem; font-size: 0.975rem; line-height: 1.45; color: hsl(var(--muted-foreground)); }
+.quiz-engine .qz-etape-continuer { width: 100%; max-width: 24rem; min-height: 3.5rem; margin: 0 auto; border: var(--qe-trait-i) solid hsl(var(--ink)) !important; border-radius: 999px !important; box-shadow: var(--qe-ombre-i) hsl(var(--ink)) !important; font-size: 1.1rem !important; font-weight: 800; }
+.qz-etape-finir { display: block; margin: 0.8rem auto 0; padding: 0.55rem 0.9rem; font-size: 0.975rem; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; color: hsl(var(--foreground)); }
+.qz-etape-ailleurs { margin: 1.35rem auto 0.7rem; font-size: 0.9rem; font-weight: 700; color: hsl(var(--muted-foreground)); }
+.qz-note-courte { margin: 0.25rem auto 0.6rem !important; font-size: 0.875rem; text-align: center; color: hsl(var(--muted-foreground)); }
+
+@media (prefers-reduced-motion: reduce) {
+  .qz-joueur-perso, .qz-mot-verdict, .qz-reponses .quiz-option.selected .quiz-option-letter { animation: none !important; }
+  .qz-mot { animation: none; }
 }
 
 /* ═══════════════════════════════════════════════════════════════════

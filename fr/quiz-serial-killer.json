@@ -11,7 +11,7 @@
     "title": "Comment marche ce quiz",
     "intro": "C'est un quiz de personnalité déguisé pour Halloween. Il ne cherche pas à savoir si tu es dangereux, il regarde des traits de caractère très ordinaires, le charme, la patience, la solitude, le goût des énigmes, le besoin de tout contrôler, à travers des situations de soir d'Halloween. Et il les grossit jusqu'à la caricature.",
     "p1": "Les questions sont des scènes. Par exemple : « Un inspecteur frappe à ta porte et pose des questions sur le quartier. » ou « Le cimetière, à minuit, sur un pari. ». Chaque réponse pèse sur un ou deux des huit portraits du quiz, et le portrait qui a reçu le plus de points l'emporte.",
-    "p2": "Seul(e), tu réponds aux quinze questions et tu découvres ton portrait, avec les trois traits qui ressortent le plus de tes réponses. À deux, le premier répond à toute la série, passe le téléphone, et le second répond à son tour sans voir les réponses du premier. Les deux portraits s'affichent ensuite côte à côte, avec le nombre de réponses identiques.",
+    "p2": "Seul(e), tu réponds aux quinze questions et tu découvres ton portrait, avec les trois traits qui ressortent le plus de tes réponses. À deux, la même question s'affiche pour vous deux et chacun touche sa réponse de son côté de l'écran. Les deux portraits s'affichent ensuite côte à côte, avec le nombre de réponses identiques.",
     "p3": "Si vous n'êtes pas au même endroit, le mode à distance permet de répondre chacun sur son téléphone : une personne crée la partie, l'autre rejoint avec le code, et vous voyez vos deux réponses après chaque question."
   },
   "section2": {
@@ -49,7 +49,7 @@
     "faq1Q": "Le quiz est-il fait pour être pris au sérieux ?",
     "faq1A": "Non. C'est un jeu d'Halloween. Il mesure des traits de caractère ordinaires (le charme, la patience, la curiosité, la colère) et les associe à un portrait très caricatural. Personne n'est dangereux parce qu'il tombe sur le Zodiac.",
     "faq2Q": "Peut-on le faire à deux ?",
-    "faq2A": "Oui. Le premier répond à toute la série, puis passe le téléphone au second. Les deux portraits s'affichent à la fin. Et si vous n'êtes pas ensemble, le mode à distance permet de jouer chacun sur son téléphone.",
+    "faq2A": "Oui. À deux, la même question s'affiche pour vous deux et chacun touche sa réponse de son côté de l'écran. Les deux portraits s'affichent à la fin. Et si vous n'êtes pas ensemble, le mode à distance permet de jouer chacun sur son téléphone.",
     "faq3Q": "Comment le résultat est-il calculé ?",
     "faq3A": "Chaque réponse donne un ou deux points à un ou deux des huit portraits. À la fin, chaque portrait est ramené au maximum qu'il pouvait recevoir, et celui qui a le pourcentage le plus haut l'emporte. Les trois traits les plus présents s'affichent en jauges sous le résultat.",
     "faq4Q": "Pourquoi ces huit tueurs et pas d'autres ?",

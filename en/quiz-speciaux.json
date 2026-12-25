@@ -64,7 +64,7 @@
   },
   "section3": {
     "title": "How to play",
-    "p1": "All these quizzes play the same way. Together, the first person answers all the questions and then passes the phone. The second person answers without seeing the first one's answers. You can also play on your own.",
+    "p1": "All these quizzes work the same way. With two players, each question shows up once and you each tap your answer on your side of the screen. You can also play on your own.",
     "p2": "In the quizzes about your future together and in the Christmas ones, you get a single result for your couple. The quiz also gives you the list of questions where you don't agree. In the Halloween quizzes, each of you gets your own result. They also have a remote mode so you can each play on your own phone.",
     "p3": "You don't have an account to create and there's nothing to install. Your answers aren't saved, they stay on your phone."
   },
@@ -79,7 +79,7 @@
     "q4": "Are there Christmas quizzes?",
     "a4": "Yes, there are two. “Naughty or nice?” tells you which of Santa's lists your couple is on and who is the nicer one. The Christmas characters quiz gives you the duo you make, for example Santa and Mrs. Claus. They're at the top of this page from mid-November to the end of December.",
     "q5": "Can you play remotely?",
-    "a5": "Yes, for the Halloween quizzes. One of you creates the game and the other joins with a code. Then you each answer on your own phone. The other quizzes are played on a single phone that you pass to each other."
+    "a5": "Yes, for the Halloween quizzes. One of you creates the game and the other joins with a code. Then you each answer on your own phone. The other quizzes are played on a single phone, each on your own side of the screen."
   },
   "jsonLd": {
     "name": "Fun quizzes for couples"
@@ -92,7 +92,7 @@
     },
     "vous": {
       "titre": "Your relationship",
-      "intro": "These quizzes are about your relationship as it is today, for example who decides at your place. You can take them on your own or take turns on the same phone."
+      "intro": "These quizzes are about your relationship as it is today, for example who makes the decisions at home. You can take them on your own or together on the same screen."
     }
   }
 }

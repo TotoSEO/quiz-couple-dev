@@ -8,7 +8,7 @@
   "outil": {
     "titre": "Votre marguerite",
     "prenom": "Le prénom de la personne (facultatif)",
-    "prenomExemple": "Par exemple : Léa",
+    "prenomExemple": "Son prénom",
     "pronom": "Il ou elle ?",
     "version": "La formule",
     "consigne": "Touchez un pétale pour commencer.",

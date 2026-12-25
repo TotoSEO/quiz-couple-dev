@@ -2,7 +2,7 @@
   "hero": {
     "badge": "Free • No signup • 5 min",
     "title": "Relationship test: how strong is your relationship?",
-    "description": "A free 20-question relationship test to see how solid you are as a couple. Together on one phone or each in turn, pick the format you want to play.",
+    "description": "A free 20-question relationship test to see how solid you are as a couple, on your own or together on the same screen. You get a first result after ten.",
     "duration": "5 minutes",
     "players": "2 players",
     "questions": "20 questions",
@@ -17,7 +17,7 @@
     "plus": [
       {
         "titre": "A relationship test to take together, even long distance",
-        "texte": "<p>The test is taken by two people, but not necessarily in the same place. On a single phone, you can answer together with one voice, or take turns so that each of you gets your own score. And if you're far apart, the remote mode lets each of you answer on your own phone: one creates the game, the other joins with a code, and your two answers appear side by side at each question.</p>"
+        "texte": "<p>You can take the test on your own, or together with a score each. Together, each question shows up once: one of you taps an answer on the left of the screen, the other on the right. And if you're far apart, remote mode lets you each answer on your own phone: one creates the game, the other joins with a code, and both your answers show side by side on every question.</p>"
       }
     ]
   },
@@ -157,16 +157,16 @@
     "card4Text": "Beyond the score, it's a playful and intimate moment to share as a couple.",
     "howTitle": "How does our relationship test work?",
     "step1Title": "Enter your names",
-    "step1Text": "Choose your mode: SOLO together on one phone, or DUO each in turn",
-    "step2Title": "Answer in turns",
+    "step1Text": "On your own, or together with your names and a score each",
+    "step2Title": "Answer, on the same screen if there are two of you",
     "step2Text": "Answer the 20 questions, drawn to cover all five pillars",
     "step3Title": "Discover your score",
-    "step3Text": "Get your level across ten bands, a breakdown of five pillars, and a score each in DUO mode",
+    "step3Text": "Get your level across ten bands, a breakdown of five pillars, and a score each if there are two of you",
     "faqTitle": "Frequently asked questions about the relationship test",
     "faq1Q": "Is this relationship test really free?",
     "faq1A": "Yes, this relationship test is 100% free with no signup required. You can retake it as many times as you like to track how your relationship evolves.",
     "faq2Q": "How long does the couple test take?",
-    "faq2A": "The couple test takes about 5 minutes. It has 20 questions, which you can work through together in SOLO mode or each in turn in DUO mode.",
+    "faq2A": "Allow about three minutes on your own, a little more together. The test has 20 questions and gives a first result after ten: you can stop there, or finish for a more precise score.",
     "faq3Q": "How is the couple test score calculated?",
     "faq3A": "Each question carries a weight matching how much it says about a couple's solidity, and each answer a value matching what it reveals. The final score is what your answers earn against the total available, shown as a percentage and then placed on one of ten bands.",
     "faq4Q": "My score is low, should I be worried?",

@@ -2,7 +2,7 @@
   "hero": {
     "badge": "Kostenlos • Ohne Anmeldung • 5 Min",
     "title": "Partnertest: Wie stark ist eure Beziehung?",
-    "description": "20 Fragen, um zu messen, wie stabil eure Beziehung ist. Zu zweit an einem Handy oder abwechselnd, wählt das Format, das ihr spielen wollt.",
+    "description": "20 Fragen, um zu messen, wie stabil eure Beziehung ist, allein oder zu zweit auf demselben Bildschirm. Ein erstes Ergebnis gibt es nach zehn.",
     "duration": "5 Minuten",
     "players": "2 Spieler",
     "questions": "20 Fragen",
@@ -17,7 +17,7 @@
     "plus": [
       {
         "titre": "Ein Partnertest zu zweit, auch in der Fernbeziehung",
-        "texte": "<p>Der Test wird zu zweit gemacht, aber nicht unbedingt am selben Ort. Auf einem einzigen Handy könnt ihr gemeinsam mit einer Stimme antworten oder abwechselnd, damit jeder sein eigenes Ergebnis bekommt. Und wenn ihr weit voneinander entfernt seid, lässt euch der Fernmodus jeweils auf dem eigenen Handy antworten: Einer erstellt das Spiel, der andere tritt mit einem Code bei, und eure beiden Antworten erscheinen bei jeder Frage nebeneinander.</p>"
+        "texte": "<p>Ihr könnt den Test allein machen oder zu zweit, mit einem Wert für jeden. Zu zweit erscheint jede Frage nur einmal: Einer tippt seine Antwort links auf dem Bildschirm an, der andere rechts. Und wenn ihr weit voneinander entfernt seid, antwortet im Fernmodus jeder am eigenen Handy: Einer erstellt das Spiel, der andere kommt mit einem Code dazu, und eure beiden Antworten stehen bei jeder Frage nebeneinander.</p>"
       }
     ]
   },
@@ -157,16 +157,16 @@
     "card4Text": "Über das Ergebnis hinaus ist es ein spielerischer und vertrauter Moment, den ihr zu zweit teilt.",
     "howTitle": "Wie funktioniert unser Paartest?",
     "step1Title": "Gebt eure Namen ein",
-    "step1Text": "Wählt den Modus: SOLO zu zweit an einem Handy oder DUO abwechselnd",
-    "step2Title": "Antwortet abwechselnd",
+    "step1Text": "Allein, oder zu zweit mit euren Vornamen und einem Wert für jeden",
+    "step2Title": "Antwortet, zu zweit auf demselben Bildschirm",
     "step2Text": "Beantwortet die 20 Fragen, gezogen über alle fünf Säulen",
     "step3Title": "Entdeckt euer Ergebnis",
-    "step3Text": "Erhaltet euer Niveau auf zehn Stufen, die Aufschlüsselung in fünf Säulen und im DUO-Modus ein Ergebnis pro Person",
+    "step3Text": "Erhaltet euer Niveau auf zehn Stufen, die Aufschlüsselung in fünf Säulen und zu zweit ein Ergebnis pro Person",
     "faqTitle": "Häufige Fragen zum Partnertest",
     "faq1Q": "Ist der Partnertest kostenlos?",
     "faq1A": "Ja, unser Paartest ist 100% kostenlos und ohne Anmeldung. Ihr könnt ihn so oft machen, wie ihr wollt, um die Entwicklung eurer Beziehung zu verfolgen.",
     "faq2Q": "Wie lange dauert der Paartest?",
-    "faq2A": "Der Beziehungstest dauert etwa 5 Minuten. Er umfasst 20 Fragen, die ihr im SOLO-Modus gemeinsam oder im DUO-Modus abwechselnd beantworten könnt.",
+    "faq2A": "Allein dauert er etwa drei Minuten, zu zweit etwas länger. Der Test hat 20 Fragen und gibt nach zehn ein erstes Ergebnis: Ihr könnt dort aufhören oder für einen genaueren Wert weitermachen.",
     "faq3Q": "Wie wird das Ergebnis des Paartests berechnet?",
     "faq3A": "Jede Frage trägt ein Gewicht entsprechend ihrer Bedeutung für die Stabilität des Paares, und jede Antwort einen Wert entsprechend dem, was sie zeigt. Das Endergebnis ist das Verhältnis eurer Antworten zum möglichen Gesamtwert, als Prozentsatz ausgedrückt und dann einer von zehn Stufen zugeordnet.",
     "faq4Q": "Mein Ergebnis ist niedrig, sollte ich mir Sorgen machen?",

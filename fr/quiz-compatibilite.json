@@ -20,8 +20,8 @@
   },
   "section2": {
     "title": "Comment fonctionne notre test de compatibilité amoureuse ?",
-    "p1": "Le test se joue <strong>à deux</strong>. Chacun répond, à tour de rôle, aux mêmes 20 questions sur les grandes dimensions du couple. Il n'y a pas de bonne ou de mauvaise réponse, il faut juste répondre sincèrement.",
-    "p2": "À la fin, on compare vos réponses. Chaque réponse identique révèle un point d'alignement. Votre <strong>taux de compatibilité</strong> correspond au pourcentage de réponses où vous êtes sur la même longueur d'onde, accompagné d'un verdict et de pistes de discussion.",
+    "p1": "Le test se joue <strong>à deux</strong>. Chaque question s'affiche une seule fois, et chacun touche sa réponse de son côté de l'écran. Il n'y a pas de bonne ou de mauvaise réponse, il faut juste répondre sincèrement.",
+    "p2": "À la fin, on compare vos réponses. <strong>Toutes les questions ne pèsent pas pareil</strong> : vouloir des enfants ou la fidélité comptent cinq fois plus que les vacances ou les animaux. Et deux réponses proches comptent à moitié : « oui, mais plus tard » n'est pas si loin de « oui ». Vous obtenez un taux, quatre thèmes et la liste de vos désaccords qui comptent le plus.",
     "plus": [
       {
         "titre": "Un test de compatibilité amoureuse scientifique ?",
@@ -56,17 +56,17 @@
   },
   "section6": {
     "title": "Comment interpréter votre taux de compatibilité ?",
-    "p1": "Votre résultat s'exprime en pourcentage de réponses alignées. Voici comment le lire :<ul><li><strong>80 % et plus, <a href=\"/test-ame-soeur/\">âmes sœurs</a> :</strong> vos fondamentaux sont très alignés, une base idéale pour construire.</li><li><strong>60 à 79 %, une belle compatibilité :</strong> vous vous rejoignez sur l'essentiel, avec quelques différences enrichissantes.</li><li><strong>40 à 59 %, une compatibilité à cultiver :</strong> de vrais points communs, mais aussi des sujets à clarifier ensemble.</li><li><strong>Moins de 40 %, des chemins différents :</strong> vos visions divergent sur plusieurs fondamentaux, le dialogue sera précieux.</li></ul>",
+    "p1": "Votre résultat est un pourcentage. Voici comment le lire :<ul><li><strong>92 % et plus, <a href=\"/test-ame-soeur/\">âmes sœurs</a> :</strong> vous répondez presque pareil partout, même sur les sujets les plus lourds.</li><li><strong>83 à 91 %, une très belle compatibilité :</strong> il reste un ou deux points que vous ne voyez pas pareil.</li><li><strong>73 à 82 %, une belle compatibilité :</strong> vous allez dans le même sens sur les grands sujets.</li><li><strong>62 à 72 %, une compatibilité à cultiver :</strong> de vrais points communs, et des compromis à choisir à deux.</li><li><strong>50 à 61 %, des sujets à mettre à plat :</strong> plusieurs sujets importants vous séparent.</li><li><strong>Moins de 50 %, des chemins différents :</strong> vous n'attendez pas la même chose sur ce qui compte le plus.</li></ul>",
     "p2": "Rappelez-vous : un test ne remplace pas une vraie conversation. Le meilleur usage de votre score, c'est d'en discuter ensemble."
   },
   "seo": {
     "howTitle": "Comment faire le test de compatibilité amoureuse en 4 étapes",
     "step1Title": "Entrez vos prénoms",
     "step1Text": "Indiquez vos deux prénoms pour personnaliser le test.",
-    "step2Title": "Répondez chacun votre tour",
-    "step2Text": "Les 20 mêmes questions vous sont posées à tour de rôle, en toute sincérité.",
+    "step2Title": "Répondez sur le même écran",
+    "step2Text": "L'un touche sa réponse à gauche, l'autre à droite. Un premier score arrive au bout de dix questions.",
     "step3Title": "On compare vos réponses",
-    "step3Text": "Chaque réponse identique révèle un point d'alignement entre vous.",
+    "step3Text": "Vos réponses donnent un taux par thème, et les sujets importants pèsent plus lourd.",
     "step4Title": "Découvrez votre taux",
     "step4Text": "Obtenez votre pourcentage de compatibilité, un verdict et des pistes de discussion.",
     "faqTitle": "FAQ : Test de compatibilité amoureuse"
@@ -75,9 +75,9 @@
     "faq1Q": "Qu'est-ce que la compatibilité amoureuse ?",
     "faq1A": "C'est le degré d'alignement entre deux partenaires sur les fondamentaux d'une vie de couple : valeurs, projets de vie, argent, mode de vie, communication et intimité. Elle diffère de l'attirance, qui est immédiate, alors que la compatibilité se mesure dans la durée.",
     "faq2Q": "Comment se calcule le taux de compatibilité ?",
-    "faq2A": "Vous répondez chacun aux mêmes 20 questions. Le test compare vos réponses : votre taux de compatibilité correspond au pourcentage de réponses identiques, c'est-à-dire de points où vous êtes alignés.",
+    "faq2A": "Le test compare vos réponses, question par question. Deux réponses identiques comptent en entier, deux réponses proches à moitié, deux réponses opposées pour zéro. Et chaque question a un poids de 1 à 5 : les enfants et la fidélité pèsent cinq fois plus que les vacances ou les animaux.",
     "faq3Q": "Faut-il être deux pour faire le test ?",
-    "faq3A": "Oui, c'est un test à deux : les deux partenaires répondent à tour de rôle sur le même appareil. C'est la comparaison de vos réponses qui donne le taux de compatibilité.",
+    "faq3A": "Oui, c'est un test à deux : vous répondez sur le même écran, chacun de son côté, ou chacun sur son téléphone avec le mode à distance. C'est la comparaison de vos réponses qui donne le taux de compatibilité.",
     "faq4Q": "Quelle différence avec le test de compatibilité par les prénoms et signes astrologiques ?",
     "faq4A": "Le calcul par les prénoms et les signes astrologiques est un jeu basé sur la numérologie et l'astrologie. Ce test-ci est un vrai questionnaire de couple qui mesure votre alignement réel sur les valeurs, les projets et le quotidien.",
     "faq5Q": "Un faible taux de compatibilité veut-il dire qu'on doit se séparer ?",

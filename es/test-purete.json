@@ -196,18 +196,12 @@
   },
   "moteur": {
     "noscript": "Este test necesita JavaScript para funcionar. Actívalo y recarga la página.",
-    "etape1": "Paso 1 de 2",
-    "etape2": "Paso 2 de 2",
-    "modes_titre": "Elige tu modo del test de pureza: ¿en pareja o solo?",
-    "modes_sous": "50 preguntas en los dos casos. El modo cambia lo que se puntúa.",
-    "mode_action": "Elegir este modo",
     "mode_solo_nom": "Cada uno por su lado",
     "mode_solo_desc": "Sobre ti: tu pasado, tus trapos sucios.",
     "mode_couple_nom": "En pareja, los dos",
     "mode_couple_desc": "Sobre vosotros dos: lo que habéis hecho juntos.",
     "age_titre_solo": "¿Tienes más de 16 años?",
     "age_titre_couple": "¿Tenéis más de 16 años?",
-    "age_sous": "La respuesta solo cambia las preguntas que se hacen. La versión para todos los públicos retira todo lo que toca el sexo explícito y las drogas, y conserva las mentiras, la familia, las fiestas y los secretos.",
     "age_oui": "Sí, 16 años o más",
     "age_oui_sous": "Versión completa, sin filtro",
     "age_non": "No, menos de 16 años",
@@ -263,7 +257,11 @@
     "changer_mode": "← Cambiar de modo",
     "erreur_titre": "Las preguntas no se han cargado",
     "numero": "N.º {n}",
-    "cat_detail": "{pts} de {max} puntos"
+    "cat_detail": "{pts} de {max} puntos",
+    "modes_court": "50 preguntas, una puntuación. ¿Y tú, dónde estás?",
+    "mitemps": "¡Ya vas por la mitad!",
+    "mitemps_texte": "puntos por ahora. ¡Quedan {n} preguntas para el veredicto!",
+    "mitemps_suite": "Continuar"
   },
   "meta": {
     "titre": "Test de pureza: 50 preguntas, solo o en pareja | Gratis",

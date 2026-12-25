@@ -193,21 +193,12 @@
     </h1>
 
     <p class="pu-hero-accroche"><%= T('hero.accroche') %></p>
-    <p class="pu-hero-desc"><%= T('hero.description') %></p>
 
     <%# Les deux compteurs restent masqués tant que la base n'a pas répondu :
         un emplacement vide vaut mieux qu'un chiffre inventé. Le nombre de
         parties est collé au bouton, c'est là qu'il sert à quelque chose. %>
     <p class="pu-hero-compteur" id="purete-compteur" hidden></p>
 
-    <a href="#purete" class="pu-cta pu-cta--hero" id="purete-demarrer">
-      <%= T('cta', 'Commencer le test') %>
-      <span class="pu-cta-fleche" aria-hidden="true">→</span>
-    </a>
-
-    <%# La jauge du score moyen : le même graphique que sur l'écran de
-        résultat, curseur posé sur la moyenne des parties enregistrées. %>
-    <div class="pu-hero-jauge" id="purete-moyenne" hidden></div>
   </div>
 </section>
 
@@ -231,6 +222,15 @@
 <%# Sous le moteur, jamais au-dessus : une publicite devant le repousserait
     hors du premier ecran sur telephone. %>
 <% if (typeof pagePublicitaire !== 'undefined' && pagePublicitaire) { %><%- include('../partials/pub', { format: 31 }) %><% } %>
+
+<section class="pu-section pu-section--intro">
+  <div class="pu-largeur">
+    <p class="pu-intro"><%= T('hero.description') %></p>
+    <%# La jauge du score moyen : le même graphique que sur l'écran de
+        résultat, curseur posé sur la moyenne des parties enregistrées. %>
+    <div class="pu-hero-jauge" id="purete-moyenne" hidden></div>
+  </div>
+</section>
 
 <%# Les questions en dur, pour un robot. Le moteur les pose en JavaScript,
     donc sans ce bloc la page ne montrait aucune question à l'indexation,
@@ -397,7 +397,9 @@
    thème choisi par la personne. */
 .pu-largeur { max-width: 46rem; margin: 0 auto; padding: 0 1.15rem; }
 .pu-section { padding: 3rem 0; }
-.pu-section--moteur { padding-top: 2.2rem; }
+.pu-section--moteur { position: relative; z-index: 1; margin-top: -4.6rem; padding: 0 0 1.5rem; }
+.pu-section--intro { padding: 1rem 0 0; }
+.pu-intro { color: hsl(var(--muted-foreground)); line-height: 1.65; }
 
 /* ── La place du moteur, reservee d'avance ─────────────────────────────
    Le moteur se dessine en JavaScript dans un conteneur vide : sa premiere
@@ -414,17 +416,14 @@
    L'ecran d'attente disparait au premier rendu du moteur, qui vide son
    conteneur : la reservation ne laisse donc aucun blanc pendant la partie,
    dont les ecrans sont plus courts que la carte de depart. */
-#purete .quiz-engine-loading { min-height: 41rem; }
-@media (min-width: 640px) {
-  #purete .quiz-engine-loading { min-height: 26.5rem; }
-}
+#purete .quiz-engine-loading, #purete .qd--attente { min-height: 24rem; }
 
 /* ── Hero ───────────────────────────────────────────────────────────────── */
 .pu-hero {
   position: relative; isolation: isolate; overflow: hidden;
   background: radial-gradient(120% 90% at 50% -10%, hsl(338 60% 22%) 0%, hsl(300 45% 10%) 45%, hsl(280 50% 5%) 100%);
   color: #fff;
-  padding: 4.5rem 1.15rem 4rem;
+  padding: 1.5rem 1.15rem 5.5rem;
   text-align: center;
 }
 /* Halo qui décentre la lumière : sans lui le dégradé radial paraît plat. */
@@ -480,9 +479,9 @@
 
 .pu-h1 {
   font-family: 'Poppins', 'Inter', sans-serif;
-  font-size: clamp(2rem, 8.5vw, 3.5rem);
-  font-weight: 800; line-height: 1.06; letter-spacing: -.02em;
-  margin: 0 0 1.1rem;
+  font-size: clamp(1.55rem, 6.6vw, 2.9rem);
+  font-weight: 800; line-height: 1.1; letter-spacing: -.02em;
+  margin: 0 0 .55rem;
   display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
   gap: .3em .45rem;
   text-wrap: balance;
@@ -500,7 +499,7 @@
 .pu-hero-accroche {
   font-family: 'Poppins', 'Inter', sans-serif;
   font-size: clamp(1.05rem, 3.4vw, 1.4rem); font-weight: 700;
-  margin: 0 0 .9rem; color: hsl(0 0% 100% / .95);
+  margin: 0 0 .75rem; color: hsl(0 0% 100% / .95);
   text-wrap: balance;
 }
 .pu-hero-desc {
@@ -575,51 +574,23 @@
    fine, fond identique à la carte parente, et un survol qui n'existe pas au
    doigt. Elles ont maintenant un liseré coloré, une ombre portée, un
    chevron et une mention d'action, plus un état pressé bien marqué. */
-.pu-modes { display: grid; gap: .9rem; }
+#purete { --ink: 268 45% 27%; }
+.dark #purete { --ink: 270 30% 62%; }
+.pu-modes { display: grid; gap: .7rem; }
 .pu-mode {
-  position: relative; overflow: hidden;
-  display: flex; flex-direction: column; align-items: center; gap: .35rem;
-  padding: 1.35rem 1.15rem 1.3rem; text-align: center;
-  border-radius: 1.15rem;
-  border: 2px solid hsl(var(--primary) / .35);
-  background:
-    linear-gradient(hsl(var(--card)), hsl(var(--card))) padding-box,
-    linear-gradient(140deg, hsl(338 72% 62% / .5), hsl(265 60% 56% / .5)) border-box;
-  color: hsl(var(--foreground));
-  cursor: pointer; font: inherit;
-  box-shadow: 0 6px 18px hsl(338 72% 40% / .12);
-  transition: transform 170ms ease, box-shadow 170ms ease, border-color 170ms ease;
+  display: grid; grid-template-columns: 3.4rem 1fr 1.4rem; align-items: center; gap: .7rem;
+  padding: .85rem 1rem; text-align: left; cursor: pointer; font: inherit;
+  border-radius: 1.15rem; border: 2.5px solid hsl(var(--ink)); box-shadow: 4px 4px 0 hsl(var(--ink));
+  background: hsl(var(--primary) / .1); color: hsl(var(--foreground));
+  transition: transform 140ms ease, box-shadow 140ms ease;
 }
-/* Liseré horizontal en haut de carte : le liseré vertical ne marchait qu'avec
-   un texte aligné à gauche, il déséquilibrait une carte centrée. */
-.pu-mode::before {
-  content: ''; position: absolute; left: 0; right: 0; top: 0; height: 4px;
-  background: linear-gradient(90deg, hsl(338 72% 62%), hsl(265 60% 56%));
-}
-.pu-mode:hover { transform: translateY(-3px); box-shadow: 0 14px 30px hsl(338 72% 40% / .24); }
-.pu-mode:active { transform: translateY(0); box-shadow: 0 4px 12px hsl(338 72% 40% / .18); }
+.pu-mode + .pu-mode { background: hsl(var(--secondary) / .12); }
+.pu-mode:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 hsl(var(--ink)); }
 .pu-mode:focus-visible { outline: 3px solid hsl(var(--primary)); outline-offset: 3px; }
-.pu-mode-emoji { font-size: 1.7rem; line-height: 1; }
-.pu-mode-nom { font-family: 'Poppins', 'Inter', sans-serif; font-weight: 800; font-size: 1.05rem; }
-.pu-mode-desc { font-size: .85rem; line-height: 1.5; color: hsl(var(--muted-foreground)); max-width: 17rem; margin-bottom: .7rem; }
-/* La mention d'action devient une vraie pastille : c'est elle qui dit que la
-   carte se clique, le chevron flottant en coin ne suffisait pas. */
-/* `auto` plutôt qu'une marge fixe : la description de droite tient sur deux
-   lignes, celle de gauche sur une, et les deux pastilles se retrouvaient à
-   des hauteurs différentes. */
-.pu-mode-action {
-  margin-top: auto; padding-top: 0;
-  display: inline-flex; align-items: center; gap: .35rem;
-  padding: .45rem 1rem; border-radius: 999px;
-  font-size: .74rem; font-weight: 800;
-  letter-spacing: .06em; text-transform: uppercase;
-  background: linear-gradient(135deg, hsl(338 72% 62%), hsl(18 88% 58%));
-  color: #fff;
-  box-shadow: 0 4px 12px hsl(338 72% 50% / .35);
-  transition: transform 170ms ease;
-}
-.pu-mode-action::after { content: '›'; font-size: 1.05rem; line-height: 0; padding-bottom: .1em; }
-.pu-mode:hover .pu-mode-action { transform: translateX(2px); }
+.pu-mode-emoji { font-size: 1.9rem; line-height: 1; text-align: center; }
+.pu-mode-nom { display: block; font-family: 'Poppins', 'Inter', sans-serif; font-weight: 800; font-size: 1.05rem; line-height: 1.2; }
+.pu-mode-desc { display: block; font-size: .875rem; line-height: 1.35; color: hsl(var(--muted-foreground)); }
+.pu-mode-action { font-size: 1.6rem; font-weight: 700; line-height: 1; text-align: right; }
 
 /* Même traitement, en plus sobre, pour le portail d'âge. */
 .pu-age { position: relative; padding-right: 2.2rem; }
@@ -660,6 +631,11 @@
   flex: 1; height: .5rem; border-radius: 999px;
   background: hsl(var(--muted)); overflow: hidden;
 }
+.pu-points { flex: none; display: inline-flex; align-items: center; gap: .3rem; padding: .3rem .65rem; border-radius: 999px; background: hsl(var(--foreground)); color: hsl(var(--background)); font-size: .85rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.pu-plus { position: fixed; z-index: 60; transform: translate(-50%, -50%); font-family: 'Poppins', 'Inter', sans-serif; font-size: 1.5rem; font-weight: 800; color: hsl(6 70% 45%); pointer-events: none; }
+.pu-plus--zero { color: hsl(150 55% 34%); }
+.dark .pu-plus { color: hsl(14 90% 70%); } .dark .pu-plus--zero { color: hsl(150 55% 62%); }
+.pu-mitemps-nb { font-family: 'Poppins', 'Inter', sans-serif; font-size: 3.2rem; font-weight: 800; line-height: 1; margin: .2rem 0 .5rem; color: hsl(var(--primary-texte)); }
 .pu-piste > span {
   display: block; height: 100%; border-radius: 999px;
   background: linear-gradient(90deg, hsl(338 72% 62%), hsl(18 88% 58%));

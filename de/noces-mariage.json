@@ -9,7 +9,7 @@
   "form": {
     "titre": "Eure Hochzeitstage",
     "dateTitre": "Der Tag eurer Hochzeit",
-    "dateAide": "Das Datum vom Standesamt, oder das der Feier, wenn ihr das feiert. Nicht verheiratet? Nehmt den Tag, an dem eure Geschichte angefangen hat: Viele Paare zählen ihre Jahrestage so.",
+    "dateAide": "Nicht verheiratet? Nehmt den Tag, an dem eure Geschichte begann.",
     "jour": "Tag",
     "moisLabel": "Monat",
     "annee": "Jahr",
@@ -53,7 +53,7 @@
     "dateAffichee": "{{j}}. {{mois}} {{a}}",
     "dateAvecJour": "{{js}}, {{date}}",
     "lancer": "Unsere Hochzeitstage zeigen",
-    "aide": "Das Datum wird in diesem Browser gespeichert: Wenn ihr wiederkommt, erscheinen eure Hochzeitstage von allein.",
+    "aide": "Das Datum bleibt für das nächste Mal in diesem Browser.",
     "erreurVide": "Wählt Tag, Monat und Jahr eurer Hochzeit.",
     "erreur": "Dieses Datum gibt es nicht. Prüft Tag und Monat."
   },

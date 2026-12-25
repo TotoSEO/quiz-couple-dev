@@ -11,7 +11,7 @@
     "title": "So funktioniert das Quiz",
     "intro": "Es ist ein Persönlichkeitstest, aber mit Umhängen. Die Fragen versetzen dich an einem Halloween-Abend in die Haut des Bösewichts: wie du die Party betrittst, wer deine Handlanger sind, wie dein Lachen klingt, was du tust, wenn du verlierst.",
     "p1": "Zum Beispiel: „Jemand verrät dich.“ oder „Ein Kind klingelt: Süßes oder Saures.“. Jede Antwort zählt für einen oder zwei der acht Schurken des Quiz. Am Ende gewinnt der Schurke mit den meisten Punkten, und die drei Züge, die in deinen Antworten am stärksten hervortreten, werden als Balken angezeigt.",
-    "p2": "Allein beantwortest du die fünfzehn Fragen und entdeckst deinen Schurken. Zu zweit beantwortet der Erste die ganze Reihe, gibt das Handy weiter, und der Zweite antwortet, ohne dessen Antworten zu sehen. Die beiden Porträts erscheinen nebeneinander, mit der Zahl gleicher Antworten.",
+    "p2": "Allein beantwortest du die fünfzehn Fragen und entdeckst deinen Schurken. Zu zweit seht ihr dieselbe Frage, und jeder tippt seine Antwort auf seiner Seite des Bildschirms an. Die beiden Porträts erscheinen nebeneinander, mit der Zahl gleicher Antworten.",
     "p3": "Im Fernmodus spielt jeder auf dem eigenen Handy: Eine Person erstellt die Partie, die andere tritt mit dem Code bei, und ihr seht nach jeder Frage eure beiden Antworten."
   },
   "section2": {
@@ -50,7 +50,7 @@
     "faq2Q": "Wie wird das Ergebnis berechnet?",
     "faq2A": "Jede Antwort gibt einem oder zwei Schurken einen oder zwei Punkte. Am Ende wird jeder Schurke mit dem Maximum verglichen, das er bekommen konnte, und der mit dem höchsten Prozentsatz gewinnt. Die drei stärksten Züge erscheinen unter dem Ergebnis.",
     "faq3Q": "Kann man es zu zweit machen?",
-    "faq3A": "Ja, abwechselnd am selben Handy, oder jeder am eigenen im Fernmodus. Die beiden Porträts erscheinen am Ende nebeneinander.",
+    "faq3A": "Ja, am selben Handy, jeder auf seiner Seite des Bildschirms, oder jeder am eigenen im Fernmodus. Die beiden Porträts erscheinen am Ende nebeneinander.",
     "faq4Q": "Was ist der Unterschied zum Quiz des Superschurken-Duos?",
     "faq4A": "Hier bekommt jeder seinen eigenen Schurken. Das Duo-Quiz gibt jedem eine Rolle (das Gehirn, das Chaos, die Kraft, der Charme, der Schatten, das Herz) und das berühmte Duo, das diese beiden Rollen zusammen bilden. Es wird nur zu zweit gespielt.",
     "faq5Q": "Werden meine Antworten gespeichert?",

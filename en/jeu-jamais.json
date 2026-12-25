@@ -6,19 +6,19 @@
     "badge": "Couples game",
     "title": "Never Have I Ever | 100 questions to play as a couple",
     "titleHighlight": "Never Have I Ever",
-    "description": "The great party classic, adapted for couples: 100 questions, you each answer in turn, and at the end you find out who has the most to confess!"
+    "description": "The great party classic, adapted for couples: 100 questions, you each answer on your side of the screen, and at the end you find out who has the most to confess!"
   },
   "section1": {
     "title": "How the game “Never Have I Ever” works",
     "intro": "“Never Have I Ever” is a game you can play with friends or as a couple. It is a very simple game where you are faced with situations, and you simply say whether “<strong>I have</strong>” or “<strong>I never have</strong>”, that's the whole idea. For example: “Never have I ever been to a wedding”.",
     "intro2": "If you answer “I have”, it means you have already been to a wedding. If you answer “I never have”, it means you have never been to one. It sounds really basic, but most of the time it starts a debate, brings back memories and makes for a really good moment together!",
     "intro3": "Here is how our game engine above works:",
-    "etape1Titre": "Enter your names and pick the length of the game",
-    "etape1Texte": "You can play with 15, 30 or 100 questions. If you are not sure, go for 15: the game will offer to continue once you reach the end anyway.",
+    "etape1Titre": "Enter your two names",
+    "etape1Texte": "The game goes ten questions at a time. After ten, it tells you who has confessed the most, and you keep going or stop there. There are 100 in total.",
     "etape2Titre": "Read the question out loud",
     "etape2Texte": "Every question starts with “Never have I ever”. The best way is to read it out loud, as if you were playing with real cards.",
-    "etape3Titre": "Answer one at a time",
-    "etape3Texte": "The game shows whose turn it is to answer, then asks the other one “And you?”. Once you have both answered, you move on to the next question, and the other one starts.",
+    "etape3Titre": "Tap your answer",
+    "etape3Texte": "You each tap your bubble on your side of the screen. The first answer stays hidden until the other person has answered, then both show up at once. Whoever starts changes with every question.",
     "etape4Titre": "See who confessed the most",
     "etape4Texte": "At the end of the game, you each get a chart with your number of “I have” and “I never have”. That settles once and for all <a href=\"/en/naughty-or-nice-quiz/\">which of you two is the naughty one</a>!",
     "apres": "As you can see, there is <strong>no drinking and no forfeits</strong> in our version: you answer, you talk about it, and you move on. If you prefer games where confessing has a price, you can follow up by going to <a href=\"/en/couple-forfeits-wheel/\">spin the wheel and draw a forfeit</a>, it goes perfectly with this one."

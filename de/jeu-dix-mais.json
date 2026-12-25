@@ -6,7 +6,7 @@
     "badge": "Spiel zu zweit • 60 Karten",
     "title": "Er ist eine 10, aber...: das Spiel für Paare",
     "titleHighlight": "Er ist eine 10, aber...",
-    "description": "Ein perfekter Mensch mit einer Macke. Jeder gibt seine neue Note von 0 bis 10, dann vergleicht ihr. 60 Karten, geheim, zusammen oder auf Distanz gespielt."
+    "description": "Ein perfekter Mensch, eine Macke. Jeder gibt eine neue Note von 0 bis 10, dann vergleicht ihr. 60 Karten für ein Handy oder auf Distanz."
   },
   "section1": {
     "title": "Was ist „Er ist eine 10, aber...“?",
@@ -16,13 +16,13 @@
   },
   "section2": {
     "title": "So wird gespielt",
-    "intro": "So funktioniert unser Spiel oben. Bevor es losgeht, wählt ihr drei Dinge aus: wer die 10 ist (ein Mann, eine Frau oder gemischt von Karte zu Karte), wie viele Karten (15, 30 oder alle 60) und wie ihr spielen wollt.",
-    "modeSecretEmoji": "🤫",
-    "modeSecretTitre": "Geheim",
-    "modeSecretTexte": "Jeder bewertet für sich, ohne die Note des anderen zu sehen. Das Handy wandert hin und her, und wenn beide bewertet haben, erscheinen beide Noten gleichzeitig. Das ist die ehrlichste Variante, weil sich keiner nach dem anderen richten kann.",
-    "modeFaceEmoji": "👀",
-    "modeFaceTitre": "Zusammen",
-    "modeFaceTexte": "Beide Noten werden auf demselben Bildschirm vergeben, jeder hat seine eigene Reihe. Das geht schneller und man muss nichts verstecken: Ihr seht die Note des anderen kommen, und die Diskussion beginnt sofort.",
+    "intro": "So funktioniert unser Spiel oben. Ihr gebt eure beiden Vornamen ein und sagt, wer die 10 ist: ein Mann, eine Frau oder bei jeder Karte zufällig.",
+    "modeSecretEmoji": "🎚️",
+    "modeSecretTitre": "An einem Handy",
+    "modeSecretTexte": "Jeder hat seine Figur und schiebt sie von 0 bis 10 bis zur eigenen Note. Ihr Gesicht ändert sich mit: Bei 2 schmollt sie, bei 9 hat sie Herzchenaugen. Ihr könnt gleichzeitig bewerten, keiner muss warten.",
+    "modeFaceEmoji": "🔟",
+    "modeFaceTitre": "Immer zehn Karten",
+    "modeFaceTexte": "Alle zehn Karten zieht das Spiel Bilanz: bei wie vielen Karten ihr euch einig wart. Ihr hört auf oder nehmt zehn weitere, bis zu 30.",
     "modeDistanceEmoji": "📱",
     "modeDistanceTitre": "Auf Distanz",
     "modeDistanceTexte": "Jeder spielt auf seinem eigenen Handy. Einer erstellt das Spiel und schickt dem anderen den Code oder den Link, ihr bewertet jeder für sich, und beide Noten erscheinen auf beiden Bildschirmen. Praktisch beim Videoanruf oder in einer Fernbeziehung.",
@@ -103,7 +103,7 @@
     "q2": "Kann man auch mit mehr als zwei Personen spielen?",
     "a2": "Das Online-Spiel zählt die Noten von zwei Personen. Mit Freunden könnt ihr die Karten aber einfach laut vorlesen und eure Noten nacheinander sagen, das funktioniert auf jeder Party.",
     "q3": "Wie lange dauert eine Runde?",
-    "a3": "Etwa zehn Minuten für 15 Karten im Modus „Zusammen“, etwas länger im geheimen Modus, weil das Handy hin- und hergeht. Alle 60 Karten füllen eher einen ganzen Abend, vor allem wenn ihr über jede Note diskutiert.",
+    "a3": "Rechnet mit drei bis vier Minuten für die ersten zehn Karten. Eine Runde geht bis 30 Karten, und sie dauert viel länger, wenn ihr über jede Note diskutiert!",
     "q4": "Warum wählt man zwischen Mann und Frau?",
     "a4": "Die Karten sind für beide geschrieben. Je nach Auswahl heißt es „Er ist eine 10, aber er...“ oder „Sie ist eine 10, aber sie...“. Bei „Gemischt“ wechselt es von Karte zu Karte, und es ist oft lustig zu sehen, ob sich die Note ändert, je nachdem, ob es ein Mann oder eine Frau ist.",
     "q5": "Werden unsere Noten gespeichert?",

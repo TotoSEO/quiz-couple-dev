@@ -14,7 +14,7 @@
   "testCommonPoints": {
     "title": "Test des points communs en couple : 153 questions à deux",
     "shortTitle": "Test Points Communs",
-    "description": "Mesurez vos points communs avec 153 questions ! Répondez à tour de rôle et découvrez votre niveau de compatibilité.",
+    "description": "Mesurez vos points communs avec 153 questions ! Répondez à deux sur le même écran et découvrez votre niveau de compatibilité.",
     "metaDescription": "Avez-vous vraiment des choses en commun ? 153 questions à faire à deux pour mesurer vos affinités et découvrir vos points de compatibilité."
   },
   "testCompatibilite": {
@@ -188,7 +188,7 @@
     "title": "Tu préfères en couple : 100 questions pour jouer à deux",
     "shortTitle": "Tu Préfères",
     "description": "100 questions \"tu préfères\" pour jouer en couple. Des choix impossibles qui font rire, débattre et parfois hésiter longtemps.",
-    "metaDescription": "Le jeu du tu préfères version couple : 100 dilemmes impossibles, 15 ou 30 par partie, à jouer sur un seul téléphone. Gratuit, sans inscription."
+    "metaDescription": "Le jeu du tu préfères version couple : 100 dilemmes impossibles, à deux sur un seul téléphone ou seul(e) pour défier l'autre. Gratuit, sans inscription."
   },
   "quizVraiFaux": {
     "title": "Quiz vrai ou faux spécial couple : 100 questions insolites",
@@ -385,8 +385,8 @@
   "jeuJamais": {
     "title": "Je n'ai jamais : Jeu pour couples interactif gratuit",
     "shortTitle": "Je n'ai jamais",
-    "metaDescription": "100 questions « je n'ai jamais » pensées pour les couples. Chacun répond à son tour, le jeu compte les aveux et révèle qui de vous deux a le plus vécu. Gratuit, sans inscription.",
-    "description": "Le grand classique des soirées, réécrit pour deux : chacun répond à tour de rôle, et le résultat montre qui a le plus de choses à avouer."
+    "metaDescription": "100 questions « je n'ai jamais » pensées pour les couples. Chacun répond de son côté, le jeu compte les aveux et révèle qui de vous deux a le plus vécu. Gratuit, sans inscription.",
+    "description": "Le grand classique des soirées, réécrit pour deux : chacun répond de son côté, et le résultat montre qui a le plus de choses à avouer."
   },
   "testCrush": {
     "title": "Amour ou crush ? Test en ligne, 35 questions",
@@ -412,7 +412,7 @@
     "title": "Jeu de questions rapides en couple : 3, 2, 1, répondez !",
     "shortTitle": "Questions rapides",
     "metaTitle": "Jeu de questions rapides en couple : 3, 2, 1, répondez !",
-    "metaDescription": "Une question, un compte à rebours, et la bonne réponse la plus rapide marque le point. 75 questions rapides de couple, en 10, 20 ou 30. Gratuit, sans inscription.",
+    "metaDescription": "Une question, un compte à rebours, et la bonne réponse la plus rapide marque le point. 75 questions rapides de couple, jusqu'à 30 par partie. Gratuit.",
     "description": "Une question, 3, 2, 1, répondez ! Et la bonne réponse la plus rapide marque le point."
   },
   "jeuxParMessage": {
@@ -565,7 +565,7 @@
   "jeuDixMais": {
     "title": "C'est un 10 mais... : le jeu à faire en couple (60 cartes)",
     "shortTitle": "C'est un 10 mais...",
-    "metaDescription": "Le jeu « C'est un 10 mais... » en couple : une personne parfaite, un défaut, et chacun redonne sa note de 0 à 10. 60 cartes, en secret ou à distance.",
+    "metaDescription": "Le jeu « C'est un 10 mais... » en couple : une personne parfaite, un défaut, et chacun redonne sa note de 0 à 10. 60 cartes, sur un téléphone ou à distance.",
     "description": "Une personne parfaite, un défaut : chacun redonne sa note de 0 à 10, puis vous comparez."
   },
   "jeuSoireeCouples": {

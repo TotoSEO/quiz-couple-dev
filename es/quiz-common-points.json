@@ -28,8 +28,8 @@
           "desc": "El juego se dirige a cada uno por su nombre durante toda la partida."
         },
         {
-          "title": "Responded por turnos",
-          "desc": "Uno responde a las 20 preguntas, pasa el móvil, y el otro responde a las mismas, sin ver las primeras respuestas."
+          "title": "Responded a la misma pregunta",
+          "desc": "Sale una sola vez para los dos: uno toca su respuesta a la izquierda y el otro a la derecha. Sabéis enseguida si es un punto en común."
         },
         {
           "title": "Comparad",
@@ -93,7 +93,7 @@
     "faq": [
       {
         "q": "¿Cómo funciona el test de puntos en común?",
-        "a": "Escribís vuestros dos nombres y cada uno responde a las mismas 20 preguntas, uno después del otro, sin ver las respuestas del otro. El juego cuenta las respuestas idénticas y os da vuestra puntuación. Las 20 preguntas salen al azar de 153, así que cada partida cambia."
+        "a": "Escribís vuestros dos nombres y cada pregunta sale una sola vez para los dos: cada uno toca su respuesta en su lado de la pantalla. El juego cuenta las respuestas idénticas y os da una primera puntuación al llegar a diez preguntas, y la completa a las veinte. Las preguntas salen al azar de 153, así que cada partida cambia."
       },
       {
         "q": "¿Hacen falta muchas cosas en común para ser compatibles?",

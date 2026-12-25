@@ -13,11 +13,11 @@
     "intro": "Las preguntas rápidas son un juego para dos, en un solo móvil puesto entre vosotros. Aparece una pregunta, por ejemplo «¿Dónde fue nuestra primera cita?», y empieza una cuenta atrás: 3, 2, 1... ¡Ya!",
     "intro2": "En ese momento, los dos gritáis vuestra respuesta. Quien da primero la respuesta correcta se lleva el punto. Si respondéis a la vez, es empate y cada uno suma un punto. Y si nadie lo sabe, nadie suma y pasáis a la siguiente.",
     "etape1Titre": "Escribid vuestros dos nombres",
-    "etape1Texte": "Sirven para el marcador y para los botones del final de cada pregunta. Luego elegid una partida de 10, 20 o 30 preguntas.",
+    "etape1Texte": "Sirven para el marcador y para los botones del final de cada pregunta. El juego hace balance cada diez preguntas, y podéis llegar hasta 30.",
     "etape2Titre": "Leed la pregunta durante la cuenta atrás",
-    "etape2Texte": "Tenéis tres segundos para leerla los dos. Nada de responder antes del «¡Ya!», o el punto no cuenta.",
+    "etape2Texte": "Tenéis lo que dura el 3, 2, 1 para leerla los dos. No vale responder antes de que el juego lo diga, o el punto no cuenta.",
     "etape3Titre": "Decid quién ha ganado",
-    "etape3Texte": "Dos segundos después, la pantalla pregunta quién ha sido más rápido: uno, el otro, empate o nadie. Los jueces sois vosotros, y muchas veces ahí empieza el debate...",
+    "etape3Texte": "Justo después, la pantalla pregunta quién ha sido más rápido: uno, el otro, empate o nadie. Vosotros sois los jueces, y ahí suele empezar el debate...",
     "apres": "El marcador se queda arriba de la pantalla durante toda la partida. Al final veis quién ha ganado, cuántas veces habéis respondido a la vez y cuántas preguntas se han quedado sin respuesta. ¡Y el botón de la revancha lanza otra partida con preguntas que todavía no os han salido!"
   },
   "section2": {
