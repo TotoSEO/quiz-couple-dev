@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "badge": "Test para enviar por enlace",
+    "title": "Test para mi novio o mi novia: ¿me conoce de verdad?",
+    "titleHighlight": "Test para mi novio",
+    "description": "Respondes a 10 preguntas sobre ti, se tarda un minuto. Le envías el enlace a tu pareja o a tus amigos, ¡y cada uno descubre cuánto te conoce!",
+    "subtitle": "10 preguntas • 1 minuto • gratis y sin registro",
+    "jumpBtn": "Crear mi test"
+  },
+  "section1": {
+    "title": "¿Cómo se crea el test?",
+    "intro": "Es muy sencillo. Te hacemos 10 preguntas sobre ti, con cuatro respuestas cada vez. Por ejemplo, en «Ante un problema» eliges entre hablarlo enseguida, pensarlo con calma, llorar un buen rato o hacer como si nada.",
+    "p1": "Al final recibes un enlace. <strong>Se lo envías a quien quieras</strong> por WhatsApp, por SMS o por Instagram. La otra persona lo abre en su móvil e intenta adivinar tus respuestas.",
+    "p2": "Ve enseguida si ha acertado y al final sale su nota sobre 10. Después puede enviarte sus respuestas con un toque, ¡o crear su propio test para ponerte a prueba a ti!"
+  },
+  "section2": {
+    "title": "¿A quién enviarle el test?",
+    "intro": "A tu novio o a tu novia, claro. Después de unos meses juntos, uno cree <a href=\"/es/quiz-quien-conoce-mejor-pareja/\">saberlo todo del otro</a>. Y luego descubre que de peque soñaba con ser astronauta, o que lo peor de su día es el despertador.",
+    "p1": "A tus amigos también. El mismo enlace funciona todas las veces que quieras, así que puedes mandarlo a un grupo entero y comparar las notas. Suele ganar la mejor amiga, y los demás hacen como que no les importa.",
+    "p2": "Y a la familia, para reíros. Pronto verás si tu madre sabe lo que haces antes de dormir..."
+  },
+  "section3": {
+    "title": "¿Qué quiere decir la nota?",
+    "intro": "Entre 0 y 3, todavía os conocéis muy poco. Entre 4 y 6, está lo principal. A partir de 7, esa persona te presta mucha atención, porque estos detalles no se adivinan por casualidad: respondiendo al azar se aciertan dos o tres de diez.",
+    "p1": "El psicólogo John Gottman le puso nombre a todo lo que sabemos de la vida del otro, sus gustos, sus preocupaciones, sus sueños. Lo llama «mapa de amor», y aconseja a las parejas actualizarlo a menudo. La gente cambia, y lo que alguien respondía hace cinco años quizá ya no sea verdad.",
+    "p2": "Así que una mala nota no es nada grave. ¡Es incluso una buena excusa para <a href=\"/es/preguntas-pareja/\">haceros por fin las preguntas importantes</a> esta noche!"
+  },
+  "section4": {
+    "title": "¿Qué preguntas tiene el test?",
+    "intro": "Hay 38 en total y el test saca 10 al azar. Hablan de tus gustos (la película del viernes, la bebida preferida), de tus manías (el tiempo para arreglarte, la hora de acostarte) y de cosas más serias (qué haces en un mal día, la boda, los hijos).",
+    "p1": "Si una pregunta no te dice nada, toca «Otra pregunta» y cambia. <strong>Quédate con la primera respuesta que te venga</strong>: casi siempre es la buena, y es la que elegirán los tuyos.",
+    "p2": "Nadie te pide el correo y tus respuestas no se guardan en ningún sitio: viajan dentro del enlace, y ya está."
+  },
+  "seo": {
+    "faqTitle": "Preguntas frecuentes",
+    "faq1Q": "¿Pueden responder varias personas al mismo test?",
+    "faq1A": "Sí. El enlace funciona todas las veces que quieras. Puedes enviárselo a tu pareja, a tus amigos y a tu familia.",
+    "faq2Q": "¿Cómo veo sus respuestas?",
+    "faq2A": "Al final, la otra persona toca «Enviar por WhatsApp» o «Copiar el enlace». Recibes su nota con todas sus respuestas, una por una.",
+    "faq3Q": "¿Se guardan mis respuestas?",
+    "faq3A": "No. Están dentro del enlace que envías y en ningún otro sitio. No hay que crear una cuenta.",
+    "faq4Q": "¿Puedo escribir mis propias preguntas?",
+    "faq4A": "En este test no: las preguntas ya están listas para que solo te lleve un minuto. Puedes cambiar todas las que quieras con «Otra pregunta».",
+    "faq5Q": "¿Funciona en Instagram?",
+    "faq5A": "Sí. Copia el enlace y pégalo en un mensaje, en tu biografía o en una historia."
+  },
+  "jsonLd": {
+    "about": "Conocerse en pareja y entre amigos"
+  }
+}

@@ -83,6 +83,12 @@
     "description": "Chacun devine à son tour les goûts et les rêves de l'autre : 20 questions tirées parmi 100, et un score pour savoir qui connaît le mieux qui.",
     "metaDescription": "Qui de vous deux connaît le mieux l'autre ? À tour de rôle, devinez ses goûts, ses manies et ses rêves : 20 questions tirées parmi 100, sans inscription."
   },
+  "quizMeConnais": {
+    "title": "Me connais-tu vraiment ? Le quiz à créer et envoyer par lien",
+    "shortTitle": "Me connais-tu ?",
+    "metaDescription": "Répondez à 10 questions sur vous, envoyez le lien et regardez qui vous connaît vraiment : votre copain, votre copine ou vos amis. Gratuit, sans compte.",
+    "description": "Répondez à 10 questions sur vous, envoyez le lien et voyez qui vous connaît vraiment."
+  },
   "quizMost": {
     "title": "Qui est le plus ? Le jeu en 240 questions, entre amis ou en couple",
     "shortTitle": "Qui est le plus ?",
@@ -203,7 +209,7 @@
     "metaDescription": "La confiance règne-t-elle dans votre couple ? 20 questions pour mesurer la confiance mutuelle et identifier les points de vigilance."
   },
   "testAttachement": {
-    "title": "Test style d'attachement amoureux : quel est le vôtre ?",
+    "title": "Test d'attachement amoureux : anxieux, évitant ou sécure ?",
     "shortTitle": "Test Attachement",
     "description": "20 questions pour découvrir votre style d'attachement amoureux : sécure, anxieux, évitant ou désorganisé. Résultat immédiat.",
     "metaDescription": "Sécure, anxieux, évitant ou désorganisé ? Découvrez votre style d'attachement amoureux en 20 questions. Basé sur la théorie de Bowlby."
@@ -454,7 +460,7 @@
     "metaDescription": "Est-ce qu'il ou elle vous aime encore ? Vingt questions sur le quotidien pour distinguer la routine d'un vrai éloignement. Gratuit, résultat immédiat et pistes pour en parler."
   },
   "testEmprise": {
-    "title": "Test emprise psychologique : suis-je sous emprise ? Gratuit",
+    "title": "Test emprise dans le couple : suis-je sous emprise ?",
     "shortTitle": "Test emprise psychologique",
     "description": "Vingt questions sur votre liberté dans le couple : amis, argent, choix, parole. Pour mettre des mots sur ce que vous vivez.",
     "metaDescription": "Suis-je sous emprise psychologique ? Vingt questions sur vos amis, votre argent, vos choix et votre parole. Un test gratuit et confidentiel, avec des pistes et des numéros d'aide."
@@ -491,7 +497,7 @@
     "metaDescription": "Vingt questions sur votre ex, vos soirées et ce que vous attendez de quelqu'un. Résultat immédiat sur cinq paliers, test gratuit et anonyme."
   },
   "quizTypeCouple": {
-    "title": "Fusionnel, complice ou indépendant ? Quiz des types de couple",
+    "title": "Quel type de couple êtes-vous ? Le quiz en 15 questions",
     "shortTitle": "Quel type de couple êtes-vous ?",
     "description": "Quinze situations du quotidien à répondre ensemble. À la fin, un profil sur quatre : fusionnels, complices, indépendants ou bâtisseurs, avec ce qui fait votre force et ce qu'il faut surveiller.",
     "metaDescription": "Quinze situations à répondre à deux sur le même téléphone. Fusionnels, complices, indépendants ou bâtisseurs : votre profil en trois minutes."
@@ -543,6 +549,12 @@
     "shortTitle": "Compteur de durée en couple",
     "description": "La date du début, et le compteur vous dit combien de jours vous êtes ensemble, la durée exacte et les prochaines dates à fêter.",
     "metaDescription": "Compteur de durée en couple : calculez votre nombre de jours ensemble depuis votre premier jour à deux, la durée exacte et les dates à fêter."
+  },
+  "bonsAmour": {
+    "title": "Bons pour amoureux à imprimer : 28 bons gratuits à offrir",
+    "shortTitle": "Bons pour amoureux",
+    "metaDescription": "Des bons pour amoureux à imprimer ou à envoyer par message : massage, petit-déjeuner au lit, grasse matinée... 28 idées, vos prénoms dessus, gratuit et sans inscription.",
+    "description": "Choisissez vos bons, ajoutez vos prénoms, puis imprimez-les ou envoyez-en un par message."
   },
   "nocesMariage": {
     "title": "Noces de mariage : la liste de 1 à 80 ans et le calcul",

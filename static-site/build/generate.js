@@ -1437,7 +1437,7 @@ function enfantsDe(html, debut, fin) {
 }
 // Les images de tête dessinées avec les deux personnages (reseaux/charte) :
 // l'écran de départ n'en pose pas deux de plus par-dessus.
-const IMAGES_A_PERSONNAGES = new Set(['red-flag-loupe', 'therapie-couple-canape', 'cavaliers-dispute', 'gaslighting-lampe', 'situationship-banc', 'culotte-jean-tire']);
+const IMAGES_A_PERSONNAGES = new Set(['red-flag-loupe', 'therapie-couple-canape', 'cavaliers-dispute', 'gaslighting-lampe', 'situationship-banc', 'culotte-jean-tire', 'me-connais-tu', 'bons-amour']);
 const insecFr = (t) => t.replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 // Le bloc du test : le moteur commun, ou celui d'un jeu qui a le sien (son
 // contenu ne change pas, seule sa place change).

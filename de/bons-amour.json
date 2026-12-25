@@ -1,0 +1,202 @@
+{
+  "hero": {
+    "title": "Liebesgutscheine zum Ausdrucken und Verschicken",
+    "highlight": "Liebesgutscheine"
+  },
+  "intro": "Such deine Gutscheine aus, trag eure beiden Vornamen ein und druck das Blatt aus: Jetzt nur noch ausschneiden. Du kannst auch gleich einen per Nachricht verschicken, er öffnet sich wie ein Umschlag!",
+  "bons": [
+    {
+      "e": "💆",
+      "t": "Eine Massage von 20 Minuten"
+    },
+    {
+      "e": "🥐",
+      "t": "Frühstück im Bett"
+    },
+    {
+      "e": "🍝",
+      "t": "Ein selbst gekochtes Abendessen"
+    },
+    {
+      "e": "🧽",
+      "t": "Eine Woche ohne Abwasch"
+    },
+    {
+      "e": "🎬",
+      "t": "Deine Filmwahl, ohne Meckern"
+    },
+    {
+      "e": "🛌",
+      "t": "Einmal richtig ausschlafen"
+    },
+    {
+      "e": "🍽️",
+      "t": "Ein Essen zu zweit im Restaurant"
+    },
+    {
+      "e": "🚶",
+      "t": "Ein Spaziergang Hand in Hand"
+    },
+    {
+      "e": "🛁",
+      "t": "Ein Bad, nur für dich eingelassen"
+    },
+    {
+      "e": "🤗",
+      "t": "Eine Umarmung ohne Zeitlimit"
+    },
+    {
+      "e": "💃",
+      "t": "Ein Tanz im Wohnzimmer"
+    },
+    {
+      "e": "📵",
+      "t": "Ein Abend ohne Handy"
+    },
+    {
+      "e": "🎁",
+      "t": "Eine Überraschung"
+    },
+    {
+      "e": "🧺",
+      "t": "Ein Picknick"
+    },
+    {
+      "e": "🧳",
+      "t": "Ein Wochenende zu zweit"
+    },
+    {
+      "e": "🍰",
+      "t": "Dein Lieblingsdessert"
+    },
+    {
+      "e": "😇",
+      "t": "Ein „du hast recht“, auch wenn es nicht stimmt"
+    },
+    {
+      "e": "🎮",
+      "t": "Eine Runde deines Lieblingsspiels"
+    },
+    {
+      "e": "💌",
+      "t": "Ein Liebesbrief"
+    },
+    {
+      "e": "🧹",
+      "t": "Eine Hausarbeit, die ich dir abnehme"
+    },
+    {
+      "e": "💋",
+      "t": "Zehn Küsse, wann immer du willst"
+    },
+    {
+      "e": "🌅",
+      "t": "Ein Sonnenuntergang zu zweit"
+    },
+    {
+      "e": "🎤",
+      "t": "Ein Lied, nur für dich gesungen"
+    },
+    {
+      "e": "📸",
+      "t": "Ein Fotoshooting zu zweit"
+    },
+    {
+      "e": "☕",
+      "t": "Dein Kaffee ans Bett"
+    },
+    {
+      "e": "🛍️",
+      "t": "Ein Nachmittag Shoppen, ohne Seufzen"
+    },
+    {
+      "e": "🤫",
+      "t": "Ein Geheimnis"
+    },
+    {
+      "e": "⭐",
+      "t": "Ein Wunsch, solange er vernünftig ist"
+    }
+  ],
+  "outil": {
+    "bonPour": "Gutschein für",
+    "de": "Von",
+    "pour": "Für",
+    "dePlace": "Dein Vorname",
+    "pourPlace": "Dein Schatz",
+    "couleur": "Farbe der Gutscheine",
+    "c_rose": "Rosa",
+    "c_violet": "Violett",
+    "c_menthe": "Mint",
+    "compte1": "{{n}} Gutschein ausgewählt",
+    "compteN": "{{n}} Gutscheine ausgewählt",
+    "imprimer": "Gutscheine drucken",
+    "envoyer": "Einen verschicken",
+    "choisir": "Such deine Gutscheine aus",
+    "libre": "Dein eigener Gutschein",
+    "librePlace": "Deine Idee: Gutschein für …",
+    "ajouter": "Hinzufügen",
+    "lequel": "Welchen Gutschein möchtest du verschicken?",
+    "fermer": "Schließen",
+    "message": "Ich habe einen Gutschein für dich. Mach ihn auf!",
+    "messageNom": "{{pour}}, ich habe einen Gutschein für dich. Mach ihn auf!",
+    "sur": "Per {{app}} schicken",
+    "copier": "Link kopieren",
+    "copie": "Link kopiert!",
+    "partager": "Anders teilen",
+    "recu": "Du hast einen Gutschein bekommen!",
+    "recuNom": "{{de}} schenkt dir einen Gutschein!",
+    "ouvrir": "Öffnen",
+    "mien": "Auch einen Gutschein verschenken",
+    "mienNom": "{{de}} einen Gutschein schenken",
+    "valable": "Heb den Link auf: Der Gutschein gilt, solange die Liebe hält."
+  },
+  "sections": [
+    {
+      "titre": "Wie bastelst du ein Heft mit Liebesgutscheinen?",
+      "p": [
+        "Das ist ein ganz einfaches Geschenk: Du verschenkst Zeit statt Dinge. Du überreichst ein kleines Heft, und der andere gibt dir einen Gutschein zurück, wenn er ihn einlösen möchte. Nach einem anstrengenden Tag kommt der Gutschein für eine Massage zum Beispiel genau richtig.",
+        "Tipp oben die Gutscheine an, die dir gefallen. Auf ein A4-Blatt passen acht Stück, mit euren Namen und einer gestrichelten Linie zum Ausschneiden. Etwas dickeres Papier sieht schöner aus. Danach zusammenheften oder in einen Umschlag stecken.",
+        "Deine Idee steht nicht auf der Liste? Schreib sie in das Feld „Deine Idee“, und schon ist sie ein richtiger Gutschein."
+      ]
+    },
+    {
+      "titre": "Welche Gutscheine passen?",
+      "p": [
+        "Misch Kleines und Großes. Ein Kaffee ans Bett kostet nichts und lässt sich jeden Sonntag einlösen, ein Wochenende zu zweit braucht etwas Planung. Acht bis zwölf Gutscheine sind genug: Bei mehr landet die Hälfte vergessen in der Schublade.",
+        "Denk vor allem daran, <a href=\"/de/liebessprache-test-paar/\">worüber sich der andere am meisten freut</a>. Wer gern kuschelt, liebt die Umarmung ohne Zeitlimit, und wer den ganzen Tag rennt, nimmt lieber die Woche ohne Abwasch.",
+        "Und halt dein Wort! Ein Gutschein, der dreimal abgelehnt wird, ist schlimmer als gar keiner."
+      ]
+    },
+    {
+      "titre": "Wann verschenkt man Liebesgutscheine?",
+      "p": [
+        "Der Valentinstag ist der Klassiker, sie passen aber auch zum Geburtstag, zum Jahrestag oder einfach so. Ein einzelner Gutschein, der am Dienstagmorgen in der Manteltasche steckt, wirkt oft mehr als ein großes Geschenk.",
+        "Wenn ihr euch nicht jeden Tag seht, schick ihn per Nachricht: Der Umschlag öffnet sich auf dem Handy, mit deinem Namen darauf. <strong>Das ist besonders schön, wenn ihr <a href=\"/de/fernbeziehung-quiz/\">weit voneinander entfernt</a> seid</strong>, und der Gutschein wartet bis zum Wiedersehen."
+      ]
+    }
+  ],
+  "faqTitre": "Häufige Fragen",
+  "faq": [
+    {
+      "q": "Sind die Gutscheine kostenlos?",
+      "a": "Ja, du kannst so viele drucken und verschicken, wie du willst, ganz ohne Konto."
+    },
+    {
+      "q": "Wie speichere ich die Gutscheine als PDF?",
+      "a": "Tipp auf „Gutscheine drucken“ und wähl statt des Druckers „Als PDF speichern“."
+    },
+    {
+      "q": "Wie viele Gutscheine passen auf eine Seite?",
+      "a": "Acht pro A4-Blatt, mit einer gestrichelten Linie zum Ausschneiden."
+    },
+    {
+      "q": "Kann ich einen eigenen Gutschein schreiben?",
+      "a": "Ja. Schreib ihn in das Feld „Deine Idee“, dann kommt er zu deiner Auswahl dazu."
+    },
+    {
+      "q": "Werden unsere Namen gespeichert?",
+      "a": "Nein. Sie bleiben auf deinem Handy, und im Link, wenn du einen Gutschein verschickst."
+    }
+  ]
+}

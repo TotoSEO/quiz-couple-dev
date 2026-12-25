@@ -85,3 +85,6 @@ Venus {{en}}
 Mars {{en}}
 Jupiter {{en}}
 Niveau
+Mint
+WhatsApp
+Astronaut

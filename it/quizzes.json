@@ -83,6 +83,12 @@
     "description": "A turno indovinate i gusti e i sogni dell'altro: 20 domande scelte tra 100 e un punteggio per sapere chi conosce meglio chi.",
     "metaDescription": "Quanto conosci il tuo partner? A turno indovinate gusti, manie e sogni dell'altro: 20 domande scelte tra 100 per sapere chi conosce meglio chi."
   },
+  "quizMeConnais": {
+    "title": "Test per il mio ragazzo o la mia ragazza: crealo e mandalo",
+    "shortTitle": "Test per il mio ragazzo",
+    "metaDescription": "Rispondi a 10 domande su di te, manda il link su WhatsApp e scopri se il tuo ragazzo, la tua ragazza o i tuoi amici ti conoscono per davvero. Gratis.",
+    "description": "Rispondi a 10 domande su di te, manda il link e scopri chi ti conosce per davvero."
+  },
   "quizMost": {
     "title": "Chi è il più...? Quiz di coppia con 240 domande",
     "shortTitle": "Chi è più...?",
@@ -108,7 +114,7 @@
     "metaDescription": "Test matrimoniale gratuito: 20 domande su finanze, figli, valori e comunicazione. Senza registrazione!"
   },
   "testDivorce": {
-    "title": "Devo divorziare? 15 domande precise e risultato immediato",
+    "title": "Test divorzio gratis: devo divorziare? 15 domande",
     "shortTitle": "Test Divorzio",
     "h1": "Test gratuito: devo divorziare?",
     "heroSubtitle": "Uno strumento di autovalutazione compassionevole per aiutarti a vedere le cose più chiaramente",
@@ -203,7 +209,7 @@
     "metaDescription": "Quiz di Temptation Island online e gratuito: 12 giorni sull'isola, una tentazione al giorno e un falò finale. La tua coppia sopravvivrebbe alla prova?"
   },
   "testAttachement": {
-    "title": "Test dello stile di attaccamento: qual è il tuo?",
+    "title": "Test attaccamento gratis: ansioso, evitante o sicuro?",
     "shortTitle": "Test Attaccamento",
     "description": "20 domande per scoprire il tuo stile di attaccamento in amore: sicuro, ansioso, evitante o disorganizzato. Risultato immediato.",
     "metaDescription": "Sicuro, ansioso, evitante o disorganizzato? Scopri il tuo stile di attaccamento in 20 domande. Basato sulla teoria di Bowlby."
@@ -317,7 +323,7 @@
     "description": "Venti domande pesate e un verdetto su sei livelli, per dare finalmente un nome a quello che provi."
   },
   "testDependance": {
-    "title": "Test dipendenza affettiva | Risultato immediato gratuito",
+    "title": "Test dipendenza affettiva gratis: ne soffro anch'io?",
     "shortTitle": "Test Dipendenza affettiva",
     "description": "20 domande sincere per capire se ami il tuo partner o ti aggrappi a lui. Risultato immediato e passi concreti.",
     "metaDescription": "Attaccamento sano o dipendenza affettiva? 20 domande sincere, risultato immediato e passi concreti per ritrovare il tuo equilibrio. Gratis, senza registrazione."
@@ -371,7 +377,7 @@
     "metaDescription": "Chi porta davvero il carico mentale nella vostra coppia? 20 attività sul pensarci, non sul farlo. In due, lo scarto tra le vostre risposte diventa il risultato."
   },
   "quizRencontre": {
-    "title": "Domande per un primo appuntamento: il gioco a 3 livelli",
+    "title": "Domande primo appuntamento: il gioco in 3 livelli",
     "shortTitle": "Domande da primo appuntamento",
     "description": "15 domande da farvi, in tre livelli sempre più personali. Niente da installare, niente da contare.",
     "metaDescription": "Il gioco di domande per un primo appuntamento, in tre livelli di intimità crescente. 60 domande, 15 a partita, su un solo telefono."
@@ -448,7 +454,7 @@
     "metaDescription": "Ti ama ancora? Venti domande sulla vita quotidiana per distinguere la routine da un vero allontanamento. Gratis, risultato immediato e piste per parlarne."
   },
   "testEmprise": {
-    "title": "Test manipolazione psicologica in coppia: sono sotto controllo?",
+    "title": "Test manipolazione affettiva gratis: sono sotto controllo?",
     "shortTitle": "Test manipolazione psicologica",
     "description": "Venti domande sulla tua libertà nella coppia: amici, soldi, scelte, voce. Per dare un nome a quello che vivi.",
     "metaDescription": "Sono vittima di manipolazione psicologica nella mia coppia? Venti domande sui tuoi amici, i tuoi soldi, le tue scelte e la tua voce. Un test gratuito e confidenziale, con piste e numeri di aiuto."
@@ -537,6 +543,12 @@
     "shortTitle": "Contatore della durata di coppia",
     "description": "Scrivete la data in cui è iniziato tutto e il contatore vi dice quanti giorni state insieme, la durata esatta e le prossime date da festeggiare.",
     "metaDescription": "Contatore della durata di coppia gratis: inserite la data d'inizio e vedete i giorni insieme, la durata esatta, i prossimi anniversari e traguardi da festeggiare."
+  },
+  "bonsAmour": {
+    "title": "Buoni d'amore da stampare: 28 buoni gratis da regalare",
+    "shortTitle": "Buoni d'amore",
+    "metaDescription": "Buoni d'amore da stampare o mandare su WhatsApp: massaggio, colazione a letto, weekend... 28 idee per il tuo fidanzato o la tua fidanzata, con i vostri nomi. Gratis.",
+    "description": "Scegli i tuoi buoni d'amore, aggiungi i vostri nomi, poi stampali o mandane uno per messaggio."
   },
   "nocesMariage": {
     "title": "Anniversari di matrimonio: i nomi delle nozze anno per anno",

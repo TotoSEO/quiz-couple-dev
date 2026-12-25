@@ -1,0 +1,202 @@
+{
+  "hero": {
+    "title": "Buoni d'amore da stampare o da mandare",
+    "highlight": "Buoni d'amore"
+  },
+  "intro": "Scegli i tuoi buoni, scrivi i vostri due nomi e stampa il foglio: resta solo da ritagliare. Puoi anche mandarne uno subito per messaggio, si apre come una busta!",
+  "bons": [
+    {
+      "e": "💆",
+      "t": "Un massaggio di 20 minuti"
+    },
+    {
+      "e": "🥐",
+      "t": "Una colazione a letto"
+    },
+    {
+      "e": "🍝",
+      "t": "Una cena fatta in casa"
+    },
+    {
+      "e": "🧽",
+      "t": "Una settimana senza lavare i piatti"
+    },
+    {
+      "e": "🎬",
+      "t": "Il film che scegli tu, senza lamentele"
+    },
+    {
+      "e": "🛌",
+      "t": "Una mattina a dormire fino a tardi"
+    },
+    {
+      "e": "🍽️",
+      "t": "Una cena a due al ristorante"
+    },
+    {
+      "e": "🚶",
+      "t": "Una passeggiata mano nella mano"
+    },
+    {
+      "e": "🛁",
+      "t": "Un bagno preparato solo per te"
+    },
+    {
+      "e": "🤗",
+      "t": "Un abbraccio senza limiti di tempo"
+    },
+    {
+      "e": "💃",
+      "t": "Un ballo in salotto"
+    },
+    {
+      "e": "📵",
+      "t": "Una serata senza telefono"
+    },
+    {
+      "e": "🎁",
+      "t": "Una sorpresa"
+    },
+    {
+      "e": "🧺",
+      "t": "Un picnic"
+    },
+    {
+      "e": "🧳",
+      "t": "Un weekend in due"
+    },
+    {
+      "e": "🍰",
+      "t": "Il tuo dolce preferito"
+    },
+    {
+      "e": "😇",
+      "t": "Un «hai ragione», anche quando non è vero"
+    },
+    {
+      "e": "🎮",
+      "t": "Una partita al tuo gioco preferito"
+    },
+    {
+      "e": "💌",
+      "t": "Una lettera d'amore"
+    },
+    {
+      "e": "🧹",
+      "t": "Una faccenda fatta al posto tuo"
+    },
+    {
+      "e": "💋",
+      "t": "Dieci baci, quando vuoi tu"
+    },
+    {
+      "e": "🌅",
+      "t": "Un tramonto insieme"
+    },
+    {
+      "e": "🎤",
+      "t": "Una canzone cantata solo per te"
+    },
+    {
+      "e": "📸",
+      "t": "Un servizio fotografico in due"
+    },
+    {
+      "e": "☕",
+      "t": "Il tuo caffè portato a letto"
+    },
+    {
+      "e": "🛍️",
+      "t": "Un pomeriggio di shopping, senza sospirare"
+    },
+    {
+      "e": "🤫",
+      "t": "Un segreto"
+    },
+    {
+      "e": "⭐",
+      "t": "Un desiderio, nei limiti del possibile"
+    }
+  ],
+  "outil": {
+    "bonPour": "Buono per",
+    "de": "Da",
+    "pour": "Per",
+    "dePlace": "Il tuo nome",
+    "pourPlace": "Il suo nome",
+    "couleur": "Colore dei buoni",
+    "c_rose": "Rosa",
+    "c_violet": "Viola",
+    "c_menthe": "Menta",
+    "compte1": "{{n}} buono scelto",
+    "compteN": "{{n}} buoni scelti",
+    "imprimer": "Stampare i miei buoni",
+    "envoyer": "Mandarne uno",
+    "choisir": "Scegli i tuoi buoni",
+    "libre": "Il tuo buono personale",
+    "librePlace": "La tua idea: buono per…",
+    "ajouter": "Aggiungi",
+    "lequel": "Quale buono vuoi mandare?",
+    "fermer": "Chiudi",
+    "message": "Ho un buono per te. Aprilo!",
+    "messageNom": "{{pour}}, ho un buono per te. Aprilo!",
+    "sur": "Manda su {{app}}",
+    "copier": "Copia il link",
+    "copie": "Link copiato!",
+    "partager": "Condividi in altro modo",
+    "recu": "Hai ricevuto un buono!",
+    "recuNom": "{{de}} ti regala un buono!",
+    "ouvrir": "Apri",
+    "mien": "Regalare un buono anch'io",
+    "mienNom": "Regalare un buono a {{de}}",
+    "valable": "Conserva questo link: il buono vale finché dura l'amore."
+  },
+  "sections": [
+    {
+      "titre": "Come fare un blocchetto di buoni d'amore?",
+      "p": [
+        "È un regalo semplicissimo: regali momenti invece di oggetti. Consegni un piccolo blocchetto, e l'altra persona ti restituisce un buono quando vuole usarlo. Per esempio, dopo una giornata pesante, il buono per un massaggio di 20 minuti cade a pennello.",
+        "Qui sopra, tocca i buoni che ti piacciono. Se ne stampano otto per foglio A4, con i vostri nomi e una linea tratteggiata per ritagliare. Se hai della carta un po' spessa è meglio. Poi li pinzi insieme o li metti in una busta.",
+        "Hai un'idea che non è nella lista? Scrivila nella casella «La tua idea» e diventa un vero buono."
+      ]
+    },
+    {
+      "titre": "Quali buoni scegliere?",
+      "p": [
+        "Mescola cose piccole e cose grandi. Un caffè a letto non costa niente e si può chiedere ogni domenica, mentre un weekend in due va organizzato. Da otto a dodici buoni vanno bene: di più, e la metà finisce dimenticata in un cassetto.",
+        "Pensa soprattutto a <a href=\"/it/test-linguaggio-amore-coppia/\">quello che rende felice l'altro</a>. Chi adora le coccole sarà contentissimo dell'abbraccio senza limiti di tempo, e chi corre tutto il giorno preferirà la settimana senza piatti.",
+        "E mantieni la parola! Un buono rifiutato tre volte di fila è peggio di nessun buono."
+      ]
+    },
+    {
+      "titre": "Quando regalare i buoni?",
+      "p": [
+        "San Valentino è il momento classico, ma vanno bene anche per un compleanno, un anniversario o senza nessun motivo. Un solo buono infilato nella tasca del cappotto un martedì mattina spesso fa più effetto di un grande regalo.",
+        "Se non vi vedete tutti i giorni, mandalo per messaggio: la busta si apre sul suo telefono, con il tuo nome. <strong>È un bel pensiero quando siete <a href=\"/it/quiz-coppia-distanza/\">lontani l'uno dall'altra</a></strong>, e il buono si tiene per quando vi rivedrete."
+      ]
+    }
+  ],
+  "faqTitre": "Domande frequenti",
+  "faq": [
+    {
+      "q": "I buoni sono gratis?",
+      "a": "Sì, puoi stamparne e mandarne quanti ne vuoi, senza creare un account."
+    },
+    {
+      "q": "Come salvo i buoni in PDF?",
+      "a": "Tocca «Stampare i miei buoni» e scegli «Salva come PDF» al posto della stampante."
+    },
+    {
+      "q": "Quanti buoni ci sono per pagina?",
+      "a": "Otto per foglio A4, con una linea tratteggiata per ritagliare."
+    },
+    {
+      "q": "Posso scrivere un buono mio?",
+      "a": "Sì. Scrivilo nella casella «La tua idea» e si aggiunge alla tua scelta."
+    },
+    {
+      "q": "I nostri nomi vengono salvati?",
+      "a": "No. Restano sul tuo telefono, e nel link se mandi un buono per messaggio."
+    }
+  ]
+}

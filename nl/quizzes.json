@@ -83,6 +83,12 @@
     "description": "Raad om de beurt wat de ander lekker vindt en waarvan die droomt: 20 vragen uit 100 en een score die laat zien wie de ander het best kent.",
     "metaDescription": "Hoe goed ken je je partner? Raad om de beurt wat de ander antwoordt, met 100 vragen over smaak, dromen en gewoontes, en ontdek wie er wint."
   },
+  "quizMeConnais": {
+    "title": "Hoe goed ken je mij? Quiz maken en versturen met een link",
+    "shortTitle": "Ken je mij?",
+    "metaDescription": "Hoe goed ken je mij? Beantwoord 10 vragen over jezelf, stuur de link via WhatsApp en zie wie jou echt kent: je vriend, je vriendin of je vrienden. Gratis.",
+    "description": "Beantwoord 10 vragen over jezelf, stuur de link en zie wie jou echt kent."
+  },
   "quizMost": {
     "title": "Wie is het meest? Meer dan 240 vragen voor 2 tot 8 spelers",
     "shortTitle": "Wie is het meest?",
@@ -537,6 +543,12 @@
     "shortTitle": "Relatieteller",
     "description": "Vul de datum van jullie eerste dag samen in en zie hoeveel dagen jullie al samen zijn, met de volgende data om te vieren.",
     "metaDescription": "Hoe lang zijn we samen? Vul jullie startdatum in en zie het aantal dagen, weken en uren samen, plus de volgende mijlpalen om te vieren. Gratis."
+  },
+  "bonsAmour": {
+    "title": "Liefdesbonnen printen: 28 gratis tegoedbonnen voor je lief",
+    "shortTitle": "Liefdesbonnen",
+    "metaDescription": "Liefdesbonnen printen of versturen: massage, ontbijt op bed, weekend samen... 28 tegoedbonnen voor je vriend of vriendin, met jullie namen. Gratis.",
+    "description": "Kies je liefdesbonnen, zet jullie namen erop en print ze, of stuur er een via een bericht."
   },
   "nocesMariage": {
     "title": "Trouwdagen: alle namen per jaar, van 1 tot 80 jaar",

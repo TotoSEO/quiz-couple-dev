@@ -1,0 +1,202 @@
+{
+  "hero": {
+    "title": "Liefdesbonnen om te printen of te versturen",
+    "highlight": "Liefdesbonnen"
+  },
+  "intro": "Kies je bonnen, vul jullie namen in en print het blad: alleen nog uitknippen. Je kunt er ook meteen een via een bericht sturen, hij gaat open als een envelop!",
+  "bons": [
+    {
+      "e": "💆",
+      "t": "Een massage van 20 minuten"
+    },
+    {
+      "e": "🥐",
+      "t": "Ontbijt op bed"
+    },
+    {
+      "e": "🍝",
+      "t": "Een zelfgekookt diner"
+    },
+    {
+      "e": "🧽",
+      "t": "Een week zonder afwas"
+    },
+    {
+      "e": "🎬",
+      "t": "De film die jij kiest, zonder gemopper"
+    },
+    {
+      "e": "🛌",
+      "t": "Een keer lekker uitslapen"
+    },
+    {
+      "e": "🍽️",
+      "t": "Samen uit eten"
+    },
+    {
+      "e": "🚶",
+      "t": "Een wandeling hand in hand"
+    },
+    {
+      "e": "🛁",
+      "t": "Een bad, speciaal voor jou klaargezet"
+    },
+    {
+      "e": "🤗",
+      "t": "Een knuffel zonder tijdslimiet"
+    },
+    {
+      "e": "💃",
+      "t": "Een dansje in de woonkamer"
+    },
+    {
+      "e": "📵",
+      "t": "Een avond zonder telefoon"
+    },
+    {
+      "e": "🎁",
+      "t": "Een verrassing"
+    },
+    {
+      "e": "🧺",
+      "t": "Een picknick"
+    },
+    {
+      "e": "🧳",
+      "t": "Een weekend met zijn tweeën"
+    },
+    {
+      "e": "🍰",
+      "t": "Je lievelingstoetje"
+    },
+    {
+      "e": "😇",
+      "t": "Een ‘je hebt gelijk’, ook als het niet zo is"
+    },
+    {
+      "e": "🎮",
+      "t": "Een potje van jouw lievelingsspel"
+    },
+    {
+      "e": "💌",
+      "t": "Een liefdesbrief"
+    },
+    {
+      "e": "🧹",
+      "t": "Een klusje dat ik van je overneem"
+    },
+    {
+      "e": "💋",
+      "t": "Tien kussen, wanneer je maar wilt"
+    },
+    {
+      "e": "🌅",
+      "t": "Samen naar de zonsondergang kijken"
+    },
+    {
+      "e": "🎤",
+      "t": "Een liedje, speciaal voor jou gezongen"
+    },
+    {
+      "e": "📸",
+      "t": "Een fotoshoot met zijn tweeën"
+    },
+    {
+      "e": "☕",
+      "t": "Je koffie op bed"
+    },
+    {
+      "e": "🛍️",
+      "t": "Een middag winkelen, zonder zuchten"
+    },
+    {
+      "e": "🤫",
+      "t": "Een geheim"
+    },
+    {
+      "e": "⭐",
+      "t": "Een wens, zolang hij redelijk is"
+    }
+  ],
+  "outil": {
+    "bonPour": "Bon voor",
+    "de": "Van",
+    "pour": "Voor",
+    "dePlace": "Je voornaam",
+    "pourPlace": "De naam van de ander",
+    "couleur": "Kleur van de bonnen",
+    "c_rose": "Roze",
+    "c_violet": "Paars",
+    "c_menthe": "Mint",
+    "compte1": "{{n}} bon gekozen",
+    "compteN": "{{n}} bonnen gekozen",
+    "imprimer": "Mijn bonnen printen",
+    "envoyer": "Er een versturen",
+    "choisir": "Kies je bonnen",
+    "libre": "Je eigen bon",
+    "librePlace": "Jouw idee: bon voor…",
+    "ajouter": "Toevoegen",
+    "lequel": "Welke bon wil je versturen?",
+    "fermer": "Sluiten",
+    "message": "Ik heb een bon voor je. Maak hem open!",
+    "messageNom": "{{pour}}, ik heb een bon voor je. Maak hem open!",
+    "sur": "Stuur via {{app}}",
+    "copier": "Link kopiëren",
+    "copie": "Link gekopieerd!",
+    "partager": "Op een andere manier delen",
+    "recu": "Je hebt een bon gekregen!",
+    "recuNom": "{{de}} geeft je een bon!",
+    "ouvrir": "Openen",
+    "mien": "Zelf ook een bon geven",
+    "mienNom": "{{de}} een bon geven",
+    "valable": "Bewaar deze link: de bon blijft geldig zolang de liefde duurt."
+  },
+  "sections": [
+    {
+      "titre": "Hoe maak je een boekje met liefdesbonnen?",
+      "p": [
+        "Het is een heel simpel cadeau: je geeft tijd samen in plaats van spullen. Je geeft een klein boekje, en de ander levert een bon in als hij of zij daar zin in heeft. Na een zware dag komt de bon voor een massage bijvoorbeeld goed van pas.",
+        "Tik hierboven de bonnen aan die je leuk vindt. Er passen er acht op een A4, met jullie namen en een stippellijn om te knippen. Neem iets dikker papier als je dat hebt, en niet ze daarna aan elkaar of doe ze in een envelop.",
+        "Heb je een idee dat er niet bij staat? Typ het in het vak ‘Jouw idee’ en het wordt een echte bon."
+      ]
+    },
+    {
+      "titre": "Welke bonnen kies je?",
+      "p": [
+        "Wissel kleine en grote dingen af. Koffie op bed kost niets en kan elke zondag, terwijl een weekend samen wat planning vraagt. Acht tot twaalf bonnen is genoeg: bij meer ligt de helft vergeten in een la.",
+        "Denk vooral aan <a href=\"/nl/liefdestaal-test/\">waar de ander het blijst van wordt</a>. Wie van knuffelen houdt, is dolblij met de knuffel zonder tijdslimiet, en wie altijd rent, kiest liever de week zonder afwas.",
+        "En houd je woord! Een bon die drie keer op rij wordt geweigerd, is erger dan geen bon."
+      ]
+    },
+    {
+      "titre": "Wanneer geef je liefdesbonnen?",
+      "p": [
+        "Valentijnsdag is het klassieke moment, maar ze passen ook bij een verjaardag, een jubileum of zomaar. Eén bon in een jaszak op dinsdagochtend doet vaak meer dan een groot cadeau.",
+        "Zien jullie elkaar niet elke dag, stuur hem dan via een bericht: de envelop gaat open op de telefoon, met jouw naam erop. <strong>Dat is extra lief als jullie <a href=\"/nl/lange-afstandsrelatie-test/\">ver bij elkaar vandaan</a> zijn</strong>, en de bon blijft liggen tot jullie elkaar weer zien."
+      ]
+    }
+  ],
+  "faqTitre": "Veelgestelde vragen",
+  "faq": [
+    {
+      "q": "Zijn de bonnen gratis?",
+      "a": "Ja, je kunt er zoveel printen en versturen als je wilt, zonder account."
+    },
+    {
+      "q": "Hoe bewaar ik de bonnen als pdf?",
+      "a": "Tik op ‘Mijn bonnen printen’ en kies ‘Opslaan als pdf’ in plaats van een printer."
+    },
+    {
+      "q": "Hoeveel bonnen passen er op een blad?",
+      "a": "Acht per A4, met een stippellijn om te knippen."
+    },
+    {
+      "q": "Kan ik zelf een bon schrijven?",
+      "a": "Ja. Typ hem in het vak ‘Jouw idee’ en hij komt bij je keuze."
+    },
+    {
+      "q": "Worden onze namen bewaard?",
+      "a": "Nee. Ze blijven op je telefoon, en in de link als je een bon via een bericht stuurt."
+    }
+  ]
+}

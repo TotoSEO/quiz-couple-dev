@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "badge": "Quiz zum Verschicken",
+    "title": "Wie gut kennst du mich? Erstell dein Quiz und schick es los",
+    "titleHighlight": "Wie gut kennst du mich",
+    "description": "Du beantwortest 10 Fragen über dich, das dauert eine Minute. Dann schickst du den Link an deinen Schatz oder deine Freunde, und alle finden heraus, wie gut sie dich kennen!",
+    "subtitle": "10 Fragen • 1 Minute • kostenlos, ohne Anmeldung",
+    "jumpBtn": "Mein Quiz erstellen"
+  },
+  "section1": {
+    "title": "Wie erstellst du dein Quiz?",
+    "intro": "Das ist ganz einfach. Du bekommst 10 Fragen über dich mit jeweils vier Antworten. Bei „Bei einem Problem“ wählst du zum Beispiel zwischen sofort darüber reden, in Ruhe nachdenken, erst mal weinen oder so tun, als wäre nichts.",
+    "p1": "Am Ende bekommst du einen Link. <strong>Du schickst ihn, wem du willst</strong>, per WhatsApp, per SMS oder auf Instagram. Die andere Person öffnet ihn auf ihrem Handy und versucht, deine Antworten zu erraten.",
+    "p2": "Sie sieht sofort, ob sie richtig liegt, und am Ende steht ihr Ergebnis von 10. Danach kann sie dir ihre Antworten mit einem Tipp zurückschicken oder ihr eigenes Quiz erstellen und dich testen!"
+  },
+  "section2": {
+    "title": "Wem schickst du das Quiz?",
+    "intro": "Deinem Freund oder deiner Freundin natürlich. Nach ein paar Monaten glaubt man, <a href=\"/de/wer-kennt-partner-besser-quiz/\">alles über den anderen zu wissen</a>. Und dann stellt sich heraus, dass der Traumberuf früher Astronaut war oder dass der Wecker der schlimmste Moment des Tages ist.",
+    "p1": "Deinen Freunden auch. Derselbe Link funktioniert, so oft du willst. Du kannst ihn also in eine ganze Gruppe schicken und die Ergebnisse vergleichen. Meistens gewinnt die beste Freundin, und alle anderen tun so, als wäre es ihnen egal.",
+    "p2": "Und der Familie, einfach zum Spaß. Du merkst schnell, ob deine Mutter weiß, was du vor dem Einschlafen machst ..."
+  },
+  "section3": {
+    "title": "Was sagt das Ergebnis aus?",
+    "intro": "Bei 0 bis 3 kennt ihr euch noch kaum. Bei 4 bis 6 sitzt das Wichtigste. Ab 7 achtet diese Person wirklich auf dich, denn solche Kleinigkeiten errät man nicht einfach so: Wer blind tippt, liegt zwei- bis dreimal von zehn richtig.",
+    "p1": "Der Psychologe John Gottman hat einen Namen für alles, was wir über das Leben des anderen wissen, über Vorlieben, Sorgen und Träume. Er nennt es „Liebeslandkarte“ und rät Paaren, sie oft zu aktualisieren. Menschen verändern sich, und was jemand vor fünf Jahren geantwortet hätte, stimmt heute vielleicht nicht mehr.",
+    "p2": "Ein schlechtes Ergebnis ist also gar nicht schlimm. Es ist sogar ein guter Grund, <a href=\"/de/fragen-fuer-paare/\">euch endlich die richtigen Fragen zu stellen</a>, am besten gleich heute Abend!"
+  },
+  "section4": {
+    "title": "Welche Fragen kommen im Quiz vor?",
+    "intro": "Es gibt insgesamt 38, und das Quiz zieht 10 davon zufällig. Es geht um deinen Geschmack (der Film am Freitagabend, das Lieblingsgetränk), um kleine Gewohnheiten (die Zeit zum Fertigmachen, die Schlafenszeit) und um Wichtigeres (was an einem schlechten Tag hilft, Heiraten, Kinder).",
+    "p1": "Wenn dir eine Frage nichts sagt, tipp auf „Andere Frage“. <strong>Nimm die Antwort, die dir zuerst einfällt</strong>. Sie stimmt fast immer, und genau die wählen auch die Menschen, die dich kennen.",
+    "p2": "Niemand fragt nach deiner E-Mail-Adresse, und deine Antworten werden nirgends gespeichert: Sie stecken einfach im Link."
+  },
+  "seo": {
+    "faqTitle": "Häufige Fragen",
+    "faq1Q": "Können mehrere Personen dasselbe Quiz machen?",
+    "faq1A": "Ja. Der Link funktioniert, so oft du willst. Du kannst ihn deinem Schatz, deinen Freunden und deiner Familie schicken.",
+    "faq2Q": "Wie sehe ich die Antworten der anderen?",
+    "faq2A": "Am Ende tippt die Person auf „Per WhatsApp schicken“ oder „Link kopieren“. Du bekommst ihr Ergebnis mit allen Antworten, eine nach der anderen.",
+    "faq3Q": "Werden meine Antworten gespeichert?",
+    "faq3A": "Nein. Sie stecken in dem Link, den du verschickst, und sonst nirgends. Du brauchst kein Konto.",
+    "faq4Q": "Kann ich eigene Fragen schreiben?",
+    "faq4A": "In diesem Quiz nicht: Die Fragen sind fertig, damit es nur eine Minute dauert. Mit „Andere Frage“ tauschst du so viele aus, wie du willst.",
+    "faq5Q": "Klappt das auf Instagram?",
+    "faq5A": "Ja. Kopier den Link und füg ihn in eine Nachricht, in deine Bio oder in eine Story ein."
+  },
+  "jsonLd": {
+    "about": "Sich als Paar und unter Freunden kennenlernen"
+  }
+}

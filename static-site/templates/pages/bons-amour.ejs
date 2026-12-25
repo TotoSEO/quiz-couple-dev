@@ -1,0 +1,75 @@
+<%
+  // Bons pour amoureux (25 décembre 2026) : on choisit ses bons, on les imprime
+  // (huit par feuille A4) ou on en envoie un par lien (#bon=, dans le fragment :
+  // rien ne part au serveur). Outil autonome, script js/bons-amour.js, racine
+  // #ba-outil, textes dans bons-amour.json.
+  const ns = 'bons-amour';
+  const pageTitle = t('quizzes:bonsAmour.title', 'Bons pour amoureux');
+  const bons = t(ns + ':bons', []);
+  const sections = t(ns + ':sections', []);
+  const faq = t(ns + ':faq', []);
+  const donnees = { bons: bons.map(function (b) { return { e: b.e, t: b.t }; }), t: Object.fromEntries(Object.entries(t(ns + ':outil', {})).map(function (x) { return [x[0], x[1]]; })), line: lang === 'ja' }; // langues: sans-nl (LINE au Japon seulement)
+  const heroTitle = t(ns + ':hero.title', pageTitle);
+  const heroHighlight = t(ns + ':hero.highlight', '');
+%>
+<script type="application/ld+json"><%- JSON.stringify([
+  { '@context': 'https://schema.org', '@type': 'WebApplication', '@id': canonical + '#application', name: t('quizzes:bonsAmour.shortTitle', pageTitle), url: canonical,
+    description: t('quizzes:bonsAmour.metaDescription', ''), applicationCategory: 'LifestyleApplication', operatingSystem: 'Web', inLanguage: lang, isAccessibleForFree: true,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(function (f) { return { '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') } }; }) }
+]) %></script>
+
+<section class="quiz-page-hero relative overflow-hidden hero-gradient outil-hero">
+  <div class="container mx-auto px-4 relative z-10">
+    <div class="mx-auto max-w-3xl text-center">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="<%= lang === 'fr' ? '/' : '/' + lang + '/' %>">Quiz Couple</a></li>
+          <li class="breadcrumb-separator" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></li>
+          <li class="breadcrumb-current" aria-current="page"><%= t('quizzes:bonsAmour.shortTitle', pageTitle) %></li>
+        </ol>
+      </nav>
+      <h1 class="outil-h1 font-bold tracking-tight text-foreground"><% if (heroHighlight && heroTitle.includes(heroHighlight)) { %><%- escapeHtml(heroTitle).replace(escapeHtml(heroHighlight), '<span class="text-gradient">' + escapeHtml(heroHighlight) + '</span>') %><% } else { %><%= heroTitle %><% } %></h1>
+      <div id="ba-outil" class="ba-outil" data-lang="<%= lang %>"></div>
+    </div>
+  </div>
+</section>
+
+<section class="outil-intro">
+  <div class="container mx-auto px-4"><div class="mx-auto max-w-3xl text-center">
+    <p class="text-lg text-muted-foreground"><%- t(ns + ':intro', '') %></p>
+    <%- include('../partials/quiz-featured') %>
+  </div></div>
+</section>
+
+<% if (typeof pagePublicitaire !== 'undefined' && pagePublicitaire) { %><%- include('../partials/pub', { format: 31 }) %><% } %>
+
+<%- include('../partials/wave-divider', { variant: 'muted', direction: 'down' }) %>
+
+<article class="py-16 md:py-24 seo-content">
+  <div class="avec-colonne">
+    <div class="avec-colonne__contenu container mx-auto px-4 max-w-3xl">
+    <% sections.forEach(function (s, i) { %>
+    <section class="mb-16">
+      <h2 class="text-2xl md:text-3xl font-bold mb-6"><%= s.titre %></h2>
+      <div class="space-y-4 text-muted-foreground leading-relaxed"><% s.p.forEach(function (p) { %><p><%- p %></p><% }); %></div>
+    </section>
+    <% if (!i && typeof pagePublicitaire !== 'undefined' && pagePublicitaire) { %><%- include('../partials/pub', { format: 2 }) %><% } %>
+    <% }); %>
+    <section class="mb-16">
+      <h2 class="text-2xl md:text-3xl font-bold mb-6"><%= t(ns + ':faqTitre', 'FAQ') %></h2>
+      <div class="space-y-3"><% faq.forEach(function (f) { %>
+        <details class="border border-border rounded-lg">
+          <summary class="p-4 font-medium cursor-pointer hover:bg-muted transition-colors"><%= f.q %></summary>
+          <div class="px-4 pb-4 text-muted-foreground leading-relaxed"><%- f.a %></div>
+        </details><% }); %>
+      </div>
+    </section>
+    </div>
+  </div>
+</article>
+
+<%- include('../partials/related-tests', { routeKey, lang, t, getLocalizedUrl }) %>
+
+<script>window.__QC_BONS = <%- JSON.stringify(donnees).replace(/</g, '\\u003c') %>;</script>
+<script src="/js/bons-amour.js" defer></script>

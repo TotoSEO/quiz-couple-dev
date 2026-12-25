@@ -1,0 +1,202 @@
+{
+  "hero": {
+    "title": "Love coupons to print or send",
+    "highlight": "Love coupons"
+  },
+  "intro": "Pick your coupons, type your two names and print the sheet: all that's left is cutting them out. You can also send one right now by message, and it opens like an envelope!",
+  "bons": [
+    {
+      "e": "💆",
+      "t": "A 20-minute massage"
+    },
+    {
+      "e": "🥐",
+      "t": "Breakfast in bed"
+    },
+    {
+      "e": "🍝",
+      "t": "A home-cooked dinner"
+    },
+    {
+      "e": "🧽",
+      "t": "A week without doing the dishes"
+    },
+    {
+      "e": "🎬",
+      "t": "Your movie pick, no complaining"
+    },
+    {
+      "e": "🛌",
+      "t": "A long lie-in"
+    },
+    {
+      "e": "🍽️",
+      "t": "A dinner date, just us two"
+    },
+    {
+      "e": "🚶",
+      "t": "A walk, hand in hand"
+    },
+    {
+      "e": "🛁",
+      "t": "A bath, made just for you"
+    },
+    {
+      "e": "🤗",
+      "t": "A hug with no time limit"
+    },
+    {
+      "e": "💃",
+      "t": "A dance in the living room"
+    },
+    {
+      "e": "📵",
+      "t": "An evening without phones"
+    },
+    {
+      "e": "🎁",
+      "t": "A surprise"
+    },
+    {
+      "e": "🧺",
+      "t": "A picnic"
+    },
+    {
+      "e": "🧳",
+      "t": "A weekend for two"
+    },
+    {
+      "e": "🍰",
+      "t": "Your favorite dessert"
+    },
+    {
+      "e": "😇",
+      "t": "One “you're right”, even when you're not"
+    },
+    {
+      "e": "🎮",
+      "t": "A round of your favorite game"
+    },
+    {
+      "e": "💌",
+      "t": "A love letter"
+    },
+    {
+      "e": "🧹",
+      "t": "One chore done for you"
+    },
+    {
+      "e": "💋",
+      "t": "Ten kisses, whenever you want"
+    },
+    {
+      "e": "🌅",
+      "t": "A sunset, just us two"
+    },
+    {
+      "e": "🎤",
+      "t": "A song, sung just for you"
+    },
+    {
+      "e": "📸",
+      "t": "A photo shoot for two"
+    },
+    {
+      "e": "☕",
+      "t": "Your coffee, brought to bed"
+    },
+    {
+      "e": "🛍️",
+      "t": "An afternoon of shopping, no sighing"
+    },
+    {
+      "e": "🤫",
+      "t": "A secret"
+    },
+    {
+      "e": "⭐",
+      "t": "One wish, within reason"
+    }
+  ],
+  "outil": {
+    "bonPour": "Good for",
+    "de": "From",
+    "pour": "To",
+    "dePlace": "Your first name",
+    "pourPlace": "Their first name",
+    "couleur": "Coupon color",
+    "c_rose": "Pink",
+    "c_violet": "Purple",
+    "c_menthe": "Mint",
+    "compte1": "{{n}} coupon picked",
+    "compteN": "{{n}} coupons picked",
+    "imprimer": "Print my coupons",
+    "envoyer": "Send one",
+    "choisir": "Pick your coupons",
+    "libre": "Your own coupon",
+    "librePlace": "Your idea: good for…",
+    "ajouter": "Add",
+    "lequel": "Which coupon do you want to send?",
+    "fermer": "Close",
+    "message": "I've got a coupon for you. Open it!",
+    "messageNom": "{{pour}}, I've got a coupon for you. Open it!",
+    "sur": "Send on {{app}}",
+    "copier": "Copy the link",
+    "copie": "Link copied!",
+    "partager": "Share another way",
+    "recu": "You've got a coupon!",
+    "recuNom": "{{de}} is giving you a coupon!",
+    "ouvrir": "Open it",
+    "mien": "Give a coupon back",
+    "mienNom": "Give {{de}} a coupon",
+    "valable": "Keep this link: the coupon stays valid as long as the love lasts."
+  },
+  "sections": [
+    {
+      "titre": "How do you make a love coupon book?",
+      "p": [
+        "It's a very simple gift: you give moments instead of things. You hand over a small coupon book, and the other person gives you one back when they want to use it. For example, after a really long day, the 20-minute massage coupon comes in handy.",
+        "Tap the coupons you like above. They print eight to a page, with your names and dotted lines to cut along. Use slightly thicker paper if you have some, then staple them together or slip them into an envelope.",
+        "Got an idea that isn't on the list? Type it in the “Your idea” box and it turns into a real coupon."
+      ]
+    },
+    {
+      "titre": "Which coupons should you pick?",
+      "p": [
+        "Mix small things and big ones. Coffee in bed costs nothing and can be claimed every Sunday, while a weekend for two takes some planning. Eight to twelve is a good number: with more, half of them end up forgotten in a drawer.",
+        "Above all, think about <a href=\"/en/love-language-test-couple/\">what makes the other person happiest</a>. Someone who loves cuddling will be thrilled with the hug with no time limit, and someone who's always running around will go for the week without dishes.",
+        "And keep your word! A coupon turned down three times in a row is worse than no coupon at all."
+      ]
+    },
+    {
+      "titre": "When should you give them?",
+      "p": [
+        "Valentine's Day is the classic moment, and they work just as well for a birthday, an anniversary or no reason at all. One coupon slipped into a coat pocket on a Tuesday morning often means more than a big present.",
+        "If you don't see each other every day, send it by message: the envelope opens on their phone, with your name on it. <strong>It's a sweet thing to get when you're <a href=\"/en/long-distance-relationship-quiz/\">far apart</a></strong>, and the coupon can wait until you meet again."
+      ]
+    }
+  ],
+  "faqTitre": "Frequently asked questions",
+  "faq": [
+    {
+      "q": "Are the coupons free?",
+      "a": "Yes, you can print and send as many as you like, with no account."
+    },
+    {
+      "q": "How do I save the coupons as a PDF?",
+      "a": "Tap “Print my coupons”, then choose “Save as PDF” instead of a printer."
+    },
+    {
+      "q": "How many coupons fit on a page?",
+      "a": "Eight per page, with dotted lines to cut along."
+    },
+    {
+      "q": "Can I write my own coupon?",
+      "a": "Yes. Type it in the “Your idea” box and it joins your selection."
+    },
+    {
+      "q": "Are our names saved?",
+      "a": "No. They stay on your phone, and inside the link if you send a coupon by message."
+    }
+  ]
+}

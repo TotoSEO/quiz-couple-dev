@@ -1,0 +1,50 @@
+{
+  "hero": {
+    "badge": "Quiz om te versturen",
+    "title": "Hoe goed ken je mij? Maak je quiz en stuur hem door",
+    "titleHighlight": "Hoe goed ken je mij",
+    "description": "Je beantwoordt 10 vragen over jezelf, dat duurt een minuut. Je stuurt de link naar je lief of je vrienden, en iedereen ontdekt hoe goed ze jou kennen!",
+    "subtitle": "10 vragen • 1 minuut • gratis, zonder account",
+    "jumpBtn": "Mijn quiz maken"
+  },
+  "section1": {
+    "title": "Hoe maak je de quiz?",
+    "intro": "Het is heel simpel. Je krijgt 10 vragen over jezelf, met telkens vier antwoorden. Bij ‘Bij een probleem’ kies je bijvoorbeeld tussen er meteen over praten, rustig nadenken, even goed huilen of doen alsof er niets is.",
+    "p1": "Aan het eind krijg je een link. <strong>Je stuurt hem naar wie je wilt</strong>, via WhatsApp, per sms of op Instagram. De ander opent hem op zijn of haar telefoon en probeert jouw antwoorden te raden.",
+    "p2": "Die ziet meteen of het klopt, en aan het eind verschijnt de score op 10. Daarna kan de ander jou de antwoorden terugsturen met één tik, of een eigen quiz maken om jou te testen!"
+  },
+  "section2": {
+    "title": "Naar wie stuur je de quiz?",
+    "intro": "Naar je vriend of vriendin, natuurlijk. Na een paar maanden denk je <a href=\"/nl/hoe-goed-ken-je-je-partner/\">alles van elkaar te weten</a>. En dan blijkt dat je lief vroeger astronaut wilde worden, of dat de wekker het ergste moment van de dag is.",
+    "p1": "Ook naar je vrienden. Dezelfde link werkt zo vaak als je wilt, dus je kunt hem naar een hele groep sturen en de scores vergelijken. Meestal wint de beste vriendin, en doet de rest alsof het ze niets kan schelen.",
+    "p2": "En naar je familie, voor de lol. Je merkt snel of je moeder weet wat je vlak voor het slapen doet..."
+  },
+  "section3": {
+    "title": "Wat zegt de score?",
+    "intro": "Tussen 0 en 3 kennen jullie elkaar nog nauwelijks. Tussen 4 en 6 zit de basis goed. Vanaf 7 let die persoon echt op je, want zulke kleine dingen raad je niet zomaar: wie maar wat antwoordt, heeft er twee of drie van de tien goed.",
+    "p1": "Psycholoog John Gottman heeft een naam voor alles wat we van het leven van de ander weten, van smaak tot zorgen en dromen. Hij noemt het een ‘liefdeskaart’ en raadt koppels aan die vaak bij te werken. Mensen veranderen, en wat iemand vijf jaar geleden antwoordde, klopt nu misschien niet meer.",
+    "p2": "Een lage score is dus helemaal niet erg. Het is zelfs een goed excuus om <a href=\"/nl/vragen-voor-koppels/\">elkaar eindelijk de juiste vragen te stellen</a>, vanavond nog!"
+  },
+  "section4": {
+    "title": "Welke vragen zitten in de quiz?",
+    "intro": "Er zijn er 38 in totaal en de quiz kiest er 10 willekeurig uit. Ze gaan over je smaak (de film op vrijdagavond, je lievelingsdrankje), over kleine gewoontes (hoe lang je nodig hebt om klaar te zijn, je bedtijd) en over grotere dingen (wat helpt op een slechte dag, trouwen, kinderen).",
+    "p1": "Zegt een vraag je niets, tik dan op ‘Een andere vraag’. <strong>Kies het antwoord dat als eerste in je opkomt</strong>. Dat klopt bijna altijd, en het is ook wat de mensen om je heen kiezen.",
+    "p2": "Niemand vraagt je e-mailadres en je antwoorden worden nergens bewaard: ze zitten gewoon in de link."
+  },
+  "seo": {
+    "faqTitle": "Veelgestelde vragen",
+    "faq1Q": "Kunnen meerdere mensen dezelfde quiz doen?",
+    "faq1A": "Ja. De link werkt zo vaak als je wilt. Je kunt hem naar je lief, je vrienden en je familie sturen.",
+    "faq2Q": "Hoe zie ik de antwoorden van de ander?",
+    "faq2A": "Aan het eind tikt de ander op ‘Stuur via WhatsApp’ of ‘Link kopiëren’. Jij krijgt de score met alle antwoorden, één voor één.",
+    "faq3Q": "Worden mijn antwoorden bewaard?",
+    "faq3A": "Nee. Ze zitten in de link die je verstuurt en nergens anders. Je hoeft geen account te maken.",
+    "faq4Q": "Kan ik mijn eigen vragen schrijven?",
+    "faq4A": "In deze quiz niet: de vragen staan klaar, zodat het maar een minuut duurt. Met ‘Een andere vraag’ wissel je er zoveel als je wilt.",
+    "faq5Q": "Werkt het op Instagram?",
+    "faq5A": "Ja. Kopieer de link en plak hem in een bericht, in je bio of in een story."
+  },
+  "jsonLd": {
+    "about": "Elkaar leren kennen als koppel en als vrienden"
+  }
+}

@@ -36,10 +36,10 @@
     "metaDescription": "Is my relationship toxic? 25 questions about fights, control, fear and self-esteem to spot the warning signs. Free, no sign-up."
   },
   "testPervers": {
-    "title": "Narcissistic Partner Test: Am I Dating a Narcissist?",
+    "title": "Narcissist Quiz: Is My Partner a Narcissist? Free, No Email",
     "shortTitle": "Narcissist Test",
     "description": "20 questions to spot the signs of a narcissistic partner and stop second-guessing yourself.",
-    "metaDescription": "Doubting your relationship? 20 questions to recognise a narcissistic partner: manipulation, control, gaslighting. A free, confidential and instant test."
+    "metaDescription": "Free narcissist quiz about someone else, your partner. 20 questions on manipulation, control and gaslighting. Results right away, no email."
   },
   "testAmourHabitude": {
     "title": "Love or Habit Test: Am I Still in Love?",
@@ -83,6 +83,12 @@
     "description": "Take turns guessing each other's tastes and dreams: 20 questions picked from 100, and a score that shows who knows who better.",
     "metaDescription": "Who knows who better in your relationship? Take turns guessing each other's tastes, habits and dreams: 20 questions picked from 100, free, no sign-up."
   },
+  "quizMeConnais": {
+    "title": "How Well Do You Know Me? Make Your Quiz, Send the Link",
+    "shortTitle": "Do You Know Me?",
+    "metaDescription": "Answer 10 questions about yourself, send the link on WhatsApp and see who really knows you: your boyfriend, your girlfriend or your friends. Free, no sign-up.",
+    "description": "Answer 10 questions about yourself, send the link and see who really knows you."
+  },
   "quizMost": {
     "title": "Who's the Most...? 240 Questions to Vote On, 2 to 8 Players",
     "shortTitle": "Who's the Most...?",
@@ -108,7 +114,7 @@
     "metaDescription": "Free marriage compatibility test: 20 questions to check your alignment on finances, children, values and communication. No signup!"
   },
   "testDivorce": {
-    "title": "Should I Get Divorced? 15 Precise Questions, Instant Results",
+    "title": "Divorce Quiz: Should I Get Divorced? 15 Questions, Free",
     "shortTitle": "Divorce Test",
     "h1": "Free Test: Should I Get a Divorce?",
     "heroSubtitle": "A compassionate self-assessment tool to help you see things more clearly",
@@ -203,10 +209,10 @@
     "metaDescription": "Free online Temptation Island quiz: 12 days on the island, a temptation every day and a final bonfire. Would your relationship survive the test?"
   },
   "testAttachement": {
-    "title": "Attachment Style Quiz: Which of the 4 Styles Are You?",
+    "title": "Attachment Style Quiz: Free Results, No Email Needed",
     "shortTitle": "Attachment Style Quiz",
     "description": "20 questions to discover your romantic attachment style: secure, anxious, avoidant or disorganised. Instant result.",
-    "metaDescription": "Free attachment style quiz: 20 questions to find out if you are secure, anxious, avoidant or disorganised in love. Instant result, based on Bowlby's theory."
+    "metaDescription": "Free attachment style quiz, no email and no sign-up: 20 questions to find out if you're secure, anxious, avoidant or disorganized in love. Instant results."
   },
   "testConfiance": {
     "title": "Trust test for couples: do you trust each other?",
@@ -317,7 +323,7 @@
     "description": "Twenty weighted questions and a six-tier verdict, to finally put a name on what you feel."
   },
   "testDependance": {
-    "title": "Emotional Dependency Test | Free instant results",
+    "title": "Emotional Dependency Test in a Relationship: Free Results",
     "shortTitle": "Emotional Dependency Test",
     "description": "20 honest questions to find out whether you love your partner or cling to them. Instant result and concrete next steps.",
     "metaDescription": "Healthy attachment or emotional dependency? 20 honest questions, an instant result and concrete steps to regain your balance. Free, no sign-up."
@@ -365,7 +371,7 @@
     "metaDescription": "Why did my ex break up with me? 20 questions about the last months of your relationship to find the cause that weighed the most in the breakup. Free."
   },
   "testChargeMentale": {
-    "title": "Mental Load Test for Couples: Who Carries What?",
+    "title": "Mental Load Quiz for Couples: Who Carries What? Free",
     "shortTitle": "Who carries the mental load?",
     "description": "20 tasks, two sets of answers, and the gap between them. Play alone or together, instant result.",
     "metaDescription": "Who really carries the mental load in your relationship? 20 tasks about thinking of it, not doing it. Together, the gap between your answers becomes the result."
@@ -448,7 +454,7 @@
     "metaDescription": "Does he or she still love you? Twenty questions about everyday life to tell routine from a real drift. Free, instant result and ideas for talking about it."
   },
   "testEmprise": {
-    "title": "Coercive Control Test: Am I in a Controlling Relationship?",
+    "title": "Coercive Control Quiz: Am I in a Controlling Relationship?",
     "shortTitle": "Coercive control test",
     "description": "Twenty questions about your freedom in the relationship: friends, money, choices, voice. To put words on what you're living through.",
     "metaDescription": "Am I in a controlling relationship? Twenty questions about your friends, your money, your choices and your voice. A free, confidential test with next steps and helplines."
@@ -485,7 +491,7 @@
     "metaDescription": "Twenty questions about your ex, your evenings and what you expect from someone. Instant result on five levels, free and anonymous."
   },
   "quizTypeCouple": {
-    "title": "Couple Types Quiz: Inseparable, Fun, Independent or Builders?",
+    "title": "Types of Couples Quiz: What Kind of Couple Are You?",
     "shortTitle": "What type of couple are you?",
     "description": "Fifteen everyday situations to answer together. At the end, one profile out of four: inseparables, partners in crime, independents or builders, with what makes you strong and what to keep an eye on.",
     "metaDescription": "Fifteen situations to answer together on one phone. Inseparables, partners in crime, independents or builders: your profile in three minutes."
@@ -503,28 +509,28 @@
     "metaDescription": "Man or woman, 20 questions about what this person does: their exes, a no, jealousy, anger, your friends. Each sign weighted by how serious it is. Free and anonymous."
   },
   "testLoveBombing": {
-    "title": "Love Bombing Test: Am I Being Love Bombed?",
+    "title": "Love Bombing Quiz: Love Bombing or Genuine Love? Free",
     "shortTitle": "Love bombing test",
     "description": "Twenty situations, from the first texts to today: the pace, your limits, the people close to you and what has changed since the start.",
     "metaDescription": "An \"I love you\" after ten days, texts all day, a no that goes down badly? Take the love bombing test: 20 questions, free and anonymous."
   },
   "testGaslighting": {
-    "title": "Am I Being Gaslighted? Take the Gaslighting Test",
+    "title": "Gaslighting Quiz: Am I Being Gaslighted? Free Results",
     "shortTitle": "Gaslighting Test",
     "description": "Twenty questions to find out if your partner makes you doubt your memory, your judgment or your feelings.",
     "metaDescription": "\"I never said that\", \"you're making it up\", \"you're too sensitive\"... Take the gaslighting test: 20 questions to see if you're being made to doubt yourself."
   },
   "testCavaliers": {
-    "title": "Four Horsemen Quiz: Which One Shows Up in Your Fights?",
+    "title": "Four Horsemen Relationship Quiz: Free, 20 Questions",
     "shortTitle": "Four horsemen quiz",
     "description": "Criticism, contempt, defensiveness or stonewalling: twenty questions to find out which of Gottman's four horsemen shows up in your arguments.",
     "metaDescription": "Criticism, contempt, defensiveness or stonewalling: which of the four horsemen shows up in your fights? Take the 20-question quiz and get the antidote. Free."
   },
   "testTherapieCouple": {
-    "title": "Do We Need Couples Therapy? Take the Quiz (20 Questions)",
+    "title": "Couples Therapy Quiz: Do We Need Therapy? Free, No Email",
     "shortTitle": "Couples therapy quiz",
     "description": "Twenty questions about your arguments, your closeness and your trust, to find out whether it's time to see a couples therapist.",
-    "metaDescription": "Same fights coming back, growing distance? Take the couples therapy quiz: 20 questions to find out if you need help, or if a little push is enough. Free."
+    "metaDescription": "Same fights coming back, growing distance? A free couples therapy quiz: 20 questions to find out if you need help or just a little push. No email."
   },
   "testSignesChinois": {
     "title": "Chinese Zodiac Compatibility in Love: Free Calculator",
@@ -538,11 +544,17 @@
     "description": "Enter the day it all started and see how many days you have been together, the exact length, and the next dates worth celebrating.",
     "metaDescription": "Free relationship duration counter: enter your start date and see your days together, the exact time, your next anniversaries and day milestones to celebrate."
   },
+  "bonsAmour": {
+    "title": "Printable Love Coupons: 28 Free Ideas for Him or Her",
+    "shortTitle": "Love Coupons",
+    "metaDescription": "Free printable love coupons for him or her: a massage, breakfast in bed, a long lie-in... Pick from 28 ideas, add your names, then print or send one. No sign-up.",
+    "description": "Pick your love coupons, add your names, then print them or send one by message."
+  },
   "nocesMariage": {
-    "title": "Wedding Anniversaries by Year: Every Name from 1 to 80",
+    "title": "Wedding Anniversary Calculator, With Every Name by Year",
     "shortTitle": "Wedding anniversaries by year",
     "description": "Enter your wedding date and see which anniversary you are celebrating, when the next ones fall, and the full list from year 1 to 80.",
-    "metaDescription": "Wedding anniversaries by year: the traditional name of every anniversary from 1 to 80 years (paper, tin, silver, gold...) and a free calculator for yours."
+    "metaDescription": "Free wedding anniversary calculator: enter your date and get your marriage in years, months and days, your next anniversaries and the name of each year."
   },
   "differenceAge": {
     "title": "Age Gap Calculator: Your Exact Age Difference as a Couple",

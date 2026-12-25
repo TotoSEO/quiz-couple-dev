@@ -19,7 +19,7 @@
     testCommonPoints: ['jeuQuiDeNous', 'quizKnowledge', 'quizChienNous', 'testCompatibilite', 'testCouple'],
     testCompatibilite:['testCouple', 'testMariage', 'testEmmenager', 'testCompatSexuelle'],
     testCoupleSain:   ['testCavaliers', 'testConfiance', 'testCouple', 'testCompatibilite'],
-    testDistance:     ['testDistanceAime', 'quizKnowledge', 'testCouple', 'jeuxParMessage', 'testConfiance'],
+    testDistance:     ['testDistanceAime', 'quizMeConnais', 'testCouple', 'jeuxParMessage', 'testConfiance'],
 
     // Étapes de vie
     testMariage:      ['testEmmenager', 'quizMariageNous', 'testParentalite', 'nocesMariage', 'quizMaisonNous', 'testCompatibilite'],
@@ -37,7 +37,8 @@
     testAmourHabitude:['testSuisJeAmoureux', 'testDivorce', 'testCoupleSain', 'testFinCouple'],
     testAmourAttachement: ['testAmourHabitude', 'testDependance', 'testFinCouple', 'testJeLaimeEncore'],
     testJeLaimeEncore: ['testAimeEncore', 'testAmourAttachement', 'testFinCouple', 'testAmourHabitude'],
-    compteurCouple:   ['nocesMariage', 'calculatriceAmour', 'testAmourHabitude', 'testCoupleSain'],
+    bonsAmour:        ['testLangageAmour', 'quizTuPreferes', 'compteurCouple', 'jeuQuiDeNous', 'quizMeConnais'],
+    compteurCouple:   ['bonsAmour', 'nocesMariage', 'calculatriceAmour', 'testAmourHabitude', 'testCoupleSain'],
     // La calculatrice, l'une des premières pages d'entrée : le vrai test, puis les autres lectures de deux prénoms
     calculatriceAmour: ['testCompatibilite', 'testAstroPrenoms', 'quizCoupleLegende', 'jeuMarguerite', 'testDateNaissance'],
     nocesMariage:     ['compteurCouple', 'testMariage', 'quizMariageNous', 'testLangageAmour', 'quizKnowledge'],
@@ -104,7 +105,8 @@
     quizAmoureux:     ['quizAnimauxNous', 'jeuDilemmes', 'quizTuPreferes', 'quizKnowledge', 'quizMarrant'],
     quizMarrant:      ['quizGenant', 'quizMost', 'jeuActionVerite', 'quizChienNous', 'quizTuPreferes'],
     quizGenant:       ['quizMarrant', 'jeuActionVerite', 'quizMost', 'quizTuPreferes'],
-    quizKnowledge:    ['jeuQuiDeNous', 'jeuQuestionsRapides', 'zamours', 'testCommonPoints', 'quizMost'],
+    quizMeConnais:    ['quizKnowledge', 'jeuQuestionsRapides', 'jeuxParMessage', 'quizTuPreferes', 'jeuQuiDeNous'],
+    quizKnowledge:    ['quizMeConnais', 'jeuQuiDeNous', 'jeuQuestionsRapides', 'zamours', 'testCommonPoints', 'quizMost'],
     quizMost:         ['jeuSoireeCouples', 'jeuActionVerite', 'quizMarrant', 'quizTuPreferes'],
     quizVraiFaux:     ['quizKnowledge', 'zamours', 'quizMarrant', 'jeuDilemmes'],
     zamours:          ['quizKnowledge', 'jeuQuiDeNous', 'quizMost', 'testCommonPoints'],
@@ -127,7 +129,7 @@
     jeuJamais:        ['jeuActionVerite', 'quizGenant', 'quizCoquin', 'quizTuPreferes'],
     jeuQuiPourrait:   ['jeuQuiDeNous', 'jeuSoireeCouples', 'jeuJamais', 'quizTuPreferes'],
     jeuQuestionsRapides: ['quizKnowledge', 'jeuQuiDeNous', 'quizTuPreferes', 'jeuQuiPourrait'],
-    jeuxParMessage:   ['quizTuPreferes', 'jeuJamais', 'jeuQuiDeNous', 'testDistance'],
+    jeuxParMessage:   ['quizMeConnais', 'quizTuPreferes', 'jeuJamais', 'jeuQuiDeNous', 'testDistance'],
     jeuMarguerite:    ['testSecret', 'testCrush', 'calculatriceAmour', 'testSuisJeAmoureux'],
     jeuNouvelAn:      ['jeuQuestionsRapides', 'quizDuoNoel', 'quizTuPreferes', 'jeuActionVeriteHot', 'compteurCouple'],
     jeuOuiNon:        ['jeuDilemmes', 'jeuDixMais', 'pourContre', 'jeuQuiDeNous'],
@@ -168,7 +170,7 @@
     testCouple: '💕', testCommonPoints: '🎯', testDistance: '🌍', testToxic: '⚠️',
     testCoupleSain: '💚', testMariage: '💒', testDivorce: '⚖️', testParentalite: '👶',
     testEmmenager: '🏠', testAstroPrenoms: '♈', testDateNaissance: '📅', testSignesChinois: '🐉', testJalousie: '🫣', testLangageAmour: '💬',
-    testAttachement: '🔗', testConfiance: '🤝', bilanCouple: '📋', testCompatibilite: '💘', testPervers: '🎭', testAmourHabitude: '☕', testEstCeLeBon: '🔑', compteurCouple: '📆', nocesMariage: '💍', differenceAge: '🎂', testCompatSexuelle: '🔥', testQuiAime: '💞', testVeuxEnfant: '🌱',
+    testAttachement: '🔗', testConfiance: '🤝', bilanCouple: '📋', testCompatibilite: '💘', testPervers: '🎭', testAmourHabitude: '☕', bonsAmour: '🎟️', testEstCeLeBon: '🔑', compteurCouple: '📆', nocesMariage: '💍', differenceAge: '🎂', testCompatSexuelle: '🔥', testQuiAime: '💞', testVeuxEnfant: '🌱',
     testAmeSoeur: '💫', testFinCouple: '🪢', testAmourAmitie: '🧭', testCrush: '💘', testAmourAmi: '🧡', testKarmique: '🔮', testInfidelite: '💔', testCouche: '🛏️', testSecret: '💌', testEncoreAmoureuxEx: '🥀', testOublierEx: '🌊', testExRevenir: '🚪', testRemettreEx: '🧩', testOublieSonEx: '💭', testPourquoiQuitte: '🔑', testAimeEncore: '💞', testEmprise: '🔒', testDistanceAime: '📞', testEx: '🕰️', testChargeMentale: '🧠', quizRencontre: '💬', testSuisJeAmoureux: '💗',
     quizAmoureux: '❤️', quizCoquin: '🔥', quizMarrant: '😂', quizKnowledge: '🧠',
     quizMost: '🏆', quizAdo: '🌟', quizGenant: '😳', quizTuPreferes: '🤔', quizVraiFaux: '✅',
@@ -176,7 +178,7 @@
     jeuActionVerite: '🎲', jeuActionVeriteHot: '🌶️', jeuGages: '🎡',
     jeuPlateau: '🎲', jeuQuiDeNous: '👀', jeuDilemmes: '⚖️', pourContre: '👍', jeuJamais: '🙊', jeuQuiPourrait: '🏆', jeuQuestionsRapides: '⚡', jeuMarguerite: '🌼', jeuNouvelAn: '🥂', jeuxParMessage: '📱', jeuOuiNon: '✅', jeuPhrases: '💬', jeuDixMais: '🔟', jeuSoireeCouples: '🎉',
     quizSerialKiller: '🔪', quizMortFilmHorreur: '🎬', quizPossession: '👻', quizSuperVilain: '🦹', quizDuoVilains: '🎭',
-    quizChienNous: '🐶', quizMaisonNous: '🏡', quizOuVivre: '🗺️', quizMariageNous: '💍', quizListeNoel: '🎅', quizDuoNoel: '🎄', quizPorteCulotte: '👖', quizCoupleLegende: '🌹', quizEnfantsNous: '🧸', quizPartenairesNous: '💑', quizAnimauxNous: '🐾',
+    quizMeConnais: '💌', quizChienNous: '🐶', quizMaisonNous: '🏡', quizOuVivre: '🗺️', quizMariageNous: '💍', quizListeNoel: '🎅', quizDuoNoel: '🎄', quizPorteCulotte: '👖', quizCoupleLegende: '🌹', quizEnfantsNous: '🧸', quizPartenairesNous: '💑', quizAnimauxNous: '🐾',
     testRedFlag: '🚩', testLoveBombing: '💐', testTherapieCouple: '🩹', testCavaliers: '🐎', testGaslighting: '🕯️', testSituationship: '🤷', testDependance: '⚓', testPretRelation: '🌱', testPersonnalite: '💘', testTrouverAmour: '🧭', testCelibataire: '🔍',
     testCoupleOuCelibat: '🛋️', testJeLaimeEncore: '🕯️', testPurete: '🌡️', testAmourAttachement: '🌹', testDureeCelibat: '⏳', calculatriceAmour: '🧮', questionsCouple: '💬',
   };
@@ -198,7 +200,7 @@
   // Les deux outils (calculatrice, compteur) sont rangés dans les tests mais
   // s'essaient plutôt qu'ils ne se font.
   const _familleDe = function (k) {
-    if (k === 'calculatriceAmour' || k === 'compteurCouple' || k === 'nocesMariage' || k === 'differenceAge') return 'outil';
+    if (k === 'calculatriceAmour' || k === 'bonsAmour' || k === 'compteurCouple' || k === 'nocesMariage' || k === 'differenceAge') return 'outil';
     for (const f of ['tests', 'celib', 'quiz', 'jeux', 'speciaux']) {
       if (famillesNav && famillesNav[f] && famillesNav[f].indexOf(k) !== -1) return f;
     }
@@ -345,7 +347,7 @@
     testCompatibilite: [{ jusqua: 49, route: 'testLangageAmour' }, { route: 'testCompatSexuelle' }],
     testCommonPoints: [{ jusqua: 49, route: 'testLangageAmour' }, { route: 'jeuQuiDeNous' }],
     calculatriceAmour: 'testCompatibilite', testDateNaissance: 'testAstroPrenoms', testAstroPrenoms: 'testDateNaissance',
-    testSignesChinois: 'testDateNaissance', differenceAge: 'testCompatibilite', compteurCouple: 'testAmourHabitude', nocesMariage: 'compteurCouple',
+    testSignesChinois: 'testDateNaissance', differenceAge: 'testCompatibilite', compteurCouple: 'testAmourHabitude', bonsAmour: 'testLangageAmour', nocesMariage: 'compteurCouple',
     testCompatSexuelle: 'quizCoquin', testPurete: 'quizCoquin', testDistance: 'jeuxParMessage', testCoupleSain: 'testConfiance',
     testQuiAime: 'testLangageAmour', testLangageAmour: 'testAttachement', testMariage: 'quizMariageNous', testEmmenager: 'testParentalite',
     testParentalite: 'quizEnfantsNous', testVeuxEnfant: 'testParentalite', testChargeMentale: 'testCoupleSain',
@@ -358,11 +360,11 @@
     testCrush: 'testSecret', testSuisJeAmoureux: 'testSecret', testSecret: 'testAmourAmitie', testAmourAmitie: 'testSecret', testAmourAmi: 'testSecret', testSituationship: 'testSecret',
     testTrouverAmour: 'testCelibataire', testCelibataire: 'testDureeCelibat', testDureeCelibat: 'testCelibataire', testCoupleOuCelibat: 'testPretRelation', testPretRelation: 'testAttachement',
     testEx: 'testExRevenir', testExRevenir: 'testRemettreEx', testRemettreEx: 'testEncoreAmoureuxEx', testEncoreAmoureuxEx: 'testOublierEx', testOublierEx: 'testPretRelation', testPourquoiQuitte: 'testExRevenir',
-    quizKnowledge: 'jeuQuiDeNous', quizAmoureux: 'quizTypeCouple', quizTypeCouple: 'quizAnimauxNous', quizCoquin: 'jeuActionVeriteHot',
+    quizKnowledge: 'quizMeConnais', quizMeConnais: 'quizKnowledge', quizAmoureux: 'quizTypeCouple', quizTypeCouple: 'quizAnimauxNous', quizCoquin: 'jeuActionVeriteHot',
     quizMost: 'quizMarrant', quizMarrant: 'quizGenant', quizGenant: 'quizMost', quizVraiFaux: 'quizKnowledge', quizRencontre: 'testEstCeLeBon', quizAdo: 'quizMost', zamours: 'quizKnowledge',
     jeuQuiDeNous: 'quizPorteCulotte', jeuQuiPourrait: 'jeuJamais', jeuJamais: 'quizGenant', jeuDixMais: 'jeuOuiNon', jeuOuiNon: 'jeuDixMais', quizTuPreferes: 'jeuDilemmes', jeuDilemmes: 'quizTuPreferes', pourContre: 'jeuDilemmes',
     jeuActionVerite: 'jeuActionVeriteHot', jeuActionVeriteHot: 'quizCoquin', jeuGages: 'jeuActionVerite', jeuPlateau: 'jeuQuiDeNous', jeuPhrases: 'jeuQuiDeNous', jeuQuestionsRapides: 'quizKnowledge',
-    jeuxParMessage: 'quizTuPreferes', jeuMarguerite: 'testSecret', jeuNouvelAn: 'jeuQuestionsRapides', jeuSoireeCouples: 'jeuQuiPourrait',
+    jeuxParMessage: 'quizMeConnais', jeuMarguerite: 'testSecret', jeuNouvelAn: 'jeuQuestionsRapides', jeuSoireeCouples: 'jeuQuiPourrait',
     quizPorteCulotte: 'quizPartenairesNous', quizPartenairesNous: 'testLangageAmour', quizAnimauxNous: 'quizCoupleLegende', quizCoupleLegende: 'quizAnimauxNous',
     quizChienNous: 'quizMaisonNous', quizMaisonNous: 'quizOuVivre', quizOuVivre: 'quizEnfantsNous', quizEnfantsNous: 'testParentalite', quizMariageNous: 'quizOuVivre',
     quizListeNoel: 'quizDuoNoel', quizDuoNoel: 'quizListeNoel',

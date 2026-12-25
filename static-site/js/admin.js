@@ -254,6 +254,7 @@
     testSignesChinois: 'Compatibilité signes chinois',
     calculatriceAmour: "Calculatrice de l'amour",
     compteurCouple: 'Compteur de durée en couple',
+    bonsAmour: 'Bons pour amoureux',
     nocesMariage: 'Noces de mariage',
     differenceAge: "Différence d'âge en couple",
     testJalousie: 'Jalousie',
@@ -283,6 +284,7 @@
     // Les deux quiz de Noël (novembre 2026)
     quizListeNoel: 'Sages ou pas sages (liste du Père Noël)',
     quizDuoNoel: 'Personnages de Noël',
+    quizMeConnais: 'Me connais-tu vraiment (par lien)',
     quizPorteCulotte: 'Qui porte la culotte',
     quizCoupleLegende: 'Quel couple de légende',
     quizEnfantsNous: "Combien d'enfants",
@@ -456,6 +458,7 @@
     'mariage-nous': 'quizMariageNous',
     'liste-noel': 'quizListeNoel',
     'duo-noel': 'quizDuoNoel',
+    'me-connais': 'quizMeConnais',
     'porte-culotte': 'quizPorteCulotte',
     'couple-legende': 'quizCoupleLegende',
     'enfants-nous': 'quizEnfantsNous',
@@ -504,6 +507,7 @@
            // les deux quiz de Noël (novembre 2026)
            'quizListeNoel', 'liste-noel', 'quizDuoNoel', 'duo-noel',
            // qui porte la culotte (11 novembre 2026)
+           'quizMeConnais', 'me-connais',
            'quizPorteCulotte', 'porte-culotte',
            'quizCoupleLegende', 'couple-legende',
            'quizEnfantsNous', 'enfants-nous',
@@ -542,6 +546,7 @@
     testSignesChinois: 'résultat immédiat',
     calculatriceAmour: 'résultat immédiat',
     compteurCouple: 'résultat immédiat',
+    bonsAmour: 'résultat immédiat',
     nocesMariage: 'résultat immédiat',
     differenceAge: 'résultat immédiat',
     jeuOuiNon: 'jeu sans fin de partie',

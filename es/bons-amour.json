@@ -1,0 +1,202 @@
+{
+  "hero": {
+    "title": "Vales de amor para imprimir o enviar",
+    "highlight": "Vales de amor"
+  },
+  "intro": "Elige tus vales, escribe vuestros dos nombres e imprime la hoja: solo queda recortar. También puedes enviar uno ahora mismo por mensaje, ¡y se abre como un sobre!",
+  "bons": [
+    {
+      "e": "💆",
+      "t": "Un masaje de 20 minutos"
+    },
+    {
+      "e": "🥐",
+      "t": "Un desayuno en la cama"
+    },
+    {
+      "e": "🍝",
+      "t": "Una cena casera"
+    },
+    {
+      "e": "🧽",
+      "t": "Una semana sin fregar los platos"
+    },
+    {
+      "e": "🎬",
+      "t": "La película que tú elijas, sin protestar"
+    },
+    {
+      "e": "🛌",
+      "t": "Una mañana durmiendo hasta tarde"
+    },
+    {
+      "e": "🍽️",
+      "t": "Una cena a solas en un restaurante"
+    },
+    {
+      "e": "🚶",
+      "t": "Un paseo de la mano"
+    },
+    {
+      "e": "🛁",
+      "t": "Un baño preparado solo para ti"
+    },
+    {
+      "e": "🤗",
+      "t": "Un abrazo sin límite de tiempo"
+    },
+    {
+      "e": "💃",
+      "t": "Un baile en el salón"
+    },
+    {
+      "e": "📵",
+      "t": "Una noche sin móviles"
+    },
+    {
+      "e": "🎁",
+      "t": "Una sorpresa"
+    },
+    {
+      "e": "🧺",
+      "t": "Un pícnic"
+    },
+    {
+      "e": "🧳",
+      "t": "Una escapada de fin de semana"
+    },
+    {
+      "e": "🍰",
+      "t": "Tu postre preferido"
+    },
+    {
+      "e": "😇",
+      "t": "Un «tienes razón», aunque no la tengas"
+    },
+    {
+      "e": "🎮",
+      "t": "Una partida a tu juego preferido"
+    },
+    {
+      "e": "💌",
+      "t": "Una carta de amor"
+    },
+    {
+      "e": "🧹",
+      "t": "Una tarea de casa hecha por ti"
+    },
+    {
+      "e": "💋",
+      "t": "Diez besos, cuando quieras"
+    },
+    {
+      "e": "🌅",
+      "t": "Una puesta de sol juntos"
+    },
+    {
+      "e": "🎤",
+      "t": "Una canción cantada solo para ti"
+    },
+    {
+      "e": "📸",
+      "t": "Una sesión de fotos juntos"
+    },
+    {
+      "e": "☕",
+      "t": "Tu café llevado a la cama"
+    },
+    {
+      "e": "🛍️",
+      "t": "Una tarde de compras, sin suspirar"
+    },
+    {
+      "e": "🤫",
+      "t": "Un secreto"
+    },
+    {
+      "e": "⭐",
+      "t": "Un deseo, dentro de lo razonable"
+    }
+  ],
+  "outil": {
+    "bonPour": "Vale por",
+    "de": "De",
+    "pour": "Para",
+    "dePlace": "Tu nombre",
+    "pourPlace": "Su nombre",
+    "couleur": "Color de los vales",
+    "c_rose": "Rosa",
+    "c_violet": "Violeta",
+    "c_menthe": "Menta",
+    "compte1": "{{n}} vale elegido",
+    "compteN": "{{n}} vales elegidos",
+    "imprimer": "Imprimir mis vales",
+    "envoyer": "Enviar uno",
+    "choisir": "Elige tus vales",
+    "libre": "Tu propio vale",
+    "librePlace": "Tu idea: vale por…",
+    "ajouter": "Añadir",
+    "lequel": "¿Qué vale quieres enviar?",
+    "fermer": "Cerrar",
+    "message": "Tengo un vale para ti. ¡Ábrelo!",
+    "messageNom": "{{pour}}, tengo un vale para ti. ¡Ábrelo!",
+    "sur": "Enviar por {{app}}",
+    "copier": "Copiar el enlace",
+    "copie": "¡Enlace copiado!",
+    "partager": "Compartir de otra forma",
+    "recu": "¡Has recibido un vale!",
+    "recuNom": "¡{{de}} te regala un vale!",
+    "ouvrir": "Abrir",
+    "mien": "Regalar un vale yo también",
+    "mienNom": "Regalarle un vale a {{de}}",
+    "valable": "Guarda este enlace: el vale vale mientras dure el amor."
+  },
+  "sections": [
+    {
+      "titre": "¿Cómo hacer un talonario de vales de amor?",
+      "p": [
+        "Es un regalo muy sencillo: regalas momentos en lugar de cosas. Le das un pequeño talonario y la otra persona te devuelve un vale cuando quiere usarlo. Por ejemplo, después de un día agotador, el vale por un masaje de 20 minutos viene de perlas.",
+        "Arriba, toca los vales que te gusten. Se imprimen ocho por hoja A4, con vuestros nombres y una línea de puntos para recortar. Si tienes papel un poco grueso, mejor. Luego los grapas o los metes en un sobre.",
+        "¿Tienes una idea que no está en la lista? Escríbela en la casilla «Tu idea» y se convierte en un vale de verdad."
+      ]
+    },
+    {
+      "titre": "¿Qué vales elegir?",
+      "p": [
+        "Mezcla cosas pequeñas y grandes. Un café en la cama no cuesta nada y se puede pedir cada domingo, mientras que una escapada hay que prepararla. Entre ocho y doce vales está bien: con más, la mitad se olvida en un cajón.",
+        "Piensa sobre todo en <a href=\"/es/test-lenguaje-amor-pareja/\">lo que más ilusión le hace al otro</a>. A quien le encantan los mimos le hará feliz el abrazo sin límite de tiempo, y quien va siempre corriendo preferirá la semana sin fregar.",
+        "¡Y cumple tu palabra! Un vale rechazado tres veces seguidas es peor que no tener vale."
+      ]
+    },
+    {
+      "titre": "¿Cuándo regalar vales?",
+      "p": [
+        "San Valentín es el momento clásico, y también funcionan para un cumpleaños, un aniversario o porque sí. Un solo vale metido en el bolsillo del abrigo un martes por la mañana suele emocionar más que un gran regalo.",
+        "Si no os veis todos los días, envíalo por mensaje: el sobre se abre en su móvil, con tu nombre. <strong>Es un detalle precioso cuando estáis <a href=\"/es/quiz-pareja-distancia/\">lejos el uno del otro</a></strong>, y el vale se guarda para el reencuentro."
+      ]
+    }
+  ],
+  "faqTitre": "Preguntas frecuentes",
+  "faq": [
+    {
+      "q": "¿Los vales son gratis?",
+      "a": "Sí, puedes imprimir y enviar todos los que quieras, sin crear una cuenta."
+    },
+    {
+      "q": "¿Cómo guardo los vales en PDF?",
+      "a": "Toca «Imprimir mis vales» y elige «Guardar como PDF» en lugar de la impresora."
+    },
+    {
+      "q": "¿Cuántos vales salen por hoja?",
+      "a": "Ocho por hoja A4, con una línea de puntos para recortar."
+    },
+    {
+      "q": "¿Puedo escribir mi propio vale?",
+      "a": "Sí. Escríbelo en la casilla «Tu idea» y se añade a tu selección."
+    },
+    {
+      "q": "¿Se guardan nuestros nombres?",
+      "a": "No. Se quedan en tu móvil, y en el enlace si envías un vale por mensaje."
+    }
+  ]
+}

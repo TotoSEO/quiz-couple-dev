@@ -175,6 +175,7 @@
       "quizCoquin": "Explorez vos désirs et pimentez votre relation.",
       "quizMarrant": "Riez ensemble avec des questions hilarantes !",
       "quizKnowledge": "Qui connaît le mieux l'autre ? Défiez-vous !",
+      "quizMeConnais": "Répondez à 10 questions sur vous, puis envoyez le lien : votre moitié et vos amis devinent.",
       "quizMost": "Votez pour savoir qui est le plus... entre vous !",
       "quizSerialKiller": "Quinze situations d'un soir d'Halloween et le tueur célèbre qui te ressemble le plus, en version très grossie.",
       "quizMortFilmHorreur": "Quinze situations, un temps de survie en minutes, et la première victime quand vous jouez à deux.",
@@ -192,7 +193,8 @@
       "quizAnimauxNous": "Chacun répond de son côté et le test vous montre le couple d'animaux qui vous ressemble, avec sa photo.",
       "quizPartenairesNous": "Chacun répond pour lui et le test vous montre le genre de partenaires que vous êtes, avec sa photo.",
       "quizCoupleLegende": "Chacun répond de son côté et le test vous montre le couple de légende qui vous ressemble, avec sa photo.",
-      "testSituationship": "Ni ami, ni couple ? Quinze questions pour savoir si c'est une situationship."
+      "testSituationship": "Ni ami, ni couple ? Quinze questions pour savoir si c'est une situationship.",
+      "bonsAmour": "28 bons pour amoureux à imprimer ou à envoyer : massage, grasse matinée, week-end à deux..."
     },
     "testsEyebrow": "Les tests",
     "quizzesEyebrow": "Les quiz",
