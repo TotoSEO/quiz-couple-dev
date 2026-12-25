@@ -1,56 +1,44 @@
 {
   "hero": {
     "badge": "Test gratuit, 20 questions",
-    "title": "Test infidélité :",
-    "titleHighlight": "les signes qui ne trompent pas",
-    "description": "20 questions pour identifier les <strong>signaux d'alerte</strong> dans votre relation. Changements de comportement, distance émotionnelle, secret : faites le point en toute confidentialité.",
+    "title": "Test infidélité :",
+    "titleHighlight": "est-ce qu'on vous trompe ?",
+    "description": "20 questions sur ce qui a changé ces derniers temps : le téléphone, les horaires, la tendresse, les réponses floues. À la fin, vous y voyez plus clair.",
     "subtitle": "Gratuit, confidentiel, résultat immédiat"
   },
   "section1": {
-    "title": "Pourquoi faites-vous ce test aujourd'hui ?",
-    "p1": "Si vous êtes ici, c'est que quelque chose vous travaille. Peut-être un détail qui vous a interpellé, une accumulation de petits changements, ou simplement une intuition tenace qui refuse de disparaître. Et plutôt que de rester seul(e) avec ce doute, vous cherchez un outil concret pour y voir plus clair.",
-    "p2": "Ce test n'est pas un détecteur de mensonges. Il ne prétend pas prouver quoi que ce soit. Son rôle est de vous aider à <strong class=\"text-foreground\">mettre des mots sur ce que vous observez</strong>, à organiser vos ressentis et à évaluer objectivement si les signaux que vous percevez méritent d'être pris au sérieux, ou s'ils trouvent des explications plus simples.",
-    "p3": "Quelle que soit l'issue, rappelez-vous que le simple fait de chercher à comprendre est un acte de lucidité, pas de faiblesse. Votre ressenti compte, et il mérite d'être entendu."
+    "title": "Que vaut un test d'infidélité ?",
+    "p1": "Ce test ne prouve rien, et aucun test ne le peut. Il vous aide à séparer ce que vous avez vu de ce que vous imaginez la nuit.",
+    "p2": "Répondez en pensant aux trois derniers mois. Une seule semaine bizarre ne veut rien dire. Un changement qui dure mérite une conversation."
   },
   "section2": {
-    "title": "Les 7 signaux comportementaux les plus fréquents",
-    "intro": "Les recherches en psychologie du couple identifient des patterns récurrents lorsqu'un partenaire entretient une relation extérieure. <a href=\"/blog/signes-infidelite/\">Ces signes ne sont pas des preuves</a>, mais leur accumulation doit alerter.",
-    "pillar1Title": "1. Le secret autour du téléphone",
-    "pillar1Text": "Changement de code, écran retourné, notifications désactivées, suppression de messages. Le téléphone devient un territoire interdit alors qu'il ne l'était pas avant. C'est l'un des signaux les plus cités dans les témoignages et les études cliniques.",
-    "pillar2Title": "2. Les changements d'emploi du temps",
-    "pillar2Text": "Retards récurrents, sorties imprévues, week-ends \"professionnels\" soudains. Ce n'est pas le changement en soi qui pose question, c'est le fait qu'il s'accompagne d'explications vagues ou contradictoires.",
-    "pillar3Title": "3. La distance émotionnelle progressive",
-    "pillar3Text": "Moins de conversations profondes, moins d'intérêt pour votre quotidien, un regard qui semble tourné ailleurs. La personne est physiquement présente mais émotionnellement absente.",
-    "pillar4Title": "4. Les modifications d'apparence",
-    "pillar4Text": "Nouveau style vestimentaire, remise en forme soudaine, parfum différent. Quand ces changements ne sont pas liés à un événement identifiable (nouveau poste, anniversaire), ils peuvent signaler un désir de plaire à quelqu'un de nouveau.",
-    "pillar5Title": "5. La réactivité excessive",
-    "pillar5Text": "Toute question devient une accusation, toute remarque provoque une réaction disproportionnée. Cette défensivité permanente est souvent le signe que la personne se sent \"prise\" et tente de renverser la culpabilité.",
-    "pillar6Title": "6. Les incohérences dans le récit",
-    "pillar6Text": "De petits mensonges sur des détails anodins, des versions qui changent, des emplois du temps qui ne collent pas. Pris isolément, chacun semble anodin. Ensemble, ils dessinent un schéma de dissimulation.",
-    "pillar7Title": "7. Les changements dans l'intimité",
-    "pillar7Text": "Soit un recul net (moins de tendresse, moins de désir), soit au contraire un regain soudain d'attention et de passion. Les deux extrêmes peuvent traduire un sentiment de culpabilité ou un besoin de compensation."
+    "title": "Les 6 signes d'infidélité les plus courants",
+    "intro": "Aucun de ces signes n'est une preuve. Ils comptent quand ils arrivent ensemble et que rien d'autre ne les explique.",
+    "pillar1Title": "Le téléphone devient secret",
+    "pillar1Text": "Le code a changé et l'écran est toujours retourné. Votre partenaire sort de la pièce pour répondre.",
+    "pillar2Title": "Les horaires ne collent plus",
+    "pillar2Text": "Des réunions tardives, des courses qui durent deux heures, des week-ends de travail qui n'existaient pas avant.",
+    "pillar3Title": "L'autre s'éloigne",
+    "pillar3Text": "Il ou elle ne raconte plus sa journée et ne pose plus de questions sur la vôtre.",
+    "pillar4Title": "Les histoires changent",
+    "pillar4Text": "Mardi, c'était avec Paul. Jeudi, c'était avec un collègue. Les détails bougent quand vous reposez la question.",
+    "pillar5Title": "Une simple question finit en dispute",
+    "pillar5Text": "« Tu étais où ? » devient tout de suite « tu me surveilles ! ».",
+    "pillar6Title": "La tendresse change d'un coup",
+    "pillar6Text": "Il n'y a plus rien, ou au contraire beaucoup trop de cadeaux et d'attentions."
   },
   "section3": {
-    "title": "Infidélité émotionnelle vs. infidélité physique",
-    "p1": "Quand on parle d'infidélité, on pense souvent à une relation sexuelle avec un tiers. Mais <a href=\"/blog/micro-tromperie/\">la réalité est plus nuancée</a>. Les thérapeutes de couple distinguent deux formes principales qui, toutes les deux, peuvent être dévastatrices pour la relation.",
+    "title": "Infidélité émotionnelle ou physique : la différence",
+    "p1": "Chaque couple a sa limite et beaucoup ne l'ont jamais dite à voix haute. Pour certains, <a href=\"/blog/micro-tromperie/\">des messages très tendres avec quelqu'un d'autre</a>, c'est déjà tromper.",
     "sub1Title": "L'infidélité émotionnelle",
-    "sub1P1": "Elle commence souvent par une amitié intense, des confidences partagées, un lien privilégié avec quelqu'un d'extérieur au couple. Votre partenaire confie à cette personne ce qu'il/elle ne vous dit plus. C'est le stade où tout se joue encore, celui où <a href=\"/quiz-ile-de-la-tentation/\">on résiste ou non à la tentation</a>. Cette forme est plus insidieuse parce qu'elle n'implique pas nécessairement de contact physique, ce qui permet de la nier plus facilement : \"On est juste amis.\"",
-    "sub1P2": "Pourtant, l'infidélité émotionnelle peut blesser autant, voire davantage, que l'infidélité physique. Elle touche à ce qui fonde le lien : l'intimité, le partage, la complicité exclusive.",
+    "sub1P1": "Votre partenaire confie à quelqu'un d'autre ce qu'il ou elle ne vous dit plus, et vous le cache. Il n'y a pas eu un baiser et ça fait pourtant très mal.",
     "sub2Title": "L'infidélité physique",
-    "sub2P1": "Plus facilement identifiable, elle implique un contact intime avec un tiers. Elle peut être ponctuelle (un écart isolé) ou installée dans la durée (double vie). Dans les deux cas, c'est la rupture du contrat de confiance qui fait mal, pas uniquement l'acte en lui-même.",
-    "sub2P2": "Certaines études suggèrent que les hommes sont plus affectés par l'infidélité physique, tandis que les femmes souffrent davantage de l'infidélité émotionnelle. Mais cette distinction est une tendance, pas une règle : la douleur dépend de chaque individu et de chaque histoire."
+    "sub2P1": "Une seule fois ou une double vie, ce n'est pas la même histoire. Dans les deux cas, c'est souvent le mensonge qui blesse le plus."
   },
   "section4": {
-    "title": "La psychologie derrière l'infidélité",
-    "p1": "Comprendre ne veut pas dire excuser. Mais pour avancer, qu'on décide de rester ou de partir, il peut être utile de comprendre les mécanismes psychologiques à l'origine de l'infidélité.",
-    "pillar1Title": "Le manque affectif non exprimé",
-    "pillar1Text": "La cause la plus fréquemment citée en thérapie n'est pas le désir sexuel, c'est le sentiment de ne plus être vu, entendu ou désiré dans le couple. L'infidélité devient alors une quête maladroite de validation émotionnelle.",
-    "pillar2Title": "La peur de l'engagement ou de la routine",
-    "pillar2Text": "Certaines personnes sabotent inconsciemment leur relation quand elle devient trop stable. La nouveauté d'une relation extérieure leur procure une montée d'adrénaline qui compense une angoisse existentielle face à l'engagement durable.",
-    "pillar3Title": "Les schémas répétitifs",
-    "pillar3Text": "L'infidélité peut être un pattern qui se répète d'une relation à l'autre. Dans ce cas, le problème n'est pas la relation elle-même, mais un fonctionnement personnel profond, souvent lié au style d'attachement ou à l'histoire familiale. <a href=\"/test-style-attachement-couple/\">Votre façon de vous attacher</a> éclaire souvent cette dimension.",
-    "pillar4Title": "La crise identitaire",
-    "pillar4Text": "Le passage de la quarantaine, un deuil, une perte d'emploi, l'arrivée d'un enfant : ces moments de fragilité peuvent déclencher une quête de sens qui s'exprime par une relation extérieure. Ce n'est pas une excuse, c'est un contexte à prendre en compte."
+    "title": "Pourquoi est-ce qu'on trompe ?",
+    "p1": "Il y a rarement une seule raison. On se sent seul dans son couple, on a envie de plaire ou on n'ose pas partir. Devant la même occasion, <a href=\"/quiz-ile-de-la-tentation/\">certains résistent à la tentation</a> et d'autres non.",
+    "p2": "Il y a aussi des personnes qui recommencent dans chaque histoire. C'est souvent lié à <a href=\"/test-style-attachement-couple/\">leur façon de s'attacher</a>, pas à la personne avec qui elles vivent. Comprendre n'oblige pas à pardonner."
   },
   "section5": {
     "title": "Que faire si vous suspectez une infidélité",
@@ -81,50 +69,26 @@
     ]
   },
   "section6": {
-    "title": "Peut-on reconstruire après une infidélité ?",
-    "p1": "La réponse courte : oui, dans certains cas. Les études menées auprès de couples suivis en thérapie après une infidélité, notamment les travaux de Donald Baucom et Kristina Gordon, montrent qu'environ la moitié parvient à reconstruire une relation satisfaisante. Mais cela demande un investissement massif des deux côtés.",
-    "sub1Title": "Les conditions de la reconstruction",
-    "sub1P1": "La première condition est que la personne infidèle assume pleinement sa responsabilité, sans minimiser, sans blâmer l'autre. La deuxième est une transparence totale pendant la période de reconstruction : accès libre aux communications, réponses honnêtes à toutes les questions. La troisième est un travail thérapeutique pour comprendre les causes profondes et empêcher la récidive.",
-    "sub2Title": "Le temps nécessaire",
-    "sub2P1": "Les thérapeutes estiment qu'il faut entre 1 et 3 ans pour qu'un couple retrouve une confiance stable après une infidélité. Les premiers mois sont les plus difficiles : la douleur est vive, la confiance est au plus bas, et la personne trahie revit régulièrement la blessure. C'est normal, et il est essentiel que le partenaire infidèle comprenne cela sans s'impatienter.",
-    "sub3Title": "Quand la reconstruction n'est pas possible",
-    "sub3P1": "Si votre partenaire nie les faits malgré les évidences, refuse de mettre fin à la relation extérieure, vous culpabilise pour ses propres choix ou récidive, la reconstruction n'est pas envisageable. Ces situations indiquent un manque de respect profond qui dépasse la question de l'infidélité. À ce stade, la question n'est plus l'infidélité mais ce qui ressemble à une <a href=\"/test-couple-toxique/\">relation toxique</a>."
+    "title": "Peut-on pardonner une infidélité ?",
+    "p1": "Oui, <a href=\"/blog/pardonner-une-infidelite/\">des couples pardonnent et restent ensemble</a>. D'autres se séparent et vont mieux. Personne ne peut décider à votre place.",
+    "sub1Title": "Ce qu'il faut pour que ça marche",
+    "sub1P1": "La personne qui a trompé coupe le contact, répond aux questions et ne vous reproche pas votre colère. Comptez en mois, avec des jours où tout remonte.",
+    "sub2Title": "Quand il vaut mieux arrêter",
+    "sub2P1": "Si l'autre nie ce que vous avez vu, recommence ou vous rend responsable, la relation vous abîme. Quand vous en venez à douter de votre propre mémoire, c'est <a href=\"/test-couple-toxique/\">une relation toxique</a>."
   },
   "section7": {
-    "title": "Quand faut-il envisager de partir ?",
-    "p1": "Rester ou partir n'est pas une décision binaire qui se prend en un jour. Mais certains signes indiquent clairement que la relation ne peut plus fonctionner dans sa forme actuelle.",
-    "p2": "Il est légitime de partir quand votre partenaire refuse toute responsabilité et retourne la culpabilité contre vous, quand l'infidélité se répète malgré les promesses, quand votre santé mentale ou physique se dégrade (anxiété chronique, troubles du sommeil, perte de poids), quand vous restez uniquement par peur d'être seul(e) ou par obligation.",
-    "p3": "Partir n'est pas un échec. C'est parfois l'acte le plus courageux et le plus sain qu'on puisse poser. Si les <a href=\"/blog/red-flags-homme/\">red flags chez l'homme</a> ou les <a href=\"/blog/red-flags-femme/\">red flags chez la femme</a> s'accumulent, faites confiance à ce que vous voyez.",
-    "quote": "Vous ne pouvez pas sauver une relation à vous seul(e). Il faut être deux pour reconstruire, mais il suffit d'un(e) pour décider de se protéger."
-  },
-  "section8": {
-    "title": "Les chiffres clés de l'infidélité en France",
-    "headerScore": "Indicateur",
-    "headerLevel": "Chiffre",
-    "headerAnalysis": "Source / Contexte",
-    "row1Score": "Taux d'infidélité déclaré",
-    "row1Level": "30 à 40 %",
-    "row1Analysis": "Pourcentage de Français déclarant avoir été infidèles au moins une fois (sondages IFOP)",
-    "row2Score": "Infidélité émotionnelle",
-    "row2Level": "En hausse",
-    "row2Analysis": "Les applications de messagerie ont facilité les liens intimes à distance",
-    "row3Score": "Couples qui survivent",
-    "row3Level": "50 à 60 %",
-    "row3Analysis": "Parmi les couples qui choisissent la thérapie après une infidélité",
-    "row4Score": "Durée de reconstruction",
-    "row4Level": "1 à 3 ans",
-    "row4Analysis": "Temps moyen estimé par les thérapeutes pour retrouver une confiance stable"
+    "title": "Rester ou partir après une infidélité ?",
+    "p1": "Ne décidez rien la première semaine. Dormez, mangez et parlez à quelqu'un qui ne prend pas parti. Vous y verrez plus clair dans un mois.",
+    "p2": "Si vous avez peur de la réaction de l'autre, ne restez pas seul(e). Le 3919 répond gratuitement, jour et nuit."
   },
   "seo": {
-    "faq1Q": "Comment savoir si mon mari me trompe ?",
-    "faq1A": "Les signes les plus fréquents incluent un changement soudain de comportement avec le téléphone (code modifié, notifications masquées), des horaires inhabituels avec des explications vagues, une distance émotionnelle croissante et une réactivité excessive quand vous posez des questions. Aucun signe isolé ne constitue une preuve, mais leur accumulation doit alerter. Ce test de 20 questions vous aide à évaluer objectivement la situation.",
-    "faq2Q": "Quels sont les signes d'infidélité émotionnelle ?",
-    "faq2A": "L'infidélité émotionnelle se manifeste par une complicité exclusive avec une personne extérieure au couple : confidences, messages fréquents, besoin de partager avec cette personne plutôt qu'avec vous. Votre partenaire peut devenir distant(e), moins intéressé(e) par vos conversations et plus protecteur/protectrice de son téléphone. La phrase \"on est juste amis\" revient souvent pour minimiser la situation.",
-    "faq3Q": "Peut-on reconstruire un couple après une tromperie ?",
-    "faq3A": "Oui, à condition que les deux partenaires le veuillent sincèrement. D'après les travaux de référence sur le sujet, environ la moitié des couples qui choisissent d'y travailler y parviennent. Les conditions essentielles sont la responsabilité pleinement assumée, une transparence renforcée et un accompagnement thérapeutique. Le processus prend généralement entre 1 et 3 ans.",
-    "faq4Q": "Mon partenaire est devenu distant, est-ce un signe de tromperie ?",
-    "faq4A": "La distance émotionnelle peut avoir de nombreuses causes : stress professionnel, dépression, fatigue, crise personnelle. Elle ne signifie pas automatiquement infidélité. En revanche, si cette distance s'accompagne d'autres changements (secret autour du téléphone, modifications d'horaires, réactivité excessive), l'ensemble du tableau mérite votre attention. La meilleure approche reste d'en parler directement avec votre partenaire.",
-    "faq5Q": "Faut-il fouiller le téléphone de son partenaire en cas de doute ?",
-    "faq5A": "Les thérapeutes déconseillent cette approche. Fouiller le téléphone de votre partenaire vous enferme dans un rôle de surveillance qui détruit votre propre sérénité et empoisonne la relation, que vous trouviez quelque chose ou non. De plus, cela peut avoir des implications juridiques. La démarche recommandée est d'exprimer vos ressentis directement : décrivez ce que vous observez, ce que vous ressentez et ce dont vous avez besoin, sans accuser."
+    "faq1Q": "Comment savoir si mon mari me trompe ?",
+    "faq1A": "Personne ne peut le savoir à coup sûr tant qu'il ne le dit pas. Regardez ce qui a changé depuis quelques mois et demandez-lui calmement ce qui se passe.",
+    "faq2Q": "Faut-il fouiller son téléphone ?",
+    "faq2A": "Non. En France, lire ses messages en cachette peut même être puni par la loi. Et si vous ne trouvez rien, le doute reste.",
+    "faq3Q": "Mon partenaire est distant, est-ce qu'il ou elle me trompe ?",
+    "faq3A": "Pas forcément. Le travail, la fatigue ou une dépression éloignent aussi. Demandez d'abord comment il ou elle va.",
+    "faq4Q": "Ce test d'infidélité est-il fiable ?",
+    "faq4A": "Il dit si vos observations s'accumulent. Il ne dit pas si on vous trompe. Seule une conversation peut le faire."
   }
 }

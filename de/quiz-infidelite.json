@@ -1,56 +1,44 @@
 {
   "hero": {
     "badge": "Kostenloser Test, 20 Fragen",
-    "title": "Untreue-Test:",
-    "titleHighlight": "die Anzeichen, die nicht täuschen",
-    "description": "20 Fragen, um die <strong>Warnsignale</strong> in eurer Beziehung zu erkennen. Verhaltensänderungen, emotionale Distanz, Heimlichkeit: verschaffe dir Klarheit, ganz vertraulich.",
+    "title": "Geht mein Partner fremd?",
+    "titleHighlight": "fremd",
+    "description": "20 Fragen dazu, was sich in letzter Zeit verändert hat: das Handy, die Uhrzeiten, die Zärtlichkeit, die vagen Antworten. Am Ende siehst du klarer.",
     "subtitle": "Kostenlos, vertraulich, Ergebnis sofort"
   },
   "section1": {
-    "title": "Warum machst du diesen Test heute?",
-    "p1": "Wenn du hier bist, beschäftigt dich etwas. Vielleicht ein Detail, das dir aufgefallen ist, eine Ansammlung kleiner Veränderungen, oder einfach eine hartnäckige Ahnung, die nicht verschwinden will. Und statt mit diesem Zweifel allein zu bleiben, suchst du ein konkretes Werkzeug, um klarer zu sehen.",
-    "p2": "Dieser Test ist kein Lügendetektor. Er will nichts beweisen. Seine Aufgabe ist es, dir zu helfen, <strong class=\"text-foreground\">Worte für das zu finden, was du beobachtest</strong>, deine Empfindungen zu ordnen und nüchtern einzuschätzen, ob die Signale, die du wahrnimmst, ernst genommen werden sollten oder ob es einfachere Erklärungen gibt.",
-    "p3": "Wie es auch ausgeht: Verstehen zu wollen ist ein Akt der Klarheit, nicht der Schwäche. Was du empfindest, zählt, und es verdient Gehör."
+    "title": "Was bringt ein Untreue-Test?",
+    "p1": "Dieser Test beweist nichts, und das kann auch kein Test. Er hilft dir zu trennen, was du gesehen hast und was du dir nachts ausmalst.",
+    "p2": "Denk beim Antworten an die letzten drei Monate. Eine einzelne komische Woche sagt nichts aus. Eine Veränderung, die bleibt, verdient ein Gespräch."
   },
   "section2": {
-    "title": "Die 7 häufigsten Verhaltenssignale",
-    "intro": "Die Paarpsychologie beschreibt wiederkehrende Muster, wenn ein Partner eine Beziehung nach außen unterhält. Diese Anzeichen sind keine Beweise, aber ihre Häufung sollte dich aufhorchen lassen.",
-    "pillar1Title": "1. Heimlichkeit rund ums Handy",
-    "pillar1Text": "Geänderter Code, umgedrehtes Display, abgeschaltete Benachrichtigungen, gelöschte Nachrichten. Das Handy wird zu verbotenem Gebiet, obwohl es das vorher nicht war. Es ist eines der am häufigsten genannten Signale, in Erfahrungsberichten wie in klinischen Studien.",
-    "pillar2Title": "2. Veränderte Zeiten",
-    "pillar2Text": "Wiederkehrende Verspätungen, spontane Verabredungen, plötzliche \"berufliche\" Wochenenden. Nicht die Veränderung an sich wirft Fragen auf, sondern dass sie mit vagen oder widersprüchlichen Erklärungen einhergeht.",
-    "pillar3Title": "3. Schleichende emotionale Distanz",
-    "pillar3Text": "Weniger tiefe Gespräche, weniger Interesse an deinem Alltag, ein Blick, der woanders zu sein scheint. Die Person ist körperlich anwesend, aber emotional abwesend.",
-    "pillar4Title": "4. Verändertes Äußeres",
-    "pillar4Text": "Neuer Kleidungsstil, plötzlicher Fitnessschub, anderes Parfum. Wenn diese Veränderungen nicht mit einem erkennbaren Ereignis zusammenhängen (neue Stelle, Geburtstag), können sie den Wunsch anzeigen, jemand Neuem zu gefallen.",
-    "pillar5Title": "5. Übermäßige Gereiztheit",
-    "pillar5Text": "Jede Frage wird zur Anklage, jede Bemerkung löst eine unverhältnismäßige Reaktion aus. Diese dauerhafte Abwehrhaltung ist oft ein Zeichen dafür, dass sich die Person \"ertappt\" fühlt und versucht, die Schuld umzudrehen.",
-    "pillar6Title": "6. Widersprüche in den Erzählungen",
-    "pillar6Text": "Kleine Lügen über harmlose Details, wechselnde Versionen, Zeitangaben, die nicht zusammenpassen. Einzeln wirkt jede davon banal. Zusammen ergeben sie ein Muster der Verheimlichung.",
-    "pillar7Title": "7. Veränderungen in der Intimität",
-    "pillar7Text": "Entweder ein deutlicher Rückzug (weniger Zärtlichkeit, weniger Verlangen) oder im Gegenteil ein plötzlicher Schub an Aufmerksamkeit und Leidenschaft. Beide Extreme können Schuldgefühle oder ein Bedürfnis nach Ausgleich ausdrücken."
+    "title": "Die 6 häufigsten Anzeichen für Untreue",
+    "intro": "Keines dieser Anzeichen ist ein Beweis. Sie zählen, wenn sie zusammenkommen und nichts anderes sie erklärt.",
+    "pillar1Title": "Das Handy wird zum Geheimnis",
+    "pillar1Text": "Der Code ist neu und das Display liegt immer nach unten. Dein Partner geht aus dem Zimmer, um zu antworten.",
+    "pillar2Title": "Die Uhrzeiten passen nicht mehr",
+    "pillar2Text": "Späte Meetings, Einkäufe, die zwei Stunden dauern, Arbeitswochenenden, die es früher nicht gab.",
+    "pillar3Title": "Der andere zieht sich zurück",
+    "pillar3Text": "Er oder sie erzählt nichts mehr vom Tag und fragt auch nicht nach deinem.",
+    "pillar4Title": "Die Geschichten ändern sich",
+    "pillar4Text": "Am Dienstag war es Paul. Am Donnerstag war es ein Kollege. Die Details verschieben sich, wenn du noch einmal fragst.",
+    "pillar5Title": "Eine einfache Frage endet im Streit",
+    "pillar5Text": "Aus „Wo warst du?“ wird sofort „Kontrollierst du mich?“.",
+    "pillar6Title": "Die Zärtlichkeit ändert sich plötzlich",
+    "pillar6Text": "Es kommt gar nichts mehr oder auf einmal viel zu viele Geschenke und Aufmerksamkeiten."
   },
   "section3": {
-    "title": "Emotionale Untreue im Vergleich zu körperlicher Untreue",
-    "p1": "Wenn von Untreue die Rede ist, denken die meisten an eine sexuelle Beziehung mit einer dritten Person. Die Wirklichkeit ist jedoch vielschichtiger. Paartherapeuten unterscheiden zwei Hauptformen, die beide eine Beziehung zerstören können.",
-    "sub1Title": "Die emotionale Untreue",
-    "sub1P1": "Sie beginnt oft mit einer intensiven Freundschaft, geteilten Vertraulichkeiten, einer besonderen Verbindung zu jemandem außerhalb der Beziehung. Dein Partner vertraut dieser Person an, was er dir nicht mehr erzählt. Das ist die Phase, in der noch alles offen ist, die, in der man <a href=\"/de/temptation-island-quiz/\">der Versuchung widersteht oder eben nicht</a>. Diese Form ist heimtückischer, weil sie nicht zwingend körperlichen Kontakt einschließt, was das Abstreiten erleichtert: \"Wir sind nur Freunde.\"",
-    "sub1P2": "Dabei kann emotionale Untreue genauso weh tun wie körperliche, manchmal mehr. Sie trifft das, worauf die Verbindung gebaut ist: Nähe, Austausch, exklusive Vertrautheit.",
-    "sub2Title": "Die körperliche Untreue",
-    "sub2P1": "Leichter zu erkennen, schließt sie intimen Kontakt mit einer dritten Person ein. Sie kann einmalig sein (ein einzelner Ausrutscher) oder auf Dauer angelegt (ein Doppelleben). In beiden Fällen schmerzt der Bruch des Vertrauensvertrags, nicht allein die Handlung selbst.",
-    "sub2P2": "Manche Studien legen nahe, dass Männer stärker unter körperlicher Untreue leiden, Frauen dagegen mehr unter emotionaler. Doch diese Unterscheidung ist eine Tendenz, keine Regel: Der Schmerz hängt vom einzelnen Menschen und von der einzelnen Geschichte ab."
+    "title": "Emotionale oder körperliche Untreue: der Unterschied",
+    "p1": "Jedes Paar hat seine Grenze, und viele haben sie nie laut ausgesprochen. Für manche sind <a href=\"/de/blog/micro-cheating/\">sehr zärtliche Nachrichten mit jemand anderem</a> schon Betrug.",
+    "sub1Title": "Emotionale Untreue",
+    "sub1P1": "Dein Partner erzählt jemand anderem, was er dir nicht mehr erzählt, und verheimlicht es dir. Es gab keinen einzigen Kuss und es tut trotzdem sehr weh.",
+    "sub2Title": "Körperliche Untreue",
+    "sub2P1": "Einmal oder ein Doppelleben, das ist nicht dieselbe Geschichte. In beiden Fällen verletzt die Lüge oft am meisten."
   },
   "section4": {
-    "title": "Die Psychologie hinter der Untreue",
-    "p1": "Verstehen heißt nicht entschuldigen. Aber um weiterzukommen, ob man bleibt oder geht, kann es helfen, die psychologischen Mechanismen hinter Untreue zu verstehen.",
-    "pillar1Title": "Der unausgesprochene emotionale Mangel",
-    "pillar1Text": "Die in Therapien am häufigsten genannte Ursache ist nicht sexuelles Verlangen, sondern das Gefühl, in der Beziehung nicht mehr gesehen, gehört oder begehrt zu werden. Untreue wird dann zur unbeholfenen Suche nach emotionaler Bestätigung.",
-    "pillar2Title": "Die Angst vor Bindung oder Routine",
-    "pillar2Text": "Manche Menschen sabotieren ihre Beziehung unbewusst, sobald sie zu stabil wird. Die Neuheit einer Beziehung nach außen verschafft ihnen einen Kick, der eine existenzielle Angst vor dauerhafter Bindung ausgleicht.",
-    "pillar3Title": "Sich wiederholende Muster",
-    "pillar3Text": "Untreue kann ein Muster sein, das sich von Beziehung zu Beziehung wiederholt. Dann ist nicht die Beziehung selbst das Problem, sondern eine tief liegende persönliche Funktionsweise, oft verbunden mit dem Bindungsstil oder der Familiengeschichte. <a href=\"/de/bindungsstil-test/\">Deine Art, dich zu binden</a>, beleuchtet diese Dimension oft.",
-    "pillar4Title": "Die Identitätskrise",
-    "pillar4Text": "Der Übergang in die Vierziger, ein Trauerfall, ein Jobverlust, die Geburt eines Kindes: Solche fragilen Momente können eine Sinnsuche auslösen, die sich in einer Beziehung nach außen ausdrückt. Das ist keine Entschuldigung, aber ein Kontext, den man berücksichtigen sollte."
+    "title": "Warum gehen Menschen fremd?",
+    "p1": "Selten gibt es nur einen Grund. Man fühlt sich in der Beziehung allein, möchte gefallen oder traut sich nicht zu gehen. Bei derselben Gelegenheit <a href=\"/de/temptation-island-quiz/\">widerstehen manche der Versuchung</a> und andere nicht.",
+    "p2": "Manche Menschen tun es in jeder Beziehung wieder. Oft hängt das mit <a href=\"/de/bindungsstil-test/\">ihrer Art, sich zu binden</a>, zusammen und nicht mit der Person, mit der sie leben. Wer versteht, muss noch lange nicht verzeihen."
   },
   "section5": {
     "title": "Was tun, wenn du Untreue vermutest",
@@ -81,50 +69,26 @@
     ]
   },
   "section6": {
-    "title": "Kann man nach einer Untreue wieder aufbauen?",
-    "p1": "Die kurze Antwort: ja, in manchen Fällen. Studien mit Paaren in Therapie nach einer Untreue, insbesondere die Arbeiten von Donald Baucom und Kristina Gordon, zeigen, dass etwa die Hälfte wieder eine erfüllende Beziehung aufbaut. Das erfordert allerdings enormen Einsatz auf beiden Seiten.",
-    "sub1Title": "Die Bedingungen für den Wiederaufbau",
-    "sub1P1": "Die erste Bedingung ist, dass die untreue Person die Verantwortung vollständig übernimmt, ohne zu beschönigen und ohne dem anderen die Schuld zu geben. Die zweite ist völlige Offenheit während der Wiederaufbauphase: freier Zugang zur Kommunikation, ehrliche Antworten auf alle Fragen. Die dritte ist therapeutische Arbeit, um die tieferen Ursachen zu verstehen und eine Wiederholung zu verhindern.",
-    "sub2Title": "Die nötige Zeit",
-    "sub2P1": "Therapeuten schätzen, dass ein Paar nach einer Untreue zwischen 1 und 3 Jahre braucht, um wieder stabiles Vertrauen zu finden. Die ersten Monate sind die schwersten: Der Schmerz ist frisch, das Vertrauen am Tiefpunkt, und die betrogene Person durchlebt die Verletzung immer wieder. Das ist normal, und es ist entscheidend, dass die untreue Person das versteht, ohne ungeduldig zu werden.",
-    "sub3Title": "Wenn Wiederaufbau nicht möglich ist",
-    "sub3P1": "Wenn dein Partner die Tatsachen trotz Beweisen leugnet, sich weigert, die Beziehung nach außen zu beenden, dir für seine eigenen Entscheidungen Schuldgefühle macht oder rückfällig wird, ist ein Wiederaufbau nicht möglich. Diese Situationen zeigen einen tiefen Mangel an Respekt, der über die Frage der Untreue hinausgeht. An diesem Punkt geht es nicht mehr um Untreue, sondern um das, was nach einer <a href=\"/de/toxische-beziehung-test/\">toxischen Beziehung</a> aussieht."
+    "title": "Kann man Untreue verzeihen?",
+    "p1": "Ja, <a href=\"/de/blog/untreue-verzeihen/\">manche Paare verzeihen und bleiben zusammen</a>. Andere trennen sich, und es geht ihnen besser. Niemand kann das für dich entscheiden.",
+    "sub1Title": "Was es dafür braucht",
+    "sub1P1": "Wer fremdgegangen ist, bricht den Kontakt ab, beantwortet Fragen und wirft dir deine Wut nicht vor. Rechne in Monaten, mit Tagen, an denen alles wieder hochkommt.",
+    "sub2Title": "Wann es besser ist aufzuhören",
+    "sub2P1": "Leugnet der andere, was du gesehen hast, tut es wieder oder gibt dir die Schuld, schadet dir die Beziehung. Wenn du anfängst, an deinem eigenen Gedächtnis zu zweifeln, ist es <a href=\"/de/toxische-beziehung-test/\">eine toxische Beziehung</a>."
   },
   "section7": {
-    "title": "Wann sollte man ans Gehen denken?",
-    "p1": "Bleiben oder gehen ist keine Ja-Nein-Entscheidung, die man an einem Tag trifft. Aber bestimmte Anzeichen zeigen klar, dass die Beziehung in ihrer jetzigen Form nicht mehr funktionieren kann.",
-    "p2": "Es ist berechtigt zu gehen, wenn dein Partner jede Verantwortung ablehnt und die Schuld auf dich schiebt, wenn sich die Untreue trotz Versprechen wiederholt, wenn deine psychische oder körperliche Gesundheit leidet (chronische Angst, Schlafstörungen, Gewichtsverlust), wenn du nur aus Angst vor dem Alleinsein oder aus Pflichtgefühl bleibst.",
-    "p3": "Gehen ist kein Scheitern. Manchmal ist es das Mutigste und Gesündeste, was man tun kann. Wenn sich die <a href=\"/de/blog/red-flags-bei-einem-mann/\">Red Flags bei einem Mann</a> oder die <a href=\"/de/blog/red-flags-bei-einer-frau/\">Red Flags bei einer Frau</a> häufen, vertraue dem, was du siehst.",
-    "quote": "Du kannst eine Beziehung nicht allein retten. Zum Wiederaufbau braucht es zwei, aber nur einen, um sich zu schützen."
-  },
-  "section8": {
-    "title": "Die wichtigsten Zahlen zur Untreue",
-    "headerScore": "Kennzahl",
-    "headerLevel": "Wert",
-    "headerAnalysis": "Quelle / Kontext",
-    "row1Score": "Selbst berichtete Untreue",
-    "row1Level": "20 bis 40%",
-    "row1Analysis": "Anteil der Erwachsenen, die angeben, mindestens einmal untreu gewesen zu sein, je nach Umfrage und Land",
-    "row2Score": "Emotionale Untreue",
-    "row2Level": "Steigend",
-    "row2Analysis": "Messenger-Apps haben intime Verbindungen über Distanz deutlich erleichtert",
-    "row3Score": "Paare, die es schaffen",
-    "row3Level": "50 bis 60%",
-    "row3Analysis": "Unter den Paaren, die sich nach einer Untreue für eine Therapie entscheiden",
-    "row4Score": "Dauer des Wiederaufbaus",
-    "row4Level": "1 bis 3 Jahre",
-    "row4Analysis": "Von Therapeuten geschätzte durchschnittliche Zeit bis zu stabilem Vertrauen"
+    "title": "Bleiben oder gehen nach einem Seitensprung?",
+    "p1": "Entscheide in der ersten Woche nichts. Schlaf, iss und sprich mit jemandem, der nicht Partei ergreift. In einem Monat siehst du klarer.",
+    "p2": "Wenn du Angst vor der Reaktion des anderen hast, bleib damit nicht allein. Das Hilfetelefon unter 116 016 ist kostenlos und rund um die Uhr da."
   },
   "seo": {
-    "faq1Q": "Woran erkenne ich, ob mein Mann mich betrügt?",
-    "faq1A": "Zu den häufigsten Anzeichen zählen ein plötzlich verändertes Verhalten rund ums Handy (geänderter Code, ausgeblendete Benachrichtigungen), ungewöhnliche Zeiten mit vagen Erklärungen, wachsende emotionale Distanz und übermäßige Gereiztheit bei Nachfragen. Kein einzelnes Anzeichen ist ein Beweis, aber ihre Häufung sollte dich aufhorchen lassen. Dieser Test mit 20 Fragen hilft dir, die Lage nüchtern einzuschätzen.",
-    "faq2Q": "Was sind die Anzeichen emotionaler Untreue?",
-    "faq2A": "Emotionale Untreue zeigt sich in einer exklusiven Vertrautheit mit einer Person außerhalb der Beziehung: Vertraulichkeiten, häufige Nachrichten, das Bedürfnis, mit dieser Person statt mit dir zu teilen. Dein Partner kann distanziert werden, weniger Interesse an euren Gesprächen zeigen und sein Handy stärker abschirmen. Der Satz \"wir sind nur Freunde\" fällt oft, um die Lage herunterzuspielen.",
-    "faq3Q": "Kann man eine Beziehung nach einem Seitensprung wieder aufbauen?",
-    "faq3A": "Ja, sofern beide Partner es aufrichtig wollen. Nach der maßgeblichen Forschung zu diesem Thema schafft es etwa die Hälfte der Paare, die sich entscheiden, daran zu arbeiten. Die wesentlichen Bedingungen sind vollständig übernommene Verantwortung, erhöhte Offenheit und therapeutische Begleitung. Der Prozess dauert in der Regel 1 bis 3 Jahre.",
-    "faq4Q": "Mein Partner ist distanziert geworden, ist das ein Zeichen für einen Seitensprung?",
-    "faq4A": "Emotionale Distanz kann viele Ursachen haben: beruflicher Stress, Depression, Erschöpfung, eine persönliche Krise. Sie bedeutet nicht automatisch Untreue. Kommen zu dieser Distanz allerdings weitere Veränderungen hinzu (Heimlichkeit rund ums Handy, veränderte Zeiten, übermäßige Gereiztheit), verdient das Gesamtbild deine Aufmerksamkeit. Am besten sprichst du es direkt mit deinem Partner an.",
-    "faq5Q": "Sollte man bei Zweifeln im Handy des Partners nachsehen?",
-    "faq5A": "Therapeuten raten davon ab. Im Handy deines Partners zu stöbern sperrt dich in eine Überwachungsrolle, die deine eigene Ruhe zerstört und die Beziehung vergiftet, ob du etwas findest oder nicht. Zudem kann es rechtliche Folgen haben. Empfohlen wird, direkt auszusprechen, was du empfindest: beschreibe, was du beobachtest, was du fühlst und was du brauchst, ohne anzuklagen."
+    "faq1Q": "Woran merke ich, dass mein Mann fremdgeht?",
+    "faq1A": "Sicher weiß man es erst, wenn er es sagt. Schau, was sich in den letzten Monaten verändert hat, und frag ihn in Ruhe, was los ist.",
+    "faq2Q": "Soll ich sein Handy durchsuchen?",
+    "faq2A": "Nein. Heimlich fremde Nachrichten zu lesen, kann in Deutschland sogar strafbar sein. Und wenn du nichts findest, bleibt der Zweifel.",
+    "faq3Q": "Mein Partner ist distanziert. Geht er fremd?",
+    "faq3A": "Nicht unbedingt. Auch Arbeit, Müdigkeit oder eine Depression schaffen Abstand. Frag zuerst, wie es ihm geht.",
+    "faq4Q": "Wie zuverlässig ist der Untreue-Test?",
+    "faq4A": "Er sagt dir, ob sich deine Beobachtungen häufen. Er sagt nicht, ob du betrogen wirst. Das kann nur ein Gespräch."
   }
 }

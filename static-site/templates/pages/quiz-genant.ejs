@@ -21,6 +21,8 @@
     hasPart.push(qObj);
   }
 
+  const faqGenant = [1, 2, 3, 4, 5, 6].map(function (i) { return { q: t(ns + ':jsonLd.faq' + i + 'Q', ''), a: t(ns + ':jsonLd.faq' + i + 'A', '') }; }).filter(function (f) { return f.q && f.a; });
+
   const quizSchema = {
     "@context": "https://schema.org", "@type": "Quiz",
     "name": quizTitle, "description": quizDesc, "inLanguage": lang,
@@ -38,11 +40,8 @@
     quizSchema,
     {
       "@context": "https://schema.org", "@type": "FAQPage",
-      "mainEntity": [1,2,3].map(function(i) {
-        return {
-          "@type": "Question", "name": t(ns + ':jsonLd.faq' + i + 'Q', ''),
-          "acceptedAnswer": { "@type": "Answer", "text": t(ns + ':jsonLd.faq' + i + 'A', '') }
-        };
+      "mainEntity": faqGenant.map(function (f) {
+        return { "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } };
       })
     }
   ];
@@ -102,58 +101,34 @@
   <div class="avec-colonne">
     <div class="avec-colonne__contenu container mx-auto px-4 max-w-3xl">
 
-    <section class="mb-16">
-      <h2 class="text-2xl md:text-3xl font-bold mb-6"><%= t(ns + ':section1.title', '') %></h2>
+    <%/* Réécrit le 25 décembre 2026 : une section n'a que ses paragraphes
+         remplis, plus ses blocs (plus : la liste des questions, les conseils) ;
+         la quatrième, le test, garde son cadre. */%>
+    <% [1, 2, 3, 4, 5].forEach(function (n) { const sTitre = t(ns + ':section' + n + '.title', ''); if (!sTitre) return; %>
+    <section class="mb-16<%= n === 4 ? ' bg-gradient-to-br from-primary/10 to-secondary/10 rounded-lg p-8 border border-primary/20' : '' %>">
+      <h2 class="text-2xl md:text-3xl font-bold mb-6"><%= sTitre %></h2>
       <div class="space-y-4 text-muted-foreground leading-relaxed">
-        <p><%- t(ns + ':section1.p1', '') %></p>
-        <p><%- t(ns + ':section1.p2', '') %></p>
-        <p><%- t(ns + ':section1.p3', '') %></p>
+        <% [1, 2, 3, 4].forEach(function (k) { const para = t(ns + ':section' + n + '.p' + k, ''); if (para) { %><p><%- para %></p><% } }); %>
       </div>
+      <%- include('../partials/blocs-plus', { ns, t, cles: 'section' + n + '.plus' }) %>
     </section>
-    <% if (typeof pagePublicitaire !== 'undefined' && pagePublicitaire) { %><%- include('../partials/pub', { format: 2 }) %><% } %>
+    <% if (n === 1 && typeof pagePublicitaire !== 'undefined' && pagePublicitaire) { %><%- include('../partials/pub', { format: 2 }) %><% } %>
+    <% if (n === 2) { %><%- include('../partials/seo-figure', { contentImage: typeof contentImage !== 'undefined' ? contentImage : null, contentImageAlt: (typeof quizTitle !== 'undefined' ? quizTitle : (typeof rawTitle !== 'undefined' ? rawTitle : '')) }) %><% } %>
+    <% }); %>
 
-    <%- include('../partials/seo-figure', { contentImage: typeof contentImage !== 'undefined' ? contentImage : null, contentImageAlt: (typeof quizTitle !== 'undefined' ? quizTitle : (typeof rawTitle !== 'undefined' ? rawTitle : '')) }) %>
+    <% if (faqGenant.length) { %>
     <section class="mb-16">
-      <h2 class="text-2xl md:text-3xl font-bold mb-6"><%= t(ns + ':section2.title', '') %></h2>
-      <div class="space-y-4 text-muted-foreground leading-relaxed">
-        <p><%- t(ns + ':section2.p1', '') %></p>
-        <p><%- t(ns + ':section2.p2', '') %></p>
-        <p><%- t(ns + ':section2.p3', '') %></p>
-      </div>
-    </section>
-
-    <section class="mb-16">
-      <h2 class="text-2xl md:text-3xl font-bold mb-6"><%= t(ns + ':section3.title', '') %></h2>
-      <div class="space-y-4 text-muted-foreground leading-relaxed">
-        <p><%- t(ns + ':section3.p1', '') %></p>
-        <p><%- t(ns + ':section3.p2', '') %></p>
-        <p><%- t(ns + ':section3.p3', '') %></p>
-        <p><%- t(ns + ':section3.p4', '') %></p>
-      </div>
-    </section>
-
-    <%/* Le second format, celui qu'on n'exploitait pas : les questions gênantes
-         qu'on se pose à deux plutôt que le test à score. */%>
-    <% const genantJeuTitre = t(ns + ':section5.title', ''); if (genantJeuTitre) { %>
-    <section class="mb-16">
-      <h2 class="text-2xl md:text-3xl font-bold mb-6"><%= genantJeuTitre %></h2>
-      <div class="space-y-4 text-muted-foreground leading-relaxed">
-        <p><%- t(ns + ':section5.p1', '') %></p>
-        <p><%- t(ns + ':section5.p2', '') %></p>
-        <p><%- t(ns + ':section5.p3', '') %></p>
+      <h2 class="text-2xl md:text-3xl font-bold mb-6">FAQ</h2>
+      <div class="space-y-4">
+        <% faqGenant.forEach(function (f) { %>
+        <details class="border border-border rounded-lg">
+          <summary class="p-4 font-medium cursor-pointer hover:bg-muted transition-colors"><%= f.q %></summary>
+          <div class="px-4 pb-4 text-muted-foreground leading-relaxed"><%- f.a %></div>
+        </details>
+        <% }); %>
       </div>
     </section>
     <% } %>
-
-    <section class="mb-16 bg-gradient-to-br from-primary/10 to-secondary/10 rounded-lg p-8 border border-primary/20">
-      <h2 class="text-2xl md:text-3xl font-bold mb-6"><%= t(ns + ':section4.title', '') %></h2>
-      <div class="space-y-4 text-muted-foreground leading-relaxed">
-        <p><%- t(ns + ':section4.p1', '') %></p>
-        <p><%- t(ns + ':section4.p2', '') %></p>
-        <p><%- t(ns + ':section4.p3', '') %></p>
-        <p><%- t(ns + ':section4.p4', '') %></p>
-      </div>
-    </section>
 
     </div>
   </div>

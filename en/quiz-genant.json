@@ -1,50 +1,74 @@
 {
   "hero": {
-    "title": "Embarrassing Couple Quiz: How Far Do You Dare to Go?",
-    "description": "Kissing in public, ordering for your partner, calling them \"snuggle bear pumpkin\" in front of their colleagues... Every couple has their slightly embarrassing habits. The question is: how many do you have, and do you own them?",
-    "titleHighlight": "Embarrassing",
+    "title": "80 awkward questions for couples to ask each other",
+    "description": "The bathroom, the exes, the in-laws and what you really think of their cooking. Everything you never dare ask your other half is here. Read them out loud and take turns.",
+    "titleHighlight": "awkward",
     "badge": "Two formats • Free • No sign-up",
-    "subtitle": "Two ways to play, your pick. The test: fifteen real-life situations and a verdict on how much cringe you own up to. The game: twenty awkward questions to ask each other out loud, no safety net."
+    "subtitle": "Want a score instead? The quiz tells you in 15 situations how embarrassing you are as a couple."
   },
   "section1": {
-    "title": "What exactly is an \"embarrassing\" couple?",
-    "p1": "Embarrassment in a couple is subjective. For some people, two people cuddling on the subway is already too much. For others, ordering for your partner at a restaurant is cute. What everyone calls an \"embarrassing couple\" is actually a couple that steps outside their private zone and lets things spill into public spaces that would conventionally stay within the walls of their home.",
-    "p2": "It's not a judgement. It's an observation.",
-    "p3": "Very close-knit couples often fit this profile. Not because they lack tact, but because their bubble is so dense that it takes up a bit more space than expected. They've developed their codes, their rituals, their way of being together, and sometimes they export them. The people around see something that doesn't belong to them, and that's what creates the feeling of embarrassment."
+    "title": "How to play the awkward questions game",
+    "p1": "A question pops up, you read it out loud and you each answer in turn. The game picks 20 out of 80. For example: “Do you find me funny, or do you laugh out of politeness?”",
+    "p2": "Then you rate the question: hilarious, smile or meh. Each of you gets a single pass, otherwise it's too easy!"
   },
   "section2": {
-    "title": "Is it a big deal to be an embarrassing couple?",
-    "p1": "No. Not really. There are obviously limits: behaviours that genuinely make people uncomfortable in spaces where they can't leave, situations where the public display becomes a form of disrespect towards the context. A funeral is not a party with friends. A professional open-plan office is not a flat.",
-    "p2": "But in the vast majority of cases, an \"embarrassing\" couple is just a couple that likes being together, that doesn't overthink what people think, and that has a way of interacting that slightly exceeds social conventions. Most of the time, the people around find it endearing far more often than they'll admit.",
-    "p3": "What really becomes a problem is when one of the two is much more comfortable than the other with this public display. When one finds it natural and the other manages it by smiling without really feeling good about it. That asymmetry deserves a <a href=\"/en/couple-questions/\">real conversation</a>, not to put an end to the impulses, but to make sure both people are in the same place."
+    "title": "60 awkward questions to ask your partner",
+    "p1": "Start with the body questions, they get a laugh right away. Keep the exes for later, especially if <a href=\"/en/purity-test-couples/\">your pasts look nothing alike</a>.",
+    "plus": [
+      {
+        "titre": "🚽 No filter",
+        "texte": "<ul><li>Do you leave the bathroom door open, or is that still a state secret?</li><li>How long did it take before either of you farted without apologising?</li><li>Who has the more devastating morning breath, honestly?</li><li>Have you ever pretended not to hear me in the bathroom?</li><li>Have you ever wanted to tell me I smelled and said nothing?</li><li>Who takes longer in the toilet, and what are we actually doing in there?</li><li>Have you ever squeezed a spot on my face? And did you enjoy it?</li><li>Have you ever found one of my hairs somewhere and said nothing?</li><li>Have you ever sniffed a piece of clothing to check it was clean, in front of me?</li><li>Who snores louder, and has the other one filmed it as proof?</li><li>Can we look each other in the eye while brushing our teeth, or is that weird?</li><li>Which of us actually dares to ask “can you check if I have something there?”</li><li>How often do we really change the sheets, no lying?</li><li>Have you ever used my toothbrush? Answer quickly.</li><li>Is there a part of my morning routine you would rather never witness?</li></ul>"
+      },
+      {
+        "titre": "💔 Before us",
+        "texte": "<ul><li>At the start, did you find me good-looking, or did that come later?</li><li>Have you thought about an ex since we got together?</li><li>What was your worst date before me?</li><li>Did you keep photos from before? Where exactly?</li><li>Which past relationship was a complete disaster, and why?</li><li>Have you ever compared me to someone in your head? About what?</li><li>Who did your friends prefer, before me?</li><li>Your biggest romantic humiliation before me?</li><li>Have you ever been dumped in the worst possible way? Tell the story.</li><li>If we had never met, who would you be with today?</li><li>Did you round your number of relations when I asked? Up or down?</li><li>What detail of your past have you never told me?</li><li>Have you looked at an ex's profile recently? This week?</li><li>Your first ever declaration of love: how badly did it go?</li><li>Is there someone you never dared approach? Who was it?</li></ul>"
+      },
+      {
+        "titre": "👀 Your family, my friends",
+        "texte": "<ul><li>Do you actually like my family, or have you been pretending all along?</li><li>Which of my friends can you not stand?</li><li>What does your mother really think of me, unfiltered?</li><li>Have you ever told someone about our arguments? Who?</li><li>Which member of my family makes you the most uncomfortable?</li><li>What do your friends call me when I am not around?</li><li>Have you ever been embarrassed by me in front of your family? When?</li><li>What have you not dared say to my mother for years?</li><li>Which family meal would you happily never live through again?</li><li>Have you ever invented an excuse to avoid seeing my people?</li><li>Which of your friends thinks I am strange?</li><li>What does your family know about us that I would rather they did not?</li><li>If my parents read our messages, which one would be the worst?</li><li>What advice has one of your close ones given you about me?</li><li>What bothers you most when our two families are in the same room?</li></ul>"
+      },
+      {
+        "titre": "😳 The truth that stings",
+        "texte": "<ul><li>What would you change about me if you could, right now?</li><li>Have you ever thought I looked awful one morning? Which one?</li><li>Which habit of mine do you hate and have never dared mention?</li><li>Have you ever wanted to leave me? When was that?</li><li>What do I do that makes you roll your eyes in secret?</li><li>Out of ten, what do you give my cooking? Really.</li><li>Do you find me funny, or do you laugh out of politeness?</li><li>What do I talk about far too often?</li><li>Have you ever lied to avoid hurting me? About what?</li><li>What is my biggest flaw, the one everyone sees except me?</li><li>Have you ever been embarrassed by my taste in music in front of someone?</li><li>What will you never say out loud about our relationship?</li><li>Do you sincerely think I am a good driver?</li><li>What do I think I am good at when I really am not?</li><li>If I could read your mind for ten seconds, what would I find?</li></ul>"
+      }
+    ]
   },
   "section3": {
-    "title": "Why are some couples more demonstrative than others?",
-    "p1": "It's a combination of factors, and none of them are really deliberate. Family history plays a big role. People who grew up in families where affection is expressed physically and openly find it natural to reproduce that in their adult relationships. Those who had a more reserved upbringing often feel a real inner resistance to showing anything in public, even when they want to.",
-    "p2": "The length of the relationship also changes things. At the beginning, couples tend to be either very demonstrative (the \"we can't help it\" phase) or very discreet (we don't know where we stand yet). Over time, a kind of balance settles in. Couples who remain very demonstrative after several years have generally chosen this way of functioning consciously, even if it's not always said explicitly.",
-    "p3": "And then there's simply personality. Some people constitutionally don't care about other people's gaze. Not out of bravado, not out of exhibitionism, just because that particular antenna is less developed in them. They live their relationships with the same intensity in private and in public, without really making the distinction.",
-    "p4": ""
+    "title": "How to ask an uncomfortable question without a fight",
+    "plus": [
+      {
+        "titre": "Pick the right moment",
+        "texte": "<p>In the evening, with no show on and no phones. Never ten minutes before dinner at their parents' place.</p>"
+      },
+      {
+        "titre": "Answer the question too",
+        "texte": "<p>Whoever asks it answers second. Without that rule, the game soon feels like an interrogation.</p>"
+      },
+      {
+        "titre": "Leave the answers in the game",
+        "texte": "<p>What's said tonight doesn't come back in the next fight. If an answer hurt you, it deserves <a href=\"/en/couple-questions/\">a calmer conversation</a> the next day.</p>"
+      }
+    ]
   },
   "section4": {
-    "title": "How to tell if your couple is in the \"fun embarrassing\" or \"problematic embarrassing\" zone?",
-    "p1": "The line is blurry, but it exists. A few useful markers. If the people around you are smiling (even while looking away), you're in the \"fun embarrassing\" zone. If the people around you are crossing the street or staring at their shoes with unusual intensity, you're approaching the line.",
-    "p2": "If you and your partner laugh about the same situations afterwards, that's a good sign. If one of you regularly has to \"manage\" the social fallout of what the other did, there's an imbalance worth looking at.",
-    "p3": "If your friends still invite you over, it means you haven't crossed the tolerance threshold. That's a concrete and underestimated indicator.",
-    "p4": "And if you took this quiz together and got very different scores, take five minutes to compare your answers question by question. The gaps are often more interesting than the final score."
+    "title": "Are you an embarrassing couple? The quiz",
+    "p1": "The page also has a quiz with 15 situations. You're at a party, what do you do about kissing? Someone overhears your pet name, how do you react? At the end you know whether your friends roll their eyes.",
+    "p2": "There's nothing wrong with being an embarrassing couple. The only problem is when one of you loves it and the other is ashamed. That's worth talking about."
   },
   "section5": {
-    "title": "What if you would rather ask the awkward questions?",
-    "p1": "Searching for an “awkward couple quiz” means two very different things depending on who is asking. Some want to know whether they are the couple that makes out in front of the parents. Others are looking for <strong class=\"text-foreground\">awkward questions to ask each other</strong>, the ones nobody brings up on a Tuesday night in front of a series.",
-    "p2": "That is what the second format is for: twenty questions drawn from four families. No filter, for everything about bodies and the daily life nobody else sees. Before us, for exes and first times, ground where <a href=\"/en/purity-test-couples/\">everyone has their own purity score</a>. Your family, my friends, for everything you think about the other's people and never say. And the truth that stings, where you finally ask what you never asked.",
-    "p3": "There is no winner: you just rate each question, from hilarious to meh. You read the question out loud, you answer one after the other, and you get to skip once per round. It is a two-player game on a single phone, better at night, better when you are ready to hear the answer."
+    "title": "Awkward questions for a night with friends",
+    "p1": "The body and truth questions work very well at a party. Skip the ones about exes if there's a couple in the room.",
+    "p2": "With <a href=\"/en/couples-party-game/\">several couples around the table</a>, have both partners answer separately and compare. That's when it gets funny!"
   },
   "jsonLd": {
-    "faq1Q": "What is an embarrassing couple?",
-    "faq1A": "An embarrassing couple is a couple that lets behaviours usually reserved for the private sphere spill into public spaces: embarrassing pet names, prolonged cuddling, public arguments, etc. It's not a judgement, it's an observation about the gap between the couple's bubble and social conventions.",
-    "faq2Q": "Is it a big deal to be an embarrassing couple?",
-    "faq2A": "No, not really. In the vast majority of cases, an embarrassing couple is just a close-knit couple that doesn't overthink other people's gaze. The only thing to watch out for is the asymmetry: that both partners are at the same comfort level with this public display.",
-    "faq3Q": "Why are some couples more demonstrative than others?",
-    "faq3A": "It's a combination of family history (emotional upbringing), the length of the relationship (honeymoon phase vs established balance) and each person's personality. Some people are naturally less sensitive to other people's gaze.",
+    "faq1Q": "What's a good awkward question to ask your boyfriend or girlfriend?",
+    "faq1A": "“Have you ever pretended to be asleep to avoid a cuddle?” is a great one to start with. It gets a laugh and almost everyone has something to confess.",
+    "faq2Q": "How many questions are there in the game?",
+    "faq2A": "80, in four families: the body, before us, the people around you and the truth. One game picks 20 and takes about ten minutes.",
+    "faq3Q": "Can we refuse to answer?",
+    "faq3A": "Yes. Move on to the next question. Nobody has to share what they'd rather keep to themselves.",
+    "faq4Q": "What is an embarrassing couple?",
+    "faq4A": "It's a couple that does in public what others keep for home: baby names, long kisses or fights at the restaurant.",
     "about": "couple"
   }
 }

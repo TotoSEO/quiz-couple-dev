@@ -1,50 +1,74 @@
 {
   "hero": {
-    "title": "Peinliches Paar-Quiz: Wie weit traut ihr euch zu zweit?",
-    "description": "In der Öffentlichkeit knutschen, für den anderen bestellen, euren Partner \"Schnuckiputzi\" vor seinen Kollegen nennen... Jedes Paar hat so seine etwas peinlichen Sachen. Die Frage ist: Wie viele habt ihr, und steht ihr dazu?",
-    "titleHighlight": "Peinliches",
+    "title": "80 peinliche Fragen für Paare",
+    "description": "Das Bad, die Ex-Partner, die Schwiegereltern und was du wirklich von den Kochkünsten hältst. Hier steht alles, was man den anderen nie zu fragen wagt. Lest die Fragen laut vor und antwortet abwechselnd.",
+    "titleHighlight": "peinliche",
     "badge": "Zwei Formate • Kostenlos • Ohne Anmeldung",
-    "subtitle": "Zwei Arten zu spielen, ganz wie ihr wollt. Der Test: fünfzehn konkrete Situationen und ein Urteil darüber, wie viel Peinlichkeit ihr zugebt. Das Spiel: zwanzig unangenehme Fragen, die ihr euch laut stellt, ohne Netz."
+    "subtitle": "Lieber ein Ergebnis in Punkten? Der Test zeigt euch in 15 Situationen, wie peinlich ihr als Paar seid."
   },
   "section1": {
-    "title": "Was genau ist ein \"peinliches\" Paar?",
-    "p1": "Peinlichkeit in der Beziehung ist subjektiv. Für manche ist es schon zu viel, wenn sich zwei Leute in der U-Bahn umarmen. Für andere ist es süß, wenn man für den anderen im Restaurant bestellt. Was alle als \"peinliches Paar\" bezeichnen, ist in Wirklichkeit ein Paar, das seine private Zone verlässt und in den öffentlichen Raum Dinge überschwappen lässt, die konventionell gesehen zwischen den eigenen vier Wänden bleiben würden.",
-    "p2": "Das ist kein Urteil. Das ist eine Beobachtung.",
-    "p3": "Sehr fusionierte Paare haben oft dieses Profil. Nicht weil ihnen das Taktgefühl fehlt, sondern weil ihre Blase so dicht ist, dass sie etwas mehr Platz einnimmt als vorgesehen. Sie haben ihre Codes entwickelt, ihre Rituale, ihre Art zusammen zu sein, und manchmal exportieren sie die. Die Leute drumherum sehen etwas, das ihnen nicht gehört, und genau das erzeugt das Gefühl von Peinlichkeit."
+    "title": "Wie spielt man die peinlichen Fragen?",
+    "p1": "Eine Frage erscheint, ihr lest sie laut vor und antwortet nacheinander. Das Spiel zieht 20 von 80 Fragen. Zum Beispiel: „Hast du schon mal geschlafen gespielt, um einer Kuschelrunde zu entgehen?“",
+    "p2": "Danach bewertet ihr die Frage mit Lachanfall, Lächeln oder naja. Jeder darf nur einmal passen, sonst ist es zu einfach!"
   },
   "section2": {
-    "title": "Ist es schlimm, ein peinliches Paar zu sein?",
-    "p1": "Nein. Nicht wirklich. Es gibt natürlich Grenzen: Verhaltensweisen, die Leuten wirklich unangenehm sind an Orten, wo sie nicht weg können, Situationen, in denen das Zurschaustellen zu einer Form von Respektlosigkeit gegenüber dem Kontext wird. Eine Beerdigung ist keine Party unter Freunden. Ein Großraumbüro ist keine Wohnung.",
-    "p2": "Aber in den meisten Fällen ist ein \"peinliches\" Paar einfach ein Paar, das gerne zusammen ist, nicht groß drüber nachdenkt, was die Leute denken, und eine Art der Interaktion hat, die leicht über die Konventionen hinausgeht. Meistens finden die Leute drumherum das viel häufiger rührend, als sie es zugeben würden.",
-    "p3": "Was wirklich problematisch ist: wenn einer von beiden viel entspannter mit diesem Zurschaustellen umgeht als der andere. Wenn der eine es natürlich findet und der andere lächelnd mitmacht, ohne es wirklich gut zu finden. Diese Asymmetrie verdient ein <a href=\"/de/fragen-fuer-paare/\">echtes Gespräch</a>, nicht um die Impulse abzuwürgen, sondern um sicherzustellen, dass beide am gleichen Punkt sind."
+    "title": "60 peinliche Fragen an den Partner oder die Partnerin",
+    "p1": "Fangt mit den Fragen zum Körper an, da lacht man sofort. Hebt euch die Ex-Partner für später auf, vor allem wenn <a href=\"/de/reinheitstest-paare/\">eure Vergangenheit ganz verschieden ist</a>.",
+    "plus": [
+      {
+        "titre": "🚽 Ohne Filter",
+        "texte": "<ul><li>Lasst ihr die Klotür offen, oder ist das immer noch Staatsgeheimnis?</li><li>Wie lange hat es gedauert, bis einer vor dem anderen gepupst hat, ohne sich zu entschuldigen?</li><li>Wer hat den gefährlicheren Morgenatem, ehrlich?</li><li>Hast du schon mal so getan, als würdest du mich im Bad nicht hören?</li><li>Wolltest du mir schon mal sagen, dass ich rieche, und hast geschwiegen?</li><li>Wer braucht länger auf dem Klo, und was machen wir da eigentlich?</li><li>Hast du mir schon mal einen Pickel im Gesicht ausgedrückt? Und hat es dir gefallen?</li><li>Hast du schon mal ein Haar von mir irgendwo gefunden und nichts gesagt?</li><li>Hast du vor mir schon mal an einem Kleidungsstück gerochen, um zu prüfen, ob es sauber ist?</li><li>Wer schnarcht lauter, und hat der andere es als Beweis gefilmt?</li><li>Können wir uns beim Zähneputzen in die Augen sehen, oder ist das komisch?</li><li>Wer von uns traut sich zu fragen „schaust du mal, ob ich da was habe?“</li><li>Wie oft wechseln wir wirklich die Bettwäsche, ohne zu lügen?</li><li>Hast du schon mal meine Zahnbürste benutzt? Schnell antworten.</li><li>Gibt es einen Moment meiner Morgenroutine, den du lieber nie sehen würdest?</li></ul>"
+      },
+      {
+        "titre": "💔 Vor uns",
+        "texte": "<ul><li>Fandest du mich am Anfang attraktiv, oder kam das erst später?</li><li>Hast du seit unserer Beziehung schon mal an eine Ex oder einen Ex gedacht?</li><li>Was war dein schlimmstes Date vor mir?</li><li>Hast du Fotos von früher behalten? Wo genau?</li><li>Welche frühere Beziehung war eine komplette Katastrophe, und warum?</li><li>Hast du mich im Kopf schon mal mit jemandem verglichen? Worin?</li><li>Wen mochten deine Freunde vor mir lieber?</li><li>Deine größte Liebesblamage vor mir?</li><li>Wurdest du schon mal auf die denkbar schlimmste Art verlassen? Erzähl.</li><li>Wenn wir uns nie begegnet wären, mit wem wärst du heute zusammen?</li><li>Hast du deine Anzahl früherer Beziehungen gerundet, als ich gefragt habe? Rauf oder runter?</li><li>Welches Detail aus deiner Vergangenheit hast du mir nie erzählt?</li><li>Hast du kürzlich das Profil einer Ex oder eines Ex angeschaut? Diese Woche?</li><li>Deine allererste Liebeserklärung: wie schief ging die?</li><li>Gibt es jemanden, den du nie anzusprechen gewagt hast? Wer war das?</li></ul>"
+      },
+      {
+        "titre": "👀 Deine Familie, meine Freunde",
+        "texte": "<ul><li>Magst du meine Familie wirklich, oder tust du von Anfang an nur so?</li><li>Welchen meiner Freunde kannst du nicht ausstehen?</li><li>Was denkt deine Mutter wirklich über mich, ungefiltert?</li><li>Hast du jemandem von unseren Streits erzählt? Wem?</li><li>Welches Mitglied meiner Familie macht dich am unwohlsten?</li><li>Wie nennen mich deine Freunde, wenn ich nicht dabei bin?</li><li>War dir vor deiner Familie schon mal meinetwegen peinlich? Wann?</li><li>Was traust du dich meiner Mutter seit Jahren nicht zu sagen?</li><li>Welches Familienessen möchtest du nie wieder erleben?</li><li>Hast du schon mal eine Ausrede erfunden, um meine Leute nicht zu treffen?</li><li>Welcher deiner Freunde findet mich seltsam?</li><li>Was weiß deine Familie über uns, das sie besser nicht wüsste?</li><li>Wenn meine Eltern unsere Nachrichten läsen, welche wäre die schlimmste?</li><li>Welchen Rat hat dir jemand aus deinem Umfeld über mich gegeben?</li><li>Was stört dich am meisten, wenn unsere beiden Familien aufeinandertreffen?</li></ul>"
+      },
+      {
+        "titre": "😳 Die Wahrheit, die wehtut",
+        "texte": "<ul><li>Was würdest du an mir ändern, wenn du könntest, jetzt sofort?</li><li>Fandest du mich schon mal morgens furchtbar? Wann?</li><li>Welche Angewohnheit von mir hasst du und hast es nie gesagt?</li><li>Wolltest du mich schon mal verlassen? Wann war das?</li><li>Was mache ich, bei dem du heimlich die Augen verdrehst?</li><li>Wie viele von zehn Punkten gibst du meinem Kochen? Ehrlich.</li><li>Findest du mich lustig, oder lachst du aus Höflichkeit?</li><li>Wovon rede ich viel zu oft?</li><li>Hast du schon mal gelogen, um mich nicht zu verletzen? Worüber?</li><li>Was ist mein größter Fehler, der, den alle sehen außer mir?</li><li>War dir mein Musikgeschmack vor jemandem schon mal peinlich?</li><li>Was wirst du über unsere Beziehung nie laut aussprechen?</li><li>Findest du ernsthaft, dass ich gut Auto fahre?</li><li>Was glaube ich gut zu können, kann es aber überhaupt nicht?</li><li>Wenn ich zehn Sekunden deine Gedanken lesen könnte, was fände ich?</li></ul>"
+      }
+    ]
   },
   "section3": {
-    "title": "Warum sind manche Paare demonstrativer als andere?",
-    "p1": "Es ist eine Kombination aus Faktoren, und keiner davon ist wirklich gewollt. Die Familiengeschichte spielt eine große Rolle. Leute, die in Familien aufgewachsen sind, in denen Zuneigung körperlich und offen ausgedrückt wird, finden es natürlich, das in ihrer erwachsenen Beziehung zu reproduzieren. Diejenigen, die eine zurückhaltendere Erziehung hatten, spüren oft einen echten inneren Widerstand, irgendetwas in der Öffentlichkeit zu zeigen, selbst wenn sie Lust darauf haben.",
-    "p2": "Die Dauer der Beziehung verändert auch die Lage. Am Anfang neigen Paare dazu, entweder sehr demonstrativ zu sein (die Phase \"wir können uns nicht zurückhalten\") oder sehr diskret (man weiß noch nicht, wo man steht). Mit der Zeit stellt sich eine Art Gleichgewicht ein. Paare, die nach mehreren Jahren noch sehr demonstrativ sind, haben diese Funktionsweise in der Regel bewusst gewählt, auch wenn es nicht immer explizit gesagt wird.",
-    "p3": "Und dann gibt es einfach die Persönlichkeit. Manche Leute ist der Blick anderer einfach von Natur aus egal. Nicht aus Provokation, nicht aus Exhibitionismus, einfach weil diese Antenne bei ihnen weniger ausgeprägt ist. Sie leben ihre Beziehungen mit der gleichen Intensität privat und öffentlich, ohne wirklich einen Unterschied zu machen.",
-    "p4": ""
+    "title": "Peinliche Fragen stellen, ohne zu streiten",
+    "plus": [
+      {
+        "titre": "Wählt den richtigen Moment",
+        "texte": "<p>Am Abend, ohne Serie und ohne Handy. Nie zehn Minuten vor dem Essen bei den Schwiegereltern.</p>"
+      },
+      {
+        "titre": "Beantwortet die Frage auch selbst",
+        "texte": "<p>Wer fragt, antwortet als Zweiter. Ohne diese Regel wird das Spiel schnell zum Verhör.</p>"
+      },
+      {
+        "titre": "Lasst die Antworten im Spiel",
+        "texte": "<p>Was heute Abend gesagt wird, kommt beim nächsten Streit nicht wieder hoch. Hat dich eine Antwort verletzt, verdient sie am nächsten Tag <a href=\"/de/fragen-fuer-paare/\">ein ruhigeres Gespräch</a>.</p>"
+      }
+    ]
   },
   "section4": {
-    "title": "Wie erkennt man, ob euer Paar in der Zone \"peinlich lustig\" oder \"peinlich problematisch\" ist?",
-    "p1": "Die Grenze ist unscharf, aber sie existiert. Ein paar nützliche Anhaltspunkte. Wenn die Leute um euch herum lächeln (auch wenn sie wegschauen), seid ihr in der Zone \"peinlich lustig\". Wenn die Leute um euch herum die Straßenseite wechseln oder ihre Schuhe mit ungewöhnlicher Intensität betrachten, nähert ihr euch der Grenze.",
-    "p2": "Wenn euer Partner und ihr im Nachhinein über die gleichen Situationen lacht, ist das ein gutes Zeichen. Wenn einer von euch regelmäßig die sozialen Nachwirkungen dessen \"managen\" muss, was der andere getan hat, gibt es ein Ungleichgewicht, das man sich ansehen sollte.",
-    "p3": "Wenn eure Freunde euch immer noch einladen, heißt das, dass ihr die Toleranzschwelle nicht überschritten habt. Das ist ein konkreter und unterschätzter Indikator.",
-    "p4": "Und wenn ihr dieses Quiz zusammen gemacht habt und sehr unterschiedliche Ergebnisse hattet, nehmt euch fünf Minuten, um eure Antworten Frage für Frage zu vergleichen. Die Abweichungen sind oft interessanter als das Endergebnis."
+    "title": "Seid ihr ein peinliches Paar? Der Test",
+    "p1": "Auf der Seite gibt es auch einen Test mit 15 Situationen. Ihr seid auf einer Party, was ist mit Küssen? Jemand hört euren Kosenamen, wie reagiert ihr? Am Ende wisst ihr, ob eure Freunde die Augen verdrehen.",
+    "p2": "Ein peinliches Paar zu sein ist nicht schlimm. Schwierig wird es nur, wenn einer es liebt und der andere sich schämt. Dann solltet ihr darüber reden."
   },
   "section5": {
-    "title": "Und wenn ihr euch die peinlichen Fragen lieber selbst stellt?",
-    "p1": "„Peinliches Quiz“ zu suchen bedeutet je nach Person zwei sehr verschiedene Dinge. Die einen wollen wissen, ob sie das Paar sind, das vor den Eltern rumknutscht. Die anderen suchen <strong class=\"text-foreground\">peinliche Fragen, die man sich zu zweit stellt</strong>, jene, die an einem Dienstagabend vor einer Serie niemand anspricht.",
-    "p2": "Genau dafür ist das zweite Format da: zwanzig Fragen aus vier Familien. Ohne Filter, für alles rund um den Körper und den Alltag, den sonst niemand sieht. Vor uns, für Ex-Partner und das erste Mal, ein Terrain, auf dem <a href=\"/de/reinheitstest-paare/\">jeder seinen eigenen Reinheitswert hat</a>. Deine Familie, meine Freunde, für alles, was man über das Umfeld des anderen denkt und nie sagt. Und die Wahrheit, die wehtut, wo endlich gefragt wird, was nie gefragt wurde.",
-    "p3": "Es gibt keinen Gewinner: Ihr bewertet nur jede Frage, vom Lachanfall bis naja. Man liest die Frage laut vor, antwortet abwechselnd, und darf einmal pro Runde passen. Ein Spiel zu zweit auf einem Handy, besser abends, besser wenn ihr bereit seid, die Antwort zu hören."
+    "title": "Peinliche Fragen unter Freunden",
+    "p1": "Die Fragen zum Körper und zur Wahrheit funktionieren auf Partys sehr gut. Lasst die über Ex-Partner weg, wenn ein Paar im Raum ist.",
+    "p2": "Sitzen <a href=\"/de/partyspiel-fuer-paare/\">mehrere Paare am Tisch</a>, lasst beide getrennt antworten und vergleicht. Dann wird es richtig lustig!"
   },
   "jsonLd": {
-    "faq1Q": "Was ist ein peinliches Paar?",
-    "faq1A": "Ein peinliches Paar ist ein Paar, das in den öffentlichen Raum Verhaltensweisen überschwappen lässt, die normalerweise der Privatsphäre vorbehalten sind: peinliche Spitznamen, ausgedehnte Umarmungen, Streit in der Öffentlichkeit, usw. Das ist kein Urteil, es ist eine Beobachtung über die Diskrepanz zwischen der Blase des Paares und den sozialen Konventionen.",
-    "faq2Q": "Ist es schlimm, ein peinliches Paar zu sein?",
-    "faq2A": "Nein, nicht wirklich. In den meisten Fällen ist ein peinliches Paar einfach ein fusioniertes Paar, das nicht groß auf die Blicke anderer achtet. Der einzige Punkt, auf den man achten sollte, ist die Asymmetrie: dass beide auf dem gleichen Komfort-Level mit dieser öffentlichen Demonstration sind.",
-    "faq3Q": "Warum sind manche Paare demonstrativer als andere?",
-    "faq3A": "Es ist eine Kombination aus Familiengeschichte (emotionale Erziehung), Dauer der Beziehung (fusionierte Phase vs. eingestelltes Gleichgewicht) und der Persönlichkeit jedes Einzelnen. Manche Menschen sind von Natur aus weniger empfindlich gegenüber den Blicken anderer.",
+    "faq1Q": "Welche peinliche Frage kann ich meinem Freund oder meiner Freundin stellen?",
+    "faq1A": "„Hast du schon mal geschlafen gespielt, um einer Kuschelrunde zu entgehen?“ passt gut für den Anfang. Man lacht und fast jeder hat etwas zu beichten.",
+    "faq2Q": "Wie viele Fragen hat das Spiel?",
+    "faq2A": "80 in vier Gruppen: Körper, früher, Familie und Freunde und die Wahrheit. Eine Runde zieht 20 und dauert ungefähr zehn Minuten.",
+    "faq3Q": "Darf man eine Antwort verweigern?",
+    "faq3A": "Ja. Nehmt einfach die nächste Frage. Niemand muss erzählen, was er lieber für sich behält.",
+    "faq4Q": "Was ist ein peinliches Paar?",
+    "faq4A": "Ein Paar, das in der Öffentlichkeit macht, was andere für zu Hause aufheben: Babysprache, lange Küsse oder Streit im Restaurant.",
     "about": "Paar"
   }
 }
