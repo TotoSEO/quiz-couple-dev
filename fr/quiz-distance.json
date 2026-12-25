@@ -100,11 +100,13 @@
     ]
   },
   "section5": {
-    "title": "Ce que vivent réellement les couples",
-    "testimonial1": "\"Nous avons passé deux ans à distance entre Paris et Montréal. Notre secret ? Nous considérions la distance comme un 'ennemi commun' à abattre ensemble, et non comme un problème entre nous deux.\"",
-    "testimonial1Author": "Sarah & Tom, aujourd'hui réunis",
-    "testimonial2": "\"Pour nous, la distance a révélé des failles. Le manque de projets communs a transformé la relation en une amitié polie avant de s'éteindre. L'amour ne suffit pas, il faut une direction commune.\"",
-    "testimonial2Author": "Julien & Marc"
+    "title": "Ce que les études disent des couples à distance",
+    "etude1": "Les couples à distance ne se séparent pas plus que les autres. Ils se disent même plus engagés, et tout aussi contents de leur relation.",
+    "etude1Source": "Kelmer et ses collègues, 2013, 870 personnes",
+    "etude2": "À distance, on se confie davantage. On se voit moins, alors on se raconte plus de choses et on garde aussi une image un peu embellie de l'autre.",
+    "etude2Source": "Jiang et Hancock, 2013, 63 couples",
+    "etude3": "Le plus dur arrive parfois après. Environ un tiers des couples qui se retrouvent dans la même ville se séparent dans les trois mois. Il faut réapprendre à vivre ensemble tous les jours !",
+    "etude3Source": "Stafford, Merolla et Castle, 2006"
   },
   "section6": {
     "title": "Signes que votre relation à distance peut fonctionner",

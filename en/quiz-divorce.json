@@ -1,10 +1,9 @@
 {
   "seo": {
     "s1": {
-      "title": "Should I get a divorce? What your hesitation already tells you",
-      "p1": "You didn't open this page by accident. When someone types \"should I get a divorce\" into Google, it's not out of idle curiosity. It's because something, somewhere, isn't working anymore, and the question is starting to take up a space you can no longer ignore.",
-      "p2": "Hesitation, in itself, is already information. It says you don't want to decide in haste. That you take your relationship, and your life, seriously. That matters.",
-      "p3": "But it can also keep you in an uncomfortable situation indefinitely, if it's never addressed honestly.",
+      "title": "Should I get divorced? Why it takes so long to decide",
+      "p1": "Nobody types that question out of curiosity. Usually it's been coming back for months, at night in bed or in the car on the way home from work.",
+      "p2": "Hesitating is normal, and many people stay in between for a long time. In 2018, three researchers talked to people who were thinking about leaving their partner. <strong>One in two had both reasons to leave and reasons to stay.</strong>",
       "plus": [
         {
           "titre": "Should I leave him, even if we're not married?",
@@ -17,89 +16,70 @@
       ]
     },
     "s2": {
-      "title": "When should you consider divorce?",
-      "intro": "There's no checklist that automatically triggers a separation. But certain signs, when they accumulate and persist, deserve to be taken seriously.",
-      "h3_1": "When communication has been broken for a long time",
-      "h3_1_p1": "Not just \"we argue\", every couple does that. But when you no longer really talk to each other, when important topics have become off-limits, when you feel lonelier together than you do alone.",
-      "h3_2": "When your repair attempts haven't changed anything",
-      "h3_2_p1": "Couples therapy, big conversations, promises to change... if all of that has been tried, multiple times, without lasting results, it's not necessarily a lack of effort. It may be a sign that the problem is beyond what you can solve together.",
+      "title": "When is it time to think about divorce?",
+      "intro": "No list can decide for you. But when these situations have gone on for a long time, they deserve to be taken seriously.",
+      "h3_1": "When you don't talk anymore",
+      "h3_1_p1": "You talk about groceries and the kids, and never about the two of you. You feel lonelier next to them than in an empty room.",
+      "h3_2": "When you've already tried everything",
+      "h3_2_p1": "The big talks, the promises, maybe therapy. Things get better for two weeks, then it all starts over.",
       "h3_3": "When your health is suffering",
-      "h3_3_p1": "Chronic anxiety, sleep disorders, social isolation, feeling like you no longer recognize yourself, your body and mind eventually speak when you don't listen. If your relationship is wearing you down physically and mentally, that's a signal you have no right to minimize.",
+      "h3_3_p1": "You sleep badly, you're tense all day, you don't laugh anymore. Talk to your doctor about it, even if you haven't decided anything.",
       "h3_4": "When there is violence, in any form",
       "h3_4_p1": "Physical, verbal, psychological. Violence in a relationship doesn't resolve itself, and it doesn't \"deserve\" a second, or tenth, chance. If you're in this situation, the priority is your safety, not a questionnaire. Violence sits at the far end of the spectrum of a <a href=\"/en/toxic-relationship-test/\">toxic relationship</a>, and it changes the question: it is no longer whether to divorce, but how to protect yourself.",
-      "tip": "You don't need a \"good enough reason\" to consider divorce. No longer being happy, no longer feeling in your place, no longer wanting to build with this person, that's enough. You don't have to justify your well-being."
+      "tip": "You don't need a reason that's “serious enough”. Not having been happy for a long time already is one."
     },
     "s3": {
-      "title": "The real reasons people stay when they should leave",
-      "intro": "Some reasons to stay in a relationship are solid. Love, the desire to build something, the belief that the relationship can evolve. But other reasons are traps, comfortable, understandable, but traps nonetheless.",
-      "h3_1": "Fear of hurting the other person",
-      "h3_1_p1": "Staying out of guilt means delaying suffering while creating more, for you, and ultimately for them too.",
-      "h3_2": "The children",
-      "h3_2_p1": "This is the most common reason, and the most complex. Children need stability, that's true. But they also need parents who are doing well. A home with constant tension, heavy atmosphere, adults coexisting without speaking, that's not stability. It's a facade.",
-      "h3_3": "Fear of loneliness",
-      "h3_3_p1": "Starting over is scary. Especially when you've built a shared life, a social circle, a routine. But staying with someone just to not be alone is choosing a disguised form of loneliness.",
-      "h3_4": "Money and housing",
-      "h3_4_p1": "Legitimate. Divorce has a cost, and when you share property, debt, or a standard of living, financial aspects weigh heavily. But it's a practical obstacle to manage, not a reason to spend your life in a relationship that no longer suits you.",
-      "h3_5": "\"What if things get better?\"",
-      "h3_5_p1": "Hope is a beautiful thing. It becomes a problem when it's been used to justify inaction for years, waiting for a change that never comes.",
-      "tip": "If you're staying mainly out of fear, of loneliness, of what others think, of the process, of the future, that's an honest starting point. But fear is not a reliable compass for making a decision this important."
+      "title": "The reasons that make people stay",
+      "intro": "Some reasons to stay are very good ones, like love or wanting to try again. Others mostly buy time.",
+      "h3_1": "The kids",
+      "h3_1_p1": "Kids need calm, and a home where the parents no longer speak isn't calm. What hurts them most is being caught in the middle or having to pick a side.",
+      "h3_2": "The fear of being alone",
+      "h3_2_p1": "It's normal after years together. Write down what you'd do with a Saturday all to yourself. The list is often longer than you'd think!",
+      "h3_3": "Money and housing",
+      "h3_3_p1": "A divorce costs money and often means moving. It's a real problem, but it's one you can prepare for.",
+      "h3_4": "“What if things get better?”",
+      "h3_4_p1": "Hope is a good reason when something is really changing. Give yourself a date. If nothing has moved in six months, you'll have part of your answer."
     },
     "s4": {
-      "title": "How to be sure you're making the right decision?",
-      "intro": "The truth is, you can never be 100% certain. Divorce, like marriage, is a leap, you don't know exactly what's on the other side. But you can make this decision in the most informed way possible.",
-      "h3_1": "Take an honest assessment, not just an emotional one",
-      "h3_1_p1": "In moments of crisis, everything seems final. In good moments, we tend to minimize everything. This test is one tool among others, but keeping a journal for a few weeks, noting how you feel daily, can give a more realistic picture than your emotions at a single moment.",
-      "h3_2": "See an individual therapist",
-      "h3_2_p1": "Not necessarily to \"save\" your relationship, but to take stock of yourself. A good therapist won't tell you what to do. They'll help you hear what you truly think, beneath the layers of guilt, fear, and exhaustion.",
-      "h3_3": "Talk to a lawyer, even just to understand",
-      "h3_3_p1": "Many people put this off because they're afraid it will \"make things real.\" But getting information doesn't commit you to anything. Understanding your rights, the options available to you, the practical implications, that's information, not a commitment.",
-      "h3_4": "Give yourself time... but not indefinitely",
-      "h3_4_p1": "Hesitation can be healthy. It becomes a problem when it lasts for years and prevents you from living.",
-      "tip": "Making the \"right\" decision doesn't mean making the easiest decision, or the one that causes the least pain in the short term. It means making the decision that allows you and your loved ones to build something better in the long run."
+      "title": "How do you make the right decision?",
+      "intro": "You're never 100% sure. Three things help you decide with a clear head.",
+      "h3_1": "Rate your days",
+      "h3_1_p1": "For a month, give every evening a score out of ten. One fight makes everything look dark, and one good weekend makes you forget everything. The average tells you more about where you are.",
+      "h3_2": "Talk to someone who doesn't take sides",
+      "h3_2_p1": "Your friends love you too much to be neutral. <a href=\"/en/do-we-need-couples-therapy-quiz/\">Couples therapy</a>, or a therapist just for you, helps you hear what you really think.",
+      "h3_3": "Find out about your rights",
+      "h3_3_p1": "Seeing a lawyer doesn't commit you to anything. You'll know what happens to the house, the kids and the money, and that already makes it less scary."
     },
     "s5": {
-      "title": "Divorce: what it practically involves",
-      "p1": "Before committing to it, it's useful to know what you're dealing with. Divorce can take several forms, and the process varies depending on your situation and country.",
-      "p2": "<strong>Uncontested divorce</strong> is the simplest and fastest when both parties agree on everything (child custody, property division, support payments). In many jurisdictions, it can be handled without going to court.",
-      "p3": "<strong>Fault-based divorce</strong> still exists in some places, but it's less common and takes longer. It requires proving serious breaches of marital obligations.",
-      "p4": "<strong>No-fault divorce</strong> applies when the couple has been separated for a required period, often one to two years depending on the jurisdiction.",
-      "p5": "In most cases, having a lawyer is recommended or required. Timelines vary from a few months to several years depending on complexity.",
-      "p6": "Financially, several elements come into play: division of shared assets, spousal support (if a significant gap in living standards exists), and child support.",
-      "p7": "Regarding children, a family court judge decides on custody if the parents can't agree. Joint custody is now the most commonly chosen arrangement, unless circumstances require otherwise.",
-      "tip": "You can consult a family law attorney for a free or low-cost initial consultation. Many bar associations offer legal aid consultations. Check with your local courthouse or legal aid office."
+      "title": "How does a divorce work?",
+      "p1": "You don't have to start anything right now. But knowing how it works takes away part of the fear. The rules depend on where you live.",
+      "p2": "<strong>In the US:</strong> every state has some form of no-fault divorce, so you don't have to prove that anyone did something wrong. Many states ask you to live apart or to wait for a while first.",
+      "p3": "<strong>In England and Wales:</strong> no-fault divorce has existed since April 2022. One of you can apply without the other's agreement, and it takes at least six months.",
+      "p4": "<strong>The kids:</strong> if you can't agree, a judge decides based on what's best for them. Agreeing between yourselves is faster, cheaper and easier on everyone.",
+      "p5": "<strong>Money:</strong> you split what you own together, and child support is set. One of you may also have to support the other for a time.",
+      "tip": "A first meeting with a family lawyer is sometimes free or cheap. In the US, look for the legal aid office near you. In the UK, Citizens Advice can point you in the right direction."
     },
     "s6": {
-      "title": "Divorcing with children: what you need to know",
-      "p1": "This is often the most dreaded part. And the most misunderstood.",
-      "p2": "Children don't come out of a divorce unscathed, that's true. But they also don't come out unscathed from a childhood spent in a home of constant tension. Research on the subject is clear: what damages children isn't so much their parents' separation, but how it's handled and the quality of co-parenting that follows.",
-      "p3": "A divorce managed with mutual respect, clear age-appropriate communication with the children, and two parents who continue to engage in their role, that can go very well. Not perfectly, but well.",
-      "p4": "What's hard for them is being caught in the middle of the parental conflict. Hearing bad things about one parent from the other. Feeling they have to choose. That's what needs to be avoided, not the separation itself.",
-      "tip": "Family mediation services exist to help parents organize the separation in the children's best interest, without going through a judicial battle. It's often an underestimated option, but very useful when emotions are still running high."
-    },
-    "s7": {
-      "title": "After divorce: do you recover?",
-      "p1": "The short answer is yes. The honest answer is: yes, but not right away, and not without going through something.",
-      "p2": "The first weeks and months after a separation are often difficult, even when you're the one who chose to leave. Grieving a relationship, a shared life, a version of yourself, it takes time. That's not a sign it was a mistake.",
-      "p3": "Most people who have gone through a divorce say, with hindsight, that they found something essential: themselves. Their freedom to decide. Their energy. Sometimes even their joy.",
-      "p4": "That doesn't mean it's easy. It means it's possible."
-    },
-    "s8": {
-      "title": "Is this test reliable?",
-      "p1": "This test is not a medical or legal diagnostic tool. It does not replace the advice of a therapist, lawyer, or doctor. It's designed to help you take stock of your situation in a structured way, not to tell you what to do.",
-      "p2": "Your answers are anonymous and are not recorded. No one else will see your results."
+      "title": "Do you get over a divorce?",
+      "p1": "Yes, but it takes time. In 2006, two British researchers followed about 430 divorces and separations. Stress peaked in the year of the split and then dropped clearly within two years.",
+      "p2": "The first months are hard even when you're the one who left. Grieving your life together doesn't mean you made a mistake."
     },
     "faq": [
       {
-        "q": "When should you consider divorce?",
-        "a": "When communication has been broken for a long time, when repair attempts haven't changed anything, when your health is suffering, or when there is violence in any form."
+        "q": "How long does the divorce quiz take?",
+        "a": "Two or three minutes. Answer for the last six months, not for last night's fight."
       },
       {
-        "q": "Can you divorce with children without hurting them?",
-        "a": "What hurts children isn't so much the separation but how it's handled. A divorce managed with mutual respect and quality co-parenting can go very well."
+        "q": "Is it better to stay together for the kids?",
+        "a": "Not necessarily. Kids do better when their parents speak to each other decently, whether they live together or not. Family mediation can help you plan what comes next calmly."
       },
       {
-        "q": "Do you recover from a divorce?",
-        "a": "Yes, but not right away. Most people who've been through a divorce say they found something essential: themselves, their freedom to decide, their energy."
+        "q": "How long does it take to get over a divorce?",
+        "a": "Often one to two years, according to the 2006 British study. The first months are the hardest."
+      },
+      {
+        "q": "Is this quiz reliable?",
+        "a": "It's a tool to help you think, not medical or legal advice. It doesn't replace a therapist or a lawyer. Your answers stay on your screen and aren't saved."
       }
     ]
   },
@@ -124,9 +104,9 @@
     "redoTest": "Retake the test"
   },
   "hero": {
-    "badge": "Divorce Test • Free • 5 min",
-    "title": "Free Test: Should I Get a Divorce?",
-    "description": "15 questions to objectively assess your marital situation and know if it's time to take the step.",
-    "titleHighlight": "Divorce"
+    "badge": "15 questions, free",
+    "title": "Should I get a divorce? The 15-question quiz",
+    "description": "15 questions about your fights, what you've already tried and how you feel today. The quiz doesn't decide for you, it helps you see things more clearly.",
+    "titleHighlight": "divorce"
   }
 }

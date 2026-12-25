@@ -217,18 +217,18 @@
     </section>
     <% } %>
 
-    <%/* Section 5: Testimonials */%>
+    <%/* Section 5 : ce que disent les études (25 décembre 2026 ; des « témoignages » inventés jusque-là, qu'on n'écrit jamais). */%>
     <% const s5Title = t(ns + ':section5.title', ''); if (s5Title) { %>
     <section class="mb-16">
       <h2 class="text-2xl md:text-3xl font-bold mb-6"><%= s5Title %></h2>
       <div class="space-y-6">
         <% for (let ti = 1; ti <= 3; ti++) {
-          const testimonial = t(ns + ':section5.testimonial' + ti, '');
-          if (!testimonial) continue;
-          const author = t(ns + ':section5.testimonial' + ti + 'Author', ''); %>
+          const etude = t(ns + ':section5.etude' + ti, '');
+          if (!etude) continue;
+          const source = t(ns + ':section5.etude' + ti + 'Source', ''); %>
         <blockquote class="border-l-4 border-primary pl-6 py-2 bg-muted/30 rounded-r-lg">
-          <p class="text-lg italic text-foreground"><%= testimonial %></p>
-          <% if (author) { %><cite class="block mt-2 text-sm text-muted-foreground not-italic"><%= author %></cite><% } %>
+          <p class="text-foreground leading-relaxed"><%= etude %></p>
+          <% if (source) { %><cite class="block mt-2 text-sm text-muted-foreground not-italic"><%= source %></cite><% } %>
         </blockquote>
         <% } %>
       </div>

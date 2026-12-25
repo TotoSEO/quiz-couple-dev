@@ -296,6 +296,72 @@
     ],
     "p2": "En valt de dag midden in de week, zonder plannen? Een rustig etentje thuis, met de telefoons ver van tafel, is dan al een hele mooie trouwdag."
   },
+  "cadeaux": {
+    "title": "Cadeau voor jullie trouwdag: ideeën per jaar",
+    "intro": "Het makkelijkst is om uit te gaan van het materiaal van het jaar en er iets bij te doen dat alleen jullie iets zegt: een gegraveerde datum, een foto, een briefje. Dit zijn ideeën voor de jubilea die het vaakst worden gevierd.",
+    "idees": [
+      {
+        "an": 1,
+        "titre": "1 jaar: katoenen bruiloft",
+        "texte": "Heerlijk zacht beddengoed, een groot strandlaken voor de volgende vakantie of <a href=\"/nl/liefdesbonnen-printen/\">een stapeltje liefdesbonnen</a> om het hele jaar in te leveren."
+      },
+      {
+        "an": 2,
+        "titre": "2 jaar: papieren bruiloft",
+        "texte": "Een brief die pas op jullie tiende trouwdag open mag, een fotoboek of kaartjes voor een voorstelling."
+      },
+      {
+        "an": 3,
+        "titre": "3 jaar: leren bruiloft",
+        "texte": "Een portemonnee met een verstopt briefje erin, een sleutelhanger met jullie initialen of een leren notitieboek."
+      },
+      {
+        "an": 5,
+        "titre": "5 jaar: houten bruiloft",
+        "texte": "Een jonge boom om samen te planten, een snijplank met gravure of een nacht in een boomhut."
+      },
+      {
+        "an": 10,
+        "titre": "10 jaar: tinnen bruiloft",
+        "texte": "Een tinnen doosje met tien briefjes erin, één herinnering voor elk jaar."
+      },
+      {
+        "an": 12.5,
+        "titre": "12½ jaar: koperen bruiloft",
+        "texte": "Een koperen pan voor wie graag kookt, een koperen lamp of een feest met iedereen erbij. Twaalf en een half jaar is hier tenslotte een echt feestjaar!"
+      },
+      {
+        "an": 15,
+        "titre": "15 jaar: kristallen bruiloft",
+        "texte": "Twee mooie glazen die alleen die avond op tafel komen, een karaf of een hanger van kristal."
+      },
+      {
+        "an": 20,
+        "titre": "20 jaar: porseleinen bruiloft",
+        "texte": "Twee mooie kopjes voor de koffie op zondag, een servies dat je stuk voor stuk vindt of een workshop waar jullie je eigen bord beschilderen."
+      },
+      {
+        "an": 25,
+        "titre": "25 jaar: zilveren bruiloft",
+        "texte": "Een zilveren sieraad, of een lijst met de trouwfoto naast dezelfde foto van nu, met dezelfde gasten als het lukt!"
+      },
+      {
+        "an": 40,
+        "titre": "40 jaar: robijnen bruiloft",
+        "texte": "Een robijn in een ring of een hanger. Met een kleiner budget doen veertig rode rozen het net zo goed."
+      },
+      {
+        "an": 50,
+        "titre": "50 jaar: gouden bruiloft",
+        "texte": "Voor ouders of grootouders een fotoboek waarin elk kind en elk kleinkind een bladzijde schrijft. Een juwelier kan ook hun trouwringen opnieuw polijsten."
+      },
+      {
+        "an": 60,
+        "titre": "60 jaar: diamanten bruiloft",
+        "texte": "Een echte diamant hoeft niet. Een etentje met de hele familie en een brief van iedereen, hardop voorgelezen, blijft veel langer hangen."
+      }
+    ]
+  },
   "section4": {
     "title": "Waar komen de namen van de trouwdagen vandaan?",
     "p1": "De zilveren en de gouden bruiloft zijn de oudste namen van de lijst. In de Duitstalige landen wordt 25 jaar huwelijk al sinds de zestiende eeuw met zilver verbonden, en 50 jaar met goud.",

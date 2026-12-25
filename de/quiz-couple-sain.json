@@ -1,9 +1,9 @@
 {
   "hero": {
-    "badge": "Kostenlos • Ohne Anmeldung • 5 Min",
-    "title": "Ist eure Beziehung gesund? - Kostenloser Online-Test",
-    "intro1": "Ihr seid glücklich zusammen… aber seid ihr es wirklich? Das ist eine Frage, die man sich nicht immer offen stellt, manchmal aus Angst vor der Antwort, manchmal weil das Werkzeug fehlt, um darüber nachzudenken. Dieser Test für gesunde Beziehungen hilft euch beiden, klarer zu sehen, wenn ihr das Spiel ehrlich mitspielt.",
-    "intro2": "Diesen Test gibt es in zwei Varianten, ganz nach Wahl. Im Solo-Modus antwortet ihr gemeinsam und bekommt eine einzige Punktzahl. Im Duo-Modus tippt jeder seine Antwort auf seiner Seite des Bildschirms an, mit einem Wert pro Person und dem Durchschnitt des Paares. Nicht jede Frage wiegt gleich schwer: Vertrauen, eine gemeinsame Zukunft und Respekt zählen mehr als die Verteilung der Hausarbeit. Es gibt keine richtigen oder falschen Antworten, nur eure Wirklichkeit, aus der Nähe betrachtet.",
+    "badge": "20 Fragen, kostenlos",
+    "title": "Ist eure Beziehung gesund? Der Test mit 20 Fragen",
+    "intro1": "Man kann sich sehr lieben und trotzdem nicht gut miteinander umgehen. Dieser Test schaut auf den Rest: wie ihr redet, wie eure Streits enden und was jeder lieber für sich behält.",
+    "intro2": "Du kannst ihn allein machen oder ihr macht ihn zu zweit auf einem Bildschirm, jeder auf seiner Seite. Zu zweit bekommt jeder ein eigenes Ergebnis und dazu gibt es den Durchschnitt.",
     "titleHighlight": "gesund"
   },
   "quiz": {
@@ -13,90 +13,86 @@
     "gapWarning": "Es gibt einen signifikanten Unterschied zwischen euren beiden Ergebnissen. {{name1}} scheint die Beziehung anders wahrzunehmen als {{name2}}. Das ist eine gute Gelegenheit, darüber zu sprechen."
   },
   "seo": {
-    "s1Title": "Was ein gesundes Paar bedeutet",
-    "s1p1": "Man hört oft von gesunden Paaren, als wäre es ein Kästchen zum Ankreuzen, und das ist eine der hartnäckigsten <a href=\"/de/richtig-oder-falsch-paar-quiz/\">vorgefassten Meinungen</a> über das Leben zu zweit. Ein unerreichbares Ideal für Menschen, die sich lieben ohne jemals zu streiten, die perfekt miteinander reden und auf Urlaubsfotos lächeln. In Wirklichkeit ist ein gesundes Paar kein perfektes Paar. Es ist ein lebendiges Paar, bestehend aus zwei Individuen, die zusammenarbeiten, die Fehler machen und darauf zurückkommen können, und die sich jeden Tag neu dafür entscheiden, einander zu respektieren und zuzuhören.",
-    "s1p2": "Der Unterschied zwischen einer erfüllenden und einer <a href=\"/de/toxische-beziehung-test/\">toxischen Beziehung</a> liegt nicht in der Intensität der Gefühle. Er liegt in täglichen Gewohnheiten: wie ihr sprecht, wie ihr mit Meinungsverschiedenheiten umgeht, wie ihr euch behandelt, wenn niemand zuschaut. Dieser Test für gesunde Beziehungen soll euch helfen, genau diese Gewohnheiten zu betrachten, ohne Urteil.",
-    "s2Title": "Die Säulen einer gesunden Beziehung",
-    "s2Intro": "Ein gesundes Paar ruht auf mehreren voneinander abhängigen Fundamenten. Eines davon zu entfernen kann das Ganze schwächen. Hier sind die wichtigsten.",
-    "s2h3_1Title": "Authentische Kommunikation",
-    "s2h3_1Text": "Kommunizieren bedeutet nicht viel reden. Es bedeutet, dass jeder seine Gefühle, Bedürfnisse und Unzufriedenheiten ausdrücken kann, ohne Angst vor Urteil, Spott oder Ignorierung zu haben. In einer gesunden Beziehung lastet das Schweigen nicht, und schwierige Gespräche sind möglich. Man muss nicht in allem einer Meinung sein, aber man kann einander wirklich zuhören.",
-    "s2h3_2Title": "Vertrauen und gegenseitiger Respekt",
-    "s2h3_2Text": "<a href=\"/de/vertrauenstest-paar/\">Vertrauen</a> wird nicht verordnet, es wird durch wiederholte Handlungen aufgebaut. Versprechen halten, die Grenzen des anderen respektieren, die Schwächen des anderen nicht als Waffe bei Streit einsetzen: genau daran entscheidet es sich. In einem gesunden Paar weiß jeder, dass der andere auf seiner Seite steht, auch im Streit.",
-    "s2h3_3Title": "Gleichgewicht zwischen gemeinsamem und persönlichem Leben",
-    "s2h3_3Text": "Jemanden zu lieben bedeutet nicht, mit ihm zu verschmelzen. Ein gesundes Paar sind zwei Individuen, die Individuen bleiben. Jeder hat seine Freunde, Leidenschaften, Ambitionen. Und diese Freiheit bedroht die Beziehung nicht, sie bereichert sie. Wenn beide sich frei fühlen, sie selbst zu sein, kehren sie mit weit mehr zueinander zurück, das sie teilen können.",
-    "s2h3_4Title": "Gesunde Konfliktbewältigung",
-    "s2h3_4Text": "Konflikte sind kein Zeichen dafür, dass etwas nicht stimmt. Sie gehören zu jeder menschlichen Beziehung, und alles hängt davon ab, was man daraus macht. In einem gesunden Paar eskalieren Streitigkeiten nicht zu persönlichen Angriffen. Man holt keine alten Geschichten hervor. Man will den anderen verstehen, statt recht zu behalten. Und vor allem kann man nach der Versöhnung wirklich einen Schlussstrich ziehen.",
-    "s2h3_5Title": "Gegenseitige Unterstützung und Wohlwollen",
-    "s2h3_5Text": "Ist euer Partner euer größter Unterstützer? In einer erfüllenden Beziehung feiert man die Erfolge des anderen ohne Eifersucht. Man ist in schwierigen Zeiten da, nicht nur in guten. Diese bedingungslose Unterstützung ist einer der stärksten Hinweise auf eine Beziehung von Qualität.",
-    "s3Title": "Gesunde Beziehung vs toxische Beziehung: einige Orientierungspunkte",
+    "s1Title": "Wie sieht eine gesunde Beziehung aus?",
+    "s1p1": "In einer gesunden Beziehung kannst du sagen, was du denkst, ohne Angst vor dem, was danach kommt. Das macht weniger her als Urlaubsfotos und ist viel wichtiger. Du kannst zum Beispiel noch am selben Abend sagen „Das hat mir wehgetan“ und der andere hört zu, statt die Tür zuzuknallen.",
+    "s1p2": "Dass glückliche Paare nie streiten, ist <a href=\"/de/richtig-oder-falsch-paar-quiz/\">ein Mythos</a>. Laut dem Psychologen John Gottman werden 69 % aller Streitthemen nie ganz gelöst, auch bei Paaren, denen es gut geht. Eine <a href=\"/de/toxische-beziehung-test/\">toxische Beziehung</a> erkennt man daran, wie ihr im Streit und danach miteinander umgeht.",
+    "s2Title": "5 Anzeichen für eine gesunde Beziehung",
+    "s2Intro": "Niemand hat jeden Tag alle fünf. Wenn aber eines davon nie da ist, fangt genau dort an.",
+    "s2h3_1Title": "Ihr könnt euch alles sagen",
+    "s2h3_1Text": "Geld, Sex, die Schwiegereltern, der Ärger vom Sonntag. Ihr seid nicht immer einer Meinung, aber <a href=\"/de/fragen-fuer-paare/\">kein Thema ist verboten</a>.",
+    "s2h3_2Title": "Ihr vertraut euch",
+    "s2h3_2Text": "<a href=\"/de/vertrauenstest-paar/\">Vertrauen</a> zeigt sich an ganz einfachen Dingen. Ein Handy darf auf dem Tisch liegen und ein Abend mit Freunden endet nicht im Verhör.",
+    "s2h3_3Title": "Jeder behält sein eigenes Leben",
+    "s2h3_3Text": "Ihr habt eure Freunde, eure Hobbys und Abende ohne den anderen. Dafür habt ihr euch danach auch etwas zu erzählen!",
+    "s2h3_4Title": "Eure Streits haben ein Ende",
+    "s2h3_4Text": "Ihr streitet, dann macht einer einen Witz oder entschuldigt sich. Gottman hat gezählt: Paare, die zusammenbleiben, zeigen im Streit fünf freundliche Gesten auf eine verletzende.",
+    "s2h3_5Title": "Ihr spielt im selben Team",
+    "s2h3_5Text": "Hat einer gute Nachrichten, freut sich der andere mit. Ist einer krank, kümmert sich der andere um den Rest, ohne mitzuzählen.",
+    "s3Title": "Gesunde oder toxische Beziehung: So erkennt ihr den Unterschied",
     "tableHeaders": [
-      "Indikator",
-      "Gesundes Paar",
-      "Warnsignal"
+      "Die Situation",
+      "Gesund",
+      "Warnzeichen"
     ],
     "tableRows": [
       [
-        "Kommunikation",
-        "Offen, wohlwollend, auch bei schwierigen Themen möglich",
-        "Schwere Stille, vermiedene Konflikte, verletzende Worte"
+        "Ihr seid euch nicht einig",
+        "Man redet, manchmal laut, und dann ist es gut",
+        "Es wird geschrien, erniedrigt oder tagelang geschwiegen"
       ],
       [
-        "Vertrauen",
-        "Jeder vertraut dem anderen natürlich",
-        "Übermäßige Eifersucht, Kontrollbedürfnis, Überprüfungen"
+        "Das Handy des anderen",
+        "Es liegt herum und keiner schaut rein",
+        "Einer schnüffelt und der andere versteckt es"
       ],
       [
-        "Individualität",
-        "Jeder behält Freunde, Hobbys, Ambitionen",
-        "Einer löscht den anderen aus, totale Abhängigkeit"
+        "Freunde",
+        "Jeder trifft seine eigenen",
+        "Einer von euch trifft niemanden mehr"
       ],
       [
-        "Konflikte",
-        "Führen zu Lösungen, kein dauerhafter Groll",
-        "Verbale Gewalt, Rückkehr zu alten Wunden"
+        "Ein Fehler",
+        "Man entschuldigt sich",
+        "Schuld ist immer derselbe"
       ],
       [
-        "Wohlbefinden",
-        "Man fühlt sich erfüllt, energiegeladen",
-        "Man fühlt sich erschöpft, ängstlich, vermindert"
+        "Nach einem gemeinsamen Abend",
+        "Du fühlst dich gut",
+        "Du fühlst dich leer oder unruhig"
       ]
     ],
-    "s4Title": "Warnsignale, auf die ihr achten solltet",
-    "s4Intro": "Manche Verhaltensweisen, auch wenn sie in einer Beziehung längst normal geworden sind, verdienen einen zweiten Blick. Nicht um mit dem Finger zu zeigen oder Schuld zuzuweisen, sondern um die Dinge so zu sehen, wie sie sind.",
+    "s4Title": "Warnzeichen, die ihr ernst nehmen solltet",
+    "s4Intro": "Schon eines davon ist ein ernstes Gespräch wert. Über Angst solltest du mit jemandem von außen sprechen, auch wenn sonst alles gut läuft.",
     "s4Signals": [
-      "Ihr habt Angst vor der Reaktion eures Partners, wenn ihr etwas ausdrückt.",
-      "Streitigkeiten enden ohne echte Lösung und dieselben Themen kommen immer wieder.",
-      "Einer von beiden verblasst ständig, seine Bedürfnisse, Wünsche, Identität: das ist das Kennzeichen einer <a href=\"/de/emotionale-abhaengigkeit-test/\">emotionalen Abhängigkeit</a>.",
-      "Es gab Demütigungen, Spott oder Herabsetzungen, auch „im Scherz“.",
-      "Ihr fühlt euch allein, selbst wenn ihr zusammen seid.",
-      "Ihr fürchtet euch, eure wahren Gefühle zu teilen aus Angst vor Konflikt.",
-      "Eure psychische Gesundheit, euer Selbstvertrauen oder eure Lebensfreude hat sich verschlechtert, seit ihr zusammen seid."
+      "Du hast Angst vor der Reaktion, wenn du etwas sagst.",
+      "Du hast dich von Freunden oder Familie entfernt, um deine Ruhe zu haben.",
+      "Einer von euch gibt immer nach, oft ein Zeichen für <a href=\"/de/emotionale-abhaengigkeit-test/\">emotionale Abhängigkeit</a>.",
+      "Es gibt Spott oder Erniedrigungen, auch „nur zum Spaß“.",
+      "Dir geht es schlechter, seit ihr zusammen seid."
     ],
-    "s4Outro": "Diese Signale zu erkennen ist kein Versagen. Es ist der erste Schritt zu etwas Besserem, ob ihr nun gemeinsam an eurer Beziehung arbeitet oder die Entscheidungen trefft, die für euer Wohlbefinden nötig sind.",
-    "s5Title": "Wie interpretiert ihr euer Ergebnis?",
-    "s5Intro": "Dieser Test für eine gesunde Beziehung wird in Prozent bewertet: Jede Frage trägt ein Gewicht entsprechend ihrer Bedeutung, und das Ergebnis setzt eure Antworten ins Verhältnis zur Summe der tatsächlich gestellten Gewichte. Hier eine Lesehilfe.",
-    "s5r1Title": "Zwischen 0 und 34 %, Fundamente zum (Wieder-)aufbauen",
-    "s5r1Text": "Eure Beziehung durchläuft tiefe Turbulenzen. Mehrere wesentliche Säulen scheinen geschwächt. Dieses Ergebnis ist kein Urteil, es ist eine Information. Viele Paare haben sehr schwierige Phasen durchlebt und sind da wieder herausgekommen. Aber es erfordert aufrichtigen Willen von beiden Seiten und oft die Hilfe einer Fachperson (Paartherapeut, Psychologin). Bleibt damit nicht allein.",
-    "s5r2Title": "Zwischen 35 und 54 %, Ein Paar, das mehr Aufmerksamkeit verdient",
-    "s5r2Text": "Es gibt wirklich positive Dinge in eurer Beziehung, aber einige Schattenseiten verdienen eure Aufmerksamkeit. Wahrscheinlich habt ihr ein paar Fragen erkannt, die euch nachdenklich gemacht haben. Genau das ist der Zweck. Diese Phase ist oft die günstigste für Veränderung: beide sind noch engagiert, aber sich bewusst, dass es Arbeit gibt. Sprecht darüber, was ihr bei diesem Test empfunden habt.",
-    "s5r3Title": "Zwischen 55 und 74 %, Eine solide Beziehung mit Verbesserungspotenzial",
-    "s5r3Text": "Euer Paar ist insgesamt gesund. Ihr habt gute Grundlagen: Vertrauen, Kommunikation und Respekt scheinen da zu sein. Einige Aspekte könnten verstärkt werden, und das ist in jeder Beziehung normal. Wichtig ist, dass ihr beide in einer positiven Dynamik seid und euch verbessern wollt, und der Beweis dafür ist, dass ihr diesen Test gemeinsam gemacht habt.",
-    "s5r4Title": "Zwischen 75 und 100 %, Eine erfüllende Beziehung",
-    "s5r4Text": "Glückwunsch. Nicht weil ihr perfekt wärt, das ist niemand, sondern weil ihr etwas Solides, Respektvolles und Wohlwollendes aufgebaut habt. Euer Paar zeigt schön, was eine gesunde Beziehung sein kann. Kümmert euch weiter darum, redet weiter miteinander, wählt euch weiter. Solche Werte halten sich nicht von allein: sie sind die Frucht täglicher Anstrengung.",
-    "s6Title": "Ist dieser Test zuverlässig?",
-    "s6p1": "Dieses Quiz ist ein Reflexionswerkzeug, keine klinische Diagnose. Es wurde entwickelt, um euch einzuladen, eure Beziehung genau zu betrachten, <a href=\"/de/fragen-fuer-paare/\">Gespräche zu eröffnen</a>, die ihr vielleicht noch nie geführt habt, und Dinge zu benennen, die bisher unscharf blieben. Es ersetzt nicht die Begleitung durch eine Psychologin oder einen Paartherapeuten, wenn ihr eine ernste Krise durchlebt.",
-    "s6p2": "Was diesem Test Wert gibt, ist vor allem die Ehrlichkeit, mit der ihr antwortet. Die nützlichsten Ergebnisse sind die, die aus aufrichtigen Antworten entstehen, ohne den Versuch, „gut dazustehen“. Eure Beziehung verdient diese Ehrlichkeit.",
-    "s7Title": "Nach dem Test, und jetzt?",
-    "s7p1": "Diesen Test zusammen zu machen ist bereits ein starker Akt. Er bedeutet, dass euch eure Beziehung wichtig ist und dass ihr bereit seid, ihr ins Gesicht zu sehen. Legt die Ergebnisse also nicht einfach in eine Schublade. Sprecht darüber. Was hat euch überrascht? Was hat etwas in euch angerührt? Was würdet ihr gern ändern? Wenn das Gespräch nicht von allein in Gang kommt, reicht oft eine gute Frage, um das Thema anzustoßen.",
-    "s7p2": "Wenn ihr spürt, dass eure Beziehung einen professionellen Rahmen braucht, um weiterzukommen, zögert nicht, einen Paartherapeuten aufzusuchen. Das ist kein Zeichen von Schwäche, im Gegenteil: es beweist, dass ihr eure Beziehung ernst nehmt. Paare, die eine Therapie machen, sind nicht die, denen es am schlechtesten geht, sondern oft die, denen es noch besser gehen soll.",
-    "s7p3": "Und wenn dieser Test euch gezeigt hat, dass eure Beziehung solide ist, genießt es. Gute Beziehungen sind kein Zufall: sie sind das Ergebnis von Entscheidungen, von Mühe und von täglicher Liebe.",
+    "s4Outro": "Bei Gewalt hilft dir das Hilfetelefon unter 116 016, kostenlos und rund um die Uhr.",
+    "s5Title": "Was bedeutet euer Ergebnis?",
+    "s5Intro": "Das Ergebnis ist ein Prozentwert. Vertrauen, Respekt und eure Zukunft zählen mehr als der Abwasch.",
+    "s5r1Title": "0 bis 34 %: Ein Fundament zum Wiederaufbauen",
+    "s5r1Text": "Im Moment fehlen mehrere wichtige Dinge. Viele Paare kennen das und kommen wieder heraus, oft mit therapeutischer Hilfe.",
+    "s5r2Title": "35 bis 54 %: Eine Beziehung, die Aufmerksamkeit braucht",
+    "s5r2Text": "Es gibt Gutes zwischen euch und zwei oder drei wunde Punkte. Fangt mit den Fragen an, bei denen eure Antwort am niedrigsten war.",
+    "s5r3Title": "55 bis 74 %: Eine gute Basis",
+    "s5r3Text": "Eurer Beziehung geht es insgesamt gut. Ein paar Dinge lassen sich verbessern, wie überall.",
+    "s5r4Title": "75 bis 100 %: Eine gesunde Beziehung",
+    "s5r4Text": "Ihr redet, ihr respektiert euch und ihr vertraut euch. Genießt es und macht weiter so.",
+    "s6Title": "Und nach dem Test?",
+    "s6p1": "Redet noch am selben Abend darüber, ohne zu klären, wer recht hat. Jeder sagt, welche Frage ihn am meisten überrascht hat. Das klappt viel besser als „Wir müssen reden“!",
+    "s6p2": "Liegen eure Ergebnisse weit auseinander, sagt das schon etwas: Einem von euch geht es schlechter, als der andere denkt.",
     "faqTitle": "Häufig gestellte Fragen",
-    "faq1Q": "Ist dieser Test für gesunde Beziehungen kostenlos?",
-    "faq1A": "Ja, unser Test ist 100% kostenlos, ohne Anmeldung und unbegrenzt nutzbar. Die 20 Fragen werden aus 78 ausgelost, damit der Test jedes Mal anders ausfällt.",
-    "faq2Q": "Wie funktioniert die Bewertung des Tests?",
-    "faq2A": "Ihr wählt den Modus am Anfang. Im Solo-Modus beantwortet ihr die 20 Fragen gemeinsam und bekommt eine einzige Punktzahl. Im Duo-Modus antwortet ihr auf demselben Bildschirm, jeder auf seiner Seite: ein Wert pro Person, dazu der Durchschnitt des Paares. Das Ergebnis ist ein Prozentwert und keine Punktsumme, denn jede Frage zählt nach ihrer Bedeutung. Keine Zukunftspläne zu haben wiegt dreimal so schwer wie ein Ungleichgewicht bei der Hausarbeit, und die 20 Fragen decken immer dieselben großen Themen ab: Kommunikation, Vertrauen, Konflikte, Intimität, Eigenständigkeit, Zukunft und Wohlbefinden.",
-    "faq3Q": "Was tun, wenn unsere individuellen Ergebnisse sehr unterschiedlich sind?",
-    "faq3A": "Ein großer Unterschied zeigt, dass ihr eure Beziehung nicht gleich wahrnehmt. Das ist eine wertvolle Information, die es gemeinsam zu besprechen gilt.",
+    "faq1Q": "Kann ich den Test allein machen?",
+    "faq1A": "Ja. Wähl die Variante für dich allein und du bekommst ein Ergebnis. Zu zweit tippt jeder auf seiner Seite des Bildschirms und jeder bekommt sein eigenes.",
+    "faq2Q": "Wie lange dauert der Test?",
+    "faq2A": "Drei bis vier Minuten. Nach zehn Fragen seht ihr schon ein erstes Ergebnis und entscheidet, ob ihr weitermacht.",
+    "faq3Q": "Was tun, wenn unsere Ergebnisse weit auseinanderliegen?",
+    "faq3A": "Vergleicht eure Antworten Frage für Frage. Ein großer Abstand heißt oft, dass ihr über ein Thema noch nie gesprochen habt, und nicht, dass einer lügt.",
+    "faq4Q": "Wie zuverlässig ist der Test?",
+    "faq4A": "Er zeigt euch gut, wie die Stimmung zwischen euch ist, solange ihr antwortet, wie es ist, und nicht, wie ihr es gern hättet. Er ist keine Diagnose und ersetzt keine Therapie.",
     "s1": {
       "plus": [
         {

@@ -100,11 +100,13 @@
     ]
   },
   "section5": {
-    "title": "Lo que viven las parejas",
-    "testimonial1": "\"Pasamos dos años a distancia entre París y Montreal. ¿Nuestro secreto? Veíamos la distancia como un 'enemigo común' a derrotar juntos, y no como un problema entre nosotros dos.\"",
-    "testimonial1Author": "Sarah & Tom, hoy reunidos",
-    "testimonial2": "\"Para nosotros, la distancia reveló grietas. La falta de proyectos comunes transformó la relación en una amistad educada antes de apagarse. El amor no basta, hace falta una dirección común.\"",
-    "testimonial2Author": "Julien & Marc"
+    "title": "Lo que dicen los estudios de las parejas a distancia",
+    "etude1": "Las parejas a distancia no se separan más que las demás. Incluso dicen estar más comprometidas, e igual de contentas con su relación.",
+    "etude1Source": "Kelmer y su equipo, 2013, 870 personas",
+    "etude2": "A distancia uno se confía más. Os veis menos, así que os contáis más cosas, y también se guarda una imagen un poco idealizada del otro.",
+    "etude2Source": "Jiang y Hancock, 2013, 63 parejas",
+    "etude3": "A veces lo más difícil llega después. Más o menos un tercio de las parejas que por fin viven en la misma ciudad se separa en los tres meses siguientes. ¡Hay que volver a aprender a estar juntos cada día!",
+    "etude3Source": "Stafford, Merolla y Castle, 2006"
   },
   "section6": {
     "title": "Señales de que tu relación a distancia puede funcionar",

@@ -262,6 +262,57 @@
     ],
     "p2": "E se la data cade in un giorno feriale senza niente in programma, una cena tranquilla a casa con i telefoni lontani dalla tavola è già un ottimo modo per festeggiare."
   },
+  "cadeaux": {
+    "title": "Regali per l'anniversario di matrimonio: idee anno per anno",
+    "intro": "La cosa più semplice è partire dal materiale dell'anno e aggiungere qualcosa che parli solo a voi: una data incisa, una foto, due righe. Ecco delle idee per gli anniversari più festeggiati.",
+    "idees": [
+      {
+        "an": 1,
+        "titre": "1 anno: nozze di carta",
+        "texte": "Una lettera da aprire al decimo anniversario, un album con le foto del primo anno o <a href=\"/it/buoni-amore-da-stampare/\">qualche buono d'amore</a> da usare tutto l'anno."
+      },
+      {
+        "an": 5,
+        "titre": "5 anni: nozze di legno",
+        "texte": "Un giovane albero da piantare insieme, un tagliere inciso o una notte in una casa sull'albero."
+      },
+      {
+        "an": 10,
+        "titre": "10 anni: nozze di alluminio",
+        "texte": "Una scatola di metallo con dieci bigliettini dentro, un ricordo per ogni anno."
+      },
+      {
+        "an": 15,
+        "titre": "15 anni: nozze di cristallo",
+        "texte": "Due bei calici da tirare fuori solo quella sera, una caraffa o un ciondolo di cristallo."
+      },
+      {
+        "an": 20,
+        "titre": "20 anni: nozze di porcellana",
+        "texte": "Due belle tazze per il caffè della domenica, un servizio trovato pezzo per pezzo o un laboratorio dove dipingere il vostro piatto."
+      },
+      {
+        "an": 25,
+        "titre": "25 anni: nozze d'argento",
+        "texte": "Un gioiello d'argento, oppure una cornice con la foto del matrimonio accanto alla stessa foto rifatta oggi, con gli stessi invitati se potete!"
+      },
+      {
+        "an": 40,
+        "titre": "40 anni: nozze di rubino",
+        "texte": "Un rubino su un anello o un ciondolo. Con meno soldi, quaranta rose rosse vanno benissimo."
+      },
+      {
+        "an": 50,
+        "titre": "50 anni: nozze d'oro",
+        "texte": "Per i genitori o i nonni, un libro di foto in cui ogni figlio e ogni nipote scrive una pagina. Un gioielliere può anche lucidare le loro fedi."
+      },
+      {
+        "an": 60,
+        "titre": "60 anni: nozze di diamante",
+        "texte": "Non serve un diamante vero. Un pranzo con tutta la famiglia e una lettera di ciascuno, letta ad alta voce, si ricorderanno molto più a lungo."
+      }
+    ]
+  },
   "section4": {
     "title": "Da dove vengono i nomi degli anniversari?",
     "p1": "Festeggiare le nozze d'argento e d'oro è un'usanza antica. Nei paesi di lingua tedesca, legare i 25 anni di matrimonio all'argento e i 50 all'oro è documentato dal Cinquecento, e la tradizione vuole che agli sposi si regalasse allora una corona d'argento o d'oro.",

@@ -535,7 +535,7 @@ const CLE_DONNEE = /(_pts|_axes|_axe|_si|_miroir|_cle|answer|\.(id|cat|p|min|max
 // Petersilienhochzeit allemande tombent à douze ans et demi, l'italien n'en
 // connaît que onze), et le tableau du compteur qui en reprend les plus connues.
 const PROPRES_A_LA_LANGUE = {
-  'noces-mariage.json': ['liste'],
+  'noces-mariage.json': ['liste', 'cadeaux.idees'],
   // Le compteur japonais compte le premier jour (1日目) et a ses propres
   // caps et mois nommés (半年記念日) : la partie « calcul » est celle de la
   // langue, absente en français.

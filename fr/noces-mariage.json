@@ -457,6 +457,67 @@
     ],
     "p2": "Et si la date tombe un soir de semaine, sans rien de prévu, un dîner tranquille à la maison avec les téléphones loin de la table, c'est déjà une très belle façon de marquer le coup."
   },
+  "cadeaux": {
+    "title": "Quel cadeau pour vos noces ? Des idées année par année",
+    "intro": "Le plus simple est de partir de la matière de l'année, puis d'y ajouter quelque chose qui ne parle qu'à vous : une date gravée, une photo, un mot. Voici des idées pour les noces les plus fêtées.",
+    "idees": [
+      {
+        "an": 1,
+        "titre": "1 an : noces de coton",
+        "texte": "Une parure de lit toute douce, une grande serviette de plage pour les prochaines vacances, ou <a href=\"/bons-pour-amoureux-a-imprimer/\">un carnet de bons</a> à réclamer toute l'année."
+      },
+      {
+        "an": 2,
+        "titre": "2 ans : noces de cuir",
+        "texte": "Un portefeuille avec un petit mot caché dedans, un porte-clés gravé à vos initiales ou un carnet à la couverture de cuir."
+      },
+      {
+        "an": 3,
+        "titre": "3 ans : noces de froment",
+        "texte": "Un cours pour apprendre à faire son pain, un grand panier de petit-déjeuner ou un week-end à la campagne."
+      },
+      {
+        "an": 5,
+        "titre": "5 ans : noces de bois",
+        "texte": "Un jeune arbre à planter ensemble, une planche à découper gravée ou une nuit dans une cabane perchée."
+      },
+      {
+        "an": 10,
+        "titre": "10 ans : noces d'étain",
+        "texte": "Un gobelet ou une petite boîte en étain, avec dix petits mots à l'intérieur : un souvenir pour chaque année."
+      },
+      {
+        "an": 15,
+        "titre": "15 ans : noces de cristal",
+        "texte": "Deux beaux verres qu'on ne sort que ce soir-là, une carafe ou un pendentif en cristal."
+      },
+      {
+        "an": 20,
+        "titre": "20 ans : noces de porcelaine",
+        "texte": "Deux belles tasses pour le café du dimanche, un service chiné pièce par pièce ou un atelier où l'on peint sa propre assiette."
+      },
+      {
+        "an": 25,
+        "titre": "25 ans : noces d'argent",
+        "texte": "Un bijou en argent, ou un cadre avec la photo du mariage à côté de la même photo refaite aujourd'hui, avec les mêmes invités si vous pouvez !"
+      },
+      {
+        "an": 40,
+        "titre": "40 ans : noces d'émeraude",
+        "texte": "Une pierre verte sur une bague ou un pendentif. Si vous préférez les voyages, l'Irlande est surnommée l'île d'Émeraude."
+      },
+      {
+        "an": 50,
+        "titre": "50 ans : noces d'or",
+        "texte": "Pour des parents ou des grands-parents, un livre de photos où chaque enfant et petit-enfant écrit une page. Un bijoutier peut aussi repolir leurs alliances."
+      },
+      {
+        "an": 60,
+        "titre": "60 ans : noces de diamant",
+        "texte": "Pas besoin d'un vrai diamant. Un repas avec toute la famille et une lettre de chacun, lue à voix haute, resteront bien plus longtemps."
+      }
+    ]
+  },
   "section4": {
     "title": "D'où viennent les noces de mariage ?",
     "p1": "On fête son anniversaire de mariage depuis longtemps : l'Encyclopédie de Diderot et d'Alembert en parle déjà au XVIIIe siècle. En 1783, un livre sur les coutumes religieuses du monde mentionne les noces d'argent, à 25 ans, et les noces d'or, à 50 ans, chez les calvinistes.",

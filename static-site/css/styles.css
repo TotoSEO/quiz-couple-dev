@@ -11736,6 +11736,12 @@ body { padding-bottom: var(--pub-footer, 0px); }
 .nm-table tr.nm-phare td { font-weight: 700; color: hsl(var(--foreground)); }
 .nm-table tr.nm-ligne--vous td { background: hsl(var(--primary) / 0.12); }
 .nm-table tr.nm-ligne--vous td:first-child { box-shadow: inset 4px 0 0 hsl(var(--primary)); }
+.nm-cadeaux { display: grid; gap: 0.85rem; }
+.nm-cadeau { padding: 1rem 1.15rem; border-radius: 1.1rem; border: 1px solid hsl(var(--border)); background: hsl(var(--card)); scroll-margin-top: 7rem; }
+.nm-cadeau-titre { margin: 0 0 0.35rem; font-size: 1.075rem; font-weight: 700; color: hsl(var(--foreground)); }
+.nm-cadeau-titre::before { content: '🎁'; margin-right: 0.5rem; }
+.nm-cadeau-texte { margin: 0; line-height: 1.6; color: hsl(var(--muted-foreground)); }
+@media (min-width: 768px) { .nm-cadeaux { grid-template-columns: 1fr 1fr; } }
 .nm-marque { color: hsl(var(--primary-texte, var(--primary))); font-weight: 700; }
 
 /* ═══════════════════════════════════════════════════════════════════
