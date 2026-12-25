@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-24T10:19:15.155Z",
+  "genere_le": "2026-12-25T03:24:46.583Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-24",
+  "aujourdhui": "2026-12-25",
   "melange": {
     "midi": "emotion",
     "soir": "emotion",
@@ -20,7 +20,7 @@
       "7": null
     }
   },
-  "reserve_jours": 28,
+  "reserve_jours": 27,
   "a_remplir": [
     {
       "jour": "2027-01-21",
@@ -751,39 +751,22 @@
       "jour": "2027-04-03",
       "creneau": "soir",
       "categorie": "emotion"
+    },
+    {
+      "jour": "2027-04-04",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-04-04",
+      "creneau": "soir",
+      "categorie": "emotion"
     }
   ],
   "a_corriger": [],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-11-24",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "publie",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-24",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "publie",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-24",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "publie",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
     {
       "jour": "2026-11-25",
       "creneau": "matin",
@@ -1572,7 +1555,7 @@
       "creneau": "midi",
       "gabarit": "emotion",
       "categorie": "emotion",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": null,
       "erreur": null
     },
@@ -1581,7 +1564,7 @@
       "creneau": "soir",
       "gabarit": "emotion",
       "categorie": "emotion",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": null,
       "erreur": null
     },
@@ -1608,7 +1591,7 @@
       "creneau": "midi",
       "gabarit": "emotion",
       "categorie": "emotion",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": null,
       "erreur": null
     },
@@ -1617,7 +1600,7 @@
       "creneau": "soir",
       "gabarit": "emotion",
       "categorie": "emotion",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": null,
       "erreur": null
     },
@@ -5002,14 +4985,50 @@
       "jour": "2026-12-17",
       "creneau": "matin",
       "theme": null
+    },
+    {
+      "variante_id": "fe8c1fe1-3b3b-42be-8f69-84cf39464090",
+      "releve": "j7",
+      "vues": 166,
+      "portee": 147,
+      "likes": 2,
+      "commentaires": 0,
+      "partages": 1,
+      "enregistrements": 0,
+      "releve_le": "2026-12-25T03:24:43.002752+00:00",
+      "publie_le": "2026-12-17T10:20:12.953+00:00",
+      "categorie": "choisirait",
+      "format": "reel",
+      "gabarit": "choisirait",
+      "jour": "2026-12-17",
+      "creneau": "midi",
+      "theme": null
+    },
+    {
+      "variante_id": "03e72bf8-26ad-42e4-bfdb-dcd4e1d60948",
+      "releve": "j7",
+      "vues": 197,
+      "portee": 177,
+      "likes": 0,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 0,
+      "releve_le": "2026-12-25T03:24:43.625071+00:00",
+      "publie_le": "2026-12-17T16:10:16.27+00:00",
+      "categorie": "tu-preferes",
+      "format": "reel",
+      "gabarit": "tu-preferes",
+      "jour": "2026-12-17",
+      "creneau": "soir",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
     {
       "categorie": "tu-preferes",
-      "posts": 48,
-      "vues_mediane": 1556,
-      "vues_moyenne": 7213,
+      "posts": 49,
+      "vues_mediane": 1554,
+      "vues_moyenne": 7070,
       "vues_max": 107713,
       "partages": 11610,
       "enregistrements": 4374,
@@ -5084,13 +5103,13 @@
     },
     {
       "categorie": "choisirait",
-      "posts": 45,
+      "posts": 46,
       "vues_mediane": 194,
-      "vues_moyenne": 376,
+      "vues_moyenne": 371,
       "vues_max": 2580,
-      "partages": 257,
+      "partages": 258,
       "enregistrements": 51,
-      "likes": 118,
+      "likes": 120,
       "commentaires": 0
     },
     {
