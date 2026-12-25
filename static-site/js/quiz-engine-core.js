@@ -2569,7 +2569,7 @@ var QuizEngine = (function() {
     if (fait >= total) { finir(); return; }
     if (etapesDe(moteur, total).indexOf(fait) >= 0 && fait > (moteur.__etapeVue || 0)) {
       moteur.__etapeVue = fait;
-      ecranEtape(moteur, fait, mancheDe(moteur, fait, total).fin - fait, suivant, function () { moteur.arrete(fait); finir(); });
+      premierResultat(moteur, fait, mancheDe(moteur, fait, total).fin - fait, suivant, finir);
       return;
     }
     suivant();
@@ -2864,59 +2864,77 @@ var QuizEngine = (function() {
     return el('p', 'qz-note-courte', esc(insecables(tg('qz.noteCourte', 'Résultat calculé sur vos {{n}} premières réponses.').replace('{{n}}', n))));
   }
 
-  // Le premier résultat, à mi-parcours : ce que disent les réponses données,
-  // continuer pour un résultat plus précis, s'arrêter là avec le résultat
-  // complet, ou passer à l'un des deux tests les plus proches. Un test qui
-  // n'a pas encore posé ses questions de sécurité (apercu().muet) ne donne
-  // aucun avis provisoire : il rassurerait à tort.
+  // Le premier résultat, à mi-parcours : le vrai écran de résultat, calculé sur
+  // les réponses données (moteur.arrete), avec de quoi continuer. Le 24 décembre
+  // 2026, c'était un écran à part, avec le score et deux autres tests : la nuit
+  // de sa mise en ligne, 40 % des gens qui commençaient un test à faire seul
+  // arrivaient au résultat, contre 60 % avant. Ils lisaient leur score et
+  // s'en allaient, sans avoir vu les conseils, la suite ni les avis.
   //   n : les questions faites ; reste : celles de la manche suivante
-  function ecranEtape(moteur, n, reste, continuer, finir) {
+  var _premier = null;
+  function premierResultat(moteur, n, reste, continuer, finir) {
     var a = moteur.apercu(n) || {};
-    var wrap = el('div', 'quiz-engine qz-etape animate-fade-in');
-    wrap.setAttribute('data-en-partie', '');
     var ga = function (nom) { try { if (window.gtag) window.gtag('event', nom, { questions: n }); } catch (e) {} };
-    if (a.muet) {
-      var duo = duoDepart(['joie', 'joie'], 'mx-auto');
-      if (duo) wrap.appendChild(duo);
-      wrap.appendChild(el('h2', 'qz-etape-titre', esc(insecables(tg('qz.mitemps', 'Déjà la moitié !')))));
-      wrap.appendChild(el('p', 'qz-etape-texte', esc(insecables(tg('qz.mitempsTexte', 'Il reste {{n}} questions, dont les plus importantes. Votre résultat arrive juste après.').replace('{{n}}', reste)))));
-    } else {
-      wrap.appendChild(el('p', 'qz-etape-sur', esc(insecables((a.sur ? a.sur : !moteur.__etapes ? tg('qz.etapeSur', 'Premier résultat, après {{n}} questions') : tg('qz.etapeSuite', 'Votre résultat après {{n}} questions')).replace('{{n}}', n)))));
-      if (typeof a.pct === 'number') {
-        var anneau = el('div', 'qz-etape-score');
-        anneau.innerHTML = renderScoreRing(a.pct, 132, false, a.persos, a.calme ? ['repos', 'repos'] : ['salut', 'mignon']);
-        wrap.appendChild(anneau);
-      } else {
-        var d2 = duoDepart(['salut', 'mignon'], 'mx-auto');
-        if (d2) wrap.appendChild(d2);
-      }
-      if (a.titre) wrap.appendChild(el('h2', 'qz-etape-titre', esc(insecables(a.titre.charAt(0).toUpperCase() + a.titre.slice(1)))));
-      wrap.appendChild(el('p', 'qz-etape-texte', esc(insecables(a.texte || tg('qz.etapeTexte', 'Ça peut encore changer : les {{n}} questions qui restent rendent le résultat plus précis.').replace('{{n}}', reste)))));
-    }
-    var b = el('button', 'btn btn-cta btn-gradient quiz-setup-start-btn qz-etape-continuer',
-      esc(insecables(tg('qz.continuer', 'Continuer ({{n}} questions)').replace('{{n}}', reste))));
-    b.type = 'button';
-    b.addEventListener('click', function () { ga('etape_continuer'); continuer(); });
-    wrap.appendChild(b);
-    if (!a.muet) {
-      var fin = el('button', 'qz-etape-finir', esc(insecables(tg('qz.finir', 'Voir mon résultat complet maintenant'))));
-      fin.type = 'button';
-      fin.addEventListener('click', function () { ga('etape_finir'); finir(); });
-      wrap.appendChild(fin);
-      var cartes = cartesDePause();
-      if (cartes.length) {
-        wrap.appendChild(el('p', 'qz-etape-ailleurs', esc(insecables(tg('qz.ailleurs', 'Ou passez tout de suite à un autre test')))));
-        var grille = el('div', 'suite-grille suite-grille--resultat qc-pause-cartes');
-        cartes.forEach(function (c) { grille.appendChild(c.cloneNode(true)); });
-        grille.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a')) ga('etape_autre_test'); });
-        wrap.appendChild(grille);
-      }
-    }
-    moteur.container.innerHTML = '';
-    moteur.container.appendChild(wrap);
-    if (!a.muet && typeof a.pct === 'number') eclats(wrap.querySelector('.qz-etape-score'), ['✨', '💗', '💜'], 10);
-    ga('etape_vue');
+    var sur = a.suite || (moteur.__etapes ? tg('qz.etapeSuite', 'Votre résultat après {{n}} questions') : tg('qz.etapeSur', 'Premier résultat, après {{n}} questions'));
     moteur.__etapes = (moteur.__etapes || 0) + 1;
+    var photo = photoDe(moteur);
+    moteur.arrete(n);
+    _premier = {
+      sur: sur.replace('{{n}}', n), reste: reste,
+      continuer: function () {
+        ga('etape_continuer');
+        Object.keys(photo).forEach(function (k) { moteur[k] = photo[k]; });
+        document.body.classList.remove('quiz-has-result');
+        try { if (window.QCResultat) window.QCResultat.retour(); } catch (e) {}
+        continuer();
+        smoothScroll(moteur.container, 'start');
+      }
+    };
+    try { finir(); } finally { _premier = null; }
+    ga('etape_vue');
+  }
+  // L'état du moteur avant de s'arrêter, pour reprendre la partie là où elle
+  // était : les nombres, les textes, et une copie des listes (rangées parfois
+  // par joueur, { p1: [], p2: [] }), que l'arrêt raccourcit sur place. Une même
+  // liste tenue par deux noms (questions et serie) reste une seule liste.
+  function photoDe(moteur) {
+    var deja = [], copies = [];
+    function copie(v, fond) {
+      var liste = Array.isArray(v);
+      if (!v || typeof v !== 'object' || fond > 2 || !(liste || Object.getPrototypeOf(v) === Object.prototype)) return v;
+      var i = deja.indexOf(v);
+      if (i >= 0) return copies[i];
+      var c = liste ? [] : {};
+      deja.push(v); copies.push(c);
+      Object.keys(v).forEach(function (k) {
+        // Les objets rangés dans une liste (les questions, les manches) ne
+        // changent pas à l'arrêt : on garde les mêmes.
+        c[k] = liste && !Array.isArray(v[k]) ? v[k] : copie(v[k], fond + 1);
+      });
+      return c;
+    }
+    var o = {};
+    Object.keys(moteur).forEach(function (k) {
+      if (['container', 'config', 'pool', 'labels', 'ui', 'jeton'].indexOf(k) < 0) o[k] = copie(moteur[k], 0);
+    });
+    return o;
+  }
+  // En tête du résultat, ce qu'il est et de quoi continuer ; le même bouton,
+  // en grand, une fois le verdict lu.
+  function poserLaReprise(wrap, resultat, premier) {
+    wrap.setAttribute('data-premier', '');
+    function bouton(classe, mots) {
+      var b = el('button', classe, esc(insecables(mots)));
+      b.type = 'button';
+      b.addEventListener('click', premier.continuer);
+      return b;
+    }
+    var bande = el('div', 'qz-premier', '<p class="qz-premier-texte">' + esc(insecables(premier.sur)) + '</p>');
+    bande.appendChild(bouton('qz-premier-btn', tg('qz.continuerCourt', 'Continuer')));
+    resultat.insertBefore(bande, resultat.firstChild);
+    var pied = el('div', 'qz-premier-pied', '<p>' + esc(insecables(tg('qz.etapeTexte', 'Ça peut encore changer avec les {{n}} questions qui restent.').replace('{{n}}', premier.reste))) + '</p>');
+    pied.appendChild(bouton('btn btn-cta btn-gradient qz-premier-grand', tg('qz.continuer', 'Continuer ({{n}} questions)').replace('{{n}}', premier.reste)));
+    resultat.appendChild(pied);
   }
 
   // SVG gradient definition (injected once for score rings)
@@ -3544,6 +3562,7 @@ var QuizEngine = (function() {
       colonne.appendChild(story);
     }
     if (zones.resultat) alignerLaProse(zones.resultat);
+    if (_premier && zones.resultat) poserLaReprise(wrap, zones.resultat, _premier);
     // Tous les moteurs finissent ici, y compris SoloTest et le jeu de
     // dilemmes qui ont leur propre mise en page : c'est donc le seul endroit
     // ou signaler qu'un resultat vient de s'afficher, pour que ce moment
@@ -5620,7 +5639,7 @@ var QuizEngine = (function() {
   FunnyQuiz.prototype.apercu = function(n) {
     if (this.ordonne) {
       var f = this.questions[n].famille, niveau = tgd(this.prefix + '.paliersTitre', 'Niveau {{n}}');
-      return { sur: niveau.replace('{{n}}', this.rangFamille(f)), titre: tgd(this.prefix + '.theme_' + f, ''), texte: tgd(this.prefix + '.desc_' + f, '') };
+      return { suite: niveau.replace('{{n}}', this.rangFamille(f)) + avantPonct() + ': ' + tgd(this.prefix + '.theme_' + f, '') };
     }
     return { pct: this.taux(), titre: tg('fy.taux', 'Votre taux de fou rire'), persos: ['rose', 'violet'] };
   };
@@ -5633,7 +5652,8 @@ var QuizEngine = (function() {
     anneau.innerHTML = renderScoreRing(pct, null, pct >= 45, ['rose', 'violet']);
     wrap.appendChild(anneau);
     wrap.appendChild(el('p', 'qz-legende', esc(this.ordonne ? tg('fy.legendeDate', 'de questions qui vous ont fait parler') : tg('fy.legende', 'de fou rire'))));
-    wrap.appendChild(el('h2', 'text-2xl font-bold mb-3', esc(insecables(tgd(this.prefix + '.finTitre', tg('result.bravo', 'Bravo') + exclam())))));
+    // « Vous avez tenu jusqu'au bout ! » ne se dit qu'à la fin.
+    if (this.questions.length >= this.serie.length) wrap.appendChild(el('h2', 'text-2xl font-bold mb-3', esc(insecables(tgd(this.prefix + '.finTitre', tg('result.bravo', 'Bravo') + exclam())))));
     var tops = this.questions.filter(function (q, i) { return self.notes[i] === 2; }).slice(0, 5);
     if (tops.length) {
       var bloc = el('div', 'kq-demander');

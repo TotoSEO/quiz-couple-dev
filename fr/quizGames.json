@@ -935,11 +935,8 @@
     "passe": "On passe !",
     "etapeSur": "Premier résultat, après {{n}} questions",
     "etapeTexte": "Ça peut encore bouger avec les {{n}} questions qui restent.",
+    "continuerCourt": "Continuer",
     "continuer": "Continuer ({{n}} questions)",
-    "finir": "Voir mon résultat maintenant",
-    "ailleurs": "Ou passez à un autre test",
-    "mitemps": "Déjà la moitié !",
-    "mitempsTexte": "Il reste {{n}} questions, dont les plus importantes.",
     "noteCourte": "Calculé sur vos {{n}} premières réponses."
   },
   "kq": {

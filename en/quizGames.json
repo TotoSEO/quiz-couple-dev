@@ -934,11 +934,8 @@
     "passe": "Skipped!",
     "etapeSur": "First result, after {{n}} questions",
     "etapeTexte": "It can still change with the {{n}} questions left.",
+    "continuerCourt": "Keep going",
     "continuer": "Keep going ({{n}} questions)",
-    "finir": "See my result now",
-    "ailleurs": "Or try another test",
-    "mitemps": "Halfway there!",
-    "mitempsTexte": "{{n}} questions left, including the most important ones.",
     "noteCourte": "Based on your first {{n}} answers."
   },
   "kq": {

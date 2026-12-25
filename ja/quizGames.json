@@ -944,11 +944,8 @@
     "passe": "パス！",
     "etapeSur": "{{n}}問での最初の結果",
     "etapeTexte": "残り{{n}}問でまだ変わるかも。",
+    "continuerCourt": "続ける",
     "continuer": "続ける（あと{{n}}問）",
-    "finir": "今すぐ結果を見る",
-    "ailleurs": "ほかのテストをやってみる",
-    "mitemps": "もう半分！",
-    "mitempsTexte": "あと{{n}}問。大事な質問が残っています。",
     "noteCourte": "最初の{{n}}問の答えで計算しました。"
   },
   "kq": {

@@ -14335,15 +14335,17 @@ html.en-partie .quiz-modes-retour { display: none !important; }
 .kq-demander li::before { content: '💬'; position: absolute; left: 0; font-size: 0.95rem; }
 
 /* Le premier résultat, à mi-parcours. */
-.qz-etape { padding: 1.15rem 1.1rem 1.4rem; text-align: center; }
-.qz-etape-sur { display: inline-block; margin: 0 auto 0.65rem; padding: 0.3rem 0.8rem; border-radius: 999px; background: hsl(var(--primary) / .12); color: hsl(var(--primary-texte)); font-size: 0.875rem; font-weight: 700; }
-.qz-etape-score { margin: 0 auto 0.35rem; }
-.qz-etape-score .score-ring-wrap { margin-bottom: 0.25rem; }
-.qz-etape-titre { max-width: 28rem; margin: 0 auto 0.4rem; font-family: 'Poppins', 'Inter', sans-serif; font-size: 1.35rem; font-weight: 800; line-height: 1.25; text-wrap: balance; }
-.qz-etape-texte { max-width: 26rem; margin: 0 auto 0.9rem; font-size: 0.975rem; line-height: 1.45; color: hsl(var(--muted-foreground)); }
-.quiz-engine .qz-etape-continuer { width: 100%; max-width: 24rem; min-height: 3.5rem; margin: 0 auto; border: var(--qe-trait-i) solid hsl(var(--ink)) !important; border-radius: 999px !important; box-shadow: var(--qe-ombre-i) hsl(var(--ink)) !important; font-size: 1.1rem !important; font-weight: 800; }
-.qz-etape-finir { display: block; margin: 0.8rem auto 0; padding: 0.55rem 0.9rem; font-size: 0.975rem; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; color: hsl(var(--foreground)); }
-.qz-etape-ailleurs { margin: 1.35rem auto 0.7rem; font-size: 0.9rem; font-weight: 700; color: hsl(var(--muted-foreground)); }
+/* Le premier résultat, à mi-parcours : la bande en tête de la carte, et le
+   grand bouton sous le verdict (poserLaReprise, quiz-engine-core.js). */
+.qz-premier { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin: -0.35rem 0 1.15rem; padding: 0.55rem 0.55rem 0.55rem 0.95rem; border-radius: 1.1rem; background: hsl(var(--primary) / .12); text-align: left; }
+.quiz-engine .qz-premier-texte { margin: 0; font-size: 0.9rem; font-weight: 700; line-height: 1.3; color: hsl(var(--foreground)); text-wrap: balance; }
+.qz-premier-btn { flex: none; min-height: 2.75rem; padding: 0.4rem 1rem; border-radius: 999px; background: hsl(var(--primary-texte)); color: hsl(var(--card)); font-size: 0.925rem; font-weight: 800; white-space: nowrap; }
+.qz-premier-pied { clear: both; margin: 1.35rem 0 0; text-align: center; }
+.quiz-engine .qz-premier-pied p { margin: 0 auto 0.75rem; font-size: 0.95rem; line-height: 1.45; text-align: center; color: hsl(var(--muted-foreground)); }
+.quiz-engine .qz-premier-grand { width: 100%; max-width: 24rem; min-height: 3.5rem; margin: 0 auto; border: var(--qe-trait-i) solid hsl(var(--ink)) !important; border-radius: 999px !important; box-shadow: var(--qe-ombre-i) hsl(var(--ink)) !important; font-size: 1.1rem !important; font-weight: 800; }
+[data-premier] .qz-note-courte { display: none; }
+/* « Rejouer avec d'autres cartes » attend la fin : ici, on continue. */
+[data-premier] .qr-zone--resultat > .btn { display: none; }
 .qz-note-courte { margin: 0.25rem auto 0.6rem !important; font-size: 0.875rem; text-align: center; color: hsl(var(--muted-foreground)); }
 
 @media (prefers-reduced-motion: reduce) {
