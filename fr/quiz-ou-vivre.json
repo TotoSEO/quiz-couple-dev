@@ -11,7 +11,7 @@
     "title": "Comment marche le test",
     "p1": "Ce test est un jeu à faire en couple. Il sert à trouver le genre d'endroit où vous pourriez vivre dans 10 ans, par exemple à la montagne ou dans une grande ville. Il pose 12 questions sur votre vie de tous les jours. Il vous demande par exemple ce que vous voulez entendre le matin et comment vous allez acheter le pain.",
     "p2": "Prenons la question sur vos proches. Vous avez le choix entre « à moins de vingt minutes, on y tient », « à une ou deux heures de route », « loin, on se verra pendant les vacances » et « très loin, on s'appellera en visio ». Si vous répondez « à moins de vingt minutes », le test donne surtout des points au résultat « exactement là où vous êtes ». Si votre partenaire répond « très loin », il en donne à l'étranger et à l'île. À la fin, le test additionne vos réponses et il garde l'endroit qui a le plus de points.",
-    "p3": "Le premier répond aux 12 questions puis il passe le téléphone à l'autre. Le second répond sans voir ce que le premier a choisi. Ensuite le test vous montre l'endroit de votre couple avec sa photo. Il vous montre aussi celui que chacun aurait choisi tout seul et la liste des questions où vous n'avez pas répondu pareil.",
+    "p3": "À deux, chaque question s'affiche une seule fois. <strong>Chacun touche sa réponse de son côté de l'écran.</strong> Ensuite le test vous montre l'endroit de votre couple avec sa photo. Il vous montre aussi celui que chacun aurait choisi tout seul et la liste des questions où vous n'avez pas répondu pareil.",
     "p4": "Vous pouvez aussi faire le test seul(e) en répondant pour votre couple. Par contre, vous ne pourrez pas comparer vos réponses et c'est justement la partie la plus intéressante."
   },
   "section2": {

@@ -11,7 +11,7 @@
     "title": "Come funziona questo quiz",
     "intro": "È un quiz della personalità travestito per Halloween. Non cerca di sapere se sei pericoloso, guarda tratti del carattere molto comuni, il fascino, la pazienza, la solitudine, il gusto per gli enigmi, il bisogno di controllare tutto, attraverso situazioni di una sera di Halloween. E li ingrandisce fino alla caricatura.",
     "p1": "Le domande sono scene. Per esempio: «Un ispettore bussa alla tua porta e fa domande sul quartiere.» oppure «Il cimitero, a mezzanotte, per una scommessa.». Ogni risposta pesa su uno o due degli otto ritratti del quiz, e vince il ritratto che ha ricevuto più punti.",
-    "p2": "Da solo/a, rispondi alle quindici domande e scopri il tuo ritratto, con i tre tratti che emergono di più dalle tue risposte. In due, il primo risponde a tutta la serie, passa il telefono, e il secondo risponde a sua volta senza vedere le risposte del primo. I due ritratti compaiono poi uno accanto all'altro, con il numero di risposte identiche.",
+    "p2": "Da solo/a, rispondi alle quindici domande e scopri il tuo ritratto, con i tre tratti che emergono di più dalle tue risposte. In due, vedete la stessa domanda e ognuno tocca la sua risposta dal suo lato dello schermo. I due ritratti compaiono poi uno accanto all'altro, con il numero di risposte identiche.",
     "p3": "Se non siete nello stesso posto, la modalità a distanza permette di rispondere ognuno sul proprio telefono: una persona crea la partita, l'altra si unisce con il codice, e vedete le vostre due risposte dopo ogni domanda."
   },
   "section2": {
@@ -49,7 +49,7 @@
     "faq1Q": "Il quiz va preso sul serio?",
     "faq1A": "No. È un gioco di Halloween. Misura tratti del carattere comuni (il fascino, la pazienza, la curiosità, la rabbia) e li associa a un ritratto molto caricaturale. Nessuno è pericoloso perché gli esce Zodiac.",
     "faq2Q": "Si può fare in due?",
-    "faq2A": "Sì. Il primo risponde a tutta la serie, poi passa il telefono al secondo. I due ritratti compaiono alla fine. E se non siete insieme, la modalità a distanza permette di giocare ognuno sul proprio telefono.",
+    "faq2A": "Sì. In due, vedete la stessa domanda e ognuno tocca la sua risposta dal suo lato dello schermo. I due ritratti compaiono alla fine. E se non siete insieme, la modalità a distanza permette di giocare ognuno sul proprio telefono.",
     "faq3Q": "Come viene calcolato il risultato?",
     "faq3A": "Ogni risposta dà uno o due punti a uno o due degli otto ritratti. Alla fine, ogni ritratto viene rapportato al massimo che poteva ricevere, e quello con la percentuale più alta vince. I tre tratti più presenti compaiono in barre sotto il risultato.",
     "faq4Q": "Perché questi otto killer e non altri?",

@@ -18,12 +18,12 @@
     "title": "De twee manieren van spelen",
     "intro": "Zo werkt ons spel hierboven. Voordat jullie beginnen, vraagt het hoe jullie willen spelen. De twintig zinnen zijn in beide gevallen dezelfde, alleen de manier van antwoorden verandert.",
     "modeLectureEmoji": "💬",
-    "modeLectureTitre": "Allebei afmaken, dan door",
-    "modeLectureTexte": "De zin verschijnt, jullie maken hem allebei hardop af, en jullie blijven er zo lang bij als jullie willen. Zijn jullie uitgepraat, dan klik je op ‘Volgende’. Dat is de rustige versie, zonder klok en zonder punten.",
+    "modeLectureTitre": "Hardop, zonder aftellen",
+    "modeLectureTexte": "De zin verschijnt, jullie maken hem allebei hardop af en blijven erbij zolang je wilt. Daarna zeg je tegen het spel of het hetzelfde was, en komt de volgende zin. Dit is de rustige versie, zonder aftellen.",
     "modeChronoEmoji": "⏱️",
     "modeChronoTitre": "Tegelijk antwoorden",
     "modeChronoTexte": "Jullie klikken op ‘Start het aftellen’ en het begint: 3, 2, 1, GO. Bij ‘GO’ zeggen jullie allebei tegelijk je antwoord, zonder na te denken. Daarna vraagt het spel of het hetzelfde was, en het telt jullie gelijke antwoorden tot het eind. En vind je het aftellen leuk, dan gaat hetzelfde idee nog verder met <a href=\"/nl/hoe-goed-ken-je-je-partner/\">vragen waarbij je voor de ander antwoordt</a>.",
-    "apres": "De zin blijft de hele beurt in beeld, ook tijdens het aftellen: niemand hoeft hem te onthouden. En de knop ‘Volgende’ staat er altijd, ook naast het aftellen. Zegt een zin je niks, dan ga je gewoon door naar de volgende."
+    "apres": "De zin blijft de hele beurt in beeld, ook tijdens het aftellen: niemand hoeft hem te onthouden. Na tien zinnen zegt het spel hoeveel antwoorden hetzelfde waren, en kunnen jullie doorgaan met de andere tien."
   },
   "section3": {
     "title": "De 20 zinnen van het spel",
@@ -41,7 +41,7 @@
     "q1": "Met hoeveel mensen kun je het spelen?",
     "a1": "Met z'n tweeën, daar is het voor gemaakt. Niets houdt je tegen om het tijdens een etentje met z'n vieren te spelen: elk koppel maakt om de beurt de zin af, en je ziet al snel dat niemand hetzelfde antwoordt.",
     "q2": "Hoe lang duurt een spel?",
-    "a2": "Een minuut of tien voor de twintig zinnen als jullie doorgaan. Veel langer als jullie verhalen gaan vertellen, en dat is eerder een goed teken. Met het aftellen duurt het iets langer: drie seconden per zin, plus de tijd om te zeggen of jullie hetzelfde antwoordden.",
+    "a2": "Drie of vier minuten voor de eerste tien zinnen, een stuk langer als jullie gaan vertellen. En dat is een goed teken!",
     "q3": "Kun je een zin overslaan?",
     "a3": "Ja. De knop ‘Volgende’ staat er altijd, ook tijdens het aftellen. Zegt een zin je niks, dan sla je hem over, en dat verandert niets aan de rest van het spel.",
     "q4": "Komen de zinnen in dezelfde volgorde terug?",

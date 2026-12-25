@@ -9,7 +9,7 @@
   "form": {
     "titre": "Jullie teller",
     "dateTitre": "De dag waarop het begon",
-    "dateAide": "De eerste kus, de eerste date of de dag waarop jullie zeiden “we zijn samen”: neem de datum die jullie al vieren, of de datum die voor jullie allebei telt.",
+    "dateAide": "Eerste kus, eerste date... de datum die jullie vieren.",
     "jour": "Dag",
     "moisLabel": "Maand",
     "annee": "Jaar",
@@ -58,7 +58,7 @@
     "prenom1Ex": "Bijv. Daan",
     "prenom2Ex": "Bijv. Sanne",
     "lancer": "Tel onze dagen samen",
-    "aide": "De teller werkt zichzelf elke dag bij. Zet de pagina bij je favorieten of kopieer de link om hem terug te vinden.",
+    "aide": "De teller werkt zichzelf elke dag bij.",
     "erreurVide": "Kies de dag, de maand en het jaar waarop het begon.",
     "erreur": "Deze datum bestaat niet. Controleer de dag en de maand.",
     "erreurFutur": "Deze datum ligt nog voor je. De teller telt de dagen die jullie al samen hebben."

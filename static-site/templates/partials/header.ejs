@@ -513,6 +513,10 @@
       html .qr-zone--suite { top: calc(4.05rem + var(--barre-promo)); }
     }
     @media (min-width: <%= barreSousMenu.seuil %>) and (max-width: 1023.98px) { html { --barre-promo: <%= barreSousMenu.large %>; } }
+    /* Pendant une partie (html.en-partie, quiz-extras.js), la question a toute
+       la place : la barre revient avec le résultat. */
+    html.en-partie { --barre-promo: 0px !important; }
+    html.en-partie .bandeau-promo { display: none; }
     @media (min-width: 1024px) { .bandeau-promo { display: none; } }
     <% } %>
   </style>

@@ -11,7 +11,7 @@
   "app": {
     "accueil": {
       "titre": "Wer leitet den Abend?",
-      "texte": "Eine einzige Person erstellt die Runde: der Spielleiter. Die anderen kommen mit dem Code dazu, jeder auf dem eigenen Handy, und dann bildet der Spielleiter die Paare.",
+      "texte": "Einer erstellt das Spiel, die anderen geben den Code ein.",
       "creer": "Runde erstellen",
       "creerAide": "Ich bin der Spielleiter",
       "rejoindre": "Ich habe einen Code",

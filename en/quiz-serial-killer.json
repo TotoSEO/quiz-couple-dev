@@ -11,7 +11,7 @@
     "title": "How this quiz works",
     "intro": "It's a personality quiz in Halloween fancy dress. It isn't trying to find out whether you're dangerous, it looks at very ordinary character traits, charm, patience, solitude, a taste for riddles, the need to control everything, through Halloween night situations. And it blows them up into caricature.",
     "p1": "The questions are scenes. For example: 'A detective knocks on your door and asks questions about the neighbourhood.' or 'The cemetery, at midnight, on a dare.'. Each answer weighs on one or two of the quiz's eight portraits, and the portrait with the most points wins.",
-    "p2": "Solo, you answer the fifteen questions and discover your portrait, with the three traits that stand out most in your answers. As a couple, the first player answers the whole series, passes the phone, and the second answers in turn without seeing the first one's answers. Both portraits then show up side by side, with the number of identical answers.",
+    "p2": "Solo, you answer the fifteen questions and discover your portrait, with the three traits that stand out most in your answers. As a couple, you both see the same question and each tap your answer on your side of the screen. Both portraits then show up side by side, with the number of identical answers.",
     "p3": "If you're not in the same place, remote mode lets you each answer on your own phone: one person creates the game, the other joins with the code, and you see both answers after each question."
   },
   "section2": {
@@ -49,7 +49,7 @@
     "faq1Q": "Is the quiz meant to be taken seriously?",
     "faq1A": "No. It's a Halloween game. It measures ordinary character traits (charm, patience, curiosity, anger) and matches them to a very caricatured portrait. Nobody is dangerous because they land on the Zodiac.",
     "faq2Q": "Can you take it as a couple?",
-    "faq2A": "Yes. The first player answers the whole series, then passes the phone to the second. Both portraits show up at the end. And if you're not together, remote mode lets you each play on your own phone.",
+    "faq2A": "Yes. As a couple, you both see the same question and each tap your answer on your side of the screen. Both portraits show up at the end. And if you're not together, remote mode lets you each play on your own phone.",
     "faq3Q": "How is the result calculated?",
     "faq3A": "Each answer gives one or two points to one or two of the eight portraits. At the end, each portrait is compared to the maximum it could receive, and the one with the highest percentage wins. The three most present traits show up as gauges under the result.",
     "faq4Q": "Why these eight killers and not others?",

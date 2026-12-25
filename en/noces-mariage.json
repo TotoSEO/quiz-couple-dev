@@ -9,7 +9,7 @@
   "form": {
     "titre": "Your anniversaries",
     "dateTitre": "Your wedding day",
-    "dateAide": "The date on your marriage certificate, or the day of the ceremony if that's the one you celebrate. Not married? Use the day your story began: plenty of couples count their anniversaries that way.",
+    "dateAide": "Not married? Use the day your story began.",
     "jour": "Day",
     "moisLabel": "Month",
     "annee": "Year",
@@ -53,7 +53,7 @@
     "dateAffichee": "{{mois}} {{j}}, {{a}}",
     "dateAvecJour": "{{js}}, {{date}}",
     "lancer": "Show our anniversaries",
-    "aide": "The date is saved in this browser: come back to the page and your anniversaries show up on their own.",
+    "aide": "The date stays in this browser for next time.",
     "erreurVide": "Choose the day, month and year of your wedding.",
     "erreur": "This date doesn't exist. Check the day and the month."
   },

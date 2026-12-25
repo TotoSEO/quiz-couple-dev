@@ -64,7 +64,7 @@
   },
   "section3": {
     "title": "Come si gioca",
-    "p1": "Tutti questi quiz si giocano allo stesso modo. In due, il primo risponde a tutte le domande e poi passa il telefono all'altro. Il secondo risponde senza vedere le risposte del primo. Potete anche giocare da soli.",
+    "p1": "Tutti questi quiz si giocano allo stesso modo. In due, la domanda compare una volta sola e ognuno tocca la sua risposta dal suo lato dello schermo. Potete giocare anche da soli.",
     "p2": "Nei quiz sul futuro in due e in quelli di Natale avete un solo risultato per la vostra coppia. Il quiz vi dà anche l'elenco delle domande su cui non siete d'accordo. Nei quiz di Halloween ognuno ha il suo risultato. Hanno anche una modalità a distanza per giocare ognuno sul proprio telefono.",
     "p3": "Non dovete creare un account né installare niente. Le vostre risposte non vengono salvate, restano sul vostro telefono."
   },
@@ -79,7 +79,7 @@
     "q4": "Ci sono quiz di Natale?",
     "a4": "Sì, ce ne sono due. «Buoni o cattivi?» vi dice in quale lista di Babbo Natale è la vostra coppia e chi è stato più buono. Il quiz dei personaggi di Natale vi dà il duo che formate, per esempio Babbo Natale e Mamma Natale. Sono in cima a questa pagina da metà novembre a fine dicembre.",
     "q5": "Si può giocare a distanza?",
-    "a5": "Sì, per i quiz di Halloween. Uno di voi crea la partita e l'altro si unisce con un codice. Poi rispondete ognuno sul proprio telefono. Gli altri quiz si fanno su un solo telefono che vi passate."
+    "a5": "Sì, per i quiz di Halloween. Uno di voi crea la partita e l'altro si unisce con un codice. Poi rispondete ognuno sul proprio telefono. Gli altri quiz si fanno su un solo telefono, ognuno dal suo lato dello schermo."
   },
   "jsonLd": {
     "name": "Quiz originali da fare in coppia"
@@ -92,7 +92,7 @@
     },
     "vous": {
       "titre": "La vostra coppia",
-      "intro": "Questi quiz parlano della vostra coppia com'è oggi, per esempio di chi decide a casa vostra. Potete farli da soli o a turno sullo stesso telefono."
+      "intro": "Questi quiz parlano della vostra coppia com'è oggi, per esempio di chi decide a casa vostra. Potete farli da soli o in due sullo stesso schermo."
     }
   }
 }

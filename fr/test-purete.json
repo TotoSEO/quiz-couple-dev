@@ -200,18 +200,12 @@
   },
   "moteur": {
     "noscript": "Ce test a besoin de JavaScript pour fonctionner. Activez-le puis rechargez la page.",
-    "etape1": "Étape 1 sur 2",
-    "etape2": "Étape 2 sur 2",
-    "modes_titre": "Choisissez votre mode du test de pureté : en couple ou seul ?",
-    "modes_sous": "50 questions dans les deux cas. Le mode change ce qu'on note.",
-    "mode_action": "Choisir ce mode",
     "mode_solo_nom": "Chacun de son côté",
     "mode_solo_desc": "Sur vous : votre passé, vos casseroles.",
     "mode_couple_nom": "À deux en couple",
     "mode_couple_desc": "Sur vous deux : ce que vous avez fait ensemble.",
     "age_titre_solo": "Tu as plus de 16 ans ?",
     "age_titre_couple": "Vous avez plus de 16 ans ?",
-    "age_sous": "La réponse ne change que les questions posées. La version tout public retire tout ce qui touche au sexe explicite et aux drogues, et garde les mensonges, la famille, les soirées et les secrets.",
     "age_oui": "Oui, 16 ans ou plus",
     "age_oui_sous": "Version complète, sans filtre",
     "age_non": "Non, moins de 16 ans",
@@ -267,7 +261,11 @@
     "changer_mode": "← Changer de mode",
     "erreur_titre": "Les questions n'ont pas voulu se charger",
     "numero": "N°{n}",
-    "cat_detail": "{pts} points sur {max}"
+    "cat_detail": "{pts} points sur {max}",
+    "modes_court": "50 questions, un score. Et vous, vous en êtes où ?",
+    "mitemps": "Déjà la moitié !",
+    "mitemps_texte": "points pour l'instant. Encore {n} questions avant le verdict !",
+    "mitemps_suite": "Continuer"
   },
   "jsonLd": {
     "about": "test de pureté"

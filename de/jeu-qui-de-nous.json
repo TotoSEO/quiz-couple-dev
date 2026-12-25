@@ -6,7 +6,7 @@
     "badge": "Zu zweit, ein einziges Handy",
     "title": "Wer von uns beiden? Das Spiel mit der geheimen Stimme",
     "titleHighlight": "geheimen Stimme",
-    "description": "Zwei Arten zu spielen: jeder stimmt heimlich ab und ihr deckt gleichzeitig auf, oder ihr benennt jemanden gemeinsam, laut. So oder so findet ihr heraus, wie ähnlich ihr euch seht."
+    "description": "Eine Frage, zwei Stimmen, und die erste Antwort bleibt bis zur zweiten verdeckt. Ihr findet heraus, wie ähnlich ihr euch seht."
   },
   "section1": {
     "title": "Ein albernes Spiel, und trotzdem",
@@ -20,13 +20,13 @@
     "intro": "Nichts Kompliziertes, aber die vier Punkte unten machen den Unterschied.",
     "etape1Titre": "Zuerst eure Vornamen",
     "etape1Texte": "Das Spiel benutzt sie überall: auf den Knöpfen, bei der Auflösung, im Endergebnis. Deutlich lebendiger als „Spieler 1“ und „Spieler 2“.",
-    "etape2Titre": "Dann eure Spielweise",
-    "etape2Texte": "Jeder stimmt heimlich ab und ihr diskutiert danach, oder ihr benennt jemanden gemeinsam laut. Der erste Modus dauert länger und sorgt für mehr Gespräche; der zweite geht doppelt so schnell.",
-    "etape3Titre": "Die Abstimmung",
-    "etape3Texte": "Die Frage erscheint, ihr wählt, wen von euch beiden sie besser beschreibt. Im Geheimmodus reicht ihr das Handy weiter und der andere darf nicht hinsehen. Und wenn eine Frage nicht passt: „Wissen wir nicht“ ist immer da.",
-    "etape4Titre": "Auflösung, und Ende der Diskussion",
-    "etape4Texte": "Beide Karten drehen sich gleichzeitig um. Gleiche Antwort: ein Punkt. Verschiedene Antworten: das Spiel fragt, ob die Diskussion etwas gebracht hat, und wenn ja, auf welchen Namen.",
-    "apres": "Am Ende bekommt ihr einen Harmonie-Prozentwert, eure beste Serie an Übereinstimmungen, die entschiedenen Diskussionen und die Liste der offen gebliebenen Fragen. Diese Liste ist ehrlich gesagt das Beste am Spiel."
+    "etape2Titre": "Die Abstimmung, auf demselben Bildschirm",
+    "etape2Texte": "Die Frage erscheint einmal, und jeder hat seine Blasen: der eine links, der andere rechts. Ihr tippt den Namen der Person an, auf die sie am besten passt.",
+    "etape3Titre": "Die erste Stimme bleibt verdeckt",
+    "etape3Texte": "Wer zuerst abstimmt, sieht statt seiner Antwort ein Herz: Der andere weiß nicht, was er gewählt hat. Und wenn euch die Frage nichts sagt, gibt es immer noch „Weiß ich nicht“.",
+    "etape4Titre": "Die Auflösung",
+    "etape4Texte": "Sobald der andere abgestimmt hat, erscheinen beide Antworten gleichzeitig. Gleicher Name: ein Harmoniepunkt. Verschiedene Namen: Jetzt müsst ihr euch erklären!",
+    "apres": "Nach zehn Fragen habt ihr schon einen Harmonie-Prozentwert, und ihr könnt bis zwanzig weitermachen. Das Ergebnis zeigt auch eure beste Serie und die Liste der Fragen, bei denen ihr euch nicht einig wart. Diese Liste ist das Beste am Spiel."
   },
   "section3": {
     "title": "Die Fragen von Wer von uns beiden, in vier Familien",
@@ -50,13 +50,13 @@
   "faq": {
     "title": "Was ihr uns oft fragt",
     "q1": "Wie viele Leute braucht man?",
-    "a1": "Zwei, und ein Handy. Das Spiel ist darauf gebaut, dass ihr euch den Bildschirm weiterreicht, nicht auf getrennten Geräten spielt.",
+    "a1": "Zwei. An einem Handy hat jeder seine Blasen auf seiner Seite des Bildschirms. Und wenn ihr nicht zusammen seid, schaltet vor dem Start die Option ein, bei der jeder sein eigenes Handy nutzt.",
     "q2": "Wie lange dauert eine Partie?",
     "a2": "Vier bis fünf Minuten für die zwölf Runden… sofern ihr nicht bei jedem Streitpunkt anhaltet, um zu diskutieren. Was oft passiert.",
     "q3": "Ist es kostenlos? Braucht man ein Konto?",
     "a3": "Kostenlos und ohne Anmeldung. Seite öffnen, Vornamen eintippen, spielen. Nichts wird gespeichert.",
     "q4": "Kann man mehrmals spielen?",
-    "a4": "Ja. Die zwölf Runden werden zufällig aus achtzig Fragen gezogen, zwei Partien hintereinander gleichen sich also nie. Und ihr könnt zwischen zwei Partien die Spielweise wechseln.",
+    "a4": "Ja. Die Fragen werden zufällig aus achtzig gezogen, höchstens zwanzig pro Runde. Zwei Runden hintereinander gleichen sich also nicht.",
     "q5": "Und wenn wir uns bei nichts einig sind?",
     "a5": "Das ist ehrlich gesagt der beste Fall. Das Spiel legt euch am Ende die Liste der strittigen Fragen vor, und das ist genau die Art Gespräch, die von allein niemand anfängt.",
     "q6": "Passt das auch für ein frisches Paar?",

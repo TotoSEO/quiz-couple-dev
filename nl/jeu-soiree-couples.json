@@ -11,7 +11,7 @@
   "app": {
     "accueil": {
       "titre": "Wie organiseert de avond?",
-      "texte": "Eén persoon maakt het spel aan: dat is de spelleider. De anderen doen mee met de code, ieder op de eigen telefoon, en daarna maakt de spelleider de koppels.",
+      "texte": "Eén persoon maakt het spel aan, de rest vult de code in.",
       "creer": "Spel aanmaken",
       "creerAide": "Ik ben de spelleider",
       "rejoindre": "Ik heb een code",

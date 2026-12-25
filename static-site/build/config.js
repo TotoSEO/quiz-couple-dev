@@ -1219,6 +1219,25 @@ export const ROUTES_JEUX = [
   'jeuMarguerite', 'jeuNouvelAn',
 ];
 
+// ── La durée d'une partie, en minutes ──────────────────────────────────
+// La médiane entre le premier geste et le résultat, relevée du 1er au
+// 23 décembre 2026 (quiz_starts et quiz_completions), arrondie : c'est elle
+// que dit l'écran de départ (data-duree sur #quiz-engine, pastilleMeta de
+// quiz-engine-core.js). Jusque-là, toutes les pages annonçaient « 5 min ».
+// Une page sans entrée prend une durée estimée d'après son nombre de
+// questions ; un test à deux sur le même écran, qui n'existait pas alors, la
+// sienne (SECONDES_A_DEUX).
+export const DUREES = {
+  testCrush: 6, testSuisJeAmoureux: 5, testJalousie: 5, testKarmique: 5, testSecret: 2, testDistance: 5,
+  testAmourAmitie: 4, testAmourHabitude: 4, testJeLaimeEncore: 3, testInfidelite: 4, testEstCeLeBon: 4, testToxic: 4,
+  testFinCouple: 4, testVeuxEnfant: 3, testTrouverAmour: 4, testAimeEncore: 4, testConfiance: 5, testAmourAmi: 3,
+  testExRevenir: 3, testCelibataire: 5, testDureeCelibat: 3, testMariage: 4, testPersonnalite: 4, testSituationship: 2,
+  testEncoreAmoureuxEx: 4, testEx: 3, testCoupleOuCelibat: 5, testCavaliers: 5, testPervers: 5, testDistanceAime: 4,
+  testDivorce: 3, testAmourAttachement: 4, testCouche: 3, testAttachement: 6, testPretRelation: 4, testRemettreEx: 4,
+  testOublieSonEx: 4, testLoveBombing: 5, testDependance: 5, testEmprise: 5, testTherapieCouple: 5, testPourquoiQuitte: 4,
+  testOublierEx: 2, testRedFlag: 5, testGaslighting: 5, quizTypeCouple: 6, quizTentation: 5, quizVraiFaux: 9,
+};
+
 // Les familles de navigation et leurs sections, dans l'ordre d'affichage. C'est
 // la seule liste : le menu (header.ejs), les carrousels de l'accueil
 // (home.ejs), le pied de page (footer.ejs) et le plan du site (sitemap.ejs) la

@@ -8,7 +8,7 @@
   },
   "howTo": {
     "title": "Comment fonctionne ce test ?",
-    "step1": "Choisissez votre mode. <strong>Seul(e)</strong>, vous obtenez la répartition telle que vous la voyez. <strong>À deux</strong>, vous répondez chacun votre tour sans voir les réponses de l'autre, et le test compare.",
+    "step1": "Choisissez votre mode. <strong>Seul(e)</strong>, vous obtenez la répartition telle que vous la voyez. <strong>À deux</strong>, vous répondez sur le même écran, chacun de son côté, et le test compare.",
     "step2": "Pour chacune des 20 tâches, une seule question : <strong>qui y pense ?</strong> Pas qui le fait, qui y pense. Cinq réponses, de « toujours l'un » à « toujours l'autre », avec le partage équitable au milieu.",
     "step3": "Répondez sur ce qui se passe vraiment, pas sur ce qui devrait se passer. Personne ne lit vos réponses, et un test flatteur ne sert à rien.",
     "step4": "Le résultat donne la répartition en pourcentage, le détail par domaine, et en mode à deux, les trois tâches sur lesquelles vous êtes le plus en désaccord.",

@@ -9,7 +9,7 @@
   "form": {
     "titre": "Vos noces",
     "dateTitre": "Le jour de votre mariage",
-    "dateAide": "La date de la mairie, ou celle de la cérémonie si c'est celle que vous fêtez. Pas mariés ? Prenez le jour où votre histoire a commencé : beaucoup de couples comptent leurs noces comme ça.",
+    "dateAide": "Pas mariés ? Prenez le jour où votre histoire a commencé.",
     "jour": "Jour",
     "moisLabel": "Mois",
     "annee": "Année",
@@ -53,7 +53,7 @@
     "dateAffichee": "{{j}} {{mois}} {{a}}",
     "dateAvecJour": "{{js}} {{date}}",
     "lancer": "Voir nos noces",
-    "aide": "La date est gardée dans ce navigateur : en revenant sur la page, vos noces s'affichent toutes seules.",
+    "aide": "La date reste dans ce navigateur, pour la prochaine fois.",
     "erreurVide": "Choisissez le jour, le mois et l'année de votre mariage.",
     "erreur": "Cette date n'existe pas. Vérifiez le jour et le mois."
   },

@@ -181,8 +181,10 @@
   // Une visite n'est pas un lancement. Quelqu'un qui lit la page et repart
   // sans rien toucher n'a pas commence le test, et le compter fausserait le
   // taux de finition dans l'autre sens. Le signal retenu est donc la
-  // premiere interaction reelle a l'interieur du moteur : un clic, un appui,
-  // une frappe au clavier pour saisir un prenom.
+  // premiere interaction reelle a l'interieur du moteur : un clic ou une
+  // frappe pour saisir un prenom. Jusqu'au 24 decembre 2026 c'etait le premier
+  // pointerdown, donc aussi le doigt pose sur le test pour faire defiler la
+  // page : les lances etaient gonfles, et la part des tests finis sous-evaluee.
   //
   // Il n'existe pas d'ecran de depart commun aux trente moteurs du site, et
   // pas non plus de conteneur unique : la plupart montent dans #quiz-engine,
@@ -203,15 +205,15 @@
       var dans = e.target && e.target.closest && e.target.closest(RACINES_MOTEUR);
       if (!dans) return;
       envoye = true;
-      document.removeEventListener('pointerdown', lance, true);
-      document.removeEventListener('keydown', lance, true);
+      document.removeEventListener('click', lance, true);
+      document.removeEventListener('input', lance, true);
       try { sessionStorage.setItem(cle, '1'); } catch (err) {}
       envoiePartie('quiz_starts', { quiz_slug: slug, lang: lang });
     }
     // En capture : un moteur qui arrete la propagation sur ses propres
     // boutons ne doit pas rendre le lancement invisible.
-    document.addEventListener('pointerdown', lance, true);
-    document.addEventListener('keydown', lance, true);
+    document.addEventListener('click', lance, true);
+    document.addEventListener('input', lance, true);
   }
 
   // ── Le frein sur les mauvaises notes ────────────────────────────────
@@ -645,10 +647,11 @@
  * vient de viser se retrouve hors de la fenetre et il faut remonter a la
  * main pour lire la suite.
  *
- * A chaque nouvel ecran, on remet donc la carte du moteur en place. Pas
- * collee sous l'en-tete comme le ferait une ancre : centree quand elle
- * tient dans la fenetre, et sinon posee sous l'en-tete avec une marge, ce
- * qui laisse la question en haut et le maximum de reponses dessous.
+ * A chaque nouvel ecran, on remet donc la carte du moteur en place, toujours
+ * au meme endroit : juste sous l'en-tete. Jusqu'au 24 decembre 2026 elle se
+ * centrait dans l'ecran selon sa hauteur, et la page bougeait a chaque
+ * question. Pendant la partie, <html> porte aussi la classe en-partie : la
+ * barre du livre s'efface sous le menu, la question a toute la place.
  *
  * Trois garde-fous : rien tant que la personne n'a pas touche au moteur
  * (sinon on lui volerait sa lecture du haut de page a l'arrivee), rien
@@ -673,7 +676,8 @@
 
   function recadrer() {
     var carte = conteneur.querySelector('.quiz-engine') || conteneur.firstElementChild;
-    if (!carte) return;
+    // Le resultat a son propre defilement (defileVersLeVerdict).
+    if (!carte || conteneur.querySelector('.quiz-result-card')) return;
     var r = carte.getBoundingClientRect();
     if (!r.height) return;
 
@@ -685,14 +689,13 @@
     if (bandeau && bandeau.classList.contains('pub--bandeau') && !bandeau.classList.contains('pub--vide')) {
       hautBloc = bandeau.getBoundingClientRect().top;
     }
-    var hauteurBloc = r.bottom - hautBloc;
 
     // La partie visible de l'en-tete colle : sur ordinateur son premier
     // niveau glisse hors de l'ecran (108 px de haut, 56 a l'ecran).
     var entete = document.getElementById('site-header');
     var hEntete = entete ? Math.max(0, entete.getBoundingClientRect().bottom) : 0;
     var haut = window.pageYOffset + hautBloc;
-    var marge = Math.max(hEntete + 16, (window.innerHeight - hauteurBloc) / 2);
+    var marge = hEntete + (window.innerWidth < 768 ? 10 : 20);
     var y = Math.max(0, haut - marge);
     if (Math.abs(y - window.pageYOffset) < 24) return;
 
@@ -700,7 +703,11 @@
     catch (e) { window.scrollTo(0, y); }
   }
 
+  function enPartie() {
+    document.documentElement.classList.toggle('en-partie', !!conteneur.querySelector('.quiz-progress-wrapper, [data-en-partie]'));
+  }
   new MutationObserver(function () {
+    enPartie();
     if (!aInteragi) return;
     clearTimeout(minuteur);
     // Le temps que le nouvel ecran soit entierement pose et mesure.

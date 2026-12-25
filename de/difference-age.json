@@ -58,7 +58,7 @@
     "jourMois": "{{j}}. {{mois}}",
     "premier": "1",
     "lancer": "Unseren Altersunterschied berechnen",
-    "aide": "Die Daten werden in diesem Browser gespeichert: Wenn ihr wiederkommt, erscheint euer Ergebnis von allein.",
+    "aide": "Die Daten bleiben für das nächste Mal in diesem Browser.",
     "erreurVide": "Wählt Tag, Monat und Jahr beider Geburtsdaten.",
     "erreur": "Eines der Daten gibt es nicht. Prüft Tag und Monat.",
     "erreurFutur": "Eines der Daten liegt in der Zukunft. Prüft das Jahr."

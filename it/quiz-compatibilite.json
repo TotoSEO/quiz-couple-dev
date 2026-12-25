@@ -20,8 +20,8 @@
   },
   "section2": {
     "title": "Come funziona il nostro test di compatibilità amorosa?",
-    "p1": "Il test si gioca <strong>in coppia</strong>. Ognuno risponde, a turno, alle stesse 20 domande sulle grandi dimensioni della coppia. Non ci sono risposte giuste o sbagliate, basta rispondere con sincerità.",
-    "p2": "Alla fine confrontiamo le vostre risposte. Ogni risposta identica rivela un punto di allineamento. La vostra <strong>percentuale di compatibilità</strong> è la quota di risposte in cui siete sulla stessa lunghezza d'onda, con un verdetto e spunti di dialogo.",
+    "p1": "Il test si fa <strong>in due</strong>. Ogni domanda compare una volta sola e ognuno tocca la sua risposta dal suo lato dello schermo. Non ci sono risposte giuste o sbagliate, basta rispondere sinceramente.",
+    "p2": "Alla fine confrontiamo le vostre risposte. <strong>Non tutte le domande pesano uguale</strong>: volere figli o la fedeltà contano cinque volte più delle vacanze o degli animali. E due risposte vicine contano circa la metà: «sì, ma più avanti» non è così lontano da «sì». Ottenete una percentuale, quattro temi e l'elenco dei disaccordi che contano di più.",
     "plus": [
       {
         "titre": "Un test di compatibilità amorosa scientifico?",
@@ -56,17 +56,17 @@
   },
   "section6": {
     "title": "Come interpretare la percentuale di compatibilità?",
-    "p1": "Il risultato è espresso in percentuale di risposte allineate. Ecco come leggerlo:<ul><li><strong>80% e oltre, <a href=\"/it/test-anima-gemella/\">anime gemelle</a>:</strong> i vostri fondamentali sono molto allineati, una base ideale.</li><li><strong>Dal 60 al 79%, un'ottima compatibilità:</strong> vi incontrate sull'essenziale, con qualche differenza arricchente.</li><li><strong>Dal 40 al 59%, una compatibilità da coltivare:</strong> punti in comune reali, ma anche temi da chiarire insieme.</li><li><strong>Meno del 40%, percorsi diversi:</strong> le vostre visioni divergono su vari fondamentali, il dialogo sarà prezioso.</li></ul>",
+    "p1": "Il vostro risultato è una percentuale. Ecco come leggerla:<ul><li><strong>92% e oltre, <a href=\"/it/test-anima-gemella/\">anime gemelle</a>:</strong> rispondete quasi allo stesso modo ovunque, anche sui temi più seri.</li><li><strong>Dall'83 al 91%, una compatibilità eccellente:</strong> resta qualche punto che non vedete allo stesso modo.</li><li><strong>Dal 73 all'82%, un'ottima compatibilità:</strong> andate nella stessa direzione sui grandi temi.</li><li><strong>Dal 62 al 72%, una compatibilità da coltivare:</strong> punti in comune reali e compromessi da scegliere insieme.</li><li><strong>Dal 50 al 61%, temi da mettere sul tavolo:</strong> diversi temi importanti vi separano.</li><li><strong>Meno del 50%, percorsi diversi:</strong> non volete la stessa cosa su quello che conta di più.</li></ul>",
     "p2": "Ricordate: un test non sostituisce una vera conversazione. Il modo migliore di usare il risultato è parlarne insieme."
   },
   "seo": {
     "howTitle": "Come fare il test di compatibilità amorosa in 4 passi",
     "step1Title": "Inserite i vostri nomi",
     "step1Text": "Aggiungete entrambi i nomi per personalizzare il test.",
-    "step2Title": "Rispondete a turno",
-    "step2Text": "Le stesse 20 domande vi vengono poste a turno, e ognuno risponde con sincerità.",
+    "step2Title": "Rispondete sullo stesso schermo",
+    "step2Text": "Uno tocca la risposta a sinistra, l'altro a destra. Dopo dieci domande arriva un primo punteggio.",
     "step3Title": "Confrontiamo le risposte",
-    "step3Text": "Ogni risposta identica rivela un punto di allineamento tra voi.",
+    "step3Text": "Le vostre risposte danno un punteggio per tema, e i temi importanti pesano di più.",
     "step4Title": "Scoprite la percentuale",
     "step4Text": "Ottenete la vostra percentuale di compatibilità, un verdetto e spunti di dialogo.",
     "faqTitle": "FAQ: Test di Compatibilità Amorosa"
@@ -75,9 +75,9 @@
     "faq1Q": "Che cos'è la compatibilità amorosa?",
     "faq1A": "È il grado di allineamento tra due partner sui fondamentali di una vita di coppia: valori, progetti, denaro, stile di vita, comunicazione e intimità. Si distingue dall'attrazione, che è immediata, mentre la compatibilità si misura nel tempo.",
     "faq2Q": "Come si calcola la percentuale di compatibilità?",
-    "faq2A": "Ognuno risponde alle stesse 20 domande. Il test confronta le risposte: la vostra percentuale di compatibilità è la quota di risposte identiche, cioè i punti in cui siete allineati.",
+    "faq2A": "Il test confronta le vostre risposte, domanda per domanda. Due risposte uguali contano per intero, due vicine circa la metà, due opposte zero. E ogni domanda ha un peso da 1 a 5: i figli e la fedeltà pesano cinque volte più delle vacanze o degli animali.",
     "faq3Q": "Bisogna essere in due per fare il test?",
-    "faq3A": "Sì, è un test di coppia: entrambi rispondete a turno sullo stesso dispositivo. È il confronto delle vostre risposte a dare la percentuale di compatibilità.",
+    "faq3A": "Sì, è un test per due: rispondete sullo stesso schermo, ognuno dal suo lato, o ognuno sul suo telefono con la modalità a distanza. Il confronto delle vostre risposte dà la percentuale di compatibilità.",
     "faq4Q": "Qual è la differenza con il test di compatibilità per nomi e segni zodiacali?",
     "faq4A": "Il calcolo con i nomi e i segni zodiacali è un gioco basato su numerologia e astrologia. Questo è un vero questionario di coppia che misura il vostro allineamento reale su valori, progetti e quotidiano.",
     "faq5Q": "Una percentuale di compatibilità bassa significa che dovremmo lasciarci?",

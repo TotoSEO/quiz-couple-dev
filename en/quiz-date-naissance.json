@@ -44,7 +44,7 @@
     "dateAffichee": "{{mois}} {{j}}, {{a}}",
     "lancer": "Calculate our compatibility",
     "erreur": "One of the two dates does not exist. Check the day and month you picked.",
-    "aide": "The day and month give the star sign, the year gives the Chinese sign, and all three together give the life path."
+    "aide": "It gives your star signs, Chinese signs and life paths."
   },
   "signes": {
     "belier": "Aries ♈",

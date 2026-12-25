@@ -28,8 +28,8 @@
           "desc": "The game addresses each of you by name for the whole round."
         },
         {
-          "title": "Answer one after the other",
-          "desc": "One of you answers the 20 questions, hands the phone over, and the other answers the same ones, without seeing the first set of answers."
+          "title": "Answer the same question",
+          "desc": "It shows up once for both of you: one taps an answer on the left, the other on the right. You know right away if it's something you share."
         },
         {
           "title": "Compare",
@@ -93,7 +93,7 @@
     "faq": [
       {
         "q": "How does the common points test work?",
-        "a": "You enter your two names, then each of you answers the same 20 questions, one after the other, without seeing the other's answers. The game counts identical answers and gives you your score. The 20 questions are drawn at random from 153, so every round changes."
+        "a": "You enter your two names, then each question shows up once for both of you: you each tap your answer on your side of the screen. The game counts identical answers and gives you a first score after ten questions, then the full score after twenty. The questions are drawn at random from 153, so every round changes."
       },
       {
         "q": "Do you need a lot in common to be compatible?",

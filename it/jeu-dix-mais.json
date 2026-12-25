@@ -6,7 +6,7 @@
     "badge": "Gioco a due • 60 carte",
     "title": "È un 10, ma...: il gioco da fare in coppia",
     "titleHighlight": "È un 10, ma...",
-    "description": "Una persona perfetta e un difetto. Ognuno dà il suo nuovo voto da 0 a 10, poi confrontate. 60 carte da giocare in segreto, faccia a faccia o a distanza."
+    "description": "Una persona perfetta, un difetto. Ognuno dà il suo nuovo voto da 0 a 10, poi confrontate. 60 carte da giocare su un solo telefono o a distanza."
   },
   "section1": {
     "title": "Cos'è «È un 10, ma...»?",
@@ -16,13 +16,13 @@
   },
   "section2": {
     "title": "Come si gioca",
-    "intro": "Ecco come funziona il nostro gioco qui sopra. Prima di cominciare scegliete tre cose: chi è il 10 (un uomo, una donna o a caso da una carta all'altra), quante carte (15, 30 o tutte e 60) e come volete giocare.",
-    "modeSecretEmoji": "🤫",
-    "modeSecretTitre": "In segreto",
-    "modeSecretTexte": "Ognuno vota per conto suo, senza vedere il voto dell'altro. Il telefono passa di mano in mano e, quando avete votato tutti e due, i due voti compaiono insieme. È la versione più sincera, perché nessuno può adeguarsi all'altro.",
-    "modeFaceEmoji": "👀",
-    "modeFaceTitre": "Faccia a faccia",
-    "modeFaceTexte": "I due voti si danno sullo stesso schermo, una fila a testa. È più veloce e non c'è niente da nascondere: vedete arrivare il voto dell'altro e la discussione parte subito.",
+    "intro": "Ecco come funziona il nostro gioco qui sopra. Inserite i vostri due nomi e dite chi è il 10: un uomo, una donna, o a caso da una carta all'altra.",
+    "modeSecretEmoji": "🎚️",
+    "modeSecretTitre": "Su un solo telefono",
+    "modeSecretTexte": "Ognuno ha il suo personaggio e lo fa scorrere da 0 a 10 fino al voto. La faccia cambia con il voto: con 2 tiene il broncio, con 9 ha gli occhi a cuore. Potete votare insieme, senza aspettarvi.",
+    "modeFaceEmoji": "🔟",
+    "modeFaceTitre": "A gruppi di dieci",
+    "modeFaceTexte": "Ogni dieci carte il gioco fa il punto: su quante eravate d'accordo. Potete fermarvi lì o prenderne altre dieci, fino a 30.",
     "modeDistanceEmoji": "📱",
     "modeDistanceTitre": "A distanza",
     "modeDistanceTexte": "Ognuno gioca sul proprio telefono. Uno crea la partita e manda il codice o il link all'altro, votate ognuno dalla propria parte e i due voti compaiono su entrambi gli schermi. Comodo durante una videochiamata o quando vivete lontani.",
@@ -103,7 +103,7 @@
     "q2": "Si può giocare in più di due?",
     "a2": "Il gioco online conta i voti di due persone. Tra amici, però, niente vi impedisce di leggere le carte ad alta voce e dare i vostri voti a turno, funziona benissimo a una festa.",
     "q3": "Quanto dura una partita?",
-    "a3": "Una decina di minuti per 15 carte faccia a faccia, un po' di più in segreto perché il telefono passa di mano in mano. Tutte e 60 le carte riempiono una serata intera, soprattutto se discutete ogni voto.",
+    "a3": "Contate tre o quattro minuti per le prime dieci carte. Una partita arriva a 30 carte, e può durare molto di più se discutete ogni voto!",
     "q4": "Perché scegliere tra un uomo e una donna?",
     "a4": "Le carte sono scritte per tutti e due. In base a quello che scegliete, la carta dice «Lui è un 10, ma...» o «Lei è un 10, ma...». A caso, cambia da una carta all'altra, ed è spesso divertente vedere se il voto cambia a seconda che sia un uomo o una donna.",
     "q5": "I nostri voti vengono salvati?",

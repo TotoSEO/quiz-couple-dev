@@ -11,7 +11,7 @@
     "title": "Cómo funciona este quiz",
     "intro": "Es un quiz de personalidad disfrazado para Halloween. No intenta saber si eres peligroso, mira rasgos de carácter muy corrientes, el encanto, la paciencia, la soledad, el gusto por los enigmas, la necesidad de controlarlo todo, a través de situaciones de una noche de Halloween. Y los exagera hasta la caricatura.",
     "p1": "Las preguntas son escenas. Por ejemplo: «Un inspector llama a tu puerta y hace preguntas sobre el barrio.» o «El cementerio, a medianoche, por una apuesta.». Cada respuesta pesa sobre uno o dos de los ocho retratos del quiz, y gana el retrato que ha recibido más puntos.",
-    "p2": "Solo/a, respondes a las quince preguntas y descubres tu retrato, con los tres rasgos que más destacan en tus respuestas. En pareja, el primero responde a toda la serie, pasa el móvil, y el segundo responde a su vez sin ver las respuestas del primero. Los dos retratos aparecen después uno al lado del otro, con el número de respuestas idénticas.",
+    "p2": "Solo/a, respondes a las quince preguntas y descubres tu retrato, con los tres rasgos que más destacan en tus respuestas. En pareja, os sale la misma pregunta a los dos y cada uno toca su respuesta en su lado de la pantalla. Los dos retratos aparecen después uno al lado del otro, con el número de respuestas idénticas.",
     "p3": "Si no estáis en el mismo sitio, el modo a distancia permite responder cada uno en su móvil: una persona crea la partida, la otra se une con el código, y veis vuestras dos respuestas después de cada pregunta."
   },
   "section2": {
@@ -49,7 +49,7 @@
     "faq1Q": "¿El quiz está hecho para tomárselo en serio?",
     "faq1A": "No. Es un juego de Halloween. Mide rasgos de carácter corrientes (el encanto, la paciencia, la curiosidad, la rabia) y los asocia a un retrato muy caricaturesco. Nadie es peligroso porque le salga el Zodiaco.",
     "faq2Q": "¿Se puede hacer en pareja?",
-    "faq2A": "Sí. El primero responde a toda la serie y luego pasa el móvil al segundo. Los dos retratos aparecen al final. Y si no estáis juntos, el modo a distancia permite jugar cada uno en su móvil.",
+    "faq2A": "Sí. En pareja, os sale la misma pregunta a los dos y cada uno toca su respuesta en su lado de la pantalla. Los dos retratos aparecen al final. Y si no estáis juntos, el modo a distancia permite jugar cada uno en su móvil.",
     "faq3Q": "¿Cómo se calcula el resultado?",
     "faq3A": "Cada respuesta da uno o dos puntos a uno o dos de los ocho retratos. Al final, cada retrato se compara con el máximo que podía recibir, y el que tiene el porcentaje más alto gana. Los tres rasgos más presentes aparecen en barras debajo del resultado.",
     "faq4Q": "¿Por qué estos ocho asesinos y no otros?",

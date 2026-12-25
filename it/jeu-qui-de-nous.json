@@ -6,7 +6,7 @@
     "badge": "In due, con un solo telefono",
     "title": "Chi di noi due? Il gioco del voto segreto",
     "titleHighlight": "voto segreto",
-    "description": "Due modi di giocare: ognuno vota di nascosto e si svela insieme, oppure indicate qualcuno insieme, ad alta voce. In entrambi i casi scoprite quanto vi vedete allo stesso modo."
+    "description": "Una domanda, due voti, e la prima risposta resta nascosta fino alla seconda. Scoprite quanto vi vedete allo stesso modo."
   },
   "section1": {
     "title": "Un gioco sciocco, eppure",
@@ -20,13 +20,13 @@
     "intro": "Niente di complicato, ma i quattro punti qui sotto fanno tutta la differenza.",
     "etape1Titre": "Prima i vostri nomi",
     "etape1Texte": "Il gioco li usa ovunque: sui pulsanti, nella rivelazione, nel punteggio finale. Molto più vivo di «giocatore 1» e «giocatore 2».",
-    "etape2Titre": "Poi il vostro modo di giocare",
-    "etape2Texte": "Ognuno vota di nascosto e poi si discute, oppure indicate qualcuno insieme ad alta voce. Il primo modo dura di più e fa nascere più discussioni; il secondo va il doppio più veloce.",
-    "etape3Titre": "Il voto",
-    "etape3Texte": "Appare la domanda e scegliete chi di voi due descrive meglio. In modalità segreta vi passate il telefono e l'altro non deve guardare. E se la domanda non vi riguarda, «non lo sappiamo» c'è sempre.",
-    "etape4Titre": "Rivelazione, e fine della discussione",
-    "etape4Texte": "Le due carte si girano insieme. Stessa risposta: un punto. Risposte diverse: il gioco chiede se la discussione ha funzionato e, in tal caso, su quale nome.",
-    "apres": "Alla fine ottenete una percentuale di armonia, la vostra serie migliore di accordi, le discussioni che avete deciso e l'elenco delle domande rimaste in sospeso. Quell'elenco, sinceramente, è la parte migliore del gioco."
+    "etape2Titre": "Il voto, sullo stesso schermo",
+    "etape2Texte": "La domanda compare una volta sola e ognuno ha le sue bolle: uno a sinistra, l'altro a destra. Toccate il nome della persona che descrive meglio.",
+    "etape3Titre": "Il primo voto resta nascosto",
+    "etape3Texte": "Chi vota per primo vede un cuore al posto della sua risposta: l'altro non sa cosa ha scelto. E se la domanda non vi dice niente, «Non lo so» c'è sempre.",
+    "etape4Titre": "La rivelazione",
+    "etape4Texte": "Appena l'altro ha votato, le due risposte compaiono insieme. Stesso nome: un punto di armonia. Nomi diversi: tocca a voi spiegarvi!",
+    "apres": "Dopo dieci domande avete già una percentuale di armonia, e potete continuare fino a venti. Il risultato conserva anche la vostra serie migliore e l'elenco delle domande su cui non eravate d'accordo. Quell'elenco è la parte migliore del gioco."
   },
   "section3": {
     "title": "Le domande del chi di noi due, in quattro famiglie",
@@ -50,13 +50,13 @@
   "faq": {
     "title": "Le domande che ci fate",
     "q1": "In quanti bisogna essere?",
-    "a1": "In due, con un solo telefono. Il gioco è pensato per passarsi lo schermo, non per giocare ognuno per conto proprio.",
+    "a1": "In due. Su un solo telefono, ognuno ha le sue bolle dal suo lato dello schermo. E se non siete insieme, attivate prima di iniziare l'opzione per giocare ognuno sul suo telefono.",
     "q2": "Quanto dura una partita?",
     "a2": "Quattro o cinque minuti per i dodici round… se non vi fermate a discutere a ogni disaccordo. Cosa che capita spesso.",
     "q3": "È gratis? Serve un account?",
     "a3": "Gratis e senza registrazione. Aprite la pagina, scrivete i vostri nomi e giocate. Non viene salvato nulla.",
     "q4": "Si può rigiocare più volte?",
-    "a4": "Sì. I dodici round sono estratti a caso tra ottanta domande, quindi due partite di fila non si somigliano. E potete cambiare modo di giocare tra una partita e l'altra.",
+    "a4": "Sì. Le domande sono estratte a caso tra ottanta, venti al massimo per partita, quindi due partite di fila non si somigliano.",
     "q5": "E se non siamo d'accordo su niente?",
     "a5": "È lo scenario migliore, davvero. Alla fine il gioco vi ripropone l'elenco delle domande contestate, ed è esattamente il tipo di conversazione che da soli non si comincia mai.",
     "q6": "Va bene per una coppia appena nata?",

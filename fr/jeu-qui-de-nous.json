@@ -6,7 +6,7 @@
     "badge": "À deux, sur un seul téléphone",
     "title": "Qui de nous deux ? Le jeu du vote secret",
     "titleHighlight": "vote secret",
-    "description": "Deux façons de jouer : chacun vote en cachette et on révèle en même temps, ou vous désignez quelqu'un ensemble à voix haute. Dans les deux cas, on découvre à quel point vous vous voyez pareil."
+    "description": "Une question, deux votes, et la première réponse reste cachée jusqu'à la seconde. Vous découvrez à quel point vous vous voyez pareil."
   },
   "section1": {
     "title": "Un jeu tout bête, et pourtant",
@@ -20,13 +20,13 @@
     "intro": "Rien de compliqué, mais les quatre points ci-dessous font toute la différence.",
     "etape1Titre": "Vos prénoms d'abord",
     "etape1Texte": "Le jeu les utilise partout : sur les boutons, dans la révélation, dans le score final. C'est nettement plus vivant que « joueur 1 » et « joueur 2 ».",
-    "etape2Titre": "Puis votre façon de jouer",
-    "etape2Texte": "Chacun vote en cachette et vous débattez ensuite, ou vous désignez quelqu'un ensemble à voix haute. Le premier mode dure plus longtemps et provoque plus de discussions ; le second va deux fois plus vite.",
-    "etape3Titre": "Le vote",
-    "etape3Texte": "La question s'affiche, vous choisissez qui de vous deux elle décrit le mieux. En mode secret, on se passe le téléphone et l'autre ne doit pas regarder. Et si la question ne vous parle pas, « on ne sait pas » est toujours là.",
-    "etape4Titre": "Révélation, et fin du débat",
-    "etape4Texte": "Les deux cartes se retournent en même temps. Même réponse : un point. Réponses différentes : le jeu vous demande si le débat a abouti, et si oui, sur quel nom.",
-    "apres": "À la fin, vous récupérez un pourcentage d'harmonie, votre meilleure série d'accords, les débats que vous avez tranchés, et la liste des questions restées en suspens. Cette liste, franchement, c'est le meilleur du jeu."
+    "etape2Titre": "Le vote, sur le même écran",
+    "etape2Texte": "La question s'affiche une fois, et chacun a ses bulles : les siennes à gauche, celles de l'autre à droite. Vous touchez le prénom de celui qu'elle décrit le mieux.",
+    "etape3Titre": "Le premier vote reste caché",
+    "etape3Texte": "Celui qui vote en premier voit un cœur s'afficher à la place de sa réponse : l'autre ne sait pas ce qu'il a mis. Et si la question ne vous parle pas, « Je ne sais pas » est toujours là.",
+    "etape4Titre": "Révélation",
+    "etape4Texte": "Dès que l'autre a voté, les deux réponses apparaissent en même temps. Même prénom : un point d'harmonie. Prénoms différents : à vous de vous expliquer !",
+    "apres": "Au bout de dix questions, vous avez déjà un pourcentage d'harmonie, et vous pouvez continuer jusqu'à vingt. Le résultat garde aussi votre meilleure série d'accords et la liste des questions où vous n'étiez pas d'accord. Cette liste, c'est le meilleur du jeu."
   },
   "section3": {
     "title": "Les questions du qui de nous deux, en quatre familles",
@@ -50,13 +50,13 @@
   "faq": {
     "title": "Les questions qu'on nous pose",
     "q1": "Il faut être combien pour jouer ?",
-    "a1": "Deux, et un seul téléphone. Le jeu est pensé pour se passer l'écran, pas pour jouer chacun dans son coin.",
+    "a1": "Deux. Sur un seul téléphone, chacun a ses bulles de son côté de l'écran. Et si vous n'êtes pas ensemble, activez « Chacun sur son téléphone » avant de commencer.",
     "q2": "Combien de temps dure une partie ?",
     "a2": "Quatre à cinq minutes pour les douze manches… si vous ne vous arrêtez pas pour débattre à chaque désaccord. Ce qui arrive souvent.",
     "q3": "C'est gratuit ? Il faut créer un compte ?",
     "a3": "Gratuit, et sans inscription. Vous ouvrez la page, vous entrez vos prénoms, vous jouez. Rien n'est enregistré.",
     "q4": "On peut y rejouer plusieurs fois ?",
-    "a4": "Oui. Les douze manches sont tirées au hasard parmi quatre-vingts questions, donc deux parties d'affilée ne se ressemblent pas. Et vous pouvez changer de façon de jouer entre deux parties.",
+    "a4": "Oui. Les questions sont tirées au hasard parmi quatre-vingts, vingt par partie au maximum. Deux parties d'affilée ne se ressemblent pas.",
     "q5": "Et si on n'est d'accord sur rien ?",
     "a5": "C'est le meilleur scénario, en vrai. Le jeu vous ressort la liste des questions litigieuses à la fin, et c'est exactement le genre de conversation qu'on ne lance jamais tout seul.",
     "q6": "Ça marche pour un couple qui vient de se rencontrer ?",

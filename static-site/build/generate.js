@@ -20,7 +20,7 @@ import {
   getArticlePath, getArticleUrl, getArticleAlternates,
   estPageJouable, genrePageJouable, pagePublicitaire, adsensePour, BALISE_BLOQUEUR, BILAN_OUVERT, bilanOuvertPour, BILAN_ENTREES, CAPTURE_PAGES, PORTE_EMAIL, PREUVES_MIN, VENDEUR, moyensPaiementPour, ROUTES_JEUX,
 } from './config.js';
-import { saisonActive, saisonQuizActive, LIVRE, livreNoelActif, LIVRE_APRES_RESULTAT } from './config.js';
+import { DUREES, saisonActive, saisonQuizActive, LIVRE, livreNoelActif, LIVRE_APRES_RESULTAT } from './config.js';
 import { createT, createTgd, loadTranslations } from './i18n.js';
 // Le « 100 » dessiné du livre (tracés tirés de Fredoka Bold), le même que sur
 // sa couverture : la page du livre le reprend dans son titre.
@@ -1067,7 +1067,7 @@ const GD_QUESTION_PREFIXES = {
   knowledge: ['knowledge'], amoureux: ['amoureux'], marrant: ['marrant'],
   most: ['most'], parentalite: ['parentalite'], emmenager: ['emmenager'],
   'ame-soeur': ['ameSoeur'],
-  jalousie1: ['jalousie1'], jalousie2: ['jalousie2'],
+  jalousie: ['jalousie1'], jalousie1: ['jalousie1'], jalousie2: ['jalousie2'],
   genant: ['genant'], 'vrai-faux': ['vraifaux'],
   attachement: ['attachement'], confiance: ['confiance'],
   infidelite: ['infidelite'], 'fin-couple': ['finCouple'], 'amour-amitie': ['amourAmitie'],
@@ -1389,6 +1389,129 @@ function pointDuBandeau(html) {
     if (pile.length < profondeur) return finP >= 0 ? finP : finNav;
   }
   return -1;
+}
+
+// ── Le test juste sous le titre (24 décembre 2026) ──────────────────────
+// Thomas : « maximiser le taux de complétion ». Sur un téléphone, le test
+// commençait entre 735 et 1 570 px du haut : le titre, un long texte et une
+// photo passaient avant lui (docs/jouabilite/REFONTE.md). Chaque page jouable
+// montre maintenant son titre, le bandeau des parties, puis le test ; le texte
+// de présentation vient après, et la photo est dans l'écran de départ. Les
+// gabarits (il y en a trente) gardent leur ordre d'avant : c'est ici, sur la
+// page finie, que le test remonte. Rend le HTML inchangé quand la page n'a pas
+// la forme attendue (déjà en tête, comme les outils, ou sans #quiz-engine).
+function finElement(html, debut) {
+  const pile = [];
+  RE_BALISE.lastIndex = debut;
+  let m;
+  while ((m = RE_BALISE.exec(html))) {
+    if (!m[3]) { if (!pile.length && m.index === debut) return m.index + m[0].length; continue; }
+    const nom = m[3].toLowerCase();
+    if (m[2] !== '/') {
+      if (!BALISES_VIDES.has(nom) && m[5] !== '/') pile.push(nom);
+    } else {
+      const i = pile.lastIndexOf(nom);
+      if (i >= 0) pile.length = i;
+    }
+    if (!pile.length) return m.index + m[0].length;
+  }
+  return -1;
+}
+// Les éléments posés directement dans [debut, fin[ : { nom, debut, fin, ouvre },
+// `ouvre` étant la fin de la balise ouvrante.
+function enfantsDe(html, debut, fin) {
+  const liste = [];
+  let i = debut;
+  while (i < fin) {
+    RE_BALISE.lastIndex = i;
+    const m = RE_BALISE.exec(html);
+    if (!m || m.index >= fin) break;
+    if (m[3] && m[2] === '/') break;
+    const f = finElement(html, m.index);
+    if (f < 0) break;
+    const nom = m[3] ? m[3].toLowerCase() : (m[1] || 'commentaire');
+    liste.push({ nom, debut: m.index, fin: f, ouvre: m[3] ? m.index + m[0].length : m.index });
+    i = f;
+  }
+  return liste;
+}
+// Les images de tête dessinées avec les deux personnages (reseaux/charte) :
+// l'écran de départ n'en pose pas deux de plus par-dessus.
+const IMAGES_A_PERSONNAGES = new Set(['red-flag-loupe', 'therapie-couple-canape', 'cavaliers-dispute', 'gaslighting-lampe', 'situationship-banc', 'culotte-jean-tire']);
+const insecFr = (t) => t.replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
+// Le bloc du test : le moteur commun, ou celui d'un jeu qui a le sien (son
+// contenu ne change pas, seule sa place change).
+const BLOCS_DU_TEST = ['quiz-engine', 'soiree-app', 'pm-outil', 'mg-outil'];
+const blocDuTest = (html) => BLOCS_DU_TEST.find((id) => html.includes(`id="${id}"`));
+function testEnTete(html, squelette, attributs) {
+  const idBloc = blocDuTest(html);
+  const moteur = html.indexOf(`id="${idBloc}"`);
+  const nav = html.indexOf('<nav class="breadcrumb');
+  const main = html.indexOf('<main');
+  if (moteur < 0 || nav < 0 || main < 0) return { html, fait: false };
+  const debutMoteur = html.lastIndexOf('<', moteur);
+  const ouvreMain = html.indexOf('>', main) + 1;
+  const finMain = html.indexOf('</main>', main);
+  const contient = (e, i) => e.debut <= i && i < e.fin;
+  // Le bloc qui contient à la fois le titre et le test, puis ses enfants.
+  let blocs = enfantsDe(html, ouvreMain, finMain);
+  for (let garde = 0; garde < 4; garde++) {
+    const h = blocs.find((e) => contient(e, nav)), q = blocs.find((e) => contient(e, debutMoteur));
+    if (!h || !q) return { html, fait: false };
+    if (h !== q) break;
+    blocs = enfantsDe(html, h.ouvre, h.fin);
+  }
+  const hero = blocs.find((e) => contient(e, nav));
+  const jeu = blocs.find((e) => contient(e, debutMoteur));
+  if (!hero || !jeu || hero === jeu || jeu.debut < hero.fin) return { html, fait: false };
+
+  // Le chemin du bloc de tête jusqu'à celui du fil d'Ariane.
+  const chemin = [hero];
+  let enfants = enfantsDe(html, hero.ouvre, hero.fin);
+  while (!enfants.some((e) => e.debut === nav)) {
+    const suite = enfants.find((e) => contient(e, nav));
+    if (!suite) return { html, fait: false };
+    chemin.push(suite);
+    enfants = enfantsDe(html, suite.ouvre, suite.fin);
+  }
+  const h1 = enfants.find((e) => /<h1[\s>]/.test(html.slice(e.debut, e.fin)));
+  if (!h1) return { html, fait: false };
+  const extrait = (e) => html.slice(e.debut, e.fin);
+  const estPreuve = (e) => /^<div class="preuve"/.test(extrait(e));
+  const aJeter = (e) => /^<(figure class="quiz-hero-media|div class="quiz-saut-mobile)/.test(extrait(e))
+    || (e.nom === 'script' && extrait(e).includes('.quiz-saut-btn'));
+  const reste = enfants.filter((e) => e.debut >= h1.fin && !aJeter(e) && !estPreuve(e));
+  const preuve = enfants.find(estPreuve);
+  const bloc = chemin[chemin.length - 1];
+  // Ce qui suit le bloc du titre dans ses parents (l'introduction, la photo).
+  const apres = [];
+  for (let k = chemin.length - 2; k >= 0; k--) {
+    enfantsDe(html, chemin[k].ouvre, chemin[k].fin).filter((e) => e.debut >= chemin[k + 1].fin && !aJeter(e)).forEach((e) => apres.push(e));
+  }
+  const ferme = chemin.map((e) => `</${e.nom}>`).reverse().join('');
+  const ouvreHero = html.slice(hero.debut, hero.ouvre).replace(/class="/, 'class="tete-test ');
+  const tete = ouvreHero + html.slice(hero.ouvre, h1.fin) + (preuve ? extrait(preuve) : '') + ferme;
+  const texte = reste.map(extrait).join('') + apres.map(extrait).join('');
+  const suite = texte.replace(/<[^>]*>/g, '').trim()
+    ? `<section class="apres-test"><div class="container mx-auto px-4"><div class="mx-auto max-w-3xl">${texte}</div></div></section>` : '';
+
+  // Le test, avec l'affiche en attendant le moteur ; l'emplacement
+  // publicitaire qui le suit reste collé à lui.
+  const finMoteur = finElement(html, debutMoteur);
+  const ouvreMoteur = html.indexOf('>', moteur) + 1;
+  const ouvreJeu = html.slice(jeu.debut, jeu.ouvre);
+  const jeuOuvert = /class="/.test(ouvreJeu) ? ouvreJeu.replace(/class="/, 'class="moteur-tete ') : ouvreJeu.replace(/>$/, ' class="moteur-tete">');
+  const jeuHtml = idBloc === 'quiz-engine'
+    ? jeuOuvert + html.slice(jeu.ouvre, ouvreMoteur - 1) + attributs + '>' + squelette + '</div>' + html.slice(finMoteur, jeu.fin)
+    : jeuOuvert + html.slice(jeu.ouvre, jeu.fin);
+  const rang = blocs.indexOf(jeu);
+  let finJeu = jeu.fin, pub = '';
+  const suivant = blocs[rang + 1];
+  if (suivant && /class="pub[ "]/.test(extrait(suivant).slice(0, 400))) { pub = extrait(suivant); finJeu = suivant.fin; }
+  return {
+    fait: true,
+    html: html.slice(0, hero.debut) + tete + jeuHtml + pub + suite + html.slice(hero.fin, jeu.debut) + html.slice(finJeu),
+  };
 }
 
 async function fetchReviewStats() {
@@ -2375,6 +2498,21 @@ async function generatePage(routeKey, lang) {
       }
     }
 
+    // Le test juste sous le titre, avec son affiche (testEnTete).
+    if (data.pageJouable && blocDuTest(fullHtml)) {
+      const photo = data.featuredImage ? ` data-photo="${data.featuredImage}"${data.featuredImageSrcset ? ` data-photo-set="${data.featuredImageSrcset}"` : ''}` : '';
+      const duree = DUREES[routeKey] ? ` data-duree="${DUREES[routeKey]}"` : '';
+      // Ce que promet la page, la seule phrase de son écran de départ.
+      const brute = data.t(`common:promesses.${routeKey}`);
+      const promesse = brute && !brute.includes('promesses.') ? (lang === 'fr' ? insecFr(brute) : brute) : '';
+      const dessin = IMAGES_A_PERSONNAGES.has(path.basename(data.featuredImage || '', '.webp')) ? ' data-dessin="1"' : '';
+      const r = testEnTete(fullHtml, await renderTemplate('partials/quiz-loading', { ...data, promesse, dessin: !!dessin }), photo + duree + dessin + (promesse ? ` data-promesse="${escapeHtml(promesse)}"` : ''));
+      fullHtml = r.html;
+      if (r.fait) {
+        fullHtml = fullHtml.replace('imagesizes="(min-width: 1200px) 500px, (min-width: 552px) 520px, calc(100vw - 32px)"', 'imagesizes="(min-width: 768px) 340px, calc(100vw - 36px)"');
+      } else if (lang === 'fr') console.warn(`[affiche] ${routeKey} : le test n'a pas pu passer sous le titre`);
+    }
+
     // SEO: render the quiz questions as static HTML so JS-less crawlers see them
     fullHtml = injectStaticQuestions(fullHtml, data.tgd, lang);
     fullHtml = donneesStructureesSansGabarit(fullHtml);
@@ -3089,7 +3227,9 @@ async function copyJs() {
 
   console.log('[js] JS files copied to dist/js/');
 
-  // Minify JS files
+  // Minify JS files (jamais avec QC_BRUT, pour une page d'essai : une minute
+  // de moins).
+  if (process.env.QC_BRUT) return;
   const jsFiles = fs.readdirSync(destDir).filter(f => f.endsWith('.js'));
   let totalSaved = 0;
   for (const file of jsFiles) {
@@ -3712,6 +3852,26 @@ async function main() {
   await reprendCompteursPublies();
   await fetchPersonnesBilan();
   await fetchPreuvesAchats();
+
+  // Un essai de quelques pages : QC_SEULES=testCouple,quizCoquin (et
+  // QC_LANGUES=fr,de) ne refait que ces pages, les scripts, les styles et les
+  // textes, dans un dist/ déjà construit. Trois secondes au lieu de trois
+  // minutes ; jamais pour une mise en ligne.
+  const seules = (process.env.QC_SEULES || '').split(',').filter(Boolean);
+  if (seules.length) {
+    const langues = (process.env.QC_LANGUES || '').split(',').filter(Boolean);
+    copyStaticAssets();
+    copyCss();
+    await copyJs();
+    copyTranslationData();
+    for (const routeKey of seules) {
+      for (const lang of langues.length ? langues : LANGUAGES) {
+        const r = await generatePage(routeKey, lang);
+        if (r) console.log(`  ${r.success ? '✓' : '✗'} ${r.route}${r.error ? ' ' + r.error : ''}`);
+      }
+    }
+    return;
+  }
 
   // Clean dist
   if (fs.existsSync(DIST_DIR)) {

@@ -9,7 +9,7 @@
     "titleHighlight": "compatibles"
   },
   "seo": {
-    "intro": "Ce test se joue à deux, sur un téléphone. Chacun répond aux mêmes 20 questions dans son coin, et à la fin on compte les réponses identiques. C'est tout simple, et c'est justement ce qui le rend efficace : on ne peut pas tricher, on découvre ce que l'autre a répondu seulement une fois qu'on a répondu soi-même.",
+    "intro": "Ce test se joue à deux, sur un téléphone. Chaque question s'affiche pour vous deux, chacun répond de son côté de l'écran, et on compte les réponses identiques. C'est tout simple, et c'est justement ce qui le rend efficace : on ne peut pas tricher, on découvre ce que l'autre a répondu seulement une fois qu'on a répondu soi-même.",
     "s1": {
       "title": "Ce que les points communs font à un couple",
       "p1": "On va être honnête : personne ne reste avec quelqu'un parce qu'il aime aussi la montagne. Ce que les réponses identiques racontent, c'est autre chose. Quand vous répondez pareil à « qu'est-ce qui compte le plus, la famille ou la liberté ? », vous venez d'apprendre que vos deux vies tirent dans la même direction. Et ça, au quotidien, ça se sent partout : dans les décisions, dans les week-ends, dans ce qu'on se dispute et ce qu'on ne se dispute jamais.",
@@ -28,8 +28,8 @@
           "desc": "Le jeu s'adresse à chacun par son prénom pendant toute la partie."
         },
         {
-          "title": "Répondez chacun votre tour",
-          "desc": "L'un répond aux 20 questions, passe le téléphone, et l'autre répond aux mêmes, sans voir les premières réponses."
+          "title": "Répondez à la même question",
+          "desc": "Elle s'affiche une fois pour vous deux : l'un touche sa réponse à gauche, l'autre à droite. Vous savez tout de suite si c'est un point commun."
         },
         {
           "title": "Comparez",
@@ -93,7 +93,7 @@
     "faq": [
       {
         "q": "Comment fonctionne le test de points communs ?",
-        "a": "Vous entrez vos deux prénoms, puis chacun répond aux mêmes 20 questions, l'un après l'autre, sans voir les réponses de l'autre. Le jeu compte les réponses identiques et vous donne votre score. Les 20 questions sont tirées au hasard parmi 153, donc chaque partie change."
+        "a": "Vous entrez vos deux prénoms, puis chaque question s'affiche une fois pour vous deux : chacun touche sa réponse de son côté de l'écran. Le jeu compte les réponses identiques et vous donne un premier score au bout de dix questions, puis le score complet au bout de vingt. Les questions sont tirées au hasard parmi 153, donc chaque partie change."
       },
       {
         "q": "Faut-il beaucoup de points communs pour être compatibles ?",

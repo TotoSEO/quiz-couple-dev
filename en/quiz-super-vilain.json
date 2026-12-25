@@ -11,7 +11,7 @@
     "title": "How the quiz works",
     "intro": "It's a personality test, but with capes. The questions put you in the villain's shoes on Halloween night: how you enter the party, who your henchmen are, what your laugh sounds like, what you do when you lose.",
     "p1": "For example: 'Someone betrays you.' or 'A kid rings the bell: trick or treat.'. Each answer weighs on one or two of the quiz's eight villains. At the end, the villain with the most points wins, and the three traits that stand out most in your answers are shown as gauges.",
-    "p2": "Solo, you answer the fifteen questions and discover your villain. As a couple, the first player answers the whole series, passes the phone, and the second answers without seeing their answers. Both portraits show up side by side, with the number of identical answers.",
+    "p2": "Solo, you answer the fifteen questions and discover your villain. As a couple, you both see the same question and each tap your answer on your side of the screen. Both portraits show up side by side, with the number of identical answers.",
     "p3": "Remote mode lets you each play on your own phone: one person creates the game, the other joins with the code, and you see both answers after each question."
   },
   "section2": {
@@ -50,7 +50,7 @@
     "faq2Q": "How is the result calculated?",
     "faq2A": "Each answer gives one or two points to one or two villains. At the end, each villain is compared to the maximum it could receive, and the one with the highest percentage wins. The three most present traits show up under the result.",
     "faq3Q": "Can you take it as a couple?",
-    "faq3A": "Yes, taking turns on the same phone, or each on your own with remote mode. Both portraits show up side by side at the end.",
+    "faq3A": "Yes, on the same phone, each on your side of the screen, or each on your own with remote mode. Both portraits show up side by side at the end.",
     "faq4Q": "What's the difference with the supervillain duo quiz?",
     "faq4A": "Here, each of you gets your own villain. The duo quiz gives each of you a role (the brains, the chaos, the muscle, the charm, the shadow, the heart) and the famous duo those two roles form together. It's played as a couple only.",
     "faq5Q": "Are my answers saved?",

@@ -196,18 +196,12 @@
   },
   "moteur": {
     "noscript": "This test needs JavaScript to run. Turn it on and reload the page.",
-    "etape1": "Step 1 of 2",
-    "etape2": "Step 2 of 2",
-    "modes_titre": "Choose your purity test mode: as a couple or on your own?",
-    "modes_sous": "50 questions either way. The mode changes what gets scored.",
-    "mode_action": "Choose this mode",
     "mode_solo_nom": "Each on your own",
     "mode_solo_desc": "About you: your past, your skeletons.",
     "mode_couple_nom": "Together as a couple",
     "mode_couple_desc": "About the two of you: what you've done together.",
     "age_titre_solo": "Are you over 16?",
     "age_titre_couple": "Are you both over 16?",
-    "age_sous": "Your answer only changes which questions get asked. The all-audiences version drops everything about explicit sex and drugs, and keeps lies, family, nights out and secrets.",
     "age_oui": "Yes, 16 or over",
     "age_oui_sous": "Full version, unfiltered",
     "age_non": "No, under 16",
@@ -263,7 +257,11 @@
     "changer_mode": "← Change mode",
     "erreur_titre": "The questions didn't load",
     "numero": "No. {n}",
-    "cat_detail": "{pts} of {max} points"
+    "cat_detail": "{pts} of {max} points",
+    "modes_court": "50 questions, one score. Where do you stand?",
+    "mitemps": "Halfway there!",
+    "mitemps_texte": "points so far. Only {n} questions left before the verdict!",
+    "mitemps_suite": "Keep going"
   },
   "meta": {
     "titre": "Purity Test: 50 Questions, Solo or as a Couple | Free",

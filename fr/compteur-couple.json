@@ -9,7 +9,7 @@
   "form": {
     "titre": "Votre compteur",
     "dateTitre": "Le jour où tout a commencé",
-    "dateAide": "Le premier baiser, le premier rendez-vous ou le jour où vous vous êtes dit « on est ensemble » : prenez la date que vous fêtez déjà, ou celle qui compte pour vous deux.",
+    "dateAide": "Premier baiser, premier rendez-vous... la date que vous fêtez.",
     "jour": "Jour",
     "moisLabel": "Mois",
     "annee": "Année",
@@ -58,7 +58,7 @@
     "prenom1Ex": "Ex : Thomas",
     "prenom2Ex": "Ex : Elisa",
     "lancer": "Compter nos jours ensemble",
-    "aide": "Le compteur se met à jour tout seul chaque jour. Ajoutez la page à vos favoris ou copiez le lien pour le retrouver.",
+    "aide": "Le compteur se met à jour tout seul chaque jour.",
     "erreurVide": "Choisissez le jour, le mois et l'année de votre début.",
     "erreur": "Cette date n'existe pas. Vérifiez le jour et le mois.",
     "erreurFutur": "Cette date est encore devant vous. Le compteur compte les jours déjà passés à deux."

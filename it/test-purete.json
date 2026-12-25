@@ -196,18 +196,12 @@
   },
   "moteur": {
     "noscript": "Questo test ha bisogno di JavaScript per funzionare. Attivatelo e ricaricate la pagina.",
-    "etape1": "Passo 1 di 2",
-    "etape2": "Passo 2 di 2",
-    "modes_titre": "Scegliete la modalità del test di purezza: in coppia o da soli?",
-    "modes_sous": "50 domande in entrambi i casi. La modalità cambia cosa viene valutato.",
-    "mode_action": "Scegli questa modalità",
     "mode_solo_nom": "Ognuno per conto suo",
     "mode_solo_desc": "Su di te: il tuo passato, i tuoi scheletri.",
     "mode_couple_nom": "In due, come coppia",
     "mode_couple_desc": "Su voi due: quello che avete fatto insieme.",
     "age_titre_solo": "Hai più di 16 anni?",
     "age_titre_couple": "Avete più di 16 anni?",
-    "age_sous": "La risposta cambia solo le domande poste. La versione per tutti toglie tutto quello che riguarda il sesso esplicito e le droghe, e tiene le bugie, la famiglia, le serate e i segreti.",
     "age_oui": "Sì, 16 anni o più",
     "age_oui_sous": "Versione completa, senza filtri",
     "age_non": "No, meno di 16 anni",
@@ -263,7 +257,11 @@
     "changer_mode": "← Cambia modalità",
     "erreur_titre": "Le domande non si sono caricate",
     "numero": "N. {n}",
-    "cat_detail": "{pts} punti su {max}"
+    "cat_detail": "{pts} punti su {max}",
+    "modes_court": "50 domande, un punteggio. E tu a che punto sei?",
+    "mitemps": "Già a metà!",
+    "mitemps_texte": "punti per ora. Mancano {n} domande al verdetto!",
+    "mitemps_suite": "Continua"
   },
   "meta": {
     "titre": "Test di purezza: 50 domande, da soli o in coppia | Gratis",

@@ -6,7 +6,7 @@
     "badge": "Game for two • 60 cards",
     "title": "The “He's a 10 but...” game for couples",
     "titleHighlight": "He's a 10 but...",
-    "description": "A perfect person with one flaw. You each give your new rating from 0 to 10, then compare. 60 cards, with “he's a 10 but”, “she's a 10 but” or a mix of both."
+    "description": "A perfect person, one flaw. You each give a new score from 0 to 10, then you compare. 60 cards to play on one phone or long distance."
   },
   "section1": {
     "title": "What is “He's a 10 but...”?",
@@ -16,13 +16,13 @@
   },
   "section2": {
     "title": "How to play",
-    "intro": "Here's how our game above works. Before you start, you pick three things: who the 10 is (a man, a woman, or a mix from one card to the next), how many cards (15, 30 or all 60), and how you want to play.",
-    "modeSecretEmoji": "🤫",
-    "modeSecretTitre": "In secret",
-    "modeSecretTexte": "Each of you rates the card without seeing the other's rating. The phone goes back and forth, and once you've both rated, the two ratings appear at the same time. It's the most honest version, since nobody can just copy the other.",
-    "modeFaceEmoji": "👀",
-    "modeFaceTitre": "Face to face",
-    "modeFaceTexte": "You both rate on the same screen, one row each. It's quicker and there's nothing to hide: you see the other rating come in, and the discussion starts right away.",
+    "intro": "Here's how the game above works. You enter your two names and say who the 10 is: a man, a woman, or a random pick on each card.",
+    "modeSecretEmoji": "🎚️",
+    "modeSecretTitre": "On one phone",
+    "modeSecretTexte": "You each have a character and slide it from 0 to 10 until you reach your score. Its face changes with the score: it sulks at 2 and has heart eyes at 9. You can both score at the same time, no need to wait.",
+    "modeFaceEmoji": "🔟",
+    "modeFaceTitre": "Ten cards at a time",
+    "modeFaceTexte": "Every ten cards the game sums things up: how many cards you agreed on. You can stop there or take ten more, up to 30.",
     "modeDistanceEmoji": "📱",
     "modeDistanceTitre": "Long distance",
     "modeDistanceTexte": "Each of you plays on your own phone. One of you creates the game and sends the code or link to the other, you each rate on your own side, and both ratings show up on both screens. Handy on a video call, or when you live far apart.",
@@ -103,7 +103,7 @@
     "q2": "Can more than two people play?",
     "a2": "The online game keeps track of two people's ratings. With friends, nothing stops you from reading the cards out loud and giving your ratings one after the other, it works really well at a party.",
     "q3": "How long does a game take?",
-    "a3": "About ten minutes for 15 cards face to face, a bit longer in secret since the phone goes back and forth. All 60 cards is more like a whole evening, especially if you argue over every rating.",
+    "a3": "Allow three or four minutes for the first ten cards. A game goes up to 30 cards, and it can last much longer if you argue over every score!",
     "q4": "Why choose between a man and a woman?",
     "a4": "The cards are written for both. Depending on what you choose, the card says “He's a 10 but he...” or “She's a 10 but she...”. With “mix it up”, it changes from one card to the next, and it's often funny to see whether the rating moves depending on who the 10 is.",
     "q5": "Are our ratings saved?",

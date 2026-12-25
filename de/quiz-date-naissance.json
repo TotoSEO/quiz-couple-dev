@@ -44,7 +44,7 @@
     "dateAffichee": "{{j}}. {{mois}} {{a}}",
     "lancer": "Unsere Übereinstimmung berechnen",
     "erreur": "Eines der beiden Daten gibt es nicht. Prüft den gewählten Tag und Monat.",
-    "aide": "Tag und Monat ergeben das Sternzeichen, das Jahr ergibt das chinesische Zeichen, und alle drei zusammen ergeben die Lebenszahl."
+    "aide": "Daraus ergeben sich Sternzeichen, chinesische Zeichen und Lebenszahlen."
   },
   "signes": {
     "belier": "Widder ♈",

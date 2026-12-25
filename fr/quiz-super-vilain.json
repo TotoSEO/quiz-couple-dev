@@ -11,7 +11,7 @@
     "title": "Comment marche le quiz",
     "intro": "C'est un test de personnalité, mais avec des capes. Les questions te mettent dans la peau du méchant un soir d'Halloween : comment tu entres dans la fête, qui sont tes sbires, à quoi ressemble ton rire, ce que tu fais quand tu perds.",
     "p1": "Par exemple : « Quelqu'un te trahit. » ou « Un enfant sonne : des bonbons ou un sort. ». Chaque réponse pèse sur un ou deux des huit vilains du quiz. À la fin, le vilain qui a reçu le plus de points l'emporte, et les trois traits qui ressortent le plus de tes réponses s'affichent en jauges.",
-    "p2": "Seul(e), tu réponds aux quinze questions et tu découvres ton vilain. À deux, le premier répond à toute la série, passe le téléphone, et le second répond sans voir ses réponses. Les deux portraits s'affichent côte à côte, avec le nombre de réponses identiques.",
+    "p2": "Seul(e), tu réponds aux quinze questions et tu découvres ton vilain. À deux, la même question s'affiche pour vous deux et chacun touche sa réponse de son côté de l'écran. Les deux portraits s'affichent côte à côte, avec le nombre de réponses identiques.",
     "p3": "Le mode à distance permet de jouer chacun sur son téléphone : une personne crée la partie, l'autre rejoint avec le code, et vous voyez vos deux réponses après chaque question."
   },
   "section2": {
@@ -50,7 +50,7 @@
     "faq2Q": "Comment le résultat est-il calculé ?",
     "faq2A": "Chaque réponse donne un ou deux points à un ou deux vilains. À la fin, chaque vilain est ramené au maximum qu'il pouvait recevoir, et celui qui a le pourcentage le plus haut l'emporte. Les trois traits les plus présents s'affichent sous le résultat.",
     "faq3Q": "Peut-on le faire à deux ?",
-    "faq3A": "Oui, chacun son tour sur le même téléphone, ou chacun sur le sien avec le mode à distance. Les deux portraits s'affichent côte à côte à la fin.",
+    "faq3A": "Oui, sur le même téléphone, chacun de son côté de l'écran, ou chacun sur le sien avec le mode à distance. Les deux portraits s'affichent côte à côte à la fin.",
     "faq4Q": "Quelle est la différence avec le quiz du duo de super-vilains ?",
     "faq4A": "Ici, chacun obtient son propre vilain. Le quiz du duo, lui, donne un rôle à chacun (le cerveau, le chaos, la force, le charme, l'ombre, le cœur) et le duo célèbre que ces deux rôles forment ensemble. Il se joue uniquement à deux.",
     "faq5Q": "Mes réponses sont-elles enregistrées ?",

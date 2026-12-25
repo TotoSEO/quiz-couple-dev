@@ -28,8 +28,8 @@
           "desc": "Het spel noemt ieder van jullie de hele ronde bij naam."
         },
         {
-          "title": "Antwoord na elkaar",
-          "desc": "De een beantwoordt de 20 vragen en geeft de telefoon door, de ander beantwoordt dezelfde vragen, zonder de eerste antwoorden te zien."
+          "title": "Beantwoord dezelfde vraag",
+          "desc": "Ze verschijnt één keer voor jullie allebei: de een tikt links, de ander rechts. Je weet meteen of het een overeenkomst is."
         },
         {
           "title": "Vergelijk",
@@ -93,7 +93,7 @@
     "faq": [
       {
         "q": "Hoe zie je met deze test hoeveel jullie gemeen hebben?",
-        "a": "Jullie vullen allebei je voornaam in, en daarna beantwoordt ieder dezelfde 20 vragen, na elkaar, zonder de antwoorden van de ander te zien. Het spel telt de gelijke antwoorden en geeft jullie je score. De 20 vragen worden willekeurig getrokken uit 153, dus elke ronde is anders."
+        "a": "Jullie vullen allebei je voornaam in, en daarna verschijnt elke vraag één keer voor jullie allebei: ieder tikt een antwoord aan op zijn eigen kant van het scherm. Het spel telt de gelijke antwoorden en geeft na tien vragen een eerste score, en na twintig de volledige. De vragen worden willekeurig getrokken uit 153, dus elke ronde is anders."
       },
       {
         "q": "Moet je veel gemeen hebben om goed bij elkaar te passen?",

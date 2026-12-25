@@ -64,7 +64,7 @@
   },
   "section3": {
     "title": "Comment on y joue",
-    "p1": "Tous ces quiz se jouent de la même façon. À deux, le premier répond à toutes les questions puis il passe le téléphone à l'autre. Le second répond sans voir les réponses du premier. Vous pouvez aussi jouer seul(e).",
+    "p1": "Tous ces quiz se jouent de la même façon. À deux, la question s'affiche une seule fois et chacun touche sa réponse de son côté de l'écran. Vous pouvez aussi jouer seul(e).",
     "p2": "Dans les quiz sur votre futur à deux et dans ceux de Noël, vous avez un seul résultat pour votre couple. Le quiz vous donne aussi la liste des questions où vous n'êtes pas d'accord. Dans les quiz d'Halloween, chacun a son propre résultat. Ils ont aussi un mode à distance pour jouer chacun sur son téléphone.",
     "p3": "Vous n'avez pas de compte à créer et rien à installer. Vos réponses ne sont pas enregistrées, elles restent sur votre téléphone."
   },
@@ -79,7 +79,7 @@
     "q4": "Y a-t-il des quiz de Noël ?",
     "a4": "Oui, il y en a deux. « Sages ou pas sages ? » vous dit sur quelle liste du Père Noël est votre couple et qui est le plus sage. Le quiz des personnages de Noël vous donne le duo que vous formez, par exemple le Père Noël et la Mère Noël. Ils sont en haut de cette page de la mi-novembre à la fin décembre.",
     "q5": "Peut-on jouer à distance ?",
-    "a5": "Oui, pour les quiz d'Halloween. L'un de vous crée la partie et l'autre la rejoint avec un code. Vous répondez ensuite chacun sur votre téléphone. Les autres quiz se font sur un seul téléphone que vous vous passez."
+    "a5": "Oui, pour les quiz d'Halloween. L'un de vous crée la partie et l'autre la rejoint avec un code. Vous répondez ensuite chacun sur votre téléphone. Les autres quiz se font sur un seul téléphone, chacun de son côté de l'écran."
   },
   "jsonLd": {
     "name": "Quiz fun à faire à deux"
@@ -92,7 +92,7 @@
     },
     "vous": {
       "titre": "Votre couple",
-      "intro": "Ces quiz parlent de votre couple comme il est aujourd'hui, par exemple de qui décide chez vous. Vous pouvez les faire seul(e) ou chacun votre tour sur le même téléphone."
+      "intro": "Ces quiz parlent de votre couple comme il est aujourd'hui, par exemple de qui décide chez vous. Vous pouvez les faire seul(e) ou à deux sur le même écran."
     }
   }
 }

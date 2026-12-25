@@ -28,8 +28,8 @@
           "desc": "Das Spiel spricht jeden die ganze Runde über mit Namen an."
         },
         {
-          "title": "Antwortet nacheinander",
-          "desc": "Einer beantwortet die 20 Fragen, gibt das Handy weiter, und der andere beantwortet dieselben, ohne die ersten Antworten zu sehen."
+          "title": "Beantwortet dieselbe Frage",
+          "desc": "Sie erscheint einmal für euch beide: Einer tippt links, der andere rechts. Ihr wisst sofort, ob es eine Gemeinsamkeit ist."
         },
         {
           "title": "Vergleicht",
@@ -93,7 +93,7 @@
     "faq": [
       {
         "q": "Wie funktioniert der Gemeinsamkeiten-Test?",
-        "a": "Ihr gebt eure beiden Vornamen ein, dann beantwortet jeder dieselben 20 Fragen, einer nach dem anderen, ohne die Antworten des anderen zu sehen. Das Spiel zählt die identischen Antworten und gibt euch euren Score. Die 20 Fragen werden zufällig aus 153 gezogen, jede Runde ist also anders."
+        "a": "Ihr gebt eure beiden Vornamen ein, dann erscheint jede Frage einmal für euch beide: Jeder tippt seine Antwort auf seiner Seite des Bildschirms an. Das Spiel zählt die identischen Antworten und gibt euch nach zehn Fragen einen ersten Score, nach zwanzig den vollständigen. Die Fragen werden zufällig aus 153 gezogen, jede Runde ist also anders."
       },
       {
         "q": "Braucht man viele Gemeinsamkeiten, um zusammenzupassen?",

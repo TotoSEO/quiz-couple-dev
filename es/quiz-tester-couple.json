@@ -2,7 +2,7 @@
   "hero": {
     "badge": "Gratis • Sin registro • 5 min",
     "title": "Test de pareja: ¿cuán fuerte es vuestra relación?",
-    "description": "20 preguntas para medir la solidez de vuestra relación. Los dos en el mismo móvil o cada uno por turnos, elegid el formato que queréis jugar.",
+    "description": "20 preguntas para medir la solidez de vuestra relación, a solas o los dos en la misma pantalla. Un primer resultado al llegar a diez.",
     "duration": "5 minutos",
     "players": "2 jugadores",
     "questions": "20 preguntas",
@@ -17,7 +17,7 @@
     "plus": [
       {
         "titre": "Un test de pareja para hacer los dos, incluso a distancia",
-        "texte": "<p>El test se hace entre dos, pero no necesariamente en el mismo sitio. En un solo móvil podéis responder juntos con una sola voz, o por turnos para que cada uno tenga su puntuación. Y si estáis lejos, el modo a distancia os deja responder a cada uno en su móvil: uno crea la partida, el otro se une con un código, y vuestras dos respuestas aparecen una al lado de la otra en cada pregunta.</p>"
+        "texte": "<p>Podéis hacer el test a solas, o en pareja con una nota cada uno. En pareja, cada pregunta sale una sola vez: uno toca su respuesta a la izquierda de la pantalla y el otro a la derecha. Y si estáis lejos, el modo a distancia os deja responder cada uno en su móvil: uno crea la partida, el otro entra con un código, y vuestras dos respuestas salen una al lado de la otra en cada pregunta.</p>"
       }
     ]
   },
@@ -157,16 +157,16 @@
     "card4Text": "Más allá de la puntuación, es un momento lúdico y cómplice para compartir en pareja.",
     "howTitle": "¿Cómo funciona nuestro test de pareja?",
     "step1Title": "Introducid vuestros nombres",
-    "step1Text": "Elegid el modo: SOLO los dos en un móvil, o DUO cada uno por turnos",
-    "step2Title": "Responded por turnos",
+    "step1Text": "A solas, o en pareja con vuestros nombres y una nota cada uno",
+    "step2Title": "Responded, en la misma pantalla si sois dos",
     "step2Text": "Responded a las 20 preguntas, elegidas para cubrir los cinco pilares",
     "step3Title": "Descubrid vuestra puntuación",
-    "step3Text": "Obtened vuestro nivel en diez tramos, el detalle de cinco pilares y una puntuación por persona en modo DUO",
+    "step3Text": "Obtened vuestro nivel en diez tramos, el detalle de cinco pilares y una puntuación por persona si sois dos",
     "faqTitle": "Preguntas frecuentes sobre el test de pareja",
     "faq1Q": "¿El test de pareja es realmente gratis?",
     "faq1A": "Sí, nuestro test de pareja es 100% gratis y sin registro. Podéis hacerlo tantas veces como queráis para seguir la evolución de vuestra relación.",
     "faq2Q": "¿Cuánto tiempo dura el test de pareja?",
-    "faq2A": "El test de pareja dura unos 5 minutos. Tiene 20 preguntas, que podéis responder juntos en modo SOLO o cada uno por turnos en modo DUO.",
+    "faq2A": "Calcula unos tres minutos a solas, un poco más en pareja. El test tiene 20 preguntas y da un primer resultado al llegar a diez: podéis parar ahí o terminar para tener una nota más precisa.",
     "faq3Q": "¿Cómo se calcula la puntuación del test de pareja?",
     "faq3A": "Cada pregunta lleva un peso según su importancia para la solidez de la pareja, y cada respuesta un valor según lo que revela. La puntuación final es lo que vuestras respuestas suman frente al total posible, expresado en porcentaje y situado después en uno de los diez tramos.",
     "faq4Q": "Mi puntuación es baja, ¿debo preocuparme?",

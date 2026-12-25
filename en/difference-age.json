@@ -58,7 +58,7 @@
     "jourMois": "{{mois}} {{j}}",
     "premier": "1",
     "lancer": "Calculate our age gap",
-    "aide": "The dates are saved in this browser: come back to the page and your result shows up on its own.",
+    "aide": "The dates stay in this browser for next time.",
     "erreurVide": "Choose the day, month and year of both dates of birth.",
     "erreur": "One of the dates doesn't exist. Check the day and the month.",
     "erreurFutur": "One of the dates is in the future. Check the year."

@@ -6,7 +6,7 @@
     "badge": "Juego para dos • 60 cartas",
     "title": "Es un 10, pero...: el juego para hacer en pareja",
     "titleHighlight": "Es un 10, pero...",
-    "description": "Una persona perfecta y un defecto. Cada uno da su nueva nota del 0 al 10 y luego comparáis. 60 cartas para jugar en secreto, cara a cara o a distancia."
+    "description": "Una persona perfecta, un defecto. Cada uno da su nueva nota del 0 al 10 y luego comparáis. 60 cartas para jugar en un solo móvil o a distancia."
   },
   "section1": {
     "title": "¿Qué es «Es un 10, pero...»?",
@@ -16,13 +16,13 @@
   },
   "section2": {
     "title": "Cómo se juega",
-    "intro": "Así funciona nuestro juego de arriba. Antes de empezar, elegís tres cosas: quién es el 10 (un hombre, una mujer o al azar de una carta a otra), el número de cartas (15, 30 o las 60) y la forma de jugar.",
-    "modeSecretEmoji": "🤫",
-    "modeSecretTitre": "En secreto",
-    "modeSecretTexte": "Cada uno pone su nota sin ver la del otro. El móvil pasa de mano en mano y, cuando los dos habéis votado, las dos notas aparecen a la vez. Es la versión más sincera, porque nadie puede copiar al otro.",
-    "modeFaceEmoji": "👀",
-    "modeFaceTitre": "Cara a cara",
-    "modeFaceTexte": "Las dos notas se ponen en la misma pantalla, una fila cada uno. Es más rápido y no hace falta esconderse: veis llegar la nota del otro y la discusión empieza enseguida.",
+    "intro": "Así funciona nuestro juego de arriba. Escribís vuestros dos nombres y decís quién es el 10: un hombre, una mujer o al azar en cada carta.",
+    "modeSecretEmoji": "🎚️",
+    "modeSecretTitre": "Con un solo móvil",
+    "modeSecretTexte": "Cada uno tiene su personaje y lo desliza del 0 al 10 hasta su nota. La cara cambia con la nota: pone morros con un 2 y ojos de corazón con un 9. Podéis puntuar a la vez, sin esperaros.",
+    "modeFaceEmoji": "🔟",
+    "modeFaceTitre": "De diez en diez",
+    "modeFaceTexte": "Cada diez cartas el juego hace balance: en cuántas estabais de acuerdo. Podéis parar ahí o coger diez más, hasta 30.",
     "modeDistanceEmoji": "📱",
     "modeDistanceTitre": "A distancia",
     "modeDistanceTexte": "Cada uno juega en su móvil. Uno crea la partida y le manda el código o el enlace al otro, votáis cada uno por vuestro lado y las dos notas aparecen en las dos pantallas. Muy práctico en una videollamada o cuando vivís lejos.",
@@ -103,7 +103,7 @@
     "q2": "¿Se puede jugar entre más de dos?",
     "a2": "El juego en línea cuenta las notas de dos personas. Con amigos, nada os impide leer las cartas en voz alta y dar vuestras notas por turnos, funciona muy bien en una fiesta.",
     "q3": "¿Cuánto dura una partida?",
-    "a3": "Unos diez minutos para 15 cartas cara a cara, algo más en secreto porque el móvil pasa de mano en mano. Las 60 cartas dan para una noche entera, sobre todo si discutís cada nota.",
+    "a3": "Calculad tres o cuatro minutos para las diez primeras cartas. Una partida llega hasta 30 cartas, ¡y puede durar mucho más si discutís cada nota!",
     "q4": "¿Por qué elegir entre un hombre y una mujer?",
     "a4": "Las cartas están escritas para los dos. Según lo que elijáis, la carta dice «Él es un 10, pero...» o «Ella es un 10, pero...». Al azar, cambia de una carta a otra, y suele ser divertido ver si la nota cambia según sea un hombre o una mujer.",
     "q5": "¿Se guardan nuestras notas?",

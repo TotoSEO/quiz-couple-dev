@@ -11,7 +11,7 @@
     "title": "Comment marche le test",
     "p1": "Ce test est un jeu de Noël à faire en couple. Il vous dit si vous êtes sur la liste des enfants sages du Père Noël ou sur celle des pas sages. Pour ça, il calcule un taux de sagesse en pourcentage. Il pose 12 questions sur votre mois de décembre. Elles parlent par exemple du calendrier de l'avent ou de la dernière part de bûche, et la dernière fait <a href=\"/jeu-nouvel-an-couple/\">le bilan de votre année à deux</a>.",
     "p2": "Prenons la question sur les cadeaux cachés dans la maison. Vous avez le choix entre « aucune fouille, la surprise avant tout », « aucune fouille, mais la cachette est repérée », « un paquet ou deux ont été secoués » et « tout a été ouvert, puis remballé proprement ». Si vous choisissez la première réponse, vous gagnez le plus de points de sagesse. Si vous choisissez la dernière, vous n'en gagnez aucun.",
-    "p3": "Le premier répond aux 12 questions puis il passe le téléphone à l'autre. Le second répond sans voir ce que le premier a choisi. Chacun répond pour lui-même. À la fin, le test fait la moyenne de vos deux scores et ça donne le taux de sagesse de votre couple. Il vous dit aussi qui est le plus sage et sur quelles questions vous avez le plus d'écart.",
+    "p3": "À deux, chaque question s'affiche une seule fois. <strong>Chacun touche sa réponse de son côté de l'écran.</strong> Chacun répond pour lui-même. À la fin, le test fait la moyenne de vos deux scores et ça donne le taux de sagesse de votre couple. Il vous dit aussi qui est le plus sage et sur quelles questions vous avez le plus d'écart.",
     "p4": "Vous pouvez aussi faire le test seul(e) en répondant pour votre couple. Par contre, vous ne saurez pas qui fait baisser la moyenne !"
   },
   "section2": {

@@ -13,11 +13,11 @@
     "intro": "Schnelle Fragen ist ein Spiel zu zweit, auf einem einzigen Handy, das zwischen euch liegt. Eine Frage erscheint, zum Beispiel „Wo hatten wir unser erstes Date?“, und ein Countdown läuft: 3, 2, 1... Los!",
     "intro2": "Genau dann ruft ihr beide eure Antwort. Wer zuerst richtig antwortet, holt den Punkt. Antwortet ihr gleichzeitig, ist es unentschieden, und jeder bekommt einen Punkt. Und wenn keiner es weiß, punktet keiner, und es geht mit der nächsten Frage weiter.",
     "etape1Titre": "Gebt eure zwei Vornamen ein",
-    "etape1Texte": "Sie stehen beim Punktestand und auf den Knöpfen am Ende jeder Frage. Dann wählt ihr ein Spiel mit 10, 20 oder 30 Fragen.",
+    "etape1Texte": "Sie werden für den Punktestand und die Knöpfe am Ende jeder Frage gebraucht. Alle zehn Fragen zeigt das Spiel den Zwischenstand, und ihr könnt bis 30 weitermachen.",
     "etape2Titre": "Lest die Frage während des Countdowns",
-    "etape2Texte": "Ihr habt beide drei Sekunden, um sie zu lesen. Vor dem „Los!“ wird nicht geantwortet, sonst zählt der Punkt nicht.",
+    "etape2Texte": "Ihr habt das 3, 2, 1 lang Zeit, sie beide zu lesen. Vor dem Startsignal darf keiner antworten, sonst zählt der Punkt nicht.",
     "etape3Titre": "Sagt, wer gewonnen hat",
-    "etape3Texte": "Zwei Sekunden später fragt der Bildschirm, wer schneller war: der eine, der andere, unentschieden oder keiner. Ihr seid die Schiedsrichter, und genau da fängt oft die Diskussion an...",
+    "etape3Texte": "Direkt danach fragt der Bildschirm, wer am schnellsten war: der eine, der andere, Gleichstand oder keiner. Ihr entscheidet, und oft fängt genau da die Diskussion an...",
     "apres": "Der Punktestand bleibt das ganze Spiel über oben auf dem Bildschirm. Am Ende seht ihr, wer gewonnen hat, wie oft ihr gleichzeitig geantwortet habt und wie viele Fragen offen geblieben sind. Und der Revanche-Knopf startet ein neues Spiel mit Fragen, die ihr noch nicht hattet!"
   },
   "section2": {

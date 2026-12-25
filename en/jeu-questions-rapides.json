@@ -13,11 +13,11 @@
     "intro": "Rapid-fire questions is a game for two, played on a single phone sitting between you. A question shows up, for example “Where did we go on our first date?”, and a countdown starts: 3, 2, 1... Go!",
     "intro2": "That's when you both shout your answer. Whoever gives the right answer first scores the point. If you answer at the same time, it's a tie and you each get a point. And if neither of you knows, nobody scores and you move on to the next one.",
     "etape1Titre": "Enter your two names",
-    "etape1Texte": "They're used for the score and for the buttons at the end of each question. Then pick a game of 10, 20 or 30 questions.",
+    "etape1Texte": "They're used for the score and for the buttons at the end of each question. The game shows the score every ten questions, and you can go up to 30.",
     "etape2Titre": "Read the question during the countdown",
-    "etape2Texte": "You both get three seconds to read it. No answering before “Go!”, or the point doesn't count.",
+    "etape2Texte": "You both have the 3, 2, 1 to read it. No answering before “Go!”, or the point doesn't count.",
     "etape3Titre": "Say who won",
-    "etape3Texte": "Two seconds later, the screen asks who was faster: one of you, the other, a tie or neither. You're the judges, and that's often where the arguing starts...",
+    "etape3Texte": "Right after, the screen asks who was fastest: one of you, the other, a tie or nobody. You're the judges, and that's often where the arguing starts...",
     "apres": "The score stays at the top of the screen for the whole game. At the end, you see who won, how many times you answered at the same time and how many questions went unanswered. And the rematch button starts a new game with questions you haven't had yet!"
   },
   "section2": {

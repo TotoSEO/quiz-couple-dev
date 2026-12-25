@@ -44,7 +44,7 @@
     "dateAffichee": "{{j}} {{mois}} {{a}}",
     "lancer": "Calculer notre compatibilité",
     "erreur": "Une des deux dates n'existe pas. Vérifiez le jour et le mois choisis.",
-    "aide": "Le jour et le mois donnent le signe astrologique, l'année donne le signe chinois, et les trois ensemble donnent le chemin de vie."
+    "aide": "On en tire vos signes, vos signes chinois et vos chemins de vie."
   },
   "signes": {
     "belier": "Bélier ♈",

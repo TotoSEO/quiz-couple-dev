@@ -11,7 +11,7 @@
     "title": "How the test works",
     "intro": "The sexual compatibility test is taken by two people. You each answer the same twenty questions without seeing the other's answers, and the result compares your two sets of answers.",
     "p1": "The questions cover what matters in a couple's intimate life: how often you'd like to make love, the place of tenderness, whether you manage to say what you like, the urge to try new things, or the best time of day. For example: \"Ideally, you'd like to make love... almost every day, two or three times a week, about once a week, or a few times a month?\"",
-    "p2": "On a single phone, the first person answers the whole series, then passes the phone and the other answers in turn. The first person's answers stay hidden until the result. If you prefer, long-distance mode lets you each answer on your own phone, and you then see both answers after each question.",
+    "p2": "On one phone, the same question shows up for both of you. One answers on the left, the other on the right, and the first answer stays hidden until the other person has answered. If you prefer, remote mode lets you each answer on your own phone.",
     "p3": "The questions aren't explicit, and there's no right answer. The test doesn't judge your sex life, it only looks at whether your desires go the same way."
   },
   "section2": {
@@ -32,7 +32,7 @@
     "title": "How the score is calculated",
     "p1": "Each question offers four answers ranked from one end to the other, for example from \"almost every day\" to \"a few times a month\". If you gave the same answer, the question counts in full. One step apart, it still counts for two thirds, two steps apart for one third, and three steps apart for nothing.",
     "p2": "One question works the other way round: \"Ideally, who makes the first move?\". If one of you answers \"me\" and the other \"my partner\", you agree perfectly, since you complete each other. If you both answer \"me\", that's where the gap is.",
-    "p3": "The overall score is the average of the twenty questions, and each dimension gets its own percentage. The result falls into five levels, from \"two different rhythms\" to \"on the same wavelength\"."
+    "p3": "Not every question carries the same weight: how often, how much desire matters and daring to say no count three times more than the time of day or the place. Each dimension also gets its own percentage. The result falls into five levels, from \"two different rhythms\" to \"on the same wavelength\"."
   },
   "section4": {
     "title": "When your desires don't match",

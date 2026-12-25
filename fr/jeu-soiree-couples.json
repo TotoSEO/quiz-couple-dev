@@ -11,7 +11,7 @@
   "app": {
     "accueil": {
       "titre": "Qui organise la soirée ?",
-      "texte": "Une seule personne crée la partie : c'est le maître du jeu. Les autres la rejoignent avec le code, chacun sur son téléphone, puis le maître du jeu forme les couples.",
+      "texte": "Une personne crée la partie, les autres entrent son code.",
       "creer": "Créer une partie",
       "creerAide": "Je suis le maître du jeu",
       "rejoindre": "J'ai un code",

@@ -11,7 +11,7 @@
     "title": "So funktioniert dieses Quiz",
     "intro": "Es ist ein Persönlichkeitsquiz im Halloween-Kostüm. Es will nicht wissen, ob du gefährlich bist, es schaut auf ganz gewöhnliche Charakterzüge, Charme, Geduld, Einsamkeit, die Freude an Rätseln, das Bedürfnis, alles zu kontrollieren, anhand von Situationen eines Halloween-Abends. Und es vergrößert sie bis zur Karikatur.",
     "p1": "Die Fragen sind Szenen. Zum Beispiel: „Ein Kommissar klopft an deine Tür und stellt Fragen zum Viertel.“ oder „Der Friedhof, um Mitternacht, auf eine Wette hin.“. Jede Antwort zählt für eines oder zwei der acht Porträts des Quiz, und das Porträt mit den meisten Punkten gewinnt.",
-    "p2": "Allein beantwortest du die fünfzehn Fragen und entdeckst dein Porträt, mit den drei Zügen, die aus deinen Antworten am stärksten hervorstechen. Zu zweit beantwortet der Erste die ganze Reihe, gibt das Handy weiter, und der Zweite antwortet danach, ohne die Antworten des Ersten zu sehen. Die beiden Porträts erscheinen dann nebeneinander, mit der Zahl gleicher Antworten.",
+    "p2": "Allein beantwortest du die fünfzehn Fragen und entdeckst dein Porträt, mit den drei Zügen, die aus deinen Antworten am stärksten hervorstechen. Zu zweit seht ihr dieselbe Frage, und jeder tippt seine Antwort auf seiner Seite des Bildschirms an. Die beiden Porträts erscheinen dann nebeneinander, mit der Zahl gleicher Antworten.",
     "p3": "Wenn ihr nicht am selben Ort seid, könnt ihr im Fernmodus jeder auf dem eigenen Handy antworten: Eine Person erstellt die Partie, die andere tritt mit dem Code bei, und ihr seht nach jeder Frage eure beiden Antworten."
   },
   "section2": {
@@ -49,7 +49,7 @@
     "faq1Q": "Ist das Quiz ernst gemeint?",
     "faq1A": "Nein. Es ist ein Halloween-Spiel. Es misst gewöhnliche Charakterzüge (Charme, Geduld, Neugier, Wut) und ordnet sie einem sehr karikierten Porträt zu. Niemand ist gefährlich, weil er beim Zodiac landet.",
     "faq2Q": "Kann man es zu zweit machen?",
-    "faq2A": "Ja. Der Erste beantwortet die ganze Reihe und gibt das Handy dann dem Zweiten. Am Ende erscheinen beide Porträts. Und wenn ihr nicht zusammen seid, könnt ihr im Fernmodus jeder auf dem eigenen Handy spielen.",
+    "faq2A": "Ja. Zu zweit seht ihr dieselbe Frage, und jeder tippt seine Antwort auf seiner Seite des Bildschirms an. Am Ende erscheinen beide Porträts. Und wenn ihr nicht zusammen seid, könnt ihr im Fernmodus jeder auf dem eigenen Handy spielen.",
     "faq3Q": "Wie wird das Ergebnis berechnet?",
     "faq3A": "Jede Antwort gibt einem oder zwei der acht Porträts einen oder zwei Punkte. Am Ende wird jedes Porträt mit dem Maximum verglichen, das es bekommen konnte, und das mit dem höchsten Prozentsatz gewinnt. Die drei stärksten Züge erscheinen als Balken unter dem Ergebnis.",
     "faq4Q": "Warum diese acht Mörder und keine anderen?",

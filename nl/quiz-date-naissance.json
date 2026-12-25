@@ -44,7 +44,7 @@
     "dateAffichee": "{{j}} {{mois}} {{a}}",
     "lancer": "Bereken onze compatibiliteit",
     "erreur": "Een van de twee data bestaat niet. Controleer de dag en de maand die je hebt gekozen.",
-    "aide": "Dag en maand geven het sterrenbeeld, het jaar geeft het Chinese teken, en alle drie samen geven het levenspad."
+    "aide": "Daaruit volgen jullie sterrenbeelden, Chinese tekens en levenspaden."
   },
   "signes": {
     "belier": "Ram ♈",

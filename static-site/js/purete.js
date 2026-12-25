@@ -142,24 +142,21 @@
   // ─── Écran 1 : choix du mode ────────────────────────────────────────────
   function ecranModes() {
     var w = el('div', 'pu-carte pu-carte--modes');
-    w.appendChild(el('div', 'pu-macaron', '<span>🌡️</span>'));
-    w.appendChild(el('p', 'pu-kicker', T('etape1', 'Étape 1 sur 2')));
-    w.appendChild(el('h2', 'pu-titre', T('modes_titre', 'Choisissez votre mode du test de pureté : en couple ou seul ?')));
-    w.appendChild(el('p', 'pu-sous', T('modes_sous', '50 questions dans les deux cas. Le mode change ce qu\'on note.')));
+    w.appendChild(el('h2', 'pu-titre', T('modes_court', '50 questions, un score : seul(e) ou en couple ?')));
 
     var grille = el('div', 'pu-modes');
     [
-      { k: 'solo', emoji: '🙋', nom: T('mode_solo_nom', 'Chacun de son côté'), action: T('mode_action', 'Choisir ce mode'),
+      { k: 'solo', emoji: '🙋', nom: T('mode_solo_nom', 'Chacun de son côté'),
         desc: T('mode_solo_desc', 'Sur vous : votre passé, vos casseroles.') },
-      { k: 'couple', emoji: '💞', nom: T('mode_couple_nom', 'À deux en couple'), action: T('mode_action', 'Choisir ce mode'),
+      { k: 'couple', emoji: '💞', nom: T('mode_couple_nom', 'À deux en couple'),
         desc: T('mode_couple_desc', 'Sur vous deux : ce que vous avez fait ensemble.') }
     ].forEach(function (m) {
       var b = el('button', 'pu-mode');
       b.type = 'button';
       b.innerHTML = '<span class="pu-mode-emoji" aria-hidden="true">' + m.emoji + '</span>' +
-        '<span class="pu-mode-nom">' + esc(m.nom) + '</span>' +
-        '<span class="pu-mode-desc">' + esc(m.desc) + '</span>' +
-        '<span class="pu-mode-action">' + esc(m.action) + '</span>';
+        '<span><span class="pu-mode-nom">' + esc(m.nom) + '</span>' +
+        '<span class="pu-mode-desc">' + esc(m.desc) + '</span></span>' +
+        '<span class="pu-mode-action" aria-hidden="true">›</span>';
       b.addEventListener('click', function () { mode = m.k; rend(ecranAge); });
       grille.appendChild(b);
     });
@@ -174,12 +171,7 @@
   // les soirées et les secrets, et laisse tomber le reste.
   function ecranAge() {
     var w = el('div', 'pu-carte pu-carte--age');
-    w.appendChild(el('div', 'pu-macaron', '<span>🔞</span>'));
-    w.appendChild(el('p', 'pu-kicker', T('etape2', 'Étape 2 sur 2')));
     w.appendChild(el('h2', 'pu-titre', TV('age_titre_solo', 'age_titre_couple', 'Tu as plus de 16 ans ?', 'Vous avez plus de 16 ans ?')));
-    w.appendChild(el('p', 'pu-sous',
-      T('age_sous', 'La réponse ne change que les questions posées. La version tout public retire tout ce qui touche au sexe explicite et aux drogues, et garde les mensonges, la famille, les soirées et les secrets.')));
-
     var choix = el('div', 'pu-ages');
     [
       { ok: true, nom: T('age_oui', 'Oui, 16 ans ou plus'), sous: T('age_oui_sous', 'Version complète, sans filtre') },
@@ -265,8 +257,11 @@
       if (confirm(T('quitter', 'Quitter le test ? Les réponses seront perdues.'))) rend(ecranModes);
     });
 
+    // Le score monte sous les yeux, question après question.
+    var points = el('span', 'pu-points', '<span aria-hidden="true">🌡️</span>' + nb(total()));
     barre.appendChild(precedent);
     barre.appendChild(piste);
+    barre.appendChild(points);
     barre.appendChild(quitter);
     w.appendChild(barre);
 
@@ -288,17 +283,49 @@
         if (w.dataset.verrou) return;
         w.dataset.verrou = '1';
         b.classList.add('pu-rep--pris');
+        plus(b, r.p);
         reponses[index] = { pts: r.p, cat: q.cat, maxCat: maxi };
         setTimeout(function () {
           index++;
           if (index >= questions.length) termine();
+          else if (index === Math.round(questions.length / 2)) rend(ecranMiTemps);
           else rend(ecranQuestion);
-        }, 260);
+        }, 380);
       });
       liste.appendChild(b);
     });
     carte.appendChild(liste);
     w.appendChild(carte);
+    return w;
+  }
+
+  function total() { return reponses.slice(0, index).reduce(function (s, r) { return s + r.pts; }, 0); }
+
+  // « +30 » qui s'envole de la réponse choisie.
+  function plus(bouton, pts) {
+    try { if (navigator.vibrate) navigator.vibrate(8); } catch (e) {}
+    if (!bouton.animate || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    var r = bouton.getBoundingClientRect();
+    var p = el('span', 'pu-plus' + (pts ? '' : ' pu-plus--zero'), pts ? '+' + pts : '😇');
+    p.setAttribute('aria-hidden', 'true');
+    p.style.left = (r.right - 44) + 'px';
+    p.style.top = (r.top + r.height / 2) + 'px';
+    document.body.appendChild(p);
+    p.animate([{ transform: 'translate(-50%, -50%) scale(.5)', opacity: 0 }, { transform: 'translate(-50%, -110%) scale(1.15)', opacity: 1, offset: .35 },
+      { transform: 'translate(-50%, -260%) scale(1)', opacity: 0 }], { duration: 760, easing: 'ease-out' });
+    setTimeout(function () { p.remove(); }, 780);
+  }
+
+  // À la moitié, le score du moment et une bonne raison de continuer.
+  function ecranMiTemps() {
+    var w = el('div', 'pu-carte');
+    w.appendChild(el('p', 'pu-kicker', T('mitemps', 'Déjà la moitié !')));
+    w.appendChild(el('p', 'pu-mitemps-nb', nb(total())));
+    w.appendChild(el('p', 'pu-sous', fmt(T('mitemps_texte', 'points pour l\'instant. Il reste {n} questions, et votre verdict.'), { n: questions.length - index })));
+    var b = el('button', 'pu-cta', T('mitemps_suite', 'Continuer'));
+    b.type = 'button';
+    b.addEventListener('click', function () { rend(ecranQuestion); });
+    w.appendChild(b);
     return w;
   }
 
@@ -710,17 +737,8 @@
   }
 
   // ─── Amorce ─────────────────────────────────────────────────────────────
-  // Le bouton du hero descend jusqu'au moteur et ouvre le choix du mode.
   function amorce() {
     rend(ecranModes);
-    var depart = document.getElementById('purete-demarrer');
-    if (depart) {
-      depart.addEventListener('click', function (e) {
-        e.preventDefault();
-        rend(ecranModes);
-        versLeHaut(RACINE);
-      });
-    }
     // Le compteur de parties et la jauge du score moyen viennent des mêmes
     // agrégats que la courbe. S'ils manquent, les emplacements restent
     // masqués : mieux vaut un hero plus court qu'un chiffre inventé. Les

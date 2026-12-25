@@ -20,8 +20,8 @@
   },
   "section2": {
     "title": "How does our couple compatibility test work?",
-    "p1": "The test is played <strong>as a couple</strong>. Each of you answers the same 20 questions, in turn, about the big dimensions of a relationship. There are no right or wrong answers, you just have to answer honestly.",
-    "p2": "At the end, we compare your answers. Each matching answer reveals a point of alignment. Your <strong>compatibility score</strong> is the percentage of answers where you're on the same wavelength, with a verdict and things to talk about.",
+    "p1": "The test is for <strong>two people</strong>. Each question shows up once, and you each tap your answer on your side of the screen. There are no right or wrong answers, just be honest.",
+    "p2": "At the end, we compare your answers. <strong>Not every question carries the same weight</strong>: wanting children or faithfulness counts five times more than holidays or pets. And close answers count for half: “yes, but later” isn't that far from “yes”. You get a score, four themes and the list of the disagreements that matter most.",
     "plus": [
       {
         "titre": "A scientific love compatibility test?",
@@ -56,17 +56,17 @@
   },
   "section6": {
     "title": "How to read your compatibility score",
-    "p1": "Your result is a percentage of aligned answers. Here's how to read it:<ul><li><strong>80% and above, <a href=\"/en/soulmate-test/\">soulmates</a>:</strong> your fundamentals are very aligned, an ideal base to build on.</li><li><strong>60 to 79%, great compatibility:</strong> you meet on the essentials, with a few enriching differences.</li><li><strong>40 to 59%, compatibility to nurture:</strong> real common ground, but also topics to clarify together.</li><li><strong>Under 40%, different paths:</strong> your views diverge on several fundamentals, dialogue will be valuable.</li></ul>",
+    "p1": "Your result is a percentage. Here's how to read it:<ul><li><strong>92% and above, <a href=\"/en/soulmate-test/\">soulmates</a>:</strong> you answer almost the same everywhere, even on the heaviest topics.</li><li><strong>83 to 91%, really great compatibility:</strong> there are one or two things you don't see the same way.</li><li><strong>73 to 82%, great compatibility:</strong> you're heading the same way on the big topics.</li><li><strong>62 to 72%, compatibility to nurture:</strong> real common ground, and compromises to choose together.</li><li><strong>50 to 61%, topics to put on the table:</strong> several important topics pull you apart.</li><li><strong>Under 50%, different paths:</strong> you don't want the same things where it matters most.</li></ul>",
     "p2": "Remember: a test is no substitute for a real conversation. The best use of your score is to talk it through together."
   },
   "seo": {
     "howTitle": "How to take the compatibility test in 4 steps",
     "step1Title": "Enter your names",
     "step1Text": "Add both first names to personalise the test.",
-    "step2Title": "Answer in turn",
-    "step2Text": "You each answer the same 20 questions, taking turns and answering honestly.",
+    "step2Title": "Answer on the same screen",
+    "step2Text": "One taps an answer on the left, the other on the right. You get a first score after ten questions.",
     "step3Title": "We compare your answers",
-    "step3Text": "Each matching answer reveals a point of alignment between you.",
+    "step3Text": "Your answers give a score for each theme, and the important topics weigh more.",
     "step4Title": "Get your score",
     "step4Text": "Receive your compatibility percentage, a verdict and things to discuss.",
     "faqTitle": "FAQ: Couple Compatibility Test"
@@ -75,9 +75,9 @@
     "faq1Q": "What is love compatibility?",
     "faq1A": "It's how aligned two partners are on the fundamentals of a life together: values, life plans, money, lifestyle, communication and intimacy. It differs from attraction, which is immediate, whereas compatibility is measured over time.",
     "faq2Q": "How is the compatibility score calculated?",
-    "faq2A": "You each answer the same 20 questions. The test compares your answers: your compatibility score is the percentage of identical answers, the points where you're aligned.",
+    "faq2A": "The test compares your answers, question by question. Two identical answers count in full, two close answers for about half, two opposite answers for zero. And every question has a weight from 1 to 5: children and faithfulness weigh five times more than holidays or pets.",
     "faq3Q": "Do you need two people to take the test?",
-    "faq3A": "Yes, it's a couple's test: both partners answer in turn on the same device. It's the comparison of your answers that gives the compatibility score.",
+    "faq3A": "Yes, it's a test for two: you answer on the same screen, each on your own side, or each on your own phone with remote mode. Comparing your answers gives the compatibility rate.",
     "faq4Q": "How is it different from the names & zodiac compatibility test?",
     "faq4A": "The match by first names and zodiac signs is a fun game based on numerology and astrology. This one is a real couple's questionnaire that measures your actual alignment on values, plans and everyday life.",
     "faq5Q": "Does a low compatibility score mean we should break up?",

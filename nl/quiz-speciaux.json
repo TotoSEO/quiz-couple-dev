@@ -64,7 +64,7 @@
   },
   "section3": {
     "title": "Hoe je speelt",
-    "p1": "Al deze quizzen speel je op dezelfde manier. Met z'n tweeën beantwoordt de eerste alle vragen en geeft dan de telefoon door. De tweede antwoordt zonder de antwoorden van de eerste te zien. Jullie kunnen ook alleen spelen.",
+    "p1": "Al deze quizzen werken hetzelfde. Met zijn tweeën verschijnt de vraag maar één keer, en ieder tikt een antwoord aan op zijn eigen kant van het scherm. Je kunt ook alleen spelen.",
     "p2": "Bij de quizzen over jullie toekomst samen en bij de kerstquizzen krijgen jullie één uitslag als koppel. De quiz geeft ook de lijst met vragen waarover jullie het niet eens zijn. Bij de halloweenquizzen heeft ieder zijn eigen uitslag. Ze hebben ook een afstandsmodus waarin ieder op zijn eigen telefoon speelt.",
     "p3": "Jullie hoeven geen account aan te maken en niets te installeren. Jullie antwoorden worden niet opgeslagen, ze blijven op jullie telefoon."
   },
@@ -79,7 +79,7 @@
     "q4": "Zijn er kerstquizzen?",
     "a4": "Ja, er zijn er twee. ‘Lief of stout?’ vertelt op welke lijst van de Kerstman jullie als koppel staan en wie het braafst was. De quiz over de kerstfiguren geeft jullie het duo dat jullie vormen, bijvoorbeeld de Kerstman en de Kerstvrouw. Van half november tot eind december staan ze bovenaan deze pagina.",
     "q5": "Kunnen we op afstand spelen?",
-    "a5": "Ja, bij de halloweenquizzen. Een van jullie maakt het spel aan en de ander doet mee met een code. Daarna antwoordt ieder op zijn eigen telefoon. De andere quizzen speel je op één telefoon die jullie doorgeven."
+    "a5": "Ja, bij de halloweenquizzen. Een van jullie maakt het spel aan en de ander doet mee met een code. Daarna antwoordt ieder op zijn eigen telefoon. De andere quizzen speel je op één telefoon, ieder aan zijn eigen kant van het scherm."
   },
   "jsonLd": {
     "name": "Themaquizzen voor koppels"
@@ -92,7 +92,7 @@
     },
     "vous": {
       "titre": "Jullie relatie",
-      "intro": "Deze quizzen gaan over jullie relatie zoals ze nu is, bijvoorbeeld over wie er bij jullie beslist. Jullie kunnen ze alleen doen of om de beurt op dezelfde telefoon."
+      "intro": "Deze quizzen gaan over jullie relatie zoals ze nu is, bijvoorbeeld wie er bij jullie beslist. Je kunt ze alleen doen of samen op hetzelfde scherm."
     }
   }
 }

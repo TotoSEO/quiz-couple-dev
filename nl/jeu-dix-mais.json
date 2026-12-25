@@ -6,7 +6,7 @@
     "badge": "Spel voor twee • 60 kaarten",
     "title": "‘Hij is een 10, maar...’: het spel voor koppels",
     "titleHighlight": "Hij is een 10, maar...",
-    "description": "Een perfect iemand met één minpunt. Jullie geven allebei opnieuw een cijfer van 0 tot 10 en vergelijken. 60 kaarten, te spelen in het geheim, tegenover elkaar of op afstand."
+    "description": "Een perfect iemand, één minpunt. Jullie geven allebei een nieuw cijfer van 0 tot 10 en vergelijken. 60 kaarten, op één telefoon of op afstand."
   },
   "section1": {
     "title": "Wat is ‘Hij is een 10, maar...’?",
@@ -16,13 +16,13 @@
   },
   "section2": {
     "title": "Zo speel je het",
-    "intro": "Zo werkt ons spel hierboven. Voordat jullie beginnen, kiezen jullie drie dingen: wie de 10 is (een man, een vrouw, of door elkaar), hoeveel kaarten (15, 30 of alle 60) en hoe jullie spelen.",
-    "modeSecretEmoji": "🤫",
-    "modeSecretTitre": "In het geheim",
-    "modeSecretTexte": "Ieder geeft apart een cijfer, zonder dat van de ander te zien. De telefoon gaat heen en weer, en als jullie allebei een cijfer hebben gegeven, verschijnen de twee cijfers tegelijk. Dat is de eerlijkste versie, want niemand kan de ander nadoen.",
-    "modeFaceEmoji": "👀",
-    "modeFaceTitre": "Tegenover elkaar",
-    "modeFaceTexte": "Jullie geven allebei een cijfer op hetzelfde scherm, ieder op een eigen rij. Dat gaat sneller en je hoeft niets te verstoppen: je ziet het cijfer van de ander binnenkomen, en de discussie begint meteen.",
+    "intro": "Zo werkt ons spel hierboven. Jullie vullen allebei je naam in en zeggen wie de 10 is: een man, een vrouw, of willekeurig per kaart.",
+    "modeSecretEmoji": "🎚️",
+    "modeSecretTitre": "Op één telefoon",
+    "modeSecretTexte": "Ieder heeft een eigen poppetje en schuift het van 0 tot 10 naar het cijfer. Het gezicht verandert mee: bij een 2 pruilt het, bij een 9 heeft het hartjesogen. Jullie kunnen tegelijk een cijfer geven, wachten hoeft niet.",
+    "modeFaceEmoji": "🔟",
+    "modeFaceTitre": "Per tien kaarten",
+    "modeFaceTexte": "Na elke tien kaarten maakt het spel de balans op: over hoeveel kaarten jullie het eens waren. Je stopt daar of pakt er nog tien, tot 30.",
     "modeDistanceEmoji": "📱",
     "modeDistanceTitre": "Op afstand",
     "modeDistanceTexte": "Ieder speelt op de eigen telefoon. Een van jullie maakt het spel aan en stuurt de code of de link naar de ander, jullie geven allebei apart een cijfer, en de twee cijfers verschijnen op allebei jullie schermen. Handig tijdens een videogesprek, of als jullie ver van elkaar wonen.",
@@ -103,7 +103,7 @@
     "q2": "Kun je het met meer dan twee spelen?",
     "a2": "Het online spel houdt de cijfers van twee mensen bij. Met vrienden kun je de kaarten gewoon hardop voorlezen en om de beurt je cijfer geven, dat werkt heel goed op een feestje.",
     "q3": "Hoe lang duurt een spel?",
-    "a3": "Een minuut of tien voor 15 kaarten tegenover elkaar, iets langer in het geheim, omdat de telefoon heen en weer gaat. Alle 60 kaarten is eerder een hele avond, zeker als jullie over elk cijfer discussiëren.",
+    "a3": "Reken op drie à vier minuten voor de eerste tien kaarten. Een spel gaat tot 30 kaarten, en het duurt een stuk langer als jullie over elk cijfer discussiëren!",
     "q4": "Waarom kies je tussen een man en een vrouw?",
     "a4": "De kaarten zijn voor allebei geschreven. Afhankelijk van je keuze zegt de kaart ‘Hij is een 10, maar hij...’ of ‘Zij is een 10, maar zij...’. Kies je ‘door elkaar’, dan wisselt het van kaart tot kaart, en het is vaak grappig om te zien of het cijfer verandert als het om een man of om een vrouw gaat.",
     "q5": "Worden onze cijfers opgeslagen?",
