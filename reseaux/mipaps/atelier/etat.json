@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-24T10:19:17.812Z",
+  "genere_le": "2026-12-25T03:24:49.276Z",
   "langue": "fr",
   "compte": {
     "nom": "mipaps_stories",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-24",
+  "aujourdhui": "2026-12-25",
   "melange": {
     "midi": {
       "1": null,
@@ -28,7 +28,7 @@
     },
     "matin": "mipaps-anime"
   },
-  "reserve_jours": 98,
+  "reserve_jours": 97,
   "a_remplir": [
     {
       "jour": "2027-04-01",
@@ -49,39 +49,17 @@
       "jour": "2027-04-03",
       "creneau": "soir",
       "categorie": "mipaps-anime"
+    },
+    {
+      "jour": "2027-04-04",
+      "creneau": "matin",
+      "categorie": "mipaps-anime"
     }
   ],
   "a_corriger": [],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-11-24",
-      "creneau": "matin",
-      "gabarit": "mipaps-reel",
-      "categorie": "mipaps-anime",
-      "statut": "publie",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-24",
-      "creneau": "midi",
-      "gabarit": "mipaps-post",
-      "categorie": "mipaps-post",
-      "statut": "echec",
-      "texte": "ce qu'on fait le dimanche",
-      "erreur": "créneau fermé par la grille (huit reels par semaine depuis le 26 octobre 2026) : rien n'y part"
-    },
-    {
-      "jour": "2026-11-24",
-      "creneau": "soir",
-      "gabarit": "mipaps-statique",
-      "categorie": "mipaps-statique",
-      "statut": "echec",
-      "texte": "t'es la seule personne qui sait ce que je veux commander",
-      "erreur": "créneau fermé par la grille (huit reels par semaine depuis le 26 octobre 2026) : rien n'y part"
-    },
     {
       "jour": "2026-11-25",
       "creneau": "matin",
@@ -672,7 +650,7 @@
       "creneau": "soir",
       "gabarit": "mipaps-reel",
       "categorie": "mipaps-anime",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": null,
       "erreur": null
     },
