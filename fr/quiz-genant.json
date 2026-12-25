@@ -1,50 +1,74 @@
 {
   "hero": {
-    "title": "Quiz de couple gênant : jusqu'où osez-vous aller à deux ?",
-    "description": "Se faire des bisous en public, commander à la place de l'autre, appeler votre partenaire \"chéri papounet\" devant ses collègues... Chaque couple a ses trucs un peu gênants. La question, c'est : vous en avez combien, et est-ce que vous assumez ?",
-    "titleHighlight": "gênant",
+    "title": "80 questions gênantes à se poser en couple",
+    "description": "Les toilettes, les ex, la belle-famille et ce qu'on pense de sa cuisine. Tout ce qu'on n'ose jamais demander à sa moitié est là. À lire à voix haute, chacun son tour.",
+    "titleHighlight": "gênantes",
     "badge": "Deux formats • Gratuit • Sans inscription",
-    "subtitle": "Deux façons de jouer, au choix. Le test : quinze situations concrètes et un verdict sur votre niveau de gêne assumée. Le jeu : vingt questions gênantes à se poser à deux, à voix haute, sans filet."
+    "subtitle": "Vous préférez un score ? Le test vous dit en 15 situations à quel point votre couple est gênant."
   },
   "section1": {
-    "title": "C'est quoi exactement un couple \"gênant\" ?",
-    "p1": "La gêne en couple, c'est subjectif. Pour certains, deux personnes qui se font un câlin dans le métro c'est déjà trop. Pour d'autres, commander à la place de l'autre au restaurant c'est mignon. Ce que tout le monde appelle \"couple gênant\", c'est en réalité un couple qui sort de sa zone privée et qui laisse déborder dans l'espace public des choses qui, conventionnellement, resteraient entre les murs de chez eux.",
-    "p2": "Ce n'est pas un jugement. C'est une observation.",
-    "p3": "Les couples très fusionnels ont souvent ce profil. Pas parce qu'ils manquent de tact, mais parce que leur bulle est tellement dense qu'elle occupe un peu plus d'espace que prévu. Ils ont développé leurs codes, leurs rituels, leur façon d'être ensemble, et parfois ils les exportent. Les gens autour voient quelque chose qui leur appartient pas, et c'est ça qui crée le sentiment de gêne."
+    "title": "Comment jouer aux questions gênantes ?",
+    "p1": "Une question s'affiche, vous la lisez à voix haute et vous répondez chacun votre tour. Le jeu en tire 20 parmi 80. Par exemple : « Tu me trouves drôle, ou tu ris par politesse ? »",
+    "p2": "Vous notez ensuite la question : fou rire, sourire ou bof. Chacun peut passer une seule fois, sinon c'est trop facile !"
   },
   "section2": {
-    "title": "Est-ce grave d'être un couple gênant ?",
-    "p1": "Non. Pas vraiment. Il y a évidemment des limites : des comportements qui mettent réellement les gens mal à l'aise dans des espaces où ils ne peuvent pas partir, des situations où l'affichage devient une forme d'irrespect vis-à-vis du contexte. Un enterrement n'est pas une soirée entre amis. Un open space professionnel n'est pas un appartement.",
-    "p2": "Mais dans la majorité des cas, un couple \"gênant\" est juste un couple qui aime bien être ensemble, qui ne calcule pas trop ce que les gens pensent, et qui a une façon d'interagir qui déborde légèrement des conventions. La plupart du temps, les gens autour trouvent ça attendrissant bien plus souvent qu'ils ne l'admettent.",
-    "p3": "Ce qui pose vraiment problème, c'est quand l'un des deux est beaucoup plus à l'aise que l'autre avec cet affichage. Quand l'un trouve ça naturel et que l'autre gère en souriant sans vraiment le vivre bien. Cette asymétrie-là mérite une <a href=\"/questions-couple/\">vraie conversation</a>, pas pour mettre fin aux élans, mais pour s'assurer que les deux sont au même endroit."
+    "title": "60 questions gênantes à poser à son ou sa partenaire",
+    "p1": "Commencez par les questions sur le corps, elles font rire tout de suite. Gardez les ex pour plus tard, surtout si <a href=\"/test-purete-couple/\">vos deux passés ne se ressemblent pas du tout</a>.",
+    "plus": [
+      {
+        "titre": "🚽 Sans filtre",
+        "texte": "<ul><li>Vous faites caca la porte ouverte ou c'est encore un secret d'État ?</li><li>Combien de temps il a fallu avant de péter devant l'autre sans s'excuser ?</li><li>Qui a l'haleine du matin la plus redoutable, honnêtement ?</li><li>Tu as déjà fait semblant de ne pas m'entendre aux toilettes ?</li><li>Tu as déjà voulu me dire que je sentais mauvais et tu t'es tu ?</li><li>Qui met le plus de temps aux toilettes, et qu'est-ce qu'on y fait vraiment ?</li><li>Tu as déjà pressé un bouton sur mon visage ? Et tu as aimé ça ?</li><li>Tu as déjà retrouvé un de mes poils quelque part sans rien dire ?</li><li>Tu as déjà reniflé un vêtement pour savoir s'il était propre, devant moi ?</li><li>Qui ronfle le plus fort, et l'autre a-t-il déjà filmé pour le prouver ?</li><li>On peut se regarder dans les yeux en se brossant les dents ou c'est bizarre ?</li><li>Lequel de nous deux ose demander « tu peux regarder si j'ai un truc là ? »</li><li>On change les draps tous les combien, sans mentir ?</li><li>Tu as déjà utilisé ma brosse à dents ? Réponds vite.</li><li>Il y a un moment de ma routine du matin que tu préférerais ne pas voir ?</li></ul>"
+      },
+      {
+        "titre": "💔 Avant nous",
+        "texte": "<ul><li>Au début, tu me trouvais beau / belle, ou c'est venu après ?</li><li>Tu as déjà repensé à un ou une ex depuis qu'on est ensemble ?</li><li>Ton pire rendez-vous avant moi, c'était quoi ?</li><li>Tu as gardé des photos d'avant ? Elles sont où exactement ?</li><li>Quelle relation d'avant était une catastrophe totale, et pourquoi ?</li><li>Tu m'as déjà comparé(e) à quelqu'un dans ta tête ? Sur quoi ?</li><li>Tes amis, ils préféraient qui, avant moi ?</li><li>Ta plus grosse honte amoureuse avant moi ?</li><li>Tu t'es déjà fait larguer de la pire façon possible ? Raconte.</li><li>Si on ne s'était jamais rencontrés, tu serais avec qui aujourd'hui ?</li><li>Tu as arrondi ton nombre de relations quand je te l'ai demandé ? Dans quel sens ?</li><li>Quel détail de ton passé tu ne m'as jamais raconté ?</li><li>Tu as regardé le profil d'un ou d'une ex récemment ? Cette semaine ?</li><li>Ta première déclaration d'amour, elle était ratée à quel point ?</li><li>Il y a une personne que tu n'as jamais osé aborder ? C'était qui ?</li></ul>"
+      },
+      {
+        "titre": "👀 Ta famille, mes amis",
+        "texte": "<ul><li>Est-ce que tu aimes vraiment ma famille, ou tu fais semblant depuis le début ?</li><li>Lequel de mes amis tu ne supportes pas ?</li><li>Qu'est-ce que ta mère pense de moi, sans filtre ?</li><li>Tu as déjà raconté nos disputes à quelqu'un ? À qui ?</li><li>Quel membre de ma famille te met le plus mal à l'aise ?</li><li>Tes amis, ils m'appellent comment quand je ne suis pas là ?</li><li>Tu as déjà eu honte de moi devant ta famille ? C'était quand ?</li><li>Qu'est-ce que tu n'oses pas dire à ma mère depuis des années ?</li><li>Quel repas de famille tu voudrais ne jamais revivre ?</li><li>Tu as déjà inventé une excuse pour ne pas voir mes proches ?</li><li>Lequel de tes amis me trouve bizarre ?</li><li>Qu'est-ce que ta famille sait de nous que je préférerais qu'elle ignore ?</li><li>Si mes parents lisaient nos messages, quel serait le pire ?</li><li>Quel conseil un de tes proches t'a donné à mon sujet ?</li><li>Qu'est-ce qui te gêne le plus quand nos deux familles se croisent ?</li></ul>"
+      },
+      {
+        "titre": "😳 La vérité qui pique",
+        "texte": "<ul><li>Qu'est-ce que tu changerais chez moi si tu pouvais, là, tout de suite ?</li><li>Tu m'as déjà trouvé(e) moche un matin ? Lequel ?</li><li>Quelle habitude à moi tu détestes et que tu n'as jamais osé dire ?</li><li>Tu as déjà eu envie de me quitter ? C'était quand ?</li><li>Qu'est-ce que je fais qui te fait lever les yeux au ciel en secret ?</li><li>Sur dix, tu me mets combien en cuisine ? Vraiment.</li><li>Tu me trouves drôle, ou tu ris par politesse ?</li><li>Qu'est-ce que je raconte trop souvent et qui te fatigue ?</li><li>Tu as déjà menti pour ne pas me vexer ? À quel sujet ?</li><li>Quel est mon plus gros défaut, celui que tout le monde voit sauf moi ?</li><li>Tu as déjà eu honte de mes goûts musicaux devant quelqu'un ?</li><li>Qu'est-ce que tu ne diras jamais à voix haute sur notre couple ?</li><li>Tu penses sincèrement que je conduis bien ?</li><li>Quel truc je crois bien faire alors que pas du tout ?</li><li>Si je lisais tes pensées pendant dix secondes, je verrais quoi ?</li></ul>"
+      }
+    ]
   },
   "section3": {
-    "title": "Pourquoi certains couples sont-ils plus démonstratifs que d'autres ?",
-    "p1": "C'est une combinaison de facteurs, et aucun n'est vraiment volontaire. L'histoire familiale joue beaucoup. Les gens qui ont grandi dans des familles où l'affection s'exprime physiquement et ouvertement trouvent naturel de reproduire ça dans leur relation adulte. Ceux qui ont eu une éducation plus pudique ressentent souvent une vraie résistance intérieure à montrer quoi que ce soit en public, même quand ils en ont envie.",
-    "p2": "La durée de la relation change aussi la donne. Au début, les couples ont tendance à être soit très demonstratifs (la phase \"on ne peut pas s'empêcher\") soit très discrets (on ne sait pas encore où on en est). Avec le temps, une sorte d'équilibre s'installe. Les couples qui restent très démonstratifs après plusieurs années ont généralement choisi ce mode de fonctionnement consciemment, même si ce n'est pas toujours dit explicitement.",
-    "p3": "Et puis il y a simplement la personnalité. Certaines personnes s'en foutent du regard des autres de façon constitutive. Pas par bravade, pas par exhibitionnisme, juste parce que cette antenne-là est moins développée chez elles. Elles vivent leurs relations avec la même intensité en privé et en public, sans vraiment faire la différence.",
-    "p4": ""
+    "title": "Poser une question gênante sans se disputer",
+    "plus": [
+      {
+        "titre": "Choisissez le bon moment",
+        "texte": "<p>Le soir, sans série ni téléphone. Jamais dix minutes avant de partir dîner chez ses parents.</p>"
+      },
+      {
+        "titre": "Répondez aussi à la question",
+        "texte": "<p>Celui qui la pose y répond en second. Sans cette règle, le jeu tourne vite à l'interrogatoire.</p>"
+      },
+      {
+        "titre": "Laissez les réponses dans le jeu",
+        "texte": "<p>Ce qui est dit ce soir ne ressort pas à la prochaine dispute. Si une réponse vous a fait mal, elle mérite <a href=\"/questions-couple/\">une discussion plus calme</a>, le lendemain.</p>"
+      }
+    ]
   },
   "section4": {
-    "title": "Comment savoir si votre couple est dans la zone \"gênant fun\" ou \"gênant problématique\" ?",
-    "p1": "La ligne est floue, mais elle existe. Quelques repères utiles. Si les gens autour de vous sourient (même en regardant ailleurs), vous êtes dans la zone \"gênant fun\". Si les gens autour de vous changent de trottoir ou regardent leurs chaussures avec une intensité inhabituelle, vous approchez de la ligne.",
-    "p2": "Si votre partenaire et vous riez des mêmes situations après coup, c'est bon signe. Si l'un d'entre vous doit régulièrement \"gérer\" les retombées sociales de ce que l'autre a fait, il y a un déséquilibre à regarder.",
-    "p3": "Si vos amis vous invitent encore, c'est que vous n'avez pas dépassé le seuil de tolérance. C'est un indicateur concret et sous-estimé.",
-    "p4": "Et si vous avez fait ce quiz ensemble et que vous avez eu des scores très différents, prenez cinq minutes pour comparer vos réponses question par question. Les écarts sont souvent plus intéressants que le score final."
+    "title": "Êtes-vous un couple gênant ? Le test",
+    "p1": "La page a aussi un test de 15 situations. Vous êtes en soirée, comment vous gérez les bisous ? Quelqu'un entend le surnom que vous vous donnez, vous faites quoi ? À la fin, vous savez si vos amis lèvent les yeux au ciel.",
+    "p2": "Être un couple gênant n'a rien de grave. Le seul souci, c'est quand l'un adore ça et que l'autre a honte. Là, il faut en parler."
   },
   "section5": {
-    "title": "Et si vous préfériez vous poser les questions gênantes ?",
-    "p1": "Chercher « quiz gênant », ça veut dire deux choses très différentes selon les gens. Certains veulent savoir si leur couple est du genre à se rouler des pelles devant les parents. D'autres cherchent des <strong class=\"text-foreground\">questions gênantes à poser à deux</strong>, celles qu'on n'ose pas lancer un mardi soir devant une série.",
-    "p2": "Le second format est là pour ça : vingt questions tirées dans quatre familles. Sans filtre, pour tout ce qui touche au corps et au quotidien qu'on ne montre à personne. Avant nous, pour les ex et la première fois, un terrain où <a href=\"/test-purete-couple/\">chacun a son score de pureté</a>. Ta famille, mes amis, pour tout ce qu'on pense de l'entourage de l'autre sans jamais le dire. Et la vérité qui pique, où l'on demande enfin ce qu'on n'a jamais demandé.",
-    "p3": "Il n'y a pas de gagnant : vous notez juste chaque question, du fou rire au bof. On lit la question à voix haute, on répond chacun son tour, et on a le droit de passer une fois dans la partie. C'est un jeu à faire à deux sur un seul téléphone, plutôt le soir, plutôt quand on est prêts à entendre la réponse."
+    "title": "Des questions gênantes entre amis",
+    "p1": "Les questions sur le corps et la vérité marchent très bien en soirée. Laissez de côté celles sur les ex s'il y a un couple dans la pièce.",
+    "p2": "Avec <a href=\"/jeu-de-soiree-couples/\">plusieurs couples autour de la table</a>, faites répondre les deux amoureux séparément et comparez. C'est là que ça devient drôle !"
   },
   "jsonLd": {
-    "faq1Q": "C'est quoi un couple gênant ?",
-    "faq1A": "Un couple gênant est un couple qui laisse déborder dans l'espace public des comportements habituellement réservés à la sphère privée : surnoms embarrassants, câlins prolongés, disputes en public, etc. Ce n'est pas un jugement, c'est une observation sur le décalage entre la bulle du couple et les conventions sociales.",
-    "faq2Q": "Est-ce grave d'être un couple gênant ?",
-    "faq2A": "Non, pas vraiment. Dans la majorité des cas, un couple gênant est juste un couple fusionnel qui ne calcule pas trop le regard des autres. Le seul point de vigilance, c'est l'asymétrie : que les deux soient au même niveau de confort avec cette démonstration publique.",
-    "faq3Q": "Pourquoi certains couples sont-ils plus démonstratifs que d'autres ?",
-    "faq3A": "C'est une combinaison de l'histoire familiale (éducation affective), de la durée de la relation (phase fusionnelle vs équilibre installé) et de la personnalité de chacun. Certaines personnes sont naturellement moins sensibles au regard des autres.",
+    "faq1Q": "Quelle question gênante poser à son copain ou à sa copine ?",
+    "faq1A": "« Tu as déjà fait semblant de dormir pour éviter un câlin ? » est parfaite pour commencer. Elle fait rire et presque tout le monde a quelque chose à avouer.",
+    "faq2Q": "Combien de questions y a-t-il dans le jeu ?",
+    "faq2A": "80, en quatre familles : le corps, l'avant, l'entourage et la vérité. Une partie en tire 20 et dure une dizaine de minutes.",
+    "faq3Q": "Peut-on refuser de répondre ?",
+    "faq3A": "Oui. Passez à la question suivante. Personne n'est obligé de raconter ce qu'il préfère garder pour lui.",
+    "faq4Q": "C'est quoi un couple gênant ?",
+    "faq4A": "C'est un couple qui fait en public ce que les autres gardent pour la maison : les surnoms de bébé, les longs baisers ou les disputes au restaurant.",
     "about": "couple"
   }
 }
