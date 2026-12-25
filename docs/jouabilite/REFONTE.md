@@ -101,14 +101,15 @@ d'autres.
 | Jalousie | Deux onglets, deux moteurs | Un seul moteur, deux touches au départ |
 | Pureté | Des réglages, puis « Commencer » | Seul(e) ou à deux, une touche, et la première question |
 
-**Dix questions, puis un premier résultat** (`ecranEtape`) : l'anneau, le
-verdict provisoire, « Continuer » en gros, « Voir mon résultat », et deux
-autres tests. À la moitié d'un test de dix-huit à vingt-quatre
+**Dix questions, puis un premier résultat** (`premierResultat`) : le vrai écran
+de résultat, calculé sur les réponses données, avec une bande en tête
+(« Premier résultat, après 10 questions », « Continuer ») et le même bouton en
+grand sous le verdict. À la moitié d'un test de dix-huit à vingt-quatre
 questions, toutes les douze au-delà (`etapesDe`) ; la barre de progression est
-celle de la manche, elle avance donc deux fois plus vite. Les questions qui pèsent le plus passent d'abord
-(`lourdesDAbord`), pour que le résultat de mi-parcours veuille dire quelque
-chose. Un test qui a encore des questions de sécurité à poser n'annonce rien
-(`apercu().muet`).
+celle de la manche, elle avance donc deux fois plus vite. Les questions qui
+pèsent le plus passent d'abord (`lourdesDAbord`), pour que ce résultat veuille
+dire quelque chose. Un test qui garde ses questions de sécurité pour la fin
+n'en a pas (`sansEtape`).
 
 **Moins de texte au lancement** (Thomas, le même soir : « y'a beaucoup de
 texte au lancement ! genre beaucoup, beaucoup trop ») : une phrase
@@ -155,9 +156,47 @@ une réponse manque-t-elle, le poids suit-il l'importance ?
   c'est là que je me sens le mieux ») sont réécrites en français, en espagnol
   et en italien.
 
+## La première nuit, et la correction du 25 décembre 2026
+
+La refonte est en ligne depuis le 25 décembre à 2 h 10 (heure de Paris). Entre
+2 h 10 et 11 h 10, comparé aux mêmes heures du 18 au 24 décembre :
+
+| | Avant | Première nuit |
+|---|---|---|
+| Visites qui voient un écran de résultat | 34 à 37 % | 27 % |
+| Suis-je amoureux, finis ÷ commencés | 70 % | 41 % (9 sur 22) |
+| Crush | 57 % | 38 % (10 sur 26) |
+| Jalousie | 60 % | 39 % (13 sur 33) |
+| Tu préfères | 29 % | 9 % (4 sur 44) |
+| Test de couple | 37 % | 34 % (39 sur 115) |
+| Compatibilité sexuelle | 59 % | 59 % (22 sur 37) |
+| Test de couple, une autre page ouverte ensuite | 37 % | 49 % |
+| Outils (calculatrice, date de naissance), non touchés | 93 à 96 % | 97 à 99 % |
+
+La cause : le premier résultat était un écran à part (`ecranEtape`), avec le
+score, le verdict, « Continuer », « Voir mon résultat » et deux autres tests. On
+y lisait son score et on s'en allait, sans voir les conseils, la suite, les avis
+ni l'évaluation. Les tests à deux et ceux sans étape ne perdaient presque rien.
+
+Depuis le 25 décembre en début d'après-midi, le premier résultat **est**
+l'écran de résultat, en entier. `photoDe` garde l'état du moteur avant
+`arrete(n)`, et « Continuer » le remet : la partie reprend à la question
+suivante, l'adresse perd son `?resultat`. `poserLaReprise` ajoute la bande et le
+bouton au moment où `dispositionResultat` assemble l'écran.
+
+**Ce que ça change dans les chiffres** : un « fini » est désormais quelqu'un qui
+a atteint un résultat, dix questions au moins, et non plus toutes les questions.
+Une partie poursuivie jusqu'au bout compte un seul « fini » mais deux vues de
+résultat. Pour juger la refonte, on compare donc la part des visites qui voient
+un résultat, la part de celles qui ouvrent une autre page après avoir commencé
+un test, et les pages chargées par visite (sans les écrans de résultat).
+
 ## Vérifier
 
 Les outils sont dans `scratchpad/jeu/` de la session : `partie.mjs` joue une
 partie entière et dit le score, le verdict, les textes vides et ce qui déborde ;
 `lot.sh <langue> <L> <H> <thème>` joue toutes les pages à questions ;
 `deb.mjs` photographie les écrans de départ, `res.mjs` un résultat entier.
+`scratchpad/etape/verif.mjs <L> <H> <thème> <langue> [routes]` joue chaque test
+deux fois avec les mêmes réponses, avec le premier résultat puis « Continuer »,
+et sans s'arrêter : le résultat final doit être le même, mot pour mot.

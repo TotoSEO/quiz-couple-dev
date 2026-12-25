@@ -540,13 +540,16 @@ plus au doigt posé dessus).
   jamais, tu préfères, compatibilité sexuelle, quiz coquin). Plus aucun écran « passez le téléphone », plus de
   bandeau du tour dans les tests ; les jeux de cartes (action ou vérité,
   plateau, bilan de l'année) gardent leur pastille de tour (`badgeDeTour`).
-- **Dix questions, puis un premier résultat** (`ecranEtape`, `etapesDe` : à la
-  moitié d'un test de 18 à 24 questions, toutes les douze au-delà, `etapeA` pour
-  un autre pas ; la barre de progression est celle de la manche, `mancheDe`) :
-  l'anneau, le verdict provisoire, « Continuer », « Voir mon résultat » et deux
-  autres tests. `lourdesDAbord` pose d'abord les questions qui pèsent le plus
-  (sauf `dansLOrdre`). Un test dont les questions de sécurité ne sont pas encore
-  posées n'annonce aucun verdict (`apercu().muet`).
+- **Dix questions, puis un premier résultat** (`premierResultat`, `etapesDe` : à
+  la moitié d'un test de 18 à 24 questions, toutes les douze au-delà, `etapeA`
+  pour un autre pas ; la barre de progression est celle de la manche,
+  `mancheDe`) : le vrai écran de résultat, en entier, avec « Continuer » en tête
+  et sous le verdict (`poserLaReprise`) ; `photoDe` garde l'état du moteur pour
+  reprendre la partie. Jamais un écran à part : la première nuit, on y lisait
+  son score et on s'en allait (27 % des visites voyaient un résultat, contre 34
+  à 37 % avant). `lourdesDAbord` pose d'abord les questions qui pèsent le plus
+  (sauf `dansLOrdre`). Un test qui garde ses questions de sécurité pour la fin
+  n'en a pas (`sansEtape`). Un « fini » veut donc dire « a vu un résultat ».
 - **« Je ne sais pas »** en solo, un tiers des questions au plus ; `nsp` d'une
   page change le mot du bouton (`pretRelation.nsp` : « Je n'ai pas d'ex, ou je
   ne sais pas », la moitié des questions).

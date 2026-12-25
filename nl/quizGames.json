@@ -934,11 +934,8 @@
     "passe": "Overgeslagen!",
     "etapeSur": "Eerste uitslag, na {{n}} vragen",
     "etapeTexte": "Het kan nog veranderen met de {{n}} vragen die volgen.",
+    "continuerCourt": "Doorgaan",
     "continuer": "Doorgaan ({{n}} vragen)",
-    "finir": "Mijn uitslag nu bekijken",
-    "ailleurs": "Of doe een andere test",
-    "mitemps": "Al halverwege!",
-    "mitempsTexte": "Nog {{n}} vragen, waaronder de belangrijkste.",
     "noteCourte": "Berekend op je eerste {{n}} antwoorden."
   },
   "kq": {

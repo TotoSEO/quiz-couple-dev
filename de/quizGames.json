@@ -934,11 +934,8 @@
     "passe": "Weiter geht's!",
     "etapeSur": "Erstes Ergebnis nach {{n}} Fragen",
     "etapeTexte": "Mit den letzten {{n}} Fragen kann sich das noch ändern.",
+    "continuerCourt": "Weiter",
     "continuer": "Weitermachen ({{n}} Fragen)",
-    "finir": "Mein Ergebnis jetzt sehen",
-    "ailleurs": "Oder mach einen anderen Test",
-    "mitemps": "Schon die Hälfte!",
-    "mitempsTexte": "Noch {{n}} Fragen, darunter die wichtigsten.",
     "noteCourte": "Berechnet aus deinen ersten {{n}} Antworten."
   },
   "kq": {
