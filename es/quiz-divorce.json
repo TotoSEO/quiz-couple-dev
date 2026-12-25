@@ -1,10 +1,9 @@
 {
   "seo": {
     "s1": {
-      "title": "¿Debería divorciarme? Lo que tu vacilación ya te dice",
-      "p1": "No abriste esta página por casualidad. Cuando alguien busca \"¿debería divorciarme?\" en Google, no es por curiosidad abstracta. Es porque algo, en algún lugar, ya no funciona, y la pregunta empieza a ocupar un espacio que ya no puedes ignorar.",
-      "p2": "La vacilación, en sí misma, ya es información. Dice que no quieres decidir de forma precipitada. Que te tomas tu relación, y tu vida, en serio. Eso cuenta.",
-      "p3": "Pero también puede mantenerte en una situación incómoda indefinidamente, si nunca se aborda con honestidad.",
+      "title": "¿Debo divorciarme? Por qué cuesta tanto decidirse",
+      "p1": "Nadie escribe esa pregunta por curiosidad. Normalmente lleva meses volviendo, por la noche en la cama o en el coche al volver del trabajo.",
+      "p2": "Dudar es normal, y mucha gente pasa mucho tiempo a medio camino. En 2018, tres investigadores hablaron con personas que pensaban en dejar a su pareja. <strong>Una de cada dos tenía a la vez razones para irse y razones para quedarse.</strong>",
       "plus": [
         {
           "titre": "¿Debería dejarlo, aunque no estemos casados?",
@@ -17,89 +16,70 @@
       ]
     },
     "s2": {
-      "title": "¿Cuándo hay que plantearse el divorcio?",
-      "intro": "No existe una lista de casillas que active automáticamente una separación. Pero ciertas señales, cuando se acumulan y persisten, merecen ser tomadas en serio.",
-      "h3_1": "Cuando la comunicación lleva rota mucho tiempo",
-      "h3_1_p1": "No solo \"discutimos\", eso lo hacen todas las parejas. Sino cuando ya no se hablan de verdad, cuando los temas importantes se han convertido en zonas prohibidas, cuando te sientes más solo/a en pareja que estando solo/a.",
-      "h3_2": "Cuando los intentos de reparación no han cambiado nada",
-      "h3_2_p1": "Terapia de pareja, grandes conversaciones, promesas de cambio... si todo eso ya se ha intentado, varias veces, sin resultados duraderos, no es necesariamente falta de esfuerzo. Quizás sea una señal de que el problema supera lo que pueden resolver juntos.",
-      "h3_3": "Cuando tu salud se resiente",
-      "h3_3_p1": "Ansiedad crónica, trastornos del sueño, aislamiento social, sensación de no reconocerte, el cuerpo y la mente terminan hablando cuando no los escuchas. Si tu relación te desgasta física y mentalmente, es una señal que no tienes derecho a minimizar.",
+      "title": "¿Cuándo hay que pensar en el divorcio?",
+      "intro": "Ninguna lista puede decidir por ti. Pero cuando estas situaciones duran desde hace mucho, hay que tomárselas en serio.",
+      "h3_1": "Cuando ya no habláis",
+      "h3_1_p1": "Habláis de la compra y de los niños, nunca de vosotros. Te sientes más solo a su lado que en una habitación vacía.",
+      "h3_2": "Cuando ya lo habéis intentado todo",
+      "h3_2_p1": "Las grandes conversaciones, las promesas, quizá una terapia. Todo va mejor dos semanas y luego vuelve a empezar.",
+      "h3_3": "Cuando tu salud lo nota",
+      "h3_3_p1": "Duermes mal, estás en tensión todo el día, ya no te ríes. Cuéntaselo a tu médico aunque no hayas decidido nada.",
       "h3_4": "Cuando hay violencia, de cualquier tipo",
       "h3_4_p1": "Física, verbal, psicológica. La violencia en una relación no se resuelve sola, y no \"merece\" una segunda, ni una décima, oportunidad. Si estás en esta situación, la prioridad es tu seguridad, no un cuestionario: el 016 es gratuito y no deja rastro en la factura. La violencia es el extremo del espectro de una <a href=\"/es/test-relacion-toxica/\">relación tóxica</a>, y cambia la pregunta: ya no se trata de divorciarse o no, sino de protegerse.",
-      "tip": "No necesitas una \"razón suficiente\" para plantearte el divorcio. Ya no ser feliz, ya no sentirte en tu lugar, ya no querer construir con esa persona, es suficiente. No tienes que justificar tu bienestar."
+      "tip": "No necesitas una razón «lo bastante grave». Llevar mucho tiempo sin ser feliz ya lo es."
     },
     "s3": {
-      "title": "Las verdaderas razones por las que la gente se queda cuando debería irse",
-      "intro": "Algunas razones para quedarse en una relación son sólidas. El amor, el deseo de construir algo, la convicción de que la relación puede evolucionar. Pero otras razones son trampas, cómodas, comprensibles, pero trampas al fin.",
-      "h3_1": "El miedo a hacer daño al otro",
-      "h3_1_p1": "Quedarse por culpa significa retrasar un sufrimiento mientras se crea otro, para ti, y finalmente también para él o ella.",
-      "h3_2": "Los hijos",
-      "h3_2_p1": "Es la razón más frecuente y la más compleja. Los hijos necesitan estabilidad, es verdad. Pero también necesitan padres que estén bien. Un hogar con tensión constante, ambiente pesado, adultos coexistiendo sin hablarse, eso no es estabilidad. Es una fachada.",
-      "h3_3": "El miedo a la soledad",
-      "h3_3_p1": "Empezar de cero da miedo. Sobre todo cuando has construido una vida compartida, un círculo social, una rutina. Pero quedarte con alguien solo para no estar solo/a es elegir una soledad disfrazada.",
-      "h3_4": "El dinero y la vivienda",
-      "h3_4_p1": "Legítimo. El divorcio tiene un coste, y cuando compartes una propiedad, una deuda o un nivel de vida, los aspectos financieros pesan mucho. Pero es un obstáculo práctico a gestionar, no una razón para pasar tu vida en una relación que ya no te conviene.",
-      "h3_5": "\"¿Y si las cosas mejoran?\"",
-      "h3_5_p1": "La esperanza es algo bonito. Se convierte en problema cuando lleva años justificando la inacción, esperando un cambio que nunca llega.",
-      "tip": "Si te quedas principalmente por miedo, a la soledad, al qué dirán, a los trámites, al futuro, es un punto de partida honesto. Pero el miedo no es una brújula fiable para tomar una decisión tan importante."
+      "title": "Las razones que hacen que uno se quede",
+      "intro": "Algunas razones para quedarse son muy buenas, como el amor o las ganas de volver a intentarlo. Otras solo sirven para ganar tiempo.",
+      "h3_1": "Los hijos",
+      "h3_1_p1": "Los niños necesitan calma, y una casa en la que los padres ya no se hablan no es tranquila. Lo que más daño les hace es quedar en medio del conflicto o tener que elegir un bando.",
+      "h3_2": "El miedo a estar solo",
+      "h3_2_p1": "Es normal después de años en pareja. Escribe qué harías con un sábado solo para ti. ¡La lista suele ser más larga de lo que parece!",
+      "h3_3": "El dinero y la vivienda",
+      "h3_3_p1": "Un divorcio cuesta dinero y muchas veces hay que mudarse. Es un problema real, pero es un problema que se puede preparar.",
+      "h3_4": "«¿Y si se arregla?»",
+      "h3_4_p1": "La esperanza es una buena razón cuando algo cambia de verdad. Ponte una fecha. Si en seis meses no ha cambiado nada, ya tendrás parte de la respuesta."
     },
     "s4": {
-      "title": "¿Cómo estar seguro/a de tomar la decisión correcta?",
-      "intro": "La verdad es que nunca se puede estar 100% seguro/a. El divorcio, como el matrimonio, es un salto, no sabes exactamente qué hay al otro lado. Pero puedes tomar esta decisión de la forma más informada posible.",
-      "h3_1": "Haz un balance honesto, no solo emocional",
-      "h3_1_p1": "En los momentos de crisis, todo parece definitivo. En los buenos momentos, tendemos a minimizarlo todo. Este test es una herramienta entre otras, pero llevar un diario durante unas semanas, anotar cómo te sientes a diario, puede dar una imagen más realista que tus emociones de un solo momento.",
-      "h3_2": "Consulta a un terapeuta individual",
-      "h3_2_p1": "No necesariamente para \"salvar\" tu relación, sino para hacer balance contigo mismo/a. Un buen terapeuta no te dirá qué hacer. Te ayudará a escuchar lo que realmente piensas, bajo las capas de culpa, miedo y agotamiento.",
-      "h3_3": "Habla con un abogado, aunque solo sea para entender",
-      "h3_3_p1": "Mucha gente pospone este paso porque tiene miedo de que \"haga las cosas reales\". Pero informarse no te compromete a nada. Entender tus derechos, las opciones disponibles, las implicaciones prácticas, es información, no un compromiso.",
-      "h3_4": "Date tiempo... pero no indefinidamente",
-      "h3_4_p1": "La vacilación puede ser sana. Se convierte en problema cuando dura años y te impide vivir.",
-      "tip": "Tomar la decisión \"correcta\" no significa tomar la decisión más fácil, ni la que cause menos dolor a corto plazo. Significa tomar la decisión que te permita, a ti y a tus seres queridos, construir algo mejor a largo plazo."
+      "title": "¿Cómo tomar la decisión correcta?",
+      "intro": "Nunca se está seguro al 100 %. Tres cosas ayudan a decidir con la cabeza fría.",
+      "h3_1": "Pon nota a tus días",
+      "h3_1_p1": "Durante un mes, ponle una nota del uno al diez a cada noche. Una discusión lo pinta todo negro y un buen fin de semana lo borra todo. La media dice mejor en qué punto estás.",
+      "h3_2": "Habla con alguien que no tome partido",
+      "h3_2_p1": "Tus amigos te quieren demasiado para ser neutrales. <a href=\"/es/test-terapia-de-pareja/\">Una terapia de pareja</a>, o un psicólogo solo para ti, ayuda a escuchar lo que piensas de verdad.",
+      "h3_3": "Infórmate sobre tus derechos",
+      "h3_3_p1": "Ver a un abogado no te compromete a nada. Sabrás qué pasa con la casa, los niños y el dinero, y eso ya da menos miedo."
     },
     "s5": {
-      "title": "Divorcio: lo que implica en el día a día",
-      "p1": "Antes de comprometerse, es útil saber a qué se enfrenta uno. El divorcio puede tomar varias formas, y los trámites varían según tu situación y país.",
-      "p2": "<strong>El divorcio de mutuo acuerdo</strong> es el más sencillo y rápido cuando ambas partes están de acuerdo en todo (custodia, reparto de bienes, pensión). En muchas jurisdicciones, puede resolverse sin pasar por el tribunal.",
-      "p3": "<strong>El divorcio contencioso</strong> sigue existiendo, pero es menos frecuente y más largo. Implica demostrar incumplimientos graves de las obligaciones matrimoniales.",
-      "p4": "<strong>El divorcio por separación de hecho</strong> se aplica cuando la pareja lleva separada un período determinado, generalmente de uno a dos años.",
-      "p5": "En la mayoría de los casos, tener un abogado es recomendable u obligatorio. Los plazos varían de unos meses a varios años según la complejidad.",
-      "p6": "En el plano financiero, entran en juego varios elementos: el reparto de bienes comunes, la pensión compensatoria (si existe una diferencia significativa de nivel de vida) y la pensión alimenticia para los hijos.",
-      "p7": "En cuanto a los hijos, un juez de familia decide sobre la custodia si los padres no llegan a un acuerdo. La custodia compartida es actualmente la opción más habitual, salvo circunstancias especiales.",
-      "tip": "Puedes consultar a un abogado especializado en derecho familiar para una primera consulta gratuita o a precio reducido. Muchos colegios de abogados ofrecen consultas de asistencia jurídica."
+      "title": "¿Cómo funciona un divorcio en España?",
+      "p1": "No tienes que empezar nada ahora mismo. Pero saber cómo funciona quita una parte del miedo.",
+      "p2": "<strong>No hace falta un motivo:</strong> desde 2005 basta con llevar tres meses casados, y uno de los dos puede pedirlo aunque el otro no quiera. No hay que demostrar ninguna culpa.",
+      "p3": "<strong>Estáis de acuerdo:</strong> el divorcio de mutuo acuerdo es el más rápido y el más barato. Si no tenéis hijos menores, podéis firmarlo ante notario.",
+      "p4": "<strong>No estáis de acuerdo:</strong> es un divorcio contencioso y decide un juez. Tarda más y cada uno necesita su abogado.",
+      "p5": "<strong>Los hijos:</strong> si no hay acuerdo, el juez decide con quién viven. Según el INE, en 2024 la custodia compartida ya fue más frecuente que la de la madre sola.",
+      "tip": "Muchos colegios de abogados ofrecen orientación jurídica gratuita. Si tenéis pocos ingresos, podéis pedir la asistencia jurídica gratuita. Si vives fuera de España, mira las reglas de tu país."
     },
     "s6": {
-      "title": "Divorciarse con hijos: lo que hay que saber",
-      "p1": "Es a menudo la parte más temida. Y la más mal entendida.",
-      "p2": "Los hijos no salen ilesos de un divorcio, es verdad. Pero tampoco salen ilesos de una infancia pasada en un hogar con tensión permanente. Los estudios son claros: lo que daña a los hijos no es tanto la separación de sus padres como la forma en que se produce, y la calidad de la coparentalidad posterior.",
-      "p3": "Un divorcio gestionado con respeto mutuo, comunicación clara con los hijos adaptada a su edad, y dos padres que siguen comprometidos con su rol, puede salir muy bien. No perfecto, pero bien.",
-      "p4": "Lo difícil para ellos es quedar atrapados en el conflicto parental. Oír hablar mal de uno u otro. Sentir que deben elegir. Eso es lo que hay que evitar, no la separación en sí.",
-      "tip": "Existen servicios de mediación familiar para ayudar a los padres a organizar la separación en interés de los hijos, sin pasar por un enfrentamiento judicial. Es una opción a menudo subestimada, pero muy útil cuando las emociones están a flor de piel."
-    },
-    "s7": {
-      "title": "Después del divorcio: ¿se supera?",
-      "p1": "La respuesta corta es sí. La respuesta honesta es: sí, pero no inmediatamente, y no sin atravesar algo.",
-      "p2": "Las primeras semanas y meses tras una separación suelen ser difíciles, incluso cuando eres tú quien eligió irse. El duelo de una relación, de una vida compartida, de una versión de ti mismo/a, lleva tiempo. No es señal de que fue un error.",
-      "p3": "La mayoría de las personas que han pasado por un divorcio dicen, con perspectiva, haber recuperado algo esencial: a sí mismos. Su libertad de decisión. Su energía. A veces incluso su alegría.",
-      "p4": "Eso no significa que sea fácil. Significa que es posible."
-    },
-    "s8": {
-      "title": "¿Es fiable este test?",
-      "p1": "Este test no es una herramienta de diagnóstico médico o legal. No sustituye la opinión de un terapeuta, abogado o médico. Está diseñado para ayudarte a evaluar tu situación de forma estructurada, no para decirte qué hacer.",
-      "p2": "Tus respuestas son anónimas y no se registran. Nadie más verá tus resultados."
+      "title": "¿Se supera un divorcio?",
+      "p1": "Sí, pero lleva tiempo. En 2006, dos investigadores británicos siguieron unos 430 divorcios y separaciones. El estrés era máximo el año de la separación y luego bajaba claramente en dos años.",
+      "p2": "Los primeros meses son duros aunque te hayas ido tú. Llorar una vida en pareja no quiere decir que te hayas equivocado."
     },
     "faq": [
       {
-        "q": "¿Cuándo hay que plantearse el divorcio?",
-        "a": "Cuando la comunicación lleva rota mucho tiempo, los intentos de reparación no han cambiado nada, tu salud se resiente, o hay violencia de cualquier tipo."
+        "q": "¿Cuánto dura el test de divorcio?",
+        "a": "Dos o tres minutos. Responde pensando en los últimos seis meses, no en la discusión de anoche."
       },
       {
-        "q": "¿Se puede divorciar con hijos sin hacerles daño?",
-        "a": "Lo que daña a los hijos no es tanto la separación como la forma en que se produce. Un divorcio gestionado con respeto mutuo y coparentalidad de calidad puede salir muy bien."
+        "q": "¿Es mejor seguir juntos por los hijos?",
+        "a": "No necesariamente. Los niños están mejor cuando sus padres se hablan bien, vivan juntos o no. Una mediación familiar puede ayudar a organizar lo que viene con calma."
       },
       {
-        "q": "¿Se supera un divorcio?",
-        "a": "Sí, pero no inmediatamente. La mayoría de las personas que han pasado por un divorcio dicen haber recuperado algo esencial: a sí mismos, su libertad de decisión, su energía."
+        "q": "¿Cuánto se tarda en superar un divorcio?",
+        "a": "A menudo de uno a dos años, según el estudio británico de 2006. Los primeros meses son los más difíciles."
+      },
+      {
+        "q": "¿Es fiable este test?",
+        "a": "Es una herramienta para pensar, no un consejo médico ni jurídico. No sustituye ni a un terapeuta ni a un abogado. Tus respuestas se quedan en tu pantalla y no se guardan."
       }
     ]
   },
@@ -124,9 +104,9 @@
     "redoTest": "Repetir el test"
   },
   "hero": {
-    "badge": "Test Divorcio • Gratis • 5 min",
-    "title": "Test gratis: ¿debo divorciarme?",
-    "description": "15 preguntas para evaluar objetivamente tu situación conyugal y saber si es hora de dar el paso.",
+    "badge": "15 preguntas, gratis",
+    "title": "¿Debo divorciarme? El test en 15 preguntas",
+    "description": "15 preguntas sobre vuestras discusiones, lo que ya habéis intentado y lo que sientes hoy. El test no decide por ti, te ayuda a verlo más claro.",
     "titleHighlight": "divorciarme"
   }
 }

@@ -1,10 +1,9 @@
 {
   "seo": {
     "s1": {
-      "title": "Moet ik scheiden? Wat je twijfel je al vertelt",
-      "p1": "Je hebt deze pagina niet toevallig geopend. Wie ‘moet ik scheiden’ intypt in Google, doet dat niet uit nieuwsgierigheid. Het is omdat er ergens iets niet meer klopt, en de vraag een plek begint in te nemen die je niet meer kunt negeren.",
-      "p2": "Je twijfel is op zich al informatie. Ze zegt dat je niet overhaast wilt beslissen. Dat je je relatie, en je leven, serieus neemt. Dat telt.",
-      "p3": "Maar ze kan je ook eindeloos in een ongemakkelijke situatie houden, als je haar nooit eerlijk onder ogen ziet.",
+      "title": "Moet ik scheiden? Waarom je zo lang twijfelt",
+      "p1": "Niemand typt die vraag uit nieuwsgierigheid. Meestal komt hij al maanden terug, 's avonds in bed of in de auto op weg naar huis.",
+      "p2": "Twijfelen is normaal, en veel mensen zitten er lang tussenin. In 2018 spraken drie onderzoekers met mensen die erover dachten om hun partner te verlaten. <strong>Een op de twee had tegelijk redenen om te gaan en redenen om te blijven.</strong>",
       "plus": [
         {
           "titre": "Moet ik bij hem weggaan, ook als we niet getrouwd zijn?",
@@ -18,88 +17,69 @@
     },
     "s2": {
       "title": "Wanneer moet je aan scheiden denken?",
-      "intro": "Er bestaat geen lijstje met vakjes dat vanzelf tot een scheiding leidt. Maar sommige signalen, als ze zich opstapelen en blijven, verdienen dat je ze serieus neemt.",
-      "h3_1": "Als jullie al lang niet meer met elkaar praten",
-      "h3_1_p1": "Niet gewoon ‘we hebben ruzie’, dat heeft elk koppel. Maar als jullie niet meer echt met elkaar praten, als belangrijke onderwerpen verboden terrein zijn geworden, als je je met z'n tweeën eenzamer voelt dan alleen.",
-      "h3_2": "Als jullie pogingen om het te herstellen niets hebben veranderd",
-      "h3_2_p1": "Relatietherapie, grote gesprekken, beloftes om te veranderen... als dat allemaal al geprobeerd is, meerdere keren, zonder blijvend resultaat, ligt het niet per se aan te weinig moeite. Misschien is het een teken dat het probleem groter is dan wat jullie samen kunnen oplossen.",
+      "intro": "Geen enkele lijst kan dat voor je beslissen. Maar als deze situaties al lang duren, neem ze dan serieus.",
+      "h3_1": "Als jullie niet meer met elkaar praten",
+      "h3_1_p1": "Jullie praten over boodschappen en de kinderen, en nooit meer over jullie zelf. Naast de ander voel je je eenzamer dan in een lege kamer.",
+      "h3_2": "Als jullie alles al geprobeerd hebben",
+      "h3_2_p1": "De grote gesprekken, de beloftes, misschien relatietherapie. Twee weken gaat het beter en dan begint alles opnieuw.",
       "h3_3": "Als je gezondheid eronder lijdt",
-      "h3_3_p1": "Aanhoudende angst, slecht slapen, je terugtrekken van anderen, het gevoel dat je jezelf niet meer herkent: je lichaam en je hoofd gaan vroeg of laat spreken als je er niet naar luistert. Als je relatie je lichamelijk en mentaal uitput, is dat een signaal dat je niet mag wegwuiven.",
+      "h3_3_p1": "Je slaapt slecht, je bent de hele dag gespannen en je lacht niet meer. Praat erover met je huisarts, ook als je nog niets hebt besloten.",
       "h3_4": "Als er geweld is, in welke vorm ook",
       "h3_4_p1": "Lichamelijk, verbaal, psychisch. Geweld in een relatie lost zichzelf niet op, en het ‘verdient’ geen tweede, en ook geen tiende kans. Zit je in die situatie, dan gaat je veiligheid voor, niet deze vragenlijst: in Nederland kun je dag en nacht gratis bellen met Veilig Thuis (0800-2000), in België op werkdagen gratis en anoniem met 1712, en in direct gevaar met 112. Geweld is het uiterste van een <a href=\"/nl/toxische-relatie-test/\">toxische relatie</a>, en het verandert de vraag: het gaat er dan niet meer om of je scheidt, maar om hoe je jezelf beschermt.",
-      "tip": "Je hebt geen ‘goede genoeg reden’ nodig om aan een scheiding te denken. Niet meer gelukkig zijn, je niet meer op je plek voelen, niet meer samen met deze persoon iets willen opbouwen: dat is genoeg. Je hoeft je welzijn niet te rechtvaardigen."
+      "tip": "Je hebt geen reden nodig die ‘erg genoeg’ is. Al heel lang niet meer gelukkig zijn is er al een."
     },
     "s3": {
-      "title": "De echte redenen waarom mensen blijven terwijl ze zouden moeten gaan",
-      "intro": "Sommige redenen om in een relatie te blijven zijn stevig. Liefde, de wens om iets op te bouwen, het geloof dat de relatie kan veranderen. Maar andere redenen zijn valkuilen: comfortabel, begrijpelijk, maar toch valkuilen.",
-      "h3_1": "De angst om de ander pijn te doen",
-      "h3_1_p1": "Blijven uit schuldgevoel betekent pijn uitstellen door nieuwe pijn te veroorzaken, voor jou, en uiteindelijk ook voor hem of haar.",
-      "h3_2": "De kinderen",
-      "h3_2_p1": "Het is de reden die het vaakst voorkomt, en de ingewikkeldste. Kinderen hebben stabiliteit nodig, dat klopt. Maar ze hebben ook ouders nodig die het goed maken. Een huis waar altijd spanning hangt, waar de sfeer zwaar is, waar de volwassenen naast elkaar leven zonder met elkaar te praten: dat is geen stabiliteit. Dat is een façade.",
-      "h3_3": "De angst om alleen te zijn",
-      "h3_3_p1": "Helemaal opnieuw beginnen is eng. Zeker als je samen een leven, een vriendenkring en een routine hebt opgebouwd. Maar bij iemand blijven om niet alleen te zijn, is kiezen voor een vermomde eenzaamheid.",
-      "h3_4": "Geld en wonen",
-      "h3_4_p1": "Begrijpelijk. Een scheiding kost geld, en als je een huis, een schuld of een levensstandaard deelt, wegen de financiële kanten zwaar. Maar dat is een praktisch obstakel om op te lossen, geen reden om je leven door te brengen in een relatie die niet meer bij je past.",
-      "h3_5": "‘En als het nu toch goedkomt?’",
-      "h3_5_p1": "Hoop is iets moois. Het wordt een probleem als ze al jaren dient om niets te veranderen, in afwachting van een verandering die niet komt.",
-      "tip": "Blijf je vooral uit angst, voor eenzaamheid, voor wat anderen denken, voor alles wat geregeld moet worden, voor de toekomst? Dat is een eerlijk beginpunt. Maar angst is geen betrouwbaar kompas voor een beslissing die zo belangrijk is."
+      "title": "Redenen waarom mensen blijven",
+      "intro": "Sommige redenen om te blijven zijn heel goed, zoals liefde of de wil om het nog eens te proberen. Andere geven je vooral uitstel.",
+      "h3_1": "De kinderen",
+      "h3_1_p1": "Kinderen hebben rust nodig, en een huis waar de ouders niet meer praten is niet rustig. Het doet ze het meeste pijn om klem te zitten tussen hun ouders of om partij te moeten kiezen.",
+      "h3_2": "De angst om alleen te zijn",
+      "h3_2_p1": "Die is normaal na jaren samen. Schrijf op wat je zou doen met een zaterdag helemaal voor jezelf. De lijst is vaak langer dan je denkt!",
+      "h3_3": "Geld en wonen",
+      "h3_3_p1": "Scheiden kost geld en vaak moet je verhuizen. Dat is een echt probleem, maar wel een waar je je op kunt voorbereiden.",
+      "h3_4": "‘En als het toch weer goed komt?’",
+      "h3_4_p1": "Hoop is een goede reden als er iets verandert. Geef jezelf een datum. Is er over zes maanden niets veranderd, dan heb je een deel van je antwoord."
     },
     "s4": {
-      "title": "Hoe weet je zeker dat je de juiste beslissing neemt?",
-      "intro": "De waarheid is dat je het nooit 100% zeker kunt weten. Een scheiding is, net als een huwelijk, een sprong: je weet niet precies wat er aan de andere kant ligt. Maar je kunt de beslissing zo goed mogelijk geïnformeerd nemen.",
-      "h3_1": "Maak een eerlijke balans op, niet alleen een emotionele",
-      "h3_1_p1": "In een crisis lijkt alles definitief. In goede momenten heb je de neiging alles te bagatelliseren. Deze test is een hulpmiddel tussen andere, maar een paar weken een dagboek bijhouden en opschrijven hoe je je elke dag voelt, kan een realistischer beeld geven dan je emoties van één moment.",
-      "h3_2": "Ga naar een psycholoog, voor jezelf",
-      "h3_2_p1": "Niet per se om je relatie te ‘redden’, maar om stil te staan bij jezelf. Een goede therapeut vertelt je niet wat je moet doen. Hij of zij helpt je horen wat je zelf denkt, onder de lagen schuldgevoel, angst en vermoeidheid.",
-      "h3_3": "Praat met een advocaat, al is het maar om het te begrijpen",
-      "h3_3_p1": "Veel mensen stellen die stap uit omdat ze bang zijn dat het de dingen ‘echt maakt’. Maar je informeren verplicht je tot niets. Je rechten begrijpen, weten welke mogelijkheden je hebt en wat het praktisch betekent: dat is informatie, geen verbintenis.",
-      "h3_4": "Neem de tijd... maar niet eindeloos",
-      "h3_4_p1": "Twijfel kan gezond zijn. Het wordt een probleem als hij jaren duurt en je belet om te leven.",
-      "tip": "De ‘juiste’ beslissing nemen betekent niet de makkelijkste beslissing nemen, en ook niet de beslissing die op korte termijn het minste pijn doet. Het betekent de beslissing nemen waarmee jij en je naasten op lange termijn iets beters kunnen opbouwen."
+      "title": "Hoe neem je de juiste beslissing?",
+      "intro": "Je weet het nooit 100% zeker. Drie dingen helpen om met een helder hoofd te kiezen.",
+      "h3_1": "Geef je dagen een cijfer",
+      "h3_1_p1": "Geef een maand lang elke avond een cijfer van een tot tien. Na een ruzie zie je alles zwart en na een fijn weekend ben je alles vergeten. Het gemiddelde zegt meer.",
+      "h3_2": "Praat met iemand die geen partij kiest",
+      "h3_2_p1": "Je vrienden houden te veel van je om neutraal te zijn. <a href=\"/nl/relatietherapie-test/\">Relatietherapie</a>, of een psycholoog alleen voor jou, helpt je om te horen wat je denkt.",
+      "h3_3": "Zoek uit wat je rechten zijn",
+      "h3_3_p1": "Een gesprek met een advocaat verplicht je tot niets. Daarna weet je wat er met het huis, de kinderen en het geld gebeurt, en dat maakt het al minder eng."
     },
     "s5": {
-      "title": "Scheiden: wat het in de praktijk betekent",
-      "p1": "Voor je eraan begint, is het handig om te weten waar je aan begint. Een scheiding kan verschillende vormen aannemen, en hoe het verloopt hangt af van je situatie en van het land waar je woont.",
-      "p2": "<strong>Scheiden in onderling overleg</strong> is het eenvoudigst en het snelst als jullie het over alles eens zijn (de kinderen, de verdeling van wat jullie bezitten, alimentatie). Jullie leggen de afspraken samen vast, vaak met hulp van één advocaat of een mediator.",
-      "p3": "<strong>Een scheiding op grond van schuld</strong> bestaat in Nederland en België niet meer: wie de schuld heeft, speelt geen rol bij de vraag of je kunt scheiden.",
-      "p4": "<strong>Een scheiding op verzoek van één partner</strong> kan ook als de ander niet wil scheiden. In Nederland moet het huwelijk dan duurzaam ontwricht zijn; in België kan het onder meer als jullie al een tijd apart leven.",
-      "p5": "In Nederland heb je voor een echtscheiding altijd een advocaat nodig (bij een gezamenlijk verzoek kan dat er één zijn voor jullie allebei). Hoe lang het duurt, varieert van een paar maanden tot meer dan een jaar, afhankelijk van hoe ingewikkeld jullie situatie is.",
-      "p6": "Financieel spelen verschillende dingen mee: de verdeling van wat jullie samen bezitten, partneralimentatie (als er een groot verschil in inkomen is) en kinderalimentatie.",
-      "p7": "Wat de kinderen betreft, beslist de rechter over de zorgregeling als jullie het samen niet eens worden. In Nederland stellen ouders met minderjarige kinderen bovendien samen een ouderschapsplan op. Een regeling waarbij de kinderen bij allebei de ouders wonen, komt steeds vaker voor.",
-      "tip": "Een eerste gesprek met een advocaat in familierecht is soms gratis of goedkoop. In Nederland kun je voor gratis advies terecht bij het Juridisch Loket, in België bij de juridische eerstelijnsbijstand."
+      "title": "Hoe verloopt een scheiding?",
+      "p1": "Je hoeft nu niets in gang te zetten. Maar weten hoe het werkt, haalt een deel van de angst weg.",
+      "p2": "<strong>Jullie zijn het eens:</strong> dan leggen jullie de afspraken samen vast, vaak met één advocaat of een mediator. Dat is de snelste en goedkoopste manier.",
+      "p3": "<strong>Jullie zijn het niet eens:</strong> je kunt ook scheiden als de ander niet wil. In Nederland moet het huwelijk dan ‘duurzaam ontwricht’ zijn. In België kan het onder meer als jullie al een tijd apart leven. Wie de schuld heeft, speelt geen rol.",
+      "p4": "<strong>De kinderen:</strong> in Nederland maken ouders met minderjarige kinderen samen een ouderschapsplan. Komen jullie er niet uit, dan beslist de rechter.",
+      "p5": "<strong>Het geld:</strong> jullie verdelen wat van jullie samen is en spreken kinderalimentatie af. Is er een groot verschil in inkomen, dan kan er partneralimentatie bij komen.",
+      "tip": "In Nederland heb je altijd een advocaat nodig. Gratis advies krijg je in Nederland bij het Juridisch Loket en in België bij de juridische eerstelijnsbijstand."
     },
     "s6": {
-      "title": "Scheiden met kinderen: wat je moet weten",
-      "p1": "Dat is vaak het deel waar mensen het meest tegen opzien. En het deel dat het vaakst verkeerd begrepen wordt.",
-      "p2": "Kinderen komen niet ongeschonden uit een scheiding, dat klopt. Maar ze komen ook niet ongeschonden uit een jeugd in een huis waar altijd spanning hangt. Het onderzoek is daarover duidelijk: wat kinderen beschadigt, is niet zozeer de scheiding van hun ouders, maar de manier waarop die verloopt, en hoe goed het ouderschap daarna gedeeld wordt.",
-      "p3": "Een scheiding met wederzijds respect, duidelijke uitleg aan de kinderen die past bij hun leeftijd, en twee ouders die hun rol blijven opnemen: dat kan heel goed gaan. Niet perfect, maar goed.",
-      "p4": "Wat moeilijk is voor hen, is klem komen te zitten in de ruzie tussen hun ouders. Slechte dingen horen over de een van de ander. Voelen dat ze moeten kiezen. Dat moet je vermijden, niet de scheiding zelf.",
-      "tip": "Er bestaat gezinsbemiddeling om ouders te helpen de scheiding te regelen in het belang van de kinderen, zonder strijd voor de rechter. Het is een vaak onderschatte mogelijkheid, maar heel nuttig als de emoties nog hoog oplopen."
-    },
-    "s7": {
-      "title": "Na de scheiding: kom je eroverheen?",
-      "p1": "Het korte antwoord is ja. Het eerlijke antwoord is: ja, maar niet meteen, en niet zonder door iets heen te gaan.",
-      "p2": "De eerste weken en maanden na een scheiding zijn vaak moeilijk, ook als jij degene bent die heeft gekozen om te gaan. Rouwen om een relatie, om een gezamenlijk leven, om een versie van jezelf: dat kost tijd. Het is geen teken dat het een vergissing was.",
-      "p3": "De meeste mensen die door een scheiding zijn gegaan, zeggen achteraf dat ze iets wezenlijks hebben teruggevonden: zichzelf. Hun vrijheid om te beslissen. Hun energie. Soms zelfs hun vreugde.",
-      "p4": "Dat betekent niet dat het makkelijk is. Het betekent dat het kan."
-    },
-    "s8": {
-      "title": "Is deze test betrouwbaar?",
-      "p1": "Deze test is geen medisch of juridisch hulpmiddel om een diagnose te stellen. Hij vervangt het advies van een therapeut, een advocaat of een arts niet. Hij is gemaakt om je te helpen je situatie op een gestructureerde manier op een rij te zetten, niet om je te vertellen wat je moet doen.",
-      "p2": "Je antwoorden worden niet opgeslagen, en niemand anders dan jij ziet je uitslag."
+      "title": "Kom je een scheiding te boven?",
+      "p1": "Ja, maar het kost tijd. In 2006 volgden twee Britse onderzoekers ongeveer 430 scheidingen en breuken. De stress was het hoogst in het jaar van de scheiding en daalde daarna duidelijk binnen twee jaar.",
+      "p2": "De eerste maanden zijn zwaar, ook als jij degene bent die is weggegaan. Verdriet om je leven samen betekent niet dat je je hebt vergist."
     },
     "faq": [
       {
-        "q": "Wanneer moet je aan scheiden denken?",
-        "a": "Als jullie al lang niet meer echt met elkaar praten, als pogingen om het te herstellen niets hebben veranderd, als je gezondheid eronder lijdt, of als er geweld is, in welke vorm ook."
+        "q": "Hoelang duurt de test?",
+        "a": "Twee of drie minuten. Antwoord voor de afgelopen zes maanden en niet voor de ruzie van gisteravond."
       },
       {
-        "q": "Kun je scheiden met kinderen zonder hen te beschadigen?",
-        "a": "Wat kinderen beschadigt, is niet zozeer de scheiding zelf als de manier waarop die verloopt. Een scheiding met wederzijds respect en goed gedeeld ouderschap kan heel goed gaan."
+        "q": "Kun je beter bij elkaar blijven voor de kinderen?",
+        "a": "Niet per se. Het gaat beter met kinderen als hun ouders normaal met elkaar praten, of ze nu samenwonen of niet. Mediation kan helpen om alles rustig te regelen."
       },
       {
-        "q": "Kom je over een scheiding heen?",
-        "a": "Ja, maar niet meteen. De meeste mensen die door een scheiding zijn gegaan, zeggen dat ze iets wezenlijks hebben teruggevonden: zichzelf, hun vrijheid om te beslissen, hun energie."
+        "q": "Hoelang duurt het om over een scheiding heen te komen?",
+        "a": "Vaak een tot twee jaar, volgens het Britse onderzoek uit 2006. De eerste maanden zijn het moeilijkst."
+      },
+      {
+        "q": "Is deze test betrouwbaar?",
+        "a": "Het is een hulpmiddel om na te denken, geen medisch of juridisch advies. Hij vervangt geen therapeut en geen advocaat. Je antwoorden blijven op je scherm en worden niet opgeslagen."
       }
     ]
   },
@@ -124,9 +104,9 @@
     "redoTest": "Doe de test opnieuw"
   },
   "hero": {
-    "badge": "Scheidingstest • Gratis • 5 min",
-    "title": "Moet ik scheiden? Een test om het helder te zien",
-    "description": "15 vragen om je situatie eerlijk in kaart te brengen en te zien of het tijd is om de stap te zetten.",
+    "badge": "15 vragen, gratis",
+    "title": "Moet ik scheiden? De test in 15 vragen",
+    "description": "15 vragen over jullie ruzies, wat jullie al geprobeerd hebben en hoe je je nu voelt. De test beslist niet voor jou, hij helpt je om het helderder te zien.",
     "titleHighlight": "scheiden"
   }
 }

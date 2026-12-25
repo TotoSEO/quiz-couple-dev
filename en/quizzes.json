@@ -102,10 +102,10 @@
     "metaDescription": "Over 100 questions for couples to ask each other, sorted by theme, plus all our lists: early dating, intimate questions, the future, for your boyfriend or girlfriend."
   },
   "testCoupleSain": {
-    "title": "Healthy Relationship Test - Is Your Couple Solid?",
+    "title": "Healthy Relationship Quiz: Is Yours Healthy? Free Results",
     "shortTitle": "Healthy Couple Test",
     "description": "A quiz for two to evaluate if your relationship is healthy and balanced.",
-    "metaDescription": "Free healthy relationship test: 20 questions for couples to evaluate your bond. Individual scores and advice. No signup!"
+    "metaDescription": "Is my relationship healthy? Take the free quiz, 20 questions on trust, fights and respect, on your own or together. Instant score, no email needed."
   },
   "testMariage": {
     "title": "Free Marriage Test: Are You Ready to Say I Do?",
@@ -551,10 +551,10 @@
     "description": "Pick your love coupons, add your names, then print them or send one by message."
   },
   "nocesMariage": {
-    "title": "Wedding Anniversary Calculator, With Every Name by Year",
+    "title": "Wedding Anniversaries by Year: Names, Gifts, Calculator",
     "shortTitle": "Wedding anniversaries by year",
     "description": "Enter your wedding date and see which anniversary you are celebrating, when the next ones fall, and the full list from year 1 to 80.",
-    "metaDescription": "Free wedding anniversary calculator: enter your date and get your marriage in years, months and days, your next anniversaries and the name of each year."
+    "metaDescription": "Every wedding anniversary by year, from paper to diamond, with gift ideas for the big ones. Enter your date in the free calculator to see your next anniversary."
   },
   "differenceAge": {
     "title": "Age Gap Calculator: Your Exact Age Difference as a Couple",

@@ -1,10 +1,9 @@
 {
   "seo": {
     "s1": {
-      "title": "Soll ich mich scheiden lassen? Was dein Zögern dir schon verrät",
-      "p1": "Du hast diese Seite nicht zufällig geöffnet. Wenn jemand 'soll ich mich scheiden lassen' bei Google eingibt, geschieht das nicht aus abstrakter Neugier. Es ist, weil etwas nicht mehr stimmt, und die Frage beginnt einen Platz einzunehmen, den du nicht mehr ignorieren kannst.",
-      "p2": "Das Zögern an sich ist bereits eine Information. Es sagt, dass du nicht überstürzt entscheiden willst. Dass du deine Beziehung, und dein Leben, ernst nimmst. Das zählt.",
-      "p3": "Aber es kann dich auch unbegrenzt in einer unbequemen Situation halten, wenn es nie ehrlich angesprochen wird.",
+      "title": "Scheidung ja oder nein: Warum man so lange zögert",
+      "p1": "Niemand tippt diese Frage aus Neugier ein. Meistens kommt sie seit Monaten immer wieder, abends im Bett oder im Auto auf dem Heimweg.",
+      "p2": "Zögern ist normal, und viele Menschen stecken lange dazwischen. 2018 befragten drei Forschende Menschen, die über eine Trennung nachdachten. <strong>Jeder Zweite hatte gleichzeitig Gründe zu gehen und Gründe zu bleiben.</strong>",
       "plus": [
         {
           "titre": "Soll ich ihn verlassen, auch wenn wir nicht verheiratet sind?",
@@ -18,88 +17,69 @@
     },
     "s2": {
       "title": "Wann sollte man über eine Scheidung nachdenken?",
-      "intro": "Es gibt keine Checkliste, die automatisch eine Trennung auslöst. Aber bestimmte Anzeichen verdienen es, ernst genommen zu werden, wenn sie sich häufen und andauern.",
-      "h3_1": "Wenn die Kommunikation seit langem abgebrochen ist",
-      "h3_1_p1": "Nicht nur 'wir streiten', das tun alle Paare. Sondern wenn ihr nicht mehr wirklich miteinander redet, wenn wichtige Themen zu Tabuzonen geworden sind, wenn du dich zu zweit einsamer fühlst als allein.",
-      "h3_2": "Wenn Reparaturversuche nichts geändert haben",
-      "h3_2_p1": "Paartherapie, große Gespräche, Veränderungsversprechen... wenn all das bereits versucht wurde, mehrfach, ohne dauerhafte Ergebnisse, ist das nicht unbedingt mangelnde Anstrengung. Es kann ein Zeichen sein, dass das Problem über das hinausgeht, was ihr gemeinsam lösen könnt.",
+      "intro": "Keine Liste kann das für dich entscheiden. Wenn diese Situationen aber schon lange dauern, solltest du sie ernst nehmen.",
+      "h3_1": "Wenn ihr nicht mehr miteinander redet",
+      "h3_1_p1": "Ihr sprecht über Einkäufe und Kinder und nie über euch. Neben dem anderen fühlst du dich einsamer als in einem leeren Zimmer.",
+      "h3_2": "Wenn ihr schon alles versucht habt",
+      "h3_2_p1": "Die großen Gespräche, die Versprechen, vielleicht eine Therapie. Zwei Wochen läuft es besser, dann geht alles von vorn los.",
       "h3_3": "Wenn deine Gesundheit leidet",
-      "h3_3_p1": "Chronische Angst, Schlafstörungen, soziale Isolation, das Gefühl, sich selbst nicht mehr zu erkennen, Körper und Geist sprechen irgendwann, wenn man nicht zuhört. Wenn deine Beziehung dich körperlich und seelisch aufreibt, ist das ein Signal, das man nicht kleinreden darf.",
+      "h3_3_p1": "Du schläfst schlecht, bist den ganzen Tag angespannt und lachst nicht mehr. Sprich mit deiner Ärztin oder deinem Arzt darüber, auch wenn du noch nichts entschieden hast.",
       "h3_4": "Wenn es Gewalt gibt, in welcher Form auch immer",
       "h3_4_p1": "Physisch, verbal, psychologisch. Gewalt in einer Beziehung löst sich nicht von selbst, und sie 'verdient' keine zweite, oder zehnte, Chance. Wenn du in dieser Situation bist, hat deine Sicherheit Vorrang, nicht ein Fragebogen. Gewalt ist das äußerste Ende des Spektrums einer <a href=\"/de/toxische-beziehung-test/\">toxischen Beziehung</a>, und sie verändert die Frage: Es geht nicht mehr darum, ob man sich scheiden lässt, sondern darum, sich zu schützen.",
-      "tip": "Sie brauchen keinen 'ausreichenden Grund', um über eine Scheidung nachzudenken. Nicht mehr glücklich sein, sich nicht mehr am richtigen Platz fühlen, nicht mehr mit dieser Person aufbauen wollen, das reicht. Sie müssen Ihr Wohlbefinden nicht rechtfertigen."
+      "tip": "Du brauchst keinen Grund, der „schlimm genug“ ist. Schon lange nicht mehr glücklich zu sein, ist bereits einer."
     },
     "s3": {
-      "title": "Die wahren Gründe, warum Menschen bleiben, obwohl sie gehen sollten",
-      "intro": "Manche Gründe zu bleiben sind solide. Liebe, der Wunsch etwas aufzubauen, die Überzeugung, dass die Beziehung sich entwickeln kann. Aber andere Gründe sind Fallen, bequem, verständlich, aber dennoch Fallen.",
-      "h3_1": "Die Angst, den anderen zu verletzen",
-      "h3_1_p1": "Aus Schuldgefühlen zu bleiben bedeutet, ein Leiden aufzuschieben und dabei ein anderes zu schaffen, für dich, und am Ende auch für ihn oder sie.",
-      "h3_2": "Die Kinder",
-      "h3_2_p1": "Das ist der häufigste und komplexeste Grund. Kinder brauchen Stabilität, das stimmt. Aber sie brauchen auch Eltern, denen es gut geht. Ein Zuhause mit ständiger Spannung, schwerer Atmosphäre, Erwachsene die nebeneinander her leben ohne zu reden, das ist keine Stabilität. Das ist eine Fassade.",
-      "h3_3": "Die Angst vor der Einsamkeit",
-      "h3_3_p1": "Neu anfangen macht Angst. Besonders wenn man ein gemeinsames Leben aufgebaut hat, einen Freundeskreis, eine Routine. Aber bei jemandem zu bleiben, nur um nicht allein zu sein, bedeutet, eine verkleidete Einsamkeit zu wählen.",
-      "h3_4": "Geld und Wohnung",
-      "h3_4_p1": "Berechtigt. Eine Scheidung hat ihren Preis, und wenn man eine Immobilie, Schulden oder einen Lebensstandard teilt, wiegen die finanziellen Aspekte schwer. Aber das ist ein praktisches Hindernis, das es zu bewältigen gilt, kein Grund, sein Leben in einer Beziehung zu verbringen, die nicht mehr passt.",
-      "h3_5": "Was, wenn es besser wird?",
-      "h3_5_p1": "Hoffnung ist etwas Schönes. Sie wird zum Problem, wenn sie seit Jahren dazu dient, Stillstand zu rechtfertigen und auf eine Veränderung zu warten, die nie kommt.",
-      "tip": "Wenn du hauptsächlich aus Angst bleibst, vor Einsamkeit, vor dem Urteil anderer, vor den Formalitäten, vor der Zukunft, ist das ein ehrlicher Ausgangspunkt. Aber Angst ist kein zuverlässiger Kompass für eine so wichtige Entscheidung."
+      "title": "Die Gründe, die Menschen bleiben lassen",
+      "intro": "Manche Gründe zu bleiben sind sehr gut, zum Beispiel Liebe oder der Wunsch, es noch mal zu versuchen. Andere verschaffen einem vor allem Zeit.",
+      "h3_1": "Die Kinder",
+      "h3_1_p1": "Kinder brauchen Ruhe, und ein Zuhause, in dem die Eltern nicht mehr reden, ist nicht ruhig. Am meisten schadet es ihnen, zwischen den Fronten zu stehen oder sich entscheiden zu müssen.",
+      "h3_2": "Die Angst vor dem Alleinsein",
+      "h3_2_p1": "Nach Jahren zu zweit ist sie normal. Schreib auf, was du mit einem Samstag nur für dich machen würdest. Die Liste ist oft länger als gedacht!",
+      "h3_3": "Geld und Wohnung",
+      "h3_3_p1": "Eine Scheidung kostet Geld, und oft muss man umziehen. Das ist ein echtes Problem, aber eines, auf das man sich vorbereiten kann.",
+      "h3_4": "„Und wenn es wieder gut wird?“",
+      "h3_4_p1": "Hoffnung ist ein guter Grund, wenn sich wirklich etwas bewegt. Setz dir ein Datum. Hat sich in sechs Monaten nichts geändert, kennst du einen Teil der Antwort."
     },
     "s4": {
-      "title": "Wie kann man sicher sein, die richtige Entscheidung zu treffen?",
-      "intro": "Die Wahrheit ist, dass man nie zu 100 % sicher sein kann. Die Scheidung ist wie die Ehe ein Sprung, man weiß nicht genau, was auf der anderen Seite ist. Aber man kann diese Entscheidung so informiert wie möglich treffen.",
-      "h3_1": "Mach eine ehrliche Bestandsaufnahme, nicht nur eine emotionale",
-      "h3_1_p1": "In Krisenmomenten scheint alles endgültig. In guten Momenten neigt man dazu, alles herunterzuspielen. Dieser Test ist ein Werkzeug unter vielen, aber einige Wochen lang ein Tagebuch zu führen und täglich aufzuschreiben, wie du dich fühlst, kann ein realistischeres Bild geben als deine Emotionen in einem einzelnen Moment.",
-      "h3_2": "Such dir eine Einzeltherapie",
-      "h3_2_p1": "Nicht unbedingt um deine Beziehung zu 'retten', sondern um Bilanz über sich selbst zu ziehen. Ein guter Therapeut sagt dir nicht, was du tun sollst. Er hilft dir zu hören, was du wirklich denkst, unter den Schichten von Schuld, Angst und Erschöpfung.",
-      "h3_3": "Sprich mit einem Anwalt, auch nur um zu verstehen",
-      "h3_3_p1": "Viele Menschen schieben diesen Schritt auf, weil sie Angst haben, es könnte 'die Dinge real machen'. Aber sich zu informieren verpflichtet dich zu nichts. Deine Rechte zu verstehen, die verfügbaren Optionen, die praktischen Auswirkungen, das ist Information, keine Verpflichtung.",
-      "h3_4": "Gib dir Zeit... aber nicht unbegrenzt",
-      "h3_4_p1": "Zögern kann gesund sein. Es wird zum Problem, wenn es Jahre dauert und dich am Leben hindert.",
-      "tip": "Die 'richtige' Entscheidung zu treffen bedeutet nicht, die einfachste Entscheidung zu treffen oder die, die kurzfristig am wenigsten schmerzt. Es bedeutet, die Entscheidung zu treffen, die es dir und deinen Liebsten ermöglicht, langfristig etwas Besseres aufzubauen."
+      "title": "Wie triffst du die richtige Entscheidung?",
+      "intro": "Zu 100 % sicher ist man nie. Drei Dinge helfen, mit klarem Kopf zu entscheiden.",
+      "h3_1": "Bewerte deine Tage",
+      "h3_1_p1": "Gib einen Monat lang jedem Abend eine Note von eins bis zehn. Nach einem Streit sieht alles schwarz aus, nach einem schönen Wochenende ist alles vergessen. Der Durchschnitt sagt mehr.",
+      "h3_2": "Sprich mit jemandem, der neutral ist",
+      "h3_2_p1": "Deine Freunde mögen dich zu sehr, um neutral zu sein. <a href=\"/de/paartherapie-test/\">Eine Paartherapie</a> oder eine Beratung nur für dich hilft dir herauszufinden, was du wirklich denkst.",
+      "h3_3": "Informier dich über deine Rechte",
+      "h3_3_p1": "Ein Termin beim Anwalt verpflichtet dich zu nichts. Danach weißt du, was mit der Wohnung, den Kindern und dem Geld passiert, und das nimmt schon etwas Angst."
     },
     "s5": {
-      "title": "Scheidung: was das im Alltag bedeutet",
-      "p1": "Bevor man sich darauf einlässt, ist es nützlich zu wissen, womit man es zu tun hat. Die Scheidung kann verschiedene Formen annehmen, und die Verfahren variieren je nach Situation und Land.",
-      "p2": "<strong>Die einvernehmliche Scheidung</strong> ist die einfachste und schnellste, wenn beide Seiten sich über alles einig sind (Sorgerecht, Vermögensaufteilung, Unterhalt). In vielen Fällen kann sie ohne Gerichtsverfahren abgewickelt werden.",
-      "p3": "<strong>Die streitige Scheidung</strong> gibt es noch, aber sie ist seltener und dauert länger. Sie erfordert den Nachweis schwerwiegender Verstöße gegen die ehelichen Pflichten.",
-      "p4": "<strong>Die Scheidung nach Getrenntleben</strong> kommt zur Anwendung, wenn die Eheleute seit mindestens einem Jahr tatsächlich getrennt leben.",
-      "p5": "In den meisten Fällen ist ein Anwalt empfehlenswert oder vorgeschrieben. Die Fristen variieren von einigen Monaten bis zu mehreren Jahren, je nach Komplexität.",
-      "p6": "Finanziell kommen mehrere Elemente ins Spiel: die Aufteilung des gemeinsamen Vermögens, der Ehegattenunterhalt (wenn ein erheblicher Unterschied im Lebensstandard besteht) und der Kindesunterhalt.",
-      "p7": "Was die Kinder betrifft, entscheidet ein Familiengericht über das Sorgerecht, wenn sich die Eltern nicht einigen können. Das Wechselmodell ist heute die am häufigsten gewählte Lösung, sofern keine besonderen Umstände vorliegen.",
-      "tip": "Sie können einen auf Familienrecht spezialisierten Anwalt für eine kostenlose oder vergünstigte Erstberatung konsultieren. Viele Anwaltskammern bieten Rechtsberatungssprechstunden an."
+      "title": "Wie läuft eine Scheidung in Deutschland ab?",
+      "p1": "Du musst jetzt nichts in Gang setzen. Zu wissen, wie es abläuft, nimmt aber einen Teil der Angst.",
+      "p2": "<strong>Das Trennungsjahr:</strong> In der Regel müsst ihr ein Jahr getrennt leben, bevor ihr geschieden werdet. Das geht auch in derselben Wohnung, wenn ihr getrennt schlaft und wirtschaftet.",
+      "p3": "<strong>Wer schuld ist, spielt keine Rolle:</strong> Es zählt nur, dass die Ehe gescheitert ist. Will einer die Scheidung nicht, gilt die Ehe nach drei Jahren Trennung trotzdem als gescheitert.",
+      "p4": "<strong>Das Familiengericht:</strong> Eine Scheidung geht immer übers Gericht, und wer sie beantragt, braucht einen Anwalt. Seid ihr euch einig, reicht ein Anwalt für den Antrag, und das spart Geld.",
+      "p5": "<strong>Kinder und Geld:</strong> Das Sorgerecht behalten meistens beide Eltern. Könnt ihr euch nicht einigen, wo die Kinder leben, entscheidet das Gericht. Dazu kommen Kindesunterhalt, Zugewinn und Rentenansprüche.",
+      "tip": "Beim Amtsgericht kannst du einen Beratungshilfeschein beantragen, wenn dein Einkommen niedrig ist. In Österreich und der Schweiz gelten andere Regeln."
     },
     "s6": {
-      "title": "Scheidung mit Kindern: was du wissen musst",
-      "p1": "Das ist oft der am meisten gefürchtete Teil. Und der am meisten missverstandene.",
-      "p2": "Kinder kommen aus einer Scheidung nicht unbeschadet heraus, das stimmt. Aber sie kommen auch nicht unbeschadet aus einer Kindheit in einem Zuhause mit ständiger Spannung. Die Forschung ist klar: Was Kinder beschädigt, ist nicht so sehr die Trennung ihrer Eltern, sondern wie sie abläuft und die Qualität der Co-Elternschaft danach.",
-      "p3": "Eine Scheidung, die mit gegenseitigem Respekt gehandhabt wird, mit klarer, altersgerechter Kommunikation mit den Kindern und zwei Eltern, die sich weiterhin in ihrer Rolle engagieren, das kann sehr gut laufen. Nicht perfekt, aber gut.",
-      "p4": "Was für sie schwierig ist, ist im elterlichen Konflikt gefangen zu sein. Schlechtes über den einen oder anderen zu hören. Das Gefühl haben zu müssen, sich entscheiden zu müssen. Das gilt es zu vermeiden, nicht die Trennung selbst.",
-      "tip": "Es gibt Familienmediationsdienste, die Eltern helfen, die Trennung im Interesse der Kinder zu organisieren, ohne einen gerichtlichen Kampf führen zu müssen. Es ist eine oft unterschätzte Option, aber sehr nützlich, wenn die Emotionen noch hochkochen."
-    },
-    "s7": {
-      "title": "Nach der Scheidung: erholt man sich davon?",
-      "p1": "Die kurze Antwort ist ja. Die ehrliche Antwort ist: ja, aber nicht sofort, und nicht ohne etwas durchzumachen.",
-      "p2": "Die ersten Wochen und Monate nach einer Trennung sind oft schwierig, selbst wenn du es warst, der oder die sich entschieden hat zu gehen. Die Trauer um eine Beziehung, ein gemeinsames Leben, eine Version von sich selbst, das braucht Zeit. Das ist kein Zeichen, dass es ein Fehler war.",
-      "p3": "Die meisten Menschen, die eine Scheidung durchgemacht haben, sagen rückblickend, dass sie etwas Wesentliches wiedergefunden haben: sich selbst, ihre Entscheidungsfreiheit, ihre Energie, manchmal sogar ihre Freude.",
-      "p4": "Das heißt nicht, dass es einfach ist. Es heißt, dass es möglich ist."
-    },
-    "s8": {
-      "title": "Ist dieser Test zuverlässig?",
-      "p1": "Dieser Test ist kein medizinisches oder juristisches Diagnoseinstrument. Er ersetzt nicht die Meinung eines Therapeuten, Anwalts oder Arztes. Er soll dir helfen, deine Situation strukturiert einzuordnen, nicht dir sagen, was du tun sollst.",
-      "p2": "Deine Antworten sind anonym und werden nicht gespeichert. Niemand außer dir sieht dein Ergebnis."
+      "title": "Kommt man über eine Scheidung hinweg?",
+      "p1": "Ja, aber es dauert. 2006 begleiteten zwei britische Forscher rund 430 Scheidungen und Trennungen. Im Jahr der Trennung war der Stress am größten, innerhalb von zwei Jahren ging er deutlich zurück.",
+      "p2": "Die ersten Monate sind hart, auch wenn du selbst gegangen bist. Um das gemeinsame Leben zu trauern heißt nicht, dass du dich geirrt hast."
     },
     "faq": [
       {
-        "q": "Wann sollte man über eine Scheidung nachdenken?",
-        "a": "Wenn die Kommunikation seit langem abgebrochen ist, Reparaturversuche nichts geändert haben, deine Gesundheit leidet oder es Gewalt in irgendeiner Form gibt."
+        "q": "Wie lange dauert der Scheidungstest?",
+        "a": "Zwei bis drei Minuten. Antworte für die letzten sechs Monate und nicht für den Streit von gestern Abend."
       },
       {
-        "q": "Kann man sich mit Kindern scheiden lassen, ohne ihnen zu schaden?",
-        "a": "Was Kinder beschädigt, ist nicht so sehr die Trennung, sondern wie sie abläuft. Eine Scheidung mit gegenseitigem Respekt und guter Co-Elternschaft kann sehr gut laufen."
+        "q": "Ist es besser, wegen der Kinder zusammenzubleiben?",
+        "a": "Nicht unbedingt. Kindern geht es besser, wenn ihre Eltern vernünftig miteinander reden, egal ob sie zusammenwohnen. Eine Familienmediation kann helfen, alles Weitere in Ruhe zu regeln."
       },
       {
-        "q": "Erholt man sich von einer Scheidung?",
-        "a": "Ja, aber nicht sofort. Die meisten Menschen, die eine Scheidung durchgemacht haben, sagen, sie hätten etwas Wesentliches wiedergefunden: sich selbst, ihre Entscheidungsfreiheit, ihre Energie."
+        "q": "Wie lange braucht man, um über eine Scheidung hinwegzukommen?",
+        "a": "Oft ein bis zwei Jahre, so die britische Studie von 2006. Die ersten Monate sind die schwersten."
+      },
+      {
+        "q": "Wie zuverlässig ist der Test?",
+        "a": "Er hilft dir beim Nachdenken und ist kein medizinischer oder rechtlicher Rat. Er ersetzt weder Therapie noch Anwalt. Deine Antworten bleiben auf deinem Bildschirm und werden nicht gespeichert."
       }
     ]
   },
@@ -124,9 +104,9 @@
     "redoTest": "Test wiederholen"
   },
   "hero": {
-    "badge": "Scheidungstest • Kostenlos • 5 Min",
-    "title": "Kostenloser Test: Soll ich mich scheiden lassen?",
-    "description": "15 Fragen, um deine Ehesituation nüchtern einzuschätzen und zu wissen, ob es Zeit ist, den Schritt zu wagen.",
+    "badge": "15 Fragen, kostenlos",
+    "title": "Soll ich mich scheiden lassen? Der Test mit 15 Fragen",
+    "description": "15 Fragen zu euren Streits, zu dem, was ihr schon versucht habt, und dazu, wie es dir heute geht. Der Test entscheidet nicht für dich, er hilft dir, klarer zu sehen.",
     "titleHighlight": "scheiden lassen"
   }
 }

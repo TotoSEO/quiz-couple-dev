@@ -1,8 +1,8 @@
 {
   "hero": {
     "badge": "Free tool",
-    "title": "Wedding anniversary calculator: which one are you celebrating this year?",
-    "highlight": "Wedding anniversary calculator",
+    "title": "Wedding anniversaries by year: which one are you celebrating?",
+    "highlight": "Wedding anniversaries by year",
     "description": "Enter your wedding date and the tool tells you <strong>which anniversary you are celebrating right now</strong>, and when the next ones fall, with the number of days left. Just below, the full list, from paper (1 year) to oak (80 years).",
     "subtitle": "No sign-up. The date stays on your phone, nothing is sent anywhere."
   },
@@ -253,6 +253,67 @@
       "<strong>For the big ones, bring people together:</strong> silver and golden anniversaries are often celebrated with family and friends, sometimes with a vow renewal."
     ],
     "p2": "And if the date falls on a weeknight with nothing planned, a quiet dinner at home with your phones away from the table is already a lovely way to mark the day."
+  },
+  "cadeaux": {
+    "title": "Wedding anniversary gifts by year, from 1 to 60",
+    "intro": "The easiest way is to start from the material of the year, then add something that only means something to you as a couple: a date, a photo, a note. Here are ideas for the anniversaries people celebrate the most.",
+    "idees": [
+      {
+        "an": 1,
+        "titre": "1 year: paper anniversary",
+        "texte": "A letter to open on your tenth anniversary, <a href=\"/en/couples-bucket-list-book/\">a book you fill in together</a> or <a href=\"/en/love-coupons-printable/\">a set of love coupons</a> to claim all year long."
+      },
+      {
+        "an": 2,
+        "titre": "2 years: cotton anniversary",
+        "texte": "Really soft sheets, matching pajamas or a big picnic blanket for the summer."
+      },
+      {
+        "an": 3,
+        "titre": "3 years: leather anniversary",
+        "texte": "A wallet with a note hidden inside, a key ring with your initials or a leather journal."
+      },
+      {
+        "an": 5,
+        "titre": "5 years: wood anniversary",
+        "texte": "A young tree to plant together, an engraved cutting board or a night in a treehouse."
+      },
+      {
+        "an": 10,
+        "titre": "10 years: tin anniversary",
+        "texte": "An engraved tin box with ten little notes inside, one memory for each year."
+      },
+      {
+        "an": 15,
+        "titre": "15 years: crystal anniversary",
+        "texte": "Two nice glasses you only take out that night, a decanter or a crystal pendant."
+      },
+      {
+        "an": 20,
+        "titre": "20 years: china anniversary",
+        "texte": "Two beautiful cups for Sunday coffee, a set of china found piece by piece or a class where you paint your own plate."
+      },
+      {
+        "an": 25,
+        "titre": "25 years: silver anniversary",
+        "texte": "A piece of silver jewelry, or a frame with your wedding photo next to the same photo taken today, with the same guests if you can!"
+      },
+      {
+        "an": 40,
+        "titre": "40 years: ruby anniversary",
+        "texte": "A ruby on a ring or a pendant. For a smaller budget, forty red roses do the job just as well."
+      },
+      {
+        "an": 50,
+        "titre": "50 years: golden anniversary",
+        "texte": "For parents or grandparents, a photo book where every child and grandchild writes a page. A jeweler can also polish their wedding rings."
+      },
+      {
+        "an": 60,
+        "titre": "60 years: diamond anniversary",
+        "texte": "You don't need a real diamond. A meal with the whole family and a letter from each person, read out loud, will be remembered much longer."
+      }
+    ]
   },
   "section4": {
     "title": "Where do anniversary names come from?",

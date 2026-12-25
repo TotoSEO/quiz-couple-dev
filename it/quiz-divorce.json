@@ -1,10 +1,9 @@
 {
   "seo": {
     "s1": {
-      "title": "Dovrei divorziare? Cosa la tua esitazione ti sta già dicendo",
-      "p1": "Non hai aperto questa pagina per caso. Quando qualcuno cerca \"dovrei divorziare\" su Google, non è per curiosità astratta. È perché qualcosa, da qualche parte, non funziona più, e la domanda inizia a occupare uno spazio che non riesci più a ignorare.",
-      "p2": "L'esitazione, di per sé, è già un'informazione. Dice che non vuoi decidere in fretta. Che prendi la tua relazione, e la tua vita, sul serio. Questo conta.",
-      "p3": "Ma può anche tenerti in una situazione scomoda a tempo indeterminato, se non viene mai affrontata onestamente.",
+      "title": "Devo divorziare? Perché si esita così a lungo",
+      "p1": "Nessuno scrive questa domanda per curiosità. Di solito torna da mesi, la sera a letto o in macchina tornando dal lavoro.",
+      "p2": "Esitare è normale, e tante persone restano a lungo a metà strada. Nel 2018 tre ricercatori hanno parlato con persone che pensavano di lasciare il partner. <strong>Una su due aveva sia motivi per andarsene sia motivi per restare.</strong>",
       "plus": [
         {
           "titre": "Devo lasciarlo, anche se non siamo sposati?",
@@ -17,89 +16,70 @@
       ]
     },
     "s2": {
-      "title": "Quando bisogna prendere in considerazione il divorzio?",
-      "intro": "Non esiste una lista di caselle da spuntare che attiva automaticamente una separazione. Ma certi segnali, quando si accumulano e persistono, meritano di essere presi sul serio.",
-      "h3_1": "Quando la comunicazione è interrotta da tempo",
-      "h3_1_p1": "Non solo \"litighiamo\", questo lo fanno tutte le coppie. Ma quando non vi parlate più davvero, quando gli argomenti importanti sono diventati zone proibite, quando vi sentite più soli in coppia che da soli.",
-      "h3_2": "Quando i tentativi di riparazione non hanno cambiato nulla",
-      "h3_2_p1": "Terapia di coppia, grandi conversazioni, promesse di cambiamento... se tutto questo è già stato provato, più volte, senza risultati duraturi, non è necessariamente mancanza di impegno. Potrebbe essere un segno che il problema va oltre ciò che potete risolvere insieme.",
-      "h3_3": "Quando la vostra salute ne risente",
-      "h3_3_p1": "Ansia cronica, disturbi del sonno, isolamento sociale, sensazione di non riconoscersi più, corpo e mente finiscono per parlare quando non li ascolti. Se la vostra relazione vi logora fisicamente e mentalmente, è un segnale che non avete il diritto di minimizzare.",
+      "title": "Quando bisogna pensare al divorzio?",
+      "intro": "Nessuna lista può decidere per te. Ma quando queste situazioni durano da tanto, vanno prese sul serio.",
+      "h3_1": "Quando non vi parlate più",
+      "h3_1_p1": "Parlate della spesa e dei figli, mai di voi. Ti senti più solo accanto all'altro che in una stanza vuota.",
+      "h3_2": "Quando avete già provato di tutto",
+      "h3_2_p1": "I grandi discorsi, le promesse, forse una terapia. Per due settimane va meglio, poi ricomincia tutto.",
+      "h3_3": "Quando la tua salute ne risente",
+      "h3_3_p1": "Dormi male, sei teso tutto il giorno, non ridi più. Parlane con il tuo medico, anche se non hai deciso niente.",
       "h3_4": "Quando c'è violenza, di qualsiasi tipo",
       "h3_4_p1": "Fisica, verbale, psicologica. La violenza in una relazione non si risolve da sola, e non \"merita\" una seconda, né una decima, possibilità. Se siete in questa situazione, la priorità è la vostra sicurezza, non un questionario. La violenza è l'estremità dello spettro di una <a href=\"/it/test-relazione-tossica/\">relazione tossica</a>, e cambia la domanda: non si tratta più di divorziare o meno, ma di proteggersi.",
-      "tip": "Non avete bisogno di una \"ragione sufficiente\" per prendere in considerazione il divorzio. Non essere più felici, non sentirvi più al vostro posto, non voler più costruire con questa persona, è sufficiente. Non dovete giustificare il vostro benessere."
+      "tip": "Non ti serve un motivo «abbastanza grave». Non essere felici da tanto tempo lo è già."
     },
     "s3": {
-      "title": "Le vere ragioni per cui si resta quando si dovrebbe andare",
-      "intro": "Alcune ragioni per restare in una relazione sono solide. L'amore, il desiderio di costruire qualcosa, la convinzione che la relazione possa evolversi. Ma altre ragioni sono trappole, comode, comprensibili, ma pur sempre trappole.",
-      "h3_1": "La paura di ferire l'altro",
-      "h3_1_p1": "Restare per senso di colpa significa rimandare una sofferenza creandone un'altra, per voi, e alla fine anche per lui o lei.",
-      "h3_2": "I figli",
-      "h3_2_p1": "È la ragione più frequente e la più complessa. I figli hanno bisogno di stabilità, è vero. Ma hanno anche bisogno di genitori che stanno bene. Una casa con tensione costante, atmosfera pesante, adulti che coesistono senza parlarsi, non è stabilità. È una facciata.",
-      "h3_3": "La paura della solitudine",
-      "h3_3_p1": "Ricominciare da zero fa paura. Soprattutto quando si è costruita una vita condivisa, un cerchio sociale, una routine. Ma restare con qualcuno solo per non essere soli è scegliere una solitudine mascherata.",
-      "h3_4": "Soldi e casa",
-      "h3_4_p1": "Legittimo. Il divorzio ha un costo, e quando si condividono una proprietà, un debito o un tenore di vita, gli aspetti finanziari pesano molto. Ma è un ostacolo pratico da gestire, non una ragione per passare la vita in una relazione che non vi si addice più.",
-      "h3_5": "\"E se le cose migliorassero?\"",
-      "h3_5_p1": "La speranza è una cosa bella. Diventa un problema quando serve da anni a giustificare l'immobilismo, aspettando un cambiamento che non arriva.",
-      "tip": "Se restate principalmente per paura, della solitudine, del giudizio degli altri, delle pratiche, del futuro, è un punto di partenza onesto. Ma la paura non è una bussola affidabile per prendere una decisione così importante."
+      "title": "I motivi che fanno restare",
+      "intro": "Alcuni motivi per restare sono molto buoni, come l'amore o la voglia di riprovarci. Altri servono solo a prendere tempo.",
+      "h3_1": "I figli",
+      "h3_1_p1": "I bambini hanno bisogno di calma, e una casa in cui i genitori non si parlano più non è calma. La cosa che fa loro più male è trovarsi in mezzo al conflitto o dover scegliere da che parte stare.",
+      "h3_2": "La paura di restare soli",
+      "h3_2_p1": "È normale dopo anni in due. Scrivi cosa faresti di un sabato tutto per te. La lista è spesso più lunga di quanto si creda!",
+      "h3_3": "I soldi e la casa",
+      "h3_3_p1": "Un divorzio costa e spesso bisogna traslocare. È un problema vero, ma è un problema a cui ci si può preparare.",
+      "h3_4": "«E se le cose si sistemassero?»",
+      "h3_4_p1": "La speranza è un buon motivo quando qualcosa si muove davvero. Datti una data. Se tra sei mesi non è cambiato niente, avrai già una parte della risposta."
     },
     "s4": {
-      "title": "Come essere sicuri di prendere la decisione giusta?",
-      "intro": "La verità è che non si può mai essere sicuri al 100%. Il divorzio, come il matrimonio, è un salto, non si sa esattamente cosa c'è dall'altra parte. Ma si può prendere questa decisione nel modo più informato possibile.",
-      "h3_1": "Fate un bilancio onesto, non solo emotivo",
-      "h3_1_p1": "Nei momenti di crisi, tutto sembra definitivo. Nei momenti buoni, si tende a minimizzare tutto. Questo test è uno strumento tra gli altri, ma tenere un diario per qualche settimana, annotare come vi sentite ogni giorno, può dare un'immagine più realistica delle vostre emozioni di un singolo momento.",
-      "h3_2": "Consultate un terapeuta individuale",
-      "h3_2_p1": "Non necessariamente per \"salvare\" la vostra relazione, ma per fare il punto su voi stessi. Un buon terapeuta non vi dirà cosa fare. Vi aiuterà a sentire ciò che pensate veramente, sotto gli strati di colpa, paura e stanchezza.",
-      "h3_3": "Parlate con un avvocato, anche solo per capire",
-      "h3_3_p1": "Molte persone rimandano questo passo perché temono che \"renda le cose reali\". Ma informarsi non vi impegna a nulla. Capire i vostri diritti, le opzioni disponibili, le implicazioni pratiche, è informazione, non un impegno.",
-      "h3_4": "Datevi tempo... ma non all'infinito",
-      "h3_4_p1": "L'esitazione può essere sana. Diventa un problema quando dura anni e vi impedisce di vivere.",
-      "tip": "Prendere la decisione \"giusta\" non significa prendere la decisione più facile, né quella che fa meno male a breve termine. Significa prendere la decisione che vi permetta, a voi e ai vostri cari, di costruire qualcosa di meglio nel lungo periodo."
+      "title": "Come prendere la decisione giusta?",
+      "intro": "Non si è mai sicuri al 100%. Tre cose aiutano a decidere a mente fredda.",
+      "h3_1": "Dai un voto alle tue giornate",
+      "h3_1_p1": "Per un mese, dai un voto da uno a dieci a ogni serata. Un litigio fa vedere tutto nero e un bel weekend fa dimenticare tutto. La media dice meglio a che punto sei.",
+      "h3_2": "Parla con qualcuno che non prende posizione",
+      "h3_2_p1": "I tuoi amici ti vogliono troppo bene per essere neutrali. <a href=\"/it/test-terapia-di-coppia/\">Una terapia di coppia</a>, o uno psicologo solo per te, aiuta a sentire quello che pensi davvero.",
+      "h3_3": "Informati sui tuoi diritti",
+      "h3_3_p1": "Vedere un avvocato non ti impegna a niente. Saprai cosa succede alla casa, ai figli e ai soldi, e fa già meno paura."
     },
     "s5": {
-      "title": "Divorzio: cosa comporta nella vita di tutti i giorni",
-      "p1": "Prima di impegnarsi, è utile sapere cosa si affronta. Il divorzio può assumere diverse forme, e le procedure variano a seconda della situazione e del paese.",
-      "p2": "<strong>Il divorzio consensuale</strong> è il più semplice e rapido quando entrambe le parti sono d'accordo su tutto (affidamento dei figli, divisione dei beni, assegno). In molte giurisdizioni, può essere gestito senza andare in tribunale.",
-      "p3": "<strong>Il divorzio giudiziale</strong> esiste ancora, ma è meno frequente e più lungo. Richiede di provare gravi violazioni degli obblighi coniugali.",
-      "p4": "<strong>Il divorzio per separazione di fatto</strong> si applica quando i coniugi sono separati di fatto da almeno un anno.",
-      "p5": "Nella maggior parte dei casi, avere un avvocato è raccomandato o obbligatorio. I tempi variano da pochi mesi a diversi anni a seconda della complessità.",
-      "p6": "Sul piano finanziario, entrano in gioco diversi elementi: la divisione dei beni comuni, l'assegno di mantenimento (se esiste una differenza significativa nel tenore di vita) e l'assegno per i figli.",
-      "p7": "Per quanto riguarda i figli, un giudice di famiglia decide sull'affidamento se i genitori non riescono a mettersi d'accordo. L'affidamento condiviso è oggi la soluzione più comunemente adottata, salvo circostanze particolari.",
-      "tip": "Potete consultare un avvocato specializzato in diritto di famiglia per una prima consulenza gratuita o a tariffa ridotta. Molti ordini degli avvocati offrono consulenze di assistenza legale."
+      "title": "Come funziona un divorzio in Italia?",
+      "p1": "Non devi avviare niente adesso. Ma sapere come funziona toglie una parte della paura.",
+      "p2": "<strong>Prima viene la separazione:</strong> di solito in Italia ci si separa e poi si divorzia. Passano almeno sei mesi se la separazione è consensuale e dodici se è giudiziale.",
+      "p3": "<strong>Siete d'accordo:</strong> potete farvi seguire dagli avvocati con la negoziazione assistita. Se non avete figli minori, spesso basta andare in Comune.",
+      "p4": "<strong>Non siete d'accordo:</strong> decide il tribunale. Dal 2023 si possono chiedere separazione e divorzio con un'unica domanda, e si risparmia tempo.",
+      "p5": "<strong>I figli e i soldi:</strong> l'affidamento condiviso è la regola, cioè le decisioni importanti si prendono insieme. Il giudice stabilisce dove vivono i figli e quanto versa ognuno.",
+      "tip": "Molti ordini degli avvocati hanno uno sportello di orientamento gratuito. Con un reddito basso puoi chiedere il patrocinio a spese dello Stato."
     },
     "s6": {
-      "title": "Divorziare con figli: cosa bisogna sapere",
-      "p1": "È spesso la parte più temuta. E la più fraintesa.",
-      "p2": "I figli non escono indenni da un divorzio, è vero. Ma non escono indenni nemmeno da un'infanzia trascorsa in una casa con tensione permanente. Gli studi sono chiari: ciò che danneggia i figli non è tanto la separazione dei genitori quanto il modo in cui avviene, e la qualità della cogenitorialità che segue.",
-      "p3": "Un divorzio gestito con rispetto reciproco, comunicazione chiara con i figli adattata alla loro età, e due genitori che continuano a impegnarsi nel loro ruolo, può andare molto bene. Non perfettamente, ma bene.",
-      "p4": "Ciò che è difficile per loro è restare intrappolati nel conflitto genitoriale. Sentir parlare male dell'uno o dell'altro. Sentire di dover scegliere. Questo è ciò che va evitato, non la separazione in sé.",
-      "tip": "Esistono servizi di mediazione familiare per aiutare i genitori a organizzare la separazione nell'interesse dei figli, senza passare per uno scontro giudiziario. È un'opzione spesso sottovalutata, ma molto utile quando le emozioni sono ancora forti."
-    },
-    "s7": {
-      "title": "Dopo il divorzio: ci si riprende?",
-      "p1": "La risposta breve è sì. La risposta onesta è: sì, ma non subito, e non senza attraversare qualcosa.",
-      "p2": "Le prime settimane e i primi mesi dopo una separazione sono spesso difficili, anche quando siete stati voi a scegliere di andarvene. Il lutto di una relazione, di una vita condivisa, di una versione di voi stessi, richiede tempo. Non è segno che sia stato un errore.",
-      "p3": "La maggior parte delle persone che hanno attraversato un divorzio dicono, con il senno di poi, di aver ritrovato qualcosa di essenziale: se stessi. La loro libertà di decisione. La loro energia. A volte persino la loro gioia.",
-      "p4": "Non significa che sia facile. Significa che è possibile."
-    },
-    "s8": {
-      "title": "Questo test è affidabile?",
-      "p1": "Questo test non è uno strumento diagnostico medico o legale. Non sostituisce il parere di un terapeuta, avvocato o medico. È progettato per aiutarvi a valutare la vostra situazione in modo strutturato, non per dirvi cosa fare.",
-      "p2": "Le vostre risposte sono anonime e non vengono registrate. Nessun altro vedrà i vostri risultati."
+      "title": "Ci si riprende da un divorzio?",
+      "p1": "Sì, ma ci vuole tempo. Nel 2006 due ricercatori britannici hanno seguito circa 430 divorzi e separazioni. Lo stress era massimo nell'anno della separazione e poi calava nettamente entro due anni.",
+      "p2": "I primi mesi sono duri anche quando sei stato tu ad andartene. Piangere una vita in due non vuol dire aver sbagliato."
     },
     "faq": [
       {
-        "q": "Quando bisogna prendere in considerazione il divorzio?",
-        "a": "Quando la comunicazione è interrotta da tempo, i tentativi di riparazione non hanno cambiato nulla, la vostra salute ne risente, o c'è violenza di qualsiasi tipo."
+        "q": "Quanto dura il test sul divorzio?",
+        "a": "Due o tre minuti. Rispondi pensando agli ultimi sei mesi, non al litigio di ieri sera."
       },
       {
-        "q": "Si può divorziare con figli senza far loro del male?",
-        "a": "Ciò che danneggia i figli non è tanto la separazione quanto il modo in cui avviene. Un divorzio gestito con rispetto reciproco e cogenitorialità di qualità può andare molto bene."
+        "q": "È meglio restare insieme per i figli?",
+        "a": "Non per forza. I bambini stanno meglio quando i genitori si parlano bene, che vivano insieme o no. Una mediazione familiare può aiutare a organizzare il seguito con calma."
       },
       {
-        "q": "Ci si riprende da un divorzio?",
-        "a": "Sì, ma non subito. La maggior parte delle persone che hanno attraversato un divorzio dicono di aver ritrovato qualcosa di essenziale: se stessi, la loro libertà di decisione, la loro energia."
+        "q": "Quanto tempo ci vuole per riprendersi da un divorzio?",
+        "a": "Spesso da uno a due anni, secondo lo studio britannico del 2006. I primi mesi sono i più difficili."
+      },
+      {
+        "q": "Questo test è affidabile?",
+        "a": "È uno strumento per riflettere, non un parere medico o legale. Non sostituisce né un terapeuta né un avvocato. Le tue risposte restano sul tuo schermo e non vengono salvate."
       }
     ]
   },
@@ -124,9 +104,9 @@
     "redoTest": "Ripetere il test"
   },
   "hero": {
-    "badge": "Test Divorzio • Gratuito • 5 min",
-    "title": "Test gratuito: devo divorziare?",
-    "description": "15 domande per valutare oggettivamente la tua situazione coniugale e capire se è il momento di fare il passo.",
+    "badge": "15 domande, gratis",
+    "title": "Devo divorziare? Il test in 15 domande",
+    "description": "15 domande sui vostri litigi, su quello che avete già provato e su come stai oggi. Il test non decide al posto tuo, ti aiuta a vederci più chiaro.",
     "titleHighlight": "divorziare"
   }
 }

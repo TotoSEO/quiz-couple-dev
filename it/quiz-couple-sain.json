@@ -1,9 +1,9 @@
 {
   "hero": {
-    "badge": "Gratuito • Senza registrazione • 5 min",
-    "title": "La tua relazione è sana? - Test online gratuito",
-    "intro1": "State bene insieme… ma lo siete davvero? È una domanda che non ci si pone sempre apertamente, a volte per paura della risposta, a volte perché mancano gli strumenti per rifletterci. Questo test di coppia sana è qui per aiutarvi a vederci più chiaro, tutti e due, giocando il gioco con onestà.",
-    "intro2": "Questo test si fa in due modi, a vostra scelta. In solo, rispondete insieme e ottenete un punteggio unico. In duo, ognuno tocca la sua risposta dal suo lato dello schermo, con un punteggio a persona e la media della coppia. Non tutte le domande pesano allo stesso modo: la fiducia, il futuro comune e il rispetto contano più della divisione dei compiti. Non ci sono risposte giuste o sbagliate, solo la vostra realtà vista da vicino.",
+    "badge": "20 domande, gratis",
+    "title": "La vostra relazione è sana? Il test in 20 domande",
+    "intro1": "Ci si può amare tanto e non trattarsi bene. Questo test guarda il resto: come vi parlate, come finiscono i vostri litigi e cosa ognuno tiene per sé.",
+    "intro2": "Puoi farlo da solo oppure in due sullo stesso schermo, ognuno dalla sua parte. In due avete un punteggio ciascuno e la media della coppia.",
     "titleHighlight": "sana"
   },
   "quiz": {
@@ -13,90 +13,86 @@
     "gapWarning": "C'è una differenza significativa tra i vostri due punteggi. {{name1}} sembra percepire la relazione in modo diverso da {{name2}}. È una buona occasione per parlarne insieme."
   },
   "seo": {
-    "s1Title": "Cosa significa una coppia sana",
-    "s1p1": "Spesso sentiamo parlare di coppia sana come se fosse una casella da spuntare, ed è uno dei <a href=\"/it/quiz-vero-o-falso-coppia/\">luoghi comuni</a> più duri a morire sulla vita di coppia. Un ideale irraggiungibile riservato a chi si ama senza mai litigare, a chi comunica alla perfezione e sorride nelle foto delle vacanze. In realtà, una coppia sana non è una coppia perfetta. È una coppia viva, fatta di due individui che lavorano insieme, che sanno fare errori e tornare su di essi, che ogni giorno scelgono di rispettarsi e di ascoltarsi.",
-    "s1p2": "La differenza tra una relazione appagante e una <a href=\"/it/test-relazione-tossica/\">relazione tossica</a> non si gioca sull'intensità dei sentimenti. Si gioca su abitudini quotidiane: come parlate, come gestite i disaccordi, come vi trattate quando nessuno guarda. Questo test di coppia sana è pensato per aiutarvi a osservare proprio queste abitudini, senza giudizio.",
-    "s2Title": "I pilastri di una relazione di coppia sana",
-    "s2Intro": "Una coppia sana si regge su diverse fondamenta interdipendenti. Toglierne una può indebolire l'insieme. Ecco le più essenziali.",
-    "s2h3_1Title": "La comunicazione autentica",
-    "s2h3_1Text": "Comunicare non significa parlare molto. Significa che ognuno può esprimere i propri sentimenti, bisogni e insoddisfazioni senza temere di essere giudicato, deriso o ignorato. In una relazione sana i silenzi non pesano, e le conversazioni difficili sono possibili. Non si è obbligati a essere d'accordo su tutto, ma ci si può ascoltare davvero.",
-    "s2h3_2Title": "La fiducia e il rispetto reciproco",
-    "s2h3_2Text": "<a href=\"/it/test-fiducia-coppia/\">La fiducia</a> non si decreta, si costruisce con atti ripetuti. Mantenere le promesse, rispettare i limiti dell'altro, non usare le debolezze dell'altro come arma durante i litigi: è lì che si gioca tutto. In una coppia sana, ciascuno sa che l'altro è dalla sua parte, anche nel disaccordo.",
-    "s2h3_3Title": "L'equilibrio tra vita comune e personale",
-    "s2h3_3Text": "Amare qualcuno non significa fondersi con lui. Una coppia sana sono due individui che restano individui. Ognuno ha i propri amici, passioni, ambizioni. E questa libertà non minaccia la relazione, la arricchisce. Quando entrambi si sentono liberi di essere se stessi, tornano l'uno verso l'altro con molto di più da condividere.",
-    "s2h3_4Title": "Una gestione sana dei conflitti",
-    "s2h3_4Text": "I conflitti non sono segno che qualcosa non va. Fanno parte di ogni relazione umana, e tutto dipende da cosa se ne fa. In una coppia sana, i litigi non degenerano in attacchi personali. Non si tirano fuori le vecchie storie. Si cerca di capire l'altro più che di avere ragione. E soprattutto, dopo essersi riconciliati, si sa voltare pagina davvero.",
-    "s2h3_5Title": "Il sostegno reciproco e la benevolenza",
-    "s2h3_5Text": "Il vostro partner è il vostro più grande sostenitore? In una relazione appagante, si celebrano i successi dell'altro senza gelosia. Si è presenti nei momenti difficili, non solo in quelli belli. Questo sostegno incondizionato è uno degli indicatori più forti di una relazione di qualità.",
-    "s3Title": "Relazione sana vs relazione tossica: alcuni punti di riferimento",
+    "s1Title": "Com'è una relazione sana?",
+    "s1p1": "Una relazione sana è quella in cui puoi dire quello che pensi senza paura di cosa succede dopo. Fa meno scena delle foto delle vacanze ed è molto più importante. Per esempio, puoi dire «questa cosa mi ha ferito» la sera stessa e l'altro ti ascolta invece di sbattere la porta.",
+    "s1p2": "Pensare che una coppia felice non litighi mai è <a href=\"/it/quiz-vero-o-falso-coppia/\">un luogo comune</a>. Secondo lo psicologo John Gottman, il 69% dei motivi di litigio non si risolve mai del tutto, anche nelle coppie che stanno bene. Quello che distingue un litigio normale da <a href=\"/it/test-relazione-tossica/\">una relazione tossica</a> è come vi trattate durante e dopo.",
+    "s2Title": "5 segnali di una relazione sana",
+    "s2Intro": "Nessuno li ha tutti e cinque ogni giorno. Ma se uno non c'è mai, bisogna cominciare da quello.",
+    "s2h3_1Title": "Potete dirvi tutto",
+    "s2h3_1Text": "I soldi, il sesso, i suoceri, quello che ti ha dato fastidio domenica. Non siete sempre d'accordo, ma <a href=\"/it/domande-coppia/\">nessun argomento è vietato</a>.",
+    "s2h3_2Title": "Vi fidate",
+    "s2h3_2Text": "<a href=\"/it/test-fiducia-coppia/\">La fiducia</a> si vede nelle cose più semplici. Un telefono può restare sul tavolo e una serata con gli amici non finisce in un interrogatorio.",
+    "s2h3_3Title": "Ognuno ha la sua vita",
+    "s2h3_3Text": "Avete i vostri amici, le vostre passioni e serate senza l'altro. Così avete anche qualcosa da raccontarvi quando tornate!",
+    "s2h3_4Title": "I vostri litigi finiscono",
+    "s2h3_4Text": "Litigate, poi uno fa una battuta o chiede scusa. Gottman ha contato: durante un litigio, le coppie che durano hanno cinque gesti gentili per ogni gesto che ferisce.",
+    "s2h3_5Title": "Giocate nella stessa squadra",
+    "s2h3_5Text": "Quando uno ha una bella notizia, l'altro è contento. Quando uno sta male, l'altro pensa al resto senza tenere il conto.",
+    "s3Title": "Relazione sana o tossica: come capire la differenza",
     "tableHeaders": [
-      "Indicatore",
+      "La situazione",
       "Coppia sana",
       "Segnale d'allarme"
     ],
     "tableRows": [
       [
-        "Comunicazione",
-        "Aperta, benevola, possibile anche su temi difficili",
-        "Silenzi pesanti, conflitti evitati, parole offensive"
+        "Non siete d'accordo",
+        "Se ne parla, a volte a voce alta, e poi si va avanti",
+        "Si urla, si umilia o non ci si parla per giorni"
       ],
       [
-        "Fiducia",
-        "Ognuno si fida naturalmente dell'altro",
-        "Gelosia eccessiva, bisogno di controllo, verifiche"
+        "Il telefono dell'altro",
+        "Resta in giro e nessuno guarda",
+        "Uno fruga e l'altro nasconde"
       ],
       [
-        "Individualità",
-        "Ognuno mantiene amici, hobby, ambizioni",
-        "Uno cancella l'altro, dipendenza totale"
+        "Gli amici",
+        "Ognuno vede i suoi",
+        "Uno dei due non vede più nessuno"
       ],
       [
-        "Conflitti",
-        "Portano a soluzioni, nessun rancore duraturo",
-        "Violenza verbale, ritorno su vecchie ferite"
+        "Un errore",
+        "Si chiede scusa",
+        "La colpa è sempre della stessa persona"
       ],
       [
-        "Benessere",
-        "Ci si sente realizzati, pieni di energia",
-        "Ci si sente esausti, ansiosi, sminuiti"
+        "Dopo una serata insieme",
+        "Ti senti bene",
+        "Ti senti svuotato o in ansia"
       ]
     ],
-    "s4Title": "I segnali che devono mettervi in allerta",
-    "s4Intro": "Alcuni comportamenti, anche se normalizzati dentro una relazione, meritano che ci si fermi un momento. Non per puntare il dito né per colpevolizzare, ma per vedere le cose come sono davvero.",
+    "s4Title": "I segnali da prendere sul serio",
+    "s4Intro": "Basta uno di questi segnali per parlarne sul serio. Della paura vale la pena parlare con qualcuno di esterno, anche se tutto il resto va bene.",
     "s4Signals": [
-      "Avete paura della reazione del vostro partner quando esprimete qualcosa.",
-      "I litigi finiscono senza vera risoluzione e gli stessi temi tornano in loop.",
-      "Uno dei due si cancella costantemente, i suoi bisogni, desideri, identità: è il segno di una <a href=\"/it/test-dipendenza-affettiva/\">dipendenza affettiva</a>.",
-      "Ci sono state umiliazioni, derisioni o denigrazioni, anche «per scherzo».",
-      "Vi sentite soli anche quando siete insieme.",
-      "Temete di condividere i vostri veri sentimenti per paura del conflitto.",
-      "La vostra salute mentale, fiducia o gioia di vivere si è degradata da quando state insieme."
+      "Hai paura della sua reazione quando dici qualcosa.",
+      "Ti sei allontanato da amici o famiglia per stare tranquillo.",
+      "Uno di voi cede sempre, e spesso è un segno di <a href=\"/it/test-dipendenza-affettiva/\">dipendenza affettiva</a>.",
+      "Ci sono prese in giro o umiliazioni, anche «per scherzo».",
+      "Stai peggio da quando state insieme."
     ],
-    "s4Outro": "Riconoscere questi segnali non è un fallimento. È il primo passo verso qualcosa di meglio, che sia lavorando sulla relazione insieme o prendendo le decisioni necessarie per il vostro benessere.",
-    "s5Title": "Come interpretare il vostro punteggio?",
-    "s5Intro": "Questo test di relazione sana è valutato in percentuale: ogni domanda porta un peso in base alla sua importanza, e il punteggio rapporta le vostre risposte al totale dei pesi effettivamente posti. Ecco una griglia di lettura.",
-    "s5r1Title": "Tra 0 e 34 %, Fondamenta da (ri)costruire",
-    "s5r1Text": "La vostra relazione attraversa turbolenze profonde. Diversi pilastri essenziali sembrano indeboliti. Questo risultato non è una condanna, è un'informazione. Molte coppie hanno attraversato fasi molto difficili e ne sono uscite. Ma richiede una volontà sincera da entrambe le parti, e spesso l'aiuto di un professionista (terapeuta di coppia, psicologo). Non restate soli con questo.",
-    "s5r2Title": "Tra 35 e 54 %, Una coppia che merita più attenzione",
-    "s5r2Text": "Ci sono cose davvero positive nella vostra relazione, ma alcune zone d'ombra meritano la vostra attenzione. Probabilmente avete individuato qualche domanda che vi ha fatto riflettere. È esattamente questo l'obiettivo. Questa fase è spesso la più propizia al cambiamento: entrambi siete ancora coinvolti, ma consapevoli che c'è del lavoro da fare. Parlatevi di ciò che avete provato facendo questo test.",
-    "s5r3Title": "Tra 55 e 74 %, Una relazione solida con punti di miglioramento",
-    "s5r3Text": "La vostra coppia è globalmente sana. Avete buone basi: la fiducia, la comunicazione e il rispetto sembrano esserci. Alcuni aspetti potrebbero essere rafforzati, ed è normale in qualsiasi relazione. L'importante è che siate entrambi in una dinamica positiva e che cerchiate di migliorare, e la prova è che avete fatto questo test insieme.",
-    "s5r4Title": "Tra 75 e 100 %, Una relazione appagante",
-    "s5r4Text": "Complimenti. Non perché siate perfetti, nessuno lo è, ma perché avete costruito qualcosa di solido, rispettoso e benevolo. La vostra coppia è una bella illustrazione di cosa può essere una relazione sana. Continuate a prendervene cura, a parlarvi, a scegliervi. Questi punteggi non si mantengono da soli: sono il frutto di uno sforzo quotidiano.",
-    "s6Title": "Questo test è affidabile?",
-    "s6p1": "Questo quiz è uno strumento di riflessione, non una diagnosi clinica. È stato progettato per invitarvi a guardare la vostra relazione da vicino, ad <a href=\"/it/domande-coppia/\">aprire conversazioni che forse non avete ancora avuto</a>, a dare un nome a cose rimaste confuse. Non sostituisce l'accompagnamento di uno psicologo o di un terapeuta di coppia se state attraversando una crisi seria.",
-    "s6p2": "Ciò che dà valore a questo test è prima di tutto l'onestà con cui rispondete. I risultati più utili sono quelli ottenuti rispondendo con sincerità, senza cercare di «fare bella figura». La vostra relazione merita questa onestà.",
-    "s7Title": "Dopo il test, e adesso?",
-    "s7p1": "Fare questo test insieme è già un atto forte. Vuol dire che tenete alla vostra relazione e che siete pronti a guardarla in faccia. Quindi, una volta in mano i risultati, non metteteli in un cassetto. Parlatene. Cosa vi ha sorpreso? Cosa vi ha toccato? Cosa vorreste cambiare? Se la conversazione non parte da sola, una buona domanda per aprire l'argomento spesso basta.",
-    "s7p2": "Se sentite che la vostra coppia ha bisogno di uno spazio professionale per andare avanti, non esitate a consultare un terapeuta di coppia. Non è un segno di debolezza, al contrario: è la prova che prendete sul serio la vostra relazione. Le coppie che si fanno seguire non sono quelle che stanno peggio, spesso sono quelle che vogliono stare ancora meglio.",
-    "s7p3": "E se questo test vi ha mostrato che la vostra relazione è solida, assaporatelo. Le buone relazioni non sono un caso: sono il risultato di scelte, di impegno e di amore quotidiano.",
+    "s4Outro": "In caso di violenza, il 1522 risponde gratis, giorno e notte.",
+    "s5Title": "Cosa vuol dire il vostro punteggio?",
+    "s5Intro": "Il punteggio è una percentuale. La fiducia, il rispetto e il futuro contano più di chi lava i piatti.",
+    "s5r1Title": "Da 0 a 34%: basi da ricostruire",
+    "s5r1Text": "In questo momento mancano diverse cose importanti. Tante coppie ci passano e ne escono, spesso con l'aiuto di un terapeuta.",
+    "s5r2Title": "Da 35 a 54%: una coppia che ha bisogno di attenzione",
+    "s5r2Text": "Ci sono cose belle tra voi e due o tre tasti dolenti. Cominciate dalle domande con la risposta più bassa.",
+    "s5r3Title": "Da 55 a 74%: buone basi",
+    "s5r3Text": "La vostra coppia sta bene nel complesso. Resta qualcosa da migliorare, come per tutti.",
+    "s5r4Title": "Da 75 a 100%: una relazione sana",
+    "s5r4Text": "Vi parlate, vi rispettate e vi fidate. Godetevela e continuate così.",
+    "s6Title": "E dopo il test?",
+    "s6p1": "Parlatene la sera stessa, senza cercare chi ha ragione. Ognuno dice quale domanda lo ha sorpreso di più. Funziona molto meglio di «dobbiamo parlare»!",
+    "s6p2": "Se i vostri punteggi sono molto diversi, vi dice già qualcosa: uno di voi sta peggio di quanto l'altro creda.",
     "faqTitle": "Domande frequenti",
-    "faq1Q": "Questo test di coppia sana è davvero gratuito?",
-    "faq1A": "Sì, il nostro test è 100% gratuito, senza registrazione e senza limiti di utilizzo. Le 20 domande sono estratte a sorte tra 78, per un test diverso ogni volta.",
-    "faq2Q": "Come funziona il punteggio del test?",
-    "faq2A": "Scegliete la modalità all'inizio. In solo, rispondete insieme alle 20 domande e ottenete un punteggio unico. In duo, rispondete sullo stesso schermo, ognuno dal suo lato: un punteggio a persona, più la media della coppia. Il risultato è una percentuale e non un totale di punti, perché ogni domanda conta in base alla sua importanza. Non avere progetti per il futuro pesa tre volte di più di uno squilibrio nelle faccende domestiche, e le 20 domande coprono sempre gli stessi grandi temi: comunicazione, fiducia, conflitti, intimità, autonomia, futuro e benessere.",
-    "faq3Q": "Cosa fare se i nostri punteggi individuali sono molto diversi?",
-    "faq3A": "Una differenza importante indica che non percepite la vostra relazione allo stesso modo. È un'informazione preziosa da discutere insieme.",
+    "faq1Q": "Posso fare il test da solo?",
+    "faq1A": "Sì. Scegli di farlo da solo e avrai un punteggio. In due, ognuno tocca la risposta dalla sua parte dello schermo e avete un punteggio ciascuno.",
+    "faq2Q": "Quanto dura il test?",
+    "faq2A": "Tre o quattro minuti. Dopo dieci domande avete già un primo risultato e scegliete se continuare o fermarvi.",
+    "faq3Q": "Cosa fare se i nostri punteggi sono molto diversi?",
+    "faq3A": "Confrontate le risposte una per una. Una grande differenza spesso vuol dire che di quell'argomento non avete mai parlato, non che qualcuno mente.",
+    "faq4Q": "Questo test è affidabile?",
+    "faq4A": "Dà una buona idea del clima nella vostra coppia, se rispondete come stanno le cose e non come vorreste che fossero. Non è una diagnosi e non sostituisce un terapeuta.",
     "s1": {
       "plus": [
         {

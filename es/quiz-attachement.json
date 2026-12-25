@@ -1,101 +1,58 @@
 {
   "hero": {
-    "badge": "Test con base científica",
-    "title": "Test de Estilo de Apego:",
-    "titleHighlight": "¿qué tipo de pareja eres?",
-    "description": "20 preguntas para descubrir tu estilo de apego amoroso. ¿Eres <strong>seguro, ansioso, evitativo o desorganizado</strong>? Basado en la teoría del apego de John Bowlby.",
-    "subtitle": "Gratis, anónimo, resultado inmediato, sin registro"
+    "badge": "20 preguntas, gratis",
+    "title": "Test de apego:",
+    "titleHighlight": "¿ansioso, evitativo o seguro?",
+    "description": "20 preguntas sobre cómo reaccionas en pareja: un mensaje sin respuesta, una discusión, un fin de semana cada uno por su lado. Al final sabes a qué <strong>estilo de apego</strong> te pareces más.",
+    "subtitle": "Gratis, sin correo, resultado inmediato"
   },
   "section1": {
-    "title": "¿Qué es la teoría del apego?",
-    "intro": "La teoría del apego, desarrollada por el psiquiatra británico <strong>John Bowlby</strong> en los años 50, es uno de los marcos más validados científicamente en psicología de las relaciones. Explica cómo nuestros primeros vínculos (sobre todo con nuestros padres) moldean nuestra forma de amar en la edad adulta.",
-    "p1": "En la práctica, tu estilo de apego influye en cómo reaccionas dentro de tus relaciones íntimas: cómo gestionas la cercanía, la separación, los conflictos y la vulnerabilidad emocional.",
-    "p2": "La psicóloga <strong>Mary Ainsworth</strong> identificó tres estilos principales (seguro, ansioso, evitativo), completados más tarde por un cuarto: el estilo desorganizado. Estos estilos no son fijos, pueden evolucionar con la toma de conciencia y el trabajo personal."
+    "title": "¿Qué es el estilo de apego?",
+    "intro": "Tu pareja no contesta a tu mensaje desde hace tres horas. ¿Piensas que estará trabajando? ¿Relees toda la conversación para ver qué ha pasado? ¿O más bien te alegras de tener un rato de paz? Esa reacción dice mucho de <a href=\"/es/blog/estilos-de-apego-en-la-pareja/\">tu forma de apegarte</a>.",
+    "p1": "La idea viene del psiquiatra británico John Bowlby, que estudiaba lo que hacen los bebés cuando su madre se aleja. En 1987, dos psicólogos estadounidenses se lo preguntaron a los adultos. Cindy Hazan y Phillip Shaver les dieron tres descripciones cortas para elegir la que más se les parecía. Más o menos <strong>el 60 % se reconoció en el estilo seguro, el 20 % en el evitativo y el 20 % en el ansioso</strong>.",
+    "p2": "Desde entonces, los investigadores miran sobre todo dos cosas. La primera es el miedo a que te dejen. La segunda es la incomodidad cuando el otro se acerca. Una persona segura tiene poco de ambas y una persona desorganizada tiene mucho de ambas."
   },
   "section2": {
-    "title": "Los 4 estilos de apego amoroso",
-    "intro": "Cada estilo de apego refleja una forma distinta de vivir las relaciones. Ninguno es \"bueno\" ni \"malo\", son estrategias adaptativas desarrolladas a partir de tus experiencias relacionales.",
+    "title": "Los 4 estilos de apego en el amor",
+    "intro": "Nadie es de un solo estilo al 100 %. Tiras hacia un lado, un poco o mucho.",
     "pillar1Title": "Seguro",
-    "pillar1Text": "Te sientes cómodo tanto con la intimidad como con la autonomía. Expresas tus necesidades con claridad, confías en tu pareja y gestionas los conflictos con madurez. Alrededor del <strong>50-60%</strong> de la población.",
-    "pillar2Title": "Ansioso (preocupado)",
-    "pillar2Text": "Tienes una necesidad intensa de cercanía y de que te tranquilicen. El miedo al abandono puede llevarte a aferrarte o a sobreinterpretar las señales, hasta caer en la <a href=\"/es/test-dependencia-emocional/\">dependencia emocional</a>. Alrededor del <strong>20-25%</strong> de la población.",
-    "pillar3Title": "Evitativo (distanciado)",
-    "pillar3Text": "Valoras mucho tu independencia. La intimidad emocional te incomoda y tiendes a tomar distancia cuando las cosas se vuelven demasiado cercanas. Alrededor del <strong>15-20%</strong> de la población.",
-    "pillar4Title": "Desorganizado (temeroso)",
-    "pillar4Text": "Oscilas entre el deseo de conexión y el miedo a la intimidad. Este estilo combina rasgos ansiosos y evitativos, a menudo ligados a experiencias relacionales complejas. Alrededor del <strong>5-10%</strong> de la población."
+    "pillar1Text": "Te gusta estar cerca del otro y llevas muy bien estar separados. Cuando algo va mal, lo dices. Un mensaje sin respuesta no te quita el sueño.",
+    "pillar2Title": "Ansioso",
+    "pillar2Text": "Necesitas <a href=\"/es/blog/apego-ansioso-en-el-amor/\">que te tranquilicen a menudo</a>. Un simple «ok» y ya te preguntas qué has hecho. Con el tiempo se puede caer en <a href=\"/es/test-dependencia-emocional/\">la dependencia emocional</a>.",
+    "pillar3Title": "Evitativo",
+    "pillar3Text": "Tu libertad te importa mucho. Cuando el otro se acerca demasiado rápido, <a href=\"/es/blog/apego-evitativo-en-el-amor/\">necesitas aire</a>. En plena discusión prefieres salir a dar una vuelta.",
+    "pillar4Title": "Desorganizado",
+    "pillar4Text": "Quieres amor y te da miedo. Un día corres hacia el otro y al siguiente desapareces. ¡Normalmente eres el primero en cansarte de eso!"
   },
   "section3": {
-    "title": "Cómo afecta el estilo de apego a tu relación",
-    "p1": "Tu estilo de apego no solo determina cómo amas, influye directamente en la dinámica cotidiana de tu pareja. Moldea tus reacciones ante los conflictos, tu comunicación emocional e incluso tu vida sexual.",
-    "p2": "Los investigadores han identificado un fenómeno llamado <strong>\"la danza del apego\"</strong>: las personas ansiosas y las evitativas suelen atraerse mutuamente, creando un ciclo de persecución y retirada que puede resultar agotador para ambos.",
-    "p3": "La buena noticia: entender tu estilo de apego es el primer paso hacia una relación más plena. Los estudios muestran que incluso las personas con un apego inseguro pueden desarrollar un apego \"seguro adquirido\" gracias a la terapia o a una relación con una pareja segura."
+    "title": "Por qué el ansioso y el evitativo dan vueltas en círculo",
+    "intro": "Muchas parejas conocen la escena. Uno pregunta «¿seguro que estás bien?» por tercera vez en la noche. El otro se siente vigilado y contesta menos. Entonces el primero se preocupa más y vuelve a preguntar.",
+    "p1": "Nadie se equivoca. Uno busca tranquilidad y el otro busca aire. El problema es que cada uno hace justo lo que preocupa al otro. A la larga, <a href=\"/es/test-relacion-toxica/\">acaba agotando a cualquiera</a>.",
+    "p2": "Lo que ayuda es fácil de decir y algo menos fácil de hacer. Quien necesita aire dice cuándo vuelve: «Necesito una hora y luego hablamos». Quien se preocupa pregunta una sola vez y espera la respuesta."
   },
   "section4": {
-    "title": "Ansioso + Evitativo: la trampa de la pareja tóxica",
-    "intro": "La combinación más frecuente, y la más problemática, es la de la persona ansiosa con la evitativa. Este esquema crea un círculo vicioso:",
-    "p1": "La persona <strong>ansiosa</strong> busca cercanía → la persona <strong>evitativa</strong> se siente invadida y toma distancia → la ansiosa entra en pánico y se aferra más → la evitativa huye todavía más. Este ciclo puede durar meses, incluso años.",
-    "p2": "Romper el ciclo exige toma de conciencia por ambas partes. La persona ansiosa tiene que aprender a autorregularse y a tolerar el espacio. La evitativa tiene que entrenarse en quedarse presente y expresar sus emociones.",
-    "tip": "Si reconoces este patrón en tu pareja, no es una fatalidad. La <strong>terapia de pareja</strong> centrada en el apego (EFT, Terapia Focalizada en las Emociones) tiene una tasa de éxito del 70-75% en parejas en crisis."
+    "title": "¿Se puede cambiar de estilo de apego?",
+    "intro": "Sí, y muchas veces pasa sin que te des cuenta. En 2019, unos investigadores estadounidenses juntaron los datos de <strong>628 personas de 13 a 72 años</strong>. La inquietud en el amor es alta cuando eres joven y baja con los años. Y a cualquier edad, las personas con pareja eran menos ansiosas y menos evitativas que las demás.",
+    "p1": "Tu infancia también cuenta, pero menos de lo que se lee por ahí. Según el psicólogo Chris Fraley, la relación entre cómo te apegas a tus padres y cómo te apegas a tu pareja es moderada, como mucho.",
+    "p2": "En el día a día, lo que más tranquiliza es <a href=\"/es/test-relacion-sana/\">una relación en la que se puede hablar de todo</a>. Si el miedo a que te dejen o a la cercanía te hace sufrir, un psicólogo puede ayudarte a entender de dónde viene."
   },
   "section5": {
-    "title": "¿Se puede cambiar el estilo de apego?",
-    "p1": "Sí, sin ninguna duda. El estilo de apego no está grabado en piedra. La neurociencia ha demostrado que el cerebro es plástico: nuevas experiencias relacionales positivas pueden literalmente reconfigurar tus esquemas de apego.",
-    "p2": "Hay varias vías para evolucionar hacia un apego más seguro:",
-    "sub1Title": "La terapia individual",
-    "sub1P1": "Enfoques como la <strong>terapia de esquemas</strong>, el EMDR o la psicoterapia de orientación psicodinámica son especialmente eficaces para trabajar las heridas de apego.",
-    "sub2Title": "Una relación segura",
-    "sub2P1": "Estar en pareja con alguien de estilo seguro puede transformar poco a poco tu propio estilo. Una <a href=\"/es/test-relacion-sana/\">relación sana</a> es terapéutica en sí misma.",
-    "sub3Title": "La atención plena",
-    "sub3P1": "Aprender a observar tus reacciones automáticas sin seguirlas a ciegas. La meditación y el mindfulness ayudan a crear un espacio entre el detonante y la respuesta."
-  },
-  "section6": {
-    "title": "¿Por qué hacer este test de apego?",
-    "p1": "Este test te ayuda a poner palabras a sensaciones que a menudo resultan confusas. Entender tu estilo de apego es entender por qué reaccionas de determinada manera en tus relaciones y, sobre todo, cómo evolucionar.",
-    "pillar1Title": "Entenderte mejor",
-    "pillar1Text": "Identifica tus patrones relacionales recurrentes y comprende de dónde vienen.",
-    "pillar2Title": "Comunicarte mejor",
-    "pillar2Text": "Explica tus necesidades a tu pareja con un vocabulario claro y validado.",
-    "pillar3Title": "Romper los ciclos",
-    "pillar3Text": "Detecta las <a href=\"/es/test-relacion-toxica/\">dinámicas tóxicas</a> (persecución y retirada) para desactivarlas.",
-    "pillar4Title": "Evolucionar juntos",
-    "pillar4Text": "Haced el test los dos y comparad vuestros resultados para entenderos mejor."
-  },
-  "section7": {
-    "title": "Lo que este test no hace",
-    "p1": "Este test es una <strong>herramienta de autoevaluación</strong>, no un diagnóstico clínico. Te da una tendencia general basada en tus respuestas, pero no sustituye la evaluación de un profesional de la salud mental.",
-    "p2": "Tu estilo de apego puede variar según el contexto (amistoso, familiar, amoroso) y según las etapas de tu vida. Un solo test no captura toda la complejidad de tu personalidad relacional.",
-    "tip": "Si tus resultados te remueven algo, no dudes en comentarlo con un psicólogo o un terapeuta de pareja. Es un excelente punto de partida para un trabajo más profundo."
-  },
-  "section8": {
-    "title": "Algunas cifras sobre el apego en la pareja",
-    "headerScore": "Estilo",
-    "headerLevel": "Prevalencia",
-    "headerAnalysis": "Características principales",
-    "row1Score": "Seguro",
-    "row1Level": "50-60%",
-    "row1Analysis": "Cómodo con la intimidad y la autonomía, buena gestión de los conflictos",
-    "row2Score": "Ansioso",
-    "row2Level": "20-25%",
-    "row2Analysis": "Necesidad de reafirmación, miedo al abandono, hipervigilancia relacional",
-    "row3Score": "Evitativo",
-    "row3Level": "15-20%",
-    "row3Analysis": "Valora la independencia, incomodidad con la cercanía emocional",
-    "row4Score": "Desorganizado",
-    "row4Level": "5-10%",
-    "row4Analysis": "Oscilación entre el deseo de conexión y el miedo a la intimidad"
+    "title": "¿Qué hacer con tu resultado?",
+    "intro": "Tómalo como un punto de partida, no como una etiqueta. Este test mira tus reflejos de ahora. En otra relación, tus respuestas quizá serían distintas.",
+    "p1": "Lo más interesante es que tu pareja también lo haga, cada uno por su lado, y comparar resultados. ¡Ahí se suele entender por qué uno pide un mensaje al llegar y el otro siempre se olvida de mandarlo!"
   },
   "seo": {
-    "faq1Q": "¿Qué es un estilo de apego?",
-    "faq1A": "El estilo de apego es un modelo relacional que se forma en la infancia y que influye en cómo vives la intimidad, la confianza y la separación en tus relaciones de pareja. Existen 4 estilos principales: seguro, ansioso, evitativo y desorganizado. El concepto procede de la teoría del apego de John Bowlby y Mary Ainsworth.",
-    "faq2Q": "¿Se puede cambiar el estilo de apego?",
-    "faq2A": "Sí. El estilo de apego no es fijo. Gracias a la terapia (en particular la EFT, la terapia de esquemas o el EMDR), a relaciones seguras y al trabajo personal, es perfectamente posible pasar de un apego inseguro a un apego \"seguro adquirido\". La neurociencia confirma la plasticidad cerebral que hace posible ese cambio.",
-    "faq3Q": "¿Cuál es el estilo de apego más común?",
-    "faq3A": "El estilo de apego seguro es el más extendido y representa alrededor del 50 al 60% de la población. El estilo ansioso afecta a cerca del 20-25% de las personas, el evitativo al 15-20% y el desorganizado en torno al 5-10%.",
-    "faq4Q": "¿Cómo saber el estilo de apego de mi pareja?",
-    "faq4A": "Observa sus reacciones ante los conflictos, la separación y la intimidad. Una pareja ansiosa tenderá a buscar reafirmación, una pareja evitativa tomará distancia bajo presión. Lo más sencillo sigue siendo proponerle hacer este test y comentarlo juntos.",
-    "faq5Q": "¿Dos estilos de apego inseguros pueden formar una pareja feliz?",
-    "faq5A": "Sí, siempre que ambos sean conscientes de ello y trabajen juntos. La combinación ansioso-evitativo es la más problemática porque crea un ciclo de persecución y retirada. Pero con comunicación, terapia de pareja y voluntad mutua de avanzar, estas parejas pueden funcionar perfectamente.",
-    "faq6Q": "¿Este test es fiable científicamente?",
-    "faq6A": "Este test está inspirado en cuestionarios validados (el ECR-R de Fraley y Brennan). Ofrece una tendencia general de tu estilo de apego. Para un diagnóstico preciso, consulta a un psicólogo que pueda usar las herramientas clínicas validadas e interpretar los resultados en el contexto de tu historia personal."
+    "faq1Q": "¿Cómo sé si soy ansioso o evitativo?",
+    "faq1A": "Piensa en tu última discusión. Si tu primer reflejo es ir detrás del otro para hablarlo ya, tiras a ansioso. Si es irte a un sitio tranquilo, tiras a evitativo. El test mira veinte situaciones como esa.",
+    "faq2Q": "¿Cuál es el estilo de apego más común?",
+    "faq2A": "El seguro. En el estudio de Hazan y Shaver se reconocían en él unas seis personas de cada diez. Los otros dos estilos se repartían el resto, dos personas de cada diez cada uno.",
+    "faq3Q": "¿Se pueden tener varios estilos de apego?",
+    "faq3A": "Sí. Hoy los investigadores hablan más de grados que de casillas. También puedes estar muy a gusto con tus amigos y preocuparte mucho más en el amor.",
+    "faq4Q": "¿Pueden ser felices juntos un ansioso y un evitativo?",
+    "faq4A": "Sí, si cada uno conoce su reflejo y se lo cuenta al otro. Una frase como «me voy una hora y vuelvo» ya evita muchas discusiones.",
+    "faq5Q": "¿Es fiable este test?",
+    "faq5A": "Es un test para entenderte mejor, no un diagnóstico. Sus preguntas tratan las dos cosas que miran los investigadores: el miedo a que te dejen y la incomodidad cuando el otro está demasiado cerca. Solo un psicólogo puede ir más lejos.",
+    "faq6Q": "¿El test de apego es gratis?",
+    "faq6A": "Sí, y el resultado sale al momento. No te pedimos correo ni cuenta."
   }
 }

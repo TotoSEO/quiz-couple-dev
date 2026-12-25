@@ -369,6 +369,72 @@
     ],
     "p2": "Und wenn der Tag mitten in die Woche fällt und nichts geplant ist: Ein ruhiges Abendessen zu Hause, die Handys weit weg vom Tisch, ist schon ein sehr schöner Hochzeitstag."
   },
+  "cadeaux": {
+    "title": "Geschenke zum Hochzeitstag: Ideen für jedes Jubiläum",
+    "intro": "Am einfachsten geht ihr vom Namen des Jahres aus und legt etwas dazu, das nur euch etwas sagt: ein graviertes Datum, ein Foto, ein paar Zeilen. Hier sind Ideen für die Hochzeitstage, die am häufigsten gefeiert werden.",
+    "idees": [
+      {
+        "an": 1,
+        "titre": "1 Jahr: Papierhochzeit",
+        "texte": "Ein Brief, den ihr erst am zehnten Hochzeitstag öffnet, ein Fotobuch vom ersten Jahr oder <a href=\"/de/liebesgutscheine-zum-ausdrucken/\">ein paar Liebesgutscheine</a> zum Einlösen."
+      },
+      {
+        "an": 2,
+        "titre": "2 Jahre: Baumwollhochzeit",
+        "texte": "Richtig weiche Bettwäsche, zwei passende Schlafanzüge oder eine große Decke fürs Picknick."
+      },
+      {
+        "an": 3,
+        "titre": "3 Jahre: Lederhochzeit",
+        "texte": "Eine Geldbörse mit einem versteckten Zettel, ein Schlüsselanhänger mit euren Initialen oder ein Notizbuch aus Leder."
+      },
+      {
+        "an": 5,
+        "titre": "5 Jahre: Holzhochzeit",
+        "texte": "Ein junger Baum, den ihr zusammen pflanzt, ein graviertes Schneidebrett oder eine Nacht im Baumhaus."
+      },
+      {
+        "an": 10,
+        "titre": "10 Jahre: Rosenhochzeit",
+        "texte": "Ein Rosenstock für den Garten oder den Balkon, der jedes Jahr wieder blüht. Oder zehn Rosen mit zehn kleinen Zetteln, einer Erinnerung für jedes Jahr."
+      },
+      {
+        "an": 12.5,
+        "titre": "12½ Jahre: Petersilienhochzeit",
+        "texte": "Ein Kräuterbeet für die Küche und ein Abendessen, bei dem in jedem Gang Petersilie steckt. Ladet ruhig ein paar Freunde dazu ein!"
+      },
+      {
+        "an": 15,
+        "titre": "15 Jahre: Kristallhochzeit",
+        "texte": "Zwei schöne Gläser, die nur an diesem Abend auf den Tisch kommen, eine Karaffe oder ein Anhänger aus Kristall."
+      },
+      {
+        "an": 20,
+        "titre": "20 Jahre: Porzellanhochzeit",
+        "texte": "Zwei schöne Tassen für den Sonntagskaffee, Porzellan vom Flohmarkt oder ein Kurs, in dem ihr euren eigenen Teller bemalt."
+      },
+      {
+        "an": 25,
+        "titre": "25 Jahre: Silberne Hochzeit",
+        "texte": "Ein Schmuckstück aus Silber oder ein Rahmen mit dem Hochzeitsfoto neben demselben Foto von heute, wenn es geht mit denselben Gästen!"
+      },
+      {
+        "an": 40,
+        "titre": "40 Jahre: Rubinhochzeit",
+        "texte": "Ein Rubin in einem Ring oder Anhänger. Mit kleinerem Budget tun es auch vierzig rote Rosen."
+      },
+      {
+        "an": 50,
+        "titre": "50 Jahre: Goldene Hochzeit",
+        "texte": "Für Eltern oder Großeltern ein Fotobuch, in dem jedes Kind und jedes Enkelkind eine Seite schreibt. Ein Juwelier kann auch die Eheringe aufpolieren."
+      },
+      {
+        "an": 60,
+        "titre": "60 Jahre: Diamantene Hochzeit",
+        "texte": "Es muss kein echter Diamant sein. Ein Essen mit der ganzen Familie und ein Brief von jedem, laut vorgelesen, bleibt viel länger in Erinnerung."
+      }
+    ]
+  },
   "section4": {
     "title": "Woher kommen die Namen der Hochzeitstage?",
     "p1": "Die drei ältesten und bekanntesten Namen sind die Silberne, die Goldene und die Diamantene Hochzeit. Die Goldene Hochzeit ist schon um 1600 belegt.",

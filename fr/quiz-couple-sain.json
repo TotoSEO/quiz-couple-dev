@@ -1,10 +1,10 @@
 {
   "hero": {
-    "badge": "Gratuit • Sans inscription • 5 min",
-    "title": "Testez si votre relation de couple est saine - Quiz en ligne",
-    "intro1": "Vous êtes bien ensemble… mais l'êtes-vous vraiment ? C'est une question qu'on ne se pose pas toujours ouvertement, parfois par peur de la réponse, parfois parce qu'on manque d'outils pour y réfléchir. Ce test de couple sain est là pour vous aider à y voir plus clair, tous les deux, en jouant le jeu honnêtement.",
-    "intro2": "Ce test se passe de deux façons, au choix. En solo, vous répondez ensemble et vous obtenez un score unique. En duo, chacun touche sa réponse de son côté de l'écran, avec un score par personne et la moyenne du couple. Toutes les questions ne pèsent pas pareil : la confiance, l'avenir commun et le respect comptent plus que la répartition des tâches. Pas de bonne ou de mauvaise réponse en soi, juste votre réalité, vue de près.",
-    "titleHighlight": "saine"
+    "badge": "20 questions, gratuit",
+    "title": "Votre couple est-il sain ? Le test en 20 questions",
+    "intro1": "On peut s'aimer très fort et ne pas bien se traiter. Ce test regarde le reste : comment vous vous parlez, comment vos disputes se terminent, ce que chacun garde pour soi.",
+    "intro2": "Vous pouvez le faire seul(e) ou à deux sur le même écran, chacun de son côté. À deux, vous avez un score chacun et la moyenne du couple.",
+    "titleHighlight": "sain"
   },
   "quiz": {
     "sectionTitle": "Évaluez si votre couple est sain ici !"
@@ -13,90 +13,86 @@
     "gapWarning": "Il y a un écart significatif entre vos deux scores. {{name1}} semble percevoir la relation différemment de {{name2}}. C'est une bonne occasion d'en discuter ensemble."
   },
   "seo": {
-    "s1Title": "Ce que dit un couple sain",
-    "s1p1": "On entend souvent parler de couple sain comme si c'était une case à cocher, et c'est l'une des <a href=\"/quiz-vrai-ou-faux/\">idées reçues</a> les plus tenaces sur la vie à deux. Une sorte d'idéal inaccessible réservé aux gens qui s'aiment sans jamais se disputer, qui communiquent parfaitement et qui sourient sur les photos de vacances. En réalité, un couple sain n'est pas un couple parfait. C'est un couple vivant, fait de deux individus qui travaillent ensemble, qui savent faire des erreurs et y revenir, qui choisissent chaque jour de se respecter et de s'écouter.",
-    "s1p2": "La différence entre une relation épanouissante et une <a href=\"/test-couple-toxique/\">relation toxique</a> ne se joue pas sur l'intensité des sentiments. Elle se joue sur des habitudes quotidiennes : comment vous parlez, comment vous gérez les désaccords, comment vous vous traitez quand personne ne regarde. Ce test de couple sain est conçu pour vous aider à observer ces habitudes, sans jugement.",
-    "s2Title": "Les piliers d'une relation de couple saine",
-    "s2Intro": "Un couple sain repose sur plusieurs fondations interdépendantes. En retirer une peut fragiliser l'ensemble. En voici les plus essentielles.",
-    "s2h3_1Title": "La communication authentique",
-    "s2h3_1Text": "Communiquer ne veut pas dire parler beaucoup. Ça veut dire que chacun peut exprimer ses ressentis, ses besoins et ses insatisfactions sans craindre d'être jugé, moqué ou ignoré. Dans une relation saine, les silences ne sont pas pesants, et les conversations difficiles sont possibles. On n'est pas obligé de tomber d'accord sur tout, mais on peut s'écouter vraiment.",
-    "s2h3_2Title": "La confiance et le respect mutuel",
-    "s2h3_2Text": "<a href=\"/test-confiance-couple/\">La confiance</a> ne se décrète pas, elle se construit par des actes répétés. Tenir ses promesses, respecter les limites de l'autre, ne pas utiliser les failles de l'autre comme une arme lors des disputes, c'est là que tout se joue. Dans un couple sain, chacun sait que l'autre est de son côté, même dans les désaccords.",
-    "s2h3_3Title": "L'équilibre entre vie commune et vie personnelle",
-    "s2h3_3Text": "Aimer quelqu'un ne signifie pas fusionner avec lui. Un couple sain, c'est deux individus qui restent des individus. Chacun a ses amis, ses passions, ses ambitions. Et cette liberté ne menace pas la relation, elle l'enrichit. Quand les deux partenaires se sentent libres d'être eux-mêmes, ils reviennent l'un vers l'autre avec bien plus à partager.",
-    "s2h3_4Title": "Une gestion saine des conflits",
-    "s2h3_4Text": "Les conflits ne sont pas le signe que quelque chose ne va pas. Ils font partie de toute relation humaine, et tout dépend de ce qu'on en fait. Dans un couple sain, <a href=\"/blog/disputes-couple/\">les disputes</a> ne dégénèrent pas en attaques personnelles. On ne ressort pas les vieux dossiers. On cherche à comprendre l'autre plutôt qu'à avoir raison. Et surtout, on sait vraiment tourner la page après s'être réconcilié.",
-    "s2h3_5Title": "Le soutien mutuel et la bienveillance",
-    "s2h3_5Text": "Votre partenaire est-il/elle votre plus grand(e) supporter ? Dans une relation épanouissante, on célèbre les réussites de l'autre sans jalousie. On est là dans les moments difficiles, pas seulement dans les bons moments. Ce soutien inconditionnel est l'un des indicateurs les plus puissants d'une relation de qualité.",
-    "s3Title": "Relation saine vs relation toxique : quelques repères",
+    "s1Title": "À quoi ressemble un couple sain ?",
+    "s1p1": "Un couple sain est un couple où l'on peut dire ce qu'on pense sans avoir peur de la suite. C'est moins impressionnant que des photos de vacances et bien plus important. Par exemple, vous pouvez dire « ça m'a blessé » le soir même et l'autre vous écoute au lieu de claquer la porte.",
+    "s1p2": "Croire qu'un couple heureux ne se dispute jamais est <a href=\"/quiz-vrai-ou-faux/\">une idée reçue</a>. D'après le psychologue John Gottman, 69 % des sujets de dispute ne se règlent jamais vraiment, même chez les couples qui vont bien. Ce qui sépare une dispute normale d'<a href=\"/test-couple-toxique/\">une relation toxique</a>, c'est la façon dont vous vous traitez pendant et après.",
+    "s2Title": "5 signes que votre relation est saine",
+    "s2Intro": "Personne ne coche les cinq tous les jours. Mais si l'un d'eux n'est jamais là, c'est par lui qu'il faut commencer.",
+    "s2h3_1Title": "Vous pouvez tout vous dire",
+    "s2h3_1Text": "L'argent, le sexe, la belle-famille, ce qui vous a vexé dimanche. Vous n'êtes pas toujours d'accord, mais <a href=\"/questions-couple/\">aucun sujet n'est interdit</a>.",
+    "s2h3_2Title": "Vous vous faites confiance",
+    "s2h3_2Text": "<a href=\"/test-confiance-couple/\">La confiance</a> se voit à des choses toutes bêtes. Un téléphone peut traîner sur la table et une soirée entre amis ne finit pas en interrogatoire.",
+    "s2h3_3Title": "Chacun garde sa vie",
+    "s2h3_3Text": "Vous avez vos amis, vos passions et des soirées sans l'autre. Du coup, vous avez aussi des choses à vous raconter en rentrant !",
+    "s2h3_4Title": "Vos disputes ont une fin",
+    "s2h3_4Text": "Vous vous disputez, puis l'un de vous fait une blague ou présente ses excuses. Gottman a compté : pendant une dispute, les couples qui durent ont cinq gestes gentils pour un geste blessant.",
+    "s2h3_5Title": "Vous jouez dans la même équipe",
+    "s2h3_5Text": "Quand l'un a une bonne nouvelle, l'autre s'en réjouit. Quand l'un est malade, l'autre s'occupe du reste, sans tenir les comptes.",
+    "s3Title": "Relation saine ou toxique : comment faire la différence",
     "tableHeaders": [
-      "Indicateur",
+      "La situation",
       "Couple sain",
       "Signe d'alerte"
     ],
     "tableRows": [
       [
-        "Communication",
-        "Ouverte, bienveillante, possible même sur les sujets difficiles",
-        "Silences pesants, conflits évités, mots blessants"
+        "Vous n'êtes pas d'accord",
+        "On s'explique, parfois fort, puis on passe à autre chose",
+        "On crie, on humilie ou on ne se parle plus pendant des jours"
       ],
       [
-        "Confiance",
-        "Chacun fait confiance à l'autre naturellement",
-        "Jalousie excessive, besoin de contrôle, vérifications"
+        "Le téléphone de l'autre",
+        "Il traîne et personne ne regarde",
+        "L'un fouille et l'autre cache"
       ],
       [
-        "Individualité",
-        "Chacun garde ses amis, hobbies, ambitions",
-        "L'un efface l'autre, dépendance totale"
+        "Les amis",
+        "Chacun voit les siens",
+        "L'un des deux ne voit plus personne"
       ],
       [
-        "Conflits",
-        "Débouchent sur des solutions, pas de rancœur durable",
-        "Violences verbales, retour sur vieilles blessures"
+        "Une erreur",
+        "On s'excuse",
+        "C'est toujours la faute du même"
       ],
       [
-        "Bien-être",
-        "On se sent épanoui(e), énergisé(e)",
-        "On se sent épuisé(e), anxieux(se), diminué(e)"
+        "Après une soirée ensemble",
+        "On se sent bien",
+        "On se sent vidé(e) ou inquiet(ète)"
       ]
     ],
-    "s4Title": "Les signaux qui doivent vous alerter",
-    "s4Intro": "Certains comportements, même normalisés dans une relation, méritent qu'on s'y arrête. Ce n'est pas pour pointer du doigt ou culpabiliser, mais pour voir les choses telles qu'elles sont.",
+    "s4Title": "Les signes qui doivent vous alerter",
+    "s4Intro": "Un seul de ces signes mérite déjà une vraie discussion. La peur, elle, mérite d'en parler à quelqu'un d'extérieur, même si tout le reste va bien.",
     "s4Signals": [
-      "Vous avez peur de la réaction de votre partenaire quand vous exprimez quelque chose.",
-      "Les disputes se terminent sans vraie résolution et les mêmes sujets reviennent en boucle.",
-      "L'un des deux s'efface constamment, ses besoins, ses envies, son identité : c'est la marque d'une <a href=\"/test-dependance-affective/\">dépendance affective</a>.",
-      "Il y a eu des humiliations, des moqueries ou des dénigrements, même « en plaisantant ».",
-      "Vous vous sentez seul(e) même quand vous êtes ensemble.",
-      "Vous redoutez de partager vos vrais ressentis de peur du conflit.",
-      "Votre santé mentale, votre confiance en vous ou votre joie de vivre s'est dégradée depuis que vous êtes ensemble."
+      "Vous avez peur de sa réaction quand vous dites quelque chose.",
+      "Vous vous êtes éloigné(e) de vos amis ou de votre famille pour avoir la paix.",
+      "L'un de vous s'efface tout le temps : c'est la marque d'une <a href=\"/test-dependance-affective/\">dépendance affective</a>.",
+      "Il y a des moqueries ou des humiliations, même « pour rire ».",
+      "Vous allez moins bien depuis que vous êtes ensemble."
     ],
-    "s4Outro": "Reconnaître ces signaux n'est pas un échec. C'est le premier pas vers quelque chose de mieux, que ce soit en travaillant votre relation ensemble ou en prenant les décisions qui s'imposent pour votre bien-être.",
-    "s5Title": "Comment interpréter votre score ?",
-    "s5Intro": "Ce test de couple sain est noté en pourcentage : chaque question porte un poids selon son importance, et le score rapporte vos réponses au total des poids réellement posés. Voici une grille de lecture.",
-    "s5r1Title": "Entre 0 et 34 %, Des fondations à (re)construire",
-    "s5r1Text": "Votre relation traverse visiblement des turbulences profondes. Plusieurs piliers essentiels semblent fragilisés. Ce résultat n'est pas une sentence, c'est une information. Beaucoup de couples ont traversé des phases très difficiles et s'en sont sortis. Mais cela demande une volonté sincère des deux côtés, et souvent l'aide d'un professionnel (thérapeute de couple, psychologue). Ne restez pas seul(e)s avec ça.",
-    "s5r2Title": "Entre 35 et 54 %, Un couple qui mérite plus d'attention",
-    "s5r2Text": "Il y a de vraies choses positives dans votre relation, mais certaines zones d'ombre méritent votre attention. Vous avez probablement identifié quelques questions qui vous ont fait réfléchir. C'est exactement l'objectif. Ce stade est souvent le plus propice au changement : les deux partenaires sont encore engagés, mais conscients qu'il y a du travail à faire. Parlez-vous de ce que vous avez ressenti en faisant ce test.",
-    "s5r3Title": "Entre 55 et 74 %, Une relation solide avec des points d'amélioration",
-    "s5r3Text": "Votre couple est globalement sain. Vous avez de bonnes bases : la confiance, la communication, le respect semblent présents. Certains aspects pourraient être renforcés, et c'est normal dans toute relation. L'important, c'est que vous êtes tous les deux dans une dynamique positive et que vous cherchez à vous améliorer, la preuve en est que vous avez fait ce test ensemble.",
-    "s5r4Title": "Entre 75 et 100 %, Une relation épanouissante",
-    "s5r4Text": "Bravo. Pas parce que vous êtes parfait(e)s, personne ne l'est, mais parce que vous avez construit quelque chose de solide, de respectueux et de bienveillant. Votre couple est une belle illustration de ce que peut être une relation saine. Continuez à en prendre soin, à vous parler, à vous choisir. Ces scores ne se maintiennent pas tout seuls : ils sont le fruit d'un effort quotidien.",
-    "s6Title": "Ce test est-il fiable ?",
-    "s6p1": "Ce quiz est un outil de réflexion, pas un diagnostic clinique. Il a été conçu pour vous inviter à regarder votre relation de près, à <a href=\"/questions-couple/\">ouvrir des conversations</a> que vous n'avez peut-être pas encore eues, à nommer des choses qui restaient floues. Il ne remplace pas l'accompagnement d'un psychologue ou d'un thérapeute de couple si vous traversez une crise sérieuse.",
-    "s6p2": "Ce qui fait la valeur de ce test, c'est avant tout l'honnêteté avec laquelle vous y répondez. Les résultats les plus utiles sont ceux obtenus en répondant avec sincérité, sans essayer de 'bien paraître'. Votre relation mérite cette honnêteté.",
-    "s7Title": "Après le test, et maintenant ?",
-    "s7p1": "Faire ce test ensemble, c'est déjà un acte fort. Ça veut dire que vous tenez à votre relation et que vous êtes prêt(e)s à la regarder en face. Alors, une fois les résultats en main, ne les rangez pas dans un tiroir. Parlez-en. Qu'est-ce qui vous a surpris ? Qu'est-ce qui a résonné ? Qu'est-ce que vous aimeriez changer ? Si la conversation ne démarre pas toute seule, une bonne question pour lancer le sujet suffit souvent.",
-    "s7p2": "Si vous sentez que votre couple a besoin d'un espace professionnel pour avancer, n'hésitez pas à consulter un thérapeute de couple. Ce n'est pas signe de faiblesse, c'est au contraire la preuve que vous prenez votre relation au sérieux. Les couples qui consultent ne sont pas ceux qui vont le plus mal : ce sont souvent ceux qui veulent aller encore mieux.",
-    "s7p3": "Et si ce test vous a montré que votre relation est solide, savourez-le. Les bonnes relations ne sont pas un hasard : elles sont le résultat de choix, d'efforts et d'amour quotidien.",
+    "s4Outro": "En cas de violences, le 3919 répond gratuitement, jour et nuit.",
+    "s5Title": "Que veut dire votre score ?",
+    "s5Intro": "Le score est un pourcentage. La confiance, le respect et l'avenir comptent plus que le partage de la vaisselle.",
+    "s5r1Title": "De 0 à 34 % : des bases à reconstruire",
+    "s5r1Text": "Plusieurs choses importantes manquent en ce moment. Beaucoup de couples passent par là et s'en sortent, souvent avec l'aide d'un thérapeute.",
+    "s5r2Title": "De 35 à 54 % : un couple qui a besoin d'attention",
+    "s5r2Text": "Il y a de bonnes choses entre vous et deux ou trois sujets qui fâchent. Commencez par les questions où votre réponse était la plus basse.",
+    "s5r3Title": "De 55 à 74 % : de bonnes bases",
+    "s5r3Text": "Votre couple va bien dans l'ensemble. Il reste des choses à améliorer, comme chez tout le monde.",
+    "s5r4Title": "De 75 à 100 % : une relation saine",
+    "s5r4Text": "Vous vous parlez, vous vous respectez et vous vous faites confiance. Profitez-en et continuez.",
+    "s6Title": "Et après le test ?",
+    "s6p1": "Parlez-en le soir même, sans chercher qui a raison. Dites chacun quelle question vous a le plus surpris. Ça marche beaucoup mieux que « il faut qu'on parle » !",
+    "s6p2": "Si vos deux scores sont très différents, c'est déjà une information : l'un de vous va moins bien que l'autre ne le croit.",
     "faqTitle": "Questions fréquentes",
-    "faq1Q": "Ce test de couple sain est-il vraiment gratuit ?",
-    "faq1A": "Oui, notre test est 100% gratuit, sans inscription et sans limite d'utilisation. Les 20 questions sont tirées au sort parmi 78 pour un test différent à chaque fois.",
-    "faq2Q": "Comment fonctionne le scoring du test ?",
-    "faq2A": "Vous choisissez le mode au départ. En solo, vous répondez ensemble aux 20 questions et vous obtenez un score unique. En duo, vous répondez sur le même écran, chacun de son côté : un score par personne, plus la moyenne du couple. Le résultat est un pourcentage et non un total de points, parce que chaque question compte selon son importance. Ne pas avoir de projets d'avenir pèse trois fois plus qu'un déséquilibre dans les tâches ménagères, et les 20 questions couvrent toujours les mêmes grands thèmes : communication, confiance, conflits, intimité, autonomie, avenir et bien-être.",
-    "faq3Q": "Que faire si nos scores individuels sont très différents ?",
-    "faq3A": "Un écart important entre vos scores indique que vous ne percevez pas votre relation de la même façon. C'est une information précieuse qui mérite d'être discutée ensemble, sans jugement.",
+    "faq1Q": "Peut-on faire le test de couple sain seul(e) ?",
+    "faq1A": "Oui. Choisissez « Seul(e) » et vous obtenez un score. À deux, chacun touche sa réponse de son côté de l'écran et vous avez un score chacun.",
+    "faq2Q": "Combien de temps dure le test ?",
+    "faq2A": "Trois ou quatre minutes. Après dix questions, vous avez déjà un premier résultat et vous choisissez de continuer ou de vous arrêter là.",
+    "faq3Q": "Que faire si nos scores sont très différents ?",
+    "faq3A": "Comparez vos réponses question par question. Un gros écart veut souvent dire qu'un sujet n'a jamais été abordé, pas que l'un des deux ment.",
+    "faq4Q": "Ce test est-il fiable ?",
+    "faq4A": "Il donne une bonne idée de l'ambiance dans votre couple, à condition de répondre comme les choses sont et pas comme vous aimeriez qu'elles soient. Ce n'est pas un diagnostic et il ne remplace pas un thérapeute.",
     "s1": {
       "plus": [
         {

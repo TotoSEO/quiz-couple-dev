@@ -357,6 +357,67 @@
     ],
     "p2": "Y si la fecha cae entre semana y sin nada previsto, una cena tranquila en casa con los móviles lejos de la mesa ya es una muy buena manera de celebrarlo."
   },
+  "cadeaux": {
+    "title": "Regalos para bodas de plata, de oro, de madera...: ideas por año",
+    "intro": "Lo más fácil es partir del material del año y añadir algo que solo os diga algo a vosotros: una fecha grabada, una foto, una nota. Aquí van ideas para los aniversarios que más se celebran.",
+    "idees": [
+      {
+        "an": 1,
+        "titre": "1 año: bodas de papel",
+        "texte": "Una carta para abrir en el décimo aniversario, <a href=\"/es/libro-para-parejas/\">un libro que rellenáis juntos</a> o <a href=\"/es/vales-de-amor-para-imprimir/\">unos vales de amor</a> para pedir durante todo el año."
+      },
+      {
+        "an": 2,
+        "titre": "2 años: bodas de algodón",
+        "texte": "Unas sábanas muy suaves, dos pijamas a juego o una manta grande para los pícnics del verano."
+      },
+      {
+        "an": 3,
+        "titre": "3 años: bodas de cuero",
+        "texte": "Una cartera con una nota escondida, un llavero con vuestras iniciales o un cuaderno con tapas de cuero."
+      },
+      {
+        "an": 5,
+        "titre": "5 años: bodas de madera",
+        "texte": "Un árbol joven para plantar juntos, una tabla de cocina grabada o una noche en una cabaña."
+      },
+      {
+        "an": 10,
+        "titre": "10 años: bodas de aluminio",
+        "texte": "Una caja de metal con diez notas dentro, un recuerdo por cada año."
+      },
+      {
+        "an": 15,
+        "titre": "15 años: bodas de cristal",
+        "texte": "Dos copas bonitas que solo salen esa noche, una jarra o un colgante de cristal."
+      },
+      {
+        "an": 20,
+        "titre": "20 años: bodas de porcelana",
+        "texte": "Dos tazas preciosas para el café del domingo, una vajilla encontrada pieza a pieza o un taller para pintar vuestro propio plato."
+      },
+      {
+        "an": 25,
+        "titre": "25 años: bodas de plata",
+        "texte": "Una joya de plata, o un marco con la foto de la boda al lado de la misma foto hecha hoy, ¡con los mismos invitados si podéis!"
+      },
+      {
+        "an": 40,
+        "titre": "40 años: bodas de rubí",
+        "texte": "Un rubí en un anillo o en un colgante. Con menos presupuesto, cuarenta rosas rojas funcionan igual de bien."
+      },
+      {
+        "an": 50,
+        "titre": "50 años: bodas de oro",
+        "texte": "Para unos padres o unos abuelos, un libro de fotos donde cada hijo y cada nieto escribe una página. Un joyero también puede pulir sus alianzas."
+      },
+      {
+        "an": 60,
+        "titre": "60 años: bodas de diamante",
+        "texte": "No hace falta un diamante de verdad. Una comida con toda la familia y una carta de cada uno, leída en voz alta, se recordarán mucho más tiempo."
+      }
+    ]
+  },
   "section4": {
     "title": "¿De dónde vienen los nombres de las bodas?",
     "p1": "Celebrar las bodas de plata y de oro es una costumbre antigua. En los países de lengua alemana, asociar los 25 años de casados a la plata y los 50 al oro está documentado desde el siglo XVI, y la tradición cuenta que a los esposos se les regalaba entonces una corona de plata o de oro.",

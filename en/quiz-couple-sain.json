@@ -1,10 +1,10 @@
 {
   "hero": {
-    "badge": "Free • No registration • 5 min",
-    "title": "Is Your Relationship Healthy? - Free Online Quiz",
-    "intro1": "You're happy together… but are you really? This is a question we don't always ask openly, sometimes out of fear of the answer, sometimes because we lack the tools to think about it. This healthy couple test is here to help you both see more clearly, by playing the game honestly.",
-    "intro2": "This test comes in two formats, your choice. In solo, you answer together and get a single score. In duo, you each tap your answer on your side of the screen, with a score per person plus the couple's average. Not every question carries the same weight: trust, a shared future and respect count for more than who does the dishes. No right or wrong answers, just your reality, seen up close.",
-    "titleHighlight": "Healthy"
+    "badge": "20 questions, free",
+    "title": "Is your relationship healthy? The 20-question quiz",
+    "intro1": "You can love each other a lot and still not treat each other well. This quiz looks at the rest: how you talk, how your fights end, and what each of you keeps quiet about.",
+    "intro2": "You can take it on your own or together on the same screen, each on your own side. Together, you get one score each plus your average as a couple.",
+    "titleHighlight": "healthy"
   },
   "quiz": {
     "sectionTitle": "Evaluate if your couple is healthy here!"
@@ -13,90 +13,86 @@
     "gapWarning": "There is a significant gap between your two scores. {{name1}} seems to perceive the relationship differently than {{name2}}. This is a good opportunity to discuss it together."
   },
   "seo": {
-    "s1Title": "What a healthy couple means",
-    "s1p1": "We often hear about healthy couples as if it were a box to check, one of the most stubborn <a href=\"/en/true-or-false-couple-quiz/\">received ideas</a> about life as a couple. A kind of unreachable ideal reserved for people who love each other without ever arguing, who communicate perfectly and smile in vacation photos. In reality, a healthy couple is not a perfect couple. It's a living couple, made of two individuals who work together, who know how to make mistakes and come back to them, who choose every day to respect and listen to each other.",
-    "s1p2": "The difference between a fulfilling relationship and a <a href=\"/en/toxic-relationship-test/\">toxic one</a> is not about the intensity of feelings. It's about daily habits: how you talk, how you handle disagreements, how you treat each other when no one is watching. This healthy couple test is designed to help you observe these habits, without judgment.",
-    "s2Title": "The pillars of a healthy relationship",
-    "s2Intro": "A healthy couple rests on several interdependent foundations. Removing one can weaken the whole structure. Here are the most essential ones.",
-    "s2h3_1Title": "Authentic communication",
-    "s2h3_1Text": "Communicating doesn't mean talking a lot. It means each person can express their feelings, needs and dissatisfaction without fearing judgment, mockery or being ignored. In a healthy relationship, silences aren't heavy, and difficult conversations are possible. You don't have to agree on everything, but you can truly listen to each other.",
-    "s2h3_2Title": "Trust and mutual respect",
-    "s2h3_2Text": "<a href=\"/en/trust-test-couple/\">Trust</a> is not decreed, it's built through repeated actions. Keeping promises, respecting the other's boundaries, not using the other's weaknesses as weapons during arguments, that's where everything is at stake. In a healthy couple, each person knows the other is on their side, even in disagreements.",
-    "s2h3_3Title": "Balance between shared and personal life",
-    "s2h3_3Text": "Loving someone doesn't mean merging with them. A healthy couple is two individuals who remain individuals. Each has their friends, passions, ambitions. And this freedom doesn't threaten the relationship, it enriches it. When both partners feel free to be themselves, they return to each other with much more to share.",
-    "s2h3_4Title": "Healthy conflict management",
-    "s2h3_4Text": "Conflicts are not a sign that something is wrong. They're part of every human relationship, and it all depends on what you do with them. In a healthy couple, arguments don't escalate into personal attacks. Old issues aren't brought back up. The goal is to understand the other rather than to be right. And above all, you know how to truly move on after reconciling.",
-    "s2h3_5Title": "Mutual support and kindness",
-    "s2h3_5Text": "Is your partner your biggest supporter? In a fulfilling relationship, you celebrate each other's successes without jealousy. You're there in difficult times, not just in good ones. This unconditional support is one of the most powerful indicators of a quality relationship.",
-    "s3Title": "Healthy relationship vs toxic relationship: some benchmarks",
+    "s1Title": "What does a healthy relationship look like?",
+    "s1p1": "A healthy relationship is one where you can say what you think without being scared of what comes next. It's less impressive than vacation photos and a lot more important. For example, you can say “that hurt me” the same night, and the other person listens instead of slamming the door.",
+    "s1p2": "The idea that happy couples never fight is <a href=\"/en/true-or-false-couple-quiz/\">a myth</a>. According to psychologist John Gottman, 69% of the things couples fight about never really get solved, even in relationships that are doing fine. What separates a normal fight from <a href=\"/en/toxic-relationship-test/\">a toxic relationship</a> is how you treat each other during and after it.",
+    "s2Title": "5 signs of a healthy relationship",
+    "s2Intro": "Nobody has all five every single day. But if one of them is never there, that's the one to start with.",
+    "s2h3_1Title": "You can tell each other everything",
+    "s2h3_1Text": "Money, sex, the in-laws, what upset you on Sunday. You don't always agree, but <a href=\"/en/couple-questions/\">no subject is off limits</a>.",
+    "s2h3_2Title": "You trust each other",
+    "s2h3_2Text": "<a href=\"/en/trust-test-couple/\">Trust</a> shows in very small things. A phone can sit on the table, and a night out with friends doesn't end in an interrogation.",
+    "s2h3_3Title": "You each keep your own life",
+    "s2h3_3Text": "You have your friends, your hobbies and evenings without the other. So you also have things to tell each other when you get home!",
+    "s2h3_4Title": "Your fights have an end",
+    "s2h3_4Text": "You argue, then one of you cracks a joke or says sorry. Gottman counted: during a fight, couples who last have five kind gestures for every hurtful one.",
+    "s2h3_5Title": "You're on the same team",
+    "s2h3_5Text": "When one of you has good news, the other is happy about it. When one is sick, the other takes care of the rest and doesn't keep score.",
+    "s3Title": "Healthy vs. toxic relationship: how to tell the difference",
     "tableHeaders": [
-      "Indicator",
-      "Healthy couple",
+      "The situation",
+      "Healthy",
       "Warning sign"
     ],
     "tableRows": [
       [
-        "Communication",
-        "Open, caring, possible even on difficult topics",
-        "Heavy silences, avoided conflicts, hurtful words"
+        "You disagree",
+        "You talk it out, sometimes loudly, then move on",
+        "There's yelling, humiliation or days of silence"
       ],
       [
-        "Trust",
-        "Each naturally trusts the other",
-        "Excessive jealousy, need for control, checking"
+        "Your partner's phone",
+        "It lies around and nobody looks",
+        "One snoops and the other hides it"
       ],
       [
-        "Individuality",
-        "Each keeps their friends, hobbies, ambitions",
-        "One erases the other, total dependence"
+        "Friends",
+        "You each see your own",
+        "One of you no longer sees anyone"
       ],
       [
-        "Conflicts",
-        "Lead to solutions, no lasting resentment",
-        "Verbal violence, return to old wounds"
+        "A mistake",
+        "You say sorry",
+        "It's always the same person's fault"
       ],
       [
-        "Well-being",
-        "You feel fulfilled, energized",
-        "You feel exhausted, anxious, diminished"
+        "After an evening together",
+        "You feel good",
+        "You feel drained or worried"
       ]
     ],
-    "s4Title": "Warning signs you should watch for",
-    "s4Intro": "Some behaviors, even normalized in a relationship, deserve attention. This isn't to point fingers or blame, but to see things as they are.",
+    "s4Title": "Warning signs to take seriously",
+    "s4Intro": "Just one of these is worth a real conversation. Being afraid is worth talking about with someone outside the relationship, even if everything else is fine.",
     "s4Signals": [
-      "You're afraid of your partner's reaction when you express something.",
-      "Arguments end without real resolution and the same topics keep coming back.",
-      "One person constantly fades away, their needs, desires, identity: that is the mark of <a href=\"/en/emotional-dependency-test/\">emotional dependency</a>.",
-      "There have been humiliations, mockery or belittling, even \"jokingly\".",
-      "You feel alone even when you're together.",
-      "You dread sharing your true feelings for fear of conflict.",
-      "Your mental health, self-confidence or joy of living has deteriorated since you've been together."
+      "You're afraid of their reaction when you say something.",
+      "You've pulled away from your friends or family to keep the peace.",
+      "One of you is always giving in, which is often a sign of <a href=\"/en/emotional-dependency-test/\">emotional dependency</a>.",
+      "There's mocking or humiliation, even “as a joke”.",
+      "You've been doing worse since you got together."
     ],
-    "s4Outro": "Recognizing these signs is not a failure. It's the first step toward something better, whether by working on your relationship together or making the decisions necessary for your well-being.",
-    "s5Title": "How to interpret your score?",
-    "s5Intro": "This healthy relationship test is scored as a percentage: each question carries a weight matching how much it matters, and the score compares your answers to the total of the weights actually asked. Here is an indicative reading grid.",
-    "s5r1Title": "Between 0 and 34%, Foundations to (re)build",
-    "s5r1Text": "Your relationship is clearly going through deep turbulence. Several essential pillars seem weakened. This result is not a sentence, it's information. Many couples have gone through very difficult phases and come out of them. But it requires sincere willingness from both sides, and often professional help (couples therapist, psychologist). Don't go through this alone.",
-    "s5r2Title": "Between 35 and 54%, A couple that deserves more attention",
-    "s5r2Text": "There are truly positive things in your relationship, but some areas of concern deserve your attention. You probably identified some questions that made you think. That's exactly the goal. This stage is often the most conducive to change: both partners are still engaged but aware there's work to be done. Talk about what you felt while taking this test.",
-    "s5r3Title": "Between 55 and 74%, A solid relationship with room for improvement",
-    "s5r3Text": "Your couple is generally healthy. You have good foundations: trust, communication, respect seem present. Some aspects could be strengthened, and that's normal in any relationship. The important thing is that you're both in a positive dynamic and looking to improve, the proof is that you took this test together.",
-    "s5r4Title": "Between 75 and 100%, A fulfilling relationship",
-    "s5r4Text": "Congratulations. Not because you're perfect, no one is, but because you've built something solid, respectful and caring. Your couple is a beautiful illustration of what a healthy relationship can be. Keep taking care of it, talking to each other, choosing each other. These scores don't maintain themselves: they're the result of daily effort.",
-    "s6Title": "Is this test reliable?",
-    "s6p1": "This quiz is a reflection tool, not a clinical diagnosis. It was designed to invite you to look at your relationship closely, to <a href=\"/en/couple-questions/\">open conversations you may not have had yet</a>, to name things that remained unclear. It does not replace the support of a psychologist or couples therapist if you're going through a serious crisis.",
-    "s6p2": "What makes this test valuable is above all the honesty with which you answer. The most useful results are those obtained by answering sincerely, without trying to 'look good'. Your relationship deserves this honesty.",
-    "s7Title": "After the test, what now?",
-    "s7p1": "Taking this test together is already a strong act. It means you care about your relationship and you're ready to look at it honestly. So, once you have the results, don't put them away in a drawer. Talk about them. What surprised you? What resonated? What would you like to change? If the conversation doesn't start on its own, a good question to get the subject going is often enough.",
-    "s7p2": "If you feel your couple needs professional space to move forward, don't hesitate to consult a couples therapist. It's not a sign of weakness, on the contrary, it's proof that you take your relationship seriously. Couples who seek help aren't those who are doing the worst: they're often those who want to do even better.",
-    "s7p3": "And if this test showed you that your relationship is solid, savor it. Good relationships are not luck: they're the result of choices, effort and daily love.",
+    "s4Outro": "If there's violence, call 1-800-799-7233 in the US or 0808 2000 247 in the UK. Both are free and open day and night.",
+    "s5Title": "What does your score mean?",
+    "s5Intro": "The score is a percentage. Trust, respect and your future together count more than who does the dishes.",
+    "s5r1Title": "0 to 34%: foundations to rebuild",
+    "s5r1Text": "Several important things are missing right now. Many couples go through this and get out of it, often with a therapist's help.",
+    "s5r2Title": "35 to 54%: a relationship that needs attention",
+    "s5r2Text": "There are good things between you and two or three sore subjects. Start with the questions where your answer was lowest.",
+    "s5r3Title": "55 to 74%: good foundations",
+    "s5r3Text": "Your relationship is doing well overall. There are things to work on, like in every couple.",
+    "s5r4Title": "75 to 100%: a healthy relationship",
+    "s5r4Text": "You talk, you respect each other and you trust each other. Enjoy it and keep going.",
+    "s6Title": "What to do after the quiz",
+    "s6p1": "Talk about it that same evening, without trying to find out who's right. Each of you says which question surprised you most. It works much better than “we need to talk”!",
+    "s6p2": "If your two scores are very different, that already tells you something: one of you is doing worse than the other thinks.",
     "faqTitle": "Frequently Asked Questions",
-    "faq1Q": "Is this healthy couple test really free?",
-    "faq1A": "Yes, our test is 100% free, no registration and unlimited use. 20 questions are randomly selected from 78 for a different test every time.",
-    "faq2Q": "How does the test scoring work?",
-    "faq2A": "You pick the mode at the start. In solo, you answer the 20 questions together and get a single score. In duo, you answer on the same screen, each on your own side: one score per person, plus the couple's average. The result is a percentage rather than a points total, because each question counts according to its importance. Having no plans for the future weighs three times more than an imbalance in household chores, and the 20 questions always cover the same core themes: communication, trust, conflict, intimacy, independence, the future and wellbeing.",
-    "faq3Q": "What if our individual scores are very different?",
-    "faq3A": "A significant gap between your scores indicates that you don't perceive your relationship the same way. This is valuable information worth discussing together, without judgment.",
+    "faq1Q": "Can I take the healthy relationship quiz alone?",
+    "faq1A": "Yes. Pick “On my own” and you get one score. Together, each of you taps an answer on your side of the screen and you get one score each.",
+    "faq2Q": "How long does the quiz take?",
+    "faq2A": "Three or four minutes. After ten questions you already get a first result, and you choose whether to go on or stop there.",
+    "faq3Q": "What if our scores are very different?",
+    "faq3A": "Compare your answers question by question. A big gap often means a subject has never come up, not that one of you is lying.",
+    "faq4Q": "Is this quiz accurate?",
+    "faq4A": "It gives you a good idea of how things are between you, as long as you answer the way things are and not the way you'd like them to be. It isn't a diagnosis and doesn't replace a therapist.",
     "s1": {
       "plus": [
         {

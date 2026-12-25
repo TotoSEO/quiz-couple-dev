@@ -1,101 +1,58 @@
 {
   "hero": {
-    "badge": "Wissenschaftlich fundierter Test",
+    "badge": "20 Fragen, kostenlos",
     "title": "Bindungstyp-Test:",
-    "titleHighlight": "Welcher Bindungsstil bist du?",
-    "description": "20 Fragen, um deinen Bindungsstil in der Liebe herauszufinden. Bist du <strong>sicher, ängstlich, vermeidend oder desorganisiert</strong> gebunden? Nach der Bindungstheorie von John Bowlby.",
-    "subtitle": "Kostenlos, anonym, Ergebnis sofort, ohne Anmeldung"
+    "titleHighlight": "ängstlich, vermeidend oder sicher?",
+    "description": "20 Fragen dazu, wie du in der Liebe reagierst: eine Nachricht ohne Antwort, ein Streit, ein Wochenende getrennt. Am Ende weißt du, welchem <strong>Bindungstyp</strong> du am nächsten bist.",
+    "subtitle": "Kostenlos, ohne E-Mail, Ergebnis sofort"
   },
   "section1": {
-    "title": "Was ist die Bindungstheorie?",
-    "intro": "Die Bindungstheorie, in den 1950er Jahren vom britischen Psychiater <strong>John Bowlby</strong> entwickelt, gehört zu den wissenschaftlich am besten belegten Modellen der Beziehungspsychologie. Sie erklärt, wie unsere frühesten Beziehungen (vor allem zu unseren Eltern) prägen, wie wir als Erwachsene lieben.",
-    "p1": "Konkret beeinflusst dein Bindungsstil, wie du in engen Beziehungen reagierst: wie du mit Nähe, Trennung, Konflikten und emotionaler Verletzlichkeit umgehst.",
-    "p2": "Die Psychologin <strong>Mary Ainsworth</strong> identifizierte drei Hauptstile (sicher, ängstlich, vermeidend), später ergänzt um einen vierten: den desorganisierten Stil. Diese Stile sind nicht festgeschrieben, sie können sich durch Bewusstwerdung und Arbeit an sich selbst verändern."
+    "title": "Was ist ein Bindungstyp?",
+    "intro": "Dein Partner antwortet seit drei Stunden nicht auf deine Nachricht. Denkst du dir, dass er arbeitet? Liest du den ganzen Chat noch mal, um den Fehler zu finden? Oder freust du dich sogar über die Ruhe? Diese Reaktion verrät viel über <a href=\"/de/blog/bindungsstile-in-der-liebe/\">deine Art, dich zu binden</a>.",
+    "p1": "Die Idee stammt vom britischen Psychiater John Bowlby. Er untersuchte, was Babys tun, wenn ihre Mutter weggeht. 1987 stellten zwei amerikanische Psychologen dieselbe Frage Erwachsenen. Cindy Hazan und Phillip Shaver ließen sie drei kurze Beschreibungen lesen und die passende auswählen. Rund <strong>60 % sahen sich als sicher, 20 % als vermeidend und 20 % als ängstlich</strong>.",
+    "p2": "Seitdem schaut die Forschung vor allem auf zwei Dinge. Das erste ist die Angst, verlassen zu werden. Das zweite ist das Unbehagen, wenn der andere nah kommt. Bei sicheren Menschen ist beides niedrig, bei desorganisierten ist beides hoch."
   },
   "section2": {
-    "title": "Die 4 Bindungsstile in der Liebe",
-    "intro": "Jeder Bindungsstil steht für eine eigene Art, Beziehungen zu erleben. Keiner ist \"gut\" oder \"schlecht\", es sind Anpassungsstrategien, die aus deinen Beziehungserfahrungen entstanden sind.",
+    "title": "Die 4 Bindungstypen in der Liebe",
+    "intro": "Niemand ist zu 100 % nur ein Typ. Man neigt zu einer Seite, ein bisschen oder stark.",
     "pillar1Title": "Sicher",
-    "pillar1Text": "Nähe und Eigenständigkeit sind dir gleichermaßen angenehm. Du sprichst deine Bedürfnisse klar aus, vertraust deinem Partner und gehst reif mit Konflikten um. Rund <strong>50-60%</strong> der Bevölkerung.",
-    "pillar2Title": "Ängstlich (verstrickt)",
-    "pillar2Text": "Du hast ein starkes Bedürfnis nach Nähe und Rückversicherung. Die Angst vor dem Verlassenwerden kann dich klammern oder Signale überinterpretieren lassen, bis hin zur <a href=\"/de/emotionale-abhaengigkeit-test/\">emotionalen Abhängigkeit</a>. Rund <strong>20-25%</strong> der Bevölkerung.",
-    "pillar3Title": "Vermeidend (distanziert)",
-    "pillar3Text": "Du schätzt deine Unabhängigkeit sehr. Emotionale Nähe ist dir unangenehm, und du neigst dazu, Abstand zu schaffen, wenn es zu eng wird. Rund <strong>15-20%</strong> der Bevölkerung.",
-    "pillar4Title": "Desorganisiert (ängstlich-vermeidend)",
-    "pillar4Text": "Du schwankst zwischen dem Wunsch nach Verbindung und der Angst vor Nähe. Dieser Stil verbindet ängstliche und vermeidende Züge, oft verbunden mit komplexen Beziehungserfahrungen. Rund <strong>5-10%</strong> der Bevölkerung."
+    "pillar1Text": "Du bist gern nah beim anderen und kannst gut allein sein. Wenn etwas nicht stimmt, sagst du es. Eine Nachricht ohne Antwort raubt dir nicht den Schlaf.",
+    "pillar2Title": "Ängstlich",
+    "pillar2Text": "Du brauchst <a href=\"/de/blog/aengstliche-bindung-in-der-liebe/\">oft eine Bestätigung</a>. Ein knappes „ok“ und du fragst dich schon, was du falsch gemacht hast. Mit der Zeit kann daraus <a href=\"/de/emotionale-abhaengigkeit-test/\">emotionale Abhängigkeit</a> werden.",
+    "pillar3Title": "Vermeidend",
+    "pillar3Text": "Deine Freiheit ist dir wichtig. Wenn der andere zu schnell näher kommt, <a href=\"/de/blog/vermeidende-bindung-in-der-liebe/\">brauchst du Luft</a>. Mitten im Streit gehst du lieber eine Runde spazieren.",
+    "pillar4Title": "Desorganisiert",
+    "pillar4Text": "Du willst Liebe und sie macht dir Angst. An einem Tag läufst du auf den anderen zu, am nächsten bist du weg. Meistens findest du das selbst am anstrengendsten!"
   },
   "section3": {
-    "title": "Wie der Bindungsstil eure Beziehung prägt",
-    "p1": "Dein Bindungsstil bestimmt nicht nur, wie du liebst, er prägt unmittelbar euren Alltag als Paar. Er formt deine Reaktionen auf Konflikte, deine emotionale Kommunikation und sogar euer Sexleben.",
-    "p2": "Forschende haben ein Phänomen beschrieben, das <strong>\"Bindungstanz\"</strong> genannt wird: Ängstlich und vermeidend gebundene Menschen ziehen einander häufig an und erzeugen einen Verfolgen-Rückzug-Kreislauf, der für beide erschöpfend sein kann.",
-    "p3": "Die gute Nachricht: Den eigenen Bindungsstil zu verstehen ist der erste Schritt zu einer erfüllenderen Beziehung. Studien zeigen, dass selbst unsicher gebundene Menschen eine \"erworbene sichere\" Bindung entwickeln können, durch Therapie oder eine Beziehung mit einem sicher gebundenen Partner."
+    "title": "Warum sich ängstliche und vermeidende Partner im Kreis drehen",
+    "intro": "Viele Paare kennen die Szene. Einer fragt zum dritten Mal am Abend: „Ist wirklich alles gut?“ Der andere fühlt sich beobachtet und antwortet immer weniger. Also macht sich der erste noch mehr Sorgen und fragt wieder.",
+    "p1": "Keiner von beiden liegt falsch. Der eine sucht Sicherheit und der andere sucht Luft. Das Problem ist nur, dass jeder genau das tut, was den anderen beunruhigt. Auf Dauer <a href=\"/de/toxische-beziehung-test/\">zehrt das an beiden</a>.",
+    "p2": "Was hilft, ist leicht gesagt und etwas schwerer getan. Wer Luft braucht, sagt dazu, wann er wiederkommt: „Ich brauche eine Stunde, danach reden wir.“ Wer sich Sorgen macht, fragt einmal und wartet dann auf die Antwort."
   },
   "section4": {
-    "title": "Ängstlich + Vermeidend: die Falle der toxischen Beziehung",
-    "intro": "Die häufigste und zugleich problematischste Kombination ist die des ängstlichen mit dem vermeidenden Partner. Dieses Muster erzeugt einen Teufelskreis:",
-    "p1": "Der <strong>ängstliche</strong> Partner sucht Nähe → der <strong>vermeidende</strong> Partner fühlt sich bedrängt und geht auf Abstand → der ängstliche gerät in Panik und klammert stärker → der vermeidende zieht sich noch weiter zurück. Dieser Kreislauf kann Monate dauern, manchmal Jahre.",
-    "p2": "Ihn zu durchbrechen erfordert Bewusstsein auf beiden Seiten. Der ängstliche Partner muss lernen, sich selbst zu regulieren und Freiraum auszuhalten. Der vermeidende Partner muss üben, präsent zu bleiben und seine Gefühle auszusprechen.",
-    "tip": "Wenn du dieses Muster in eurer Beziehung wiedererkennst, ist das kein Schicksal. Bindungsorientierte <strong>Paartherapie</strong> (EFT, Emotionsfokussierte Therapie) hat bei Paaren in Krisen eine Erfolgsquote von 70-75%."
+    "title": "Kann man seinen Bindungstyp ändern?",
+    "intro": "Ja, und oft passiert das ganz nebenbei. 2019 werteten amerikanische Forscher die Daten von <strong>628 Menschen zwischen 13 und 72 Jahren</strong> aus. In jungen Jahren ist die Unruhe in der Liebe groß, später nimmt sie ab. Und in jedem Alter waren Menschen in einer Beziehung weniger ängstlich und weniger vermeidend als die anderen.",
+    "p1": "Auch deine Kindheit zählt, aber weniger, als man überall liest. Laut dem Psychologen Chris Fraley hängen die Bindung an die Eltern und die Bindung an den Partner höchstens mäßig zusammen.",
+    "p2": "Im Alltag beruhigt am meisten <a href=\"/de/gesunde-beziehung-test/\">eine Beziehung, in der man über alles reden kann</a>. Wenn dich die Angst vor dem Verlassenwerden oder vor Nähe wirklich quält, kann dir eine Psychologin oder ein Psychologe helfen."
   },
   "section5": {
-    "title": "Kann man seinen Bindungsstil ändern?",
-    "p1": "Ja, ganz sicher. Der Bindungsstil ist nicht in Stein gemeißelt. Die Neurowissenschaft hat gezeigt, dass das Gehirn plastisch ist: neue positive Beziehungserfahrungen können deine Bindungsmuster buchstäblich neu verdrahten.",
-    "p2": "Mehrere Wege führen zu einer sichereren Bindung:",
-    "sub1Title": "Einzeltherapie",
-    "sub1P1": "Ansätze wie die <strong>Schematherapie</strong>, EMDR oder tiefenpsychologisch fundierte Psychotherapie sind besonders wirksam, um an Bindungsverletzungen zu arbeiten.",
-    "sub2Title": "Eine sichere Beziehung",
-    "sub2P1": "Mit einem sicher gebundenen Partner zusammen zu sein kann deinen eigenen Stil nach und nach verändern. Eine <a href=\"/de/gesunde-beziehung-test/\">gesunde Beziehung</a> wirkt an sich schon therapeutisch.",
-    "sub3Title": "Achtsamkeit",
-    "sub3P1": "Lernen, deine automatischen Reaktionen zu beobachten, ohne ihnen blind zu folgen. Meditation und Achtsamkeit helfen, einen Zwischenraum zwischen Auslöser und Reaktion zu schaffen."
-  },
-  "section6": {
-    "title": "Warum diesen Bindungstest machen?",
-    "p1": "Dieser Test hilft dir, Worte für oft verwirrende Empfindungen zu finden. Deinen Bindungsstil zu verstehen heißt zu verstehen, warum du in Beziehungen so reagierst, wie du reagierst, und vor allem, wie du dich weiterentwickeln kannst.",
-    "pillar1Title": "Dich besser verstehen",
-    "pillar1Text": "Erkenne deine wiederkehrenden Beziehungsmuster und woher sie kommen.",
-    "pillar2Title": "Besser kommunizieren",
-    "pillar2Text": "Erkläre deinem Partner deine Bedürfnisse mit klarem, fundiertem Vokabular.",
-    "pillar3Title": "Kreisläufe durchbrechen",
-    "pillar3Text": "Erkenne <a href=\"/de/toxische-beziehung-test/\">toxische Dynamiken</a> (Verfolgen und Rückzug), um sie zu entschärfen.",
-    "pillar4Title": "Gemeinsam wachsen",
-    "pillar4Text": "Macht den Test zu zweit und vergleicht eure Ergebnisse für mehr gegenseitiges Verständnis."
-  },
-  "section7": {
-    "title": "Was dieser Test nicht leistet",
-    "p1": "Dieser Test ist ein <strong>Selbsteinschätzungsinstrument</strong>, keine klinische Diagnose. Er gibt dir eine allgemeine Tendenz auf Basis deiner Antworten, ersetzt aber nicht die Einschätzung einer Fachperson für psychische Gesundheit.",
-    "p2": "Dein Bindungsstil kann je nach Kontext (Freundschaft, Familie, Liebe) und je nach Lebensphase variieren. Ein einzelner Test bildet nicht die ganze Komplexität deiner Beziehungspersönlichkeit ab.",
-    "tip": "Wenn dich deine Ergebnisse beschäftigen, sprich ruhig mit einer Psychologin oder einem Paartherapeuten darüber. Es ist ein ausgezeichneter Ausgangspunkt für vertiefte Arbeit."
-  },
-  "section8": {
-    "title": "Ein paar Zahlen zur Bindung in Beziehungen",
-    "headerScore": "Stil",
-    "headerLevel": "Verbreitung",
-    "headerAnalysis": "Wichtigste Merkmale",
-    "row1Score": "Sicher",
-    "row1Level": "50-60%",
-    "row1Analysis": "Nähe und Eigenständigkeit angenehm, guter Umgang mit Konflikten",
-    "row2Score": "Ängstlich",
-    "row2Level": "20-25%",
-    "row2Analysis": "Bedürfnis nach Rückversicherung, Verlustangst, hohe Wachsamkeit",
-    "row3Score": "Vermeidend",
-    "row3Level": "15-20%",
-    "row3Analysis": "Schätzt Unabhängigkeit, unwohl bei emotionaler Nähe",
-    "row4Score": "Desorganisiert",
-    "row4Level": "5-10%",
-    "row4Analysis": "Schwankt zwischen Verbindungswunsch und Angst vor Nähe"
+    "title": "Was machst du mit deinem Ergebnis?",
+    "intro": "Nimm es als Ausgangspunkt und nicht als Etikett. Der Test schaut auf deine Reflexe von heute. In einer anderen Beziehung würdest du vielleicht anders antworten.",
+    "p1": "Am spannendsten wird es, wenn dein Partner den Test auch macht, jeder für sich, und ihr dann vergleicht. Oft versteht man erst da, warum der eine nach jeder Fahrt eine Nachricht will und der andere sie immer vergisst!"
   },
   "seo": {
-    "faq1Q": "Was ist ein Bindungsstil?",
-    "faq1A": "Ein Bindungsstil ist ein in der Kindheit geprägtes Beziehungsmuster, das beeinflusst, wie du Nähe, Vertrauen und Trennung in deinen Liebesbeziehungen erlebst. Es gibt 4 Hauptstile: sicher, ängstlich, vermeidend und desorganisiert. Das Konzept stammt aus der Bindungstheorie von John Bowlby und Mary Ainsworth.",
-    "faq2Q": "Kann man seinen Bindungsstil ändern?",
-    "faq2A": "Ja. Der Bindungsstil ist nicht festgelegt. Durch Therapie (insbesondere EFT, Schematherapie oder EMDR), durch sichere Beziehungen und durch Arbeit an sich selbst ist es durchaus möglich, von einer unsicheren zu einer \"erworbenen sicheren\" Bindung zu gelangen. Die Neurowissenschaft bestätigt die Plastizität des Gehirns, die diesen Wandel möglich macht.",
-    "faq3Q": "Welcher Bindungsstil ist am häufigsten?",
-    "faq3A": "Der sichere Bindungsstil ist am weitesten verbreitet und macht etwa 50 bis 60% der Bevölkerung aus. Der ängstliche Stil betrifft rund 20-25% der Menschen, der vermeidende 15-20% und der desorganisierte etwa 5-10%.",
-    "faq4Q": "Wie erkenne ich den Bindungsstil meines Partners?",
-    "faq4A": "Beobachte seine Reaktionen auf Konflikte, Trennung und Nähe. Ein ängstlich gebundener Partner sucht eher Rückversicherung, ein vermeidend gebundener geht unter Druck auf Abstand. Am einfachsten ist es weiterhin, ihm diesen Test vorzuschlagen und gemeinsam darüber zu sprechen.",
-    "faq5Q": "Können zwei unsichere Bindungsstile ein glückliches Paar bilden?",
-    "faq5A": "Ja, sofern beide sich dessen bewusst sind und gemeinsam daran arbeiten. Die Kombination ängstlich-vermeidend ist die problematischste, weil sie einen Verfolgen-Rückzug-Kreislauf erzeugt. Aber mit Kommunikation, Paartherapie und beiderseitigem Willen zur Entwicklung können solche Paare durchaus glücklich werden.",
-    "faq6Q": "Ist dieser Test wissenschaftlich zuverlässig?",
-    "faq6A": "Dieser Test ist an validierten Fragebögen orientiert (dem ECR-R von Fraley und Brennan). Er gibt eine allgemeine Tendenz deines Bindungsstils wieder. Für eine präzise Diagnose wende dich an eine Psychologin oder einen Psychologen, die validierte klinische Instrumente einsetzen und die Ergebnisse im Kontext deiner persönlichen Geschichte einordnen können."
+    "faq1Q": "Woran merke ich, ob ich ängstlich oder vermeidend bin?",
+    "faq1A": "Denk an euren letzten Streit. Wenn du sofort hinterhergehst, um zu reden, neigst du zu ängstlich. Wenn du erst mal Ruhe suchst, neigst du zu vermeidend. Der Test fragt zwanzig solche Situationen ab.",
+    "faq2Q": "Welcher Bindungstyp ist am häufigsten?",
+    "faq2A": "Der sichere. In der Studie von Hazan und Shaver erkannten sich rund sechs von zehn Menschen darin wieder. Auf die beiden anderen Typen kamen je zwei von zehn.",
+    "faq3Q": "Kann man mehrere Bindungstypen haben?",
+    "faq3A": "Ja. In der Forschung spricht man heute eher von Abstufungen als von Schubladen. Du kannst auch bei Freunden ganz entspannt sein und dir in der Liebe viel mehr Sorgen machen.",
+    "faq4Q": "Können ein ängstlicher und ein vermeidender Mensch zusammen glücklich sein?",
+    "faq4A": "Ja, wenn jeder seinen Reflex kennt und ihn dem anderen erklärt. Ein Satz wie „Ich gehe eine Stunde raus und komme wieder“ erspart schon viele Streits.",
+    "faq5Q": "Wie zuverlässig ist der Test?",
+    "faq5A": "Er hilft dir, dich besser zu verstehen, und ist keine Diagnose. Die Fragen drehen sich um die beiden Dinge, auf die auch die Forschung schaut: die Angst, verlassen zu werden, und das Unbehagen bei zu viel Nähe. Mehr kann nur eine Fachperson sagen.",
+    "faq6Q": "Ist der Bindungstyp-Test kostenlos?",
+    "faq6A": "Ja, und dein Ergebnis erscheint sofort. Wir fragen weder nach einer E-Mail-Adresse noch nach einem Konto."
   }
 }
