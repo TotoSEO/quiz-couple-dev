@@ -2,88 +2,82 @@
   "hero": {
     "badge": "Fun & Interactive Quiz",
     "title": "Funny couple quiz: 150 questions to ask each other",
-    "description": "The questions you never dare ask, in six families: how you started, your cringe moments, everyday life, your nonsense, your confessions, and completely absurd “what if we…” scenarios.",
+    "description": "If our relationship were a reality show, what would it be called? That's the kind of question you're in for. There are 150 of them, to ask each other out loud.",
     "questions": "150 questions",
     "players": "Two players, one phone",
     "duration": "~10 minutes",
     "titleHighlight": "Funny"
   },
   "section1": {
-    "title": "The funny couples quiz, much more than a simple game",
-    "p1": "The <strong class=\"text-foreground\">funny couples quiz</strong> has become one of the favorite games for couples who want to have a good time together without overthinking. Unlike overly serious or competitive games, this type of quiz relies on a simple idea: laugh, tease, and strengthen your bond.",
-    "p2": "A funny couples quiz doesn't need any equipment, board, or complicated app. All you need is two people, a few well-crafted questions, and a desire to share a fun moment. That's precisely what makes it an ideal activity for a romantic evening, a quiet weekend, a holiday, or even a simple moment on the couch after a long day.",
-    "p3": "If you're looking for a fun couples activity that's easy to set up and capable of creating real memories, the funny couples quiz is a sure bet. It adapts to all couples, regardless of age, relationship length, or situation."
+    "title": "How to play the funny couple quiz",
+    "p1": "It's a question game for two on a single phone. A question pops up, one of you reads it out loud and you both answer in turn. For example: “Have you ever pretended to like something I cooked? Which dish?”",
+    "p2": "There are no right answers. You just rate each question with a tap: hilarious, smile or meh. After ten questions the game gives you your laugh rate, and you can keep going up to twenty."
   },
   "section2": {
-    "title": "What exactly is a funny couples quiz?",
-    "p1": "A <strong class=\"text-foreground\">funny couple quiz</strong> is a two-player question game whose point is not to test knowledge but to start a conversation. A question appears, you read it out loud, and you each answer in turn. That is all there is to it.",
-    "p2": "There is no right answer and no score. What makes you laugh is the answer itself: what they really thought of you on the first date, the <a href=\"/en/embarrassing-couple-quiz/\">most embarrassing moment</a> you have lived through together, or what they would do if they won the lottery tomorrow morning.",
-    "p3": "This format is particularly appreciated because it allows discussing the relationship without heaviness, addressing everyday topics with humor, and strengthening communication within the couple.",
+    "title": "60 funny questions to ask your partner",
+    "p1": "Here are 60 of the 150 questions in the game. They also work in the car, at a restaurant or in line at a theme park. <a href=\"/en/embarrassing-couple-quiz/\">Your most embarrassing moments</a> often make the best stories!",
     "plus": [
       {
-        "titre": "Funny questions to ask your partner",
-        "texte": "<p>To give you an idea of what comes up, here's one question from each of the game's six families, exactly as it asks it:</p><ul><li>What completely ridiculous detail made you fall for me?</li><li>Have you ever pretended to like something I cooked? Which dish?</li><li>How long do I really take when I say “two minutes”?</li><li>What is our inside joke that nobody else understands?</li><li>Have you ever pretended to be asleep to avoid a conversation?</li><li>If we were stuck in a lift for three hours, how would that go?</li></ul><p>There are 150 in all.</p>"
+        "titre": "💘 How we started",
+        "texte": "<ul><li>That first kiss: a triumph or a disaster?</li><li>What was the very first thing I said to you?</li><li>Who did you tell about me first, and what exactly did you say?</li><li>What completely ridiculous detail made you fall for me?</li><li>How many outfits did you try on before our first date?</li><li>How far back did you scroll through my social media?</li><li>At exactly what moment did you think “right, this is the one”?</li><li>What was I doing at the start to impress you that absolutely did not work?</li><li>Did you nearly cancel our first date? Come on, admit it.</li><li>Our first argument, what was it about again?</li></ul>"
+      },
+      {
+        "titre": "😬 Our cringe moments",
+        "texte": "<ul><li>What has been our single most embarrassing moment together?</li><li>What did your family see or hear that they really should not have?</li><li>Where are we at with the bathroom door: open, or still an absolute taboo?</li><li>How long did it take before you farted in front of me?</li><li>Have you ever pretended to like something I cooked? Which dish?</li><li>What is the worst name you have almost called me by mistake?</li><li>What is the most awkward question my family has ever asked you?</li><li>The most awkward message you sent me and instantly regretted?</li><li>What is the strangest thing you have ever seen me do?</li><li>What is the worst outfit you have seen me wear without saying a word?</li></ul>"
+      },
+      {
+        "titre": "🏠 Everyday life",
+        "texte": "<ul><li>How long do I really take when I say “two minutes”?</li><li>If we filmed last night at ours, what would the title be?</li><li>What noise do I make without ever noticing?</li><li>What is our most ridiculous argument, the one that keeps coming back?</li><li>If our sofa could talk, what would it spill first?</li><li>How long does it take us to decide what to eat tonight?</li><li>What is the most useless thing we have ever bought together?</li><li>What do you always borrow from me and never give back?</li><li>If we scored our housekeeping out of 10, honestly, what would it be?</li><li>How do we actually share the duvet at night?</li></ul>"
+      },
+      {
+        "titre": "🤣 Nonsense and giggles",
+        "texte": "<ul><li>What is the worst idea we have ever had together?</li><li>What did we break and never admit to anyone?</li><li>Which travel disaster has become our legendary story?</li><li>What is our inside joke that nobody else understands?</li><li>What completely stupid thing did we do purely out of boredom?</li><li>Worst film we have ever watched all the way through?</li><li>Which recipe did we try and completely ruin?</li><li>Which song do we always yell in the car without knowing the words?</li><li>Which game can we no longer play together because it always ends badly?</li><li>If one of our weekends became a disaster movie, what would it be called?</li></ul>"
+      },
+      {
+        "titre": "🙈 Own up",
+        "texte": "<ul><li>What little lie have you told me that I never found out about?</li><li>How much did you really pay for that thing you called “cheap”?</li><li>Which totally useless purchase do you stand by completely?</li><li>Have you ever pretended to be asleep to avoid a conversation?</li><li>What do you tell your friends about me that I do not know?</li><li>When did you last say “I do not mind” while minding enormously?</li><li>What is the stingiest thing you have ever done?</li><li>Have you ever tidied up in a panic right before I arrived? Admit it.</li><li>What is your worst habit, the one you have never even tried to fix?</li><li>If you had a button to change one thing about me, what would you press?</li></ul>"
+      },
+      {
+        "titre": "🎬 What if we…",
+        "texte": "<ul><li>If we won the lottery tomorrow, what would we do within the hour?</li><li>If we wrote a book about us, what would it be called?</li><li>If we swapped bodies for 24 hours, what would you do first?</li><li>If we ended up on TV, which show would it be and for what humiliation?</li><li>If we had to live a month without internet, who would crack first?</li><li>If we were stuck in a lift for three hours, how would that go?</li><li>If our relationship were a reality show, what would it be called?</li><li>If we had to survive a week in the wild, how long would we actually last?</li><li>If we were superheroes, what would our completely useless powers be?</li><li>If we met today for the very first time, how would it go?</li></ul>"
       }
     ]
   },
   "section3": {
-    "title": "Why does the funny couples quiz work so well?",
-    "p1": "The success of the <strong class=\"text-foreground\">funny couples quiz</strong> relies on several psychological and emotional levers that are very powerful in a relationship.",
-    "p2": "First of all, laughter is a central element of romantic complicity. Sharing amusing moments reinforces the feeling of closeness and emotional safety. By playing a funny couples quiz, you naturally associate your partner with a positive experience.",
-    "p3": "Additionally, this type of game allows you to rediscover each other. Even after several years together, it's not uncommon to learn something new about the other or realize that you don't always perceive each other the same way.",
-    "p4": "Finally, the funny couples quiz removes all pressure. It's not about succeeding but about participating. This makes it an ideal activity for couples who simply want to have a good time without stakes."
+    "title": "Funny couple quiz for a wedding: the shoe game",
+    "p1": "At a wedding, the easiest one is the shoe game. The newlyweds sit back to back, each holding one of their own shoes and one of their partner's. Someone asks “who” questions, and they each raise the shoe of the person they pick without seeing the other's answer.",
+    "p2": "You find out very fast <a href=\"/en/who-knows-partner-best-quiz/\">who knows the other best</a>. Fifteen questions are enough. Save the funniest for last and leave the exes out of it, both families are listening!",
+    "plus": [
+      {
+        "titre": "15 shoe game questions for the newlyweds",
+        "texte": "<ul><li>Who made the first move?</li><li>Who said “I love you” first?</li><li>Who takes longer to get ready?</li><li>Who snores the loudest?</li><li>Who's the better cook?</li><li>Who spends the most money?</li><li>Who says sorry first after a fight?</li><li>Who always falls asleep during the movie?</li><li>Who hogs the covers?</li><li>Who keeps losing their keys?</li><li>Who cried first in front of the other?</li><li>Who's the better driver?</li><li>Who spends more time on their phone?</li><li>Who's closer to their mother-in-law?</li><li>Who's going to cry tonight?</li></ul>"
+      }
+    ]
   },
   "section4": {
-    "title": "How is a funny couples quiz played?",
-    "sub1Title": "The game principle",
-    "sub1P1": "The principle is deliberately simple. A question appears, someone reads it out loud, and you both answer it. Then you move on. Twenty questions, about ten minutes, nothing to set up.",
-    "sub1P2": "Questions are drawn evenly from the six families of the game, so a round never gets stuck in one register: you go from your beginnings to your cringe moments, from everyday life to confessions. Start again and you get twenty different questions.",
-    "sub2Title": "The right mindset",
-    "sub2P1": "For the funny couples quiz to work fully, mindset is essential. It's important to play with kindness, humor, and openness. Answers should never be taken as reproaches but as opportunities to understand each other better.",
-    "sub2P2": "Accepting being wrong, laughing at yourself and at each other is an integral part of the experience. It's precisely this lightness that makes the game enjoyable."
+    "title": "Funny questions to ask your partner over text",
+    "p1": "A funny question in the middle of a workday beats “how's it going?”. Send just one and wait for the answer. You'll talk about it that night.",
+    "p2": "When you're <a href=\"/en/long-distance-relationship-quiz/\">far away from each other</a>, keep one for the end of every call. Between calls, <a href=\"/en/texting-games-for-couples/\">you play over text</a> and take turns: one asks, the other answers and sends one back."
   },
   "section5": {
-    "title": "A couples activity suited to all situations",
-    "p1": "One of the great advantages of the <strong class=\"text-foreground\">funny couples quiz</strong> is its versatility. It can be used in many everyday situations.",
-    "p2": "It's an excellent idea for a romantic evening when you want to avoid screens and share a different moment. It also works very well during a weekend, on vacation, or during a somewhat long trip.",
-    "p3": "The funny couples quiz is also very popular for special occasions like Valentine's Day, a couple's anniversary, or an impromptu date. Its simplicity allows you to bring it out at any time, without any particular preparation."
-  },
-  "section6": {
-    "title": "What types of couples is this quiz made for?",
-    "p1": "The funny couples quiz caters to a wide variety of profiles. It suits both new couples and those who have been together for a long time.",
-    "p2": "For couples at the beginning of their relationship, it allows <a href=\"/en/first-date-questions-game/\">getting to know each other</a> in a playful and relaxed way. For long-term couples, it offers the opportunity to break the routine and revive complicity.",
-    "p3": "It's also suitable for <a href=\"/en/long-distance-relationship-quiz/\">long-distance couples</a> who can play during video calls, as well as married couples who want to find a dynamic of play and lightness in their daily life."
-  },
-  "section7": {
-    "title": "Funny couples quiz and couple communication",
-    "p1": "Beyond the playful aspect, the <strong class=\"text-foreground\">funny couples quiz</strong> plays an interesting role in communication. Telling the story of your first date, of the moment you were most embarrassed, or of what you never dared say, means sharing things an ordinary conversation never goes looking for.",
-    "p2": "This can open the door to constructive discussions, always in a relaxed setting. The game allows addressing certain topics without tension and better understanding each other's expectations and perceptions.",
-    "p3": "Used regularly, the funny couples quiz can become a real tool for complicity and emotional connection."
-  },
-  "section8": {
-    "title": "How to customize a funny couples quiz?",
-    "p1": "One of the great strengths of this type of game is its adaptability. A funny couples quiz can be easily customized according to the sensitivity, humor, and boundaries of each couple.",
-    "p2": "It's possible to adjust the tone of the questions, stay very light, or go a bit further depending on the mood. Some couples like to add house rules, forfeits, or variations to renew the experience.",
-    "p3": "This flexibility allows the funny couples quiz to remain interesting in the long term and adapt to the evolution of the relationship."
-  },
-  "section9": {
-    "title": "Funny couples quiz vs other couples games",
-    "p1": "Unlike many more structured couples games, the funny couples quiz requires neither equipment nor preparation. It stands out for its simplicity and accessibility.",
-    "p2": "Where some games can create pressure or competition, the funny couples quiz favors exchange and laughter. That's what makes it particularly popular among couples who are primarily looking for a moment of relaxation."
+    "title": "Three rules to keep it funny",
+    "sub1Title": "Give a real answer",
+    "sub1P1": "“I don't know” kills the game. Say the first thing that comes to mind, even if it's silly. Especially if it's silly!",
+    "sub2Title": "Laugh at the story, not at the person",
+    "sub2P1": "You laugh about the time they put salt in the coffee, not about how they look. If your partner stops laughing, move on to the next question.",
+    "sub3Title": "Keep two passes each",
+    "sub3P1": "Each of you can skip two questions without explaining. It makes things easier, especially when <a href=\"/en/first-date-questions-game/\">you've only just met</a>."
   },
   "faq": {
     "title": "FAQ: Funny Couples Quiz",
-    "q1": "How long does a funny couples quiz last?",
-    "a1": "The game draws 20 questions per round, which takes about ten minutes. Nothing is timed: the questions you really want to talk about deserve the detour.",
-    "q2": "Are strict rules needed to play?",
-    "a2": "No, the funny couples quiz is meant to be flexible. Rules can be adapted according to your desires and mood. The important thing is to have fun together!",
-    "q3": "Is this a serious game or purely funny?",
-    "a3": "It's primarily funny, but it can also strengthen communication and complicity in the couple. It's an excellent way to get to know each other better while having a good time."
-  },
-  "conclusion": {
-    "title": "Conclusion: Why adopt the funny couples quiz",
-    "p1": "The <strong class=\"text-foreground\">funny couples quiz</strong> is a simple, accessible, and incredibly effective activity for strengthening bonds in a relationship. It allows you to laugh together, rediscover each other, and create moments of authentic complicity.",
-    "p2": "Whether for an impromptu evening, a special occasion, or simply to break the routine, the funny couples quiz has its place in every couple's life. Easy to set up, adaptable, and always fun, it clearly deserves to be adopted as an essential game to play together."
+    "q1": "How long does the quiz take?",
+    "a1": "About ten minutes for twenty questions. You get a first result after ten. The next game picks different questions.",
+    "q2": "What's a funny question to ask your boyfriend or girlfriend?",
+    "a2": "Try “How many outfits did you try on before our first date?”. Everyone has an answer, and it's rarely a proud one.",
+    "q3": "Can several couples play?",
+    "a3": "Yes. Read the question out loud and let each couple answer in turn. Three or four couples is plenty, or the wait gets long.",
+    "q4": "Is the quiz free?",
+    "a4": "Yes, with nothing to download and no account to create."
   },
   "crossLink": {
     "title": "Not your kind of format?",
