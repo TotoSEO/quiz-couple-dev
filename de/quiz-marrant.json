@@ -2,88 +2,82 @@
   "hero": {
     "badge": "Lustiges & Interaktives Quiz",
     "title": "Lustiges Paar-Quiz: 150 Fragen, die ihr euch stellt",
-    "description": "Die Fragen, die ihr euch nie zu stellen traut, in sechs Familien: eure Anfänge, eure peinlichen Momente, euer Alltag, euer Blödsinn, eure Geständnisse und völlig absurde „Was wäre, wenn…“.",
+    "description": "Wenn unsere Beziehung eine Reality-Show wäre, wie hieße sie? Solche Fragen warten hier auf euch. Es sind 150, und ihr stellt sie euch laut.",
     "questions": "150 Fragen",
     "players": "Zu zweit, auf einem Handy",
     "duration": "~10 Minuten",
     "titleHighlight": "Lustiges"
   },
   "section1": {
-    "title": "Das lustige Paar-Quiz, viel mehr als ein einfaches Spiel",
-    "p1": "Das <strong class=\"text-foreground\">lustige Paar-Quiz</strong> ist zu einem der Lieblingsspiele von Paaren geworden, die eine gute Zeit zusammen verbringen wollen, ohne sich den Kopf zu zerbrechen. Anders als zu ernste oder zu wettbewerbsorientierte Spiele beruht diese Art von Quiz auf einer einfachen Idee: lachen, sich necken und die Vertrautheit stärken.",
-    "p2": "Ein lustiges Paar-Quiz braucht kein Material, kein Spielbrett und keine komplizierte App. Man braucht nur zwei Personen, ein paar gut formulierte Fragen und die Lust, einen lustigen Moment zu teilen. Genau das macht es zur idealen Aktivität für einen Abend zu zweit, ein ruhiges Wochenende, den Urlaub oder einfach einen Moment auf dem Sofa nach einem langen Tag.",
-    "p3": "Wenn du nach einer lustigen Paaraktivität suchst, die einfach einzurichten ist und echte Erinnerungen schaffen kann, ist das lustige Paar-Quiz eine sichere Wahl. Es passt zu allen Paaren, unabhängig von Alter, Beziehungsdauer oder Lebenssituation."
+    "title": "Wie spielt man das lustige Paar-Quiz?",
+    "p1": "Es ist ein Fragespiel für zwei mit einem einzigen Handy. Eine Frage erscheint, einer liest sie laut vor und ihr antwortet beide nacheinander. Zum Beispiel: „Hast du je so getan, als schmecke dir etwas, das ich gekocht habe? Was?“",
+    "p2": "Richtige Antworten gibt es nicht. Ihr bewertet jede Frage nur mit einem Tipp: Lachanfall, Lächeln oder naja. Nach zehn Fragen seht ihr eure Lachquote und könnt bis zwanzig weiterspielen."
   },
   "section2": {
-    "title": "Was genau ist ein lustiges Paar-Quiz?",
-    "p1": "Ein <strong class=\"text-foreground\">lustiges Paar-Quiz</strong> ist ein Fragespiel zu zweit, das kein Wissen abfragt, sondern ein Gespräch in Gang bringt. Eine Frage erscheint, ihr lest sie laut vor und antwortet nacheinander. Mehr ist es nicht.",
-    "p2": "Es gibt keine richtige Antwort und keine Punkte. Zum Lachen bringt euch die Antwort selbst: was der andere beim ersten Date wirklich von dir dachte, der <a href=\"/de/peinliches-paar-quiz/\">peinlichste Moment</a>, den ihr zusammen erlebt habt, oder was er morgen früh mit einem Lottogewinn anstellen würde.",
-    "p3": "Dieses Format ist besonders beliebt, weil es erlaubt, über die Beziehung ohne Schwere zu sprechen, Alltagsthemen mit Humor anzugehen und die Kommunikation in der Beziehung zu stärken.",
+    "title": "60 lustige Fragen für Paare",
+    "p1": "Hier sind 60 der 150 Fragen aus dem Spiel. Sie funktionieren auch im Auto, im Restaurant oder in der Schlange im Freizeitpark. <a href=\"/de/peinliches-paar-quiz/\">Eure peinlichsten Momente</a> ergeben oft die besten Geschichten!",
     "plus": [
       {
-        "titre": "Lustige Fragen für Paare",
-        "texte": "<p>Damit ihr seht, was so kommt, hier eine Frage aus jeder der sechs Familien des Spiels, genau so, wie es sie stellt:</p><ul><li>Welches völlig alberne Detail hat dich umgehauen?</li><li>Hast du je so getan, als schmecke dir etwas, das ich gekocht habe? Was?</li><li>Wie lange brauche ich wirklich, wenn ich „zwei Minuten“ sage?</li><li>Was ist unser Insider-Witz, den sonst niemand versteht?</li><li>Hast du schon mal geschlafen gespielt, um einem Gespräch zu entgehen?</li><li>Wenn wir drei Stunden im Aufzug feststecken würden, wie liefe das ab?</li></ul><p>Insgesamt sind es 150.</p>"
+        "titre": "💘 Unsere Anfänge",
+        "texte": "<ul><li>Der erste Kuss: gelungen oder Katastrophe?</li><li>Was war der allererste Satz, den ich zu dir gesagt habe?</li><li>Wem hast du zuerst von mir erzählt, und was genau hast du gesagt?</li><li>Welches völlig alberne Detail hat dich umgehauen?</li><li>Wie oft hast du dich vor unserem ersten Date umgezogen?</li><li>Bis zu welchem Jahr hast du dich durch meine Profile gescrollt?</li><li>In welchem Moment genau dachtest du „okay, das ist er / das ist sie“?</li><li>Was habe ich am Anfang gemacht, um dich zu beeindrucken, und was überhaupt nicht funktioniert hat?</li><li>Hättest du unser erstes Date fast abgesagt? Gib es zu.</li><li>Unser erster Streit, worum ging es noch mal?</li></ul>"
+      },
+      {
+        "titre": "😬 Unsere peinlichen Momente",
+        "texte": "<ul><li>Was war unser peinlichster gemeinsamer Moment?</li><li>Was hat deine Familie gesehen oder gehört, was sie nie hätte mitbekommen dürfen?</li><li>Wie halten wir es mit der Badezimmertür: offen oder absolutes Tabu?</li><li>Wie lange hat es gedauert, bis du vor mir gepupst hast?</li><li>Hast du je so getan, als schmecke dir etwas, das ich gekocht habe? Was?</li><li>Mit welchem falschen Namen hättest du mich fast angesprochen?</li><li>Was ist die peinlichste Frage, die meine Familie dir gestellt hat?</li><li>Die peinlichste Nachricht, die du mir geschickt und sofort bereut hast?</li><li>Was ist das Seltsamste, das du mich je hast machen sehen?</li><li>Was ist das schlimmste Outfit, in dem du mich gesehen und nichts gesagt hast?</li></ul>"
+      },
+      {
+        "titre": "🏠 Unser Alltag",
+        "texte": "<ul><li>Wie lange brauche ich wirklich, wenn ich „zwei Minuten“ sage?</li><li>Wenn wir unseren gestrigen Abend gefilmt hätten, wie hieße der Film?</li><li>Welches Geräusch mache ich, ohne es zu merken?</li><li>Was ist unser lächerlichster Streit, der immer wiederkommt?</li><li>Wenn unser Sofa reden könnte, was würde es zuerst ausplaudern?</li><li>Wie lange brauchen wir, um zu entscheiden, was es heute Abend gibt?</li><li>Was ist das Nutzloseste, das wir je zusammen gekauft haben?</li><li>Was nimmst du dir ständig von mir und gibst es nie zurück?</li><li>Wenn wir unseren Haushalt benoten müssten, ehrlich, wie viele Punkte von 10?</li><li>Wie teilen wir die Decke nachts wirklich auf?</li></ul>"
+      },
+      {
+        "titre": "🤣 Blödsinn und Lachanfälle",
+        "texte": "<ul><li>Was ist die schlechteste Idee, die wir je zusammen hatten?</li><li>Was haben wir kaputt gemacht und nie jemandem gebeichtet?</li><li>Welche Reisekatastrophe ist zu unserer Kultgeschichte geworden?</li><li>Was ist unser Insider-Witz, den sonst niemand versteht?</li><li>Was haben wir völlig Dummes getan, nur weil uns langweilig war?</li><li>Der schlechteste Film, den wir bis zum Ende geschaut haben?</li><li>Welches Rezept haben wir versucht und komplett vermasselt?</li><li>Welches Lied grölen wir immer im Auto, ohne den Text zu können?</li><li>Welches Spiel können wir nicht mehr zusammen spielen, weil es immer schlecht endet?</li><li>Wenn eines unserer Wochenenden ein Katastrophenfilm wäre, wie hieße er?</li></ul>"
+      },
+      {
+        "titre": "🙈 Gib es zu",
+        "texte": "<ul><li>Welche kleine Lüge hast du mir aufgetischt, die ich nie herausgefunden habe?</li><li>Wie viel hast du wirklich für das Ding bezahlt, das du „günstig“ genannt hast?</li><li>Zu welchem völlig unnützen Kauf stehst du ohne jede Reue?</li><li>Hast du schon mal geschlafen gespielt, um einem Gespräch zu entgehen?</li><li>Was erzählst du deinen Freunden über mich, das ich nicht weiß?</li><li>Wann hast du zuletzt „ist mir egal“ gesagt, obwohl es dir überhaupt nicht egal war?</li><li>Was ist das Geizigste, das du je getan hast?</li><li>Hast du schon mal panisch aufgeräumt, kurz bevor ich kam? Gib es zu.</li><li>Was ist deine schlimmste Angewohnheit, die du nie zu ändern versucht hast?</li><li>Wenn du einen Knopf hättest, um eine Sache an mir zu ändern, welchen drückst du?</li></ul>"
+      },
+      {
+        "titre": "🎬 Was wäre, wenn…",
+        "texte": "<ul><li>Wenn wir morgen im Lotto gewinnen, was machen wir in der ersten Stunde?</li><li>Wenn wir ein Buch über uns schreiben würden, wie hieße es?</li><li>Wenn wir 24 Stunden die Körper tauschen würden, was machst du zuerst?</li><li>Wenn wir im Fernsehen landen, in welcher Sendung und wegen welcher Blamage?</li><li>Wenn wir einen Monat ohne Internet leben müssten, wer bricht zuerst ein?</li><li>Wenn wir drei Stunden im Aufzug feststecken würden, wie liefe das ab?</li><li>Wenn unsere Beziehung eine Reality-Show wäre, wie hieße sie?</li><li>Wenn wir eine Woche in der Wildnis überleben müssten, wie lange halten wir durch?</li><li>Wenn wir Superhelden wären, welche völlig nutzlosen Kräfte hätten wir?</li><li>Wenn wir uns heute zum allerersten Mal begegnen würden, wie liefe das?</li></ul>"
       }
     ]
   },
   "section3": {
-    "title": "Warum funktioniert das lustige Paar-Quiz so gut?",
-    "p1": "Der Erfolg des <strong class=\"text-foreground\">lustigen Paar-Quiz</strong> beruht auf mehreren psychologischen und emotionalen Hebeln, die in einer Beziehung sehr mächtig sind.",
-    "p2": "Zunächst ist Lachen ein zentrales Element der romantischen Komplizenschaft. Lustige Momente zu teilen stärkt das Gefühl von Nähe und emotionaler Sicherheit. Wer ein lustiges Paar-Quiz spielt, verbindet den Partner ganz natürlich mit einer positiven Erfahrung.",
-    "p3": "Außerdem erlaubt diese Art von Spiel, sich wiederzuentdecken. Selbst nach mehreren Jahren Beziehung ist es nicht selten, etwas Neues über den anderen zu erfahren oder zu merken, dass man sich nicht immer auf dieselbe Weise wahrnimmt.",
-    "p4": "Schließlich nimmt das lustige Paar-Quiz allen Druck. Es geht nicht ums Gewinnen, sondern ums Mitmachen. Das macht es zur idealen Aktivität für Paare, die einfach eine gute Zeit ohne jeden Einsatz verbringen wollen."
+    "title": "Lustige Fragen für die Hochzeit: das Schuhspiel",
+    "p1": "Auf einer Hochzeit ist das Schuhspiel am einfachsten. Das Brautpaar sitzt Rücken an Rücken, jeder hält einen eigenen Schuh und einen vom anderen. Jemand stellt Fragen mit „Wer“ und beide heben den Schuh der Person hoch, die sie meinen, ohne die Antwort des anderen zu sehen.",
+    "p2": "So merkt man schnell, <a href=\"/de/wer-kennt-partner-besser-quiz/\">wer den anderen besser kennt</a>. Fünfzehn Fragen reichen. Hebt euch die lustigste für den Schluss auf und lasst die Ex-Partner weg, beide Familien hören zu!",
+    "plus": [
+      {
+        "titre": "15 Fragen für das Schuhspiel",
+        "texte": "<ul><li>Wer hat den ersten Schritt gemacht?</li><li>Wer hat zuerst „Ich liebe dich“ gesagt?</li><li>Wer braucht länger, um sich fertig zu machen?</li><li>Wer schnarcht lauter?</li><li>Wer kocht besser?</li><li>Wer gibt mehr Geld aus?</li><li>Wer entschuldigt sich nach einem Streit zuerst?</li><li>Wer schläft beim Film immer ein?</li><li>Wer klaut die ganze Decke?</li><li>Wer verliert ständig die Schlüssel?</li><li>Wer hat zuerst vor dem anderen geweint?</li><li>Wer fährt besser Auto?</li><li>Wer hängt mehr am Handy?</li><li>Wer versteht sich besser mit der Schwiegermutter?</li><li>Wer wird heute Abend weinen?</li></ul>"
+      }
+    ]
   },
   "section4": {
-    "title": "Wie spielt man ein lustiges Paar-Quiz?",
-    "sub1Title": "Das Spielprinzip",
-    "sub1P1": "Das Prinzip ist bewusst einfach. Eine Frage erscheint, jemand liest sie laut vor, und ihr antwortet beide. Dann geht es weiter. Zwanzig Fragen, rund zehn Minuten, kein Aufbau.",
-    "sub1P2": "Die Fragen werden zu gleichen Teilen aus den sechs Familien des Spiels gezogen, damit eine Runde nie in einer einzigen Tonlage hängen bleibt: von euren Anfängen zu den peinlichen Momenten, vom Alltag zu den Geständnissen. Startet neu, und ihr bekommt zwanzig andere Fragen.",
-    "sub2Title": "Die richtige Einstellung",
-    "sub2P1": "Damit das Quiz voll funktioniert, ist die Einstellung entscheidend. Es ist wichtig, mit Wohlwollen, Humor und Offenheit zu spielen. Die Antworten sollten nie als Vorwurf verstanden werden, sondern als Gelegenheit, einander besser zu verstehen.",
-    "sub2P2": "Fehler zu akzeptieren und über sich selbst und über den anderen zu lachen ist ein integraler Teil der Erfahrung. Genau diese Leichtigkeit macht das Spiel angenehm."
+    "title": "Lustige Fragen per Nachricht",
+    "p1": "Eine lustige Frage mitten am Arbeitstag ist besser als „Na, wie geht's?“. Schick nur eine und warte auf die Antwort. Abends redet ihr dann darüber.",
+    "p2": "Wenn ihr <a href=\"/de/fernbeziehung-quiz/\">weit voneinander weg</a> seid, hebt euch eine für das Ende jedes Anrufs auf. Zwischen den Anrufen <a href=\"/de/whatsapp-spiele-fuer-paare/\">spielt ihr per Nachricht</a> und wechselt euch ab: Einer fragt, der andere antwortet und schickt seine Frage zurück."
   },
   "section5": {
-    "title": "Eine Paaraktivität für alle Situationen",
-    "p1": "Einer der großen Vorteile des <strong class=\"text-foreground\">lustigen Paar-Quiz</strong> ist seine Vielseitigkeit. Es lässt sich in vielen Alltagssituationen einsetzen.",
-    "p2": "Es ist eine ausgezeichnete Idee für einen romantischen Abend, wenn man die Bildschirme beiseitelegen und einen anderen Moment teilen möchte. Es funktioniert auch sehr gut an einem Wochenende, im Urlaub oder auf einer etwas längeren Fahrt.",
-    "p3": "Das lustige Paar-Quiz ist auch bei besonderen Anlässen sehr beliebt, etwa am Valentinstag, an einem Jahrestag oder bei einem spontanen Date. Seine Einfachheit erlaubt es, jederzeit ohne Vorbereitung damit anzufangen."
-  },
-  "section6": {
-    "title": "Für welche Paare ist dieses Quiz gemacht?",
-    "p1": "Das lustige Paar-Quiz richtet sich an eine große Vielfalt von Profilen. Es passt frischen Paaren genauso wie Paaren, die seit langem zusammen sind.",
-    "p2": "Für frische Paare <a href=\"/de/fragen-erstes-date/\">ermöglicht es, sich spielerisch und entspannt kennenzulernen</a>. Für langjährige Paare bietet es die Gelegenheit, die Routine zu durchbrechen und die Vertrautheit neu zu beleben.",
-    "p3": "Es ist auch für <a href=\"/de/fernbeziehung-quiz/\">Fernbeziehungen</a> geeignet, die es bei Videoanrufen spielen können, sowie für verheiratete Paare, die im Alltag wieder eine spielerische und leichte Dynamik finden wollen."
-  },
-  "section7": {
-    "title": "Lustiges Paar-Quiz und Kommunikation",
-    "p1": "Über den spielerischen Aspekt hinaus spielt das <strong class=\"text-foreground\">lustige Paar-Quiz</strong> eine interessante Rolle in der Kommunikation. Vom ersten Date zu erzählen, vom peinlichsten Moment oder von dem, was ihr euch nie zu sagen getraut habt, heißt Dinge zu teilen, nach denen ein gewöhnliches Gespräch nie sucht.",
-    "p2": "Es kann die Tür zu konstruktiven Gesprächen öffnen, immer in einem entspannten Rahmen. Das Spiel erlaubt, bestimmte Themen ohne Spannung anzusprechen und die Erwartungen und Sichtweisen des anderen besser zu verstehen.",
-    "p3": "Regelmäßig genutzt, kann es zu einem echten Werkzeug für Komplizenschaft und emotionale Verbindung werden."
-  },
-  "section8": {
-    "title": "Wie personalisiert man ein lustiges Paar-Quiz?",
-    "p1": "Eine der großen Stärken dieser Art von Spiel ist ihre Anpassungsfähigkeit. Ein lustiges Paar-Quiz lässt sich leicht an das Empfinden, den Humor und die Grenzen jedes Paares anpassen.",
-    "p2": "Man kann den Ton der Fragen anpassen, ganz leicht bleiben oder je nach Lust des Moments etwas weiter gehen. Manche Paare fügen Hausregeln, Pfänder oder Varianten hinzu, um die Erfahrung zu erneuern.",
-    "p3": "Diese Flexibilität sorgt dafür, dass das lustige Quiz auf lange Sicht interessant bleibt und sich der Entwicklung der Beziehung anpasst."
-  },
-  "section9": {
-    "title": "Lustiges Paar-Quiz vs andere Paarspiele",
-    "p1": "Im Gegensatz zu vielen strukturierteren Paarspielen braucht das lustige Paar-Quiz weder Material noch Vorbereitung. Es zeichnet sich durch seine Einfachheit und seine Zugänglichkeit aus.",
-    "p2": "Wo manche Spiele Druck oder Wettbewerb erzeugen, bevorzugt das lustige Quiz Austausch und Lachen. Genau das macht es besonders beliebt bei Paaren, die vor allem einen Moment der Entspannung suchen."
+    "title": "Drei Regeln, damit es lustig bleibt",
+    "sub1Title": "Gebt eine echte Antwort",
+    "sub1P1": "„Weiß nicht“ macht das Spiel kaputt. Sag das Erste, was dir einfällt, auch wenn es Quatsch ist. Gerade wenn es Quatsch ist!",
+    "sub2Title": "Lacht über die Geschichte und nicht über den Menschen",
+    "sub2P1": "Man lacht über den Tag mit dem Salz im Kaffee und nicht über das Aussehen. Lacht der andere nicht mehr, nehmt die nächste Frage.",
+    "sub3Title": "Jeder hat zwei Joker",
+    "sub3P1": "Jeder darf zwei Fragen ohne Begründung ablehnen. Das hilft besonders, wenn <a href=\"/de/fragen-erstes-date/\">ihr euch erst kurz kennt</a>."
   },
   "faq": {
     "title": "FAQ: Lustiges Paar-Quiz",
-    "q1": "Wie lange dauert ein lustiges Paar-Quiz?",
-    "a1": "Das Spiel zieht 20 Fragen pro Runde, das dauert etwa zehn Minuten. Nichts läuft gegen die Uhr: die Fragen, über die ihr wirklich reden wollt, sind den Umweg wert.",
-    "q2": "Braucht man strenge Regeln zum Spielen?",
-    "a2": "Nein, das lustige Paar-Quiz soll flexibel sein. Die Regeln können nach euren Wünschen angepasst werden. Das Wichtigste ist, zusammen Spaß zu haben!",
-    "q3": "Ist das ein ernstes Spiel oder nur lustig?",
-    "a3": "Es ist vor allem lustig, kann aber auch die Kommunikation und Komplizenschaft stärken. Es ist eine ausgezeichnete Möglichkeit, sich besser kennenzulernen und dabei eine gute Zeit zu haben."
-  },
-  "conclusion": {
-    "title": "Fazit: Warum das lustige Paar-Quiz übernehmen",
-    "p1": "Das <strong class=\"text-foreground\">lustige Paar-Quiz</strong> ist eine einfache, zugängliche und unglaublich effektive Aktivität zur Stärkung der Bindung in einer Beziehung. Es erlaubt, zusammen zu lachen, sich wiederzuentdecken und echte Momente der Vertrautheit zu schaffen.",
-    "p2": "Ob für einen spontanen Abend, einen besonderen Anlass oder einfach um die Routine zu durchbrechen, das lustige Quiz hat seinen Platz im Leben eines Paares. Einfach umzusetzen, anpassbar und immer unterhaltsam, verdient es, als unverzichtbares Paarspiel übernommen zu werden."
+    "q1": "Wie lange dauert das Quiz?",
+    "a1": "Ungefähr zehn Minuten für zwanzig Fragen. Nach zehn seht ihr ein erstes Ergebnis. In der nächsten Runde kommen andere Fragen.",
+    "q2": "Welche lustige Frage kann ich meinem Freund oder meiner Freundin stellen?",
+    "a2": "Probier „Wie oft hast du dich vor unserem ersten Date umgezogen?“. Jeder hat eine Antwort und sie ist selten ruhmreich.",
+    "q3": "Können mehrere Paare mitspielen?",
+    "a3": "Ja. Lest die Frage laut vor und lasst jedes Paar nacheinander antworten. Drei oder vier Paare sind genug, sonst wartet man zu lange.",
+    "q4": "Ist das Quiz kostenlos?",
+    "a4": "Ja, ohne Download und ohne Konto."
   },
   "crossLink": {
     "title": "Nicht euer Format?",

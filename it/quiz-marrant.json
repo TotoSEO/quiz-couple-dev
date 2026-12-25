@@ -2,88 +2,82 @@
   "hero": {
     "badge": "Quiz Divertente e Interattivo",
     "title": "Quiz di coppia divertente: 150 domande da farvi",
-    "description": "Le domande che non osate mai farvi, in sei famiglie: i vostri inizi, i vostri momenti imbarazzanti, la vita di tutti i giorni, le vostre sciocchezze, le vostre confessioni e degli «e se…» completamente assurdi.",
+    "description": "Se la nostra coppia fosse un reality, come si chiamerebbe? Ecco il tipo di domande che vi aspetta. Sono 150, da farvi ad alta voce.",
     "questions": "150 domande",
     "players": "In due, su un telefono",
     "duration": "~10 minuti",
     "titleHighlight": "Divertente"
   },
   "section1": {
-    "title": "Il quiz divertente per coppie, molto più di un semplice gioco",
-    "p1": "Il <strong class=\"text-foreground\">quiz divertente per coppie</strong> è diventato uno dei giochi preferiti dalle coppie che vogliono passare un bel momento insieme senza complicarsi la vita. A differenza dei giochi troppo seri o troppo competitivi, questo tipo di quiz si basa su un'idea semplice: ridere, punzecchiarsi e rafforzare la complicità.",
-    "p2": "Un quiz divertente per coppie non ha bisogno di materiale, tabellone o app complicata. Bastano due persone, qualche domanda ben formulata e la voglia di condividere un momento divertente. È proprio questo che ne fa un'attività ideale per una serata romantica, un weekend tranquillo, una vacanza o anche solo un momento sul divano dopo una lunga giornata.",
-    "p3": "Se cerchi un'attività di coppia divertente, facile da organizzare e capace di creare ricordi veri, il quiz divertente per coppie è una scommessa sicura. Si adatta a tutte le coppie, qualunque sia l'età, la durata della relazione o la situazione."
+    "title": "Come si gioca al quiz di coppia divertente?",
+    "p1": "È un gioco di domande per due con un solo telefono. Compare una domanda, uno la legge ad alta voce e rispondete a turno. Per esempio: «Hai mai finto che ti piacesse un piatto che ho cucinato? Quale?».",
+    "p2": "Non ci sono risposte giuste. Date solo un voto alla domanda con un tocco: risate, sorriso o mah. Dopo dieci domande il gioco vi dà il vostro tasso di risate e potete continuare fino a venti."
   },
   "section2": {
-    "title": "Cos'è esattamente un quiz divertente per coppie?",
-    "p1": "Un <strong class=\"text-foreground\">quiz di coppia divertente</strong> è un gioco di domande in due il cui scopo non è mettere alla prova le conoscenze, ma far partire la conversazione. Appare una domanda, la leggete ad alta voce e rispondete uno dopo l'altro. Tutto qui.",
-    "p2": "Non c'è risposta giusta né punteggio. A far ridere è la risposta stessa: cosa pensava davvero di te al primo appuntamento, il <a href=\"/it/quiz-coppia-imbarazzante/\">momento più imbarazzante</a> che avete vissuto insieme, o cosa farebbe se vincesse alla lotteria domani mattina.",
-    "p3": "Questo formato è particolarmente apprezzato perché permette di parlare della relazione senza pesantezza, di affrontare temi quotidiani con umorismo e di rafforzare la comunicazione nella coppia.",
+    "title": "60 domande divertenti da fare in coppia",
+    "p1": "Ecco 60 delle 150 domande del gioco. Funzionano anche in macchina, al ristorante o in fila al parco divertimenti. <a href=\"/it/quiz-coppia-imbarazzante/\">I vostri momenti più imbarazzanti</a> diventano spesso le storie migliori!",
     "plus": [
       {
-        "titre": "Domande divertenti da fare in coppia",
-        "texte": "<p>Per darvi un'idea di cosa esce, ecco una domanda per ognuna delle sei famiglie del gioco, così come la fa:</p><ul><li>Qual è il dettaglio completamente assurdo che ti ha fatto innamorare?</li><li>Hai mai finto che ti piacesse un piatto che ho cucinato? Quale?</li><li>Quanto ci metto davvero quando dico «due minuti»?</li><li>Qual è la nostra battuta privata che nessun altro capisce?</li><li>Hai mai finto di dormire per evitare una discussione?</li><li>Se restassimo bloccati tre ore in ascensore, come andrebbe a finire?</li></ul><p>In tutto sono 150.</p>"
+        "titre": "💘 I nostri inizi",
+        "texte": "<ul><li>Il primo bacio: riuscito o disastro totale?</li><li>Qual è stata la primissima frase che ti ho detto?</li><li>A chi hai parlato di me per primo, e cosa hai detto esattamente?</li><li>Qual è il dettaglio completamente assurdo che ti ha fatto innamorare?</li><li>Quante volte ti sei cambiato prima del nostro primo appuntamento?</li><li>Fino a che anno sei arrivato spulciando i miei profili?</li><li>In che momento preciso hai pensato «ok, è lui / è lei»?</li><li>Cosa facevo all'inizio per impressionarti e non funzionava per niente?</li><li>Stavi per annullare il nostro primo appuntamento? Confessa.</li><li>Il nostro primo litigio, per cosa era, di preciso?</li></ul>"
+      },
+      {
+        "titre": "😬 I nostri momenti imbarazzanti",
+        "texte": "<ul><li>Qual è stato il nostro momento più imbarazzante insieme?</li><li>Cosa ha visto o sentito la tua famiglia che non avrebbe mai dovuto?</li><li>A che punto siamo con la porta del bagno: aperta o tabù assoluto?</li><li>Quanto ci è voluto prima che scoreggiassi davanti a me?</li><li>Hai mai finto che ti piacesse un piatto che ho cucinato? Quale?</li><li>Con quale nome sbagliato stavi per chiamarmi?</li><li>Qual è la domanda più imbarazzante che ti ha fatto la mia famiglia?</li><li>Il messaggio più imbarazzante che mi hai mandato e rimpianto subito?</li><li>Qual è la cosa più strana che mi hai visto fare?</li><li>Qual è il peggior look con cui mi hai visto senza dire niente?</li></ul>"
+      },
+      {
+        "titre": "🏠 La vita di tutti i giorni",
+        "texte": "<ul><li>Quanto ci metto davvero quando dico «due minuti»?</li><li>Se filmassimo la nostra serata di ieri, che titolo le daresti?</li><li>Che rumore faccio senza rendermene conto?</li><li>Qual è il nostro litigio più ridicolo, quello che torna sempre?</li><li>Se il nostro divano potesse parlare, cosa spifferebbe per primo?</li><li>Quanto ci mettiamo a decidere cosa mangiare stasera?</li><li>Qual è la cosa più inutile che abbiamo comprato insieme?</li><li>Cosa mi rubi sempre senza restituirmelo mai?</li><li>Se dessimo un voto da 1 a 10 alle nostre pulizie, onestamente, quanto?</li><li>Come ci dividiamo il piumone di notte, davvero?</li></ul>"
+      },
+      {
+        "titre": "🤣 Sciocchezze e risate",
+        "texte": "<ul><li>Qual è l'idea peggiore che abbiamo avuto insieme?</li><li>Cosa abbiamo rotto e mai confessato a nessuno?</li><li>Quale disastro in viaggio è diventato il nostro aneddoto di culto?</li><li>Qual è la nostra battuta privata che nessun altro capisce?</li><li>Cosa abbiamo fatto di completamente stupido solo perché eravamo annoiati?</li><li>Il peggior film che abbiamo guardato fino alla fine?</li><li>Quale ricetta abbiamo provato e rovinato completamente?</li><li>Quale canzone urliamo sempre in macchina senza sapere le parole?</li><li>A quale gioco non possiamo più giocare insieme perché finisce sempre male?</li><li>Se uno dei nostri weekend diventasse un film catastrofico, come si chiamerebbe?</li></ul>"
+      },
+      {
+        "titre": "🙈 Confessa",
+        "texte": "<ul><li>Quale piccola bugia mi hai raccontato e non ho mai scoperto?</li><li>Quanto hai pagato davvero quella cosa che hai definito «economica»?</li><li>Quale acquisto totalmente inutile difendi senza vergogna?</li><li>Hai mai finto di dormire per evitare una discussione?</li><li>Cosa racconti di me ai tuoi amici e io non so?</li><li>Qual è stata l'ultima volta che hai detto «non m'importa» importandotene eccome?</li><li>Qual è la cosa più tirchia che tu abbia mai fatto?</li><li>Hai mai riordinato di corsa poco prima che arrivassi? Confessa.</li><li>Qual è la tua peggior abitudine, quella che non hai mai provato a correggere?</li><li>Se avessi un pulsante per cambiare una cosa di me, quale premeresti?</li></ul>"
+      },
+      {
+        "titre": "🎬 E se…",
+        "texte": "<ul><li>Se vincessimo alla lotteria domani, cosa faremmo nell'ora successiva?</li><li>Se scrivessimo un libro su di noi, come si chiamerebbe?</li><li>Se ci scambiassimo i corpi per 24 ore, cosa faresti per prima cosa?</li><li>Se finissimo in TV, in quale programma e per quale figuraccia?</li><li>Se dovessimo vivere un mese senza internet, chi crollerebbe per primo?</li><li>Se restassimo bloccati tre ore in ascensore, come andrebbe a finire?</li><li>Se la nostra coppia fosse un reality, come si chiamerebbe?</li><li>Se dovessimo sopravvivere una settimana nella natura, quanto dureremmo?</li><li>Se fossimo supereroi, quali sarebbero i nostri poteri completamente inutili?</li><li>Se ci incontrassimo oggi per la primissima volta, come andrebbe?</li></ul>"
       }
     ]
   },
   "section3": {
-    "title": "Perché il quiz divertente per coppie funziona così bene?",
-    "p1": "Il successo del <strong class=\"text-foreground\">quiz divertente per coppie</strong> si basa su diverse leve psicologiche ed emotive molto potenti in una relazione.",
-    "p2": "Innanzitutto, la risata è un elemento centrale della complicità amorosa. Condividere momenti divertenti rafforza il senso di vicinanza e di sicurezza emotiva. Giocando a un quiz di coppia divertente, si associa naturalmente il partner a un'esperienza positiva.",
-    "p3": "Inoltre, questo tipo di gioco permette di riscoprirsi. Anche dopo diversi anni di relazione, non è raro imparare qualcosa di nuovo sull'altro o rendersi conto che non ci si percepisce sempre allo stesso modo.",
-    "p4": "Infine, il quiz divertente elimina ogni pressione. Non si tratta di vincere, ma di partecipare. Questo ne fa un'attività ideale per le coppie che vogliono semplicemente passare un bel momento senza posta in gioco."
+    "title": "Domande divertenti per un matrimonio: il gioco delle scarpe",
+    "p1": "A un matrimonio la cosa più semplice è il gioco delle scarpe. Gli sposi si siedono schiena contro schiena, con una scarpa propria e una dell'altro in mano. Qualcuno fa domande con «chi» e ognuno alza la scarpa della persona che sceglie, senza vedere la risposta dell'altro.",
+    "p2": "Si capisce subito <a href=\"/it/quiz-chi-conosce-meglio-partner/\">chi conosce meglio l'altro</a>. Quindici domande bastano. Tenete la più divertente per la fine e lasciate fuori gli ex, le due famiglie ascoltano!",
+    "plus": [
+      {
+        "titre": "15 domande per gli sposi",
+        "texte": "<ul><li>Chi ha fatto il primo passo?</li><li>Chi ha detto «ti amo» per primo?</li><li>Chi ci mette di più a prepararsi?</li><li>Chi russa più forte?</li><li>Chi cucina meglio?</li><li>Chi spende di più?</li><li>Chi chiede scusa per primo dopo un litigio?</li><li>Chi si addormenta sempre davanti al film?</li><li>Chi si prende tutto il piumone?</li><li>Chi perde sempre le chiavi?</li><li>Chi ha pianto per primo davanti all'altro?</li><li>Chi guida meglio?</li><li>Chi passa più tempo al telefono?</li><li>Chi va più d'accordo con la suocera?</li><li>Chi piangerà stasera?</li></ul>"
+      }
+    ]
   },
   "section4": {
-    "title": "Come si gioca un quiz divertente per coppie?",
-    "sub1Title": "Il principio del gioco",
-    "sub1P1": "Il principio è volutamente semplice. Appare una domanda, qualcuno la legge ad alta voce e rispondete entrambi. Poi si passa alla successiva. Venti domande, una decina di minuti, niente da preparare.",
-    "sub1P2": "Le domande vengono pescate in parti uguali dalle sei famiglie del gioco, così una partita non resta mai bloccata sullo stesso registro: si passa dai vostri inizi ai momenti imbarazzanti, dalla vita quotidiana alle confessioni. Ricominciate e ne usciranno venti diverse.",
-    "sub2Title": "L'atteggiamento giusto",
-    "sub2P1": "Perché il quiz divertente funzioni pienamente, l'atteggiamento è essenziale. È importante giocare con gentilezza, umorismo e apertura. Le risposte non devono mai essere prese come rimproveri, ma come occasioni per capirsi meglio.",
-    "sub2P2": "Accettare di sbagliare e ridere di sé stessi e dell'altro fa parte integrante dell'esperienza. È proprio questa leggerezza a rendere il gioco piacevole."
+    "title": "Domande divertenti da mandare per messaggio",
+    "p1": "Una domanda divertente in mezzo a una giornata di lavoro è meglio di «come va?». Mandane una sola e aspetta la risposta. Ne riparlerete la sera.",
+    "p2": "Quando siete <a href=\"/it/quiz-coppia-distanza/\">lontani l'uno dall'altro</a>, tenetene una per la fine di ogni chiamata. Tra una chiamata e l'altra <a href=\"/it/giochi-su-whatsapp-per-coppie/\">si gioca per messaggio</a> a turno: uno chiede, l'altro risponde e manda la sua."
   },
   "section5": {
-    "title": "Un'attività di coppia adatta a tutte le situazioni",
-    "p1": "Uno dei grandi vantaggi del <strong class=\"text-foreground\">quiz divertente per coppie</strong> è la sua versatilità. Può essere usato in molte situazioni della vita quotidiana.",
-    "p2": "È un'ottima idea per una serata romantica, quando si vogliono evitare gli schermi e condividere un momento diverso. Funziona molto bene anche durante un weekend, in vacanza o in un viaggio un po' lungo.",
-    "p3": "Il quiz di coppia divertente è anche molto apprezzato per occasioni speciali come San Valentino, un anniversario di coppia o un appuntamento improvvisato. La sua semplicità permette di tirarlo fuori in qualsiasi momento, senza preparazione."
-  },
-  "section6": {
-    "title": "Per quali tipi di coppie è fatto questo quiz?",
-    "p1": "Il quiz divertente per coppie si rivolge a un'ampia varietà di profili. Va bene sia per le coppie appena nate sia per quelle insieme da molto tempo.",
-    "p2": "Per le coppie all'inizio della relazione, <a href=\"/it/domande-primo-appuntamento/\">permette di conoscersi in modo ludico e rilassato</a>. Per le coppie di lunga data, offre l'opportunità di rompere la routine e di ravvivare la complicità.",
-    "p3": "È adatto anche alle <a href=\"/it/quiz-coppia-distanza/\">coppie a distanza</a>, che possono giocarci durante le videochiamate, e alle coppie sposate che vogliono ritrovare una dinamica di gioco e di leggerezza nel quotidiano."
-  },
-  "section7": {
-    "title": "Quiz divertente e comunicazione nella coppia",
-    "p1": "Al di là dell'aspetto ludico, il <strong class=\"text-foreground\">quiz divertente per coppie</strong> gioca un ruolo interessante nella comunicazione. Raccontare il vostro primo appuntamento, il momento in cui vi siete vergognati di più o quello che non avete mai osato dire significa condividere cose che una conversazione ordinaria non va mai a cercare.",
-    "p2": "Può aprire la porta a discussioni costruttive, sempre in un contesto rilassato. Il gioco permette di affrontare certi temi senza tensione e di capire meglio le aspettative e le percezioni di ciascuno.",
-    "p3": "Usato regolarmente, può diventare un vero strumento di complicità e connessione emotiva."
-  },
-  "section8": {
-    "title": "Come personalizzare un quiz divertente per coppie?",
-    "p1": "Uno dei grandi punti di forza di questo tipo di gioco è la sua capacità di adattamento. Un quiz divertente per coppie si personalizza facilmente in base alla sensibilità, all'umorismo e ai limiti di ogni coppia.",
-    "p2": "È possibile regolare il tono delle domande, restare sul leggero o andare un po' più in là secondo la voglia del momento. Alcune coppie aggiungono regole casalinghe, penitenze o varianti per rinnovare l'esperienza.",
-    "p3": "Questa flessibilità permette al quiz divertente di restare interessante sul lungo periodo e di adattarsi all'evoluzione della relazione."
-  },
-  "section9": {
-    "title": "Quiz divertente vs altri giochi di coppia",
-    "p1": "A differenza di molti giochi di coppia più strutturati, il quiz divertente non necessita né materiale né preparazione. Si distingue per la sua semplicità e la sua accessibilità.",
-    "p2": "Dove alcuni giochi creano pressione o competizione, il quiz divertente privilegia lo scambio e la risata. È questo a renderlo particolarmente popolare tra le coppie che cercano soprattutto un momento di relax."
+    "title": "Tre regole perché resti divertente",
+    "sub1Title": "Date una risposta vera",
+    "sub1P1": "«Non lo so» uccide il gioco. Di' la prima cosa che ti viene in mente, anche se è sciocca. Soprattutto se è sciocca!",
+    "sub2Title": "Ridete della storia, non della persona",
+    "sub2P1": "Si ride del giorno in cui ha messo il sale nel caffè, non del suo aspetto. Se l'altro non ride più, passate alla domanda dopo.",
+    "sub3Title": "Tenete due jolly a testa",
+    "sub3P1": "Ognuno può saltare due domande senza dare spiegazioni. Aiuta molto quando <a href=\"/it/domande-primo-appuntamento/\">vi conoscete da poco</a>."
   },
   "faq": {
     "title": "FAQ: Quiz Divertente per Coppie",
-    "q1": "Quanto dura un quiz divertente per coppie?",
-    "a1": "Il gioco pesca 20 domande a partita, il che richiede una decina di minuti. Niente è cronometrato: le domande di cui volete davvero parlare meritano la sosta.",
-    "q2": "Servono regole rigide per giocare?",
-    "a2": "No, il quiz divertente per coppie vuole essere flessibile. Le regole si adattano ai vostri desideri. L'importante è divertirsi insieme!",
-    "q3": "È un gioco serio o solo divertente?",
-    "a3": "È soprattutto divertente, ma può anche rafforzare la comunicazione e la complicità nella coppia. È un ottimo modo per conoscersi meglio passando un bel momento."
-  },
-  "conclusion": {
-    "title": "Conclusione: Perché adottare il quiz divertente per coppie",
-    "p1": "Il <strong class=\"text-foreground\">quiz divertente per coppie</strong> è un'attività semplice, accessibile e incredibilmente efficace per rafforzare i legami in una relazione. Permette di ridere insieme, di riscoprirsi e di creare momenti di complicità autentici.",
-    "p2": "Che sia per una serata improvvisata, un'occasione speciale o semplicemente per rompere la routine, il quiz divertente ha tutto il suo posto nella vita di una coppia. Facile da organizzare, adattabile e sempre divertente, merita di essere adottato come gioco imprescindibile da fare in due."
+    "q1": "Quanto dura il quiz?",
+    "a1": "Una decina di minuti per venti domande. Dopo dieci avete un primo risultato. La partita dopo pesca altre domande.",
+    "q2": "Quale domanda divertente posso fare al mio ragazzo o alla mia ragazza?",
+    "a2": "Prova con «Quante volte ti sei cambiato prima del nostro primo appuntamento?». Tutti hanno una risposta e di rado è gloriosa.",
+    "q3": "Si può giocare in più coppie?",
+    "a3": "Sì. Leggete la domanda ad alta voce e fate rispondere ogni coppia a turno. Tre o quattro coppie al massimo, altrimenti si aspetta troppo.",
+    "q4": "Il quiz è gratis?",
+    "a4": "Sì, e non c'è niente da scaricare né un account da creare."
   },
   "crossLink": {
     "title": "Non fa per voi questo formato?",

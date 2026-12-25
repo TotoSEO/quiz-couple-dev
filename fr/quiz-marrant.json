@@ -2,88 +2,82 @@
   "hero": {
     "badge": "Quiz Fun & Interactif",
     "title": "Quiz couple marrant : 150 questions à se poser à deux",
-    "description": "Les questions qu'on n'ose jamais poser, en six familles : vos débuts, vos moments gênants, votre quotidien, vos bêtises, vos aveux et des « si on… » complètement absurdes.",
+    "description": "Si notre couple était une télé-réalité, elle s'appellerait comment ? Voilà le genre de questions qui vous attend. Il y en a 150, à se poser à voix haute.",
     "questions": "150 questions",
     "players": "À deux, sur un téléphone",
     "duration": "~10 minutes",
     "titleHighlight": "Marrant"
   },
   "section1": {
-    "title": "Le quiz drôle pour couples, bien plus qu'un simple jeu",
-    "p1": "Le <strong class=\"text-foreground\">quiz pour couple marrant</strong> est devenu l'un des jeux préférés des couples qui veulent passer un bon moment ensemble sans prise de tête. Contrairement aux jeux trop sérieux ou trop compétitifs, ce type de quiz repose sur une idée simple : rire, se taquiner et renforcer la complicité.",
-    "p2": "Un quiz pour couple drôle n'a pas besoin de matériel, de plateau ou d'application compliquée. Il suffit de deux personnes, de quelques questions bien tournées et d'une envie de partager un moment fun. C'est précisément ce qui en fait une activité idéale pour une soirée en amoureux, un week-end tranquille, des vacances ou même un simple moment sur le canapé après une longue journée.",
-    "p3": "Si tu recherches une activité de couple amusante, facile à mettre en place et capable de créer de vrais souvenirs, le quiz pour couple marrant est une valeur sûre. Il s'adapte à tous les couples, quel que soit l'âge, la durée de la relation ou la situation."
+    "title": "Comment jouer au quiz couple marrant ?",
+    "p1": "C'est un jeu de questions à faire à deux sur un seul téléphone. Une question s'affiche, l'un de vous la lit à voix haute et vous répondez chacun votre tour. Par exemple : « Tu as déjà fait semblant d'aimer un de mes plats ? Lequel ? »",
+    "p2": "Il n'y a pas de bonne réponse. Vous notez juste la question d'un geste : fou rire, sourire ou bof. Au bout de dix questions, le jeu vous donne votre taux de fou rire et vous pouvez continuer jusqu'à vingt."
   },
   "section2": {
-    "title": "Qu'est-ce qu'un quiz pour couple marrant exactement ?",
-    "p1": "Un <strong class=\"text-foreground\">quiz pour couple marrant</strong> est un jeu de questions à deux dont le but n'est pas de tester des connaissances, mais de lancer la conversation. Une question s'affiche, vous la lisez à voix haute, et vous répondez chacun votre tour. C'est tout.",
-    "p2": "Il n'y a ni bonne réponse ni score. Ce qui fait rire, c'est la réponse elle-même : ce que l'autre pensait de vous au premier rendez-vous, le <a href=\"/quiz-couple-genant/\">moment le plus gênant</a> que vous avez vécu ensemble, ou ce qu'il ferait s'il gagnait au loto demain matin.",
-    "p3": "Ce format est particulièrement apprécié car il permet de parler de la relation sans lourdeur, d'aborder des sujets du quotidien avec humour et de renforcer la communication dans le couple.",
+    "title": "60 questions drôles à poser à son ou sa partenaire",
+    "p1": "Voici 60 des 150 questions du jeu. Elles marchent aussi en voiture, au restaurant ou dans la file d'attente du parc. <a href=\"/quiz-couple-genant/\">Vos moments les plus gênants</a> font souvent les meilleures histoires !",
     "plus": [
       {
-        "titre": "Des questions drôles à poser en couple",
-        "texte": "<p>Pour vous donner une idée de ce qui tombe, voici une question de chacune des six familles du jeu, telle qu'il la pose :</p><ul><li>C'est quoi le détail complètement débile qui t'a fait craquer ?</li><li>Tu as déjà fait semblant d'aimer un de mes plats ? Lequel ?</li><li>Combien de temps je mets vraiment quand je dis « deux minutes » ?</li><li>Quelle est notre blague privée que personne d'autre ne comprend ?</li><li>Tu as déjà fait semblant de dormir pour éviter une discussion ?</li><li>Si on restait bloqués trois heures dans un ascenseur, ça se passerait comment ?</li></ul><p>Il y en a 150 en tout.</p>"
+        "titre": "💘 Nos débuts",
+        "texte": "<ul><li>Le premier bisou, il était comment ? Réussi ou catastrophe ?</li><li>C'est quoi la première phrase que je t'ai dite ?</li><li>Tu as parlé de moi à qui en premier, et tu as dit quoi exactement ?</li><li>C'est quoi le détail complètement débile qui t'a fait craquer ?</li><li>Tu t'es changé(e) combien de fois avant notre premier rendez-vous ?</li><li>Tu as fouillé mes réseaux jusqu'à quelle année ?</li><li>À quel moment exact tu t'es dit « bon, c'est lui / c'est elle » ?</li><li>Qu'est-ce que je faisais au début pour t'impressionner et qui ne marchait pas du tout ?</li><li>Tu as failli annuler notre premier rendez-vous ? Avoue.</li><li>Notre première dispute, c'était pour quoi déjà ?</li></ul>"
+      },
+      {
+        "titre": "😬 Nos moments gênants",
+        "texte": "<ul><li>Quel a été notre moment le plus gênant ensemble ?</li><li>Qu'est-ce que ta famille a vu ou entendu et qu'elle n'aurait jamais dû ?</li><li>On en est où de la porte des toilettes : ouverte ou tabou absolu ?</li><li>Combien de temps il a fallu avant de péter devant l'autre ?</li><li>Tu as déjà fait semblant d'aimer un de mes plats ? Lequel ?</li><li>Le pire prénom que tu as failli m'appeler par erreur ?</li><li>Quelle est la question la plus gênante que ma famille t'ait posée ?</li><li>Le message le plus gênant que tu m'as envoyé et regretté aussitôt ?</li><li>Quelle est la chose la plus bizarre que tu m'aies vu(e) faire ?</li><li>Quelle est la pire tenue que tu m'aies vu(e) porter sans rien dire ?</li></ul>"
+      },
+      {
+        "titre": "🏠 Notre quotidien",
+        "texte": "<ul><li>Combien de temps je mets vraiment quand je dis « deux minutes » ?</li><li>Si on filmait notre soirée d'hier, ça donnerait quoi comme titre ?</li><li>Quel bruit je fais sans m'en rendre compte ?</li><li>Quelle est notre dispute la plus ridicule, celle qui revient tout le temps ?</li><li>Si notre canapé pouvait parler, il balancerait quoi en premier ?</li><li>Combien de temps on met pour décider quoi manger ce soir ?</li><li>Quel est le truc le plus inutile qu'on a acheté ensemble ?</li><li>Qu'est-ce que tu me piques tout le temps sans jamais me le rendre ?</li><li>Si on notait notre ménage sur 10, honnêtement on met combien ?</li><li>Comment on se partage la couette la nuit, vraiment ?</li></ul>"
+      },
+      {
+        "titre": "🤣 Bêtises et fous rires",
+        "texte": "<ul><li>Quelle est la pire idée qu'on ait eue ensemble ?</li><li>Qu'est-ce qu'on a cassé et jamais avoué à personne ?</li><li>Quel souvenir de voyage catastrophique est devenu notre anecdote culte ?</li><li>Quelle est notre blague privée que personne d'autre ne comprend ?</li><li>Qu'est-ce qu'on a fait de complètement stupide juste parce qu'on s'ennuyait ?</li><li>Le pire film qu'on ait regardé jusqu'au bout ?</li><li>Quelle recette on a essayée et complètement ratée ?</li><li>Quelle chanson on hurle toujours en voiture sans connaître les paroles ?</li><li>À quel jeu on ne peut plus jouer ensemble parce que ça finit toujours mal ?</li><li>Si un de nos week-ends devenait un film catastrophe, il s'appellerait comment ?</li></ul>"
+      },
+      {
+        "titre": "🙈 Avoue tout",
+        "texte": "<ul><li>Quel petit mensonge tu m'as déjà servi et que je n'ai jamais découvert ?</li><li>Combien tu as vraiment payé ce truc que tu as dit « pas cher » ?</li><li>Quel achat totalement inutile tu assumes complètement ?</li><li>Tu as déjà fait semblant de dormir pour éviter une discussion ?</li><li>Qu'est-ce que tu racontes de moi à tes amis et que je ne sais pas ?</li><li>C'est quand la dernière fois où tu as dit « je m'en fiche » sans t'en ficher du tout ?</li><li>Quelle est la chose la plus radine que tu aies faite ?</li><li>Tu as déjà rangé en catastrophe juste avant que j'arrive ? Avoue.</li><li>Quelle est ta pire habitude, celle que tu n'as jamais essayé de corriger ?</li><li>Si tu avais un bouton pour changer un truc chez moi, tu appuierais sur quoi ?</li></ul>"
+      },
+      {
+        "titre": "🎬 Si on…",
+        "texte": "<ul><li>Si on gagnait au loto demain, on ferait quoi dans l'heure qui suit ?</li><li>Si on écrivait un livre sur nous, il s'appellerait comment ?</li><li>Si on échangeait nos corps pendant 24 heures, tu ferais quoi en premier ?</li><li>Si on passait à la télé, ce serait pour quelle émission et pour quelle honte ?</li><li>Si on devait vivre un mois sans internet, qui craquerait le premier ?</li><li>Si on restait bloqués trois heures dans un ascenseur, ça se passerait comment ?</li><li>Si notre couple était une télé-réalité, elle s'appellerait comment ?</li><li>Si on devait survivre une semaine en pleine nature, on tiendrait combien de temps ?</li><li>Si on était des super-héros, quels seraient nos pouvoirs complètement nuls ?</li><li>Si on se rencontrait aujourd'hui pour la première fois, ça se passerait comment ?</li></ul>"
       }
     ]
   },
   "section3": {
-    "title": "Pourquoi le quiz pour couple marrant fonctionne aussi bien ?",
-    "p1": "Le succès du <strong class=\"text-foreground\">quiz pour couple marrant</strong> repose sur plusieurs leviers psychologiques et émotionnels très puissants dans une relation.",
-    "p2": "Tout d'abord, le rire est un élément central de la complicité amoureuse. Partager des moments amusants renforce le sentiment de proximité et de sécurité émotionnelle. En jouant à un quiz pour couple drôle, on associe naturellement son partenaire à une expérience positive.",
-    "p3": "Ensuite, ce type de jeu permet de se redécouvrir. Même après plusieurs années de relation, il n'est pas rare d'apprendre quelque chose de nouveau sur l'autre ou de réaliser que l'on ne se perçoit pas toujours de la même manière.",
-    "p4": "Enfin, le quiz pour couple marrant enlève toute pression. Il ne s'agit pas de réussir, mais de participer. Cela en fait une activité idéale pour les couples qui veulent simplement passer un bon moment sans enjeu."
+    "title": "Quiz couple marrant pour un mariage",
+    "p1": "Pour une soirée de mariage, le plus simple est le jeu des chaussures. Les mariés s'assoient dos à dos avec une chaussure de chacun dans les mains. Quelqu'un pose des questions en « qui » et chacun lève la chaussure de la personne qu'il désigne, sans voir la réponse de l'autre.",
+    "p2": "On découvre très vite <a href=\"/quiz-qui-connait-mieux-partenaire/\">lequel connaît le mieux l'autre</a>. Quinze questions suffisent. Gardez la plus drôle pour la fin et laissez les ex de côté, les deux familles écoutent !",
+    "plus": [
+      {
+        "titre": "15 questions pour les mariés",
+        "texte": "<ul><li>Qui a fait le premier pas ?</li><li>Qui a dit « je t'aime » en premier ?</li><li>Qui met le plus de temps à se préparer ?</li><li>Qui ronfle le plus fort ?</li><li>Qui cuisine le mieux ?</li><li>Qui dépense le plus ?</li><li>Qui s'excuse en premier après une dispute ?</li><li>Qui s'endort toujours devant le film ?</li><li>Qui prend toute la couette ?</li><li>Qui perd ses clés tout le temps ?</li><li>Qui a pleuré en premier devant l'autre ?</li><li>Qui conduit le mieux ?</li><li>Qui passe le plus de temps sur son téléphone ?</li><li>Qui est le plus proche de sa belle-mère ?</li><li>Qui va pleurer ce soir ?</li></ul>"
+      }
+    ]
   },
   "section4": {
-    "title": "Comment se joue un quiz pour couple marrant ?",
-    "sub1Title": "Le principe du jeu",
-    "sub1P1": "Le principe est volontairement simple. Une question apparaît, quelqu'un la lit à voix haute, et vous y répondez tous les deux. Puis on passe à la suivante. Vingt questions, une dizaine de minutes, aucun matériel.",
-    "sub1P2": "Les questions sont tirées à parts égales dans les six familles du jeu, donc une partie ne reste jamais coincée sur le même registre : on passe de vos débuts à vos moments gênants, du quotidien aux aveux. Relancez le jeu et vous tomberez sur vingt autres questions.",
-    "sub2Title": "L'état d'esprit à adopter",
-    "sub2P1": "Pour que le quiz pour couple drôle fonctionne pleinement, l'état d'esprit est essentiel. Il est important de jouer avec bienveillance, humour et ouverture. Les réponses ne doivent jamais être prises comme des reproches, mais comme des opportunités de mieux se comprendre.",
-    "sub2P2": "Accepter de se tromper, de rire de soi-même et de l'autre fait partie intégrante de l'expérience. C'est précisément cette légèreté qui rend le jeu agréable."
+    "title": "Des questions drôles à envoyer par message",
+    "p1": "Une question drôle au milieu d'une journée de boulot, ça change du « ça va ? ». Envoyez-en une seule et attendez la réponse. Vous en reparlerez le soir.",
+    "p2": "Quand vous êtes <a href=\"/quiz-couple-distance/\">loin l'un de l'autre</a>, gardez-en une pour la fin de chaque appel. Entre deux appels, <a href=\"/jeux-de-couple-par-message/\">on joue par message</a> chacun son tour : l'un pose sa question, l'autre répond et renvoie la sienne."
   },
   "section5": {
-    "title": "Une activité de couple adaptée à toutes les situations",
-    "p1": "L'un des grands avantages du <strong class=\"text-foreground\">quiz pour couple marrant</strong> est sa polyvalence. Il peut être utilisé dans de nombreuses situations du quotidien.",
-    "p2": "C'est une excellente idée pour une soirée en amoureux, lorsque l'on souhaite éviter les écrans et partager un moment différent. Il fonctionne aussi très bien pendant un week-end, en vacances ou lors d'un trajet un peu long.",
-    "p3": "Le quiz pour couple drôle est également très apprécié lors d'occasions spéciales comme la Saint-Valentin, un anniversaire de couple ou une date improvisée. Sa simplicité permet de le sortir à tout moment, sans préparation particulière."
-  },
-  "section6": {
-    "title": "Pour quels types de couples ce quiz est-il fait ?",
-    "p1": "Le quiz pour couple marrant s'adresse à une grande variété de profils. Il convient aussi bien aux couples récents qu'aux couples installés depuis longtemps.",
-    "p2": "Pour les couples au début de leur relation, il permet d'<a href=\"/questions-premier-rendez-vous/\">apprendre à se connaître</a> de manière ludique et détendue. Pour les couples de longue durée, il offre l'occasion de casser la routine et de raviver la complicité.",
-    "p3": "Il est également adapté aux <a href=\"/quiz-couple-distance/\">couples à distance</a>, qui peuvent y jouer lors d'appels vidéo, ainsi qu'aux couples mariés qui souhaitent retrouver une dynamique de jeu et de légèreté dans leur quotidien."
-  },
-  "section7": {
-    "title": "Quiz pour couple marrant et communication dans le couple",
-    "p1": "Au-delà de l'aspect ludique, le <strong class=\"text-foreground\">quiz pour couple marrant</strong> joue un rôle intéressant dans la communication. En racontant votre premier rendez-vous, le moment où vous avez eu le plus honte ou ce que vous n'avez jamais osé dire, vous partagez des choses qu'une conversation ordinaire ne va jamais chercher.",
-    "p2": "Cela peut ouvrir la porte à des discussions constructives, toujours dans un cadre détendu. Le jeu permet d'aborder certains sujets sans tension et de mieux comprendre les attentes et les perceptions de chacun.",
-    "p3": "Utilisé régulièrement, le quiz pour couple drôle peut devenir un véritable outil de complicité et de connexion émotionnelle."
-  },
-  "section8": {
-    "title": "Comment personnaliser un quiz pour couple marrant ?",
-    "p1": "L'un des grands atouts de ce type de jeu est sa capacité d'adaptation. Un quiz pour couple marrant peut être facilement personnalisé selon la sensibilité, l'humour et les limites de chaque couple.",
-    "p2": "Il est possible d'ajuster le ton des questions, de rester très léger ou d'aller un peu plus loin selon l'envie du moment. Certains couples aiment ajouter des règles maison, des gages ou des variantes pour renouveler l'expérience.",
-    "p3": "Cette flexibilité permet au quiz pour couple drôle de rester intéressant sur le long terme et de s'adapter à l'évolution de la relation."
-  },
-  "section9": {
-    "title": "Quiz pour couple marrant vs autres jeux de couple",
-    "p1": "Contrairement à de nombreux jeux de couple plus structurés, le quiz pour couple marrant ne nécessite ni matériel ni préparation. Il se distingue par sa simplicité et son accessibilité.",
-    "p2": "Là où certains jeux peuvent mettre la pression ou créer de la compétition, le quiz pour couple drôle privilégie l'échange et le rire. C'est ce qui le rend particulièrement populaire auprès des couples qui recherchent avant tout un moment de détente."
+    "title": "Trois règles pour que ça reste drôle",
+    "sub1Title": "Donnez une vraie réponse",
+    "sub1P1": "« Je ne sais pas » tue le jeu. Dites la première chose qui vous vient, même si elle est bête. Surtout si elle est bête !",
+    "sub2Title": "Riez de l'histoire, pas de la personne",
+    "sub2P1": "On rit de la fois où il a mis du sel dans le café, pas de son physique. Si l'autre ne rit plus, passez à la question suivante.",
+    "sub3Title": "Gardez deux jokers chacun",
+    "sub3P1": "Chacun peut refuser deux questions sans se justifier. Ça met à l'aise, surtout quand <a href=\"/questions-premier-rendez-vous/\">vous vous connaissez depuis peu</a>."
   },
   "faq": {
     "title": "FAQ : Quiz pour couple marrant",
-    "q1": "Combien de temps dure un quiz pour couple marrant ?",
-    "a1": "Le jeu tire 20 questions à chaque partie, ce qui prend une dizaine de minutes. Rien n'est chronométré : les questions dont vous voulez vraiment parler méritent qu'on s'y arrête.",
-    "q2": "Faut-il des règles strictes pour jouer ?",
-    "a2": "Non, le quiz pour couple marrant se veut flexible. Les règles peuvent être adaptées selon vos envies et votre humeur. L'important est de s'amuser ensemble !",
-    "q3": "Est-ce un jeu sérieux ou uniquement drôle ?",
-    "a3": "Il est avant tout drôle, mais il peut aussi renforcer la communication et la complicité dans le couple. C'est un excellent moyen de mieux se connaître tout en passant un bon moment."
-  },
-  "conclusion": {
-    "title": "Conclusion : Pourquoi adopter le quiz pour couple marrant",
-    "p1": "Le <strong class=\"text-foreground\">quiz pour couple marrant</strong> est une activité simple, accessible et incroyablement efficace pour renforcer les liens dans une relation. Il permet de rire ensemble, de se redécouvrir et de créer des moments de complicité authentiques.",
-    "p2": "Que ce soit pour une soirée improvisée, une occasion spéciale ou simplement pour casser la routine, le quiz pour couple drôle a toute sa place dans la vie d'un couple. Facile à mettre en place, adaptable et toujours amusant, il mérite clairement d'être adopté comme un incontournable des jeux à faire à deux."
+    "q1": "Combien de temps dure le quiz ?",
+    "a1": "Une dizaine de minutes pour vingt questions. Vous avez un premier résultat au bout de dix. La partie suivante tire d'autres questions.",
+    "q2": "Quelle question drôle poser à son copain ou à sa copine ?",
+    "a2": "Essayez « Tu t'es changé(e) combien de fois avant notre premier rendez-vous ? ». Tout le monde a une réponse et elle est rarement glorieuse.",
+    "q3": "Peut-on jouer à plusieurs couples ?",
+    "a3": "Oui. Lisez la question à voix haute et laissez chaque couple répondre à son tour. Comptez trois ou quatre couples au maximum, sinon on attend trop.",
+    "q4": "Le quiz est-il gratuit ?",
+    "a4": "Oui, et il n'y a rien à télécharger ni compte à créer."
   },
   "crossLink": {
     "title": "Pas fan de ce format ?",
