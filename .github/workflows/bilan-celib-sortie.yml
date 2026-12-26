@@ -4,12 +4,10 @@ name: Bilan célibataire · annonce de la sortie
 # sur la carte « le bilan célibataire arrive bientôt » (bilan/celib-sortie.mjs,
 # action interne prevenir_celib de la fonction bilan) : cinquante par jour au
 # plus, pour garder la place du lien d'un rapport payé dans le plan d'envoi.
-# Chaque matin tant qu'il en reste ; à retirer quand le journal dit « plus
-# personne à prévenir ». « Run workflow » avec essai ne fait rien partir.
+# Les 133 personnes ont été prévenues du 24 au 26 décembre 2026 : il ne part
+# plus tout seul. « Run workflow » avec essai ne fait rien partir.
 
 on:
-  schedule:
-    - cron: '23 9 * * *'
   workflow_dispatch:
     inputs:
       essai:
