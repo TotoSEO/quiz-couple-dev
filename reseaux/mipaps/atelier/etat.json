@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-25T10:31:04.559Z",
+  "genere_le": "2026-12-26T03:23:31.975Z",
   "langue": "fr",
   "compte": {
     "nom": "mipaps_stories",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-25",
+  "aujourdhui": "2026-12-26",
   "melange": {
     "midi": {
       "1": null,
@@ -28,7 +28,7 @@
     },
     "matin": "mipaps-anime"
   },
-  "reserve_jours": 97,
+  "reserve_jours": 96,
   "a_remplir": [
     {
       "jour": "2027-04-01",
@@ -54,39 +54,17 @@
       "jour": "2027-04-04",
       "creneau": "matin",
       "categorie": "mipaps-anime"
+    },
+    {
+      "jour": "2027-04-05",
+      "creneau": "matin",
+      "categorie": "mipaps-anime"
     }
   ],
   "a_corriger": [],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-11-25",
-      "creneau": "matin",
-      "gabarit": "mipaps-reel",
-      "categorie": "mipaps-anime",
-      "statut": "publie",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-25",
-      "creneau": "midi",
-      "gabarit": "mipaps-post",
-      "categorie": "mipaps-post",
-      "statut": "echec",
-      "texte": "t'as pas froid toi ?",
-      "erreur": "créneau fermé par la grille (huit reels par semaine depuis le 26 octobre 2026) : rien n'y part"
-    },
-    {
-      "jour": "2026-11-25",
-      "creneau": "soir",
-      "gabarit": "mipaps-carrousel",
-      "categorie": "mipaps-histoire",
-      "statut": "echec",
-      "texte": null,
-      "erreur": "créneau fermé par la grille (huit reels par semaine depuis le 26 octobre 2026) : rien n'y part"
-    },
     {
       "jour": "2026-11-26",
       "creneau": "matin",
@@ -1648,7 +1626,7 @@
   "idees": [],
   "prochain_creneau": {
     "mipaps-anime": {
-      "jour": "2026-12-26",
+      "jour": "2026-12-27",
       "creneau": "matin"
     },
     "mipaps-statique": null,
