@@ -3484,11 +3484,12 @@ par langue, route `bilanCelib`), en tête des tests célibataires du menu.
   `20261224120000_bilan_celibataire.sql`), une ligne dans les Revenus globaux,
   « Le bilan célibataire » dans l'aperçu Stripe. `bilan-sante.yml` joue aussi une
   vente du bilan célibataire jusqu'à la page Stripe.
-- L'annonce aux adresses du sondage : `bilan-celib-sortie.yml` (chaque jour, et à
-  la main ; essai par défaut à la main), action `prevenir_celib`, un seul e-mail par
+- L'annonce aux adresses du sondage : `bilan-celib-sortie.yml` (à la main,
+  en essai par défaut), action `prevenir_celib`, un seul e-mail par
   adresse, cinquante par jour au plus, et plus aucun dès que soixante-dix e-mails
   sont partis dans la journée ; `notifie_le` posé, l'adresse est effacée trente
-  jours après.
+  jours après. Les 133 personnes ont été prévenues du 24 au 26 décembre 2026, sans
+  échec ; l'envoi quotidien est retiré du workflow ce jour-là.
 
 ### À regarder
 
