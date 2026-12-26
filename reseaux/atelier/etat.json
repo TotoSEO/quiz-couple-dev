@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-26T03:23:28.577Z",
+  "genere_le": "2026-12-26T09:55:58.547Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
@@ -5058,6 +5058,24 @@
       "jour": "2026-12-18",
       "creneau": "soir",
       "theme": null
+    },
+    {
+      "variante_id": "df0bc039-4df6-451e-9b5f-efc275970d7b",
+      "releve": "j7",
+      "vues": 189,
+      "portee": 160,
+      "likes": 0,
+      "commentaires": 0,
+      "partages": 2,
+      "enregistrements": 0,
+      "releve_le": "2026-12-26T09:55:54.138667+00:00",
+      "publie_le": "2026-12-19T06:08:05.119+00:00",
+      "categorie": "choisirait",
+      "format": "reel",
+      "gabarit": "choisirait",
+      "jour": "2026-12-19",
+      "creneau": "matin",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
@@ -5140,11 +5158,11 @@
     },
     {
       "categorie": "choisirait",
-      "posts": 48,
-      "vues_mediane": 194,
-      "vues_moyenne": 363,
+      "posts": 49,
+      "vues_mediane": 193,
+      "vues_moyenne": 359,
       "vues_max": 2580,
-      "partages": 261,
+      "partages": 263,
       "enregistrements": 52,
       "likes": 120,
       "commentaires": 0
