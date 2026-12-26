@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/ja/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>恋愛、カップルの悩み、心理学、ラブストーリーについてのQuiz Coupleの記事です。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:35:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · ブログ</title>
       <link>https://quiz-couple.com/ja/blog/</link>
     </image>
+    <item>
+      <title>浮気を許すか、別れるか。許せる4つの条件と、再構築の進み方</title>
+      <link>https://quiz-couple.com/ja/blog/uwaki-yurusu/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/uwaki-yurusu/</guid>
+      <pubDate>Sat, 26 Dec 2026 07:35:00 GMT</pubDate>
+      <category>恋愛心理</category>
+      <description>浮気されて、許すべきか別れるべきか迷っている。「一度浮気する人は何度でもする」も「愛があれば許せる」も、言い切れません。許せる4つの条件、再構築の進み方とフラッシュバック、許さないほうがいいときの見分け方。</description>
+      <media:content url="https://quiz-couple.com/blog/pardonner-une-infidelite.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>どこからが浮気？「何もしてない」のグレーゾーンと、境界線の見分け方</title>
       <link>https://quiz-couple.com/ja/blog/uwaki-no-kyokaisen/</link>
@@ -272,15 +281,6 @@
       <category>元カレ・元カノ</category>
       <description>別れた元彼や元カノと友達に戻ることはできるのか。研究でわかった友達でいる4つの理由、うまくいく条件、つらくなるサイン、今の恋人が元恋人と友達だったときの考え方、友達として会ううちに復縁することはあるのかまで。</description>
       <media:content url="https://quiz-couple.com/blog/rester-ami-avec-son-ex.webp" medium="image" type="image/webp" width="1536" height="864"/>
-    </item>
-    <item>
-      <title>結婚前にふたりで話し合っておきたい60の質問｜同棲・結婚・子ども・お金・将来の夢</title>
-      <link>https://quiz-couple.com/ja/blog/kekkon-mae-hanashiau-koto/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/ja/blog/kekkon-mae-hanashiau-koto/</guid>
-      <pubDate>Tue, 27 Oct 2026 13:30:00 GMT</pubDate>
-      <category>恋愛・カップル</category>
-      <description>結婚前に話し合うことを60の質問にまとめました。同棲を始める前、結婚を決める前、子ども、お金（家計管理・貯金・奨学金）、将来の夢まで。名字や夫婦の財産についての民法の決まりもあわせて確認できます。</description>
-      <media:content url="https://quiz-couple.com/blog/questions-avenir-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

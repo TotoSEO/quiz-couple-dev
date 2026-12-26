@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/it/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Gli articoli di Quiz Couple sulla vita di coppia, la psicologia e le storie d&#39;amore.</description>
     <language>it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:35:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/it/blog/</link>
     </image>
+    <item>
+      <title>Perdonare un&#39;infedeltà: a quali condizioni è possibile (e quando non lo è)</title>
+      <link>https://quiz-couple.com/it/blog/perdonare-un-infedelta/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/it/blog/perdonare-un-infedelta/</guid>
+      <pubDate>Sat, 26 Dec 2026 07:35:00 GMT</pubDate>
+      <category>Psicologia</category>
+      <description>Si può davvero perdonare un tradimento? Sì, a condizioni precise... e no, non sempre. Il cammino del perdono reale, tappa dopo tappa, senza imposizioni.</description>
+      <media:content url="https://quiz-couple.com/blog/pardonner-une-infidelite.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Il microtradimento: quelle piccole infedeltà che non lo sono (o forse sì?)</title>
       <link>https://quiz-couple.com/it/blog/micro-tradimento/</link>
@@ -272,15 +281,6 @@
       <category>Ex</category>
       <description>Restare amici con l&#39;ex si può, ma non per qualsiasi motivo. I 4 motivi per cui lo si fa, e i segnali che quell&#39;amicizia ti impedisce di andare avanti.</description>
       <media:content url="https://quiz-couple.com/blog/rester-ami-avec-son-ex.webp" medium="image" type="image/webp" width="1536" height="864"/>
-    </item>
-    <item>
-      <title>60 domande sul futuro da farsi in coppia prima delle grandi decisioni</title>
-      <link>https://quiz-couple.com/it/blog/domande-sul-futuro-di-coppia/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/it/blog/domande-sul-futuro-di-coppia/</guid>
-      <pubDate>Tue, 27 Oct 2026 13:30:00 GMT</pubDate>
-      <category>Vita di coppia</category>
-      <description>Andare a vivere insieme, sposarsi, un figlio... Raramente si fallisce per mancanza d&#39;amore, spesso per non averne parlato. Le 60 domande sul futuro da farsi prima.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-avenir-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

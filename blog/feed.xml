@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Les articles de Quiz Couple sur la vie de couple, la psychologie et les histoires d&#39;amour.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:35:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Le blog</title>
       <link>https://quiz-couple.com/blog/</link>
     </image>
+    <item>
+      <title>Pardonner une infidélité : à quelles conditions c&#39;est possible (et quand ça ne l&#39;est pas)</title>
+      <link>https://quiz-couple.com/blog/pardonner-une-infidelite/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/blog/pardonner-une-infidelite/</guid>
+      <pubDate>Sat, 26 Dec 2026 07:35:00 GMT</pubDate>
+      <category>Psychologie</category>
+      <description>Peut-on vraiment pardonner une tromperie ? Oui, à des conditions précises... et non, pas toujours. Le chemin du pardon réel, étape par étape, sans injonction.</description>
+      <media:content url="https://quiz-couple.com/blog/pardonner-une-infidelite.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>La micro-tromperie : ces petites infidélités qui n&#39;en sont pas (ou si ?)</title>
       <link>https://quiz-couple.com/blog/micro-tromperie/</link>
@@ -272,15 +281,6 @@
       <category>En chiffres</category>
       <description>53 % des gens sont pour lire les messages de leur partenaire, et 89 % donnent leur code. Mais 61 % ne fouilleraient pas un téléphone resté déverrouillé.</description>
       <media:content url="https://quiz-couple.com/blog/lire-les-messages-de-son-partenaire.webp" medium="image" type="image/webp" width="1536" height="864"/>
-    </item>
-    <item>
-      <title>Sortir de l&#39;emprise d&#39;un pervers narcissique : les 4 étapes de la libération</title>
-      <link>https://quiz-couple.com/blog/sortir-emprise-pervers-narcissique/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/blog/sortir-emprise-pervers-narcissique/</guid>
-      <pubDate>Tue, 10 Nov 2026 09:20:00 GMT</pubDate>
-      <category>Psychologie</category>
-      <description>L&#39;emprise ne se quitte pas, elle se démonte. Le lien traumatique expliqué, les 4 étapes de la libération mentale, et pourquoi retourner ne veut pas dire échouer.</description>
-      <media:content url="https://quiz-couple.com/blog/sortir-emprise-pervers-narcissique.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>

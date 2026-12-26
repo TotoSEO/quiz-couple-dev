@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/es/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Los artículos de Quiz Couple sobre la vida en pareja, la psicología y las historias de amor.</description>
     <language>es</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:35:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/es/blog/</link>
     </image>
+    <item>
+      <title>Perdonar una infidelidad: en qué condiciones es posible (y cuándo no lo es)</title>
+      <link>https://quiz-couple.com/es/blog/perdonar-una-infidelidad/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/es/blog/perdonar-una-infidelidad/</guid>
+      <pubDate>Sat, 26 Dec 2026 07:35:00 GMT</pubDate>
+      <category>Psicología</category>
+      <description>¿Se puede perdonar de verdad una infidelidad? Sí, en condiciones precisas... y no, no siempre. El camino del perdón real, paso a paso, sin imposiciones.</description>
+      <media:content url="https://quiz-couple.com/blog/pardonner-une-infidelite.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>La microinfidelidad: esas pequeñas infidelidades que no lo son (¿o sí?)</title>
       <link>https://quiz-couple.com/es/blog/micro-infidelidad/</link>
@@ -272,15 +281,6 @@
       <category>Ex</category>
       <description>¿Lo habéis dejado y habéis vuelto más de una vez? Lo que dicen los estudios sobre las parejas intermitentes, y cuándo puede funcionar otro intento.</description>
       <media:content url="https://quiz-couple.com/blog/se-remettre-ensemble-apres-plusieurs-ruptures.webp" medium="image" type="image/webp" width="1536" height="864"/>
-    </item>
-    <item>
-      <title>¿Mi ex era el amor de mi vida? Las preguntas que hay que hacerse</title>
-      <link>https://quiz-couple.com/es/blog/mi-ex-era-el-amor-de-mi-vida/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/es/blog/mi-ex-era-el-amor-de-mi-vida/</guid>
-      <pubDate>Wed, 28 Oct 2026 21:20:00 GMT</pubDate>
-      <category>Ex</category>
-      <description>¿Y si tu ex era el amor de tu vida? Por qué vuelve esa idea, lo que la memoria hace con los recuerdos, y 6 preguntas para verlo más claro.</description>
-      <media:content url="https://quiz-couple.com/blog/mon-ex-etait-il-le-bon.webp" medium="image" type="image/webp" width="1536" height="864"/>
     </item>
   </channel>
 </rss>

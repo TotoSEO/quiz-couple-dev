@@ -6,12 +6,21 @@
     <atom:link href="https://quiz-couple.com/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Quiz Couple articles on relationships, psychology and love stories.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:35:00 GMT</lastBuildDate>
     <image>
       <url>https://quiz-couple.com/apple-touch-icon.png</url>
       <title>Quiz Couple · Blog</title>
       <link>https://quiz-couple.com/en/blog/</link>
     </image>
+    <item>
+      <title>Forgiving infidelity: on what conditions it is possible (and when it isn&#39;t)</title>
+      <link>https://quiz-couple.com/en/blog/forgiving-infidelity/</link>
+      <guid isPermaLink="true">https://quiz-couple.com/en/blog/forgiving-infidelity/</guid>
+      <pubDate>Sat, 26 Dec 2026 07:35:00 GMT</pubDate>
+      <category>Psychology</category>
+      <description>Can you really forgive cheating? Yes, on precise conditions... and no, not always. The path to real forgiveness, step by step, without being told what to do.</description>
+      <media:content url="https://quiz-couple.com/blog/pardonner-une-infidelite.webp" medium="image" type="image/webp" width="1536" height="1024"/>
+    </item>
     <item>
       <title>Micro-cheating: those little infidelities that aren&#39;t ones (or are they?)</title>
       <link>https://quiz-couple.com/en/blog/micro-cheating/</link>
@@ -272,15 +281,6 @@
       <category>Exes</category>
       <description>Staying friends with an ex is possible, but not for just any reason. The 4 reasons people do it, and the signs it&#39;s keeping you from moving on.</description>
       <media:content url="https://quiz-couple.com/blog/rester-ami-avec-son-ex.webp" medium="image" type="image/webp" width="1536" height="864"/>
-    </item>
-    <item>
-      <title>60 questions about the future to ask before the big decisions</title>
-      <link>https://quiz-couple.com/en/blog/future-questions-for-couples/</link>
-      <guid isPermaLink="true">https://quiz-couple.com/en/blog/future-questions-for-couples/</guid>
-      <pubDate>Tue, 27 Oct 2026 13:30:00 GMT</pubDate>
-      <category>Relationship</category>
-      <description>Moving in, marriage, a child... Couples rarely stall for lack of love, but often for lack of having talked about it. The 60 future questions to ask beforehand.</description>
-      <media:content url="https://quiz-couple.com/blog/questions-avenir-couple.webp" medium="image" type="image/webp" width="1536" height="1024"/>
     </item>
   </channel>
 </rss>
