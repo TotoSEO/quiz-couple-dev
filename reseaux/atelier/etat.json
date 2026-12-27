@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-26T09:55:58.547Z",
+  "genere_le": "2026-12-27T03:23:17.163Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-26",
+  "aujourdhui": "2026-12-27",
   "melange": {
     "midi": "emotion",
     "soir": "emotion",
@@ -20,7 +20,7 @@
       "7": null
     }
   },
-  "reserve_jours": 26,
+  "reserve_jours": 25,
   "a_remplir": [
     {
       "jour": "2027-01-21",
@@ -771,39 +771,22 @@
       "jour": "2027-04-05",
       "creneau": "soir",
       "categorie": "emotion"
+    },
+    {
+      "jour": "2027-04-06",
+      "creneau": "midi",
+      "categorie": "emotion"
+    },
+    {
+      "jour": "2027-04-06",
+      "creneau": "soir",
+      "categorie": "emotion"
     }
   ],
   "a_corriger": [],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-11-26",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "publie",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-26",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "publie",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-26",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "publie",
-      "texte": "Would you rather: pets?",
-      "erreur": null
-    },
     {
       "jour": "2026-11-27",
       "creneau": "matin",
@@ -1574,7 +1557,7 @@
       "creneau": "midi",
       "gabarit": "emotion",
       "categorie": "emotion",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": null,
       "erreur": null
     },
@@ -1583,7 +1566,7 @@
       "creneau": "soir",
       "gabarit": "emotion",
       "categorie": "emotion",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": null,
       "erreur": null
     },
@@ -1610,7 +1593,7 @@
       "creneau": "midi",
       "gabarit": "emotion",
       "categorie": "emotion",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": null,
       "erreur": null
     },
@@ -1619,7 +1602,7 @@
       "creneau": "soir",
       "gabarit": "emotion",
       "categorie": "emotion",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": null,
       "erreur": null
     },
@@ -2059,8 +2042,8 @@
   "idees": [],
   "prochain_creneau": {
     "emotion": {
-      "jour": "2026-12-26",
-      "creneau": "soir"
+      "jour": "2026-12-27",
+      "creneau": "midi"
     },
     "connais-tu": null,
     "tu-preferes": null,
@@ -5076,30 +5059,66 @@
       "jour": "2026-12-19",
       "creneau": "matin",
       "theme": null
+    },
+    {
+      "variante_id": "6dbf97ce-ea50-43ca-af9a-ccc083cf7e6c",
+      "releve": "j7",
+      "vues": 193,
+      "portee": 172,
+      "likes": 0,
+      "commentaires": 0,
+      "partages": 4,
+      "enregistrements": 1,
+      "releve_le": "2026-12-27T03:23:12.744183+00:00",
+      "publie_le": "2026-12-19T11:00:14.841+00:00",
+      "categorie": "tu-preferes",
+      "format": "reel",
+      "gabarit": "tu-preferes",
+      "jour": "2026-12-19",
+      "creneau": "midi",
+      "theme": null
+    },
+    {
+      "variante_id": "ad83b409-0b19-448d-a11b-4ba34f461724",
+      "releve": "j7",
+      "vues": 160,
+      "portee": 147,
+      "likes": 1,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 0,
+      "releve_le": "2026-12-27T03:23:13.725375+00:00",
+      "publie_le": "2026-12-19T15:10:16.758+00:00",
+      "categorie": "baton",
+      "format": "reel",
+      "gabarit": "baton",
+      "jour": "2026-12-19",
+      "creneau": "soir",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
     {
-      "categorie": "tu-preferes",
-      "posts": 49,
-      "vues_mediane": 1554,
-      "vues_moyenne": 7070,
-      "vues_max": 107713,
-      "partages": 11610,
-      "enregistrements": 4374,
-      "likes": 4483,
-      "commentaires": 8
-    },
-    {
       "categorie": "baton",
-      "posts": 16,
-      "vues_mediane": 1314,
-      "vues_moyenne": 1048,
+      "posts": 17,
+      "vues_mediane": 1302,
+      "vues_moyenne": 995,
       "vues_max": 1647,
       "partages": 40,
       "enregistrements": 21,
-      "likes": 220,
+      "likes": 221,
       "commentaires": 0
+    },
+    {
+      "categorie": "tu-preferes",
+      "posts": 50,
+      "vues_mediane": 1178,
+      "vues_moyenne": 6933,
+      "vues_max": 107713,
+      "partages": 11614,
+      "enregistrements": 4375,
+      "likes": 4483,
+      "commentaires": 8
     },
     {
       "categorie": "coquin",
