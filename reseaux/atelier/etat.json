@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-27T03:23:17.163Z",
+  "genere_le": "2026-12-27T10:24:35.624Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
@@ -2043,7 +2043,7 @@
   "prochain_creneau": {
     "emotion": {
       "jour": "2026-12-27",
-      "creneau": "midi"
+      "creneau": "soir"
     },
     "connais-tu": null,
     "tu-preferes": null,
@@ -5095,6 +5095,42 @@
       "jour": "2026-12-19",
       "creneau": "soir",
       "theme": null
+    },
+    {
+      "variante_id": "72478ef9-2818-4f9f-b13f-af525800a08c",
+      "releve": "j7",
+      "vues": 338,
+      "portee": 300,
+      "likes": 3,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 0,
+      "releve_le": "2026-12-27T10:24:28.5896+00:00",
+      "publie_le": "2026-12-20T05:50:14.181+00:00",
+      "categorie": "choisirait",
+      "format": "reel",
+      "gabarit": "choisirait",
+      "jour": "2026-12-20",
+      "creneau": "matin",
+      "theme": null
+    },
+    {
+      "variante_id": "3cfb1e70-c297-4d40-b6d3-acda33981ef1",
+      "releve": "j7",
+      "vues": 164,
+      "portee": 152,
+      "likes": 1,
+      "commentaires": 0,
+      "partages": 1,
+      "enregistrements": 0,
+      "releve_le": "2026-12-27T10:24:30.070731+00:00",
+      "publie_le": "2026-12-20T10:20:26.086+00:00",
+      "categorie": "choisirait",
+      "format": "reel",
+      "gabarit": "choisirait",
+      "jour": "2026-12-20",
+      "creneau": "midi",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
@@ -5177,13 +5213,13 @@
     },
     {
       "categorie": "choisirait",
-      "posts": 49,
+      "posts": 51,
       "vues_mediane": 193,
-      "vues_moyenne": 359,
+      "vues_moyenne": 355,
       "vues_max": 2580,
-      "partages": 263,
+      "partages": 264,
       "enregistrements": 52,
-      "likes": 120,
+      "likes": 124,
       "commentaires": 0
     },
     {
