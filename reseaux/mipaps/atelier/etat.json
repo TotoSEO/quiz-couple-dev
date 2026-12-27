@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-26T09:56:01.538Z",
+  "genere_le": "2026-12-27T03:23:20.277Z",
   "langue": "fr",
   "compte": {
     "nom": "mipaps_stories",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-26",
+  "aujourdhui": "2026-12-27",
   "melange": {
     "midi": {
       "1": null,
@@ -28,7 +28,7 @@
     },
     "matin": "mipaps-anime"
   },
-  "reserve_jours": 96,
+  "reserve_jours": 95,
   "a_remplir": [
     {
       "jour": "2027-04-01",
@@ -59,39 +59,17 @@
       "jour": "2027-04-05",
       "creneau": "matin",
       "categorie": "mipaps-anime"
+    },
+    {
+      "jour": "2027-04-06",
+      "creneau": "matin",
+      "categorie": "mipaps-anime"
     }
   ],
   "a_corriger": [],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-11-26",
-      "creneau": "matin",
-      "gabarit": "mipaps-reel",
-      "categorie": "mipaps-anime",
-      "statut": "publie",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-26",
-      "creneau": "midi",
-      "gabarit": "mipaps-post",
-      "categorie": "mipaps-post",
-      "statut": "echec",
-      "texte": "j'aime bien quand tu fais ta tête de concentré et que tu sais pas que je te regarde.",
-      "erreur": "créneau fermé par la grille (huit reels par semaine depuis le 26 octobre 2026) : rien n'y part"
-    },
-    {
-      "jour": "2026-11-26",
-      "creneau": "soir",
-      "gabarit": "mipaps-statique",
-      "categorie": "mipaps-statique",
-      "statut": "echec",
-      "texte": "la meilleure partie de ma journée, c'est quand tu rentres",
-      "erreur": "créneau fermé par la grille (huit reels par semaine depuis le 26 octobre 2026) : rien n'y part"
-    },
     {
       "jour": "2026-11-27",
       "creneau": "matin",
@@ -628,7 +606,7 @@
       "creneau": "soir",
       "gabarit": "mipaps-reel",
       "categorie": "mipaps-anime",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": null,
       "erreur": null
     },
@@ -1626,7 +1604,7 @@
   "idees": [],
   "prochain_creneau": {
     "mipaps-anime": {
-      "jour": "2026-12-27",
+      "jour": "2026-12-28",
       "creneau": "matin"
     },
     "mipaps-statique": null,
@@ -3559,18 +3537,36 @@
       "jour": "2026-12-19",
       "creneau": "matin",
       "theme": null
+    },
+    {
+      "variante_id": "53a2d311-4795-4044-9b3e-9e9bd17f9025",
+      "releve": "j7",
+      "vues": 356,
+      "portee": 294,
+      "likes": 2,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 0,
+      "releve_le": "2026-12-27T03:23:15.5979+00:00",
+      "publie_le": "2026-12-19T15:10:16.758+00:00",
+      "categorie": "mipaps-anime",
+      "format": "reel",
+      "gabarit": "mipaps-reel",
+      "jour": "2026-12-19",
+      "creneau": "soir",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
     {
       "categorie": "mipaps-anime",
-      "posts": 77,
-      "vues_mediane": 537,
-      "vues_moyenne": 866,
+      "posts": 78,
+      "vues_mediane": 529,
+      "vues_moyenne": 859,
       "vues_max": 3437,
       "partages": 258,
       "enregistrements": 92,
-      "likes": 2073,
+      "likes": 2075,
       "commentaires": 0
     },
     {
