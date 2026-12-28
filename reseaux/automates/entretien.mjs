@@ -43,8 +43,11 @@ export async function parLots(ids, lire, taille = LOT_IDS) {
 // par semaine qu'il marche encore, et on alerte dès qu'il ne répond plus,
 // pour que Thomas reconnecte le compte dans l'admin avant le prochain post.
 export async function verifierJetons(base, { maintenant = new Date(), verifier = verifierJeton } = {}) {
-  const comptes = await base.select('social_comptes', 'select=id,langue,ig_user_id,jeton_expire_le');
+  const comptes = await base.select('social_comptes', 'select=id,langue,ig_user_id,jeton_expire_le,actif');
   for (const c of comptes) {
+    // un compte en pause (Quiz Couple depuis le 28 décembre 2026) ne publie
+    // rien : son jeton peut expirer sans alerte
+    if (c.actif === false) continue;
     const [j] = await base.select('social_jetons', `select=jeton,obtenu_le,renouvele_le&compte_id=eq.${c.id}`);
     if (!j || !c.ig_user_id) continue;
     const reste = c.jeton_expire_le ? Math.floor((new Date(c.jeton_expire_le) - maintenant) / JOUR) : null;

@@ -1,5 +1,10 @@
 # Les reels émotionnels de Quiz Couple
 
+**Arrêtés le 28 décembre 2026** (Thomas : « Les publi insta ne marchent pas laisse tomber ») : la grille est fermée et le compte en
+pause (`supabase/migrations/20261228090000_arret_instagram_quiz_couple.sql`). Tout ce qui suit reste en place pour une reprise : une
+migration qui rouvre la grille et remet `actif` à vrai, `MELANGE_DEFAUT`, un jeton Meta renouvelé dans l'admin (celui d'avant expire le
+7 janvier 2027), et de nouvelles dates dans `atelier/publication.mjs` (`outils/posts.mjs` réécrit les posts).
+
 Le compte Instagram anglais ne publie plus que ça depuis le 22 décembre 2026, deux reels par jour, vers 13 h et vers 21 h 30 (heure
 de Paris). La première version (60 vidéos en 3D, une voix qui chuchote) a été refusée par Thomas le 22 décembre 2026 au soir et
 annulée avant d'être publiée ; elle est dans l'historique de git.

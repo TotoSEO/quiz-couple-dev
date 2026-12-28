@@ -9,7 +9,7 @@ import path from 'node:path';
 import { BaseMemoire } from './memoire.mjs';
 import { controlerEmotion, DOSSIER, rendreEmotion, versionVideo, volumeSon } from '../lib/emotion.mjs';
 import { controlerPost } from '../lib/controle.mjs';
-import { categorieAttendue, MELANGE_DEFAUT } from '../lib/calendrier.mjs';
+import { categorieAttendue } from '../lib/calendrier.mjs';
 import { HEURES_IMPOSEES } from '../../emotion/atelier/publication.mjs';
 import { publier } from '../publication.mjs';
 import { synchroniser } from '../synchro.mjs';
@@ -165,7 +165,7 @@ test('les posts du dépôt : contrôlés, sur un créneau ouvert, à l’heure d
     const p = JSON.parse(fs.readFileSync(path.join(dossier, f), 'utf8'));
     assert.equal(f, `${p.jour}-${p.creneau}.json`);
     assert.deepEqual(controlerPost(p), [], f);
-    assert.equal(categorieAttendue(MELANGE_DEFAUT, p.jour, p.creneau), 'emotion', f);
+    assert.equal(categorieAttendue(GRILLE, p.jour, p.creneau), 'emotion', f);
     assert.ok(p.publier_a.startsWith(p.jour), f);
     const h = Number(p.publier_a.slice(11, 13));
     // une heure voulue par Thomas passe devant celle du créneau
