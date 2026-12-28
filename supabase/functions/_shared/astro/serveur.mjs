@@ -8,14 +8,16 @@
 // navigateur, la base n'en garde que l'empreinte. Le rapport se calcule à
 // chaque lecture (ciel.mjs, le même calcul que la page) et ne sort qu'une fois
 // la commande payée. Prix : PRIX_CENTIMES, ou celui d'une région
-// (PRIX_REGIONS, l'Amérique latine comme le point sur ma relation).
+// (PRIX_REGIONS, l'Amérique latine comme le point sur ma relation : 3,90 €
+// depuis le 28 décembre 2026, 1,99 € avant). La page l'affiche aussi
+// (prixRegions de theme-astral.ejs) : on change les deux.
 import { cielDuCouple, dateValide, heureValide, fuseauValide } from './ciel.mjs';
 import { assembler } from './rapport.mjs';
 import { creerPaiement, emailPropre, UUID } from './paiement.mjs';
 import { LANGUES, SITE, CHEMINS, empreinte, nouveauJeton, creerEnvoiLien } from './lien.mjs';
 
 export const PRIX_CENTIMES = 490;
-export const PRIX_REGIONS = { latam: 199 };
+export const PRIX_REGIONS = { latam: 390 };
 // Les entrées de la page (js/astro-carte.js) : la carte sous le test des
 // signes (test), sous la date de naissance (date) et les signes chinois
 // (chinois), en bas des articles d'astrologie (article). La carte du test se

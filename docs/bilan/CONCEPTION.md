@@ -3496,3 +3496,24 @@ par langue, route `bilanCelib`), en tête des tests célibataires du menu.
 Visites de la page, part qui commence, part qui finit, part de ceux qui finissent
 et paient, par entrée (onglet Bilan célibataire). Repère : le point sur ma
 relation, au même prix.
+
+## 28 décembre 2026 : plus aucun produit à 1,99 €
+
+Thomas, devant une vente du thème astral à 1,99 € : « C'est bcp trop peu je
+paye 50 centimes de frais Stripe pour ça, c'est des micro dépenses [...] monte
+le prix ».
+
+- **Ce qu'était 1,99 €** : le prix de l'Amérique latine des trois produits à
+  4,90 € (le point sur ma relation, le bilan célibataire, le thème astral).
+- **Ce qu'il avait donné** : deux ventes, toutes les deux du thème astral. Le
+  point, vu 97 fois à ce prix sur l'écran « prêt », n'en a fait aucune. Au même
+  endroit, l'évaluation à deux à 3,98 € en a fait douze pour 632 offres vues :
+  un prix plus bas n'a pas fait vendre plus.
+- **Le nouveau prix : 3,90 €** pour les trois (`PRIX_POINT_REGIONS`,
+  `PRIX_CELIB_REGIONS`, `PRIX_REGIONS` de `_shared/astro/serveur.mjs` et
+  `prixRegions` de theme-astral.ejs, qu'un test compare). L'évaluation à deux
+  reste à 3,98 € là-bas (1,99 € chacun), et rien ne change ailleurs.
+- L'affichage du thème astral est parti en ligne avant le montant demandé par
+  la fonction, pour que personne ne paie plus que le prix lu.
+- **À regarder** : les ventes au prix latino-américain dans les onglets Thème
+  astral et Évaluation, au bilan du 15 janvier 2027.

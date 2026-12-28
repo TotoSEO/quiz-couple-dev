@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { creerServeur, PRIX_CENTIMES, ETAPES, SOURCES } from '../serveur.mjs';
+import { readFileSync } from 'node:fs';
+import { creerServeur, PRIX_CENTIMES, PRIX_REGIONS, ETAPES, SOURCES } from '../serveur.mjs';
 import { creerStockageMemoire } from '../stockage-rest.mjs';
 import { creerPaiement } from '../paiement.mjs';
 import { creerEnvoiLien } from '../lien.mjs';
@@ -79,7 +80,10 @@ test("le prix de l'Amérique latine", async () => {
   const { serveur, sessions } = monter();
   const { id, jeton } = (await serveur.traiter({ action: 'creer', personnes, zone: 'latam' })).json;
   await serveur.traiter({ action: 'payer', id, jeton, majeur: true, renonciation: true, zone: 'latam' });
-  assert.equal([...sessions.values()][0].params.line_items[0].price_data.unit_amount, 199);
+  assert.equal([...sessions.values()][0].params.line_items[0].price_data.unit_amount, 390);
+  // La page affiche le montant que le serveur demande.
+  const page = readFileSync(new URL('../../../../../static-site/templates/pages/theme-astral.ejs', import.meta.url), 'utf8');
+  assert.match(page, new RegExp('prixRegions: \\{ latam: ' + PRIX_REGIONS.latam + ' \\}'));
 });
 
 test('le webhook : session payée, puis remboursement', async () => {

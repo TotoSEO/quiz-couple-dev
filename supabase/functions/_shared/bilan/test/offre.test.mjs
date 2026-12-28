@@ -112,11 +112,11 @@ test('les règles de l\'offre et ses prix', () => {
   assert.equal(C.OFFRE_MAIL_APRES_H, 6);
   assert.ok(C.OFFRE_JUSQUA_H > C.OFFRE_MAIL_APRES_H);
   // Les prix annoncés à Thomas le 4 décembre 2026, arrondis au centime
-  // inférieur : 5,92 € (2,96 € chacun), 3,67 €, 2,98 € (1,49 € chacun), 1,49 €.
+  // inférieur : 5,92 € (2,96 € chacun), 3,67 €, 2,98 € (1,49 € chacun), 2,92 €.
   assert.equal(C.prixOffre(C.PRIX_CENTIMES), 592);
   assert.equal(C.prixOffre(C.PRIX_POINT_CENTIMES), 367);
   assert.equal(C.prixOffre(C.PRIX_REGIONS.latam), 298);
-  assert.equal(C.prixOffre(C.prixPoint('latam')), 149);
+  assert.equal(C.prixOffre(C.prixPoint('latam')), 292);
   assert.equal(C.prixOffre(C.PRIX_CENTIMES) % 2, 0, 'pair : les deux moitiés font le total');
   assert.equal(C.prixOffre(C.PRIX_REGIONS.latam) % 2, 0, 'pair aussi en Amérique latine');
   // Jamais moins que la réduction annoncée.
@@ -345,7 +345,7 @@ test('l\'offre : une adresse refusée ferme l\'offre, une panne la laisse repart
   assert.equal(stockage.lignes.get(plein.id).offre_le, null, 'retenue, pas fermée');
 });
 
-test('l\'offre du point : 3,67 € au lieu de 4,90 €, 1,49 € en Amérique latine, et jamais quand les réponses parlent de peur', async () => {
+test('l\'offre du point : 3,67 € au lieu de 4,90 €, 2,92 € en Amérique latine, et jamais quand les réponses parlent de peur', async () => {
   const m = monter();
   const { appel, stockage, courriel, stripe, relancer, avancer } = m;
   const creer = async (prenom) => (await appel({ action: 'creer', lang: 'en', mode: 'solo', formule: 'point', moi: { prenom, genre: 'f' }, autre: { prenom: 'Sam', genre: 'h' }, consentement: true, majeur: true })).json;
@@ -374,7 +374,7 @@ test('l\'offre du point : 3,67 € au lieu de 4,90 €, 1,49 € en Amérique la
   const e = (await appel({ action: 'resultat', ...P })).json;
   assert.equal(e.prix, 367);
   assert.equal(e.offre.avant, 490);
-  assert.equal((await appel({ action: 'etat', ...P, zone: 'latam' })).json.prix, 149);
+  assert.equal((await appel({ action: 'etat', ...P, zone: 'latam' })).json.prix, 292);
   // Le point qui parle de peur : pas d'offre non plus en revenant sur la page.
   const eq = (await appel({ action: 'resultat', ...Q })).json;
   assert.equal(eq.offre, null);
@@ -767,7 +767,7 @@ test('l\'offre au retour du point : 3,67 €, comptée « point », jamais quand
   const e = (await appel({ action: 'resultat', ...sain })).json;
   assert.equal(e.prix, 367);
   assert.equal(e.offre.avant, 490);
-  assert.equal((await appel({ action: 'resultat', ...sain, zone: 'latam' })).json.prix, 149);
+  assert.equal((await appel({ action: 'resultat', ...sain, zone: 'latam' })).json.prix, 292);
   assert.deepEqual(stockage.compteurs.filter((x) => x.evenement === 'offre_ouverte').map((x) => x.cle), ['point']);
   const ep = (await appel({ action: 'resultat', ...peur })).json;
   assert.equal(ep.offre, null);
