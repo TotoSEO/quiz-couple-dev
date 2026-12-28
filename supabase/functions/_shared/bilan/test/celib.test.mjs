@@ -112,7 +112,7 @@ test('la vente de bout en bout : 4,90 €, aucun contenu avant, le rapport aprè
   assert.equal(avant.statut, 402);
   assert.deepEqual(avant.json.apercu, C.apercuCelib(rep));
   assert.equal(avant.json.a.reponses, undefined);
-  assert.equal((await appel({ action: 'resultat', ...cle, zone: 'latam' })).json.prix, 199);
+  assert.equal((await appel({ action: 'resultat', ...cle, zone: 'latam' })).json.prix, 390);
   const p = await appel({ action: 'payer', ...cle, renonciation: true, lang: 'fr' });
   assert.equal(p.json.total, 490);
   const s = [...sessions.values()][0];

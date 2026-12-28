@@ -51,7 +51,7 @@ test('50 questions, des identifiants uniques qui ne croisent pas ceux à deux', 
 
 test('le prix du point et celui de l\'Amérique latine', () => {
   assert.equal(C.prixPoint(''), 490);
-  assert.equal(C.prixPoint('latam'), 199);
+  assert.equal(C.prixPoint('latam'), 390);
   assert.equal(C.prixPoint('autre'), 490);
   assert.equal(C.formuleValide('point'), 'point');
   assert.equal(C.formuleValide('duo'), null);

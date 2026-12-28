@@ -1,7 +1,7 @@
 // « Le point sur ma relation » de bout en bout dans la fonction `bilan`, avec
 // une base en mémoire, un faux Stripe et une fausse boîte aux lettres :
 // création, réponses en plusieurs fois, compteurs, adresse à la fin, aperçu
-// gratuit sans contenu, paiement à 4,90 € sans réduction (1,99 € en
+// gratuit sans contenu, paiement à 4,90 € sans réduction (3,90 € en
 // Amérique latine), rapport, e-mails du rapport et du rappel, carte des
 // célibataires.
 // Lancer : node --test supabase/functions/_shared/bilan/test/*.test.mjs
@@ -85,7 +85,7 @@ test('créer un point : formule seulement en solo, et sans situation', async () 
   assert.equal(stockage.lignes.get(ancien.json.id).formule, undefined);
 });
 
-test('le prix du point : 4,90 €, sans réduction, 1,99 € en Amérique latine', async () => {
+test('le prix du point : 4,90 €, sans réduction, 3,90 € en Amérique latine', async () => {
   const { appel } = monter();
   const c = await creerPoint(appel);
   const A = { id: c.id, jeton: c.jeton };
@@ -94,7 +94,7 @@ test('le prix du point : 4,90 €, sans réduction, 1,99 € en Amérique latine
   assert.equal(e.prixBase, 490);
   assert.equal(e.promo, null, 'jamais de réduction sur le point');
   const latam = (await appel({ action: 'etat', ...A, zone: 'latam' })).json;
-  assert.equal(latam.prix, 199);
+  assert.equal(latam.prix, 390);
   assert.equal(latam.region, 'latam');
 });
 
@@ -194,10 +194,10 @@ test('au prix de l\'Amérique latine', async () => {
   await appel({ action: 'email', ...A, email: 'c@exemple.fr' });
   await appel({ action: 'repondre', ...A, reponses: cinquante(), fini: true });
   const p = await appel({ action: 'payer', ...A, renonciation: true, zone: 'latam' });
-  assert.equal(p.json.total, 199);
+  assert.equal(p.json.total, 390);
   assert.equal(p.json.region, 'latam');
   const s = [...stripe.sessions.values()].pop();
-  assert.equal(s.params.line_items[0].price_data.unit_amount, 199);
+  assert.equal(s.params.line_items[0].price_data.unit_amount, 390);
   assert.equal(s.metadata.zone, 'latam');
 });
 

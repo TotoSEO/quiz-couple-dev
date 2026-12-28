@@ -102,7 +102,7 @@ export const OFFRE_PAUSE_APRES_PROMO_J = 30;
 // Le prix de l'offre, en centimes, arrondi au centime inférieur (jamais moins
 // que la réduction annoncée), depuis le prix qu'on paierait sans elle :
 // 7,90 € → 5,92 € (2,96 € chacun), 4,90 € → 3,67 €, 3,98 € → 2,98 € (1,49 €
-// chacun), 1,99 € → 1,49 €. La page de paiement est créée à ce montant
+// chacun), 3,90 € → 2,92 €. La page de paiement est créée à ce montant
 // (unit_amount), sans coupon : Stripe n'arrondit rien.
 export function prixOffre(centimes, pourcent = OFFRE_POURCENT) {
   return Math.floor(centimes * (100 - pourcent) / 100);
@@ -1336,9 +1336,11 @@ export function formuleValide(f) { return FORMULES.includes(f) ? f : null; }
 // Le prix du point, en centimes : 4,90 €, sans réduction ni prix barré (ce
 // prix n'a jamais été pratiqué ; un prix barré doit être le plus bas des
 // trente jours d'avant, L112-1-1 du Code de la consommation), et le prix
-// d'une région (zoneDuFuseau) en Amérique latine.
+// d'une région (zoneDuFuseau) en Amérique latine : 3,90 € depuis le
+// 28 décembre 2026 (1,99 € avant ; Thomas : « C'est bcp trop peu [...] monte
+// le prix », les frais fixes de Stripe prenant une grosse part de la vente).
 export const PRIX_POINT_CENTIMES = 490;
-export const PRIX_POINT_REGIONS = { latam: 199 };
+export const PRIX_POINT_REGIONS = { latam: 390 };
 export function prixPoint(zone) {
   return Object.prototype.hasOwnProperty.call(PRIX_POINT_REGIONS, zone) ? PRIX_POINT_REGIONS[zone] : PRIX_POINT_CENTIMES;
 }
@@ -1674,7 +1676,7 @@ export function apercuPoint(reponses) {
 // docs/bilan/RECHERCHE.md ; conception : docs/bilan/CONCEPTION.md.
 
 export const PRIX_CELIB_CENTIMES = 490;
-export const PRIX_CELIB_REGIONS = { latam: 199 };
+export const PRIX_CELIB_REGIONS = { latam: 390 };
 export function prixCelib(zone) {
   return Object.prototype.hasOwnProperty.call(PRIX_CELIB_REGIONS, zone) ? PRIX_CELIB_REGIONS[zone] : PRIX_CELIB_CENTIMES;
 }
