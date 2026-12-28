@@ -43,14 +43,14 @@ test('chaque sujet daté encore en vigueur tombe sur un créneau ouvert, de sa c
   }
 });
 
-test('la grille depuis le 22 décembre 2026 : deux reels « émotion » par jour, le midi et le soir', () => {
+test('la grille depuis le 28 décembre 2026 : plus aucune publication de Quiz Couple, tout est fermé', () => {
   const semaine = ['2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31', '2027-01-01', '2027-01-02', '2027-01-03'];
   for (const jour of semaine) {
-    assert.deepEqual(['matin', 'midi', 'soir'].map((c) => categorieAttendue(MELANGE_DEFAUT, jour, c)), [null, 'emotion', 'emotion'], jour);
-    assert.deepEqual(creneauxOuverts(MELANGE_DEFAUT, jour), ['midi', 'soir'], jour);
+    assert.deepEqual(['matin', 'midi', 'soir'].map((c) => categorieAttendue(MELANGE_DEFAUT, jour, c)), [null, null, null], jour);
+    assert.deepEqual(creneauxOuverts(MELANGE_DEFAUT, jour), [], jour);
   }
   // la même grille que la migration qui la pose en base
-  const sql = fs.readFileSync(path.join(ici, '..', '..', '..', 'supabase', 'migrations', '20261222230000_reels_emotion_rouverts.sql'), 'utf8');
+  const sql = fs.readFileSync(path.join(ici, '..', '..', '..', 'supabase', 'migrations', '20261228090000_arret_instagram_quiz_couple.sql'), 'utf8');
   assert.deepEqual(JSON.parse(sql.match(/set valeur = '(\{.*\})'::jsonb/)[1]), JSON.parse(JSON.stringify(MELANGE_DEFAUT)));
   // les animations des mascottes (16 octobre 2026) et les formats image (26 octobre 2026) ne partent plus
   assert.deepEqual(CATEGORIES_RETIREES, ['pov', 'coquin', 'statique', 'bd', 'carrousel', 'dix-mais', 'phrase']);

@@ -156,6 +156,16 @@ test('le jeton est vérifié une fois par semaine, et une alerte part s\'il ne r
   assert.ok(b.tables.social_journal.some((j) => j.niveau === 'erreur' && /reconnecter/.test(j.message)));
 });
 
+test('un compte en pause ne reçoit ni vérification ni alerte de jeton', async () => {
+  const b = new BaseMemoire({
+    social_comptes: [{ id: 'c', langue: 'en', ig_user_id: '178', actif: false, jeton_expire_le: new Date(T0.getTime() + 3 * 86400000).toISOString() }],
+    social_jetons: [{ compte_id: 'c', jeton: 'J', obtenu_le: '2026-10-01T00:00:00Z' }],
+    social_journal: [],
+  });
+  await verifierJetons(b, { maintenant: T0, verifier: async () => { throw new Error('ne doit pas être appelé'); } });
+  assert.equal(b.tables.social_journal.length, 0);
+});
+
 test('le ménage libère un post rendu mais jamais parti', async () => {
   const b = new BaseMemoire({
     social_variantes: [{ id: 'v', statut: 'rendu', publier_a: '2026-10-10T11:00:00Z', fichiers: { reel: 'c/reel.mp4', couverture: 'c/couverture.jpg' }, fichiers_supprimes_le: null }],

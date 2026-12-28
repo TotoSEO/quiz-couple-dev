@@ -28,7 +28,10 @@ const FERME = { 1: null, 2: null, 3: null, 4: null, 5: null, 6: null, 7: null };
 // (« tu vas devoir tout refaire ») : la grille a été fermée quelques heures
 // (migration 20261222200000), puis rouverte pour les nouveaux, de vraies
 // images avec sa voix et ses chansons (20261222230000).
-export const MELANGE_DEFAUT = { matin: { ...FERME }, midi: 'emotion', soir: 'emotion' };
+// Le 28 décembre 2026, Thomas arrête les publications de Quiz Couple (« Les
+// publi insta ne marchent pas laisse tomber ») : tout est fermé et le compte
+// en pause (migration 20261228090000). Les mipaps gardent leur grille à eux.
+export const MELANGE_DEFAUT = { matin: { ...FERME }, midi: { ...FERME }, soir: { ...FERME } };
 
 // Les catégories retirées de la grille : les animations des mascottes
 // (gabarit pov) le 16 octobre 2026 au soir, puis, le 26 octobre 2026, tout
