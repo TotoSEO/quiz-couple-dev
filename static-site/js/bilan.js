@@ -3675,7 +3675,7 @@
       var numeros = tr('paywall.numeros', []);
       secu = '<div class="bilan-pret-secu" role="note">' +
         (ap.securite === 'alerte' ? '<p class="bilan-pret-secu-titre">' + x('paywall.securiteTitre') + '</p>' : '') +
-        '<p>' + x(ap.securite === 'alerte' ? 'paywall.alerte' : 'paywall.vigilance') + '</p>' +
+        '<p>' + acc(tr(ap.securite === 'alerte' ? 'paywall.alerte' : 'paywall.vigilance', '')) + '</p>' +
         (Array.isArray(numeros) && numeros.length ? '<ul class="bilan-pret-numeros">' + numeros.map(function (n) { return '<li>' + esc(ins(n)) + '</li>'; }).join('') + '</ul>' : '') +
         '</div>';
     }
