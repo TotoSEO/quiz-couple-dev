@@ -3497,6 +3497,30 @@ Visites de la page, part qui commence, part qui finit, part de ceux qui finissen
 et paient, par entrée (onglet Bilan célibataire). Repère : le point sur ma
 relation, au même prix.
 
+## 28 décembre 2026 : le point sur ma relation, sept ventes en novembre, aucune en décembre
+
+Thomas : « En novembre, le bilan de couple seul a fait 7 ventes en quelques
+jours. Et depuis, plus rien. Qu'est-ce qui s'est passé ? » Relevé du 13 au
+30 novembre puis du 1er au 28 décembre 2026, sans la sonde :
+
+- écrans « rapport prêt » vus : 141, puis 185 ; bouton de paiement à l'écran :
+  128, puis 174 (le haut du parcours n'a pas bougé, 145 à 200 points
+  commencés et 40 à 56 finis par semaine) ;
+- case cochée : 12, puis 9 ; page Stripe ouverte : 9, puis 3 ; payé : 7, puis 0.
+
+Rien n'est en panne : aucune erreur de la fonction dans les journaux relus, les
+trois visiteurs de décembre sont repartis de Stripe sans essayer de carte
+(compta-paiements.yml), et le parcours rejoué sur le site publié va jusqu'à
+Stripe et au rapport. L'offre personnelle ne s'est jamais ouverte pour un
+point. L'évaluation à deux a fléchi en même temps (18 ventes pour 424 écrans,
+puis 16 pour 660). Quatre des sept acheteurs avaient une carte américaine.
+Sept ventes tiennent à neuf pages Stripe ouvertes : trop peu pour désigner une
+cause ; à relire le 15 janvier 2027.
+
+Au passage : l'alerte de sécurité de l'écran « prêt » affichait son accord
+brut (« {solo|sola|solo/a} ») en espagnol et en italien depuis le 4 novembre ;
+elle passe par `C.accorder` avec le genre de la personne.
+
 ## 28 décembre 2026 : plus aucun produit à 1,99 €
 
 Thomas, devant une vente du thème astral à 1,99 € : « C'est bcp trop peu je
