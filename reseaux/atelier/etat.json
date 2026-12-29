@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-29T03:25:34.110Z",
+  "genere_le": "2026-12-29T11:00:45.355Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
@@ -4401,6 +4401,24 @@
       "jour": "2026-12-21",
       "creneau": "soir",
       "theme": null
+    },
+    {
+      "variante_id": "7242b465-4065-45a4-9f7d-8b40ccffbce7",
+      "releve": "j7",
+      "vues": 149,
+      "portee": 133,
+      "likes": 0,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 0,
+      "releve_le": "2026-12-29T11:00:45.16585+00:00",
+      "publie_le": "2026-12-22T10:00:31.526+00:00",
+      "categorie": "emotion",
+      "format": "reel",
+      "gabarit": "emotion",
+      "jour": "2026-12-22",
+      "creneau": "midi",
+      "theme": "dark"
     }
   ],
   "statistiques_par_categorie": [
@@ -4501,6 +4519,17 @@
       "partages": 6,
       "enregistrements": 3,
       "likes": 6,
+      "commentaires": 0
+    },
+    {
+      "categorie": "emotion",
+      "posts": 1,
+      "vues_mediane": 149,
+      "vues_moyenne": 149,
+      "vues_max": 149,
+      "partages": 0,
+      "enregistrements": 0,
+      "likes": 0,
       "commentaires": 0
     },
     {
