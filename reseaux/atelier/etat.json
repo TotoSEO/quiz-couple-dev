@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-28T11:28:44.758Z",
+  "genere_le": "2026-12-29T03:25:34.110Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
     "actif": false
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-28",
+  "aujourdhui": "2026-12-29",
   "melange": {
     "midi": {
       "1": null,
@@ -42,33 +42,6 @@
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-11-28",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "publie",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-28",
-      "creneau": "midi",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "publie",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-28",
-      "creneau": "soir",
-      "gabarit": "baton",
-      "categorie": "baton",
-      "statut": "publie",
-      "texte": null,
-      "erreur": null
-    },
     {
       "jour": "2026-11-29",
       "creneau": "matin",
@@ -4410,6 +4383,24 @@
       "jour": "2026-12-21",
       "creneau": "midi",
       "theme": null
+    },
+    {
+      "variante_id": "c052cbdb-ffa7-4a04-b0ed-e6d94c26044e",
+      "releve": "j7",
+      "vues": 255,
+      "portee": 217,
+      "likes": 0,
+      "commentaires": 0,
+      "partages": 6,
+      "enregistrements": 1,
+      "releve_le": "2026-12-29T03:25:33.577697+00:00",
+      "publie_le": "2026-12-21T15:20:21.475+00:00",
+      "categorie": "tu-preferes",
+      "format": "reel",
+      "gabarit": "tu-preferes",
+      "jour": "2026-12-21",
+      "creneau": "soir",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
@@ -4437,12 +4428,12 @@
     },
     {
       "categorie": "tu-preferes",
-      "posts": 51,
-      "vues_mediane": 801,
-      "vues_moyenne": 6800,
+      "posts": 52,
+      "vues_mediane": 754,
+      "vues_moyenne": 6675,
       "vues_max": 107713,
-      "partages": 11619,
-      "enregistrements": 4376,
+      "partages": 11625,
+      "enregistrements": 4377,
       "likes": 4484,
       "commentaires": 8
     },
