@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-28T11:28:47.320Z",
+  "genere_le": "2026-12-29T03:25:37.841Z",
   "langue": "fr",
   "compte": {
     "nom": "mipaps_stories",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-28",
+  "aujourdhui": "2026-12-29",
   "melange": {
     "midi": {
       "1": null,
@@ -28,7 +28,7 @@
     },
     "matin": "mipaps-anime"
   },
-  "reserve_jours": 94,
+  "reserve_jours": 93,
   "a_remplir": [
     {
       "jour": "2027-04-01",
@@ -69,39 +69,17 @@
       "jour": "2027-04-07",
       "creneau": "matin",
       "categorie": "mipaps-anime"
+    },
+    {
+      "jour": "2027-04-08",
+      "creneau": "matin",
+      "categorie": "mipaps-anime"
     }
   ],
   "a_corriger": [],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-11-28",
-      "creneau": "matin",
-      "gabarit": "mipaps-reel",
-      "categorie": "mipaps-anime",
-      "statut": "publie",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-28",
-      "creneau": "midi",
-      "gabarit": "mipaps-post",
-      "categorie": "mipaps-post",
-      "statut": "echec",
-      "texte": "ce qui nous fait le plus nous disputer",
-      "erreur": "créneau fermé par la grille (huit reels par semaine depuis le 26 octobre 2026) : rien n'y part"
-    },
-    {
-      "jour": "2026-11-28",
-      "creneau": "soir",
-      "gabarit": "mipaps-reel",
-      "categorie": "mipaps-anime",
-      "statut": "publie",
-      "texte": null,
-      "erreur": null
-    },
     {
       "jour": "2026-11-29",
       "creneau": "matin",
@@ -1582,7 +1560,7 @@
   "idees": [],
   "prochain_creneau": {
     "mipaps-anime": {
-      "jour": "2026-12-29",
+      "jour": "2026-12-30",
       "creneau": "matin"
     },
     "mipaps-statique": null,
