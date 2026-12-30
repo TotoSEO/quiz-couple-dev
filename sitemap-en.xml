@@ -12,7 +12,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://quiz-couple.com/nl/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://quiz-couple.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -488,7 +488,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://quiz-couple.com/nl/hoe-lang-zijn-we-samen/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://quiz-couple.com/ja/tsukiatte-nannichi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/compteur-de-couple/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -502,7 +502,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://quiz-couple.com/nl/liefdesbonnen-printen/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://quiz-couple.com/ja/present-ken/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/bons-pour-amoureux-a-imprimer/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1398,7 +1398,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://quiz-couple.com/nl/themaquiz-voor-koppels/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://quiz-couple.com/ja/omoshiroi-shindan/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/quiz-speciaux-pour-couple/"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1553,6 +1553,20 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://quiz-couple.com/ja/christmas-shindan/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/quiz-quels-personnages-de-noel-etes-vous/"/>
     <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://quiz-couple.com/en/valentines-day-quiz-for-couples/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://quiz-couple.com/quiz-saint-valentin-couple/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quiz-couple.com/en/valentines-day-quiz-for-couples/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiz-couple.com/es/quiz-san-valentin-parejas/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quiz-couple.com/de/valentinstag-quiz-fuer-paare/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://quiz-couple.com/it/quiz-san-valentino-coppia/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://quiz-couple.com/nl/valentijn-quiz-voor-koppels/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://quiz-couple.com/ja/valentine-shindan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quiz-couple.com/quiz-saint-valentin-couple/"/>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
