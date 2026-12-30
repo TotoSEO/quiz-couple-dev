@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-29T11:00:45.355Z",
+  "genere_le": "2026-12-30T03:20:49.894Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
     "actif": false
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-29",
+  "aujourdhui": "2026-12-30",
   "melange": {
     "midi": {
       "1": null,
@@ -42,33 +42,6 @@
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-11-29",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "publie",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-29",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "publie",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-11-29",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "publie",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
     {
       "jour": "2026-11-30",
       "creneau": "matin",
@@ -4419,6 +4392,24 @@
       "jour": "2026-12-22",
       "creneau": "midi",
       "theme": "dark"
+    },
+    {
+      "variante_id": "1c48e9e4-da72-4241-843d-bf359a73191f",
+      "releve": "j7",
+      "vues": 261,
+      "portee": 238,
+      "likes": 1,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 0,
+      "releve_le": "2026-12-30T03:20:46.266022+00:00",
+      "publie_le": "2026-12-22T20:50:20.197+00:00",
+      "categorie": "emotion",
+      "format": "reel",
+      "gabarit": "emotion",
+      "jour": "2026-12-22",
+      "creneau": "soir",
+      "theme": "dark"
     }
   ],
   "statistiques_par_categorie": [
@@ -4500,6 +4491,17 @@
       "commentaires": 0
     },
     {
+      "categorie": "emotion",
+      "posts": 2,
+      "vues_mediane": 205,
+      "vues_moyenne": 205,
+      "vues_max": 261,
+      "partages": 0,
+      "enregistrements": 0,
+      "likes": 1,
+      "commentaires": 0
+    },
+    {
       "categorie": "choisirait",
       "posts": 53,
       "vues_mediane": 193,
@@ -4519,17 +4521,6 @@
       "partages": 6,
       "enregistrements": 3,
       "likes": 6,
-      "commentaires": 0
-    },
-    {
-      "categorie": "emotion",
-      "posts": 1,
-      "vues_mediane": 149,
-      "vues_moyenne": 149,
-      "vues_max": 149,
-      "partages": 0,
-      "enregistrements": 0,
-      "likes": 0,
       "commentaires": 0
     },
     {
