@@ -3062,6 +3062,7 @@ var QuizEngine = (function() {
     { type: 'quiz', key: 'ou-vivre', icon: '🗺️', route: 'quizOuVivre' },
     { type: 'quiz', key: 'mariage-nous', icon: '💍', route: 'quizMariageNous' },
     { type: 'quiz', key: 'me-connais', icon: '💌', route: 'quizMeConnais' },
+    { type: 'quiz', key: 'saint-valentin', icon: '💘', route: 'quizSaintValentin' },
     { type: 'quiz', key: 'porte-culotte', icon: '👖', route: 'quizPorteCulotte' },
     { type: 'quiz', key: 'couple-legende', icon: '🌹', route: 'quizCoupleLegende' },
     { type: 'quiz', key: 'enfants-nous', icon: '🧸', route: 'quizEnfantsNous' },
@@ -3260,6 +3261,7 @@ var QuizEngine = (function() {
     'mariage-nous':     ['testMariage', 'quizOuVivre', 'quizMaisonNous'],
     // Qui porte la culotte : qui pense a tout, qui aime le plus, puis un quiz leger
     'porte-culotte':    ['testChargeMentale', 'testQuiAime', 'quizTypeCouple'],
+    'saint-valentin':   ['testCompatibilite', 'quizMarrant', 'quizCoquin'],
     'me-connais':       ['quizKnowledge', 'jeuQuestionsRapides', 'jeuxParMessage'],
     'couple-legende': ['quizAnimauxNous', 'quizTypeCouple', 'quizPartenairesNous'],
     'enfants-nous': ['testVeuxEnfant', 'testParentalite', 'quizOuVivre'],
@@ -3318,7 +3320,7 @@ var QuizEngine = (function() {
     return bloc;
   }
 
-  function renderRelatedQuizzes(wrap, currentQuizKey, lang, score) {
+  function renderRelatedQuizzes(wrap, currentQuizKey, lang, score, profil) {
     // La suite mise en avant (24 décembre 2026) : une grande carte, la page
     // que les gens ouvrent le plus après ce résultat, puis deux autres en
     // lignes. related-tests.ejs la prépare dans <template id="qc-suite"> et
@@ -3326,7 +3328,7 @@ var QuizEngine = (function() {
     // livre, là où il a sa place, vient dessous. SUGGESTIONS_PAR_QUIZ n'est
     // plus que le repli d'une page sans ce bloc.
     var bloc = null;
-    try { bloc = window.QCSuite ? window.QCSuite(score) : null; } catch (e) { bloc = null; }
+    try { bloc = window.QCSuite ? window.QCSuite(score, profil) : null; } catch (e) { bloc = null; }
     var livre = score === -1 ? null : livreSelonResultat(score);
     if (bloc) wrap.appendChild(bloc);
     if (livre) wrap.appendChild(livre);
@@ -4021,7 +4023,7 @@ var QuizEngine = (function() {
     var score = typeof opts.score === 'number' ? opts.score
       : (opts.bilan && typeof opts.bilan.pct === 'number') ? opts.bilan.pct
       : (opts.share && typeof opts.share.pct === 'number') ? opts.share.pct : null;
-    renderRelatedQuizzes(suite, currentKey, currentLang, score);
+    renderRelatedQuizzes(suite, currentKey, currentLang, score, opts.profil);
 
     dispositionResultat(wrap, {
       resultat: resultat, actions: zoneActions(opts), avis: avis, suite: suite, bilan: opts.bilan || null
@@ -13390,6 +13392,142 @@ var QuizEngine = (function() {
   };
 
   // ═══════════════════════════════════════════════════════════
+  // LE QUIZ DE LA SAINT-VALENTIN (30 décembre 2026, Thomas : « un questionnaire
+  // de 10 questions très rapide [...] le but est ensuite de les rediriger vers
+  // les autres pages plus complètes »)
+  // On y répond ensemble, sans prénom ni réglage. Chaque réponse dit une façon
+  // d'aimer : a les romantiques, b ceux qui rient, c les coquins, d les
+  // tranquilles. Une réponse vaut un point, deux pour la soirée idéale (2) et
+  // la plus grande force du couple (9), qui départagent aussi les égalités. Le
+  // résultat est toujours une bonne nouvelle : le couple, son cocktail en
+  // quatre parts, une idée pour le 14 février, puis la page qui va avec
+  // (QCSuite(null, profil), _UNE de related-tests.ejs).
+  // ═══════════════════════════════════════════════════════════
+  var VALENTIN_COUPLES = [
+    { id: 'romantique', l: 'a', signe: '🌹', poses: ['amoureux', 'amoureux'] },
+    { id: 'drole', l: 'b', signe: '😂', poses: ['rire', 'joie'] },
+    { id: 'coquin', l: 'c', signe: '🔥', poses: ['amoureux', 'gene'] },
+    { id: 'tranquille', l: 'd', signe: '🛋️', poses: ['mignon', 'dort'] }
+  ];
+  var VALENTIN_DOUBLES = { 2: 2, 9: 2 };
+  function ValentinQuiz(config) {
+    this.container = config.container;
+    this.prefix = config.prefix || 'valentin';
+    this.lang = config.lang || 'fr';
+    this.questions = config.questions || [];
+    this.signes = config.signes || {};
+    this.phase = 'depart';
+    this.rang = 0;
+    this.choix = [];
+    nouvellePartie(this);
+    this.render();
+    var self = this, bouton = document.querySelector('[data-imprimer]');
+    if (bouton) bouton.addEventListener('click', function() { self.imprime(); });
+  }
+  ValentinQuiz.prototype.t = function(cle) { return tgd(this.prefix + '.' + cle, ''); };
+  ValentinQuiz.prototype.render = function() {
+    this.container.innerHTML = '';
+    if (this.phase === 'depart') this.renderDepart();
+    else if (this.phase === 'jeu') this.renderQuestion();
+    else this.renderResults();
+  };
+  ValentinQuiz.prototype.renderDepart = function() {
+    var self = this;
+    this.container.appendChild(ecranDepart({
+      icone: '💘', titre: this.t('titre'), poses: ['amoureux', 'mignon'],
+      meta: pastilleMeta(this.questions.length, null, null, this),
+      bouton: this.t('bouton') || tg('playerSetup.startTest', 'Commencer le test'),
+      onStart: function() { self.phase = 'jeu'; self.rang = 0; self.choix = []; nouvellePartie(self); self.render(); }
+    }).wrap);
+  };
+  ValentinQuiz.prototype.renderQuestion = function() {
+    var self = this, rang = this.rang, q = this.questions[rang], signes = this.signes[q.id];
+    ecranQuestion(this, {
+      rang: rang, total: this.questions.length, texte: this.t('q' + q.id), signes: ['💘', '🌹', '✨'], choisi: this.choix[rang],
+      options: reponsesMelangees(this, q).map(function(o) { return { id: o.id, texte: self.t('q' + q.id + o.id), signe: signes ? signes['abcd'.indexOf(o.id)] : '' }; }),
+      surReponse: function(id) {
+        self.choix[rang] = id;
+        questionSuivante(self, rang, self.questions.length,
+          function() { self.rang = rang + 1; self.render(); },
+          function() { self.phase = 'fin'; self.render(); });
+      },
+      surPrecedent: rang > 0 ? function() { self.rang = rang - 1; self.render(); } : null
+    });
+  };
+  // Les quatre couples, du plus au moins choisi, avec leur part du cocktail en
+  // pourcentage (les quatre parts font cent, au plus fort reste).
+  ValentinQuiz.prototype.classement = function() {
+    var self = this, total = 0, dit = {};
+    var l = VALENTIN_COUPLES.map(function(c, i) { return { couple: c, rang: i, pts: 0 }; });
+    this.questions.forEach(function(q, i) {
+      var p = VALENTIN_DOUBLES[q.id] || 1;
+      dit[q.id] = self.choix[i]; total += p;
+      l.forEach(function(x) { if (x.couple.l === self.choix[i]) x.pts += p; });
+    });
+    function departage(x) { return (dit[9] === x.couple.l ? 2 : 0) + (dit[2] === x.couple.l ? 1 : 0); }
+    l.sort(function(x, y) { return y.pts - x.pts || departage(y) - departage(x) || x.rang - y.rang; });
+    var reste = 100;
+    l.forEach(function(x) { var v = x.pts / total * 100; x.part = Math.floor(v); x.bout = v - x.part; reste -= x.part; });
+    l.slice().sort(function(x, y) { return y.bout - x.bout; }).slice(0, reste).forEach(function(x) { x.part += 1; });
+    return l;
+  };
+  ValentinQuiz.prototype.renderResults = function() {
+    var self = this, rangs = this.classement(), c = rangs[0].couple, lang = langueDuMoteur();
+    enregistreProfilResultat(this, c.id);
+    var wrap = el('div', 'quiz-engine quiz-result-card text-center sv-resultat');
+    var titre = this.t(c.id + '_t');
+    var coeurs = ['💗', '💜', '💗', c.signe, '💜', '💗'].map(function(s) { return '<span>' + s + '</span>'; }).join('');
+    wrap.appendChild(el('div', 'sv-scene sv-scene--' + c.id, '<span class="sv-coeurs" aria-hidden="true">' + coeurs + '</span>' +
+      '<span class="sv-masc sv-masc--g" aria-hidden="true">' + mascotteSvg('rose', c.poses[0], 88) + '</span>' +
+      '<span class="sv-signe" aria-hidden="true">' + c.signe + '</span>' +
+      '<span class="sv-masc sv-masc--d" aria-hidden="true">' + mascotteSvg('violet', c.poses[1], 94) + '</span>'));
+    wrap.appendChild(el('p', 'sv-sur', esc(this.t('sur'))));
+    wrap.appendChild(el('h2', 'sv-titre quiz-reveal-enter', esc(insecables(titre))));
+    wrap.appendChild(el('p', 'sv-texte', esc(insecables(this.t(c.id + '_d')))));
+    var parts = rangs.filter(function(x) { return x.part > 0; });
+    var cocktail = el('div', 'sv-cocktail');
+    cocktail.innerHTML = '<h3 class="sv-cocktail-titre">' + esc(insecables(this.t('cocktail'))) + '</h3>' +
+      '<div class="sv-verre" aria-hidden="true">' + parts.map(function(x) { return '<span class="sv-part sv-part--' + x.couple.id + '" style="flex-grow:' + x.part + '"></span>'; }).join('') + '</div>' +
+      '<ul class="sv-parts">' + parts.map(function(x) {
+        return '<li><span class="sv-puce sv-part--' + x.couple.id + '" aria-hidden="true"></span><strong>' + esc(pctTexte(lang, x.part)) + '</strong> ' + esc(self.t(x.couple.id + '_p')) + '</li>';
+      }).join('') + '</ul>';
+    // Le cocktail et l'idée de soirée passent sous « Et maintenant ? » : posés
+    // dans la carte, ils repoussaient la page conseillée à 900 px, plus d'un
+    // écran de téléphone, alors que cette page est faite pour y mener.
+    var bas = el('div', 'sv-bas');
+    bas.appendChild(cocktail);
+    bas.appendChild(el('div', 'sv-idee', '<strong>' + esc(insecables(this.t('idee'))) + '</strong><p>' + esc(insecables(this.t(c.id + '_a'))) + '</p>'));
+    renderActionButtons(wrap, {
+      profil: c.id,
+      share: { type: 'profil', verdict: titre },
+      restart: function() { self.phase = 'depart'; self.render(); }
+    });
+    var carte = wrap.querySelector('.qr-zone--resultat');
+    if (carte) carte.parentNode.insertBefore(bas, carte.nextSibling); else wrap.appendChild(bas);
+    this.container.appendChild(wrap);
+    smoothScroll(wrap, 'center');
+  };
+  // La version papier : une feuille A4, deux cases par réponse (une chacun),
+  // les réponses toujours dans le même ordre pour que la clé du bas se lise
+  // « une majorité de A ». Seule la feuille s'imprime (#sv-feuille, styles.css).
+  ValentinQuiz.prototype.imprime = function() {
+    var self = this, f = document.getElementById('sv-feuille') || document.body.appendChild(el('div'));
+    f.id = 'sv-feuille';
+    f.setAttribute('aria-hidden', 'true');
+    f.innerHTML = '<h1>' + esc(insecables(this.t('papierTitre'))) + '</h1><p class="sv-f-aide">' + esc(insecables(this.t('papierAide'))) + '</p>' +
+      '<p class="sv-f-noms"><span>1.</span><span>2.</span></p><div class="sv-f-questions">' +
+      this.questions.map(function(q, i) {
+        return '<div class="sv-f-q"><strong>' + (i + 1) + '. ' + esc(insecables(self.t('q' + q.id))) + '</strong>' + ['a', 'b', 'c', 'd'].map(function(l) {
+          return '<div class="sv-f-o"><i></i><i></i><b>' + l.toUpperCase() + '</b><span>' + esc(insecables(self.t('q' + q.id + l))) + '</span></div>';
+        }).join('') + '</div>';
+      }).join('') + '</div><div class="sv-f-cle"><p><strong>' + esc(insecables(this.t('papierCle'))) + '</strong></p>' +
+      VALENTIN_COUPLES.map(function(c) { return '<p><b>' + c.l.toUpperCase() + '</b> ' + c.signe + ' <b>' + esc(insecables(self.t(c.id + '_t'))) + '.</b> ' + esc(insecables(self.t(c.id + '_a'))) + '</p>'; }).join('') +
+      '</div><p class="sv-f-site">quiz-couple.com</p>';
+    try { if (window.gtag) window.gtag('event', 'valentin_imprime'); } catch (e) {}
+    window.print();
+  };
+
+  // ═══════════════════════════════════════════════════════════
   // ME CONNAIS-TU VRAIMENT ? (25 décembre 2026) : le quiz à envoyer par lien.
   // On répond à dix questions sur soi, on reçoit un lien, l'autre devine sur son
   // téléphone, voit son score et peut renvoyer ses réponses, ou créer le sien.
@@ -15853,6 +15991,7 @@ var QuizEngine = (function() {
     PhrasesGame: PhrasesGame,
     PreferesGame: PreferesGame,
     DefiGame: DefiGame,
+    ValentinQuiz: ValentinQuiz,
     DixMaisGame: DixMaisGame,
     EchelleQuiz: EchelleQuiz,
     QuiAimeQuiz: QuiAimeQuiz,

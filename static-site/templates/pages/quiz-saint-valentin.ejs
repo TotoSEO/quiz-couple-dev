@@ -1,0 +1,18 @@
+<%
+  // Le quiz de la Saint-Valentin (30 décembre 2026) : dix questions, quatre
+  // couples possibles, puis la page qui va avec (ValentinQuiz, préfixe valentin).
+  // L'adresse n'a pas d'année : {{annee}}, {{jour}}, {{date}} et {{accroche}}
+  // des textes prennent la prochaine Saint-Valentin à chaque construction.
+  var quizType = 'saint-valentin'; var ns = 'quiz-saint-valentin'; var totalQ = 10; var sectionCount = 4;
+  const fete = saintValentin();
+  const dit = function (s) { return s.replace(/\{\{(annee|jour|date)\}\}/g, function (_, k) { return fete[k]; }); };
+  const accrocheFete = dit(t(ns + ':saison.' + fete.moment, ''));
+  const remplir = function (v) {
+    if (typeof v === 'string') return v.indexOf('{{') < 0 ? v : dit(v.replace('{{accroche}}', accrocheFete));
+    if (Array.isArray(v)) return v.map(remplir);
+    if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(function (e) { return [e[0], remplir(e[1])]; }));
+    return v;
+  };
+  const tFete = function (cle, defaut) { return remplir(t(cle, defaut)); };
+%>
+<%- include('quiz-generic', { quizType, ns, totalQ, sectionCount, t: tFete, lang, routeKey, getLocalizedUrl, canonical, JSON }) %>

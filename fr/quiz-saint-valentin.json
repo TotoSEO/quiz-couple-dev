@@ -1,0 +1,92 @@
+{
+  "hero": {
+    "badge": "Quiz de couple",
+    "title": "Quiz Saint-Valentin : quel couple êtes-vous ?",
+    "titleHighlight": "Saint-Valentin",
+    "description": "<strong>{{accroche}}</strong> C'est le bon moment pour tester votre relation, et ça commence par ce petit quiz. Vous répondez ensemble à 10 questions et vous découvrez quel couple vous êtes ce soir-là. Ça prend une minute.",
+    "intro1": "On vous demande par exemple si l'un de vous a déjà oublié la Saint-Valentin, ou ce que le serveur pense de vous au restaurant. Il n'y a pas de mauvaise réponse et le résultat est toujours une bonne nouvelle.",
+    "intro2": "À la fin, vous avez une idée pour votre soirée et le quiz qui vous ressemble le plus pour continuer. Certains ont surtout envie de rire. D'autres veulent savoir s'ils sont faits l'un pour l'autre. Et d'autres encore ont déjà éteint la lumière..."
+  },
+  "saison": {
+    "bientot": "Ça y est, la Saint-Valentin {{annee}} arrive !",
+    "la": "Ça y est, la Saint-Valentin {{annee}} est là !",
+    "hors": "La prochaine Saint-Valentin tombe le {{date}}, mais rien n'oblige à l'attendre."
+  },
+  "section1": {
+    "title": "Quel quiz faire à deux pour la Saint-Valentin ?",
+    "intro": "Tout dépend de votre humeur ce soir-là. Voici six idées à ouvrir à deux. Elles sont gratuites et un seul téléphone suffit.",
+    "choix": [
+      {
+        "route": "quizMarrant",
+        "pour": "Pour rire",
+        "texte": "Des questions à se poser à voix haute, parfaites entre le plat et le dessert."
+      },
+      {
+        "route": "testCompatibilite",
+        "pour": "Pour savoir si vous êtes faits l'un pour l'autre",
+        "texte": "20 questions sur vos valeurs, vos projets et votre quotidien, avec un pourcentage à la fin."
+      },
+      {
+        "route": "quizCoquin",
+        "pour": "Pour pimenter la soirée",
+        "texte": "L'un devine ce que l'autre va répondre, sur des sujets dont on parle rarement à table."
+      },
+      {
+        "route": "quizKnowledge",
+        "pour": "Pour voir qui connaît le mieux l'autre",
+        "texte": "On croit tout savoir de sa moitié. Et puis arrive la troisième question..."
+      },
+      {
+        "route": "testCouple",
+        "pour": "Pour faire le point",
+        "texte": "20 questions et une note sur 100 pour votre couple, avec ce qui marche le mieux chez vous."
+      },
+      {
+        "route": "bonsAmour",
+        "pour": "Pour offrir quelque chose",
+        "texte": "Un massage, une grasse matinée, un petit-déjeuner au lit : 28 bons à imprimer ou à envoyer."
+      }
+    ]
+  },
+  "section2": {
+    "title": "Qu'est-ce que la Saint-Valentin ?",
+    "intro": "C'est la fête des amoureux, et elle a lieu tous les ans le 14 février. On s'offre des fleurs, une carte ou un bon dîner. C'est surtout une occasion de se dire qu'on s'aime. En {{annee}}, elle tombe un {{jour}}.",
+    "p1": "Le nom vient d'un saint, ou plutôt de plusieurs. Au moins deux martyrs des premiers siècles s'appelaient Valentin et sont fêtés ce jour-là, mais on ne sait presque rien de leur vie. L'histoire du prêtre qui mariait les soldats en secret est très jolie. Les historiens n'ont pourtant jamais trouvé la loi qui aurait interdit ces mariages.",
+    "p2": "L'amour est arrivé bien plus tard. Vers 1380, le poète anglais Geoffrey Chaucer raconte que les oiseaux choisissent leur moitié le jour de la Saint-Valentin. L'idée a plu et les gens ont fait pareil. En 1835, la poste britannique transportait déjà 60 000 cartes d'amour !",
+    "p3": "Chaque pays a gardé sa façon de faire. Au Japon, ce sont les femmes qui offrent du chocolat le 14 février. Les hommes répondent un mois plus tard, le 14 mars. Au Brésil, les amoureux se fêtent le 12 juin. Et en Colombie, il faut attendre septembre."
+  },
+  "section3": {
+    "title": "À quoi ça sert de tester sa relation ?",
+    "intro": "À se parler, tout simplement. Le reste de l'année, on discute des courses, du boulot et du lave-vaisselle à vider. On parle rarement de nous ! Un quiz pose la question à votre place et personne n'a l'impression de passer un interrogatoire.",
+    "p1": "On découvre aussi des choses. Par exemple, l'un rêve d'un vrai restaurant depuis des mois et l'autre croyait bien faire avec un plateau-télé. <a href=\"/test-langage-amour-couple/\">On ne montre pas tous son amour</a> de la même façon, et une question toute bête suffit à le voir.",
+    "p2": "Des chercheurs de l'université de Rochester, aux États-Unis, ont suivi 174 couples de jeunes mariés pendant trois ans. Certains devaient regarder des films qui parlent de couples puis en discuter ensemble. <strong>Ils se sont deux fois moins séparés que ceux à qui on n'avait rien demandé</strong> : 11 % contre 24 %. Un film, un quiz ou <a href=\"/questions-couple/\">des questions à se poser à deux</a>, c'est surtout un prétexte pour parler de vous.",
+    "p3": "Un quiz ne décide de rien, bien sûr. Un désaccord sur une réponse, c'est même souvent le meilleur moment de la soirée. On comprend comment l'autre voit les choses, et on sait <a href=\"/test-compatibilite-amoureuse/\">si vos projets vont dans le même sens</a>."
+  },
+  "section4": {
+    "title": "Le quiz de la Saint-Valentin à imprimer",
+    "intro": "Vous préférez un vrai papier sur la table du restaurant ? Voici les 10 questions. La feuille tient sur une page. Il y a deux cases par réponse, une pour chacun, et les résultats sont en bas. Vous pouvez aussi l'enregistrer en PDF.",
+    "imprimer": "Imprimer le quiz"
+  },
+  "seo": {
+    "faqTitle": "Questions fréquentes",
+    "faq1Q": "Quel jour tombe la Saint-Valentin {{annee}} ?",
+    "faq1A": "Elle tombe le {{date}}. La date ne change jamais, c'est toujours le 14 février. Seul le jour de la semaine bouge d'une année à l'autre.",
+    "faq2Q": "Faut-il être deux pour faire le quiz ?",
+    "faq2A": "Non. Vous pouvez répondre seul(e) en pensant à votre couple. Ensuite, votre moitié le refait de son côté et vous voyez si vous tombez sur le même résultat.",
+    "faq3Q": "Le quiz est-il gratuit ?",
+    "faq3A": "Oui. Il n'y a pas de compte à créer et rien à installer. Vous répondez directement sur votre téléphone.",
+    "faq4Q": "On est à distance le 14 février, ça marche quand même ?",
+    "faq4A": "Oui. Vous vous appelez, vous ouvrez la page chacun de votre côté et vous répondez à voix haute. C'est même une bonne façon de commencer la soirée.",
+    "faq5Q": "Et si on n'aime pas la Saint-Valentin ?",
+    "faq5A": "Ça tombe bien, il y a un résultat pour vous. Beaucoup de couples s'en passent très bien, et le quiz le dit sans se moquer."
+  },
+  "suite": {
+    "romantique": "Vous vous aimez, ça se voit. Et vos projets, ils vont ensemble ?",
+    "drole": "Vous riez déjà. Arriverez-vous à garder votre sérieux sur celui-ci ?",
+    "coquin": "Il fait déjà chaud ? Celui-ci pose les questions qu'on n'ose pas...",
+    "tranquille": "Un couple tranquille, c'est souvent un couple solide. On vérifie ?"
+  },
+  "jsonLd": {
+    "about": "Saint-Valentin"
+  }
+}

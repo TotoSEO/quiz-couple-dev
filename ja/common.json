@@ -42,6 +42,7 @@
     "quizMarrant": "おもしろ質問",
     "quizKnowledge": "どれだけ知ってる？クイズ",
     "quizMeConnais": "私クイズ",
+    "quizSaintValentin": "バレンタイン診断",
     "quizMost": "指差しゲーム",
     "questionsCouple": "カップル質問集",
     "customQuiz": "クイズを作る",
@@ -176,7 +177,8 @@
       "halloween": "ハロウィン",
       "futur": "ふたりの未来",
       "vous": "ふたりのこと",
-      "noel": "クリスマス"
+      "noel": "クリスマス",
+      "valentin": "バレンタイン"
     },
     "retour": "戻る"
   },
@@ -318,6 +320,7 @@
       "quizCoquin": "次は、ふたりで少し大人のクイズを。",
       "quizKnowledge": "相手のことをよく知っているのは、どっち？",
       "quizMeConnais": "あなたのことを、いちばん知っているのはだれ？",
+      "quizSaintValentin": "バレンタインのふたりは、どんなカップル？",
       "testToxic": "一時的な不調？それとも、つらい関係？",
       "testLangageAmour": "愛の伝え方は人それぞれ。あなたは？",
       "testAstroPrenoms": "名前と星座を合わせると、どうなる？",
@@ -455,6 +458,7 @@
     "testPretRelation": "準備OK？あと少し？100点満点で",
     "quizKnowledge": "相手のこと、どちらが多く当てられる？",
     "quizMeConnais": "自分についての10問に答えて送るだけ。だれがいちばんあなたを知っている？",
+    "quizSaintValentin": "ロマンチック？笑い担当？アツアツ？それともまったり？",
     "quizAmoureux": "20問。ふたりの答えはそろう？",
     "quizTypeCouple": "べったり？相棒？自立型？それともカメレオン？",
     "quizRencontre": "気まずい沈黙をなくす15の質問",

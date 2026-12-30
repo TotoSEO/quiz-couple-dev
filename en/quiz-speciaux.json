@@ -3,7 +3,7 @@
     "badge": "Fun quizzes • Free • Together or solo",
     "title": "Our fun quizzes for couples",
     "titleHighlight": "fun quizzes",
-    "description": "These quizzes are games to play as a couple and they don't measure anything serious. For example, you can find out what dog or what kind of house would suit your couple. There are also quizzes for Halloween and for Christmas."
+    "description": "These quizzes are games to play as a couple and they don't measure anything serious. For example, you can find out what dog or what kind of house would suit your couple. There are also quizzes for Halloween, Christmas and Valentine's Day."
   },
   "enCeMoment": "Right now",
   "horsSaison": "All year round",
@@ -20,6 +20,10 @@
       "titre": "Christmas special",
       "intro": "Here are 2 quizzes to take on a December evening. The first one tells you which of Santa's lists your couple is on. The second one tells you which Christmas characters you make. You each answer separately and you get a single result for your couple, with its photo.",
       "bientot": "Coming soon"
+    },
+    "valentin": {
+      "titre": "Valentine's special",
+      "intro": "A short quiz to take together before or during your evening. Answer 10 questions and find out what kind of couple you are on February 14."
     }
   },
   "quiz": {
@@ -47,6 +51,8 @@
     "quizListeNoelTagline": "You each answer 12 questions about your December. The quiz tells you if your couple is on the nice list and who is the nicer one.",
     "quizDuoNoelNom": "Which Christmas characters are you?",
     "quizDuoNoelTagline": "You each answer 12 questions about how you celebrate Christmas and the quiz gives you the duo you make, with its photo.",
+    "quizSaintValentinNom": "What kind of couple are you on Valentine's Day?",
+    "quizSaintValentinTagline": "Answer 10 questions together. In one minute you'll know if you're the romantic, funny, spicy or laid-back kind.",
     "quizPorteCulotteNom": "Who wears the pants?",
     "quizPorteCulotteTagline": "You answer 20 questions to find out who decides in your relationship. Together, the quiz also shows you the questions where you disagree.",
     "quizAnimauxNousNom": "What animal couple are we?",
@@ -60,7 +66,7 @@
     "title": "What these quizzes are for",
     "p1": "The quizzes on this page are nothing like our couple tests. They don't measure anything serious and they don't give your relationship a score. They're games. They tell you, for example, what dog would suit your couple or <a href=\"/en/who-wears-the-pants-quiz/\">who gets the last word at your place</a>.",
     "p2": "What's fun is that you each answer separately. For example, you may find out that your partner wants a husky when you had a dachshund in mind. That keeps a good part of the evening busy!",
-    "p3": "The quizzes about your future together are here all year round. The seasonal quizzes move to the top of the page when their time comes. The Halloween quizzes are at the top in October. The Christmas ones arrive in mid-November, to tell you <a href=\"/en/naughty-or-nice-quiz/\">whether your couple has been good this year</a> or <a href=\"/en/which-christmas-characters-are-you-quiz/\">which Christmas duo you make</a>. You can still play them the rest of the year."
+    "p3": "The quizzes about your future together are here all year round. The seasonal quizzes move to the top of the page when their time comes. The Halloween quizzes are at the top in October. The Christmas ones arrive in mid-November, to tell you <a href=\"/en/naughty-or-nice-quiz/\">whether your couple has been good this year</a> or <a href=\"/en/which-christmas-characters-are-you-quiz/\">which Christmas duo you make</a>. In January it's Valentine's Day's turn, to tell you <a href=\"/en/valentines-day-quiz-for-couples/\">what kind of couple you are that night</a>. You can still play them the rest of the year."
   },
   "section3": {
     "title": "How to play",

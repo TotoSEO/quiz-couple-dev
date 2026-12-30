@@ -1,0 +1,92 @@
+{
+  "hero": {
+    "badge": "Quiz voor koppels",
+    "title": "Valentijn quiz: wat voor stel zijn jullie?",
+    "titleHighlight": "Valentijn quiz",
+    "description": "<strong>{{accroche}}</strong> Een mooi moment om jullie relatie te testen, en dat begint met deze kleine quiz. Jullie beantwoorden samen 10 vragen en ontdekken wat voor stel jullie die avond zijn. Het duurt één minuut.",
+    "intro1": "We vragen bijvoorbeeld of een van jullie Valentijnsdag weleens vergeten is, of wat de ober van jullie vindt. Er zijn geen foute antwoorden en de uitslag is altijd goed nieuws.",
+    "intro2": "Aan het eind krijgen jullie een idee voor de avond en de quiz die het best bij jullie past. Sommige stellen willen vooral lachen. Andere willen weten of ze voor elkaar gemaakt zijn. En weer andere hebben het licht al uitgedaan..."
+  },
+  "saison": {
+    "bientot": "Het is bijna zover: Valentijnsdag {{annee}} komt eraan!",
+    "la": "Het is zover: Valentijnsdag {{annee}} is er!",
+    "hors": "De volgende Valentijnsdag valt op {{date}}, maar jullie hoeven er niet op te wachten."
+  },
+  "section1": {
+    "title": "Welke quiz doe je samen op Valentijnsdag?",
+    "intro": "Dat hangt af van jullie humeur die avond. Hier zijn zes ideeën om samen te openen. Ze zijn gratis en één telefoon is genoeg.",
+    "choix": [
+      {
+        "route": "quizMarrant",
+        "pour": "Om te lachen",
+        "texte": "Vragen om elkaar hardop te stellen, perfect tussen het hoofdgerecht en het toetje."
+      },
+      {
+        "route": "testCompatibilite",
+        "pour": "Om te zien of jullie voor elkaar gemaakt zijn",
+        "texte": "20 vragen over jullie waarden, plannen en dagelijks leven, met een percentage aan het eind."
+      },
+      {
+        "route": "quizCoquin",
+        "pour": "Om de avond spannender te maken",
+        "texte": "De een raadt wat de ander gaat antwoorden, over onderwerpen die aan tafel zelden voorbijkomen."
+      },
+      {
+        "route": "quizKnowledge",
+        "pour": "Om te zien wie de ander het best kent",
+        "texte": "Je denkt alles van je partner te weten. En dan komt vraag drie..."
+      },
+      {
+        "route": "testCouple",
+        "pour": "Om te kijken hoe het gaat",
+        "texte": "20 vragen en een score op 100 voor jullie relatie, met wat bij jullie het best werkt."
+      },
+      {
+        "route": "bonsAmour",
+        "pour": "Om iets te geven",
+        "texte": "Een massage, uitslapen, ontbijt op bed: 28 bonnen om te printen of te versturen."
+      }
+    ]
+  },
+  "section2": {
+    "title": "Wat is Valentijnsdag?",
+    "intro": "Het is de dag van de geliefden en die valt elk jaar op 14 februari. Mensen geven elkaar bloemen, een kaart of een lekker etentje. Het is vooral een aanleiding om te zeggen dat je van elkaar houdt. In {{annee}} valt hij op een {{jour}}.",
+    "p1": "De naam komt van een heilige, of eigenlijk van meerdere. Minstens twee martelaren uit de eerste eeuwen heetten Valentijn en hebben die dag hun feest, maar over hun leven is bijna niets bekend. Het verhaal van de priester die soldaten in het geheim trouwde is heel mooi. De wet die die huwelijken verboden zou hebben, hebben historici alleen nooit gevonden.",
+    "p2": "De liefde kwam er pas veel later bij. Rond 1380 schrijft de Engelse dichter Geoffrey Chaucer dat vogels op Valentijnsdag hun partner kiezen. Mensen vonden dat een leuk idee en deden hetzelfde. In 1835 bezorgde de Britse post al 60.000 liefdeskaarten!",
+    "p3": "Elk land heeft zijn eigen manier. In Nederland werd de dag pas vanaf het midden van de jaren negentig echt groot. In Japan geven vrouwen op 14 februari chocola, en de mannen antwoorden een maand later, op 14 maart. In Brazilië vieren geliefden het op 12 juni."
+  },
+  "section3": {
+    "title": "Waarom zou je je relatie testen?",
+    "intro": "Om met elkaar te praten, zo simpel is het. De rest van het jaar gaat het over de boodschappen, het werk en wie de vaatwasser uitruimt. Over ons praten we zelden! Een quiz stelt de vraag voor jullie en niemand voelt zich ondervraagd.",
+    "p1": "Je ontdekt ook dingen. De een droomt bijvoorbeeld al maanden van een echt restaurant, en de ander dacht het goed te doen met eten op de bank. We laten <a href=\"/nl/liefdestaal-test/\">onze liefde niet allemaal op dezelfde manier zien</a>, en één simpele vraag is genoeg om dat te merken.",
+    "p2": "Onderzoekers van de University of Rochester, in de Verenigde Staten, volgden 174 pasgetrouwde stellen drie jaar lang. Sommige moesten films over relaties kijken en er daarna samen over praten. <strong>Zij gingen half zo vaak uit elkaar als de stellen die niets hoefden te doen</strong>: 11% tegen 24%. Een film, een quiz of <a href=\"/nl/vragen-voor-koppels/\">vragen om elkaar te stellen</a> is vooral een excuus om het over jullie te hebben.",
+    "p3": "Een quiz beslist natuurlijk niets. Het oneens zijn over een antwoord is vaak het leukste moment van de avond. Je begrijpt hoe de ander de dingen ziet en <a href=\"/nl/passen-we-bij-elkaar/\">of jullie plannen dezelfde kant op gaan</a>."
+  },
+  "section4": {
+    "title": "De Valentijn quiz om te printen",
+    "intro": "Liever echt papier op tafel in het restaurant? Hier zijn de 10 vragen. Alles past op één pagina. Elk antwoord heeft twee rondjes, voor ieder één, en de uitslagen staan onderaan. Jullie kunnen het blad ook als pdf opslaan.",
+    "imprimer": "Quiz printen"
+  },
+  "seo": {
+    "faqTitle": "Veelgestelde vragen",
+    "faq1Q": "Op welke dag valt Valentijnsdag {{annee}}?",
+    "faq1A": "Op {{date}}. De datum verandert nooit, het is altijd 14 februari. Alleen de dag van de week schuift elk jaar op.",
+    "faq2Q": "Moet je met z'n tweeën zijn voor de quiz?",
+    "faq2A": "Nee. Je kunt alleen antwoorden en daarbij aan jullie samen denken. Daarna doet je partner hem apart en zien jullie of dezelfde uitslag eruit komt.",
+    "faq3Q": "Is de quiz gratis?",
+    "faq3A": "Ja. Je hoeft geen account te maken en niets te installeren. Jullie antwoorden gewoon op je telefoon.",
+    "faq4Q": "Op 14 februari zijn we niet bij elkaar. Kan het dan ook?",
+    "faq4A": "Ja. Bel elkaar, open allebei de pagina en antwoord hardop. Zo begint de avond meteen goed.",
+    "faq5Q": "En als we Valentijnsdag niets vinden?",
+    "faq5A": "Ook voor jullie is er een uitslag. Veel stellen redden zich prima zonder, en de quiz zegt dat heel vriendelijk."
+  },
+  "suite": {
+    "romantique": "Jullie houden van elkaar, dat zie je. Passen jullie plannen ook bij elkaar?",
+    "drole": "Jullie lachen al. Kunnen jullie bij deze serieus blijven?",
+    "coquin": "Al warm? Deze stelt de vragen die niemand durft te stellen...",
+    "tranquille": "Een relaxed stel is vaak een stevig stel. Zullen we even kijken?"
+  },
+  "jsonLd": {
+    "about": "Valentijnsdag"
+  }
+}

@@ -14146,6 +14146,8 @@ img[src^="/bilan/apercu-"] { pointer-events: none; user-select: none; -webkit-us
 .qd--attente h2 { font-family: 'Poppins', 'Inter', sans-serif; }
 .qd-scene--dessin .qd-photo { object-position: center 30%; }
 .qd-scene--dessin::after { height: 26%; }
+/* Sur grand écran le fondu est à droite de l'image : il effaçait le personnage de droite. */
+@media (min-width: 768px) { .qd-scene--dessin::after { content: none; } }
 .qd-question { margin: 0 0 0.6rem; font-size: 1rem; font-weight: 700; color: hsl(var(--muted-foreground)); }
 .qd-note { max-width: 25rem; margin: 0.8rem auto 0 !important; font-size: 0.8125rem; line-height: 1.4; color: hsl(var(--muted-foreground)); }
 .qd-modes--genre { grid-template-columns: 1fr 1fr; max-width: 24rem; margin-bottom: 0.9rem; }
@@ -14451,6 +14453,78 @@ html.en-partie .quiz-modes-retour { display: none !important; }
   .ba-page:last-child { break-after: auto; }
   .ba-page .ba-bon { min-height: 0; border: 1px dashed #777; border-radius: 0; grid-template-columns: 24mm 1fr; print-color-adjust: exact; -webkit-print-color-adjust: exact; break-inside: avoid; }
   .ba-page .ba-bon-talon { font-size: 34pt; } .ba-page .ba-bon-texte { font-size: 17pt; } .ba-page .ba-bon-corps { padding: 5mm; } .ba-page .ba-bon-noms { font-size: 11pt; }
+}
+
+/* ── Le quiz de la Saint-Valentin (30 décembre 2026) ─────────────────────
+   Le résultat : les deux personnages dans une scène à la couleur de leur
+   façon d'aimer, le cocktail du couple en quatre parts, une idée pour le
+   14 février. Le mouvement en transform et opacity seulement. */
+.sv-resultat { --sv-romantique: 342 68% 58%; --sv-drole: 40 92% 52%; --sv-coquin: 12 82% 56%; --sv-tranquille: 268 48% 58%; }
+.sv-scene { position: relative; display: flex; align-items: flex-end; justify-content: center; gap: 0.75rem; min-height: 8rem; margin: 0 0 0.85rem; padding: 0.9rem 1rem 0.5rem; border-radius: 1.25rem; overflow: hidden; background: hsl(var(--sv) / .2); }
+.sv-scene--romantique { --sv: var(--sv-romantique); } .sv-scene--drole { --sv: var(--sv-drole); } .sv-scene--coquin { --sv: var(--sv-coquin); } .sv-scene--tranquille { --sv: var(--sv-tranquille); }
+.sv-masc { position: relative; z-index: 1; animation: svSaute .5s cubic-bezier(.3, 0, .4, 1) .25s 3 alternate both; }
+.sv-masc--d { animation-delay: .38s; }
+.sv-signe { position: relative; z-index: 1; align-self: center; font-size: 2.6rem; line-height: 1; animation: svArrive .5s cubic-bezier(.3, 1.6, .5, 1) .15s both; }
+.sv-coeurs span { position: absolute; bottom: -2rem; font-size: 1.3rem; opacity: 0; animation: svMonte 3.4s ease-out 2 both; }
+.sv-coeurs span:nth-child(1) { left: 7%; animation-delay: .1s; } .sv-coeurs span:nth-child(2) { left: 22%; animation-delay: .9s; font-size: 1rem; } .sv-coeurs span:nth-child(3) { left: 41%; animation-delay: .5s; } .sv-coeurs span:nth-child(4) { left: 60%; animation-delay: 1.2s; font-size: 1.1rem; } .sv-coeurs span:nth-child(5) { left: 78%; animation-delay: .3s; } .sv-coeurs span:nth-child(6) { left: 91%; animation-delay: .8s; font-size: 1rem; }
+@keyframes svMonte { 0% { transform: translateY(0) rotate(-8deg); opacity: 0; } 15% { opacity: .9; } 100% { transform: translateY(-12rem) rotate(10deg); opacity: 0; } }
+@keyframes svSaute { from { transform: translateY(0); } to { transform: translateY(-10px); } }
+@keyframes svArrive { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.sv-sur { margin: 0; font-size: 0.9375rem; font-weight: 700; color: hsl(var(--muted-foreground)); }
+.sv-titre { margin: 0.2rem 0 0.7rem; font-size: clamp(1.6rem, 6.4vw, 2.15rem); font-weight: 800; line-height: 1.15; text-wrap: balance; }
+.sv-texte { max-width: 34rem; margin: 0 auto; font-size: 1.05rem; line-height: 1.6; color: hsl(var(--foreground)); }
+.sv-bas { order: 4; padding: 1.25rem 1.15rem; border-radius: 1.25rem; background: hsl(var(--card)); border: 1px solid hsl(var(--border)); }
+.sv-cocktail { max-width: 30rem; margin: 0 auto; }
+.sv-cocktail-titre { margin: 0 0 0.6rem; font-size: 1.05rem; font-weight: 800; }
+.sv-verre { display: flex; gap: 3px; height: 1.6rem; border-radius: 999px; overflow: hidden; }
+.sv-part { display: block; min-width: 0.4rem; }
+.sv-part--romantique { background: hsl(var(--sv-romantique)); } .sv-part--drole { background: hsl(var(--sv-drole)); } .sv-part--coquin { background: hsl(var(--sv-coquin)); } .sv-part--tranquille { background: hsl(var(--sv-tranquille)); }
+.sv-parts { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.1rem; margin: 0.75rem 0 0; padding: 0; list-style: none; font-size: 0.9375rem; }
+.sv-parts li { display: inline-flex; align-items: center; gap: 0.35rem; }
+.sv-puce { width: 0.7rem; height: 0.7rem; border-radius: 50%; }
+.sv-idee { max-width: 34rem; margin: 1.25rem auto 0; padding: 1rem 1.15rem; border-radius: 1.1rem; border: 2px dashed hsl(var(--primary) / .6); background: hsl(var(--primary) / .07); text-align: left; line-height: 1.55; }
+.sv-idee p { margin: 0.25rem 0 0; }
+@media (prefers-reduced-motion: reduce) { .sv-masc, .sv-signe, .sv-coeurs span { animation: none; } }
+/* Les pages à faire ensuite, dans le texte de la page (sectionN.choix). */
+.choix-cartes { display: grid; grid-template-columns: 1fr; gap: 0.9rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.choix-carte { display: grid; grid-template-columns: 7.2rem 1fr; align-items: stretch; min-height: 7rem; border-radius: 1.1rem; overflow: hidden; border: 2px solid hsl(var(--border)); background: hsl(var(--card)); color: hsl(var(--foreground)); text-decoration: none; transition: transform .16s ease, border-color .16s ease; }
+.seo-content a.choix-carte, .seo-content a.choix-carte:hover { color: hsl(var(--foreground)); text-decoration: none; }
+.choix-carte:hover, .choix-carte:focus-visible { transform: translateY(-2px); border-color: hsl(var(--primary)); }
+.choix-carte img { width: 100%; height: 100%; object-fit: cover; }
+.choix-corps { display: flex; flex-direction: column; gap: 0.2rem; padding: 0.8rem 0.95rem; min-width: 0; }
+.choix-pour { font-size: 0.8125rem; font-weight: 800; color: hsl(var(--primary-texte)); }
+.choix-carte h3 { margin: 0; font-size: 1.05rem; font-weight: 800; line-height: 1.25; color: hsl(var(--foreground)); }
+.choix-texte { font-size: 0.9375rem; line-height: 1.45; color: hsl(var(--muted-foreground)); }
+@media (min-width: 720px) { .choix-cartes { grid-template-columns: 1fr 1fr; } }
+/* La version à imprimer du quiz : une feuille A4, deux cases par réponse. */
+.sv-imprimer { display: flex; justify-content: center; margin: 1.25rem 0 1.75rem; }
+.sv-liste { display: grid; grid-template-columns: 1fr; gap: 1.35rem 2rem; margin: 0; padding: 0; list-style: none; counter-reset: sv-q; }
+.sv-liste > li { counter-increment: sv-q; }
+.sv-liste h3 { margin: 0 0 0.35rem; font-size: 1.05rem; font-weight: 700; line-height: 1.35; color: hsl(var(--foreground)); }
+.sv-liste h3::before { content: counter(sv-q) '. '; color: hsl(var(--primary-texte)); }
+.sv-liste ul { margin: 0; padding: 0; list-style: none; }
+.sv-liste ul li { position: relative; padding-left: 1.5rem; font-size: 0.9688rem; line-height: 1.65; color: hsl(var(--muted-foreground)); }
+.sv-liste ul li::before { content: ''; position: absolute; left: 0; top: 0.42em; width: 0.8rem; height: 0.8rem; border: 2px solid hsl(var(--primary) / .65); border-radius: 50%; }
+@media (min-width: 720px) { .sv-liste { grid-template-columns: 1fr 1fr; } }
+.sv-imprimer .btn { min-height: 3rem; }
+#sv-feuille { display: none; }
+@media print {
+  body:has(#sv-feuille) > *:not(#sv-feuille) { display: none !important; }
+  html:has(#sv-feuille), html:has(#sv-feuille) body { background: #fff !important; }
+  #sv-feuille { display: block; color: #222; font-family: 'Inter', sans-serif; font-size: 10.4pt; line-height: 1.34; }
+  #sv-feuille h1 { margin: 0; font-size: 19pt; text-align: center; color: #b8305f; }
+  #sv-feuille .sv-f-aide { margin: 1.5mm 0 3mm; text-align: center; }
+  #sv-feuille .sv-f-noms { display: flex; gap: 8mm; margin: 0 0 3mm; font-weight: 700; }
+  #sv-feuille .sv-f-noms span { flex: 1; border-bottom: .5pt solid #888; padding-bottom: 1mm; }
+  #sv-feuille .sv-f-questions { columns: 2; column-gap: 8mm; }
+  #sv-feuille .sv-f-q { break-inside: avoid; margin: 0 0 3.2mm; }
+  #sv-feuille .sv-f-q strong { display: block; margin-bottom: .8mm; }
+  #sv-feuille .sv-f-o { display: grid; grid-template-columns: 4mm 4mm 5mm 1fr; align-items: start; margin: .5mm 0; }
+  #sv-feuille .sv-f-o i { width: 3mm; height: 3mm; margin-top: .4mm; border: .7pt solid #b8305f; border-radius: 50%; }
+  #sv-feuille .sv-f-o i + i { border-color: #6a4a9c; }
+  #sv-feuille .sv-f-cle { margin-top: 2mm; padding: 3mm 4mm; border: .8pt dashed #b8305f; border-radius: 3mm; break-inside: avoid; }
+  #sv-feuille .sv-f-cle p { margin: .8mm 0; }
+  #sv-feuille .sv-f-site { margin: 3mm 0 0; text-align: center; font-weight: 700; }
 }
 
 /* ═══════════════════════════════════════════════════════════════════

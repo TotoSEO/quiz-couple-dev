@@ -42,6 +42,7 @@
     "quizMarrant": "Quiz marrant",
     "quizKnowledge": "Qui connaît le mieux ?",
     "quizMeConnais": "Me connais-tu ?",
+    "quizSaintValentin": "Quiz Saint-Valentin",
     "quizMost": "Qui est le plus ?",
     "questionsCouple": "Questions pour couple",
     "customQuiz": "Créer un quiz",
@@ -177,7 +178,8 @@
       "halloween": "Halloween",
       "futur": "Votre futur à deux",
       "vous": "Votre couple",
-      "noel": "Noël"
+      "noel": "Noël",
+      "valentin": "Saint-Valentin"
     },
     "retour": "Retour"
   },
@@ -318,6 +320,7 @@
       "quizCoquin": "Place à quelque chose d'un peu plus coquin, à faire à deux.",
       "quizKnowledge": "Lequel connaît le mieux l'autre ?",
       "quizMeConnais": "Et vous, est-ce qu'on vous connaît vraiment ?",
+      "quizSaintValentin": "Et à la Saint-Valentin, quel couple êtes-vous ?",
       "testToxic": "Est-ce une mauvaise passe, ou une relation qui fait du mal ?",
       "testLangageAmour": "On ne montre pas tous son amour de la même façon. Et vous ?",
       "testAstroPrenoms": "Et vos prénoms avec vos signes, ils disent quoi ?",
@@ -454,6 +457,7 @@
     "testPretRelation": "Prêt(e), presque ou pas encore : votre score sur 100",
     "quizKnowledge": "Qui marque le plus de points sur l'autre ?",
     "quizMeConnais": "10 questions sur vous, un lien à envoyer : qui vous connaît vraiment ?",
+    "quizSaintValentin": "Romantiques, drôles, coquins ou tranquilles ?",
     "quizAmoureux": "20 débuts de phrase : allez-vous répondre pareil ?",
     "quizTypeCouple": "Fusionnels, complices, indépendants ou caméléons ?",
     "quizRencontre": "15 questions qui évitent les silences gênants",

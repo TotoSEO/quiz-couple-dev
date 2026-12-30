@@ -89,6 +89,12 @@
     "metaDescription": "Répondez à 10 questions sur vous, envoyez le lien et regardez qui vous connaît vraiment : votre copain, votre copine ou vos amis. Gratuit, sans compte.",
     "description": "Répondez à 10 questions sur vous, envoyez le lien et voyez qui vous connaît vraiment."
   },
+  "quizSaintValentin": {
+    "title": "Quiz & tests de couple pour la Saint-Valentin | Gratuit",
+    "shortTitle": "Quiz Saint-Valentin",
+    "metaDescription": "Quel couple êtes-vous à la Saint-Valentin ? 10 questions à faire à deux en une minute, puis nos tests pour rire, se connaître ou pimenter la soirée.",
+    "description": "10 questions pour savoir quel couple vous êtes à la Saint-Valentin."
+  },
   "quizMost": {
     "title": "Qui est le plus ? Le jeu en 240 questions, entre amis ou en couple",
     "shortTitle": "Qui est le plus ?",

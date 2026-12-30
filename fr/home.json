@@ -176,6 +176,7 @@
       "quizMarrant": "Riez ensemble avec des questions hilarantes !",
       "quizKnowledge": "Qui connaît le mieux l'autre ? Défiez-vous !",
       "quizMeConnais": "Répondez à 10 questions sur vous, puis envoyez le lien : votre moitié et vos amis devinent.",
+      "quizSaintValentin": "10 questions, une minute : êtes-vous romantiques, drôles, coquins ou tranquilles ?",
       "quizMost": "Votez pour savoir qui est le plus... entre vous !",
       "quizSerialKiller": "Quinze situations d'un soir d'Halloween et le tueur célèbre qui te ressemble le plus, en version très grossie.",
       "quizMortFilmHorreur": "Quinze situations, un temps de survie en minutes, et la première victime quand vous jouez à deux.",
@@ -203,7 +204,8 @@
     "speciauxTitle": "Votre chien, votre maison : nos quiz fun à faire à deux",
     "speciauxTitleSaison": {
       "halloween": "Spécial Halloween : nos quiz qui font (un peu) peur",
-      "noel": "Spécial Noël : sages ou pas sages, et votre duo de Noël"
+      "noel": "Spécial Noël : sages ou pas sages, et votre duo de Noël",
+      "valentin": "Spécial Saint-Valentin : quel couple êtes-vous ?"
     },
     "speciauxDesc": "{{n}} quiz légers à faire en couple. Chacun répond de son côté puis vous comparez vos réponses.",
     "speciauxCta": "Voir tous les quiz fun"

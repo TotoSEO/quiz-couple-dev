@@ -3,7 +3,7 @@
     "badge": "Themaquizzen • Gratis • Met z'n tweeën of alleen",
     "title": "Kies een themaquiz voor koppels en doe hem samen",
     "titleHighlight": "themaquiz voor koppels",
-    "description": "Deze quizzen zijn spelletjes om samen te doen en ze meten niets serieus. Jullie kunnen bijvoorbeeld ontdekken welke hond of welk huis bij jullie als koppel past. Er zijn ook quizzen voor Halloween en voor kerst."
+    "description": "Deze quizzen zijn spelletjes om samen te doen en ze meten niets serieus. Jullie kunnen bijvoorbeeld ontdekken welke hond of welk huis bij jullie als koppel past. Er zijn ook quizzen voor Halloween, kerst en Valentijnsdag."
   },
   "enCeMoment": "Nu actueel",
   "horsSaison": "Het hele jaar",
@@ -20,6 +20,10 @@
       "titre": "Kerst-special",
       "intro": "Hier zijn 2 quizzen voor een decemberavond. De eerste vertelt op welke lijst van de Kerstman jullie als koppel staan. De tweede vertelt welke kerstfiguren jullie vormen. Ieder antwoordt voor zich en jullie krijgen één uitslag als koppel, met foto.",
       "bientot": "Binnenkort"
+    },
+    "valentin": {
+      "titre": "Valentijn-special",
+      "intro": "Een korte quiz om samen te doen voor of tijdens jullie avond. Jullie beantwoorden 10 vragen en ontdekken wat voor stel jullie zijn op 14 februari."
     }
   },
   "quiz": {
@@ -47,6 +51,8 @@
     "quizListeNoelTagline": "Ieder beantwoordt 12 vragen over zijn decembermaand. De test zegt of jullie als koppel op de lijst met brave kinderen staan en wie het braafst was.",
     "quizDuoNoelNom": "Welke kerstfiguren zijn jullie?",
     "quizDuoNoelTagline": "Ieder beantwoordt 12 vragen over hoe jullie kerst vieren en de quiz geeft jullie het duo dat jullie vormen, met foto.",
+    "quizSaintValentinNom": "Wat voor stel zijn jullie op Valentijnsdag?",
+    "quizSaintValentinTagline": "Jullie beantwoorden samen 10 vragen. Na één minuut weten jullie of jullie eerder romantisch, grappig, ondeugend of relaxed zijn.",
     "quizPorteCulotteNom": "Wie heeft de broek aan?",
     "quizPorteCulotteTagline": "Jullie beantwoorden 20 vragen over wie er in jullie relatie beslist. Samen laat de test ook de vragen zien waarover jullie het niet eens zijn.",
     "quizAnimauxNousNom": "Welk dierenkoppel zijn wij?",
@@ -60,7 +66,7 @@
     "title": "Waar deze quizzen voor dienen",
     "p1": "De quizzen op deze pagina lijken niet op onze relatietests. Ze meten niets serieus en geven jullie relatie geen cijfer. Het zijn spelletjes. Ze vertellen jullie bijvoorbeeld welke hond bij jullie als koppel past of <a href=\"/nl/wie-heeft-de-broek-aan-test/\">wie bij jullie het laatste woord heeft</a>.",
     "p2": "Het leuke is dat ieder voor zich antwoordt. Je ontdekt bijvoorbeeld dat je partner een husky wil terwijl jij aan een teckel dacht. Daar ben je een flink deel van de avond zoet mee!",
-    "p3": "De quizzen over jullie toekomst samen staan hier het hele jaar. De seizoensquizzen schuiven naar boven op de pagina als hun tijd komt. De halloweenquizzen staan in oktober bovenaan. De kerstquizzen komen half november en dan kunnen jullie ontdekken <a href=\"/nl/lief-of-stout-test/\">of jullie dit jaar braaf zijn geweest</a> of <a href=\"/nl/welke-kerstfiguren-zijn-jullie-quiz/\">welk kerstduo jullie vormen</a>. Jullie kunnen ze de rest van het jaar gewoon blijven spelen."
+    "p3": "De quizzen over jullie toekomst samen staan hier het hele jaar. De seizoensquizzen schuiven naar boven op de pagina als hun tijd komt. De halloweenquizzen staan in oktober bovenaan. De kerstquizzen komen half november en dan kunnen jullie ontdekken <a href=\"/nl/lief-of-stout-test/\">of jullie dit jaar braaf zijn geweest</a> of <a href=\"/nl/welke-kerstfiguren-zijn-jullie-quiz/\">welk kerstduo jullie vormen</a>. In januari is Valentijnsdag aan de beurt en ontdekken jullie <a href=\"/nl/valentijn-quiz-voor-koppels/\">wat voor stel jullie die avond zijn</a>. Jullie kunnen ze de rest van het jaar gewoon blijven spelen."
   },
   "section3": {
     "title": "Hoe je speelt",

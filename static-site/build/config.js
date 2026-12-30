@@ -355,6 +355,8 @@ export const ROUTE_SLUGS = {
   // « Qui porte la culotte dans notre couple ? » (11 novembre 2026, quiz fun) :
   // qui décide chez vous, seul(e) ou à deux, avec le moteur de « qui aime le plus ».
   // Le quiz à créer et à envoyer par lien (25 décembre 2026).
+  // Le quiz de la Saint-Valentin (30 décembre 2026), sans année dans l'adresse.
+  quizSaintValentin: { fr: "quiz-saint-valentin-couple", en: "valentines-day-quiz-for-couples", es: "quiz-san-valentin-parejas", de: "valentinstag-quiz-fuer-paare", it: "quiz-san-valentino-coppia", nl: "valentijn-quiz-voor-koppels", ja: "valentine-shindan" },
   quizMeConnais: { fr: 'me-connais-tu-vraiment', en: 'how-well-do-you-know-me-quiz', es: 'test-para-mi-novio', de: 'wie-gut-kennst-du-mich-quiz', it: 'test-per-il-mio-ragazzo', nl: 'hoe-goed-ken-je-mij-quiz', ja: 'watashi-quiz' },
   quizPorteCulotte: { fr: 'test-qui-porte-la-culotte', en: 'who-wears-the-pants-quiz', es: 'test-quien-lleva-los-pantalones', de: 'wer-hat-die-hosen-an-test', it: 'test-chi-porta-i-pantaloni', nl: 'wie-heeft-de-broek-aan-test', ja: 'shudoken-shindan' },
   quizCoupleLegende: { fr: 'test-quel-couple-de-legende-sommes-nous', en: 'which-legendary-couple-are-we-quiz', es: 'test-que-pareja-de-leyenda-somos', de: 'welches-legendaere-paar-sind-wir-test', it: 'test-che-coppia-leggendaria-siamo', nl: 'welk-legendarisch-koppel-zijn-wij-test', ja: 'yumei-couple-shindan' },
@@ -533,6 +535,7 @@ export const QUIZ_FEATURED = {
   quizListeNoel:     { file: 'noel-chaussettes-cheminee', old: null, alt: { fr: "Deux chaussettes de Noël accrochées à une cheminée décorée : la rose déborde de petits cadeaux et de sucres d'orge, la violette laisse dépasser des morceaux de charbon", en: 'Two Christmas stockings hanging on a decorated mantelpiece: the pink one overflows with small gifts and candy canes, the purple one has lumps of coal sticking out', es: 'Dos calcetines de Navidad colgados de una chimenea decorada: el rosa rebosa de regalitos y bastones de caramelo, del morado asoman trozos de carbón', de: 'Zwei Weihnachtsstrümpfe an einem geschmückten Kaminsims: der rosa quillt über vor kleinen Geschenken und Zuckerstangen, aus dem lila ragen Kohlestücke', it: "Due calze di Natale appese a un camino decorato: quella rosa trabocca di regalini e bastoncini di zucchero, da quella viola spuntano pezzi di carbone", nl: 'Twee kerstsokken aan een versierde schoorsteenmantel: de roze puilt uit van de cadeautjes en zuurstokken, uit de paarse steken stukken steenkool', ja: '飾りつけた暖炉にかけた2つのクリスマスの靴下。ピンクの靴下には小さなプレゼントとキャンディケインがあふれ、紫の靴下からは石炭がのぞいている' } },
   quizDuoNoel:       { file: 'noel-figurines-duos', old: null, alt: { fr: "Une étagère décorée d'une guirlande de sapin et de boules roses et violettes, où des figurines de Noël sont rangées deux par deux : le Père Noël et la Mère Noël, deux lutins, deux rennes, un casse-noisette et une danseuse, deux gnomes", en: 'A shelf decorated with a pine garland and pink and purple baubles, lined with Christmas figurines two by two: Santa and Mrs. Claus, two elves, two reindeer, a nutcracker and a ballerina, two gnomes', es: 'Una repisa decorada con una guirnalda de abeto y bolas rosas y moradas, con figuritas de Navidad de dos en dos: Papá Noel y Mamá Noel, dos elfos, dos renos, un cascanueces y una bailarina, dos gnomos', de: 'Ein Regal mit Tannengirlande und rosa und lila Kugeln, auf dem Weihnachtsfiguren paarweise stehen: der Weihnachtsmann und seine Frau, zwei Elfen, zwei Rentiere, ein Nussknacker und eine Ballerina, zwei Wichtel', it: "Una mensola decorata con una ghirlanda di abete e palline rosa e viola, con statuine di Natale a due a due: Babbo Natale e Mamma Natale, due elfi, due renne, uno schiaccianoci e una ballerina, due gnomi", nl: 'Een plank met een dennenslinger en roze en paarse kerstballen, met kerstfiguurtjes twee aan twee: de Kerstman en de Kerstvrouw, twee elfjes, twee rendieren, een notenkraker en een ballerina, twee kerstkabouters', ja: 'もみの木のガーランドとピンクと紫のオーナメントで飾った棚に、クリスマスの人形が2体ずつ並んでいる。サンタとミセス・クロース、2人の小人、2頭のトナカイ、くるみ割り人形とバレリーナ、2人のノーム' } },
   // Qui porte la culotte : une scène dessinée avec les deux mascottes (pas de photo)
+  quizSaintValentin: { file: 'saint-valentin-ballons', old: null, alt: { fr: "La rose, des cœurs dans les yeux, et le violet tiennent des ballons en forme de cœur de part et d'autre d'une carte de quiz de la Saint-Valentin.", en: "The pink character with hearts in its eyes and the purple one hold heart balloons on either side of a Valentine's Day quiz card.", es: "El personaje rosa, con corazones en los ojos, y el violeta sostienen globos de corazón a los lados de una tarjeta de quiz de San Valentín.", de: "Die rosa Figur mit Herzen in den Augen und die lila Figur halten Herzballons links und rechts von einer Valentinstag-Quizkarte.", it: "Il personaggio rosa, con i cuori negli occhi, e quello viola tengono palloncini a cuore ai lati di una scheda del quiz di San Valentino.", nl: "Het roze figuurtje met hartjes in de ogen en het paarse houden hartballonnen vast aan weerszijden van een valentijnskaart met quizvragen.", ja: "目がハートのピンクのキャラクターと紫のキャラクターが、バレンタイン診断のカードをはさんで、ハートの風船を持っています。" } },
   quizMeConnais: { file: 'me-connais-tu', old: null, alt: { fr: "Les deux mascottes de Quiz Couple : la rose tend un téléphone où s'affiche un point d'interrogation, le violet réfléchit", en: "The two Quiz Couple mascots: the pink one holds out a phone showing a question mark, the purple one is thinking", es: "Las dos mascotas de Quiz Couple: la rosa muestra un móvil con un signo de interrogación, la violeta piensa", de: "Die beiden Maskottchen von Quiz Couple: Das rosa hält ein Handy mit einem Fragezeichen hin, das violette denkt nach", it: "Le due mascotte di Quiz Couple: la rosa mostra un telefono con un punto interrogativo, il viola ci pensa su", nl: "De twee mascottes van Quiz Couple: de roze houdt een telefoon met een vraagteken omhoog, de paarse denkt na", ja: "Quiz Coupleの2体のマスコット。ピンクがはてなマークの出たスマホを見せて、紫が考えている" } },
   quizPorteCulotte:  { file: 'culotte-jean-tire', old: null, alt: { fr: "Les deux mascottes de Quiz Couple, la rose et le violet, tirent chacune sur une jambe d'un même jean, sous une petite couronne dorée", en: 'The two Quiz Couple mascots, the pink one and the purple one, each pulling on one leg of the same pair of jeans, under a small golden crown', es: 'Las dos mascotas de Quiz Couple, la rosa y la violeta, tiran cada una de una pernera del mismo pantalón vaquero, bajo una pequeña corona dorada', de: 'Die beiden Maskottchen von Quiz Couple, das rosa und das violette, ziehen jeweils an einem Bein derselben Jeans, darüber eine kleine goldene Krone', it: 'Le due mascotte di Quiz Couple, la rosa e il viola, tirano ognuna una gamba dello stesso paio di jeans, sotto una piccola corona dorata', nl: 'De twee mascottes van Quiz Couple, de roze en de paarse, trekken elk aan een pijp van dezelfde spijkerbroek, onder een klein gouden kroontje', ja: 'Quiz Coupleの2体のマスコット、ピンクと紫が、小さな金の王冠の下で、1本のジーンズの片足ずつを引っぱり合っている' } },
   quizAnimauxNous:    { file: 'animaux-nous-jumelles-photos', old: null, alt: { fr: "Des jumelles anciennes, un carnet en cuir et trois photos instantanées de deux loutres, de deux cygnes et de deux renardeaux, sur une table en bois au milieu de feuilles d'automne", en: "Old binoculars, a leather notebook and three instant photos of two otters, two swans and two fox cubs, on a wooden table among autumn leaves", es: "Unos prismáticos antiguos, un cuaderno de cuero y tres fotos instantáneas de dos nutrias, dos cisnes y dos crías de zorro, sobre una mesa de madera entre hojas de otoño", de: "Ein altes Fernglas, ein Notizbuch aus Leder und drei Sofortbilder von zwei Ottern, zwei Schwänen und zwei Fuchswelpen auf einem Holztisch zwischen Herbstblättern", it: "Un vecchio binocolo, un taccuino di pelle e tre foto istantanee di due lontre, due cigni e due cuccioli di volpe, su un tavolo di legno tra le foglie d'autunno", nl: "Een oude verrekijker, een leren notitieboekje en drie polaroidfoto's van twee otters, twee zwanen en twee vossenwelpen, op een houten tafel tussen herfstbladeren", ja: '秋の落ち葉が散らばる木のテーブルに、古い双眼鏡、革の手帳、2匹のラッコと2羽の白鳥と2匹の子ギツネを写した3枚のインスタント写真' } },
@@ -659,6 +662,7 @@ export const ROUTE_CONFIG = {
   quizMariageNous: { template: 'quiz-mariage-nous', namespaces: ['quiz-mariage-nous', 'quizzes', 'quizGames', 'gd', 'common'] },
   quizListeNoel: { template: 'quiz-liste-noel', namespaces: ['quiz-liste-noel', 'quizzes', 'quizGames', 'gd', 'common'] },
   quizDuoNoel: { template: 'quiz-duo-noel', namespaces: ['quiz-duo-noel', 'quizzes', 'quizGames', 'gd', 'common'] },
+  quizSaintValentin: { template: 'quiz-saint-valentin', namespaces: ['quiz-saint-valentin', 'quizzes', 'quizGames', 'gd', 'common'] },
   quizMeConnais: { template: 'quiz-me-connais', namespaces: ['quiz-me-connais', 'quizzes', 'quizGames', 'gd', 'common'] },
   quizPorteCulotte: { template: 'quiz-porte-culotte', namespaces: ['quiz-porte-culotte', 'quizzes', 'quizGames', 'gd', 'common'] },
   quizCoupleLegende: { template: 'quiz-couple-legende', namespaces: ['quiz-couple-legende', 'quizzes', 'quizGames', 'gd', 'common'] },
@@ -809,6 +813,7 @@ export const BILAN_ENTREES = {
   quizListeNoel: { groupe: 'jeu', id: 'liste-noel' },
   quizDuoNoel: { groupe: 'jeu', id: 'duo-noel' },
   // Qui porte la culotte (11 novembre 2026), un quiz fun comme les autres.
+  quizSaintValentin: { groupe: 'jeu', id: 'saint-valentin' },
   quizMeConnais: { groupe: 'jeu', id: 'me-connais' },
   quizPorteCulotte: { groupe: 'jeu', id: 'porte-culotte' },
   quizCoupleLegende: { groupe: 'jeu', id: 'couple-legende' },
@@ -935,8 +940,27 @@ export function saisonActive(maintenant = new Date()) {
 // construction.
 export const SAISONS_QUIZ = [
   { nom: 'halloween', du: '10-01', au: '11-01' },
-  { nom: 'noel', du: '11-10', au: '12-31' },
+  { nom: 'noel', du: '11-10', au: '12-26' },
+  // La Saint-Valentin prend la suite des fêtes, à cheval sur deux années : Google
+  // met des semaines à classer une page, et les gens cherchent dès janvier.
+  { nom: 'valentin', du: '12-27', au: '12-31' },
+  { nom: 'valentin', du: '01-01', au: '02-14' },
 ];
+// La prochaine Saint-Valentin, pour les textes de sa page (quiz-saint-valentin) :
+// l'année, le jour de la semaine, la date écrite, et où l'on en est (« bientot »
+// du 27 décembre au 31 janvier, « la » du 1er au 14 février, « hors » ensuite).
+// L'adresse de la page ne porte pas d'année : le texte change tout seul, à la
+// reconstruction qui suit.
+export function saintValentin(lang, maintenant = new Date()) {
+  const [a, m, j] = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(maintenant).split('-').map(Number);
+  const jourMois = m * 100 + j;
+  const annee = jourMois <= 214 ? a : a + 1;
+  const d = new Date(Date.UTC(annee, 1, 14, 12));
+  const jour = new Intl.DateTimeFormat(lang, { weekday: 'long', timeZone: 'UTC' }).format(d);
+  const date = lang === 'ja' ? `${annee}年2月14日（${jour}）`
+    : new Intl.DateTimeFormat(lang === 'en' ? 'en-US' : lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(d).replace(/^(domingo|lunes|martes|miércoles|jueves|viernes|sábado),/, '$1');
+  return { annee, jour, date, moment: jourMois >= 201 && jourMois <= 214 ? 'la' : jourMois <= 131 || jourMois >= 1227 ? 'bientot' : 'hors' };
+}
 export function saisonQuizActive(maintenant = new Date()) {
   const force = process.env.QC_SAISON_QUIZ;
   if (force) return ['aucune', 'none', '0'].includes(force) ? null : force;
@@ -1244,7 +1268,7 @@ export const DUREES = {
   testEncoreAmoureuxEx: 4, testEx: 3, testCoupleOuCelibat: 5, testCavaliers: 5, testPervers: 5, testDistanceAime: 4,
   testDivorce: 3, testAmourAttachement: 4, testCouche: 3, testAttachement: 6, testPretRelation: 4, testRemettreEx: 4,
   testOublieSonEx: 4, testLoveBombing: 5, testDependance: 5, testEmprise: 5, testTherapieCouple: 5, testPourquoiQuitte: 4,
-  testOublierEx: 2, testRedFlag: 5, testGaslighting: 5, quizTypeCouple: 6, quizTentation: 5, quizVraiFaux: 9, quizMeConnais: 1,
+  testOublierEx: 2, testRedFlag: 5, testGaslighting: 5, quizTypeCouple: 6, quizTentation: 5, quizVraiFaux: 9, quizMeConnais: 1, quizSaintValentin: 1,
 };
 
 // Les familles de navigation et leurs sections, dans l'ordre d'affichage. C'est
@@ -1315,6 +1339,7 @@ export const SECTIONS_NAV = {
     { cle: 'vous', routes: ['quizPorteCulotte', 'quizAnimauxNous', 'quizPartenairesNous', 'quizCoupleLegende'] },
     { cle: 'halloween', routes: ['quizSerialKiller', 'quizMortFilmHorreur', 'quizPossession', 'quizSuperVilain', 'quizDuoVilains'] },
     { cle: 'noel', routes: ['quizListeNoel', 'quizDuoNoel'] },
+    { cle: 'valentin', routes: ['quizSaintValentin'] },
   ]),
 };
 // Les mêmes pages à plat, famille par famille, dans l'ordre des sections :
@@ -1332,6 +1357,7 @@ export const SAISON_DES_QUIZ = {
   quizSerialKiller: 'halloween', quizMortFilmHorreur: 'halloween', quizPossession: 'halloween',
   quizSuperVilain: 'halloween', quizDuoVilains: 'halloween',
   quizListeNoel: 'noel', quizDuoNoel: 'noel',
+  quizSaintValentin: 'valentin',
 };
 
 // Les outils : on donne deux prenoms ou deux dates, la page rend un resultat,
@@ -3076,6 +3102,7 @@ export const QUIZ_RELATED_ARTICLES = {
   quizAmoureux:     ['comment-savoir-si-cest-le-bon', 'sauver-son-couple'],
   quizTypeCouple: ['disputes-couple', 'manque-communication-couple', 'charge-mentale-couple', 'activites-couple-ete'],
   // Qui porte la culotte : les disputes, se parler, qui pense à tout, et l'argent
+  quizSaintValentin: ['idees-de-rendez-vous-amoureux', 'soiree-en-amoureux-a-la-maison', 'surprise-pour-son-copain-ou-sa-copine', '5-langages-de-l-amour', 'questions-pour-mieux-se-connaitre-en-couple', 'questions-a-poser-a-son-copain'],
   quizMeConnais: ['questions-pour-mieux-se-connaitre-en-couple', 'questions-a-poser-a-son-copain', 'questions-a-poser-a-une-fille', 'questions-couple-telephone-message'],
   quizPorteCulotte: ['disputes-couple', 'manque-communication-couple', 'charge-mentale-couple', 'choses-pas-accepter-couple', 'compte-commun-ou-compte-separe'],
   quizCoupleLegende: ['marie-antoinette-fersen-lettres', 'pierre-marie-curie-histoire-amour', 'juliette-drouet-victor-hugo-lettres', 'citation-ame-soeur', '36-questions-pour-tomber-amoureux'],

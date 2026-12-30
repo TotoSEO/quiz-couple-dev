@@ -1,0 +1,92 @@
+{
+  "hero": {
+    "badge": "Couples quiz",
+    "title": "Valentine's Day quiz: what kind of couple are you?",
+    "titleHighlight": "Valentine's Day",
+    "description": "<strong>{{accroche}}</strong> It's a good time to test your relationship, and this little quiz is where you start. Answer 10 questions together and find out what kind of couple you are that night. It takes one minute.",
+    "intro1": "We ask things like whether one of you has ever forgotten Valentine's Day, or what the waiter thinks of you as a couple. There are no wrong answers and the result is always good news.",
+    "intro2": "At the end you get an idea for your evening and the quiz that suits you best. Some couples mostly want to laugh. Others want to know if they're right for each other. And a few have already turned off the lights..."
+  },
+  "saison": {
+    "bientot": "Valentine's Day {{annee}} is almost here!",
+    "la": "Valentine's Day {{annee}} is finally here!",
+    "hors": "The next Valentine's Day is {{date}}, but nobody says you have to wait."
+  },
+  "section1": {
+    "title": "Which quiz should you take together on Valentine's Day?",
+    "intro": "It depends on your mood that night. Here are six ideas to open together. They're all free and one phone is enough.",
+    "choix": [
+      {
+        "route": "quizMarrant",
+        "pour": "For a laugh",
+        "texte": "Questions to ask each other out loud, perfect between dinner and dessert."
+      },
+      {
+        "route": "testCompatibilite",
+        "pour": "To see if you're right for each other",
+        "texte": "20 questions about your values, your plans and everyday life, with a percentage at the end."
+      },
+      {
+        "route": "quizCoquin",
+        "pour": "To spice up the evening",
+        "texte": "One of you guesses the other's answer, on topics that rarely come up at dinner."
+      },
+      {
+        "route": "quizKnowledge",
+        "pour": "To see who knows the other best",
+        "texte": "You think you know everything about your partner. Then comes question three..."
+      },
+      {
+        "route": "testCouple",
+        "pour": "To take stock",
+        "texte": "20 questions and a score out of 100 for your relationship, with what works best between you."
+      },
+      {
+        "route": "bonsAmour",
+        "pour": "To give something",
+        "texte": "A massage, a lie-in, breakfast in bed: 28 coupons to print or send."
+      }
+    ]
+  },
+  "section2": {
+    "title": "What is Valentine's Day?",
+    "intro": "It's the day for people in love, and it falls on February 14 every year. People give each other flowers, a card or a nice dinner. Mostly it's a reason to say \"I love you\". In {{annee}} it falls on a {{jour}}.",
+    "p1": "The name comes from a saint, or rather from several. At least two martyrs from the first centuries were called Valentine and share that day, but almost nothing is known about their lives. The story of the priest who secretly married soldiers is a lovely one. Historians have never found the law that supposedly banned those weddings, though.",
+    "p2": "Love came into it much later. Around 1380, the poet Geoffrey Chaucer wrote that birds choose their mates on Saint Valentine's Day. People liked the idea and did the same. In 1835, the British post was already carrying 60,000 valentines!",
+    "p3": "Every country does it its own way. In Japan, women give chocolate on February 14, and men answer a month later, on March 14. In Wales, lovers also have Saint Dwynwen's Day on January 25. In Brazil, couples celebrate on June 12."
+  },
+  "section3": {
+    "title": "What's the point of testing your relationship?",
+    "intro": "Talking to each other, that's all. The rest of the year we talk about groceries, work and whose turn it is to empty the dishwasher. We rarely talk about us! A quiz asks the question for you and nobody feels interrogated.",
+    "p1": "You find things out, too. Maybe one of you has been dreaming of a real restaurant for months while the other thought takeout on the couch was perfect. <a href=\"/en/love-language-test-couple/\">We don't all show love the same way</a>, and one simple question is enough to see it.",
+    "p2": "Researchers at the University of Rochester followed 174 newlywed couples for three years. Some of them had to watch movies about relationships and then talk about them together. <strong>They broke up half as often as the couples who were asked to do nothing</strong>: 11% versus 24%. A movie, a quiz or <a href=\"/en/couple-questions/\">questions to ask each other</a>, it's all an excuse to talk about your relationship.",
+    "p3": "A quiz doesn't decide anything, of course. Disagreeing on an answer is often the best part of the evening. You learn how the other person sees things, and <a href=\"/en/couple-compatibility-test/\">whether your plans point the same way</a>."
+  },
+  "section4": {
+    "title": "The Valentine's Day quiz to print",
+    "intro": "Would you rather have real paper on the restaurant table? Here are the 10 questions. The sheet fits on one page. Each answer has two circles, one for each of you, and the results are at the bottom. You can also save it as a PDF.",
+    "imprimer": "Print the quiz"
+  },
+  "seo": {
+    "faqTitle": "Frequently asked questions",
+    "faq1Q": "What day is Valentine's Day {{annee}}?",
+    "faq1A": "It's {{date}}. The date never changes, it's always February 14. Only the day of the week moves from one year to the next.",
+    "faq2Q": "Do we both have to be there to take the quiz?",
+    "faq2A": "No. You can answer on your own while thinking about your relationship. Your partner can then take it separately, and you'll see if you get the same result.",
+    "faq3Q": "Is the quiz free?",
+    "faq3A": "Yes. There's no account to create and nothing to install. You answer right on your phone.",
+    "faq4Q": "We're long distance on February 14. Does it still work?",
+    "faq4A": "Yes. Call each other, open the page on both phones and answer out loud. It's a nice way to start the evening.",
+    "faq5Q": "What if we don't like Valentine's Day?",
+    "faq5A": "Good news, there's a result for you. Plenty of couples do just fine without it, and the quiz says so kindly."
+  },
+  "suite": {
+    "romantique": "You love each other, it shows. Do your plans match too?",
+    "drole": "You're laughing already. Can you keep a straight face on this one?",
+    "coquin": "Warm already? This one asks what people don't dare to ask...",
+    "tranquille": "A laid-back couple is often a solid one. Shall we check?"
+  },
+  "jsonLd": {
+    "about": "Valentine's Day"
+  }
+}
