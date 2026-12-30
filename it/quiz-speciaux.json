@@ -3,7 +3,7 @@
     "badge": "Quiz originali • Gratis • In due o da solo/a",
     "title": "I nostri quiz originali da fare in coppia",
     "titleHighlight": "quiz originali",
-    "description": "Questi quiz sono giochi da fare in coppia e non misurano niente di serio. Per esempio, potete scoprire che cane o che casa andrebbe bene alla vostra coppia. Ci sono anche quiz per Halloween e per Natale."
+    "description": "Questi quiz sono giochi da fare in coppia e non misurano niente di serio. Per esempio, potete scoprire che cane o che casa andrebbe bene alla vostra coppia. Ci sono anche quiz per Halloween, Natale e San Valentino."
   },
   "enCeMoment": "In questo momento",
   "horsSaison": "Tutto l'anno",
@@ -20,6 +20,10 @@
       "titre": "Speciale Natale",
       "intro": "Ecco 2 quiz da fare una sera di dicembre. Il primo vi dice in quale lista di Babbo Natale è la vostra coppia. Il secondo vi dice che personaggi di Natale formate. Ognuno risponde per conto suo e avete un solo risultato per la vostra coppia, con la sua foto.",
       "bientot": "Presto"
+    },
+    "valentin": {
+      "titre": "Speciale San Valentino",
+      "intro": "Un quiz breve da fare insieme prima o durante la vostra serata. Rispondete a 10 domande e scoprite che coppia siete il 14 febbraio."
     }
   },
   "quiz": {
@@ -47,6 +51,8 @@
     "quizListeNoelTagline": "Ognuno risponde a 12 domande sul suo mese di dicembre. Il test vi dice se la vostra coppia è nella lista dei buoni e chi è stato più buono.",
     "quizDuoNoelNom": "Che personaggi di Natale siete?",
     "quizDuoNoelTagline": "Ognuno risponde a 12 domande su come festeggiate il Natale e il test vi dà il duo che formate, con la sua foto.",
+    "quizSaintValentinNom": "Che coppia siete a San Valentino?",
+    "quizSaintValentinTagline": "Rispondete insieme a 10 domande. In un minuto sapete se siete più romantici, divertenti, maliziosi o tranquilli.",
     "quizPorteCulotteNom": "Chi porta i pantaloni?",
     "quizPorteCulotteTagline": "Rispondete a 20 domande per sapere chi decide nella vostra coppia. In due, il test vi mostra anche le domande su cui non siete d'accordo.",
     "quizAnimauxNousNom": "Che coppia di animali siamo?",
@@ -60,7 +66,7 @@
     "title": "A cosa servono questi quiz",
     "p1": "I quiz di questa pagina non somigliano ai nostri test di coppia. Non misurano niente di serio e non danno un voto alla vostra relazione. Sono giochi. Vi dicono, per esempio, che cane andrebbe bene alla vostra coppia o <a href=\"/it/test-chi-porta-i-pantaloni/\">chi ha l'ultima parola a casa vostra</a>.",
     "p2": "Il bello è che ognuno risponde per conto suo. Per esempio, puoi scoprire che la tua dolce metà vuole un husky mentre tu pensavi a un bassotto. Occupa buona parte della serata!",
-    "p3": "I quiz sul futuro in due sono qui tutto l'anno. Quelli di stagione salgono in cima alla pagina quando arriva il loro periodo. I quiz di Halloween sono in cima a ottobre. Quelli di Natale arrivano a metà novembre e allora potete sapere <a href=\"/it/test-lista-dei-buoni-e-cattivi/\">se la vostra coppia è stata buona quest'anno</a> o <a href=\"/it/test-che-personaggi-di-natale-siete/\">che duo di Natale formate</a>. Potete comunque giocarci il resto dell'anno."
+    "p3": "I quiz sul futuro in due sono qui tutto l'anno. Quelli di stagione salgono in cima alla pagina quando arriva il loro periodo. I quiz di Halloween sono in cima a ottobre. Quelli di Natale arrivano a metà novembre e allora potete sapere <a href=\"/it/test-lista-dei-buoni-e-cattivi/\">se la vostra coppia è stata buona quest'anno</a> o <a href=\"/it/test-che-personaggi-di-natale-siete/\">che duo di Natale formate</a>. A gennaio tocca a San Valentino e potete sapere <a href=\"/it/quiz-san-valentino-coppia/\">che coppia siete quella sera</a>. Potete comunque giocarci il resto dell'anno."
   },
   "section3": {
     "title": "Come si gioca",

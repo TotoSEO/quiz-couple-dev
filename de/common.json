@@ -36,6 +36,7 @@
     "quizMarrant": "Lustiges Quiz",
     "quizKnowledge": "Wer kennt besser?",
     "quizMeConnais": "Kennst du mich?",
+    "quizSaintValentin": "Valentinstag-Quiz",
     "quizMost": "Wer von euch ist …?",
     "questionsCouple": "Fragen für Paare",
     "customQuiz": "Quiz erstellen",
@@ -176,7 +177,8 @@
       "halloween": "Halloween",
       "futur": "Eure Zukunft zu zweit",
       "vous": "Eure Beziehung",
-      "noel": "Weihnachten"
+      "noel": "Weihnachten",
+      "valentin": "Valentinstag"
     },
     "retour": "Zurück"
   },
@@ -317,6 +319,7 @@
       "quizCoquin": "Jetzt wird es etwas frecher, für euch als Paar.",
       "quizKnowledge": "Wer kennt den anderen besser?",
       "quizMeConnais": "Und dich, wer kennt dich wirklich?",
+      "quizSaintValentin": "Und am Valentinstag: Welches Paar seid ihr?",
       "testToxic": "Schlechte Phase oder eine Beziehung, die wehtut?",
       "testLangageAmour": "Nicht alle zeigen Liebe gleich. Und du?",
       "testAstroPrenoms": "Und was sagen eure Namen mit euren Sternzeichen?",
@@ -453,6 +456,7 @@
     "testPretRelation": "Bereit, fast oder noch nicht: dein Ergebnis in Prozent",
     "quizKnowledge": "Wer sammelt mehr Punkte über den anderen?",
     "quizMeConnais": "10 Fragen über dich, ein Link zum Verschicken: Wer kennt dich wirklich?",
+    "quizSaintValentin": "Romantisch, lustig, prickelnd oder ganz entspannt?",
     "quizAmoureux": "20 Fragen: Antwortet ihr gleich?",
     "quizTypeCouple": "Unzertrennlich, Komplizen, unabhängig oder Chamäleons?",
     "quizRencontre": "15 Fragen gegen peinliche Stille",

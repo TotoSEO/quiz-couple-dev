@@ -135,6 +135,7 @@
     // les deux quiz de Noël (novembre 2026)
     quizListeNoel: { icon: '🎅', img: 'quiz-marrant' },
     quizDuoNoel: { icon: '🎄', img: 'quiz-marrant' },
+    quizSaintValentin: { icon: '💘', img: 'quiz-marrant' },
     quizMeConnais: { icon: '💌', img: 'quiz-marrant' },
     quizPorteCulotte: { icon: '👖', img: 'quiz-marrant' },
     quizCoupleLegende: { icon: '🌹', img: 'quiz-marrant' },
@@ -742,7 +743,7 @@
     <div class="quiz-section-block quiz-section-speciaux">
       <div class="quiz-section-block-inner">
         <div class="bloc-entete">
-          <span class="bloc-pastille"><%= saisonCourante === 'halloween' ? '🎃' : (saisonCourante === 'noel' ? '🎄' : '✨') %> <%= t('home:quizGrid.speciauxEyebrow', 'Quiz fun') %></span>
+          <span class="bloc-pastille"><%= saisonCourante === 'halloween' ? '🎃' : (saisonCourante === 'noel' ? '🎄' : (saisonCourante === 'valentin' ? '💘' : '✨')) %> <%= t('home:quizGrid.speciauxEyebrow', 'Quiz fun') %></span>
           <h2 class="bloc-titre"><%= titreSpeciaux %></h2>
           <span class="bloc-trait" aria-hidden="true"></span>
           <p class="bloc-sous-titre"><%= t('home:quizGrid.speciauxDesc', '').replace('{{n}}', speciauxFiltered.length) %></p>

@@ -233,6 +233,8 @@
     'tu-preferes':    { prefix: 'wyr', engine: 'preferes', totalQ: 0, pool: 0, textOnly: true },
     // Le quiz à envoyer par lien : 38 questions sur soi, dix par partie, quatre
     // réponses avec chacune son dessin (le même dans toutes les langues).
+    // Le quiz de la Saint-Valentin : dix questions, toujours les mêmes, dans l'ordre.
+    'saint-valentin': { prefix: 'valentin', engine: 'valentin', totalQ: 10, pool: 10, textOnly: true, signes: { 10: ['❤️', '😂', '😏', '👍'] } },
     'me-connais':     { prefix: 'meConnais', engine: 'defi', totalQ: 0, pool: 0, textOnly: true, signes: ["🍕|🍣|🍝|🍔", "🛋️|🥾|🎉|😴", "🍽️|👕|🧹|🛒", "👻|🦅|🧠|⏳", "🏖️|🏔️|🏙️|🏕️", "😴|🍟|⏰|📵", "🌍|🏡|🐷|🎁", "🕷️|🌊|🧗|🌑", "☀️|🤐|📱|🔁", "😂|😱|💕|💥", "🎤|😴|🗺️|🚗", "🍫|📺|🎮|🛍️", "🌸|🌞|🍂|❄️", "🗣️|🤔|😭|🙈", "✈️|💌|🎧|💍", "🐶|🐱|🐰|🚫", "💃|🍕|💬|🏠", "📸|🎵|💬|▶️", "☕|🍵|🥤|💧", "😂|❤️|💪|🧠", "🐌|😤|🙉|🤯", "🎤|🍳|🎨|🕺", "📱|📖|📺|💤", "🎸|🎧|🎹|💿", "😌|🔍|📞|😡", "🚀|🐾|⭐|🏫", "⚡|🤷|👀|📸", "⚡|🕐|🕑|♾️", "🐷|💸|📊|🙈", "🤗|🍫|🎧|🚪", "🍽️|🎬|🌅|🎳", "🌙|🕚|🦉|🎲", "📱|📚|🔪|🧴", "😎|🏃|✋|🍔", "😍|😂|🧠|🫶", "👑|🤡|👂|🕵️", "🎊|🤫|🤔|🙅", "👶|👫|👨‍👩‍👧‍👦|🚫"] },
 
     // ── Quiz gênant : la page répond à deux intentions ──
@@ -1247,6 +1249,21 @@
         return;
       }
       new QuizEngine.PreferesGame({ container: container, prefix: config.prefix, lang: lang, questions: dilemmesPf });
+      return;
+    }
+    // Le quiz de la Saint-Valentin : dix questions à quatre réponses (q1a à q1d).
+    if (config.engine === 'valentin') {
+      var questionsVa = [];
+      for (var va = 1; va <= config.totalQ; va++) {
+        if (['', 'a', 'b', 'c', 'd'].every(function (x) { var v = QuizEngine.tgd(config.prefix + '.q' + va + x, ''); return v && v.indexOf(config.prefix + '.') !== 0; })) questionsVa.push({ id: va, options: ['a', 'b', 'c', 'd'].map(function (x) { return { id: x }; }) });
+      }
+      if (questionsVa.length < config.totalQ) {
+        if (!_repliComplet) { _repliComplet = true; QuizEngine.loadAllTranslations(lang, initFromData); return; }
+        if (_dataAttempt < 3) { _dataAttempt++; setTimeout(function() { QuizEngine.loadAllTranslations(lang, initFromData); }, 700 * _dataAttempt); return; }
+        showUnavailable(config);
+        return;
+      }
+      new QuizEngine.ValentinQuiz({ container: container, prefix: config.prefix, lang: lang, questions: questionsVa, signes: config.signes });
       return;
     }
     // Me connais-tu vraiment ? Quatre réponses par question (q1a à q1d).

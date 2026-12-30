@@ -174,6 +174,7 @@
       "quizMarrant": "Laugh together with hilarious questions!",
       "quizKnowledge": "Who knows the other best? Challenge each other!",
       "quizMeConnais": "Answer 10 questions about yourself, then send the link: your partner and friends have to guess.",
+      "quizSaintValentin": "10 questions, one minute: are you two romantic, funny, spicy or laid-back?",
       "quizMost": "Vote to find out who is the most... among you!",
       "testAttachement": "Find out your attachment style: secure, anxious or avoidant?",
       "testConfiance": "Measure the level of mutual trust in your relationship.",
@@ -203,7 +204,8 @@
     "speciauxTitle": "Your dog, your house: our fun quizzes to take together",
     "speciauxTitleSaison": {
       "halloween": "Halloween special: our (slightly) scary quizzes",
-      "noel": "Christmas special: naughty or nice, and your Christmas duo"
+      "noel": "Christmas special: naughty or nice, and your Christmas duo",
+      "valentin": "Valentine's special: what kind of couple are you?"
     },
     "speciauxDesc": "{{n}} light-hearted quizzes to take as a couple. You each answer separately, then you compare your answers.",
     "speciauxCta": "See all fun quizzes"

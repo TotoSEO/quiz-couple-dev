@@ -36,6 +36,7 @@
     "quizMarrant": "Quiz divertente",
     "quizKnowledge": "Chi conosce meglio?",
     "quizMeConnais": "Test da mandare",
+    "quizSaintValentin": "Quiz di San Valentino",
     "quizMost": "Chi è più...?",
     "questionsCouple": "Domande per coppie",
     "customQuiz": "Crea un quiz",
@@ -176,7 +177,8 @@
       "halloween": "Halloween",
       "futur": "Il futuro in due",
       "vous": "La vostra coppia",
-      "noel": "Natale"
+      "noel": "Natale",
+      "valentin": "San Valentino"
     },
     "retour": "Indietro"
   },
@@ -317,6 +319,7 @@
       "quizCoquin": "Adesso qualcosa di un po' più piccante, da fare in coppia.",
       "quizKnowledge": "Chi conosce meglio l'altro?",
       "quizMeConnais": "E tu, chi ti conosce per davvero?",
+      "quizSaintValentin": "E a San Valentino, che coppia siete?",
       "testToxic": "Un brutto periodo o una relazione che fa male?",
       "testLangageAmour": "Non tutti dimostriamo l'amore allo stesso modo. E tu?",
       "testAstroPrenoms": "E i vostri nomi con i vostri segni, cosa dicono?",
@@ -453,6 +456,7 @@
     "testPretRelation": "Sì, quasi o non ancora: il tuo punteggio su 100",
     "quizKnowledge": "Chi fa più punti sull'altro?",
     "quizMeConnais": "10 domande su di te, un link da mandare: chi ti conosce per davvero?",
+    "quizSaintValentin": "Romantici, divertenti, maliziosi o tranquilli?",
     "quizAmoureux": "20 domande: risponderete allo stesso modo?",
     "quizTypeCouple": "Inseparabili, complici, indipendenti o camaleonti?",
     "quizRencontre": "15 domande contro i silenzi imbarazzanti",

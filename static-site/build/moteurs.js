@@ -50,6 +50,7 @@ export const TABLE_MOTEURS = {
   'portrait':      'PortraitQuiz',
   'preferes':      'PreferesGame',
   'defi':          'DefiGame',
+  'valentin':      'ValentinQuiz',
   'phrases':       'PhrasesGame',
   'pour-contre':   'PourContreGame',
   'profile':       'ProfileQuiz',

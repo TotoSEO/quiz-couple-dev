@@ -212,7 +212,7 @@
     // les deux quiz de Noël (novembre 2026)
     'liste-noel': 'listeNoel', 'duo-noel': 'duoNoel',
     // qui porte la culotte (11 novembre 2026), sur le moteur de « qui aime le plus »
-    'me-connais': 'meConnais',
+    'me-connais': 'meConnais', 'saint-valentin': 'valentin',
     'porte-culotte': 'culotte', 'couple-legende': 'coupleLegende', 'enfants-nous': 'enfantsNous', 'partenaires-nous': 'partenairesNous', 'animaux-nous': 'animauxNous'
   };
   let gdPrefix = gdPrefixMap[quizType] || quizType;
@@ -612,6 +612,37 @@
         </li>
         <% } %>
       </ul>
+      <% } %>
+
+      <%/* Des pages à ouvrir ensuite, en cartes : sectionN.choix = [{ route, pour,
+           texte }] (le quiz de la Saint-Valentin, 30 décembre 2026). Le nom est
+           celui du menu, une page absente de la langue ne s'affiche pas. */%>
+      <% const choix = t(ns + ':section' + s + '.choix', '');
+        if (Array.isArray(choix) && choix.length) { %>
+      <ul class="choix-cartes">
+        <% choix.forEach(function (c) {
+          const cUrl = getLocalizedUrl(c.route, lang); if (!cUrl) return;
+          const cImg = quizFeatured && quizFeatured[c.route] ? '/quiz/featured/' + quizFeatured[c.route].file + '.webp' : null; %>
+        <li><a class="choix-carte no-underline" href="<%= cUrl %>">
+          <% if (cImg) { %><img src="<%= cImg %>" srcset="<%= srcsetImage(cImg) %>" sizes="260px" alt="" width="1200" height="630" loading="lazy" decoding="async"><% } %>
+          <span class="choix-corps"><span class="choix-pour"><%= c.pour %></span>
+          <h3><%= t('common:nav.' + c.route, '') %></h3>
+          <span class="choix-texte"><%= c.texte %></span></span>
+        </a></li>
+        <% }); %>
+      </ul>
+      <% } %>
+
+      <%/* Les questions du quiz et leur version papier : sectionN.imprimer est le
+           texte du bouton, que le moteur branche ([data-imprimer]). */%>
+      <% const imprimer = t(ns + ':section' + s + '.imprimer', '');
+        if (imprimer && hasPart.length) { %>
+      <div class="sv-imprimer"><button type="button" class="btn btn-outline" data-imprimer><span aria-hidden="true">🖨️</span> <%= imprimer %></button></div>
+      <ol class="sv-liste">
+        <% hasPart.forEach(function (q) { %><li><h3><%= q.name %></h3>
+          <ul><% (q.suggestedAnswer || []).forEach(function (o) { %><li><%= o.text %></li><% }); %></ul></li>
+        <% }); %>
+      </ol>
       <% } %>
 
       <%/* Signal list (quiz-couple-sain style) */%>

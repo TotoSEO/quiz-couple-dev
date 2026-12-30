@@ -3,7 +3,7 @@
     "badge": "Quiz originales • Gratis • En pareja o solo/a",
     "title": "Nuestros quiz originales para hacer en pareja",
     "titleHighlight": "quiz originales",
-    "description": "Estos quiz son juegos para hacer en pareja y no miden nada serio. Por ejemplo, podéis descubrir qué perro o qué casa le iría bien a vuestra pareja. También hay quiz para Halloween y para Navidad."
+    "description": "Estos quiz son juegos para hacer en pareja y no miden nada serio. Por ejemplo, podéis descubrir qué perro o qué casa le iría bien a vuestra pareja. También hay quiz para Halloween, Navidad y San Valentín."
   },
   "enCeMoment": "Ahora mismo",
   "horsSaison": "Todo el año",
@@ -20,6 +20,10 @@
       "titre": "Especial Navidad",
       "intro": "Aquí tenéis 2 quiz para una noche de diciembre. El primero os dice en qué lista de Papá Noel está vuestra pareja. El segundo os dice qué personajes de Navidad formáis. Cada uno responde por su lado y tenéis un solo resultado para vuestra pareja, con su foto.",
       "bientot": "Muy pronto"
+    },
+    "valentin": {
+      "titre": "Especial San Valentín",
+      "intro": "Un quiz corto para hacer juntos antes o durante vuestra noche. Respondéis a 10 preguntas y descubrís qué pareja sois el 14 de febrero."
     }
   },
   "quiz": {
@@ -47,6 +51,8 @@
     "quizListeNoelTagline": "Cada uno responde a 12 preguntas sobre su mes de diciembre. El test os dice si vuestra pareja está en la lista de los niños buenos y quién se ha portado mejor.",
     "quizDuoNoelNom": "¿Qué personajes de Navidad sois?",
     "quizDuoNoelTagline": "Cada uno responde a 12 preguntas sobre vuestra forma de celebrar la Navidad y el test os da el dúo que formáis, con su foto.",
+    "quizSaintValentinNom": "¿Qué pareja sois en San Valentín?",
+    "quizSaintValentinTagline": "Respondéis juntos a 10 preguntas. En un minuto sabéis si sois más bien románticos, divertidos, pícaros o tranquilos.",
     "quizPorteCulotteNom": "¿Quién lleva los pantalones?",
     "quizPorteCulotteTagline": "Respondéis a 20 preguntas para saber quién decide en vuestra relación. En pareja, el test os enseña también las preguntas en las que no estáis de acuerdo.",
     "quizAnimauxNousNom": "¿Qué pareja de animales somos?",
@@ -60,7 +66,7 @@
     "title": "Para qué sirven estos quiz",
     "p1": "Los quiz de esta página no se parecen a nuestros tests de pareja. No miden nada serio y no le ponen nota a vuestra relación. Son juegos. Os dicen, por ejemplo, qué perro le iría bien a vuestra pareja o <a href=\"/es/test-quien-lleva-los-pantalones/\">quién tiene la última palabra en casa</a>.",
     "p2": "Lo divertido es que cada uno responde por su lado. Por ejemplo, puedes descubrir que tu pareja quiere un husky cuando tú pensabas en un teckel. ¡Eso da para buena parte de la noche!",
-    "p3": "Los quiz sobre el futuro en pareja están aquí todo el año. Los quiz de temporada suben al principio de la página cuando llega su época. Los de Halloween están arriba en octubre. Los de Navidad llegan a mediados de noviembre, y entonces podéis saber <a href=\"/es/test-lista-de-ninos-buenos-y-malos/\">si os habéis portado bien este año</a> o <a href=\"/es/test-que-personajes-de-navidad-sois/\">qué dúo navideño formáis</a>. De todas formas se pueden hacer el resto del año."
+    "p3": "Los quiz sobre el futuro en pareja están aquí todo el año. Los quiz de temporada suben al principio de la página cuando llega su época. Los de Halloween están arriba en octubre. Los de Navidad llegan a mediados de noviembre, y entonces podéis saber <a href=\"/es/test-lista-de-ninos-buenos-y-malos/\">si os habéis portado bien este año</a> o <a href=\"/es/test-que-personajes-de-navidad-sois/\">qué dúo navideño formáis</a>. En enero le toca a San Valentín y descubrís <a href=\"/es/quiz-san-valentin-parejas/\">qué pareja sois esa noche</a>. De todas formas se pueden hacer el resto del año."
   },
   "section3": {
     "title": "Cómo se juega",

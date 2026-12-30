@@ -284,6 +284,7 @@
     // Les deux quiz de Noël (novembre 2026)
     quizListeNoel: 'Sages ou pas sages (liste du Père Noël)',
     quizDuoNoel: 'Personnages de Noël',
+    quizSaintValentin: 'Quiz de la Saint-Valentin',
     quizMeConnais: 'Me connais-tu vraiment (par lien)',
     quizPorteCulotte: 'Qui porte la culotte',
     quizCoupleLegende: 'Quel couple de légende',
@@ -458,6 +459,7 @@
     'mariage-nous': 'quizMariageNous',
     'liste-noel': 'quizListeNoel',
     'duo-noel': 'quizDuoNoel',
+    'saint-valentin': 'quizSaintValentin',
     'me-connais': 'quizMeConnais',
     'porte-culotte': 'quizPorteCulotte',
     'couple-legende': 'quizCoupleLegende',
@@ -507,6 +509,7 @@
            // les deux quiz de Noël (novembre 2026)
            'quizListeNoel', 'liste-noel', 'quizDuoNoel', 'duo-noel',
            // qui porte la culotte (11 novembre 2026)
+           'quizSaintValentin', 'saint-valentin',
            'quizMeConnais', 'me-connais',
            'quizPorteCulotte', 'porte-culotte',
            'quizCoupleLegende', 'couple-legende',

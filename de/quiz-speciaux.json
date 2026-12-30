@@ -3,7 +3,7 @@
     "badge": "Spaß-Quiz • Kostenlos • Zu zweit oder allein",
     "title": "Unsere Spaß-Quiz für Paare",
     "titleHighlight": "Spaß-Quiz",
-    "description": "Diese Quiz sind Spiele für Paare und sie messen nichts Ernstes. Ihr könnt zum Beispiel herausfinden, welcher Hund oder welches Haus zu euch als Paar passt. Es gibt auch Quiz zu Halloween und zu Weihnachten."
+    "description": "Diese Quiz sind Spiele für Paare und sie messen nichts Ernstes. Ihr könnt zum Beispiel herausfinden, welcher Hund oder welches Haus zu euch als Paar passt. Es gibt auch Quiz zu Halloween, Weihnachten und zum Valentinstag."
   },
   "enCeMoment": "Gerade jetzt",
   "horsSaison": "Das ganze Jahr",
@@ -20,6 +20,10 @@
       "titre": "Weihnachts-Special",
       "intro": "Hier sind 2 Quiz für einen Dezemberabend. Das erste sagt euch, auf welcher Liste des Weihnachtsmanns ihr als Paar steht. Das zweite sagt euch, welche Weihnachtsfiguren ihr seid. Jeder antwortet für sich und ihr bekommt ein einziges Ergebnis als Paar, mit Foto.",
       "bientot": "Bald"
+    },
+    "valentin": {
+      "titre": "Valentins-Special",
+      "intro": "Ein kurzes Quiz, das ihr vor oder während eures Abends zusammen macht. Ihr beantwortet 10 Fragen und erfahrt, welches Paar ihr am 14. Februar seid."
     }
   },
   "quiz": {
@@ -47,6 +51,8 @@
     "quizListeNoelTagline": "Jeder beantwortet 12 Fragen zu seinem Dezember. Der Test sagt euch, ob ihr als Paar auf der Liste der Artigen steht und wer artiger war.",
     "quizDuoNoelNom": "Welcher Weihnachtstyp seid ihr?",
     "quizDuoNoelTagline": "Jeder beantwortet 12 Fragen dazu, wie ihr Weihnachten feiert, und der Test zeigt euch euer Weihnachtsduo, mit Foto.",
+    "quizSaintValentinNom": "Welches Paar seid ihr am Valentinstag?",
+    "quizSaintValentinTagline": "Ihr beantwortet zusammen 10 Fragen. Nach einer Minute wisst ihr, ob ihr eher romantisch, lustig, prickelnd oder entspannt seid.",
     "quizPorteCulotteNom": "Wer hat die Hosen an?",
     "quizPorteCulotteTagline": "Ihr beantwortet 20 Fragen dazu, wer in eurer Beziehung entscheidet. Zu zweit zeigt euch der Test auch die Fragen, bei denen ihr euch nicht einig seid.",
     "quizAnimauxNousNom": "Welches Tierpaar sind wir?",
@@ -60,7 +66,7 @@
     "title": "Wozu diese Quiz gut sind",
     "p1": "Die Quiz auf dieser Seite sind anders als unsere Paartests. Sie messen nichts Ernstes und geben eurer Beziehung keine Note. Es sind Spiele. Sie sagen euch zum Beispiel, welcher Hund zu euch als Paar passt oder <a href=\"/de/wer-hat-die-hosen-an-test/\">wer bei euch das letzte Wort hat</a>.",
     "p2": "Lustig ist, dass jeder für sich antwortet. Du erfährst zum Beispiel, dass dein Schatz einen Husky will, während du an einen Dackel gedacht hast. Damit ist ein guter Teil des Abends gefüllt!",
-    "p3": "Die Quiz zu eurer Zukunft zu zweit gibt es das ganze Jahr. Die Quiz der Saison rücken an den Anfang der Seite, wenn ihre Zeit kommt. Die Halloween-Quiz stehen im Oktober oben. Die Weihnachts-Quiz kommen Mitte November und dann könnt ihr herausfinden, <a href=\"/de/artig-oder-unartig-test/\">ob ihr als Paar dieses Jahr artig wart</a> oder <a href=\"/de/welcher-weihnachtstyp-seid-ihr-test/\">welches Weihnachtsduo ihr seid</a>. Ihr könnt sie trotzdem das ganze Jahr spielen."
+    "p3": "Die Quiz zu eurer Zukunft zu zweit gibt es das ganze Jahr. Die Quiz der Saison rücken an den Anfang der Seite, wenn ihre Zeit kommt. Die Halloween-Quiz stehen im Oktober oben. Die Weihnachts-Quiz kommen Mitte November und dann könnt ihr herausfinden, <a href=\"/de/artig-oder-unartig-test/\">ob ihr als Paar dieses Jahr artig wart</a> oder <a href=\"/de/welcher-weihnachtstyp-seid-ihr-test/\">welches Weihnachtsduo ihr seid</a>. Im Januar ist der Valentinstag dran, und ihr erfahrt, <a href=\"/de/valentinstag-quiz-fuer-paare/\">welches Paar ihr an diesem Abend seid</a>. Ihr könnt sie trotzdem das ganze Jahr spielen."
   },
   "section3": {
     "title": "So wird gespielt",

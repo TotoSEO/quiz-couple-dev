@@ -176,6 +176,7 @@
       "quizMarrant": "Lach samen om de gekste vragen!",
       "quizKnowledge": "Wie kent de ander het best? Daag elkaar uit!",
       "quizMeConnais": "Beantwoord 10 vragen over jezelf en stuur de link: je lief en je vrienden moeten raden.",
+      "quizSaintValentin": "10 vragen, één minuut: zijn jullie romantisch, grappig, ondeugend of relaxed?",
       "quizMost": "Stem samen: wie van jullie is het meest...?",
       "quizSerialKiller": "Vijftien situaties op een halloweenavond, en de bekende seriemoordenaar op wie je het meest lijkt (flink aangedikt).",
       "quizMortFilmHorreur": "Vijftien situaties, een overlevingstijd in minuten, en wie als eerste sterft als jullie met z'n tweeën spelen.",
@@ -203,7 +204,8 @@
     "speciauxTitle": "Jullie hond, jullie huis: onze themaquizzen om samen te doen",
     "speciauxTitleSaison": {
       "halloween": "Speciaal voor Halloween: onze (een beetje) enge quizzen",
-      "noel": "Speciaal voor kerst: lief of stout, en jullie kerstduo"
+      "noel": "Speciaal voor kerst: lief of stout, en jullie kerstduo",
+      "valentin": "Valentijn-special: wat voor stel zijn jullie?"
     },
     "speciauxDesc": "{{n}} luchtige quizzen om samen te doen. Ieder antwoordt voor zich en daarna vergelijken jullie je antwoorden.",
     "speciauxCta": "Bekijk alle themaquizzen"

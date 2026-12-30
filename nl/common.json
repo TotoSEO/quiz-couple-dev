@@ -36,6 +36,7 @@
     "quizMarrant": "Grappige quiz",
     "quizKnowledge": "Wie kent de ander het best?",
     "quizMeConnais": "Ken je mij?",
+    "quizSaintValentin": "Valentijn quiz",
     "quizMost": "Wie is het meest?",
     "questionsCouple": "Vragen voor koppels",
     "customQuiz": "Maak een quiz",
@@ -176,7 +177,8 @@
       "halloween": "Halloween",
       "futur": "Jullie toekomst samen",
       "vous": "Jullie relatie",
-      "noel": "Kerst"
+      "noel": "Kerst",
+      "valentin": "Valentijnsdag"
     },
     "retour": "Terug"
   },
@@ -317,6 +319,7 @@
       "quizCoquin": "Tijd voor iets pikanters, om samen te doen.",
       "quizKnowledge": "Wie kent de ander het best?",
       "quizMeConnais": "En jij, wie kent jou echt?",
+      "quizSaintValentin": "En op Valentijnsdag, wat voor stel zijn jullie dan?",
       "testToxic": "Een moeilijke periode, of een relatie die pijn doet?",
       "testLangageAmour": "Niet iedereen toont liefde op dezelfde manier. En jij?",
       "testAstroPrenoms": "En wat zeggen jullie namen met jullie sterrenbeelden?",
@@ -453,6 +456,7 @@
     "testPretRelation": "Klaar, bijna of nog niet: jouw score op 100",
     "quizKnowledge": "Wie scoort de meeste punten over de ander?",
     "quizMeConnais": "10 vragen over jou, één link om te sturen: wie kent jou het best?",
+    "quizSaintValentin": "Romantisch, grappig, ondeugend of heel relaxed?",
     "quizAmoureux": "20 vragen: geven jullie hetzelfde antwoord?",
     "quizTypeCouple": "Onafscheidelijk, handlangers, onafhankelijk of kameleons?",
     "quizRencontre": "15 vragen tegen ongemakkelijke stiltes",

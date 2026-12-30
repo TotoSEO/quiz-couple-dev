@@ -20,7 +20,7 @@ import {
   getArticlePath, getArticleUrl, getArticleAlternates,
   estPageJouable, genrePageJouable, pagePublicitaire, adsensePour, BALISE_BLOQUEUR, BILAN_OUVERT, bilanOuvertPour, BILAN_ENTREES, CAPTURE_PAGES, PORTE_EMAIL, PREUVES_MIN, VENDEUR, moyensPaiementPour, ROUTES_JEUX,
 } from './config.js';
-import { DUREES, saisonActive, saisonQuizActive, LIVRE, livreNoelActif, LIVRE_APRES_RESULTAT } from './config.js';
+import { DUREES, saisonActive, saisonQuizActive, saintValentin, LIVRE, livreNoelActif, LIVRE_APRES_RESULTAT } from './config.js';
 import { createT, createTgd, loadTranslations } from './i18n.js';
 // Le « 100 » dessiné du livre (tracés tirés de Fredoka Bold), le même que sur
 // sa couverture : la page du livre le reprend dans son titre.
@@ -1437,7 +1437,7 @@ function enfantsDe(html, debut, fin) {
 }
 // Les images de tête dessinées avec les deux personnages (reseaux/charte) :
 // l'écran de départ n'en pose pas deux de plus par-dessus.
-const IMAGES_A_PERSONNAGES = new Set(['red-flag-loupe', 'therapie-couple-canape', 'cavaliers-dispute', 'gaslighting-lampe', 'situationship-banc', 'culotte-jean-tire', 'me-connais-tu', 'bons-amour']);
+const IMAGES_A_PERSONNAGES = new Set(['red-flag-loupe', 'therapie-couple-canape', 'cavaliers-dispute', 'gaslighting-lampe', 'situationship-banc', 'culotte-jean-tire', 'me-connais-tu', 'bons-amour', 'saint-valentin-ballons']);
 const insecFr = (t) => t.replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 // Le bloc du test : le moteur commun, ou celui d'un jeu qui a le sien (son
 // contenu ne change pas, seule sa place change).
@@ -2351,6 +2351,8 @@ async function generatePage(routeKey, lang) {
     // lecture ne trouve rien, pour décrire les mêmes questions que la page.
     questionsDuQuiz,
     optionsDeQuestion,
+    // L'année, le jour et le moment de la prochaine Saint-Valentin (sa page).
+    saintValentin: () => saintValentin(lang, BUILD_INSTANT),
     featuredImageAlt: featured ? (featured.alt[lang] || featured.alt.fr) : '',
     // Les variantes reduites de l'image de tete (480/, 720/ et 880/), quand elles
     // existent : sur telephone, l'original de 1200 px etait affiche a 390 px

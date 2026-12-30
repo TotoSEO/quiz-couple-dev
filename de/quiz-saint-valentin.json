@@ -1,0 +1,92 @@
+{
+  "hero": {
+    "badge": "Quiz für Paare",
+    "title": "Valentinstag-Quiz: Welches Paar seid ihr?",
+    "titleHighlight": "Valentinstag-Quiz",
+    "description": "<strong>{{accroche}}</strong> Ein guter Moment, um eure Beziehung zu testen, und los geht es mit diesem kleinen Quiz. Ihr beantwortet zusammen 10 Fragen und erfahrt, welches Paar ihr an diesem Abend seid. Das dauert eine Minute.",
+    "intro1": "Wir fragen zum Beispiel, ob jemand von euch schon mal den Valentinstag vergessen hat oder was die Bedienung über euch denkt. Falsche Antworten gibt es nicht, und das Ergebnis ist immer eine gute Nachricht.",
+    "intro2": "Am Ende habt ihr eine Idee für euren Abend und das Quiz, das am besten zu euch passt. Manche wollen vor allem lachen. Andere wollen wissen, ob sie füreinander gemacht sind. Und wieder andere haben schon das Licht ausgemacht ..."
+  },
+  "saison": {
+    "bientot": "Bald ist es so weit: Der Valentinstag {{annee}} steht vor der Tür!",
+    "la": "Es ist so weit: Der Valentinstag {{annee}} ist da!",
+    "hors": "Der nächste Valentinstag ist am {{date}}, aber so lange müsst ihr nicht warten."
+  },
+  "section1": {
+    "title": "Welches Quiz passt zum Valentinstag zu zweit?",
+    "intro": "Das hängt von eurer Laune an diesem Abend ab. Hier sind sechs Ideen für zwei. Alle sind kostenlos, und ein Handy reicht.",
+    "choix": [
+      {
+        "route": "quizMarrant",
+        "pour": "Zum Lachen",
+        "texte": "Fragen, die ihr euch laut stellt, perfekt zwischen Hauptgang und Nachtisch."
+      },
+      {
+        "route": "testCompatibilite",
+        "pour": "Um zu sehen, ob ihr füreinander gemacht seid",
+        "texte": "20 Fragen zu Werten, Plänen und Alltag, mit einem Prozentwert am Ende."
+      },
+      {
+        "route": "quizCoquin",
+        "pour": "Für einen prickelnden Abend",
+        "texte": "Einer errät, was der andere antwortet, bei Themen, die am Tisch selten vorkommen."
+      },
+      {
+        "route": "quizKnowledge",
+        "pour": "Um zu sehen, wer den anderen besser kennt",
+        "texte": "Man glaubt, alles über den anderen zu wissen. Und dann kommt Frage drei ..."
+      },
+      {
+        "route": "testCouple",
+        "pour": "Um Bilanz zu ziehen",
+        "texte": "20 Fragen und eine Note von 100 für eure Beziehung, mit dem, was bei euch am besten läuft."
+      },
+      {
+        "route": "bonsAmour",
+        "pour": "Zum Verschenken",
+        "texte": "Eine Massage, Ausschlafen, Frühstück im Bett: 28 Gutscheine zum Ausdrucken oder Verschicken."
+      }
+    ]
+  },
+  "section2": {
+    "title": "Was ist der Valentinstag?",
+    "intro": "Er ist der Tag der Verliebten und wird jedes Jahr am 14. Februar gefeiert. Man schenkt sich Blumen, eine Karte oder ein schönes Essen. Vor allem ist er ein Anlass, sich zu sagen, dass man sich liebt. {{annee}} fällt er auf einen {{jour}}.",
+    "p1": "Der Name kommt von einem Heiligen, oder besser gesagt von mehreren. Mindestens zwei Märtyrer aus den ersten Jahrhunderten hießen Valentin und haben an diesem Tag ihr Fest, aber über ihr Leben weiß man fast nichts. Die Geschichte vom Priester, der Soldaten heimlich traute, ist sehr schön. Das Gesetz, das diese Ehen verboten haben soll, haben Historiker allerdings nie gefunden.",
+    "p2": "Die Liebe kam erst viel später dazu. Um 1380 schreibt der englische Dichter Geoffrey Chaucer, dass sich die Vögel am Valentinstag ihren Partner aussuchen. Die Idee gefiel, und die Menschen machten es ihnen nach. 1835 beförderte die britische Post schon 60.000 Liebeskarten!",
+    "p3": "In Deutschland wurde der Tag nach dem Zweiten Weltkrieg durch amerikanische Soldaten bekannt, und 1950 gab es in Nürnberg den ersten Valentinsball. Anderswo feiert man anders. In Japan schenken die Frauen am 14. Februar Schokolade, und die Männer antworten am 14. März. In Brasilien feiern Verliebte am 12. Juni."
+  },
+  "section3": {
+    "title": "Was bringt es, die eigene Beziehung zu testen?",
+    "intro": "Ihr redet miteinander, so einfach ist das. Sonst geht es um den Einkauf, die Arbeit und darum, wer die Spülmaschine ausräumt. Über uns reden wir selten! Ein Quiz stellt die Frage für euch, und niemand fühlt sich verhört.",
+    "p1": "Man erfährt auch etwas. Zum Beispiel träumt eine Person seit Monaten von einem richtigen Restaurant, und die andere dachte, Essen auf dem Sofa sei genau das Richtige. <a href=\"/de/liebessprache-test-paar/\">Nicht alle zeigen ihre Liebe auf dieselbe Art</a>, und eine ganz einfache Frage reicht, um das zu merken.",
+    "p2": "Forschende der University of Rochester in den USA haben 174 frisch verheiratete Paare drei Jahre lang begleitet. Einige sollten Filme über Paare anschauen und danach zusammen darüber reden. <strong>Sie trennten sich nur halb so oft wie die Paare ohne Aufgabe</strong>: 11 % gegenüber 24 %. Ein Film, ein Quiz oder <a href=\"/de/fragen-fuer-paare/\">Fragen, die man sich zu zweit stellt</a>, sind vor allem ein Vorwand, um über euch zu reden.",
+    "p3": "Ein Quiz entscheidet natürlich nichts. Wenn ihr euch bei einer Antwort nicht einig seid, ist das oft der beste Moment des Abends. Ihr versteht, wie der andere die Dinge sieht und <a href=\"/de/liebeskompatibilitaet-test/\">ob eure Pläne in dieselbe Richtung gehen</a>."
+  },
+  "section4": {
+    "title": "Das Valentinstag-Quiz zum Ausdrucken",
+    "intro": "Lieber echtes Papier auf dem Tisch im Restaurant? Hier sind die 10 Fragen. Alles passt auf eine Seite. Jede Antwort hat zwei Kreise, einen für jeden, und die Ergebnisse stehen unten. Ihr könnt das Blatt auch als PDF speichern.",
+    "imprimer": "Quiz ausdrucken"
+  },
+  "seo": {
+    "faqTitle": "Häufige Fragen",
+    "faq1Q": "An welchem Tag ist Valentinstag {{annee}}?",
+    "faq1A": "Am {{date}}. Das Datum ändert sich nie, es ist immer der 14. Februar. Nur der Wochentag ist jedes Jahr ein anderer.",
+    "faq2Q": "Muss man zu zweit sein, um das Quiz zu machen?",
+    "faq2A": "Nein. Du kannst allein antworten und dabei an euch als Paar denken. Danach macht dein Schatz das Quiz für sich, und ihr seht, ob dasselbe herauskommt.",
+    "faq3Q": "Ist das Quiz kostenlos?",
+    "faq3A": "Ja. Ihr müsst kein Konto anlegen und nichts installieren. Ihr antwortet direkt auf dem Handy.",
+    "faq4Q": "Wir sind am 14. Februar nicht am selben Ort. Geht das trotzdem?",
+    "faq4A": "Ja. Ruft euch an, öffnet beide die Seite und antwortet laut. Das ist ein schöner Anfang für den Abend.",
+    "faq5Q": "Und wenn wir den Valentinstag nicht mögen?",
+    "faq5A": "Auch für euch gibt es ein Ergebnis. Viele Paare kommen wunderbar ohne ihn aus, und das Quiz sagt es ganz freundlich."
+  },
+  "suite": {
+    "romantique": "Ihr liebt euch, das sieht man. Passen auch eure Pläne zusammen?",
+    "drole": "Ihr lacht schon. Bleibt ihr bei diesem hier ernst?",
+    "coquin": "Schon warm? Dieses hier stellt die Fragen, die sich keiner traut ...",
+    "tranquille": "Ein entspanntes Paar ist oft ein stabiles Paar. Schauen wir nach?"
+  },
+  "jsonLd": {
+    "about": "Valentinstag"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "hero": {
+    "badge": "Quiz de pareja",
+    "title": "Quiz de San Valentín: ¿qué pareja sois?",
+    "titleHighlight": "San Valentín",
+    "description": "<strong>{{accroche}}</strong> Es un buen momento para poner a prueba vuestra relación, y se empieza por este pequeño quiz. Respondéis juntos a 10 preguntas y descubrís qué pareja sois esa noche. Se tarda un minuto.",
+    "intro1": "Os preguntamos, por ejemplo, si alguno ha olvidado alguna vez San Valentín, o qué piensa de vosotros el camarero. No hay respuestas malas y el resultado siempre es una buena noticia.",
+    "intro2": "Al final tenéis una idea para vuestra noche y el quiz que más os pega para seguir. Algunos tienen sobre todo ganas de reír. Otros quieren saber si están hechos el uno para el otro. Y otros ya han apagado la luz..."
+  },
+  "saison": {
+    "bientot": "¡Ya casi está aquí San Valentín {{annee}}!",
+    "la": "¡Ya está aquí San Valentín {{annee}}!",
+    "hors": "El próximo San Valentín cae el {{date}}, pero nadie os obliga a esperar."
+  },
+  "section1": {
+    "title": "¿Qué quiz hacer en pareja por San Valentín?",
+    "intro": "Depende de vuestro humor esa noche. Aquí tenéis seis ideas para abrir juntos. Son gratis y basta con un móvil.",
+    "choix": [
+      {
+        "route": "quizMarrant",
+        "pour": "Para reír",
+        "texte": "Preguntas para haceros en voz alta, perfectas entre el plato y el postre."
+      },
+      {
+        "route": "testCompatibilite",
+        "pour": "Para saber si estáis hechos el uno para el otro",
+        "texte": "20 preguntas sobre vuestros valores, vuestros planes y el día a día, con un porcentaje al final."
+      },
+      {
+        "route": "quizCoquin",
+        "pour": "Para darle chispa a la noche",
+        "texte": "Uno adivina lo que va a responder el otro, sobre temas de los que casi nunca se habla en la mesa."
+      },
+      {
+        "route": "quizKnowledge",
+        "pour": "Para ver quién conoce mejor al otro",
+        "texte": "Creemos saberlo todo de nuestra pareja. Y entonces llega la tercera pregunta..."
+      },
+      {
+        "route": "testCouple",
+        "pour": "Para ver cómo estáis",
+        "texte": "20 preguntas y una nota sobre 100 para vuestra pareja, con lo que mejor os funciona."
+      },
+      {
+        "route": "bonsAmour",
+        "pour": "Para regalar algo",
+        "texte": "Un masaje, una mañana sin despertador, un desayuno en la cama: 28 vales para imprimir o enviar."
+      }
+    ]
+  },
+  "section2": {
+    "title": "¿Qué es San Valentín?",
+    "intro": "Es el día de los enamorados y se celebra cada año el 14 de febrero. Se regalan flores, una tarjeta o una buena cena. Sobre todo es una ocasión para decirse que uno se quiere. En {{annee}} cae en {{jour}}.",
+    "p1": "El nombre viene de un santo, o más bien de varios. Al menos dos mártires de los primeros siglos se llamaban Valentín y se celebran ese día, pero casi no se sabe nada de su vida. La historia del cura que casaba a los soldados en secreto es muy bonita. Eso sí, los historiadores nunca han encontrado la ley que habría prohibido esas bodas.",
+    "p2": "El amor llegó mucho después. Hacia 1380, el poeta inglés Geoffrey Chaucer cuenta que los pájaros eligen pareja el día de San Valentín. La idea gustó y la gente hizo lo mismo. En 1835, ¡el correo británico ya repartía 60 000 tarjetas de amor!",
+    "p3": "Cada país lo celebra a su manera. En España la fiesta se hizo popular a mediados del siglo XX, y dicen que gracias a unos grandes almacenes. En Colombia, el día del Amor y la Amistad es en septiembre. En Brasil, los enamorados celebran el 12 de junio. Y en Japón son las mujeres quienes regalan chocolate el 14 de febrero."
+  },
+  "section3": {
+    "title": "¿Para qué sirve poner a prueba la relación?",
+    "intro": "Para hablar, así de sencillo. El resto del año se habla de la compra, del trabajo y de quién vacía el lavavajillas. ¡Casi nunca se habla de nosotros! Un quiz hace la pregunta por vosotros y nadie siente que le están interrogando.",
+    "p1": "También se descubren cosas. Por ejemplo, uno lleva meses soñando con un restaurante de verdad y el otro pensaba acertar con una cena en el sofá. <a href=\"/es/test-lenguaje-amor-pareja/\">No todos mostramos el amor</a> de la misma manera, y basta una pregunta muy simple para verlo.",
+    "p2": "Investigadores de la Universidad de Rochester, en Estados Unidos, siguieron a 174 parejas de recién casados durante tres años. Algunas tenían que ver películas sobre parejas y después comentarlas juntas. <strong>Se separaron la mitad que las que no tuvieron que hacer nada</strong>: un 11 % frente a un 24 %. Una película, un quiz o <a href=\"/es/preguntas-pareja/\">unas preguntas para haceros en pareja</a> son sobre todo una excusa para hablar de vosotros.",
+    "p3": "Un quiz no decide nada, claro. No estar de acuerdo en una respuesta suele ser lo mejor de la noche. Se entiende cómo ve las cosas el otro y <a href=\"/es/test-compatibilidad-amorosa/\">si vuestros planes van en la misma dirección</a>."
+  },
+  "section4": {
+    "title": "El quiz de San Valentín para imprimir",
+    "intro": "¿Preferís un papel de verdad en la mesa del restaurante? Aquí están las 10 preguntas. La hoja cabe en una página. Cada respuesta tiene dos círculos, uno para cada uno, y los resultados están abajo. También podéis guardarla en PDF.",
+    "imprimer": "Imprimir el quiz"
+  },
+  "seo": {
+    "faqTitle": "Preguntas frecuentes",
+    "faq1Q": "¿Qué día cae San Valentín en {{annee}}?",
+    "faq1A": "Cae el {{date}}. La fecha no cambia nunca, siempre es el 14 de febrero. Solo cambia el día de la semana de un año a otro.",
+    "faq2Q": "¿Hay que ser dos para hacer el quiz?",
+    "faq2A": "No. Puedes responder a solas pensando en vosotros. Después tu pareja lo hace por su lado y veis si os sale el mismo resultado.",
+    "faq3Q": "¿El quiz es gratis?",
+    "faq3A": "Sí. No hay que crear una cuenta ni instalar nada. Respondéis directamente en el móvil.",
+    "faq4Q": "El 14 de febrero estamos lejos el uno del otro. ¿Sirve igual?",
+    "faq4A": "Sí. Os llamáis, abrís la página cada uno en su móvil y respondéis en voz alta. Es una buena manera de empezar la noche.",
+    "faq5Q": "¿Y si no nos gusta San Valentín?",
+    "faq5A": "Hay un resultado para vosotros. Muchas parejas viven muy bien sin celebrarlo, y el quiz lo dice con cariño."
+  },
+  "suite": {
+    "romantique": "Os queréis, eso se ve. ¿Y vuestros planes encajan?",
+    "drole": "Ya os estáis riendo. ¿Aguantaréis la risa con este?",
+    "coquin": "¿Ya hace calor? Este hace las preguntas que nadie se atreve a hacer...",
+    "tranquille": "Una pareja tranquila suele ser una pareja sólida. ¿Lo comprobamos?"
+  },
+  "jsonLd": {
+    "about": "San Valentín"
+  }
+}
