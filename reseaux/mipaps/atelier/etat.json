@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-31T03:24:42.417Z",
+  "genere_le": "2026-12-31T10:55:33.124Z",
   "langue": "fr",
   "compte": {
     "nom": "mipaps_stories",
@@ -577,7 +577,7 @@
       "creneau": "matin",
       "gabarit": "mipaps-reel",
       "categorie": "mipaps-anime",
-      "statut": "rendu",
+      "statut": "publie",
       "texte": null,
       "erreur": null
     },
@@ -613,7 +613,7 @@
       "creneau": "matin",
       "gabarit": "mipaps-reel",
       "categorie": "mipaps-anime",
-      "statut": "a_rendre",
+      "statut": "rendu",
       "texte": null,
       "erreur": null
     },
@@ -3553,18 +3553,36 @@
       "jour": "2026-12-23",
       "creneau": "matin",
       "theme": null
+    },
+    {
+      "variante_id": "4d7bfea3-7c5c-4aad-b9b8-f3b38cc8cdb3",
+      "releve": "j7",
+      "vues": 239,
+      "portee": 217,
+      "likes": 1,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 0,
+      "releve_le": "2026-12-31T10:55:30.101907+00:00",
+      "publie_le": "2026-12-24T06:20:39.258+00:00",
+      "categorie": "mipaps-anime",
+      "format": "reel",
+      "gabarit": "mipaps-reel",
+      "jour": "2026-12-24",
+      "creneau": "matin",
+      "theme": null
     }
   ],
   "statistiques_par_categorie": [
     {
       "categorie": "mipaps-anime",
-      "posts": 82,
-      "vues_mediane": 529,
-      "vues_moyenne": 838,
+      "posts": 83,
+      "vues_mediane": 521,
+      "vues_moyenne": 831,
       "vues_max": 3437,
       "partages": 258,
       "enregistrements": 93,
-      "likes": 2102,
+      "likes": 2103,
       "commentaires": 0
     },
     {
