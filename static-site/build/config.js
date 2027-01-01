@@ -1063,6 +1063,12 @@ export const LIVRE = {
     og: '/og/livre-100-aventuras-es.jpg',
   },
 };
+// Le nombre d'exemplaires vendus, toutes éditions réunies, que la page du livre
+// affiche (1er janvier 2027, Thomas : « mettre un truc "10 exemplaires vendus !"
+// pour montrer que y'a déjà eu des acheteurs »). Le site ne peut pas le lire :
+// il vient des rapports KDP de Thomas et se change ici, à la main, toujours au
+// vrai nombre. À 0, rien ne s'affiche.
+export const LIVRE_VENDUS = 10;
 // Pendant les fêtes, la page et le bouton du menu parlent du cadeau de Noël ;
 // le reste de l'année, d'un cadeau tout court. Du 1er novembre au 24 décembre
 // inclus, heure de Paris : après le 24, un livre commandé n'arrive plus pour

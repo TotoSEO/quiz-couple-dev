@@ -83,6 +83,10 @@
   const icDix = [ic.cadeau, ic.photo, ic.livre];
   const faq = L('faq.items', []).filter((q) => !(q.seulementNoel && !noel) && !(q.horsNoel && noel));
   const points = L('cadeau.points', []);
+  // « 10 exemplaires vendus ! » : l'autocollant posé sur le livre, coupé en
+  // lignes autour du nombre (« ¡Ya van » au-dessus en espagnol), et la même
+  // phrase sous le dernier bouton, avec les personnages.
+  const ventes = livre.ventes ? /^(.*?)\s*\[\[(.+?)\]\]\s*(.*)$/.exec(nb(livre.ventes)) : null;
 %>
 <div class="lv<%= noel ? ' lv--noel' : '' %>" data-livre>
 
@@ -103,6 +107,7 @@
         <img class="lv-hero-page lv-hero-page--b" src="<%= page('a-nous-remplie') %>-400.webp" alt="" width="400" height="400" loading="lazy" decoding="async">
         <img class="lv-hero-livre" src="<%= img %>livre-3d-720.webp" srcset="<%= livre3d %>" sizes="(min-width: 900px) 410px, (min-width: 640px) 295px, 245px" alt="<%= nb(L('hero.altLivre')) %>" width="1000" height="1079" fetchpriority="high" decoding="async">
         <% if (noel) { %><span class="lv-etiquette" aria-hidden="true"><span><%= L('hero.etiquette', 'Pour toi') %></span> ♥</span><% } %>
+        <% if (ventes) { %><p class="lv-ventes"><% if (ventes[1]) { %><span><%= ventes[1] %></span> <% } %><strong><%= ventes[2] %></strong> <span><%= ventes[3] %></span></p><% } %>
       </div>
       <p class="lv-hero-lead"><%= nb(L('hero.texte')) %></p>
       <div class="lv-achat">
@@ -270,6 +275,7 @@
           <div class="lv-prix"><span class="lv-prix-montant"><%= nb(livre.prix) %></span></div>
           <%- amazon('fin', 'lv-amazon--grand lv-amazon--orange') %>
         </div>
+        <%- preuveHtml(livre.ventes ? nb(livre.ventes) : null, 'lv-achats') %>
       </div>
     </div>
     <% if (livre.affilie && L('fin.affiliation')) { %><p class="lv-affiliation"><%= nb(L('fin.affiliation')) %></p><% } %>
