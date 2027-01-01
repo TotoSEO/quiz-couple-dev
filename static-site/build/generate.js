@@ -20,7 +20,7 @@ import {
   getArticlePath, getArticleUrl, getArticleAlternates,
   estPageJouable, genrePageJouable, pagePublicitaire, adsensePour, BALISE_BLOQUEUR, BILAN_OUVERT, bilanOuvertPour, BILAN_ENTREES, CAPTURE_PAGES, PORTE_EMAIL, PREUVES_MIN, VENDEUR, moyensPaiementPour, ROUTES_JEUX,
 } from './config.js';
-import { DUREES, saisonActive, saisonQuizActive, saintValentin, LIVRE, livreNoelActif, LIVRE_APRES_RESULTAT } from './config.js';
+import { DUREES, saisonActive, saisonQuizActive, saintValentin, LIVRE, LIVRE_VENDUS, livreNoelActif, LIVRE_APRES_RESULTAT } from './config.js';
 import { createT, createTgd, loadTranslations } from './i18n.js';
 // Le « 100 » dessiné du livre (tracés tirés de Fredoka Bold), le même que sur
 // sa couverture : la page du livre le reprend dans son titre.
@@ -753,7 +753,11 @@ function livrePagePour(lang) {
   if (!edition) return null;
   const cent = centDuLivre({ taille: 100, epaisseur: 5.5, ombre: 5, classe: 'lv-cent' })
     .replace(/\sstyle="[^"]*"/, '');
-  return { images: '/livre/', og: '/og/livre-100-aventures.jpg', ...edition, noel: livreNoelActif(), cent };
+  // « 10 exemplaires vendus ! » (LIVRE_VENDUS) : le nombre entre [[ ]], en grand.
+  const phrase = String(createT(lang)('livre:hero.ventes', '') || '');
+  const ventes = LIVRE_VENDUS > 0 && /\[\[\{\{n\}\}\]\]/.test(phrase)
+    ? phrase.replace('{{n}}', new Intl.NumberFormat(lang).format(LIVRE_VENDUS)) : null;
+  return { images: '/livre/', og: '/og/livre-100-aventures.jpg', ...edition, noel: livreNoelActif(), cent, ventes };
 }
 
 // L'illustration de la section « Qu'est-ce qu'un quiz pour couples ? » de

@@ -173,6 +173,20 @@
 }
 .lv-etiquette::before { content: ''; position: absolute; left: 9px; top: 50%; width: 6px; height: 6px; margin-top: -3px; border-radius: 50%; background: var(--lv-creme); }
 
+/* « 10 exemplaires vendus ! » : un autocollant posé au coin du livre */
+.lv .lv-ventes {
+  position: absolute; z-index: 4; right: -12%; bottom: -4%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  width: 5.9rem; height: 5.9rem; margin: 0; padding: .3rem; border-radius: 50%;
+  background: #e17398; color: #2b1722; box-shadow: 0 0 0 2px #2b1722, 3px 4px 0 rgba(43, 23, 34, .28);
+  font-family: var(--font-display); font-weight: 700; font-size: .78rem; line-height: 1.08; text-align: center;
+  transform: rotate(9deg);
+}
+.lv .lv-ventes strong { font-size: 2rem; line-height: .95; color: #fff; -webkit-text-stroke: 5px #2b1722; paint-order: stroke fill; }
+.lv--noel .lv-ventes { right: auto; left: -12%; top: -2%; bottom: auto; transform: rotate(-9deg); }
+@media (min-width: 640px) { .lv .lv-ventes { width: 7.2rem; height: 7.2rem; font-size: .95rem; } .lv .lv-ventes strong { font-size: 2.6rem; } }
+@media (min-width: 900px) { .lv .lv-ventes { right: -4%; bottom: -1%; width: 7.8rem; height: 7.8rem; font-size: 1rem; } .lv--noel .lv-ventes { right: auto; left: -4%; bottom: auto; } .lv .lv-ventes strong { font-size: 2.8rem; } }
+
 .lv-hero-lead { margin: .2rem 0 0; max-width: 32rem; color: var(--lv-texte-doux); font-size: 1.05rem; line-height: 1.6; }
 .lv a.lv-feuilleter-lien { display: inline-flex; align-items: center; gap: .35rem; font-weight: 600; font-size: .95rem; color: var(--lv-violet-texte); text-decoration: none; }
 .lv a.lv-feuilleter-lien:hover { text-decoration: underline; text-underline-offset: 3px; }
@@ -392,6 +406,15 @@
 @media (min-width: 768px) { .lv-fin .lv-achat--ligne .lv-prix { align-items: flex-start; } }
 @media (min-width: 768px) { .lv-fin .lv-achat--ligne { justify-content: flex-start; } }
 .lv-fin .lv-prix-montant { color: #2b1722; }
+/* La même phrase sous le dernier bouton, avec les personnages (preuveHtml) */
+.lv .lv-achats { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .4rem .7rem; margin: 1.15rem 0 0; font-weight: 600; font-size: 1rem; line-height: 1.35; color: #2b1722; }
+@media (min-width: 768px) { .lv .lv-achats { justify-content: flex-start; } }
+.lv-achats-pile { display: inline-flex; flex: none; }
+.lv-achats-av { position: relative; display: flex; align-items: flex-end; justify-content: center; width: 2.3rem; height: 2.3rem; border-radius: 50%; overflow: hidden; background: #fff; box-shadow: 0 0 0 2px #2b1722; }
+.lv-achats-av--2 { z-index: 1; }
+.lv-achats-av + .lv-achats-av { margin-left: -.5rem; }
+.lv-achats-masc { display: block; width: auto; height: 2rem; margin-bottom: -.12rem; }
+.lv-achats-n { font-weight: 800; }
 .lv-affiliation { margin: 1.5rem auto 0; max-width: 40rem; text-align: center; font-size: .8rem; line-height: 1.5; color: var(--lv-texte-doux); }
 
 /* ── La barre collée du téléphone ── */
