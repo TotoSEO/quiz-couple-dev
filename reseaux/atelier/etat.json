@@ -1,12 +1,12 @@
 {
-  "genere_le": "2026-12-31T10:55:30.286Z",
+  "genere_le": "2027-01-01T03:25:59.815Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
     "actif": false
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2026-12-31",
+  "aujourdhui": "2027-01-01",
   "melange": {
     "midi": {
       "1": null,
@@ -42,33 +42,6 @@
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-12-01",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "publie",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-12-01",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "publie",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-12-01",
-      "creneau": "soir",
-      "gabarit": "connais-tu",
-      "categorie": "connais-tu",
-      "statut": "publie",
-      "texte": "How well do you know your partner?",
-      "erreur": null
-    },
     {
       "jour": "2026-12-02",
       "creneau": "matin",
@@ -4419,6 +4392,42 @@
       "jour": "2026-12-23",
       "creneau": "soir",
       "theme": "dark"
+    },
+    {
+      "variante_id": "f8c552f3-a315-4ff6-a69a-c97a643d33b1",
+      "releve": "j7",
+      "vues": 133,
+      "portee": 119,
+      "likes": 1,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 0,
+      "releve_le": "2027-01-01T03:25:55.550789+00:00",
+      "publie_le": "2026-12-24T20:30:19.384+00:00",
+      "categorie": "emotion",
+      "format": "reel",
+      "gabarit": "emotion",
+      "jour": "2026-12-24",
+      "creneau": "soir",
+      "theme": "dark"
+    },
+    {
+      "variante_id": "b9f310d0-196f-45d9-b7e5-6d18fd5b288a",
+      "releve": "j7",
+      "vues": 194,
+      "portee": 169,
+      "likes": 1,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 2,
+      "releve_le": "2027-01-01T03:25:57.645667+00:00",
+      "publie_le": "2026-12-24T12:10:16.676+00:00",
+      "categorie": "emotion",
+      "format": "reel",
+      "gabarit": "emotion",
+      "jour": "2026-12-24",
+      "creneau": "midi",
+      "theme": "dark"
     }
   ],
   "statistiques_par_categorie": [
@@ -4512,13 +4521,13 @@
     },
     {
       "categorie": "emotion",
-      "posts": 4,
+      "posts": 6,
       "vues_mediane": 180,
-      "vues_moyenne": 192,
+      "vues_moyenne": 183,
       "vues_max": 261,
       "partages": 0,
-      "enregistrements": 0,
-      "likes": 1,
+      "enregistrements": 2,
+      "likes": 3,
       "commentaires": 0
     },
     {
