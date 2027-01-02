@@ -1,12 +1,12 @@
 {
-  "genere_le": "2027-01-01T11:05:46.617Z",
+  "genere_le": "2027-01-02T03:25:55.685Z",
   "langue": "fr",
   "compte": {
     "nom": "mipaps_stories",
     "actif": true
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2027-01-01",
+  "aujourdhui": "2027-01-02",
   "melange": {
     "midi": {
       "1": null,
@@ -28,7 +28,7 @@
     },
     "matin": "mipaps-anime"
   },
-  "reserve_jours": 90,
+  "reserve_jours": 89,
   "a_remplir": [
     {
       "jour": "2027-04-01",
@@ -94,30 +94,17 @@
       "jour": "2027-04-11",
       "creneau": "matin",
       "categorie": "mipaps-anime"
+    },
+    {
+      "jour": "2027-04-12",
+      "creneau": "matin",
+      "categorie": "mipaps-anime"
     }
   ],
   "a_corriger": [],
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-12-02",
-      "creneau": "matin",
-      "gabarit": "mipaps-reel",
-      "categorie": "mipaps-anime",
-      "statut": "publie",
-      "texte": null,
-      "erreur": null
-    },
-    {
-      "jour": "2026-12-02",
-      "creneau": "midi",
-      "gabarit": "mipaps-post",
-      "categorie": "mipaps-post",
-      "statut": "echec",
-      "texte": "mon humeur quand t'es pas là",
-      "erreur": "créneau fermé par la grille (huit reels par semaine depuis le 26 octobre 2026) : rien n'y part"
-    },
     {
       "jour": "2026-12-03",
       "creneau": "matin",
@@ -1509,7 +1496,7 @@
   "prochain_creneau": {
     "mipaps-anime": {
       "jour": "2027-01-02",
-      "creneau": "matin"
+      "creneau": "soir"
     },
     "mipaps-statique": null,
     "mipaps-histoire": null,
