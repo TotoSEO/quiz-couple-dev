@@ -1,12 +1,12 @@
 {
-  "genere_le": "2027-01-01T11:05:43.206Z",
+  "genere_le": "2027-01-02T03:25:52.181Z",
   "langue": "en",
   "compte": {
     "nom": "quiz_couple_official",
     "actif": false
   },
   "fuseau": "Europe/Paris",
-  "aujourdhui": "2027-01-01",
+  "aujourdhui": "2027-01-02",
   "melange": {
     "midi": {
       "1": null,
@@ -42,33 +42,6 @@
   "hors_grille": [],
   "refuses": [],
   "recents_et_prevus": [
-    {
-      "jour": "2026-12-02",
-      "creneau": "matin",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "publie",
-      "texte": "What would he choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-12-02",
-      "creneau": "midi",
-      "gabarit": "choisirait",
-      "categorie": "choisirait",
-      "statut": "publie",
-      "texte": "What would she choose?",
-      "erreur": null
-    },
-    {
-      "jour": "2026-12-02",
-      "creneau": "soir",
-      "gabarit": "tu-preferes",
-      "categorie": "tu-preferes",
-      "statut": "publie",
-      "texte": "Would you rather: couple edition",
-      "erreur": null
-    },
     {
       "jour": "2026-12-03",
       "creneau": "matin",
@@ -4428,6 +4401,42 @@
       "jour": "2026-12-24",
       "creneau": "midi",
       "theme": "dark"
+    },
+    {
+      "variante_id": "c58b6f78-e83f-4bfd-9bfe-b71865a341da",
+      "releve": "j7",
+      "vues": 138,
+      "portee": 113,
+      "likes": 0,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 1,
+      "releve_le": "2027-01-02T03:25:48.285317+00:00",
+      "publie_le": "2026-12-25T12:10:32.06+00:00",
+      "categorie": "emotion",
+      "format": "reel",
+      "gabarit": "emotion",
+      "jour": "2026-12-25",
+      "creneau": "midi",
+      "theme": "dark"
+    },
+    {
+      "variante_id": "af6e1e74-c69e-4b73-8b50-90e0274cb563",
+      "releve": "j7",
+      "vues": 161,
+      "portee": 141,
+      "likes": 0,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 0,
+      "releve_le": "2027-01-02T03:25:49.174526+00:00",
+      "publie_le": "2026-12-25T20:30:25.024+00:00",
+      "categorie": "emotion",
+      "format": "reel",
+      "gabarit": "emotion",
+      "jour": "2026-12-25",
+      "creneau": "soir",
+      "theme": "dark"
     }
   ],
   "statistiques_par_categorie": [
@@ -4520,17 +4529,6 @@
       "commentaires": 0
     },
     {
-      "categorie": "emotion",
-      "posts": 6,
-      "vues_mediane": 180,
-      "vues_moyenne": 183,
-      "vues_max": 261,
-      "partages": 0,
-      "enregistrements": 2,
-      "likes": 3,
-      "commentaires": 0
-    },
-    {
       "categorie": "dix-mais",
       "posts": 2,
       "vues_mediane": 170,
@@ -4539,6 +4537,17 @@
       "partages": 6,
       "enregistrements": 3,
       "likes": 6,
+      "commentaires": 0
+    },
+    {
+      "categorie": "emotion",
+      "posts": 8,
+      "vues_mediane": 166,
+      "vues_moyenne": 174,
+      "vues_max": 261,
+      "partages": 0,
+      "enregistrements": 3,
+      "likes": 3,
       "commentaires": 0
     },
     {
